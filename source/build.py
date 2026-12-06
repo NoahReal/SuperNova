@@ -33,7 +33,8 @@ LAYERS = [
     ('script', ['mindmap.js'], ''),                    # mind map views, idea pages, gated checks, atlas
     ('script', ['spine.js'], ''),                      # cards on ideas, deeper ideas, spaced review, Today
     ('script', ['backup.js'], ''),                     # progress export / import
-    ('script', ['guide.js'], ''),                      # simpler home, how-it-works, page explanations
+    ('script', ['guide.js'], ''),
+    ('script', ['loop.js'], ''),                       # Learn / Review / Explore tabs, evidence panel                      # simpler home, how-it-works, page explanations
     ('script', ['timeline.js'], ''),                   # subject timelines
     ('script', ['famkit.js'], ''),                     # family colours and icons
     ('script', ['noemoji.js'], ''),                    # strip emoji everywhere (keep last)

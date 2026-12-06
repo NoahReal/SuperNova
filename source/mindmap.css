@@ -70,3 +70,10 @@
 .mmlev{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
 .mmlevn{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.6;margin-bottom:4px}
 @media(max-width:700px){.mmzoom{display:none}}
+.mmn.learning rect{fill:color-mix(in srgb,#d97706 12%,var(--panel,#fff));stroke:#d97706;stroke-opacity:.9;stroke-width:2}
+.mmchip.learning{border-color:#d97706;background:color-mix(in srgb,#d97706 12%,transparent)}
+.mmleg .k.learning{background:color-mix(in srgb,#d97706 20%,transparent);border-color:#d97706}
+.mmq textarea{width:100%;max-width:640px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-size:15px}
+.mmmodel{margin-top:8px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--fam,#7c3aed) 8%,transparent);font-size:14px;line-height:1.5}
+.mmself{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.mmfail{padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#dc2626 10%,transparent);margin:10px 0}

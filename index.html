@@ -5627,6 +5627,13 @@ html[data-fam] .shead .art.lg::after{content:'';position:absolute;inset:0;backgr
 .mmlev{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
 .mmlevn{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.6;margin-bottom:4px}
 @media(max-width:700px){.mmzoom{display:none}}
+.mmn.learning rect{fill:color-mix(in srgb,#d97706 12%,var(--panel,#fff));stroke:#d97706;stroke-opacity:.9;stroke-width:2}
+.mmchip.learning{border-color:#d97706;background:color-mix(in srgb,#d97706 12%,transparent)}
+.mmleg .k.learning{background:color-mix(in srgb,#d97706 20%,transparent);border-color:#d97706}
+.mmq textarea{width:100%;max-width:640px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-size:15px}
+.mmmodel{margin-top:8px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--fam,#7c3aed) 8%,transparent);font-size:14px;line-height:1.5}
+.mmself{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.mmfail{padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#dc2626 10%,transparent);margin:10px 0}
 .today{margin:6px 0 22px}
 .today .tdh h1{margin:2px 0 12px;font-size:30px}
 .tdgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px}
@@ -5665,6 +5672,12 @@ html[data-fam] .shead .art.lg::after{content:'';position:absolute;inset:0;backgr
 .snmore{margin:22px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
 .snmore summary{cursor:pointer;font-weight:800}
 @media(max-width:700px){.snsteps{grid-template-columns:1fr}.snpage{font-size:13px}}
+.snev{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0 18px}.snev>b{display:block;font-size:18px}
+.snevg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0}.snevg div{background:color-mix(in srgb,#7c3aed 6%,transparent);border-radius:12px;padding:10px 12px}.snevg b{display:block;font-size:26px}.snevg span{font-size:12.5px;opacity:.8}
+.sppr{background:var(--panel);border:2px solid var(--fam,#7c3aed);border-radius:14px;padding:12px 14px;margin:10px 0;display:flex;flex-direction:column;gap:8px}.sppq{font-size:16px;font-weight:700;line-height:1.4}.sppa{font-size:14.5px;line-height:1.5;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--fam,#7c3aed) 8%,transparent)}.sppb{display:flex;gap:8px}.sppr .btn{align-self:flex-start}
+.sph .btn{margin-left:auto}.spsets{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}.spsets button{text-align:left;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:inherit;font:inherit;display:flex;flex-direction:column;gap:2px}
+.snplay{margin:10px 0}
+@media(max-width:700px){.snevg{grid-template-columns:1fr 1fr}}
 </style><script>(function(){
  const coverOf=s=>{const M=window.KQMAP||{};let m=M['subj::'+s.name];if(m&&m.imageUrl)return [m.imageUrl,s.name];
   if(typeof BR26!=='undefined'&&window.brSubs26){for(const b of BR26){if(brSubs26(b).includes(s)){const h=M['subj::'+b[2]];if(h&&h.imageUrl)return [h.imageUrl,b[0]]}}}return null};
@@ -8385,10 +8398,10 @@ Object.entries(MV).forEach(([m,o])=>{if(!window.MMDATA||!MMDATA[m])return;Object
 const CW=200,RH=96,NW=180,NH=54,PX=24,PY=24;
 const st=()=>{P.mm=P.mm||{};return P.mm};
 const prog=(m)=>{const s=st();s[m]=s[m]||{};return s[m]};
-const mastered=(m,id)=>!!(prog(m)[id]&&prog(m)[id].ok);
+const rec=(m,id)=>prog(m)[id]||{};const mastered=(m,id)=>!!rec(m,id).ok;const passed=(m,id)=>!!(rec(m,id).ok||rec(m,id).p1);window.mmPassed=passed;
 const byId=m=>{const o={};MMDATA[m].nodes.forEach(n=>o[n.id]=n);return o};
 const kids=(m,id)=>MMDATA[m].nodes.filter(n=>n.pre.includes(id));
-const state=(m,n)=>mastered(m,n.id)?'done':n.pre.every(p=>mastered(m,p))?'open':'locked';
+const state=(m,n)=>mastered(m,n.id)?'done':rec(m,n.id).p1?'learning':n.pre.every(p=>passed(m,p))?'open':'locked';
 window.mmState=state;
 let XL=null;function xlIndex(){if(XL)return XL;XL={};const add=(m,id,m2,id2)=>{const k=m+'.'+id;XL[k]=XL[k]||[];if(!XL[k].some(x=>x[0]===m2&&x[1]===id2))XL[k].push([m2,id2])};
  Object.keys(MMDATA).forEach(m=>MMDATA[m].nodes.forEach(n=>(n.xl||[]).forEach(([m2,id2])=>{if(MMDATA[m2]&&MMDATA[m2].nodes.find(x=>x.id===id2)){add(m,n.id,m2,id2);add(m2,id2,m,n.id)}})));return XL}
@@ -8426,7 +8439,7 @@ function mapPage(){const m=view.m||'math',D=MMDATA[m];if(!D)return go('home');if
  <div class="clhd"><div><div class="pkfam">Mind map · ${done} of ${ns.length} mastered</div><h1>${esc(D.name)}</h1><p class="small">${esc(D.sub)}. Start at the top. Each idea is built on the ones above it. Pass an idea's check to unlock what it leads to.</p></div><div class="mmzoom"><button class="btn alt" onclick="mmZoom(-.15)">−</button><button class="btn alt" onclick="mmZoom(.15)">+</button></div></div>
  <div class="mmprog"><div style="width:${done/ns.length*100}%"></div></div>
  ${open.length?`<div class="mmnext"><b>Ready for you now</b>${open.slice(0,6).map(n=>`<button onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button>`).join('')}</div>`:`<div class="mmnext"><b>Every idea mastered.</b> Retention checks will bring ideas back to keep them fresh.</div>`}
- <div class="mmleg"><span class="k done"></span>Mastered <span class="k open"></span>Ready to learn <span class="k locked"></span>Locked: master what it is built on first <span class="small">Hover an idea to trace what it depends on and what it unlocks.</span></div>
+ <div class="mmleg"><span class="k done"></span>Mastered <span class="k learning"></span>Passed once, confirm tomorrow <span class="k open"></span>Ready to learn <span class="k locked"></span>Locked: master what it is built on first <span class="small">Hover an idea to trace what it depends on and what it unlocks.</span></div>
  ${window.innerWidth<700&&!window.__mmDiag?levelList(m)+`<button class="btn alt" onclick="window.__mmDiag=1;go('mindmap',{m:'${m}'})">Show as a diagram</button>`:`<div class="mmwrap">${mapSVG(m)}</div>`}
  ${xs.length?`<h3>Bridges to other maps</h3><p class="small">The same idea seen from another subject. Following these is how separate facts become one picture.</p><div class="mmbridges">${xs.map(([n,x])=>`<div class="mmbr"><button class="mmchip ${state(m,n)}" onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button><span class="mmarrow">connects to</span>${xchip(x[0],x[1])}</div>`).join('')}</div>`:''}`}
 function setFam(f){if(window.FAM&&FAM[f]){document.documentElement.style.setProperty('--fam',FAM[f][0]);document.documentElement.dataset.fam=f}}
@@ -8438,11 +8451,11 @@ function nodePage(){const m=view.m,D=MMDATA[m],B=byId(m),n=B[view.n];if(!n)retur
  const lv=[['The basic idea',n.basic],['How it works',n.work],['Going deeper',n.deep]];
  const links=(n.links||[]).map(nm=>{const i=KB.findIndex(x=>x.name===nm);return i<0?'':`<button class="mmchip open" onclick="go('subject',{s:${KB[i].id}})">${esc(nm)}</button>`}).join('');
  let check='';
- if(s==='locked')check=`<div class="mmlockbox"><b>Check locked.</b> Master these first: ${n.pre.filter(p=>!mastered(m,p)).map(p=>chip(m,p)).join(' ')}<p class="small">You can still read everything above. The check opens once the ideas it is built on are solid.</p></div>`;
- else if(!NQ.qs)check=`<div class="mmcheck"><b>${s==='done'?'Mastered':'Check your understanding'}</b><p class="small">${s==='done'?'You passed this check. Take it again any time to keep it fresh.':'Three questions that use the idea, not just recall it. Get all three right to master it and unlock what comes next.'}</p><button class="btn" onclick="mmStart()">${s==='done'?'Retake the check':'Take the check'}</button>${pr.tries?`<span class="small"> · ${pr.tries} attempt${pr.tries>1?'s':''} so far</span>`:''}</div>`;
- else{check=`<div class="mmcheck"><b>Check: ${esc(n.t)}</b>${NQ.qs.map((q,i)=>{const r=NQ.res&&NQ.res[i];return `<div class="mmq ${r?(r.ok?'ok':'bad'):''}"><div class="mmqp">${i+1}. ${esc(q.p)}</div>${q.kind==='ord'?ordHTML(q,i):q.kind==='num'?`<input id="mmq${i}" inputmode="decimal" value="${esc(NQ.ans[i]??'')}" ${NQ.res?'disabled':''} placeholder="Your answer${q.unit?' ('+q.unit+')':''}" onkeydown="if(event.key==='Enter')mmSubmit()">`:`<div class="mmopts">${q.opts.map((o,j)=>`<button class="tkopt ${NQ.ans[i]===j?'sel':''} ${NQ.res?(o[1]?'right':NQ.ans[i]===j?'wrong':''):''}" ${NQ.res?'disabled':''} onclick="mmPick(${i},${j})">${esc(o[0])}</button>`).join('')}</div>`}
-  ${r?`<div class="mmfb">${r.ok?'<b>Correct.</b>':`<b>Not quite.</b> The answer is <b>${esc(r.right)}</b>.`} ${esc(q.why||'')}${!r.ok&&q.back&&B[q.back]?`<div class="mmback">This builds on <b>${esc(B[q.back].t)}</b>. ${chip(m,q.back)}</div>`:''}</div>`:''}</div>`}).join('')}
-  ${NQ.res?(NQ.res.every(r=>r.ok)?`<div class="mmpass"><b>Mastered.</b> ${k.length?`Unlocked: ${k.filter(x=>state(m,x)!=='locked').map(x=>chip(m,x.id)).join(' ')||'nothing new yet (other ideas still needed)'}`:'This is a peak of the map.'}</div><button class="btn" onclick="go('mindmap',{m:'${m}'})">Back to the map</button>`:`<button class="btn" onclick="mmStart()">Try a fresh set</button> <span class="small">You need all three. Review the ideas linked above if a gap shows up.</span>`):`<button class="btn" onclick="mmSubmit()">Check answers</button>`}</div>`}
+ if(s==='locked')check=`<div class="mmlockbox"><b>Check locked.</b> Pass these first: ${n.pre.filter(p=>!passed(m,p)).map(p=>chip(m,p)).join(' ')}<p class="small">You can still read everything above. The check opens once the ideas it is built on are solid.</p></div>`;
+ else if(!NQ.qs)check=`<div class="mmcheck"><b>${s==='done'?'Mastered':s==='learning'?'Passed once: confirm it':'Check your understanding'}</b><p class="small">${s==='done'?(pr.next&&pr.next<=Date.now()?'This idea is due for review. Pass the check again to keep it.':'You confirmed this idea on two different days. It will come back for review on a growing schedule.'):s==='learning'?(Date.now()-pr.p1>=20*36e5?'It has been a day. Pass a fresh check now to confirm you remember it, and it becomes mastered.':`You passed on ${new Date(pr.p1).toLocaleDateString()}. Come back from ${new Date(pr.p1+20*36e5).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})} to confirm it: remembering it a day later is what makes it stick. The ideas it unlocks are open already.`):'Every question must be right, plus a short explanation in your own words. Pass once to unlock the next ideas; pass again a day later to master it.'}</p>${pr.cool&&pr.cool>Date.now()?`<p class="small"><b>Take a short break first.</b> Review the cards and linked ideas above; the check reopens at ${new Date(pr.cool).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})}.</p>`:`<button class="btn" onclick="mmStart()">${s==='done'?'Retake the check':s==='learning'?'Take the confirming check':'Take the check'}</button>`}${pr.tries?`<span class="small"> · ${pr.tries} attempt${pr.tries>1?'s':''} so far</span>`:''}</div>`;
+ else{check=`<div class="mmcheck"><b>Check: ${esc(n.t)}</b>${NQ.qs.map((q,i)=>{const r=NQ.res&&NQ.res[i];return `<div class="mmq ${r&&r.ok!=null?(r.ok?'ok':'bad'):''}"><div class="mmqp">${i+1}. ${esc(q.p)}</div>${q.kind==='explain'?`<textarea id="mmq${i}" rows="3" ${NQ.res?'disabled':''} placeholder="Two or three sentences in your own words">${esc(NQ.ans[i]??'')}</textarea>${NQ.res?`<div class="mmmodel"><b>Compare with:</b> ${esc(q.model)}<div class="mmself">${r&&r.self!=null?(r.self?'<b>You marked it as covered.</b>':'<b>You marked it as missing parts.</b>'):`<span>Did yours cover the main point?</span><button class="btn" onclick="mmSelf(${i},true)">Yes, it did</button><button class="btn alt" onclick="mmSelf(${i},false)">No, I missed parts</button>`}</div></div>`:''}`:q.kind==='ord'?ordHTML(q,i):q.kind==='num'?`<input id="mmq${i}" inputmode="decimal" value="${esc(NQ.ans[i]??'')}" ${NQ.res?'disabled':''} placeholder="Your answer${q.unit?' ('+q.unit+')':''}" onkeydown="if(event.key==='Enter')mmSubmit()">`:`<div class="mmopts">${q.opts.map((o,j)=>`<button class="tkopt ${NQ.ans[i]===j?'sel':''} ${NQ.res?(o[1]?'right':NQ.ans[i]===j?'wrong':''):''}" ${NQ.res?'disabled':''} onclick="mmPick(${i},${j})">${esc(o[0])}</button>`).join('')}</div>`}
+  ${r&&q.kind!=='explain'?`<div class="mmfb">${r.ok?'<b>Correct.</b>':`<b>Not quite.</b> The answer is <b>${esc(r.right)}</b>.`} ${esc(q.why||'')}${!r.ok&&q.back&&B[q.back]?`<div class="mmback">This builds on <b>${esc(B[q.back].t)}</b>. ${chip(m,q.back)}</div>`:''}</div>`:''}</div>`}).join('')}
+  ${NQ.res?(NQ.outcome==null?`<p class="small">Mark your explanation above to finish the check.</p>`:NQ.outcome==='fail'?`<div class="mmfail"><b>Not yet.</b> Go over the parts marked above and practise the cards for this idea. A fresh check opens in 10 minutes.</div>`:`<div class="mmpass"><b>${{first:'Passed. Confirm it tomorrow to master it.',confirmed:'Mastered. You remembered it a day later.',review:'Review passed. Next review in '+(pr.next?Math.round((pr.next-Date.now())/864e5):0)+' days.',soon:'Passed again. Confirming only counts a day after your first pass.'}[NQ.outcome]}</b> ${NQ.outcome==='first'||NQ.outcome==='confirmed'?(k.length?`Unlocked: ${k.filter(x=>state(m,x)!=='locked').map(x=>chip(m,x.id)).join(' ')||'nothing new yet (other ideas still needed)'}`:'This is a peak of the map.'):''}</div><button class="btn" onclick="go('mindmap',{m:'${m}'})">Back to the map</button>`):`<button class="btn" onclick="mmSubmit()">Check answers</button>`}</div>`}
  $('#app').innerHTML=`<div class="crumb" onclick="go('mindmap',{m:'${m}'})">← ${esc(D.name)} mind map</div>
  <div class="mmhead"><div class="pkfam">${s==='done'?'Mastered':s==='open'?'Ready to learn':'Locked'}</div><h1>${esc(n.t)}</h1></div>
  <div class="mmwhy"><b>Why this matters</b><p>${esc(n.why)}</p></div>
@@ -8455,13 +8468,22 @@ function ordHTML(q,i){const ch=NQ.ans[i]||[],done=!!NQ.res;return `<div class="m
 window.mmOrd=(i,k)=>{const a=NQ.ans[i]||[];if(!a.includes(k))a.push(k);NQ.ans[i]=a;nodePage()};
 window.mmOrdReset=i=>{NQ.ans[i]=[];nodePage()};
 window.mmLvl=i=>{NQ.lvl=i;nodePage()};
-window.mmStart=()=>{const n=byId(view.m)[view.n];NQ.qs=n.checks.map(f=>{const q=f();if(q.kind==='ord'){let sh;do{sh=q.items.map((_,k)=>k).sort(()=>Math.random()-.5)}while(sh.every((v,k)=>v===k));q.sh=sh}return q});NQ.ans={};NQ.res=null;nodePage();setTimeout(()=>{const c=document.querySelector('.mmcheck');if(c)c.scrollIntoView({block:'start',behavior:'smooth'})},30)};
+window.mmStart=()=>{const n=byId(view.m)[view.n],r0=rec(view.m,view.n);if(r0.cool&&r0.cool>Date.now()){toast('The check reopens in a few minutes');return}NQ.outcome=undefined;NQ.qs=n.checks.map(f=>{const q=f();if(q.kind==='ord'){let sh;do{sh=q.items.map((_,k)=>k).sort(()=>Math.random()-.5)}while(sh.every((v,k)=>v===k));q.sh=sh}return q});NQ.qs=NQ.qs.concat(window.spCardQs?spCardQs(view.m,view.n,2):[]);NQ.qs.push({kind:'explain',p:`In your own words: what is ${n.t.toLowerCase()}, and why does it matter?`,model:(n.why||'')+' '+(n.basic||'')});NQ.ans={};NQ.res=null;nodePage();setTimeout(()=>{const c=document.querySelector('.mmcheck');if(c)c.scrollIntoView({block:'start',behavior:'smooth'})},30)};
 window.mmPick=(i,j)=>{NQ.ans[i]=j;nodePage()};
 const parse=v=>{v=String(v||'').replace(/[$,%\s]/g,'').replace('−','-');if(/^-?\d+(\.\d+)?\/\d+(\.\d+)?$/.test(v)){const[a,b]=v.split('/');return +a/+b}return v===''?NaN:+v};
-window.mmSubmit=()=>{NQ.qs.forEach((q,i)=>{if(q.kind==='num'){const el=document.getElementById('mmq'+i);if(el)NQ.ans[i]=el.value}});
- if(NQ.qs.some((q,i)=>NQ.ans[i]==null||NQ.ans[i]===''||(q.kind==='ord'&&NQ.ans[i].length<q.items.length))){toast('Answer all three first');return}
- NQ.res=NQ.qs.map((q,i)=>{if(q.kind==='ord')return{ok:NQ.ans[i].every((v,k)=>v===k),right:q.items.join(' → ')};if(q.kind==='num'){const v=parse(NQ.ans[i]);const tol=Math.max(q.tol,Math.abs(q.a)*1e-9);return{ok:Math.abs(v-q.a)<=tol+1e-9,right:(Math.round(q.a*1e4)/1e4).toLocaleString()+(q.unit||'')}}const c=q.opts.findIndex(o=>o[1]);return{ok:NQ.ans[i]===c,right:q.opts[c][0]}});
- const p=prog(view.m),r=p[view.n]=p[view.n]||{};r.tries=(r.tries||0)+1;const IVD=[1,3,7,16,35,90];if(NQ.res.every(x=>x.ok)){const wasDue=r.ok&&r.next&&r.next<=Date.now();r.lvl=r.ok?(wasDue?Math.min(5,(r.lvl||0)+1):(r.lvl||0)):0;r.next=Date.now()+IVD[r.lvl]*864e5;if(!r.ok)r.ok=Date.now();r.last=Date.now()}if(!NQ.res.every(x=>x.ok)&&r.ok){r.lvl=0;r.next=Date.now()}save();nodePage()};
+window.mmSubmit=()=>{NQ.qs.forEach((q,i)=>{if(q.kind==='num'||q.kind==='explain'){const el=document.getElementById('mmq'+i);if(el)NQ.ans[i]=el.value}});
+ if(NQ.qs.some((q,i)=>NQ.ans[i]==null||NQ.ans[i]===''||(q.kind==='ord'&&NQ.ans[i].length<q.items.length))){toast('Answer every question first');return}
+ const ei=NQ.qs.findIndex(q=>q.kind==='explain');if(ei>=0&&String(NQ.ans[ei]).trim().split(/\s+/).length<6){toast('Write at least a sentence or two for the explanation');return}
+ NQ.res=NQ.qs.map((q,i)=>{if(q.kind==='explain')return{ok:null,self:null};if(q.kind==='ord')return{ok:NQ.ans[i].every((v,k)=>v===k),right:q.items.join(' → ')};if(q.kind==='num'){const v=parse(NQ.ans[i]);const tol=Math.max(q.tol,Math.abs(q.a)*1e-9);return{ok:Math.abs(v-q.a)<=tol+1e-9,right:(Math.round(q.a*1e4)/1e4).toLocaleString()+(q.unit||'')}}const c=q.opts.findIndex(o=>o[1]);return{ok:NQ.ans[i]===c,right:q.opts[c][0]}});
+ if(NQ.res.some(x=>x.ok===false))finish(false);else if(ei<0)finish(true);nodePage()};
+window.mmSelf=(i,y)=>{if(!NQ.res||NQ.outcome!=null&&NQ.outcome!=='fail'&&NQ.res[i].self!=null)return;NQ.res[i].self=y;NQ.res[i].ok=y;if(NQ.outcome==null)finish(NQ.res.every(x=>x.ok));nodePage()};
+function finish(pass){const p=prog(view.m),r=p[view.n]=p[view.n]||{},now=Date.now(),IVD=[3,7,16,35,90,180];r.tries=(r.tries||0)+1;const isReview=r.ok&&r.next&&r.next<=now;if(isReview){r.rv=(r.rv||0)+1;if(pass)r.rvp=(r.rvp||0)+1}
+ if(pass){if(r.ok){r.lvl=isReview?Math.min(5,(r.lvl||0)+1):(r.lvl||0);r.next=now+IVD[r.lvl]*864e5;NQ.outcome='review'}
+  else if(r.p1&&now-r.p1>=20*36e5){r.ok=now;r.lvl=0;r.next=now+IVD[0]*864e5;NQ.outcome='confirmed'}
+  else if(r.p1){NQ.outcome='soon'}
+  else{r.p1=now;if(r.tries===1)r.first=1;NQ.outcome='first'}r.last=now}
+ else{r.cool=now+10*6e4;if(r.ok){r.lvl=0;r.next=now}NQ.outcome='fail'}
+ save()}
 function atlasPage(){const ms=Object.keys(MMDATA),X=xlIndex();document.documentElement.style.setProperty('--fam','#7c3aed');delete document.documentElement.dataset.fam;
  const cnt={};Object.keys(X).forEach(k=>{const m=k.split('.')[0];X[k].forEach(([m2])=>{if(m<m2){const key=m+'|'+m2;cnt[key]=(cnt[key]||0)+1}})});
  const W=900,H=640,cx=W/2,cy=H/2,P={},ring=ms.filter(m=>m!=='big');ring.forEach((m,i)=>{const a=-Math.PI/2+i*2*Math.PI/ring.length;P[m]=[cx+330*Math.cos(a),cy+250*Math.sin(a)]});if(MMDATA.big)P.big=[cx,cy];
@@ -8488,7 +8510,7 @@ const famSubjects=f=>KB.filter(s=>typeof PK_SUB!=='undefined'&&PK_SUB[s.name]&&P
 const fld=(c,re)=>{const x=(c.f||[]).find(q=>re.test(q[0])&&typeof q[1]==='string');return x?x[1]:''};
 const clueOf=c=>{const t=cleanT(c.t);for(const x of (c.f||[])){if(typeof x[1]!=='string')continue;const v=x[1].trim();if(v.length<12||v.length>170)continue;if(/^(year|date|dates|era|region|party|term)/i.test(x[0]))continue;const words=t.split(/\s+/).filter(w=>w.length>3);let out=v;words.forEach(w=>{out=out.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'___')});return out}return ''};
 const answerOf=c=>{const a=fld(c,/^(answer|core idea|description|definition|meaning|key facts|why it matters|what it is)/i)||((c.f||[]).find(x=>typeof x[1]==='string')||[])[1]||'';return a.length>140?a.slice(0,137)+'…':a};
-let BUILT=false;window.SPINE={cards:{},rev:{}};
+let BUILT=false;window.SPINE={cards:{},rev:{},sets:{}};
 function build(){if(BUILT||!KB.length||!window.MMDATA)return;BUILT=true;const t0=performance.now();
  Object.keys(MMDATA).forEach(m=>{const D=MMDATA[m];const subs=famSubjects(D.fam);
   D.nodes.forEach(n=>(n.links||[]).forEach(l=>{const s=KB.find(x=>x.name===l);if(s&&!subs.includes(s))subs.push(s)}));
@@ -8496,41 +8518,45 @@ function build(){if(BUILT||!KB.length||!window.MMDATA)return;BUILT=true;const t0
   const ntok=base.map(n=>({n,title:new Set(toks(n.t)),body:new Set(toks(n.why+' '+n.basic))}));
   /* deck ideas: go deeper */
   const cand=[];subs.forEach(s=>s.decks.forEach((d,di)=>{if(d.cards.length<5)return;const dt=toks(d.name+' '+s.name);let best=null,bs=0;ntok.forEach(o=>{let sc=0;dt.forEach(w=>{if(o.title.has(w))sc+=3;else if(o.body.has(w))sc+=1});if((o.n.links||[]).includes(s.name))sc+=1.5;if(sc>bs){bs=sc;best=o.n}});if(best&&bs>=2.5)cand.push({s,d,di,parent:best,sc:bs});else{const ln=base.find(n=>(n.links||[]).includes(s.name));if(ln)cand.push({s,d,di,parent:ln,sc:1})}}));
-  cand.sort((a,b)=>b.sc-a.sc);const room=Math.max(0,60-base.length),perParent={};const seenName={};
-  cand.forEach(c=>{if(room<=0||D.nodes.length-base.length>=room)return;if((perParent[c.parent.id]||0)>=6)return;const nm=c.d.name.toLowerCase();if(seenName[nm])return;seenName[nm]=1;
+  cand.sort((a,b)=>b.sc-a.sc);const perParent={};const seenName={};
+  cand.forEach(c=>{if((perParent[c.parent.id]||0)>=6)return;const nm=c.d.name.toLowerCase();if(seenName[nm])return;seenName[nm]=1;
    const usable=c.d.cards.filter(x=>clueOf(x));if(usable.length<4)return;perParent[c.parent.id]=(perParent[c.parent.id]||0)+1;
-   const id='d'+c.s.id+'_'+c.di,cards=c.d.cards;const titles=cards.slice(0,6).map(x=>cleanT(x.t));
-   const mk=()=>{const pool=usable.slice().sort(()=>Math.random()-.5);const q=pool[0];const wrong=cards.filter(x=>x!==q&&cleanT(x.t)!==cleanT(q.t)).map(x=>cleanT(x.t)).filter((v,i,a)=>a.indexOf(v)===i).sort(()=>Math.random()-.5).slice(0,3);return{kind:'mc',p:`${c.d.name}: which one matches this? "${clueOf(q)}"`,opts:[[cleanT(q.t),true],...wrong.map(w=>[w,false])].sort(()=>Math.random()-.5),back:c.parent.id,why:answerOf(q)}};
-   D.nodes.push({id,t:c.d.name,pre:[c.parent.id],deck:true,sid:c.s.id,di:c.di,
-    why:`Go deeper into ${c.parent.t}. This set from ${c.s.name} has ${cards.length} cards that put the idea to work with real examples.`,
-    basic:`Start with: ${titles.join(', ')}.`,
-    work:cards.slice(0,4).map(x=>`${cleanT(x.t)}: ${answerOf(x)}`).join('  ·  '),
-    deep:`Everything here builds on ${c.parent.t}: ${c.parent.why.split('. ')[0]}. Use the cards below to practise, then pass the check to master this part of the map.`,
-    checks:[mk,mk,mk],links:[c.s.name]})});
+   const key=m+'.'+c.parent.id;(SPINE.sets[key]=SPINE.sets[key]||[]).push({sid:c.s.id,di:c.di,name:c.d.name,sub:c.s.name,n:c.d.cards.length})});
   /* attach cards to every idea */
   const allCards=[];subs.forEach(s=>s.decks.forEach((d,di)=>d.cards.forEach(c=>allCards.push([s,d,di,c,new Set(toks(cleanT(c.t))),new Set(toks(d.name))]))));
   D.nodes.forEach(n=>{const key=m+'.'+n.id;let list=[];
-   if(n.deck){const s=KB.find(x=>x.id===n.sid);list=s.decks[n.di].cards.slice(0,24)}
-   else{const nt=toks(n.t);if(!nt.length)return;const sc=[];allCards.forEach(([s,d,di,c,ct,dt])=>{let k=0,dm=0;nt.forEach(w=>{if(ct.has(w)){k+=3;dm++}else if(dt.has(w))k+=1});if(dm>=Math.min(2,nt.length)||(ct.has(nt[0])&&nt.length<=3))sc.push([k+(dm>=2?2:0),c])});sc.sort((a,b)=>b[0]-a[0]);list=sc.slice(0,16).map(x=>x[1])}
+   {const nt=toks(n.t);if(!nt.length)return;const sc=[];allCards.forEach(([s,d,di,c,ct,dt])=>{let k=0,dm=0;nt.forEach(w=>{if(ct.has(w)){k+=3;dm++}else if(dt.has(w))k+=1});if(dm>=Math.min(2,nt.length)||(ct.has(nt[0])&&nt.length<=3))sc.push([k+(dm>=2?2:0),c])});sc.sort((a,b)=>b[0]-a[0]);list=sc.slice(0,16).map(x=>x[1])}
    const seen=new Set();list=list.filter(c=>{const k=cleanT(c.t).toLowerCase();if(seen.has(k))return false;seen.add(k);return true});
-   SPINE.cards[key]=list;list.forEach(c=>{if(!SPINE.rev[c.id]||n.deck)SPINE.rev[c.id]=[m,n.id]})})});
+   SPINE.cards[key]=list;list.forEach(c=>{if(!SPINE.rev[c.id])SPINE.rev[c.id]=[m,n.id]})})});
  if(window.mmResetLayout)mmResetLayout();
  window.__spineMs=Math.round(performance.now()-t0)}
 window.spineBuild=build;
+window.spClue=clueOf;window.spAnswer=answerOf;
+window.spCardQs=(m,id,k)=>{build();const all=SPINE.cards[m+'.'+id]||[],list=all.filter(c=>clueOf(c));if(list.length<2)return[];const pool=list.slice().sort(()=>Math.random()-.5).slice(0,k);
+ return pool.map(q=>{const t=cleanT(q.t);let wrong=all.filter(x=>x!==q).map(x=>cleanT(x.t));if(wrong.length<3)wrong=wrong.concat(q.d.cards.filter(x=>x!==q).map(x=>cleanT(x.t)));const nb=x=>x.replace(/\s*\(.*?\)\s*/g,'').trim().toLowerCase();wrong=wrong.filter((v,i,a)=>a.findIndex(w=>nb(w)===nb(v))===i&&nb(v)!==nb(t)).sort(()=>Math.random()-.5).slice(0,3);if(wrong.length<2)return null;
+  return{kind:'mc',p:`Which one fits this description? "${clueOf(q)}"`,opts:[[t,true],...wrong.map(w=>[w,false])].sort(()=>Math.random()-.5),why:answerOf(q)}}).filter(Boolean)};
+
 const _rr=rerender;rerender=function(f){if(KB.length&&!BUILT)build();return _rr(f)};
 /* ---------- cards on idea pages ---------- */
-function cardsBlock(){const key=view.m+'.'+view.n,list=SPINE.cards[key]||[];if(!list.length)return'';
- return `<div class="spcards"><div class="sph"><b>Cards for this idea</b><span class="small">${list.length} card${list.length>1?'s':''} from your subjects. Tap a card to reveal it.</span></div><div class="spgrid">${list.map((c,i)=>{const s=KB[c.d.s];return `<button class="spcard" onclick="this.classList.toggle('open')"><span class="spt">${esc(cleanT(c.t))}</span><span class="spa">${esc(answerOf(c)||'Open the deck to study this card.')}</span><span class="sps">${esc(s?s.name:'')}</span></button>`}).join('')}</div></div>`}
+function cardsBlock(){const key=view.m+'.'+view.n,list=SPINE.cards[key]||[],sets=SPINE.sets[key]||[];if(!list.length&&!sets.length)return'';
+ return `<div class="spcards">${list.length?`<div class="sph"><b>Practise this idea</b><span class="small">${list.length} card${list.length>1?'s':''} from your subjects. Practising them counts toward your card reviews.</span><button class="btn" onclick="spPractise()">Practise these cards</button></div><div id="sppractice"></div><div class="spgrid">${list.map(c=>{const s=KB[c.d.s];return `<button class="spcard" onclick="this.classList.toggle('open')"><span class="spt">${esc(cleanT(c.t))}</span><span class="spa">${esc(answerOf(c)||'Open the deck to study this card.')}</span><span class="sps">${esc(s?s.name:'')}</span></button>`}).join('')}</div>`:''}
+ ${sets.length?`<div class="sph" style="margin-top:14px"><b>Practice sets</b><span class="small">Whole decks that put this idea to work.</span></div><div class="spsets">${sets.map(x=>`<button onclick="go('flash',{s:${x.sid},d:${x.di}})"><b>${esc(x.name)}</b><span class="small">${esc(x.sub)} · ${x.n} cards</span></button>`).join('')}</div>`:''}</div>`}
+let PR=null;
+window.spPractise=()=>{const list=(SPINE.cards[view.m+'.'+view.n]||[]).slice().sort(()=>Math.random()-.5).slice(0,10);if(!list.length)return;PR={list,i:0,show:false,ok:0};prRender()};
+function prRender(){const el=document.getElementById('sppractice');if(!el||!PR)return;if(PR.i>=PR.list.length){el.innerHTML=`<div class="sppr"><b>Practice done: ${PR.ok} of ${PR.list.length} known.</b> <span class="small">${PR.ok===PR.list.length?'You are ready for the check below.':'The ones you missed come back in your card reviews.'}</span> <button class="btn alt" onclick="spPractise()">Practise again</button></div>`;PR=null;return}
+ const c=PR.list[PR.i],cl=clueOf(c);el.innerHTML=`<div class="sppr"><span class="small">Card ${PR.i+1} of ${PR.list.length}</span><div class="sppq">${cl?`<span class="small">Which idea is this?</span><br>${esc(cl)}`:`What do you know about <b>${esc(cleanT(c.t))}</b>?`}</div>${PR.show?`<div class="sppa"><b>${esc(cleanT(c.t))}</b>${answerOf(c)&&answerOf(c)!==cl&&!cl.includes(answerOf(c).slice(0,30))?'<br>'+esc(answerOf(c)):''}</div><div class="sppb"><button class="btn" onclick="spGrade(true)">I knew it</button><button class="btn alt" onclick="spGrade(false)">I did not</button></div>`:`<button class="btn" onclick="spShow()">Show the answer</button>`}</div>`}
+window.spShow=()=>{if(PR){PR.show=true;prRender()}};
+window.spGrade=ok=>{if(!PR)return;const c=PR.list[PR.i];try{const before=P.lv[c.id]||0;P.seen[c.id]=1;if(ok){P.lv[c.id]=Math.min(IV.length-1,before+1);P.due[c.id]=Date.now()+IV[P.lv[c.id]];PR.ok++;addXP(5)}else{P.lv[c.id]=Math.min(before,1);P.due[c.id]=Date.now()}save()}catch(e){}PR.i++;PR.show=false;prRender()};
 function decorate(){if(typeof view==='undefined')return;
  if(view.name==='mmnode'&&!document.querySelector('.spcards')){const a=document.querySelector('.mmcheck,.mmlockbox');if(a){const h=cardsBlock();if(h)a.insertAdjacentHTML('beforebegin',h)}}
- if(view.name==='lesson'){const s=KB[view.s],d=s&&s.decks[view.d];if(!d)return;document.querySelectorAll('.lesson-item').forEach(el=>{if(el.querySelector('.sppart'))return;const h=el.querySelector('h3,h4,b');if(!h)return;const c=d.cards.find(x=>cleanT(x.t)===h.textContent.trim());if(!c)return;const r=SPINE.rev[c.id];if(!r||!MMDATA[r[0]])return;const n=MMDATA[r[0]].nodes.find(x=>x.id===r[1]);if(!n)return;const why=n.deck?MMDATA[r[0]].nodes.find(x=>x.id===n.pre[0]):n;
+ if(view.name==='lesson'){const s=KB[view.s],d=s&&s.decks[view.d];if(!d)return;document.querySelectorAll('.lesson-item').forEach(el=>{if(el.querySelector('.sppart'))return;const h=el.querySelector('h3,h4,b');if(!h)return;const c=d.cards.find(x=>cleanT(x.t)===h.textContent.trim());if(!c)return;const r=SPINE.rev[c.id];if(!r||!MMDATA[r[0]])return;const n=MMDATA[r[0]].nodes.find(x=>x.id===r[1]);if(!n)return;const why=n;
   el.insertAdjacentHTML('beforeend',`<div class="sppart" onclick="go('mmnode',{m:'${r[0]}',n:'${n.id}'})"><b>Why it matters:</b> ${esc((why.why||'').split('. ')[0])}. <span>Part of ${esc(MMDATA[r[0]].name)} → ${esc(n.t)}</span></div>`)})}}
 new MutationObserver(()=>{clearTimeout(window.__spT);window.__spT=setTimeout(decorate,40)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
 /* ---------- Today ---------- */
 const prog=m=>(window.mmProg?mmProg(m):{});
-function dueIdeas(){const now=Date.now(),o=[];Object.keys(MMDATA).forEach(m=>{const p=prog(m);MMDATA[m].nodes.forEach(n=>{const r=p[n.id];if(r&&r.ok&&r.next&&r.next<=now)o.push([m,n])})});return o}
+function dueIdeas(){const now=Date.now(),o=[];Object.keys(MMDATA).forEach(m=>{const p=prog(m);MMDATA[m].nodes.forEach(n=>{const r=p[n.id];if(r&&((r.ok&&r.next&&r.next<=now)||(!r.ok&&r.p1&&now-r.p1>=20*36e5)))o.push([m,n])})});return o}
 function focusMap(){try{const f=localStorage.getItem('sn-focus');if(f&&MMDATA[f])return f}catch(e){}let best='math',bd=-1;Object.keys(MMDATA).forEach(m=>{const p=prog(m),d=Object.values(p).filter(r=>r.ok).length;if(d>bd){bd=d;best=m}});return best}
-function nextIdea(m){const D=MMDATA[m];return D.nodes.find(n=>window.mmState(m,n)==='open'&&!n.deck)||D.nodes.find(n=>window.mmState(m,n)==='open')}
+function nextIdea(m){const D=MMDATA[m];return D.nodes.find(n=>window.mmState(m,n)==='open')}
 window.spFocus=m=>{try{localStorage.setItem('sn-focus',m)}catch(e){}go('home')};
 window.spReviewIdeas=()=>{const d=dueIdeas();if(!d.length){toast('No ideas due right now');return}go('mmnode',{m:d[0][0],n:d[0][1].id})};
 function todayHTML(){build();const m=focusMap(),D=MMDATA[m],nx=nextIdea(m),di=dueIdeas(),dc=typeof dueCards==='function'?dueCards().length:0;
@@ -8539,7 +8565,7 @@ function todayHTML(){build();const m=focusMap(),D=MMDATA[m],nx=nextIdea(m),di=du
  return `<section class="today" style="--fam:${col}"><div class="tdh"><div><div class="pkfam">Your next step</div><h1>${P.streak?`Day ${P.streak} streak. `:''}Pick up where you left off.</h1></div></div>
  <div class="tdgrid">
   <div class="tdcard main" onclick="${nx?`go('mmnode',{m:'${m}',n:'${nx.id}'})`:`go('mindmap',{m:'${m}'})`}"><span class="tdl">Continue learning · ${esc(D.name)}</span><b>${nx?esc(nx.t):'Map complete'}</b><span class="small">${nx?esc((nx.why||'').split('. ')[0])+'.':'Every idea in this map is mastered. Pick another map below.'}</span><div class="tdbar"><div style="width:${md/D.nodes.length*100}%"></div></div><span class="small">${md} of ${D.nodes.length} ideas mastered in this map</span><button class="btn">${nx?'Start this idea':'Open the map'}</button></div>
-  <div class="tdcard" onclick="spReviewIdeas()"><span class="tdl">Ideas to review</span><b class="tdn">${di.length}</b><span class="small">${di.length?'Retake these checks to keep them solid. Spacing grows each time you pass.':'Nothing due. Mastered ideas come back here on a schedule.'}</span></div>
+  <div class="tdcard" onclick="spReviewIdeas()"><span class="tdl">Ideas to review</span><b class="tdn">${di.length}</b><span class="small">${di.length?'Confirm ideas you passed yesterday and review mastered ones before they fade.':'Nothing due. Ideas you pass come back here to be confirmed and reviewed.'}</span></div>
   <div class="tdcard" onclick="startDue()"><span class="tdl">Cards due</span><b class="tdn">${dc}</b><span class="small">${dc?'Quick spaced review of cards you have studied.':'No cards due. Study a deck to start reviews.'}</span></div>
   <div class="tdcard" onclick="go('mindmaps')"><span class="tdl">Your map of everything</span><b class="tdn">${done}<small> / ${tot}</small></b><span class="small">ideas mastered across all 16 maps. Tap to see how they connect.</span></div>
  </div>
@@ -8570,13 +8596,13 @@ window.snGuideHide=k=>{mark(k);const el=document.querySelector(`[data-g="${k}"]`
 window.snGuideReset=()=>{Object.keys(localStorage).filter(k=>k.startsWith('sn-g-')).forEach(k=>localStorage.removeItem(k));go('home')};
 const HOW=`<section class="snhow" data-g="how"><div class="snhowh"><b>How Supernova works</b><button class="snx" onclick="snGuideHide('how')">Got it, hide this</button></div>
 <div class="snsteps"><div><span>1</span><b>Pick a map</b><p>Each subject area is a map of ideas. Every idea is built on the ones before it, so you always know why you are learning it.</p></div>
-<div><span>2</span><b>Learn an idea, pass its check</b><p>Read the idea at your level, try the interactive picture, then answer three questions. Pass and the next ideas unlock.</p></div>
-<div><span>3</span><b>Come back to review</b><p>Mastered ideas return on a schedule so they stick. The home page always shows what to do next.</p></div></div>
+<div><span>2</span><b>Learn, practise, prove</b><p>Read the idea, practise its cards, then pass a check that includes explaining it in your own words. Passing unlocks the next ideas.</p></div>
+<div><span>3</span><b>Confirm tomorrow, review later</b><p>An idea is mastered when you pass it again a day later. After that it returns on a growing schedule. Review always shows what is due.</p></div></div>
 <p class="small">The cards, courses, games and 130 subjects are all still here below. They feed into the maps, so you can study any of them whenever you like.</p></section>`;
 const PAGE={
  mindmaps:'All 16 maps and how they connect. Tap a subject circle or card to open its map.',
  mindmap:'One subject\'s ideas. Start at the top: green ideas are mastered, outlined ones are ready, dashed ones unlock when you master what they are built on.',
- mmnode:'One idea. Read why it matters and the three levels, try the picture, look at the cards, then take the check to master it.',
+ mmnode:'One idea. Read why it matters, try the picture, practise its cards, then pass the check. Pass again a day later to master it.',
  subject:'A subject\'s home. Read or flip its decks, see its timeline and visual explainers, and work through its pass requirements.',
  lesson:'Reading mode. Each card is shown in full, with a link to the map idea it belongs to.',
  flash:'Flashcards. Try to recall the answer, tap to flip, then rate how well you knew it so reviews are scheduled.',
@@ -8604,6 +8630,28 @@ function deco(){if(typeof view==='undefined')return;const app=document.getElemen
   const all=kids.find(e=>e.classList.contains('sec')&&/All subjects/.test(e.textContent));if(all&&!all.querySelector('.snlabel'))all.insertAdjacentHTML('beforebegin','<div class="snlabel">Explore: all subjects</div>')}}
 new MutationObserver(()=>{clearTimeout(window.__gT);window.__gT=setTimeout(deco,50)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
 const _go=go;go=function(){const a=document.getElementById('app');if(a)delete a.dataset.snHome;return _go.apply(this,arguments)};
+})();
+</script><script>(function(){
+/* ===== One loop: Learn = maps, Review = everything due, Explore = subjects and extras; evidence on Profile ===== */
+try{if(typeof TABS!=='undefined'){const c=TABS.find(t=>t[0]==='compete');if(c){c[1]='Explore';c[2]='book'}}}catch(e){}
+const relabel=()=>{document.querySelectorAll('button,a').forEach(b=>{if(b.closest('#app'))return;b.childNodes.forEach(n=>{if(n.nodeType===3&&n.textContent.trim()==='Compete')n.textContent=n.textContent.replace('Compete','Explore')});b.querySelectorAll('span,small,b').forEach(sp=>{if(sp.childElementCount===0&&sp.textContent.trim()==='Compete')sp.textContent='Explore'})})};
+setTimeout(relabel,0);setTimeout(relabel,800);new MutationObserver(()=>{clearTimeout(window.__rlT);window.__rlT=setTimeout(relabel,60)}).observe(document.body,{childList:true,subtree:true});
+window.snReviewAll=()=>{const d=window.spDueIdeas?spDueIdeas():[];if(d.length){go('mmnode',{m:d[0][0],n:d[0][1].id});return}if(typeof dueCards==='function'&&dueCards().length){startDue();return}toast('Nothing is due right now. Learn a new idea instead.');go('home')};
+window.snExplore=()=>{go('home');setTimeout(()=>{const e=document.getElementById('pfind')||document.querySelector('.ptabs');if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},120)};
+const _ta=tabAct;tabAct=function(k){if(k==='learn')return go('mindmaps');if(k==='review')return snReviewAll();if(k==='compete')return snExplore();return _ta.apply(this,arguments)};
+/* evidence */
+function stats(){let passed=0,mastered=0,first=0,rv=0,rvp=0,att=0;Object.keys(MMDATA).forEach(m=>{const p=(P.mm||{})[m]||{};Object.values(p).forEach(r=>{if(!r)return;if(r.p1||r.ok)passed++;if(r.ok)mastered++;if(r.first)first++;rv+=r.rv||0;rvp+=r.rvp||0;att+=r.tries||0})});return{passed,mastered,first,rv,rvp,att}}
+window.snStats=stats;
+const pct=(a,b)=>b?Math.round(a/b*100)+'%':'–';
+function panel(){const s=stats();return `<div class="snev"><b>Is it working?</b><span class="small">Real measures of what you remember, from your checks and reviews.</span><div class="snevg">
+ <div><b>${s.mastered}</b><span>mastered: confirmed on two different days</span></div>
+ <div><b>${s.passed}</b><span>passed at least once</span></div>
+ <div><b>${pct(s.first,s.passed)}</b><span>passed on the first try</span></div>
+ <div><b>${pct(s.rvp,s.rv)}</b><span>of reviews passed${s.rv?` (${s.rvp} of ${s.rv})`:''}: how much sticks over time</span></div></div>
+ <span class="small">${s.rv<5?'Retention shows once you have done a few reviews. Aim for 80% or more.':s.rvp/s.rv>=.8?'Above 80%: what you master is sticking.':'Under 80%: practise the cards for an idea before its review, and do reviews when they are due.'}</span></div>`}
+function deco(){if(typeof view==='undefined')return;const app=document.getElementById('app');if(!app)return;if(view.name==='profile'&&!app.querySelector('.snev')){const h=app.querySelector('h1');if(h)h.insertAdjacentHTML('afterend',panel());else app.insertAdjacentHTML('afterbegin',panel())}
+ if(view.name==='home'){const sum=app.querySelector('.snmore summary');if(sum&&!app.querySelector('.snmore .snplay')){sum.insertAdjacentHTML('afterend','<div class="snplay"><button class="btn alt" onclick="competeHub()">Competitions and challenges</button></div>')}}}
+new MutationObserver(()=>{clearTimeout(window.__lpT);window.__lpT=setTimeout(deco,70)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
 })();
 </script><script>(function(){
 /* ===== Phase 2a: timelines built from dated cards ===== */

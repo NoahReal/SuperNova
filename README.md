@@ -31,7 +31,10 @@ If you used Git: `git pull` in this folder, then start it again. Otherwise downl
 ## How it is organised
 
 - **Home** shows your next step: the next idea to learn in your focus map, ideas and cards due for review, and your overall progress.
-- **Mind maps** are the backbone: 16 maps, each idea built on the ones before it. Idea pages explain why it matters at three levels, show an interactive picture where one exists, list the cards that belong to it, and end with a check. Passing unlocks the next ideas; mastered ideas come back for review on a growing schedule.
+- **Learn** (the maps) is the backbone: 16 maps of 274 ideas, each built on the ones before it. For every idea: read why it matters at three levels, try the interactive picture, practise its cards, then pass a check that includes explaining it in your own words. Passing unlocks the next ideas; passing again a day later masters it; mastered ideas return at 3, 7, 16, 35, 90 and 180 days. A failed check reopens after 10 minutes.
+- **Review** takes you to whatever is due: ideas to confirm or review first, then cards.
+- **Explore** holds all 130 subjects, decks, timelines and games. Whole decks appear as practice sets inside the idea they belong to.
+- **Profile** shows "Is it working?": ideas mastered, first-try pass rate and how many reviews you pass.
 - **Subjects** (130) hold the cards, decks, timelines, guided projects, applied tasks, Code Lab and mastery tests. Every card that belongs to a map idea links back to it.
 
 ## What's in the folder

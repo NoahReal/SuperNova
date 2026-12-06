@@ -6,13 +6,13 @@ window.snGuideHide=k=>{mark(k);const el=document.querySelector(`[data-g="${k}"]`
 window.snGuideReset=()=>{Object.keys(localStorage).filter(k=>k.startsWith('sn-g-')).forEach(k=>localStorage.removeItem(k));go('home')};
 const HOW=`<section class="snhow" data-g="how"><div class="snhowh"><b>How Supernova works</b><button class="snx" onclick="snGuideHide('how')">Got it, hide this</button></div>
 <div class="snsteps"><div><span>1</span><b>Pick a map</b><p>Each subject area is a map of ideas. Every idea is built on the ones before it, so you always know why you are learning it.</p></div>
-<div><span>2</span><b>Learn an idea, pass its check</b><p>Read the idea at your level, try the interactive picture, then answer three questions. Pass and the next ideas unlock.</p></div>
-<div><span>3</span><b>Come back to review</b><p>Mastered ideas return on a schedule so they stick. The home page always shows what to do next.</p></div></div>
+<div><span>2</span><b>Learn, practise, prove</b><p>Read the idea, practise its cards, then pass a check that includes explaining it in your own words. Passing unlocks the next ideas.</p></div>
+<div><span>3</span><b>Confirm tomorrow, review later</b><p>An idea is mastered when you pass it again a day later. After that it returns on a growing schedule. Review always shows what is due.</p></div></div>
 <p class="small">The cards, courses, games and 130 subjects are all still here below. They feed into the maps, so you can study any of them whenever you like.</p></section>`;
 const PAGE={
  mindmaps:'All 16 maps and how they connect. Tap a subject circle or card to open its map.',
  mindmap:'One subject\'s ideas. Start at the top: green ideas are mastered, outlined ones are ready, dashed ones unlock when you master what they are built on.',
- mmnode:'One idea. Read why it matters and the three levels, try the picture, look at the cards, then take the check to master it.',
+ mmnode:'One idea. Read why it matters, try the picture, practise its cards, then pass the check. Pass again a day later to master it.',
  subject:'A subject\'s home. Read or flip its decks, see its timeline and visual explainers, and work through its pass requirements.',
  lesson:'Reading mode. Each card is shown in full, with a link to the map idea it belongs to.',
  flash:'Flashcards. Try to recall the answer, tap to flip, then rate how well you knew it so reviews are scheduled.',

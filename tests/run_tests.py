@@ -80,6 +80,21 @@ async def main():
             await pg.evaluate('vzClose()')
         check(len(errs) == before, f'{len(names)} explainers open and step without errors')
 
+
+        # 5. the learning loop: pass once -> learning, confirm a day later -> mastered, fail -> cooldown
+        ANS = """(()=>{const N=__mmQ();N.qs.forEach((q,i)=>{if(q.kind==='num')document.getElementById('mmq'+i).value=q.a;else if(q.kind==='explain')document.getElementById('mmq'+i).value='each position is worth ten times the one to its right';else if(q.kind==='ord')N.ans[i]=q.items.map((_,k)=>k);else N.ans[i]=q.opts.findIndex(o=>o[1])})})()"""
+        await pg.evaluate("P.mm.math={};save()")
+        await pg.evaluate("go('mmnode',{m:'math',n:'count'})"); await pg.wait_for_timeout(200)
+        await pg.evaluate('mmStart()'); await pg.evaluate(ANS); await pg.evaluate('mmSubmit()'); await pg.evaluate("document.querySelector('.mmself .btn').click()")
+        s1 = await pg.evaluate("[__mmQ().outcome, mmState('math',MMDATA.math.nodes.find(n=>n.id==='count')), mmState('math',MMDATA.math.nodes.find(n=>n.id==='addsub'))].join(',')")
+        await pg.evaluate("P.mm.math.count.p1=Date.now()-21*36e5;save()")
+        await pg.evaluate('mmStart()'); await pg.evaluate(ANS); await pg.evaluate('mmSubmit()'); await pg.evaluate("document.querySelector('.mmself .btn').click()")
+        s2 = await pg.evaluate("[__mmQ().outcome, mmState('math',MMDATA.math.nodes.find(n=>n.id==='count'))].join(',')")
+        check(s1 == 'first,learning,open' and s2 == 'confirmed,done', f'learning loop: first pass {s1}; next day {s2}')
+        await pg.evaluate("P.mm.math={};save()")
+        await pg.evaluate("tabAct('learn')"); nav = await pg.evaluate('view.name')
+        check(nav == 'mindmaps', 'Learn tab opens the maps')
+
         # 4. progress survives a reload
         await pg.evaluate("P.mm=P.mm||{};P.mm.math=P.mm.math||{};P.mm.math.count={ok:1,tries:1,lvl:0,next:0};P.pass=P.pass||{};P.pass.__t={ap:{ok:1}};P.xp=4321;save()")
         await pg.reload(); await pg.wait_for_function('KB.length>100'); await pg.wait_for_timeout(800)
