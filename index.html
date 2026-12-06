@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>(function(){var F=window.fetch.bind(window),GZ=/^(data|flags|map|media-map|cities-1m|teams|regions)\.json$/;
+window.fetch=function(u,o){try{var s=typeof u==='string'?u:'';if(GZ.test(s)&&typeof DecompressionStream!=='undefined'&&location.protocol!=='file:'){return F(s+'.gz',o).then(function(r){if(!r.ok)throw 0;var enc=(r.headers.get('content-encoding')||'');var body=/gzip/.test(enc)?r.body:r.body.pipeThrough(new DecompressionStream('gzip'));return new Response(body,{headers:{'content-type':'application/json'}}).text()}).then(function(t){JSON.parse(t);return new Response(t,{headers:{'content-type':'application/json'}})}).catch(function(){return F(u,o)})}}catch(e){}return F(u,o)}})();
+try{window.__snStash=JSON.parse(localStorage.getItem('kq-progress-v2')||'null')}catch(e){window.__snStash=null}
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Supernova: Big Ideas, Broken Down</title>
@@ -5129,7 +5132,17 @@ const roster=c=>{const r=(c.f||[]).find(([k])=>/^Roster/.test(k));if(!r)return '
 $('#app').innerHTML=`<div class="crumb" onclick="go('subject',{s:${s.id}})">← ${esc(s.name)}</div><div class="row"><div class="dicon">${d.ic}</div><h1 style="margin:0">${esc(d.name)}</h1></div><div class="meta">${shown.length} teams</div>${lgs.length>2?`<div class="tfilter">${lgs.map(l=>`<button class="${l===TF?'on':''}" onclick="kqTF('${l}')">${esc(l)}</button>`).join('')}</div>`:''}<div class="tgrid">${shown.map((c,i)=>`<div class="tcard" style="animation-delay:${Math.min(i,16)*.03}s"><div class="tlogo">${art(c,'')}</div><div class="tb"><h3>${esc(cleanT(c.t))}</h3><div class="tmeta">${c.kqTeam?`<span>${esc(c.kqTeam.league)}</span><span>${esc(c.kqTeam.code)}</span>`:''}</div><div class="tfact">${esc(fact(c))}</div>${roster(c)}</div></div>`).join('')}</div><div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn gold" onclick="markRead();startMission({scope:'deck',s:${s.id},d:${view.d}})">▶ Play this topic</button></div>`;
 let ch=0;shown.forEach(c=>{if(!P.seen[c.id]){P.seen[c.id]=1;P.due[c.id]=Date.now();ch=1}});if(ch)save();window.scrollTo(0,0)}catch(e){console.warn(e);return _lsT()}}}</script>
 <script>{const _artP=art;const LGC={NHL:'linear-gradient(135deg,#0b2a6b,#05070f)',NBA:'linear-gradient(135deg,#17408b,#c9082a)',NFL:'linear-gradient(135deg,#013369,#7a0a14)',MLB:'linear-gradient(135deg,#002d72,#b0002e)'};art=function(c,cls='',hideFlag=false,iconOnly=false,noImg=false){try{if(c&&c.kqTeam&&!iconOnly&&!PH.has(c.id)){const t=c.kqTeam,ok=/^https:\/\//.test(t.logo),sp=/^sp:/.test(c.imageUrl||'');const nx=ok?`<img src="${esc(t.logo)}" alt="${esc(t.name)} logo" referrerpolicy="no-referrer" onload="this.parentNode.classList.add('ok')" onerror="this.remove()">`:'';return `<figure class="art kqteam ${cls}" style="--lg:${LGC[t.league]||''}"><div class="kqbadge" aria-hidden="true">${esc(t.code)}</div>${sp?`<img class="kqsp" data-pk="${esc(c.imageUrl)}" alt="${esc(t.name)} logo" data-next="${esc(nx)}" onload="if(this.dataset.pkd)this.parentNode.classList.add('ok')" onerror="const n=this.dataset.next;this.insertAdjacentHTML('afterend',n);this.remove()">`:nx}<span class="kqlg">${esc(t.league)}</span></figure>`}}catch(e){}try{if(c&&c.imageUrl&&/^(img\/|sp:)/.test(c.imageUrl)&&!iconOnly&&!noImg&&!PH.has(c.id)){return `<figure class="art imgcard kqph ${c.imageFit==='contain'?'kqfit':''} ${cls}"><img ${KQSRC(c.imageUrl)} alt="${esc(c.imageAlt||c.t)}" data-fb="${esc(_artP(c,cls,hideFlag,iconOnly,true))}">${c.image2?`<img class="kqin" ${KQSRC(c.image2)} alt="">`:''}<figcaption>Photo: ${esc(c.imageCredit||'Wikimedia Commons')}${c.imageSrc?` · <a href="${esc(c.imageSrc)}" target="_blank" rel="noopener">source</a>`:''}</figcaption></figure>`}}catch(e){}return _artP(c,cls,hideFlag,iconOnly,noImg)}}</script>
-<style>
+<script>(function(){
+/* ===== Keep every feature's progress across reloads (the base merge only keeps its own keys) ===== */
+const BASE=new Set(['xp','streak','last','answered','correct','best','missions','lv','due','seen','st','qt','spd','lvl','exams','badges']);
+const empty=v=>v==null||v===''||v===0||(Array.isArray(v)&&!v.length)||(typeof v==='object'&&!Array.isArray(v)&&!Object.keys(v).length);
+const plain=v=>v&&typeof v==='object'&&!Array.isArray(v);
+function deep(dst,src,depth){for(const k in src){if(empty(dst[k]))dst[k]=src[k];else if(depth<3&&plain(dst[k])&&plain(src[k]))deep(dst[k],src[k],depth+1)}}
+function restore(o){if(!o||typeof P==='undefined')return;let n=0;for(const k in o){if(BASE.has(k))continue;if(empty(P[k])){if(!empty(o[k])){P[k]=o[k];n++}}else if(plain(P[k])&&plain(o[k])){deep(P[k],o[k],1);n++}}if(n)try{save()}catch(e){}}
+restore(window.__snStash);
+if(typeof merge==='function'){const _m=merge;merge=function(o){_m.apply(this,arguments);restore(o)}}
+})();
+</script><style>
 .xgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:14px 0;align-items:start}
 .xcard{background:var(--panel,#171b2e);border:1px solid var(--line,#2c3256);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0;animation:snUp .45s cubic-bezier(.2,.8,.2,1) both;transition:transform .2s,box-shadow .2s}
 .xcard:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.3)}
@@ -5509,6 +5522,9 @@ html[data-fam] .primer{border-left-color:var(--fam)!important}
 .art.kqauto>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .kqauto-map .kqa-map{position:absolute;right:4%;bottom:6%;width:46%;height:62%;display:flex;align-items:center;justify-content:center;color:var(--fam)}
 .kqauto-map .kqa-map svg{width:100%;height:100%}
+html[data-fam] .shead .art.lg{position:relative;overflow:hidden}
+html[data-fam] .shead .art.lg::after{content:'';position:absolute;inset:0;background:var(--fam);mix-blend-mode:color;opacity:.9;pointer-events:none}
+:focus-visible{outline:3px solid var(--fam,#7c3aed);outline-offset:2px}
 .tlovw{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:10px 0}
 .tlov{width:100%;height:auto;display:block}
 .tlera{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
@@ -5607,6 +5623,48 @@ html[data-fam] .primer{border-left-color:var(--fam)!important}
 .mmcardic{position:absolute;top:10px;right:10px;width:22px;height:22px;color:var(--fam)}.mmcardic svg{width:100%;height:100%}
 .mmcardbar{height:5px;border-radius:9px;background:var(--line);margin-top:8px;overflow:hidden}.mmcardbar div{height:100%;background:var(--fam)}
 .mmatlas svg{max-height:640px}
+.mmlevels{display:grid;gap:8px;margin:12px 0 16px}
+.mmlev{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.mmlevn{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.6;margin-bottom:4px}
+@media(max-width:700px){.mmzoom{display:none}}
+.today{margin:6px 0 22px}
+.today .tdh h1{margin:2px 0 12px;font-size:30px}
+.tdgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px}
+.tdcard{cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;transition:.15s}
+.tdcard:hover{box-shadow:0 6px 18px rgba(0,0,0,.08);transform:translateY(-1px)}
+.tdcard.main{border:2px solid var(--fam);background:linear-gradient(135deg,color-mix(in srgb,var(--fam) 10%,var(--panel,#fff)),var(--panel,#fff))}
+.tdcard b{font-size:20px;line-height:1.25}.tdcard .tdn{font-size:34px}.tdcard .tdn small{font-size:16px;opacity:.6}
+.tdl{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--fam)}
+.tdbar{height:7px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:4px}.tdbar div{height:100%;background:var(--fam)}
+.tdcard .btn{align-self:flex-start;margin-top:4px}
+.tdfocus{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px}
+.tdfocus button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:700;cursor:pointer}
+.tdfocus button.on{background:var(--fam);border-color:var(--fam);color:#fff}
+.spcards{margin:18px 0}.sph{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-bottom:8px}.sph b{font-size:18px}
+.spgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.spcard{text-align:left;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--fam,#7c3aed);border-radius:12px;padding:10px 12px;color:inherit;display:flex;flex-direction:column;gap:4px;font:inherit}
+.spcard .spt{font-weight:800}.spcard .spa{display:none;font-size:13.5px;line-height:1.45}.spcard.open .spa{display:block}.spcard .sps{font-size:11px;opacity:.55}
+.sppart{margin-top:8px;font-size:13px;padding:7px 10px;border-radius:10px;background:color-mix(in srgb,var(--fam,#7c3aed) 8%,transparent);cursor:pointer}
+.sppart span{display:block;font-size:11.5px;font-weight:700;opacity:.7;margin-top:2px}
+@media(max-width:900px){.tdgrid{grid-template-columns:1fr 1fr}.tdcard.main{grid-column:1/-1}}
+@media(max-width:520px){.tdgrid{grid-template-columns:1fr}.today .tdh h1{font-size:24px}}
+@media(max-width:520px){.tdgrid{grid-template-columns:repeat(3,1fr);gap:8px}.tdgrid .tdcard:not(.main){padding:10px}.tdgrid .tdcard:not(.main) .small{display:none}.tdcard .tdn{font-size:26px}.tdl{font-size:9.5px}}
+.snbk{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:18px 0}
+.snbk b{display:block;font-size:17px;margin-bottom:2px}.snbk .small{display:block;max-width:560px}.snbkb{display:flex;gap:8px;flex-wrap:wrap}
+.snbkn{margin-top:10px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,#d97706 12%,transparent)}.snbkn a{font-weight:800;text-decoration:underline;cursor:pointer}
+.snhow{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 20px}
+.snhowh{display:flex;justify-content:space-between;align-items:center;gap:10px}.snhowh b{font-size:18px}
+.snsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 6px}
+.snsteps>div{background:color-mix(in srgb,#7c3aed 6%,transparent);border-radius:12px;padding:10px 12px}
+.snsteps span{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#7c3aed;color:#fff;font-weight:800;font-size:13px;align-items:center;justify-content:center;margin-right:6px}
+.snsteps b{font-size:15px}.snsteps p{margin:6px 0 0;font-size:13.5px;line-height:1.45}
+.snx{border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}
+.snpage{display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:14px;line-height:1.45;background:color-mix(in srgb,var(--fam,#7c3aed) 8%,var(--panel,#fff));border:1px solid color-mix(in srgb,var(--fam,#7c3aed) 25%,transparent);border-radius:12px;padding:8px 12px;margin:6px 0 12px}
+.snlabel{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:22px 0 6px}
+.snsec{margin-bottom:10px}
+.snmore{margin:22px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.snmore summary{cursor:pointer;font-weight:800}
+@media(max-width:700px){.snsteps{grid-template-columns:1fr}.snpage{font-size:13px}}
 </style><script>(function(){
  const coverOf=s=>{const M=window.KQMAP||{};let m=M['subj::'+s.name];if(m&&m.imageUrl)return [m.imageUrl,s.name];
   if(typeof BR26!=='undefined'&&window.brSubs26){for(const b of BR26){if(brSubs26(b).includes(s)){const h=M['subj::'+b[2]];if(h&&h.imageUrl)return [h.imageUrl,b[0]]}}}return null};
@@ -8359,6 +8417,8 @@ function mapSVG(m){const L=layout(m),B=byId(m),ns=MMDATA[m].nodes;let e='',g='';
  return `<svg viewBox="0 0 ${L.W} ${L.H}" width="${L.W*MV.z}" height="${L.H*MV.z}" class="mmsvg">${e}${g}</svg>`}
 window.mmHover=id=>{MV.hover=id;const w=document.querySelector('.mmwrap');if(w)w.innerHTML=mapSVG(view.m)};
 window.mmZoom=d=>{MV.z=Math.max(.5,Math.min(1.6,MV.z+d));const w=document.querySelector('.mmwrap');if(w)w.innerHTML=mapSVG(view.m)};
+function levelList(m){const L=layout(m),ns=MMDATA[m].nodes,rows={};ns.forEach(n=>{const y=L.pos[n.id].y;(rows[y]=rows[y]||[]).push(n)});
+ return `<div class="mmlevels">${Object.keys(rows).map(Number).sort((a,b)=>a-b).map((y,i)=>`<div class="mmlev"><span class="mmlevn">Level ${i+1}</span><div>${rows[y].map(n=>`<button class="mmchip ${state(m,n)}" onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button>`).join('')}</div></div>`).join('')}</div>`}
 function mapPage(){const m=view.m||'math',D=MMDATA[m];if(!D)return go('home');if(MV.z==null){const L=layout(m),w=Math.min(1120,window.innerWidth-60);MV.z=Math.max(.6,Math.min(1,w/L.W))}const ns=D.nodes,done=ns.filter(n=>mastered(m,n.id)).length,open=ns.filter(n=>state(m,n)==='open');
  setFam(D.fam);
  const xs=[];ns.forEach(n=>(xlIndex()[m+'.'+n.id]||[]).forEach(x=>xs.push([n,x])));
@@ -8367,7 +8427,7 @@ function mapPage(){const m=view.m||'math',D=MMDATA[m];if(!D)return go('home');if
  <div class="mmprog"><div style="width:${done/ns.length*100}%"></div></div>
  ${open.length?`<div class="mmnext"><b>Ready for you now</b>${open.slice(0,6).map(n=>`<button onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button>`).join('')}</div>`:`<div class="mmnext"><b>Every idea mastered.</b> Retention checks will bring ideas back to keep them fresh.</div>`}
  <div class="mmleg"><span class="k done"></span>Mastered <span class="k open"></span>Ready to learn <span class="k locked"></span>Locked: master what it is built on first <span class="small">Hover an idea to trace what it depends on and what it unlocks.</span></div>
- <div class="mmwrap">${mapSVG(m)}</div>
+ ${window.innerWidth<700&&!window.__mmDiag?levelList(m)+`<button class="btn alt" onclick="window.__mmDiag=1;go('mindmap',{m:'${m}'})">Show as a diagram</button>`:`<div class="mmwrap">${mapSVG(m)}</div>`}
  ${xs.length?`<h3>Bridges to other maps</h3><p class="small">The same idea seen from another subject. Following these is how separate facts become one picture.</p><div class="mmbridges">${xs.map(([n,x])=>`<div class="mmbr"><button class="mmchip ${state(m,n)}" onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button><span class="mmarrow">connects to</span>${xchip(x[0],x[1])}</div>`).join('')}</div>`:''}`}
 function setFam(f){if(window.FAM&&FAM[f]){document.documentElement.style.setProperty('--fam',FAM[f][0]);document.documentElement.dataset.fam=f}}
 /* ---------- node page ---------- */
@@ -8401,7 +8461,7 @@ const parse=v=>{v=String(v||'').replace(/[$,%\s]/g,'').replace('−','-');if(/^-
 window.mmSubmit=()=>{NQ.qs.forEach((q,i)=>{if(q.kind==='num'){const el=document.getElementById('mmq'+i);if(el)NQ.ans[i]=el.value}});
  if(NQ.qs.some((q,i)=>NQ.ans[i]==null||NQ.ans[i]===''||(q.kind==='ord'&&NQ.ans[i].length<q.items.length))){toast('Answer all three first');return}
  NQ.res=NQ.qs.map((q,i)=>{if(q.kind==='ord')return{ok:NQ.ans[i].every((v,k)=>v===k),right:q.items.join(' → ')};if(q.kind==='num'){const v=parse(NQ.ans[i]);const tol=Math.max(q.tol,Math.abs(q.a)*1e-9);return{ok:Math.abs(v-q.a)<=tol+1e-9,right:(Math.round(q.a*1e4)/1e4).toLocaleString()+(q.unit||'')}}const c=q.opts.findIndex(o=>o[1]);return{ok:NQ.ans[i]===c,right:q.opts[c][0]}});
- const p=prog(view.m),r=p[view.n]=p[view.n]||{};r.tries=(r.tries||0)+1;if(NQ.res.every(x=>x.ok)){if(!r.ok)r.ok=Date.now();r.last=Date.now()}save();nodePage()};
+ const p=prog(view.m),r=p[view.n]=p[view.n]||{};r.tries=(r.tries||0)+1;const IVD=[1,3,7,16,35,90];if(NQ.res.every(x=>x.ok)){const wasDue=r.ok&&r.next&&r.next<=Date.now();r.lvl=r.ok?(wasDue?Math.min(5,(r.lvl||0)+1):(r.lvl||0)):0;r.next=Date.now()+IVD[r.lvl]*864e5;if(!r.ok)r.ok=Date.now();r.last=Date.now()}if(!NQ.res.every(x=>x.ok)&&r.ok){r.lvl=0;r.next=Date.now()}save();nodePage()};
 function atlasPage(){const ms=Object.keys(MMDATA),X=xlIndex();document.documentElement.style.setProperty('--fam','#7c3aed');delete document.documentElement.dataset.fam;
  const cnt={};Object.keys(X).forEach(k=>{const m=k.split('.')[0];X[k].forEach(([m2])=>{if(m<m2){const key=m+'|'+m2;cnt[key]=(cnt[key]||0)+1}})});
  const W=900,H=640,cx=W/2,cy=H/2,P={},ring=ms.filter(m=>m!=='big');ring.forEach((m,i)=>{const a=-Math.PI/2+i*2*Math.PI/ring.length;P[m]=[cx+330*Math.cos(a),cy+250*Math.sin(a)]});if(MMDATA.big)P.big=[cx,cy];
@@ -8418,7 +8478,132 @@ function mini(m){const L=layout(m),B=byId(m);let e='',g='';MMDATA[m].nodes.forEa
 const _sub=subject;subject=function(){const r=_sub.apply(this,arguments);try{const s=KB[view.s],f=s&&typeof PK_SUB!=='undefined'&&PK_SUB[s.name]&&PK_SUB[s.name][0];if(f&&!document.querySelector('.mment')){const m=Object.keys(MMDATA).find(k=>MMDATA[k].fam===f);if(m){const a=document.querySelector('.tlent')||document.querySelector('.vzgalw')||document.querySelector('.pkpanel')||document.querySelector('.shead');if(a)a.insertAdjacentHTML('afterend',banner(m))}}}catch(e){}return r};
 function homeHook(){try{const g=document.querySelector('.brg26');if(g&&!document.querySelector('.mmhome')){g.insertAdjacentHTML('beforebegin',`<div class="mmhome"><h3>Mind maps</h3><p class="small">Not random facts: every idea linked to what it is built on and what it unlocks, with a check before you move on.</p><button class="btn alt" onclick="go('mindmaps')">See how all the maps connect</button><div class="mmgrid">${Object.keys(MMDATA).map(card).join('')}</div></div>`)}}catch(e){}}
 new MutationObserver(()=>{clearTimeout(window.__mmT);window.__mmT=setTimeout(homeHook,80)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
-window.mmLayout=layout;window.atlasPage=atlasPage;window.__mmQ=()=>NQ;
+window.mmLayout=layout;window.mmResetLayout=()=>{for(const k in LAY)delete LAY[k]};window.mmProg=prog;window.atlasPage=atlasPage;window.__mmQ=()=>NQ;
+})();
+</script><script>(function(){
+/* ===== Maps as the spine: cards attached to ideas, deeper deck ideas, spaced review, Today ===== */
+const STOP=new Set('the a an and of to in on for with from by at as is are be its it this that what how why who when which into your you or vs versus basics basic intro introduction essentials concepts fundamentals pre course deck part extra depth more key core general'.split(' '));
+const toks=t=>String(t||'').toLowerCase().replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w.length>2&&!STOP.has(w)).map(w=>w.replace(/(ies)$/,'y').replace(/([^s])s$/,'$1'));
+const famSubjects=f=>KB.filter(s=>typeof PK_SUB!=='undefined'&&PK_SUB[s.name]&&PK_SUB[s.name][0]===f);
+const fld=(c,re)=>{const x=(c.f||[]).find(q=>re.test(q[0])&&typeof q[1]==='string');return x?x[1]:''};
+const clueOf=c=>{const t=cleanT(c.t);for(const x of (c.f||[])){if(typeof x[1]!=='string')continue;const v=x[1].trim();if(v.length<12||v.length>170)continue;if(/^(year|date|dates|era|region|party|term)/i.test(x[0]))continue;const words=t.split(/\s+/).filter(w=>w.length>3);let out=v;words.forEach(w=>{out=out.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'___')});return out}return ''};
+const answerOf=c=>{const a=fld(c,/^(answer|core idea|description|definition|meaning|key facts|why it matters|what it is)/i)||((c.f||[]).find(x=>typeof x[1]==='string')||[])[1]||'';return a.length>140?a.slice(0,137)+'…':a};
+let BUILT=false;window.SPINE={cards:{},rev:{}};
+function build(){if(BUILT||!KB.length||!window.MMDATA)return;BUILT=true;const t0=performance.now();
+ Object.keys(MMDATA).forEach(m=>{const D=MMDATA[m];const subs=famSubjects(D.fam);
+  D.nodes.forEach(n=>(n.links||[]).forEach(l=>{const s=KB.find(x=>x.name===l);if(s&&!subs.includes(s))subs.push(s)}));
+  const base=D.nodes.filter(n=>!n.deck);
+  const ntok=base.map(n=>({n,title:new Set(toks(n.t)),body:new Set(toks(n.why+' '+n.basic))}));
+  /* deck ideas: go deeper */
+  const cand=[];subs.forEach(s=>s.decks.forEach((d,di)=>{if(d.cards.length<5)return;const dt=toks(d.name+' '+s.name);let best=null,bs=0;ntok.forEach(o=>{let sc=0;dt.forEach(w=>{if(o.title.has(w))sc+=3;else if(o.body.has(w))sc+=1});if((o.n.links||[]).includes(s.name))sc+=1.5;if(sc>bs){bs=sc;best=o.n}});if(best&&bs>=2.5)cand.push({s,d,di,parent:best,sc:bs});else{const ln=base.find(n=>(n.links||[]).includes(s.name));if(ln)cand.push({s,d,di,parent:ln,sc:1})}}));
+  cand.sort((a,b)=>b.sc-a.sc);const room=Math.max(0,60-base.length),perParent={};const seenName={};
+  cand.forEach(c=>{if(room<=0||D.nodes.length-base.length>=room)return;if((perParent[c.parent.id]||0)>=6)return;const nm=c.d.name.toLowerCase();if(seenName[nm])return;seenName[nm]=1;
+   const usable=c.d.cards.filter(x=>clueOf(x));if(usable.length<4)return;perParent[c.parent.id]=(perParent[c.parent.id]||0)+1;
+   const id='d'+c.s.id+'_'+c.di,cards=c.d.cards;const titles=cards.slice(0,6).map(x=>cleanT(x.t));
+   const mk=()=>{const pool=usable.slice().sort(()=>Math.random()-.5);const q=pool[0];const wrong=cards.filter(x=>x!==q&&cleanT(x.t)!==cleanT(q.t)).map(x=>cleanT(x.t)).filter((v,i,a)=>a.indexOf(v)===i).sort(()=>Math.random()-.5).slice(0,3);return{kind:'mc',p:`${c.d.name}: which one matches this? "${clueOf(q)}"`,opts:[[cleanT(q.t),true],...wrong.map(w=>[w,false])].sort(()=>Math.random()-.5),back:c.parent.id,why:answerOf(q)}};
+   D.nodes.push({id,t:c.d.name,pre:[c.parent.id],deck:true,sid:c.s.id,di:c.di,
+    why:`Go deeper into ${c.parent.t}. This set from ${c.s.name} has ${cards.length} cards that put the idea to work with real examples.`,
+    basic:`Start with: ${titles.join(', ')}.`,
+    work:cards.slice(0,4).map(x=>`${cleanT(x.t)}: ${answerOf(x)}`).join('  ·  '),
+    deep:`Everything here builds on ${c.parent.t}: ${c.parent.why.split('. ')[0]}. Use the cards below to practise, then pass the check to master this part of the map.`,
+    checks:[mk,mk,mk],links:[c.s.name]})});
+  /* attach cards to every idea */
+  const allCards=[];subs.forEach(s=>s.decks.forEach((d,di)=>d.cards.forEach(c=>allCards.push([s,d,di,c,new Set(toks(cleanT(c.t))),new Set(toks(d.name))]))));
+  D.nodes.forEach(n=>{const key=m+'.'+n.id;let list=[];
+   if(n.deck){const s=KB.find(x=>x.id===n.sid);list=s.decks[n.di].cards.slice(0,24)}
+   else{const nt=toks(n.t);if(!nt.length)return;const sc=[];allCards.forEach(([s,d,di,c,ct,dt])=>{let k=0,dm=0;nt.forEach(w=>{if(ct.has(w)){k+=3;dm++}else if(dt.has(w))k+=1});if(dm>=Math.min(2,nt.length)||(ct.has(nt[0])&&nt.length<=3))sc.push([k+(dm>=2?2:0),c])});sc.sort((a,b)=>b[0]-a[0]);list=sc.slice(0,16).map(x=>x[1])}
+   const seen=new Set();list=list.filter(c=>{const k=cleanT(c.t).toLowerCase();if(seen.has(k))return false;seen.add(k);return true});
+   SPINE.cards[key]=list;list.forEach(c=>{if(!SPINE.rev[c.id]||n.deck)SPINE.rev[c.id]=[m,n.id]})})});
+ if(window.mmResetLayout)mmResetLayout();
+ window.__spineMs=Math.round(performance.now()-t0)}
+window.spineBuild=build;
+const _rr=rerender;rerender=function(f){if(KB.length&&!BUILT)build();return _rr(f)};
+/* ---------- cards on idea pages ---------- */
+function cardsBlock(){const key=view.m+'.'+view.n,list=SPINE.cards[key]||[];if(!list.length)return'';
+ return `<div class="spcards"><div class="sph"><b>Cards for this idea</b><span class="small">${list.length} card${list.length>1?'s':''} from your subjects. Tap a card to reveal it.</span></div><div class="spgrid">${list.map((c,i)=>{const s=KB[c.d.s];return `<button class="spcard" onclick="this.classList.toggle('open')"><span class="spt">${esc(cleanT(c.t))}</span><span class="spa">${esc(answerOf(c)||'Open the deck to study this card.')}</span><span class="sps">${esc(s?s.name:'')}</span></button>`}).join('')}</div></div>`}
+function decorate(){if(typeof view==='undefined')return;
+ if(view.name==='mmnode'&&!document.querySelector('.spcards')){const a=document.querySelector('.mmcheck,.mmlockbox');if(a){const h=cardsBlock();if(h)a.insertAdjacentHTML('beforebegin',h)}}
+ if(view.name==='lesson'){const s=KB[view.s],d=s&&s.decks[view.d];if(!d)return;document.querySelectorAll('.lesson-item').forEach(el=>{if(el.querySelector('.sppart'))return;const h=el.querySelector('h3,h4,b');if(!h)return;const c=d.cards.find(x=>cleanT(x.t)===h.textContent.trim());if(!c)return;const r=SPINE.rev[c.id];if(!r||!MMDATA[r[0]])return;const n=MMDATA[r[0]].nodes.find(x=>x.id===r[1]);if(!n)return;const why=n.deck?MMDATA[r[0]].nodes.find(x=>x.id===n.pre[0]):n;
+  el.insertAdjacentHTML('beforeend',`<div class="sppart" onclick="go('mmnode',{m:'${r[0]}',n:'${n.id}'})"><b>Why it matters:</b> ${esc((why.why||'').split('. ')[0])}. <span>Part of ${esc(MMDATA[r[0]].name)} → ${esc(n.t)}</span></div>`)})}}
+new MutationObserver(()=>{clearTimeout(window.__spT);window.__spT=setTimeout(decorate,40)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
+/* ---------- Today ---------- */
+const prog=m=>(window.mmProg?mmProg(m):{});
+function dueIdeas(){const now=Date.now(),o=[];Object.keys(MMDATA).forEach(m=>{const p=prog(m);MMDATA[m].nodes.forEach(n=>{const r=p[n.id];if(r&&r.ok&&r.next&&r.next<=now)o.push([m,n])})});return o}
+function focusMap(){try{const f=localStorage.getItem('sn-focus');if(f&&MMDATA[f])return f}catch(e){}let best='math',bd=-1;Object.keys(MMDATA).forEach(m=>{const p=prog(m),d=Object.values(p).filter(r=>r.ok).length;if(d>bd){bd=d;best=m}});return best}
+function nextIdea(m){const D=MMDATA[m];return D.nodes.find(n=>window.mmState(m,n)==='open'&&!n.deck)||D.nodes.find(n=>window.mmState(m,n)==='open')}
+window.spFocus=m=>{try{localStorage.setItem('sn-focus',m)}catch(e){}go('home')};
+window.spReviewIdeas=()=>{const d=dueIdeas();if(!d.length){toast('No ideas due right now');return}go('mmnode',{m:d[0][0],n:d[0][1].id})};
+function todayHTML(){build();const m=focusMap(),D=MMDATA[m],nx=nextIdea(m),di=dueIdeas(),dc=typeof dueCards==='function'?dueCards().length:0;
+ let tot=0,done=0;Object.keys(MMDATA).forEach(k=>{const p=prog(k);MMDATA[k].nodes.forEach(n=>{tot++;if(p[n.id]&&p[n.id].ok)done++})});
+ const md=D.nodes.filter(n=>prog(m)[n.id]&&prog(m)[n.id].ok).length,col=window.FAM&&FAM[D.fam]?FAM[D.fam][0]:'#7c3aed';
+ return `<section class="today" style="--fam:${col}"><div class="tdh"><div><div class="pkfam">Your next step</div><h1>${P.streak?`Day ${P.streak} streak. `:''}Pick up where you left off.</h1></div></div>
+ <div class="tdgrid">
+  <div class="tdcard main" onclick="${nx?`go('mmnode',{m:'${m}',n:'${nx.id}'})`:`go('mindmap',{m:'${m}'})`}"><span class="tdl">Continue learning · ${esc(D.name)}</span><b>${nx?esc(nx.t):'Map complete'}</b><span class="small">${nx?esc((nx.why||'').split('. ')[0])+'.':'Every idea in this map is mastered. Pick another map below.'}</span><div class="tdbar"><div style="width:${md/D.nodes.length*100}%"></div></div><span class="small">${md} of ${D.nodes.length} ideas mastered in this map</span><button class="btn">${nx?'Start this idea':'Open the map'}</button></div>
+  <div class="tdcard" onclick="spReviewIdeas()"><span class="tdl">Ideas to review</span><b class="tdn">${di.length}</b><span class="small">${di.length?'Retake these checks to keep them solid. Spacing grows each time you pass.':'Nothing due. Mastered ideas come back here on a schedule.'}</span></div>
+  <div class="tdcard" onclick="startDue()"><span class="tdl">Cards due</span><b class="tdn">${dc}</b><span class="small">${dc?'Quick spaced review of cards you have studied.':'No cards due. Study a deck to start reviews.'}</span></div>
+  <div class="tdcard" onclick="go('mindmaps')"><span class="tdl">Your map of everything</span><b class="tdn">${done}<small> / ${tot}</small></b><span class="small">ideas mastered across all 16 maps. Tap to see how they connect.</span></div>
+ </div>
+ <div class="tdfocus"><span class="small">Focus map:</span>${Object.keys(MMDATA).map(k=>`<button class="${k===m?'on':''}" onclick="spFocus('${k}')">${esc(MMDATA[k].name.split(/[,&]/)[0].trim())}</button>`).join('')}</div></section>`}
+const _home=home;home=function(){const r=_home.apply(this,arguments);try{const app=document.getElementById('app');if(app&&!app.querySelector('.today'))app.insertAdjacentHTML('afterbegin',todayHTML())}catch(e){console.error(e)}return r};
+window.spDueIdeas=dueIdeas;window.spNextIdea=nextIdea;
+})();
+</script><script>(function(){
+/* ===== Progress backup: export and import ===== */
+const keys=()=>Object.keys(localStorage).filter(k=>/^(kq|sn)-/.test(k));
+window.snExport=()=>{try{save()}catch(e){}const o={app:'supernova',v:1,at:new Date().toISOString(),data:{}};keys().forEach(k=>o.data[k]=localStorage.getItem(k));
+ const blob=new Blob([JSON.stringify(o)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`supernova-progress-${o.at.slice(0,10)}.json`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+ try{localStorage.setItem('sn-lastbackup',String(Date.now()))}catch(e){}toast('Progress saved to your Downloads folder')};
+window.snImport=()=>{const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.onchange=()=>{const f=i.files[0];if(!f)return;f.text().then(t=>{let o;try{o=JSON.parse(t)}catch(e){toast('That file is not a Supernova backup');return}
+ if(!o||o.app!=='supernova'||!o.data){toast('That file is not a Supernova backup');return}if(!confirm('Replace the progress in this browser with the backup from '+(o.at||'').slice(0,10)+'?'))return;
+ Object.entries(o.data).forEach(([k,v])=>{if(/^(kq|sn)-/.test(k))localStorage.setItem(k,v)});location.reload()})};i.click()};
+const panel=()=>{const last=+localStorage.getItem('sn-lastbackup')||0;return `<div class="snbk"><div><b>Back up your progress</b><span class="small">Progress is stored in this browser only. Save a backup file to move it to another computer or recover it if browser data is cleared.${last?` Last backup: ${new Date(last).toLocaleDateString()}.`:' No backup yet.'}</span></div><div class="snbkb"><button class="btn" onclick="snExport()">Save backup file</button><button class="btn alt" onclick="snImport()">Restore from file</button></div></div>`};
+function deco(){if(typeof view==='undefined')return;const app=document.getElementById('app');if(!app)return;
+ if(view.name==='profile'&&!app.querySelector('.snbk'))app.insertAdjacentHTML('beforeend',panel());
+ if(view.name==='home'&&app.querySelector('.today')&&!app.querySelector('.snbkn')){const last=+localStorage.getItem('sn-lastbackup')||0,has=(P.answered||0)>20||Object.values(P.mm||{}).some(o=>Object.keys(o).length);if(has&&Date.now()-last>14*864e5)app.querySelector('.today').insertAdjacentHTML('beforeend',`<div class="snbkn small">Your progress lives only in this browser. <a onclick="snExport()">Save a backup file</a></div>`)}}
+new MutationObserver(()=>{clearTimeout(window.__bkT);window.__bkT=setTimeout(deco,60)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
+})();
+</script><script>(function(){
+/* ===== Make the site easier to understand: a simpler home, a how-it-works guide and a one-line explanation on every page ===== */
+const seen=k=>{try{return localStorage.getItem('sn-g-'+k)==='1'}catch(e){return false}};
+const mark=k=>{try{localStorage.setItem('sn-g-'+k,'1')}catch(e){}};
+window.snGuideHide=k=>{mark(k);const el=document.querySelector(`[data-g="${k}"]`);if(el)el.remove()};
+window.snGuideReset=()=>{Object.keys(localStorage).filter(k=>k.startsWith('sn-g-')).forEach(k=>localStorage.removeItem(k));go('home')};
+const HOW=`<section class="snhow" data-g="how"><div class="snhowh"><b>How Supernova works</b><button class="snx" onclick="snGuideHide('how')">Got it, hide this</button></div>
+<div class="snsteps"><div><span>1</span><b>Pick a map</b><p>Each subject area is a map of ideas. Every idea is built on the ones before it, so you always know why you are learning it.</p></div>
+<div><span>2</span><b>Learn an idea, pass its check</b><p>Read the idea at your level, try the interactive picture, then answer three questions. Pass and the next ideas unlock.</p></div>
+<div><span>3</span><b>Come back to review</b><p>Mastered ideas return on a schedule so they stick. The home page always shows what to do next.</p></div></div>
+<p class="small">The cards, courses, games and 130 subjects are all still here below. They feed into the maps, so you can study any of them whenever you like.</p></section>`;
+const PAGE={
+ mindmaps:'All 16 maps and how they connect. Tap a subject circle or card to open its map.',
+ mindmap:'One subject\'s ideas. Start at the top: green ideas are mastered, outlined ones are ready, dashed ones unlock when you master what they are built on.',
+ mmnode:'One idea. Read why it matters and the three levels, try the picture, look at the cards, then take the check to master it.',
+ subject:'A subject\'s home. Read or flip its decks, see its timeline and visual explainers, and work through its pass requirements.',
+ lesson:'Reading mode. Each card is shown in full, with a link to the map idea it belongs to.',
+ flash:'Flashcards. Try to recall the answer, tap to flip, then rate how well you knew it so reviews are scheduled.',
+ timeline:'The subject\'s events in time order. Tap an event for details, or quiz yourself on which came first.',
+ project:'A guided project. Learn one step at a time and apply it to a realistic problem; wrong answers show you where you went off.',
+ task:'An applied task: use what you learned on new examples. Pass it to complete this subject\'s applied requirement.',
+ codelab:'Code Lab: write real code to make the tests pass. Read "Your task", edit the files, press Run tests.',
+ mtest:'Mastery test: 20 timed questions across the whole subject. Score 85% or more to pass.',
+ profile:'Your stats, level and recommendations. You can also back up your progress here.'};
+function deco(){if(typeof view==='undefined')return;const app=document.getElementById('app');if(!app)return;
+ /* maps section right under the next step (it is inserted a moment after the home page renders) */
+ if(view.name==='home'){const mm=app.querySelector('.mmhome');const t=app.querySelector('.today');if(mm&&t&&!mm.classList.contains('snsec')){mm.classList.add('snsec');(app.querySelector('.snhow')||t).insertAdjacentElement('afterend',mm);mm.insertAdjacentHTML('afterbegin','<div class="snlabel">Learn: your maps</div>')}}
+ /* page explainer bar */
+ const k=view.name,txt=PAGE[k];if(txt&&!seen('p-'+k)&&!app.querySelector('.snpage')){const h=app.querySelector('h1');const bar=`<div class="snpage" data-g="p-${k}"><span>${txt}</span><button class="snx" onclick="snGuideHide('p-${k}')">Hide</button></div>`;
+  if(h)h.insertAdjacentHTML('afterend',bar);else app.insertAdjacentHTML('afterbegin',bar)}
+ /* simpler home */
+ if(k==='home'&&app.querySelector('.today')&&!app.dataset.snHome){app.dataset.snHome='1';const today=app.querySelector('.today');
+  if(!seen('how'))today.insertAdjacentHTML('afterend',HOW);
+  const anchor=app.querySelector('.snhow')||today;
+  const kids=[...app.children];const after=anchor;
+  const course=[app.querySelector('.hx'),...kids.filter(e=>e.classList.contains('sec')&&/Courses and lessons/.test(e.textContent)),app.querySelector('.crs23w')].filter(Boolean);
+  if(course.length){const w=document.createElement('section');w.className='snsec';w.innerHTML='<div class="snlabel">Your courses</div>';course.forEach(e=>w.appendChild(e));after.insertAdjacentElement('afterend',w)}
+  const extra=[app.querySelector('.tiles'),...kids.filter(e=>e.classList.contains('sec')&&/Quick play/.test(e.textContent)),app.querySelector('.qa'),app.querySelector('.mem23')].filter(Boolean);
+  if(extra.length){const d=document.createElement('details');d.className='snmore';d.innerHTML='<summary>Games, stats and memory</summary>';extra.forEach(e=>d.appendChild(e));app.appendChild(d)}
+  const all=kids.find(e=>e.classList.contains('sec')&&/All subjects/.test(e.textContent));if(all&&!all.querySelector('.snlabel'))all.insertAdjacentHTML('beforebegin','<div class="snlabel">Explore: all subjects</div>')}}
+new MutationObserver(()=>{clearTimeout(window.__gT);window.__gT=setTimeout(deco,50)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
+const _go=go;go=function(){const a=document.getElementById('app');if(a)delete a.dataset.snHome;return _go.apply(this,arguments)};
 })();
 </script><script>(function(){
 /* ===== Phase 2a: timelines built from dated cards ===== */

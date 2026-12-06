@@ -20,11 +20,19 @@ The app has to be served like this rather than opened by double-clicking `index.
 
 ### Keeping your progress
 
-Progress is stored in your browser for `http://localhost:8000`. Use the same browser and the same port each time and it will be there. Moving to a new computer or browser starts fresh.
+Progress is stored in your browser for `http://localhost:8000`. Use the same browser and the same port each time and it will be there.
+
+To move it to another computer, or to protect it if browser data is cleared, open **Profile → Back up your progress → Save backup file**. On the other computer, use **Restore from file**.
 
 ### Updating
 
 If you used Git: `git pull` in this folder, then start it again. Otherwise download the ZIP again.
+
+## How it is organised
+
+- **Home** shows your next step: the next idea to learn in your focus map, ideas and cards due for review, and your overall progress.
+- **Mind maps** are the backbone: 16 maps, each idea built on the ones before it. Idea pages explain why it matters at three levels, show an interactive picture where one exists, list the cards that belong to it, and end with a check. Passing unlocks the next ideas; mastered ideas come back for review on a growing schedule.
+- **Subjects** (130) hold the cards, decks, timelines, guided projects, applied tasks, Code Lab and mastery tests. Every card that belongs to a map idea links back to it.
 
 ## What's in the folder
 
@@ -33,10 +41,12 @@ If you used Git: `git pull` in this folder, then start it again. Otherwise downl
 | `index.html` | The whole app (built from `source/`) |
 | `data.json` | All subjects, decks and cards |
 | `media-map.json` | Which picture belongs to which card, with credits |
+| `*.json.gz` | Compressed copies the app loads first (about 5 times smaller) |
 | `sp/*.webp` | Photo sprite sheets (8 × 12 grids of 480 × 320 images) |
 | `flags.json`, `map.json`, `regions.json`, `cities-1m.json`, `teams.json` | Flags, map shapes, city decks and team data |
 | `start-*` | One-click local server scripts |
 | `source/` | The editable source layers and `build.py` |
+| `tests/run_tests.py` | Automated checks: every page, every mind map, every explainer, progress saving |
 
 ## Editing the app
 
@@ -47,7 +57,14 @@ cd source
 python3 build.py
 ```
 
-That writes a new `index.html` in the main folder. Key source files:
+That writes a new `index.html` in the main folder (the build order is listed, with comments, at the top of `build.py`). Then run the checks:
+
+```
+pip install playwright && python3 -m playwright install chromium
+python3 tests/run_tests.py
+```
+
+They also run automatically on GitHub after every push (the Actions tab). Key source files:
 
 - `mm_*.js`: the 16 mind maps (ideas, levels, checks, links between maps)
 - `mindmap.js`: the map view, idea pages, gated checks and the "How it all connects" page
@@ -56,6 +73,9 @@ That writes a new `index.html` in the main folder. Key source files:
 - `projects.js`, `tasks.js`, `passkit.js`: guided projects, applied tasks, mastery tests and the Code Lab
 - `topicart.js`: generated visuals for cards without a photo
 - `famkit.js`: colours and icons for each subject family
+- `spine.js`: cards attached to map ideas, deeper ideas built from decks, spaced review, the home page's next step
+- `guide.js`: the how-it-works guide and the one-line explanation at the top of each page
+- `backup.js`, `persist.js`: progress backup files and keeping every feature's progress across reloads
 
 ## Credits
 

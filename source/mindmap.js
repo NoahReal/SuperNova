@@ -35,6 +35,8 @@ function mapSVG(m){const L=layout(m),B=byId(m),ns=MMDATA[m].nodes;let e='',g='';
  return `<svg viewBox="0 0 ${L.W} ${L.H}" width="${L.W*MV.z}" height="${L.H*MV.z}" class="mmsvg">${e}${g}</svg>`}
 window.mmHover=id=>{MV.hover=id;const w=document.querySelector('.mmwrap');if(w)w.innerHTML=mapSVG(view.m)};
 window.mmZoom=d=>{MV.z=Math.max(.5,Math.min(1.6,MV.z+d));const w=document.querySelector('.mmwrap');if(w)w.innerHTML=mapSVG(view.m)};
+function levelList(m){const L=layout(m),ns=MMDATA[m].nodes,rows={};ns.forEach(n=>{const y=L.pos[n.id].y;(rows[y]=rows[y]||[]).push(n)});
+ return `<div class="mmlevels">${Object.keys(rows).map(Number).sort((a,b)=>a-b).map((y,i)=>`<div class="mmlev"><span class="mmlevn">Level ${i+1}</span><div>${rows[y].map(n=>`<button class="mmchip ${state(m,n)}" onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button>`).join('')}</div></div>`).join('')}</div>`}
 function mapPage(){const m=view.m||'math',D=MMDATA[m];if(!D)return go('home');if(MV.z==null){const L=layout(m),w=Math.min(1120,window.innerWidth-60);MV.z=Math.max(.6,Math.min(1,w/L.W))}const ns=D.nodes,done=ns.filter(n=>mastered(m,n.id)).length,open=ns.filter(n=>state(m,n)==='open');
  setFam(D.fam);
  const xs=[];ns.forEach(n=>(xlIndex()[m+'.'+n.id]||[]).forEach(x=>xs.push([n,x])));
@@ -43,7 +45,7 @@ function mapPage(){const m=view.m||'math',D=MMDATA[m];if(!D)return go('home');if
  <div class="mmprog"><div style="width:${done/ns.length*100}%"></div></div>
  ${open.length?`<div class="mmnext"><b>Ready for you now</b>${open.slice(0,6).map(n=>`<button onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button>`).join('')}</div>`:`<div class="mmnext"><b>Every idea mastered.</b> Retention checks will bring ideas back to keep them fresh.</div>`}
  <div class="mmleg"><span class="k done"></span>Mastered <span class="k open"></span>Ready to learn <span class="k locked"></span>Locked: master what it is built on first <span class="small">Hover an idea to trace what it depends on and what it unlocks.</span></div>
- <div class="mmwrap">${mapSVG(m)}</div>
+ ${window.innerWidth<700&&!window.__mmDiag?levelList(m)+`<button class="btn alt" onclick="window.__mmDiag=1;go('mindmap',{m:'${m}'})">Show as a diagram</button>`:`<div class="mmwrap">${mapSVG(m)}</div>`}
  ${xs.length?`<h3>Bridges to other maps</h3><p class="small">The same idea seen from another subject. Following these is how separate facts become one picture.</p><div class="mmbridges">${xs.map(([n,x])=>`<div class="mmbr"><button class="mmchip ${state(m,n)}" onclick="go('mmnode',{m:'${m}',n:'${n.id}'})">${esc(n.t)}</button><span class="mmarrow">connects to</span>${xchip(x[0],x[1])}</div>`).join('')}</div>`:''}`}
 function setFam(f){if(window.FAM&&FAM[f]){document.documentElement.style.setProperty('--fam',FAM[f][0]);document.documentElement.dataset.fam=f}}
 /* ---------- node page ---------- */
@@ -77,7 +79,7 @@ const parse=v=>{v=String(v||'').replace(/[$,%\s]/g,'').replace('−','-');if(/^-
 window.mmSubmit=()=>{NQ.qs.forEach((q,i)=>{if(q.kind==='num'){const el=document.getElementById('mmq'+i);if(el)NQ.ans[i]=el.value}});
  if(NQ.qs.some((q,i)=>NQ.ans[i]==null||NQ.ans[i]===''||(q.kind==='ord'&&NQ.ans[i].length<q.items.length))){toast('Answer all three first');return}
  NQ.res=NQ.qs.map((q,i)=>{if(q.kind==='ord')return{ok:NQ.ans[i].every((v,k)=>v===k),right:q.items.join(' → ')};if(q.kind==='num'){const v=parse(NQ.ans[i]);const tol=Math.max(q.tol,Math.abs(q.a)*1e-9);return{ok:Math.abs(v-q.a)<=tol+1e-9,right:(Math.round(q.a*1e4)/1e4).toLocaleString()+(q.unit||'')}}const c=q.opts.findIndex(o=>o[1]);return{ok:NQ.ans[i]===c,right:q.opts[c][0]}});
- const p=prog(view.m),r=p[view.n]=p[view.n]||{};r.tries=(r.tries||0)+1;if(NQ.res.every(x=>x.ok)){if(!r.ok)r.ok=Date.now();r.last=Date.now()}save();nodePage()};
+ const p=prog(view.m),r=p[view.n]=p[view.n]||{};r.tries=(r.tries||0)+1;const IVD=[1,3,7,16,35,90];if(NQ.res.every(x=>x.ok)){const wasDue=r.ok&&r.next&&r.next<=Date.now();r.lvl=r.ok?(wasDue?Math.min(5,(r.lvl||0)+1):(r.lvl||0)):0;r.next=Date.now()+IVD[r.lvl]*864e5;if(!r.ok)r.ok=Date.now();r.last=Date.now()}if(!NQ.res.every(x=>x.ok)&&r.ok){r.lvl=0;r.next=Date.now()}save();nodePage()};
 function atlasPage(){const ms=Object.keys(MMDATA),X=xlIndex();document.documentElement.style.setProperty('--fam','#7c3aed');delete document.documentElement.dataset.fam;
  const cnt={};Object.keys(X).forEach(k=>{const m=k.split('.')[0];X[k].forEach(([m2])=>{if(m<m2){const key=m+'|'+m2;cnt[key]=(cnt[key]||0)+1}})});
  const W=900,H=640,cx=W/2,cy=H/2,P={},ring=ms.filter(m=>m!=='big');ring.forEach((m,i)=>{const a=-Math.PI/2+i*2*Math.PI/ring.length;P[m]=[cx+330*Math.cos(a),cy+250*Math.sin(a)]});if(MMDATA.big)P.big=[cx,cy];
@@ -94,5 +96,5 @@ function mini(m){const L=layout(m),B=byId(m);let e='',g='';MMDATA[m].nodes.forEa
 const _sub=subject;subject=function(){const r=_sub.apply(this,arguments);try{const s=KB[view.s],f=s&&typeof PK_SUB!=='undefined'&&PK_SUB[s.name]&&PK_SUB[s.name][0];if(f&&!document.querySelector('.mment')){const m=Object.keys(MMDATA).find(k=>MMDATA[k].fam===f);if(m){const a=document.querySelector('.tlent')||document.querySelector('.vzgalw')||document.querySelector('.pkpanel')||document.querySelector('.shead');if(a)a.insertAdjacentHTML('afterend',banner(m))}}}catch(e){}return r};
 function homeHook(){try{const g=document.querySelector('.brg26');if(g&&!document.querySelector('.mmhome')){g.insertAdjacentHTML('beforebegin',`<div class="mmhome"><h3>Mind maps</h3><p class="small">Not random facts: every idea linked to what it is built on and what it unlocks, with a check before you move on.</p><button class="btn alt" onclick="go('mindmaps')">See how all the maps connect</button><div class="mmgrid">${Object.keys(MMDATA).map(card).join('')}</div></div>`)}}catch(e){}}
 new MutationObserver(()=>{clearTimeout(window.__mmT);window.__mmT=setTimeout(homeHook,80)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
-window.mmLayout=layout;window.atlasPage=atlasPage;window.__mmQ=()=>NQ;
+window.mmLayout=layout;window.mmResetLayout=()=>{for(const k in LAY)delete LAY[k]};window.mmProg=prog;window.atlasPage=atlasPage;window.__mmQ=()=>NQ;
 })();
