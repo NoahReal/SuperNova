@@ -1,0 +1,62 @@
+# Supernova: Big ideas, broken down
+
+A self-contained learning app: about 19,000 cards in 130 subjects, 16 connected mind maps with checks before you move on, interactive explainers, timelines, guided projects, a Code Lab and mastery tests. Everything runs locally in your browser; progress is saved on your own computer.
+
+## Run it on localhost
+
+You need Python 3 (already on most Macs; on Windows install it from python.org and tick "Add to PATH").
+
+1. Get the files, either:
+   - **Git:** `git clone https://github.com/NoahReal/SuperNova.git`
+   - **No Git:** on GitHub, click **Code → Download ZIP**, then unzip it.
+2. Start it:
+   - **Mac:** double-click `start-mac.command` (the first time, right-click it and choose **Open** if macOS warns you).
+   - **Windows:** double-click `start-windows.bat`.
+   - **Linux:** run `./start-linux.sh`.
+   - **Any computer with Python:** open a terminal in this folder and run `python3 -m http.server 8000`.
+3. Open **http://localhost:8000**. Keep the terminal window open while you use the app; close it to stop.
+
+The app has to be served like this rather than opened by double-clicking `index.html`, because browsers block pages opened from disk from loading their data files.
+
+### Keeping your progress
+
+Progress is stored in your browser for `http://localhost:8000`. Use the same browser and the same port each time and it will be there. Moving to a new computer or browser starts fresh.
+
+### Updating
+
+If you used Git: `git pull` in this folder, then start it again. Otherwise download the ZIP again.
+
+## What's in the folder
+
+| Path | What it is |
+|---|---|
+| `index.html` | The whole app (built from `source/`) |
+| `data.json` | All subjects, decks and cards |
+| `media-map.json` | Which picture belongs to which card, with credits |
+| `sp/*.webp` | Photo sprite sheets (8 × 12 grids of 480 × 320 images) |
+| `flags.json`, `map.json`, `regions.json`, `cities-1m.json`, `teams.json` | Flags, map shapes, city decks and team data |
+| `start-*` | One-click local server scripts |
+| `source/` | The editable source layers and `build.py` |
+
+## Editing the app
+
+`index.html` is generated. Edit files in `source/`, then rebuild:
+
+```
+cd source
+python3 build.py
+```
+
+That writes a new `index.html` in the main folder. Key source files:
+
+- `mm_*.js`: the 16 mind maps (ideas, levels, checks, links between maps)
+- `mindmap.js`: the map view, idea pages, gated checks and the "How it all connects" page
+- `viz.js`, `viz2.js`: interactive explainers and labelled diagrams
+- `timeline.js`: subject timelines
+- `projects.js`, `tasks.js`, `passkit.js`: guided projects, applied tasks, mastery tests and the Code Lab
+- `topicart.js`: generated visuals for cards without a photo
+- `famkit.js`: colours and icons for each subject family
+
+## Credits
+
+Photos come from Wikimedia Commons; each picture's source is listed in `media-map.json` and shown on the card.

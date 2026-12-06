@@ -1,0 +1,59 @@
+<style id="sn-unify">
+/* Supernova unified layer: one surface, border, radius and spacing system */
+.wrap,header.top .in{max-width:1120px}
+body.xwide .wrap,body.xwide header.top .in{max-width:1480px}
+.card,.card19,.coachcard,.tile2,.deck,.dcard,.xcard,.hero,.hero2{border-radius:var(--r3,18px)!important;border:1px solid var(--line)!important;box-shadow:var(--sh1)!important;background-clip:padding-box}
+.card19,.coachcard,.tile2{background:var(--panel)!important}
+.dcard:hover,.xcard:hover,.tile2:hover{box-shadow:var(--sh2)!important}
+.btn{border-radius:var(--r2,12px)}
+.crumb{font-size:13px;color:var(--mute);margin-bottom:6px}
+.meta{color:var(--mute);font-size:13px}
+#app h1{letter-spacing:-.01em;line-height:1.1}
+/* every image slot: framed, contained, light backing so dark logos/wordmarks never vanish */
+.kqfit,.kqteam{background:#f3f4f8!important;border:1px solid var(--line)}
+.kqfit>img:first-child,.kqteam img{object-fit:contain!important;padding:clamp(12px,6%,28px)!important;filter:drop-shadow(0 3px 6px rgba(15,20,40,.16))}
+.kqteam .kqbadge{border:3px solid #fff!important;box-shadow:0 6px 16px rgba(15,20,40,.18)!important}
+.kqteam .kqlg,.kqteam figcaption{display:none}
+.art img{max-width:100%}
+.xchips span{background:var(--soft2,rgba(127,127,170,.16))}
+</style>
+<script>{
+const N=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\b(fc|cf|afc|sc|ac|the|club|de|football)\b/g,'').replace(/[^a-z0-9]+/g,'');
+window.KQLOGO={};window.KQROST={};
+const NK=['name','team','club','team_name','full_name','title'],LK=['logo_url','logo','crest','crest_url','badge','badge_url','emblem'],PK=['players','roster','squad'];
+const walk=(o,d)=>{if(!o||d>6)return;if(Array.isArray(o)){o.forEach(x=>walk(x,d+1));return}if(typeof o!=='object')return;
+ const nk=NK.find(k=>typeof o[k]==='string');if(nk){const lk=LK.find(k=>typeof o[k]==='string'&&/^(https?:\/\/|\.?\/?assets\/logos\/)[^\s]+\.(png|svg|webp|jpe?g|gif)(\?.*)?$/i.test(o[k])||typeof o[k]==='string'&&/^https?:\/\//.test(o[k]));if(lk)KQLOGO[N(o[nk])]=o[lk].replace(/^http:/,'https:');
+  const pk=PK.find(k=>Array.isArray(o[k])&&o[k].length);if(pk)KQROST[N(o[nk])]=o[pk].map(p=>typeof p==='string'?p:(p&&(p.name||p.player||p.full_name))?((p.name||p.player||p.full_name)+(p.position||p.pos?` (${p.position||p.pos})`:'')):'').filter(Boolean).join(', ')}
+ for(const k in o)if(o[k]&&typeof o[k]==='object')walk(o[k],d+1)};
+Promise.all(['logos.json','sports_assets.json','full_sports_rosters.json','teams_compact.json'].map(f=>fetch(f).then(r=>r.ok?r.json():null).catch(()=>null))).then(a=>{a.forEach(j=>j&&walk(j,0));if(Object.keys(KQLOGO).length&&document.querySelector('.xgrid'))lesson()});
+window.kqApplyLogo=(box,nm)=>{if(!box)return;const url=KQLOGO[N(nm)];if(!url)return;const ex=box.querySelector('.xlogo'),local=!/^https?:/.test(url);if(ex&&!local)return;if(ex&&PH.size&&/^data:|^blob:/.test(ex.src)&&ex.dataset.user)return;const im=new Image();im.className='xlogo';im.alt=nm+' logo';im.onload=()=>{im.style.display='';if(ex&&ex!==im)ex.remove();box.classList.add('ok')};im.onerror=()=>im.remove();im.src=url;box.appendChild(im)};
+const _ls=lesson;window.kqLogoFor=nm=>KQLOGO[N(nm)];
+lesson=function(){const r=_ls.apply(this,arguments);const g=document.querySelector('.xgrid');document.body.classList.toggle('xwide',!!g);
+ if(g&&!g.classList.contains('players'))g.querySelectorAll('.xcard').forEach(el=>{const nm=el.querySelector('h3').textContent,box=el.querySelector('.xbox');
+  kqApplyLogo(box,nm);
+  if(!el.querySelector('details')&&KQROST[N(nm)]){const ps=KQROST[N(nm)].split(/,\s*(?![^()]*\))/);el.querySelector('.xb').insertAdjacentHTML('beforeend',`<details><summary>Squad · ${ps.length} players</summary><div class="xrch">${ps.map(p=>{const m=p.match(/^(.*?)\s*\(([^)]*)\)$/);return `<span>${esc(m?m[1]:p)}${m?`<b>${esc(m[2])}</b>`:''}</span>`}).join('')}</div></details>`)}});
+ return r};
+const _go=go;go=function(){document.body.classList.remove('xwide');return _go.apply(this,arguments)};
+}</script>
+<style>.snw b{opacity:1!important;background:linear-gradient(90deg,#f97316,#e11d74 55%,#7c3aed)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;padding-right:3px;animation:none!important}.snw small{color:var(--mute)!important;opacity:1!important}</style>
+<style>
+.fc .xcard.fcx{width:min(440px,100%);margin:0 auto;animation:none;box-shadow:none!important;text-align:left}
+.fc .xcard.fcx:hover{transform:none}
+.fc .face.front .xcard.fcx .xsum,.fc .face.front .xcard.fcx .xstat,.fc .face.front .xcard.fcx details{display:none}
+.fc .face.front .xcard.fcx{margin-bottom:14px}
+.fc .face.back .xcard.fcx .xsum{-webkit-line-clamp:unset;min-height:0}
+.fc .face.back .xcard.fcx .xstat{-webkit-line-clamp:unset;min-height:0}
+.fc .face.back .xcard.fcx .xrch{max-height:260px}
+.fc .xcard.fcx .pav{width:78px;height:78px;font-size:26px}
+.fc .xcard.fcx .phead h3{font-size:22px;white-space:normal}
+.fc .xcard.fcx .xb h3{font-size:20px}
+</style>
+<script>{
+const _fl=flash;
+flash=function(){const r=_fl.apply(this,arguments);try{const s=KB[view.s],d=s&&s.decks[view.d],k=window.kqSportKind&&kqSportKind(s,d),c=view.order&&view.order[view.i];
+ if(!k||!c)return r;const fr=document.querySelector('#fc .face.front'),bk=document.querySelector('#fc .face.back');if(!fr||!bk)return r;
+ const html=kqSportCard(c,k).replace('class="xcard"','class="xcard fcx"');
+ const a=fr.querySelector('.art'),h=fr.querySelector('h2');if(a)a.remove();if(h)h.remove();fr.insertAdjacentHTML('afterbegin',html);
+ bk.innerHTML=html.replace('<details>','<details open>');if(k==='t'){document.querySelectorAll('#fc .xbox').forEach(b=>window.kqApplyLogo&&kqApplyLogo(b,cleanT(c.t)))}
+}catch(e){console.warn('flash sport',e)}return r};
+}</script>

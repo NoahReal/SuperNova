@@ -1,0 +1,9 @@
+/* emoji-free: hide icon slots that only ever held an emoji */
+.dicon:empty,.bri:empty,.fin:empty,.pav i:empty,.cb span:empty,.ic:empty,.dcov .ic:empty{display:none!important}
+.row>.dicon:empty+h1{margin-left:0}
+.kqtopic{position:relative;overflow:hidden}
+.kqtopic>img{filter:blur(3px) saturate(.8) brightness(.5);transform:scale(1.06)}
+.kqtopic .kqtag{position:absolute;left:10px;top:10px;font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.45);padding:5px 8px;border-radius:999px;max-width:80%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kqtopic .kqtt{position:absolute;left:12px;right:12px;bottom:12px;font:800 clamp(16px,2.4vw,24px)/1.15 Inter,system-ui,sans-serif;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.li .kqtopic .kqtt,.art.sm.kqtopic .kqtt{font-size:13px}
+.kqtopic .kqtag{top:50%;left:50%;transform:translate(-50%,-50%);font-size:12px;padding:7px 12px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.35)}

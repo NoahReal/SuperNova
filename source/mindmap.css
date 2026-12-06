@@ -1,0 +1,68 @@
+.mmwrap{overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px;margin:10px 0 30px;max-height:none}
+.mmsvg{display:block;margin:0 auto}
+.mmn{cursor:pointer}
+.mmn rect{fill:var(--panel,#fff);stroke:currentColor;stroke-opacity:.25;stroke-width:1.5;transition:.15s}
+.mmn text{fill:currentColor}
+.mmn.open rect{stroke:var(--fam,#7c3aed);stroke-opacity:1;stroke-width:2.5;fill:color-mix(in srgb,var(--fam,#7c3aed) 9%,var(--panel,#fff))}
+.mmn.done rect{fill:color-mix(in srgb,#16a34a 14%,var(--panel,#fff));stroke:#16a34a;stroke-opacity:.8}
+.mmn.locked text{opacity:.5}.mmn.locked rect{stroke-dasharray:4 3}
+.mmn:hover rect{stroke-width:3.5}
+.mmok{fill:#16a34a}.mmlock{fill:none;stroke:currentColor;stroke-opacity:.45;stroke-width:1.6}
+.mmprog{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:8px 0}.mmprog div{height:100%;background:linear-gradient(90deg,#16a34a,var(--fam,#7c3aed))}
+.mmnext{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+.mmnext b{margin-right:4px}
+.mmnext button,.mmchip{border:1.5px solid var(--fam,#7c3aed);background:color-mix(in srgb,var(--fam,#7c3aed) 9%,transparent);color:inherit;border-radius:999px;padding:5px 12px;font-weight:700;font-size:13px;cursor:pointer;margin:3px 4px 3px 0}
+.mmchip.done{border-color:#16a34a;background:color-mix(in srgb,#16a34a 12%,transparent)}
+.mmchip.locked{border-style:dashed;border-color:var(--line);background:transparent;opacity:.75}
+.mmleg{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:13px}
+.mmleg .k{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:-6px;border:2px solid}
+.mmleg .k.done{background:color-mix(in srgb,#16a34a 20%,transparent);border-color:#16a34a}.mmleg .k.open{border-color:var(--fam,#7c3aed)}.mmleg .k.locked{border-style:dashed;border-color:var(--line)}
+.mmzoom{display:flex;gap:6px}
+.mmwhy{border-left:5px solid var(--fam,#7c3aed);background:color-mix(in srgb,var(--fam,#7c3aed) 8%,var(--panel,#fff));border-radius:12px;padding:12px 16px;margin:10px 0}
+.mmwhy p{margin:4px 0 0;font-size:16px;line-height:1.55}
+.mmrel{display:grid;gap:6px;margin:10px 0}.mmrel>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.mmrel .small{min-width:70px;font-weight:700}
+.mmlv{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 0}
+.mmlv button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:10px 10px 0 0;padding:8px 14px;font-weight:700;cursor:pointer}
+.mmlv button.on{background:var(--panel);border-bottom-color:var(--panel);color:var(--fam,#7c3aed)}
+.mmtext{background:var(--panel);border:1px solid var(--line);border-radius:0 12px 12px 12px;padding:14px 16px;font-size:15.5px;line-height:1.6;margin-top:-1px}
+.mmtext .btn{margin-top:10px}
+.mmcheck,.mmlockbox{background:var(--panel);border:2px solid var(--fam,#7c3aed);border-radius:14px;padding:14px 16px;margin:16px 0 30px}
+.mmlockbox{border-style:dashed;border-color:var(--line)}
+.mmq{border-top:1px solid var(--line);padding:12px 0}.mmq:first-of-type{margin-top:8px}
+.mmqp{font-weight:700;margin-bottom:6px}
+.mmq input{width:100%;max-width:280px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:inherit;font-size:15px}
+.mmq.ok input{border-color:#16a34a}.mmq.bad input{border-color:#dc2626}
+.mmopts{display:grid;gap:6px}
+.mmfb{font-size:14px;margin-top:8px;line-height:1.5}
+.mmback{margin-top:6px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#d97706 10%,transparent)}
+.mmpass{padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#16a34a 12%,transparent);margin:10px 0}
+.mment{display:grid;grid-template-columns:minmax(200px,1fr) 1.4fr;gap:14px;align-items:center;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--fam,#7c3aed);border-radius:14px;padding:12px 14px;margin:12px 0}
+.mment b{display:block;font-size:17px;margin-bottom:2px}.mment:hover{box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.mmmini svg{width:100%;height:auto;max-height:150px;display:block}
+.mmmini .mmn{cursor:inherit}
+.mmhome{margin:8px 0 18px}.mmhome h3{margin:0 0 2px}
+.mmhome .mment{border-left-color:#7c3aed}
+@media(max-width:700px){.mment{grid-template-columns:1fr}}
+.mmq .tkopt:disabled,.mmq input:disabled{opacity:1;cursor:default}
+.mmq .tkopt.sel{border-color:var(--fam,#7c3aed);background:color-mix(in srgb,var(--fam,#7c3aed) 10%,transparent)}
+.mmord{display:grid;gap:6px}
+.mmord .tkopt{display:flex;align-items:center;gap:10px;text-align:left}
+.mmon{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--fam,#7c3aed);color:#fff;font-size:12px;font-weight:800;flex:none}
+.mmchip.x{border-style:solid;border-color:#0891b2;background:color-mix(in srgb,#0891b2 10%,transparent)}
+.mmchip.x span{display:block;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;opacity:.65}
+.mmbridges{display:grid;gap:6px;margin:8px 0 30px}
+.mmbr{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.mmarrow{font-size:12px;opacity:.6}
+.mmatlas{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px;margin:12px 0}
+.mmatlas svg{width:100%;height:auto;display:block;max-height:460px}
+.mmmini rect.mmn{fill:var(--panel,#fff);stroke:currentColor;stroke-opacity:.3;stroke-width:3}
+.mmmini rect.mmn.open{stroke:var(--fam,#7c3aed);stroke-opacity:1;stroke-width:6}
+.mmmini rect.mmn.done{fill:color-mix(in srgb,#16a34a 35%,var(--panel,#fff));stroke:#16a34a;stroke-opacity:1}
+.mmatlas text{paint-order:stroke;stroke:var(--panel,#fff);stroke-width:4px}
+.mmgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:10px 0 24px}
+.mmcard{position:relative;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--fam);border-radius:14px;padding:12px 14px 12px}
+.mmcard:hover{box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.mmcard b{display:block;font-size:15px;margin:4px 0 2px;padding-right:26px}
+.mmcardic{position:absolute;top:10px;right:10px;width:22px;height:22px;color:var(--fam)}.mmcardic svg{width:100%;height:100%}
+.mmcardbar{height:5px;border-radius:9px;background:var(--line);margin-top:8px;overflow:hidden}.mmcardbar div{height:100%;background:var(--fam)}
+.mmatlas svg{max-height:640px}
