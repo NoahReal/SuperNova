@@ -22,7 +22,7 @@ LAYERS = [
     ('script', ['persist.js'], ''),                    # keep every feature's progress across reloads
     ('raw',    ['sports_view.html', 'sports_view2.html'], ''),  # team and player grids, unified site styles
     ('style',  ['branches.css'], ''), ('script', ['branches.js'], ''),            # subject branches
-    ('style',  ['noemoji.css', 'passkit.css', 'tasks.css', 'viz.css', 'famkit.css', 'timeline.css', 'mindmap.css', 'spine.css'], ''),
+    ('style',  ['noemoji.css', 'passkit.css', 'tasks.css', 'viz.css', 'famkit.css', 'timeline.css', 'mindmap.css', 'spine.css', 'advance.css'], ''),
     ('script', ['topicart.js'], ''),                   # generated visuals for cards without a photo
     ('script', ['passmeta.js', 'codelab_tasks.js', ';', 'codelab_sols.js', 'passkit.js'], ''),  # pass system + Code Lab
     ('script', ['tasks.js'], ''),                      # applied tasks
@@ -32,9 +32,12 @@ LAYERS = [
     ('script', ['viz2.js'], ''),                       # diagrams and process animations
     ('script', ['mindmap.js'], ''),                    # mind map views, idea pages, gated checks, atlas
     ('script', ['spine.js'], ''),                      # cards on ideas, deeper ideas, spaced review, Today
+    ('script', ['fsrs.js'], ''),                       # FSRS-4.5 scheduling for cards and ideas
     ('script', ['backup.js'], ''),                     # progress export / import
     ('script', ['guide.js'], ''),
     ('script', ['loop.js'], ''),                       # Learn / Review / Explore tabs, evidence panel                      # simpler home, how-it-works, page explanations
+    ('script', ['tutor.js', 'apply.js', 'plan.js'], ''),  # AI tutor, apply-it briefs, placement and course plans
+    ('script', ['github.js', 'author.js', 'pilot.js', 'pwa.js'], ''),  # sync and reports, your own maps, pilot, install
     ('script', ['timeline.js'], ''),                   # subject timelines
     ('script', ['famkit.js'], ''),                     # family colours and icons
     ('script', ['noemoji.js'], ''),                    # strip emoji everywhere (keep last)

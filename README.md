@@ -83,3 +83,15 @@ They also run automatically on GitHub after every push (the Actions tab). Key so
 ## Credits
 
 Photos come from Wikimedia Commons; each picture's source is listed in `media-map.json` and shown on the card.
+
+## Going further
+
+- **AI tutor.** Ask questions on any idea, get feedback on written explanations, and fresh practice questions. Inside Claude it works with no setup. On localhost, paste an Anthropic API key in Profile → AI tutor (it stays in your browser).
+- **Smarter scheduling.** Cards and ideas are scheduled with FSRS-4.5 (90% target recall). A failed check points to the earlier idea that is probably the gap.
+- **Placement test.** On any map, a 5-minute adaptive test finds where you already are, so you skip what you know (confirmed with a check the next day).
+- **Course plans.** Pick a map or subject and a date; Today shows how many ideas a day keep you on track.
+- **Apply it.** Real-world briefs on key ideas, with a model answer and optional tutor feedback.
+- **Make your own maps.** Write ideas, prerequisites and check questions without code; share them as files.
+- **Install and offline.** Install as an app from Profile; it keeps working offline once loaded.
+- **GitHub sync and reports.** With a GitHub token (gist permission), save and load progress through a private gist. Problem reports can be sent as issues on this repo.
+- **Pilot study.** Learners with a participant code get a daily log and a results file to send back.

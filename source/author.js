@@ -1,0 +1,53 @@
+(function(){
+/* ===== Make your own maps: write ideas and checks without code, share them as files ===== */
+const SK='sn-custom-maps';
+const load=()=>{try{return JSON.parse(localStorage.getItem(SK)||'[]')}catch(e){return[]}};
+const store=a=>{try{localStorage.setItem(SK,JSON.stringify(a))}catch(e){toast('Could not save: storage is full')}};
+const toChecks=qs=>qs.map(q=>()=>q.kind==='num'?{kind:'num',p:q.p,a:+q.a,tol:+q.tol||0.01,why:q.why||''}:{kind:'mc',p:q.p,opts:q.opts.map((o,i)=>[o,i===+q.right]).sort(()=>Math.random()-.5),why:q.why||''});
+function install(){const maps=load();Object.keys(MMDATA).filter(k=>k.startsWith('my_')).forEach(k=>delete MMDATA[k]);
+ maps.forEach(mp=>{if(!mp.ideas||!mp.ideas.length)return;MMDATA['my_'+mp.id]={name:mp.name,sub:mp.sub||'A map you made',fam:'General Knowledge',mine:true,nodes:mp.ideas.map(n=>({id:n.id,t:n.t,pre:(n.pre||[]).filter(p=>mp.ideas.some(x=>x.id===p)),why:n.why||'',basic:n.basic||'',work:n.work||'',deep:n.deep||'',checks:toChecks(n.qs||[]),links:[]}))}});
+ if(window.mmResetLayout)mmResetLayout()}
+install();window.authorInstall=install;
+let ED=null;
+const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||('i'+Date.now());
+function page(){const maps=load();const mp=ED&&maps.find(x=>x.id===ED.map);
+ if(!mp){$('#app').innerHTML=`<div class="crumb" onclick="go('mindmaps')">← All maps</div><div class="clhd"><div><div class="pkfam">Make your own</div><h1>Your maps</h1><p class="small">Write your own ideas and checks, for a course, a job or anything you are learning. Your maps work like the built-in ones: checks, confirmation a day later and reviews. Share a map as a file; anyone can import it.</p></div></div>
+  <div class="snbkb" style="margin:10px 0"><button class="btn" onclick="authNewMap()">New map</button><button class="btn alt" onclick="authImport()">Import a shared map</button></div>
+  ${maps.length?`<div class="mmgrid">${maps.map(x=>`<div class="mmcard" style="--fam:#64748b"><b>${esc(x.name)}</b><span class="small">${x.ideas.length} idea${x.ideas.length===1?'':'s'}</span><div class="snbkb" style="margin-top:8px"><button class="btn" onclick="authEdit('${x.id}')">Edit</button>${x.ideas.length?`<button class="btn alt" onclick="go('mindmap',{m:'my_${x.id}'})">Open</button>`:''}<button class="btn alt" onclick="authExport('${x.id}')">Share file</button></div></div>`).join('')}</div>`:'<p class="small">No maps yet.</p>'}`;return}
+ const n=ED.idea!=null?mp.ideas.find(x=>x.id===ED.idea):null;
+ $('#app').innerHTML=`<div class="crumb" onclick="authHome()">← Your maps</div><div class="clhd"><div><div class="pkfam">Editing map</div><h1><input id="amname" class="aminput big" value="${esc(mp.name)}" onchange="authRename(this.value)"></h1></div></div>
+ <div class="amgrid"><div><b>Ideas, in learning order</b>${mp.ideas.map(x=>`<button class="mmchip ${ED.idea===x.id?'done':'open'}" onclick="authPick('${x.id}')">${esc(x.t)}</button>`).join('')}<div style="margin-top:8px"><button class="btn alt" onclick="authPick(null,true)">Add an idea</button></div><div style="margin-top:12px"><button class="btn alt" onclick="authDeleteMap()">Delete map</button></div></div>
+ <div>${n||ED.newIdea?form(mp,n):'<p class="small">Pick an idea to edit, or add one.</p>'}</div></div>`}
+const field=(id,label,val,rows)=>`<label class="amf"><span>${label}</span>${rows?`<textarea id="${id}" rows="${rows}">${esc(val||'')}</textarea>`:`<input id="${id}" value="${esc(val||'')}">`}</label>`;
+function form(mp,n){n=n||{t:'',pre:[],qs:[]};const others=mp.ideas.filter(x=>x.id!==n.id);const qs=n.qs.length?n.qs:[{kind:'mc',p:'',opts:['','','',''],right:0,why:''}];
+ return `<div class="amform">${field('amt','Idea title',n.t)}${field('amwhy','Why it matters (one or two sentences)',n.why,2)}${field('ambasic','The basic idea',n.basic,3)}${field('amwork','How it works (method, example)',n.work,3)}${field('amdeep','Going deeper (optional)',n.deep,2)}
+ <div class="amf"><span>Built on (pass these first)</span><div>${others.length?others.map(x=>`<label class="amck"><input type="checkbox" value="${x.id}" ${n.pre&&n.pre.includes(x.id)?'checked':''}> ${esc(x.t)}</label>`).join(''):'<span class="small">This is a starting idea.</span>'}</div></div>
+ <div class="amf"><span>Check questions (at least one; three is best)</span>${qs.map((q,i)=>qform(q,i)).join('')}<button class="btn alt" onclick="authAddQ()">Add a question</button></div>
+ <div class="snbkb"><button class="btn" onclick="authSaveIdea()">Save idea</button>${n.id?'<button class="btn alt" onclick="authDelIdea()">Delete idea</button>':''}</div></div>`}
+const qform=(q,i)=>`<div class="amq" data-i="${i}"><select class="amkind" onchange="authKind(${i},this.value)"><option value="mc" ${q.kind!=='num'?'selected':''}>Multiple choice</option><option value="num" ${q.kind==='num'?'selected':''}>Number answer</option></select><input class="amp" placeholder="Question" value="${esc(q.p||'')}">
+ ${q.kind==='num'?`<input class="ama" placeholder="Correct number" value="${esc(q.a??'')}"><input class="amtol" placeholder="Allowed error (e.g. 0.01)" value="${esc(q.tol??'')}">`:`${(q.opts||['','','','']).map((o,j)=>`<label class="amck"><input type="radio" name="amr${i}" value="${j}" ${+q.right===j?'checked':''}> <input class="amo" placeholder="Option ${j+1}${j===0?' (tick the right one)':''}" value="${esc(o)}"></label>`).join('')}`}<input class="amwhy2" placeholder="Why the answer is right (shown after)" value="${esc(q.why||'')}"></div>`;
+function readForm(){const v=id=>(document.getElementById(id)||{}).value||'';const qs=[...document.querySelectorAll('.amq')].map(el=>{const kind=el.querySelector('.amkind').value,p=el.querySelector('.amp').value.trim(),why=el.querySelector('.amwhy2').value.trim();
+  if(kind==='num')return{kind,p,a:el.querySelector('.ama').value.trim(),tol:el.querySelector('.amtol').value.trim()||'0.01',why};const opts=[...el.querySelectorAll('.amo')].map(x=>x.value.trim());const r=el.querySelector('input[type=radio]:checked');return{kind,p,opts,right:r?+r.value:0,why}});
+ return{t:v('amt').trim(),why:v('amwhy').trim(),basic:v('ambasic').trim(),work:v('amwork').trim(),deep:v('amdeep').trim(),pre:[...document.querySelectorAll('.amform .amck input[type=checkbox]:checked')].map(x=>x.value),qs}}
+window.authHome=()=>{ED=null;if(view.name!=='author')go('author');else page()};
+window.authPage=()=>{if(view.name!=='author')go('author');else page()};
+window.authNewMap=()=>{const maps=load();const id='m'+Date.now().toString(36);maps.push({id,name:'My new map',ideas:[]});store(maps);ED={map:id,idea:null,newIdea:true};go('author')};
+window.authEdit=id=>{ED={map:id,idea:null};page()};
+window.authPick=(id,isNew)=>{ED.idea=id;ED.newIdea=!!isNew;page()};
+window.authRename=v=>{const maps=load(),mp=maps.find(x=>x.id===ED.map);mp.name=v.trim()||mp.name;store(maps);install()};
+window.authAddQ=()=>{const f=readForm();f.qs.push({kind:'mc',p:'',opts:['','','',''],right:0,why:''});const maps=load(),mp=maps.find(x=>x.id===ED.map);const tmp={...f,id:ED.idea};const host=document.querySelector('.amgrid>div:last-child');host.innerHTML=form(mp,tmp)};
+window.authKind=(i,k)=>{const f=readForm();f.qs[i]=k==='num'?{kind:'num',p:f.qs[i].p,a:'',tol:'0.01',why:f.qs[i].why}:{kind:'mc',p:f.qs[i].p,opts:['','','',''],right:0,why:f.qs[i].why};const maps=load(),mp=maps.find(x=>x.id===ED.map);document.querySelector('.amgrid>div:last-child').innerHTML=form(mp,{...f,id:ED.idea})};
+window.authSaveIdea=()=>{const f=readForm();if(!f.t){toast('Give the idea a title');return}if(!f.why||!f.basic){toast('Add why it matters and the basic idea');return}
+ const good=f.qs.filter(q=>q.p&&(q.kind==='num'?q.a!==''&&!isNaN(+q.a):q.opts.filter(Boolean).length>=2&&q.opts[q.right]));if(!good.length){toast('Add at least one complete question (and tick the right option)');return}
+ good.forEach(q=>{if(q.kind==='mc'){const right=q.opts[q.right];q.opts=q.opts.filter(Boolean);q.right=q.opts.indexOf(right)}});
+ const maps=load(),mp=maps.find(x=>x.id===ED.map);let n=ED.idea&&mp.ideas.find(x=>x.id===ED.idea);if(!n){n={id:slug(f.t)};while(mp.ideas.some(x=>x.id===n.id))n.id+='-2';mp.ideas.push(n)}
+ Object.assign(n,{t:f.t,why:f.why,basic:f.basic,work:f.work,deep:f.deep,pre:f.pre.filter(p=>p!==n.id),qs:good});store(maps);install();ED.idea=n.id;ED.newIdea=false;toast('Idea saved');page()};
+window.authDelIdea=()=>{if(!confirm('Delete this idea?'))return;const maps=load(),mp=maps.find(x=>x.id===ED.map);mp.ideas=mp.ideas.filter(x=>x.id!==ED.idea);mp.ideas.forEach(x=>x.pre=(x.pre||[]).filter(p=>p!==ED.idea));store(maps);install();ED.idea=null;page()};
+window.authDeleteMap=()=>{if(!confirm('Delete this whole map?'))return;store(load().filter(x=>x.id!==ED.map));install();ED=null;page()};
+window.authExport=id=>{const mp=load().find(x=>x.id===id);const blob=new Blob([JSON.stringify({app:'supernova-map',v:1,map:mp},null,1)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(slug(mp.name)||'map')+'.supernova-map.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
+window.authImport=()=>{const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.onchange=()=>{const f=i.files[0];if(!f)return;f.text().then(t=>{let o;try{o=JSON.parse(t)}catch(e){}if(!o||o.app!=='supernova-map'||!o.map||!Array.isArray(o.map.ideas)){toast('That file is not a Supernova map');return}
+ const maps=load();const mp=o.map;mp.id='m'+Date.now().toString(36);mp.ideas=mp.ideas.filter(n=>n&&n.id&&n.t&&Array.isArray(n.qs)).map(n=>({id:String(n.id).slice(0,40),t:String(n.t).slice(0,120),why:String(n.why||''),basic:String(n.basic||''),work:String(n.work||''),deep:String(n.deep||''),pre:(n.pre||[]).map(String),qs:n.qs.slice(0,6)}));maps.push(mp);store(maps);install();toast('Map imported');page()})};i.click()};
+const _rr=rerender;rerender=function(f){if(KB.length&&view.name==='author')return page();return _rr(f)};
+function deco(){if(typeof view==='undefined')return;const app=document.getElementById('app');if(!app)return;if(view.name==='mindmaps'&&!app.querySelector('.ambtn')){const g=app.querySelector('.mmgrid');if(g)g.insertAdjacentHTML('afterend','<div class="ambtn snbkb"><button class="btn" onclick="authHome()">Make your own map</button><span class="small">Write ideas and checks for anything you are learning, and share maps as files.</span></div>')}}
+new MutationObserver(()=>{clearTimeout(window.__amT);window.__amT=setTimeout(deco,90)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
+})();

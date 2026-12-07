@@ -1,0 +1,21 @@
+(function(){
+/* ===== Pilot: a simple study with real learners. Baseline, daily log, anonymised export ===== */
+const today=()=>new Date().toISOString().slice(0,10);
+function snapshot(){const mm=P.mm||{};let ideas=0,mastered=0,tries=0,firstOk=0;Object.values(mm).forEach(m=>Object.values(m).forEach(r=>{if(r.p1||r.ok)ideas++;if(r.ok)mastered++;if(r.tries){tries+=r.tries;if(r.first)firstOk++}}));
+ const due=Object.values(P.due||{}).filter(t=>t<=Date.now()).length;return{ideas,mastered,tries,firstOk,cards:Object.keys(P.lv||{}).length,due,xp:P.xp||0}}
+function log(){if(!P.pilot||!P.pilot.code)return;const d=today();P.pilot.days=P.pilot.days||{};const s=snapshot();const prev=P.pilot.days[d];P.pilot.days[d]={...s,mins:(prev&&prev.mins)||0};save()}
+let t0=Date.now();setInterval(()=>{if(!P.pilot||!P.pilot.code||document.hidden){t0=Date.now();return}const d=today();P.pilot.days=P.pilot.days||{};const r=P.pilot.days[d]||(P.pilot.days[d]=snapshot());r.mins=(r.mins||0)+Math.round((Date.now()-t0)/60000*10)/10;t0=Date.now();save()},60000);
+window.pilotJoin=()=>{const c=(document.getElementById('pilcode')||{}).value||'';if(!/^[A-Za-z0-9-]{3,20}$/.test(c.trim())){toast('Enter the participant code you were given (letters and numbers)');return}
+ P.pilot={code:c.trim().toUpperCase(),start:today(),base:snapshot(),place:JSON.parse(JSON.stringify(P.place||{})),days:{}};save();log();toast('You are in the pilot. Take a placement test on one map to set your starting point.');go('profile')};
+window.pilotLeave=()=>{if(!confirm('Leave the pilot? Your study log in this browser will be deleted.'))return;delete P.pilot;save();go('profile')};
+window.pilotExport=()=>{log();const p=P.pilot;const out={study:'supernova-pilot',v:1,code:p.code,start:p.start,exported:today(),baseline:p.base,placementAtStart:p.place,placementNow:P.place||{},days:p.days,
+ survey:{helpful:(document.getElementById('pils1')||{}).value||'',confusing:(document.getElementById('pils2')||{}).value||'',rating:(document.getElementById('pils3')||{}).value||''}};
+ const blob=new Blob([JSON.stringify(out,null,1)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`supernova-pilot-${p.code}-${today()}.json`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
+window.pilotPanel=()=>{const p=P.pilot;if(!p)return `<div class="snbk pilset"><div style="flex:1"><b>Join a pilot study</b><span class="small">If you were given a participant code, enter it here. Supernova will keep a daily log of how much you study and what you master, with no names or answers. You send the results file yourself at the end.</span><div class="tutrow"><input id="pilcode" placeholder="Participant code"></div></div><div class="snbkb"><button class="btn alt" onclick="pilotJoin()">Join</button></div></div>`;
+ const days=Object.keys(p.days||{}).sort(),s=snapshot(),mins=days.reduce((a,d)=>a+(p.days[d].mins||0),0);
+ return `<div class="snbk pilset"><div style="flex:1"><b>Pilot study: ${esc(p.code)}</b><span class="small">Since ${p.start}: ${days.length} day${days.length===1?'':'s'} logged, about ${Math.round(mins)} minutes, ${s.mastered-p.base.mastered} ideas mastered, ${s.ideas-p.base.ideas} ideas started.${Object.keys(p.place||{}).length?'':' Take a placement test on one map to record where you started.'}</span>
+ <div class="tutrow"><input id="pils1" placeholder="At the end: what helped most?"><input id="pils2" placeholder="What was confusing?"><input id="pils3" placeholder="Rating 1 to 10"></div></div><div class="snbkb"><button class="btn" onclick="pilotExport()">Download results file</button><button class="btn alt" onclick="pilotLeave()">Leave</button></div></div>`};
+setTimeout(log,3000);
+function deco(){if(typeof view==='undefined'||view.name!=='profile')return;const app=document.getElementById('app');if(!app||app.querySelector('.pilset'))return;const a=app.querySelector('.tutset')||app.querySelector('.snbk');if(a)a.insertAdjacentHTML('beforebegin',pilotPanel())}
+new MutationObserver(()=>{clearTimeout(window.__piT);window.__piT=setTimeout(deco,130)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
+})();

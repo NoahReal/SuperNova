@@ -1,0 +1,13 @@
+.tut,.apb{margin:18px 0;padding:14px 16px;border:1px solid var(--line,#e2e8f0);border-radius:12px;background:var(--card,#fff)}
+.tutrow{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.tutrow input,.tutrow select{flex:1;min-width:160px;padding:8px 10px;border:1px solid var(--line,#cbd5e1);border-radius:8px;font:inherit}
+.tutans,.tutfb{margin-top:8px;padding:10px 12px;border-left:3px solid #6366f1;background:rgba(99,102,241,.06);border-radius:6px;white-space:pre-wrap;font-size:14px}
+.tutq{margin-top:8px}.apb textarea{width:100%;min-height:90px;padding:8px;border:1px solid var(--line,#cbd5e1);border-radius:8px;font:inherit}
+.apq{font-weight:600;margin:6px 0}.aps{margin:6px 0 10px 18px;font-size:14px}
+.plsum{padding:12px 14px;border-radius:10px;background:rgba(16,185,129,.08);margin:10px 0}.plline{margin:8px 0;font-size:14px}
+.plbtn{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.rplink{display:inline-block;margin-top:6px;font-size:12px;color:#64748b;cursor:pointer;text-decoration:underline}
+#rpmodal{display:none;position:fixed;inset:0;z-index:9999}#rpmodal .vzbg{position:absolute;inset:0;background:rgba(0,0,0,.45)}#rpmodal .vzbox{position:relative;max-width:520px;margin:10vh auto;background:var(--card,#fff);padding:18px;border-radius:12px}#rpmodal .vzx{float:right}
+.ambtn{margin:14px 0;align-items:center}.amgrid{display:grid;grid-template-columns:240px 1fr;gap:18px;margin-top:12px}@media(max-width:700px){.amgrid{grid-template-columns:1fr}}
+.amgrid .mmchip{display:block;width:100%;text-align:left;margin:4px 0}.aminput{font:inherit;border:1px dashed var(--line,#cbd5e1);border-radius:8px;padding:2px 8px;width:100%}
+.amf{display:block;margin:10px 0}.amf>span{display:block;font-weight:600;font-size:13px;margin-bottom:4px}.amf input,.amf textarea,.amq input,.amq select{width:100%;padding:7px 9px;border:1px solid var(--line,#cbd5e1);border-radius:8px;font:inherit;box-sizing:border-box}
+.amq{padding:10px;border:1px solid var(--line,#e2e8f0);border-radius:8px;margin:8px 0;display:grid;gap:6px}.amck{display:flex;gap:6px;align-items:center;font-size:14px;margin:2px 0}.amck input[type=checkbox],.amck input[type=radio]{width:auto}

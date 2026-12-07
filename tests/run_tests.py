@@ -101,6 +101,37 @@ async def main():
         kept = await pg.evaluate("!!(P.mm&&P.mm.math&&P.mm.math.count&&P.mm.math.count.ok)&&!!(P.pass&&P.pass.__t)&&P.xp>=4321")
         check(kept, 'progress (ideas, passes, XP) survives a reload')
         await pg.evaluate("delete P.pass.__t;delete P.mm.math.count;save()")
+
+        # 6. advanced features: FSRS, apply briefs, placement, course plan, your own maps, panels
+        before = len(errs)
+        await pg.evaluate("P.mm.math={};save();go('mmnode',{m:'math',n:'count'})"); await pg.wait_for_timeout(200)
+        await pg.evaluate('mmStart()'); await pg.evaluate(ANS); await pg.evaluate('mmSubmit()'); await pg.evaluate("document.querySelector('.mmself .btn').click()")
+        fs = await pg.evaluate("!!(P.mm.math.count.fs&&P.mm.math.count.fs.s>0&&P.mm.math.count.fs.due>Date.now())")
+        check(fs, 'FSRS schedules an idea after a pass')
+        badapp = await pg.evaluate("Object.keys(APPLY).filter(k=>{const [m,i]=k.split('.');return !(MMDATA[m]&&MMDATA[m].nodes.some(n=>n.id===i))})")
+        check(not badapp, f"{await pg.evaluate('Object.keys(APPLY).length')} apply-it briefs point at real ideas" + ('' if not badapp else ': ' + ', '.join(badapp[:5])))
+        await pg.evaluate("P.mm.math={};delete (P.place||{}).math;save();placeStart('math')"); await pg.wait_for_timeout(150)
+        for _ in range(30):
+            if await pg.evaluate("!!(P.place&&P.place.math)"): break
+            await pg.evaluate("(()=>{const b=[...document.querySelectorAll('#app .btn')].find(x=>/I do not know|Next question/.test(x.textContent));if(b)b.click()})()"); await pg.wait_for_timeout(30)
+        placed = await pg.evaluate("P.place&&P.place.math&&P.place.math.asked")
+        check(bool(placed), f'placement test completes ({placed} questions)')
+        await pg.evaluate("P.plan={kind:'map',id:'math',date:new Date(Date.now()+14*864e5).toISOString().slice(0,10),name:'Math',at:Date.now()};save()")
+        ps = await pg.evaluate("(()=>{const s=planStatus();return s&&s.items.length&&s.per>0&&s.next?s.items.length:0})()")
+        check(ps > 0, f'course plan computes ({ps} ideas, daily pace set)')
+        await pg.evaluate("delete P.plan;P.mm.math={};delete P.place.math;save()")
+        await pg.evaluate("""localStorage.setItem('sn-custom-maps',JSON.stringify([{id:'t1',name:'Test map',ideas:[{id:'a',t:'First',why:'w',basic:'b',work:'',deep:'',pre:[],qs:[{kind:'mc',p:'Pick A',opts:['A','B'],right:0,why:''}]},{id:'b',t:'Second',why:'w',basic:'b',work:'',deep:'',pre:['a'],qs:[{kind:'num',p:'2+2',a:'4',tol:'0',why:''}]}]}]));authorInstall()""")
+        cm = await pg.evaluate("(()=>{const D=MMDATA.my_t1;return D&&D.nodes.length===2&&D.nodes[1].pre[0]==='a'&&D.nodes[0].checks[0]().kind==='mc'&&D.nodes[1].checks[0]().a===4})()")
+        await pg.evaluate("go('mindmap',{m:'my_t1'})"); await pg.wait_for_timeout(200); await pg.evaluate("go('mmnode',{m:'my_t1',n:'b'})"); await pg.wait_for_timeout(200)
+        await pg.evaluate("localStorage.removeItem('sn-custom-maps');authorInstall()")
+        check(cm, 'your own maps load as real maps with checks')
+        for r in ["go('author')", "go('plan')", "go('profile')", "go('mmnode',{m:'math',n:'count'})", "go('home')"]:
+            await pg.evaluate(r); await pg.wait_for_timeout(250)
+        await pg.evaluate("go('profile')"); await pg.wait_for_timeout(900)
+        panels = await pg.evaluate("['.tutset','.pilset','.pwaset'].filter(s=>!document.querySelector(s)).join(' ')+(document.body.innerText.includes('Sync with GitHub')?'':' github')")
+        check(not panels.strip(), 'Profile shows tutor, GitHub sync, pilot and install panels' + (': missing ' + panels if panels.strip() else ''))
+        tut = await pg.evaluate("typeof tutorReady==='function'")
+        check(tut and len(errs) == before, 'new pages render without errors' + ('' if len(errs) == before else ': ' + '; '.join(errs[before:before + 3])))
         await b.close()
 
 srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(PORT), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
