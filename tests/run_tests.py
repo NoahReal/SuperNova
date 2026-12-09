@@ -132,6 +132,38 @@ async def main():
         check(not panels.strip(), 'Profile shows tutor, GitHub sync, pilot and install panels' + (': missing ' + panels if panels.strip() else ''))
         tut = await pg.evaluate("typeof tutorReady==='function'")
         check(tut and len(errs) == before, 'new pages render without errors' + ('' if len(errs) == before else ': ' + '; '.join(errs[before:before + 3])))
+
+        # 7. religious studies hub, scripture drill to completion, library, focused home
+        before = len(errs)
+        for t in ['religions','scripture','branches','timeline','figures','texts']:
+            await pg.evaluate(f"go('relhub',{{tab:'{t}'}})"); await pg.wait_for_timeout(150)
+        for r in await pg.evaluate("RELDATA.religions.map(r=>r.id)"):
+            await pg.evaluate(f"go('relr',{{r:'{r}'}})"); await pg.wait_for_timeout(80)
+        await pg.evaluate("P.canon={};save();go('canon',{c:'pillars',mode:'drill'})"); await pg.wait_for_timeout(100)
+        for _ in range(80):
+            if await pg.evaluate("relCanonProg('pillars').complete"): break
+            await pg.evaluate("""(()=>{const nx=[...document.querySelectorAll('#app .btn')].find(b=>b.textContent==='Next');if(nx){nx.click();return}
+              const c=RELDATA.canons.find(x=>x.id==='pillars');const t=document.querySelector('.mmqp');if(!t)return;const q=t.textContent;
+              const ord=document.querySelector('.mmord');if(ord){const btns=[...ord.querySelectorAll('button')];const names=c.items.map(x=>x[0]);btns.sort((a,b)=>names.indexOf(a.textContent.replace(/^\\d/,''))-names.indexOf(b.textContent.replace(/^\\d/,'')));
+                for(const nm of names){const b=[...document.querySelectorAll('.mmord button')].find(x=>!x.disabled&&x.textContent===nm);if(b)b.click()}return}
+              const opts=[...document.querySelectorAll('.mmopts button')];let ans;const nm=c.items.map(x=>x[0]);
+              let m;if(/comes first/.test(q))ans=nm[0];else if(m=q.match(/right after (.*)\\?$/))ans=nm[nm.indexOf(m[1])+1];else if(m=q.match(/right before (.*)\\?$/))ans=nm[nm.indexOf(m[1])-1];else if(m=q.match(/What number is (.*) in/))ans='Number '+(nm.indexOf(m[1])+1);
+              const b=opts.find(o=>o.textContent===ans);if(b)b.click()})()"""); await pg.wait_for_timeout(20)
+        done = await pg.evaluate("relCanonProg('pillars').complete")
+        check(done, 'a scripture list can be drilled to completion (Five Pillars)')
+        await pg.evaluate("relRecite('pillars')"); await pg.wait_for_timeout(80)
+        for i in range(5):
+            await pg.evaluate(f"relRecTap({i})"); await pg.wait_for_timeout(20)
+        rec = await pg.evaluate("!!P.canon.pillars.rec&&P.canon.pillars.recErr===0")
+        check(rec, 'reciting the whole list in order works')
+        await pg.evaluate("P.canon={};save()")
+        await pg.evaluate("go('library')"); await pg.wait_for_timeout(200)
+        lib = await pg.evaluate("document.querySelectorAll('.libg').length")
+        await pg.evaluate("go('home')"); await pg.wait_for_timeout(700)
+        foc = await pg.evaluate("document.querySelectorAll('.sfcard').length")
+        check(lib >= 10 and 1 <= foc <= 3, f'Library lists every group ({lib}); home shows {foc} focus areas')
+        nrel = await pg.evaluate("KB.find(s=>s.name==='Religious Studies').decks.reduce((a,d)=>a+d.cards.length,0)")
+        check(len(errs) == before and nrel > 900, f'Religious Studies hub, {nrel} cards, pages render without errors' + ('' if len(errs) == before else ': ' + '; '.join(errs[before:before + 3])))
         await b.close()
 
 srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(PORT), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

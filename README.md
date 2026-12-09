@@ -95,3 +95,16 @@ Photos come from Wikimedia Commons; each picture's source is listed in `media-ma
 - **Install and offline.** Install as an app from Profile; it keeps working offline once loaded.
 - **GitHub sync and reports.** With a GitHub token (gist permission), save and load progress through a private gist. Problem reports can be sent as issues on this repo.
 - **Pilot study.** Learners with a participant code get a daily log and a results file to send back.
+
+## How it is organised
+
+- **Home** shows only your next step and two or three focus areas you choose (Change focus). Everything else lives in the **Library**.
+- **Learn** opens the maps (18, each idea with checks). **Review** brings back whatever is due. **Library** holds every subject, deck, game and tool. **Profile** has settings, backups and stats.
+
+## Religious Studies
+
+A full track (Library, or the Religious Studies focus card): 12 religions in depth (history, beliefs, practice, holy days, sites), 27 scripture lists to learn in order (every book of the Bible, the Tanakh, all 114 surahs, the Vedas, Pali Canon, Sikh Gurus, Twelve Imams and more) with a drill that keeps asking until each list is complete and a full-recital test, denomination trees with the year and reason for every split, a timeline of 129 events (Edict of Milan to today), 407 figures, and every text with its genre, author, first audience and how it was meant to be read. A 44-idea map with checks ties it together, plus 1,071 flashcards.
+
+## Great books
+
+Literature and philosophy now include the major stories and works to know, each with form, first audience and context, with freely licensed photos of manuscripts and early editions where available.

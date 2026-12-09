@@ -28,7 +28,7 @@ LAYERS = [
     ('script', ['tasks.js'], ''),                      # applied tasks
     ('script', ['viz.js'], ''),                        # interactive explainers
     ('script', ['projects.js'], ''),                   # guided projects
-    ('script', ['mm_helpers.js'] + MAPS, ''),          # the 16 mind maps (content)
+    ('script', ['mm_helpers.js'] + MAPS + ['mm_rel.js'], ''),          # the 16 mind maps (content)
     ('script', ['viz2.js'], ''),                       # diagrams and process animations
     ('script', ['mindmap.js'], ''),                    # mind map views, idea pages, gated checks, atlas
     ('script', ['spine.js'], ''),                      # cards on ideas, deeper ideas, spaced review, Today
@@ -38,6 +38,8 @@ LAYERS = [
     ('script', ['loop.js'], ''),                       # Learn / Review / Explore tabs, evidence panel                      # simpler home, how-it-works, page explanations
     ('script', ['tutor.js', 'apply.js', 'plan.js'], ''),  # AI tutor, apply-it briefs, placement and course plans
     ('script', ['github.js', 'author.js', 'pilot.js', 'pwa.js'], ''),  # sync and reports, your own maps, pilot, install
+    ('script', ['rel_data.js', 'relstudy.js'], ''),       # Religious Studies hub
+    ('script', ['focus.js'], ''),                      # focused home, Library tab
     ('script', ['timeline.js'], ''),                   # subject timelines
     ('script', ['famkit.js'], ''),                     # family colours and icons
     ('script', ['noemoji.js'], ''),                    # strip emoji everywhere (keep last)
