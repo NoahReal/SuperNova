@@ -99,7 +99,7 @@ Photos come from Wikimedia Commons; each picture's source is listed in `media-ma
 ## How it is organised
 
 - **Home** shows only your next step and two or three focus areas you choose (Change focus). Everything else lives in the **Library**.
-- **Learn** opens the maps (18, each idea with checks). **Review** brings back whatever is due. **Library** holds every subject, deck, game and tool. **Profile** has settings, backups and stats.
+- **Learn** opens the 17 maps (each idea with checks). **Review** brings back whatever is due. **Library** holds every subject, deck, game and tool. **Profile** has settings, backups and stats.
 
 ## Religious Studies
 
