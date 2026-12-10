@@ -33,7 +33,7 @@ const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0))
 async function route() {
   INDEX = await getIndex();
   const h = location.hash.replace(/^#\/?/, ''), p = h.split('/').map(decodeURIComponent);
-  if (!S.enrolled.length && !['welcome', 'settings', 'courses'].includes(p[0])) { location.hash = '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'c'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -62,24 +62,50 @@ function groups(list) {
   list.forEach(c => { const g = c.imported ? c.group : 'Deep courses'; if (!out.has(g)) out.set(g, []); out.get(g).push(c); });
   return [...out.entries()];
 }
-const finder = () => `<div class="finder"><input type="search" id="find" placeholder="Search ${INDEX.length} courses" oninput="SN.find(this.value)" aria-label="Search courses"></div>`;
+// ---------- the course library: search, subject chips and a grid of cards ----------
+let LIBG = 'All';
+function status(c) {
+  if (S.enrolled.includes(c.id)) return 'taking';
+  if ((S.paused || []).includes(c.id)) return 'paused';
+  const st = courseStats(c); return st.done === st.total && st.total ? 'done' : st.done ? 'started' : '';
+}
+const STATUS = { taking: 'Taking', paused: 'Paused', done: 'Completed', started: 'Started' };
+function libCard(c, mode) {
+  const st = courseStats(c), s = status(c), pct = st.total ? Math.round(st.done / st.total * 100) : 0, g = c.imported ? c.group : 'Deep courses';
+  const inner = `<span class="lcover">${c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : `<span class="lband"><span>${esc(g)}</span></span>`}</span>
+    <span class="lbody"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span>
+    ${st.done ? `<span class="lbar"><i style="width:${pct}%"></i></span>` : ''}${s ? `<span class="lstat ${s}">${STATUS[s]}${st.done && s !== 'done' ? ' · ' + pct + '%' : ''}</span>` : ''}</span>`;
+  const data = `data-id="${c.id}" data-title="${esc((c.title + ' ' + g).toLowerCase())}" data-group="${esc(g)}" style="--accent:${c.accent}"`;
+  if (mode === 'pick') return `<button class="lcard ${PICK.has(c.id) ? 'sel' : ''}" ${data} aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">${inner}<span class="box" aria-hidden="true"></span></button>`;
+  const act = s === 'taking' ? `<a class="btn small" href="#/c/${c.id}">Continue</a>` : s === 'paused' ? `<button class="btn small" onclick="SN.resume('${c.id}')">Resume</button>`
+    : `<button class="btn small ghost" onclick="SN.toggle('${c.id}')">Take</button>`;
+  return `<div class="lcard" ${data}><a class="lmain" href="#/c/${c.id}">${inner}</a><div class="lacts">${act}</div></div>`;
+}
+function library(list, mode) {
+  const gs = groups(list);
+  if (!gs.some(([g]) => g === LIBG)) LIBG = 'All';
+  return `<div class="lib"><div class="finder"><input type="search" id="find" placeholder="Search ${list.length} courses" oninput="SN.find(this.value)" aria-label="Search courses"></div>
+  <div class="chips" role="group" aria-label="Subjects">${[['All', list], ...gs].map(([g, cs]) => `<button class="chip ${g === LIBG ? 'on' : ''}" data-g="${esc(g)}" aria-pressed="${g === LIBG}" onclick="SN.libGroup(this,'${esc(g)}')">${esc(g)} <span>${cs.length}</span></button>`).join('')}</div>
+  <div class="shelves">${gs.map(([g, cs]) => `<section class="shelf"><div class="shelfhead"><h3>${esc(g)}</h3><button class="linkbtn" onclick="SN.libGroup(document.querySelector('.chip[data-g=&quot;${esc(g)}&quot;]'),'${esc(g)}')">See all ${cs.length}</button></div><div class="lrow">${cs.map(c => libCard(c, mode)).join('')}</div></section>`).join('')}</div>
+  <div class="lgrid">${list.map(c => libCard(c, mode)).join('')}</div><p class="muted lnone" hidden>No course matches that search.</p></div>`;
+}
+SN.libGroup = (btn, g) => { LIBG = g; document.querySelectorAll('.chips .chip').forEach(b => { b.classList.toggle('on', b === btn); b.setAttribute('aria-pressed', b === btn); }); SN.find(document.getElementById('find').value); };
 SN.find = v => {
-  const q = v.trim().toLowerCase();
-  document.querySelectorAll('[data-title]').forEach(el => { el.hidden = !!q && !el.dataset.title.includes(q); });
-  document.querySelectorAll('details.grp').forEach(d => { const any = [...d.querySelectorAll('[data-title]')].some(el => !el.hidden); d.hidden = !any; if (q) d.open = any; });
+  const q = v.trim().toLowerCase(); let n = 0;
+  const shelves = LIBG === 'All' && !q, sh = document.querySelector('.shelves'), gr = document.querySelector('.lgrid');
+  if (sh) sh.hidden = !shelves; if (gr) gr.hidden = shelves;
+  if (shelves) { const none = document.querySelector('.lnone'); if (none) none.hidden = true; return; }
+  document.querySelectorAll('.lgrid .lcard').forEach(el => { const show = (LIBG === 'All' || q || el.dataset.group === LIBG) && (!q || el.dataset.title.includes(q)); el.hidden = !show; if (show) n++; });
+  const none = document.querySelector('.lnone'); if (none) none.hidden = n > 0;
 };
-const pickRow = c => `<button class="pick ${PICK.has(c.id) ? 'sel' : ''} ${c.cover ? '' : 'slim'}" data-title="${esc((c.title + ' ' + (c.group || '')).toLowerCase())}" style="--accent:${c.accent}" aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">
-    ${c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : ''}<span class="pbody"><b>${esc(c.title)}</b>${c.cover ? `<span class="pp">${esc(c.promise)}</span>` : ''}<span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span></span><span class="box" aria-hidden="true"></span></button>`;
 function welcome() {
   PICK = new Set(S.enrolled);
-  const gs = groups(INDEX);
   page('', `<section class="hero"><h1>What do you want to understand?</h1><p class="lead">Pick up to three. Each day: one new lesson, explained in your own words, plus a short review. About 15 minutes.</p></section>
-  ${finder()}
-  ${gs.map(([g, cs], i) => i === 0 ? `<div class="picker">${cs.map(pickRow).join('')}</div>`
-    : `<details class="grp"><summary><b>${esc(g)}</b><span class="muted">${cs.length} course${cs.length > 1 ? 's' : ''}</span></summary><div class="picker">${cs.map(pickRow).join('')}</div></details>`).join('')}
+  ${library(INDEX, 'pick')}
   <div class="startbar"><span class="muted" id="pickn">${PICK.size} of 3 picked</span><button class="btn big" onclick="SN.enroll()">Start learning</button></div>`);
+  SN.find('');
 }
-SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return alert('Three at most. Depth beats breadth.'); PICK.add(id); } el.classList.toggle('sel', PICK.has(id)); el.setAttribute('aria-pressed', PICK.has(id)); const n = document.getElementById('pickn'); if (n) n.textContent = PICK.size + ' of 3 picked'; };
+SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return alert('Three at most. Depth beats breadth.'); PICK.add(id); } document.querySelectorAll(`.lcard[data-id="${id}"]`).forEach(e => { e.classList.toggle('sel', PICK.has(id)); e.setAttribute('aria-pressed', PICK.has(id)); }); const n = document.getElementById('pickn'); if (n) n.textContent = PICK.size + ' of 3 picked'; };
 SN.enroll = () => { if (!PICK.size) return alert('Pick at least one course.'); S.enrolled = [...PICK]; if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0]; save(); location.hash = '#/'; };
 
 // ---------- Today ----------
@@ -125,19 +151,22 @@ function courseCard(c, mine) {
     <div class="mbody"><h2><a href="#/c/${c.id}">${esc(c.title)}</a></h2><p class="muted">${esc(c.promise)}</p>
       ${mine ? `<div class="bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div><span class="muted">${st.done} of ${st.total} lessons understood${st.next ? ' · next: ' + esc(st.next.title) : ''}</span>`
         : `<span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span>`}
-      <div class="macts">${mine ? `<a class="btn" href="#/c/${c.id}">Open course</a><button class="linkbtn" onclick="SN.toggle('${c.id}')">Leave</button>`
+      <div class="macts">${mine === 'paused' ? `<button class="btn" onclick="SN.resume('${c.id}')">Resume</button><a class="linkbtn" href="#/c/${c.id}">Look inside</a><button class="linkbtn" onclick="SN.toggle('${c.id}')">Leave</button>`
+        : mine ? `<a class="btn" href="#/c/${c.id}">Open course</a><button class="linkbtn" onclick="SN.pause('${c.id}')">Pause</button><button class="linkbtn" onclick="SN.toggle('${c.id}')">Leave</button>`
         : `<a class="btn ghost" href="#/c/${c.id}">Look inside</a><button class="btn" onclick="SN.toggle('${c.id}')">Take this course</button>`}</div></div></div>`;
 }
 function coursesView() {
-  const mine = INDEX.filter(c => S.enrolled.includes(c.id)), rest = INDEX.filter(c => !S.enrolled.includes(c.id));
-  const row = c => `<div class="crow" data-title="${esc((c.title + ' ' + (c.group || '')).toLowerCase())}" style="--accent:${c.accent}"><a href="#/c/${c.id}"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span></a><button class="btn ghost" onclick="SN.toggle('${c.id}')">Take</button></div>`;
+  const mine = INDEX.filter(c => S.enrolled.includes(c.id)), paused = INDEX.filter(c => (S.paused || []).includes(c.id));
   page('courses', `<h1>My courses</h1>
-  ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : '<p class="lead">You are not taking any courses yet. Pick one below.</p>'}
-  <h2 class="sub">All courses</h2><p class="muted">Open any course to look inside. You can take up to three at a time.</p>
-  ${finder()}
-  ${groups(rest).map(([g, cs]) => `<details class="grp" ${g === 'Deep courses' ? 'open' : ''}><summary><b>${esc(g)}</b><span class="muted">${cs.length} course${cs.length > 1 ? 's' : ''}</span></summary><div class="crows">${cs.map(row).join('')}</div></details>`).join('')}`);
+  ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : `<p class="lead">You are not taking any courses right now. ${paused.length ? 'Resume a paused one or pick' : 'Pick'} one from the library below.</p>`}
+  ${paused.length ? `<h2 class="sub">Paused</h2><p class="muted">Paused courses keep all your progress. Their reviews wait until you resume.</p><div class="mcards">${paused.map(c => courseCard(c, 'paused')).join('')}</div>` : ''}
+  <h2 class="sub" id="library">Library</h2><p class="muted">${INDEX.length} courses. Open any course to look inside. You can take up to three at a time and pause one to make room.</p>
+  ${library(INDEX, 'browse')}`);
+  SN.find('');
 }
-SN.toggle = id => { const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
+SN.pause = id => { S.enrolled = S.enrolled.filter(x => x !== id); S.paused = [...new Set([...(S.paused || []), id])]; if (S.active === id) S.active = S.enrolled[0] || null; if (S.sess && S.sess.cid === id) S.sess = null; save(); coursesView(); };
+SN.resume = id => { if (S.enrolled.length >= 3) return alert('You are taking three courses. Pause or leave one first.'); S.paused = (S.paused || []).filter(x => x !== id); S.enrolled.push(id); if (!S.active) S.active = id; save(); coursesView(); };
+SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
 
 // ---------- Course page ----------
 async function courseView(cid) {

@@ -158,3 +158,33 @@ details.grp .picker{margin:2px 0 14px}
 .crow a{display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0}
 .crow a:hover b{text-decoration:underline}
 .cmap .lk.me rect{fill:var(--card);fill-opacity:1}
+
+/* course library: subject chips and a grid of cards */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.chip{font:inherit;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip span{color:var(--mute);margin-left:2px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.on span{color:inherit;opacity:.7}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-bottom:20px}
+.lcard{position:relative;display:flex;flex-direction:column;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font:inherit;color:inherit;padding:0;cursor:pointer}
+.lcard[hidden]{display:none}
+.lcard:hover{border-color:var(--accent)}
+.lcard .lmain{display:flex;flex-direction:column;color:inherit;text-decoration:none;flex:1}
+.lcover{display:block;height:96px;background:var(--accent)}
+.lcover img{width:100%;height:96px;object-fit:cover;display:block}
+.lband{display:flex;align-items:flex-end;height:96px;padding:10px 12px;background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#000));color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.92}
+.lbody{display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px}
+.lbody b{font-family:var(--serif);font-size:1.05rem;line-height:1.25}
+.lbar{display:block;height:4px;background:var(--line);border-radius:2px;overflow:hidden;margin-top:4px}.lbar i{display:block;height:100%;background:var(--accent)}
+.lstat{font-size:13px;font-weight:600;color:var(--accent)}.lstat.paused{color:var(--mute)}
+.lacts{padding:0 12px 12px}
+.btn.small{padding:6px 14px;font-size:14px}
+.lcard .box{position:absolute;top:10px;right:10px;width:22px;height:22px;border:2px solid #fff;border-radius:6px;background:rgba(0,0,0,.25)}
+.lcard.sel{outline:3px solid var(--accent);outline-offset:-2px}
+.lcard.sel .box{background:var(--accent);border-color:#fff;box-shadow:inset 0 0 0 3px #fff}
+@media (max-width:520px){.lgrid{grid-template-columns:repeat(2,1fr)}.lcover,.lcover img,.lband{height:72px}}
+.shelves[hidden],.lgrid[hidden]{display:none}
+.shelf{margin:0 0 18px}
+.shelfhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.shelfhead h3{margin:0;font-size:1.1rem}
+.lrow{display:grid;grid-auto-flow:column;grid-auto-columns:200px;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}
+.lrow .lcard{scroll-snap-align:start}

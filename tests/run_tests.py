@@ -58,7 +58,7 @@ async def main():
         # 3. a fresh learner: pick a course, take the first lesson, miss one question, retry, pass
         await pg.evaluate('localStorage.clear()'); await pg.goto(base); await pg.wait_for_timeout(400)
         check(await pg.evaluate("location.hash") == '#/welcome', 'a new visitor lands on the course picker')
-        await pg.click('.pick >> nth=0'); await pg.click('text=Start learning'); await pg.wait_for_timeout(300)
+        await pg.click('.lcard >> nth=0'); await pg.click('text=Start learning'); await pg.wait_for_timeout(300)
         await pg.click('.session .btn'); await pg.wait_for_timeout(400)
         cid, lid = (await pg.evaluate("location.hash")).split('/')[2:4]
         course = json.loads(await pg.evaluate(f"fetch('data/{cid}.json').then(r=>r.text())"))

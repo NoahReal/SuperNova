@@ -2,7 +2,7 @@
 
 // ---------- saved progress (one object in localStorage) ----------
 const KEY = 'supernova-v2';
-const blank = () => ({ v: 2, enrolled: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, units: {}, feedback: [], pilot: null, settings: { theme: 'auto' } });
+const blank = () => ({ v: 2, enrolled: [], paused: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, units: {}, feedback: [], pilot: null, settings: { theme: 'auto' } });
 export let S = load();
 function load() {
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2) return { ...blank(), ...s }; } catch (e) {}
