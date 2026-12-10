@@ -97,3 +97,26 @@ export function worldMap(world, arg) {
   return `<figure class="diagram wmap"><svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Map showing ${esc(names.join(', '))}">
   <g class="land" stroke-width="${sw * 0.8}">${shapes}</g><g class="lab">${labels}</g></svg><figcaption>Where this lesson takes place: ${esc(names.join(', '))}.</figcaption></figure>`;
 }
+
+// Cover art for a course: a pattern drawn from the course id, so every course has its own picture
+const hash = s => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+function rng(seed) { let x = seed || 1; return () => ((x = Math.imul(x ^ (x >>> 15), 2246822507) ^ Math.imul(x ^ (x >>> 13), 3266489909), (x >>>= 0) % 10000) / 10000); }
+export function coverArt(c, label = '') {
+  const h = hash(c.id), r = rng(h), kind = h % 5, W = 400, H = 200, id = 'g' + (h % 100000);
+  let shapes = '';
+  if (kind === 0) for (let i = 0; i < 7; i++) shapes += `<circle cx="${280 + r() * 60}" cy="${60 + r() * 60}" r="${30 + i * 26}" fill="none" stroke="#fff" stroke-opacity="${0.14 + r() * 0.2}" stroke-width="${1 + r() * 2}"/>`;
+  if (kind === 1) for (let i = 0; i < 9; i++) { const y = 20 + i * 22; shapes += `<path d="M0 ${y} C 100 ${y - 30 * r()}, 220 ${y + 30 * r()}, 400 ${y - 10}" fill="none" stroke="#fff" stroke-opacity="${0.16 + r() * 0.2}" stroke-width="1.5"/>`; }
+  if (kind === 2) for (let x = 0; x < 14; x++) for (let y = 0; y < 7; y++) if (r() > 0.35) shapes += `<circle cx="${20 + x * 28}" cy="${16 + y * 28}" r="${1.5 + r() * 4}" fill="#fff" fill-opacity="${0.08 + r() * 0.2}"/>`;
+  if (kind === 3) for (let i = 0; i < 6; i++) { const cx = 300 + r() * 40, cy = 90; shapes += `<ellipse cx="${cx}" cy="${cy}" rx="${40 + i * 24}" ry="${14 + i * 9}" transform="rotate(${-20 + r() * 40} ${cx} ${cy})" fill="none" stroke="#fff" stroke-opacity="${0.16 + r() * 0.2}" stroke-width="1.4"/>`; } 
+  if (kind === 4) for (let i = 0; i < 10; i++) { const x = r() * W, w = 30 + r() * 90; shapes += `<rect x="${x}" y="${r() * H}" width="${w}" height="${w}" rx="${w / 5}" transform="rotate(${r() * 90} ${x} ${H / 2})" fill="#fff" fill-opacity="${0.04 + r() * 0.08}"/>`; }
+  return `<svg class="cover" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.accent}"/><stop offset="1" stop-color="${c.accent}" stop-opacity=".55"/></linearGradient></defs><rect width="${W}" height="${H}" fill="#111"/><rect width="${W}" height="${H}" fill="url(#${id})"/>${shapes}${label ? `<text x="16" y="${H - 18}" fill="#fff" font-size="15" font-family="var(--sans)" letter-spacing="1.5" opacity=".9">${esc(label.toUpperCase())}</text>` : ''}</svg>`;
+}
+
+// The Supernova mark: a star with expanding rings, animated with CSS
+export function nova(size = 220) {
+  const r = rng(7); let stars = '';
+  for (let i = 0; i < 40; i++) stars += `<circle class="tw" style="animation-delay:${(r() * 4).toFixed(2)}s" cx="${(r() * 300).toFixed(0)}" cy="${(r() * 300).toFixed(0)}" r="${(0.6 + r() * 1.4).toFixed(1)}"/>`;
+  return `<svg class="nova" width="${size}" height="${size}" viewBox="0 0 300 300" aria-hidden="true"><g class="stars">${stars}</g>
+  <circle class="ring r1" cx="150" cy="150" r="40"/><circle class="ring r2" cx="150" cy="150" r="40"/><circle class="ring r3" cx="150" cy="150" r="40"/>
+  <circle class="core" cx="150" cy="150" r="22"/><path class="rays" d="M150 92 L156 144 L208 150 L156 156 L150 208 L144 156 L92 150 L144 144 Z"/></svg>`;
+}
