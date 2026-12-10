@@ -862,5 +862,309 @@
   "link": "https://commons.wikimedia.org/wiki/File:%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
   "w": 500,
   "h": 332
+ },
+ "empires/britfirst": {
+  "src": "img/empires/britfirst.webp",
+  "alt": "Jamestown Settlement",
+  "credit": "Pi3.124 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Jamestown_Settlement_fort_interior.jpg",
+  "w": 330,
+  "h": 186
+ },
+ "empires/hellenistic": {
+  "src": "img/empires/hellenistic.webp",
+  "alt": "Alexander Mosaic",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg",
+  "w": 960,
+  "h": 575
+ },
+ "empires/whyend": {
+  "src": "img/empires/whyend.webp",
+  "alt": "Headquarters of the United Nations",
+  "credit": "Kidfly182 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+  "w": 960,
+  "h": 720
+ },
+ "empires/byzantium": {
+  "src": "img/empires/byzantium.webp",
+  "alt": "Hagia Sophia",
+  "credit": "Adli Wahid · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
+  "w": 960,
+  "h": 580
+ },
+ "empires/soviet": {
+  "src": "img/empires/soviet.webp",
+  "alt": "Berlin Wall",
+  "credit": "Noir · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+  "w": 960,
+  "h": 730
+ },
+ "empires/khmer": {
+  "src": "img/empires/khmer.webp",
+  "alt": "Angkor Wat",
+  "credit": "Bjørn Christian Tørrissen · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+  "w": 960,
+  "h": 652
+ },
+ "empires/slavetrade": {
+  "src": "img/empires/slavetrade.webp",
+  "alt": "Elmina Castle",
+  "credit": "Damien Halleux Radermecker · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Elmina_Castle_-_Ghana.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "empires/ottoman": {
+  "src": "img/empires/ottoman.webp",
+  "alt": "Topkapı Palace",
+  "credit": "Carlos Delgado · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg",
+  "w": 960,
+  "h": 480
+ },
+ "empires/tangsong": {
+  "src": "img/empires/tangsong.webp",
+  "alt": "Giant Wild Goose Pagoda",
+  "credit": "Alex Kwok · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "empires/newfrance": {
+  "src": "img/empires/newfrance.webp",
+  "alt": "Citadelle of Quebec",
+  "credit": "Musée Royal 22e Régiment · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:La_Citadelle_de_Qu%C3%A9bec%2C_vue_du_ciel.JPG",
+  "w": 960,
+  "h": 638
+ },
+ "empires/aztecinca": {
+  "src": "img/empires/aztecinca.webp",
+  "alt": "Machu Picchu",
+  "credit": "Draceane · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "empires/portugal": {
+  "src": "img/empires/portugal.webp",
+  "alt": "Belém Tower",
+  "credit": "Alvesgaspar · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+  "w": 960,
+  "h": 916
+ },
+ "empires/aksum": {
+  "src": "img/empires/aksum.webp",
+  "alt": "Obelisk of Axum",
+  "credit": "Ondřej Žváček · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Rome_Stele.jpg",
+  "w": 500,
+  "h": 667
+ },
+ "empires/usempire": {
+  "src": "img/empires/usempire.webp",
+  "alt": "ʻIolani Palace",
+  "credit": "Gage Skidmore from Surprise, AZ, United States of America · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Iolani_Palace_%2851872681413%29.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "empires/mongols": {
+  "src": "img/empires/mongols.webp",
+  "alt": "Mongol Empire",
+  "credit": "DannamEmpire · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Expansion_of_the_Mongol_Empire_1206%E2%80%931294.gif",
+  "w": 960,
+  "h": 758
+ },
+ "empires/opium": {
+  "src": "img/empires/opium.webp",
+  "alt": "First Opium War",
+  "credit": "Edward Duncan · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+  "w": 960,
+  "h": 629
+ },
+ "empires/mingqing": {
+  "src": "img/empires/mingqing.webp",
+  "alt": "Forbidden City",
+  "credit": "Pixelflake · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+  "w": 330,
+  "h": 165
+ },
+ "empires/whyeurope": {
+  "src": "img/empires/whyeurope.webp",
+  "alt": "Caravel",
+  "credit": "Miguel Ángel \"fotógrafo\" · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:LaPinta.jpg",
+  "w": 500,
+  "h": 550
+ },
+ "empires/rome": {
+  "src": "img/empires/rome.webp",
+  "alt": "Pont du Gard",
+  "credit": "Benh LIEU SONG (Flickr) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+  "w": 960,
+  "h": 371
+ },
+ "empires/mandates": {
+  "src": "img/empires/mandates.webp",
+  "alt": "Sykes–Picot Agreement",
+  "credit": "Royal Geographical Society (Map), Mark Sykes & François Georges-Picot (Annotatio · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
+  "w": 500,
+  "h": 485
+ },
+ "empires/suez": {
+  "src": "img/empires/suez.webp",
+  "alt": "Suez Canal",
+  "credit": "NASA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg",
+  "w": 633,
+  "h": 960
+ },
+ "empires/mughal": {
+  "src": "img/empires/mughal.webp",
+  "alt": "Taj Mahal",
+  "credit": "Yann; edited by Jim Carter · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_%28Edited%29.jpeg",
+  "w": 960,
+  "h": 631
+ },
+ "empires/habsburg": {
+  "src": "img/empires/habsburg.webp",
+  "alt": "El Escorial",
+  "credit": "Zvonimir Stamenov · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "empires/asiawars": {
+  "src": "img/empires/asiawars.webp",
+  "alt": "Battle of Dien Bien Phu",
+  "credit": "Vietnam People's Army · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Victory_in_Battle_of_Dien_Bien_Phu.jpg",
+  "w": 330,
+  "h": 200
+ },
+ "empires/safavid": {
+  "src": "img/empires/safavid.webp",
+  "alt": "Naqsh-e Jahan Square",
+  "credit": "احمد جمالی مقدم · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Naqsh-i_Jahan_Square%2C_Jan._2018.jpg",
+  "w": 960,
+  "h": 641
+ },
+ "empires/persia": {
+  "src": "img/empires/persia.webp",
+  "alt": "Persepolis",
+  "credit": "Laurens R. Krol · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg",
+  "w": 960,
+  "h": 636
+ },
+ "empires/maurya": {
+  "src": "img/empires/maurya.webp",
+  "alt": "Lion Capital of Ashoka",
+  "credit": "Chrisi1964 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sarnath_capital.jpg",
+  "w": 500,
+  "h": 892
+ },
+ "empires/raj": {
+  "src": "img/empires/raj.webp",
+  "alt": "Victoria Memorial, Kolkata",
+  "credit": "Subhrajyoti07 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg",
+  "w": 960,
+  "h": 430
+ },
+ "empires/britpeak": {
+  "src": "img/empires/britpeak.webp",
+  "alt": "Gateway of India",
+  "credit": "A.Savin · FAL",
+  "link": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_30_Gateway_of_India.jpg",
+  "w": 960,
+  "h": 960
+ },
+ "empires/russia": {
+  "src": "img/empires/russia.webp",
+  "alt": "Kremlin",
+  "credit": "Pavel Kazachkov from Moscow, Russia · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_%288281675670%29.jpg",
+  "w": 500,
+  "h": 335
+ },
+ "empires/what": {
+  "src": "img/empires/what.webp",
+  "alt": "Standard of Ur",
+  "credit": "Denis Bourez from France · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "empires/spainamericas": {
+  "src": "img/empires/spainamericas.webp",
+  "alt": "Cathedral of Santo Domingo",
+  "credit": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Menor_de_Santa_Mar%C3%ADa_CCSD_07_2017_4676.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "empires/caliphates": {
+  "src": "img/empires/caliphates.webp",
+  "alt": "Dome of the Rock",
+  "credit": "Ludvig14 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Jerusalem_DomeoftheRock_J65_%28cropped%29.JPG",
+  "w": 330,
+  "h": 223
+ },
+ "empires/carolingian": {
+  "src": "img/empires/carolingian.webp",
+  "alt": "Aachen Cathedral",
+  "credit": "CEphoto, Uwe Aranas · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg",
+  "w": 500,
+  "h": 357
+ },
+ "empires/qinhan": {
+  "src": "img/empires/qinhan.webp",
+  "alt": "Terracotta Army",
+  "credit": "xiquinhosilva · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
+  "w": 960,
+  "h": 636
+ },
+ "empires/mali": {
+  "src": "img/empires/mali.webp",
+  "alt": "Great Mosque of Djenné",
+  "credit": "Ruud Zwart · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+  "w": 960,
+  "h": 638
+ },
+ "empires/settler": {
+  "src": "img/empires/settler.webp",
+  "alt": "Treaty of Waitangi",
+  "credit": "William Hobson, James Freeman, and James Busby (English version); Henry Williams · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Treatyofwaitangi.jpg",
+  "w": 513,
+  "h": 960
+ },
+ "empires/exchange": {
+  "src": "img/empires/exchange.webp",
+  "alt": "Columbian exchange",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:VegCorn_%28cropped%29.jpg",
+  "w": 960,
+  "h": 697
  }
 }

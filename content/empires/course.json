@@ -1,0 +1,15 @@
+{
+ "id": "empires",
+ "title": "Empires and Colonization",
+ "promise": "Explain how the great empires rose, ruled and fell, from Persia and Rome to the Mongols, Ottomans and the British, and how colonization and its end remade the world.",
+ "accent": "#8a4a2a",
+ "order": 3,
+ "units": [
+  {"id": "ancient", "title": "The first great empires", "question": "How did the first empires hold vast lands and many peoples together?"},
+  {"id": "medieval", "title": "Empires of faith and the steppe", "question": "How did caliphates, Byzantium, China and the Mongols rule between 500 and 1400?"},
+  {"id": "gunpowder", "title": "The great land empires", "question": "How did gunpowder empires like the Ottomans, Mughals, Ming, Qing, Russians, Aztecs and Incas work?"},
+  {"id": "colonial", "title": "The age of colonization", "question": "Why did a handful of European states build overseas empires, and what did it do to the colonized?"},
+  {"id": "highimp", "title": "High imperialism", "question": "How did Europe, Japan and the United States carve up much of the world between 1800 and 1914?"},
+  {"id": "decol", "title": "The end of empire and its legacy", "question": "How did empires fall apart after 1945, and what did they leave behind?"}
+ ]
+}
