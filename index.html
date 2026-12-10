@@ -5732,6 +5732,43 @@ html[data-fam] .shead .art.lg::after{content:'';position:absolute;inset:0;backgr
 .rlrec{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.rlrec span{padding:3px 8px;border-radius:6px;background:rgba(16,185,129,.12);font-size:13px}.rlrec span.on{background:#4f46e5;color:#fff}
 .rldone{padding:16px;border-radius:12px;background:rgba(16,185,129,.08);margin:12px 0}
 .rlban{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:rgba(79,70,229,.07);margin:10px 0}.rlban b{display:block}.rlban>span{flex:1;min-width:200px}
+:root,[data-theme=dark]{--bg:#16171a;--panel:#1d1f23;--panel2:#24272c;--line:#30333a;--ink:#e9e6df;--mute:#a7a299;--acc:#8fb3cf;--acc2:#7aa2c0;--glass:rgba(22,23,26,.9)}
+[data-theme=light]{--bg:#faf8f3;--panel:#ffffff;--panel2:#f3f0e8;--line:#e6e1d5;--ink:#22201b;--mute:#6d685d;--acc:#2f5d7c;--acc2:#264d68;--teal:#2f6f62;--amber:#8a5a00;--rose:#a6435a;--glass:rgba(250,248,243,.9)}
+/* ===== Calm: paper and ink, one accent, reading first ===== */
+body{font-size:17px;line-height:1.6;letter-spacing:0}
+h1,h2,.ssh,.mmhead h1{font-family:var(--f-disp);font-weight:600;letter-spacing:-.01em}
+*{box-shadow:none!important;text-shadow:none!important}
+header.top .stats>*:not(:first-child){display:none!important}
+header.top .stats .pill{background:transparent;border:1px solid var(--line)}
+header.top .brand small{display:none}
+.snx,.snhow,.snpage{display:none!important}
+#app.snfocus .today{display:none!important}
+#app.snread{max-width:720px;margin-left:auto;margin-right:auto}
+#app.snread p,#app.snread .mmtext{font-size:18px;line-height:1.7}
+.btn{border-radius:8px;font-weight:600}.btn.big{padding:12px 28px;font-size:17px}
+.linkbtn{background:none;border:none;color:var(--acc);cursor:pointer;font:inherit;font-size:15px;padding:0}
+/* session */
+.sscard{border:1px solid var(--line);border-radius:14px;padding:22px 24px;background:var(--panel);margin:8px 0 26px}.sscard h2{margin:6px 0 10px;font-size:26px}.sscard.done{background:var(--panel2)}
+.sslabel{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);font-weight:600}
+.sflist{display:flex;flex-direction:column;border-top:1px solid var(--line);margin:6px 0 10px}
+.sfrow{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 2px;border-bottom:1px solid var(--line);cursor:pointer}.sfrow b{display:block;font-weight:600}.sfrow .tdbar{width:120px;flex:none}
+.sfhead{display:flex;justify-content:space-between;align-items:baseline}
+.snlibl{border:none;padding:12px 2px;margin:6px 0}
+.ssw{max-width:640px;margin:20px auto}.ssbar{height:4px;background:var(--panel2);border-radius:2px;margin-bottom:28px;overflow:hidden}.ssbar div{height:100%;background:var(--acc);transition:width .3s}
+.ssq{font-family:var(--f-disp);font-size:24px;line-height:1.4;margin:14px 0 6px}.sssrc{margin-bottom:18px}
+.ssans{font-family:var(--f-disp);font-size:26px;font-weight:600;margin:6px 0;color:var(--acc)}.ssyou{color:var(--mute);margin-top:14px}
+.ssgr{display:flex;gap:10px;margin-top:18px}.ssh{font-size:28px;margin:8px 0}.sswhy{font-size:19px;color:var(--mute)}
+.ssideas{display:flex;flex-direction:column;gap:8px;margin:14px 0}.ssideas button{text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);cursor:pointer;font:inherit;color:inherit}.ssideas b{display:block}
+.ssret{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border:1px solid var(--line);border-radius:10px;margin:10px 0;font-size:14px;color:var(--mute)}
+.mmrec{width:100%;padding:12px 14px;font:inherit;font-size:18px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);box-sizing:border-box}
+.mmhint{background:none;border:none;color:var(--mute);font-size:13px;cursor:pointer;padding:6px 0;text-decoration:underline}
+.snmore{margin:24px 0;border-top:1px solid var(--line);padding-top:12px}.snmore>summary{cursor:pointer;color:var(--mute);font-size:15px}
+
+.btn,button{font-family:inherit}
+[data-theme=dark] .btn:not(.alt){color:#10161c}
+.btn:not(.alt){background:var(--acc);border-color:var(--acc)}
+.mmcheck input.mmrec{width:100%!important;display:block;max-width:none}
+.mmhint{display:inline-block;margin-top:4px}
 </style><script>(function(){
  const coverOf=s=>{const M=window.KQMAP||{};let m=M['subj::'+s.name];if(m&&m.imageUrl)return [m.imageUrl,s.name];
   if(typeof BR26!=='undefined'&&window.brSubs26){for(const b of BR26){if(brSubs26(b).includes(s)){const h=M['subj::'+b[2]];if(h&&h.imageUrl)return [h.imageUrl,b[0]]}}}return null};
@@ -8868,8 +8905,8 @@ function nodePage(){const m=view.m,D=MMDATA[m],B=byId(m),n=B[view.n];if(!n)retur
  let check='';
  if(s==='locked')check=`<div class="mmlockbox"><b>Check locked.</b> Pass these first: ${n.pre.filter(p=>!passed(m,p)).map(p=>chip(m,p)).join(' ')}<p class="small">You can still read everything above. The check opens once the ideas it is built on are solid.</p></div>`;
  else if(!NQ.qs)check=`<div class="mmcheck"><b>${s==='done'?'Mastered':s==='learning'?'Passed once: confirm it':'Check your understanding'}</b><p class="small">${s==='done'?(pr.next&&pr.next<=Date.now()?'This idea is due for review. Pass the check again to keep it.':'You confirmed this idea on two different days. It will come back for review on a growing schedule.'):s==='learning'?(Date.now()-pr.p1>=20*36e5?'It has been a day. Pass a fresh check now to confirm you remember it, and it becomes mastered.':`You passed on ${new Date(pr.p1).toLocaleDateString()}. Come back from ${new Date(pr.p1+20*36e5).toLocaleString([], {weekday:'short',hour:'numeric',minute:'2-digit'})} to confirm it: remembering it a day later is what makes it stick. The ideas it unlocks are open already.`):'Every question must be right, plus a short explanation in your own words. Pass once to unlock the next ideas; pass again a day later to master it.'}</p>${pr.cool&&pr.cool>Date.now()?`<p class="small"><b>Take a short break first.</b> Review the cards and linked ideas above; the check reopens at ${new Date(pr.cool).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})}.</p>`:`<button class="btn" onclick="mmStart()">${s==='done'?'Retake the check':s==='learning'?'Take the confirming check':'Take the check'}</button>`}${pr.tries?`<span class="small"> · ${pr.tries} attempt${pr.tries>1?'s':''} so far</span>`:''}</div>`;
- else{check=`<div class="mmcheck"><b>Check: ${esc(n.t)}</b>${NQ.qs.map((q,i)=>{const r=NQ.res&&NQ.res[i];return `<div class="mmq ${r&&r.ok!=null?(r.ok?'ok':'bad'):''}"><div class="mmqp">${i+1}. ${esc(q.p)}</div>${q.kind==='explain'?`<textarea id="mmq${i}" rows="3" ${NQ.res?'disabled':''} placeholder="Two or three sentences in your own words">${esc(NQ.ans[i]??'')}</textarea>${NQ.res?`<div class="mmmodel"><b>Compare with:</b> ${esc(q.model)}<div class="mmself">${r&&r.self!=null?(r.tf?`<div class="tutfb"><b>Tutor${r.self?': covered.':': not yet.'}</b> ${esc(r.tf)}</div>`:(r.self?'<b>You marked it as covered.</b>':'<b>You marked it as missing parts.</b>')):`${window.tutorReady&&tutorReady()?`<button class="btn" onclick="tutorGrade(${i})">Have the tutor check it</button><span id="tg${i}"></span><span class="small">or mark it yourself:</span>`:''}<span>Did yours cover the main point?</span><button class="btn" onclick="mmSelf(${i},true)">Yes, it did</button><button class="btn alt" onclick="mmSelf(${i},false)">No, I missed parts</button>`}</div></div>`:''}`:q.kind==='ord'?ordHTML(q,i):q.kind==='num'?`<input id="mmq${i}" inputmode="decimal" value="${esc(NQ.ans[i]??'')}" ${NQ.res?'disabled':''} placeholder="Your answer${q.unit?' ('+q.unit+')':''}" onkeydown="if(event.key==='Enter')mmSubmit()">`:`<div class="mmopts">${q.opts.map((o,j)=>`<button class="tkopt ${NQ.ans[i]===j?'sel':''} ${NQ.res?(o[1]?'right':NQ.ans[i]===j?'wrong':''):''}" ${NQ.res?'disabled':''} onclick="mmPick(${i},${j})">${esc(o[0])}</button>`).join('')}</div>`}
-  ${r&&q.kind!=='explain'?`<div class="mmfb">${r.ok?'<b>Correct.</b>':`<b>Not quite.</b> The answer is <b>${esc(r.right)}</b>.`} ${esc(q.why||'')}${!r.ok&&q.back&&B[q.back]?`<div class="mmback">This builds on <b>${esc(B[q.back].t)}</b>. ${chip(m,q.back)}</div>`:''}</div>`:''}</div>`}).join('')}
+ else{check=`<div class="mmcheck"><b>Check: ${esc(n.t)}</b>${NQ.qs.map((q,i)=>{const r=NQ.res&&NQ.res[i];return `<div class="mmq ${r&&r.ok!=null?(r.ok?'ok':'bad'):''}"><div class="mmqp">${i+1}. ${esc(q.p)}</div>${q.kind==='explain'?`<textarea id="mmq${i}" rows="3" ${NQ.res?'disabled':''} placeholder="Two or three sentences in your own words">${esc(NQ.ans[i]??'')}</textarea>${NQ.res?`<div class="mmmodel"><b>Compare with:</b> ${esc(q.model)}<div class="mmself">${r&&r.self!=null?(r.tf?`<div class="tutfb"><b>Tutor${r.self?': covered.':': not yet.'}</b> ${esc(r.tf)}</div>`:(r.self?'<b>You marked it as covered.</b>':'<b>You marked it as missing parts.</b>')):`${window.tutorReady&&tutorReady()?`<button class="btn" onclick="tutorGrade(${i})">Have the tutor check it</button><span id="tg${i}"></span><span class="small">or mark it yourself:</span>`:''}<span>Did yours cover the main point?</span><button class="btn" onclick="mmSelf(${i},true)">Yes, it did</button><button class="btn alt" onclick="mmSelf(${i},false)">No, I missed parts</button>`}</div></div>`:''}`:q.kind==='ord'?ordHTML(q,i):q.kind==='num'?`<input id="mmq${i}" inputmode="decimal" value="${esc(NQ.ans[i]??'')}" ${NQ.res?'disabled':''} placeholder="Your answer${q.unit?' ('+q.unit+')':''}" onkeydown="if(event.key==='Enter')mmSubmit()">`:(NQ.mc&&NQ.mc[i])?`<div class="mmopts">${q.opts.map((o,j)=>`<button class="tkopt ${NQ.ans[i]===j?'sel':''} ${NQ.res?(o[1]?'right':NQ.ans[i]===j?'wrong':''):''}" ${NQ.res?'disabled':''} onclick="mmPick(${i},${j})">${esc(o[0])}</button>`).join('')}</div>`:`<input id="mmq${i}" class="mmrec" autocomplete="off" value="${esc(typeof NQ.ans[i]==='string'?NQ.ans[i]:'')}" ${NQ.res?'disabled':''} placeholder="Type your answer from memory" onkeydown="if(event.key==='Enter')mmSubmit()">${NQ.res?'':`<button class="mmhint" onclick="mmShowChoices(${i})">Show choices instead</button>`}`}
+  ${r&&q.kind!=='explain'&&r.ok==null?`<div class="mmfb">The answer is <b>${esc(r.right)}</b>. You wrote "${esc(NQ.ans[i])}". ${esc(q.why||'')}<div class="mmself"><span>Did you have it?</span><button class="btn" onclick="mmSelf(${i},true)">Yes</button><button class="btn alt" onclick="mmSelf(${i},false)">No</button></div></div>`:''}${r&&q.kind!=='explain'&&r.ok!=null?`<div class="mmfb">${r.ok?'<b>Correct.</b>':`<b>Not quite.</b> The answer is <b>${esc(r.right)}</b>.`} ${esc(q.why||'')}${!r.ok&&q.back&&B[q.back]?`<div class="mmback">This builds on <b>${esc(B[q.back].t)}</b>. ${chip(m,q.back)}</div>`:''}</div>`:''}</div>`}).join('')}
   ${NQ.res?(NQ.outcome==null?`<p class="small">Mark your explanation above to finish the check.</p>`:NQ.outcome==='fail'?`<div class="mmfail"><b>Not yet.</b> ${NQ.gap&&NQ.gap.length?`The gap is most likely in an earlier idea: ${NQ.gap.map(id=>chip(m,id)).join(' ')} Go back and strengthen it first.`:'Go over the parts marked above and practise the cards for this idea.'} A fresh check opens in 10 minutes.</div>`:`<div class="mmpass"><b>${{first:'Passed. Confirm it tomorrow to master it.',confirmed:'Mastered. You remembered it a day later.',review:'Review passed. Next review in '+(pr.next?Math.round((pr.next-Date.now())/864e5):0)+' days.',soon:'Passed again. Confirming only counts a day after your first pass.'}[NQ.outcome]}</b> ${NQ.outcome==='first'||NQ.outcome==='confirmed'?(k.length?`Unlocked: ${k.filter(x=>state(m,x)!=='locked').map(x=>chip(m,x.id)).join(' ')||'nothing new yet (other ideas still needed)'}`:'This is a peak of the map.'):''}</div><button class="btn" onclick="go('mindmap',{m:'${m}'})">Back to the map</button>`):`<button class="btn" onclick="mmSubmit()">Check answers</button>`}</div>`}
  $('#app').innerHTML=`<div class="crumb" onclick="go('mindmap',{m:'${m}'})">← ${esc(D.name)} mind map</div>
  <div class="mmhead"><div class="pkfam">${s==='done'?'Mastered':s==='open'?'Ready to learn':'Locked'}</div><h1>${esc(n.t)}</h1></div>
@@ -8886,12 +8923,18 @@ window.mmLvl=i=>{NQ.lvl=i;nodePage()};
 window.mmStart=()=>{const n=byId(view.m)[view.n],r0=rec(view.m,view.n);if(r0.cool&&r0.cool>Date.now()){toast('The check reopens in a few minutes');return}NQ.outcome=undefined;NQ.qs=n.checks.map(f=>{const q=f();if(q.kind==='ord'){let sh;do{sh=q.items.map((_,k)=>k).sort(()=>Math.random()-.5)}while(sh.every((v,k)=>v===k));q.sh=sh}return q});NQ.qs=NQ.qs.concat(window.spCardQs?spCardQs(view.m,view.n,2):[]);NQ.qs.push({kind:'explain',p:`In your own words: what is ${n.t.toLowerCase()}, and why does it matter?`,model:(n.why||'')+' '+(n.basic||'')});NQ.ans={};NQ.res=null;nodePage();setTimeout(()=>{const c=document.querySelector('.mmcheck');if(c)c.scrollIntoView({block:'start',behavior:'smooth'})},30)};
 window.mmPick=(i,j)=>{NQ.ans[i]=j;nodePage()};
 const parse=v=>{v=String(v||'').replace(/[$,%\s]/g,'').replace('−','-');if(/^-?\d+(\.\d+)?\/\d+(\.\d+)?$/.test(v)){const[a,b]=v.split('/');return +a/+b}return v===''?NaN:+v};
-window.mmSubmit=()=>{NQ.qs.forEach((q,i)=>{if(q.kind==='num'||q.kind==='explain'){const el=document.getElementById('mmq'+i);if(el)NQ.ans[i]=el.value}});
+window.mmSubmit=()=>{NQ.qs.forEach((q,i)=>{if(q.kind==='num'||q.kind==='explain'||(q.kind==='mc'&&!(NQ.mc&&NQ.mc[i]))){const el=document.getElementById('mmq'+i);if(el)NQ.ans[i]=el.value}});
  if(NQ.qs.some((q,i)=>NQ.ans[i]==null||NQ.ans[i]===''||(q.kind==='ord'&&NQ.ans[i].length<q.items.length))){toast('Answer every question first');return}
  const ei=NQ.qs.findIndex(q=>q.kind==='explain');if(ei>=0&&String(NQ.ans[ei]).trim().split(/\s+/).length<6){toast('Write at least a sentence or two for the explanation');return}
- NQ.res=NQ.qs.map((q,i)=>{if(q.kind==='explain')return{ok:null,self:null};if(q.kind==='ord')return{ok:NQ.ans[i].every((v,k)=>v===k),right:q.items.join(' → ')};if(q.kind==='num'){const v=parse(NQ.ans[i]);const tol=Math.max(q.tol,Math.abs(q.a)*1e-9);return{ok:Math.abs(v-q.a)<=tol+1e-9,right:(Math.round(q.a*1e4)/1e4).toLocaleString()+(q.unit||'')}}const c=q.opts.findIndex(o=>o[1]);return{ok:NQ.ans[i]===c,right:q.opts[c][0]}});
- if(NQ.res.some(x=>x.ok===false))finish(false);else if(ei<0)finish(true);nodePage()};
-window.mmSelf=(i,y)=>{if(!NQ.res||NQ.outcome!=null&&NQ.outcome!=='fail'&&NQ.res[i].self!=null)return;NQ.res[i].self=y;NQ.res[i].ok=y;if(NQ.outcome==null)finish(NQ.res.every(x=>x.ok));nodePage()};
+ NQ.res=NQ.qs.map((q,i)=>{if(q.kind==='explain')return{ok:null,self:null};if(q.kind==='ord')return{ok:NQ.ans[i].every((v,k)=>v===k),right:q.items.join(' → ')};if(q.kind==='num'){const v=parse(NQ.ans[i]);const tol=Math.max(q.tol,Math.abs(q.a)*1e-9);return{ok:Math.abs(v-q.a)<=tol+1e-9,right:(Math.round(q.a*1e4)/1e4).toLocaleString()+(q.unit||'')}}const c=q.opts.findIndex(o=>o[1]);if(typeof NQ.ans[i]==='string'){const g=window.snRecallMatch(NQ.ans[i],q.opts[c][0]);return{ok:g===1?true:g===0?false:null,right:q.opts[c][0],typed:1}}return{ok:NQ.ans[i]===c,right:q.opts[c][0]}});
+ if(NQ.res.some(x=>x.ok===false))finish(false);else if(!NQ.res.some(x=>x.ok==null))finish(true);nodePage()};
+window.mmSelf=(i,y)=>{if(!NQ.res||NQ.outcome!=null&&NQ.outcome!=='fail'&&NQ.res[i].self!=null)return;NQ.res[i].self=y;NQ.res[i].ok=y;if(NQ.outcome==null&&(!y||!NQ.res.some(x=>x.ok==null)))finish(NQ.res.every(x=>x.ok));nodePage()};
+window.mmShowChoices=i=>{NQ.mc=NQ.mc||{};NQ.mc[i]=true;NQ.ans[i]=undefined;nodePage()};
+/* typed-answer matching: 1 = clearly right, 0 = clearly wrong, -1 = unsure (learner judges) */
+window.snRecallMatch=(a,b)=>{const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\(.*?\)/g,' ').replace(/[^a-z0-9 ]/g,' ').replace(/\b(the|a|an|of|and)\b/g,' ').replace(/\s+/g,' ').trim();const x=norm(a),y=norm(b);if(!x)return 0;if(x===y)return 1;
+ const lev=(s,t)=>{const d=[];for(let i=0;i<=s.length;i++){d[i]=[i];for(let j=1;j<=t.length;j++)d[i][j]=i?Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(s[i-1]===t[j-1]?0:1)):j}return d[s.length][t.length]};
+ if(y.length<=40&&lev(x,y)<=Math.max(1,Math.floor(y.length*.2)))return 1;const yt=y.split(' ').filter(w=>w.length>2),xt=new Set(x.split(' '));if(!yt.length)return -1;const hit=yt.filter(w=>xt.has(w)||[...xt].some(v=>v.length>3&&lev(v,w)<=1)).length/yt.length;
+ if(hit>=.75)return 1;if(hit>=.3||x.length>=12)return -1;return 0};
 function finish(pass){const p=prog(view.m),r=p[view.n]=p[view.n]||{},now=Date.now(),IVD=[3,7,16,35,90,180];r.tries=(r.tries||0)+1;const isReview=r.ok&&r.next&&r.next<=now;if(isReview){r.rv=(r.rv||0)+1;if(pass)r.rvp=(r.rvp||0)+1}
  const FS=window.fsrsIdea;if(pass){if(r.ok){r.lvl=isReview?Math.min(5,(r.lvl||0)+1):(r.lvl||0);r.next=FS?(isReview?FS(r,true):r.next||now+IVD[r.lvl]*864e5):now+IVD[r.lvl]*864e5;NQ.outcome='review'}
   else if(r.p1&&now-r.p1>=20*36e5){r.ok=now;r.lvl=0;r.next=FS?FS(r,true):now+IVD[0]*864e5;NQ.outcome='confirmed'}
@@ -8950,7 +8993,8 @@ function build(){if(BUILT||!KB.length||!window.MMDATA)return;BUILT=true;const t0
  window.__spineMs=Math.round(performance.now()-t0)}
 window.spineBuild=build;
 window.spClue=clueOf;window.spAnswer=answerOf;
-window.spCardQs=(m,id,k)=>{build();const all=SPINE.cards[m+'.'+id]||[],list=all.filter(c=>clueOf(c));if(list.length<2)return[];const pool=list.slice().sort(()=>Math.random()-.5).slice(0,k);
+const goodClue=c=>{const x=clueOf(c);if(!x)return false;const w=x.split(/\s+/),bl=w.filter(t=>/___/.test(t)).length;return w.length-bl>=5&&bl/w.length<=.3};window.spGoodClue=goodClue;
+window.spCardQs=(m,id,k)=>{build();const all=SPINE.cards[m+'.'+id]||[],list=all.filter(goodClue);if(list.length<2)return[];const pool=list.slice().sort(()=>Math.random()-.5).slice(0,k);
  return pool.map(q=>{const t=cleanT(q.t);let wrong=all.filter(x=>x!==q).map(x=>cleanT(x.t));if(wrong.length<3)wrong=wrong.concat(q.d.cards.filter(x=>x!==q).map(x=>cleanT(x.t)));const nb=x=>x.replace(/\s*\(.*?\)\s*/g,'').trim().toLowerCase();wrong=wrong.filter((v,i,a)=>a.findIndex(w=>nb(w)===nb(v))===i&&nb(v)!==nb(t)).sort(()=>Math.random()-.5).slice(0,3);if(wrong.length<2)return null;
   return{kind:'mc',p:`Which one fits this description? "${clueOf(q)}"`,opts:[[t,true],...wrong.map(w=>[w,false])].sort(()=>Math.random()-.5),why:answerOf(q)}}).filter(Boolean)};
 
@@ -9499,6 +9543,54 @@ function deco(){if(typeof view==='undefined')return;const app=document.getElemen
 new MutationObserver(()=>{clearTimeout(window.__rlsT);window.__rlsT=setTimeout(deco,110)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
 })();
 </script><script>(function(){
+/* ===== Today's session: reviews from memory, confirmations, one new idea, then done ===== */
+const today=()=>new Date().toISOString().slice(0,10);
+const MAXC=15;
+const focusMaps=()=>{try{const a=JSON.parse(localStorage.getItem('sn-focus3')||'null');if(Array.isArray(a)&&a.length)return a.filter(k=>MMDATA[k])}catch(e){}return ['rel','history','phil'].filter(k=>MMDATA[k])};
+function nextNew(){for(const m of focusMaps()){const n=window.spNextIdea&&spNextIdea(m);if(n)return{m,n:n.id,t:n.t}}return null}
+const clue=c=>{const x=(window.spClue&&spClue(c))||'';return x||c.question||''};
+function plan(){const cards=(typeof dueCards==='function'?dueCards():[]).filter(c=>window.spGoodClue?spGoodClue(c):clue(c)).sort((a,b)=>(P.due[a.id]||0)-(P.due[b.id]||0)).slice(0,MAXC);
+ const ideas=(window.spDueIdeas?spDueIdeas():[]).slice(0,4).map(([m,n])=>({m,n:n.id,t:n.t}));return{cards:cards.map(c=>c.id),ideas,nw:nextNew()}}
+function S(){P.sess=P.sess||{};if(P.sess.date!==today())P.sess={date:today(),started:0,cd:0,ok:0,ideasDone:[],newDone:0};return P.sess}
+const byId=id=>ALL.find(c=>c.id===id);
+let RUN=null;
+window.snSessionInfo=()=>{const p=plan(),s=S();const mins=Math.max(5,Math.round(p.cards.length*.5+p.ideas.length*2+(p.nw&&!s.newDone?8:0)));return{...p,mins,done:s.newDone&&!p.cards.length&&!p.ideas.length,s}};
+window.snStart=()=>{const p=plan(),s=S();s.started=s.started||Date.now();save();RUN={p,ci:0,show:false,typed:'',judge:null};go('session')};
+function step(){if(!RUN)RUN={p:plan(),ci:0,show:false};const p=RUN.p,s=S();
+ if(RUN.ci<p.cards.length)return'cards';
+ const pend=p.ideas.filter(x=>!s.ideasDone.includes(x.m+'.'+x.n)&&window.mmState&&(()=>{const r=(mmProg(x.m)||{})[x.n];return r&&((r.ok&&r.next&&r.next<=Date.now())||(!r.ok&&r.p1))})());
+ if(pend.length)return'ideas';if(p.nw&&!s.newDone){const r=(mmProg(p.nw.m)||{})[p.nw.n];if(r&&(r.p1||r.ok)){s.newDone=1;save()}else return'new'}return'done'}
+const bar=()=>{const p=RUN.p,s=S();const tot=p.cards.length+p.ideas.length+(p.nw?1:0)||1;const dn=Math.min(RUN.ci,p.cards.length)+s.ideasDone.length+(s.newDone?1:0);return `<div class="ssbar"><div style="width:${Math.min(100,dn/tot*100)}%"></div></div>`};
+function page(){const st=step(),p=RUN.p,s=S();let body='';
+ if(st==='cards'){const c=byId(p.cards[RUN.ci]);if(!c){RUN.ci++;return page()}const ans=cleanT(c.t);
+  body=`<div class="sslabel">Review ${RUN.ci+1} of ${p.cards.length} · from memory</div><div class="ssq">${esc(clue(c))}</div><div class="small sssrc">${esc(KB[c.d.s]?KB[c.d.s].name:'')} · ${esc(c.d.name)}</div>
+  ${RUN.show?`<div class="ssyou">You wrote: <b>${esc(RUN.typed||'(nothing)')}</b></div><div class="ssans">${esc(ans)}</div>${window.spAnswer&&spAnswer(c)&&spAnswer(c)!==clue(c)?`<p class="small">${esc(spAnswer(c))}</p>`:''}
+   <div class="ssgr"><button class="btn alt" onclick="snGrade(0)">Missed it</button><button class="btn ${RUN.judge===1?'':'alt'}" onclick="snGrade(1)">Got it</button></div>`
+  :`<input id="ssin" class="mmrec" autocomplete="off" placeholder="Type the answer, then press Enter" onkeydown="if(event.key==='Enter')snReveal()"><div class="ssgr"><button class="btn" onclick="snReveal()">Check</button><button class="btn alt" onclick="snReveal(1)">I don't know</button></div>`}`}
+ else if(st==='ideas'){const pend=p.ideas.filter(x=>!s.ideasDone.includes(x.m+'.'+x.n));
+  body=`<div class="sslabel">Confirm what you learned before</div><p>These ideas are due for a check. Answer from memory; passing keeps them on a longer schedule.</p><div class="ssideas">${pend.map(x=>`<button onclick="snIdea('${x.m}','${x.n}')"><b>${esc(x.t)}</b><span class="small">${esc(MMDATA[x.m].name)}</span></button>`).join('')}</div><button class="btn alt" onclick="snSkipIdeas()">Skip these today</button>`}
+ else if(st==='new'){const D=MMDATA[p.nw.m],n=D.nodes.find(x=>x.id===p.nw.n);
+  body=`<div class="sslabel">One new idea · ${esc(D.name)}</div><h2 class="ssh">${esc(n.t)}</h2><p class="sswhy">${esc(n.why)}</p><p>Read it, explain it in your own words, then answer the questions from memory. That's the whole session.</p><button class="btn" onclick="snIdea('${p.nw.m}','${p.nw.n}',1)">Learn this idea</button>`}
+ else{if(!s.end){s.end=Date.now();P.sessLog=P.sessLog||{};P.sessLog[today()]={cards:s.cd,ok:s.ok,ideas:s.ideasDone.length,nw:s.newDone?1:0,mins:Math.round((s.end-(s.started||s.end))/60000)};save()}
+  const lg=P.sessLog||{},days=Object.keys(lg).length;
+  body=`<div class="sslabel">Done for today</div><h2 class="ssh">That's today's session.</h2><p>${s.cd?`${s.ok} of ${s.cd} reviews recalled. `:''}${s.ideasDone.length?`${s.ideasDone.length} idea${s.ideasDone.length>1?'s':''} confirmed. `:''}${s.newDone?'One new idea learned. ':''}Short daily sessions beat long irregular ones: what you learned today comes back at the right moment to be confirmed.</p><p class="small">${days} session${days===1?'':'s'} so far.</p>
+  <div class="snbkb"><button class="btn" onclick="go('home')">Back home</button>${nextNew()?`<button class="btn alt" onclick="snMore()">One more idea</button>`:''}</div>`}
+ $('#app').innerHTML=`<div class="ssw">${bar()}${body}</div>`;const i=document.getElementById('ssin');if(i)setTimeout(()=>i.focus(),30)}
+window.snReveal=dk=>{const c=byId(RUN.p.cards[RUN.ci]);RUN.typed=dk?'':((document.getElementById('ssin')||{}).value||'').trim();RUN.judge=RUN.typed&&window.snRecallMatch?snRecallMatch(RUN.typed,cleanT(c.t)):0;RUN.show=true;page()};
+window.snGrade=ok=>{const c=byId(RUN.p.cards[RUN.ci]),s=S();try{const before=P.lv[c.id]||0;P.seen[c.id]=1;if(ok){P.lv[c.id]=Math.min(IV.length-1,before+1);P.due[c.id]=Date.now()+IV[P.lv[c.id]];s.ok++}else{P.lv[c.id]=Math.min(before,1);P.due[c.id]=Date.now()+10*60000}s.cd++;save()}catch(e){}RUN.ci++;RUN.show=false;RUN.typed='';RUN.judge=null;page()};
+window.snIdea=(m,n,isNew)=>{const s=S();s.cur={m,n,isNew:!!isNew};save();go('mmnode',{m,n})};
+window.snSkipIdeas=()=>{const s=S();RUN.p.ideas.forEach(x=>{if(!s.ideasDone.includes(x.m+'.'+x.n))s.ideasDone.push(x.m+'.'+x.n)});save();page()};
+window.snMore=()=>{const s=S();s.newDone=0;delete s.end;RUN={p:{cards:[],ideas:[],nw:nextNew()},ci:0};page()};
+window.snBack=()=>{const s=S();if(s.cur){const r=(mmProg(s.cur.m)||{})[s.cur.n];if(s.cur.isNew&&r&&(r.p1||r.ok))s.newDone=1;if(!s.cur.isNew&&!s.ideasDone.includes(s.cur.m+'.'+s.cur.n))s.ideasDone.push(s.cur.m+'.'+s.cur.n);delete s.cur;save()}if(!RUN)RUN={p:plan(),ci:9999};go('session')};
+const _rr=rerender;rerender=function(f){if(KB.length&&view.name==='session')return page();return _rr(f)};
+/* on an idea page reached from the session: a quiet bar to return, and extras folded away */
+function deco(){if(typeof view==='undefined')return;const app=document.getElementById('app');if(!app)return;app.classList.toggle('snread',['mmnode','session','relr','canon'].includes(view.name));
+ if(view.name==='mmnode'){const s=P.sess;if(s&&s.cur&&s.cur.m===view.m&&s.cur.n===view.n&&!app.querySelector('.ssret')){app.insertAdjacentHTML('afterbegin',`<div class="ssret"><span>Today's session</span><button class="btn alt" onclick="snBack()">Back to session</button></div>`)}
+  const extra=[...app.querySelectorAll(':scope > .spcards, :scope > .apb, :scope > .tut, .mmhome .spcards, .mmhome .apb, .mmhome .tut')].filter(e=>!e.closest('.snmore'));
+  if(extra.length){let d=app.querySelector('.snmore');if(!d){d=document.createElement('details');d.className='snmore';d.innerHTML='<summary>Go further: practice cards, apply it, ask the tutor</summary>';(app.querySelector('.mmcheck')||extra[0]).insertAdjacentElement('afterend',d)}extra.forEach(e=>d.appendChild(e))}}}
+new MutationObserver(()=>{clearTimeout(window.__ssT);window.__ssT=setTimeout(deco,60)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});
+})();
+(function(){
 /* ===== Focus: three tabs (Learn, Review, Library), a home that shows only 2-3 chosen focus areas, and a Library holding everything else ===== */
 window.SN_LIB=1;
 const FK='sn-focus3';
@@ -9514,9 +9606,12 @@ function focusCard(m){const s=mapStats(m),col=window.FAM&&FAM[s.D.fam]?FAM[s.D.f
  <div class="tdbar"><div style="width:${s.ok/s.tot*100}%"></div></div><span class="small">${s.ok} of ${s.tot} ideas mastered${s.lr?` · ${s.lr} waiting to be confirmed`:''}</span>
  ${s.nx?`<div class="sfnext" onclick="go('mmnode',{m:'${m}',n:'${s.nx.id}'})"><span class="tdl">Next idea</span><b>${esc(s.nx.t)}</b><span class="small">${esc((s.nx.why||'').split('. ')[0])}.</span></div>`:'<div class="sfnext"><b>Every idea open to you is done.</b><span class="small">Confirm and review what is due, or open the map.</span></div>'}
  <div class="snbkb">${s.nx?`<button class="btn" onclick="go('mmnode',{m:'${m}',n:'${s.nx.id}'})">Continue</button>`:''}<button class="btn alt" onclick="go('mindmap',{m:'${m}'})">Open the map</button>${extra}${subs.map(i=>`<button class="btn alt" onclick="go('subject',{s:${i}})">Cards: ${esc(KB[i].name)}</button>`).join('')}</div></div>`}
-function focusHTML(){const F=getF();return `<section class="snfoc"><div class="sfhead"><div><div class="snlabel">Your focus</div><p class="small">Concentrate on two or three things at a time. Everything else is waiting in the Library.</p></div><button class="btn alt" onclick="snFocusPick()">Change focus</button></div>
- <div class="sfgrid">${F.map(focusCard).join('')}</div><div id="sfpick"></div></section>
- <section class="snlibl" onclick="go('library')"><div><b>Library</b><span class="small">All ${KB.length} subjects, ${ALL.length.toLocaleString()} cards, ${Object.keys(MMDATA).length} maps, exams, games and tools. Nothing has been removed.</span></div><button class="btn alt">Open the Library</button></section>`}
+function focusHTML(){const F=getF();const I=window.snSessionInfo?snSessionInfo():null;
+ const sess=I?(I.done?`<div class="sscard done"><div class="sslabel">Today</div><h2>Done for today.</h2><p>Everything due is reviewed and today's new idea is learned. Come back tomorrow.</p><button class="btn alt" onclick="snMore()">One more idea</button></div>`
+  :`<div class="sscard"><div class="sslabel">Today's session · about ${I.mins} minutes</div><h2>${I.cards.length||I.ideas.length?`${I.cards.length} review${I.cards.length===1?'':'s'}${I.ideas.length?`, ${I.ideas.length} idea${I.ideas.length>1?'s':''} to confirm`:''}${I.nw&&!I.s.newDone?', then one new idea':''}`:I.nw&&!I.s.newDone?'One new idea':'Nothing due'}</h2>${I.nw&&!I.s.newDone?`<p>Next: <b>${esc(I.nw.t)}</b> <span class="small">(${esc(MMDATA[I.nw.m].name)})</span></p>`:''}<button class="btn big" onclick="snStart()">${I.s.started?'Continue':'Start'}</button></div>`):'';
+ return `<section class="snfoc">${sess}<div class="sfhead"><div class="snlabel">Your focus</div><button class="linkbtn" onclick="snFocusPick()">Change</button></div>
+ <div class="sflist">${F.map(m=>{const t=mapStats(m);return `<div class="sfrow" onclick="go('mindmap',{m:'${m}'})"><div><b>${esc(t.D.name)}</b><span class="small">${t.ok} of ${t.tot} ideas mastered</span></div><div class="tdbar"><div style="width:${t.ok/t.tot*100}%"></div></div></div>`}).join('')}${F.includes('rel')&&window.RELDATA?`<div class="sfrow" onclick="relHub()"><div><b>Religious Studies hub</b><span class="small">Religions in depth, scriptures in order, denominations, timeline</span></div></div>`:''}</div><div id="sfpick"></div></section>
+ <section class="snlibl" onclick="go('library')"><div><b>Library</b><span class="small">Everything else: ${KB.length} subjects, ${ALL.length.toLocaleString()} cards, games and tools.</span></div><span class="linkbtn">Open</span></section>`}
 window.snFocusPick=()=>{const el=document.getElementById('sfpick');if(!el)return;const F=getF();
  el.innerHTML=`<div class="sfpick"><b>Pick up to three</b><div class="sfopts">${Object.keys(MMDATA).map(k=>`<label class="amck"><input type="checkbox" value="${k}" ${F.includes(k)?'checked':''} onchange="snFocusLimit(this)"> ${esc(MMDATA[k].name)}</label>`).join('')}</div><div class="snbkb"><button class="btn" onclick="snFocusSave()">Save focus</button></div></div>`};
 window.snFocusLimit=el=>{const on=[...document.querySelectorAll('.sfopts input:checked')];if(on.length>3){el.checked=false;toast('Three at most: focus wins')}};

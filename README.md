@@ -98,7 +98,9 @@ Photos come from Wikimedia Commons; each picture's source is listed in `media-ma
 
 ## How it is organised
 
-- **Home** shows only your next step and two or three focus areas you choose (Change focus). Everything else lives in the **Library**.
+- **Home** shows today's session and two or three focus areas you choose. A session is: reviews answered from memory, any ideas due to be confirmed, one new idea, then done.
+- **Checks ask you to type answers from memory**; choices appear only if you ask for them. Clear answers are graded automatically; unclear ones you judge yourself after seeing the answer.
+- Everything else lives in the **Library**.
 - **Learn** opens the 17 maps (each idea with checks). **Review** brings back whatever is due. **Library** holds every subject, deck, game and tool. **Profile** has settings, backups and stats.
 
 ## Religious Studies

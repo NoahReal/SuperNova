@@ -82,7 +82,7 @@ async def main():
 
 
         # 5. the learning loop: pass once -> learning, confirm a day later -> mastered, fail -> cooldown
-        ANS = """(()=>{const N=__mmQ();N.qs.forEach((q,i)=>{if(q.kind==='num')document.getElementById('mmq'+i).value=q.a;else if(q.kind==='explain')document.getElementById('mmq'+i).value='each position is worth ten times the one to its right';else if(q.kind==='ord')N.ans[i]=q.items.map((_,k)=>k);else N.ans[i]=q.opts.findIndex(o=>o[1])})})()"""
+        ANS = """(()=>{const N=__mmQ();N.qs.forEach((q,i)=>{if(q.kind==='num')document.getElementById('mmq'+i).value=q.a;else if(q.kind==='explain')document.getElementById('mmq'+i).value='each position is worth ten times the one to its right';else if(q.kind==='ord')N.ans[i]=q.items.map((_,k)=>k);else document.getElementById('mmq'+i).value=q.opts.find(o=>o[1])[0]})})()"""
         await pg.evaluate("P.mm.math={};save()")
         await pg.evaluate("go('mmnode',{m:'math',n:'count'})"); await pg.wait_for_timeout(200)
         await pg.evaluate('mmStart()'); await pg.evaluate(ANS); await pg.evaluate('mmSubmit()'); await pg.evaluate("document.querySelector('.mmself .btn').click()")
@@ -160,10 +160,32 @@ async def main():
         await pg.evaluate("go('library')"); await pg.wait_for_timeout(200)
         lib = await pg.evaluate("document.querySelectorAll('.libg').length")
         await pg.evaluate("go('home')"); await pg.wait_for_timeout(700)
-        foc = await pg.evaluate("document.querySelectorAll('.sfcard').length")
+        foc = await pg.evaluate("document.querySelector('.sscard')?document.querySelectorAll('.sfrow').length-(document.body.innerText.includes('Religious Studies hub')?1:0):0")
         check(lib >= 10 and 1 <= foc <= 3, f'Library lists every group ({lib}); home shows {foc} focus areas')
         nrel = await pg.evaluate("KB.find(s=>s.name==='Religious Studies').decks.reduce((a,d)=>a+d.cards.length,0)")
         check(len(errs) == before and nrel > 900, f'Religious Studies hub, {nrel} cards, pages render without errors' + ('' if len(errs) == before else ': ' + '; '.join(errs[before:before + 3])))
+
+        # 8. recall-first checks and today's session
+        before = len(errs)
+        rm = await pg.evaluate("[snRecallMatch('Edict of milan','Edict of Milan'),snRecallMatch('x','Hajj'),snRecallMatch('nicaea','Council of Nicaea')].join(',')")
+        check(rm == '1,0,-1', f'typed answers: right, wrong and unsure are told apart ({rm})')
+        await pg.evaluate("P.mm.math={};save();go('mmnode',{m:'math',n:'count'})"); await pg.wait_for_timeout(200)
+        await pg.evaluate('mmStart()'); await pg.wait_for_timeout(100)
+        typed = await pg.evaluate("document.querySelectorAll('.mmcheck input.mmrec').length>0&&!document.querySelector('.mmcheck .mmopts')")
+        await pg.evaluate("document.querySelector('.mmhint')&&document.querySelector('.mmhint').click()"); await pg.wait_for_timeout(80)
+        choices = await pg.evaluate("!!document.querySelector('.mmcheck .mmopts')")
+        check(typed and choices, 'checks ask for typed answers first, with choices only on request')
+        await pg.evaluate("P.mm.math={};P.sess={};const c=ALL.find(x=>spClue(x));P.due[c.id]=Date.now()-1000;P.lv[c.id]=1;save();window.__c=c;snStart()"); await pg.wait_for_timeout(200)
+        st = await pg.evaluate("!!document.getElementById('ssin')")
+        await pg.evaluate("document.getElementById('ssin').value=cleanT(__c.t);snReveal()"); await pg.wait_for_timeout(60)
+        await pg.evaluate("snGrade(1)"); await pg.wait_for_timeout(60)
+        for _ in range(20):
+            if not await pg.evaluate("!!document.getElementById('ssin')"): break
+            await pg.evaluate("snReveal(1)"); await pg.evaluate("snGrade(0)"); await pg.wait_for_timeout(20)
+        await pg.evaluate("snSkipIdeas&&document.querySelector('.ssideas')&&snSkipIdeas()"); await pg.wait_for_timeout(60)
+        newstep = await pg.evaluate("document.body.textContent.includes('One new idea')||document.body.textContent.includes('Done for today')")
+        check(st and newstep and len(errs) == before, "today's session: reviews from memory, then one new idea" + ('' if len(errs) == before else ': ' + '; '.join(errs[before:before+3])))
+        await pg.evaluate("P.sess={};P.mm.math={};save()")
         await b.close()
 
 srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(PORT), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

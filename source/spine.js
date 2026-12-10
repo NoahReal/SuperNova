@@ -28,7 +28,8 @@ function build(){if(BUILT||!KB.length||!window.MMDATA)return;BUILT=true;const t0
  window.__spineMs=Math.round(performance.now()-t0)}
 window.spineBuild=build;
 window.spClue=clueOf;window.spAnswer=answerOf;
-window.spCardQs=(m,id,k)=>{build();const all=SPINE.cards[m+'.'+id]||[],list=all.filter(c=>clueOf(c));if(list.length<2)return[];const pool=list.slice().sort(()=>Math.random()-.5).slice(0,k);
+const goodClue=c=>{const x=clueOf(c);if(!x)return false;const w=x.split(/\s+/),bl=w.filter(t=>/___/.test(t)).length;return w.length-bl>=5&&bl/w.length<=.3};window.spGoodClue=goodClue;
+window.spCardQs=(m,id,k)=>{build();const all=SPINE.cards[m+'.'+id]||[],list=all.filter(goodClue);if(list.length<2)return[];const pool=list.slice().sort(()=>Math.random()-.5).slice(0,k);
  return pool.map(q=>{const t=cleanT(q.t);let wrong=all.filter(x=>x!==q).map(x=>cleanT(x.t));if(wrong.length<3)wrong=wrong.concat(q.d.cards.filter(x=>x!==q).map(x=>cleanT(x.t)));const nb=x=>x.replace(/\s*\(.*?\)\s*/g,'').trim().toLowerCase();wrong=wrong.filter((v,i,a)=>a.findIndex(w=>nb(w)===nb(v))===i&&nb(v)!==nb(t)).sort(()=>Math.random()-.5).slice(0,3);if(wrong.length<2)return null;
   return{kind:'mc',p:`Which one fits this description? "${clueOf(q)}"`,opts:[[t,true],...wrong.map(w=>[w,false])].sort(()=>Math.random()-.5),why:answerOf(q)}}).filter(Boolean)};
 

@@ -22,7 +22,7 @@ LAYERS = [
     ('script', ['persist.js'], ''),                    # keep every feature's progress across reloads
     ('raw',    ['sports_view.html', 'sports_view2.html'], ''),  # team and player grids, unified site styles
     ('style',  ['branches.css'], ''), ('script', ['branches.js'], ''),            # subject branches
-    ('style',  ['noemoji.css', 'passkit.css', 'tasks.css', 'viz.css', 'famkit.css', 'timeline.css', 'mindmap.css', 'spine.css', 'advance.css'], ''),
+    ('style',  ['noemoji.css', 'passkit.css', 'tasks.css', 'viz.css', 'famkit.css', 'timeline.css', 'mindmap.css', 'spine.css', 'advance.css', 'calm.css'], ''),
     ('script', ['topicart.js'], ''),                   # generated visuals for cards without a photo
     ('script', ['passmeta.js', 'codelab_tasks.js', ';', 'codelab_sols.js', 'passkit.js'], ''),  # pass system + Code Lab
     ('script', ['tasks.js'], ''),                      # applied tasks
@@ -39,7 +39,7 @@ LAYERS = [
     ('script', ['tutor.js', 'apply.js', 'plan.js'], ''),  # AI tutor, apply-it briefs, placement and course plans
     ('script', ['github.js', 'author.js', 'pilot.js', 'pwa.js'], ''),  # sync and reports, your own maps, pilot, install
     ('script', ['rel_data.js', 'relstudy.js'], ''),       # Religious Studies hub
-    ('script', ['focus.js'], ''),                      # focused home, Library tab
+    ('script', ['session.js', 'focus.js'], ''),       # today's session, focused home, Library tab
     ('script', ['timeline.js'], ''),                   # subject timelines
     ('script', ['famkit.js'], ''),                     # family colours and icons
     ('script', ['noemoji.js'], ''),                    # strip emoji everywhere (keep last)
