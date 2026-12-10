@@ -20,7 +20,7 @@ applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('chang
 // ---------- layout ----------
 function nav(active) {
   const a = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}">${l}</a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'Courses', 'courses')}${a('#/settings', 'Settings', 'settings')}</nav></div></header>`;
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'My courses', 'courses')}${a('#/settings', 'Settings', 'settings')}</nav></div></header>`;
 }
 function page(active, inner, cls = '') {
   app.innerHTML = nav(active) + `<main class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a></footer>`;
@@ -81,9 +81,10 @@ async function todayView() {
     ${st.next ? `<p class="next"><span class="muted">Lesson ${full.lessons.indexOf(st.next) + 1} of ${st.total}</span><br><b>${esc(st.next.title)}</b></p>` : `<p>You have passed every lesson. Keep reviewing so it stays with you.</p>`}
     <p class="muted">About ${minutes(due.length, st.next && !newDone)} minutes</p>
     ${due.length || st.next ? `<button class="btn big" onclick="location.hash='#/session/${cid}'">${sess ? 'Continue' : 'Start'}</button>` : ''}</section>`}
-  <section class="progress"><div><b>${st.done}</b><span>of ${st.total} lessons understood</span></div><div><b>${ret.n}</b><span>ideas you can still explain${ret.t ? ` (of ${ret.t})` : ''}</span></div><div><b>${days}</b><span>days studied this week</span></div></section>
-  <p><a href="#/c/${cid}">Open the course: units, course map${cid === 'religions' ? ', reference and scripture drills' : ''}</a></p>
-  ${others.length ? `<h2 class="sub">Your other courses</h2><div class="rows">${others.map(o => { const c = course(o); return `<div class="row"><div><b>${esc(c.title)}</b></div><button class="btn ghost" onclick="SN.active('${o}')">Study this today</button></div>`; }).join('')}</div>` : ''}`);
+  <h2 class="sub">My courses <a class="more" href="#/courses">All courses</a></h2>
+  <div class="mcards">${S.enrolled.map(o => courseCard(course(o), true)).join('')}</div>
+  ${others.length ? `<p class="muted">Today's session is for ${esc(full.title)}. Switch: ${others.map(o => `<button class="linkbtn" onclick="SN.active('${o}')">${esc(course(o).title)}</button>`).join(' · ')}</p>` : ''}
+  <section class="progress"><div><b>${st.done}</b><span>of ${st.total} lessons understood</span></div><div><b>${ret.n}</b><span>ideas you can still explain${ret.t ? ` (of ${ret.t})` : ''}</span></div><div><b>${days}</b><span>days studied this week</span></div></section>`);
 }
 SN.active = id => { S.active = id; save(); todayView(); };
 SN.more = cid => { S.sess.newDone = false; save(); location.hash = '#/session/' + cid; };
@@ -100,10 +101,22 @@ async function startSession(cid) {
 }
 
 // ---------- Courses (enrol / leave) ----------
+// One card per course: picture, progress, a clear Open button.
+function courseCard(c, mine) {
+  const st = courseStats(c), pct = Math.round(st.done / st.total * 100);
+  return `<div class="mcard" style="--accent:${c.accent}">
+    ${c.cover ? `<a href="#/c/${c.id}" tabindex="-1"><img src="${esc(c.cover.src)}" alt="" loading="lazy"></a>` : ''}
+    <div class="mbody"><h2><a href="#/c/${c.id}">${esc(c.title)}</a></h2><p class="muted">${esc(c.promise)}</p>
+      ${mine ? `<div class="bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div><span class="muted">${st.done} of ${st.total} lessons understood${st.next ? ' · next: ' + esc(st.next.title) : ''}</span>`
+        : `<span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span>`}
+      <div class="macts">${mine ? `<a class="btn" href="#/c/${c.id}">Open course</a><button class="linkbtn" onclick="SN.toggle('${c.id}')">Leave</button>`
+        : `<a class="btn ghost" href="#/c/${c.id}">Look inside</a><button class="btn" onclick="SN.toggle('${c.id}')">Take this course</button>`}</div></div></div>`;
+}
 function coursesView() {
-  page('courses', `<h1>Courses</h1><p class="lead">You can take up to three at a time. Your home only shows the ones you take.</p>
-  <div class="rows">${INDEX.map(c => { const on = S.enrolled.includes(c.id); return `<div class="row big" style="--accent:${c.accent}"><div><a href="#/c/${c.id}"><b>${esc(c.title)}</b></a><p class="muted">${esc(c.promise)}</p><span class="muted">${c.lessons.length} lessons</span></div>
-    <button class="btn ${on ? 'ghost' : ''}" onclick="SN.toggle('${c.id}')">${on ? 'Leave' : 'Take this course'}</button></div>`; }).join('')}</div>`);
+  const mine = INDEX.filter(c => S.enrolled.includes(c.id)), rest = INDEX.filter(c => !S.enrolled.includes(c.id));
+  page('courses', `<h1>My courses</h1>
+  ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : '<p class="lead">You are not taking any courses yet. Pick one below.</p>'}
+  ${rest.length ? `<h2 class="sub">${mine.length ? 'Other courses' : 'All courses'}</h2><p class="muted">You can take up to three at a time.</p><div class="mcards">${rest.map(c => courseCard(c, false)).join('')}</div>` : ''}`);
 }
 SN.toggle = id => { const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
 
