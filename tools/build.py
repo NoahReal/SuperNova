@@ -1,0 +1,122 @@
+"""Build course content: content/<course>/*.md -> data/<course>.json, with validation.
+
+Run:  python3 tools/build.py
+The build fails (exit code 1) if any lesson is missing a title, a unit, a visual, or a question
+without an answer, or if a lesson builds on one that does not come before it.
+"""
+import json, os, re, sys, glob
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONTENT = os.path.join(ROOT, 'content')
+OUT = os.path.join(ROOT, 'data')
+IMG = os.path.join(ROOT, 'img')
+errors, warnings = [], []
+
+def parse(path):
+    text = open(path, encoding='utf-8').read()
+    m = re.match(r'^---\n(.*?)\n---\n(.*)$', text, re.S)
+    if not m:
+        errors.append(f'{path}: missing front matter'); return None
+    meta = {}
+    for line in m.group(1).splitlines():
+        if ':' in line:
+            k, v = line.split(':', 1); meta[k.strip()] = v.strip()
+    body = m.group(2)
+    parts = re.split(r'^## (.+)$', body, flags=re.M)
+    sections, questions = [], []
+    for i in range(1, len(parts), 2):
+        head, txt = parts[i].strip(), parts[i + 1].strip()
+        if head.lower() == 'questions':
+            for block in re.split(r'\n\s*\n', txt):
+                q = {}
+                for line in block.strip().splitlines():
+                    if ':' in line:
+                        k, v = line.split(':', 1); q[k.strip().lower()] = v.strip()
+                if q: questions.append(q)
+        else:
+            sections.append({'h': head, 'p': [p.strip() for p in re.split(r'\n\s*\n', txt) if p.strip()]})
+    return meta, sections, questions
+
+def explain_from(sections, answer):
+    """Find the paragraph of the lesson that best contains the answer, to show as the explanation."""
+    words = [w for w in re.findall(r'[a-z0-9]+', answer.lower()) if len(w) > 3]
+    best, score = None, 0
+    for s in sections:
+        for p in s['p']:
+            pl = p.lower(); sc = sum(1 for w in words if w in pl)
+            if sc > score: best, score = (s['h'], p), sc
+    return best
+
+photos = json.load(open(os.path.join(IMG, 'photos.json'))) if os.path.exists(os.path.join(IMG, 'photos.json')) else {}
+os.makedirs(OUT, exist_ok=True)
+index = []
+for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
+    cid = os.path.basename(cdir.rstrip('/'))
+    course = json.load(open(os.path.join(cdir, 'course.json'), encoding='utf-8'))
+    unit_ids = [u['id'] for u in course['units']]
+    lessons, seen = [], set()
+    for path in sorted(glob.glob(os.path.join(cdir, '*.md'))):
+        r = parse(path)
+        if not r: continue
+        meta, sections, qs = r
+        name = os.path.relpath(path, ROOT)
+        lid = meta.get('id')
+        for k in ('id', 'title', 'unit'):
+            if not meta.get(k): errors.append(f'{name}: missing {k}')
+        if meta.get('unit') not in unit_ids: errors.append(f'{name}: unknown unit {meta.get("unit")}')
+        pre = [x.strip() for x in meta.get('builds_on', '').split(',') if x.strip()]
+        for p in pre:
+            if p not in seen: errors.append(f'{name}: builds on "{p}", which does not come earlier')
+        visuals = []
+        for v in [x.strip() for x in meta.get('visuals', '').split('|') if x.strip()]:
+            kind, _, arg = v.partition(':')
+            if kind == 'photo':
+                ph = photos.get(f'{cid}/{lid}')
+                if ph: visuals.append({'kind': 'photo', **ph})
+                else: warnings.append(f'{name}: no free photo found for "{arg}"')
+            else:
+                visuals.append({'kind': kind, 'arg': arg})
+        if not visuals: errors.append(f'{name}: no visual')
+        if len(sections) < 2: errors.append(f'{name}: needs at least two sections')
+        out_q = []
+        for i, q in enumerate(qs):
+            t = q.get('type', 'short')
+            item = {'type': t, 'q': q.get('q', '')}
+            if not item['q']: errors.append(f'{name}: question {i+1} has no text')
+            if t == 'order':
+                item['items'] = [x.strip() for x in q.get('items', '').split(';') if x.strip()]
+                if len(item['items']) < 3: errors.append(f'{name}: order question {i+1} needs 3+ items')
+            elif t == 'explain':
+                item['model'] = q.get('model', '')
+                if not item['model']: errors.append(f'{name}: explain question {i+1} has no model answer')
+            else:
+                item['a'] = q.get('a', '')
+                if not item['a']: errors.append(f'{name}: question {i+1} has no answer')
+                item['accept'] = [x.strip() for x in q.get('also', '').split(';') if x.strip()]
+                item['choices'] = [x.strip() for x in q.get('choices', '').split(';') if x.strip()]
+            why = q.get('why', '')
+            if not why and t != 'explain':
+                src = explain_from(sections, item.get('a', '') or ' '.join(item.get('items', [])))
+                if src: item['from'] = {'section': src[0], 'text': src[1]}
+            item['why'] = why
+            out_q.append(item)
+        if len(out_q) < 3: errors.append(f'{name}: needs at least 3 questions')
+        lessons.append({'id': lid, 'title': meta.get('title'), 'unit': meta.get('unit'), 'pre': pre, 'sections': sections, 'questions': out_q,
+                        'visuals': visuals, 'reference': meta.get('reference', ''), 'drills': [x.strip() for x in meta.get('drills', '').split(',') if x.strip()],
+                        'bridge': meta.get('bridge', '')})
+        seen.add(lid)
+    ids = [l['id'] for l in lessons]
+    for l in lessons:
+        l['leads'] = [m['id'] for m in lessons if l['id'] in m['pre']]
+    course['lessons'] = lessons
+    json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
+                  'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit']} for l in lessons],
+                  'cover': next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
+index.sort(key=lambda c: c.get('order', 99))
+json.dump(index, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+for w in warnings: print('note:', w)
+for e in errors: print('ERROR:', e)
+total = sum(len(c['lessons']) for c in index)
+print(f'{len(index)} courses, {total} lessons, {len(errors)} errors, {len(warnings)} notes')
+sys.exit(1 if errors else 0)

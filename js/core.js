@@ -1,0 +1,97 @@
+// Core logic: saved progress, the FSRS review scheduler, answer matching, and data loading.
+
+// ---------- saved progress (one object in localStorage) ----------
+const KEY = 'supernova-v2';
+const blank = () => ({ v: 2, enrolled: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, settings: { theme: 'auto' } });
+export let S = load();
+function load() {
+  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2) return { ...blank(), ...s }; } catch (e) {}
+  return blank();
+}
+export function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+export function resetAll() { S = blank(); save(); }
+export function replaceState(obj) { S = { ...blank(), ...obj }; save(); }
+export const today = () => new Date().toLocaleDateString('en-CA');
+export function logToday(k, n = 1) { const d = today(); S.log[d] = S.log[d] || {}; S.log[d][k] = (S.log[d][k] || 0) + n; }
+
+// ---------- FSRS-4.5 (default weights, 90% target recall) ----------
+const W = [0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031, 1.6474, 0.1367, 1.0461, 2.1072, 0.0793, 0.3246, 1.587, 0.2272, 2.8755];
+const DECAY = -0.5, FACTOR = 19 / 81, RET = 0.9, DAY = 864e5;
+const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+const interval = s => Math.max(1, Math.round((s / FACTOR) * (Math.pow(RET, 1 / DECAY) - 1)));
+// grade: 1 = forgot, 3 = remembered. Returns the new state with its due time.
+export function schedule(st, grade, now = Date.now()) {
+  let s, d;
+  if (!st || !st.s) {
+    s = W[grade - 1]; d = clamp(W[4] - (grade - 3) * W[5], 1, 10);
+  } else {
+    const t = Math.max(0, (now - st.last) / DAY), r = Math.pow(1 + FACTOR * t / st.s, DECAY);
+    d = clamp(W[7] * W[4] + (1 - W[7]) * (st.d - W[6] * (grade - 3)), 1, 10);
+    s = grade === 1
+      ? W[11] * Math.pow(d, -W[12]) * (Math.pow(st.s + 1, W[13]) - 1) * Math.exp(W[14] * (1 - r))
+      : st.s * (1 + Math.exp(W[8]) * (11 - d) * Math.pow(st.s, -W[9]) * (Math.exp(W[10] * (1 - r)) - 1));
+  }
+  const due = grade === 1 ? now + 10 * 60e3 : now + interval(s) * DAY;
+  return { s, d, last: now, due, reps: ((st && st.reps) || 0) + 1, lapses: ((st && st.lapses) || 0) + (grade === 1 ? 1 : 0) };
+}
+
+// ---------- typed-answer matching ----------
+// Returns 1 (clearly right), 0 (clearly wrong) or -1 (unsure: the learner or the tutor decides).
+const norm = x => String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, ' ')
+  .replace(/[^a-z0-9 ]/g, ' ').replace(/\b(the|a|an|of|and|to|in)\b/g, ' ').replace(/\s+/g, ' ').trim();
+function lev(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+export function match(typed, answers) {
+  const x = norm(typed); if (!x) return 0;
+  let best = 0;
+  for (const ans of answers) {
+    const y = norm(ans); if (!y) continue;
+    if (x === y) return 1;
+    if (y.length <= 40 && lev(x, y) <= Math.max(1, Math.floor(y.length * 0.2))) return 1;
+    const yt = y.split(' ').filter(w => w.length > 2), xt = x.split(' ');
+    if (!yt.length) continue;
+    const hit = yt.filter(w => xt.some(v => v === w || (v.length > 3 && lev(v, w) <= 1))).length / yt.length;
+    if (hit >= 0.75) return 1;
+    if (hit >= 0.3 || x.length >= 12) best = -1;
+  }
+  return best;
+}
+
+// ---------- content loading ----------
+const cache = {};
+export async function getJSON(path) {
+  if (!cache[path]) cache[path] = fetch(path).then(r => { if (!r.ok) throw new Error(path + ' ' + r.status); return r.json(); });
+  return cache[path];
+}
+export const getIndex = () => getJSON('data/index.json');
+export const getCourse = id => getJSON(`data/${id}.json`);
+export const getRef = () => getJSON('data/religions-ref.json');
+
+// ---------- progress helpers ----------
+export const lessonKey = (c, l) => `${c}/${l}`;
+export const passed = (c, l) => !!(S.lessons[lessonKey(c, l)] || {}).passed;
+export function courseStats(course) {
+  const ls = course.lessons, done = ls.filter(l => passed(course.id, l.id)).length;
+  const next = ls.find(l => !passed(course.id, l.id)) || null;
+  return { done, total: ls.length, next };
+}
+export function isOpen(course, idx) { return idx === 0 || passed(course.id, course.lessons[idx - 1].id); }
+export function dueQuestions(course, now = Date.now()) {
+  const out = [];
+  course.lessons.forEach(l => {
+    if (!passed(course.id, l.id)) return;
+    l.questions.forEach((q, i) => { const st = S.q[`${course.id}/${l.id}/${i}`]; if (st && st.due <= now) out.push({ lesson: l, q, i, key: `${course.id}/${l.id}/${i}`, due: st.due }); });
+  });
+  return out.sort((a, b) => a.due - b.due);
+}
+// An idea "you can still explain" = its explain question was last answered correctly and is not overdue by more than a week.
+export function retained(course) {
+  let n = 0, t = 0;
+  course.lessons.forEach(l => { if (!passed(course.id, l.id)) return; t++; const i = l.questions.findIndex(q => q.type === 'explain'); const st = S.q[`${course.id}/${l.id}/${i}`]; if (st && st.due > Date.now() - 7 * 864e5 && !st.failedLast) n++; });
+  return { n, t };
+}

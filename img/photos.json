@@ -1,0 +1,762 @@
+{
+ "religions/split": {
+  "src": "img/religions/split.webp",
+  "alt": "Imam Husayn Shrine",
+  "credit": "Alhakeem.ali · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Karbala.j.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "religions/counter": {
+  "src": "img/religions/counter.webp",
+  "alt": "Council of Trent",
+  "credit": "Laurom · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg",
+  "w": 960,
+  "h": 791
+ },
+ "religions/muhammad": {
+  "src": "img/religions/muhammad.webp",
+  "alt": "Jabal al-Nour",
+  "credit": "Kaliper1 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Jabbal_An-Nour_%282024%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "religions/reading": {
+  "src": "img/religions/reading.webp",
+  "alt": "Codex Sinaiticus",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Sinaiticus_text.jpg",
+  "w": 960,
+  "h": 933
+ },
+ "religions/reform": {
+  "src": "img/religions/reform.webp",
+  "alt": "Ninety-five Theses",
+  "credit": "Martin Luther · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Luther_95_Thesen.png",
+  "w": 672,
+  "h": 960
+ },
+ "religions/protfam": {
+  "src": "img/religions/protfam.webp",
+  "alt": "Wittenberg",
+  "credit": "Toniklemm · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Stadtkirche_Marktplatz_Schlosskirche_Wittenberg_Luftbild_2024_Toni_Klemm.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "religions/china": {
+  "src": "img/religions/china.webp",
+  "alt": "Temple of Confucius, Qufu",
+  "credit": "kanegen · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
+  "w": 960,
+  "h": 638
+ },
+ "religions/exile": {
+  "src": "img/religions/exile.webp",
+  "alt": "Babylonian captivity",
+  "credit": "James Tissot · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Tissot_The_Flight_of_the_Prisoners.jpg",
+  "w": 960,
+  "h": 655
+ },
+ "religions/shia": {
+  "src": "img/religions/shia.webp",
+  "alt": "Imam Reza Shrine",
+  "credit": "AmirVarastehAhmadi · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%D8%B5%D8%AD%D9%86_%D8%A7%DB%8C%D9%88%D8%A7%D9%86_%D8%B7%D9%84%D8%A7_%D9%88_%D8%B3%D9%82%D8%A7%D8%AE%D8%A7%D9%86%D9%87.jpg",
+  "w": 632,
+  "h": 960
+ },
+ "religions/councils": {
+  "src": "img/religions/councils.webp",
+  "alt": "First Council of Nicaea",
+  "credit": "C messier · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B9%CF%87%CE%B1%CE%AE%CE%BB_%CE%94%CE%B1%CE%BC%CE%B1%CF%83%CE%BA%CE%B7%CE%BD%CF%8C%CF%82_-_%CE%91%CE%84_%CE%9F%CE%B9%CE%BA%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%8D%CE%BD%CE%BF%CE%B4%CE%BF%CF%82_7741.jpg",
+  "w": 720,
+  "h": 960
+ },
+ "religions/hindutrad": {
+  "src": "img/religions/hindutrad.webp",
+  "alt": "Meenakshi Temple",
+  "credit": "எஸ்ஸார் · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg",
+  "w": 960,
+  "h": 315
+ },
+ "religions/schism": {
+  "src": "img/religions/schism.webp",
+  "alt": "Hagia Sophia",
+  "credit": "Adli Wahid · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
+  "w": 960,
+  "h": 580
+ },
+ "religions/anatta": {
+  "src": "img/religions/anatta.webp",
+  "alt": "Dhammapada",
+  "credit": "Unknown artistUnknown artist · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Folios_of_the_Bhikkhuni-patimokkha_%28BL_IO_Man.Pali_21%29.jpg",
+  "w": 330,
+  "h": 214
+ },
+ "religions/quran": {
+  "src": "img/religions/quran.webp",
+  "alt": "Birmingham Quran manuscript",
+  "credit": "AnonymousUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Birmingham_Quran_manuscript_full.jpg",
+  "w": 330,
+  "h": 215
+ },
+ "religions/empires": {
+  "src": "img/religions/empires.webp",
+  "alt": "Siege of Jerusalem (1099)",
+  "credit": "Émile Signol · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Taking_of_Jerusalem_by_the_Crusaders%2C_15th_July_1099.jpg",
+  "w": 960,
+  "h": 551
+ },
+ "religions/vedas": {
+  "src": "img/religions/vedas.webp",
+  "alt": "Rigveda",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
+  "w": 500,
+  "h": 480
+ },
+ "religions/sufi": {
+  "src": "img/religions/sufi.webp",
+  "alt": "Mevlevi Order",
+  "credit": "inconnu · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Mainard-1890-Livre_d%27Or_des_voyages-Asie-23.jpg",
+  "w": 500,
+  "h": 323
+ },
+ "religions/karma": {
+  "src": "img/religions/karma.webp",
+  "alt": "Bhavacakra",
+  "credit": "Hiroki Ogawa · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sera_Monastery_Lhasa_Tibet_China_%E8%A5%BF%E8%97%8F_%E6%8B%89%E8%90%A8_%E8%89%B2%E6%8B%89%E5%AF%BA_-_panoramio_%283%29.jpg",
+  "w": 500,
+  "h": 670
+ },
+ "religions/jain": {
+  "src": "img/religions/jain.webp",
+  "alt": "Palitana temples",
+  "credit": "Malaiya at en.wikipedia · GFDL",
+  "link": "https://commons.wikimedia.org/wiki/File:Palitana.jpg",
+  "w": 330,
+  "h": 408
+ },
+ "religions/schools": {
+  "src": "img/religions/schools.webp",
+  "alt": "Borobudur",
+  "credit": "Heri nugroho · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "religions/jesus": {
+  "src": "img/religions/jesus.webp",
+  "alt": "Sea of Galilee",
+  "credit": "Zachi Evenor and User:MathKnight · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kinneret_cropped.jpg",
+  "w": 960,
+  "h": 586
+ },
+ "religions/zen": {
+  "src": "img/religions/zen.webp",
+  "alt": "Ryōan-ji",
+  "credit": "DXR · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden%2C_Ry%C5%8Dan-ji%2C_Kyoto_20190416_1.jpg",
+  "w": 500,
+  "h": 336
+ },
+ "religions/truths": {
+  "src": "img/religions/truths.webp",
+  "alt": "Dharmachakra",
+  "credit": "bn (User talk:Armanaziz) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Ashoka_Chakra_Y.svg",
+  "w": 500,
+  "h": 501
+ },
+ "religions/bahai": {
+  "src": "img/religions/bahai.webp",
+  "alt": "Shrine of the Báb",
+  "credit": "This picture has been taken, uploaded and the copyright owned by Tom Habibi, but · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Shrine_Bab_North_West.jpg",
+  "w": 640,
+  "h": 960
+ },
+ "religions/zoro": {
+  "src": "img/religions/zoro.webp",
+  "alt": "Faravahar",
+  "credit": "Undetermined · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Panjikent_mural%2C_Hermitage_Museum.jpg",
+  "w": 500,
+  "h": 500
+ },
+ "religions/gita": {
+  "src": "img/religions/gita.webp",
+  "alt": "Bhagavad Gita",
+  "credit": "Unknown artistUnknown artist · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter_1.20.21.jpg",
+  "w": 960,
+  "h": 581
+ },
+ "religions/torahlaw": {
+  "src": "img/religions/torahlaw.webp",
+  "alt": "Talmud",
+  "credit": "LGLou · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Talmud-Druck_von_Daniel_Bomberg_und_Ambrosius_Froben.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "religions/modchr": {
+  "src": "img/religions/modchr.webp",
+  "alt": "St. Peter's Basilica",
+  "credit": "Alvesgaspar · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+  "w": 960,
+  "h": 501
+ },
+ "religions/jewmed": {
+  "src": "img/religions/jewmed.webp",
+  "alt": "Maimonides",
+  "credit": "Blaisio Ugolino · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif",
+  "w": 960,
+  "h": 545
+ },
+ "religions/pillars": {
+  "src": "img/religions/pillars.webp",
+  "alt": "Kaaba",
+  "credit": "Richard Mortel · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Ka%27ba%2C_Great_Mosque_of_Mecca%2C_Saudi_Arabia_%284%29.jpg",
+  "w": 960,
+  "h": 720
+ },
+ "religions/shinto": {
+  "src": "img/religions/shinto.webp",
+  "alt": "Itsukushima Shrine",
+  "credit": "redlegsfan21 · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg",
+  "w": 960,
+  "h": 720
+ },
+ "religions/today": {
+  "src": "img/religions/today.webp",
+  "alt": "Religions by country",
+  "credit": "Source file: Crayton\nThis file: Petermgrund · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Prevailing_religious_population_by_country_percentage.svg",
+  "w": 960,
+  "h": 494
+ },
+ "religions/what": {
+  "src": "img/religions/what.webp",
+  "alt": "Religious studies",
+  "credit": "User:Rursus · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Religious_syms.svg",
+  "w": 330,
+  "h": 330
+ },
+ "religions/paul": {
+  "src": "img/religions/paul.webp",
+  "alt": "Conversion of Paul the Apostle",
+  "credit": "Luca Giordano · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:La_conversion_de_Saint_Paul_Giordano_Nancy_3018.jpg",
+  "w": 500,
+  "h": 325
+ },
+ "religions/israel": {
+  "src": "img/religions/israel.webp",
+  "alt": "Merneptah Stele",
+  "credit": "𐰇𐱅𐰚𐰤 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Merneptah_Steli_%28cropped%29.jpg",
+  "w": 489,
+  "h": 960
+ },
+ "religions/law": {
+  "src": "img/religions/law.webp",
+  "alt": "Al-Azhar Mosque",
+  "credit": "Wildoo78 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mosqu%C3%A9e_Al-Azhar.jpg",
+  "w": 720,
+  "h": 960
+ },
+ "religions/buddha": {
+  "src": "img/religions/buddha.webp",
+  "alt": "Mahabodhi Temple",
+  "credit": "Bpilgrim · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Mahabodhitemple.jpg",
+  "w": 720,
+  "h": 960
+ },
+ "religions/milan": {
+  "src": "img/religions/milan.webp",
+  "alt": "Battle of the Milvian Bridge",
+  "credit": "Giulio Romano · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Milvian_Bridge_by_Giulio_Romano%2C_1520-24.jpg",
+  "w": 960,
+  "h": 402
+ },
+ "religions/sikh": {
+  "src": "img/religions/sikh.webp",
+  "alt": "Golden Temple",
+  "credit": "Shagil Kannur · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history/reform": {
+  "src": "img/history/reform.webp",
+  "alt": "Ninety-five Theses",
+  "credit": "Martin Luther · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Luther_95_Thesen.png",
+  "w": 672,
+  "h": 960
+ },
+ "history/islamic": {
+  "src": "img/history/islamic.webp",
+  "alt": "House of Wisdom",
+  "credit": "Zereshk · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg",
+  "w": 500,
+  "h": 508
+ },
+ "history/fall": {
+  "src": "img/history/fall.webp",
+  "alt": "Fallacy",
+  "credit": "Cesare Maccari · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+  "w": 960,
+  "h": 625
+ },
+ "history/global": {
+  "src": "img/history/global.webp",
+  "alt": "Globalization",
+  "credit": "User:Dbachmann · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Early_migrations_mercator.svg",
+  "w": 330,
+  "h": 161
+ },
+ "history/agri": {
+  "src": "img/history/agri.webp",
+  "alt": "Çatalhöyük",
+  "credit": "Murat Özsoy 1958 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_08.jpg",
+  "w": 330,
+  "h": 152
+ },
+ "history/plague": {
+  "src": "img/history/plague.webp",
+  "alt": "Black Death",
+  "credit": "Flappiefh · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:1346-1353_spread_of_the_Black_Death_in_Europe_map.svg",
+  "w": 960,
+  "h": 838
+ },
+ "history/print": {
+  "src": "img/history/print.webp",
+  "alt": "Gutenberg Bible",
+  "credit": "NYC Wanderer (Kevin Eng) · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg",
+  "w": 960,
+  "h": 600
+ },
+ "history/amrev": {
+  "src": "img/history/amrev.webp",
+  "alt": "United States Declaration of Independence",
+  "credit": "original: w:Second Continental Congress; reproduction: William Stone · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:United_States_Declaration_of_Independence.jpg",
+  "w": 809,
+  "h": 960
+ },
+ "history/relig": {
+  "src": "img/history/relig.webp",
+  "alt": "Silk Road",
+  "credit": "User:Kelvin Case\nUser:Turkish Flame\n\nUser:SmallJarsWithGreenLabels · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Silk_road_Kazakhstan.svg",
+  "w": 960,
+  "h": 960
+ },
+ "history/ww2": {
+  "src": "img/history/ww2.webp",
+  "alt": "World War II",
+  "credit": "Richard Opitz · CC BY-SA 3.0 de",
+  "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
+  "w": 500,
+  "h": 341
+ },
+ "history/classical": {
+  "src": "img/history/classical.webp",
+  "alt": "Parthenon",
+  "credit": "Steve Swayne · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+  "w": 960,
+  "h": 675
+ },
+ "history/frrev": {
+  "src": "img/history/frrev.webp",
+  "alt": "Storming of the Bastille",
+  "credit": "Unidentified painter · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg",
+  "w": 960,
+  "h": 757
+ },
+ "history/enlight": {
+  "src": "img/history/enlight.webp",
+  "alt": "Encyclopédie",
+  "credit": "Long List of Contributors to the Encyclopédie · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg",
+  "w": 587,
+  "h": 960
+ },
+ "history/imper": {
+  "src": "img/history/imper.webp",
+  "alt": "Scramble for Africa",
+  "credit": "Jeff Israel (ZyMOS) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:African-civilizations-map-pre-colonial.svg",
+  "w": 960,
+  "h": 895
+ },
+ "history/rome": {
+  "src": "img/history/rome.webp",
+  "alt": "Roman Forum",
+  "credit": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but ple · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+  "w": 960,
+  "h": 394
+ },
+ "history/writing": {
+  "src": "img/history/writing.webp",
+  "alt": "Code of Hammurabi",
+  "credit": "Mbzt · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+  "w": 583,
+  "h": 960
+ },
+ "history/sciRev": {
+  "src": "img/history/sciRev.webp",
+  "alt": "Sidereus Nuncius",
+  "credit": "Galileo Galilei · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Houghton_IC6.G1333.610sa_-_Sidereus_nuncius.jpg",
+  "w": 655,
+  "h": 960
+ },
+ "history/renaiss": {
+  "src": "img/history/renaiss.webp",
+  "alt": "Florence Cathedral",
+  "credit": "Gary Campbell-Hall · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+  "w": 960,
+  "h": 643
+ },
+ "history/civilwar": {
+  "src": "img/history/civilwar.webp",
+  "alt": "American Civil War",
+  "credit": "Nathaniel Currier and James Merritt Ives · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Gettysburg%2C_by_Currier_and_Ives.png",
+  "w": 960,
+  "h": 614
+ },
+ "history/indus": {
+  "src": "img/history/indus.webp",
+  "alt": "Industrial Revolution",
+  "credit": "Illustrator T. Allom, Engraver J. Tingle · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg",
+  "w": 500,
+  "h": 323
+ },
+ "history/explore": {
+  "src": "img/history/explore.webp",
+  "alt": "Columbian exchange",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:VegCorn_%28cropped%29.jpg",
+  "w": 960,
+  "h": 697
+ },
+ "history/cold": {
+  "src": "img/history/cold.webp",
+  "alt": "Berlin Wall",
+  "credit": "Noir · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+  "w": 960,
+  "h": 730
+ },
+ "history/mongol": {
+  "src": "img/history/mongol.webp",
+  "alt": "Mongol Empire",
+  "credit": "DannamEmpire · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Expansion_of_the_Mongol_Empire_1206%E2%80%931294.gif",
+  "w": 500,
+  "h": 395
+ },
+ "philosophy/arist": {
+  "src": "img/philosophy/arist.webp",
+  "alt": "Nicomachean Ethics",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Aristotelis_De_Moribus_ad_Nicomachum.jpg",
+  "w": 684,
+  "h": 960
+ },
+ "philosophy/emp": {
+  "src": "img/philosophy/emp.webp",
+  "alt": "An Essay Concerning Human Understanding",
+  "credit": "The original uploader was Olaf Simons at German Wikipedia. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Locke_Essay_1690.jpg",
+  "w": 500,
+  "h": 893
+ },
+ "philosophy/kant": {
+  "src": "img/philosophy/kant.webp",
+  "alt": "Critique of Pure Reason",
+  "credit": "Unknown, possibly Elisabeth von Stägemann (Anton Graff school) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_portrait_c1790.jpg",
+  "w": 861,
+  "h": 960
+ },
+ "philosophy/skep": {
+  "src": "img/philosophy/skep.webp",
+  "alt": "Meditations on First Philosophy",
+  "credit": "Bibliothèque Nationale de France · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Meditationes_de_prima_philosophia_1641.jpg",
+  "w": 500,
+  "h": 811
+ },
+ "philosophy/mind": {
+  "src": "img/philosophy/mind.webp",
+  "alt": "Mind–body problem",
+  "credit": "René Descartes · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Descartes_mind_and_body.gif",
+  "w": 500,
+  "h": 618
+ },
+ "philosophy/contract": {
+  "src": "img/philosophy/contract.webp",
+  "alt": "Leviathan (Hobbes book)",
+  "credit": "Abraham Bosse · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg",
+  "w": 622,
+  "h": 960
+ },
+ "philosophy/rights": {
+  "src": "img/philosophy/rights.webp",
+  "alt": "On Liberty",
+  "credit": "John Stuart Mill (author), John W. Parker and Son (publisher) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:On_Liberty_%28first_edition_title_page_via_facsimile%29.jpg",
+  "w": 500,
+  "h": 830
+ },
+ "philosophy/applied": {
+  "src": "img/philosophy/applied.webp",
+  "alt": "Trolley problem",
+  "credit": "Original:  McGeddon Vector:  Zapyon · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg",
+  "w": 500,
+  "h": 171
+ },
+ "philosophy/valid": {
+  "src": "img/philosophy/valid.webp",
+  "alt": "Syllogism",
+  "credit": "Copy of Lysippos (?) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+  "w": 720,
+  "h": 960
+ },
+ "philosophy/fall": {
+  "src": "img/philosophy/fall.webp",
+  "alt": "Fallacy",
+  "credit": "Cesare Maccari · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+  "w": 500,
+  "h": 326
+ },
+ "philosophy/socr": {
+  "src": "img/philosophy/socr.webp",
+  "alt": "The Death of Socrates",
+  "credit": "Jacques-Louis David · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+  "w": 960,
+  "h": 631
+ },
+ "philosophy/arg": {
+  "src": "img/philosophy/arg.webp",
+  "alt": "Organon",
+  "credit": "Francesco Bini · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Aristotele%2C_organon%2C_XIII_secolo_%28bml%2C_pluteo_11_sin_1%29_01.jpg",
+  "w": 960,
+  "h": 569
+ },
+ "philosophy/marx": {
+  "src": "img/philosophy/marx.webp",
+  "alt": "The Communist Manifesto",
+  "credit": "Friedrich Engels, Karl Marx · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Communist-manifesto.png",
+  "w": 330,
+  "h": 517
+ },
+ "philosophy/q": {
+  "src": "img/philosophy/q.webp",
+  "alt": "The School of Athens",
+  "credit": "Raphael · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+  "w": 500,
+  "h": 388
+ },
+ "philosophy/justice": {
+  "src": "img/philosophy/justice.webp",
+  "alt": "Lady Justice",
+  "credit": "ChvhLR10 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:HK_Central_Statue_Square_Legislative_Council_Building_n_Themis_s.jpg",
+  "w": 591,
+  "h": 960
+ },
+ "philosophy/plato": {
+  "src": "img/philosophy/plato.webp",
+  "alt": "Allegory of the cave",
+  "credit": "Jan Saenredam / After Cornelis van Haarlem · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
+  "w": 330,
+  "h": 240
+ },
+ "religions/modislam": {
+  "src": "img/religions/modislam.webp",
+  "alt": "Blue Mosque, Istanbul",
+  "credit": "Pedro Szekely from Los Angeles, USA · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Istanbul_%2834223582516%29_%28cropped%29.jpg",
+  "w": 500,
+  "h": 421
+ },
+ "history/depr": {
+  "src": "img/history/depr.webp",
+  "alt": "Dust Bowl",
+  "credit": "Arthur Rothstein · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
+  "w": 960,
+  "h": 938
+ },
+ "philosophy/induct": {
+  "src": "img/philosophy/induct.webp",
+  "alt": "Black swan",
+  "credit": "Charles J. Sharp · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Black_swan_%28Cygnus_atratus%29_Scottsdale.jpg",
+  "w": 960,
+  "h": 960
+ },
+ "philosophy/exist": {
+  "src": "img/philosophy/exist.webp",
+  "alt": "Sisyphus",
+  "credit": "Swing Painter · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Nekyia_Staatliche_Antikensammlungen_1494_n2.jpg",
+  "w": 330,
+  "h": 340
+ },
+ "philosophy/epis": {
+  "src": "img/philosophy/epis.webp",
+  "alt": "Plato's Academy mosaic",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:MANNapoli_124545_plato%27s_academy_mosaic.jpg",
+  "w": 330,
+  "h": 337
+ },
+ "philosophy/virtue": {
+  "src": "img/philosophy/virtue.webp",
+  "alt": "Cardinal virtues",
+  "credit": "Jacques Patin · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Figure_des_quatre_Vertus_from_Ballet_comique_de_la_reine.JPG",
+  "w": 500,
+  "h": 282
+ },
+ "philosophy/util": {
+  "src": "img/philosophy/util.webp",
+  "alt": "Panopticon",
+  "credit": "Jeremy Bentham · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Panopticon.jpg",
+  "w": 871,
+  "h": 960
+ },
+ "philosophy/ethq": {
+  "src": "img/philosophy/ethq.webp",
+  "alt": "Golden Rule",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Golden_rule_sign_-_DPLA_-_49f451158847e00398bdb30ef4bf667f.jpg",
+  "w": 330,
+  "h": 219
+ },
+ "religions/second": {
+  "src": "img/religions/second.webp",
+  "alt": "Qumran Caves",
+  "credit": "Effi Schweizer · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Qumran.jpeg",
+  "w": 960,
+  "h": 720
+ },
+ "philosophy/sci": {
+  "src": "img/philosophy/sci.webp",
+  "alt": "Copernican heliocentrism",
+  "credit": "Copernican_heliocentrism_diagram.jpg: Own work from  Copernicus 1543\nderivative  · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Copernican_heliocentrism_diagram-2.jpg",
+  "w": 960,
+  "h": 822
+ },
+ "religions/jewmod": {
+  "src": "img/religions/jewmod.webp",
+  "alt": "Hurva Synagogue",
+  "credit": "xiquinhosilva · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:18067-Jerusalem_%2828992334565%29.jpg",
+  "w": 960,
+  "h": 641
+ },
+ "religions/compare": {
+  "src": "img/religions/compare.webp",
+  "alt": "Jerusalem",
+  "credit": "askii · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_seen_from_the_Mount_of_Olives_%2812395649153%29_%28cropped%29.jpg",
+  "w": 960,
+  "h": 486
+ },
+ "history/confed": {
+  "src": "img/history/confed.webp",
+  "alt": "Province House (Prince Edward Island)",
+  "credit": "Share Bear (dmahalin@gmail.com) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:282_-_Birthplace_of_Canada_Charlottetown_PEI.JPG",
+  "w": 960,
+  "h": 720
+ },
+ "history/ww1": {
+  "src": "img/history/ww1.webp",
+  "alt": "Menin Gate",
+  "credit": "Marc Ryckaert · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ieper_Menenpoort_R05.jpg",
+  "w": 960,
+  "h": 615
+ },
+ "philosophy/free": {
+  "src": "img/philosophy/free.webp",
+  "alt": "Newton's cradle",
+  "credit": "DemonDeLuxe (Dominique Toussaint) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Newtons_cradle_animation_book_2.gif",
+  "w": 960,
+  "h": 720
+ },
+ "philosophy/deon": {
+  "src": "img/philosophy/deon.webp",
+  "alt": "Königsberg Cathedral",
+  "credit": "A.Savin · FAL",
+  "link": "https://commons.wikimedia.org/wiki/File:Kaliningrad_05-2017_img04_Kant_Island.jpg",
+  "w": 500,
+  "h": 667
+ },
+ "religions/families": {
+  "src": "img/religions/families.webp",
+  "alt": "Ganges",
+  "credit": "Babasteve · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Varanasiganga.jpg",
+  "w": 330,
+  "h": 217
+ }
+}

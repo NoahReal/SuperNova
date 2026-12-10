@@ -6,3 +6,6 @@ full_sports_rosters.json
 sports_assets.json
 teams_compact.json
 assets/
+
+tools/__pycache__/
+cache/

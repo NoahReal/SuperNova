@@ -1,0 +1,34 @@
+{
+ "id": "philosophy",
+ "title": "Philosophy and Ethics",
+ "promise": "Explain the big questions of knowledge, mind and morality, argue clearly about them, and know who said what and why.",
+ "accent": "#4b5d3a",
+ "units": [
+  {
+   "id": "clear",
+   "title": "Thinking clearly",
+   "question": "What makes an argument good?"
+  },
+  {
+   "id": "greeks",
+   "title": "The Greeks",
+   "question": "How did Socrates, Plato and Aristotle start Western philosophy?"
+  },
+  {
+   "id": "knowledge",
+   "title": "Knowledge and mind",
+   "question": "What can we know, and what is a mind?"
+  },
+  {
+   "id": "ethics",
+   "title": "Ethics",
+   "question": "How should we live, and how do we decide what is right?"
+  },
+  {
+   "id": "society",
+   "title": "Society and meaning",
+   "question": "What makes power legitimate, a society just, and a life meaningful?"
+  }
+ ],
+ "order": 2
+}

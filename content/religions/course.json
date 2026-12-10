@@ -1,0 +1,49 @@
+{
+ "id": "religions",
+ "title": "World Religions",
+ "promise": "Explain what the world's major religions believe, where they came from, how they split, and how to read their scriptures in context.",
+ "accent": "#2f5d7c",
+ "units": [
+  {
+   "id": "foundations",
+   "title": "Foundations",
+   "question": "How do you study religion fairly?"
+  },
+  {
+   "id": "judaism",
+   "title": "Judaism",
+   "question": "How did one people's covenant survive empires and exile?"
+  },
+  {
+   "id": "christianity",
+   "title": "Christianity",
+   "question": "How did a Jewish sect become the largest religion on earth, and why did it split?"
+  },
+  {
+   "id": "islam",
+   "title": "Islam",
+   "question": "How did a revelation in Mecca become a civilisation, and why are there Sunnis and Shia?"
+  },
+  {
+   "id": "india",
+   "title": "Hinduism, Jainism and Sikhism",
+   "question": "What do karma, rebirth and liberation mean, and how do these traditions differ?"
+  },
+  {
+   "id": "buddhism",
+   "title": "Buddhism",
+   "question": "What did the Buddha teach about suffering, and why does Buddhism look so different across Asia?"
+  },
+  {
+   "id": "eastpersia",
+   "title": "East Asia and Persia",
+   "question": "What are the traditions of China, Japan and Persia?"
+  },
+  {
+   "id": "today",
+   "title": "Comparison and today",
+   "question": "How do the traditions compare, and where is religion going?"
+  }
+ ],
+ "order": 0
+}

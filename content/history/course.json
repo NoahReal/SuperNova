@@ -1,0 +1,34 @@
+{
+ "id": "history",
+ "title": "World History",
+ "promise": "Explain how the modern world was made, from the first farms and cities to the digital age, and how each era led to the next.",
+ "accent": "#7a4f2a",
+ "units": [
+  {
+   "id": "first",
+   "title": "The first civilisations",
+   "question": "How did people go from farming villages to empires?"
+  },
+  {
+   "id": "faith",
+   "title": "Faith, empire and plague",
+   "question": "How did religions, empires and trade connect the old world?"
+  },
+  {
+   "id": "rebirth",
+   "title": "Renaissance to Enlightenment",
+   "question": "How did Europe's ideas about God, nature and power change?"
+  },
+  {
+   "id": "revolutions",
+   "title": "Revolutions",
+   "question": "How did political and industrial revolutions remake the world?"
+  },
+  {
+   "id": "modern",
+   "title": "The twentieth century and after",
+   "question": "How did two world wars, a cold war and globalisation shape today?"
+  }
+ ],
+ "order": 1
+}
