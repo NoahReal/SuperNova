@@ -245,61 +245,61 @@ Shibuya Crossing: what it is: Link Shibuya Crossing to Tokyo and to what it look
 Type: short
 Q: In which city would you find Temple of Heaven?
 A: Beijing, China.
-Choices: Johannesburg, South Africa. ; Mombasa, Kenya.
+Choices: Amsterdam, Netherlands. ; Alexandria, Egypt.
 Why: A round blue-roofed temple of imperial ceremonies. It stands in Beijing, China (39.9°N, 116.4°E). Link Temple of Heaven to Beijing and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Tiananmen Square, and why is it famous?
 A: One of the largest public squares in the world. It is in Beijing.
-Choices: A white basilica on Montmartre. It is in Paris. ; A 83-metre medieval bell tower. It is in Bruges.
+Choices: A 135-metre riverside observation wheel. It is in London. ; A parliament building with a flagpole on top. It is in Canberra.
 Why: Picture it in Beijing, China. Link Tiananmen Square to Beijing and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Oriental Pearl Tower, and why is it famous?
 A: A 468-metre TV tower with spheres. It is in Shanghai.
-Choices: A golden pagoda said to hold relics of four Buddhas. It is in Yangon. ; A 6th-century church, later mosque, with a huge dome. It is in Istanbul.
+Choices: A 553-metre tower that was once the world's tallest. It is in Toronto. ; An Inca fortress of enormous stones. It is in Cusco.
 Why: Picture it in Shanghai, China. Link Oriental Pearl Tower to Shanghai and to what it looks like, not just its name.
 
 Type: recall
 Q: What is The Bund, and why is it famous?
 A: A waterfront of colonial buildings facing Pudong. It is in Shanghai.
-Choices: At 630 feet, the tallest arch in the world. It is in St. Louis. ; A cliffside stilt-house complex above the river. It is in Chongqing.
+Choices: Three curved skyscrapers lit like flames. It is in Baku. ; A neo-Gothic basilica with spires. It is in Quito.
 Why: Picture it in Shanghai, China. Link The Bund to Shanghai and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Giant Wild Goose Pagoda, and why is it famous?
 A: A Tang-dynasty Buddhist pagoda. It is in Xi'an.
-Choices: The world's longest cable-stayed bridge span. It is in Vladivostok. ; The canal house where a famous diary was written. It is in Amsterdam.
+Choices: A blue-tiled memorial on Purple Mountain. It is in Nanjing. ; A Gothic cathedral with 3,400 statues. It is in Milan.
 Why: Picture it in Xi'an, China. Link Giant Wild Goose Pagoda to Xi'an and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Tian Tan Buddha, and why is it famous?
 A: A 34-metre bronze Buddha on Lantau Island. It is in Hong Kong.
-Choices: A remnant of the Second Temple's retaining wall. It is in Jerusalem. ; A 67-metre obelisk at the 9 de Julio Avenue. It is in Buenos Aires.
+Choices: A 12th-century tower in the walled city. It is in Baku. ; The tallest tower in Latin America. It is in Santiago.
 Why: Picture it in Hong Kong, China. Link Tian Tan Buddha to Hong Kong and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Potala Palace?
 A: Lhasa, China.
-Choices: Manila, Philippines. ; Isfahan, Iran.
+Choices: São Paulo, Brazil. ; Hanoi, Vietnam.
 Why: The former winter palace of the Dalai Lama. It stands in Lhasa, China (29.65°N, 91.1°E). Link Potala Palace to Lhasa and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Taipei 101?
 A: Taipei, Taiwan.
-Choices: Manila, Philippines. ; Toronto, Canada.
+Choices: Paris, France. ; Florence, Italy.
 Why: At 508 metres, it was the world's tallest building from 2004 to 2010. It stands in Taipei, Taiwan (25.05°N, 121.55°E). Link Taipei 101 to Taipei and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Tokyo Skytree?
 A: Tokyo, Japan.
-Choices: Oslo, Norway. ; Nara, Japan.
+Choices: Havana, Cuba. ; Dubrovnik, Croatia.
 Why: At 634 metres, the tallest tower in Japan. It stands in Tokyo, Japan (35.7°N, 139.7°E). Link Tokyo Skytree to Tokyo and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Meiji Shrine?
 A: Tokyo, Japan.
-Choices: Beirut, Lebanon. ; Stockholm, Sweden.
+Choices: Medina, Saudi Arabia. ; Beirut, Lebanon.
 Why: A forested Shinto shrine. It stands in Tokyo, Japan (35.7°N, 139.7°E). Link Meiji Shrine to Tokyo and to what it looks like, not just its name.
 
 Type: explain

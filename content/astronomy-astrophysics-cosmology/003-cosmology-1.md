@@ -56,25 +56,25 @@ Nucleosynthesis: Heavier elements came from stars.
 Type: recall
 Q: What did Hubble discover?
 A: Galaxies recede from us at speeds proportional to their distance.
-Choices: The tension between high odds of alien life and the lack of evidence. ; It explains the universe's flatness and uniform temperature through rapid early expansion.
+Choices: Light stretched to longer wavelengths, often from recession or expansion. ; The tension between high odds of alien life and the lack of evidence.
 Why: Redshift shows expansion. The Hubble constant measurements disagree, the Hubble tension.
 
 Type: recall
 Q: What does the Big Bang theory describe?
 A: The universe expanding from an extremely hot, dense state about 13.8 billion years ago.
-Choices: Relic radiation from about 380,000 years after the Big Bang when atoms formed. ; The tension between high odds of alien life and the lack of evidence.
+Choices: Relic radiation from about 380,000 years after the Big Bang when atoms formed. ; It explains the universe's flatness and uniform temperature through rapid early expansion.
 Why: Space itself expands. It does not explain what caused it.
 
 Type: recall
 Q: What is the cosmic microwave background?
 A: Relic radiation from about 380,000 years after the Big Bang when atoms formed.
-Choices: It explains the universe's flatness and uniform temperature through rapid early expansion. ; The universe expanding from an extremely hot, dense state about 13.8 billion years ago.
+Choices: Light stretched to longer wavelengths, often from recession or expansion. ; The distance light travels in one year, about 9.46 trillion km.
 Why: Light became free to travel. Tiny temperature variations seed galaxies.
 
 Type: recall
 Q: What evidence supports dark matter?
 A: Galaxy rotation curves, gravitational lensing and cluster dynamics.
-Choices: Galaxies recede from us at speeds proportional to their distance. ; Light stretched to longer wavelengths, often from recession or expansion.
+Choices: The tension between high odds of alien life and the lack of evidence. ; Relic radiation from about 380,000 years after the Big Bang when atoms formed.
 Why: Visible matter cannot supply enough gravity. It has not been directly detected.
 
 Type: short
@@ -85,7 +85,7 @@ Why: About 68 percent of the universe's energy content. Its nature is unknown.
 Type: recall
 Q: What did Big Bang nucleosynthesis produce?
 A: Mostly hydrogen and helium with traces of lithium.
-Choices: The universe expanding from an extremely hot, dense state about 13.8 billion years ago. ; Galaxies recede from us at speeds proportional to their distance.
+Choices: It explains the universe's flatness and uniform temperature through rapid early expansion. ; The distance light travels in one year, about 9.46 trillion km.
 Why: Cooling stopped fusion after minutes. Heavier elements came from stars.
 
 Type: explain

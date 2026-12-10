@@ -47,31 +47,31 @@ Emotion regulation: It works less well under very strong emotion.
 Type: recall
 Q: What is hedonic adaptation?
 A: People return to a baseline level of happiness after positive or negative events.
-Choices: Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background. ; The range of tasks a learner can do with help but not yet alone.
+Choices: Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures. ; Needs progress from physiological and safety to belonging, esteem and self-actualization.
 Why: Expectations and reference points reset. Adaptation is incomplete for some events like prolonged unemployment.
 
 Type: recall
 Q: What does attachment theory say about early relationships?
 A: Early bonds with caregivers shape expectations about relationships later in life.
-Choices: Sensorimotor, preoperational, concrete operational and formal operational. ; Repeating a behaviour in a stable context links cue to action until it becomes automatic.
+Choices: Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background. ; Sensorimotor, preoperational, concrete operational and formal operational.
 Why: Secure, anxious and avoidant styles are described. Styles can change, and causation is not deterministic.
 
 Type: recall
 Q: What are Piaget's stages of cognitive development?
 A: Sensorimotor, preoperational, concrete operational and formal operational.
-Choices: Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures. ; Early bonds with caregivers shape later relationships.
+Choices: Repeating a behaviour in a stable context links cue to action until it becomes automatic. ; People return to a baseline level of happiness after positive or negative events.
 Why: Children build mental structures through interaction. Later work shows development is more continuous and variable than stages imply.
 
 Type: recall
 Q: What is the zone of proximal development?
 A: The range of tasks a learner can do with help but not yet alone.
-Choices: Sensorimotor, preoperational, concrete operational and formal operational. ; Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background.
+Choices: Early bonds with caregivers shape later relationships. ; A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
 Why: Scaffolding supports learning in that zone. Support must be withdrawn gradually or dependence forms.
 
 Type: recall
 Q: What is cognitive reappraisal?
 A: Changing how you interpret a situation to alter its emotional impact.
-Choices: Early bonds with caregivers shape expectations about relationships later in life. ; A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
+Choices: The range of tasks a learner can do with help but not yet alone. ; Early bonds with caregivers shape later relationships.
 Why: Reframing reduces emotional intensity. It works less well under very strong emotion.
 
 Type: short

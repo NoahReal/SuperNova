@@ -68,49 +68,49 @@ Serena Williams: Retired in 2022.
 Type: recall
 Q: Who founded the modern Olympics?
 A: Pierre de Coubertin, with the first Games in Athens in 1896.
-Choices: An elite multi-sport event for athletes with disabilities. ; Australian Open, French Open, Wimbledon and US Open.
+Choices: Testing blood and urine for banned substances. ; Citius, Altius, Fortius, meaning Faster, Higher, Stronger.
 Why: Inspired by ancient Games. Commercialisation debated.
 
 Type: recall
 Q: What does the Olympic motto say?
 A: Citius, Altius, Fortius, meaning Faster, Higher, Stronger.
-Choices: Australian Open, French Open, Wimbledon and US Open. ; The expected number of strokes for a hole.
+Choices: Winning 23 Grand Slam singles titles in the Open era. ; Australian Open, French Open, Wimbledon and US Open.
 Why: Later with Together. Values vs reality.
 
 Type: short
 Q: When did the Winter Olympics begin?
 A: 1924 in Chamonix.
-Choices: Moscow 1980 and Los Angeles 1984. ; Skateboarding, surfing and sport climbing.
+Choices: Slower bounce favours long rallies. ; Skateboarding, surfing and sport climbing.
 Why: Separate from Summer Games. Climate threatens hosts.
 
 Type: short
 Q: Which Olympics were affected by Cold War boycotts?
 A: Moscow 1980 and Los Angeles 1984.
-Choices: Federer, Nadal and Djokovic. ; 1924 in Chamonix.
+Choices: Infrastructure and security costs exceed estimates. ; Skateboarding, surfing and sport climbing.
 Why: Political protest. Athletes lost chances.
 
 Type: recall
 Q: What are tennis's four Grand Slams?
 A: Australian Open, French Open, Wimbledon and US Open.
-Choices: The first golf major of the year, at Augusta National. ; A game played at six games all to decide the set.
+Choices: An elite multi-sport event for athletes with disabilities. ; Pierre de Coubertin, with the first Games in Athens in 1896.
 Why: Different surfaces. Winning all in a year is rare.
 
 Type: short
 Q: How does clay change tennis play?
 A: Slower bounce favours long rallies.
-Choices: Infrastructure and security costs exceed estimates. ; Skateboarding, surfing and sport climbing.
+Choices: Moscow 1980 and Los Angeles 1984. ; 1924 in Chamonix.
 Why: Rafael Nadal dominated it. Footwork differs.
 
 Type: recall
 Q: What is a tennis tiebreak?
 A: A game played at six games all to decide the set.
-Choices: The first golf major of the year, at Augusta National. ; Adjusts scores so players of different ability compete evenly.
+Choices: An elite multi-sport event for athletes with disabilities. ; The expected number of strokes for a hole.
 Why: First to seven points by two. Rules vary in final sets.
 
 Type: recall
 Q: What is Serena Williams known for?
 A: Winning 23 Grand Slam singles titles in the Open era.
-Choices: Testing blood and urine for banned substances. ; A game played at six games all to decide the set.
+Choices: An elite multi-sport event for athletes with disabilities. ; Pierre de Coubertin, with the first Games in Athens in 1896.
 Why: Dominant power game. Retired in 2022.
 
 Type: explain

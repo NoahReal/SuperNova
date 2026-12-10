@@ -68,25 +68,25 @@ Control feedback: Poor tuning causes oscillation.
 Type: recall
 Q: What is a factor of safety?
 A: The ratio of a structure's strength to the expected load.
-Choices: Steel resists tension well, concrete resists compression but cracks in tension. ; The second law requires waste heat to be rejected.
+Choices: Tight coupling and interactions make small faults cascade, per Perrow's normal accidents. ; Cold-weather O-ring seal failure, with management overriding engineer warnings.
 Why: Margins cover uncertainty and variation. Higher margins cost weight and money.
 
 Type: recall
 Q: What do stress and strain mean?
 A: Stress is force per area, strain is relative deformation.
-Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Power is the rate of energy use, energy is power times time.
+Choices: Backup paths keep systems working when one part fails. ; Cold-weather O-ring seal failure, with management overriding engineer warnings.
 Why: Material curves link them. Beyond yield, deformation becomes permanent.
 
 Type: recall
 Q: Which materials resist tension or compression?
 A: Steel resists tension well, concrete resists compression but cracks in tension.
-Choices: A sensor measures output and the controller adjusts input to reach a target, as in a thermostat. ; A system driven near its natural frequency oscillates with growing amplitude.
+Choices: Evaluating a product's environmental impact from materials to disposal. ; Power is the rate of energy use, energy is power times time.
 Why: Reinforced concrete combines both. Corrosion of rebar weakens it.
 
 Type: recall
 Q: What is metal fatigue?
 A: Cracks grow from repeated loading below yield strength.
-Choices: Tight coupling and interactions make small faults cascade, per Perrow's normal accidents. ; Stress is force per area, strain is relative deformation.
+Choices: Cold-weather O-ring seal failure, with management overriding engineer warnings. ; Stress is force per area, strain is relative deformation.
 Why: Cycles accumulate damage. The Comet airliner crashes revealed it.
 
 Type: short
@@ -98,19 +98,19 @@ Why: Resonance fed energy to the deck. Design ignored aerodynamics.
 Type: recall
 Q: Why do engineers add redundancy?
 A: Backup paths keep systems working when one part fails.
-Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
+Choices: Tight coupling and interactions make small faults cascade, per Perrow's normal accidents. ; Civil builds infrastructure, mechanical handles machines and heat, electrical handles power and signals.
 Why: Parallel components reduce failure probability. Redundancy adds weight, cost and complexity.
 
 Type: recall
 Q: Why can't an engine be 100% efficient?
 A: The second law requires waste heat to be rejected.
-Choices: Power is the rate of energy use, energy is power times time. ; By strength, weight, cost, durability and manufacturability.
+Choices: Failure rate is high early, low in mid-life and high again at wear-out. ; Allowed variation in dimensions for parts to fit and function.
 Why: Carnot limit depends on temperature difference. Real engines fall well below it.
 
 Type: recall
 Q: What is a feedback control loop?
 A: A sensor measures output and the controller adjusts input to reach a target, as in a thermostat.
-Choices: Allowed variation in dimensions for parts to fit and function. ; Steel resists tension well, concrete resists compression but cracks in tension.
+Choices: Backup paths keep systems working when one part fails. ; Bolts allow inspection and disassembly, welds are stiffer and lighter.
 Why: Error drives correction. Poor tuning causes oscillation.
 
 Type: explain

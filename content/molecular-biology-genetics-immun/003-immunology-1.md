@@ -56,37 +56,37 @@ Vaccination: Some need boosters.
 Type: recall
 Q: What is the difference between innate and adaptive immunity?
 A: Innate is fast and general, adaptive is slower, specific and remembers.
-Choices: Helper T cells coordinate responses, cytotoxic T cells kill infected cells. ; Antigenic drift changes surface proteins so old antibodies fit poorly.
+Choices: Antigen-matching lymphocytes multiply into effector and memory clones. ; When enough people are immune that disease spread falters, protecting others.
 Why: Barriers and phagocytes act first. Adaptive needs prior exposure or vaccination.
 
 Type: recall
 Q: What does an antibody do?
 A: It binds a specific antigen, marking it for destruction or neutralizing it.
-Choices: Antigenic drift changes surface proteins so old antibodies fit poorly. ; Proteins that display antigen fragments on cell surfaces to T cells.
+Choices: Proteins that display antigen fragments on cell surfaces to T cells. ; When enough people are immune that disease spread falters, protecting others.
 Why: B cells produce antibodies. Each binds only one shape.
 
 Type: recall
 Q: What is the role of helper and cytotoxic T cells?
 A: Helper T cells coordinate responses, cytotoxic T cells kill infected cells.
-Choices: The immune system attacks the body's own tissues. ; They expose the immune system to an antigen safely, creating memory cells.
+Choices: Antigen-matching lymphocytes multiply into effector and memory clones. ; They expose the immune system to an antigen safely, creating memory cells.
 Why: They recognize antigens on MHC molecules. HIV targets helper T cells.
 
 Type: recall
 Q: What is MHC?
 A: Proteins that display antigen fragments on cell surfaces to T cells.
-Choices: Antigen-matching lymphocytes multiply into effector and memory clones. ; Innate is fast and general, adaptive is slower, specific and remembers.
+Choices: They target bacterial structures like cell walls or ribosomes that viruses lack. ; Innate is fast and general, adaptive is slower, specific and remembers.
 Why: Class I show internal peptides, class II show external ones. MHC mismatch drives transplant rejection.
 
 Type: recall
 Q: What is clonal selection?
 A: Antigen-matching lymphocytes multiply into effector and memory clones.
-Choices: Innate is fast and general, adaptive is slower, specific and remembers. ; Antigenic drift changes surface proteins so old antibodies fit poorly.
+Choices: Proteins that display antigen fragments on cell surfaces to T cells. ; Innate is fast and general, adaptive is slower, specific and remembers.
 Why: Only fitting cells get activated. It takes days, so first infection is slow.
 
 Type: recall
 Q: How do vaccines work?
 A: They expose the immune system to an antigen safely, creating memory cells.
-Choices: Antigenic drift changes surface proteins so old antibodies fit poorly. ; Overreaction to harmless antigens via IgE antibodies and mast cell histamine release.
+Choices: They target bacterial structures like cell walls or ribosomes that viruses lack. ; Antigenic drift changes surface proteins so old antibodies fit poorly.
 Why: Memory allows a faster second response. Some need boosters.
 
 Type: explain

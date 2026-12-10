@@ -59,31 +59,31 @@ Ryder Cup: Players are paid nothing.
 Type: recall
 Q: What are golf's four men's majors?
 A: The Masters, PGA Championship, US Open and the Open Championship.
-Choices: Fifteen majors and global popularity, including the Tiger Slam in 2000-01. ; Clay is slow, grass is fast and hard courts are in between.
+Choices: Points go 15, 30, 40, game, six games win a set, usually with a tiebreak. ; Twenty-three Grand Slam singles titles in the Open Era.
 Why: Each has a distinct course style. Career Grand Slam means winning all four.
 
 Type: recall
 Q: What defines The Masters?
 A: Held at Augusta National each April, with the green jacket for the winner.
-Choices: The United States by a wide margin. ; The elite games for athletes with disabilities, first held in 1960 in Rome.
+Choices: Federer, Nadal and Djokovic won most Grand Slams from 2003 on. ; Nazi propaganda was challenged by Jesse Owens's four gold medals.
 Why: Same course every year. Exclusive membership drew criticism.
 
 Type: recall
 Q: Why is St Andrews important?
 A: The home of golf, with the Old Course dating to the 15th century.
-Choices: A number allowing players of different skill to compete fairly. ; The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
+Choices: Fifteen majors and global popularity, including the Tiger Slam in 2000-01. ; Pierre de Coubertin, with the first Games in Athens in 1896.
 Why: Rules from the R&A. Public land with limited tee times.
 
 Type: recall
 Q: What do birdie, eagle and par mean?
 A: One under par, two under par and the standard strokes for a hole.
-Choices: A biennial team match between the US and Europe. ; The oldest tournament, played on grass since 1877, with an all-white dress code.
+Choices: Pierre de Coubertin, with the first Games in Athens in 1896. ; The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
 Why: Relative to par. Bogey is one over.
 
 Type: recall
 Q: Why is Tiger Woods significant?
 A: Fifteen majors and global popularity, including the Tiger Slam in 2000-01.
-Choices: Clay is slow, grass is fast and hard courts are in between. ; A biennial team match between the US and Europe.
+Choices: Olympia, Greece, in 776 BCE, in honor of Zeus. ; One under par, two under par and the standard strokes for a hole.
 Why: Changed fitness and prize money. Injuries limited later career.
 
 Type: short
@@ -95,7 +95,7 @@ Why: Consistency over decades. Woods approached that record.
 Type: recall
 Q: What is the Ryder Cup?
 A: A biennial team match between the US and Europe.
-Choices: Clay is slow, grass is fast and hard courts are in between. ; Fifteen majors and global popularity, including the Tiger Slam in 2000-01.
+Choices: Federer, Nadal and Djokovic won most Grand Slams from 2003 on. ; Olympia, Greece, in 776 BCE, in honor of Zeus.
 Why: Matchplay formats create drama. Players are paid nothing.
 
 Type: explain

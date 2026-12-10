@@ -31,42 +31,42 @@ Systematic review: A structured search and appraisal of all studies on a questio
 Type: short
 Q: Which scientific reasoning fits this description: How large an effect is, not just whether it exists
 A: Effect size
-Choices: Confidence interval ; Hawthorne effect
+Choices: Publication bias ; Confounding variable
 
 Type: short
 Q: Which scientific reasoning fits this description: The number of observations in a study
 A: Sample size
-Choices: Randomized controlled trial ; Control group
+Choices: Placebo effect ; Statistical significance
 
 Type: short
 Q: Which scientific reasoning fits this description: Participants are not representative of the target population
 A: Selection bias
-Choices: Law of large numbers ; Operational definition
+Choices: Sample size ; Effect size
 
 Type: short
 Q: Which scientific reasoning fits this description: Studies with positive results are published more often
 A: Publication bias
-Choices: Operational definition ; Regression to the mean
+Choices: Correlation versus causation ; Base rate
 
 Type: short
 Q: Which scientific reasoning fits this description: Many published findings fail to replicate when repeated
 A: Replication crisis
-Choices: Peer review ; Randomized controlled trial
+Choices: Pseudoscience ; Type I error
 
 Type: short
 Q: Which scientific reasoning fits this description: Experts evaluate research before publication
 A: Peer review
-Choices: Type II error ; Statistical significance
+Choices: Double-blind study ; Law of large numbers
 
 Type: short
 Q: Which scientific reasoning fits this description: Statistically combining the results of many studies
 A: Meta-analysis
-Choices: Selection bias ; Base rate
+Choices: Statistical significance ; Replication crisis
 
 Type: short
 Q: Which scientific reasoning fits this description: A structured search and appraisal of all studies on a question
 A: Systematic review
-Choices: Double-blind study ; Type I error
+Choices: Survivorship bias in data ; Hawthorne effect
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Effect size, Sample size, Selection bias, Publication bias).

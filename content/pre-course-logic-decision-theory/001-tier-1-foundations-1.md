@@ -50,25 +50,25 @@ Expected value: Ignoring variance and bankroll.
 Type: recall
 Q: What is an argument in logic?
 A: Premises offered as support for a conclusion.
-Choices: Valid: conclusion follows from premises, sound: valid with true premises. ; Deduction guarantees the conclusion, induction makes it probable.
+Choices: A pattern of reasoning that looks persuasive but is flawed. ; Valid: conclusion follows from premises, sound: valid with true premises.
 Why: All critical thinking. Thinking an argument is a quarrel.
 
 Type: recall
 Q: What is the difference between valid and sound?
 A: Valid: conclusion follows from premises, sound: valid with true premises.
-Choices: Deduction guarantees the conclusion, induction makes it probable. ; A pattern of reasoning that looks persuasive but is flawed.
+Choices: A pattern of reasoning that looks persuasive but is flawed. ; Premises offered as support for a conclusion.
 Why: Evaluating arguments. Calling a valid argument true.
 
 Type: recall
 Q: How do deduction and induction differ?
 A: Deduction guarantees the conclusion, induction makes it probable.
-Choices: Premises offered as support for a conclusion. ; Valid: conclusion follows from premises, sound: valid with true premises.
+Choices: Valid: conclusion follows from premises, sound: valid with true premises. ; A pattern of reasoning that looks persuasive but is flawed.
 Why: Reasoning types. Treating probable as certain.
 
 Type: recall
 Q: What is a logical fallacy?
 A: A pattern of reasoning that looks persuasive but is flawed.
-Choices: Valid: conclusion follows from premises, sound: valid with true premises. ; Deduction guarantees the conclusion, induction makes it probable.
+Choices: Premises offered as support for a conclusion. ; Deduction guarantees the conclusion, induction makes it probable.
 Why: Argument analysis. Thinking a fallacious argument has a false conclusion.
 
 Type: short

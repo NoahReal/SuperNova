@@ -31,42 +31,42 @@ Sunflowers: Series of vases of sunflowers.
 Type: short
 Q: Which famous work fits this description: Giant wave about to crash on boats with Mount Fuji behind.
 A: The Great Wave off Kanagawa
-Choices: The Night Watch ; The School of Athens
+Choices: The Last Supper ; Venus of Willendorf
 
 Type: short
 Q: Which famous work fits this description: Woman with the French flag leading revolutionaries.
 A: Liberty Leading the People
-Choices: Venus de Milo ; Christ the Redeemer
+Choices: American Gothic ; Water Lilies
 
 Type: short
 Q: Which famous work fits this description: Man on a rock looking out over a misty landscape.
 A: Wanderer above the Sea of Fog
-Choices: The Scream ; Impression, Sunrise
+Choices: Salvator Mundi ; The Starry Night
 
 Type: short
 Q: Which famous work fits this description: Hazy harbour at dawn that named Impressionism.
 A: Impression, Sunrise
-Choices: Las Meninas ; Venus of Willendorf
+Choices: The Kiss ; The Third of May 1808
 
 Type: short
 Q: Which famous work fits this description: Around 250 paintings of his pond at Giverny.
 A: Water Lilies
-Choices: The Kiss ; Venus de Milo
+Choices: The Scream ; The Last Supper
 
 Type: short
 Q: Which famous work fits this description: Parisians in a park, made of tiny dots.
 A: A Sunday on La Grande Jatte
-Choices: David ; Winged Victory of Samothrace
+Choices: Guernica ; Impression, Sunrise
 
 Type: short
 Q: Which famous work fits this description: Swirling night sky over a village and cypress tree.
 A: The Starry Night
-Choices: The Birth of Venus ; Venus of Willendorf
+Choices: The School of Athens ; Campbell's Soup Cans
 
 Type: short
 Q: Which famous work fits this description: Series of vases of sunflowers.
 A: Sunflowers
-Choices: American Gothic ; Impression, Sunrise
+Choices: Christ the Redeemer ; The Jack Pine
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Great Wave off Kanagawa, Liberty Leading the People, Wanderer above the Sea of Fog, Impression, Sunrise).

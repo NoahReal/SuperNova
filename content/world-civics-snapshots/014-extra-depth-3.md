@@ -65,49 +65,49 @@ World Bank: Replacing the IMF.
 Type: recall
 Q: What is the G7?
 A: A group of seven large advanced economies.
-Choices: A forum of major economies including emerging ones. ; A voluntary association of mostly former British territories.
+Choices: A transatlantic military alliance founded in 1949. ; Provides financial stability support and policy advice.
 Why: It coordinates policy. Including China.
 
 Type: recall
 Q: What is the G20?
 A: A forum of major economies including emerging ones.
-Choices: A group of oil-producing countries coordinating production. ; It is a presidential republic with separated powers.
+Choices: By a federal council with strong direct democracy through referendums. ; A transatlantic military alliance founded in 1949.
 Why: It addresses global issues. Adding only rich states.
 
 Type: recall
 Q: Who are the permanent members of the Security Council?
 A: The US, UK, France, Russia and China.
-Choices: A regional group of Southeast Asian nations. ; Provides financial stability support and policy advice.
+Choices: A group of oil-producing countries coordinating production. ; A parliamentary constitutional monarchy with an emperor as symbol.
 Why: They hold a veto. Including India.
 
 Type: short
 Q: What does the International Court of Justice do?
 A: Settles disputes between states.
-Choices: The UN health agency. ; A semi-presidential republic.
+Choices: A federal presidential republic. ; A parliamentary republic.
 Why: It sits in The Hague. Prosecuting individuals.
 
 Type: recall
 Q: What does the ICC do?
 A: Prosecutes individuals for genocide and war crimes.
-Choices: A group of oil-producing countries coordinating production. ; Provides financial stability support and policy advice.
+Choices: A regional group of Southeast Asian nations. ; A transatlantic military alliance founded in 1949.
 Why: It differs from the ICJ. Judging states.
 
 Type: short
 Q: What is the WHO?
 A: The UN health agency.
-Choices: A semi-presidential republic. ; A federal parliamentary constitutional monarchy.
+Choices: By perception indices like Transparency International's. ; The Chancellor.
 Why: It coordinates global health. Calling it a charity.
 
 Type: recall
 Q: What does the IMF do?
 A: Provides financial stability support and policy advice.
-Choices: A system combining local seats with party list seats for proportionality. ; A parliamentary constitutional monarchy with an emperor as symbol.
+Choices: A forum of major economies including emerging ones. ; A regional group of Southeast Asian nations.
 Why: It lends to countries in crisis. Giving aid grants.
 
 Type: short
 Q: What does the World Bank do?
 A: Funds development projects and reduces poverty.
-Choices: Proposes laws and enforces EU rules. ; A continental union of African states.
+Choices: A federal parliamentary constitutional monarchy. ; A federal parliamentary republic.
 Why: It offers loans. Replacing the IMF.
 
 Type: explain

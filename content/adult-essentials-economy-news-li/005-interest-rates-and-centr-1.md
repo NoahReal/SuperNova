@@ -56,37 +56,37 @@ Prime rate: It follows the policy rate closely.
 Type: recall
 Q: What does a central bank do?
 A: Sets monetary policy, supports the financial system and issues currency.
-Choices: Variable moves with prime, fixed stays set for the term. ; Borrowing gets cheaper, boosting spending and growth.
+Choices: A central bank buys bonds to push down long-term rates and add liquidity. ; Loans reset slowly and households adjust gradually.
 Why: Bank of Canada is Canada's. It is not part of the commercial banking sector.
 
 Type: recall
 Q: What is the policy interest rate?
 A: The Bank of Canada's target for the overnight rate.
-Choices: Short-term rates are higher than long-term rates, which often precedes recessions. ; A central bank lets bonds mature or sells them to shrink its balance sheet.
+Choices: Existing bonds with lower rates are less attractive. ; Sets monetary policy, supports the financial system and issues currency.
 Why: It guides other rates. It does not directly set your mortgage rate.
 
 Type: recall
 Q: What happens when central banks raise rates?
 A: Borrowing costs rise, spending slows and inflation tends to fall.
-Choices: Variable moves with prime, fixed stays set for the term. ; The rate banks use to set variable loan rates.
+Choices: Sets monetary policy, supports the financial system and issues currency. ; A central bank buys bonds to push down long-term rates and add liquidity.
 Why: Mortgages and loans cost more. Effects take 12 to 18 months.
 
 Type: recall
 Q: What happens when central banks cut rates?
 A: Borrowing gets cheaper, boosting spending and growth.
-Choices: Short-term rates are higher than long-term rates, which often precedes recessions. ; Existing bonds with lower rates are less attractive.
+Choices: A loan to the government that pays interest and returns principal. ; The rate banks use to set variable loan rates.
 Why: Mortgages and business loans become cheaper. Too much easing can fuel inflation.
 
 Type: recall
 Q: Why do rate changes take time to work?
 A: Loans reset slowly and households adjust gradually.
-Choices: The rate banks use to set variable loan rates. ; Borrowing costs rise, spending slows and inflation tends to fall.
+Choices: Existing bonds with lower rates are less attractive. ; Borrowing costs rise, spending slows and inflation tends to fall.
 Why: Fixed mortgages renew over years. Policymakers must act before they see the effect.
 
 Type: recall
 Q: What is the prime rate?
 A: The rate banks use to set variable loan rates.
-Choices: Loans reset slowly and households adjust gradually. ; Sets monetary policy, supports the financial system and issues currency.
+Choices: A loan to the government that pays interest and returns principal. ; Insures eligible deposits up to 100,000 dollars per category at member banks.
 Why: Set about 2.2 points above the policy rate in Canada. It follows the policy rate closely.
 
 Type: explain

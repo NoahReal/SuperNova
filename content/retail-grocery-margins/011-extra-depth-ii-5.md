@@ -59,44 +59,44 @@ Omnichannel: One.
 Type: short
 Q: Why is rent a big retail cost?
 A: Location drives sales.
-Choices: Delivery cost and thin margins. ; Receiving goods only as needed.
+Choices: Limited assortment and mostly private label. ; Scale and logistics.
 Why: Lease. Small.
 
 Type: short
 Q: What is retail's biggest operating expense?
 A: Labour.
 Also: Labour
-Choices: It drives customer traffic. ; Scale and logistics.
+Choices: Delivery cost and thin margins. ; Higher margins and loyalty.
 Why: Wages. Fuel.
 
 Type: recall
 Q: Why use self-checkout?
 A: Reduce labour costs, but shrink can rise.
-Choices: Markup is on cost, margin is on price. ; Sales growth at stores open over a year.
+Choices: A diagram of product placement on shelves. ; Costs rise and they pass them on partly.
 Why: Trade-off. Always.
 
 Type: short
 Q: How can retailers reduce food waste?
 A: Better forecasting and markdowns.
-Choices: Canada's largest food retailer. ; Delivery cost and thin margins.
+Choices: Data and repeat business. ; A Quebec-based grocery and pharmacy company.
 Why: Margins. Landfill.
 
 Type: recall
 Q: How does inflation affect grocers?
 A: Costs rise and they pass them on partly.
-Choices: A hub that stores and ships goods to stores. ; How often stock is sold and replaced.
+Choices: A product sold at a loss to attract customers. ; How often stock is sold and replaced.
 Why: Margin pressure. None.
 
 Type: short
 Q: What is the retail apocalypse?
 A: Store closures driven by online shopping.
-Choices: Better forecasting and markdowns. ; Delivery cost and thin margins.
+Choices: Higher margins and loyalty. ; It drives customer traffic.
 Why: E-commerce. Growth.
 
 Type: short
 Q: What is omnichannel retail?
 A: Integrating online and in-store shopping.
-Choices: Canada's largest food retailer. ; It drives customer traffic.
+Choices: Store closures driven by online shopping. ; Location drives sales.
 Why: Seamless. One.
 
 Type: explain

@@ -50,19 +50,19 @@ South China Sea: Artificial island building and the 2016 tribunal ruling remain 
 Type: recall
 Q: How far does a coastal state's territorial sea extend?
 A: Twelve nautical miles from the baseline, under UNCLOS.
-Choices: A right to pass through international straits, including submerged and overflight. ; Islands may generate territorial seas and EEZs, giving rights over fish, oil and shipping lanes.
+Choices: A zone up to 200 nautical miles from the coast where the state controls resources. ; A right to pass through international straits, including submerged and overflight.
 Why: States have sovereignty over waters, seabed and airspace to that limit, with ships having innocent passage. Competing baselines or islands make disputes over where measurement starts.
 
 Type: recall
 Q: What is an Exclusive Economic Zone?
 A: A zone up to 200 nautical miles from the coast where the state controls resources.
-Choices: A right to pass through international straits, including submerged and overflight. ; They assert rights of passage against excessive claims.
+Choices: They assert rights of passage against excessive claims. ; A right to pass through international straits, including submerged and overflight.
 Why: Coastal states can fish, drill and mine there, while ships may still sail freely. Overlapping zones and disputed islands create conflicts (South China Sea).
 
 Type: recall
 Q: Why do naval powers conduct freedom of navigation operations?
 A: They assert rights of passage against excessive claims.
-Choices: A right to pass through international straits, including submerged and overflight. ; Twelve nautical miles from the baseline, under UNCLOS.
+Choices: Islands may generate territorial seas and EEZs, giving rights over fish, oil and shipping lanes. ; A zone up to 200 nautical miles from the coast where the state controls resources.
 Why: International law is reinforced by practice, so unchallenged claims may become accepted. Operations can raise tensions and may be seen as provocations.
 
 Type: recall
@@ -74,7 +74,7 @@ Why: It protects trade and military mobility through chokepoints. Coastal states
 Type: recall
 Q: Why are tiny reefs so contested?
 A: Islands may generate territorial seas and EEZs, giving rights over fish, oil and shipping lanes.
-Choices: They assert rights of passage against excessive claims. ; A right to pass through international straits, including submerged and overflight.
+Choices: A zone up to 200 nautical miles from the coast where the state controls resources. ; They assert rights of passage against excessive claims.
 Why: Under UNCLOS, rocks that cannot sustain habitation have no EEZ, but features are disputed. Artificial island building and the 2016 tribunal ruling remain unresolved by force.
 
 Type: explain

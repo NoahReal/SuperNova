@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "rules-terms",
+   "title": "Rules & Terms",
+   "question": "What should you know about rules & terms?"
+  },
+  {
    "id": "fighters",
    "title": "Fighters",
    "question": "What should you know about fighters?"
@@ -22,11 +27,6 @@
    "id": "disciplines",
    "title": "Disciplines",
    "question": "What should you know about disciplines?"
-  },
-  {
-   "id": "rules-terms",
-   "title": "Rules & Terms",
-   "question": "What should you know about rules & terms?"
   },
   {
    "id": "weight-classes",

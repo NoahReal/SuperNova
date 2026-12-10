@@ -53,37 +53,37 @@ Arbitration: Limited appeal.
 Type: recall
 Q: How do duress and undue influence affect a contract?
 A: They make it voidable because consent was not free.
-Choices: Everyone, including government, is subject to law applied fairly. ; It lets many people with similar claims sue together.
+Choices: It sets a deadline for starting a claim. ; One so one-sided and unfair it is unenforceable.
 Why: Pressure undermines agreement. Hard to prove.
 
 Type: recall
 Q: What is privity?
 A: Only parties to a contract can enforce it.
-Choices: It blocks outside evidence that contradicts a complete written contract. ; The guilty mind, or intent required for a crime.
+Choices: One so one-sided and unfair it is unenforceable. ; It lets many people with similar claims sue together.
 Why: Protects third parties from burdens. Exceptions allow third-party rights.
 
 Type: recall
 Q: What is an unconscionable contract?
 A: One so one-sided and unfair it is unenforceable.
-Choices: They make it voidable because consent was not free. ; A court order to carry out the contract rather than pay damages.
+Choices: They make it voidable because consent was not free. ; Only parties to a contract can enforce it.
 Why: Considers unequal bargaining power. Courts use it sparingly.
 
 Type: recall
 Q: What does a limitation period do?
 A: It sets a deadline for starting a claim.
-Choices: They make it voidable because consent was not free. ; A promise can bind when someone reasonably relies on it to their detriment.
+Choices: A court order to carry out the contract rather than pay damages. ; They make it voidable because consent was not free.
 Why: Protects defendants from stale claims. Missing it can end your rights.
 
 Type: recall
 Q: Why use a class action?
 A: It lets many people with similar claims sue together.
-Choices: A private arbitrator decides the dispute instead of a court. ; The right to be heard and the right to an unbiased decision-maker.
+Choices: A promise can bind when someone reasonably relies on it to their detriment. ; It blocks outside evidence that contradicts a complete written contract.
 Why: Makes small claims worthwhile. Settlements may give members little.
 
 Type: recall
 Q: How does arbitration differ from litigation?
 A: A private arbitrator decides the dispute instead of a court.
-Choices: One so one-sided and unfair it is unenforceable. ; It excuses performance when extraordinary events outside control occur.
+Choices: The right to be heard and the right to an unbiased decision-maker. ; A neutral helps the parties reach their own settlement.
 Why: Faster and confidential. Limited appeal.
 
 Type: explain

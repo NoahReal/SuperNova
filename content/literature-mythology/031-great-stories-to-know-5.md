@@ -35,52 +35,52 @@ Which work is this: Seven generations of the Buendía family in Macondo. One Hun
 Type: short
 Q: Which work is this: Anna's affair with Vronsky and Levin's search for meaning.
 A: Anna Karenina
-Choices: Paradise Lost ; The Odyssey
+Choices: Hamlet ; The Iliad
 
 Type: short
 Q: Which work is this: Emma Bovary's affairs and debts destroy her.
 A: Madame Bovary
-Choices: The Metamorphosis ; One Thousand and One Nights
+Choices: Don Quixote ; The Aeneid
 
 Type: short
 Q: Which work is this: Huck and the escaped slave Jim raft down the Mississippi.
 A: Adventures of Huckleberry Finn
-Choices: Le Morte d'Arthur ; Romance of the Three Kingdoms
+Choices: Epic of Gilgamesh ; Gulliver's Travels
 
 Type: short
 Q: Which work is this: Alice falls down a rabbit hole.
 A: Alice's Adventures in Wonderland
-Choices: Hamlet ; The Iliad
+Choices: Pride and Prejudice ; Les Misérables
 
 Type: short
 Q: Which work is this: Gregor Samsa wakes as a giant insect.
 A: The Metamorphosis
-Choices: Don Quixote ; The Aeneid
+Choices: Anna Karenina ; Moby-Dick
 
 Type: short
 Q: Which work is this: Jay Gatsby's doomed pursuit of Daisy Buchanan.
 A: The Great Gatsby
-Choices: Epic of Gilgamesh ; Gulliver's Travels
+Choices: The Brothers Karamazov ; Antigone
 
 Type: short
 Q: Which work is this: Winston Smith rebels against Big Brother and the Party.
 A: Nineteen Eighty-Four
-Choices: Pride and Prejudice ; Les Misérables
+Choices: Antigone ; Epic of Gilgamesh
 
 Type: short
 Q: Which work is this: The farm animals' revolution turns into tyranny: "some animals are more equal than others".
 A: Animal Farm
-Choices: Anna Karenina ; Moby-Dick
+Choices: Hamlet ; Things Fall Apart
 
 Type: short
 Q: Which work is this: Okonkwo's Igbo world collapses with the arrival of missionaries and colonial rule.
 A: Things Fall Apart
-Choices: The Brothers Karamazov ; Antigone
+Choices: Macbeth ; Animal Farm
 
 Type: short
 Q: Which work is this: Seven generations of the Buendía family in Macondo.
 A: One Hundred Years of Solitude
-Choices: Antigone ; Epic of Gilgamesh
+Choices: The Canterbury Tales ; Les Misérables
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anna Karenina, Madame Bovary, Adventures of Huckleberry Finn, Alice's Adventures in Wonderland).

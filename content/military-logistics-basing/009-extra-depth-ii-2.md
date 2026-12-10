@@ -65,49 +65,49 @@ Aerial refuelling: Ground.
 Type: recall
 Q: What is Diego Garcia?
 A: A US-UK base in the Indian Ocean.
-Choices: The local government provides facilities and services. ; Anti-access area denial to keep forces out.
+Choices: They threaten depots and can deliver supplies. ; Ability to deploy force far from home.
 Why: Strategic. Atlantic.
 
 Type: short
 Q: Why is Guam strategic?
 A: A US Pacific territory hosting bases.
-Choices: Collective defence in Europe. ; Heavy, bulky and quickly consumed.
+Choices: Combat troops relative to support troops. ; Dispersal, redundancy and stockpiles.
 Why: Western Pacific. Atlantic.
 
 Type: recall
 Q: Why is Okinawa significant?
 A: It hosts major US forces in Japan.
-Choices: China's network of ports along sea lanes. ; A truck convoy system supplying Allied forces in 1944.
+Choices: Supplying forces with fuel, ammunition, food and equipment. ; A truck convoy system supplying Allied forces in 1944.
 Why: Pacific. Europe.
 
 Type: recall
 Q: Why is Djibouti notable?
 A: It hosts several foreign bases near Bab-el-Mandeb.
-Choices: A US-UK base in the Indian Ocean. ; The local government provides facilities and services.
+Choices: Ability to deploy force far from home. ; A US-UK base in the Indian Ocean.
 Why: Chokepoint. Inland.
 
 Type: recall
 Q: What is the string of pearls theory?
 A: China's network of ports along sea lanes.
-Choices: A major US air base in Germany. ; A US-UK base in the Indian Ocean.
+Choices: It hosts several foreign bases near Bab-el-Mandeb. ; The main Royal Canadian Navy Atlantic base.
 Why: Debate. Fact.
 
 Type: recall
 Q: What does strategic airlift do?
 A: Moves troops and cargo quickly by air.
-Choices: The local government provides facilities and services. ; The northernmost permanently inhabited place, a Canadian station.
+Choices: Anti-access area denial to keep forces out. ; Supplying West Berlin by air 1948 to 1949.
 Why: C-17. Sea.
 
 Type: short
 Q: Why is sealift essential?
 A: Most heavy equipment moves by sea.
-Choices: Dispersal, redundancy and stockpiles. ; Collective defence in Europe.
+Choices: Readiness depends on spares and repair. ; They supply flexible support services.
 Why: Capacity. Air.
 
 Type: short
 Q: Why is air refuelling valuable?
 A: Extends range of aircraft.
-Choices: A small base near the front. ; They can be cut or stretched.
+Choices: Heavy, bulky and quickly consumed. ; Collective defence in Europe.
 Why: Tankers. Ground.
 
 Type: explain

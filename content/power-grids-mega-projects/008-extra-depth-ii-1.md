@@ -68,49 +68,49 @@ Blackout 2003: Texas.
 Type: recall
 Q: What is an electrical grid?
 A: A network delivering electricity from producers to consumers.
-Choices: A rail tunnel between England and France opened in 1994. ; A huge hydroelectric development in northern Quebec.
+Choices: A link between grids for trading power. ; A grid using digital sensors and controls.
 Why: Transmission and distribution. Single plant.
 
 Type: recall
 Q: What is baseload power?
 A: Continuous minimum supply, such as nuclear or hydro.
-Choices: Pumping water uphill to store energy for later. ; The world's largest hydropower station, in China.
+Choices: A system of locks letting ships reach the Great Lakes. ; Linked Canada from coast to coast by 1885.
 Why: Steady. Peak.
 
 Type: recall
 Q: What is a peaker plant?
 A: A plant run only at high demand.
-Choices: A network delivering electricity from producers to consumers. ; Imbalance changes frequency and can cause blackouts.
+Choices: A link between grids for trading power. ; A 2011 earthquake and tsunami damaging reactors.
 Why: Gas turbines. Baseload.
 
 Type: short
 Q: What frequency does the North American grid use?
 A: 60 Hz.
-Choices: Batteries and pumped hydro. ; A highway across all ten provinces.
+Choices: A highway across all ten provinces. ; The world's tallest building, in Dubai.
 Why: Europe uses 50. 100.
 
 Type: short
 Q: Why transmit at high voltage?
 A: It reduces losses over distance.
-Choices: Complexity, optimism bias and scope change. ; A highway across all ten provinces.
+Choices: It depends on weather. ; The world's tallest building, in Dubai.
 Why: Transformers. Low.
 
 Type: recall
 Q: What is an interconnector?
 A: A link between grids for trading power.
-Choices: Linked Canada from coast to coast by 1885. ; A network delivering electricity from producers to consumers.
+Choices: Continuous minimum supply, such as nuclear or hydro. ; The world's longest railway tunnel, in Switzerland.
 Why: Resilience. Plant.
 
 Type: recall
 Q: Why must grids balance supply and demand?
 A: Imbalance changes frequency and can cause blackouts.
-Choices: A winter storm caused large grid failures. ; The world's largest hydropower station, in China.
+Choices: Pumping water uphill to store energy for later. ; A route between the Mediterranean and Red Sea.
 Why: Real time. Not needed.
 
 Type: recall
 Q: What was the 2003 Northeast blackout?
 A: A cascading failure affecting Ontario and the US.
-Choices: One of the world's largest nuclear plants, in Ontario. ; A network delivering electricity from producers to consumers.
+Choices: A system of locks letting ships reach the Great Lakes. ; Imbalance changes frequency and can cause blackouts.
 Why: 50 million people. Texas.
 
 Type: explain

@@ -59,43 +59,43 @@ pan: Using few.
 Type: short
 Q: What does hypo mean?
 A: Under or below.
-Choices: Foot. ; To look or see.
+Choices: To write. ; To break.
 Why: Hypothermia is low temperature. Using over.
 
 Type: short
 Q: What does auto mean?
 A: Self.
-Choices: Earth. ; Many.
+Choices: Foot. ; To write.
 Why: Automobile moves itself. Using other.
 
 Type: short
 Q: What does mono mean?
 A: One.
-Choices: To send. ; Above or beyond.
+Choices: To break. ; Again or back.
 Why: Monopoly is one seller. Using two.
 
 Type: short
 Q: What does bi mean?
 A: Two.
-Choices: Above or beyond. ; Under or below.
+Choices: Water. ; Far.
 Why: Bicycle has two wheels. Using three.
 
 Type: short
 Q: What does poly mean?
 A: Many.
-Choices: To write. ; To break.
+Choices: To look or see. ; To lead.
 Why: Polygon has many sides. Using one.
 
 Type: short
 Q: What does omni mean?
 A: All.
-Choices: Foot. ; To write.
+Choices: Wrongly. ; Life.
 Why: Omnivores eat all. Using none.
 
 Type: short
 Q: What does pan mean?
 A: All.
-Choices: To break. ; Again or back.
+Choices: Far. ; To write.
 Why: Pandemic affects all people. Using few.
 
 Type: explain

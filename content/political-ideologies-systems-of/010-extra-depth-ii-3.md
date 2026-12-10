@@ -65,49 +65,49 @@ Separation powers: Two.
 Type: short
 Q: What is an absolute monarchy?
 A: The monarch holds ultimate power.
-Choices: A state without a hereditary monarch. ; Concentrated power with limited freedoms.
+Choices: Protections against government interference. ; Courts can strike down unconstitutional laws.
 Why: Saudi Arabia is an example. Limited.
 
 Type: short
 Q: What is a theocracy?
 A: Government by religious authority.
-Choices: Power centred in the national government. ; Legislative, executive and judicial.
+Choices: Protections against government interference. ; Markets plus government involvement.
 Why: Iran blends it. Secular.
 
 Type: short
 Q: What is oligarchy?
 A: Rule by a small elite.
-Choices: A society without the state. ; A classless society with common ownership.
+Choices: Government by religious authority. ; Plurality voting tends toward two parties.
 Why: Power concentrated. Many.
 
 Type: short
 Q: What is authoritarianism?
 A: Concentrated power with limited freedoms.
-Choices: Monarchs derive authority from God. ; Power centred in the national government.
+Choices: Markets plus government involvement. ; A classless society with common ownership.
 Why: Elections may exist. Free.
 
 Type: recall
 Q: What is totalitarianism?
 A: Total state control over public and private life.
-Choices: A market economy with strong welfare and regulation. ; The candidate with most votes wins the seat.
+Choices: A monarch with powers limited by a constitution. ; People accept authority in exchange for protection.
 Why: Stalin and Hitler. Weak.
 
 Type: recall
 Q: What is federalism?
 A: Power divided between central and regional governments.
-Choices: A scale from equality emphasis to tradition and markets. ; The candidate with most votes wins the seat.
+Choices: People accept authority in exchange for protection. ; The candidate with most votes wins the seat.
 Why: USA is federal. Unitary.
 
 Type: short
 Q: What is a unitary state?
 A: Power centred in the national government.
-Choices: Tradition, order and gradual change. ; Rule by experts.
+Choices: A state without a hereditary monarch. ; Rule by a small elite.
 Why: France is unitary. Federal.
 
 Type: short
 Q: What are the three branches?
 A: Legislative, executive and judicial.
-Choices: Authoritarian ultranationalism with a strong leader. ; Rule by experts.
+Choices: Concentrated power with limited freedoms. ; Monarchs derive authority from God.
 Why: Checks and balances. Two.
 
 Type: explain

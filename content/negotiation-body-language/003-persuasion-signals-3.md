@@ -65,49 +65,49 @@ Good cop bad cop: Recognized tactics lose effect.
 Type: recall
 Q: Can microexpressions reliably detect lies?
 A: No: evidence shows people are poor lie detectors, and cues are weak.
-Choices: Observing normal behavior first so deviations stand out. ; People follow what others do, especially when uncertain.
+Choices: Observing normal behavior first so deviations stand out. ; Positions are what people demand, interests are why they want it.
 Why: Baseline behavior matters. Overconfident lie detection causes errors.
 
 Type: recall
 Q: What is baselining?
 A: Observing normal behavior first so deviations stand out.
-Choices: Be clear, brief and offer an alternative if possible. ; People follow what others do, especially when uncertain.
+Choices: Make smaller and slower concessions, and trade them for something. ; People follow what others do, especially when uncertain.
 Why: Compare changes, not single cues. Stress also changes behavior.
 
 Type: recall
 Q: Do power poses change outcomes?
 A: Posture may affect feelings but hormone claims failed replication.
-Choices: Paraphrasing and asking questions to confirm understanding. ; Moderate steady contact signals confidence and honesty.
+Choices: The party under more time pressure concedes more. ; It anchors the range around your number.
 Why: Early studies were not reproduced. Don't rely on it.
 
 Type: short
 Q: What makes a good handshake?
 A: Firm, brief, with eye contact.
-Choices: Tendency to defer to perceived experts. ; Trade items each side values differently.
+Choices: Limited availability raises perceived value. ; Tendency to defer to perceived experts.
 Why: Sets tone in many cultures. Norms differ across cultures.
 
 Type: recall
 Q: How do cultures differ in negotiation?
 A: High-context cultures rely on relationships and indirect messages, low-context on explicit terms.
-Choices: Separate people from the problem, focus on interests, generate options and use objective criteria. ; Repeating the last few words to encourage elaboration, per Chris Voss.
+Choices: Observing normal behavior first so deviations stand out. ; The party under more time pressure concedes more.
 Why: Misreading causes offense. Stereotyping individuals is risky.
 
 Type: recall
 Q: How do you decline gracefully?
 A: Be clear, brief and offer an alternative if possible.
-Choices: The zone of possible agreement where both sides' acceptable ranges overlap. ; The party under more time pressure concedes more.
+Choices: Moderate steady contact signals confidence and honesty. ; Positions are what people demand, interests are why they want it.
 Why: Clarity prevents misunderstanding. Vague refusals invite pressure.
 
 Type: recall
 Q: How should you make concessions?
 A: Make smaller and slower concessions, and trade them for something.
-Choices: No: evidence shows people are poor lie detectors, and cues are weak. ; Positions are what people demand, interests are why they want it.
+Choices: Moderate steady contact signals confidence and honesty. ; Uncrossed arms and facing the other person suggest receptiveness.
 Why: Signals approaching limit. Large early concessions invite more demands.
 
 Type: recall
 Q: What is good cop bad cop?
 A: A tactic where one negotiator is harsh and the other reasonable.
-Choices: Be clear, brief and offer an alternative if possible. ; People follow what others do, especially when uncertain.
+Choices: Make smaller and slower concessions, and trade them for something. ; People feel obliged to return favors and concessions.
 Why: Contrast makes the offer seem generous. Recognized tactics lose effect.
 
 Type: explain

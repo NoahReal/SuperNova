@@ -31,42 +31,42 @@ Paul Cézanne: Mont Sainte-Victoire; "father of modern art.".
 Type: short
 Q: Which artist fits this description: A Burial at Ornans.
 A: Gustave Courbet
-Choices: Paul Cézanne ; Vincent van Gogh
+Choices: Frida Kahlo ; Norval Morrisseau
 
 Type: short
 Q: Which artist fits this description: Olympia, Le Déjeuner sur l'herbe shocked Paris.
 A: Édouard Manet
-Choices: Lawren Harris ; Pablo Picasso
+Choices: Jackson Pollock ; Yayoi Kusama
 
 Type: short
 Q: Which artist fits this description: Impression, Sunrise (named the movement), Water Lilies series.
 A: Claude Monet
-Choices: Donatello ; Diego Rivera
+Choices: Henri Matisse ; Pablo Picasso
 
 Type: short
 Q: Which artist fits this description: Ballet dancers.
 A: Edgar Degas
-Choices: Sandro Botticelli ; Frida Kahlo
+Choices: Vincent van Gogh ; Georges Seurat
 
 Type: short
 Q: Which artist fits this description: Bal du moulin de la Galette.
 A: Pierre-Auguste Renoir
-Choices: Frida Kahlo ; Norval Morrisseau
+Choices: Andy Warhol ; Frida Kahlo
 
 Type: short
 Q: Which artist fits this description: Leading female Impressionist.
 A: Berthe Morisot
-Choices: Jackson Pollock ; Yayoi Kusama
+Choices: Michelangelo ; Johannes Vermeer
 
 Type: short
 Q: Which artist fits this description: Mothers and children.
 A: Mary Cassatt
-Choices: Henri Matisse ; Pablo Picasso
+Choices: Edvard Munch ; Piet Mondrian
 
 Type: short
 Q: Which artist fits this description: Mont Sainte-Victoire, "father of modern art."
 A: Paul Cézanne
-Choices: Vincent van Gogh ; Georges Seurat
+Choices: Katsushika Hokusai ; Piet Mondrian
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gustave Courbet, Édouard Manet, Claude Monet, Edgar Degas).

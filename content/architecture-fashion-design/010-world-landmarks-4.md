@@ -29,37 +29,37 @@ Parliament Hill: Gothic Revival seat of government; Centre Block under major ren
 Type: short
 Q: Which world landmark fits this description: Iconic orange suspension bridge.
 A: Golden Gate Bridge
-Choices: Peggy's Cove Lighthouse ; Chichén Itzá
+Choices: Petra ; Château Frontenac
 
 Type: short
 Q: Which world landmark fits this description: World's tallest building for 40 years.
 A: Empire State Building
-Choices: Great Wall of China ; Château Frontenac
+Choices: L'Anse aux Meadows ; Notre-Dame de Paris
 
 Type: short
 Q: Which world landmark fits this description: Art Deco statue over Rio.
 A: Christ the Redeemer
-Choices: Neuschwanstein Castle ; CN Tower
+Choices: Golden Gate Bridge ; Petra
 
 Type: short
 Q: Which world landmark fits this description: Sail-shaped shells by Jørn Utzon.
 A: Sydney Opera House
-Choices: St. Basil's Cathedral ; Alhambra
+Choices: Alhambra ; Versailles
 
 Type: short
 Q: Which world landmark fits this description: Tallest building in the world (828 m).
 A: Burj Khalifa
-Choices: Province House ; Neuschwanstein Castle
+Choices: Chichén Itzá ; L'Anse aux Meadows
 
 Type: short
 Q: Which world landmark fits this description: Tallest free-standing structure for 32 years (553 m).
 A: CN Tower
-Choices: Province House ; Château Frontenac
+Choices: St. Basil's Cathedral ; Versailles
 
 Type: short
 Q: Which world landmark fits this description: Gothic Revival seat of government, Centre Block under major renovation.
 A: Parliament Hill
-Choices: Petra ; Château Frontenac
+Choices: Notre-Dame de Paris ; Petra
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Golden Gate Bridge, Empire State Building, Christ the Redeemer, Sydney Opera House).

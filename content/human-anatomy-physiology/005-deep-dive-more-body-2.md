@@ -59,37 +59,37 @@ Skeletal muscle: Lack of ATP causes rigor.
 Type: recall
 Q: How do hormones differ from nerve signals?
 A: Hormones travel by blood and act slower but longer.
-Choices: Systolic pressure during contraction over diastolic during relaxation. ; A fast pathway that acts without waiting for the brain.
+Choices: In the stomach, with pepsin and acid. ; Detoxifying blood, making bile and storing nutrients.
 Why: Target cells need receptors. Feedback regulates them.
 
 Type: recall
 Q: What does insulin do?
 A: It helps cells take up glucose, lowering blood sugar.
-Choices: The lens changes shape to focus light on the retina. ; Filter blood, remove waste and balance fluids and salts.
+Choices: As an electrical impulse along the axon, then chemically across a synapse. ; Systolic pressure during contraction over diastolic during relaxation.
 Why: Made by the pancreas. Resistance causes type 2 diabetes.
 
 Type: recall
 Q: What do the kidneys do?
 A: Filter blood, remove waste and balance fluids and salts.
-Choices: Systolic pressure during contraction over diastolic during relaxation. ; Systole, when the heart contracts, and diastole, when it relaxes.
+Choices: Osteoclasts break down bone and osteoblasts build it. ; Actin and myosin filaments slide past each other using ATP.
 Why: Nephrons are the units. Failure needs dialysis.
 
 Type: recall
 Q: Where does protein digestion begin?
 A: In the stomach, with pepsin and acid.
-Choices: Detoxifying blood, making bile and storing nutrients. ; Hormones travel by blood and act slower but longer.
+Choices: Carries blood from the heart to the lungs and back for oxygen. ; Osteoclasts break down bone and osteoblasts build it.
 Why: Continues in the small intestine. Acid protects against microbes.
 
 Type: short
 Q: Why is the small intestine long and folded?
 A: To maximise surface area for absorption.
-Choices: Mismatched antigens trigger immune attack. ; In the alveoli.
+Choices: Epidermis, dermis and hypodermis. ; Mismatched antigens trigger immune attack.
 Why: Villi increase it. Disease can cause malabsorption.
 
 Type: recall
 Q: What are the liver's main roles?
 A: Detoxifying blood, making bile and storing nutrients.
-Choices: Hormones travel by blood and act slower but longer. ; The lens changes shape to focus light on the retina.
+Choices: A fast pathway that acts without waiting for the brain. ; It helps cells take up glucose, lowering blood sugar.
 Why: Can regenerate. Damaged by alcohol.
 
 Type: recall

@@ -59,43 +59,43 @@ Steam: Saying he invented it.
 Type: short
 Q: Who published the first widely accepted periodic table?
 A: Dmitri Mendeleev.
-Choices: Marie Curie. ; James Watt.
+Choices: Marie Curie. ; Edward Jenner.
 Why: He predicted undiscovered elements. Crediting Lavoisier.
 
 Type: short
 Q: Who studied radioactivity and won two Nobel Prizes in science?
 A: Marie Curie.
-Choices: Albert Einstein. ; Charles Babbage, with Ada Lovelace's programs.
+Choices: Newton and Leibniz. ; Thomas Edison and his team.
 Why: She discovered polonium and radium. Crediting Becquerel.
 
 Type: short
 Q: Who is considered an early pioneer of programmable computing?
 A: Charles Babbage, with Ada Lovelace's programs.
-Choices: The Wright brothers, in 1903. ; Newton and Leibniz.
+Choices: Thomas Edison and his team. ; Louis Pasteur and Robert Koch.
 Why: Lovelace wrote the first algorithm. Crediting Turing for the first.
 
 Type: recall
 Q: What did Alan Turing contribute?
 A: The theory of computation and codebreaking in WWII.
-Choices: John Hopps developed an early one in 1950. ; Banting and Best at the University of Toronto in 1921.
+Choices: John Hopps developed an early one in 1950. ; Popularized the moving assembly line for cars.
 Why: He shaped computer science. Calling him an inventor of the PC.
 
 Type: short
 Q: Who invented the World Wide Web?
 A: Tim Berners-Lee.
-Choices: Thomas Edison and his team. ; Marie Curie.
+Choices: Bell Labs, in 1947. ; Edward Jenner.
 Why: It runs on the internet. Calling the web the internet.
 
 Type: short
 Q: Where was the transistor invented?
 A: Bell Labs, in 1947.
-Choices: Guglielmo Marconi. ; Marie Curie.
+Choices: Newton and Leibniz. ; Developing alternating current systems.
 Why: It powers modern electronics. Placing it at IBM.
 
 Type: short
 Q: Who improved the steam engine's efficiency?
 A: James Watt.
-Choices: Alexander Fleming, in 1928. ; Michael Faraday.
+Choices: Guglielmo Marconi. ; Dmitri Mendeleev.
 Why: It powered industry. Saying he invented it.
 
 Type: explain

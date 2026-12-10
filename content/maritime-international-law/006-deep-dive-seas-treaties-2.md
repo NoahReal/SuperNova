@@ -59,19 +59,19 @@ Territorial disputes: Patrols raise tension.
 Type: recall
 Q: What is port state control?
 A: Inspecting foreign ships in a country's ports for safety.
-Choices: They set catch limits for shared fish stocks. ; It must regulate safety, labour and pollution on its ships.
+Choices: Fundamental rules like the ban on genocide that no treaty can override. ; An area up to 24 nautical miles where a state can enforce customs and immigration laws.
 Why: It checks flags of convenience. Inspections can't cover every ship.
 
 Type: short
 Q: What is the duty to rescue at sea?
 A: Ships must help people in distress.
-Choices: Rules of war and dispute settlement. ; Illegal, unreported and unregulated fishing.
+Choices: Rules of war and dispute settlement. ; Navigation, overflight, laying cables and fishing.
 Why: It's a long-standing maritime tradition. States dispute where to land rescued people.
 
 Type: recall
 Q: What do Regional Fisheries Management Organisations do?
 A: They set catch limits for shared fish stocks.
-Choices: Japan, China and Taiwan claim islands in the East China Sea. ; A treaty criminalising acts against ship safety.
+Choices: Ship pollution from oil, sewage and garbage. ; Inspecting foreign ships in a country's ports for safety.
 Why: Tuna is managed this way. Enforcement is weak.
 
 Type: short
@@ -83,19 +83,19 @@ Why: It costs billions yearly. Detection is hard at sea.
 Type: recall
 Q: Who protects undersea cables?
 A: UNCLOS lets states lay cables but protection is weak.
-Choices: States can't be sued in another country's courts without consent. ; Under UNCLOS, states file continental shelf claims.
+Choices: They set catch limits for shared fish stocks. ; The International Tribunal for the Law of the Sea settles disputes under UNCLOS.
 Why: They carry most data traffic. Sabotage risks are rising.
 
 Type: recall
 Q: How are Arctic claims handled?
 A: Under UNCLOS, states file continental shelf claims.
-Choices: UNCLOS lets states lay cables but protection is weak. ; Inspecting foreign ships in a country's ports for safety.
+Choices: Ship pollution from oil, sewage and garbage. ; Handing a suspect to another state for trial.
 Why: Russia, Canada and Denmark overlap. Resolution is slow.
 
 Type: recall
 Q: What is the Senkaku dispute?
 A: Japan, China and Taiwan claim islands in the East China Sea.
-Choices: An area up to 24 nautical miles where a state can enforce customs and immigration laws. ; It must regulate safety, labour and pollution on its ships.
+Choices: UNCLOS lets states lay cables but protection is weak. ; States can't be sued in another country's courts without consent.
 Why: Fishing and resources raise stakes. Patrols raise tension.
 
 Type: explain

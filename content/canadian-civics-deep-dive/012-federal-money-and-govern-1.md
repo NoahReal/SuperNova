@@ -56,13 +56,13 @@ Access to information: Cabinet confidences are exempt.
 Type: recall
 Q: What is the federal budget?
 A: The government's annual plan for taxes and spending.
-Choices: Audits federal government spending and reports to Parliament. ; Deficit is one year's shortfall, debt is the accumulated total.
+Choices: Audits federal government spending and reports to Parliament. ; Special temporary powers in a national emergency, with a Parliament review.
 Why: Tabled by the finance minister. Parliament must vote supply bills.
 
 Type: recall
 Q: What does the Auditor General do?
 A: Audits federal government spending and reports to Parliament.
-Choices: Non-partisan employees who carry out government policy. ; Executive powers like declaring war and signing treaties held by the Crown and used by ministers.
+Choices: A federal business owned by the government but run at arm's length. ; Special temporary powers in a national emergency, with a Parliament review.
 Why: Independent officer of Parliament. Does not set policy.
 
 Type: recall
@@ -74,13 +74,13 @@ Why: Created in 2006. PBO does not approve budgets.
 Type: recall
 Q: What is a Crown corporation?
 A: A federal business owned by the government but run at arm's length.
-Choices: The government's annual plan for taxes and spending. ; An independent officer who provides economic and financial analysis to Parliament.
+Choices: An independent officer who provides economic and financial analysis to Parliament. ; Executive powers like declaring war and signing treaties held by the Crown and used by ministers.
 Why: Examples include CBC and Canada Post. They are not departments.
 
 Type: recall
 Q: What is the public service?
 A: Non-partisan employees who carry out government policy.
-Choices: Audits federal government spending and reports to Parliament. ; An independent officer who provides economic and financial analysis to Parliament.
+Choices: The government's annual plan for taxes and spending. ; Personal income tax, corporate tax and GST.
 Why: They serve all governments. Ministers set policy, not officials.
 
 Type: short

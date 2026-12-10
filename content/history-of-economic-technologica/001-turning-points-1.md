@@ -50,31 +50,31 @@ Containerisation: Port towns and manufacturing communities lost jobs.
 Type: recall
 Q: Why did farming lead to cities and states?
 A: Surplus food let some people specialise in crafts, rule and trade.
-Choices: Cheap copies spread ideas faster than authorities could suppress them. ; Cheap coal, high wages and strong institutions made labour-saving machines profitable.
+Choices: It cut port costs and time, making distant manufacturing viable. ; Cheap coal, high wages and strong institutions made labour-saving machines profitable.
 Why: Storage and taxation became possible when grain could be stored. Dense living brought disease, hierarchy and inequality.
 
 Type: recall
 Q: Why did the printing press accelerate science and religion's fragmentation?
 A: Cheap copies spread ideas faster than authorities could suppress them.
-Choices: Surplus food let some people specialise in crafts, rule and trade. ; Cheap coal, high wages and strong institutions made labour-saving machines profitable.
+Choices: Cheap coal, high wages and strong institutions made labour-saving machines profitable. ; Surplus food let some people specialise in crafts, rule and trade.
 Why: Falling cost per copy increased literacy and standardised texts. It also spread propaganda and conflict (religious wars).
 
 Type: recall
 Q: Why did the Industrial Revolution begin in Britain?
 A: Cheap coal, high wages and strong institutions made labour-saving machines profitable.
-Choices: Factories needed to redesign layouts around electric motors, not just swap power sources. ; It cut port costs and time, making distant manufacturing viable.
+Choices: Surplus food let some people specialise in crafts, rule and trade. ; Factories needed to redesign layouts around electric motors, not just swap power sources.
 Why: High wages relative to energy encouraged mechanisation. Early factories brought child labour, pollution and urban squalor.
 
 Type: recall
 Q: Why did electricity take decades to lift productivity?
 A: Factories needed to redesign layouts around electric motors, not just swap power sources.
-Choices: It cut port costs and time, making distant manufacturing viable. ; Surplus food let some people specialise in crafts, rule and trade.
+Choices: Cheap copies spread ideas faster than authorities could suppress them. ; It cut port costs and time, making distant manufacturing viable.
 Why: Group drive shafts gave way to unit drive, enabling flexible assembly lines. Complementary reorganisation delays gains from general-purpose technologies.
 
 Type: recall
 Q: How did containerisation reshape global production?
 A: It cut port costs and time, making distant manufacturing viable.
-Choices: Cheap coal, high wages and strong institutions made labour-saving machines profitable. ; Cheap copies spread ideas faster than authorities could suppress them.
+Choices: Cheap copies spread ideas faster than authorities could suppress them. ; Cheap coal, high wages and strong institutions made labour-saving machines profitable.
 Why: Lower shipping cost let firms offshore production. Port towns and manufacturing communities lost jobs.
 
 Type: explain

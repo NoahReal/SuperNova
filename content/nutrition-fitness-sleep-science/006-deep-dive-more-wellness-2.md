@@ -65,49 +65,49 @@ Habit formation: Motivation fades.
 Type: recall
 Q: What is VO2 max?
 A: The maximum rate of oxygen use during exercise.
-Choices: Even mild dehydration lowers focus and endurance. ; Plants, olive oil, fish and moderate wine.
+Choices: Calories in versus energy expended over time. ; They are energy-dense and easy to overeat.
 Why: Indicator of fitness. Partly genetic.
 
 Type: short
 Q: What are the main sleep stages?
 A: Light, deep and REM sleep.
-Choices: Carbohydrates, protein and fat. ; Cues, small steps and consistent repetition.
+Choices: Limited winter sun reduces production. ; Flexibility and range of motion.
 Why: Cycle about every 90 minutes. Alcohol disrupts REM.
 
 Type: short
 Q: Why is chronic short sleep harmful?
 A: It impairs memory, mood and health.
-Choices: Cues, small steps and consistent repetition. ; Limited winter sun reduces production.
+Choices: Cues, small steps and consistent repetition. ; It contains all essential amino acids.
 Why: Weekends don't fully repay it. Needs vary.
 
 Type: recall
 Q: Why are ultra-processed foods a concern?
 A: They are energy-dense and easy to overeat.
-Choices: How quickly a food raises blood sugar. ; Aerobic uses oxygen for sustained effort, anaerobic is short, intense.
+Choices: Plants, olive oil, fish and moderate wine. ; Calories in versus energy expended over time.
 Why: Linked to poor outcomes. Definitions vary.
 
 Type: short
 Q: Why limit sodium?
 A: High intake raises blood pressure.
-Choices: It contains all essential amino acids. ; Cues, small steps and consistent repetition.
+Choices: Limited winter sun reduces production. ; Flexibility and range of motion.
 Why: Most comes from processed foods. Needed in small amounts.
 
 Type: recall
 Q: What marks the Mediterranean diet?
 A: Plants, olive oil, fish and moderate wine.
-Choices: It aids digestion and gut health and lowers cholesterol. ; They are energy-dense and easy to overeat.
+Choices: The maximum rate of oxygen use during exercise. ; Calories in versus energy expended over time.
 Why: Linked to heart health. Hard to isolate effects.
 
 Type: short
 Q: What does regular stretching improve?
 A: Flexibility and range of motion.
-Choices: Carbohydrates, protein and fat. ; Cues, small steps and consistent repetition.
+Choices: Carbohydrates, protein and fat. ; Light, deep and REM sleep.
 Why: Dynamic stretching suits warm-ups. Static stretching before power may reduce output.
 
 Type: short
 Q: What helps habits stick?
 A: Cues, small steps and consistent repetition.
-Choices: Carbohydrates, protein and fat. ; Light, deep and REM sleep.
+Choices: It impairs memory, mood and health. ; It contains all essential amino acids.
 Why: Habit stacking. Motivation fades.
 
 Type: explain

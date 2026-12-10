@@ -65,49 +65,49 @@ Wage war: Formal; also wage a campaign.
 Type: short
 Q: Which verb collocates with “a deadline”: meet or reach?
 A: Meet.
-Choices: Gain. ; With.
+Choices: Do. ; Bear.
 Why: Example: We met the deadline. Miss a deadline is the opposite.
 
 Type: short
 Q: Which verb collocates with “a business”: run or drive?
 A: Run.
-Choices: Commit. ; Raise.
+Choices: Harbour. ; Pose.
 Why: Example: She runs a small business. Also set up a business.
 
 Type: short
 Q: Which verb completes the expression ___ in mind: bear or keep?
 A: Bear.
-Choices: Pose. ; Tackle.
+Choices: Fierce. ; Vested.
 Why: Example: Bear in mind that prices may rise. Keep in mind is also correct.
 
 Type: short
 Q: Which verb collocates with “a crime”: commit or do?
 A: Commit.
-Choices: Gain. ; Run.
+Choices: Hold. ; Make.
 Why: Example: He committed a serious crime. Also commit suicide, an offence.
 
 Type: short
 Q: Which verb completes the expression ___ rise to: give or take?
 A: Give.
-Choices: Pose. ; Gain.
+Choices: Raise. ; Spark.
 Why: Example: The decision gave rise to protests. Formal, means to cause.
 
 Type: short
 Q: Which verb collocates with “a campaign”: launch or throw?
 A: Launch.
-Choices: Strike. ; Bitter.
+Choices: Foster. ; Run.
 Why: Example: They launched a campaign against waste. Also wage a campaign.
 
 Type: short
 Q: Which verb collocates with “a problem”: tackle or hit?
 A: Tackle.
-Choices: Burning. ; Gain.
+Choices: Give. ; Shed.
 Why: Example: Governments must tackle inflation. Also address or solve a problem.
 
 Type: short
 Q: Which verb collocates with “war”: wage or do?
 A: Wage.
-Choices: Raise. ; Pose.
+Choices: Spark. ; Pose.
 Why: Example: They waged war for a decade. Formal, also wage a campaign.
 
 Type: explain

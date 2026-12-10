@@ -65,49 +65,49 @@ Acqua: Saying wine.
 Type: short
 Q: When do you use estar?
 A: For states, location and temporary conditions.
-Choices: Sie. ; How much does it cost.
+Choices: Eins, zwei, drei. ; Germanic.
 Why: Ser is for identity and traits. Using ser for location.
 
 Type: short
 Q: What does ciao mean in Italian?
 A: Hello or goodbye informally.
-Choices: Uno, dos, tres. ; Eins, zwei, drei.
+Choices: Goodbye. ; At the end.
 Why: It works both ways. Saying please.
 
 Type: short
 Q: What does grazie mean?
 A: Thank you.
-Choices: Hello. ; Please or you are welcome.
+Choices: Please. ; A trilled consonant.
 Why: Mille grazie is a thousand thanks. Saying hello.
 
 Type: short
 Q: What does per favore mean?
 A: Please.
-Choices: Three, masculine, feminine and neuter. ; Like a throaty h.
+Choices: Water. ; Germanic.
 Why: Prego also means you are welcome. Saying thanks.
 
 Type: short
 Q: What does buongiorno mean?
 A: Good morning or good day.
-Choices: Like k. ; Eins, zwei, drei.
+Choices: Like a throaty h. ; Eins, zwei, drei.
 Why: It is formal. Saying good night.
 
 Type: short
 Q: What does dov'e mean?
 A: Where is.
-Choices: Eins, zwei, drei. ; Germanic.
+Choices: A trilled consonant. ; Uno, due, tre.
 Why: Used for locations. Saying how much.
 
 Type: short
 Q: What does quanto costa mean?
 A: How much does it cost.
-Choices: Goodbye. ; At the end.
+Choices: Usted. ; Lei.
 Why: Shopping phrase. Saying where.
 
 Type: short
 Q: What does acqua mean?
 A: Water.
-Choices: Please. ; A trilled consonant.
+Choices: Like English f. ; Thank you in Spanish.
 Why: Used in restaurants. Saying wine.
 
 Type: explain

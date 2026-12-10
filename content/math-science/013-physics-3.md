@@ -31,42 +31,42 @@ Higgs boson: Particle linked to the field that gives mass; found at CERN in 2012
 Type: short
 Q: Which physic fits this description: Physics of the very small: energy comes in packets (quanta), particles act like waves.
 A: Quantum mechanics
-Choices: Entropy ; Wave-particle duality
+Choices: Newton's 1st law ; General relativity
 
 Type: short
 Q: Which physic fits this description: Light and matter behave as both waves and particles (double-slit experiment).
 A: Wave-particle duality
-Choices: Quantum mechanics ; Laws of thermodynamics
+Choices: Newton's 2nd law ; Laws of thermodynamics
 
 Type: short
 Q: Which physic fits this description: You can't know both a particle's exact position and momentum.
 A: Heisenberg uncertainty principle
-Choices: Magnetism ; Nuclear fission
+Choices: Quantum mechanics ; Dark matter and dark energy
 
 Type: short
 Q: Which physic fits this description: Linked particles share states however far apart ("spooky action at a distance").
 A: Quantum entanglement
-Choices: Big Bang ; Radioactivity
+Choices: Special relativity ; Conservation of energy
 
 Type: short
 Q: Which physic fits this description: Thought experiment: a cat in a box is both alive and dead until observed.
 A: Schrödinger's cat
-Choices: Energy ; Black holes
+Choices: Quantum entanglement ; Nuclear fusion
 
 Type: short
 Q: Which physic fits this description: Gravity, electromagnetism, strong nuclear and weak nuclear forces.
 A: Four fundamental forces
-Choices: Newton's 1st law ; General relativity
+Choices: Dark matter and dark energy ; Big Bang
 
 Type: short
 Q: Which physic fits this description: Theory of all known particles: quarks, leptons (like electrons) and bosons.
 A: Standard Model
-Choices: Newton's 2nd law ; Laws of thermodynamics
+Choices: Schrödinger's cat ; General relativity
 
 Type: short
 Q: Which physic fits this description: Particle linked to the field that gives mass, found at CERN in 2012.
 A: Higgs boson
-Choices: Quantum mechanics ; Dark matter and dark energy
+Choices: Nuclear fission ; Electricity
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Quantum mechanics, Wave-particle duality, Heisenberg uncertainty principle, Quantum entanglement).

@@ -68,49 +68,49 @@ Utilize vs use: Often unnecessary; use is clearer.
 Type: short
 Q: What is the formal word for buy?
 A: Purchase.
-Choices: Regarding. ; Approximately.
+Choices: Demonstrate. ; Terminate.
 Why: Example: Please purchase tickets in advance. Purchase is formal, buy is neutral.
 
 Type: short
 Q: What is the formal word for start?
 A: Commence.
-Choices: Assist. ; Require.
+Choices: Inquire. ; Regarding.
 Why: Example: The ceremony will commence at noon. Sounds stiff in speech.
 
 Type: short
 Q: What is the formal word for find out?
 A: Ascertain.
-Choices: Sufficient. ; Require.
+Choices: Utilize. ; Commence.
 Why: Example: We must ascertain the facts. Official writing.
 
 Type: short
 Q: What is the formal word for ask?
 A: Inquire.
-Choices: Require. ; Purchase.
+Choices: Approximately. ; Demonstrate.
 Why: Example: I'm writing to inquire about a vacancy. Formal letters.
 
 Type: short
 Q: What is the formal word for help?
 A: Assist.
-Choices: Obtain. ; Demonstrate.
+Choices: Reside. ; Require.
 Why: Example: How may I assist you? Customer service tone.
 
 Type: short
 Q: What is the formal word for try?
 A: Endeavour.
-Choices: Approximately. ; Sufficient.
+Choices: Ascertain. ; Purchase.
 Why: Example: We endeavour to reply within 24 hours. Formal or literary.
 
 Type: short
 Q: What is the formal word for end?
 A: Terminate.
-Choices: Endeavour. ; Sufficient.
+Choices: Regarding. ; Purchase.
 Why: Example: The contract was terminated. Legal or technical.
 
 Type: short
 Q: What is the formal word for use?
 A: Utilize.
-Choices: Purchase. ; Sufficient.
+Choices: Terminate. ; Demonstrate.
 Why: Example: Utilize the tools provided. Often unnecessary, use is clearer.
 
 Type: explain

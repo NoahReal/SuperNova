@@ -62,43 +62,43 @@ Council of Constantinople I (381): Rome later accepted it, though canon 3 on Con
 Type: recall
 Q: What did the Council of Jerusalem (c. 49 CE, Acts 15) decide?
 A: Gentile converts did not have to be circumcised or follow the whole Mosaic law.
-Choices: It condemned monothelitism and affirmed Christ has two wills, divine and human. ; Lists matching today's 27 books appear in Athanasius (367) and were affirmed by North African councils at Hippo (393) and Carthage (397).
+Choices: Constantine and Licinius granted religious toleration, ending state persecution of Christians. ; It condemned the Three Chapters, writings seen as Nestorian, to win back anti-Chalcedonians.
 Why: The apostles settled a dispute that threatened to split Jewish and Gentile believers. It is not counted among the ecumenical councils but set the model for them.
 
 Type: recall
 Q: What was the Edict of Milan (313)?
 A: Constantine and Licinius granted religious toleration, ending state persecution of Christians.
-Choices: The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church. ; It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
+Choices: They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence. ; Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith.
 Why: Christianity became legal and received imperial favor. It did not make Christianity the state religion.
 
 Type: recall
 Q: What was the Great Persecution (303-311)?
 A: Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
-Choices: It condemned monothelitism and affirmed Christ has two wills, divine and human. ; It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.
+Choices: It reaffirmed Nicaea, affirmed the divinity of the Holy Spirit and gave the creed its Nicene-Constantinopolitan form. ; It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition.
 Why: It was the last and worst of the Roman persecutions. It fed the Donatist dispute over those who gave up scriptures.
 
 Type: recall
 Q: What did the First Council of Nicaea (325) decide?
 A: It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.
-Choices: It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition. ; Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
+Choices: They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence. ; The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles.
 Why: Constantine called it to restore unity. It also fixed rules for dating Easter, though the calendar split persisted.
 
 Type: recall
 Q: What did Arius teach?
 A: That the Son was created and not eternal or fully equal to the Father.
-Choices: Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this. ; He shaped Western theology on grace, original sin and the City of God, and fought Pelagius and the Donatists.
+Choices: They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence. ; It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
 Why: Alexandria's presbyter argued there was a time the Son was not. Arian ideas lingered among Germanic peoples for centuries.
 
 Type: recall
 Q: Who was Athanasius?
 A: The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles.
-Choices: Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith. ; It condemned monothelitism and affirmed Christ has two wills, divine and human.
+Choices: A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora. ; It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition.
 Why: He is called the father of orthodoxy and listed the New Testament books in 367. Imperial politics shifted, so he lost his see five times.
 
 Type: recall
 Q: What did the First Council of Constantinople (381) decide?
 A: It reaffirmed Nicaea, affirmed the divinity of the Holy Spirit and gave the creed its Nicene-Constantinopolitan form.
-Choices: It restored icons, distinguishing veneration (proskynesis) from worship due to God alone. ; A North African movement that held sacraments from clergy who had betrayed the faith were invalid.
+Choices: The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles. ; He shaped Western theology on grace, original sin and the City of God, and fought Pelagius and the Donatists.
 Why: Emperor Theodosius I called it after Arian dominance. Rome later accepted it, though canon 3 on Constantinople's rank was disputed.
 
 Type: explain

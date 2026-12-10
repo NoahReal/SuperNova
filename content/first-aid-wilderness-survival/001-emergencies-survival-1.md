@@ -68,49 +68,49 @@ Fractures: Don't straighten bones.
 Type: recall
 Q: What is the survival rule of threes?
 A: About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food.
-Choices: Cool with running water for at least 10 minutes and cover loosely. ; Boil for a minute, or filter and treat with chemicals.
+Choices: Give back blows then abdominal thrusts until the object clears. ; Immobilize the limb and avoid moving it, then seek care.
 Why: Priorities follow urgency. Conditions change the numbers.
 
 Type: recall
 Q: How do you perform adult CPR?
 A: Call emergency services, push hard and fast in the center of the chest at 100-120 per minute.
-Choices: Reach or throw a rescue aid rather than swimming out, start CPR when out. ; Three of anything: whistle blasts, fires or flashes.
+Choices: Orient the map to north, take a bearing and follow it. ; Warm affected area gently and avoid rubbing.
 Why: Compressions circulate blood. Stopping or shallow pushes reduces survival.
 
 Type: recall
 Q: What does an AED do?
 A: Analyzes heart rhythm and delivers a shock if needed.
-Choices: Warm affected area gently and avoid rubbing. ; Orient the map to north, take a bearing and follow it.
+Choices: Call poison control or emergency services and follow instructions. ; Lying on the side to keep the airway open in an unconscious breathing person.
 Why: Voice prompts guide anyone. Needs quick use and good pad placement.
 
 Type: recall
 Q: How do you help a choking adult?
 A: Give back blows then abdominal thrusts until the object clears.
-Choices: Boil for a minute, or filter and treat with chemicals. ; Headache, confusion, nausea and memory loss after a blow.
+Choices: Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop. ; Call poison control or emergency services and follow instructions.
 Why: Pressure forces air out. Never blind finger sweep.
 
 Type: recall
 Q: How do you control severe bleeding?
 A: Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop.
-Choices: Insulates from ground and wind and stays small to hold heat. ; Warm affected area gently and avoid rubbing.
+Choices: Lying on the side to keep the airway open in an unconscious breathing person. ; Warm affected area gently and avoid rubbing.
 Why: Stops blood loss. Delay causes shock.
 
 Type: recall
 Q: What are signs of shock?
 A: Pale cool clammy skin, rapid pulse and confusion.
-Choices: Boil for a minute, or filter and treat with chemicals. ; Immobilize the limb and avoid moving it, then seek care.
+Choices: About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food. ; Stay calm, back away slowly and use spray if it charges.
 Why: Circulation fails. Lay down, keep warm and call for help.
 
 Type: recall
 Q: How do you treat a minor burn?
 A: Cool with running water for at least 10 minutes and cover loosely.
-Choices: Immobilize the limb and avoid moving it, then seek care. ; Give back blows then abdominal thrusts until the object clears.
+Choices: Pale cool clammy skin, rapid pulse and confusion. ; Insulates from ground and wind and stays small to hold heat.
 Why: Reduces damage. Ice and butter harm tissue.
 
 Type: recall
 Q: How do you treat a suspected fracture?
 A: Immobilize the limb and avoid moving it, then seek care.
-Choices: Lying on the side to keep the airway open in an unconscious breathing person. ; Give back blows then abdominal thrusts until the object clears.
+Choices: Three of anything: whistle blasts, fires or flashes. ; Give back blows then abdominal thrusts until the object clears.
 Why: Prevents further injury. Don't straighten bones.
 
 Type: explain

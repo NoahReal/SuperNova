@@ -59,31 +59,31 @@ Geometric sequences: Check ratios only after differences fail.
 Type: short
 Q: What comes next: 64, 32, 16, 8, ?
 A: 4
-Choices: 15 ; 65
+Choices: 47 ; 161
 Why: Each term is half the previous. Subtracting a constant.
 
 Type: short
 Q: What comes next: 2, 3, 5, 9, 17, ?
 A: 33
-Choices: I ; 720
+Choices: 21 ; 47
 Why: The gaps double: 1, 2, 4, 8, so next gap is 16: 17 + 16 = 33. Missing that the gap sequence is geometric.
 
 Type: short
 Q: What letter comes next: A, C, E, G, ?
 A: I
-Choices: 32 ; 15
+Choices: 15 ; 21
 Why: Letters skip one each time (positions 1, 3, 5, 7), so the next is position 9, I. Counting consecutive letters.
 
 Type: short
 Q: What letter comes next: Z, X, V, T, ?
 A: R
-Choices: P ; 21
+Choices: 161 ; 22
 Why: Letters step back two each time. Forgetting to skip the in-between letter.
 
 Type: short
 Q: What letter comes next: B, D, G, K, ?
 A: P
-Choices: 65 ; I
+Choices: 13 ; 32
 Why: Gaps between letters grow 2, 3, 4, so next gap is 5: K + 5 = P. Assuming a constant letter gap.
 
 Type: recall

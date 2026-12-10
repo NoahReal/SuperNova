@@ -62,43 +62,43 @@ Turkey's capital: Istanbul remains the largest city.
 Type: recall
 Q: Which are the five largest countries by area?
 A: Russia, Canada, China, the United States and Brazil.
-Choices: Sweden has the most, about 267,000, though Indonesia is the largest island nation. ; Fiji, Samoa, Tonga, Vanuatu, Papua New Guinea and others.
+Choices: France has 12 including overseas territories, Russia has 11 on the mainland. ; Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters.
 Why: Area counts land and inland water. Rankings change depending on measurement of water.
 
 Type: short
 Q: Which are the smallest countries?
 A: Vatican City, Monaco and Nauru.
-Choices: Santiago, Lima and Bogota. ; China and Russia border 14 each.
+Choices: Canberra, not Sydney. ; The Rio Grande.
 Why: Microstates survive through special arrangements. Many rely on neighbors for defense.
 
 Type: short
 Q: About how many countries are landlocked?
 A: Around 44.
-Choices: The Rio Grande. ; China and Russia border 14 each.
+Choices: Abuja, Nairobi and Addis Ababa. ; Vatican City, Monaco and Nauru.
 Why: Most are in Africa, Asia and Europe. Two are doubly landlocked: Liechtenstein and Uzbekistan.
 
 Type: recall
 Q: Which countries does the equator cross?
 A: Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters.
-Choices: Fifteen, including Russia, Ukraine, Kazakhstan and the Baltic states. ; South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial).
+Choices: Brasilia, planned and built in the 1950s. ; Australia (Canberra), Canada (Ottawa), Brazil (Brasilia), Turkey (Ankara) or the US (Washington).
 Why: Many have tropical climates. Altitude can produce cold weather on the equator.
 
 Type: short
 Q: What is the capital of Australia?
 A: Canberra, not Sydney.
-Choices: Ankara, not Istanbul. ; Indonesia, with over 17,000 islands.
+Choices: Santiago, Lima and Bogota. ; Ankara, not Istanbul.
 Why: A compromise between Sydney and Melbourne. Many guess the largest city.
 
 Type: recall
 Q: What is Brazil's capital?
 A: Brasilia, planned and built in the 1950s.
-Choices: Sweden has the most, about 267,000, though Indonesia is the largest island nation. ; Australia (Canberra), Canada (Ottawa), Brazil (Brasilia), Turkey (Ankara) or the US (Washington).
+Choices: An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico. ; South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial).
 Why: The capital moved inland to spur development. Many guess Rio or Sao Paulo.
 
 Type: short
 Q: What is Turkey's capital?
 A: Ankara, not Istanbul.
-Choices: Santiago, Lima and Bogota. ; China and Russia border 14 each.
+Choices: Vatican City, Monaco and Nauru. ; Canberra, not Sydney.
 Why: Ataturk moved the capital to central Anatolia. Istanbul remains the largest city.
 
 Type: explain

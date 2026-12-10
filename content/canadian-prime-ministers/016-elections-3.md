@@ -65,49 +65,49 @@ William Lyon Mackenzie King: elections won: Winning after taking over midterm do
 Type: short
 Q: In which election did Wilfrid Laurier lose power or lose as leader?
 A: 1911.
-Choices: 2015. ; 1968, 1972, 1974, 1980.
+Choices: 1993. ; 1957.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Wilfrid Laurier?
 A: First French-Canadian PM, and he lost in 1911 on the reciprocity issue.
-Choices: William Lyon Mackenzie King at 21 years and 154 days. ; Led a minority government weakened by the Sponsorship Scandal.
+Choices: No. Never led his party to an election win, he resigned in 1892 due to ill health. ; Won two minorities then a majority in 2011, before losing in 2015.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Robert Borden win government as leader?
 A: 1911, 1917.
-Choices: 1878. ; 2006, 2008, 2011.
+Choices: Jean Chrétien. ; 1896.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: recall
 Q: What is the key election note on Robert Borden?
 A: Led a Unionist coalition of Conservatives and pro-conscription Liberals in 1917, he retired in 1920.
-Choices: No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. ; Her party fell from a majority to two seats in the 1993 election.
+Choices: Held two very short terms, losing both elections to Mackenzie King. ; Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: recall
 Q: Did Arthur Meighen win a federal election as leader?
 A: No. Held two very short terms, losing both elections to Mackenzie King.
-Choices: Took over as Liberal leader in March 2025, then won a minority government with 169 seats in the April 2025 election. ; Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
+Choices: Won two minorities then a majority in 2011, before losing in 2015. ; Held two very short terms, losing both elections to Mackenzie King.
 Why: The short terms are the clue. People assume every PM won at least once.
 
 Type: short
 Q: In which election did Arthur Meighen lose power or lose as leader?
 A: 1921, 1926.
-Choices: 1911. ; 2006, 2008, 2011.
+Choices: 2011. ; 1896, 1900, 1904, 1908.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Arthur Meighen?
 A: Held two very short terms, losing both elections to Mackenzie King.
-Choices: Won a majority in 1968, a minority in 1972, a majority in 1974, then lost in 1979 before returning in 1980. ; Took over as Liberal leader in March 2025, then won a minority government with 169 seats in the April 2025 election.
+Choices: Won a majority in 2015 and minorities in 2019 and 2021, he announced his resignation in January 2025. ; Took over as Liberal leader in March 2025, then won a minority government with 169 seats in the April 2025 election.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did William Lyon Mackenzie King win government as leader?
 A: 1921, 1925, 1926, 1935, 1940, 1945.
-Choices: 1878. ; 1874.
+Choices: 1979. ; 1993, 1997, 2000.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: explain

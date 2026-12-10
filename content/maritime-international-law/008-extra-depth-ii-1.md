@@ -62,43 +62,43 @@ Innocent passage: Entry.
 Type: recall
 Q: What is UNCLOS?
 A: The UN Convention on the Law of the Sea.
-Choices: The International Tribunal for the Law of the Sea. ; Rewards those who save ships or cargo at sea.
+Choices: Any state may arrest pirates on the high seas. ; Canada and Denmark settled their dispute in 2022.
 Why: 1982. Trade.
 
 Type: short
 Q: How wide is the territorial sea?
 A: 12 nautical miles.
-Choices: Illegal, unreported and unregulated fishing. ; Operations asserting navigation rights.
+Choices: Rights to seabed resources. ; Regional bodies manage shared fish stocks.
 Why: Sovereignty. 200.
 
 Type: recall
 Q: What is the contiguous zone?
 A: Waters out to 24 nautical miles for limited enforcement.
-Choices: Free on board, risk passes when goods are loaded. ; Preventing ships from entering or leaving ports.
+Choices: The right of ships to pass through territorial seas peacefully. ; Free on board, risk passes when goods are loaded.
 Why: Customs. Sovereign.
 
 Type: recall
 Q: What does the EEZ give a coastal state?
 A: Rights to resources out to 200 nautical miles.
-Choices: Warships may board suspect vessels on the high seas. ; A convention on safety of life at sea.
+Choices: Standard trade terms allocating cost and risk. ; Inspection of foreign ships in a port.
 Why: Fishing. Sovereignty.
 
 Type: short
 Q: What are continental shelf rights?
 A: Rights to seabed resources.
-Choices: 12 nautical miles. ; Rules to prevent collisions at sea.
+Choices: Operations asserting navigation rights. ; Shipowners can cap claims by tonnage.
 Why: Extend up to 350 nm. None.
 
 Type: short
 Q: What are the high seas?
 A: Waters beyond national jurisdiction.
-Choices: Rights to seabed resources. ; Mutual insurers covering shipowners' liabilities.
+Choices: Overlapping claims, resources and shipping lanes. ; A contract to hire a ship.
 Why: Freedom. Owned.
 
 Type: recall
 Q: What is innocent passage?
 A: The right of ships to pass through territorial seas peacefully.
-Choices: China's nine-dash line claims had no legal basis. ; A disputed island between Canada and the US.
+Choices: A document acknowledging cargo receipt and its terms. ; Any state may arrest pirates on the high seas.
 Why: Transit. Entry.
 
 Type: explain

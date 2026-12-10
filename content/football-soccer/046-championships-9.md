@@ -71,52 +71,52 @@ Who was the winner of La Liga (Spain) 2015-16? Barcelona.
 Type: short
 Q: Who was the winner of Premier League (England) 2010-11?
 A: Manchester United
-Choices: UEFA European Championship (Euros) 1968 ; Copa América 2016
+Choices: Africa Cup of Nations (AFCON) 2023 ; Ballon d'Or (men) 1956
 
 Type: short
 Q: Who was the winner of Premier League (England) 2012-13?
 A: Manchester United
-Choices: FIFA World Cup 1994 ; FIFA World Cup 2010
+Choices: Ballon d'Or (men) 1993 ; Olympic football (women) 2020
 
 Type: short
 Q: Which championship fits this description: Leicester City
 A: Premier League (England) 2015-16
-Choices: FIFA World Cup 1986 ; UEFA European Championship (Euros) 2020
+Choices: Bayern Munich ; Atlético Madrid
 
 Type: short
 Q: Who was the winner of Premier League (England) 2018-19?
 A: Manchester City
-Choices: Premier League (England) 2003-04 ; Barcelona
+Choices: Ballon d'Or (men) 1966 ; Premier League (England) 2025-26
 
 Type: short
 Q: Who was the winner of Premier League (England) 2021-22?
 A: Manchester City
-Choices: Ballon d'Or (men) 1966 ; Premier League (England) 2025-26
+Choices: Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1993
 
 Type: short
 Q: Who was the winner of Premier League (England) 2024-25?
 A: Liverpool
-Choices: Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1993
+Choices: Arsenal ; Bundesliga (Germany) 2023-24
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2004-05?
 A: Barcelona
-Choices: Arsenal ; Bundesliga (Germany) 2023-24
+Choices: Borussia Dortmund ; Copa Libertadores 2018
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2007-08?
 A: Real Madrid
-Choices: Barcelona ; Copa Libertadores 2018
+Choices: Ballon d'Or (men) 1994 ; Manchester United
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2010-11?
 A: Barcelona
-Choices: Ballon d'Or (men) 1994 ; Inter Milan
+Choices: Michel Platini (France) ; Borussia Dortmund
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2013-14?
 A: Atlético Madrid
-Choices: Michel Platini (France) ; Borussia Dortmund
+Choices: USA ; FIFA World Cup 1970
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Premier League (England) 2010-11, Premier League (England) 2011-12, Premier League (England) 2012-13, Premier League (England) 2013-14).

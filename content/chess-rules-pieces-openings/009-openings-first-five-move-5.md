@@ -41,25 +41,25 @@ Colle System: Black can equalise easily with ...c5 and ...e5.
 Type: recall
 Q: What are the first five moves of the Benoni Defence and what is the main idea?
 A: 1.d4 Nf6 2.c4 c5 3.d5 e6 4.Nc3 exd5 5.cxd5 d6
-Choices: 1.d4 Nf6 2.c4 e6 3.g3 d5 4.Bg2 Be7 5.Nf3 O-O ; 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6
+Choices: 1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.g3 Ba6 5.b3 Bb4+ ; 1.e4 e5 2.Nf3 Nc6 3.d4 exd4 4.Nxd4 Nf6 5.Nxc6 bxc6
 Why: Create an asymmetrical structure with queenside pawn majority. Black gets active piece play on the queenside. White gets a central pawn majority and e4-e5 break.
 
 Type: recall
 Q: What are the first five moves of the Trompowsky Attack and what is the main idea?
 A: 1.d4 Nf6 2.Bg5 Ne4 3.Bf4 c5 4.f3 Qa5+ 5.c3 Nf6
-Choices: 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O ; 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5
+Choices: 1.d4 d5 2.c4 dxc4 3.Nf3 Nf6 4.e3 e6 5.Bxc4 c5 ; 1.d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+
 Why: Avoid heavy theory by developing the bishop early to attack the knight. Surprise value with easy plans. Early bishop moves lose time if Black replies well.
 
 Type: recall
 Q: What are the first five moves of the Budapest Gambit and what is the main idea?
 A: 1.d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+
-Choices: 1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.g3 Ba6 5.b3 Bb4+ ; 1.d4 f5 2.g3 Nf6 3.Bg2 g6 4.Nf3 Bg7 5.O-O O-O
+Choices: 1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 Nf6 ; 1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 c5
 Why: Sacrifice a pawn for rapid development and tactics. Black gets active pieces. If White returns the pawn well Black has little to show.
 
 Type: recall
 Q: What are the first five moves of the Colle System and what is the main idea?
 A: 1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6
-Choices: 1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6 ; 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6
+Choices: 1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.Nf3 Bg4 5.Be2 e6 ; 1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.Be2 O-O
 Why: Set up a solid pyramid and aim for the e4 break. Easy-to-learn plan. Black can equalise easily with ...c5 and ...e5.
 
 Type: explain

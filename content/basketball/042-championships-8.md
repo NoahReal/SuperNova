@@ -47,52 +47,52 @@ Who was the winner of WNBA Finals 2018? Seattle Storm.
 Type: short
 Q: Who was the winner of WNBA Finals 2003?
 A: Detroit Shock
-Choices: NBA Finals 1974 ; NCAA women's basketball 2024
+Choices: NBA Finals 2022 ; Las Vegas Aces
 
 Type: short
 Q: Who was the winner of WNBA Finals 2004?
 A: Seattle Storm
-Choices: NBA Finals 2022 ; Las Vegas Aces
+Choices: Baylor ; Kansas
 
 Type: short
 Q: Who was the winner of WNBA Finals 2006?
 A: Detroit Shock
-Choices: Baylor ; Kansas
+Choices: Fenerbahçe ; Anadolu Efes
 
 Type: short
 Q: Who was the winner of WNBA Finals 2007?
 A: Phoenix Mercury
-Choices: Fenerbahçe ; Anadolu Efes
+Choices: Anadolu Efes ; Philadelphia Warriors
 
 Type: short
 Q: Who was the winner of WNBA Finals 2009?
 A: Phoenix Mercury
-Choices: Anadolu Efes ; Philadelphia Warriors
+Choices: NBA MVP (regular season) 2010-11 ; NBA Finals 1988
 
 Type: short
 Q: Who was the winner of WNBA Finals 2011?
 A: Minnesota Lynx
-Choices: NBA MVP (regular season) 2010-11 ; NBA Finals 1988
+Choices: NBA Finals 2026 ; NBA MVP (regular season) 2006-07
 
 Type: short
 Q: Which championship fits this description: Indiana Fever
 A: WNBA Finals 2012
-Choices: NBA Finals 2026 ; NBA MVP (regular season) 2006-07
+Choices: Barcelona ; NBA Finals 2022
 
 Type: short
 Q: Who was the winner of WNBA Finals 2014?
 A: Phoenix Mercury
-Choices: Barcelona ; NBA Finals 2022
+Choices: Houston Comets ; Florida
 
 Type: short
 Q: Who was the winner of WNBA Finals 2015?
 A: Minnesota Lynx
-Choices: Houston Comets ; Florida
+Choices: NCAA women's basketball 2018 ; NBA Finals 1955
 
 Type: short
 Q: Who was the winner of WNBA Finals 2017?
 A: Minnesota Lynx
-Choices: NCAA women's basketball 2018 ; NBA Finals 1955
+Choices: NBA Finals 1976 ; NBA Finals 2020
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (WNBA Finals 2003, WNBA Finals 2004, WNBA Finals 2005, WNBA Finals 2006).

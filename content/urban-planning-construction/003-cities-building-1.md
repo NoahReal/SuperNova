@@ -50,31 +50,31 @@ Elevators: Core space reduces rentable area.
 Type: recall
 Q: Why does mixed-use zoning help cities?
 A: It puts homes, jobs and shops close, cutting travel.
-Choices: Making it releases CO2 from limestone and fuel, about 8% of global emissions. ; Cities are hotter than surroundings because of dark surfaces and few trees.
+Choices: Elevators, structure and wind loads take space and money as height increases. ; Concrete is strong in compression and steel rebar handles tension.
 Why: Short trips can be walked. Conflicts over noise and character arise.
 
 Type: recall
 Q: Why is reinforced concrete so common?
 A: Concrete is strong in compression and steel rebar handles tension.
-Choices: Safety brakes like Otis's made tall buildings usable, letting cities grow upward. ; Elevators, structure and wind loads take space and money as height increases.
+Choices: Low productivity growth, regulation and labor costs. ; Safety brakes like Otis's made tall buildings usable, letting cities grow upward.
 Why: Combined, they resist bending loads. Corrosion of rebar causes structural failure over time.
 
 Type: recall
 Q: Why is cement a climate problem?
 A: Making it releases CO2 from limestone and fuel, about 8% of global emissions.
-Choices: Safety brakes like Otis's made tall buildings usable, letting cities grow upward. ; Elevators, structure and wind loads take space and money as height increases.
+Choices: Safety brakes like Otis's made tall buildings usable, letting cities grow upward. ; Dense housing and shops built around stations to boost ridership.
 Why: Heating limestone breaks it into lime and CO2. Alternatives exist but are costly to scale.
 
 Type: recall
 Q: Why do skyscrapers cost more per square foot?
 A: Elevators, structure and wind loads take space and money as height increases.
-Choices: Safety brakes like Otis's made tall buildings usable, letting cities grow upward. ; Poor maintenance and isolation, as with Pruitt-Igoe, led to decay.
+Choices: Low productivity growth, regulation and labor costs. ; Concrete is strong in compression and steel rebar handles tension.
 Why: Upper floors need stronger frames. Land price can justify height in dense cores.
 
 Type: recall
 Q: Why were elevators essential to tall buildings?
 A: Safety brakes like Otis's made tall buildings usable, letting cities grow upward.
-Choices: Poor maintenance and isolation, as with Pruitt-Igoe, led to decay. ; Elevators, structure and wind loads take space and money as height increases.
+Choices: Dense housing and shops built around stations to boost ridership. ; Low productivity growth, regulation and labor costs.
 Why: Elevator capacity limits floor counts. Core space reduces rentable area.
 
 Type: explain

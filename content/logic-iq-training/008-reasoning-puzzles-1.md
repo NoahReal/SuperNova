@@ -68,7 +68,7 @@ Clock angle: Counting 30 degrees per number wrongly.
 Type: short
 Q: A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball?
 A: 5 cents
-Choices: 2 ; Day 47
+Choices: The goat ; Day 47
 Why: If the ball is x, the bat is x + 1.00 so 2x + 1.00 = 1.10 and x = 0.05. Answering 10 cents without checking the bat is $1.00 more.
 
 Type: short
@@ -80,13 +80,13 @@ Why: One machine makes one widget in 5 minutes, so 100 machines make 100 in the 
 Type: short
 Q: A patch of lily pads doubles each day and covers the lake in 48 days. On which day is it half covered?
 A: Day 47
-Choices: 90 degrees ; 6:00
+Choices: 5 minutes ; 3
 Why: It doubles each day, so the day before full coverage it is half. Dividing 48 by 2.
 
 Type: short
 Q: You overtake the person in second place in a race. What position are you now?
 A: Second
-Choices: 6:00 ; Read, restate, set up, solve, check.
+Choices: 5 cents ; 10
 Why: You take their place, not the leader's. Saying first.
 
 Type: short
@@ -98,19 +98,19 @@ Why: Each pair shakes once: 10 x 9 / 2 = 45. Multiplying 10 x 10 or 10 x 9 witho
 Type: short
 Q: If yesterday was Tuesday, what day is tomorrow?
 A: Thursday
-Choices: The goat ; 45
+Choices: 45 ; 5 minutes
 Why: Yesterday Tuesday means today is Wednesday, so tomorrow is Thursday. Counting from the wrong day.
 
 Type: short
 Q: In Monty Hall, you pick a door, the host opens a losing one, and you may switch. What is the chance of winning by switching?
 A: 2/3
-Choices: 45 ; 6:00
+Choices: 5 cents ; Read, restate, set up, solve, check.
 Why: Your first pick is right 1/3 of the time, so switching wins the other 2/3. Thinking the two remaining doors are 50/50.
 
 Type: short
 Q: What angle separates the hands of a clock at 3:00?
 A: 90 degrees
-Choices: 10 ; Day 47
+Choices: Second ; 3
 Why: The hour hand is on 3 and the minute hand on 12, a quarter of the circle. Counting 30 degrees per number wrongly.
 
 Type: explain

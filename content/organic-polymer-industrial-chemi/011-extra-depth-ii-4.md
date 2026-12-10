@@ -60,43 +60,43 @@ Type: short
 Q: What is vulcanization?
 A: Heating rubber with sulphur for strength.
 Also: Rubber
-Choices: Ethylene monomers by addition. ; Chemicals derived from oil and gas.
+Choices: Sulphuric acid. ; Hydrocarbons with a carbon double bond.
 Why: Goodyear. Cooling.
 
 Type: short
 Q: What is a biodegradable plastic?
 A: One microbes can break down.
-Choices: Chlorine and sodium hydroxide from brine. ; Breaking large hydrocarbons into smaller ones.
+Choices: It builds many plastics and chemicals. ; A hydroxyl, OH.
 Why: PLA. PET.
 
 Type: short
 Q: What are microplastics?
 A: Plastic particles under 5 mm.
-Choices: Linking small monomers into long chains. ; Designing processes that reduce hazardous substances.
+Choices: Separating liquids by boiling point. ; One microbes can break down.
 Why: Pollution. Large.
 
 Type: short
 Q: What is cracking in refining?
 A: Breaking large hydrocarbons into smaller ones.
-Choices: It builds many plastics and chemicals. ; Speeds a reaction without being consumed.
+Choices: COOH. ; Hydration reactions with water.
 Why: Gasoline. Joining.
 
 Type: short
 Q: What is fractional distillation?
 A: Separating liquids by boiling point.
-Choices: Hydration reactions with water. ; Saturated hydrocarbons with single bonds.
+Choices: Linking small monomers into long chains. ; Pipes and building materials.
 Why: Refining. Filtering.
 
 Type: short
 Q: What is the Haber-Bosch process?
 A: Making ammonia from nitrogen and hydrogen.
-Choices: Heating rubber with sulphur for strength. ; A hydroxyl, OH.
+Choices: Mass-to-charge ratio of ions. ; Speeds a reaction without being consumed.
 Why: Fertilizer. Oil.
 
 Type: short
 Q: What does the contact process make?
 A: Sulphuric acid.
-Choices: One enantiomer was harmful. ; One microbes can break down.
+Choices: One enantiomer was harmful. ; Pipes and building materials.
 Why: Industry. Ammonia.
 
 Type: explain

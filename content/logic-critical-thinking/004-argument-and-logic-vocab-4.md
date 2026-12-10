@@ -31,42 +31,42 @@ Reductio ad absurdum: Proving a claim by showing its denial leads to absurdity.
 Type: short
 Q: Which item fits this description: A table showing a compound statement's truth value for every combination of inputs
 A: Truth table
-Choices: Inference to the best explanation ; Abductive reasoning
+Choices: Tautology ; Law of identity
 
 Type: short
 Q: Which item fits this description: A statement "P and Q", true only if both are true
 A: Conjunction
-Choices: Affirming the consequent ; Sufficient condition
+Choices: Inductive generalization ; Law of identity
 
 Type: short
 Q: Which item fits this description: A statement "P or Q", true if at least one is true
 A: Disjunction
-Choices: Existential quantifier ; Inference to the best explanation
+Choices: Falsifiability ; Syllogism
 
 Type: short
 Q: Which item fits this description: "If it snows, school is closed."
 A: Conditional
-Choices: Contrapositive ; Law of identity
+Choices: Modus ponens ; Converse
 
 Type: short
 Q: Which item fits this description: "A number is even iff divisible by 2."
 A: Biconditional
-Choices: Affirming the consequent ; Cogent argument
+Choices: Valid argument ; Contrapositive
 
 Type: short
 Q: Which item fits this description: The "for all" operator in predicate logic
 A: Universal quantifier
-Choices: Law of non-contradiction ; Necessary condition
+Choices: Law of non-contradiction ; Affirming the consequent
 
 Type: short
 Q: Which item fits this description: The "there exists" operator in predicate logic
 A: Existential quantifier
-Choices: Tautology ; Law of identity
+Choices: Law of identity ; Affirming the consequent
 
 Type: short
 Q: Which item fits this description: Proving a claim by showing its denial leads to absurdity
 A: Reductio ad absurdum
-Choices: Inductive generalization ; Law of identity
+Choices: Conjunction ; Hitchens's razor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Truth table, Conjunction, Disjunction, Conditional).

@@ -53,37 +53,37 @@ Hybrid warfare: Hard to respond.
 Type: short
 Q: What did strategic bombing aim to do?
 A: Break the enemy's economy and will.
-Choices: Preventing attack by threatening unacceptable retaliation. ; Training, flexible units and engineering.
+Choices: They provide cheap surveillance and strike. ; Armies cannot fight without supply.
 Why: Results mixed. Civilian cost.
 
 Type: short
 Q: Why do logistics decide campaigns?
 A: Armies cannot fight without supply.
-Choices: Machine guns and artillery favoured defense. ; They provide cheap surveillance and strike.
+Choices: They provide cheap surveillance and strike. ; Break the enemy's economy and will.
 Why: Napoleon's Russian campaign. Supply lines are vulnerable.
 
 Type: recall
 Q: What did Ultra do?
 A: Allied decryption of Enigma gave insight into German plans.
-Choices: Weaker side's stakes are higher and time favours them. ; Tight formations of spearmen presented a wall of shields and spears.
+Choices: The Soviet victory destroyed a German army and shifted initiative. ; Avoid battle, strike and blend with civilians.
 Why: Shortened the war. Protecting the secret limited use.
 
 Type: recall
 Q: How has cyber changed conflict?
 A: It enables attacks on infrastructure without crossing borders.
-Choices: It made castles vulnerable and favoured centralised states. ; Avoid battle, strike and blend with civilians.
+Choices: The Soviet victory destroyed a German army and shifted initiative. ; It made castles vulnerable and favoured centralised states.
 Why: Attribution is hard. Escalation unclear.
 
 Type: short
 Q: How have drones changed war?
 A: They provide cheap surveillance and strike.
-Choices: Armies cannot fight without supply. ; Preventing attack by threatening unacceptable retaliation.
+Choices: Training, flexible units and engineering. ; Armies cannot fight without supply.
 Why: Lower risk to pilots. Countermeasures evolve.
 
 Type: recall
 Q: What is hybrid warfare?
 A: Combining military force with disinformation and economic pressure.
-Choices: Tight formations of spearmen presented a wall of shields and spears. ; Allied decryption of Enigma gave insight into German plans.
+Choices: Avoid battle, strike and blend with civilians. ; It made castles vulnerable and favoured centralised states.
 Why: Deniability. Hard to respond.
 
 Type: explain

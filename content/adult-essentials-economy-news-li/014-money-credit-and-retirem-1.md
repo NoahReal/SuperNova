@@ -68,43 +68,43 @@ Stocks vs bonds: Bonds fall when rates rise.
 Type: recall
 Q: What is a credit score?
 A: A number that reflects your history of repaying debt.
-Choices: Savings to cover unexpected costs, often three to six months of expenses. ; Interest earned on both principal and past interest.
+Choices: A fund that holds all the stocks in a market index at low cost. ; The Canada Pension Plan and Old Age Security.
 Why: Higher scores get lower rates. Checking your own score does not lower it.
 
 Type: recall
 Q: What is credit utilization?
 A: The share of your credit limit you are using.
-Choices: A fund that holds all the stocks in a market index at low cost. ; The yearly cost of borrowing including interest and some fees.
+Choices: Interest earned on both principal and past interest. ; A number that reflects your history of repaying debt.
 Why: Keep it low for a better score. Balances reported before you pay can still look high.
 
 Type: recall
 Q: What is compound interest?
 A: Interest earned on both principal and past interest.
-Choices: Pressure to act fast, unusual payment methods and promises of guaranteed returns. ; A fund that holds all the stocks in a market index at low cost.
+Choices: The share of your credit limit you are using. ; Paying a premium to transfer risk to an insurer.
 Why: Grows exponentially. Works against you on debt.
 
 Type: recall
 Q: What is APR?
 A: The yearly cost of borrowing including interest and some fees.
-Choices: Paying a premium to transfer risk to an insurer. ; The amount you pay before insurance pays.
+Choices: A fund that holds all the stocks in a market index at low cost. ; The share of your credit limit you are using.
 Why: Lets you compare loan offers. Credit card APRs are far above mortgage rates.
 
 Type: recall
 Q: What is an emergency fund?
 A: Savings to cover unexpected costs, often three to six months of expenses.
-Choices: A fund that holds all the stocks in a market index at low cost. ; Paying a premium to transfer risk to an insurer.
+Choices: Interest earned on both principal and past interest. ; A number that reflects your history of repaying debt.
 Why: Reduces reliance on debt. It should sit in an accessible account.
 
 Type: recall
 Q: What is diversification?
 A: Spreading investments across assets to reduce risk.
-Choices: A number that reflects your history of repaying debt. ; Pressure to act fast, unusual payment methods and promises of guaranteed returns.
+Choices: The yearly cost of borrowing including interest and some fees. ; The amount you pay before insurance pays.
 Why: Do not hold everything in one stock. It lowers risk, not eliminates it.
 
 Type: recall
 Q: What is an index fund?
 A: A fund that holds all the stocks in a market index at low cost.
-Choices: The amount you pay before insurance pays. ; Interest earned on both principal and past interest.
+Choices: The Canada Pension Plan and Old Age Security. ; Interest earned on both principal and past interest.
 Why: Cheap and diversified. It will fall when the market falls.
 
 Type: short

@@ -56,37 +56,37 @@ Cascading blackout: Resilience needs spare capacity, monitoring and islanding pl
 Type: recall
 Q: Why must electricity supply match demand every second?
 A: Grids can store almost no electricity, so generation must equal consumption instantly.
-Choices: Midday solar crushes net demand, then demand surges at sunset when solar fades. ; Raising voltage lowers current for the same power, and line losses fall with the square of current.
+Choices: AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables. ; Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.
 Why: Imbalance shows up as frequency drift from 50 or 60 Hz, generators speed up or slow down as load changes. Large mismatches trigger protective trips and blackouts, which is why operators keep spinning reserves.
 
 Type: recall
 Q: Why is power sent over long distances at very high voltage?
 A: Raising voltage lowers current for the same power, and line losses fall with the square of current.
-Choices: Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks. ; AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
+Choices: Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks. ; Midday solar crushes net demand, then demand surges at sunset when solar fades.
 Why: Loss equals I-squared times R, so doubling voltage cuts current by half and losses by three quarters. High voltage needs big towers, rights-of-way and substations, and projects face permitting battles.
 
 Type: recall
 Q: Why did alternating current win the grid, and why is HVDC returning?
 A: AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
-Choices: Raising voltage lowers current for the same power, and line losses fall with the square of current. ; Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.
+Choices: Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks. ; Midday solar crushes net demand, then demand surges at sunset when solar fades.
 Why: Transformers need changing flux, so AC won early, modern power electronics make DC conversion practical. Converter stations are expensive, so DC only pays off on long distances.
 
 Type: recall
 Q: Why do grids use different plants for different parts of the load curve?
 A: Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.
-Choices: Midday solar crushes net demand, then demand surges at sunset when solar fades. ; Raising voltage lowers current for the same power, and line losses fall with the square of current.
+Choices: Raising voltage lowers current for the same power, and line losses fall with the square of current. ; AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
 Why: Nuclear and coal have low marginal cost but high fixed cost, gas turbines ramp quickly. Intermittent renewables reshape the curve, making baseload less profitable and peak prices volatile.
 
 Type: recall
 Q: Why does solar-heavy grids create a duck curve?
 A: Midday solar crushes net demand, then demand surges at sunset when solar fades.
-Choices: Raising voltage lowers current for the same power, and line losses fall with the square of current. ; Load shifts to neighbouring lines, overloading them and tripping more.
+Choices: Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks. ; Load shifts to neighbouring lines, overloading them and tripping more.
 Why: Net load is demand minus solar, a steep evening ramp requires fast flexible generation. It needs batteries, flexible demand and interconnection, otherwise grids curtail solar.
 
 Type: recall
 Q: How can one failed line black out millions?
 A: Load shifts to neighbouring lines, overloading them and tripping more.
-Choices: Midday solar crushes net demand, then demand surges at sunset when solar fades. ; AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
+Choices: Grids can store almost no electricity, so generation must equal consumption instantly. ; Raising voltage lowers current for the same power, and line losses fall with the square of current.
 Why: Power flows follow physics, not contracts, so an outage redistributes flow instantly across the network. Resilience needs spare capacity, monitoring and islanding plans, which cost money in normal times.
 
 Type: explain

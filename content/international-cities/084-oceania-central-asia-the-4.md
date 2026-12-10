@@ -41,53 +41,53 @@ Suva: Anchor Suva to Fiji first, then to what it is known for.
 Type: recall
 Q: Where is Christchurch, and what is it best known for?
 A: New Zealand. The Garden City rebuilt after earthquakes.
-Choices: New Zealand. Geothermal geysers and Māori culture. ; Armenia. A pink-tuff city beneath Mount Ararat.
+Choices: New Caledonia. A French Pacific city beside a huge lagoon. ; Uzbekistan. A medieval trading city with minarets.
 Why: Christchurch sits on open plains, at about 43.55°S, 172.65°E. Place it on the map before you recall the country. Anchor Christchurch to New Zealand first, then to what it is known for.
 
 Type: recall
 Q: Where is Queenstown, and what is it best known for?
 A: New Zealand. Adventure capital on Lake Wakatipu.
-Choices: Turkmenistan. A white-marble capital in the Karakum desert. ; Kazakhstan. A former capital below the snow-capped Tian Shan mountains.
+Choices: Australia. Festivals and the Barossa wine region. ; Australia. Laneway cafés, trams and sport culture.
 Why: Queenstown sits near mountains, at about 45°S, 168.65°E. Place it on the map before you recall the country. Anchor Queenstown to New Zealand first, then to what it is known for.
 
 Type: recall
 Q: Where is Rotorua, and what is it best known for?
 A: New Zealand. Geothermal geysers and Māori culture.
-Choices: French Polynesia. The Tahitian capital in the South Pacific. ; Kyrgyzstan. A leafy capital in front of the Tian Shan.
+Choices: Australia. The Opera House and Harbour Bridge. ; Uzbekistan. Registan Square's blue domes, a Silk Road jewel.
 Why: Rotorua sits in a tropical climate, at about 38.15°S, 176.25°E. Place it on the map before you recall the country. Anchor Rotorua to New Zealand first, then to what it is known for.
 
 Type: recall
 Q: Where is Suva, and what is it best known for?
 A: Fiji. The Pacific's largest city, on Viti Levu.
-Choices: Turkmenistan. A white-marble capital in the Karakum desert. ; New Zealand. Windy waterfront capital with a cable car.
+Choices: New Zealand. The City of Sails, built across volcanic cones. ; Turkmenistan. A white-marble capital in the Karakum desert.
 Why: Suva sits on an island, on a coast, in a tropical climate and as a national capital, at about 18.15°S, 178.45°E. Place it on the map before you recall the country. Anchor Suva to Fiji first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the Garden City rebuilt after earthquakes?
 A: Christchurch, New Zealand.
 Also: Christchurch
-Choices: Ashgabat, Turkmenistan. ; Canberra, Australia.
+Choices: Queenstown, New Zealand. ; Ashgabat, Turkmenistan.
 Why: Christchurch sits on open plains, at about 43.55°S, 172.65°E. Place it on the map before you recall the country. Anchor Christchurch to New Zealand first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: adventure capital on Lake Wakatipu?
 A: Queenstown, New Zealand.
 Also: Queenstown
-Choices: Suva, Fiji. ; Australia. The outback town near Uluru.
+Choices: Suva, Fiji. ; Rotorua, New Zealand.
 Why: Queenstown sits near mountains, at about 45°S, 168.65°E. Place it on the map before you recall the country. Anchor Queenstown to New Zealand first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: geothermal geysers and Māori culture?
 A: Rotorua, New Zealand.
 Also: Rotorua
-Choices: Melbourne, Australia. ; Hobart, Australia.
+Choices: Australia. Tasmania's capital under Mount Wellington. ; Bukhara, Uzbekistan.
 Why: Rotorua sits in a tropical climate, at about 38.15°S, 176.25°E. Place it on the map before you recall the country. Anchor Rotorua to New Zealand first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the Pacific's largest city, on Viti Levu?
 A: Suva, Fiji.
 Also: Suva
-Choices: Sydney, Australia. ; Samarkand, Uzbekistan.
+Choices: Melbourne, Australia. ; Bishkek, Kyrgyzstan.
 Why: Suva sits on an island, on a coast, in a tropical climate and as a national capital, at about 18.15°S, 178.45°E. Place it on the map before you recall the country. Anchor Suva to Fiji first, then to what it is known for.
 
 Type: explain

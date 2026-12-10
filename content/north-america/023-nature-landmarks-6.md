@@ -43,52 +43,52 @@ Atlantic Coastal Plain: Low flat land along the US East Coast.
 Type: short
 Q: Which nature & landmark fits this description: Mountain range along Mexico's eastern side.
 A: Sierra Madre Oriental
-Choices: Mount Rainier ; Denali
+Choices: Isthmus of Chignecto ; Popocatépetl
 
 Type: short
 Q: Which nature & landmark fits this description: Volcanic belt across central Mexico, including Popocatépetl.
 A: Trans-Mexican Volcanic Belt
-Choices: Banff National Park ; Annapolis Valley
+Choices: Banff National Park ; San Francisco Bay
 
 Type: short
 Q: Which nature & landmark fits this description: Highest peak in the lower 48 US states at 4,421 m, in California.
 A: Mount Whitney
-Choices: Gulf of Maine ; Province House
+Choices: Parliament Hill ; Ozark Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Washington volcano whose 1980 eruption was the deadliest in US history.
 A: Mount St. Helens
-Choices: Florida Keys ; Zion National Park
+Choices: Potomac River ; Mississippi River
 
 Type: short
 Q: Which nature & landmark fits this description: Highest peak in the Canadian Rockies at 3,954 m.
 A: Mount Robson
-Choices: Great Lakes-St. Lawrence Lowlands ; Great Lakes
+Choices: Copper Canyon ; Hubbard Glacier
 
 Type: short
 Q: Which nature & landmark fits this description: Mexico's highest peak and the tallest volcano in North America at about 5,636 m.
 A: Pico de Orizaba
-Choices: Banff National Park ; Everglades
+Choices: Sonoran Desert ; Bering Sea and Strait
 
 Type: short
 Q: Which nature & landmark fits this description: Active volcano near Mexico City.
 A: Popocatépetl
-Choices: Lake Erie ; Lake Michigan
+Choices: CN Tower ; Canada-US border
 
 Type: short
 Q: Which nature & landmark fits this description: One of the world's most active volcanoes, on Hawaii's Big Island.
 A: Kīlauea
-Choices: Lake Athabasca ; Florida Peninsula
+Choices: Cape Breton Island ; Mount Rushmore
 
 Type: short
 Q: Which nature & landmark fits this description: Huge flat region in the middle of the continent, covering the Prairies and the US Midwest.
 A: Interior Plains
-Choices: Badlands ; Mojave Desert
+Choices: Sierra Nevada ; Yosemite National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Grassland region of Alberta, Saskatchewan and Manitoba, Canada's breadbasket.
 A: Canadian Prairies
-Choices: Mojave Desert ; Cascade Range
+Choices: Time zones of North America ; Aleutian Islands
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sierra Madre Oriental, Trans-Mexican Volcanic Belt, Mount Whitney, Mount Rainier).

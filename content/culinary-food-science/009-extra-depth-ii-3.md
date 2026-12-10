@@ -65,50 +65,50 @@ Stock: Boiling hard.
 Type: short
 Q: What is umami?
 A: The savoury fifth taste.
-Choices: 4 to 60 degrees Celsius. ; Salt helps retain moisture and season.
+Choices: Sharp knives are safer and cleaner. ; Sweet, sour, salty, bitter and umami.
 Why: Glutamate. Sour.
 
 Type: short
 Q: What are the five basic tastes?
 A: Sweet, sour, salty, bitter and umami.
-Choices: The savoury fifth taste. ; Five.
+Choices: Salt helps retain moisture and season. ; The savoury fifth taste.
 Why: Receptors. Spicy.
 
 Type: short
 Q: What causes chilli heat?
 A: Capsaicin triggering pain receptors.
 Also: Capsaicin
-Choices: Onion, carrot and celery base. ; The savoury fifth taste.
+Choices: Briefly boiling then chilling vegetables. ; Slow cooking in liquid after searing.
 Why: Fat dissolves it. Water.
 
 Type: short
 Q: Why add acid to dishes?
 A: Brightens and balances flavour.
-Choices: The savoury fifth taste. ; Browning of sugar from heat.
+Choices: Baking soda plus acid and starch. ; Having ingredients prepared before cooking.
 Why: Lemon. Dulls.
 
 Type: short
 Q: What is mirepoix?
 A: Onion, carrot and celery base.
-Choices: Sharp knives are safer and cleaner. ; The savoury fifth taste.
+Choices: Gives astringency and structure. ; Microbial growth and shelf life.
 Why: French. Dessert.
 
 Type: recall
 Q: What is a roux?
 A: Flour cooked in fat to thicken sauces.
-Choices: A mixture of oil and water held together by an emulsifier. ; Acts as an emulsifier from egg yolk.
+Choices: Acts as an emulsifier from egg yolk. ; Cooking vacuum-sealed food in precise water baths.
 Why: Base. Stock.
 
 Type: short
 Q: How many French mother sauces are there?
 A: Five.
-Choices: 74 degrees Celsius. ; Capsaicin triggering pain receptors.
+Choices: Juices redistribute. ; 74 degrees Celsius.
 Why: Bechamel, veloute, espagnole, hollandaise, tomate. Three.
 
 Type: short
 Q: What makes a good stock?
 A: Simmering bones and aromatics slowly.
-Choices: Browning of sugar from heat. ; Sweet, sour, salty, bitter and umami.
+Choices: Slow cooking in liquid after searing. ; Collagen converts to gelatin.
 Why: Gelatin. Boiling hard.
 
 Type: explain

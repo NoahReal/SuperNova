@@ -65,49 +65,49 @@ Somme: Calling it a quick win.
 Type: short
 Q: What is Mahan's thesis?
 A: Sea power determines national greatness.
-Choices: Discipline, training, engineering and logistics. ; Supply failure, distance and winter attrition.
+Choices: William of Normandy defeated Harold. ; Mobility, horse archers and discipline.
 Why: Control of sea lanes matters. Saying armies only.
 
 Type: short
 Q: What did Trafalgar in 1805 secure?
 A: British naval supremacy.
-Choices: Defensive firepower beat offensive mobility. ; William of Normandy defeated Harold.
+Choices: Securing and winning over the population. ; Mobilizing a whole society for war.
 Why: Nelson died in victory. Saying French victory.
 
 Type: recall
 Q: Why did Napoleon win early?
 A: Speed, concentration of force and corps system.
-Choices: It made castles vulnerable and favoured centralised states. ; English longbows in mud against French knights.
+Choices: English longbows in mud against French knights. ; The June 1944 Allied landing in Normandy.
 Why: He divided enemies. Saying numbers only.
 
 Type: recall
 Q: What ended Napoleon in 1815?
 A: Defeat at Waterloo by Wellington and Blucher.
-Choices: It ended Lee's invasion of the North in July 1863. ; The many small difficulties that make simple things hard in war.
+Choices: It destroyed four Japanese carriers in 1942. ; Combined arms of phalanx and cavalry with tactical flexibility.
 Why: It ended the Hundred Days. Naming Trafalgar.
 
 Type: short
 Q: Why did Napoleon's invasion of Russia fail?
 A: Supply failure, distance and winter attrition.
-Choices: Preventing attack by threatening unacceptable retaliation. ; William of Normandy defeated Harold.
+Choices: British naval supremacy. ; Sea power determines national greatness.
 Why: Logistics broke. Blaming one battle.
 
 Type: recall
 Q: Why was Gettysburg a turning point?
 A: It ended Lee's invasion of the North in July 1863.
-Choices: It made castles vulnerable and favoured centralised states. ; The German Sixth Army was lost in 1943.
+Choices: Speed, concentration of force and corps system. ; Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
 Why: Union held key ground. Calling it the war's end.
 
 Type: short
 Q: What is total war?
 A: Mobilizing a whole society for war.
-Choices: Win without fighting where possible. ; Uncertainty in military operations.
+Choices: British naval supremacy. ; Defensive firepower beat offensive mobility.
 Why: It targets economy and morale. Saying only armies fight.
 
 Type: recall
 Q: What does the Somme represent?
 A: Costly attrition in 1916 with huge casualties.
-Choices: Defeat at Waterloo by Wellington and Blucher. ; Integrating infantry, armour, artillery and air for mutual support.
+Choices: It destroyed four Japanese carriers in 1942. ; Combined arms of phalanx and cavalry with tactical flexibility.
 Why: It showed stalemate. Calling it a quick win.
 
 Type: explain

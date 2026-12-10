@@ -65,49 +65,49 @@ Achebe: Crediting Ngugi.
 Type: short
 Q: What style is Hemingway known for?
 A: Spare, direct prose.
-Choices: Short stories like Labyrinths. ; Mary Shelley.
+Choices: Old English. ; Short stories like Labyrinths.
 Why: He wrote The Old Man and the Sea. Calling it ornate.
 
 Type: recall
 Q: What is The Great Gatsby about?
 A: Jay Gatsby's pursuit of wealth and love in the 1920s.
-Choices: Flaubert's realist novel about a woman's romantic delusions. ; A vast Indian epic including the Bhagavad Gita.
+Choices: A novel of a family displaced during the Depression. ; A collection of tales told by people avoiding the plague.
 Why: It critiques the American dream. Placing it in the 1950s.
 
 Type: recall
 Q: What is Faulkner known for?
 A: Southern novels like The Sound and the Fury.
-Choices: A novel about an indifferent man facing absurdity. ; Tolstoy's epic of Russian society during the Napoleonic wars.
+Choices: A poem journeying through Hell, Purgatory and Paradise. ; Tolstoy's epic of Russian society during the Napoleonic wars.
 Why: He used experimental narration. Naming Steinbeck.
 
 Type: recall
 Q: What is The Grapes of Wrath?
 A: A novel of a family displaced during the Depression.
-Choices: A collection of tales told by people avoiding the plague. ; Pride and Prejudice, Emma and Sense and Sensibility.
+Choices: A Mesopotamian epic about a king seeking immortality. ; A poem journeying through Hell, Purgatory and Paradise.
 Why: It highlights migrant hardship. Crediting Faulkner.
 
 Type: recall
 Q: What is Beloved?
 A: Toni Morrison's novel of slavery and memory.
-Choices: A collection of tales told by Scheherazade. ; A collection of tales told by people avoiding the plague.
+Choices: Pride and Prejudice, Emma and Sense and Sensibility. ; Southern novels like The Sound and the Fury.
 Why: It won the Pulitzer. Crediting Alice Walker.
 
 Type: recall
 Q: What is One Hundred Years of Solitude?
 A: Garcia Marquez's novel of the Buendia family.
-Choices: A vast Indian epic including the Bhagavad Gita. ; An epic poem about the fall of Adam and Eve.
+Choices: A novel of a family displaced during the Depression. ; Chinua Achebe's novel of Igbo society and colonialism.
 Why: It defines magical realism. Naming Borges.
 
 Type: short
 Q: What is Borges known for?
 A: Short stories like Labyrinths.
-Choices: Sartre's novel about existential disgust. ; Spare, direct prose.
+Choices: Mrs Dalloway and To the Lighthouse. ; Sartre's novel about existential disgust.
 Why: He explored infinity and reality. Calling him a novelist.
 
 Type: recall
 Q: What is Things Fall Apart?
 A: Chinua Achebe's novel of Igbo society and colonialism.
-Choices: Joyce's novel following one day in Dublin. ; A Spanish novel about a man inspired by chivalric tales.
+Choices: A poem journeying through Hell, Purgatory and Paradise. ; A vast Indian epic including the Bhagavad Gita.
 Why: It is a pillar of African literature. Crediting Ngugi.
 
 Type: explain

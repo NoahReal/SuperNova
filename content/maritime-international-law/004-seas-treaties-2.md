@@ -41,25 +41,25 @@ Deep seabed mining: Environmental risks and disputes slow rules.
 Type: recall
 Q: Who regulates a ship at sea?
 A: The flag state has primary jurisdiction over the ship.
-Choices: A shared-loss rule where all cargo owners pay proportionally for a sacrifice made to save the voyage. ; The UN Convention on the Law of the Sea, setting territorial seas, EEZs and navigation rights.
+Choices: Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land. ; Piracy on the high seas is a universal crime, so any state may seize and try pirates.
 Why: Registration links ships to a state's law. Weak flag states leave gaps in enforcement.
 
 Type: recall
 Q: What does the Antarctic Treaty do?
 A: It reserves Antarctica for peaceful science, bans military use and freezes territorial claims.
-Choices: It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ. ; The flag state has primary jurisdiction over the ship.
+Choices: The International Seabed Authority manages them as the common heritage of humankind. ; The flag state has primary jurisdiction over the ship.
 Why: Signed in 1959, it set aside sovereignty disputes. Resource pressures could test it after 2048.
 
 Type: recall
 Q: What is the extended continental shelf?
 A: Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land.
-Choices: It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ. ; It reserves Antarctica for peaceful science, bans military use and freezes territorial claims.
+Choices: It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ. ; The International Seabed Authority manages them as the common heritage of humankind.
 Why: Scientific evidence is submitted to a UN commission. Claims in the Arctic overlap.
 
 Type: recall
 Q: Who governs deep seabed minerals?
 A: The International Seabed Authority manages them as the common heritage of humankind.
-Choices: Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land. ; It reserves Antarctica for peaceful science, bans military use and freezes territorial claims.
+Choices: Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land. ; It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ.
 Why: Mining nodules is regulated by license. Environmental risks and disputes slow rules.
 
 Type: explain

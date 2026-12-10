@@ -65,49 +65,49 @@ Tactical empathy: Sympathy.
 Type: short
 Q: What is logrolling?
 A: Trading concessions on issues valued differently.
-Choices: Deviations from normal behaviour are informative. ; It creates more trade-off opportunities.
+Choices: Brief involuntary facial expressions. ; Calm, slower speech signals authority.
 Why: Value creation. Splitting.
 
 Type: short
 Q: How should concessions be made?
 A: Slowly and reciprocally.
-Choices: Lost trust and reputation. ; The first number influences the outcome.
+Choices: Barely better than chance. ; The first number influences the outcome.
 Why: Signal limits. Big early.
 
 Type: recall
 Q: Why use silence?
 A: It pressures the other side to fill the gap.
-Choices: Open how or what questions that invite problem solving. ; Meaning relies on context and implicit cues.
+Choices: Asking for small extras at the end. ; Presenting as gain or loss changes choices.
 Why: Tool. Weakness.
 
 Type: short
 Q: What is active listening?
 A: Paraphrasing and probing to understand.
-Choices: Lost trust and reputation. ; Feeling obliged to return favours.
+Choices: Understanding perspective to influence. ; Defensiveness or just comfort.
 Why: Rapport. Waiting.
 
 Type: short
 Q: What is mirroring?
 A: Repeating key words to encourage elaboration.
-Choices: Underlying needs rather than stated positions. ; The worst deal you would accept.
+Choices: Confidence in many cultures. ; Expanding value through trade-offs.
 Why: Chris Voss. Copying.
 
 Type: short
 Q: What is labeling?
 A: Naming the other party's emotions.
-Choices: The overlap between parties' acceptable ranges. ; Understanding perspective to influence.
+Choices: Repeating key words to encourage elaboration. ; Barely better than chance.
 Why: Empathy. Judging.
 
 Type: recall
 Q: What are calibrated questions?
 A: Open how or what questions that invite problem solving.
-Choices: It pressures the other side to fill the gap. ; Separate people from problem, focus on interests, options and criteria.
+Choices: Presenting as gain or loss changes choices. ; It applied only to feelings in ambiguous messages.
 Why: Voss. Yes/no.
 
 Type: short
 Q: What is tactical empathy?
 A: Understanding perspective to influence.
-Choices: The first number influences the outcome. ; It protects against bad deals.
+Choices: Contrasting tones to extract concessions. ; In directness, time and relationships.
 Why: Voss. Sympathy.
 
 Type: explain

@@ -59,43 +59,43 @@ Council of Constantinople III (680-81): Pope Honorius was anathematized, a point
 Type: recall
 Q: How did Christianity become the Roman state religion?
 A: Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith.
-Choices: Christ is one person in two natures, fully divine and fully human, without confusion or separation. ; The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles.
+Choices: He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration. ; It condemned the Three Chapters, writings seen as Nestorian, to win back anti-Chalcedonians.
 Why: Imperial policy then suppressed pagan worship. Church and state became tightly bound.
 
 Type: recall
 Q: What did the Council of Ephesus (431) decide?
 A: It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person.
-Choices: Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned. ; It condemned the Three Chapters, writings seen as Nestorian, to win back anti-Chalcedonians.
+Choices: Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this. ; It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.
 Why: Cyril of Alexandria led the opposition to Nestorius. The Church of the East rejected it and became separate.
 
 Type: recall
 Q: What is Nestorianism?
 A: Teaching associated with Nestorius that stressed the distinction of Christ's two natures, seeming to split him into two persons.
-Choices: Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle. ; Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith.
+Choices: Constantine and Licinius granted religious toleration, ending state persecution of Christians. ; He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration.
 Why: It fought the title Theotokos. The Church of the East spread it across Asia to China.
 
 Type: recall
 Q: What did the Council of Chalcedon (451) define?
 A: Christ is one person in two natures, fully divine and fully human, without confusion or separation.
-Choices: He shaped Western theology on grace, original sin and the City of God, and fought Pelagius and the Donatists. ; They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence.
+Choices: Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned. ; A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
 Why: Pope Leo's Tome shaped the definition. Miaphysite churches (Coptic, Armenian, Ethiopian, Syriac) rejected it.
 
 Type: recall
 Q: Which churches split after Chalcedon?
 A: The Coptic, Syriac, Armenian, Ethiopian and Eritrean churches, called Oriental Orthodox.
-Choices: The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church. ; The five patriarchates of Rome, Constantinople, Alexandria, Antioch and Jerusalem.
+Choices: It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed. ; Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this.
 Why: They hold Christ has one united nature from two. Modern dialogues suggest the dispute was partly about wording.
 
 Type: recall
 Q: What did the Second Council of Constantinople (553) do?
 A: It condemned the Three Chapters, writings seen as Nestorian, to win back anti-Chalcedonians.
-Choices: The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church. ; Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
+Choices: Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned. ; Christ is one person in two natures, fully divine and fully human, without confusion or separation.
 Why: Justinian pushed it for unity. It failed to heal the split and caused conflict with Pope Vigilius.
 
 Type: recall
 Q: What did the Third Council of Constantinople decide?
 A: It condemned monothelitism and affirmed Christ has two wills, divine and human.
-Choices: The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church. ; The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles.
+Choices: That the Son was created and not eternal or fully equal to the Father. ; Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius.
 Why: Emperor Constantine IV convened it. Pope Honorius was anathematized, a point later raised against papal infallibility.
 
 Type: explain

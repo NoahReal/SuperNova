@@ -53,37 +53,37 @@ Popular vote vs seats: This happened in 1979 and 2019.
 Type: short
 Q: How many seats does a party need for official party status in the House?
 A: 12 seats.
-Choices: 18. ; 36 days.
+Choices: 36 days. ; 18.
 Why: Gives research funding and question period time. The NDP fell below it in 2025 with seven seats.
 
 Type: recall
 Q: Who organizes federal leaders' debates?
 A: The independent Leaders' Debates Commission since 2019.
-Choices: Yes, because of first past the post. ; An electoral district that elects one MP.
+Choices: An election to fill a vacant seat between general elections. ; Yes, because of first past the post.
 Why: Created to make debates predictable. Parties can still decline.
 
 Type: recall
 Q: Who can donate federally?
 A: Only Canadian citizens and permanent residents, with annual limits.
-Choices: An election to fill a vacant seat between general elections. ; Runs federal elections and referendums as an independent agency.
+Choices: The independent Leaders' Debates Commission since 2019. ; An election to fill a vacant seat between general elections.
 Why: Corporations and unions are banned. Limits differ from provincial rules.
 
 Type: recall
 Q: What is a by-election?
 A: An election to fill a vacant seat between general elections.
-Choices: A formal order from the Governor General to hold an election. ; The independent Leaders' Debates Commission since 2019.
+Choices: Yes, because of first past the post. ; On the third Monday in October four years after the last, but PMs can still call earlier.
 Why: Held within a set time of the vacancy. They do not change the government unless margins are thin.
 
 Type: recall
 Q: What is crossing the floor?
 A: An MP leaves their party to sit with another.
-Choices: The independent Leaders' Debates Commission since 2019. ; Yes, because of first past the post.
+Choices: Only Canadian citizens and permanent residents, with annual limits. ; A formal order from the Governor General to hold an election.
 Why: Can shift the balance in a minority. MPs can change parties without a by-election.
 
 Type: recall
 Q: Can a party win the most votes but fewer seats?
 A: Yes, because of first past the post.
-Choices: An election to fill a vacant seat between general elections. ; An MP leaves their party to sit with another.
+Choices: A formal order from the Governor General to hold an election. ; The independent Leaders' Debates Commission since 2019.
 Why: Votes are concentrated unevenly. This happened in 1979 and 2019.
 
 Type: explain

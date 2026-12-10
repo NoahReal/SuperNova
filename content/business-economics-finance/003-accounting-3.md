@@ -31,42 +31,42 @@ Debt-to-equity: Total debt ÷ equity: leverage.
 Type: short
 Q: Which accounting fits this description: FIFO (first in, first out), weighted average, LIFO is banned under IFRS.
 A: Inventory methods
-Choices: Managerial accounting ; Matching principle
+Choices: Depreciation ; Going concern
 
 Type: short
 Q: Which accounting fits this description: Money customers owe you / money you owe suppliers.
 A: Accounts receivable / payable
-Choices: Activity-based costing (ABC) ; Conservatism / prudence
+Choices: Enron scandal (2001) ; Matching principle
 
 Type: short
 Q: Which accounting fits this description: Accumulated profits kept in the business rather than paid as dividends.
 A: Retained earnings
-Choices: Income statement ; Net margin
+Choices: CVP analysis ; Debt-to-equity
 
 Type: short
 Q: Which accounting fits this description: Extra paid in an acquisition above the fair value of net assets.
 A: Goodwill
-Choices: Going concern ; Statement of changes in equity
+Choices: Enron scandal (2001) ; Balance sheet
 
 Type: short
 Q: Which accounting fits this description: (Revenue − cost of goods sold) ÷ revenue.
 A: Gross margin
-Choices: CPA ; Double-entry bookkeeping
+Choices: CVP analysis ; ROE / ROA
 
 Type: short
 Q: Which accounting fits this description: Net income ÷ revenue.
 A: Net margin
-Choices: Accrual vs cash basis ; Matching principle
+Choices: Audit ; Break-even point
 
 Type: short
 Q: Which accounting fits this description: Current assets ÷ current liabilities: short-term liquidity.
 A: Current ratio
-Choices: Net margin ; CPA
+Choices: Accounting equation ; Contribution margin
 
 Type: short
 Q: Which accounting fits this description: Total debt ÷ equity: leverage.
 A: Debt-to-equity
-Choices: Accrual vs cash basis ; Going concern
+Choices: CPA ; Accrual vs cash basis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inventory methods, Accounts receivable / payable, Retained earnings, Goodwill).

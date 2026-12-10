@@ -53,37 +53,37 @@ Observational comedy (deep dive): Quickly dated.
 Type: recall
 Q: What is a callback?
 A: Returning to an earlier joke later for a bigger laugh.
-Choices: Strong opener, escalating bits, callbacks and a closer. ; Building tension then relieving it triggers laughter.
+Choices: A tradition of mock insults delivered in good humor at a guest of honor. ; Setup, setup, punchline: two similar items then a surprise third.
 Why: Shared memory builds payoff. Overuse feels lazy.
 
 Type: recall
 Q: What is deadpan?
 A: Delivering absurd lines with a straight face.
-Choices: Short scenes built on one premise, as on Saturday Night Live and Monty Python. ; Returning to an earlier joke later for a bigger laugh.
+Choices: Setup, setup, punchline: two similar items then a surprise third. ; Humor that exposes folly or vice through irony and exaggeration, like Swift's A Modest Proposal.
 Why: Contrast creates humor. Needs strong writing.
 
 Type: recall
 Q: How do parody and satire differ?
 A: Parody imitates a work for humor, satire targets society or ideas.
-Choices: Accept your partner's idea and add to it. ; Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon.
+Choices: British leans on irony and awkwardness, American on bigger setups. ; Physical comedy with exaggerated action, from vaudeville and silent film stars like Chaplin and Keaton.
 Why: Parody mocks style, satire mocks subject. They overlap in practice.
 
 Type: recall
 Q: How do British and American comedy styles differ?
 A: British leans on irony and awkwardness, American on bigger setups.
-Choices: Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon. ; Humor about grim subjects like death, creating discomfort and laughter.
+Choices: Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon. ; Parody imitates a work for humor, satire targets society or ideas.
 Why: Class and understatement shape UK humor. Both borrow from each other.
 
 Type: recall
 Q: What is a comedy roast?
 A: A tradition of mock insults delivered in good humor at a guest of honor.
-Choices: Humor about grim subjects like death, creating discomfort and laughter. ; Humor drawn from everyday life, as Seinfeld popularized.
+Choices: Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon. ; Humor that exposes folly or vice through irony and exaggeration, like Swift's A Modest Proposal.
 Why: Affection makes cruelty safe. Misjudged jokes can wound.
 
 Type: recall
 Q: What is observational comedy?
 A: Humor drawn from everyday life, as Seinfeld popularized.
-Choices: Satire of social conventions, as in Wilde's The Importance of Being Earnest. ; Delivering absurd lines with a straight face.
+Choices: Building tension then relieving it triggers laughter. ; Parody imitates a work for humor, satire targets society or ideas.
 Why: Relatability makes it land. Quickly dated.
 
 Type: explain

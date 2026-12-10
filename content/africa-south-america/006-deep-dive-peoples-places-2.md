@@ -65,13 +65,13 @@ Lagos: Infrastructure strain is severe.
 Type: recall
 Q: What was the Inca Empire?
 A: The largest pre-Columbian empire, centred in Cusco, Peru.
-Choices: An inland delta in Botswana that floods seasonally. ; South Africa's system of racial segregation from 1948 to the early 1990s.
+Choices: Nigeria's largest city and a major commercial hub. ; An inland delta in Botswana that floods seasonally.
 Why: It built roads and terraces. It fell to Spain in the 1530s.
 
 Type: recall
 Q: What drives Brazil's economy?
 A: Agriculture, mining, oil and a large domestic market.
-Choices: Africa's largest lake feeds the White Nile and supports fisheries. ; A genocide killed about 800,000 Tutsi and moderate Hutu.
+Choices: Britain, France, Portugal, Belgium, Germany, Spain and Italy. ; On the Zambezi River between Zambia and Zimbabwe.
 Why: It is Latin America's largest economy. Inequality and commodity swings are issues.
 
 Type: short
@@ -82,31 +82,31 @@ Why: It has defaulted several times. Reforms have been politically hard.
 Type: recall
 Q: What is the Falklands dispute?
 A: Argentina claims islands Britain governs, leading to the 1982 war.
-Choices: South Africa's system of racial segregation from 1948 to the early 1990s. ; Agriculture, mining, oil and a large domestic market.
+Choices: Long isolation produced many species found nowhere else, such as lemurs. ; Britain, France, Portugal, Belgium, Germany, Spain and Italy.
 Why: Residents want to stay British. Resource claims add tension.
 
 Type: recall
 Q: What is Mercosur?
 A: A South American trade bloc including Brazil and Argentina.
-Choices: An inland delta in Botswana that floods seasonally. ; A 2018 drought nearly cut off the city's water.
+Choices: Britain, France, Portugal, Belgium, Germany, Spain and Italy. ; Argentina claims islands Britain governs, leading to the 1982 war.
 Why: It aims to cut tariffs. Members have diverged on policy.
 
 Type: recall
 Q: What was Cape Town's Day Zero?
 A: A 2018 drought nearly cut off the city's water.
-Choices: On the Zambezi River between Zambia and Zimbabwe. ; Nigeria's largest city and a major commercial hub.
+Choices: Long isolation produced many species found nowhere else, such as lemurs. ; Africa's largest lake feeds the White Nile and supports fisheries.
 Why: Strict rationing delayed it. Climate shifts raise risk.
 
 Type: recall
 Q: What is Nollywood?
 A: Nigeria's film industry, one of the world's largest by output.
-Choices: An inland delta in Botswana that floods seasonally. ; Britain, France, Portugal, Belgium, Germany, Spain and Italy.
+Choices: Nigeria's largest city and a major commercial hub. ; A 2018 drought nearly cut off the city's water.
 Why: Films are made quickly and cheaply. Distribution relies on streaming.
 
 Type: recall
 Q: What is notable about Lagos?
 A: Nigeria's largest city and a major commercial hub.
-Choices: It earns billions in tolls and links Europe and Asia. ; Argentina claims islands Britain governs, leading to the 1982 war.
+Choices: Agriculture, mining, oil and a large domestic market. ; A 2018 drought nearly cut off the city's water.
 Why: It is among Africa's biggest cities. Infrastructure strain is severe.
 
 Type: explain

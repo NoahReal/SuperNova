@@ -68,37 +68,37 @@ Mountain pine beetle: Affected timber supply.
 Type: short
 Q: What does no-till farming do?
 A: Plants without plowing, preserving soil structure.
-Choices: Farming fish and shellfish. ; Harvest rates that allow regrowth.
+Choices: Fewer, larger farms. ; Nitrogen, phosphorus and potassium content.
 Why: Reduces erosion and fuel use. May need more herbicide.
 
 Type: recall
 Q: What was the Green Revolution?
 A: Higher-yield crops and fertilisers boosted food output from the 1960s.
-Choices: It stores huge carbon and supports wildlife and timber. ; Stocks collapsed and a 1992 moratorium ended the fishery.
+Choices: It removes certain trees and leaves the rest. ; It stores huge carbon and supports wildlife and timber.
 Why: Norman Borlaug led breeding. Costs: water and chemicals.
 
 Type: recall
 Q: What is Canadian supply management?
 A: Quotas and pricing that stabilise dairy, poultry and eggs.
-Choices: Stocks collapsed and a 1992 moratorium ended the fishery. ; It stores huge carbon and supports wildlife and timber.
+Choices: They cap catch per boat or fleet. ; One pest or disease can wipe out the crop.
 Why: Protects farm income. Raises consumer prices.
 
 Type: recall
 Q: Why are monocultures risky?
 A: One pest or disease can wipe out the crop.
-Choices: They cap catch per boat or fleet. ; Higher-yield crops and fertilisers boosted food output from the 1960s.
+Choices: To add traits like pest or herbicide resistance. ; Stocks collapsed and a 1992 moratorium ended the fishery.
 Why: Irish potato famine. Efficiency vs resilience.
 
 Type: recall
 Q: How does selective logging differ from clearcutting?
 A: It removes certain trees and leaves the rest.
-Choices: To add traits like pest or herbicide resistance. ; Quotas and pricing that stabilise dairy, poultry and eggs.
+Choices: To add traits like pest or herbicide resistance. ; One pest or disease can wipe out the crop.
 Why: Less disruptive. Costs more per volume.
 
 Type: short
 Q: What does sustainable forestry aim for?
 A: Harvest rates that allow regrowth.
-Choices: Plants without plowing, preserving soil structure. ; Reliable access to enough nutritious food.
+Choices: Reliable access to enough nutritious food. ; Nitrogen, phosphorus and potassium content.
 Why: Certification such as FSC. Hard to verify.
 
 Type: recall
@@ -110,7 +110,7 @@ Why: Stretches across the country. Wildfires are increasing.
 Type: recall
 Q: What did the mountain pine beetle do?
 A: Killed vast areas of BC pine forest.
-Choices: Quotas and pricing that stabilise dairy, poultry and eggs. ; One pest or disease can wipe out the crop.
+Choices: Higher-yield crops and fertilisers boosted food output from the 1960s. ; It removes certain trees and leaves the rest.
 Why: Warmer winters helped it. Affected timber supply.
 
 Type: explain

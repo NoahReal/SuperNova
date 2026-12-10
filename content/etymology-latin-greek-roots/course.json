@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "vocabulary-builders",
+   "title": "Vocabulary Builders",
+   "question": "What should you know about vocabulary builders?"
+  },
+  {
    "id": "prefixes",
    "title": "Prefixes",
    "question": "What should you know about prefixes?"
@@ -22,11 +27,6 @@
    "id": "etymology-stories",
    "title": "Etymology Stories",
    "question": "What should you know about etymology stories?"
-  },
-  {
-   "id": "vocabulary-builders",
-   "title": "Vocabulary Builders",
-   "question": "What should you know about vocabulary builders?"
   },
   {
    "id": "deep-dive-word-origins",

@@ -38,52 +38,52 @@ Who was the winner of Stanley Cup (NHL) 1951-52? Detroit Red Wings.
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1941-42?
 A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 2024-25 ; Stanley Cup (NHL) 2013-14
+Choices: Stanley Cup (NHL) 1989-90 ; Hart Trophy (NHL MVP) 2010-11
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1942-43?
 A: Detroit Red Wings
-Choices: Stanley Cup (NHL) 2025-26 ; Stanley Cup (NHL) 1975-76
+Choices: Stanley Cup (NHL) 1968-69 ; Olympic hockey (men) 2010
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1943-44?
 A: Montreal Canadiens
-Choices: Olympic hockey (men) 1994 ; Detroit Red Wings
+Choices: Olympic hockey (men) 2022 ; Hart Trophy (NHL MVP) 2015-16
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1944-45?
 A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 2006-07 ; Stanley Cup (NHL) 2020-21
+Choices: Stanley Cup (NHL) 1993-94 ; Stanley Cup (NHL) 1970-71
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1945-46?
 A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 1982-83 ; Stanley Cup (NHL) 2007-08
+Choices: Stanley Cup (NHL) 2010-11 ; Hart Trophy (NHL MVP) 2015-16
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1946-47?
 A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 2024-25 ; Memorial Cup (CHL) 2023
+Choices: Olympic hockey (women) 2018 ; Stanley Cup (NHL) 1976-77
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1947-48?
 A: Toronto Maple Leafs
-Choices: Olympic hockey (men) 1992 ; Stanley Cup (NHL) 2014-15
+Choices: Stanley Cup (NHL) 1977-78 ; IIHF World Championship (men) 2024
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1948-49?
 A: Toronto Maple Leafs
-Choices: Montreal Canadiens ; Stanley Cup (NHL) 1998-99
+Choices: Olympic hockey (men) 2002 ; Stanley Cup (NHL) 1972-73
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1949-50?
 A: Detroit Red Wings
-Choices: Olympic hockey (women) 1998 ; Stanley Cup (NHL) 1983-84
+Choices: Stanley Cup (NHL) 1972-73 ; Stanley Cup (NHL) 1994-95
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1950-51?
 A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 2013-14 ; Connor McDavid
+Choices: Olympic hockey (men) 1980 ; Stanley Cup (NHL) 1970-71
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1941-42, Stanley Cup (NHL) 1942-43, Stanley Cup (NHL) 1943-44, Stanley Cup (NHL) 1944-45).

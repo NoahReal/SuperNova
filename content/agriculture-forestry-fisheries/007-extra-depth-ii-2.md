@@ -59,43 +59,43 @@ Pesticides: Spraying weekly.
 Type: short
 Q: What is drip irrigation?
 A: Delivering water slowly to plant roots.
-Choices: To stabilize income and food supply. ; They extend seasons and control climate.
+Choices: Unwanted species caught accidentally. ; Cattle through enteric fermentation.
 Why: It saves water. Spraying widely.
 
 Type: recall
 Q: What was the Green Revolution?
 A: Mid-century high-yield crops, fertilizer and irrigation boosting output.
-Choices: Weather and demand shocks with inelastic supply. ; Harvesting chosen trees while keeping the canopy.
+Choices: Vigour and uniformity but must be repurchased. ; Harvesting chosen trees while keeping the canopy.
 Why: Norman Borlaug led it. Organic movement.
 
 Type: recall
 Q: What is the risk of monoculture?
 A: Disease or pests can wipe out a uniform crop.
-Choices: Controls production of dairy and poultry to stabilize prices. ; Vigour and uniformity but must be repurchased.
+Choices: One whose genes were altered by engineering. ; Harvesting so forests regrow and stay healthy.
 Why: Irish potato famine. Saying higher resilience.
 
 Type: short
 Q: What is crop yield?
 A: Output per unit of land.
-Choices: Heats milk to kill pathogens. ; Planting without plowing to protect soil.
+Choices: Planting without plowing to protect soil. ; Synthetic fertilizers and pesticides.
 Why: Measured in tonnes per hectare. Total acres.
 
 Type: recall
 Q: What do hybrid seeds offer?
 A: Vigour and uniformity but must be repurchased.
-Choices: Harvesting so forests regrow and stay healthy. ; Disease or pests can wipe out a uniform crop.
+Choices: It breaks pest cycles and restores soil nutrients. ; Combining biological, cultural and limited chemical control.
 Why: Saved seed will not breed true. Saying identical copies.
 
 Type: recall
 Q: What is a GMO crop?
 A: One whose genes were altered by engineering.
-Choices: Feed needed per unit of weight gain. ; Disease or pests can wipe out a uniform crop.
+Choices: It can build fuel and worsen later fires. ; Feed needed per unit of weight gain.
 Why: Traits include pest resistance. Saying selective breeding only.
 
 Type: recall
 Q: What is integrated pest management?
 A: Combining biological, cultural and limited chemical control.
-Choices: Vigour and uniformity but must be repurchased. ; Weather and demand shocks with inelastic supply.
+Choices: Growing plants in nutrient solution without soil. ; It can build fuel and worsen later fires.
 Why: It reduces resistance. Spraying weekly.
 
 Type: explain

@@ -37,52 +37,52 @@ Who was the winner of Stanley Cup (NHL) 1973-74? Philadelphia Flyers.
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1963-64?
 A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 1978-79 ; Sweden
+Choices: Canada ; Stanley Cup (NHL) 2001-02
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Jean Béliveau
 A: Stanley Cup (NHL) 1964-65
-Choices: World Junior Championship (U20) 2025 ; Stanley Cup (NHL) 2001-02
+Choices: Stanley Cup (NHL) 2012-13 ; Stanley Cup (NHL) 1993-94
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Roger Crozier (on the losing team)
 A: Stanley Cup (NHL) 1965-66
-Choices: PWHL Walter Cup 2025 ; Stanley Cup (NHL) 2003-04
+Choices: Stanley Cup (NHL) 1978-79 ; Hart Trophy (NHL MVP) 2025-26
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Dave Keon, Toronto's last Cup
 A: Stanley Cup (NHL) 1966-67
-Choices: Stanley Cup (NHL) 1978-79 ; Hart Trophy (NHL MVP) 2025-26
+Choices: Stanley Cup (NHL) 2004-05 ; Stanley Cup (NHL) 1989-90
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Glenn Hall (on the losing team)
 A: Stanley Cup (NHL) 1967-68
-Choices: Stanley Cup (NHL) 2004-05 ; Stanley Cup (NHL) 1989-90
+Choices: Stanley Cup (NHL) 2004-05 ; Stanley Cup (NHL) 2024-25
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Serge Savard
 A: Stanley Cup (NHL) 1968-69
-Choices: Stanley Cup (NHL) 2004-05 ; Stanley Cup (NHL) 2024-25
+Choices: World Junior Championship (U20) 2022 ; Edmonton Oilers
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1969-70?
 A: Boston Bruins
-Choices: World Junior Championship (U20) 2022 ; Edmonton Oilers
+Choices: Hart Trophy (NHL MVP) 2024-25 ; Olympic hockey (men) 1998
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Ken Dryden
 A: Stanley Cup (NHL) 1970-71
-Choices: Hart Trophy (NHL MVP) 2024-25 ; Olympic hockey (men) 1998
+Choices: Soviet Union ; USA
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1971-72?
 A: Boston Bruins
-Choices: Soviet Union ; USA
+Choices: Stanley Cup (NHL) 2018-19 ; Chicago Black Hawks
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Yvan Cournoyer
 A: Stanley Cup (NHL) 1972-73
-Choices: Stanley Cup (NHL) 2018-19 ; Chicago Black Hawks
+Choices: Connor McDavid ; Stanley Cup (NHL) 1959-60
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1963-64, Stanley Cup (NHL) 1964-65, Stanley Cup (NHL) 1965-66, Stanley Cup (NHL) 1966-67).

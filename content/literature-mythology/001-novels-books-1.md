@@ -32,42 +32,42 @@ Don Quixote: A man who reads too many chivalry books becomes a knight and tilts 
 Type: short
 Q: Which novels & book fits this description: Oldest surviving great literature: a king's quest for immortality after his friend dies.
 A: The Epic of Gilgamesh
-Choices: War and Peace ; Beloved
+Choices: Anne of Green Gables ; The Grapes of Wrath
 
 Type: short
 Q: Which novels & book fits this description: Achilles' rage during the Trojan War.
 A: The Iliad
-Choices: Things Fall Apart ; Les Misérables
+Choices: Don Quixote ; The Aeneid
 
 Type: short
 Q: Which novels & book fits this description: Odysseus' 10-year journey home from Troy past the Cyclops, Sirens and more.
 A: The Odyssey
-Choices: The Tale of Genji ; Robinson Crusoe
+Choices: One Hundred Years of Solitude ; War and Peace
 
 Type: short
 Q: Which novels & book fits this description: Trojan hero Aeneas founds the line that leads to Rome.
 A: The Aeneid
-Choices: The Odyssey ; Robinson Crusoe
+Choices: Jane Eyre ; Don Quixote
 
 Type: short
 Q: Which novels & book fits this description: Japanese court life, often called the first novel.
 A: The Tale of Genji
-Choices: Jane Eyre ; Mrs Dalloway
+Choices: Don Quixote ; Robinson Crusoe
 
 Type: short
 Q: Which novels & book fits this description: Dante journeys through Hell, Purgatory and Heaven.
 A: The Divine Comedy
-Choices: Adventures of Huckleberry Finn ; The Lord of the Rings
+Choices: Don Quixote ; The Catcher in the Rye
 
 Type: short
 Q: Which novels & book fits this description: Pilgrims tell stories on the road to Canterbury.
 A: The Canterbury Tales
-Choices: The Metamorphosis ; Nineteen Eighty-Four
+Choices: Dracula ; The Lord of the Rings
 
 Type: short
 Q: Which novels & book fits this description: A man who reads too many chivalry books becomes a knight and tilts at windmills, first modern novel.
 A: Don Quixote
-Choices: The Grapes of Wrath ; The Divine Comedy
+Choices: Les Misérables ; Adventures of Huckleberry Finn
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Epic of Gilgamesh, The Iliad, The Odyssey, The Aeneid).

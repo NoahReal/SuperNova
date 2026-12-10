@@ -43,52 +43,52 @@ English Channel: Strait between England and France, crossed by the Channel Tunne
 Type: short
 Q: Which nature & landmark fits this description: Europe's longest river.
 A: Volga
-Choices: Canary Islands ; North European Plain
+Choices: Giant's Causeway ; Adriatic Sea
 
 Type: short
 Q: Which nature & landmark fits this description: River flowing through London.
 A: Thames
-Choices: Elbe ; Severn
+Choices: Mediterranean climate ; Alps
 
 Type: short
 Q: Which nature & landmark fits this description: River flowing through Paris.
 A: Seine
-Choices: Lake Balaton ; Cliffs of Moher
+Choices: Snowdonia (Eryri) ; Lake Balaton
 
 Type: short
 Q: Which nature & landmark fits this description: Major river through Kyiv to the Black Sea.
 A: Dnipro
-Choices: Rhodope Mountains ; Neva
+Choices: Don ; Ben Nevis
 
 Type: short
 Q: Which nature & landmark fits this description: Italy's longest river, across the northern plains.
 A: Po
-Choices: Eurozone ; Pontic-Caspian Steppe
+Choices: Tundra (Europe) ; Norwegian Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Sea between Britain and Scandinavia, rich in oil and gas.
 A: North Sea
-Choices: Lake Garda ; Lake Lucerne
+Choices: Loire ; Alps
 
 Type: short
 Q: Which nature & landmark fits this description: Brackish sea surrounded by Nordic, Baltic, German, Polish and Russian coasts.
 A: Baltic Sea
-Choices: Council of Europe ; Irish Sea
+Choices: Leaning Tower of Pisa ; Vistula
 
 Type: short
 Q: Which nature & landmark fits this description: Inland sea bordered by Ukraine, Russia, Turkey, Romania, Bulgaria and Georgia.
 A: Black Sea
-Choices: Dinaric Alps ; Carpathian Mountains
+Choices: Canary Islands ; Cantabrian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Sea dotted with Greek islands.
 A: Aegean Sea
-Choices: Gulf of Bothnia ; East European Plain
+Choices: NATO ; Strait of Gibraltar
 
 Type: short
 Q: Which nature & landmark fits this description: World's largest inland body of water.
 A: Caspian Sea
-Choices: Thames ; Norwegian Sea
+Choices: Mistral ; Zuiderzee and Dutch polders
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Volga, Thames, Seine, Elbe).

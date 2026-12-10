@@ -41,25 +41,25 @@ Altruistic: Positive.
 Type: short
 Q: What does “scrupulous” (SKROO-pyuh-lus) mean?
 A: Careful to be honest and correct.
-Choices: Producing a great deal of profit. ; A temporary ban on an activity.
+Choices: Producing a great deal of profit. ; To exclude someone from a group.
 Why: Example: Scrupulous accounting. Positive.
 
 Type: short
 Q: What does “unscrupulous” (un-SKROO-pyuh-lus) mean?
 A: Having no moral principles.
-Choices: To formally approve an agreement. ; To exclude someone from a group.
+Choices: Mercy shown in punishing. ; Careful to be honest and correct.
 Why: Example: Unscrupulous traders. Negative.
 
 Type: short
 Q: What does “benevolent” (buh-NEV-uh-lunt) mean?
 A: Well meaning and kind.
-Choices: Careful to be honest and correct. ; Producing a great deal of profit.
+Choices: Unreasonably high, especially of a price. ; Conforming to law or accepted standards.
 Why: Example: A benevolent donor. Positive, sometimes patronizing.
 
 Type: short
 Q: What does “altruistic” (al-troo-IS-tik) mean?
 A: Showing selfless concern for others.
-Choices: Having no moral principles. ; Mercy shown in punishing.
+Choices: Strict economic conditions through government cuts. ; Money paid for work or services.
 Why: Example: An altruistic act. Positive.
 
 Type: explain

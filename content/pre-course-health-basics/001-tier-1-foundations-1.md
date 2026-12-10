@@ -78,25 +78,25 @@ Why: Biology. Thinking tissues are cells.
 Type: short
 Q: What are the three macronutrients?
 A: Carbohydrates, proteins and fats.
-Choices: Better heart health, mood and strength. ; It supports memory, repair and mood.
+Choices: It removes germs that spread infection. ; Better heart health, mood and strength.
 Why: Nutrition. Forgetting water.
 
 Type: short
 Q: Why does sleep matter?
 A: It supports memory, repair and mood.
-Choices: Carbohydrates, proteins and fats. ; It removes germs that spread infection.
+Choices: The cell. ; Better heart health, mood and strength.
 Why: Health basics. Thinking you can fully catch up later.
 
 Type: short
 Q: What are benefits of regular activity?
 A: Better heart health, mood and strength.
-Choices: It supports memory, repair and mood. ; Carbohydrates, proteins and fats.
+Choices: It removes germs that spread infection. ; It supports memory, repair and mood.
 Why: Public health. Assuming only intense work counts.
 
 Type: short
 Q: Why does handwashing prevent illness?
 A: It removes germs that spread infection.
-Choices: It supports memory, repair and mood. ; Carbohydrates, proteins and fats.
+Choices: Better heart health, mood and strength. ; Carbohydrates, proteins and fats.
 Why: Infection control. Relying on sanitizer when hands are dirty.
 
 Type: explain

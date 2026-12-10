@@ -53,37 +53,37 @@ Multimodal model: It's harder to train and evaluate, and errors in one modality 
 Type: recall
 Q: What does the temperature setting change?
 A: How random the model's word choices are.
-Choices: Looking up relevant documents and putting them in the prompt so the model answers from them. ; A fluent, confident output that is false or made up.
+Choices: A model that handles more than one kind of data, such as text, images and audio. ; Predicting the next token, given everything that came before it.
 Why: Logits are divided by the temperature before softmax: low values sharpen toward the top choice, high values flatten the odds. Low temperature is repetitive but reliable, high temperature is creative but more error-prone.
 
 Type: recall
 Q: What is an AI hallucination?
 A: A fluent, confident output that is false or made up.
-Choices: Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data. ; How random the model's word choices are.
+Choices: A very large transformer trained on huge amounts of text to predict the next token. ; The maximum number of tokens a model can consider at once, prompt and reply included.
 Why: The model generates statistically plausible text without checking it against a source of truth. Reduced with retrieval (RAG), citations and verification, but not eliminated.
 
 Type: recall
 Q: What is RAG?
 A: Looking up relevant documents and putting them in the prompt so the model answers from them.
-Choices: A model picking up a task from examples in the prompt, without any weight updates. ; Loss falls predictably as model size, data and compute grow together.
+Choices: A fluent, confident output that is false or made up. ; The unit of text a language model reads and writes: often a word or part of a word.
 Why: A search step (often by embedding similarity) feeds fresh or private information into the context. Answers are only as good as what the retrieval finds.
 
 Type: recall
 Q: What do neural scaling laws describe?
 A: Loss falls predictably as model size, data and compute grow together.
-Choices: The unit of text a language model reads and writes: often a word or part of a word. ; How random the model's word choices are.
+Choices: The maximum number of tokens a model can consider at once, prompt and reply included. ; How random the model's word choices are.
 Why: The relationships follow power laws, which let labs forecast the gains from bigger training runs. Each improvement costs far more compute, and the high-quality data may run out.
 
 Type: recall
 Q: What is in-context learning?
 A: A model picking up a task from examples in the prompt, without any weight updates.
-Choices: A very large transformer trained on huge amounts of text to predict the next token. ; Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data.
+Choices: Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data. ; Looking up relevant documents and putting them in the prompt so the model answers from them.
 Why: Pretraining on varied text teaches the model to recognise patterns and continue them. It's limited by the context window and can be sensitive to how the examples are worded.
 
 Type: recall
 Q: What is a multimodal model?
 A: A model that handles more than one kind of data, such as text, images and audio.
-Choices: A model picking up a task from examples in the prompt, without any weight updates. ; A very large transformer trained on huge amounts of text to predict the next token.
+Choices: The unit of text a language model reads and writes: often a word or part of a word. ; The maximum number of tokens a model can consider at once, prompt and reply included.
 Why: Each input type is turned into embeddings in a shared space that the transformer processes together. It's harder to train and evaluate, and errors in one modality can mislead the others.
 
 Type: explain

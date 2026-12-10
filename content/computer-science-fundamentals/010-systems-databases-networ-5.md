@@ -41,19 +41,19 @@ ACID properties: Strict ACID can limit scale.
 Type: recall
 Q: What does a load balancer do?
 A: It spreads incoming requests across multiple servers.
-Choices: As salted hashes using a slow algorithm like bcrypt or Argon2. ; Atomicity, consistency, isolation and durability of transactions.
+Choices: Data in tables with rows and columns linked by keys. ; It stores sorted references to rows so lookups avoid scanning the whole table.
 Why: It improves capacity and availability by routing around failed servers. It can itself become a single point of failure unless duplicated.
 
 Type: recall
 Q: What is the difference between latency and throughput?
 A: Latency is time for one operation, throughput is operations completed per unit of time.
-Choices: It spreads incoming requests across multiple servers. ; A defined interface through which software components or services communicate.
+Choices: One that stores data in tables with rows and columns linked by keys. ; A defined interface through which software components or services communicate.
 Why: A system can have high throughput and still high latency, like a long pipeline. Optimizing one can hurt the other.
 
 Type: recall
 Q: What is the order of events when you load a web page?
 A: DNS lookup, TCP connection, TLS handshake, HTTP request, response, render.
-Choices: Latency is time for one operation, throughput is operations completed per unit of time. ; A compiler translates a program ahead of time, an interpreter executes it step by step.
+Choices: One that stores data in tables with rows and columns linked by keys. ; A technique giving each process its own address space, mapped to physical RAM or disk by the OS.
 Why: Each step depends on the one before. Caching can skip some steps.
 
 Type: short

@@ -62,43 +62,43 @@ Sovereign wealth funds: Poor governance of the fund can waste money or invite po
 Type: recall
 Q: Why were countries with navigable rivers and natural harbours richer historically?
 A: Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply.
-Choices: The North European Plain offers no natural barrier against invasion from the west. ; Mountains block movement and communication, so valleys develop separate cultures and rule.
+Choices: Many Russian ports freeze, limiting year-round access to the sea. ; The North European Plain offers no natural barrier against invasion from the west.
 Why: Moving goods by barge costs a fraction of wagon transport, enabling specialisation and trade. Rivers also carry floods, and open geography invites invasion.
 
 Type: recall
 Q: Why do landlocked countries tend to be poorer?
 A: They depend on neighbours for port access and face higher transport costs and border delays.
-Choices: They save resource income for future generations and smooth boom-bust cycles. ; Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply.
+Choices: Many Russian ports freeze, limiting year-round access to the sea. ; Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
 Why: Trade costs act like a tax on exports and imports. Good relations and corridors reduce but do not remove the penalty (Switzerland offsets it with finance and rivers).
 
 Type: recall
 Q: Why do mountainous regions fragment into many small polities?
 A: Mountains block movement and communication, so valleys develop separate cultures and rule.
-Choices: The North European Plain offers no natural barrier against invasion from the west. ; Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply.
+Choices: Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. ; The North European Plain offers no natural barrier against invasion from the west.
 Why: Terrain raises the cost of projecting power across ridges. Defensive advantage cuts both ways: hard to conquer but hard to develop.
 
 Type: recall
 Q: Why has Russia historically sought buffer territory?
 A: The North European Plain offers no natural barrier against invasion from the west.
-Choices: Many Russian ports freeze, limiting year-round access to the sea. ; Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
+Choices: Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. ; Mountains block movement and communication, so valleys develop separate cultures and rule.
 Why: Flat land lets armies advance quickly, so strategic depth substitutes for geography. Huge borders are costly to defend and strain the economy.
 
 Type: recall
 Q: Why does Russia care so much about warm-water ports?
 A: Many Russian ports freeze, limiting year-round access to the sea.
-Choices: Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking. ; The North European Plain offers no natural barrier against invasion from the west.
+Choices: Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. ; They save resource income for future generations and smooth boom-bust cycles.
 Why: Naval and trade access need ports usable all year. Pursuing access sparked conflicts (Crimea) and rivalry with neighbours.
 
 Type: recall
 Q: Why do resource-rich countries often grow slowly?
 A: Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking.
-Choices: They save resource income for future generations and smooth boom-bust cycles. ; The North European Plain offers no natural barrier against invasion from the west.
+Choices: The North European Plain offers no natural barrier against invasion from the west. ; They depend on neighbours for port access and face higher transport costs and border delays.
 Why: Dutch disease shifts resources into extraction and weakens manufacturing, while easy revenue reduces accountability. Diversification and sovereign wealth funds (Norway) can offset the curse.
 
 Type: recall
 Q: Why do some oil states create sovereign wealth funds?
 A: They save resource income for future generations and smooth boom-bust cycles.
-Choices: Resource windfalls strengthen the currency, hurt other exports and fuel rent-seeking. ; The North European Plain offers no natural barrier against invasion from the west.
+Choices: Many Russian ports freeze, limiting year-round access to the sea. ; The North European Plain offers no natural barrier against invasion from the west.
 Why: Investing abroad avoids overheating the domestic economy. Poor governance of the fund can waste money or invite political capture.
 
 Type: explain

@@ -50,31 +50,31 @@ Double check: It requires a precise setup and often a sacrifice to prepare.
 Type: recall
 Q: What is a fork and how does a knight deliver one?
 A: One piece attacks two or more enemy pieces at once so the opponent can save only one.
-Choices: An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture. ; Instead of the expected recapture, you insert a forcing move such as a check first.
+Choices: A defender with too many duties is forced to give up one of them. ; Deflection drags a defender away from its task, decoy lures a piece onto a bad square.
 Why: A knight attacks eight squares in an L-pattern that no other piece can block or answer by capturing from afar. A fork fails if the forked pieces are defended or the forking piece can be captured.
 
 Type: recall
 Q: What is a pin?
 A: A piece cannot move without exposing a more valuable piece (or the king) behind it.
-Choices: Capture or chase away a piece that guards a key target, then take the target. ; A defender with too many duties is forced to give up one of them.
+Choices: Moving one piece reveals an attack by another piece behind it, often creating two threats at once. ; An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture.
 Why: The pinned piece is frozen along the attack line, so the pinner can pile pressure on it. Relative pins (not to the king) can be broken by moving the piece if the sacrifice is worth it.
 
 Type: recall
 Q: What is a skewer?
 A: An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture.
-Choices: Two pieces give check at once, so the only reply is a king move. ; Deflection drags a defender away from its task, decoy lures a piece onto a bad square.
+Choices: Deflection drags a defender away from its task, decoy lures a piece onto a bad square. ; One piece attacks two or more enemy pieces at once so the opponent can save only one.
 Why: It is a reverse pin: the valuable piece is in front, so it must step aside. The skewered piece can often be defended or the attacker traded off.
 
 Type: recall
 Q: What is a discovered attack?
 A: Moving one piece reveals an attack by another piece behind it, often creating two threats at once.
-Choices: An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture. ; A piece cannot move without exposing a more valuable piece (or the king) behind it.
+Choices: A defender with too many duties is forced to give up one of them. ; Deflection drags a defender away from its task, decoy lures a piece onto a bad square.
 Why: The moving piece makes its own threat while the unblocked piece makes another. If the moving piece can be captured with check the idea collapses.
 
 Type: recall
 Q: Why is a double check so powerful?
 A: Two pieces give check at once, so the only reply is a king move.
-Choices: Moving one piece reveals an attack by another piece behind it, often creating two threats at once. ; An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture.
+Choices: A defender with too many duties is forced to give up one of them. ; Deflection drags a defender away from its task, decoy lures a piece onto a bad square.
 Why: Blocking or capturing can address only one checking piece. It requires a precise setup and often a sacrifice to prepare.
 
 Type: explain

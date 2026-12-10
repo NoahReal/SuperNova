@@ -65,37 +65,37 @@ Lincoln-Douglas format: Can become abstract.
 Type: recall
 Q: What is circular reasoning?
 A: A conclusion assumed in its own premise.
-Choices: Claiming one step inevitably leads to extreme outcomes without evidence. ; Selecting only evidence that supports your case.
+Choices: Short pointed questions expose weaknesses or set up later arguments. ; When the authority is a genuine expert in the field and others agree.
 Why: The argument proves nothing new. Subtle versions hide in definitions.
 
 Type: recall
 Q: What is cherry picking?
 A: Selecting only evidence that supports your case.
-Choices: The choice of words and context shapes how issues are viewed. ; Aristotle's appeals to credibility, emotion and logic.
+Choices: Short pointed questions expose weaknesses or set up later arguments. ; A conclusion assumed in its own premise.
 Why: Ignores contrary data. Hard to spot without the full dataset.
 
 Type: recall
 Q: What is equivocation?
 A: Using a word with two meanings in the same argument.
-Choices: The side making the claim, especially one challenging the status quo. ; When the authority is a genuine expert in the field and others agree.
+Choices: Comparing the magnitude, probability and timeframe of competing outcomes. ; Signpost, restate the opponent's claim, respond with evidence, then explain impact.
 Why: Meaning shifts hide the flaw. Define terms clearly.
 
 Type: recall
 Q: What is whataboutism?
 A: Deflecting criticism by pointing to another's wrongdoing.
-Choices: The side making the claim, especially one challenging the status quo. ; Different judges value speed, evidence or style.
+Choices: Arguing that something is true because many believe it. ; Repeating opening words and grouping in threes, as in Churchill's speeches.
 Why: Changes subject instead of answering. Comparisons can sometimes be relevant.
 
 Type: recall
 Q: What is impact calculus in debate?
 A: Comparing the magnitude, probability and timeframe of competing outcomes.
-Choices: The side making the claim, especially one challenging the status quo. ; A conclusion assumed in its own premise.
+Choices: Signpost, restate the opponent's claim, respond with evidence, then explain impact. ; Repeating opening words and grouping in threes, as in Churchill's speeches.
 Why: Helps judges weigh arguments. Inflated impacts lose credibility.
 
 Type: recall
 Q: Why should debaters adapt to the judge?
 A: Different judges value speed, evidence or style.
-Choices: When the authority is a genuine expert in the field and others agree. ; Teams get a motion shortly before and speak without evidence files.
+Choices: Deflecting criticism by pointing to another's wrongdoing. ; A conclusion assumed in its own premise.
 Why: Clarity beats jargon for lay judges. Over-adapting loses substance.
 
 Type: short
@@ -107,7 +107,7 @@ Why: Primary and peer-reviewed sources weigh more. Authority can still be wrong.
 Type: recall
 Q: What is Lincoln-Douglas debate?
 A: A one-on-one value debate on moral questions.
-Choices: A conclusion assumed in its own premise. ; Short pointed questions expose weaknesses or set up later arguments.
+Choices: Teams get a motion shortly before and speak without evidence files. ; Arguing against the strongest version of the opponent's position.
 Why: Framework and criterion guide the round. Can become abstract.
 
 Type: explain

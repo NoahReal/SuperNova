@@ -62,43 +62,43 @@ System of equations: Assuming every system has a solution.
 Type: recall
 Q: What is a function?
 A: A rule that assigns each input exactly one output.
-Choices: A quantity with magnitude and direction, written as a list of components. ; The accumulated quantity, such as area under a curve.
+Choices: The instantaneous rate of change or slope of a curve at a point. ; A rectangular array of numbers that can represent a linear transformation.
 Why: Everything in calculus is about functions. Allowing one input to give two outputs.
 
 Type: recall
 Q: What is a limit?
 A: The value a function approaches as the input approaches a point.
-Choices: A rule that assigns each input exactly one output. ; The instantaneous rate of change or slope of a curve at a point.
+Choices: The instantaneous rate of change or slope of a curve at a point. ; A rule that assigns each input exactly one output.
 Why: Derivatives and integrals are built from limits. Assuming the limit equals the function value.
 
 Type: recall
 Q: What does a derivative measure?
 A: The instantaneous rate of change or slope of a curve at a point.
-Choices: A rule that assigns each input exactly one output. ; The value a function approaches as the input approaches a point.
+Choices: A quantity with magnitude and direction, written as a list of components. ; A rule that assigns each input exactly one output.
 Why: Core tool for optimisation. Confusing average and instantaneous rates.
 
 Type: recall
 Q: What does a definite integral measure?
 A: The accumulated quantity, such as area under a curve.
-Choices: A rectangular array of numbers that can represent a linear transformation. ; The instantaneous rate of change or slope of a curve at a point.
+Choices: A quantity with magnitude and direction, written as a list of components. ; A rule that assigns each input exactly one output.
 Why: Links totals and rates. Treating area below the axis as positive.
 
 Type: recall
 Q: What is a vector?
 A: A quantity with magnitude and direction, written as a list of components.
-Choices: A rule that assigns each input exactly one output. ; The value a function approaches as the input approaches a point.
+Choices: The instantaneous rate of change or slope of a curve at a point. ; The accumulated quantity, such as area under a curve.
 Why: Linear algebra operates on vectors. Confusing it with a scalar.
 
 Type: recall
 Q: What is a matrix?
 A: A rectangular array of numbers that can represent a linear transformation.
-Choices: The value a function approaches as the input approaches a point. ; The accumulated quantity, such as area under a curve.
+Choices: When the equations contradict, such as parallel lines. ; The value a function approaches as the input approaches a point.
 Why: Used in systems, data and graphics. Thinking matrix multiplication is entrywise.
 
 Type: recall
 Q: When does a system of linear equations have no solution?
 A: When the equations contradict, such as parallel lines.
-Choices: A rectangular array of numbers that can represent a linear transformation. ; A rule that assigns each input exactly one output.
+Choices: The instantaneous rate of change or slope of a curve at a point. ; A rectangular array of numbers that can represent a linear transformation.
 Why: Understanding solution types matters. Assuming every system has a solution.
 
 Type: explain

@@ -68,49 +68,49 @@ Humidity: Total water.
 Type: recall
 Q: What is the troposphere?
 A: The lowest atmospheric layer where weather occurs.
-Choices: A rotating column of air touching the ground. ; A warm Atlantic current warming Western Europe.
+Choices: A cold current flowing south off eastern Canada. ; Ocean circulation driven by temperature and salinity.
 Why: Temperature falls with height. Highest.
 
 Type: short
 Q: What is in the stratosphere?
 A: The ozone layer.
-Choices: It releases stored carbon and methane. ; Trapped air bubbles record past gases.
+Choices: Limiting warming well below 2 C. ; It releases stored carbon and methane.
 Why: Temperature rises. Weather.
 
 Type: recall
 Q: What is the Coriolis effect?
 A: Deflection of moving air or water due to Earth's rotation.
-Choices: Moisture as a share of the maximum the air can hold. ; Rising air cools and water vapour condenses on particles.
+Choices: Rising air cools and water vapour condenses on particles. ; Cold nutrient-rich water rising to the surface.
 Why: Right in the north. Left.
 
 Type: recall
 Q: What is a Hadley cell?
 A: Tropical circulation of rising and sinking air.
-Choices: A seasonal wind reversal bringing heavy rain. ; Ocean circulation driven by temperature and salinity.
+Choices: A seasonal wind reversal bringing heavy rain. ; Moisture as a share of the maximum the air can hold.
 Why: Trade winds. Polar.
 
 Type: short
 Q: Which way do trade winds blow?
 A: Toward the equator from the east.
-Choices: A change in Earth's energy balance. ; Warming from doubling CO2.
+Choices: Seawater absorbing carbon dioxide. ; Hurricane wind intensity.
 Why: Sailing. West.
 
 Type: short
 Q: What is the jet stream?
 A: Fast high-altitude winds steering weather.
-Choices: Toward the equator from the east. ; A threshold causing abrupt, hard-to-reverse change.
+Choices: The Atlantic overturning circulation. ; A threshold causing abrupt, hard-to-reverse change.
 Why: Westerly. Ocean.
 
 Type: recall
 Q: What is a cold front?
 A: A boundary where cold air replaces warm air.
-Choices: A rotating column of air touching the ground. ; Ocean circulation driven by temperature and salinity.
+Choices: A cold current flowing south off eastern Canada. ; The bay's shape resonates with tidal timing.
 Why: Storms. Calm.
 
 Type: recall
 Q: What is relative humidity?
 A: Moisture as a share of the maximum the air can hold.
-Choices: It traps far more heat per molecule than CO2. ; A rotating column of air touching the ground.
+Choices: Cold nutrient-rich water rising to the surface. ; It traps far more heat per molecule than CO2.
 Why: Temperature dependent. Total water.
 
 Type: explain

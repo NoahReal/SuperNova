@@ -59,43 +59,43 @@ Freedom of navigation: Trade.
 Type: recall
 Q: What does CIF include?
 A: Cost, insurance and freight to destination port.
-Choices: Free on board, risk passes when goods are loaded. ; The right of ships to pass through territorial seas peacefully.
+Choices: Preventing ships from entering or leaving ports. ; The seabed beyond national jurisdiction managed by the ISA.
 Why: Seller pays. Buyer.
 
 Type: short
 Q: What are P and I clubs?
 A: Mutual insurers covering shipowners' liabilities.
-Choices: Practice accepted as law by states. ; Illegal, unreported and unregulated fishing.
+Choices: Rules to prevent collisions at sea. ; Shipowners can cap claims by tonnage.
 Why: Insurance. Banks.
 
 Type: short
 Q: What is limitation of liability?
 A: Shipowners can cap claims by tonnage.
-Choices: Illegal, unreported and unregulated fishing. ; A convention preventing pollution from ships.
+Choices: Overlapping claims, resources and shipping lanes. ; Practice accepted as law by states.
 Why: Convention. Unlimited.
 
 Type: short
 Q: What are COLREGS?
 A: Rules to prevent collisions at sea.
-Choices: A convention preventing pollution from ships. ; Waters beyond national jurisdiction.
+Choices: Overlapping claims, resources and shipping lanes. ; Regional bodies manage shared fish stocks.
 Why: Navigation. Trade.
 
 Type: recall
 Q: What is right of visit?
 A: Warships may board suspect vessels on the high seas.
-Choices: A document acknowledging cargo receipt and its terms. ; Preventing ships from entering or leaving ports.
+Choices: Cost, insurance and freight to destination port. ; Losses from sacrifice for the common safety are shared.
 Why: Pirates. Always.
 
 Type: recall
 Q: What is a naval blockade?
 A: Preventing ships from entering or leaving ports.
-Choices: Cost, insurance and freight to destination port. ; The International Tribunal for the Law of the Sea.
+Choices: Any state may arrest pirates on the high seas. ; A convention on safety of life at sea.
 Why: War. Peace.
 
 Type: short
 Q: What is FONOP?
 A: Operations asserting navigation rights.
-Choices: Regional bodies manage shared fish stocks. ; Shipowners can cap claims by tonnage.
+Choices: Shipowners can cap claims by tonnage. ; A contract to hire a ship.
 Why: South China Sea. Trade.
 
 Type: explain

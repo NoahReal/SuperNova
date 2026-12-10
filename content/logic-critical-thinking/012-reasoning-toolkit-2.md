@@ -53,37 +53,37 @@ Necessary vs sufficient: Confusing them reverses logic.
 Type: recall
 Q: What is falsifiability?
 A: A claim is scientific if some observation could prove it wrong, per Popper.
-Choices: Prefer the simplest explanation that fits the facts. ; Only when P is true and Q is false.
+Choices: Relying too heavily on the first number or piece of information. ; Judging likelihood by how easily examples come to mind.
 Why: Testable claims risk refutation. Some good theories are hard to falsify.
 
 Type: short
 Q: What is confirmation bias?
 A: Favoring evidence that supports existing beliefs.
-Choices: Visual diagrams of premises and conclusions. ; Large, representative samples and relevant evidence.
+Choices: Large, representative samples and relevant evidence. ; Visual diagrams of premises and conclusions.
 Why: People search selectively. Seek disconfirming evidence.
 
 Type: recall
 Q: What is anchoring?
 A: Relying too heavily on the first number or piece of information.
-Choices: Judging likelihood by how easily examples come to mind. ; Not (A and B) equals (not A) or (not B), and similarly for or.
+Choices: Prefer the simplest explanation that fits the facts. ; The truth value of a compound statement for all combinations of inputs.
 Why: Initial values pull estimates. Negotiators exploit it.
 
 Type: recall
 Q: What is the availability heuristic?
 A: Judging likelihood by how easily examples come to mind.
-Choices: Only when P is true and Q is false. ; Relying too heavily on the first number or piece of information.
+Choices: Relying too heavily on the first number or piece of information. ; Not (A and B) equals (not A) or (not B), and similarly for or.
 Why: Vivid events seem common. Media coverage skews risk perception.
 
 Type: short
 Q: What is argument mapping?
 A: Visual diagrams of premises and conclusions.
-Choices: Favoring evidence that supports existing beliefs. ; Large, representative samples and relevant evidence.
+Choices: Large, representative samples and relevant evidence. ; Favoring evidence that supports existing beliefs.
 Why: Structure shows gaps. Complex arguments take effort.
 
 Type: recall
 Q: What is the difference between necessary and sufficient conditions?
 A: Necessary must be present, sufficient guarantees the outcome.
-Choices: Judging likelihood by how easily examples come to mind. ; Only when P is true and Q is false.
+Choices: The truth value of a compound statement for all combinations of inputs. ; Prefer the simplest explanation that fits the facts.
 Why: Oxygen is necessary for fire but not sufficient. Confusing them reverses logic.
 
 Type: explain

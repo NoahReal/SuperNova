@@ -29,7 +29,7 @@ Which famous quote fits this description: Letter from Birmingham Jail. "Injustic
 Type: short
 Q: Which famous quote fits this description: Attributed to Marie Antoinette
 A: "Let them eat cake."
-Choices: "Be the change..." (paraphrase) ; "Knowledge is power."
+Choices: "In Flanders fields the poppies blow" ; "Veni, vidi, vici."
 
 Type: recall
 Q: Which famous quote fits this description: First inaugural, Great Depression.
@@ -39,27 +39,27 @@ Choices: "The unexamined life is not worth living." ; "Injustice anywhere is a t
 Type: short
 Q: Which famous quote fits this description: First step on the Moon, 1969.
 A: "That's one small step for man..."
-Choices: "I think, therefore I am." ; "Be the change..." (paraphrase)
+Choices: "Knowledge is power." ; "Let them eat cake."
 
 Type: short
 Q: Which famous quote fits this description: Popular paraphrase of his ideas.
 A: "Be the change..." (paraphrase)
-Choices: "To be, or not to be." ; "Knowledge is power."
+Choices: "Elementary, my dear Watson." ; "In Flanders fields the poppies blow"
 
 Type: recall
 Q: Which famous quote fits this description: Attributed to Gandhi
 A: "An eye for an eye leaves the whole world blind."
-Choices: "Injustice anywhere is a threat to justice everywhere." ; "Float like a butterfly, sting like a bee."
+Choices: "The unexamined life is not worth living." ; "Float like a butterfly, sting like a bee."
 
 Type: recall
 Q: Which famous quote fits this description: Letter from Birmingham Jail.
 A: "Injustice anywhere is a threat to justice everywhere."
-Choices: "Give me liberty, or give me death!" ; "An eye for an eye leaves the whole world blind."
+Choices: "Float like a butterfly, sting like a bee." ; "The unexamined life is not worth living."
 
 Type: short
 Q: Which famous quote fits this description: Canadian media theorist.
 A: "The medium is the message."
-Choices: "Peace, order and good government" ; "In Flanders fields the poppies blow"
+Choices: "That's one small step for man..." ; "Peace, order and good government"
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson ("Let them eat cake.", "The only thing we have to fear is fear , "That's one small step for man...", "Be the change..." (paraphrase)).

@@ -30,37 +30,37 @@ Franz Schubert: Hundreds of songs; "Unfinished" Symphony.
 Type: short
 Q: Which composer fits this description: Brandenburg Concertos, Mass in B minor, Toccata and Fugue in D minor.
 A: Johann Sebastian Bach
-Choices: Ludwig van Beethoven ; Frédéric Chopin
+Choices: John Williams ; Ludwig van Beethoven
 
 Type: short
 Q: Which composer fits this description: The Four Seasons.
 A: Antonio Vivaldi
-Choices: Johann Sebastian Bach ; Frédéric Chopin
+Choices: Pyotr Ilyich Tchaikovsky ; John Williams
 
 Type: short
 Q: Which composer fits this description: Messiah ("Hallelujah" chorus), Water Music.
 A: George Frideric Handel
-Choices: John Williams ; Claude Debussy
+Choices: Giuseppe Verdi ; Joseph Haydn
 
 Type: short
 Q: Which composer fits this description: "Father of the symphony" (104 symphonies).
 A: Joseph Haydn
-Choices: Frédéric Chopin ; Johann Sebastian Bach
+Choices: Antonio Vivaldi ; Antonín Dvořák
 
 Type: short
 Q: Which composer fits this description: Eine kleine Nachtmusik, Requiem, 600+ works, dead at 35.
 A: Wolfgang Amadeus Mozart
-Choices: Giuseppe Verdi ; Johann Sebastian Bach
+Choices: Giacomo Puccini ; Frédéric Chopin
 
 Type: short
 Q: Which composer fits this description: Symphony No. 5 and No. 9 ("Ode to Joy"), Moonlight Sonata, composed while deaf.
 A: Ludwig van Beethoven
-Choices: Antonín Dvořák ; Hans Zimmer
+Choices: Wolfgang Amadeus Mozart ; Joseph Haydn
 
 Type: short
 Q: Which composer fits this description: Hundreds of songs, "Unfinished" Symphony.
 A: Franz Schubert
-Choices: Antonio Vivaldi ; Johannes Brahms
+Choices: Johann Sebastian Bach ; Hans Zimmer
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Johann Sebastian Bach, Antonio Vivaldi, George Frideric Handel, Joseph Haydn).

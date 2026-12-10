@@ -53,37 +53,37 @@ Incident response: Ignore.
 Type: short
 Q: What does a VPN do?
 A: Encrypts traffic through a secure tunnel.
-Choices: A lightweight packaged app environment. ; Giving only the access needed.
+Choices: Layered security controls. ; Three copies, two media, one offsite.
 Why: Hides IP from sites. Anonymous.
 
 Type: recall
 Q: What is zero trust?
 A: Never trust, always verify every access request.
-Choices: Injecting scripts into pages other users view. ; Joining development and operations for faster reliable delivery.
+Choices: Joining development and operations for faster reliable delivery. ; A public key encrypts and a private key decrypts.
 Why: Assume breach. Trust inside.
 
 Type: short
 Q: Why patch quickly?
 A: Attackers exploit known vulnerabilities.
-Choices: Manipulating people to reveal access. ; A fixed-length fingerprint of data.
+Choices: A distributed version control system. ; Confidentiality, integrity and availability.
 Why: Reduces risk. Optional.
 
 Type: short
 Q: What is the 3-2-1 backup rule?
 A: Three copies, two media, one offsite.
-Choices: Caches content near users. ; A geographic area with data centres.
+Choices: An architectural style using HTTP resources. ; A geographic area with data centres.
 Why: Resilience. One.
 
 Type: short
 Q: What is social engineering?
 A: Manipulating people to reveal access.
-Choices: Orchestrates containers at scale. ; Encrypted, authenticated connections.
+Choices: Unique strong passwords for every site. ; One shared key encrypts and decrypts.
 Why: Training helps. Hacking code.
 
 Type: recall
 Q: What are incident response phases?
 A: Prepare, detect, contain, eradicate, recover and review.
-Choices: Infrastructure, platform and software as a service. ; That a public key belongs to an entity.
+Choices: Injecting scripts into pages other users view. ; Encoding data so only authorized parties read it.
 Why: Plan ahead. Ignore.
 
 Type: explain

@@ -68,49 +68,49 @@ No A are B: Overlooking that the conclusion follows from the first two statement
 Type: short
 Q: All cats are mammals and all mammals are animals. Must all cats be animals?
 A: Yes
-Choices: The street is wet ; It did not rain
+Choices: The street is wet ; The one labelled Mixed
 Why: The categories nest, so the conclusion follows by transitivity. Doubting a valid chain because it feels too easy.
 
 Type: short
 Q: All dogs are animals and all cats are animals. Does it follow that all dogs are cats?
 A: No
-Choices: Cara ; Modus ponens and modus tollens.
+Choices: The first statement is false ; Yes
 Why: Two groups sharing a larger category does not make them the same. Treating shared membership as identity.
 
 Type: short
 Q: All bananas are fruit. Some fruit is yellow. Must some bananas be yellow?
 A: No
-Choices: It did not rain ; The first statement is false
+Choices: Yes ; The first statement is false
 Why: The yellow fruit might not include bananas, so the conclusion does not follow. Mixing up "some" with "all".
 
 Type: short
 Q: If it rains, the street is wet. It rains. What follows?
 A: The street is wet
-Choices: Modus ponens and modus tollens. ; It did not rain
+Choices: Yes ; No
 Why: Affirming the antecedent is a valid argument form. Hesitating because of real-world exceptions.
 
 Type: short
 Q: If it rains, the street is wet. The street is dry. What follows?
 A: It did not rain
-Choices: No ; The one labelled Mixed
+Choices: The first statement is false ; Cara
 Why: Denying the consequent is valid: if the result is absent, the cause was absent. Concluding that nothing follows.
 
 Type: short
 Q: If it rains, the street is wet. The street is wet. Must it have rained?
 A: No
-Choices: It did not rain ; Cara
+Choices: Yes ; It did not rain
 Why: Other causes, like a street cleaner, can wet the street. Reversing the conditional.
 
 Type: short
 Q: If you study, you pass. You did not study. Must you fail?
 A: No
-Choices: Yes ; The street is wet
+Choices: It did not rain ; Yes
 Why: The rule says nothing about what happens without studying. Assuming the rule works both directions.
 
 Type: short
 Q: No reptiles are mammals. All snakes are reptiles. Are any snakes mammals?
 A: No
-Choices: Modus ponens and modus tollens. ; The street is wet
+Choices: Modus ponens and modus tollens. ; Yes
 Why: Snakes sit inside reptiles, which share nothing with mammals. Overlooking that the conclusion follows from the first two statements.
 
 Type: explain

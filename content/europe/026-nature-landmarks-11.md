@@ -43,52 +43,52 @@ Canary Islands: Spanish volcanic islands off Africa.
 Type: short
 Q: Which nature & landmark fits this description: Strait between Sicily and mainland Italy.
 A: Strait of Messina
-Choices: Severn ; Strait of Gibraltar
+Choices: Lake Onega ; Wadden Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Strait crossed by the Øresund Bridge between Copenhagen and Malmö.
 A: Øresund
-Choices: Sierra Nevada (Spain) ; Strait of Dover
+Choices: Kremlin and Red Square ; Cyclades
 
 Type: short
 Q: Which nature & landmark fits this description: Straits linking the North Sea to the Baltic.
 A: Skagerrak and Kattegat
-Choices: Pontic-Caspian Steppe ; Mont-Saint-Michel
+Choices: Mount Teide ; Lake Ohrid
 
 Type: short
 Q: Which nature & landmark fits this description: Black Sea peninsula annexed by Russia in 2014.
 A: Crimea
-Choices: Arno ; Lapland
+Choices: Paris Basin ; North European Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Arctic peninsula with Murmansk.
 A: Kola Peninsula
-Choices: Cornwall ; Rhine
+Choices: Balkan Mountains ; Carpathian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Celtic western French peninsula.
 A: Brittany
-Choices: Iberia ; Giant's Causeway
+Choices: Ireland (island) ; Lake Geneva
 
 Type: short
 Q: Which nature & landmark fits this description: Southwestern tip of England.
 A: Cornwall
-Choices: Vatnajökull ; Continental climate
+Choices: Lake Garda ; Gulf of Finland
 
 Type: short
 Q: Which nature & landmark fits this description: Island shared by the Republic of Ireland and Northern Ireland.
 A: Ireland (island)
-Choices: Triglav ; Zuiderzee and Dutch polders
+Choices: Mount Elbrus ; Steppe
 
 Type: short
 Q: Which nature & landmark fits this description: Arctic archipelago with polar bears and the Global Seed Vault.
 A: Svalbard
-Choices: Elbe ; Iceland (island)
+Choices: Scandinavian Peninsula ; Vatnajökull
 
 Type: short
 Q: Which nature & landmark fits this description: Self-governing North Atlantic islands.
 A: Faroe Islands
-Choices: Celtic Sea ; Eiffel Tower
+Choices: Pompeii ; Sava
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strait of Messina, Øresund, Skagerrak and Kattegat, Jutland).

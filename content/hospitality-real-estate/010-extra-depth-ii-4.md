@@ -65,49 +65,49 @@ NIMBY: Support.
 Type: recall
 Q: What is amortization?
 A: Paying a loan down via scheduled payments.
-Choices: Qualifying at a higher rate than the offered one. ; Provides mortgage insurance and housing research in Canada.
+Choices: Net operating income divided by property value. ; Franchise or manage hotels owned by others.
 Why: Principal. Interest only.
 
 Type: short
 Q: Why does a down payment matter?
 A: It reduces loan size and risk.
-Choices: Tight market and rising rents. ; Low pay and irregular hours.
+Choices: Land use and building density. ; Wealthier residents moving into lower-income areas.
 Why: Equity. None.
 
 Type: recall
 Q: What does CMHC do?
 A: Provides mortgage insurance and housing research in Canada.
-Choices: About 28 to 35 percent of sales. ; Not in my backyard opposition to development.
+Choices: They form a large part of staff income. ; About 28 to 35 percent of sales.
 Why: Federal. Bank.
 
 Type: recall
 Q: What is the mortgage stress test?
 A: Qualifying at a higher rate than the offered one.
-Choices: How many times a table is used per service. ; A projection of a project's costs and returns.
+Choices: A company owning income-producing real estate listed for investors. ; How many times a table is used per service.
 Why: Canada. None.
 
 Type: short
 Q: How does leverage affect real estate returns?
 A: Amplifies gains and losses.
-Choices: Assessed value of land and buildings. ; An online travel agency like Booking.com.
+Choices: Fees for brand and systems. ; Tenants pay taxes, insurance and maintenance.
 Why: Debt. None.
 
 Type: recall
 Q: What is a REIT?
 A: A company owning income-producing real estate listed for investors.
-Choices: Qualifying at a higher rate than the offered one. ; They form a large part of staff income.
+Choices: About 28 to 35 percent of sales. ; Franchise or manage hotels owned by others.
 Why: Dividends. Bond.
 
 Type: short
 Q: What does zoning control?
 A: Land use and building density.
-Choices: Net operating income before debt service. ; Low pay and irregular hours.
+Choices: Net operating income before debt service. ; Recent sales of similar properties.
 Why: Municipal. Price.
 
 Type: recall
 Q: What does NIMBY mean?
 A: Not in my backyard opposition to development.
-Choices: How many times a table is used per service. ; About 28 to 35 percent of sales.
+Choices: Provides mortgage insurance and housing research in Canada. ; How many times a table is used per service.
 Why: Housing supply. Support.
 
 Type: explain

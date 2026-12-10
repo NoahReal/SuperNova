@@ -30,37 +30,37 @@ Pantheon: Largest unreinforced concrete dome, still standing.
 Type: short
 Q: Which world landmark fits this description: Only surviving Ancient Wonder of the World.
 A: Great Pyramid of Giza
-Choices: Burj Khalifa ; Eiffel Tower
+Choices: Province House ; Colosseum
 
 Type: short
 Q: Which world landmark fits this description: Prehistoric stone circle aligned with the solstices.
 A: Stonehenge
-Choices: Peggy's Cove Lighthouse ; Petra
+Choices: Great Pyramid of Giza ; Mont-Saint-Michel
 
 Type: short
 Q: Which world landmark fits this description: Defensive walls stretching thousands of kilometres.
 A: Great Wall of China
-Choices: Statue of Liberty ; Petra
+Choices: Halifax Citadel ; Burj Khalifa
 
 Type: short
 Q: Which world landmark fits this description: Temple to Athena, symbol of classical Greece.
 A: Parthenon
-Choices: L'Anse aux Meadows ; Alhambra
+Choices: Eiffel Tower ; Neuschwanstein Castle
 
 Type: short
 Q: Which world landmark fits this description: City carved into rose-red rock.
 A: Petra
-Choices: Confederation Bridge ; Mont-Saint-Michel
+Choices: Mont-Saint-Michel ; Machu Picchu
 
 Type: short
 Q: Which world landmark fits this description: Amphitheatre for 50,000 spectators.
 A: Colosseum
-Choices: CN Tower ; Taj Mahal
+Choices: CN Tower ; Notre-Dame de Paris
 
 Type: short
 Q: Which world landmark fits this description: Largest unreinforced concrete dome, still standing.
 A: Pantheon
-Choices: Alhambra ; Hagia Sophia
+Choices: Neuschwanstein Castle ; Confederation Bridge
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Pyramid of Giza, Stonehenge, Great Wall of China, Parthenon).

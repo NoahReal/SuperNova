@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "debate-formats-and-terms",
+   "title": "Debate Formats and Terms",
+   "question": "What should you know about debate formats and terms?"
+  },
+  {
    "id": "logical-fallacies",
    "title": "Logical Fallacies",
    "question": "What should you know about logical fallacies?"
@@ -17,11 +22,6 @@
    "id": "cognitive-biases",
    "title": "Cognitive Biases",
    "question": "What should you know about cognitive biases?"
-  },
-  {
-   "id": "debate-formats-and-terms",
-   "title": "Debate Formats and Terms",
-   "question": "What should you know about debate formats and terms?"
   },
   {
    "id": "rhetorical-devices",

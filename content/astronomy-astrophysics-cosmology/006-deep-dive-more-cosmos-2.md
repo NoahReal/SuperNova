@@ -59,19 +59,19 @@ Solar system formation: Details like migration are debated.
 Type: recall
 Q: What is the habitable zone?
 A: The orbital range where liquid water could exist on a surface.
-Choices: Distant galaxies recede faster in proportion to their distance. ; A region where gravity is so strong that not even light can escape.
+Choices: The unknown cause of the accelerating expansion of the universe. ; The distance light travels in one year, about 9.5 trillion km.
 Why: Depends on star's brightness. Being inside does not guarantee habitability.
 
 Type: recall
 Q: What is a light year?
 A: The distance light travels in one year, about 9.5 trillion km.
-Choices: The orbital range where liquid water could exist on a surface. ; By the transit method, detecting dips in starlight as a planet crosses.
+Choices: By fusing light nuclei into heavier ones, releasing energy. ; From a collapsing cloud of gas and dust that flattened into a disk.
 Why: It measures distance, not time. Even the nearest star is over four light years away.
 
 Type: recall
 Q: How do stars produce energy?
 A: By fusing light nuclei into heavier ones, releasing energy.
-Choices: The dense core left after a Sun-like star sheds its layers. ; The unknown cause of the accelerating expansion of the universe.
+Choices: By the transit method, detecting dips in starlight as a planet crosses. ; Ripples in spacetime from accelerating massive objects.
 Why: Mass converts to energy per E equals mc squared. Iron fusion consumes energy.
 
 Type: short
@@ -83,7 +83,7 @@ Why: Iron, oxygen and carbon came from stars. Nearby ones could be dangerous.
 Type: recall
 Q: What are gravitational waves?
 A: Ripples in spacetime from accelerating massive objects.
-Choices: A planet's orbital period squared is proportional to its orbit's size cubed. ; Distant galaxies recede faster in proportion to their distance.
+Choices: A planet's orbital period squared is proportional to its orbit's size cubed. ; The orbital range where liquid water could exist on a surface.
 Why: LIGO detected them in 2015. Signals are incredibly tiny.
 
 Type: recall
@@ -95,7 +95,7 @@ Why: Planets farther out move slower. Newton explained it with gravity.
 Type: recall
 Q: How did the solar system form?
 A: From a collapsing cloud of gas and dust that flattened into a disk.
-Choices: The distance light travels in one year, about 9.5 trillion km. ; Distant galaxies recede faster in proportion to their distance.
+Choices: A planet's orbital period squared is proportional to its orbit's size cubed. ; The stretching of light to longer wavelengths as a source recedes.
 Why: Planets accreted from the disk. Details like migration are debated.
 
 Type: explain

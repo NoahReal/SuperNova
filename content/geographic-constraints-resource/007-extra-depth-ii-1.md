@@ -68,49 +68,49 @@ Port access: Irrelevant.
 Type: short
 Q: What is scarcity?
 A: Limited resources against unlimited wants.
-Choices: The point of maximum extraction. ; It limits crops and seasons.
+Choices: It cuts transport costs. ; About 10 percent.
 Why: Core economics. Rare.
 
 Type: recall
 Q: What is comparative advantage?
 A: Producing at lower opportunity cost than others.
-Choices: The harvest rate a resource can sustain. ; Higher trade costs and reliance on neighbours.
+Choices: They are vital for magnets and electronics. ; When humanity has used a year's worth of resources.
 Why: Ricardo. Absolute.
 
 Type: short
 Q: What is the resource curse?
 A: Resource-rich countries often grow slowly.
-Choices: Wealth concentrates in core regions. ; They encourage overuse and cost taxpayers.
+Choices: The point of maximum extraction. ; They prevent overuse.
 Why: Dutch disease. Blessing.
 
 Type: recall
 Q: What is Dutch disease?
 A: A resource boom strengthens currency and hurts other exports.
-Choices: Income above what is needed to supply a resource. ; Higher trade costs and reliance on neighbours.
+Choices: The harvest rate a resource can sustain. ; When humanity has used a year's worth of resources.
 Why: Manufacturing. Helps.
 
 Type: recall
 Q: What is economic rent?
 A: Income above what is needed to supply a resource.
-Choices: Trade rises with size and falls with distance. ; Producing at lower opportunity cost than others.
+Choices: Trade rises with size and falls with distance. ; When humanity has used a year's worth of resources.
 Why: Oil. Lease.
 
 Type: short
 Q: Why do chokepoints matter?
 A: Narrow passages concentrate trade risk.
-Choices: They encourage overuse and cost taxpayers. ; It opens shipping routes and resources.
+Choices: A deep ice-free natural harbour. ; Disease and soil issues.
 Why: Hormuz. Open.
 
 Type: recall
 Q: Why are landlocked countries disadvantaged?
 A: Higher trade costs and reliance on neighbours.
-Choices: The harvest rate a resource can sustain. ; Trade rises with size and falls with distance.
+Choices: Trade rises with size and falls with distance. ; When humanity has used a year's worth of resources.
 Why: Access. Richer.
 
 Type: short
 Q: Why is port access valuable?
 A: It cuts transport costs.
-Choices: Benefits from firms clustering together. ; They encourage overuse and cost taxpayers.
+Choices: Venezuela, then Saudi Arabia. ; Water scarcity.
 Why: Trade. Irrelevant.
 
 Type: explain

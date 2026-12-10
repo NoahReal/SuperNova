@@ -59,43 +59,43 @@ Hours of service: Limits reduce driver earnings.
 Type: short
 Q: Who are owner-operators in trucking?
 A: Independent drivers who own their trucks.
-Choices: Electric trains are efficient and cleaner. ; It sorts railcars into new trains.
+Choices: It sorts railcars into new trains. ; Electric trains are efficient and cleaner.
 Why: They earn per-mile rates. They carry fuel and maintenance risk.
 
 Type: recall
 Q: What is detention time for truckers?
 A: Time spent waiting at docks, often unpaid or underpaid.
-Choices: They could run longer hours and cut labour costs. ; It deregulated US trucking, cutting rates and increasing competition.
+Choices: A runaway oil train derailed and exploded in 2013, killing 47 people. ; Fares rarely cover costs, but benefits include congestion and land value.
 Why: It lowers driver income. Shippers often resist paying.
 
 Type: recall
 Q: Why are autonomous trucks attractive?
 A: They could run longer hours and cut labour costs.
-Choices: Reefers burn extra fuel and need constant monitoring. ; Fares rarely cover costs, but benefits include congestion and land value.
+Choices: Short-haul trucking of containers to and from ports. ; Freight owns most tracks and prioritises its own trains.
 Why: Highways are easier than cities. Regulation and safety are open questions.
 
 Type: recall
 Q: What do freight brokers do?
 A: Match shippers with carriers for a fee.
-Choices: Cargo must be transferred or wheels changed at borders. ; They cap driving time to reduce fatigue crashes.
+Choices: Railways must offer service to shippers at reasonable rates. ; They cap driving time to reduce fatigue crashes.
 Why: They add liquidity to the market. They take margin from drivers.
 
 Type: recall
 Q: Why is refrigerated trucking costly?
 A: Reefers burn extra fuel and need constant monitoring.
-Choices: Short-haul trucking of containers to and from ports. ; Between large cities 300 to 800 km apart with high demand.
+Choices: Cargo must be transferred or wheels changed at borders. ; A line linking Moscow and the Russian Far East, about 9,200 km.
 Why: Spoilage risk raises costs. Backhauls are hard to find.
 
 Type: recall
 Q: What is drayage?
 A: Short-haul trucking of containers to and from ports.
-Choices: Match shippers with carriers for a fee. ; A line linking Moscow and the Russian Far East, about 9,200 km.
+Choices: They cap driving time to reduce fatigue crashes. ; It deregulated US trucking, cutting rates and increasing competition.
 Why: Delays cause backlogs. Driver pay is low and turnover high.
 
 Type: recall
 Q: Why do hours-of-service rules matter?
 A: They cap driving time to reduce fatigue crashes.
-Choices: Match shippers with carriers for a fee. ; Fares rarely cover costs, but benefits include congestion and land value.
+Choices: Fares rarely cover costs, but benefits include congestion and land value. ; Freight owns most tracks and prioritises its own trains.
 Why: Electronic logs enforce them. Limits reduce driver earnings.
 
 Type: explain

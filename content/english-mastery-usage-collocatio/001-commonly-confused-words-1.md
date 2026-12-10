@@ -62,43 +62,43 @@ Disinterested vs uninterested: The distinction is lost in casual speech.
 Type: short
 Q: Which word is usually the verb meaning to influence: affect or effect?
 A: Affect.
-Choices: Worried or uneasy. ; It is or it has.
+Choices: Worried or uneasy. ; Who is or who has.
 Why: Example: The weather will affect our plans, the effect was dramatic. Effect is usually the noun, effect as a verb means to bring about.
 
 Type: short
 Q: What is the difference between imply and infer?
 A: The speaker implies, the listener infers.
-Choices: Who is or who has. ; Affect.
+Choices: Practise. ; It is or it has.
 Why: Example: Are you implying that I'm late? I infer from your tone that you are annoyed. Mixing them up is a classic error.
 
 Type: recall
 Q: When do you use fewer rather than less?
 A: Fewer with countable nouns, less with uncountable ones.
-Choices: Continual repeats with breaks, continuous goes on without a break. ; E.g. gives examples, i.e. restates or clarifies.
+Choices: The opposite of what is expected or said. ; Disinterested means impartial, uninterested means not interested.
 Why: Example: Fewer people, less water. In casual speech less is often heard with numbers.
 
 Type: recall
 Q: What is the difference between complement and compliment?
 A: Complement completes or goes well with, compliment is praise.
-Choices: Farther for physical distance, further for degree or extra. ; Sceptical means doubtful until shown evidence, cynical means distrusting others' motives.
+Choices: Elicit means to draw out, illicit means illegal. ; Eminent means distinguished, imminent means about to happen.
 Why: Example: Wine complements the meal, she paid me a compliment. Same pronunciation, different spelling.
 
 Type: recall
 Q: What is the difference between principal and principle?
 A: Principal means main or head of a school, principle is a rule or belief.
-Choices: You borrow from someone, you lend to someone. ; Disinterested means impartial, uninterested means not interested.
+Choices: Continual repeats with breaks, continuous goes on without a break. ; You borrow from someone, you lend to someone.
 Why: Example: The principal reason, a matter of principle. The principal is your pal is an old memory aid.
 
 Type: recall
 Q: What is the difference between discreet and discrete?
 A: Discreet means careful and tactful, discrete means separate and distinct.
-Choices: Historic means important in history, historical means related to the past. ; Principal means main or head of a school, principle is a rule or belief.
+Choices: Continual repeats with breaks, continuous goes on without a break. ; When it is the object of a verb or preposition.
 Why: Example: A discreet enquiry, discrete categories. Pronounced the same.
 
 Type: recall
 Q: What is the difference between disinterested and uninterested?
 A: Disinterested means impartial, uninterested means not interested.
-Choices: Ensure means make certain, insure means protect with insurance, assure means promise to someone. ; Eminent means distinguished, imminent means about to happen.
+Choices: Flaunt means to show off, flout means to disregard a rule openly. ; When it is the object of a verb or preposition.
 Why: Example: A disinterested judge, an uninterested audience. The distinction is lost in casual speech.
 
 Type: explain

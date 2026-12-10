@@ -56,37 +56,37 @@ Remedies: Awarding punishment.
 Type: recall
 Q: Why is a promise to give a gift not enforceable as a contract?
 A: There is no consideration (bargained-for exchange) from the recipient.
-Choices: When the reply changes terms, rejecting the original offer and making a new one. ; It creates a separate legal person, limiting shareholders' loss to their investment.
+Choices: Duty of care, breach of standard, causation and damage. ; When the reply changes terms, rejecting the original offer and making a new one.
 Why: Consideration problems recur. Thinking any promise is binding.
 
 Type: recall
 Q: When is a counteroffer made?
 A: When the reply changes terms, rejecting the original offer and making a new one.
-Choices: To put the innocent party in the position they would have been in had the contract been performed. ; It creates a separate legal person, limiting shareholders' loss to their investment.
+Choices: There is no consideration (bargained-for exchange) from the recipient. ; Wrongs committed in the course of employment are attributed to the employer.
 Why: Offer and acceptance analysis. Treating changes as acceptance.
 
 Type: recall
 Q: What are the elements of negligence?
 A: Duty of care, breach of standard, causation and damage.
-Choices: There is no consideration (bargained-for exchange) from the recipient. ; To put the innocent party in the position they would have been in had the contract been performed.
+Choices: Wrongs committed in the course of employment are attributed to the employer. ; To put the innocent party in the position they would have been in had the contract been performed.
 Why: Standard four-step analysis. Skipping causation or remoteness.
 
 Type: recall
 Q: Why can an employer be liable for an employee's tort?
 A: Wrongs committed in the course of employment are attributed to the employer.
-Choices: It creates a separate legal person, limiting shareholders' loss to their investment. ; To put the innocent party in the position they would have been in had the contract been performed.
+Choices: To put the innocent party in the position they would have been in had the contract been performed. ; It creates a separate legal person, limiting shareholders' loss to their investment.
 Why: Employment and agency questions. Ignoring the scope of employment.
 
 Type: recall
 Q: What does incorporation do for shareholders?
 A: It creates a separate legal person, limiting shareholders' loss to their investment.
-Choices: There is no consideration (bargained-for exchange) from the recipient. ; Duty of care, breach of standard, causation and damage.
+Choices: Wrongs committed in the course of employment are attributed to the employer. ; When the reply changes terms, rejecting the original offer and making a new one.
 Why: Corporate law builds on it. Believing owners are never personally liable.
 
 Type: recall
 Q: What is the usual aim of damages in contract?
 A: To put the innocent party in the position they would have been in had the contract been performed.
-Choices: Wrongs committed in the course of employment are attributed to the employer. ; There is no consideration (bargained-for exchange) from the recipient.
+Choices: Wrongs committed in the course of employment are attributed to the employer. ; It creates a separate legal person, limiting shareholders' loss to their investment.
 Why: Remedies questions test this principle. Awarding punishment.
 
 Type: explain

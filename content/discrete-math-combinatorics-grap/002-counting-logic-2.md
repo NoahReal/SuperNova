@@ -47,13 +47,13 @@ Recurrence relations: Naive recursion is slow without memoization.
 Type: recall
 Q: How does induction prove a statement?
 A: Prove a base case, then show each case implies the next.
-Choices: If tasks have m and n ways, doing both can be done in m times n ways. ; If more items than boxes, some box holds at least two.
+Choices: If more items than boxes, some box holds at least two. ; It counts a union by adding sets and subtracting overlaps.
 Why: Dominoes fall in order. Forgetting the base case invalidates it.
 
 Type: recall
 Q: How does proof by contradiction work?
 A: Assume the opposite and derive an impossibility.
-Choices: If tasks have m and n ways, doing both can be done in m times n ways. ; It counts a union by adding sets and subtracting overlaps.
+Choices: The terms of (a+b)^n, found in Pascal's triangle. ; n! divided by r!(n-r)!, selecting r from n without order.
 Why: The root of 2 is irrational this way. It proves truth without showing a construction.
 
 Type: short
@@ -64,7 +64,7 @@ Why: Intersection holds elements in both. Complement depends on the universal se
 Type: recall
 Q: When is an implication P then Q false?
 A: Only when P is true and Q is false.
-Choices: Prove a base case, then show each case implies the next. ; Assume the opposite and derive an impossibility.
+Choices: Prove a base case, then show each case implies the next. ; If more items than boxes, some box holds at least two.
 Why: Truth tables list all cases. Everyday meaning differs from logic.
 
 Type: recall

@@ -47,31 +47,31 @@ Octane rating: It does not mean more energy.
 Type: recall
 Q: What is esterification?
 A: An acid and alcohol react to form an ester and water.
-Choices: A fuel's resistance to knocking in engines. ; The number of carbons: meth 1, eth 2, prop 3, but 4.
+Choices: A fuel's resistance to knocking in engines. ; Molecules with the same formula but different connectivity.
 Why: Acid catalysis speeds equilibrium. It is reversible, so water removal helps.
 
 Type: recall
 Q: Why is benzene unusually stable?
 A: Delocalized pi electrons form a ring with 4n+2 electrons.
-Choices: A carbon with four different groups produces non-superimposable mirror images. ; A one-step backside attack by a nucleophile, inverting stereochemistry.
+Choices: A one-step backside attack by a nucleophile, inverting stereochemistry. ; They determine how an organic molecule reacts.
 Why: Resonance spreads electron density. It reacts by substitution, not addition.
 
 Type: recall
 Q: How does fractional distillation split crude oil?
 A: It heats oil and separates fractions by boiling point up a column.
-Choices: A carbon with four different groups produces non-superimposable mirror images. ; Delocalized pi electrons form a ring with 4n+2 electrons.
+Choices: Molecules with the same formula but different connectivity. ; A one-step backside attack by a nucleophile, inverting stereochemistry.
 Why: Lighter molecules rise higher. Heavy residue needs cracking.
 
 Type: recall
 Q: What does catalytic cracking do?
 A: It breaks large hydrocarbons into smaller, more valuable ones such as gasoline.
-Choices: It heats oil and separates fractions by boiling point up a column. ; The number of carbons: meth 1, eth 2, prop 3, but 4.
+Choices: It heats oil and separates fractions by boiling point up a column. ; Molecules with the same formula but different connectivity.
 Why: Heat and zeolite catalysts split bonds. Coke deposits foul catalysts.
 
 Type: recall
 Q: What does octane rating measure?
 A: A fuel's resistance to knocking in engines.
-Choices: An acid and alcohol react to form an ester and water. ; Delocalized pi electrons form a ring with 4n+2 electrons.
+Choices: They determine how an organic molecule reacts. ; The number of carbons: meth 1, eth 2, prop 3, but 4.
 Why: Higher octane tolerates more compression. It does not mean more energy.
 
 Type: explain

@@ -62,19 +62,19 @@ Why: Kinematics problems. Thinking heavier falls faster.
 Type: short
 Q: Do action and reaction forces cancel?
 A: No, they act on different objects.
-Choices: Voltage equals current times resistance. ; Total mechanical energy.
+Choices: Total mechanical energy. ; Voltage equals current times resistance.
 Why: Force diagrams. Cancelling them on the same object.
 
 Type: recall
 Q: What is work?
 A: Force times displacement in the direction of the force.
-Choices: Total momentum when no external force acts. ; It does not: all objects accelerate at about 9.8 m/s squared.
+Choices: It does not: all objects accelerate at about 9.8 m/s squared. ; Total momentum when no external force acts.
 Why: Energy methods. Counting force perpendicular to motion.
 
 Type: short
 Q: What stays constant in a frictionless pendulum?
 A: Total mechanical energy.
-Choices: No, they act on different objects. ; Voltage equals current times resistance.
+Choices: Voltage equals current times resistance. ; No, they act on different objects.
 Why: Energy problems. Ignoring friction when it exists.
 
 Type: recall
@@ -86,7 +86,7 @@ Why: Collision problems. Thinking kinetic energy is always conserved.
 Type: short
 Q: What does Ohm's law state?
 A: Voltage equals current times resistance.
-Choices: No, they act on different objects. ; Total mechanical energy.
+Choices: Total mechanical energy. ; No, they act on different objects.
 Why: Electricity unit. Mixing series and parallel rules.
 
 Type: explain

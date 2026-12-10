@@ -68,49 +68,49 @@ Trace fossils: Hard to link to species.
 Type: recall
 Q: What is the law of superposition?
 A: In undisturbed layers, older strata lie beneath younger ones.
-Choices: Vast swamp forests were buried before decay. ; A 3.2 million-year-old Australopithecus showing upright walking.
+Choices: Periods when ice may have covered much of the planet. ; A reduced feature that lost its original function.
 Why: Basic relative dating tool. Folding can overturn layers.
 
 Type: recall
 Q: What was the Great Dying?
 A: The end-Permian extinction killed about 90 percent of marine species.
-Choices: Periods when ice may have covered much of the planet. ; A reduced feature that lost its original function.
+Choices: It has both reptilian and bird features, linking dinosaurs to birds. ; A large asteroid impact, with volcanism as a contributor.
 Why: Linked to Siberian volcanism. Recovery took millions of years.
 
 Type: recall
 Q: What caused the dinosaurs' extinction?
 A: A large asteroid impact, with volcanism as a contributor.
-Choices: Matching fossils and rock across oceans and seafloor spreading. ; Preserved evidence of activity like footprints and burrows.
+Choices: A reduced feature that lost its original function. ; It has both reptilian and bird features, linking dinosaurs to birds.
 Why: Iridium layer shows it. Birds survived.
 
 Type: recall
 Q: Why is Archaeopteryx significant?
 A: It has both reptilian and bird features, linking dinosaurs to birds.
-Choices: A 3.2 million-year-old Australopithecus showing upright walking. ; Unrelated species evolve similar traits under similar pressures.
+Choices: Matching fossils and rock across oceans and seafloor spreading. ; A reduced feature that lost its original function.
 Why: Feathered fossils since confirm it. Not necessarily direct ancestor.
 
 Type: recall
 Q: What does Lucy represent?
 A: A 3.2 million-year-old Australopithecus showing upright walking.
-Choices: Unrelated species evolve similar traits under similar pressures. ; The end-Permian extinction killed about 90 percent of marine species.
+Choices: Unrelated species evolve similar traits under similar pressures. ; A large asteroid impact, with volcanism as a contributor.
 Why: Found in Ethiopia. Brain still small.
 
 Type: recall
 Q: What evidence supports continental drift?
 A: Matching fossils and rock across oceans and seafloor spreading.
-Choices: Periods when ice may have covered much of the planet. ; Unrelated species evolve similar traits under similar pressures.
+Choices: Preserved evidence of activity like footprints and burrows. ; A large asteroid impact, with volcanism as a contributor.
 Why: Wegener proposed it. Driven by mantle convection.
 
 Type: short
 Q: How many big mass extinctions are recognized?
 A: Five major ones.
-Choices: Rapid burial and mineralization are needed. ; Orbital cycles amplified by feedbacks.
+Choices: Paleozoic, Mesozoic and Cenozoic. ; Orbital cycles amplified by feedbacks.
 Why: Each reshaped life. Definitions vary.
 
 Type: recall
 Q: What are trace fossils?
 A: Preserved evidence of activity like footprints and burrows.
-Choices: In undisturbed layers, older strata lie beneath younger ones. ; A reduced feature that lost its original function.
+Choices: Vast swamp forests were buried before decay. ; A 3.2 million-year-old Australopithecus showing upright walking.
 Why: Show behaviour. Hard to link to species.
 
 Type: explain

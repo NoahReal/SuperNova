@@ -59,43 +59,43 @@ Transit funding: Profit.
 Type: short
 Q: What is the New York subway known for?
 A: 24-hour service and many stations.
-Choices: Red, black, white and green. ; Blue, white and red vertical stripes.
+Choices: The real. ; The loonie.
 Why: 472 stations. Closed nights.
 
 Type: short
 Q: What is notable about Tokyo's rail?
 A: Extreme punctuality and very high ridership.
-Choices: The Swiss franc. ; Charging drivers to enter busy zones.
+Choices: Fixing a currency's value to another. ; Red, black, white and green.
 Why: Shinjuku. Slow.
 
 Type: recall
 Q: What is the Shinkansen?
 A: Japan's high-speed bullet train network, opened 1964.
-Choices: Crosses of St George, St Andrew and St Patrick. ; A red maple leaf on white between red bars.
+Choices: Mexico, Argentina and others in Latin America. ; Crosses of St George, St Andrew and St Patrick.
 Why: Fast. Metro.
 
 Type: short
 Q: What is the TGV?
 A: France's high-speed train.
-Choices: The loonie. ; The yen.
+Choices: Fares rarely cover costs. ; The distance between rails.
 Why: Since 1981. Japan.
 
 Type: recall
 Q: What is light rail?
 A: Rail transit with lighter capacity than metro.
-Choices: Share of operating costs covered by fares. ; Japan's high-speed bullet train network, opened 1964.
+Choices: Square with a white cross on red. ; Mexico, Argentina and others in Latin America.
 Why: Trams. Heavy.
 
 Type: recall
 Q: What is bus rapid transit?
 A: Buses using dedicated lanes for fast service.
-Choices: Crosses of St George, St Andrew and St Patrick. ; It is the only non-rectangular national flag.
+Choices: Square with a white cross on red. ; Mexico, Argentina and others in Latin America.
 Why: Bogota. Subway.
 
 Type: short
 Q: Why do transit systems rely on subsidies?
 A: Fares rarely cover costs.
-Choices: The loonie. ; Fixing a currency's value to another.
+Choices: The US dollar. ; The Swiss franc.
 Why: Public good. Profit.
 
 Type: explain

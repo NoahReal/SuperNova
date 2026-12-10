@@ -47,31 +47,31 @@ Climate sensitivity: Cloud feedbacks remain the largest uncertainty.
 Type: recall
 Q: What is ice-albedo feedback?
 A: Melting ice exposes darker surfaces that absorb more sunlight, causing more warming.
-Choices: Deep cold nutrient-rich water rises to the surface, supporting fisheries. ; Thermal expansion of warming water and melting land ice.
+Choices: Weather is short-term conditions, climate is long-term averages, usually 30 years. ; Deep cold nutrient-rich water rises to the surface, supporting fisheries.
 Why: Reflectivity falls as ice shrinks. It amplifies Arctic warming.
 
 Type: recall
 Q: What are Milankovitch cycles?
 A: Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
-Choices: They absorb CO2, forming carbonic acid that lowers pH and carbonate ions. ; It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe.
+Choices: It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe. ; Thermal expansion of warming water and melting land ice.
 Why: They alter sunlight distribution. Orbital changes alone are too small without feedbacks.
 
 Type: recall
 Q: What is the difference between weather and climate?
 A: Weather is short-term conditions, climate is long-term averages, usually 30 years.
-Choices: Thermal expansion of warming water and melting land ice. ; It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe.
+Choices: It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe. ; Thermal expansion of warming water and melting land ice.
 Why: Averaging smooths daily variability. One cold day says little about climate.
 
 Type: recall
 Q: What are the main carbon reservoirs?
 A: Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.
-Choices: Weather is short-term conditions, climate is long-term averages, usually 30 years. ; Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
+Choices: Differences in water density from temperature and salinity. ; Thermal expansion of warming water and melting land ice.
 Why: Fossil fuel burning moves old carbon into air quickly. Sinks may saturate with warming.
 
 Type: recall
 Q: What is equilibrium climate sensitivity?
 A: The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C.
-Choices: Deep cold nutrient-rich water rises to the surface, supporting fisheries. ; Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.
+Choices: Deep cold nutrient-rich water rises to the surface, supporting fisheries. ; They absorb CO2, forming carbonic acid that lowers pH and carbonate ions.
 Why: Feedbacks decide how large the response is. Cloud feedbacks remain the largest uncertainty.
 
 Type: explain

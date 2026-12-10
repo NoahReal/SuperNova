@@ -1,0 +1,95 @@
+---
+id: extended-core-2
+title: Privity, Assignment and 4 more
+unit: extended-core
+visuals: cmap:Privity ; Assignment ; Sale of goods ; Consumer protection ; Employment law ; Wrongful dismissal | links
+builds_on: extended-core-1
+---
+
+## Why it matters
+
+Exceptions exist. Burdens usually cannot be assigned alone.
+
+## The basic idea
+
+What does privity of contract mean? Only parties to a contract can sue or be sued on it.
+
+What is assignment of a contract right? Transferring the benefit of a contract to another.
+
+What implied condition applies to goods sold by description? The goods must match the description.
+
+Why do consumer laws exist? To correct unequal bargaining power and information.
+
+What is the key test for employee versus contractor? Control, tools, risk and integration into the business.
+
+What is wrongful dismissal? Termination without just cause or reasonable notice.
+
+## How it works
+
+Privity: Exceptions exist.
+
+Assignment: Burdens usually cannot be assigned alone.
+
+Sale of goods: It protects buyers.
+
+Consumer protection: They override unfair terms.
+
+Employment law: Status affects rights.
+
+Wrongful dismissal: Employees can claim damages.
+
+## Watch out for
+
+Privity: Allowing third parties to enforce freely.
+
+Assignment: Assuming duties pass freely.
+
+Sale of goods: Assuming caveat emptor fully applies.
+
+Consumer protection: Applying to business-to-business.
+
+Employment law: Relying on the contract label.
+
+Wrongful dismissal: Saying employers need no reason.
+
+## Questions
+
+Type: recall
+Q: What does privity of contract mean?
+A: Only parties to a contract can sue or be sued on it.
+Choices: Transferring the benefit of a contract to another. ; One party abusing a position of trust to obtain consent.
+Why: Exceptions exist. Allowing third parties to enforce freely.
+
+Type: recall
+Q: What is assignment of a contract right?
+A: Transferring the benefit of a contract to another.
+Choices: Termination without just cause or reasonable notice. ; A contract so unfair that arises from unequal bargaining power may be set aside.
+Why: Burdens usually cannot be assigned alone. Assuming duties pass freely.
+
+Type: short
+Q: What implied condition applies to goods sold by description?
+A: The goods must match the description.
+Choices: Courts cannot enforce vague agreements. ; Pressure or threats forcing agreement.
+Why: It protects buyers. Assuming caveat emptor fully applies.
+
+Type: recall
+Q: Why do consumer laws exist?
+A: To correct unequal bargaining power and information.
+Choices: The parties lack intention to create legal relations. ; A contract so unfair that arises from unequal bargaining power may be set aside.
+Why: They override unfair terms. Applying to business-to-business.
+
+Type: recall
+Q: What is the key test for employee versus contractor?
+A: Control, tools, risk and integration into the business.
+Choices: Transferring the benefit of a contract to another. ; Termination without just cause or reasonable notice.
+Why: Status affects rights. Relying on the contract label.
+
+Type: recall
+Q: What is wrongful dismissal?
+A: Termination without just cause or reasonable notice.
+Choices: Transferring the benefit of a contract to another. ; The parties lack intention to create legal relations.
+Why: Employees can claim damages. Saying employers need no reason.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Privity, Assignment, Sale of goods, Consumer protection).
+Model: What does privity of contract mean? Only parties to a contract can sue or be sued on it. What is assignment of a contract right? Transferring the benefit of a contract to another. What implied condition applies to goods sold by description? The goods must match the description.

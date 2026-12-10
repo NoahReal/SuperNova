@@ -65,43 +65,43 @@ Contractions: Use them in conversation to sound natural.
 Type: short
 Q: What is the formal word for about?
 A: Regarding.
-Choices: Commence. ; Inquire.
+Choices: Require. ; Purchase.
 Why: Example: Regarding your request, we agree. Letters and email.
 
 Type: short
 Q: What is the formal word for enough?
 A: Sufficient.
-Choices: Inquire. ; Endeavour.
+Choices: Reside. ; Assist.
 Why: Example: Sufficient funds are available. Formal.
 
 Type: short
 Q: What is the formal word for need?
 A: Require.
-Choices: Commence. ; Inquire.
+Choices: Terminate. ; Sufficient.
 Why: Example: Applicants require a licence. Formal.
 
 Type: short
 Q: What is the formal word for show?
 A: Demonstrate.
-Choices: Commence. ; Approximately.
+Choices: Reside. ; Obtain.
 Why: Example: The results demonstrate a trend. Academic.
 
 Type: short
 Q: What is the formal word for get?
 A: Obtain.
-Choices: Purchase. ; Regarding.
+Choices: Demonstrate. ; Ascertain.
 Why: Example: Obtain permission first. Formal.
 
 Type: short
 Q: What is the formal word for about when estimating?
 A: Approximately.
-Choices: Terminate. ; Purchase.
+Choices: Commence. ; Require.
 Why: Example: Approximately 50 people attended. Reports and academic writing.
 
 Type: short
 Q: What is the formal word for live?
 A: Reside.
-Choices: Inquire. ; Sufficient.
+Choices: Obtain. ; Approximately.
 Why: Example: She resides in Halifax. Official forms.
 
 Type: recall

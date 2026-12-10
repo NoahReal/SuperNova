@@ -62,7 +62,7 @@ Atmosphere: Saying oxygen.
 Type: recall
 Q: What are Earth's main layers?
 A: Crust, mantle, outer core and inner core.
-Choices: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. ; Earth's axial tilt, not distance from the Sun.
+Choices: Earth's axial tilt, not distance from the Sun. ; Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
 Why: Basis of geology. Thinking the mantle is liquid rock throughout.
 
 Type: short
@@ -73,25 +73,25 @@ Why: Core geology. Thinking rocks never change.
 Type: recall
 Q: What causes the seasons?
 A: Earth's axial tilt, not distance from the Sun.
-Choices: Solar energy causing evaporation, condensation and precipitation. ; Crust, mantle, outer core and inner core.
+Choices: The changing view of the Moon's sunlit half as it orbits Earth. ; Solar energy causing evaporation, condensation and precipitation.
 Why: Common misconception. Blaming distance.
 
 Type: recall
 Q: What causes moon phases?
 A: The changing view of the Moon's sunlit half as it orbits Earth.
-Choices: Crust, mantle, outer core and inner core. ; Earth's axial tilt, not distance from the Sun.
+Choices: Earth's axial tilt, not distance from the Sun. ; Solar energy causing evaporation, condensation and precipitation.
 Why: Astronomy basics. Blaming Earth's shadow.
 
 Type: recall
 Q: What are the planets in order from the Sun?
 A: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
-Choices: Earth's axial tilt, not distance from the Sun. ; Solar energy causing evaporation, condensation and precipitation.
+Choices: Crust, mantle, outer core and inner core. ; Earth's axial tilt, not distance from the Sun.
 Why: Basics. Forgetting dwarf planets are separate.
 
 Type: recall
 Q: What drives the water cycle?
 A: Solar energy causing evaporation, condensation and precipitation.
-Choices: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. ; Earth's axial tilt, not distance from the Sun.
+Choices: Earth's axial tilt, not distance from the Sun. ; Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
 Why: Earth systems. Thinking water is used up.
 
 Type: short

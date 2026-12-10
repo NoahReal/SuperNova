@@ -68,31 +68,31 @@ Loan to value: High LTV magnifies losses if prices fall.
 Type: recall
 Q: How do you calculate RevPAR from ADR and occupancy?
 A: RevPAR equals average daily rate multiplied by occupancy rate.
-Choices: High upfront cost, rising fees and poor resale value. ; Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue.
+Choices: High upfront cost, rising fees and poor resale value. ; The mortgage amount as a share of the property's value.
 Why: A 100 dollar rate at 70 percent occupancy gives 70 dollars. High occupancy at low rates can still underperform.
 
 Type: recall
 Q: What is a hotel management contract?
 A: An owner pays a brand to run the hotel for a fee while owning the property.
-Choices: NOI divided by annual debt payments, lenders want above about 1.25. ; Commercial leases are longer and valued on income, residential is valued on comparable sales.
+Choices: The tenant pays property taxes, insurance and maintenance on top of rent. ; The mortgage amount as a share of the property's value.
 Why: Fees are a percentage of revenue and profit. Owners bear the risk.
 
 Type: recall
 Q: What do hotel franchisees pay?
 A: Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue.
-Choices: NOI divided by annual debt payments, lenders want above about 1.25. ; They can reduce housing supply and raise rents.
+Choices: The tenant pays property taxes, insurance and maintenance on top of rent. ; Adjusting prices and availability to maximise revenue per room.
 Why: The brand supplies bookings and standards. Fees cut owner margins.
 
 Type: recall
 Q: Why do hotels dislike online travel agencies?
 A: They charge commissions of 15 to 25 percent.
-Choices: High upfront cost, rising fees and poor resale value. ; Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue.
+Choices: High upfront cost, rising fees and poor resale value. ; Owners deduct a building's wear on paper even if it gains value.
 Why: OTAs give reach and bookings. Direct bookings are cheaper but harder to win.
 
 Type: recall
 Q: What is hotel revenue management?
 A: Adjusting prices and availability to maximise revenue per room.
-Choices: Wealthier residents move into a poorer area, raising prices and changing its character. ; Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue.
+Choices: Rental income minus operating expenses, before debt and taxes. ; Scarce well-located land is bid up by many users.
 Why: Rates rise as demand rises. Over-aggressive pricing damages loyalty.
 
 Type: short
@@ -103,13 +103,13 @@ Why: Supply lags demand because building takes years. Timing is hard to read in 
 Type: recall
 Q: What is net operating income (NOI)?
 A: Rental income minus operating expenses, before debt and taxes.
-Choices: The tenant pays property taxes, insurance and maintenance on top of rent. ; Adjusting prices and availability to maximise revenue per room.
+Choices: They can reduce housing supply and raise rents. ; They offer a distinctive experience at premium prices.
 Why: Cap rate equals NOI divided by price. It ignores financing and capital spending.
 
 Type: recall
 Q: What is loan-to-value (LTV)?
 A: The mortgage amount as a share of the property's value.
-Choices: Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue. ; It can reduce supply and maintenance over time.
+Choices: Fixed costs remain, so any revenue above variable cost helps. ; Many investors pool small amounts to buy property online.
 Why: Lower LTV means lower lender risk. High LTV magnifies losses if prices fall.
 
 Type: explain

@@ -59,43 +59,43 @@ Southeast Asia countries: Dams upstream affect fisheries.
 Type: recall
 Q: Which country has three capitals?
 A: South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial).
-Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; India and China, each over 1.4 billion, then the US and Indonesia.
+Choices: Everest at about 8,849 m and the shores of the Dead Sea at about 430 m below sea level. ; Brasilia, planned and built in the 1950s.
 Why: Compromise after union in 1910. Splitting adds cost.
 
 Type: short
 Q: What is the largest island country?
 A: Indonesia, with over 17,000 islands.
-Choices: Santiago, Lima and Bogota. ; Myanmar, Thailand, Laos, Cambodia and Vietnam.
+Choices: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan. ; Around 44.
 Why: Seas divide ethnic groups. Earthquakes and volcanoes affect it.
 
 Type: recall
 Q: What is the Sahel?
 A: A semi-arid belt south of the Sahara stretching across Africa from Senegal to Sudan.
-Choices: Algeria, DR Congo and Sudan, while Nigeria is most populous. ; France has 12 including overseas territories, Russia has 11 on the mainland.
+Choices: Algeria, DR Congo and Sudan, while Nigeria is most populous. ; South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial).
 Why: Rainfall variability shapes life. Droughts and conflict make it vulnerable.
 
 Type: recall
 Q: Which countries lie in the Himalayas?
 A: Nepal, Bhutan, India, Pakistan and China, with Nepal holding Everest.
-Choices: Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters. ; Everest at about 8,849 m and the shores of the Dead Sea at about 430 m below sea level.
+Choices: France has 12 including overseas territories, Russia has 11 on the mainland. ; An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico.
 Why: Mountains form borders. Glacial melt threatens water.
 
 Type: recall
 Q: Which countries border the Persian Gulf?
 A: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
-Choices: Fifteen, including Russia, Ukraine, Kazakhstan and the Baltic states. ; Algeria, DR Congo and Sudan, while Nigeria is most populous.
+Choices: Fiji, Samoa, Tonga, Vanuatu, Papua New Guinea and others. ; Nepal, Bhutan, India, Pakistan and China, with Nepal holding Everest.
 Why: Oil wealth shapes their economies. Hormuz makes the Gulf a chokepoint.
 
 Type: short
 Q: Which are the Central Asian Stans?
 A: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan.
-Choices: Santiago, Lima and Bogota. ; Abuja, Nairobi and Addis Ababa.
+Choices: Myanmar, Thailand, Laos, Cambodia and Vietnam. ; China and Russia border 14 each.
 Why: Stan means land in Persian. Soviet borders divided ethnic groups.
 
 Type: short
 Q: Which countries are in ASEAN's core of mainland Southeast Asia?
 A: Myanmar, Thailand, Laos, Cambodia and Vietnam.
-Choices: Santiago, Lima and Bogota. ; Around 44.
+Choices: Ankara, not Istanbul. ; Vatican City, Monaco and Nauru.
 Why: Mekong links them. Dams upstream affect fisheries.
 
 Type: explain

@@ -73,37 +73,37 @@ Why: Constitutional monarch with ceremonial role. The PM is head of government, 
 Type: recall
 Q: What are the two houses of the UK Parliament?
 A: The House of Commons and the House of Lords.
-Choices: First past the post in 650 constituencies. ; By commanding a majority in the Commons, usually as the largest party leader.
+Choices: By commanding a majority in the Commons, usually as the largest party leader. ; Parliament can make or unmake any law.
 Why: Commons is elected, Lords is largely appointed. Lords cannot permanently block most bills.
 
 Type: recall
 Q: How are UK MPs elected?
 A: First past the post in 650 constituencies.
-Choices: By commanding a majority in the Commons, usually as the largest party leader. ; It is not codified in a single document.
+Choices: Parliament can make or unmake any law. ; Powers transferred to Scotland, Wales and Northern Ireland.
 Why: Same method as Canada's federal system. Scotland and Wales use proportional systems for their own parliaments.
 
 Type: recall
 Q: How does someone become UK PM?
 A: By commanding a majority in the Commons, usually as the largest party leader.
-Choices: Powers transferred to Scotland, Wales and Northern Ireland. ; The House of Commons and the House of Lords.
+Choices: It is not codified in a single document. ; Parliament can make or unmake any law.
 Why: The King appoints them. Party leaders can change PM without a general election.
 
 Type: recall
 Q: What is devolution in the UK?
 A: Powers transferred to Scotland, Wales and Northern Ireland.
-Choices: The House of Commons and the House of Lords. ; It is not codified in a single document.
+Choices: Parliament can make or unmake any law. ; It is not codified in a single document.
 Why: Scottish Parliament, Senedd, Northern Ireland Assembly. England has no separate parliament.
 
 Type: recall
 Q: Why is the UK constitution called unwritten?
 A: It is not codified in a single document.
-Choices: The House of Commons and the House of Lords. ; By commanding a majority in the Commons, usually as the largest party leader.
+Choices: The House of Commons and the House of Lords. ; Parliament can make or unmake any law.
 Why: Made of statutes, conventions and common law. It is not fully unwritten.
 
 Type: recall
 Q: What is parliamentary sovereignty?
 A: Parliament can make or unmake any law.
-Choices: By commanding a majority in the Commons, usually as the largest party leader. ; The House of Commons and the House of Lords.
+Choices: First past the post in 650 constituencies. ; The House of Commons and the House of Lords.
 Why: No court can strike down an Act of Parliament. Different from the Canadian Charter's judicial review.
 
 Type: short

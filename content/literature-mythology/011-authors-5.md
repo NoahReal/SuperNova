@@ -29,37 +29,37 @@ Ernest Buckler and Hugh MacLennan: Maritime novelists: Buckler wrote The Mountai
 Type: short
 Q: Which author fits this description: Poet and novelist before music fame.
 A: Leonard Cohen
-Choices: Oscar Wilde ; Mordecai Richler
+Choices: Ernest Buckler and Hugh MacLennan ; Jane Austen
 
 Type: short
 Q: Which author fits this description: The English Patient (Booker).
 A: Michael Ondaatje
-Choices: Farley Mowat ; Leonard Cohen
+Choices: C. S. Lewis ; Haruki Murakami
 
 Type: short
 Q: Which author fits this description: The Deptford Trilogy.
 A: Robertson Davies
-Choices: J. R. R. Tolkien ; Oscar Wilde
+Choices: L. M. Montgomery ; Gabriel García Márquez
 
 Type: short
 Q: Which author fits this description: The Apprenticeship of Duddy Kravitz.
 A: Mordecai Richler
-Choices: C. S. Lewis ; F. Scott Fitzgerald
+Choices: Leo Tolstoy ; L. M. Montgomery
 
 Type: short
 Q: Which author fits this description: Never Cry Wolf, northern writing.
 A: Farley Mowat
-Choices: C. S. Lewis ; Jane Austen
+Choices: Charles Dickens ; Margaret Atwood
 
 Type: short
 Q: Which author fits this description: Canada (Cape Breton)
 A: Alistair MacLeod
-Choices: Ernest Buckler and Hugh MacLennan ; Jane Austen
+Choices: Stephen King ; Haruki Murakami
 
 Type: short
 Q: Which author fits this description: Maritime novelists: Buckler wrote The Mountain and the Valley, MacLennan wrote Barometer Rising, about the Halifax Explosion.
 A: Ernest Buckler and Hugh MacLennan
-Choices: C. S. Lewis ; Haruki Murakami
+Choices: J. K. Rowling ; Mordecai Richler
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Leonard Cohen, Michael Ondaatje, Robertson Davies, Mordecai Richler).

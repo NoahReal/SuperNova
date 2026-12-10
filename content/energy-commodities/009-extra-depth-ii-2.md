@@ -65,50 +65,50 @@ Uranium: Coal.
 Type: recall
 Q: What is hydraulic fracturing?
 A: Injecting fluid to crack rock and release oil or gas.
-Choices: An agreement to buy or sell at a set price on a future date. ; OPEC plus allied producers like Russia coordinating output.
+Choices: It tends to hold value in crises. ; Natural gas cooled to liquid for shipping.
 Why: Horizontal drilling. Mining.
 
 Type: recall
 Q: Why is natural gas cleaner than coal?
 A: It emits about half the CO2 when burned.
-Choices: It tends to hold value in crises. ; Bitumen deposits in Alberta needing heavy processing.
+Choices: A heavy crude benchmark trading at a discount. ; A global oil price benchmark from the North Sea.
 Why: Methane leaks. Dirtier.
 
 Type: recall
 Q: What is LNG?
 A: Natural gas cooled to liquid for shipping.
-Choices: A heavy crude benchmark trading at a discount. ; It tends to hold value in crises.
+Choices: It briefly went negative due to storage limits. ; Injecting fluid to crack rock and release oil or gas.
 Why: Export. Pipeline.
 
 Type: short
 Q: Why are pipelines used?
 A: They move oil and gas cheaply.
-Choices: Batteries. ; US output surged via fracking.
+Choices: Falling sharply over a decade. ; Provide liquidity but can add volatility.
 Why: Capacity. Costly.
 
 Type: short
 Q: What is Henry Hub?
 A: The US natural gas pricing point.
-Choices: They move oil and gas cheaply. ; Provide liquidity but can add volatility.
+Choices: Steelmaking. ; Provide liquidity but can add volatility.
 Why: Benchmark. Oil.
 
 Type: short
 Q: Why is coal declining?
 A: Cost and emissions.
-Choices: Weather and export policy. ; Batteries.
+Choices: A Saskatchewan uranium producer. ; Steelmaking.
 Why: Gas replaced. Growing.
 
 Type: short
 Q: What is metallurgical coal?
 A: Coal used to make steel.
-Choices: Uranium. ; Feed, food and ethanol.
+Choices: Futures prices above spot prices. ; The US natural gas pricing point.
 Why: Different. Power.
 
 Type: short
 Q: What fuels nuclear plants?
 A: Uranium.
 Also: Uranium
-Choices: Feed, food and ethanol. ; Provide liquidity but can add volatility.
+Choices: US output surged via fracking. ; Brazil leads.
 Why: Enriched. Coal.
 
 Type: explain

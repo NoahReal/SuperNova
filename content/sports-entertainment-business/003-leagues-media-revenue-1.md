@@ -68,13 +68,13 @@ Athlete endorsements: Injuries and scandals can destroy value.
 Type: recall
 Q: Why do franchise values keep rising?
 A: Scarce teams, rising media money and monopoly status.
-Choices: Sponsorships, media rights, publisher fees and merchandise. ; Streaming pays little per play, so concerts and merchandise provide most income.
+Choices: Their fame transfers trust and attention to products. ; Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
 Why: No new teams enter because leagues control expansion. Values depend on media deals staying strong.
 
 Type: recall
 Q: How do European and North American leagues differ?
 A: Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
-Choices: Theaters keep roughly half, with studios taking the rest, and the split favors studios early. ; Scarce teams, rising media money and monopoly status.
+Choices: Sponsorships, media rights, publisher fees and merchandise. ; Scarce teams, rising media money and monopoly status.
 Why: Relegation adds risk for clubs. Closed leagues protect owner value but reduce meritocracy.
 
 Type: short
@@ -85,13 +85,13 @@ Why: Big clubs earn more from global sponsors. Heavy reliance on one stream incr
 Type: recall
 Q: How is box office revenue split?
 A: Theaters keep roughly half, with studios taking the rest, and the split favors studios early.
-Choices: Streaming pays little per play, so concerts and merchandise provide most income. ; Their fame transfers trust and attention to products.
+Choices: Streaming pays little per play, so concerts and merchandise provide most income. ; Scarce teams, rising media money and monopoly status.
 Why: Opening weeks give studios higher percentages. Theaters earn most from concessions.
 
 Type: recall
 Q: Why do artists rely on touring?
 A: Streaming pays little per play, so concerts and merchandise provide most income.
-Choices: Europe uses promotion and relegation, the US uses closed leagues with draft and caps. ; Scarce teams, rising media money and monopoly status.
+Choices: Europe uses promotion and relegation, the US uses closed leagues with draft and caps. ; Theaters keep roughly half, with studios taking the rest, and the split favors studios early.
 Why: Live events cannot be copied. Costs of crews, travel and venues eat revenue.
 
 Type: short
@@ -102,13 +102,13 @@ Why: Association builds familiarity. Brand damage if a team or athlete scandal o
 Type: recall
 Q: How does esports make money?
 A: Sponsorships, media rights, publisher fees and merchandise.
-Choices: Europe uses promotion and relegation, the US uses closed leagues with draft and caps. ; Their fame transfers trust and attention to products.
+Choices: Streaming pays little per play, so concerts and merchandise provide most income. ; Their fame transfers trust and attention to products.
 Why: Publishers own the game and control the ecosystem. Revenue is small relative to costs and depends on publishers.
 
 Type: recall
 Q: Why do brands pay athletes?
 A: Their fame transfers trust and attention to products.
-Choices: Scarce teams, rising media money and monopoly status. ; Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
+Choices: Streaming pays little per play, so concerts and merchandise provide most income. ; Theaters keep roughly half, with studios taking the rest, and the split favors studios early.
 Why: Stars reach target audiences cheaply. Injuries and scandals can destroy value.
 
 Type: explain

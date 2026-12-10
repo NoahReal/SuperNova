@@ -50,31 +50,31 @@ Notwithstanding clause: Critics say it weakens rights protection.
 Type: recall
 Q: What are the parts of Canada's Parliament?
 A: The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate.
-Choices: Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards. ; The constitution splits responsibilities between federal and provincial governments.
+Choices: Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights. ; Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
 Why: Bills need all three. The Senate is not elected, which critics question.
 
 Type: recall
 Q: How does someone become prime minister?
 A: They lead the party that can command the confidence of the House of Commons.
-Choices: The constitution splits responsibilities between federal and provincial governments. ; Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
+Choices: English and French, established by the Official Languages Act of 1969. ; The notwithstanding clause lets legislatures override some Charter rights for five years, renewable.
 Why: They are not directly elected by voters. A minority government can fall on a confidence vote.
 
 Type: recall
 Q: How does Canada divide power?
 A: The constitution splits responsibilities between federal and provincial governments.
-Choices: Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No). ; The notwithstanding clause lets legislatures override some Charter rights for five years, renewable.
+Choices: The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. ; Both failed: Meech lapsed in 1990 and Charlottetown was rejected in a 1992 referendum.
 Why: Federal powers include defence and criminal law, provinces handle health and education. Overlaps cause jurisdiction disputes.
 
 Type: recall
 Q: What does the Canadian Charter of Rights and Freedoms protect?
 A: Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights.
-Choices: They lead the party that can command the confidence of the House of Commons. ; The constitution splits responsibilities between federal and provincial governments.
+Choices: The notwithstanding clause lets legislatures override some Charter rights for five years, renewable. ; English and French, established by the Official Languages Act of 1969.
 Why: Courts can strike down laws that violate it. Section 1 allows reasonable limits.
 
 Type: recall
 Q: What is Section 33 of the Charter?
 A: The notwithstanding clause lets legislatures override some Charter rights for five years, renewable.
-Choices: Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards. ; They lead the party that can command the confidence of the House of Commons.
+Choices: The constitution splits responsibilities between federal and provincial governments. ; English and French, established by the Official Languages Act of 1969.
 Why: It balances court power with parliamentary supremacy. Critics say it weakens rights protection.
 
 Type: explain

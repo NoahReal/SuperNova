@@ -56,31 +56,31 @@ Ecosystem services: They are often unpriced.
 Type: recall
 Q: What is a biodiversity hotspot?
 A: A region with exceptional numbers of endemic species that is losing habitat.
-Choices: Breaking continuous habitat into isolated patches, reducing populations and gene flow. ; It assesses the extinction risk of species into categories from Least Concern to Extinct.
+Choices: Catching fish faster than populations can replenish. ; Trees store carbon, so clearing releases CO2 and removes a sink.
 Why: Madagascar is one. Hotspots cover little land but hold much biodiversity.
 
 Type: recall
 Q: What makes invasive species harmful?
 A: They outcompete native species without natural predators or controls.
-Choices: Trees store carbon, so clearing releases CO2 and removes a sink. ; Toxins like DDT and mercury become more concentrated at higher trophic levels.
+Choices: It assesses the extinction risk of species into categories from Least Concern to Extinct. ; Current species loss rates are far above natural background levels, driven by human activity.
 Why: Examples include zebra mussels and cane toads. Eradication is costly and difficult.
 
 Type: recall
 Q: What is habitat fragmentation?
 A: Breaking continuous habitat into isolated patches, reducing populations and gene flow.
-Choices: Corals bleach when stressed by heat and suffer from acidification. ; They limit development and harvest, preserving habitat and populations.
+Choices: Catching fish faster than populations can replenish. ; Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
 Why: Roads and farms split ranges. Wildlife corridors can help.
 
 Type: recall
 Q: What is eutrophication?
 A: Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
-Choices: They outcompete native species without natural predators or controls. ; Benefits nature provides, like pollination, clean water and climate regulation.
+Choices: Breaking continuous habitat into isolated patches, reducing populations and gene flow. ; Toxins like DDT and mercury become more concentrated at higher trophic levels.
 Why: Fertilizer and sewage supply nitrogen and phosphorus. Reducing runoff is slow.
 
 Type: recall
 Q: What is biomagnification?
 A: Toxins like DDT and mercury become more concentrated at higher trophic levels.
-Choices: It assesses the extinction risk of species into categories from Least Concern to Extinct. ; They limit development and harvest, preserving habitat and populations.
+Choices: Current species loss rates are far above natural background levels, driven by human activity. ; Corals bleach when stressed by heat and suffer from acidification.
 Why: They build up in fat or tissue. Top predators are most affected.
 
 Type: recall

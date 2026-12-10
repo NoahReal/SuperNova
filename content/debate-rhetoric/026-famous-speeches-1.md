@@ -32,22 +32,22 @@ Which famous speeche fits this description: Condemned the hypocrisy of celebrati
 Type: short
 Q: Which famous speeche fits this description: Honoured fallen soldiers while praising Athenian democracy, recorded by Thucydides
 A: Pericles' Funeral Oration
-Choices: Sorry Speech (Apology to Indigenous Australians) ; Keynote Address to the Democratic Convention
+Choices: Keynote Address to the Democratic Convention ; Day of Infamy Speech
 
 Type: short
 Q: Which famous speeche fits this description: Exposed a plot against the Roman Republic and made his name as an orator
 A: Cicero's Catilinarian Orations
-Choices: Tear Down This Wall ; Quit India Speech
+Choices: Lou Gehrig's Farewell ; Blood, Toil, Tears and Sweat
 
 Type: short
 Q: Which famous speeche fits this description: Warned Athens against the rising power of Philip II of Macedon
 A: Demosthenes' Philippics
-Choices: Tryst with Destiny ; Ain't I a Woman?
+Choices: Ask Not Inaugural Address ; Day of Infamy Speech
 
 Type: short
 Q: Which famous speeche fits this description: Rallied English troops before the expected Spanish Armada invasion
 A: Elizabeth I at Tilbury
-Choices: I Have a Dream ; We Shall Fight on the Beaches
+Choices: Freedom or Death ; The Ballot or the Bullet
 
 Type: recall
 Q: Which famous speeche fits this description: Urged Virginia to arm against Britain before the American Revolution
@@ -56,12 +56,12 @@ A: Give Me Liberty or Give Me Death
 Type: short
 Q: Which famous speeche fits this description: A 272-word speech redefining the Civil War as a fight for equality and democracy
 A: Gettysburg Address
-Choices: We Shall Fight on the Beaches ; Ain't I a Woman?
+Choices: Quit India Speech ; Tear Down This Wall
 
 Type: short
 Q: Which famous speeche fits this description: Challenged ideas about race and gender at a women's rights convention in Ohio
 A: Ain't I a Woman?
-Choices: Cicero's Catilinarian Orations ; Tear Down This Wall
+Choices: Freedom or Death ; Sorry Speech (Apology to Indigenous Australians)
 
 Type: recall
 Q: Which famous speeche fits this description: Condemned the hypocrisy of celebrating freedom while slavery existed

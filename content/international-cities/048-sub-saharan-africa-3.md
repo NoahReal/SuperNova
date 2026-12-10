@@ -41,53 +41,53 @@ Douala: Anchor Douala to Cameroon first, then to what it is known for.
 Type: recall
 Q: Where is Monrovia, and what is it best known for?
 A: Liberia. Named for US president James Monroe.
-Choices: Eritrea. An Art Deco and modernist highland capital. ; Mozambique. An Art Deco Indian Ocean capital.
+Choices: Somalia. A long-standing Indian Ocean port and capital. ; Uganda. A hill city near Lake Victoria.
 Why: Monrovia sits on a coast and as a national capital, at about 6.3°N, 10.8°W. Place it on the map before you recall the country. Anchor Monrovia to Liberia first, then to what it is known for.
 
 Type: recall
 Q: Where is Lomé, and what is it best known for?
 A: Togo. A beach capital on the border with Ghana.
-Choices: Zimbabwe. A city of grand colonial buildings near Matobo hills. ; Ghana. A coastal capital with independence landmarks.
+Choices: Djibouti. A strategic Red Sea port at the Horn of Africa. ; Zambia. The capital of Zambia, with the Victoria Falls to the south.
 Why: Lomé sits on a coast and as a national capital, at about 6.1°N, 1.2°E. Place it on the map before you recall the country. Anchor Lomé to Togo first, then to what it is known for.
 
 Type: recall
 Q: Where is Cotonou, and what is it best known for?
 A: Benin. Benin's largest city and a busy port.
-Choices: South Africa. The Gold Rush city and the biggest economic hub. ; Zimbabwe. A tree-lined capital in the highlands.
+Choices: Botswana. A fast-growing capital near the Kalahari. ; Tanzania. Stone Town's spice trade and Swahili heritage.
 Why: Cotonou sits on a coast and in a tropical climate, at about 6.35°N, 2.4°E. Place it on the map before you recall the country. Anchor Cotonou to Benin first, then to what it is known for.
 
 Type: recall
 Q: Where is Douala, and what is it best known for?
 A: Cameroon. Cameroon's main port and commercial hub.
-Choices: Madagascar. A hillside capital on an island with unique wildlife. ; Somalia. A long-standing Indian Ocean port and capital.
+Choices: Uganda. An airport city on Lake Victoria. ; Zimbabwe. A tree-lined capital in the highlands.
 Why: Douala sits on a coast, as a major port and in a tropical climate, at about 4.05°N, 9.7°E. Place it on the map before you recall the country. Anchor Douala to Cameroon first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: named for US president James Monroe?
 A: Monrovia, Liberia.
 Also: Monrovia
-Choices: Swakopmund, Namibia. ; Libreville, Gabon.
+Choices: Gqeberha, South Africa. ; Yaoundé, Cameroon.
 Why: Monrovia sits on a coast and as a national capital, at about 6.3°N, 10.8°W. Place it on the map before you recall the country. Anchor Monrovia to Liberia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a beach capital on the border with Ghana?
 A: Lomé, Togo.
 Also: Lomé
-Choices: Abidjan, Côte d'Ivoire. ; Kampala, Uganda.
+Choices: Abuja, Nigeria. ; Luanda, Angola.
 Why: Lomé sits on a coast and as a national capital, at about 6.1°N, 1.2°E. Place it on the map before you recall the country. Anchor Lomé to Togo first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: benin's largest city and a busy port?
 A: Cotonou, Benin.
 Also: Cotonou
-Choices: Mombasa, Kenya. ; Antananarivo, Madagascar.
+Choices: Tanzania. Tanzania's largest city and port. ; Abuja, Nigeria.
 Why: Cotonou sits on a coast and in a tropical climate, at about 6.35°N, 2.4°E. Place it on the map before you recall the country. Anchor Cotonou to Benin first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: cameroon's main port and commercial hub?
 A: Douala, Cameroon.
 Also: Douala
-Choices: Gqeberha, South Africa. ; Entebbe, Uganda.
+Choices: Angola. An oil-rich Atlantic capital. ; Kigali, Rwanda.
 Why: Douala sits on a coast, as a major port and in a tropical climate, at about 4.05°N, 9.7°E. Place it on the map before you recall the country. Anchor Douala to Cameroon first, then to what it is known for.
 
 Type: explain

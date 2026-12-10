@@ -65,50 +65,50 @@ Thermodynamics: Entropy.
 Type: short
 Q: What does a beam resist?
 A: Bending from loads.
-Choices: Computer-aided design. ; It makes steel harder and stronger.
+Choices: Computer-aided design. ; Compression but weak in tension.
 Why: Depth increases stiffness. Heat.
 
 Type: recall
 Q: Why are trusses strong?
 A: Triangles distribute load through tension and compression.
-Choices: Reversible change that recovers when load is removed. ; Failure from repeated cyclic loading below ultimate strength.
+Choices: Failure rate high early, low in service life, rising at wear-out. ; To test and learn before full production.
 Why: Efficient. Squares.
 
 Type: short
 Q: How does an arch carry load?
 A: Mainly through compression.
-Choices: Public safety, health and welfare. ; Switches or amplifies signals.
+Choices: Permanent change after yielding. ; Allows current in one direction.
 Why: Stone. Tension.
 
 Type: short
 Q: How does a suspension bridge carry load?
 A: Cables in tension hold the deck.
-Choices: Switches or amplifies signals. ; Force per unit area.
+Choices: Permanent change after yielding. ; Allowable variation in a dimension.
 Why: Towers. Arches.
 
 Type: short
 Q: What is concrete strong in?
 A: Compression but weak in tension.
-Choices: Deformation relative to original length. ; Adds energy to move fluid.
+Choices: Limits current flow. ; Stress at which permanent deformation begins.
 Why: Rebar helps. Tension.
 
 Type: short
 Q: Why add carbon to iron?
 A: It makes steel harder and stronger.
 Also: Steel
-Choices: Energy is conserved. ; Limits current flow.
+Choices: Deformation relative to original length. ; Allowable variation in a dimension.
 Why: Too much brittle. Rust.
 
 Type: short
 Q: How do engineers prevent corrosion?
 A: Coatings, galvanizing and cathodic protection.
-Choices: Computer-aided design. ; Cables in tension hold the deck.
+Choices: It makes steel harder and stronger. ; Changes AC voltage levels.
 Why: Rust. Water.
 
 Type: short
 Q: What is the first law?
 A: Energy is conserved.
-Choices: Permanent change after yielding. ; Allows current in one direction.
+Choices: It makes steel harder and stronger. ; Changes AC voltage levels.
 Why: Heat and work. Entropy.
 
 Type: explain

@@ -68,31 +68,31 @@ Conservation: Trade-offs with land use.
 Type: recall
 Q: What is a trophic cascade?
 A: Effects of predators ripple down through lower levels.
-Choices: The largest harvest that can be taken without depleting the stock. ; Restoring ecosystems by reintroducing species and processes.
+Choices: Filter water, absorb floods and shelter wildlife. ; The largest harvest that can be taken without depleting the stock.
 Why: Wolves in Yellowstone changed elk and plants. Debated in size.
 
 Type: recall
 Q: Why are invasive species harmful?
 A: They lack natural enemies and outcompete natives.
-Choices: It converts atmospheric nitrogen into forms plants can use. ; Restoring ecosystems by reintroducing species and processes.
+Choices: It converts atmospheric nitrogen into forms plants can use. ; It holds nutrients and water that crops need.
 Why: Zebra mussels and cane toads. Eradication is difficult.
 
 Type: recall
 Q: Why is nitrogen fixation important?
 A: It converts atmospheric nitrogen into forms plants can use.
-Choices: The largest harvest that can be taken without depleting the stock. ; Restoring ecosystems by reintroducing species and processes.
+Choices: It isolates small populations and reduces gene flow. ; Restoring ecosystems by reintroducing species and processes.
 Why: Bacteria in roots do it. Fertilisers cause runoff.
 
 Type: recall
 Q: What causes eutrophication?
 A: Excess nutrients cause algal blooms that deplete oxygen.
-Choices: Restoring ecosystems by reintroducing species and processes. ; Human demand on nature in land area needed.
+Choices: Filter water, absorb floods and shelter wildlife. ; The largest harvest that can be taken without depleting the stock.
 Why: Fertiliser runoff is a leading cause. Creates dead zones.
 
 Type: recall
 Q: Why does fragmentation threaten species?
 A: It isolates small populations and reduces gene flow.
-Choices: It converts atmospheric nitrogen into forms plants can use. ; They lack natural enemies and outcompete natives.
+Choices: Human demand on nature in land area needed. ; A proposed ongoing loss of species due to human activity.
 Why: Corridors help. Edge effects add stress.
 
 Type: short
@@ -104,13 +104,13 @@ Why: Applies to habitat patches. Immigration balances extinction.
 Type: recall
 Q: What is the sixth mass extinction?
 A: A proposed ongoing loss of species due to human activity.
-Choices: They lack natural enemies and outcompete natives. ; Human demand on nature in land area needed.
+Choices: The largest harvest that can be taken without depleting the stock. ; Effects of predators ripple down through lower levels.
 Why: Rates far above background. Magnitude debated.
 
 Type: recall
 Q: Why protect large areas rather than small ones?
 A: Larger areas support more species and resist disturbance.
-Choices: It converts atmospheric nitrogen into forms plants can use. ; They lack natural enemies and outcompete natives.
+Choices: Human demand on nature in land area needed. ; Excess nutrients cause algal blooms that deplete oxygen.
 Why: Corridors link them. Trade-offs with land use.
 
 Type: explain

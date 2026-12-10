@@ -29,37 +29,37 @@ Endangered species: IUCN Red List tracks threatened species.
 Type: short
 Q: Which environment fits this description: Seas absorb CO₂ and become more acidic, harming shellfish and coral.
 A: Ocean acidification
-Choices: Carbon pricing ; Endangered species
+Choices: Paris Agreement (2015) ; Extinction and the sixth mass extinction
 
 Type: short
 Q: Which environment fits this description: Corals expel algae when water is too warm.
 A: Coral bleaching
-Choices: Deforestation ; Greenhouse effect
+Choices: Plastic pollution ; Sea level rise
 
 Type: short
 Q: Which environment fits this description: Millions of tonnes enter oceans each year, microplastics in food.
 A: Plastic pollution
-Choices: Ozone layer ; Montreal Protocol (1987)
+Choices: Deforestation ; Ocean acidification
 
 Type: short
 Q: Which environment fits this description: Smog and particulates, millions of deaths a year.
 A: Air pollution
-Choices: Coral bleaching ; Nitrogen cycle
+Choices: Greenhouse effect ; Fossil fuels
 
 Type: short
 Q: Which environment fits this description: Melting ice and expanding warm water threaten coasts, including PEI's eroding shoreline.
 A: Sea level rise
-Choices: Deforestation ; Carbon footprint
+Choices: Paris Agreement (2015) ; Nuclear power
 
 Type: short
 Q: Which environment fits this description: Species loss rates far above natural background levels.
 A: Extinction and the sixth mass extinction
-Choices: Renewable energy ; Carbon pricing
+Choices: Carbon pricing ; Coral bleaching
 
 Type: short
 Q: Which environment fits this description: IUCN Red List tracks threatened species.
 A: Endangered species
-Choices: Circular economy ; Post-tropical storms (Fiona 2022)
+Choices: Kyoto Protocol (1997) ; Ocean acidification
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ocean acidification, Coral bleaching, Plastic pollution, Air pollution).

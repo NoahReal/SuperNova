@@ -245,61 +245,61 @@ Japanese Covered Bridge: what it is: Link Japanese Covered Bridge to Hoi An and 
 Type: short
 Q: In which city would you find Fushimi Inari Shrine?
 A: Kyoto, Japan.
-Choices: Mombasa, Kenya. ; Medina, Saudi Arabia.
+Choices: Hoi An, Vietnam. ; Alice Springs, Australia.
 Why: Thousands of red torii gates up a mountain. It stands in Kyoto, Japan (35°N, 135.75°E). Link Fushimi Inari Shrine to Kyoto and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Kinkaku-ji, and why is it famous?
 A: The Golden Pavilion. It is in Kyoto.
-Choices: A memorial over the sunken battleship at Pearl Harbor. It is in Honolulu. ; A huge forested park on the harbour. It is in Vancouver.
+Choices: The volcano that buried Pompeii in AD 79. It is in Naples. ; A mosque with six minarets and blue tiles. It is in Istanbul.
 Why: Picture it in Kyoto, Japan. Link Kinkaku-ji to Kyoto and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Osaka Castle, and why is it famous?
 A: A 16th-century castle on a stone base. It is in Osaka.
-Choices: A cantilever bridge that carries huge traffic. It is in Kolkata. ; A 328-metre tower, the tallest structure in the Southern Hemisphere. It is in Auckland.
+Choices: A war memorial arch. It is in Delhi. ; At 634 metres, the tallest tower in Japan. It is in Tokyo.
 Why: Picture it in Osaka, Japan. Link Osaka Castle to Osaka and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Itsukushima Shrine, and why is it famous?
 A: A shrine with a torii gate that appears to float. It is in Hiroshima.
-Choices: A Mughal citadel with a palace complex. It is in Lahore. ; A 12th-century tower that Genghis Khan spared. It is in Bukhara.
+Choices: An ancient temple with a concrete dome and an oculus. It is in Rome. ; A 1591 monument with four minarets. It is in Hyderabad.
 Why: Picture it in Hiroshima, Japan. Link Itsukushima Shrine to Hiroshima and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Gyeongbokgung Palace, and why is it famous?
 A: The largest of Seoul's five Joseon palaces. It is in Seoul.
-Choices: A war memorial arch. It is in Delhi. ; A mirror-bean sculpture in Millennium Park. It is in Chicago.
+Choices: A domed theatre, the largest in Russia. It is in Novosibirsk. ; One of the world's oldest continuously operating universities. It is in Fez.
 Why: Picture it in Seoul, South Korea. Link Gyeongbokgung Palace to Seoul and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Juche Tower, and why is it famous?
 A: A granite tower on the Taedong River. It is in Pyongyang.
-Choices: A Mughal citadel with a palace complex. It is in Lahore. ; A sail-shaped luxury hotel on an island. It is in Dubai.
+Choices: A wooden temple on a hillside stage. It is in Kyoto. ; The building where the 1864 Confederation conference met. It is in Charlottetown.
 Why: Picture it in Pyongyang, North Korea. Link Juche Tower to Pyongyang and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Sun Yat-sen Mausoleum?
 A: Nanjing, China.
-Choices: Marrakesh, Morocco. ; La Paz, Bolivia.
+Choices: Barcelona, Spain. ; Philadelphia, United States.
 Why: A blue-tiled memorial on Purple Mountain. It stands in Nanjing, China (32.05°N, 118.8°E). Link Sun Yat-sen Mausoleum to Nanjing and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Wat Arun?
 A: Bangkok, Thailand.
-Choices: Barcelona, Spain. ; Philadelphia, United States.
+Choices: Kandy, Sri Lanka. ; Copenhagen, Denmark.
 Why: The Temple of Dawn on the river. It stands in Bangkok, Thailand (13.75°N, 100.5°E). Link Wat Arun to Bangkok and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Angkor Wat?
 A: Siem Reap, Cambodia.
-Choices: Kandy, Sri Lanka. ; Copenhagen, Denmark.
+Choices: Cologne, Germany. ; Paris, France.
 Why: The largest religious monument in the world. It stands in Siem Reap, Cambodia (13.35°N, 103.85°E). Link Angkor Wat to Siem Reap and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Ho Chi Minh Mausoleum?
 A: Hanoi, Vietnam.
-Choices: Cologne, Germany. ; Paris, France.
+Choices: Xi'an, China. ; Manila, Philippines.
 Why: A large granite tomb in Ba Dinh Square. It stands in Hanoi, Vietnam (21°N, 105.85°E). Link Ho Chi Minh Mausoleum to Hanoi and to what it looks like, not just its name.
 
 Type: explain

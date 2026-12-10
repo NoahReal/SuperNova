@@ -62,43 +62,43 @@ Check answers: Trusting a first impression.
 Type: short
 Q: What should you check first in a number sequence?
 A: The differences between terms
-Choices: Write intermediate results down ; Check whether two sequences alternate
+Choices: Write intermediate results down ; Misreading what is actually being asked
 Why: Constant differences reveal arithmetic patterns, and changing differences point to second-level patterns. Jumping to a complex formula.
 
 Type: short
 Q: If the differences are not constant in a sequence, what should you try next?
 A: Ratios, then differences of differences
-Choices: Check whether two sequences alternate ; Misreading what is actually being asked
+Choices: The differences between terms ; Misreading what is actually being asked
 Why: Constant ratios mean multiplication, constant second differences mean a quadratic pattern. Giving up too soon.
 
 Type: short
 Q: What if a sequence looks random?
 A: Check whether two sequences alternate
-Choices: Ratios, then differences of differences ; Write intermediate results down
+Choices: Adequate sleep and a rested mind ; Write intermediate results down
 Why: Reading odd and even positions separately often reveals hidden simple patterns. Reading it only as one list.
 
 Type: recall
 Q: How should you handle a very hard question on a timed test?
 A: Mark it, move on and return later
-Choices: Plug it back into the original statement ; You learn the common pattern types and build faster recognition
+Choices: Mostly it improves performance on similar tasks, with limited transfer ; Eliminating options that clearly break a rule
 Why: Easy points elsewhere matter more than getting stuck. Spending several minutes on one item.
 
 Type: recall
 Q: What helps most on multiple-choice reasoning items?
 A: Eliminating options that clearly break a rule
-Choices: Fluid is reasoning with new problems, crystallized is accumulated knowledge ; Mark it, move on and return later
+Choices: Mark it, move on and return later ; Plug it back into the original statement
 Why: Cutting choices raises the odds and sharpens the pattern. Searching for the right answer before testing wrong ones.
 
 Type: short
 Q: How can you hold a multi-step problem in mind?
 A: Write intermediate results down
-Choices: Misreading what is actually being asked ; Check whether two sequences alternate
+Choices: The differences between terms ; Ratios, then differences of differences
 Why: Offloading frees working memory for reasoning. Trying to keep everything in your head.
 
 Type: recall
 Q: What is a quick way to verify a puzzle answer?
 A: Plug it back into the original statement
-Choices: You learn the common pattern types and build faster recognition ; Eliminating options that clearly break a rule
+Choices: Mark it, move on and return later ; You learn the common pattern types and build faster recognition
 Why: If it satisfies every condition it is right. Trusting a first impression.
 
 Type: explain

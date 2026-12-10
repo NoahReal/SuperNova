@@ -59,43 +59,43 @@ Merchandise licensing: Over-licensing can dilute value.
 Type: recall
 Q: Why do resale sites inflate prices?
 A: Scarcity and bots let resellers charge above face value.
-Choices: Ticket and merch revenue exceeds streaming income. ; Owners and the players' union negotiate pay, salary caps and rules.
+Choices: Ticket and merch revenue exceeds streaming income. ; Players can sell their services to the highest bidder, raising salaries.
 Why: Platforms take fees on both sides. Price caps may push sales underground.
 
 Type: recall
 Q: Why are Super Bowl ads so expensive?
 A: The event delivers the largest guaranteed live audience in the US.
-Choices: Brands pay for rights to use a team's or studio's logos and characters. ; Ticket and merch revenue exceeds streaming income.
+Choices: Through data deals, sponsorships and increased viewing. ; Ticket and merch revenue exceeds streaming income.
 Why: Ads cost millions per 30 seconds. Many viewers skip ads on other media.
 
 Type: recall
 Q: Why have media rights prices surged?
 A: Live sports are among the last must-watch events, so platforms compete.
-Choices: Companies pay to put their brand on a venue for years. ; A penalty on teams whose payroll exceeds a threshold.
+Choices: Ticket and merch revenue exceeds streaming income. ; The event delivers the largest guaranteed live audience in the US.
 Why: Fans can't wait to watch. Cord-cutting threatens the model.
 
 Type: recall
 Q: How did fantasy sports change viewership?
 A: They increase engagement across games, not just the favourite team.
-Choices: Players can sell their services to the highest bidder, raising salaries. ; Owners seek better stadium deals or bigger markets.
+Choices: The game is free and earns from in-game purchases. ; Companies pay to put their brand on a venue for years.
 Why: Leagues benefit from the attention. Gambling concerns grow.
 
 Type: recall
 Q: How does legal sports betting generate revenue for leagues?
 A: Through data deals, sponsorships and increased viewing.
-Choices: Brands pay for rights to use a team's or studio's logos and characters. ; Live sports are among the last must-watch events, so platforms compete.
+Choices: A penalty on teams whose payroll exceeds a threshold. ; Studio funds, pre-sales, investors and tax credits.
 Why: Sportsbooks keep a margin called the vig. Problem gambling and integrity risks rise.
 
 Type: recall
 Q: What are name, image and likeness (NIL) rights?
 A: Athletes can earn money from their own identity, US college athletes gained them in 2021.
-Choices: Brands pay for rights to use a team's or studio's logos and characters. ; To cover losses from cancellations due to weather or crises.
+Choices: Owners and the players' union negotiate pay, salary caps and rules. ; The event delivers the largest guaranteed live audience in the US.
 Why: It ended bans on endorsements. Recruiting can become pay-to-play.
 
 Type: recall
 Q: How does licensing earn revenue?
 A: Brands pay for rights to use a team's or studio's logos and characters.
-Choices: Scarcity and bots let resellers charge above face value. ; Athletes can earn money from their own identity, US college athletes gained them in 2021.
+Choices: Through data deals, sponsorships and increased viewing. ; Studios take a larger share of early ticket revenue.
 Why: Licensing turns IP into income. Over-licensing can dilute value.
 
 Type: explain

@@ -65,49 +65,49 @@ Balanced trees: Rebalancing adds implementation complexity and some overhead.
 Type: recall
 Q: What two parts must a recursive function have?
 A: A base case that stops the recursion and a recursive case that moves toward it.
-Choices: Whether every problem whose solution can be quickly verified can also be quickly solved. ; When you need fast random access by index, since an array reads element i in constant time.
+Choices: It picks a pivot, partitions elements around it and recurses on each side, average time is O(n log n). ; A hash set, because lookups and inserts are about constant time.
 Why: Each call solves a smaller version of the same problem. Without a reachable base case it overflows the call stack.
 
 Type: recall
 Q: What problem property makes dynamic programming useful?
 A: Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored.
-Choices: They keep height near log n so search, insert and delete stay O(log n). ; Merge sort runs in O(n log n) while bubble sort runs in O(n^2).
+Choices: Caching a function's results so repeated calls with the same input return instantly. ; A hash function maps each key to a bucket index, so lookup jumps straight to the slot.
 Why: Memoization or a table replaces exponential recomputation with polynomial work. It needs memory for the table, and not every problem has this structure.
 
 Type: recall
 Q: What is a greedy algorithm?
 A: One that makes the locally best choice at each step hoping to reach a global optimum.
-Choices: When inserting or deleting in the middle often. ; A base case that stops the recursion and a recursive case that moves toward it.
+Choices: A stack is last in, first out, a queue is first in, first out. ; Find the middle, compare, discard half, repeat.
 Why: It never reconsiders earlier choices. It is only correct for problems with the right structure, like interval scheduling, and fails on coin change with odd denominations.
 
 Type: recall
 Q: Why is merge sort preferred over bubble sort for large inputs?
 A: Merge sort runs in O(n log n) while bubble sort runs in O(n^2).
-Choices: Whether every problem whose solution is easy to check is also easy to solve. ; Efficiently getting the minimum or maximum element, as in priority queues.
+Choices: One that makes the locally best choice at each step hoping to reach a global optimum. ; Find the middle, compare, discard half, repeat.
 Why: Merge sort splits the list, sorts halves and merges them. Merge sort needs O(n) extra memory.
 
 Type: recall
 Q: How does quicksort work and what is its weakness?
 A: It picks a pivot, partitions elements around it and recurses on each side, average time is O(n log n).
-Choices: A hash function maps keys to slots, giving near constant-time lookup. ; Merge sort runs in O(n log n) while bubble sort runs in O(n^2).
+Choices: For every node, left descendants are smaller and right descendants are larger. ; A hash function maps keys to slots, giving near constant-time lookup.
 Why: Partitioning places the pivot in its final position each pass. Bad pivots on sorted data give O(n^2) worst case unless pivots are chosen carefully.
 
 Type: recall
 Q: What does it mean for a sort to be stable?
 A: Equal elements keep their original relative order.
-Choices: A hash set, because lookups and inserts are about constant time. ; For every node, left descendants are smaller and right descendants are larger.
+Choices: You can often make an algorithm faster by using more memory, such as caching results. ; Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored.
 Why: Merge sort preserves order when merging ties from the left first. Faster in-place sorts like quicksort are usually not stable.
 
 Type: recall
 Q: What is a binary search tree property?
 A: For every node, left descendants are smaller and right descendants are larger.
-Choices: Find the middle, compare, discard half, repeat. ; How an algorithm's cost grows as input size grows, ignoring constants.
+Choices: You can often make an algorithm faster by using more memory, such as caching results. ; How an algorithm's cost grows as input size grows, ignoring constants.
 Why: This lets search discard half the remaining tree at each step. An unbalanced tree degenerates into a list with O(n) operations.
 
 Type: recall
 Q: Why use balanced trees like AVL or red-black trees?
 A: They keep height near log n so search, insert and delete stay O(log n).
-Choices: For every node, left descendants are smaller and right descendants are larger. ; Solving problems by storing answers to overlapping subproblems.
+Choices: It halves the search space each step, taking about log n steps. ; Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored.
 Why: Rotations restore balance after changes. Rebalancing adds implementation complexity and some overhead.
 
 Type: explain

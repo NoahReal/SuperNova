@@ -59,31 +59,31 @@ Why: The Commissioner of Lobbying enforces it. It does not ban lobbying.
 Type: recall
 Q: What is the difference between deficit and debt?
 A: Deficit is one year's shortfall, debt is the accumulated total.
-Choices: Personal income tax, corporate tax and GST. ; The government's annual plan for taxes and spending.
+Choices: Executive powers like declaring war and signing treaties held by the Crown and used by ministers. ; An independent officer who provides economic and financial analysis to Parliament.
 Why: Debt grows with deficits. A balanced budget does not erase the debt.
 
 Type: recall
 Q: What are the largest federal revenue sources?
 A: Personal income tax, corporate tax and GST.
-Choices: Non-partisan employees who carry out government policy. ; Deficit is one year's shortfall, debt is the accumulated total.
+Choices: An independent officer who provides economic and financial analysis to Parliament. ; Non-partisan employees who carry out government policy.
 Why: Plus other taxes and fees. Provincial taxes are separate.
 
 Type: recall
 Q: What is the royal prerogative?
 A: Executive powers like declaring war and signing treaties held by the Crown and used by ministers.
-Choices: Non-partisan employees who carry out government policy. ; An independent officer who provides economic and financial analysis to Parliament.
+Choices: Personal income tax, corporate tax and GST. ; An independent officer who provides economic and financial analysis to Parliament.
 Why: Exercised on government advice. Parliament does not need to approve most treaties.
 
 Type: recall
 Q: What does the Emergencies Act allow?
 A: Special temporary powers in a national emergency, with a Parliament review.
-Choices: Non-partisan employees who carry out government policy. ; An independent officer who provides economic and financial analysis to Parliament.
+Choices: Executive powers like declaring war and signing treaties held by the Crown and used by ministers. ; Deficit is one year's shortfall, debt is the accumulated total.
 Why: Replaced the War Measures Act in 1988. Used in 2022 for the convoy protests.
 
 Type: short
 Q: When was the War Measures Act used in peacetime?
 A: The October Crisis of 1970.
-Choices: Lobbyists must register their activities. ; Lets people request federal government records.
+Choices: Lets people request federal government records. ; Lobbyists must register their activities.
 Why: Used by Pierre Trudeau. Replaced by the Emergencies Act.
 
 Type: explain

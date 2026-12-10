@@ -65,49 +65,49 @@ Marginal cost and revenue: It assumes marginal cost is rising at that point.
 Type: recall
 Q: If demand is elastic and a firm raises price, what happens to revenue?
 A: Revenue falls, because the quantity lost outweighs the higher price.
-Choices: How strongly quantity demanded responds to a price change. ; It sets marginal revenue equal to marginal cost, and marginal revenue lies below price.
+Choices: The gap between what buyers would pay and what they actually pay. ; Changes in income, tastes, related prices, expectations or number of buyers.
 Why: Percentage drop in quantity is larger than percentage rise in price. With inelastic demand the effect is the opposite.
 
 Type: recall
 Q: What makes demand more elastic?
 A: Many close substitutes, luxury status, a large share of income and a long time horizon.
-Choices: As price falls, buyers want more because of substitution and income effects. ; It sets marginal revenue equal to marginal cost, and marginal revenue lies below price.
+Choices: They restrict output to raise price above marginal cost. ; Adding more of one input while others are fixed eventually yields smaller output increases.
 Why: Buyers can easily switch away when price rises. Necessities with no substitutes have inelastic demand.
 
 Type: recall
 Q: What is producer surplus?
 A: The difference between the price sellers receive and their minimum acceptable price.
-Choices: Producing at lower opportunity cost than others, so trade benefits both. ; It sets marginal revenue equal to marginal cost, and marginal revenue lies below price.
+Choices: Produce where marginal revenue equals marginal cost. ; Many close substitutes, luxury status, a large share of income and a long time horizon.
 Why: It is the area above the supply curve below the price. It is not the same as accounting profit.
 
 Type: recall
 Q: What does a binding price ceiling cause?
 A: A shortage, because quantity demanded exceeds quantity supplied.
-Choices: Producing more adds more revenue than cost until that point. ; As price falls, buyers want more because of substitution and income effects.
+Choices: Producing more adds more revenue than cost until that point. ; A set of strategies where no player gains by changing only their own strategy.
 Why: The legal price is below the market-clearing price. It can help some buyers but causes queues, quality loss or black markets.
 
 Type: recall
 Q: What does a binding price floor cause?
 A: A surplus, because quantity supplied exceeds quantity demanded.
-Choices: Many small firms, identical products, free entry and exit, and price takers. ; Fixed costs do not change with output in the short run, variable costs do.
+Choices: Produce where marginal revenue equals marginal cost. ; A price change moves along the curve, changes in income, tastes, related prices or expectations shift the curve.
 Why: The legal price is above equilibrium, as with a minimum wage above the market wage. Winners gain higher prices while others lose sales or jobs.
 
 Type: recall
 Q: Who bears the burden of a tax on a good?
 A: Both buyers and sellers, with more falling on the side that is less elastic.
-Choices: Revenue falls, because the quantity lost outweighs the higher price. ; Many small firms, identical products, free entry and exit, and price takers.
+Choices: They restrict output to raise price above marginal cost. ; Many sellers, identical products and price-taking, so profit is zero in the long run.
 Why: The side with fewer options cannot avoid the tax by switching away. Legal incidence, who writes the cheque, does not determine economic incidence.
 
 Type: recall
 Q: What is deadweight loss?
 A: The loss of total surplus from trades that do not happen because of a tax, quota or market power.
-Choices: The gap between what buyers would pay and what they actually pay. ; Many small firms, identical products, free entry and exit, and price takers.
+Choices: Taking more risk because someone else bears the cost. ; A surplus, because quantity supplied exceeds quantity demanded.
 Why: Wedges prevent mutually beneficial transactions. It is larger with elastic supply and demand.
 
 Type: recall
 Q: What rule maximizes a firm's profit?
 A: Produce where marginal revenue equals marginal cost.
-Choices: How strongly quantity demanded responds to a price change. ; A surplus, because quantity supplied exceeds quantity demanded.
+Choices: Shared resources get overused because each user bears only a fraction of the cost. ; A cost or benefit that affects third parties not involved in a transaction.
 Why: Each extra unit is made as long as it adds more revenue than cost. It assumes marginal cost is rising at that point.
 
 Type: explain

@@ -62,19 +62,19 @@ Reflex arc: Protective.
 Type: recall
 Q: What are the two phases of the cardiac cycle?
 A: Systole, when the heart contracts, and diastole, when it relaxes.
-Choices: Filter blood, remove waste and balance fluids and salts. ; Actin and myosin filaments slide past each other using ATP.
+Choices: Returns fluid to the blood and supports immune defence. ; In the stomach, with pepsin and acid.
 Why: Blood pressure shows both. Heart muscle is fed in diastole.
 
 Type: recall
 Q: What do the two numbers in a blood pressure reading mean?
 A: Systolic pressure during contraction over diastolic during relaxation.
-Choices: The gap where one neuron signals another using neurotransmitters. ; Returns fluid to the blood and supports immune defence.
+Choices: Osteoclasts break down bone and osteoblasts build it. ; The gap where one neuron signals another using neurotransmitters.
 Why: High pressure strains vessels. Single readings can mislead.
 
 Type: recall
 Q: What does pulmonary circulation do?
 A: Carries blood from the heart to the lungs and back for oxygen.
-Choices: The lens changes shape to focus light on the retina. ; In the stomach, with pepsin and acid.
+Choices: Filter blood, remove waste and balance fluids and salts. ; Systole, when the heart contracts, and diastole, when it relaxes.
 Why: Right side pumps to lungs. Left side serves the body.
 
 Type: short
@@ -86,19 +86,19 @@ Why: Thin walls allow diffusion. Disease reduces surface area.
 Type: recall
 Q: How does a nerve signal travel?
 A: As an electrical impulse along the axon, then chemically across a synapse.
-Choices: Filter blood, remove waste and balance fluids and salts. ; The lens changes shape to focus light on the retina.
+Choices: Detoxifying blood, making bile and storing nutrients. ; Osteoclasts break down bone and osteoblasts build it.
 Why: Myelin speeds it. Damage slows transmission.
 
 Type: recall
 Q: What is a synapse?
 A: The gap where one neuron signals another using neurotransmitters.
-Choices: Osteoclasts break down bone and osteoblasts build it. ; In the stomach, with pepsin and acid.
+Choices: Actin and myosin filaments slide past each other using ATP. ; In the stomach, with pepsin and acid.
 Why: Drugs can alter it. Imbalances affect mood.
 
 Type: recall
 Q: What is a reflex arc?
 A: A fast pathway that acts without waiting for the brain.
-Choices: Hormones travel by blood and act slower but longer. ; Carries blood from the heart to the lungs and back for oxygen.
+Choices: Returns fluid to the blood and supports immune defence. ; Hormones travel by blood and act slower but longer.
 Why: Spinal cord handles it. Protective.
 
 Type: explain

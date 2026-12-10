@@ -65,31 +65,31 @@ Cast iron care: Soaking causes rust.
 Type: recall
 Q: What is the difference between boiling and simmering?
 A: Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below.
-Choices: Prepping and arranging all ingredients before cooking. ; Amino acids and sugars react at high heat to brown food and make flavor.
+Choices: Controlled heating and cooling sets stable crystals for snap and shine. ; Proteins denature and link, setting the egg.
 Why: Simmer protects delicate food. Hard boil toughens meat.
 
 Type: recall
 Q: Why braise tough cuts?
 A: Slow moist heat melts collagen into gelatin.
-Choices: A stable mix of oil and water held by an emulsifier like egg yolk in mayonnaise. ; Lower air pressure makes gases expand and liquids evaporate faster.
+Choices: Balances richness and brightens flavor, like lemon or vinegar. ; Proteins denature and link, setting the egg.
 Why: Low heat for hours. Fast cooking leaves them chewy.
 
 Type: recall
 Q: How does fermentation preserve food?
 A: Microbes produce acid or alcohol that inhibit spoilage.
-Choices: Controlled heating and cooling sets stable crystals for snap and shine. ; Juices redistribute and don't run out when cut.
+Choices: Proteins denature and link, setting the egg. ; Juices redistribute and don't run out when cut.
 Why: Kimchi and yogurt rely on it. Wrong conditions grow harmful microbes.
 
 Type: recall
 Q: Why do eggs firm when heated?
 A: Proteins denature and link, setting the egg.
-Choices: Juices redistribute and don't run out when cut. ; Lower air pressure makes gases expand and liquids evaporate faster.
+Choices: Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below. ; Bacteria transfer from raw meat to ready foods via hands, boards or knives.
 Why: Whites set around 62-65 C, yolks later. Overcooking turns them rubbery.
 
 Type: recall
 Q: Why temper chocolate?
 A: Controlled heating and cooling sets stable crystals for snap and shine.
-Choices: Prepping and arranging all ingredients before cooking. ; Slow moist heat melts collagen into gelatin.
+Choices: Prepping and arranging all ingredients before cooking. ; Proteins denature and link, setting the egg.
 Why: Cocoa butter has several crystal forms. Untempered chocolate blooms and dulls.
 
 Type: short
@@ -101,13 +101,13 @@ Why: Heat opens aromas. Burns easily.
 Type: recall
 Q: Why adjust baking at altitude?
 A: Lower air pressure makes gases expand and liquids evaporate faster.
-Choices: Balances richness and brightens flavor, like lemon or vinegar. ; Microbes produce acid or alcohol that inhibit spoilage.
+Choices: Between about 4 and 60 C, where bacteria multiply fast. ; Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat.
 Why: Cakes over-rise and dry out. Recipes need less leavening.
 
 Type: recall
 Q: How do you care for cast iron?
 A: Dry well and keep it seasoned with a thin oil layer.
-Choices: Microbes produce acid or alcohol that inhibit spoilage. ; Juices redistribute and don't run out when cut.
+Choices: Bacteria transfer from raw meat to ready foods via hands, boards or knives. ; Microbes produce acid or alcohol that inhibit spoilage.
 Why: Polymerized oil makes a nonstick coat. Soaking causes rust.
 
 Type: explain

@@ -43,52 +43,52 @@ Sirocco: Hot dusty wind from the Sahara.
 Type: short
 Q: Which nature & landmark fits this description: Mallorca, Menorca and Ibiza in the Mediterranean.
 A: Balearic Islands
-Choices: Santorini ; Schengen Area
+Choices: Douro ; Aegean Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Portuguese islands in the mid-Atlantic.
 A: Azores
-Choices: Faroe Islands ; Arctic Ocean (Europe)
+Choices: Arctic Ocean (Europe) ; Mount Elbrus
 
 Type: short
 Q: Which nature & landmark fits this description: Atlantic island, Cristiano Ronaldo's birthplace.
 A: Madeira
-Choices: Douro ; Meseta Central
+Choices: Geirangerfjord ; Sirocco
 
 Type: short
 Q: Which nature & landmark fits this description: Volcanic caldera island with white-washed villages.
 A: Santorini
-Choices: Carpathian Mountains ; Hagia Sophia
+Choices: Zuiderzee and Dutch polders ; Wallachian Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Northern Scottish islands with Norse heritage.
 A: Orkney and Shetland
-Choices: Iberia ; Louvre
+Choices: Neva ; Tundra (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: Largest island in the Baltic.
 A: Gotland
-Choices: Norwegian fjords ; Guadalquivir
+Choices: Dniester ; Moselle
 
 Type: short
 Q: Which nature & landmark fits this description: Hot, dry summers and mild, wet winters.
 A: Mediterranean climate
-Choices: Mid-Atlantic Ridge ; Giant's Causeway
+Choices: Pontic-Caspian Steppe ; North Atlantic Drift
 
 Type: short
 Q: Which nature & landmark fits this description: Mild, rainy weather of Britain, Ireland and western France, warmed by the Gulf Stream.
 A: Oceanic climate
-Choices: Pindus Mountains ; Sea of Azov
+Choices: Balkan Mountains ; Ural Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Extension of the Gulf Stream that keeps northwestern Europe unusually warm.
 A: North Atlantic Drift
-Choices: Ebro ; Ruhr
+Choices: Isle of Skye ; Balkan Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Strong cold wind blowing down the Rhône valley.
 A: Mistral
-Choices: Don ; Oder
+Choices: Eurozone ; Celtic Sea
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Balearic Islands, Azores, Madeira, Cyclades).

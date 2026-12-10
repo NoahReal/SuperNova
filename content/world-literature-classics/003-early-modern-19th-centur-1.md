@@ -56,37 +56,37 @@ Frankenstein: Early science fiction.
 Type: recall
 Q: Why is Don Quixote called the first modern novel?
 A: It parodies romances and explores illusion versus reality with psychological depth.
-Choices: Marriage, class and manners in Regency England. ; Guilt, conscience and redemption after a murder.
+Choices: Its exploration of doubt, revenge and mortality. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
 Why: Cervantes. Satire.
 
 Type: recall
 Q: What makes Hamlet enduring?
 A: Its exploration of doubt, revenge and mortality.
-Choices: It parodies romances and explores illusion versus reality with psychological depth. ; To justify the ways of God to man through the Fall.
+Choices: The responsibility of creators for their creations. ; Poverty and social injustice in Victorian England.
 Why: Soliloquies reveal inner life. Interpretations vary.
 
 Type: recall
 Q: What is Milton's aim in Paradise Lost?
 A: To justify the ways of God to man through the Fall.
-Choices: The responsibility of creators for their creations. ; Marriage, class and manners in Regency England.
+Choices: Guilt, conscience and redemption after a murder. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
 Why: Satan is vivid. Epic in blank verse.
 
 Type: short
 Q: What did Moliere satirise?
 A: Hypocrisy and social pretension.
-Choices: Realist style with precise, impersonal prose. ; Obsession and humanity's struggle with nature.
+Choices: Obsession and humanity's struggle with nature. ; Realist style with precise, impersonal prose.
 Why: French comedy. Tartuffe.
 
 Type: recall
 Q: What does Austen focus on?
 A: Marriage, class and manners in Regency England.
-Choices: The responsibility of creators for their creations. ; To justify the ways of God to man through the Fall.
+Choices: To justify the ways of God to man through the Fall. ; The responsibility of creators for their creations.
 Why: Irony and free indirect style. Narrow social world.
 
 Type: recall
 Q: What does Frankenstein warn about?
 A: The responsibility of creators for their creations.
-Choices: Poverty and social injustice in Victorian England. ; To justify the ways of God to man through the Fall.
+Choices: Marriage, class and manners in Regency England. ; To justify the ways of God to man through the Fall.
 Why: Mary Shelley. Early science fiction.
 
 Type: explain

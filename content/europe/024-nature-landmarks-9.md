@@ -43,52 +43,52 @@ Atlantic Ocean (Europe): Ocean along Europe's west coast.
 Type: short
 Q: Which nature & landmark fits this description: Major southern Russian river.
 A: Don
-Choices: Jungfrau-Aletsch ; Stonehenge
+Choices: European Union ; Harz Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: River along Moldova's border.
 A: Dniester
-Choices: Iceland (island) ; Zugspitze
+Choices: Zugspitze ; Scottish Highlands
 
 Type: short
 Q: Which nature & landmark fits this description: River through Ljubljana, Zagreb and Belgrade.
 A: Sava
-Choices: Lapland ; Iberia
+Choices: Cornwall ; Ural Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Lake shared by three countries.
 A: Lake Constance (Bodensee)
-Choices: Corsica ; Mount Elbrus
+Choices: Pyrenees ; Kremlin and Red Square
 
 Type: short
 Q: Which nature & landmark fits this description: Italy's largest lake.
 A: Lake Garda
-Choices: Alps ; Danube Delta
+Choices: Dardanelles ; Irish Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Largest lake in the EU.
 A: Lake Vänern
-Choices: Neuschwanstein Castle ; Colosseum
+Choices: North European Plain ; Stromboli
 
 Type: short
 Q: Which nature & landmark fits this description: Europe's second-largest lake.
 A: Lake Onega
-Choices: Mulhacén ; Faroe Islands
+Choices: Garonne ; Dolomites
 
 Type: short
 Q: Which nature & landmark fits this description: Finland's largest lake, home of a rare freshwater seal.
 A: Lake Saimaa
-Choices: Italian Peninsula ; Wallachian Plain
+Choices: Harz Mountains ; Lake Balaton
 
 Type: short
 Q: Which nature & landmark fits this description: Deep Scottish lake famous for the Nessie legend.
 A: Loch Ness
-Choices: Pontic-Caspian Steppe ; Guadalquivir
+Choices: Wallachian Plain ; Dniester
 
 Type: short
 Q: Which nature & landmark fits this description: Alpine lake with a church on a tiny island.
 A: Lake Bled
-Choices: Pontic-Caspian Steppe ; Jutland
+Choices: Lake Garda ; Sava
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Don, Dniester, Sava, Lake Balaton).

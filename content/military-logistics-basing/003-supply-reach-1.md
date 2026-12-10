@@ -50,31 +50,31 @@ Fuel logistics: Fuel convoys are prime targets.
 Type: recall
 Q: Why does aerial refueling matter?
 A: It extends range, letting aircraft reach distant targets without nearby bases.
-Choices: Storing equipment near likely conflict zones to shorten deployment. ; Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+Choices: A remote Indian Ocean island base used by the US and UK for bombers and ships. ; In 1948-49 Allied planes supplied West Berlin for 11 months during the Soviet blockade.
 Why: Tankers transfer fuel in flight. Tankers are vulnerable and few in number.
 
 Type: recall
 Q: Why is Diego Garcia important?
 A: A remote Indian Ocean island base used by the US and UK for bombers and ships.
-Choices: By sealift for tanks and supplies and by airlift for urgent troops and light gear. ; Supply lines stretched across vast distance, and scorched earth and winter destroyed his army.
+Choices: Missiles and sensors that make approaching a region costly for outside forces. ; Supply lines stretched across vast distance, and scorched earth and winter destroyed his army.
 Why: Distance from populated areas gives secure access. Chagossians were removed, and sovereignty remains disputed.
 
 Type: recall
 Q: How are heavy forces moved overseas?
 A: By sealift for tanks and supplies and by airlift for urgent troops and light gear.
-Choices: Cheap drones strike supply depots, forcing dispersal of stocks. ; Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+Choices: In 1948-49 Allied planes supplied West Berlin for 11 months during the Soviet blockade. ; Cheap drones strike supply depots, forcing dispersal of stocks.
 Why: Ships carry far more tonnage than planes. Sealift is slow, so prepositioned stocks bridge the gap.
 
 Type: recall
 Q: What is prepositioning?
 A: Storing equipment near likely conflict zones to shorten deployment.
-Choices: Cheap drones strike supply depots, forcing dispersal of stocks. ; Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+Choices: In 1948-49 Allied planes supplied West Berlin for 11 months during the Soviet blockade. ; Modern armies consume huge amounts of fuel, often the largest tonnage moved.
 Why: Troops fly in and use stored gear. Stocks need upkeep and risk attack.
 
 Type: recall
 Q: Why is fuel the biggest logistical burden?
 A: Modern armies consume huge amounts of fuel, often the largest tonnage moved.
-Choices: A remote Indian Ocean island base used by the US and UK for bombers and ships. ; Missiles and sensors that make approaching a region costly for outside forces.
+Choices: Missiles and sensors that make approaching a region costly for outside forces. ; A remote Indian Ocean island base used by the US and UK for bombers and ships.
 Why: Mechanized units need constant refueling. Fuel convoys are prime targets.
 
 Type: explain

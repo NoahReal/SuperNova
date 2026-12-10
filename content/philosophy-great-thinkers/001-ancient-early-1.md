@@ -68,49 +68,49 @@ Skepticism: Hard to live by consistently.
 Type: recall
 Q: What is the Socratic method?
 A: Probing a claim through questions to expose assumptions and contradictions.
-Choices: Perfect, unchanging ideals that physical things imitate. ; Focus on what is within your control and accept the rest calmly.
+Choices: Virtue is a balance between excess and deficiency, such as courage between recklessness and cowardice. ; Focus on what is in your power, your judgments and actions, and accept the rest.
 Why: Aims at clearer understanding, not winning. Can feel like relentless interrogation.
 
 Type: recall
 Q: What does Plato's allegory of the cave suggest?
 A: Ordinary perception shows only shadows of reality, philosophers can turn toward truth.
-Choices: Doubting whether knowledge is possible and suspending judgement. ; Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles.
+Choices: Perfect, unchanging ideals that physical things imitate. ; The good life is freedom from pain and anxiety through simple pleasures and friendship.
 Why: Education is a turning of the soul. Raises the question of who decides what is real.
 
 Type: recall
 Q: What are Plato's Forms?
 A: Perfect, unchanging ideals that physical things imitate.
-Choices: Ethics through family, ritual and benevolence, with the ruler leading by example. ; Flourishing, the highest good, achieved by living virtuously.
+Choices: The idea that perfect abstract Forms exist beyond physical things, which are imperfect copies. ; Travelling teachers of rhetoric who taught persuasion for pay.
 Why: Knowledge is of Forms, not particulars. Aristotle objected that Forms need not exist apart.
 
 Type: recall
 Q: How does Aristotle define virtue?
 A: A habit of choosing the mean between extremes.
-Choices: People mistake shadows for reality until education turns them toward truth. ; Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
+Choices: The good life is freedom from pain and anxiety through simple pleasures and friendship. ; What the basic substance or principle of the universe is.
 Why: Courage lies between cowardice and recklessness. The mean depends on context and judgement.
 
 Type: recall
 Q: What is eudaimonia?
 A: Flourishing, the highest good, achieved by living virtuously.
-Choices: Living in harmony with the Dao, the natural way, through simplicity and non-forcing action. ; Focus on what is in your power, your judgments and actions, and accept the rest.
+Choices: Focus on what is within your control and accept the rest calmly. ; What the basic substance or principle of the universe is.
 Why: More than momentary pleasure. Translation as happiness misleads.
 
 Type: recall
 Q: What is the Stoic view of control?
 A: Focus on what is in your power, your judgments and actions, and accept the rest.
-Choices: Perfect, unchanging ideals that physical things imitate. ; The underlying natural way of things, followed by acting without forcing.
+Choices: That certain knowledge is impossible, so we should suspend judgment. ; A habit of choosing the mean between extremes.
 Why: Epictetus and Marcus Aurelius. Can drift into passivity.
 
 Type: recall
 Q: What did Epicurus believe about pleasure?
 A: The good life is freedom from pain and anxiety through simple pleasures and friendship.
-Choices: Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. ; Ethics through family, ritual and benevolence, with the ruler leading by example.
+Choices: What the basic substance or principle of the universe is. ; The best life seeks lasting tranquillity through modest pleasures and freedom from fear.
 Why: Not hedonistic indulgence. Often caricatured.
 
 Type: recall
 Q: What do philosophical skeptics claim?
 A: That certain knowledge is impossible, so we should suspend judgment.
-Choices: Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. ; People mistake shadows for reality until education turns them toward truth.
+Choices: Focus on what is in your power, your judgments and actions, and accept the rest. ; A habit of choosing the mean between extremes.
 Why: Pyrrho started the tradition. Hard to live by consistently.
 
 Type: explain

@@ -59,43 +59,43 @@ Film score: Overbearing music tells viewers how to feel.
 Type: recall
 Q: What does a time signature tell you?
 A: How many beats per measure and which note gets a beat.
-Choices: Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise. ; To express the unconscious through dreamlike imagery, as with Dali and Magritte.
+Choices: He joined Classical form with Romantic emotion, composing even as he went deaf. ; Postwar New York style using gesture and color, as in Pollock and Rothko.
 Why: Sets the rhythm pattern. Changing meters challenge performers.
 
 Type: recall
 Q: What is ballet?
 A: A formal dance form from Renaissance courts, codified in France, with positions and pointe work.
-Choices: He joined Classical form with Romantic emotion, composing even as he went deaf. ; A drama sung throughout with orchestra, from 1600s Italy.
+Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; A Detroit label founded by Berry Gordy in 1959 that sold polished soul music to wide audiences.
 Why: Training builds technique. Physical demands and injuries.
 
 Type: recall
 Q: How did musicals evolve?
 A: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943.
-Choices: The Mona Lisa and The Last Supper. ; New Orleans in the early 1900s, blending blues, ragtime and brass bands.
+Choices: 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry. ; It took over realism, pushing painters toward impression and abstraction.
 Why: Songs advance plot. High cost and long runs.
 
 Type: recall
 Q: How does lost-wax casting work?
 A: A wax model is coated in mold, melted out and replaced by molten metal.
-Choices: Music steers emotion, signals themes and ties scenes together, as with leitmotifs. ; Over 600 works including operas, symphonies and concertos by age 35.
+Choices: The 12-bar form and blue notes with themes of hardship. ; Wealthy families and the Church commissioned works and paid for materials.
 Why: Allows fine detail. Each cast needs a new mold.
 
 Type: recall
 Q: Why did patrons matter to artists?
 A: Wealthy families and the Church commissioned works and paid for materials.
-Choices: Traditional songs passed down orally, often telling community stories. ; The 12-bar form and blue notes with themes of hardship.
+Choices: 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry. ; A Detroit label founded by Berry Gordy in 1959 that sold polished soul music to wide audiences.
 Why: Patrons shaped subjects. Artists depended on their taste.
 
 Type: recall
 Q: What defines folk music?
 A: Traditional songs passed down orally, often telling community stories.
-Choices: He joined Classical form with Romantic emotion, composing even as he went deaf. ; Postwar New York style using gesture and color, as in Pollock and Rothko.
+Choices: The New York theatre district known for large commercial musicals. ; Tragedy and comedy performed in open amphitheaters with a chorus and masks.
 Why: Simple forms are easy to share. Authorship is unclear.
 
 Type: recall
 Q: How does a film score shape a scene?
 A: Music steers emotion, signals themes and ties scenes together, as with leitmotifs.
-Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; A Detroit label founded by Berry Gordy in 1959 that sold polished soul music to wide audiences.
+Choices: Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once. ; Wealthy families and the Church commissioned works and paid for materials.
 Why: Wagner's leitmotif idea is borrowed. Overbearing music tells viewers how to feel.
 
 Type: explain

@@ -47,31 +47,31 @@ Proxy wars: Local wars lasted far longer and killed millions.
 Type: recall
 Q: What happened in the Congo crisis?
 A: After 1960 independence, Katanga seceded, Patrice Lumumba was removed and killed, and the Cold War powers intervened.
-Choices: A 1950s Kenyan revolt against British settlers, met with detention camps and abuse. ; A meeting of 29 Asian and African states opposing colonialism and rejecting bloc politics.
+Choices: Fidel Castro's government allied with the USSR, leading to the Bay of Pigs and the 1962 missile crisis. ; Viet Minh forces under Giap defeated France at Dien Bien Phu in 1954 and the Geneva Accords split Vietnam.
 Why: Weak institutions and mineral wealth attracted outside meddling. Mobutu seized power in 1965 and ruled for 32 years.
 
 Type: recall
 Q: What was the Non-Aligned Movement?
 A: A group formed in 1961 of states refusing to join either Cold War bloc.
-Choices: Viet Minh forces under Giap defeated France at Dien Bien Phu in 1954 and the Geneva Accords split Vietnam. ; Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle.
+Choices: The US backed coups against leftist governments, such as Guatemala in 1954 and Chile in 1973. ; After 1960 independence, Katanga seceded, Patrice Lumumba was removed and killed, and the Cold War powers intervened.
 Why: Neutrality let states take aid from both sides. Divisions between pro-Soviet and pro-Western members limited its power.
 
 Type: recall
 Q: What was the impact of Cuba's 1959 revolution?
 A: Fidel Castro's government allied with the USSR, leading to the Bay of Pigs and the 1962 missile crisis.
-Choices: A group formed in 1961 of states refusing to join either Cold War bloc. ; After 1960 independence, Katanga seceded, Patrice Lumumba was removed and killed, and the Cold War powers intervened.
+Choices: Conflicts where superpowers back local sides rather than fighting directly, as in Angola and Afghanistan. ; Through mass nonviolent campaigns led by Gandhi and the Congress, plus postwar British exhaustion, in 1947.
 Why: US hostility pushed Cuba toward Moscow. The US embargo continues, while the revolution inspired movements across Latin America.
 
 Type: recall
 Q: How did Cold War politics affect Latin America?
 A: The US backed coups against leftist governments, such as Guatemala in 1954 and Chile in 1973.
-Choices: A group formed in 1961 of states refusing to join either Cold War bloc. ; Conflicts where superpowers back local sides rather than fighting directly, as in Angola and Afghanistan.
+Choices: Conflicts where superpowers back local sides rather than fighting directly, as in Angola and Afghanistan. ; A group formed in 1961 of states refusing to join either Cold War bloc.
 Why: Fear of communist spread drove support for military regimes. Repression and debt left lasting distrust of intervention.
 
 Type: recall
 Q: What are proxy wars?
 A: Conflicts where superpowers back local sides rather than fighting directly, as in Angola and Afghanistan.
-Choices: The US backed coups against leftist governments, such as Guatemala in 1954 and Chile in 1973. ; After 1960 independence, Katanga seceded, Patrice Lumumba was removed and killed, and the Cold War powers intervened.
+Choices: Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle. ; After 1960 independence, Katanga seceded, Patrice Lumumba was removed and killed, and the Cold War powers intervened.
 Why: Arms and funding extend wars without nuclear risk. Local wars lasted far longer and killed millions.
 
 Type: explain

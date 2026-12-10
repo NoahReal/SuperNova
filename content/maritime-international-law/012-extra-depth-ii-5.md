@@ -59,43 +59,43 @@ Hans Island: Ongoing.
 Type: short
 Q: Why is the South China Sea disputed?
 A: Overlapping claims, resources and shipping lanes.
-Choices: Mutual insurers covering shipowners' liabilities. ; 12 nautical miles.
+Choices: Mutual insurers covering shipowners' liabilities. ; Shipowners can cap claims by tonnage.
 Why: Islands. Settled.
 
 Type: recall
 Q: What did the 2016 tribunal find?
 A: China's nine-dash line claims had no legal basis.
-Choices: Passage through straits used for international navigation. ; Rights to resources out to 200 nautical miles.
+Choices: Canada and Denmark settled their dispute in 2022. ; The UN agency for shipping safety and pollution.
 Why: Philippines. Upheld.
 
 Type: recall
 Q: Why is the Northwest Passage disputed?
 A: Canada claims internal waters, others say international strait.
-Choices: A document acknowledging cargo receipt and its terms. ; By agreement or courts using equidistance and equity.
+Choices: Rewards those who save ships or cargo at sea. ; Canada and Denmark settled their dispute in 2022.
 Why: Arctic. Agreed.
 
 Type: recall
 Q: How are maritime boundaries settled?
 A: By agreement or courts using equidistance and equity.
-Choices: Registering ships in countries with light regulation. ; The country whose flag a ship flies.
+Choices: The seabed beyond national jurisdiction managed by the ISA. ; Cost, insurance and freight to destination port.
 Why: ICJ. Force.
 
 Type: recall
 Q: What was the Gulf of Maine case?
 A: A 1984 ICJ decision on a Canada-US maritime boundary.
-Choices: Cost, insurance and freight to destination port. ; Any state may arrest pirates on the high seas.
+Choices: The International Tribunal for the Law of the Sea. ; A disputed island between Canada and the US.
 Why: Georges Bank. Arctic.
 
 Type: recall
 Q: What is Machias Seal Island?
 A: A disputed island between Canada and the US.
-Choices: Cost, insurance and freight to destination port. ; Losses from sacrifice for the common safety are shared.
+Choices: Cost, insurance and freight to destination port. ; Inspection of foreign ships in a port.
 Why: Grey zone. Agreed.
 
 Type: recall
 Q: What happened with Hans Island?
 A: Canada and Denmark settled their dispute in 2022.
-Choices: Any state may arrest pirates on the high seas. ; A convention on safety of life at sea.
+Choices: Cost, insurance and freight to destination port. ; The seabed beyond national jurisdiction managed by the ISA.
 Why: Split. Ongoing.
 
 Type: explain

@@ -59,43 +59,43 @@ Surrealism: Calling it abstract only.
 Type: short
 Q: What marks Baroque art?
 A: Drama, movement and strong contrast.
-Choices: Art exploring dreams and the unconscious. ; Linear perspective and realism.
+Choices: Art not depicting recognizable subjects. ; Art exploring dreams and the unconscious.
 Why: Caravaggio and Bernini exemplify it. Calling it calm.
 
 Type: short
 Q: What is Rembrandt known for?
 A: Dutch portraits and use of light.
-Choices: The Sistine Chapel ceiling. ; Drama, movement and strong contrast.
+Choices: Stylized figures and symbolic conventions. ; Drama, movement and strong contrast.
 Why: The Night Watch is famous. Calling him Flemish.
 
 Type: recall
 Q: What defines Impressionism?
 A: Capturing light and fleeting moments with loose brushwork.
-Choices: Pointed arches, ribbed vaults and flying buttresses. ; The Bronx, New York, in the 1970s.
+Choices: The Bronx, New York, in the 1970s. ; Expressive songs rooted in African American experience.
 Why: Monet led it. Calling it detailed realism.
 
 Type: short
 Q: What did Monet paint?
 A: Water Lilies and Impression, Sunrise.
-Choices: Dutch portraits and use of light. ; Expressive brushwork like Starry Night.
+Choices: Strings. ; Elvis Presley.
 Why: The latter named the movement. Crediting Renoir.
 
 Type: short
 Q: What is Van Gogh known for?
 A: Expressive brushwork like Starry Night.
-Choices: Drama, movement and strong contrast. ; Idealized proportion and balance.
+Choices: Emotion and expression. ; Linear perspective and realism.
 Why: He sold few works in life. Calling him Impressionist.
 
 Type: short
 Q: What movement did Picasso co-found?
 A: Cubism.
-Choices: Water Lilies and Impression, Sunrise. ; Art not depicting recognizable subjects.
+Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Prehistoric cave paintings in France.
 Why: It showed several viewpoints at once. Naming Surrealism.
 
 Type: short
 Q: What is Surrealism?
 A: Art exploring dreams and the unconscious.
-Choices: Drama, movement and strong contrast. ; Dutch portraits and use of light.
+Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Linear perspective and realism.
 Why: Dali and Magritte are known. Calling it abstract only.
 
 Type: explain

@@ -65,49 +65,49 @@ Pampas: Jungle.
 Type: short
 Q: Who was Mansa Musa?
 A: The wealthy 14th-century ruler of Mali.
-Choices: Nigeria. ; Fertile grasslands of Argentina.
+Choices: Brazil's largest city and economic hub. ; Crude oil.
 Why: Pilgrimage to Mecca. Egypt.
 
 Type: recall
 Q: Why was Timbuktu famous?
 A: A trading and learning centre in Mali.
-Choices: South Africa's system of racial segregation until the 1990s. ; A tectonic zone where Africa is splitting.
+Choices: By European powers at the Berlin Conference. ; Britain and Argentina fought over the Falkland Islands.
 Why: Manuscripts. Port.
 
 Type: recall
 Q: What was Great Zimbabwe?
 A: A medieval stone city of southern Africa.
-Choices: Africa's largest lake, shared by Uganda, Kenya and Tanzania. ; The semi-arid belt south of the Sahara.
+Choices: One of the driest deserts, in Chile. ; The semi-arid belt south of the Sahara.
 Why: Trade hub. Egypt.
 
 Type: recall
 Q: What are the Andes?
 A: The longest continental mountain range, along western South America.
-Choices: By European powers at the Berlin Conference. ; The southern tip of Argentina and Chile.
+Choices: A medieval stone city of southern Africa. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
 Why: 7,000 km. Rockies.
 
 Type: recall
 Q: What is Aconcagua?
 A: The highest peak in the Americas, in Argentina.
-Choices: A trading and learning centre in Mali. ; A medieval stone city of southern Africa.
+Choices: Britain and Argentina fought over the Falkland Islands. ; South Africa's system of racial segregation until the 1990s.
 Why: About 6,960 m. Everest.
 
 Type: recall
 Q: What is the Atacama?
 A: One of the driest deserts, in Chile.
-Choices: Britain and Argentina fought over the Falkland Islands. ; By European powers at the Berlin Conference.
+Choices: The semi-arid belt south of the Sahara. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
 Why: Mines. Wet.
 
 Type: recall
 Q: Where is Patagonia?
 A: The southern tip of Argentina and Chile.
-Choices: The world's largest hot desert, across North Africa. ; A trading and learning centre in Mali.
+Choices: One of the driest deserts, in Chile. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
 Why: Wind and glaciers. North.
 
 Type: short
 Q: What are the Pampas?
 A: Fertile grasslands of Argentina.
-Choices: Crude oil. ; Cobalt, copper and coltan.
+Choices: Copper. ; Cobalt, copper and coltan.
 Why: Beef and grain. Jungle.
 
 Type: explain

@@ -56,37 +56,37 @@ Kingdom of Kongo: Portuguese slave demand fueled raids and civil war.
 Type: recall
 Q: What was the Bantu expansion?
 A: A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa.
-Choices: Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897. ; Gold and slaves went north, salt, cloth and horses went south by camel caravan.
+Choices: Gold and slaves went north, salt, cloth and horses went south by camel caravan. ; A West African empire that grew rich taxing the gold-salt trade until the 11th century.
 Why: Iron tools and crops allowed growing populations to move into new lands. It displaced hunter-gatherer groups such as the Khoisan.
 
 Type: recall
 Q: What moved along the trans-Saharan routes?
 A: Gold and slaves went north, salt, cloth and horses went south by camel caravan.
-Choices: A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa. ; South African system of legal racial segregation imposed from 1948 until the early 1990s.
+Choices: A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean. ; King Afonso I converted to Christianity around 1506 and tried to trade as an equal, but the slave trade undermined the kingdom.
 Why: Salt from the Sahara and gold from the savanna had complementary scarcity. Control of oases and gold mines made empires rich but dependent on trade routes.
 
 Type: recall
 Q: What was the Ghana Empire?
 A: A West African empire that grew rich taxing the gold-salt trade until the 11th century.
-Choices: Gold and slaves went north, salt, cloth and horses went south by camel caravan. ; In 1884-85 European powers set rules for claiming African territory, without African participation.
+Choices: A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean. ; Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897.
 Why: Taxing exchange points was easier than controlling the gold fields. Drought, Almoravid pressure and rival states led to decline.
 
 Type: recall
 Q: How did Songhai become a major empire?
 A: Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning.
-Choices: In 1884-85 European powers set rules for claiming African territory, without African participation. ; King Leopold II's personal colony, notorious for rubber atrocities that killed millions.
+Choices: A West African empire that grew rich taxing the gold-salt trade until the 11th century. ; A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa.
 Why: River boats and cavalry controlled Niger trade. Moroccan musketeers broke it in 1591.
 
 Type: recall
 Q: What was the Swahili Coast?
 A: A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean.
-Choices: Ethiopia under Menelik II defeated Italy, preserving independence while the rest of Africa was colonized. ; King Leopold II's personal colony, notorious for rubber atrocities that killed millions.
+Choices: King Leopold II's personal colony, notorious for rubber atrocities that killed millions. ; Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897.
 Why: Monsoon winds let dhows sail predictably to Arabia and India. Portuguese raids in the 1500s disrupted their trade.
 
 Type: recall
 Q: How did Kongo encounter Portugal?
 A: King Afonso I converted to Christianity around 1506 and tried to trade as an equal, but the slave trade undermined the kingdom.
-Choices: South African system of legal racial segregation imposed from 1948 until the early 1990s. ; A West African empire that grew rich taxing the gold-salt trade until the 11th century.
+Choices: He introduced the short stabbing spear, tight formations and a regimental system around the 1810s. ; Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897.
 Why: He sought technology and education in exchange for slaves and ivory. Portuguese slave demand fueled raids and civil war.
 
 Type: explain

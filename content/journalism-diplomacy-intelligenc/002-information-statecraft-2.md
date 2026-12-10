@@ -65,31 +65,31 @@ OSINT: Volume and deception complicate verification.
 Type: recall
 Q: What is track-two diplomacy?
 A: Unofficial contact between non-government figures to ease official talks.
-Choices: Diplomats are protected from local prosecution under the Vienna Convention. ; Emotional, repeated messages shape beliefs and loyalty.
+Choices: Put the most important facts first and details after. ; To signal, test public reaction or damage rivals.
 Why: Allows exploration without commitment. No authority to bind states.
 
 Type: recall
 Q: How do embassies and consulates differ?
 A: Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere.
-Choices: Put the most important facts first and details after. ; A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
+Choices: Efforts to detect and stop foreign spying. ; Unofficial contact between non-government figures to ease official talks.
 Why: Different functions. Closing consulates reduces access.
 
 Type: short
 Q: What is summit diplomacy?
 A: Direct meetings between heads of state.
-Choices: Planning, collection, processing, analysis and dissemination. ; It checks power and informs citizens.
+Choices: Deliberately false information spread to deceive. ; It checks power and informs citizens.
 Why: Personal rapport may unlock deals. Failure is public and costly.
 
 Type: recall
 Q: What is shuttle diplomacy?
 A: A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
-Choices: Emotional, repeated messages shape beliefs and loyalty. ; Efforts to detect and stop foreign spying.
+Choices: When parties are ready, a hurting stalemate exists and the mediator has credibility. ; When information is important and sources face real risk.
 Why: Controls information flow. Depends on mediator's leverage.
 
 Type: recall
 Q: How are sanctions used in diplomacy?
 A: As economic pressure to change behavior short of war.
-Choices: Put the most important facts first and details after. ; Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war.
+Choices: Put the most important facts first and details after. ; Signed by negotiators then ratified by domestic procedures.
 Why: Signal resolve. Often hurt civilians more than elites.
 
 Type: short
@@ -101,13 +101,13 @@ Why: Feedback refines requirements. Politicization can distort analysis.
 Type: recall
 Q: What are HUMINT and SIGINT?
 A: Intelligence from human sources versus intercepted signals.
-Choices: As economic pressure to change behavior short of war. ; Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere.
+Choices: When parties are ready, a hurting stalemate exists and the mediator has credibility. ; As economic pressure to change behavior short of war.
 Why: Different strengths. Spies can lie, signals can be encrypted.
 
 Type: recall
 Q: What is open-source intelligence?
 A: Analysis of publicly available information such as media and satellite imagery.
-Choices: Intelligence from human sources versus intercepted signals. ; Signed by negotiators then ratified by domestic procedures.
+Choices: Put the most important facts first and details after. ; When parties are ready, a hurting stalemate exists and the mediator has credibility.
 Why: Cheap and fast. Volume and deception complicate verification.
 
 Type: explain

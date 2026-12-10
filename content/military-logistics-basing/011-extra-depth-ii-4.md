@@ -65,49 +65,49 @@ NORAD: Navy.
 Type: short
 Q: Why did Napoleon's Russian campaign fail logistically?
 A: Supply could not sustain the army.
-Choices: Modern forces consume huge amounts. ; Collective defence in Europe.
+Choices: Sovereignty and surveillance. ; Readiness depends on spares and repair.
 Why: Distance. Battle.
 
 Type: recall
 Q: What was the Hump?
 A: Air route supplying China over the Himalayas in WWII.
-Choices: They threaten depots and can deliver supplies. ; A truck convoy system supplying Allied forces in 1944.
+Choices: Supplying West Berlin by air 1948 to 1949. ; It hosts several foreign bases near Bab-el-Mandeb.
 Why: Airlift. Sea.
 
 Type: recall
 Q: What is A2/AD?
 A: Anti-access area denial to keep forces out.
-Choices: The local government provides facilities and services. ; The northernmost permanently inhabited place, a Canadian station.
+Choices: A major US air base in Germany. ; They bring air power anywhere at sea.
 Why: Missiles. Alliance.
 
 Type: short
 Q: What is NATO's key base network for?
 A: Collective defence in Europe.
-Choices: Readiness depends on spares and repair. ; Storing equipment near likely theatres.
+Choices: A small base near the front. ; Combat troops relative to support troops.
 Why: Article 5. Trade.
 
 Type: recall
 Q: What is CFB Halifax?
 A: The main Royal Canadian Navy Atlantic base.
-Choices: A major US air base in Germany. ; Supplying forces with fuel, ammunition, food and equipment.
+Choices: China's network of ports along sea lanes. ; Ability to deploy force far from home.
 Why: Maritime. Pacific.
 
 Type: short
 Q: What is CFB Esquimalt?
 A: The Royal Canadian Navy's Pacific base.
-Choices: Dispersal, redundancy and stockpiles. ; They can be cut or stretched.
+Choices: Heavy, bulky and quickly consumed. ; Storing equipment near likely theatres.
 Why: BC. Atlantic.
 
 Type: recall
 Q: What is CFB Gagetown?
 A: Canada's largest army training base, in New Brunswick.
-Choices: A status of forces agreement defining legal status of troops. ; They bring air power anywhere at sea.
+Choices: The main Royal Canadian Navy Atlantic base. ; They threaten depots and can deliver supplies.
 Why: Training. Navy.
 
 Type: short
 Q: What is NORAD?
 A: The joint US-Canada aerospace defence command.
-Choices: Extends range of aircraft. ; Efficient distribution.
+Choices: A US Pacific territory hosting bases. ; Most heavy equipment moves by sea.
 Why: Warning. Navy.
 
 Type: explain

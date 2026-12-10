@@ -31,42 +31,42 @@ Connecticut: Small, wealthy New England state. Capital is Hartford.
 Type: short
 Q: Which countries & region fits this description: Created in 1999 as a mostly Inuit territory, Canada's largest. Capital is Iqaluit.
 A: Nunavut
-Choices: Trinidad and Tobago ; Alberta
+Choices: Mexico ; Washington
 
 Type: short
 Q: Which countries & region fits this description: Deep South state, central to the civil rights movement. Capital is Montgomery.
 A: Alabama
-Choices: Mexico ; Washington
+Choices: West Virginia ; Mexico
 
 Type: short
 Q: Which countries & region fits this description: Largest US state, bought from Russia in 1867. Capital is Juneau.
 A: Alaska
-Choices: West Virginia ; Mexico
+Choices: Wisconsin ; Saskatchewan
 
 Type: short
 Q: Which countries & region fits this description: Desert state with the Grand Canyon. Capital is Phoenix.
 A: Arizona
-Choices: Wisconsin ; Saskatchewan
+Choices: Hawaii ; Idaho
 
 Type: short
 Q: Which countries & region fits this description: Southern state, home of Walmart's headquarters. Capital is Little Rock.
 A: Arkansas
-Choices: Hawaii ; Idaho
+Choices: Manitoba ; Oklahoma
 
 Type: short
 Q: Which countries & region fits this description: Most populous state, with Hollywood, Silicon Valley and the world's fourth-largest economy if it were a country. Capital is Sacramento.
 A: California
-Choices: Manitoba ; Oklahoma
+Choices: Barbados ; United States
 
 Type: short
 Q: Which countries & region fits this description: Rocky Mountain state known for skiing. Capital is Denver.
 A: Colorado
-Choices: Barbados ; United States
+Choices: Nicaragua ; Saskatchewan
 
 Type: short
 Q: Which countries & region fits this description: Small, wealthy New England state. Capital is Hartford.
 A: Connecticut
-Choices: Nicaragua ; Saskatchewan
+Choices: Indiana ; Washington
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nunavut, Alabama, Alaska, Arizona).

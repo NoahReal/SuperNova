@@ -50,31 +50,31 @@ Sea level rise: Local rise differs due to land movement.
 Type: recall
 Q: What drives thermohaline circulation?
 A: Differences in water density from temperature and salinity.
-Choices: Weather is short-term conditions, climate is long-term averages, usually 30 years. ; Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
+Choices: Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere. ; Thermal expansion of warming water and melting land ice.
 Why: Cold salty water sinks in the North Atlantic. Freshwater input from melting ice could slow it.
 
 Type: recall
 Q: What does the Gulf Stream do?
 A: It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe.
-Choices: The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C. ; Thermal expansion of warming water and melting land ice.
+Choices: Differences in water density from temperature and salinity. ; Melting ice exposes darker surfaces that absorb more sunlight, causing more warming.
 Why: Western boundary currents are fast and narrow. Its strength may vary with climate.
 
 Type: recall
 Q: What is upwelling?
 A: Deep cold nutrient-rich water rises to the surface, supporting fisheries.
-Choices: Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere. ; The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C.
+Choices: Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages. ; Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.
 Why: Winds push surface water away from coasts. El Nino suppresses it off Peru.
 
 Type: recall
 Q: Why are oceans acidifying?
 A: They absorb CO2, forming carbonic acid that lowers pH and carbonate ions.
-Choices: Thermal expansion of warming water and melting land ice. ; The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C.
+Choices: The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C. ; Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.
 Why: Shell builders like corals and pteropods suffer. It differs from warming but happens alongside it.
 
 Type: recall
 Q: What are the two main causes of sea level rise?
 A: Thermal expansion of warming water and melting land ice.
-Choices: Melting ice exposes darker surfaces that absorb more sunlight, causing more warming. ; Deep cold nutrient-rich water rises to the surface, supporting fisheries.
+Choices: Deep cold nutrient-rich water rises to the surface, supporting fisheries. ; Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
 Why: Sea ice melt adds little because it already floats. Local rise differs due to land movement.
 
 Type: explain

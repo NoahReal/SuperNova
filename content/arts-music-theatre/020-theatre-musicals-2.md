@@ -31,42 +31,42 @@ Pygmalion: A professor bets he can pass a flower girl off as a duchess (basis of
 Type: short
 Q: Which theatre & musical fits this description: An old king divides his kingdom by flattery, rejects his honest daughter and loses everything.
 A: King Lear
-Choices: Wicked ; The Crucible
+Choices: Antigone ; Jesus Christ Superstar
 
 Type: short
 Q: Which theatre & musical fits this description: Spurred by witches and his wife, a Scottish general murders the king and is destroyed by guilt and war.
 A: Macbeth
-Choices: The Book of Mormon ; The Importance of Being Earnest
+Choices: Our Town ; Oedipus Rex
 
 Type: short
 Q: Which theatre & musical fits this description: Exiled magician Prospero uses a storm to bring his enemies to his island and then forgives them.
 A: The Tempest
-Choices: Death of a Salesman ; West Side Story
+Choices: West Side Story ; My Fair Lady
 
 Type: short
 Q: Which theatre & musical fits this description: A religious hypocrite cons his way into a rich family's household.
 A: Tartuffe
-Choices: Othello ; Hamlet
+Choices: King Lear ; Romeo and Juliet
 
 Type: short
 Q: Which theatre & musical fits this description: Nora realises her marriage is a sham and walks out on her husband and children.
 A: A Doll's House
-Choices: Macbeth ; The Lion King
+Choices: King Lear ; Waiting for Godot
 
 Type: short
 Q: Which theatre & musical fits this description: Two men invent false identities named Ernest to court women.
 A: The Importance of Being Earnest
-Choices: Miss Saigon ; Rent
+Choices: The Crucible ; Chicago
 
 Type: short
 Q: Which theatre & musical fits this description: Russian families drift through love and loss, an estate's orchard is sold off.
 A: The Seagull / The Cherry Orchard
-Choices: Cabaret ; A Doll's House
+Choices: The Phantom of the Opera ; The Crucible
 
 Type: short
 Q: Which theatre & musical fits this description: A professor bets he can pass a flower girl off as a duchess (basis of My Fair Lady).
 A: Pygmalion
-Choices: Chicago ; Waiting for Godot
+Choices: Oedipus Rex ; Our Town
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (King Lear, Macbeth, The Tempest, Tartuffe).

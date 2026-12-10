@@ -55,14 +55,14 @@ Why: Similar to Canada's Westminster model. Federal Parliament has an elected Se
 Type: short
 Q: Is voting compulsory in Australia?
 A: Yes for federal elections.
-Choices: Instant-runoff preferential voting. ; The Governor-General.
+Choices: The Governor-General. ; Instant-runoff preferential voting.
 Why: Fines apply for not voting without reason. Turnout is above 90 percent.
 
 Type: short
 Q: How does Australia elect its House of Representatives?
 A: Instant-runoff preferential voting.
 Also: Preferential voting
-Choices: The Governor-General. ; Yes for federal elections.
+Choices: Yes for federal elections. ; The Governor-General.
 Why: Voters rank candidates. Different from first past the post.
 
 Type: recall

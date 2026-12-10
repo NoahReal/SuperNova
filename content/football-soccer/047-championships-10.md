@@ -71,52 +71,52 @@ Serie A (Italy) 2022-23: Napoli's first title since Maradona.
 Type: short
 Q: Who was the winner of La Liga (Spain) 2016-17?
 A: Real Madrid
-Choices: USA ; FIFA World Cup 1970
+Choices: Alfredo Di Stéfano (Spain) ; Ballon d'Or (men) 1994
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2018-19?
 A: Barcelona
-Choices: Alfredo Di Stéfano (Spain) ; Ballon d'Or (men) 1994
+Choices: Flamengo ; Monaco
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2021-22?
 A: Real Madrid
-Choices: Flamengo ; Monaco
+Choices: FIFA Women's World Cup 1999 ; Ligue 1 (France) 2011-12
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2024-25?
 A: Barcelona
-Choices: FIFA Women's World Cup 1999 ; Ligue 1 (France) 2011-12
+Choices: Premier League (England) 2015-16 ; UEFA Women's Euro 2017
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2006-07?
 A: Inter Milan
-Choices: Premier League (England) 2015-16 ; UEFA Women's Euro 2017
+Choices: FIFA World Cup 2018 ; UEFA Women's Euro 2022
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2009-10?
 A: Inter Milan
-Choices: FIFA World Cup 2018 ; UEFA Women's Euro 2022
+Choices: UEFA Women's Euro 2025 ; Ballon d'Or Féminin (women) 2019
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2011-12?
 A: Juventus
-Choices: UEFA Women's Euro 2025 ; Ballon d'Or Féminin (women) 2019
+Choices: Ballon d'Or (men) 1999 ; AC Milan
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2014-15?
 A: Juventus
-Choices: Ballon d'Or (men) 1999 ; AC Milan
+Choices: Ronaldo Nazário (Brazil) ; Ballon d'Or (men) 1969
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2017-18?
 A: Juventus
-Choices: Ronaldo Nazário (Brazil) ; Ballon d'Or (men) 1969
+Choices: Atlético Madrid ; Ballon d'Or (men) 1962
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2020-21?
 A: Inter Milan
-Choices: Atlético Madrid ; Ballon d'Or (men) 1962
+Choices: Ballon d'Or (men) 1961 ; Bayern Munich
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (La Liga (Spain) 2016-17, La Liga (Spain) 2017-18, La Liga (Spain) 2018-19, La Liga (Spain) 2019-20).

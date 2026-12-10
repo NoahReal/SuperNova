@@ -31,42 +31,42 @@ Taylor Swift: The Eras Tour was the highest-grossing tour ever.
 Type: short
 Q: Which music artist fits this description: 21 and 25, "Rolling in the Deep."
 A: Adele
-Choices: The Tragically Hip ; Bryan Adams
+Choices: Anne Murray ; Bruce Springsteen
 
 Type: short
 Q: Which music artist fits this description: Discovered on YouTube.
 A: Justin Bieber
-Choices: Bryan Adams ; Bob Dylan
+Choices: Prince ; Louis Armstrong
 
 Type: short
 Q: Which music artist fits this description: Toronto rapper, among the most-streamed artists ever.
 A: Drake
-Choices: The Beach Boys ; Tupac Shakur
+Choices: Chuck Berry ; Rihanna
 
 Type: short
 Q: Which music artist fits this description: "Blinding Lights," once Billboard's top Hot 100 song of all time.
 A: The Weeknd
-Choices: Anne Murray ; Bruce Springsteen
+Choices: David Bowie ; Bruce Springsteen
 
 Type: short
 Q: Which music artist fits this description: "Uptown Funk."
 A: Bruno Mars
-Choices: Prince ; Louis Armstrong
+Choices: Coldplay ; The Beach Boys
 
 Type: short
 Q: Which music artist fits this description: "Shape of You."
 A: Ed Sheeran
-Choices: Chuck Berry ; Rihanna
+Choices: Drake ; Jay-Z
 
 Type: short
 Q: Which music artist fits this description: First rapper to win a Pulitzer Prize (2018).
 A: Kendrick Lamar
-Choices: David Bowie ; Bruce Springsteen
+Choices: Madonna ; Aretha Franklin
 
 Type: short
 Q: Which music artist fits this description: The Eras Tour was the highest-grossing tour ever.
 A: Taylor Swift
-Choices: Coldplay ; The Beach Boys
+Choices: Whitney Houston ; Kendrick Lamar
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Adele, Justin Bieber, Drake, The Weeknd).

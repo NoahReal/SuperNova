@@ -65,7 +65,7 @@ Fat and flavor: Too much feels greasy.
 Type: recall
 Q: How does cross-contamination happen?
 A: Bacteria transfer from raw meat to ready foods via hands, boards or knives.
-Choices: Juices redistribute and don't run out when cut. ; The savory fifth taste from glutamates in foods like tomatoes and parmesan.
+Choices: Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat. ; Cooking sealed food in a precisely controlled water bath.
 Why: Separate tools and wash well. Rinsing chicken spreads germs.
 
 Type: short
@@ -77,37 +77,37 @@ Why: Kills Salmonella. Color is not a reliable indicator.
 Type: recall
 Q: What is sous vide?
 A: Cooking sealed food in a precisely controlled water bath.
-Choices: It is the browning of sugar alone at high heat. ; Proteins in wheat that form elastic networks when kneaded with water.
+Choices: It is the browning of sugar alone at high heat. ; Microbes produce acid or alcohol that inhibit spoilage.
 Why: Even doneness at low temperature. Needs finishing sear and strict time-temperature safety.
 
 Type: recall
 Q: Why keep knives sharp?
 A: Sharp knives need less force and slip less often.
-Choices: Juices redistribute and don't run out when cut. ; Lower air pressure makes gases expand and liquids evaporate faster.
+Choices: Lower air pressure makes gases expand and liquids evaporate faster. ; Balances richness and brightens flavor, like lemon or vinegar.
 Why: Clean cuts protect food. Dull blades cause more injuries.
 
 Type: recall
 Q: What is mise en place?
 A: Prepping and arranging all ingredients before cooking.
-Choices: Slow moist heat melts collagen into gelatin. ; Microbes produce acid or alcohol that inhibit spoilage.
+Choices: Juices redistribute and don't run out when cut. ; Sharp knives need less force and slip less often.
 Why: Reduces stress and errors. Takes time upfront.
 
 Type: recall
 Q: What does acid do in a dish?
 A: Balances richness and brightens flavor, like lemon or vinegar.
-Choices: Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat. ; Bacteria transfer from raw meat to ready foods via hands, boards or knives.
+Choices: Controlled heating and cooling sets stable crystals for snap and shine. ; Juices redistribute and don't run out when cut.
 Why: Cuts through fat. Too much overwhelms.
 
 Type: recall
 Q: What is umami?
 A: The savory fifth taste from glutamates in foods like tomatoes and parmesan.
-Choices: Between about 4 and 60 C, where bacteria multiply fast. ; It is the browning of sugar alone at high heat.
+Choices: Juices redistribute and don't run out when cut. ; Lower air pressure makes gases expand and liquids evaporate faster.
 Why: Combining sources boosts depth. Excess MSG fears are largely unfounded.
 
 Type: short
 Q: Why does fat carry flavor?
 A: Many aroma compounds dissolve in fat.
-Choices: Fat-soluble flavors release and deepen. ; 74 C (165 F).
+Choices: 74 C (165 F). ; Fat-soluble flavors release and deepen.
 Why: Fat coats the tongue. Too much feels greasy.
 
 Type: explain

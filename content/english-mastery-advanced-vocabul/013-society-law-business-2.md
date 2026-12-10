@@ -59,43 +59,43 @@ Affluent: Neutral.
 Type: short
 Q: What does “austerity” (aw-STAIR-ih-tee) mean?
 A: Strict economic conditions through government cuts.
-Choices: Mercy shown in punishing. ; Having no moral principles.
+Choices: Having a great deal of money. ; Conforming to law or accepted standards.
 Why: Example: Austerity measures hit public services. Political economy.
 
 Type: recall
 Q: What does “solvent” (SOL-vunt) mean?
 A: Having more assets than liabilities and able to pay debts.
-Choices: An earlier event used as a guide for later decisions. ; Believing everyone should have equal rights and opportunities.
+Choices: Favouring relatives in giving jobs or advantages. ; An earlier event used as a guide for later decisions.
 Why: Example: The firm remained solvent. Opposite is insolvent.
 
 Type: short
 Q: What does “remuneration” (rih-myoo-nuh-RAY-shun) mean?
 A: Money paid for work or services.
-Choices: Having no moral principles. ; Unreasonably high, especially of a price.
+Choices: A temporary ban on an activity. ; Unreasonably high, especially of a price.
 Why: Example: The role offers generous remuneration. More formal than pay.
 
 Type: short
 Q: What does “lucrative” (LOO-kruh-tiv) mean?
 A: Producing a great deal of profit.
-Choices: A temporary ban on an activity. ; Money paid for work or services.
+Choices: Strict economic conditions through government cuts. ; Careful to be honest and correct.
 Why: Example: A lucrative contract. Positive.
 
 Type: short
 Q: What does “exorbitant” (ig-ZOR-bih-tunt) mean?
 A: Unreasonably high, especially of a price.
-Choices: Mercy shown in punishing. ; Showing selfless concern for others.
+Choices: Showing selfless concern for others. ; Careful about spending money.
 Why: Example: Exorbitant rent. Critical.
 
 Type: short
 Q: What does “frugal” (FROO-gul) mean?
 A: Careful about spending money.
-Choices: To formally approve an agreement. ; A temporary ban on an activity.
+Choices: Well meaning and kind. ; Unreasonably high, especially of a price.
 Why: Example: Frugal habits. Positive, stingy is negative.
 
 Type: short
 Q: What does “affluent” (AF-loo-unt) mean?
 A: Having a great deal of money.
-Choices: Producing a great deal of profit. ; To formally approve an agreement.
+Choices: A temporary ban on an activity. ; To formally approve an agreement.
 Why: Example: An affluent suburb. Neutral.
 
 Type: explain

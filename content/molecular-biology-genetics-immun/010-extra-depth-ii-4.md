@@ -65,49 +65,49 @@ T cells: Antibodies.
 Type: recall
 Q: What is CRISPR?
 A: A gene-editing tool using guided Cas9 cuts.
-Choices: Genes close on a chromosome inherited together. ; A with T and C with G.
+Choices: Genes close on a chromosome inherited together. ; Cells that can become other cell types.
 Why: Precise. Vaccine.
 
 Type: short
 Q: What is genome sequencing?
 A: Reading the full DNA sequence.
-Choices: They enable faster responses on re-exposure. ; Genetic instructions.
+Choices: Single-stranded with uracil and ribose. ; Copying DNA before cell division.
 Why: Cost fell. Editing.
 
 Type: short
 Q: How many base pairs in the human genome?
 A: About 3 billion.
-Choices: Amplifies DNA. ; Males have one X chromosome.
+Choices: Reading the full DNA sequence. ; AUG.
 Why: Project completed. 3 million.
 
 Type: short
 Q: What is cloning?
 A: Making a genetically identical copy.
-Choices: AUG. ; Males have one X chromosome.
+Choices: Genetic instructions. ; A molecule triggering an immune response.
 Why: Dolly. Mutation.
 
 Type: recall
 Q: What are stem cells?
 A: Cells that can become other cell types.
-Choices: Genes close on a chromosome inherited together. ; One that shows in the phenotype with one copy.
+Choices: Basic laws of inheritance using pea plants. ; One that shows in the phenotype with one copy.
 Why: Potency. Fixed.
 
 Type: short
 Q: What is innate immunity?
 A: Rapid non-specific defence.
-Choices: A change in DNA sequence. ; Builds new DNA strands.
+Choices: Specific defence with memory. ; Reading the full DNA sequence.
 Why: Skin, phagocytes. Memory.
 
 Type: short
 Q: What is adaptive immunity?
 A: Specific defence with memory.
-Choices: Making RNA from a DNA template. ; Separates DNA fragments by size.
+Choices: X and Y. ; Making a genetically identical copy.
 Why: B and T cells. Fast.
 
 Type: short
 Q: What do T cells do?
 A: Kill infected cells and coordinate responses.
-Choices: Males have one X chromosome. ; Lab-made identical antibodies targeting one antigen.
+Choices: Amplifies DNA. ; Specific defence with memory.
 Why: Cell-mediated. Antibodies.
 
 Type: explain

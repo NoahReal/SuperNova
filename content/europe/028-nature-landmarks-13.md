@@ -43,52 +43,52 @@ Wallonia: French-speaking southern Belgium.
 Type: short
 Q: Which nature & landmark fits this description: Treeless grassland of Ukraine and southern Russia.
 A: Steppe
-Choices: Pompeii ; Brittany
+Choices: Caspian Sea ; Loire
 
 Type: short
 Q: Which nature & landmark fits this description: Northern coniferous forest of Scandinavia, Finland and Russia.
 A: Taiga (Europe)
-Choices: Tundra (Europe) ; Madeira
+Choices: Kola Peninsula ; Norwegian fjords
 
 Type: short
 Q: Which nature & landmark fits this description: Treeless Arctic zone of Lapland and northern Russia.
 A: Tundra (Europe)
-Choices: Gibraltar ; Wadden Sea
+Choices: Skagerrak and Kattegat ; Ben Nevis
 
 Type: short
 Q: Which nature & landmark fits this description: Belgium, the Netherlands and Luxembourg.
 A: Low Countries
-Choices: Moselle ; Crimea
+Choices: Tyrrhenian Sea ; Ebro
 
 Type: short
 Q: Which nature & landmark fits this description: Economic union of Belgium, the Netherlands and Luxembourg.
 A: Benelux
-Choices: Apennines ; Po
+Choices: Eiffel Tower ; Loire
 
 Type: short
 Q: Which nature & landmark fits this description: Spain, Portugal, Andorra and Gibraltar.
 A: Iberia
-Choices: Great Hungarian Plain ; Crimea
+Choices: Strait of Gibraltar ; Volga
 
 Type: short
 Q: Which nature & landmark fits this description: Mediterranean coast from Nice to Genoa.
 A: Riviera
-Choices: Douro ; North Atlantic Drift
+Choices: Wallachian Plain ; Camargue
 
 Type: short
 Q: Which nature & landmark fits this description: Germany's former coal and steel heartland.
 A: Ruhr
-Choices: Scandinavian Peninsula ; Scandinavian Mountains
+Choices: Strait of Gibraltar ; Pennines
 
 Type: short
 Q: Which nature & landmark fits this description: Region with its own ancient language, Euskara.
 A: Basque Country
-Choices: Channel Tunnel ; Mediterranean climate
+Choices: Kola Peninsula ; Alpine passes
 
 Type: short
 Q: Which nature & landmark fits this description: Dutch-speaking northern Belgium.
 A: Flanders
-Choices: Italian Peninsula ; North Atlantic Drift
+Choices: NATO ; Po
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Steppe, Taiga (Europe), Tundra (Europe), Lapland).

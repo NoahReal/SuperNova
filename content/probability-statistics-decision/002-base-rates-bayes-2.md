@@ -53,37 +53,37 @@ Sensitivity vs specificity: Neither alone tells you how likely a positive result
 Type: recall
 Q: When are two events independent?
 A: When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B).
-Choices: Sensitivity is the share of actual positives detected, specificity is the share of actual negatives correctly cleared. ; The probability of A once B is known to have occurred.
+Choices: Multiply the prior odds by the likelihood ratio of the evidence to get the posterior odds. ; When the base rate is tiny, even a small false positive rate applies to a huge healthy population.
 Why: Multiplying works only if there is no dependency. People wrongly treat dependent events as independent, as in the gambler's fallacy.
 
 Type: recall
 Q: What does P(A given B) mean?
 A: The probability of A once B is known to have occurred.
-Choices: Probabilities lie between 0 and 1, and the probabilities of all mutually exclusive outcomes sum to 1. ; When the condition is rare, healthy people vastly outnumber sick ones, so even a small false-positive rate produces many false alarms.
+Choices: Confusing the probability of the evidence given innocence with the probability of innocence given the evidence. ; Multiply the prior odds by the likelihood ratio of the evidence to get the posterior odds.
 Why: It restricts the sample space to cases where B is true: P(A and B) divided by P(B). P(A given B) is not equal to P(B given A), the root of many errors.
 
 Type: recall
 Q: What does Bayes' theorem do?
 A: It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E).
-Choices: As sample size grows, the sample average approaches the true expected value. ; Extreme results combine skill and luck, luck does not repeat, so the next result drifts back toward the average.
+Choices: Probabilities lie between 0 and 1, and the probabilities of all mutually exclusive outcomes sum to 1. ; Multiply the prior odds by the likelihood ratio of the evidence to get the posterior odds.
 Why: The posterior depends on both how likely the evidence is under the hypothesis and the base rate. Ignoring a low prior leads to overconfidence in surprising evidence.
 
 Type: recall
 Q: What is base rate neglect?
 A: Ignoring how common something is when judging probability from specific evidence.
-Choices: Sensitivity is the share of actual positives detected, specificity is the share of actual negatives correctly cleared. ; When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B).
+Choices: As sample size grows, the sample average approaches the true expected value. ; Multiply the prior odds by the likelihood ratio of the evidence to get the posterior odds.
 Why: People focus on the test result and forget the background frequency. A rare disease with an accurate test still gives mostly false positives.
 
 Type: recall
 Q: Why do accurate tests for rare conditions yield many false positives?
 A: When the base rate is tiny, even a small false positive rate applies to a huge healthy population.
-Choices: When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B). ; Start with a prior, observe evidence, apply the likelihood, get the posterior.
+Choices: When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B). ; Probabilities lie between 0 and 1, and the probabilities of all mutually exclusive outcomes sum to 1.
 Why: True positives come from a small group while false positives come from a large one. Positive predictive value depends on prevalence, not just accuracy.
 
 Type: recall
 Q: What do sensitivity and specificity measure?
 A: Sensitivity is the share of actual positives detected, specificity is the share of actual negatives correctly cleared.
-Choices: Confusing the probability of the evidence given innocence with the probability of innocence given the evidence. ; It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E).
+Choices: When the base rate is tiny, even a small false positive rate applies to a huge healthy population. ; The probability of A once B is known to have occurred.
 Why: They are properties of the test. Neither alone tells you how likely a positive result is correct.
 
 Type: explain

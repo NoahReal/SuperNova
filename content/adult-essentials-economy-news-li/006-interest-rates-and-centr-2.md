@@ -53,37 +53,37 @@ Bond price and yield: Holding to maturity still returns face value.
 Type: recall
 Q: What is the difference between variable and fixed mortgage rates?
 A: Variable moves with prime, fixed stays set for the term.
-Choices: Insures eligible deposits up to 100,000 dollars per category at member banks. ; The Bank of Canada's target for the overnight rate.
+Choices: Borrowing costs rise, spending slows and inflation tends to fall. ; Existing bonds with lower rates are less attractive.
 Why: Fixed gives certainty. Fixed rates track bond yields, not the policy rate.
 
 Type: recall
 Q: What is quantitative easing?
 A: A central bank buys bonds to push down long-term rates and add liquidity.
-Choices: Borrowing costs rise, spending slows and inflation tends to fall. ; A central bank lets bonds mature or sells them to shrink its balance sheet.
+Choices: Sets monetary policy, supports the financial system and issues currency. ; Existing bonds with lower rates are less attractive.
 Why: Used after 2008 and in 2020. It expands the balance sheet.
 
 Type: recall
 Q: What is quantitative tightening?
 A: A central bank lets bonds mature or sells them to shrink its balance sheet.
-Choices: The rate banks use to set variable loan rates. ; Short-term rates are higher than long-term rates, which often precedes recessions.
+Choices: A central bank buys bonds to push down long-term rates and add liquidity. ; A loan to the government that pays interest and returns principal.
 Why: Reverses QE. Can raise long-term rates.
 
 Type: recall
 Q: What does an inverted yield curve signal?
 A: Short-term rates are higher than long-term rates, which often precedes recessions.
-Choices: Existing bonds with lower rates are less attractive. ; Insures eligible deposits up to 100,000 dollars per category at member banks.
+Choices: The central bank lends to solvent banks during a crisis. ; Loans reset slowly and households adjust gradually.
 Why: Investors expect cuts ahead. It is a signal, not a guarantee.
 
 Type: recall
 Q: What is a government bond?
 A: A loan to the government that pays interest and returns principal.
-Choices: Borrowing costs rise, spending slows and inflation tends to fall. ; Loans reset slowly and households adjust gradually.
+Choices: The rate banks use to set variable loan rates. ; Borrowing gets cheaper, boosting spending and growth.
 Why: Bond prices fall when yields rise. Bonds still carry inflation risk.
 
 Type: recall
 Q: Why do bond prices fall when yields rise?
 A: Existing bonds with lower rates are less attractive.
-Choices: The Bank of Canada's target for the overnight rate. ; Borrowing gets cheaper, boosting spending and growth.
+Choices: Loans reset slowly and households adjust gradually. ; The Bank of Canada's target for the overnight rate.
 Why: Price adjusts so yield matches new rates. Holding to maturity still returns face value.
 
 Type: explain

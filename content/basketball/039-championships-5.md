@@ -47,52 +47,52 @@ NBA Finals 2026: Finals MVP: Jalen Brunson; beat San Antonio 4-1, first title si
 Type: short
 Q: Which championship fits this description: Finals MVP: Dirk Nowitzki
 A: NBA Finals 2011
-Choices: Giannis Antetokounmpo ; NBA MVP (regular season) 2013-14
+Choices: Philadelphia Warriors ; NCAA men's basketball (March Madness) 2013
 
 Type: short
 Q: Who was the winner of NBA Finals 2012?
 A: Miami Heat
-Choices: Philadelphia Warriors ; NCAA men's basketball (March Madness) 2013
+Choices: Olympic basketball (men) 2008 ; NBA MVP (regular season) 2014-15
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Kawhi Leonard
 A: NBA Finals 2014
-Choices: Olympic basketball (men) 2008 ; NBA MVP (regular season) 2014-15
+Choices: Phoenix Mercury ; WNBA Finals 2025
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Andre Iguodala
 A: NBA Finals 2015
-Choices: Phoenix Mercury ; WNBA Finals 2025
+Choices: NBA Finals 1983 ; NBA Finals 2025
 
 Type: short
 Q: Who was the winner of NBA Finals 2017?
 A: Golden State Warriors
-Choices: NBA Finals 1983 ; NBA Finals 2025
+Choices: Baltimore Bullets ; Kansas
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Kawhi Leonard, first title for a Canadian team
 A: NBA Finals 2019
-Choices: Baltimore Bullets ; Kansas
+Choices: Barcelona ; Las Vegas Aces
 
 Type: short
 Q: Which championship fits this description: Finals MVP: LeBron James, played in the Orlando 'bubble'
 A: NBA Finals 2020
-Choices: Barcelona ; Las Vegas Aces
+Choices: Tim Duncan ; NBA MVP (regular season) 2014-15
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Stephen Curry
 A: NBA Finals 2022
-Choices: Tim Duncan ; NBA MVP (regular season) 2014-15
+Choices: NCAA women's basketball 2018 ; NBA Finals 2015
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Nikola Jokić
 A: NBA Finals 2023
-Choices: NCAA women's basketball 2018 ; NBA Finals 2015
+Choices: North Carolina ; NBA Finals 2024
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Shai Gilgeous-Alexander, beat Indiana in 7
 A: NBA Finals 2025
-Choices: North Carolina ; NBA Finals 2023
+Choices: NBA Finals 1957 ; NCAA men's basketball (March Madness) 2016
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 2011, NBA Finals 2012, NBA Finals 2013, NBA Finals 2014).

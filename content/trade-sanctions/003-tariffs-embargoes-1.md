@@ -50,31 +50,31 @@ SWIFT: Alternatives like China's CIPS are growing.
 Type: recall
 Q: What did the Smoot-Hawley Tariff do?
 A: It raised US tariffs in 1930, prompting retaliation and shrinking world trade.
-Choices: It cuts tariffs among members while each keeps its own external tariff. ; Most trade and reserves are in dollars, clearing through US banks.
+Choices: When broad coalitions cut vital access and the target has limited alternatives. ; It cuts tariffs among members while each keeps its own external tariff.
 Why: Partners retaliated, cutting exports. It deepened the Great Depression.
 
 Type: recall
 Q: Why do countries gain from trade?
 A: They specialize where opportunity cost is lowest and trade for the rest.
-Choices: It cuts tariffs among members while each keeps its own external tariff. ; It raised US tariffs in 1930, prompting retaliation and shrinking world trade.
+Choices: Most trade and reserves are in dollars, clearing through US banks. ; When broad coalitions cut vital access and the target has limited alternatives.
 Why: Total output rises. Gains are uneven, so some workers lose.
 
 Type: recall
 Q: What does the WTO do?
 A: It sets trade rules and settles disputes among members.
-Choices: They specialize where opportunity cost is lowest and trade for the rest. ; Moving supply chains to allied countries to cut geopolitical risk.
+Choices: It raised US tariffs in 1930, prompting retaliation and shrinking world trade. ; Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
 Why: Most-favored-nation rules require equal treatment. Its appellate body has been blocked since 2019.
 
 Type: recall
 Q: When do sanctions work?
 A: When broad coalitions cut vital access and the target has limited alternatives.
-Choices: It sets trade rules and settles disputes among members. ; Most trade and reserves are in dollars, clearing through US banks.
+Choices: It sets trade rules and settles disputes among members. ; They specialize where opportunity cost is lowest and trade for the rest.
 Why: Financial sanctions exploit dollar dominance. Target states adapt and elites often escape harm.
 
 Type: recall
 Q: What is SWIFT?
 A: A messaging network used by banks for cross-border payments.
-Choices: It raised US tariffs in 1930, prompting retaliation and shrinking world trade. ; It sets trade rules and settles disputes among members.
+Choices: It raised US tariffs in 1930, prompting retaliation and shrinking world trade. ; Moving supply chains to allied countries to cut geopolitical risk.
 Why: Cutting banks off hinders international transfers. Alternatives like China's CIPS are growing.
 
 Type: explain

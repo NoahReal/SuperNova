@@ -65,49 +65,49 @@ Women's suffrage: 1870.
 Type: short
 Q: What did the 13th Amendment do?
 A: Abolished slavery.
-Choices: Segregation laws in the South. ; 1929 through the 1930s.
+Choices: 1920 with the 19th Amendment. ; Citizenship and equal protection.
 Why: 1865. Vote.
 
 Type: short
 Q: What does the 14th Amendment guarantee?
 A: Citizenship and equal protection.
-Choices: Against unreasonable searches and seizures. ; Judicial review.
+Choices: 1973 withdrawal, 1975 fall of Saigon. ; Against unreasonable searches and seizures.
 Why: 1868. Slavery.
 
 Type: short
 Q: What did the 15th Amendment protect?
 A: Voting rights regardless of race.
-Choices: 1929 through the 1930s. ; 1920 with the 19th Amendment.
+Choices: Two. ; Due process and protection against self-incrimination.
 Why: 1870. Women.
 
 Type: short
 Q: What was Reconstruction?
 A: The post-war rebuilding and integration era.
-Choices: Segregated schools were unconstitutional. ; Roosevelt's relief, recovery and reform programs.
+Choices: Two. ; Outlawed discriminatory voting practices.
 Why: 1865 to 1877. Revolution.
 
 Type: short
 Q: What were Jim Crow laws?
 A: Segregation laws in the South.
-Choices: Each branch limits the others. ; By state population.
+Choices: Abolished slavery. ; Nine.
 Why: Upheld by Plessy. Rights.
 
 Type: short
 Q: What did Plessy v Ferguson allow?
 A: Separate but equal.
-Choices: Two. ; Abolished slavery.
+Choices: Reform of industry, politics and society. ; December 7, 1941.
 Why: 1896. Integration.
 
 Type: short
 Q: What did Brown v Board decide?
 A: Segregated schools were unconstitutional.
-Choices: Roosevelt's relief, recovery and reform programs. ; Against unreasonable searches and seizures.
+Choices: Two. ; Segregation laws in the South.
 Why: 1954. Plessy.
 
 Type: short
 Q: When did women win the vote?
 A: 1920 with the 19th Amendment.
-Choices: Citizenship and equal protection. ; Separate but equal.
+Choices: 1973 withdrawal, 1975 fall of Saigon. ; Each branch limits the others.
 Why: After long campaign. 1870.
 
 Type: explain

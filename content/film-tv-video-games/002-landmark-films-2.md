@@ -29,37 +29,37 @@ The Godfather: The aging head of the Corleone crime family is shot, and his relu
 Type: short
 Q: Which landmark film fits this description: A reporter pieces together the life of dead newspaper tycoon Charles Foster Kane to learn the meaning of his last word: "Rosebud".
 A: Citizen Kane
-Choices: Star Wars ; The Matrix
+Choices: Raiders of the Lost Ark ; The Wizard of Oz
 
 Type: short
 Q: Which landmark film fits this description: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis.
 A: Casablanca
-Choices: Jurassic Park ; Jaws
+Choices: Spirited Away ; Parasite
 
 Type: short
 Q: Which landmark film fits this description: Farmers in 16th-century Japan hire seven masterless samurai to defend their village from bandits who will return at harvest.
 A: Seven Samurai
-Choices: Titanic ; Blade Runner
+Choices: Citizen Kane ; Avengers: Endgame
 
 Type: short
 Q: Which landmark film fits this description: Vertigo: an ex-detective with a fear of heights becomes obsessed with a woman he's hired to follow.
 A: Vertigo / Psycho
-Choices: The Jazz Singer ; Spirited Away
+Choices: Raiders of the Lost Ark ; Jurassic Park
 
 Type: short
 Q: Which landmark film fits this description: British officer T. E. Lawrence unites Arab tribes against the Ottoman Turks in the First World War and is changed by the desert and the war.
 A: Lawrence of Arabia
-Choices: Avengers: Endgame ; Metropolis
+Choices: Pulp Fiction ; Jaws
 
 Type: short
 Q: Which landmark film fits this description: From apes touching a mysterious monolith to a mission to Jupiter where the ship's computer HAL 9000 turns on the crew, a journey through human evolution.
 A: 2001: A Space Odyssey
-Choices: Jurassic Park ; Lawrence of Arabia
+Choices: Avatar ; Inception
 
 Type: short
 Q: Which landmark film fits this description: The aging head of the Corleone crime family is shot, and his reluctant youngest son Michael is drawn in and becomes a ruthless new Don.
 A: The Godfather
-Choices: E.T. ; Seven Samurai
+Choices: Vertigo / Psycho ; Toy Story
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Citizen Kane, Casablanca, Seven Samurai, Vertigo / Psycho).

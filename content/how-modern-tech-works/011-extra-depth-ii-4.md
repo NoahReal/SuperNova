@@ -59,43 +59,43 @@ Training: Running.
 Type: recall
 Q: How do QR codes work?
 A: They encode data in a 2D pattern read by cameras.
-Choices: It produces opposite sound waves to cancel noise. ; A step-by-step procedure to solve a problem.
+Choices: A small unit of data sent across a network. ; A numeric label identifying a device on a network.
 Why: Scanning. Barcode only.
 
 Type: short
 Q: What is NFC?
 A: Short-range wireless used for tap payments.
-Choices: Flash storage with no moving parts. ; Reducing file size by removing redundancy.
+Choices: Magnetic induction between coils. ; Fast temporary memory for active tasks.
 Why: Cards. Wi-Fi.
 
 Type: recall
 Q: What is an algorithm?
 A: A step-by-step procedure to solve a problem.
-Choices: Using a trained model to make predictions. ; Adjusting model parameters using data to reduce error.
+Choices: A sensor converts light into electrical signals. ; Many parallel calculations, like graphics and AI.
 Why: Recipes. Hardware.
 
 Type: short
 Q: What is machine learning?
 A: Systems that learn patterns from data.
-Choices: Flash storage with no moving parts. ; Directs packets between networks.
+Choices: Faster speeds and lower latency. ; By timing signals from several satellites.
 Why: Training. Hard-coded.
 
 Type: recall
 Q: What is a neural network?
 A: A model of connected layers that learns weights.
-Choices: A shared ledger of linked, tamper-resistant records. ; A small unit of data sent across a network.
+Choices: Using a trained model to make predictions. ; They encode data in a 2D pattern read by cameras.
 Why: Deep learning. Brain copy.
 
 Type: recall
 Q: What is a large language model?
 A: A model trained on text to predict and generate language.
-Choices: A model of connected layers that learns weights. ; They encode data in a 2D pattern read by cameras.
+Choices: A sensor converts light into electrical signals. ; Small files that sites store to remember you.
 Why: Transformers. Database.
 
 Type: recall
 Q: What is training in AI?
 A: Adjusting model parameters using data to reduce error.
-Choices: The web is services like pages running over the internet. ; A model trained on text to predict and generate language.
+Choices: It produces opposite sound waves to cancel noise. ; Small files that sites store to remember you.
 Why: Learning. Running.
 
 Type: explain

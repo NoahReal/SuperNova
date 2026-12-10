@@ -44,13 +44,13 @@ Why: It produced the first form of the Nicene Creed. Dating it to 381.
 Type: recall
 Q: What did the Council of Constantinople in 381 add?
 A: It affirmed the divinity of the Holy Spirit and completed the Nicene-Constantinopolitan Creed.
-Choices: That Christ has two natures, divine and human, in one person. ; That the Son is of the same substance as the Father, rejecting Arianism.
+Choices: That the Son is of the same substance as the Father, rejecting Arianism. ; That Christ has two natures, divine and human, in one person.
 Why: It settled Trinitarian doctrine. Crediting Nicaea alone.
 
 Type: recall
 Q: What did Chalcedon in 451 define?
 A: That Christ has two natures, divine and human, in one person.
-Choices: That the Son is of the same substance as the Father, rejecting Arianism. ; It affirmed the divinity of the Holy Spirit and completed the Nicene-Constantinopolitan Creed.
+Choices: It affirmed the divinity of the Holy Spirit and completed the Nicene-Constantinopolitan Creed. ; That the Son is of the same substance as the Father, rejecting Arianism.
 Why: It divided some Eastern churches. Saying it concerned the Trinity.
 
 Type: explain

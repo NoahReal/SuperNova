@@ -32,42 +32,42 @@ Going concern: Assume the business will keep operating.
 Type: short
 Q: Which accounting fits this description: Assets = Liabilities + Equity, every transaction keeps it balanced.
 A: Accounting equation
-Choices: Retained earnings ; Goodwill
+Choices: ROE / ROA ; Inventory methods
 
 Type: short
 Q: Which accounting fits this description: Every transaction is recorded as a debit in one account and a credit in another, formalised by Luca Pacioli (1494).
 A: Double-entry bookkeeping
-Choices: Audit ; Break-even point
+Choices: Activity-based costing (ABC) ; EBITDA
 
 Type: short
 Q: Which accounting fits this description: Debits increase assets and expenses, credits increase liabilities, equity and revenue.
 A: Debits and credits
-Choices: Cash flow statement ; Statement of changes in equity
+Choices: Revenue recognition ; Going concern
 
 Type: short
 Q: Which accounting fits this description: Accounting rulebooks: US GAAP, IFRS (used by Canadian public companies), ASPE for Canadian private companies.
 A: GAAP / IFRS / ASPE
-Choices: Statement of changes in equity ; Inventory methods
+Choices: Break-even point ; EBITDA
 
 Type: short
 Q: Which accounting fits this description: Record revenue when earned and expenses when incurred vs when cash moves.
 A: Accrual vs cash basis
-Choices: Net margin ; Job-order vs process costing
+Choices: EBITDA ; Amortization
 
 Type: short
 Q: Which accounting fits this description: Revenue is recorded when the performance obligation is satisfied (IFRS 15).
 A: Revenue recognition
-Choices: Net margin ; Retained earnings
+Choices: Debt-to-equity ; Double-entry bookkeeping
 
 Type: short
 Q: Which accounting fits this description: Expenses are recorded in the same period as the revenue they help produce.
 A: Matching principle
-Choices: Net margin ; Statement of changes in equity
+Choices: ROE / ROA ; Activity-based costing (ABC)
 
 Type: short
 Q: Which accounting fits this description: Assume the business will keep operating.
 A: Going concern
-Choices: Depreciation ; Net margin
+Choices: Depreciation ; EBITDA
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Accounting equation, Double-entry bookkeeping, Debits and credits, GAAP / IFRS / ASPE).

@@ -27,32 +27,32 @@ Which work is this: Master and slave morality. Beyond Good and Evil.
 Type: short
 Q: Which work is this: Master and slave.
 A: Phenomenology of Spirit
-Choices: The Social Contract ; Apology
+Choices: Ethics ; Beyond Good and Evil
 
 Type: short
 Q: Which work is this: The harm principle.
 A: On Liberty
-Choices: Critique of Pure Reason ; An Essay Concerning Human Understanding
+Choices: Candide ; Pensées
 
 Type: short
 Q: Which work is this: "Workers of the world, unite!"
 A: The Communist Manifesto
-Choices: Critique of Pure Reason ; Two Treatises of Government
+Choices: On Liberty ; Utopia
 
 Type: short
 Q: Which work is this: Abraham and Isaac, the leap of faith.
 A: Fear and Trembling
-Choices: Pensées ; The Communist Manifesto
+Choices: Meditations ; Consolation of Philosophy
 
 Type: short
 Q: Which work is this: The Übermensch, "God is dead".
 A: Thus Spoke Zarathustra
-Choices: Candide ; Politics
+Choices: The Communist Manifesto ; Apology
 
 Type: short
 Q: Which work is this: Master and slave morality.
 A: Beyond Good and Evil
-Choices: Pensées ; Critique of Pure Reason
+Choices: Groundwork of the Metaphysics of Morals ; Thus Spoke Zarathustra
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Phenomenology of Spirit, On Liberty, The Communist Manifesto, Fear and Trembling).

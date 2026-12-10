@@ -59,43 +59,43 @@ Wi-Fi: Cellular.
 Type: short
 Q: What is the internet?
 A: A global network of networks.
-Choices: Magnetic induction between coils. ; Only endpoints hold the keys.
+Choices: Short-range wireless used for tap payments. ; Translates names to IP addresses.
 Why: TCP/IP. The web.
 
 Type: recall
 Q: How does the web differ from the internet?
 A: The web is services like pages running over the internet.
-Choices: The smallest unit of a digital image. ; A step-by-step procedure to solve a problem.
+Choices: How often a display updates per second. ; Many parallel calculations, like graphics and AI.
 Why: HTTP. Same.
 
 Type: recall
 Q: What is an IP address?
 A: A numeric label identifying a device on a network.
-Choices: A model of connected layers that learns weights. ; A sensor converts light into electrical signals.
+Choices: Transistor counts roughly double every two years. ; Two states are easy to represent electronically.
 Why: Routing. Name.
 
 Type: short
 Q: What does DNS do?
 A: Translates names to IP addresses.
-Choices: Reducing file size by removing redundancy. ; Faster speeds and lower latency.
+Choices: Flash storage with no moving parts. ; They sense the finger's electrical charge.
 Why: Phonebook. Encrypts.
 
 Type: recall
 Q: What is a packet?
 A: A small unit of data sent across a network.
-Choices: The smallest unit of a digital image. ; Transistor counts roughly double every two years.
+Choices: A display where each pixel emits its own light. ; The smallest unit of a digital image.
 Why: Routing. Cable.
 
 Type: short
 Q: What does a router do?
 A: Directs packets between networks.
-Choices: A global network of networks. ; Fast temporary memory for active tasks.
+Choices: Magnetic induction between coils. ; Fast temporary memory for active tasks.
 Why: Gateway. Stores.
 
 Type: short
 Q: What is Wi-Fi?
 A: Wireless local networking using radio waves.
-Choices: Short-range wireless connections. ; Translates names to IP addresses.
+Choices: By timing signals from several satellites. ; Using remote servers over the internet.
 Why: Router. Cellular.
 
 Type: explain

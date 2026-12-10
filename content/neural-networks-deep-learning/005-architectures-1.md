@@ -56,37 +56,37 @@ Attention mechanism: Cost grows with the square of sequence length, which makes 
 Type: recall
 Q: Why are CNNs good at images?
 A: They slide small learned filters across the image, detecting local patterns wherever they appear.
-Choices: It processes items one at a time, carrying a hidden state that acts as memory of what came before. ; Long Short-Term Memory networks use gates to keep information over long sequences.
+Choices: An architecture built on self-attention instead of recurrence, introduced in 'Attention Is All You Need' (2017). ; They learn to reverse a gradual noising process, turning pure noise into an image step by step.
 Why: Early layers find edges, middle layers find textures and shapes, and deep layers find objects. Weights are shared across positions. They're built around local patterns, vision transformers now rival them when there's a lot of data.
 
 Type: recall
 Q: What does a convolutional filter do?
 A: A small grid of weights is slid over the input, producing a map of where its pattern appears.
-Choices: They learn to reverse a gradual noising process, turning pure noise into an image step by step. ; It processes items one at a time, carrying a hidden state that acts as memory of what came before.
+Choices: They learn to reverse a gradual noising process, turning pure noise into an image step by step. ; To compress input into a small code and then rebuild the input from it.
 Why: Each position gets the dot product of the filter with the patch underneath it. Filter size, stride and padding all change the output size and what the layer can see.
 
 Type: recall
 Q: What is pooling in a CNN?
 A: Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block.
-Choices: A generator makes fakes and a discriminator tries to spot them, and each improves by competing. ; They slide small learned filters across the image, detecting local patterns wherever they appear.
+Choices: Adding a layer's input straight to its output, so the layer only learns the change. ; A way for each position to look at every other position and weigh how relevant it is.
 Why: It cuts computation and makes the network less sensitive to small shifts. It throws away exact positions, which can hurt tasks that need precise locations.
 
 Type: recall
 Q: How does an RNN handle sequences?
 A: It processes items one at a time, carrying a hidden state that acts as memory of what came before.
-Choices: A generator makes fakes and a discriminator tries to spot them, and each improves by competing. ; A learned vector of numbers that represents something, such as a word, image or user.
+Choices: To compress input into a small code and then rebuild the input from it. ; Adding a layer's input straight to its output, so the layer only learns the change.
 Why: The same weights are applied at every step, updating the state with each new input. It's slow, because steps can't run in parallel, and it forgets long-range context due to vanishing gradients.
 
 Type: recall
 Q: What problem did LSTMs solve?
 A: Long Short-Term Memory networks use gates to keep information over long sequences.
-Choices: Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block. ; To compress input into a small code and then rebuild the input from it.
+Choices: It processes items one at a time, carrying a hidden state that acts as memory of what came before. ; Adding a layer's input straight to its output, so the layer only learns the change.
 Why: Input, forget and output gates decide what to store, drop and reveal from a cell state that carries memory forward. They are heavier and still sequential, transformers have largely replaced them for language.
 
 Type: recall
 Q: What is attention?
 A: A way for each position to look at every other position and weigh how relevant it is.
-Choices: To compress input into a small code and then rebuild the input from it. ; Adding a layer's input straight to its output, so the layer only learns the change.
+Choices: They learn to reverse a gradual noising process, turning pure noise into an image step by step. ; A generator makes fakes and a discriminator tries to spot them, and each improves by competing.
 Why: Queries are compared with keys to get weights, which then mix the values: softmax(QKᵀ/√d)·V. Cost grows with the square of sequence length, which makes very long contexts expensive.
 
 Type: explain

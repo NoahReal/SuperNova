@@ -65,49 +65,49 @@ Open source: Funding challenges.
 Type: recall
 Q: What is phishing?
 A: Fraudulent messages that trick people into revealing information.
-Choices: Package an application with its dependencies to run consistently. ; It tracks changes to code and supports collaboration.
+Choices: It speeds up lookups at the cost of slower writes and extra storage. ; SQL offers structure and consistency, NoSQL offers flexibility and scale.
 Why: Exploits trust and urgency. Training reduces risk.
 
 Type: short
 Q: Why does MFA help?
 A: A stolen password alone isn't enough.
-Choices: Encrypted communication and server authentication. ; Never trust, always verify every request.
+Choices: Never trust, always verify every request. ; Encrypted communication and server authentication.
 Why: Combines something you know and have. Some methods can be phished.
 
 Type: short
 Q: What is the zero trust principle?
 A: Never trust, always verify every request.
-Choices: Encrypted communication and server authentication. ; A stolen password alone isn't enough.
+Choices: Iterative delivery and responding to change. ; A stolen password alone isn't enough.
 Why: Assumes breaches happen. Adds friction.
 
 Type: short
 Q: What does HTTPS provide?
 A: Encrypted communication and server authentication.
-Choices: Iterative delivery and responding to change. ; A stolen password alone isn't enough.
+Choices: Never trust, always verify every request. ; A stolen password alone isn't enough.
 Why: Prevents eavesdropping. Doesn't make a site safe.
 
 Type: recall
 Q: What is ransomware?
 A: Malware that encrypts data and demands payment.
-Choices: Package an application with its dependencies to run consistently. ; Infrastructure, platform and software delivered as a service.
+Choices: It tracks changes to code and supports collaboration. ; A web interface using HTTP methods on resources.
 Why: Backups are the best defense. Paying doesn't guarantee recovery.
 
 Type: recall
 Q: What is the aim of DevOps?
 A: Closer collaboration and automation between development and operations.
-Choices: A defined way for programs to communicate. ; SQL offers structure and consistency, NoSQL offers flexibility and scale.
+Choices: A web interface using HTTP methods on resources. ; Fraudulent messages that trick people into revealing information.
 Why: CI/CD pipelines. Culture change needed.
 
 Type: short
 Q: What does agile emphasise?
 A: Iterative delivery and responding to change.
-Choices: Encrypted communication and server authentication. ; A stolen password alone isn't enough.
+Choices: Encrypted communication and server authentication. ; Never trust, always verify every request.
 Why: Short sprints. Can lack long-term planning.
 
 Type: recall
 Q: What is open source software?
 A: Software whose code is freely available to use and modify.
-Choices: It speeds up lookups at the cost of slower writes and extra storage. ; Closer collaboration and automation between development and operations.
+Choices: Caches content near users to speed delivery. ; Infrastructure, platform and software delivered as a service.
 Why: Community maintenance. Funding challenges.
 
 Type: explain

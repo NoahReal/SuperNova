@@ -65,49 +65,49 @@ After Clark: Short reigns like Abbott to Tupper blur together.
 Type: short
 Q: Who became prime minister immediately after Arthur Meighen?
 A: William Lyon Mackenzie King.
-Choices: Mackenzie Bowell. ; 1963-1968.
+Choices: 1993-2003. ; Jean Chrétien.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after William Lyon Mackenzie King?
 A: R. B. Bennett.
-Choices: 1896-1911. ; 1984.
+Choices: Wilfrid Laurier. ; 1993-2003.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after R. B. Bennett?
 A: Louis St. Laurent.
-Choices: Paul Martin. ; R. B. Bennett.
+Choices: Pierre Trudeau. ; 1948-1957.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Louis St. Laurent?
 A: John Diefenbaker.
-Choices: Louis St. Laurent. ; 1892-1894.
+Choices: Charles Tupper. ; Lester B. Pearson.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after John Diefenbaker?
 A: Lester B. Pearson.
-Choices: 1873-1878. ; 1892-1894.
+Choices: John Thompson. ; 1979-1980.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Lester B. Pearson?
 A: Pierre Trudeau.
-Choices: 1921-1926, 1926-1930, 1935-1948. ; John Turner.
+Choices: William Lyon Mackenzie King. ; Jean Chrétien.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Pierre Trudeau?
 A: Joe Clark.
-Choices: 1993-2003. ; Jean Chrétien.
+Choices: Charles Tupper. ; John Turner.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Joe Clark?
 A: John Turner.
-Choices: Wilfrid Laurier. ; 1993-2003.
+Choices: 1984. ; 1963-1968.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: explain

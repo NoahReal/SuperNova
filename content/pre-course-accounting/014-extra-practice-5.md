@@ -1,0 +1,95 @@
+---
+id: extra-practice-5
+title: Transfer pricing, Balanced scorecard and 4 more
+unit: extra-practice
+visuals: cmap:Transfer pricing ; Balanced scorecard ; Manufacturing cost flow ; Absorption vs variable costing ; Capital budgeting NPV ; Payback period | links
+builds_on: extra-practice-4
+---
+
+## Why it matters
+
+It affects divisional profit and incentives. It links strategy to non-financial drivers.
+
+## The basic idea
+
+What is a transfer price? The price one division charges another for goods or services within the same company.
+
+What does a balanced scorecard add to financial measures? Customer, internal process and learning and growth perspectives.
+
+What are the three components of product cost in manufacturing? Direct materials, direct labour and manufacturing overhead.
+
+How does variable costing differ from absorption costing? Variable costing treats fixed manufacturing overhead as a period cost; absorption puts it into inventory.
+
+What does a positive net present value indicate? The project earns more than the required rate of return, so it adds value.
+
+What does the payback period measure? The time needed to recover the initial investment from cash inflows.
+
+## How it works
+
+Transfer pricing: It affects divisional profit and incentives.
+
+Balanced scorecard: It links strategy to non-financial drivers.
+
+Manufacturing cost flow: They flow through work in process to finished goods and cost of goods sold.
+
+Absorption vs variable costing: It explains why profit differs when inventory changes.
+
+Capital budgeting NPV: NPV discounts future cash flows to today.
+
+Payback period: It is a simple liquidity and risk screen.
+
+## Watch out for
+
+Transfer pricing: Setting it without thinking about overall company profit.
+
+Balanced scorecard: Using many measures without linking them to strategy.
+
+Manufacturing cost flow: Treating selling and administrative costs as product costs.
+
+Absorption vs variable costing: Forgetting that absorption can inflate profit by building inventory.
+
+Capital budgeting NPV: Using accounting profit instead of cash flows.
+
+Payback period: Ignoring cash flows after payback and the time value of money.
+
+## Questions
+
+Type: recall
+Q: What is a transfer price?
+A: The price one division charges another for goods or services within the same company.
+Choices: A fixed cost stays the same in total as activity changes within a relevant range, a variable cost changes in total in proportion to activity. ; Expenses are recorded in the same period as the revenues they helped earn.
+Why: It affects divisional profit and incentives. Setting it without thinking about overall company profit.
+
+Type: recall
+Q: What does a balanced scorecard add to financial measures?
+A: Customer, internal process and learning and growth perspectives.
+Choices: Overhead is assigned using several cost drivers linked to activities, not one broad base. ; The amount by which actual or budgeted sales exceed break-even sales.
+Why: It links strategy to non-financial drivers. Using many measures without linking them to strategy.
+
+Type: recall
+Q: What are the three components of product cost in manufacturing?
+A: Direct materials, direct labour and manufacturing overhead.
+Choices: Accounts receivable rises and revenue is recognised, but no cash has arrived. ; The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
+Why: They flow through work in process to finished goods and cost of goods sold. Treating selling and administrative costs as product costs.
+
+Type: recall
+Q: How does variable costing differ from absorption costing?
+A: Variable costing treats fixed manufacturing overhead as a period cost, absorption puts it into inventory.
+Choices: The amount by which actual or budgeted sales exceed break-even sales. ; A high proportion of fixed costs, so profit swings more than sales when volume changes.
+Why: It explains why profit differs when inventory changes. Forgetting that absorption can inflate profit by building inventory.
+
+Type: recall
+Q: What does a positive net present value indicate?
+A: The project earns more than the required rate of return, so it adds value.
+Choices: Estimated total overhead divided by estimated total allocation base such as direct labour hours. ; Customer, internal process and learning and growth perspectives.
+Why: NPV discounts future cash flows to today. Using accounting profit instead of cash flows.
+
+Type: recall
+Q: What does the payback period measure?
+A: The time needed to recover the initial investment from cash inflows.
+Choices: Revenue minus cost of goods sold, often shown as a percentage of revenue. ; A fixed cost stays the same in total as activity changes within a relevant range, a variable cost changes in total in proportion to activity.
+Why: It is a simple liquidity and risk screen. Ignoring cash flows after payback and the time value of money.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Transfer pricing, Balanced scorecard, Manufacturing cost flow, Absorption vs variable costing).
+Model: What is a transfer price? The price one division charges another for goods or services within the same company. What does a balanced scorecard add to financial measures? Customer, internal process and learning and growth perspectives. What are the three components of product cost in manufacturing? Direct materials, direct labour and manufacturing overhead.

@@ -41,25 +41,25 @@ Oort cloud: Calling it confirmed by images.
 Type: recall
 Q: What are the gas giants?
 A: Jupiter and Saturn, with Uranus and Neptune as ice giants.
-Choices: The nearest large spiral galaxy, about 2.5 million light-years away. ; Predicted faint radiation from black holes due to quantum effects.
+Choices: The region from which light has had time to reach us. ; The gravity of the Moon and Sun.
 Why: Composition differs. Counting Mars.
 
 Type: short
 Q: Where is the asteroid belt?
 A: Between Mars and Jupiter.
-Choices: Spiral, elliptical and irregular. ; A mysterious component driving accelerating expansion.
+Choices: A mysterious component driving accelerating expansion. ; Spiral, elliptical and irregular.
 Why: Jupiter's gravity stopped a planet forming. Placing it beyond Neptune.
 
 Type: recall
 Q: What is the Kuiper belt?
 A: A region of icy bodies beyond Neptune including Pluto.
-Choices: The boundary beyond which nothing can return. ; The speed needed to break free of gravity without further thrust.
+Choices: Its axial tilt of about 23.5 degrees. ; The explosive death of a massive star or a white dwarf accretion.
 Why: It sources short-period comets. Mixing with the Oort cloud.
 
 Type: recall
 Q: What is the Oort cloud?
 A: A hypothesized shell of icy bodies far beyond the planets.
-Choices: The dense remnant core of a low-mass star. ; When the Moon passes between the Sun and Earth.
+Choices: The dense remnant core of a low-mass star. ; An extremely dense remnant left by a supernova.
 Why: It sources long-period comets. Calling it confirmed by images.
 
 Type: explain

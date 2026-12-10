@@ -68,7 +68,7 @@ Start codon: UAA.
 Type: short
 Q: What does DNA store?
 A: Genetic instructions.
-Choices: A change in DNA sequence. ; X and Y.
+Choices: They enable faster responses on re-exposure. ; X and Y.
 Why: Double helix. Energy.
 
 Type: recall
@@ -80,37 +80,37 @@ Why: Complementary. A with G.
 Type: short
 Q: How does RNA differ from DNA?
 A: Single-stranded with uracil and ribose.
-Choices: Rapid non-specific defence. ; Genetic instructions.
+Choices: A change in DNA sequence. ; Make antibodies.
 Why: Messenger. Double.
 
 Type: short
 Q: What is the central dogma?
 A: DNA to RNA to protein.
-Choices: Probabilities of offspring genotypes. ; Building protein from mRNA at ribosomes.
+Choices: Amplifies DNA. ; Copying DNA before cell division.
 Why: Flow. Reverse.
 
 Type: short
 Q: What is transcription?
 A: Making RNA from a DNA template.
-Choices: Making a genetically identical copy. ; They enable faster responses on re-exposure.
+Choices: Control which genes are turned on. ; Genetic makeup versus observable traits.
 Why: Nucleus. Protein.
 
 Type: short
 Q: What is translation?
 A: Building protein from mRNA at ribosomes.
-Choices: Separates DNA fragments by size. ; A version of a gene.
+Choices: Genetic makeup versus observable traits. ; AUG.
 Why: Codons. DNA copy.
 
 Type: recall
 Q: What is a codon?
 A: Three bases coding for an amino acid.
-Choices: Cells that can become other cell types. ; A gene-editing tool using guided Cas9 cuts.
+Choices: Basic laws of inheritance using pea plants. ; One that shows in the phenotype with one copy.
 Why: Triplet. One.
 
 Type: short
 Q: What is the start codon?
 A: AUG.
-Choices: Copying DNA before cell division. ; Building protein from mRNA at ribosomes.
+Choices: A change of a single base. ; Probabilities of offspring genotypes.
 Why: Methionine. UAA.
 
 Type: explain

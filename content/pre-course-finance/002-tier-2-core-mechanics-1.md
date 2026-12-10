@@ -56,37 +56,37 @@ Perpetuity: Applying it when the first payment is not one period away.
 Type: recall
 Q: When should a firm accept a project using NPV?
 A: When NPV is positive: discounted inflows exceed the cost, creating value.
-Choices: Cash flow divided by the discount rate. ; Firm-specific (unsystematic) risk, not market (systematic) risk.
+Choices: The discount rate that makes NPV zero. ; Cash flow divided by the discount rate.
 Why: NPV is the central capital budgeting decision rule. Ignoring the timing of cash flows or using accounting profit.
 
 Type: recall
 Q: What does IRR represent?
 A: The discount rate that makes NPV zero.
-Choices: The risk-free rate plus beta times the market risk premium. ; Cash flow divided by the discount rate.
+Choices: The risk-free rate plus beta times the market risk premium. ; The blended cost of debt and equity financing, interest is tax-deductible, so debt costs less after tax.
 Why: IRR versus NPV conflicts are standard exam points. Using IRR for mutually exclusive projects of different scale without checking NPV.
 
 Type: recall
 Q: What is WACC and why use after-tax debt cost?
 A: The blended cost of debt and equity financing, interest is tax-deductible, so debt costs less after tax.
-Choices: The discount rate that makes NPV zero. ; Cash flow divided by the discount rate.
+Choices: The discount rate that makes NPV zero. ; When NPV is positive: discounted inflows exceed the cost, creating value.
 Why: WACC is the hurdle rate in valuation. Using the coupon rate instead of the after-tax yield.
 
 Type: recall
 Q: What type of risk does diversification remove?
 A: Firm-specific (unsystematic) risk, not market (systematic) risk.
-Choices: Cash flow divided by the discount rate. ; The risk-free rate plus beta times the market risk premium.
+Choices: The risk-free rate plus beta times the market risk premium. ; The discount rate that makes NPV zero.
 Why: Beta and CAPM rest on this distinction. Thinking a large portfolio removes all risk.
 
 Type: recall
 Q: What does CAPM say determines expected return?
 A: The risk-free rate plus beta times the market risk premium.
-Choices: Firm-specific (unsystematic) risk, not market (systematic) risk. ; Cash flow divided by the discount rate.
+Choices: The discount rate that makes NPV zero. ; Firm-specific (unsystematic) risk, not market (systematic) risk.
 Why: CAPM provides the cost of equity. Using total standard deviation instead of beta.
 
 Type: recall
 Q: What is the present value of a perpetuity?
 A: Cash flow divided by the discount rate.
-Choices: The risk-free rate plus beta times the market risk premium. ; The discount rate that makes NPV zero.
+Choices: Firm-specific (unsystematic) risk, not market (systematic) risk. ; The discount rate that makes NPV zero.
 Why: Growing perpetuity underlies stock valuation. Applying it when the first payment is not one period away.
 
 Type: explain

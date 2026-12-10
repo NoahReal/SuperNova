@@ -32,27 +32,27 @@ Adidas: Founded by Adi Dassler; brother Rudolf founded Puma.
 Type: short
 Q: Which companies & brand fits this description: Invented by pharmacist John Pemberton, one of the world's most recognised brands.
 A: Coca-Cola
-Choices: ExxonMobil ; Sobeys (Empire)
+Choices: Pfizer ; ExxonMobil
 
 Type: short
 Q: Which companies & brand fits this description: Pepsi, Lay's, Gatorade, Quaker.
 A: PepsiCo
-Choices: Volkswagen ; Brookfield
+Choices: Novo Nordisk ; Pfizer
 
 Type: short
 Q: Which companies & brand fits this description: World's largest restaurant chain by revenue, really a real-estate business.
 A: McDonald's
-Choices: Lululemon ; Walmart
+Choices: Coca-Cola ; Toyota
 
 Type: short
 Q: Which companies & brand fits this description: Seattle coffee chain with about 40,000 stores.
 A: Starbucks
-Choices: Canada Goose ; Saudi Aramco
+Choices: Boeing and Airbus ; Louis Vuitton (LVMH)
 
 Type: short
 Q: Which companies & brand fits this description: World's largest company by revenue.
 A: Walmart
-Choices: Ford ; Coca-Cola
+Choices: Couche-Tard ; McDonald's
 
 Type: short
 Q: Which companies & brand fits this description: Membership warehouse, famous $1.50 hot dog.
@@ -62,12 +62,12 @@ Choices: Sobeys (Empire) ; Scotiabank
 Type: short
 Q: Which companies & brand fits this description: "Just Do It", swoosh designed for $35.
 A: Nike
-Choices: Hudson's Bay Company ; Lego
+Choices: Hudson's Bay Company ; IKEA
 
 Type: short
 Q: Which companies & brand fits this description: Founded by Adi Dassler, brother Rudolf founded Puma.
 A: Adidas
-Choices: Couche-Tard ; McDonald's
+Choices: General Motors ; IKEA
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coca-Cola, PepsiCo, McDonald's, Starbucks).

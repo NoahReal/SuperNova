@@ -65,49 +65,49 @@ Jump the gun: Comes from athletics.
 Type: short
 Q: What does the idiom “read between the lines” mean?
 A: To understand the hidden meaning.
-Choices: Very rarely. ; To act too soon.
+Choices: Very rarely. ; To make more effort than expected.
 Why: Example: Reading between the lines, he's leaving. Used for implication.
 
 Type: short
 Q: What does the idiom “steal the show” mean?
 A: To attract the most attention.
-Choices: Very rarely. ; Normal and expected.
+Choices: To understand the hidden meaning. ; To stop working for the day.
 Why: Example: The young singer stole the show. Positive.
 
 Type: short
 Q: What does the idiom “turn a blind eye” mean?
 A: To deliberately ignore wrongdoing.
-Choices: To reveal a secret. ; To start a process.
+Choices: Slightly ill. ; Informed about what is happening.
 Why: Example: Management turned a blind eye to the problem. Critical.
 
 Type: short
 Q: What does the idiom “up in the air” mean?
 A: Not yet decided.
-Choices: To deliberately ignore wrongdoing. ; To avoid the main point.
+Choices: To start a process. ; Undecided.
 Why: Example: Our plans are still up in the air. Informal.
 
 Type: recall
 Q: What does the idiom “the tip of the iceberg” mean?
 A: A small visible part of a much larger problem.
-Choices: The final problem that makes you lose patience. ; Something that seems bad but turns out good.
+Choices: To accept the consequences of your actions. ; An obvious problem that everyone avoids discussing.
 Why: Example: These complaints are just the tip of the iceberg. Signals a bigger issue.
 
 Type: short
 Q: What does the idiom “a double-edged sword” mean?
 A: Something with both benefits and drawbacks.
-Choices: To make a bad situation worse. ; To understand the hidden meaning.
+Choices: Informed about what is happening. ; Slightly ill.
 Why: Example: Fame is a double-edged sword. Balanced analysis.
 
 Type: recall
 Q: What does the idiom “face the music” mean?
 A: To accept the consequences of your actions.
-Choices: A small visible part of a much larger problem. ; Something that distracts from the real issue.
+Choices: An obvious problem that everyone avoids discussing. ; To use personal influence to get an advantage.
 Why: Example: He had to face the music for his mistake. Informal.
 
 Type: short
 Q: What does the idiom “jump the gun” mean?
 A: To act too soon.
-Choices: To start a process. ; Something with both benefits and drawbacks.
+Choices: Very rarely. ; Slightly ill.
 Why: Example: Let's not jump the gun before the results. Comes from athletics.
 
 Type: explain

@@ -30,37 +30,37 @@ Brahmagupta: Rules for zero and negative numbers.
 Type: short
 Q: Which mathematician fits this description: Pythagorean theorem, numbers as the essence of reality.
 A: Pythagoras
-Choices: Évariste Galois ; Fibonacci
+Choices: Kurt Gödel ; René Descartes
 
 Type: short
 Q: Which mathematician fits this description: Elements, the most influential maths textbook ever.
 A: Euclid
-Choices: René Descartes ; Andrew Wiles
+Choices: Al-Khwarizmi ; Omar Khayyam
 
 Type: short
 Q: Which mathematician fits this description: Estimated π, principle of buoyancy ("Eureka!"), levers.
 A: Archimedes
-Choices: Blaise Pascal ; John Nash
+Choices: Leonhard Euler ; Pythagoras
 
 Type: short
 Q: Which mathematician fits this description: Measured Earth's circumference, prime number sieve.
 A: Eratosthenes
-Choices: Georg Cantor ; Alan Turing
+Choices: Benoit Mandelbrot ; Georg Cantor
 
 Type: short
 Q: Which mathematician fits this description: First well-known female mathematician, killed by a mob.
 A: Hypatia
-Choices: Andrew Wiles ; Bernhard Riemann
+Choices: Pierre de Fermat ; Bernhard Riemann
 
 Type: short
 Q: Which mathematician fits this description: Place-value system, approximations of π, astronomy.
 A: Aryabhata
-Choices: Al-Khwarizmi ; John Nash
+Choices: Pierre de Fermat ; Euclid
 
 Type: short
 Q: Which mathematician fits this description: Rules for zero and negative numbers.
 A: Brahmagupta
-Choices: Omar Khayyam ; Kurt Gödel
+Choices: Alan Turing ; Hypatia
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pythagoras, Euclid, Archimedes, Eratosthenes).

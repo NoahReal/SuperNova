@@ -53,37 +53,37 @@ Drones: Countermeasures and civilian harm are concerns.
 Type: recall
 Q: What is mutually assured destruction?
 A: The doctrine that both sides can destroy each other, deterring a first strike.
-Choices: Launched in 1906, it made earlier battleships obsolete with its uniform big-gun design and turbines. ; An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting.
+Choices: Armies cannot fight without food, ammunition and fuel supplied over distance. ; Conflict between sides of very different strength, where the weaker uses unconventional tactics.
 Why: It kept the Cold War from direct war. It relies on rationality and no accidents.
 
 Type: recall
 Q: Why did HMS Dreadnought matter?
 A: Launched in 1906, it made earlier battleships obsolete with its uniform big-gun design and turbines.
-Choices: They let fleets strike from beyond gun range, replacing the battleship as the capital ship. ; Surrounding a fortified place to starve or break in.
+Choices: Surrounding a fortified place to starve or break in. ; Conflict between sides of very different strength, where the weaker uses unconventional tactics.
 Why: It started a naval arms race. Carriers later displaced battleships.
 
 Type: recall
 Q: How did aircraft carriers change naval war?
 A: They let fleets strike from beyond gun range, replacing the battleship as the capital ship.
-Choices: Fast, concentrated armoured and air attack to break through and disorganize the enemy. ; Winning by wearing down the enemy's resources and people.
+Choices: Surrounding a fortified place to starve or break in. ; Winning by wearing down the enemy's resources and people.
 Why: WWII Pacific battles showed this. Carriers are expensive and vulnerable to missiles.
 
 Type: recall
 Q: What is a siege?
 A: Surrounding a fortified place to starve or break in.
-Choices: Conflict between sides of very different strength, where the weaker uses unconventional tactics. ; An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting.
+Choices: Winning by wearing down the enemy's resources and people. ; The doctrine that both sides can destroy each other, deterring a first strike.
 Why: Gunpowder artillery made medieval walls obsolete. Sieges can last years.
 
 Type: recall
 Q: What is asymmetric warfare?
 A: Conflict between sides of very different strength, where the weaker uses unconventional tactics.
-Choices: Surrounding a fortified place to starve or break in. ; Winning by wearing down the enemy's resources and people.
+Choices: They let fleets strike from beyond gun range, replacing the battleship as the capital ship. ; An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting.
 Why: Insurgency and terrorism are examples. It tends to prolong conflict.
 
 Type: recall
 Q: How have drones changed warfare?
 A: They give cheap reconnaissance and strike power without risking pilots.
-Choices: Armies cannot fight without food, ammunition and fuel supplied over distance. ; Winning by wearing down the enemy's resources and people.
+Choices: The doctrine that both sides can destroy each other, deterring a first strike. ; An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting.
 Why: They have transformed battlefields like Ukraine. Countermeasures and civilian harm are concerns.
 
 Type: explain

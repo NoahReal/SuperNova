@@ -35,7 +35,7 @@ Kabul: Anchor Kabul to Afghanistan first, then to what it is known for.
 Type: recall
 Q: Where is Thimphu, and what is it best known for?
 A: Bhutan. A capital with no traffic lights in the Himalayan kingdom.
-Choices: India. The holy Ganges ghats and one of the oldest living cities. ; Pakistan. A planned capital under the Margalla Hills.
+Choices: Afghanistan. A high-altitude capital in a valley ringed by mountains. ; Bangladesh. A hilly port city on the Bay of Bengal.
 Why: Thimphu sits near mountains and as a national capital, at about 27.5°N, 89.65°E. Place it on the map before you recall the country. Anchor Thimphu to Bhutan first, then to Tashichho Dzong.
 
 Type: recall
@@ -47,28 +47,28 @@ Why: Malé sits on an island, on a coast, in a tropical climate and as a nationa
 Type: recall
 Q: Where is Kabul, and what is it best known for?
 A: Afghanistan. A high-altitude capital in a valley ringed by mountains.
-Choices: Sri Lanka. The Temple of the Tooth and tea-covered hills. ; India. The Charminar, biryani and tech parks.
+Choices: India. The Taj Mahal on the Yamuna. ; Pakistan. A planned capital under the Margalla Hills.
 Why: Kabul sits near mountains and as a national capital, at about 34.5°N, 69.2°E. Place it on the map before you recall the country. Anchor Kabul to Afghanistan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a capital with no traffic lights in the Himalayan kingdom?
 A: Thimphu, Bhutan.
 Also: Thimphu
-Choices: Amritsar, India. ; Karachi, Pakistan.
+Choices: Kolkata, India. ; Dhaka, Bangladesh.
 Why: Thimphu sits near mountains and as a national capital, at about 27.5°N, 89.65°E. Place it on the map before you recall the country. Anchor Thimphu to Bhutan first, then to Tashichho Dzong.
 
 Type: short
 Q: Which city is known for this: a dense island capital in the Indian Ocean?
 A: Malé, Maldives.
 Also: Malé
-Choices: Colombo, Sri Lanka. ; Panaji, India.
+Choices: Varanasi, India. ; Kolkata, India.
 Why: Malé sits on an island, on a coast, in a tropical climate and as a national capital, at about 4.2°N, 73.5°E. Place it on the map before you recall the country. Anchor Malé to Maldives first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a high-altitude capital in a valley ringed by mountains?
 A: Kabul, Afghanistan.
 Also: Kabul
-Choices: Kolkata, India. ; Islamabad, Pakistan.
+Choices: Karachi, Pakistan. ; Panaji, India.
 Why: Kabul sits near mountains and as a national capital, at about 34.5°N, 69.2°E. Place it on the map before you recall the country. Anchor Kabul to Afghanistan first, then to what it is known for.
 
 Type: explain

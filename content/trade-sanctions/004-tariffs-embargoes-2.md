@@ -41,25 +41,25 @@ Supply chain resilience: Higher cost than the cheapest supplier.
 Type: recall
 Q: Why does the dollar give the US sanctions power?
 A: Most trade and reserves are in dollars, clearing through US banks.
-Choices: It cuts tariffs among members while each keeps its own external tariff. ; Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
+Choices: Moving supply chains to allied countries to cut geopolitical risk. ; Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
 Why: Foreign banks risk losing access if they defy sanctions. Overuse encourages other currencies.
 
 Type: recall
 Q: What does a free trade agreement do?
 A: It cuts tariffs among members while each keeps its own external tariff.
-Choices: Moving supply chains to allied countries to cut geopolitical risk. ; Most trade and reserves are in dollars, clearing through US banks.
+Choices: Moving supply chains to allied countries to cut geopolitical risk. ; They specialize where opportunity cost is lowest and trade for the rest.
 Why: Rules of origin prevent third-country goods slipping through. Compliance paperwork can exceed tariff savings.
 
 Type: recall
 Q: Is a trade deficit always bad?
 A: Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
-Choices: It sets trade rules and settles disputes among members. ; Most trade and reserves are in dollars, clearing through US banks.
+Choices: Most trade and reserves are in dollars, clearing through US banks. ; It sets trade rules and settles disputes among members.
 Why: A deficit means a capital account surplus. Long deficits raise debt and vulnerability.
 
 Type: recall
 Q: What is friend-shoring?
 A: Moving supply chains to allied countries to cut geopolitical risk.
-Choices: Not necessarily, it reflects capital inflows and can be sustained by foreign investment. ; A messaging network used by banks for cross-border payments.
+Choices: A messaging network used by banks for cross-border payments. ; Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
 Why: Trusted partners reduce disruption risk. Higher cost than the cheapest supplier.
 
 Type: explain

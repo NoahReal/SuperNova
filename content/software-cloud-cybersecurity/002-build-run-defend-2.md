@@ -59,43 +59,43 @@ Phishing: Technical filters miss targeted attacks.
 Type: recall
 Q: What is the trade-off of microservices?
 A: Independent deployable services scale teams but add network and operational complexity.
-Choices: Automated build, test and deployment on each change. ; They let work proceed in parallel and merge later.
+Choices: Attackers insert SQL through input fields to read or alter data. ; It encrypts files and demands payment for the key.
 Why: Boundaries follow business functions. Debugging distributed calls is hard.
 
 Type: recall
 Q: What is CI/CD?
 A: Automated build, test and deployment on each change.
-Choices: Attackers insert SQL through input fields to read or alter data. ; Lightweight packaged environments that run the same everywhere.
+Choices: Understanding system state from logs, metrics and traces. ; Overwhelming a service with traffic from many sources.
 Why: Frequent small releases cut risk. Weak tests give false confidence.
 
 Type: recall
 Q: What do containers provide?
 A: Lightweight packaged environments that run the same everywhere.
-Choices: It encrypts files and demands payment for the key. ; When data is structured with relationships and needs transactions.
+Choices: Attackers insert SQL through input fields to read or alter data. ; It encrypts files and demands payment for the key.
 Why: Share the host kernel. Weaker isolation than virtual machines.
 
 Type: recall
 Q: Why use branches in Git?
 A: They let work proceed in parallel and merge later.
-Choices: Storing results near the user avoids repeated expensive work. ; Lightweight packaged environments that run the same everywhere.
+Choices: Never trust by network location, verify every request. ; Fraudulent messages trick people into giving credentials or running malware.
 Why: Isolated changes reduce conflicts. Long-lived branches cause painful merges.
 
 Type: recall
 Q: Why do teams review code?
 A: Catches bugs, spreads knowledge and keeps standards.
-Choices: Atomicity, consistency, isolation and durability for transactions. ; Storing results near the user avoids repeated expensive work.
+Choices: Injecting scripts into pages viewed by others. ; Prepare, detect, contain, eradicate, recover and review.
 Why: Fresh eyes spot issues. Slow reviews block delivery.
 
 Type: recall
 Q: What is technical debt?
 A: Shortcuts that speed delivery now but add future cost.
-Choices: Capping requests per client to prevent abuse. ; Automated build, test and deployment on each change.
+Choices: Injecting scripts into pages viewed by others. ; It encrypts files and demands payment for the key.
 Why: Interest accrues as complexity. Some debt is rational if repaid.
 
 Type: recall
 Q: How does phishing work?
 A: Fraudulent messages trick people into giving credentials or running malware.
-Choices: Attackers insert SQL through input fields to read or alter data. ; It encrypts files and demands payment for the key.
+Choices: Injecting scripts into pages viewed by others. ; They let work proceed in parallel and merge later.
 Why: Urgency and imitation exploit trust. Technical filters miss targeted attacks.
 
 Type: explain

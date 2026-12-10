@@ -68,49 +68,49 @@ Glycemic index: Calories.
 Type: short
 Q: What are the macronutrients?
 A: Carbohydrates, protein and fat.
-Choices: Ones the body cannot make. ; Sunlight on skin and some foods.
+Choices: It raises LDL and lowers HDL. ; Fatty fish, flax and walnuts.
 Why: They supply energy. Vitamins.
 
 Type: short
 Q: How many calories per gram do protein, carbs and fat have?
 A: 4, 4 and 9.
-Choices: It fragments sleep and reduces REM. ; Calories burned at rest.
+Choices: Physical restoration and hormone release. ; Memory consolidation and emotional processing.
 Why: Fat is densest. All 4.
 
 Type: short
 Q: How many calories per gram in alcohol?
 A: About 7.
-Choices: The maximum oxygen use during exercise. ; Menstruating women and vegetarians.
+Choices: Linked to better heart health. ; It fragments sleep and reduces REM.
 Why: It is energy dense. Zero.
 
 Type: short
 Q: Why is fibre beneficial?
 A: Supports digestion, fullness and heart health.
-Choices: It fragments sleep and reduces REM. ; Physical restoration and hormone release.
+Choices: Energy in versus energy out. ; Menstruating women and vegetarians.
 Why: Eat varied sources. None.
 
 Type: recall
 Q: What is a typical protein recommendation?
 A: About 0.8 grams per kilogram for adults.
-Choices: How quickly a food raises blood sugar. ; Consistent times, dark cool room, limited screens.
+Choices: How quickly a food raises blood sugar. ; About 2 to 3 litres of fluids daily.
 Why: Athletes need more. Ten times.
 
 Type: short
 Q: What are essential amino acids?
 A: Ones the body cannot make.
-Choices: Memory consolidation and emotional processing. ; It fragments sleep and reduces REM.
+Choices: Lower reps with heavy loads. ; It raises blood pressure.
 Why: Get them from food. Made all.
 
 Type: short
 Q: What is a complete protein?
 A: One with all essential amino acids.
-Choices: Calories burned at rest. ; Energy in versus energy out.
+Choices: Carbohydrates, protein and fat. ; Half-life around five hours.
 Why: Animal foods are. Rice.
 
 Type: recall
 Q: What does GI measure?
 A: How quickly a food raises blood sugar.
-Choices: About 0.8 grams per kilogram for adults. ; About 150 minutes of moderate activity weekly.
+Choices: About 300 to 500 calories a day. ; Consistent times, dark cool room, limited screens.
 Why: High GI spikes. Calories.
 
 Type: explain

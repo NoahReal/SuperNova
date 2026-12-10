@@ -65,49 +65,49 @@ Mould: Paint.
 Type: short
 Q: How often change furnace filters?
 A: Every one to three months.
-Choices: To stop floods quickly. ; Removes groundwater from basements.
+Choices: Reduces heat and moisture buildup. ; About 49 to 60 degrees Celsius.
 Why: It improves airflow. Yearly.
 
 Type: short
 Q: What is a typical water heater setting?
 A: About 49 to 60 degrees Celsius.
-Choices: Missing, curled or cracked shingles. ; Creosote buildup causes fires.
+Choices: Prevents overheating and freezing. ; Lint is a fire hazard.
 Why: Scald risk rises with heat. 90.
 
 Type: short
 Q: Why know the main water shutoff?
 A: To stop floods quickly.
-Choices: CO is odourless and deadly. ; Control moisture and ventilate.
+Choices: Trips to stop overload current. ; At least yearly and test monthly.
 Why: Find it before emergencies. Not needed.
 
 Type: short
 Q: What is a safe first fix for a clog?
 A: A plunger or drain snake.
-Choices: Reduces heat and moisture buildup. ; Prevents overheating and freezing.
+Choices: Reduces heat and moisture buildup. ; Typically three to five years.
 Why: Avoid harsh chemicals. Bleach.
 
 Type: short
 Q: What often causes a dripping faucet?
 A: A worn washer or cartridge.
-Choices: Reduces heat and moisture buildup. ; Every one to three months.
+Choices: A plunger or drain snake. ; Every one to three months.
 Why: Easy fix. Pipes.
 
 Type: short
 Q: What causes a running toilet?
 A: A faulty flapper or fill valve.
-Choices: Prevents overheating and freezing. ; Lint is a fire hazard.
+Choices: Protects circuits by breaking on overload. ; Missing, curled or cracked shingles.
 Why: Cheap parts. New toilet.
 
 Type: short
 Q: Why caulk around tubs?
 A: It keeps water out of walls.
-Choices: Trips to stop overload current. ; At least yearly and test monthly.
+Choices: Typically three to five years. ; The system detected a fault.
 Why: Mould prevention. Decoration.
 
 Type: short
 Q: How do you prevent mould?
 A: Control moisture and ventilate.
-Choices: Reduces heat and moisture buildup. ; Typically three to five years.
+Choices: Every one to three months. ; Lint is a fire hazard.
 Why: Fix leaks quickly. Paint.
 
 Type: explain

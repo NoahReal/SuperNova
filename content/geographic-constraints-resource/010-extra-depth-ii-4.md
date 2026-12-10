@@ -65,49 +65,49 @@ Overshoot: Holiday.
 Type: short
 Q: Why is Halifax a major port?
 A: A deep ice-free natural harbour.
-Choices: Benefits from firms clustering together. ; The point of maximum extraction.
+Choices: Essential and unevenly distributed. ; It limits crops and seasons.
 Why: East coast. Shallow.
 
 Type: recall
 Q: Why is Hormuz critical?
 A: About a fifth of oil passes through it.
-Choices: Income above what is needed to supply a resource. ; Trade rises with size and falls with distance.
+Choices: They are vital for magnets and electronics. ; A resource boom strengthens currency and hurts other exports.
 Why: Chokepoint. Minor.
 
 Type: short
 Q: Why does Arctic melt matter economically?
 A: It opens shipping routes and resources.
-Choices: The point of maximum extraction. ; Narrow passages concentrate trade risk.
+Choices: They shelter ships and enable ports. ; Terrain and access influence power.
 Why: Northwest Passage. Closes.
 
 Type: recall
 Q: Why do rare earths matter?
 A: They are vital for magnets and electronics.
-Choices: A resource boom strengthens currency and hurts other exports. ; The harvest rate a resource can sustain.
+Choices: About a fifth of oil passes through it. ; A cost or benefit falling on third parties.
 Why: China. Common.
 
 Type: short
 Q: Where does most cobalt come from?
 A: The DRC.
-Choices: Resource-rich countries often grow slowly. ; About 10 percent.
+Choices: Water scarcity. ; Transport cost and cultural links.
 Why: Batteries. Chile.
 
 Type: short
 Q: Which country has the largest oil reserves?
 A: Venezuela, then Saudi Arabia.
-Choices: It opens shipping routes and resources. ; They prevent overuse.
+Choices: Resource-rich countries often grow slowly. ; A large US aquifer being depleted.
 Why: Reserves. US.
 
 Type: short
 Q: What is energy security?
 A: Reliable access to affordable energy.
-Choices: Limited resources against unlimited wants. ; Disease and soil issues.
+Choices: Essential and unevenly distributed. ; Cheap transport inland.
 Why: Policy. Cheap.
 
 Type: recall
 Q: What is Earth Overshoot Day?
 A: When humanity has used a year's worth of resources.
-Choices: Income above what is needed to supply a resource. ; A resource boom strengthens currency and hurts other exports.
+Choices: Income above what is needed to supply a resource. ; Producing at lower opportunity cost than others.
 Why: Estimate. Holiday.
 
 Type: explain

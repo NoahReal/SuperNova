@@ -62,37 +62,37 @@ Ticket pricing: Fans resent surges.
 Type: recall
 Q: What is a luxury tax in sports?
 A: A penalty on teams whose payroll exceeds a threshold.
-Choices: They increase engagement across games, not just the favourite team. ; Owners and the players' union negotiate pay, salary caps and rules.
+Choices: Companies pay to put their brand on a venue for years. ; Owners seek better stadium deals or bigger markets.
 Why: It aims to restrain spending. Rich teams may simply pay it.
 
 Type: recall
 Q: Why do leagues use drafts?
 A: They give weak teams first pick to promote balance.
-Choices: Owners and the players' union negotiate pay, salary caps and rules. ; A penalty on teams whose payroll exceeds a threshold.
+Choices: They increase engagement across games, not just the favourite team. ; Live sports are among the last must-watch events, so platforms compete.
 Why: Rookie pay is capped. Teams may tank to get better picks.
 
 Type: recall
 Q: What did free agency change in sports?
 A: Players can sell their services to the highest bidder, raising salaries.
-Choices: Scarcity and bots let resellers charge above face value. ; To cover losses from cancellations due to weather or crises.
+Choices: Platforms pay rights holders a share of revenue per stream, then labels pay artists. ; The event delivers the largest guaranteed live audience in the US.
 Why: It followed legal battles in the 1970s. Small-market teams struggle to keep stars.
 
 Type: recall
 Q: What is collective bargaining in a sports league?
 A: Owners and the players' union negotiate pay, salary caps and rules.
-Choices: To cover losses from cancellations due to weather or crises. ; Athletes can earn money from their own identity, US college athletes gained them in 2021.
+Choices: To cover losses from cancellations due to weather or crises. ; A penalty on teams whose payroll exceeds a threshold.
 Why: Disputes can cause strikes or lockouts. Lost seasons hurt fans.
 
 Type: recall
 Q: Why do teams relocate?
 A: Owners seek better stadium deals or bigger markets.
-Choices: Platforms pay rights holders a share of revenue per stream, then labels pay artists. ; Brands pay for rights to use a team's or studio's logos and characters.
+Choices: Brands pay for rights to use a team's or studio's logos and characters. ; Owners and the players' union negotiate pay, salary caps and rules.
 Why: Cities offer subsidies to attract them. Fans lose local teams.
 
 Type: recall
 Q: How do naming rights generate revenue?
 A: Companies pay to put their brand on a venue for years.
-Choices: Ticket and merch revenue exceeds streaming income. ; They increase engagement across games, not just the favourite team.
+Choices: The game is free and earns from in-game purchases. ; Platforms pay rights holders a share of revenue per stream, then labels pay artists.
 Why: Deals can run into the hundreds of millions. Brand changes can annoy fans.
 
 Type: short

@@ -62,25 +62,25 @@ Structure: Repeating the intro in the conclusion.
 Type: short
 Q: What are ethos, pathos and logos?
 A: Appeals to credibility, emotion and logic.
-Choices: Link ideas and show relationships. ; Introduction, body and conclusion.
+Choices: Link ideas and show relationships. ; Relevant, credible and specific.
 Why: Aristotle's framework. Using emotion only.
 
 Type: recall
 Q: Why include a counterargument?
 A: It shows fairness and strengthens your case when answered.
-Choices: It is direct and shows who does what. ; The writer's attitude conveyed by word choice.
+Choices: The writer's attitude conveyed by word choice. ; It is direct and shows who does what.
 Why: Persuasive writing. Ignoring opposing views.
 
 Type: short
 Q: What makes evidence strong?
 A: Relevant, credible and specific.
-Choices: Link ideas and show relationships. ; Introduction, body and conclusion.
+Choices: Appeals to credibility, emotion and logic. ; Introduction, body and conclusion.
 Why: Argument quality. Using any quotation.
 
 Type: short
 Q: What do transitions do?
 A: Link ideas and show relationships.
-Choices: Appeals to credibility, emotion and logic. ; Relevant, credible and specific.
+Choices: Appeals to credibility, emotion and logic. ; Introduction, body and conclusion.
 Why: Flow. Overusing however.
 
 Type: recall
@@ -98,7 +98,7 @@ Why: Matches audience. Mixing formal and slang.
 Type: short
 Q: What is the classic essay structure?
 A: Introduction, body and conclusion.
-Choices: Appeals to credibility, emotion and logic. ; Link ideas and show relationships.
+Choices: Relevant, credible and specific. ; Link ideas and show relationships.
 Why: Organisation. Repeating the intro in the conclusion.
 
 Type: explain

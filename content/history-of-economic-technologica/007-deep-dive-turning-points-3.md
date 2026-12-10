@@ -53,19 +53,19 @@ Artificial intelligence boom: Job and regulation concerns remain.
 Type: recall
 Q: What did China's reforms from 1978 do?
 A: Market reforms and foreign investment drove rapid growth.
-Choices: Policies of deregulation, privatisation and free trade from the 1980s. ; It cut car production time and cost.
+Choices: Messages moved at the speed of electricity across continents. ; High inflation with high unemployment and slow growth.
 Why: Millions left poverty. State control remained strong.
 
 Type: recall
 Q: What drove the globalisation of the 1990s?
 A: Falling trade barriers, cheap shipping and information technology.
-Choices: It disrupted supply chains and accelerated remote work and e-commerce. ; It let one worker spin multiple threads, boosting textile output.
+Choices: Messages moved at the speed of electricity across continents. ; Eastern Europe moved from planning towards markets.
 Why: Supply chains spread worldwide. Some regions lost manufacturing jobs.
 
 Type: recall
 Q: What did Bitcoin introduce in 2009?
 A: A decentralised digital currency without a central bank.
-Choices: Market reforms and foreign investment drove rapid growth. ; It cut car production time and cost.
+Choices: Falling trade barriers, cheap shipping and information technology. ; Market reforms and foreign investment drove rapid growth.
 Why: It uses proof-of-work mining. Volatile and criticised for energy use.
 
 Type: short
@@ -76,13 +76,13 @@ Why: It offers flexibility. Workers lack benefits.
 Type: recall
 Q: How did COVID-19 change economies?
 A: It disrupted supply chains and accelerated remote work and e-commerce.
-Choices: Messages moved at the speed of electricity across continents. ; Market reforms and foreign investment drove rapid growth.
+Choices: Workers who smashed machines in the early 1800s to protect jobs. ; US aid that helped rebuild Western Europe after World War II.
 Why: Governments spent heavily. Inflation followed.
 
 Type: recall
 Q: Why is AI described as a general-purpose technology?
 A: It could affect many industries like electricity did.
-Choices: Market reforms and foreign investment drove rapid growth. ; Eastern Europe moved from planning towards markets.
+Choices: It cut car production time and cost. ; New crop varieties and fertiliser raised yields from the 1960s.
 Why: It raises productivity potential. Job and regulation concerns remain.
 
 Type: explain

@@ -65,49 +65,49 @@ PM number 16: Canada counts people, so Macdonald and King appear once.
 Type: short
 Q: Who was Canada's 9th prime minister?
 A: Arthur Meighen.
-Choices: Robert Borden. ; Joe Clark.
+Choices: 1891-1892. ; 1984-1993.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 10th prime minister?
 A: William Lyon Mackenzie King.
-Choices: John Turner. ; Wilfrid Laurier.
+Choices: Louis St. Laurent. ; 1896.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 11th prime minister?
 A: R. B. Bennett.
-Choices: Alexander Mackenzie. ; Charles Tupper.
+Choices: Jean Chrétien. ; 1993.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 12th prime minister?
 A: Louis St. Laurent.
-Choices: Jean Chrétien. ; 1984-1993.
+Choices: 1957-1963. ; 1896.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 13th prime minister?
 A: John Diefenbaker.
-Choices: 2025 to present. ; Wilfrid Laurier.
+Choices: 1930-1935. ; 1891-1892.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 14th prime minister?
 A: Lester B. Pearson.
-Choices: Mackenzie Bowell. ; 1873-1878.
+Choices: 1993. ; Pierre Trudeau.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 15th prime minister?
 A: Pierre Trudeau.
-Choices: 1891-1892. ; 1984-1993.
+Choices: Mackenzie Bowell. ; 1993.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 16th prime minister?
 A: Joe Clark.
-Choices: R. B. Bennett. ; 1896.
+Choices: Pierre Trudeau. ; R. B. Bennett.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: explain

@@ -47,52 +47,52 @@ NBA Finals 1978: Finals MVP: Wes Unseld.
 Type: short
 Q: Who was the winner of NBA Finals 1963?
 A: Boston Celtics
-Choices: Olympic basketball (men) 2004 ; Baylor
+Choices: Baylor ; NBA Finals 2026
 
 Type: short
 Q: Who was the winner of NBA Finals 1964?
 A: Boston Celtics
-Choices: Baylor ; NBA Finals 2026
+Choices: WNBA Finals 2026 ; Baltimore Bullets
 
 Type: short
 Q: Which championship fits this description: Eight straight titles 1959-66
 A: NBA Finals 1966
-Choices: WNBA Finals 2026 ; Baltimore Bullets
+Choices: Olympiacos ; Cancelled
 
 Type: short
 Q: Who was the winner of NBA Finals 1967?
 A: Philadelphia 76ers
-Choices: Olympiacos ; Cancelled
+Choices: WNBA Finals 2021 ; NCAA women's basketball 2025
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Jerry West (on the losing Lakers)
 A: NBA Finals 1969
-Choices: WNBA Finals 2021 ; NCAA women's basketball 2025
+Choices: NBA Finals 1977 ; Fenerbahçe
 
 Type: short
 Q: Who was the winner of NBA Finals 1971?
 A: Milwaukee Bucks
-Choices: NBA Finals 1977 ; Fenerbahçe
+Choices: Olympic basketball (men) 2024 ; WNBA Finals 2026
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Wilt Chamberlain
 A: NBA Finals 1972
-Choices: Olympic basketball (men) 2024 ; WNBA Finals 2026
+Choices: Los Angeles Lakers ; CSKA Moscow
 
 Type: short
 Q: Which championship fits this description: Finals MVP: John Havlicek
 A: NBA Finals 1974
-Choices: Los Angeles Lakers ; CSKA Moscow
+Choices: UConn ; NBA MVP (regular season) 2022-23
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Rick Barry
 A: NBA Finals 1975
-Choices: UConn ; NBA MVP (regular season) 2022-23
+Choices: NCAA men's basketball (March Madness) 2003 ; NCAA men's basketball (March Madness) 2024
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Bill Walton
 A: NBA Finals 1977
-Choices: NCAA men's basketball (March Madness) 2003 ; NCAA men's basketball (March Madness) 2024
+Choices: NBA Finals 1957 ; WNBA Finals 2021
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 1963, NBA Finals 1964, NBA Finals 1965, NBA Finals 1966).

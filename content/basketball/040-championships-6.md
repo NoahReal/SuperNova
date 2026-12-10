@@ -47,52 +47,52 @@ NBA MVP (regular season) 2014-15: Stephen Curry.
 Type: short
 Q: Which championship fits this description: Shaquille O'Neal
 A: NBA MVP (regular season) 1999-00
-Choices: NBA Finals 1957 ; NCAA men's basketball (March Madness) 2016
+Choices: NCAA men's basketball (March Madness) 2013 ; WNBA Finals 2000
 
 Type: short
 Q: Which championship fits this description: Allen Iverson
 A: NBA MVP (regular season) 2000-01
-Choices: NCAA men's basketball (March Madness) 2013 ; WNBA Finals 2000
+Choices: NBA MVP (regular season) 2013-14 ; Barcelona
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2002-03?
 A: Tim Duncan
-Choices: NBA MVP (regular season) 2013-14 ; Barcelona
+Choices: NBA MVP (regular season) 2014-15 ; Cancelled
 
 Type: short
 Q: Which championship fits this description: Kevin Garnett
 A: NBA MVP (regular season) 2003-04
-Choices: NBA MVP (regular season) 2014-15 ; Cancelled
+Choices: NBA MVP (regular season) 2007-08 ; NCAA men's basketball (March Madness) 2000
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2005-06?
 A: Steve Nash (Canada)
-Choices: NBA MVP (regular season) 2007-08 ; NCAA men's basketball (March Madness) 2000
+Choices: NCAA men's basketball (March Madness) 2026 ; NBA Finals 2008
 
 Type: short
 Q: Which championship fits this description: Kobe Bryant
 A: NBA MVP (regular season) 2007-08
-Choices: NCAA men's basketball (March Madness) 2026 ; NBA Finals 2008
+Choices: Olympic basketball (men) 2020 ; NBA MVP (regular season) 2000-01
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2008-09?
 A: LeBron James
-Choices: Olympic basketball (men) 2020 ; NBA MVP (regular season) 2000-01
+Choices: NBA Finals 2021 ; Giannis Antetokounmpo
 
 Type: short
 Q: Which championship fits this description: Youngest MVP ever
 A: NBA MVP (regular season) 2010-11
-Choices: NBA Finals 2021 ; Giannis Antetokounmpo
+Choices: Kansas ; Olympic basketball (men) 1992
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2011-12?
 A: LeBron James
-Choices: Kansas ; Olympic basketball (men) 1992
+Choices: Miami Heat ; NBA MVP (regular season) 2007-08
 
 Type: short
 Q: Which championship fits this description: Kevin Durant
 A: NBA MVP (regular season) 2013-14
-Choices: Miami Heat ; NBA MVP (regular season) 2007-08
+Choices: NCAA men's basketball (March Madness) 2012 ; NBA Finals 2006
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA MVP (regular season) 1999-00, NBA MVP (regular season) 2000-01, NBA MVP (regular season) 2001-02, NBA MVP (regular season) 2002-03).

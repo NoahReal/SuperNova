@@ -65,49 +65,49 @@ Driver shortage: Surplus.
 Type: recall
 Q: What is precision scheduled railroading?
 A: Running fewer longer trains on fixed schedules to cut costs.
-Choices: Low rolling resistance moves heavy loads cheaply. ; Linked trucks driving closely to save fuel.
+Choices: A system that prevents certain train collisions and overspeed. ; Moving cargo in containers across multiple modes.
 Why: Hunter Harrison. Frequent.
 
 Type: short
 Q: What is the operating ratio?
 A: Operating expenses divided by revenue.
-Choices: Less-than-truckload, sharing trailer space. ; Truck usually for shorter distances.
+Choices: Matches shippers with carriers. ; It links regions for goods.
 Why: Lower is better. Profit.
 
 Type: recall
 Q: What is a unit train?
 A: A train carrying one commodity from one origin to one destination.
-Choices: A key trade crossing between Windsor and Detroit. ; The Canadian Pacific Kansas City railway linking Canada, the US and Mexico.
+Choices: A fee for keeping containers or cars beyond allowed time. ; Low rolling resistance moves heavy loads cheaply.
 Why: Coal. Mixed.
 
 Type: short
 Q: What is standard gauge?
 A: 1,435 millimetres.
-Choices: It links regions for goods. ; The largest freight railroads by revenue.
+Choices: Pre-agreed prices over a period. ; Driving empty without cargo.
 Why: Common. Wide.
 
 Type: recall
 Q: What is a marshalling yard?
 A: A yard where cars are sorted into trains.
-Choices: Short-haul trucking of containers to or from ports or rail. ; A key trade crossing between Windsor and Detroit.
+Choices: Linked trucks driving closely to save fuel. ; The Canadian Pacific Kansas City railway linking Canada, the US and Mexico.
 Why: Switching. Station.
 
 Type: short
 Q: What are hours-of-service rules?
 A: Limits on driving time for safety.
-Choices: Truck usually for shorter distances. ; Feed traffic to larger railroads.
+Choices: Cost advantages on long hauls. ; It links regions for goods.
 Why: Fatigue. Pay.
 
 Type: recall
 Q: What is an ELD?
 A: An electronic logging device recording driver hours.
-Choices: Moving cargo in containers across multiple modes. ; The final delivery leg to the customer.
+Choices: Canada's largest railway, running coast to coast. ; Low rolling resistance moves heavy loads cheaply.
 Why: Compliance. Engine.
 
 Type: recall
 Q: Why is there a trucker shortage?
 A: Long hours, low pay and an aging workforce.
-Choices: The Canadian Pacific Kansas City railway linking Canada, the US and Mexico. ; A fee for keeping containers or cars beyond allowed time.
+Choices: A yard where cars are sorted into trains. ; Low rolling resistance moves heavy loads cheaply.
 Why: Turnover. Surplus.
 
 Type: explain

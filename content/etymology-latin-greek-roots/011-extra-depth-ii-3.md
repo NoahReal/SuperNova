@@ -65,49 +65,49 @@ mit: Using stop.
 Type: short
 Q: What does dict mean?
 A: To say.
-Choices: Over or excessive. ; To lead.
+Choices: Time. ; To pull.
 Why: Predict means say before. Using write.
 
 Type: short
 Q: What does scrib mean?
 A: To write.
-Choices: To hear. ; Two.
+Choices: To send. ; Two.
 Why: Describe means write down. Using see.
 
 Type: short
 Q: What does port mean?
 A: To carry.
-Choices: To look. ; To pull.
+Choices: Light. ; To believe.
 Why: Transport carries across. Using door.
 
 Type: short
 Q: What does rupt mean?
 A: To break.
-Choices: To see. ; Under.
+Choices: Many. ; To lead.
 Why: Interrupt breaks between. Using flow.
 
 Type: short
 Q: What does struct mean?
 A: To build.
-Choices: Time. ; To pull.
+Choices: Within. ; To carry.
 Why: Construct builds together. Using destroy.
 
 Type: short
 Q: What does duc mean?
 A: To lead.
-Choices: To send. ; Two.
+Choices: Over or excessive. ; Before.
 Why: Introduce leads in. Using hold.
 
 Type: short
 Q: What does ject mean?
 A: To throw.
-Choices: Light. ; To believe.
+Choices: To say. ; To build.
 Why: Eject throws out. Using join.
 
 Type: short
 Q: What does mit or miss mean?
 A: To send.
-Choices: Many. ; To build.
+Choices: After. ; To build.
 Why: Transmit sends across. Using stop.
 
 Type: explain

@@ -37,52 +37,52 @@ Who was the winner of World Series (MLB) 1968? Detroit Tigers.
 Type: short
 Q: Who was the winner of World Series (MLB) 1958?
 A: New York Yankees
-Choices: Olympic baseball 2008 ; World Series (MLB) 2016
+Choices: World Series (MLB) 1992 ; World Series (MLB) 2017
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1959?
 A: Los Angeles Dodgers
-Choices: World Series (MLB) 1992 ; World Series (MLB) 2017
+Choices: Philadelphia Athletics ; MLB MVP 2016
 
 Type: short
 Q: Which championship fits this description: Mazeroski's walk-off homer in Game 7
 A: World Series (MLB) 1960
-Choices: Philadelphia Athletics ; MLB MVP 2016
+Choices: World Series (MLB) 2004 ; College World Series 2022
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1961?
 A: New York Yankees
-Choices: World Series (MLB) 2004 ; College World Series 2022
+Choices: Cuba ; World Series (MLB) 1981
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1962?
 A: New York Yankees
-Choices: Cuba ; World Series (MLB) 1981
+Choices: Chicago White Sox ; College World Series 2021
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1963?
 A: Los Angeles Dodgers
-Choices: Chicago White Sox ; College World Series 2021
+Choices: World Series (MLB) 2025 ; World Series (MLB) 1993
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1964?
 A: St. Louis Cardinals
-Choices: World Series (MLB) 2025 ; World Series (MLB) 1993
+Choices: Cincinnati Reds ; World Series (MLB) 2025
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1965?
 A: Los Angeles Dodgers
-Choices: Detroit Tigers ; World Series (MLB) 2025
+Choices: World Series (MLB) 1916 ; World Series (MLB) 2004
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1966?
 A: Baltimore Orioles
-Choices: World Series (MLB) 1916 ; World Series (MLB) 2004
+Choices: New York Mets ; MLB MVP 2018
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1967?
 A: St. Louis Cardinals
-Choices: New York Mets ; MLB MVP 2018
+Choices: Olympic baseball 2020 ; World Series (MLB) 2019
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1958, World Series (MLB) 1959, World Series (MLB) 1960, World Series (MLB) 1961).

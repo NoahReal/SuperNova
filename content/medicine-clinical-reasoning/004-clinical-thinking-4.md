@@ -47,13 +47,13 @@ Antibiotic resistance: New drugs are scarce.
 Type: recall
 Q: Why screen for cancer?
 A: Early detection improves treatment for some cancers, like colon and cervical.
-Choices: A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. ; One drug can raise or lower another's effect, as grapefruit does with some statins.
+Choices: Weigh each intervention's risks against benefits, avoiding unnecessary treatment. ; Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
 Why: Catches disease before symptoms. Overdiagnosis leads to treating harmless tumors.
 
 Type: recall
 Q: Why are childhood vaccines given in a schedule?
 A: Timing matches when immunity is needed and responds best.
-Choices: Sorting patients by urgency so the sickest are treated first. ; PPV falls when prevalence is low, so most positives are false.
+Choices: Weigh each intervention's risks against benefits, avoiding unnecessary treatment. ; Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears.
 Why: Boosters strengthen memory. Delays leave gaps in protection.
 
 Type: short
@@ -64,13 +64,13 @@ Why: Pooled studies guide choices. Patients with several conditions may not fit 
 Type: recall
 Q: Why do medical errors happen?
 A: System failures like handoffs, fatigue and unclear labels, not just individual blame.
-Choices: Timing matches when immunity is needed and responds best. ; It may signal heart attack, clot or aortic tear, which are time-critical.
+Choices: Airway, breathing and circulation, checked in that order. ; Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
 Why: Checklists reduce lapses. Blame cultures hide reporting.
 
 Type: recall
 Q: How does resistance spread?
 A: Resistant bacteria survive treatment and share genes.
-Choices: For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies. ; A patient agrees to treatment after understanding risks, benefits and alternatives.
+Choices: Sorting patients by urgency so the sickest are treated first. ; Airway, breathing and circulation, checked in that order.
 Why: Selection pressure plus gene transfer. New drugs are scarce.
 
 Type: explain

@@ -62,43 +62,43 @@ Memory and sleep: The exact mechanisms are still researched.
 Type: recall
 Q: What are the stages of sleep?
 A: Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes.
-Choices: The accumulated shortfall from sleeping less than you need. ; It signals night to the body, rising in the evening in darkness.
+Choices: Its half-life is about five hours, so afternoon coffee can disrupt sleep. ; It signals night to the body, rising in the evening in darkness.
 Why: Deep sleep restores the body, REM supports memory and mood. Cycle lengths vary.
 
 Type: recall
 Q: What is the circadian rhythm?
 A: A roughly 24-hour internal clock regulating sleep and alertness.
-Choices: Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes. ; A consistent schedule, a dark cool room, no screens late and limited caffeine and alcohol.
+Choices: A consistent schedule, a dark cool room, no screens late and limited caffeine and alcohol. ; It signals night to the body, rising in the evening in darkness.
 Why: Light is its main cue. Shift work disrupts it.
 
 Type: recall
 Q: What does melatonin do?
 A: It signals night to the body, rising in the evening in darkness.
-Choices: Its half-life is about five hours, so afternoon coffee can disrupt sleep. ; The accumulated shortfall from sleeping less than you need.
+Choices: A roughly 24-hour internal clock regulating sleep and alertness. ; A consistent schedule, a dark cool room, no screens late and limited caffeine and alcohol.
 Why: Bright screens and light delay it. Supplements shift timing more than they sedate.
 
 Type: recall
 Q: How long does caffeine stay in your body?
 A: Its half-life is about five hours, so afternoon coffee can disrupt sleep.
-Choices: It consolidates new learning, moving it into long-term storage during deep sleep and REM. ; Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes.
+Choices: A roughly 24-hour internal clock regulating sleep and alertness. ; Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes.
 Why: Genes affect how fast you clear it. Tolerance hides the effect.
 
 Type: recall
 Q: What is sleep debt?
 A: The accumulated shortfall from sleeping less than you need.
-Choices: It signals night to the body, rising in the evening in darkness. ; It consolidates new learning, moving it into long-term storage during deep sleep and REM.
+Choices: It consolidates new learning, moving it into long-term storage during deep sleep and REM. ; Its half-life is about five hours, so afternoon coffee can disrupt sleep.
 Why: It impairs attention and mood. Weekend catch-up only partly repays it.
 
 Type: recall
 Q: What are good sleep habits?
 A: A consistent schedule, a dark cool room, no screens late and limited caffeine and alcohol.
-Choices: The accumulated shortfall from sleeping less than you need. ; A roughly 24-hour internal clock regulating sleep and alertness.
+Choices: A roughly 24-hour internal clock regulating sleep and alertness. ; Its half-life is about five hours, so afternoon coffee can disrupt sleep.
 Why: Alcohol fragments sleep. Individual needs differ.
 
 Type: recall
 Q: How does sleep help memory?
 A: It consolidates new learning, moving it into long-term storage during deep sleep and REM.
-Choices: It signals night to the body, rising in the evening in darkness. ; A consistent schedule, a dark cool room, no screens late and limited caffeine and alcohol.
+Choices: The accumulated shortfall from sleeping less than you need. ; Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes.
 Why: Sleep after studying beats an all-nighter. The exact mechanisms are still researched.
 
 Type: explain

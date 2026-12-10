@@ -43,52 +43,52 @@ Crater Lake: Deepest lake in the US, in a collapsed volcano in Oregon.
 Type: short
 Q: Which nature & landmark fits this description: Alberta river through the oil sands region.
 A: Athabasca River
-Choices: Lake Erie ; Anticosti Island
+Choices: Baja California ; Mexican Plateau
 
 Type: short
 Q: Which nature & landmark fits this description: Northern BC and Alberta river.
 A: Peace River
-Choices: Saint Elias Mountains ; Mojave Desert
+Choices: Churchill River ; L'Anse aux Meadows
 
 Type: short
 Q: Which nature & landmark fits this description: Short river between Lakes Erie and Ontario with Niagara Falls.
 A: Niagara River
-Choices: Chihuahuan Desert ; Puget Sound
+Choices: CN Tower ; Potomac River
 
 Type: short
 Q: Which nature & landmark fits this description: Great Lake containing Manitoulin Island, the world's largest freshwater island.
 A: Lake Huron
-Choices: Aleutian Islands ; Golden Gate Bridge
+Choices: Hudson Bay Lowlands ; Snake River
 
 Type: short
 Q: Which nature & landmark fits this description: Shallowest and warmest Great Lake.
 A: Lake Erie
-Choices: Laurentian Mountains ; Gulf of Maine
+Choices: Province House ; Gulf of St. Lawrence
 
 Type: short
 Q: Which nature & landmark fits this description: Deepest lake in North America, in the Northwest Territories.
 A: Great Slave Lake
-Choices: Laurentian Mountains ; Death Valley
+Choices: Cape Breton Island ; Lake Tahoe
 
 Type: short
 Q: Which nature & landmark fits this description: Big lake on the Alberta-Saskatchewan border.
 A: Lake Athabasca
-Choices: Gaspé Peninsula ; CN Tower
+Choices: Chesapeake Bay ; Fraser River
 
 Type: short
 Q: Which nature & landmark fits this description: Lake between New York, Vermont and Quebec.
 A: Lake Champlain
-Choices: San Francisco Bay ; Fraser River
+Choices: Haida Gwaii ; Brooks Range
 
 Type: short
 Q: Which nature & landmark fits this description: Salty lake in Utah, a remnant of an ancient lake.
 A: Great Salt Lake
-Choices: Hawaiian Islands ; Arctic tundra
+Choices: Colorado Plateau ; Banff National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Largest lake in Central America, with freshwater sharks.
 A: Lake Nicaragua
-Choices: Arctic Ocean ; Cape Breton Island
+Choices: Tropic of Cancer ; Mount Robson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Athabasca River, Peace River, Niagara River, Lake Michigan).

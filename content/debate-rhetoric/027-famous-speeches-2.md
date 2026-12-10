@@ -31,42 +31,42 @@ I Have a Dream: Defining speech of the Civil Rights March on Washington.
 Type: short
 Q: Which famous speeche fits this description: Defended militant tactics in the British women's suffrage movement
 A: Freedom or Death
-Choices: Lou Gehrig's Farewell ; Pericles' Funeral Oration
+Choices: We Shall Fight on the Beaches ; Tryst with Destiny
 
 Type: short
 Q: Which famous speeche fits this description: His first speech as British Prime Minister at the start of WWII
 A: Blood, Toil, Tears and Sweat
-Choices: Sorry Speech (Apology to Indigenous Australians) ; Lou Gehrig's Farewell
+Choices: Ain't I a Woman? ; Just Watch Me
 
 Type: short
 Q: Which famous speeche fits this description: Vowed Britain would never surrender after the Dunkirk evacuation
 A: We Shall Fight on the Beaches
-Choices: Demosthenes' Philippics ; Lou Gehrig's Farewell
+Choices: Lou Gehrig's Farewell ; Just Watch Me
 
 Type: short
 Q: Which famous speeche fits this description: Asked Congress to declare war on Japan after Pearl Harbor
 A: Day of Infamy Speech
-Choices: Tryst with Destiny ; Blood, Toil, Tears and Sweat
+Choices: Just Watch Me ; Demosthenes' Philippics
 
 Type: short
 Q: Which famous speeche fits this description: Called for immediate independence with the phrase "Do or die"
 A: Quit India Speech
-Choices: Tryst with Destiny ; Sorry Speech (Apology to Indigenous Australians)
+Choices: Gettysburg Address ; Ain't I a Woman?
 
 Type: short
 Q: Which famous speeche fits this description: Midnight speech marking India's independence
 A: Tryst with Destiny
-Choices: Quit India Speech ; Pericles' Funeral Oration
+Choices: Keynote Address to the Democratic Convention ; Freedom or Death
 
 Type: short
 Q: Which famous speeche fits this description: Called on Americans to serve their country
 A: Ask Not Inaugural Address
-Choices: Truth and Reconciliation Apology (residential schools) ; Tryst with Destiny
+Choices: I Have a Dream ; Keynote Address to the Democratic Convention
 
 Type: short
 Q: Which famous speeche fits this description: Defining speech of the Civil Rights March on Washington
 A: I Have a Dream
-Choices: Tryst with Destiny ; Blood, Toil, Tears and Sweat
+Choices: Quit India Speech ; Tryst with Destiny
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Freedom or Death, Blood, Toil, Tears and Sweat, We Shall Fight on the Beaches, Day of Infamy Speech).

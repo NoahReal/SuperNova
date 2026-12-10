@@ -65,49 +65,49 @@ Tips: None.
 Type: short
 Q: What is an OTA?
 A: An online travel agency like Booking.com.
-Choices: Designing menus to promote profitable items. ; Land use and building density.
+Choices: Demand swings against fixed costs. ; Average daily rate per occupied room.
 Why: Commission. Hotel.
 
 Type: short
 Q: How does Airbnb affect hotels?
 A: Adds supply and competes on price.
-Choices: It reduces loan size and risk. ; Assessed value of land and buildings.
+Choices: Fees for brand and systems. ; It strongly drives value.
 Why: Short-term rental. None.
 
 Type: recall
 Q: What is a typical restaurant food cost?
 A: About 28 to 35 percent of sales.
-Choices: Not in my backyard opposition to development. ; Paying a loan down via scheduled payments.
+Choices: Paying a loan down via scheduled payments. ; Provides mortgage insurance and housing research in Canada.
 Why: Control. 70.
 
 Type: short
 Q: What is prime cost?
 A: Food plus labour.
-Choices: About 3 to 5 percent. ; Net operating income before debt service.
+Choices: Low pay and irregular hours. ; Average daily rate per occupied room.
 Why: 60 percent guide. Rent.
 
 Type: short
 Q: What is a typical restaurant profit margin?
 A: About 3 to 5 percent.
-Choices: Share of rooms sold. ; Recent sales of similar properties.
+Choices: Food plus labour. ; Low pay and irregular hours.
 Why: Thin. 30.
 
 Type: recall
 Q: What is table turnover?
 A: How many times a table is used per service.
-Choices: Not in my backyard opposition to development. ; A company owning income-producing real estate listed for investors.
+Choices: Paying a loan down via scheduled payments. ; A company owning income-producing real estate listed for investors.
 Why: Efficiency. Seats.
 
 Type: short
 Q: What is menu engineering?
 A: Designing menus to promote profitable items.
-Choices: A loan secured by property. ; It reduces loan size and risk.
+Choices: It strongly drives value. ; Amplifies gains and losses.
 Why: Stars. Cooking.
 
 Type: recall
 Q: Why do tips matter in hospitality?
 A: They form a large part of staff income.
-Choices: Not in my backyard opposition to development. ; Qualifying at a higher rate than the offered one.
+Choices: Qualifying at a higher rate than the offered one. ; How many times a table is used per service.
 Why: Wages. None.
 
 Type: explain

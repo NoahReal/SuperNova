@@ -50,7 +50,7 @@ Glycemic index: It ignores portion size and food combinations.
 Type: recall
 Q: How many calories per gram do carbs, protein and fat provide?
 A: Carbohydrate and protein 4 calories per gram, fat 9.
-Choices: It aids digestion, helps control blood sugar and cholesterol, and feeds gut bacteria. ; The body cannot make it, so it must come from food.
+Choices: It is part of haemoglobin, carrying oxygen in red blood cells. ; It aids digestion, helps control blood sugar and cholesterol, and feeds gut bacteria.
 Why: Alcohol provides about 7. Calories on labels are estimates.
 
 Type: recall
@@ -62,19 +62,19 @@ Why: Amino acids are the building blocks. Excess does not build extra muscle.
 Type: recall
 Q: What does essential nutrient mean?
 A: The body cannot make it, so it must come from food.
-Choices: Saturated fats are solid at room temperature and raise LDL cholesterol, unsaturated fats are generally healthier. ; Carbohydrate and protein 4 calories per gram, fat 9.
+Choices: Building and repairing tissue, enzymes and hormones. ; Calories in versus calories out over time.
 Why: Examples include some amino acids and fatty acids. Needs vary with age and health.
 
 Type: recall
 Q: What does dietary fibre do?
 A: It aids digestion, helps control blood sugar and cholesterol, and feeds gut bacteria.
-Choices: Building and repairing tissue, enzymes and hormones. ; The body cannot make it, so it must come from food.
+Choices: It uses only weight and height and cannot tell muscle from fat. ; It helps absorb calcium for bones, and the skin makes it from sunlight.
 Why: Soluble and insoluble types differ. Increase it gradually to avoid discomfort.
 
 Type: recall
 Q: What is the glycemic index?
 A: A ranking of how quickly a carbohydrate food raises blood sugar.
-Choices: Saturated fats are solid at room temperature and raise LDL cholesterol, unsaturated fats are generally healthier. ; It helps absorb calcium for bones, and the skin makes it from sunlight.
+Choices: Carbohydrate and protein 4 calories per gram, fat 9. ; The body cannot make it, so it must come from food.
 Why: Low-GI foods raise it more slowly. It ignores portion size and food combinations.
 
 Type: explain

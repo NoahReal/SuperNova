@@ -62,43 +62,43 @@ Michelangelo: Crediting Raphael.
 Type: short
 Q: What is Lascaux known for?
 A: Prehistoric cave paintings in France.
-Choices: Art exploring dreams and the unconscious. ; Water Lilies and Impression, Sunrise.
+Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Elvis Presley.
 Why: They show early artistry. Placing them in Spain.
 
 Type: short
 Q: What marks ancient Egyptian art?
 A: Stylized figures and symbolic conventions.
-Choices: Art not depicting recognizable subjects. ; Emotion and expression.
+Choices: Drama, movement and strong contrast. ; Expressive brushwork like Starry Night.
 Why: It served religion. Calling it realistic.
 
 Type: short
 Q: What did classical Greek sculpture emphasize?
 A: Idealized proportion and balance.
-Choices: Stylized figures and symbolic conventions. ; Prehistoric cave paintings in France.
+Choices: Strings. ; Dutch portraits and use of light.
 Why: It influenced Rome. Saying it was abstract.
 
 Type: recall
 Q: What defines Gothic cathedrals?
 A: Pointed arches, ribbed vaults and flying buttresses.
-Choices: Expressive songs rooted in African American experience. ; The Mona Lisa and The Last Supper.
+Choices: It bridges Classical and Romantic, and he composed after losing hearing. ; The Mona Lisa and The Last Supper.
 Why: They allow height and light. Calling it Romanesque.
 
 Type: short
 Q: What did Renaissance painters develop?
 A: Linear perspective and realism.
-Choices: Water Lilies and Impression, Sunrise. ; Prehistoric cave paintings in France.
+Choices: Prehistoric cave paintings in France. ; The Sistine Chapel ceiling.
 Why: Humanism inspired it. Placing it in the 1700s.
 
 Type: recall
 Q: What is Leonardo da Vinci famous for?
 A: The Mona Lisa and The Last Supper.
-Choices: Medieval, Renaissance, Baroque, Classical, Romantic, then modern. ; Expressive songs rooted in African American experience.
+Choices: Pointed arches, ribbed vaults and flying buttresses. ; Expressive songs rooted in African American experience.
 Why: He was a polymath. Crediting Michelangelo.
 
 Type: short
 Q: What did Michelangelo paint?
 A: The Sistine Chapel ceiling.
-Choices: Drama, movement and strong contrast. ; Art not depicting recognizable subjects.
+Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Emotion and expression.
 Why: He also sculpted David. Crediting Raphael.
 
 Type: explain

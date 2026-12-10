@@ -65,49 +65,49 @@ Scandinavia welfare funding: Aging populations strain budgets.
 Type: recall
 Q: Why is Luxembourg wealthy?
 A: Financial services, low taxes and EU institutions.
-Choices: High income and consumption taxes with broad participation, including women in the workforce. ; Deep water, Rhine access and large hinterland.
+Choices: Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers. ; A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone.
 Why: Banking and investment funds dominate. Dependent on foreign cross-border workers.
 
 Type: recall
 Q: How can you spot a medieval city plan?
 A: Winding streets around a cathedral and old walls, unlike planned grids.
-Choices: High taxes funding universal welfare, with flexible labor markets and strong unions. ; The group of EU countries that use the euro, with monetary policy set by the ECB.
+Choices: A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone. ; It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy.
 Why: Growth was organic. Narrow streets limit modern traffic.
 
 Type: recall
 Q: How is the European Parliament chosen?
 A: Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population.
-Choices: Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear. ; Low corporate taxes, English-speaking workers and EU access drew multinationals.
+Choices: They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel. ; High taxes funding universal welfare, with flexible labor markets and strong unions.
 Why: Direct election gives the EU democratic legitimacy. Turnout is low and most voters focus on national issues.
 
 Type: recall
 Q: What is the Common Agricultural Policy?
 A: EU subsidies to farmers, historically the largest share of the EU budget.
-Choices: After the 1970s oil shocks it built reactors, now producing about 65-70% of its electricity. ; Low corporate taxes, English-speaking workers and EU access drew multinationals.
+Choices: Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population. ; Low corporate taxes, English-speaking workers and EU access drew multinationals.
 Why: Payments support incomes and guarantee food supply. Subsidies distort trade and favor large farms.
 
 Type: recall
 Q: How did Europe become dependent on Russian gas?
 A: Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
-Choices: Excess borrowing and hidden deficits exposed in 2009 led to bailouts with austerity. ; Industrial development, institutions and infrastructure differ historically.
+Choices: Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports. ; Small and medium family firms, often global leaders in niche manufacturing.
 Why: Fixed pipelines tie buyer and seller. After 2022 Europe scrambled for LNG at high prices.
 
 Type: recall
 Q: Why is the car industry so important to Germany?
 A: Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports.
-Choices: A zone of 29 European countries with no routine border checks between them. ; Hot, dry summers and mild, wet winters.
+Choices: Reunification restored it as capital after Cold War division. ; A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists.
 Why: Engineering strength and supply clusters. The shift to electric vehicles threatens jobs.
 
 Type: recall
 Q: Why does France rely on nuclear power?
 A: After the 1970s oil shocks it built reactors, now producing about 65-70% of its electricity.
-Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; Industrial development, institutions and infrastructure differ historically.
+Choices: It flows through ten countries, more than any river, from Germany to the Black Sea. ; The group of EU countries that use the euro, with monetary policy set by the ECB.
 Why: Energy independence guided policy. Aging reactors and cooling water limit output in heat waves.
 
 Type: recall
 Q: How do Nordic countries pay for welfare?
 A: High income and consumption taxes with broad participation, including women in the workforce.
-Choices: Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people. ; Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal.
+Choices: Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports. ; Small and medium family firms, often global leaders in niche manufacturing.
 Why: Wide tax base keeps rates workable. Aging populations strain budgets.
 
 Type: explain

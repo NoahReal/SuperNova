@@ -25,27 +25,27 @@ Barbie: Satirical blockbuster; 2023's top-grossing film.
 Type: short
 Q: Which comedy film fits this description: Prank mockumentary with real people.
 A: Borat
-Choices: Some Like It Hot ; The Big Lebowski
+Choices: Annie Hall ; Dr. Strangelove
 
 Type: short
 Q: Which comedy film fits this description: Greg Mottola, written by Seth Rogen and Evan Goldberg (Vancouver)
 A: Superbad
-Choices: Some Like It Hot ; Dumb and Dumber
+Choices: Bridesmaids ; The Big Lebowski
 
 Type: short
 Q: Which comedy film fits this description: Bachelor party gone wrong, highest-grossing R-rated comedy for years.
 A: The Hangover
-Choices: Ghostbusters ; Bridesmaids
+Choices: Ghostbusters ; Dr. Strangelove
 
 Type: short
 Q: Which comedy film fits this description: Proved female-led raunchy comedy could be a hit.
 A: Bridesmaids
-Choices: Some Like It Hot ; Superbad
+Choices: The Hangover ; Some Like It Hot
 
 Type: short
 Q: Which comedy film fits this description: Satirical blockbuster, 2023's top-grossing film.
 A: Barbie
-Choices: Anchorman ; Annie Hall
+Choices: The Big Lebowski ; Monty Python and the Holy Grail
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Borat, Superbad, The Hangover, Bridesmaids).

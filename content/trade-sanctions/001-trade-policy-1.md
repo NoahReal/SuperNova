@@ -50,31 +50,31 @@ Global value chains: Complex chains are fragile to shocks and export controls.
 Type: recall
 Q: Why do countries trade even if one is better at everything?
 A: Each gains by specialising in what it makes at lower opportunity cost.
-Choices: Selling abroad below cost or home price, which can drive out rivals. ; Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity.
+Choices: Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity. ; Selling abroad below cost or home price, which can drive out rivals.
 Why: Relative, not absolute, costs determine who should produce what. Gains are unevenly shared, hurting workers in import-competing industries.
 
 Type: recall
 Q: Who really pays a tariff?
 A: Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity.
-Choices: Firms split production to use each country's strengths in cost, skill and scale. ; Each gains by specialising in what it makes at lower opportunity cost.
+Choices: Selling abroad below cost or home price, which can drive out rivals. ; Each gains by specialising in what it makes at lower opportunity cost.
 Why: A tariff raises domestic price and shields local producers, while shrinking trade volume. Retaliation can hurt exporters and create deadweight loss.
 
 Type: recall
 Q: What is the infant-industry argument?
 A: Temporary protection lets young industries scale up before facing competition.
-Choices: Firms split production to use each country's strengths in cost, skill and scale. ; Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity.
+Choices: Firms split production to use each country's strengths in cost, skill and scale. ; Selling abroad below cost or home price, which can drive out rivals.
 Why: Learning-by-doing lowers costs over time if protected. Protection often becomes permanent, shielding inefficiency.
 
 Type: recall
 Q: What is dumping?
 A: Selling abroad below cost or home price, which can drive out rivals.
-Choices: Firms split production to use each country's strengths in cost, skill and scale. ; Temporary protection lets young industries scale up before facing competition.
+Choices: Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity. ; Temporary protection lets young industries scale up before facing competition.
 Why: Governments impose duties equal to the dumping margin. Anti-dumping rules can be abused for protection.
 
 Type: recall
 Q: Why does a phone have parts from dozens of countries?
 A: Firms split production to use each country's strengths in cost, skill and scale.
-Choices: Temporary protection lets young industries scale up before facing competition. ; Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity.
+Choices: Each gains by specialising in what it makes at lower opportunity cost. ; Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity.
 Why: Specialising in tasks lowers costs and speeds innovation. Complex chains are fragile to shocks and export controls.
 
 Type: explain

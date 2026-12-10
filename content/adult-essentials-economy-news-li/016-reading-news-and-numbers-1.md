@@ -62,43 +62,43 @@ Base rates: Combine test accuracy with prevalence.
 Type: recall
 Q: Why is the median often better for income?
 A: A few very high incomes pull the mean up.
-Choices: The range within which the true value likely lies, usually with 95 percent confidence. ; Ignoring how common something is when judging probability.
+Choices: Bad samples, nonresponse, wording and late changes in opinion. ; GDP, inflation, unemployment, interest rates and retail sales.
 Why: Median is the middle value. Mean can mislead for skewed data.
 
 Type: recall
 Q: What is the difference between percent and percentage point?
 A: Going from 4 to 5 percent is one percentage point and a 25 percent rise.
-Choices: Favouring information that agrees with your existing beliefs. ; To remove regular seasonal patterns like holiday hiring.
+Choices: Favouring information that agrees with your existing beliefs. ; News reports facts, opinion argues a view.
 Why: Changes in rates are easy to misread. News often blurs them.
 
 Type: recall
 Q: Why does correlation not prove causation?
 A: Two things can move together because of a third factor or chance.
-Choices: Bad samples, nonresponse, wording and late changes in opinion. ; Original evidence like official data or direct records.
+Choices: Ignoring how common something is when judging probability. ; They exaggerate small changes by not starting at zero.
 Why: Needs experiments or strong design. Headlines often imply cause.
 
 Type: recall
 Q: What does a poll's margin of error mean?
 A: The range within which the true value likely lies, usually with 95 percent confidence.
-Choices: News reports facts, opinion argues a view. ; GDP, inflation, unemployment, interest rates and retail sales.
+Choices: Relative says how many times more, absolute says how many people. ; To remove regular seasonal patterns like holiday hiring.
 Why: Larger samples shrink it. Differences within the margin are not decisive.
 
 Type: recall
 Q: Why can polls be wrong?
 A: Bad samples, nonresponse, wording and late changes in opinion.
-Choices: Relative says how many times more, absolute says how many people. ; The range within which the true value likely lies, usually with 95 percent confidence.
+Choices: Checking what other sources say about a claim or site. ; Check source, reverse-search images and look for oddities.
 Why: Weighting corrects some bias. Poll misses can be systematic.
 
 Type: recall
 Q: What is the difference between relative and absolute risk?
 A: Relative says how many times more, absolute says how many people.
-Choices: Check source, reverse-search images and look for oddities. ; Two things can move together because of a third factor or chance.
+Choices: GDP, inflation, unemployment, interest rates and retail sales. ; To remove regular seasonal patterns like holiday hiring.
 Why: Doubling a tiny risk is still tiny. Headlines favour relative risk.
 
 Type: recall
 Q: What is the base rate fallacy?
 A: Ignoring how common something is when judging probability.
-Choices: Two things can move together because of a third factor or chance. ; Bad samples, nonresponse, wording and late changes in opinion.
+Choices: News reports facts, opinion argues a view. ; Bad samples, nonresponse, wording and late changes in opinion.
 Why: A rare disease test positive is often a false alarm. Combine test accuracy with prevalence.
 
 Type: explain

@@ -53,7 +53,7 @@ Official languages: Thinking all provinces are officially bilingual.
 Type: recall
 Q: What are the numbered treaties?
 A: Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North.
-Choices: Ontario, Quebec, Nova Scotia and New Brunswick. ; Reasonable limits on rights that can be justified in a free and democratic society.
+Choices: Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75. ; It lets Parliament or a legislature override certain Charter rights for up to five years, renewable.
 Why: They remain legally important in land and rights cases. Seeing them as only historical.
 
 Type: recall
@@ -65,25 +65,25 @@ Why: Confederation set the federal structure that still exists. Including Prince
 Type: recall
 Q: Why is Charlottetown called the Birthplace of Confederation?
 A: The Charlottetown Conference of 1864 began the talks that led to Confederation.
-Choices: Reasonable limits on rights that can be justified in a free and democratic society. ; Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75.
+Choices: The provinces, under section 93 of the Constitution Act, 1867. ; Ontario, Quebec, Nova Scotia and New Brunswick.
 Why: Local history connects to the national story. Confusing it with the later Quebec Conference.
 
 Type: recall
 Q: What did the Constitution Act, 1982 achieve?
 A: It patriated the constitution and added the Charter of Rights and Freedoms.
-Choices: It lets Parliament or a legislature override certain Charter rights for up to five years, renewable. ; The provinces, under section 93 of the Constitution Act, 1867.
+Choices: Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75. ; Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North.
 Why: Canada gained full control of amending its constitution. Thinking Canada had no constitution before 1982.
 
 Type: recall
 Q: What does paramountcy mean?
 A: When valid federal and provincial laws conflict, the federal law prevails.
-Choices: Reasonable limits on rights that can be justified in a free and democratic society. ; The provinces, under section 93 of the Constitution Act, 1867.
+Choices: It patriated the constitution and added the Charter of Rights and Freedoms. ; Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75.
 Why: It resolves overlaps in shared jurisdiction. Applying it to every disagreement.
 
 Type: recall
 Q: What law makes English and French official languages federally?
 A: The Official Languages Act, 1969, and section 16 of the Charter.
-Choices: Reasonable limits on rights that can be justified in a free and democratic society. ; It must resign or ask for an election.
+Choices: The provinces, under section 93 of the Constitution Act, 1867. ; Reasonable limits on rights that can be justified in a free and democratic society.
 Why: It guides services, courts and Parliament. Thinking all provinces are officially bilingual.
 
 Type: explain

@@ -65,49 +65,49 @@ Eye contact: Staring feels aggressive.
 Type: recall
 Q: What is mirroring?
 A: Repeating the last few words to encourage elaboration, per Chris Voss.
-Choices: The party under more time pressure concedes more. ; Positions are what people demand, interests are why they want it.
+Choices: Paraphrasing and asking questions to confirm understanding. ; Be clear, brief and offer an alternative if possible.
 Why: Prompts more information. Overuse is annoying.
 
 Type: recall
 Q: How do deadlines affect negotiation?
 A: The party under more time pressure concedes more.
-Choices: Repeating the last few words to encourage elaboration, per Chris Voss. ; The zone of possible agreement where both sides' acceptable ranges overlap.
+Choices: Observing normal behavior first so deviations stand out. ; Uncrossed arms and facing the other person suggest receptiveness.
 Why: Time creates urgency. Artificial deadlines harm trust.
 
 Type: recall
 Q: What is the reciprocity principle?
 A: People feel obliged to return favors and concessions.
-Choices: Paraphrasing and asking questions to confirm understanding. ; No: evidence shows people are poor lie detectors, and cues are weak.
+Choices: Be clear, brief and offer an alternative if possible. ; Uncrossed arms and facing the other person suggest receptiveness.
 Why: Small gifts invite cooperation. Can be exploited.
 
 Type: recall
 Q: What is social proof?
 A: People follow what others do, especially when uncertain.
-Choices: Observing normal behavior first so deviations stand out. ; The party under more time pressure concedes more.
+Choices: Paraphrasing and asking questions to confirm understanding. ; No: evidence shows people are poor lie detectors, and cues are weak.
 Why: Reviews and crowds persuade. Fake proof erodes trust.
 
 Type: short
 Q: How does scarcity persuade?
 A: Limited availability raises perceived value.
-Choices: Tendency to defer to perceived experts. ; Trade items each side values differently.
+Choices: Firm, brief, with eye contact. ; Trade items each side values differently.
 Why: Loss aversion drives urgency. Pressure tactics backfire when revealed.
 
 Type: short
 Q: What is authority bias?
 A: Tendency to defer to perceived experts.
-Choices: Limited availability raises perceived value. ; Trade items each side values differently.
+Choices: People fill silence with concessions. ; Trade items each side values differently.
 Why: Titles and uniforms signal credibility. Authority can be wrong.
 
 Type: recall
 Q: What does open body language signal?
 A: Uncrossed arms and facing the other person suggest receptiveness.
-Choices: High-context cultures rely on relationships and indirect messages, low-context on explicit terms. ; The party under more time pressure concedes more.
+Choices: Separate people from the problem, focus on interests, generate options and use objective criteria. ; Be clear, brief and offer an alternative if possible.
 Why: Posture reflects attitude. One signal in isolation can mislead.
 
 Type: recall
 Q: How does eye contact shape trust?
 A: Moderate steady contact signals confidence and honesty.
-Choices: Paraphrasing and asking questions to confirm understanding. ; Be clear, brief and offer an alternative if possible.
+Choices: The zone of possible agreement where both sides' acceptable ranges overlap. ; The party under more time pressure concedes more.
 Why: Cultural norms vary. Staring feels aggressive.
 
 Type: explain

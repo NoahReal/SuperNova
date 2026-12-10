@@ -65,49 +65,49 @@ Forecast calibration: Overconfidence is common.
 Type: recall
 Q: When is the Poisson distribution used?
 A: For counts of rare events in fixed time.
-Choices: Believing past random outcomes affect future independent ones. ; A sample that doesn't represent the population.
+Choices: Switching wins two thirds of the time. ; Significance doesn't show how big an effect is.
 Why: Mean equals variance. Overdispersion breaks it.
 
 Type: recall
 Q: Why isn't expected value always the right guide?
 A: Risk and ruin matter, not just averages.
-Choices: For counts of rare events in fixed time. ; Evidence is insufficient, not that the null is true.
+Choices: Switching wins two thirds of the time. ; Events given 70 percent happen about 70 percent of the time.
 Why: St. Petersburg paradox. Utility varies.
 
 Type: recall
 Q: What is the gambler's fallacy?
 A: Believing past random outcomes affect future independent ones.
-Choices: The average squared deviation from the mean. ; Risk and ruin matter, not just averages.
+Choices: Events given 70 percent happen about 70 percent of the time. ; They pull the mean but barely move the median.
 Why: Coin flips have no memory. Hot hand debates.
 
 Type: recall
 Q: Why should you switch in the Monty Hall problem?
 A: Switching wins two thirds of the time.
-Choices: They pull the mean but barely move the median. ; Significance doesn't show how big an effect is.
+Choices: Significance doesn't show how big an effect is. ; For counts of rare events in fixed time.
 Why: Host's knowledge adds information. Intuition says 50-50.
 
 Type: short
 Q: How many people make a shared birthday likely?
 A: About 23 for even odds.
-Choices: Natural experiments, instruments and careful controls. ; Many tests make false positives likely.
+Choices: Low prevalence swamps true cases. ; Many tests make false positives likely.
 Why: Pairs grow quickly. Counterintuitive.
 
 Type: short
 Q: What does r near zero mean?
 A: No linear relationship.
-Choices: Many tests make false positives likely. ; Low prevalence swamps true cases.
+Choices: It reduces random error. ; Natural experiments, instruments and careful controls.
 Why: May still be nonlinear. Outliers distort.
 
 Type: short
 Q: How can we learn causation without experiments?
 A: Natural experiments, instruments and careful controls.
-Choices: It reduces random error. ; Many tests make false positives likely.
+Choices: No linear relationship. ; Low prevalence swamps true cases.
 Why: Hard assumptions. Fragile.
 
 Type: recall
 Q: What is calibration in forecasting?
 A: Events given 70 percent happen about 70 percent of the time.
-Choices: A sample that doesn't represent the population. ; Significance doesn't show how big an effect is.
+Choices: For counts of rare events in fixed time. ; Switching wins two thirds of the time.
 Why: Superforecasters track it. Overconfidence is common.
 
 Type: explain

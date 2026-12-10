@@ -59,43 +59,43 @@ Lewis Hamilton: Competed across eras.
 Type: recall
 Q: How does rallying differ from circuit racing?
 A: Cars race one at a time against the clock on varied roads.
-Choices: Top ten finishers score points, with 25 for a win. ; A strong frame protecting the driver's head.
+Choices: Top ten finishers score points, with 25 for a win. ; Fresh tyres cost time in the pit lane but gain pace on track.
 Why: Co-drivers read pace notes. Conditions change by stage.
 
 Type: recall
 Q: Why is karting a common start?
 A: It teaches racecraft cheaply at an early age.
-Choices: By totalling points from both of a team's cars. ; An endurance race where cars run for 24 hours in France.
+Choices: Seven world championships, tied with Michael Schumacher. ; The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans.
 Why: Many F1 drivers began there. Costs rise at higher levels.
 
 Type: recall
 Q: What did the halo device add?
 A: A strong frame protecting the driver's head.
-Choices: A limit on team spending to level competition. ; Shaped underfloor tunnels create low pressure that sucks the car down.
+Choices: By totalling points from both of a team's cars. ; It teaches racecraft cheaply at an early age.
 Why: Introduced in F1 in 2018. Initially criticised for looks.
 
 Type: recall
 Q: What is the F1 budget cap?
 A: A limit on team spending to level competition.
-Choices: Shaped underfloor tunnels create low pressure that sucks the car down. ; Cars race one at a time against the clock on varied roads.
+Choices: Top ten finishers score points, with 25 for a win. ; Softer tyres grip more but wear faster.
 Why: Introduced in 2021. Enforcement is complex.
 
 Type: recall
 Q: How is the constructors' title decided?
 A: By totalling points from both of a team's cars.
-Choices: Stock car racing on ovals, especially in the United States. ; A strong frame protecting the driver's head.
+Choices: It teaches racecraft cheaply at an early age. ; Cars race one at a time against the clock on varied roads.
 Why: Brings prize money. Teams prioritise it.
 
 Type: recall
 Q: Why is Ayrton Senna remembered?
 A: A three-time champion renowned for qualifying skill who died at Imola in 1994.
-Choices: A flap that opens to reduce drag and help overtaking. ; Seven world championships, tied with Michael Schumacher.
+Choices: Top ten finishers score points, with 25 for a win. ; The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans.
 Why: His death spurred safety reforms. Legacy continues.
 
 Type: recall
 Q: What record does Hamilton share?
 A: Seven world championships, tied with Michael Schumacher.
-Choices: A strong frame protecting the driver's head. ; Shaped underfloor tunnels create low pressure that sucks the car down.
+Choices: Softer tyres grip more but wear faster. ; Stock car racing on ovals, especially in the United States.
 Why: Holds most wins. Competed across eras.
 
 Type: explain

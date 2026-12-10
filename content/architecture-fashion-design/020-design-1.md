@@ -32,42 +32,42 @@ Canada's 1965 flag design: Designed by George Stanley; a minimalist icon.
 Type: short
 Q: Which design fits this description: Visual communication with type, images and layout.
 A: Graphic design
-Choices: Eames chair ; Grid systems
+Choices: Industrial design ; Grid systems
 
 Type: short
 Q: Which design fits this description: Serif (Times) vs sans-serif (Helvetica, Arial), kerning and leading.
 A: Typography
-Choices: UX / UI design ; Colour theory
+Choices: Accessibility ; Graphic design
 
 Type: short
 Q: Which design fits this description: Swiss 1957 typeface used everywhere.
 A: Helvetica
-Choices: Grid systems ; Eames chair
+Choices: Design thinking ; Swiss / International Style
 
 Type: short
 Q: Which design fits this description: Primary, secondary and complementary colours, RGB for screens, CMYK for print.
 A: Colour theory
-Choices: Dieter Rams ; Helvetica
+Choices: Eames chair ; Industrial design
 
 Type: short
 Q: Which design fits this description: Underlying structure of layouts.
 A: Grid systems
-Choices: Graphic design ; Dieter Rams
+Choices: Jony Ive ; Logos
 
 Type: short
 Q: Which design fits this description: Clean grids and sans-serif type.
 A: Swiss / International Style
-Choices: Dieter Rams ; Eames chair
+Choices: Canada's 1965 flag design ; Industrial design
 
 Type: short
 Q: Which design fits this description: Nike swoosh, Apple apple, McDonald's arches, simple and memorable.
 A: Logos
-Choices: Graphic design ; Accessibility
+Choices: Colour theory ; Helvetica
 
 Type: short
 Q: Which design fits this description: Designed by George Stanley, a minimalist icon.
 A: Canada's 1965 flag design
-Choices: Logos ; Typography
+Choices: Industrial design ; UX / UI design
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Graphic design, Typography, Helvetica, Colour theory).

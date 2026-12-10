@@ -62,43 +62,43 @@ Radio: Crediting Tesla alone.
 Type: short
 Q: Who built the first printing press with movable metal type in Europe?
 A: Johannes Gutenberg, around 1440.
-Choices: Alexander Graham Bell, in 1876. ; Bell Labs, in 1947.
+Choices: Galileo, in 1609. ; Bell Labs, in 1947.
 Why: It spread literacy. Crediting Caxton.
 
 Type: short
 Q: Who first used the telescope for astronomy?
 A: Galileo, in 1609.
-Choices: Tim Berners-Lee. ; Marie Curie.
+Choices: Louis Pasteur and Robert Koch. ; James Naismith, a Canadian, in 1891.
 Why: He found Jupiter's moons. Crediting Newton.
 
 Type: short
 Q: Who developed calculus independently?
 A: Newton and Leibniz.
-Choices: Dmitri Mendeleev. ; Guglielmo Marconi.
+Choices: Edward Jenner. ; Albert Einstein.
 Why: Notation differs. Crediting one.
 
 Type: short
 Q: Who discovered electromagnetic induction?
 A: Michael Faraday.
-Choices: Alexander Graham Bell, in 1876. ; Galileo, in 1609.
+Choices: Charles Babbage, with Ada Lovelace's programs. ; Tim Berners-Lee.
 Why: It enabled generators. Crediting Edison.
 
 Type: short
 Q: Who patented the telephone?
 A: Alexander Graham Bell, in 1876.
-Choices: Edward Jenner. ; James Naismith, a Canadian, in 1891.
+Choices: Edward Jenner. ; Newton and Leibniz.
 Why: He worked in Canada and the US. Crediting Edison.
 
 Type: short
 Q: Who made the light bulb practical?
 A: Thomas Edison and his team.
-Choices: Johannes Gutenberg, around 1440. ; The Wright brothers, in 1903.
+Choices: Edward Jenner. ; Louis Pasteur and Robert Koch.
 Why: Others had earlier versions. Saying he invented light.
 
 Type: short
 Q: Who is credited with practical radio?
 A: Guglielmo Marconi.
-Choices: James Watt. ; Albert Einstein.
+Choices: Alexander Graham Bell, in 1876. ; Galileo, in 1609.
 Why: He sent signals across the Atlantic. Crediting Tesla alone.
 
 Type: explain

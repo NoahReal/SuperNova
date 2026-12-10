@@ -65,49 +65,49 @@ Louisiana Cajuns: Language and culture are fading.
 Type: recall
 Q: Why does drought matter on the Canadian Prairies?
 A: Rain-fed farming means dry years sharply cut grain output.
-Choices: Sunny weather, varied terrain and distance from Edison's patent enforcers. ; The prime minister appoints nine judges, with regional representation required by law.
+Choices: Low birth rates and an aging population mean immigration drives labour growth. ; The federal government has delegated powers, states hold the rest, per the Tenth Amendment.
 Why: Irrigation covers only parts. Climate change shifts rainfall.
 
 Type: recall
 Q: Why does Canada rely on immigration?
 A: Low birth rates and an aging population mean immigration drives labour growth.
-Choices: Manufacturing exports to the US under USMCA, oil and remittances. ; A 1910-20 civil war that overthrew Diaz and produced the 1917 constitution with land reform.
+Choices: Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables. ; The prime minister appoints nine judges, with regional representation required by law.
 Why: A points system selects skilled workers. Housing supply limits absorption.
 
 Type: recall
 Q: Why was the Quebec Act of 1774 important?
 A: It let French Canadians keep their language, religion and civil law.
-Choices: The Senate has two members per state, the House is apportioned by population. ; Manufacturing exports to the US under USMCA, oil and remittances.
+Choices: Descendants of Acadians expelled from Nova Scotia in the 1750s who settled in Louisiana. ; Governments with inherent sovereignty recognized by treaties and federal law.
 Why: Britain wanted loyalty on the eve of the American Revolution. It angered the thirteen colonies.
 
 Type: recall
 Q: What was the Louisiana Purchase?
 A: In 1803 the US bought about 2.1 million square kilometres from France for 15 million dollars, doubling its size.
-Choices: Rain-fed farming means dry years sharply cut grain output. ; The federal government has delegated powers, states hold the rest, per the Tenth Amendment.
+Choices: Descendants of Acadians expelled from Nova Scotia in the 1750s who settled in Louisiana. ; The Senate has two members per state, the House is apportioned by population.
 Why: Napoleon needed funds and gave up New World ambitions. Extending slavery into new lands became a bitter issue.
 
 Type: recall
 Q: When did the US hand over the Panama Canal?
 A: On 31 December 1999 under the 1977 Torrijos-Carter treaties.
-Choices: Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables. ; The prime minister appoints nine judges, with regional representation required by law.
+Choices: Finance, media and immigration with Wall Street at its core. ; Sunny weather, varied terrain and distance from Edison's patent enforcers.
 Why: Treaties gave Panama full control. Debates over neutrality continue.
 
 Type: recall
 Q: What was the Mexican Revolution?
 A: A 1910-20 civil war that overthrew Diaz and produced the 1917 constitution with land reform.
-Choices: Descendants of Acadians expelled from Nova Scotia in the 1750s who settled in Louisiana. ; Governments with inherent sovereignty recognized by treaties and federal law.
+Choices: The largest US state, bought from Russia in 1867, rich in oil and fisheries. ; Rain-fed farming means dry years sharply cut grain output.
 Why: Peasant armies under Zapata and Villa demanded land. Violence killed about a million.
 
 Type: recall
 Q: Why is Cuba the largest Caribbean island economy but poor?
 A: A planned economy and US embargo limit trade and investment.
-Choices: Descendants of Acadians expelled from Nova Scotia in the 1750s who settled in Louisiana. ; The Senate has two members per state, the House is apportioned by population.
+Choices: It let French Canadians keep their language, religion and civil law. ; A mountain range running from Canada to New Mexico forming the continental divide.
 Why: Reliance on tourism and remittances. Shortages push emigration.
 
 Type: recall
 Q: Who are the Cajuns?
 A: Descendants of Acadians expelled from Nova Scotia in the 1750s who settled in Louisiana.
-Choices: Finance, media and immigration with Wall Street at its core. ; Sunny weather, varied terrain and distance from Edison's patent enforcers.
+Choices: Low birth rates and an aging population mean immigration drives labour growth. ; Manufacturing exports to the US under USMCA, oil and remittances.
 Why: The Great Expulsion scattered them. Language and culture are fading.
 
 Type: explain

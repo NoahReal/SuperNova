@@ -50,25 +50,25 @@ Interest rate effect: Believing bond prices rise with rates.
 Type: recall
 Q: Why is a dollar today worth more than a dollar next year?
 A: It can earn a return, and inflation and risk reduce the value of future money.
-Choices: Stocks are ownership with residual claims, bonds are debt with fixed claims and priority in bankruptcy. ; They fall, because new bonds pay more and old ones must be discounted at higher rates.
+Choices: They fall, because new bonds pay more and old ones must be discounted at higher rates. ; Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk.
 Why: Every valuation technique is built on discounting. Comparing cash amounts at different dates without adjusting.
 
 Type: recall
 Q: What do discounting and compounding do?
 A: Compounding moves value forward in time, discounting moves it back to today.
-Choices: It can earn a return, and inflation and risk reduce the value of future money. ; They fall, because new bonds pay more and old ones must be discounted at higher rates.
+Choices: They fall, because new bonds pay more and old ones must be discounted at higher rates. ; It can earn a return, and inflation and risk reduce the value of future money.
 Why: Formulas and calculators appear in every module. Using the wrong direction or the wrong number of periods.
 
 Type: recall
 Q: Why do riskier assets have higher expected returns?
 A: Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk.
-Choices: Compounding moves value forward in time, discounting moves it back to today. ; They fall, because new bonds pay more and old ones must be discounted at higher rates.
+Choices: They fall, because new bonds pay more and old ones must be discounted at higher rates. ; It can earn a return, and inflation and risk reduce the value of future money.
 Why: The cost of capital and portfolio theory depend on it. Assuming higher risk guarantees higher return.
 
 Type: recall
 Q: How do stocks and bonds differ?
 A: Stocks are ownership with residual claims, bonds are debt with fixed claims and priority in bankruptcy.
-Choices: It can earn a return, and inflation and risk reduce the value of future money. ; Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk.
+Choices: Compounding moves value forward in time, discounting moves it back to today. ; It can earn a return, and inflation and risk reduce the value of future money.
 Why: Capital structure and valuation treat them differently. Thinking bondholders own the company.
 
 Type: recall

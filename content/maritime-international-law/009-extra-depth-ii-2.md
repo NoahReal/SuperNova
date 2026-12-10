@@ -59,43 +59,43 @@ MARPOL: Safety.
 Type: recall
 Q: What is transit passage?
 A: Passage through straits used for international navigation.
-Choices: By agreement or courts using equidistance and equity. ; Preventing ships from entering or leaving ports.
+Choices: Canada claims internal waters, others say international strait. ; The UN agency for shipping safety and pollution.
 Why: Right. Banned.
 
 Type: recall
 Q: What is a flag state?
 A: The country whose flag a ship flies.
-Choices: A 1984 ICJ decision on a Canada-US maritime boundary. ; Inspection of foreign ships in a port.
+Choices: Inspection of foreign ships in a port. ; Warships may board suspect vessels on the high seas.
 Why: Jurisdiction. Port.
 
 Type: recall
 Q: What is a flag of convenience?
 A: Registering ships in countries with light regulation.
-Choices: Cost, insurance and freight to destination port. ; Standard trade terms allocating cost and risk.
+Choices: Warships may board suspect vessels on the high seas. ; Canada and Denmark settled their dispute in 2022.
 Why: Panama, Liberia. Strict.
 
 Type: recall
 Q: What is port state control?
 A: Inspection of foreign ships in a port.
-Choices: A document acknowledging cargo receipt and its terms. ; The International Tribunal for the Law of the Sea.
+Choices: Free on board, risk passes when goods are loaded. ; Rights to resources out to 200 nautical miles.
 Why: Safety. Flag.
 
 Type: recall
 Q: What is the IMO?
 A: The UN agency for shipping safety and pollution.
-Choices: The right of ships to pass through territorial seas peacefully. ; The International Tribunal for the Law of the Sea.
+Choices: Waters out to 24 nautical miles for limited enforcement. ; Inspection of foreign ships in a port.
 Why: Regulation. Trade.
 
 Type: recall
 Q: What is SOLAS?
 A: A convention on safety of life at sea.
-Choices: The right of ships to pass through territorial seas peacefully. ; Waters out to 24 nautical miles for limited enforcement.
+Choices: The UN agency for shipping safety and pollution. ; Standard trade terms allocating cost and risk.
 Why: After Titanic. Pollution.
 
 Type: short
 Q: What is MARPOL?
 A: A convention preventing pollution from ships.
-Choices: Mutual insurers covering shipowners' liabilities. ; Practice accepted as law by states.
+Choices: Shipowners can cap claims by tonnage. ; A contract to hire a ship.
 Why: Environment. Safety.
 
 Type: explain

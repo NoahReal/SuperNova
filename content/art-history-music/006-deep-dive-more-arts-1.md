@@ -74,7 +74,7 @@ Why: Brunelleschi developed it. Rules can be bent for effect.
 Type: recall
 Q: What was Cubism?
 A: Showing subjects from multiple viewpoints in fragmented forms.
-Choices: Pointed arches, ribbed vaults and flying buttresses. ; It created realistic depth on a flat surface.
+Choices: He bridged Classical and Romantic styles while composing despite deafness. ; Leonardo's sfumato and her enigmatic smile, held at the Louvre.
 Why: Picasso and Braque. Abstract.
 
 Type: short
@@ -86,31 +86,31 @@ Why: Warhol. Questions fine art.
 Type: recall
 Q: What features define Gothic architecture?
 A: Pointed arches, ribbed vaults and flying buttresses.
-Choices: Leonardo's sfumato and her enigmatic smile, held at the Louvre. ; He bridged Classical and Romantic styles while composing despite deafness.
+Choices: A seven-note pattern with specific whole and half steps. ; Leonardo's sfumato and her enigmatic smile, held at the Louvre.
 Why: Allowed tall windows. Costly and slow.
 
 Type: short
 Q: What are the main periods of Western classical music?
 A: Baroque, Classical, Romantic and Modern.
-Choices: Exposition, development and recapitulation. ; A twelve-bar form with expressive melodies.
+Choices: New Orleans among African American communities. ; Exposition, development and recapitulation.
 Why: Bach, Mozart, Beethoven. Boundaries blur.
 
 Type: short
 Q: What is sonata form?
 A: Exposition, development and recapitulation.
-Choices: A twelve-bar form with expressive melodies. ; Imagery from advertising and mass culture.
+Choices: The Bronx in the 1970s. ; New Orleans among African American communities.
 Why: Structure of many symphonies. Flexible.
 
 Type: recall
 Q: Why is Beethoven pivotal?
 A: He bridged Classical and Romantic styles while composing despite deafness.
-Choices: Leonardo's sfumato and her enigmatic smile, held at the Louvre. ; Showing subjects from multiple viewpoints in fragmented forms.
+Choices: From blues, country and rhythm and blues in the 1950s. ; Melody is the tune, harmony is supporting chords.
 Why: Ninth Symphony. Revolutionised the symphony.
 
 Type: short
 Q: Where did jazz originate?
 A: New Orleans among African American communities.
-Choices: The Sistine Chapel ceiling and David. ; Exposition, development and recapitulation.
+Choices: Exposition, development and recapitulation. ; Baroque, Classical, Romantic and Modern.
 Why: Blends blues and ragtime. Improvisation central.
 
 Type: explain

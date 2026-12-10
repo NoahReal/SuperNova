@@ -33,32 +33,32 @@ A: The Legend of Zelda: Breath of the Wild
 Type: short
 Q: Which video game fits this description: Western epic.
 A: Red Dead Redemption 2
-Choices: Fortnite ; Clair Obscur: Expedition 33
+Choices: The Elder Scrolls V: Skyrim ; Astro Bot
 
 Type: short
 Q: Which video game fits this description: Game of the Year 2022.
 A: Elden Ring
-Choices: Wii Sports ; Grand Theft Auto III / V
+Choices: Pong ; The Elder Scrolls V: Skyrim
 
 Type: short
 Q: Which video game fits this description: Game of the Year 2023.
 A: Baldur's Gate 3
-Choices: Pong ; Tetris
+Choices: Half-Life ; Pong
 
 Type: short
 Q: Which video game fits this description: Game of the Year 2024.
 A: Astro Bot
-Choices: Baldur's Gate 3 ; Wii Sports
+Choices: Grand Theft Auto III / V ; The Witcher 3
 
 Type: short
 Q: Which video game fits this description: French RPG that swept The Game Awards 2025.
 A: Clair Obscur: Expedition 33
-Choices: Grand Theft Auto VI ; Elden Ring
+Choices: Grand Theft Auto VI ; Wii Sports
 
 Type: short
 Q: Which video game fits this description: Most anticipated game ever.
 A: Grand Theft Auto VI
-Choices: Clair Obscur: Expedition 33 ; The Sims
+Choices: The Elder Scrolls V: Skyrim ; League of Legends
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Legend of Zelda: Breath of the Wild, Red Dead Redemption 2, Elden Ring, Baldur's Gate 3).

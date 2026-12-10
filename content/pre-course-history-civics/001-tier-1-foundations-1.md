@@ -62,19 +62,19 @@ Rights and responsibilities: Thinking rights have no duties.
 Type: recall
 Q: What is a primary source?
 A: Evidence created at the time, such as letters or records.
-Choices: Rule by the people versus rule by a hereditary leader. ; An account written later that interprets evidence.
+Choices: Rule by the people versus rule by a hereditary leader. ; Authors have perspectives that shape what they record.
 Why: Basis for historical argument. Calling any old book a primary source.
 
 Type: recall
 Q: What is a secondary source?
 A: An account written later that interprets evidence.
-Choices: Order of events shows cause and effect. ; Evidence created at the time, such as letters or records.
+Choices: Authors have perspectives that shape what they record. ; Voting, obeying law, paying taxes and participating.
 Why: Used to read historians' arguments. Treating it as neutral.
 
 Type: recall
 Q: Why does chronology matter?
 A: Order of events shows cause and effect.
-Choices: Voting, obeying law, paying taxes and participating. ; Rule by the people versus rule by a hereditary leader.
+Choices: Rule by the people versus rule by a hereditary leader. ; Voting, obeying law, paying taxes and participating.
 Why: Foundation for causal reasoning. Assuming events close in time are linked.
 
 Type: short
@@ -85,19 +85,19 @@ Why: Used in essay questions. Blaming a single event.
 Type: recall
 Q: How does source bias affect history?
 A: Authors have perspectives that shape what they record.
-Choices: Rule by the people versus rule by a hereditary leader. ; Order of events shows cause and effect.
+Choices: An account written later that interprets evidence. ; Rule by the people versus rule by a hereditary leader.
 Why: Source analysis. Rejecting biased sources entirely.
 
 Type: recall
 Q: What is the difference between a democracy and a monarchy?
 A: Rule by the people versus rule by a hereditary leader.
-Choices: Evidence created at the time, such as letters or records. ; Authors have perspectives that shape what they record.
+Choices: Order of events shows cause and effect. ; Authors have perspectives that shape what they record.
 Why: Frame for civics. Assuming monarchies are never constitutional.
 
 Type: recall
 Q: What is a citizen's role in a democracy?
 A: Voting, obeying law, paying taxes and participating.
-Choices: Evidence created at the time, such as letters or records. ; Order of events shows cause and effect.
+Choices: Rule by the people versus rule by a hereditary leader. ; Authors have perspectives that shape what they record.
 Why: Civics basics. Thinking rights have no duties.
 
 Type: explain

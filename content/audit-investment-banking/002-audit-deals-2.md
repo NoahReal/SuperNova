@@ -65,49 +65,49 @@ Bond underwriting: Market moves between pricing and sale can cause losses.
 Type: recall
 Q: How does an IPO work?
 A: A company sells shares to the public via underwriters who price and distribute them.
-Choices: Information barriers between bank divisions to avoid conflicts and insider trading. ; Applying peer multiples like EV/EBITDA to value a target.
+Choices: A price adjustment so the buyer gets a normal level of working capital. ; Value equals the present value of forecast free cash flows.
 Why: Roadshows gauge demand. Underpricing leaves money on the table.
 
 Type: recall
 Q: What is a DCF valuation?
 A: Value equals the present value of forecast free cash flows.
-Choices: A retainer plus a success fee, a percentage of deal value. ; It comes from independent external sources and is obtained directly by the auditor.
+Choices: Applying peer multiples like EV/EBITDA to value a target. ; A buyer's investigation of a target's finances, legal and operations before closing.
 Why: Discount rate reflects risk. Terminal value often dominates and is uncertain.
 
 Type: recall
 Q: How are comps used?
 A: Applying peer multiples like EV/EBITDA to value a target.
-Choices: Pooled private funds using varied strategies and leverage for absolute returns. ; Procedures that prevent or detect errors and fraud, like separation of duties.
+Choices: Pooled private funds using varied strategies and leverage for absolute returns. ; Auditor independence and off-balance-sheet structures can hide risk.
 Why: Market pricing anchors value. Perfect peers rarely exist.
 
 Type: recall
 Q: What is enterprise value?
 A: Equity value plus debt minus cash, the value of the operating business.
-Choices: It comes from independent external sources and is obtained directly by the auditor. ; Value equals the present value of forecast free cash flows.
+Choices: Auditor independence and off-balance-sheet structures can hide risk. ; Earnings before interest, taxes, depreciation and amortization.
 Why: Capital-structure neutral. Leases and pensions complicate it.
 
 Type: recall
 Q: What is EBITDA?
 A: Earnings before interest, taxes, depreciation and amortization.
-Choices: A retainer plus a success fee, a percentage of deal value. ; A buyer acquires a company mostly with debt, repaying it from the target's cash flow.
+Choices: Pressure, opportunity and rationalization combine to drive fraud. ; A price adjustment so the buyer gets a normal level of working capital.
 Why: Proxy for operating cash earnings. Ignores capex, so can flatter capital-heavy firms.
 
 Type: recall
 Q: Why do many acquisitions fail?
 A: Overpaying and failing to realize promised synergies and integration.
-Choices: A company sells shares to the public via underwriters who price and distribute them. ; A price adjustment so the buyer gets a normal level of working capital.
+Choices: Likelihood of default, with AAA the safest. ; A price adjustment so the buyer gets a normal level of working capital.
 Why: Cultural clashes slow integration. Winner's curse inflates bids.
 
 Type: recall
 Q: How does an LBO work?
 A: A buyer acquires a company mostly with debt, repaying it from the target's cash flow.
-Choices: Value equals the present value of forecast free cash flows. ; Information barriers between bank divisions to avoid conflicts and insider trading.
+Choices: Likelihood of default, with AAA the safest. ; A retainer plus a success fee, a percentage of deal value.
 Why: Leverage amplifies equity returns. High interest burden risks default.
 
 Type: recall
 Q: What does underwriting a bond mean?
 A: A bank buys the issue and resells it, bearing price risk.
-Choices: Pooled private funds using varied strategies and leverage for absolute returns. ; Auditor independence and off-balance-sheet structures can hide risk.
+Choices: Pressure, opportunity and rationalization combine to drive fraud. ; Value equals the present value of forecast free cash flows.
 Why: Provides certainty to issuers. Market moves between pricing and sale can cause losses.
 
 Type: explain

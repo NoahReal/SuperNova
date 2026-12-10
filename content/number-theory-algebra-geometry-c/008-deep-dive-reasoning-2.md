@@ -41,7 +41,7 @@ Area and perimeter: Doubling the area.
 Type: recall
 Q: What does the Pythagorean theorem say?
 A: In a right triangle, a^2 + b^2 = c^2 where c is the hypotenuse.
-Choices: Every integer greater than 1 factors uniquely into primes. ; 2, the remainder when 17 is divided by 5.
+Choices: Use the Euclidean algorithm, repeatedly taking remainders. ; The exponent to which a base must be raised to get a number.
 Why: It underlies distance and trigonometry. Using it for non-right triangles.
 
 Type: short
@@ -52,7 +52,7 @@ Why: It keeps exponent rules consistent. Saying 0.
 Type: recall
 Q: What is a logarithm?
 A: The exponent to which a base must be raised to get a number.
-Choices: 2, the remainder when 17 is divided by 5. ; x = (-b plus or minus the square root of (b^2 - 4ac)) / 2a.
+Choices: 2, the remainder when 17 is divided by 5. ; A whole number greater than 1 with exactly two divisors, 1 and itself.
 Why: It turns multiplication into addition and handles huge ranges. Confusing log with division.
 
 Type: short

@@ -31,42 +31,42 @@ Just Watch Me: His reply when asked how far he'd go in imposing the War Measures
 Type: short
 Q: Which famous speeche fits this description: Argued for Black political power and self-determination
 A: The Ballot or the Bullet
-Choices: Ain't I a Woman? ; I Have a Dream
+Choices: We Shall Fight on the Beaches ; Pericles' Funeral Oration
 
 Type: short
 Q: Which famous speeche fits this description: Statement from the dock at the Rivonia Trial in South Africa
 A: I Am Prepared to Die
-Choices: Ask Not Inaugural Address ; Lou Gehrig's Farewell
+Choices: Freedom or Death ; Cicero's Catilinarian Orations
 
 Type: short
 Q: Which famous speeche fits this description: Challenged Soviet leader Gorbachev at the Berlin Wall
 A: Tear Down This Wall
-Choices: Sorry Speech (Apology to Indigenous Australians) ; Cicero's Catilinarian Orations
+Choices: We Shall Fight on the Beaches ; Gettysburg Address
 
 Type: short
 Q: Which famous speeche fits this description: Called himself "the luckiest man" at Yankee Stadium after his ALS diagnosis
 A: Lou Gehrig's Farewell
-Choices: I Have a Dream ; Elizabeth I at Tilbury
+Choices: Day of Infamy Speech ; Sorry Speech (Apology to Indigenous Australians)
 
 Type: short
 Q: Which famous speeche fits this description: Launched the rise of a little-known Illinois senator
 A: Keynote Address to the Democratic Convention
-Choices: Ask Not Inaugural Address ; Quit India Speech
+Choices: Sorry Speech (Apology to Indigenous Australians) ; Quit India Speech
 
 Type: short
 Q: Which famous speeche fits this description: Formal apology for the Stolen Generations
 A: Sorry Speech (Apology to Indigenous Australians)
-Choices: Tryst with Destiny ; Demosthenes' Philippics
+Choices: Quit India Speech ; Ain't I a Woman?
 
 Type: short
 Q: Which famous speeche fits this description: Canada's formal apology for Indian residential schools
 A: Truth and Reconciliation Apology (residential schools)
-Choices: I Am Prepared to Die ; The Ballot or the Bullet
+Choices: Tryst with Destiny ; Pericles' Funeral Oration
 
 Type: short
 Q: Which famous speeche fits this description: His reply when asked how far he'd go in imposing the War Measures Act during the October Crisis
 A: Just Watch Me
-Choices: Ain't I a Woman? ; Tryst with Destiny
+Choices: I Am Prepared to Die ; Ain't I a Woman?
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Ballot or the Bullet, I Am Prepared to Die, Tear Down This Wall, Lou Gehrig's Farewell).

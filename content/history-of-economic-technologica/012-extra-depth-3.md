@@ -59,25 +59,25 @@ Smartphones: Treating them as only phones.
 Type: recall
 Q: What happened in 1971?
 A: The US ended dollar convertibility to gold.
-Choices: Standard boxes cut loading costs and time. ; It sent messages across distances in minutes.
+Choices: They created app economies and mobile services. ; An economic policy aiming for exports over imports to accumulate wealth.
 Why: Floating exchange rates followed. Placing it in 1944.
 
 Type: recall
 Q: Why did containers transform trade?
 A: Standard boxes cut loading costs and time.
-Choices: Associations of craftsmen or merchants regulating trade. ; A housing bust and failures in mortgage-linked securities.
+Choices: A network of trade routes linking China, Central Asia and the Mediterranean. ; Automated calculation and data handling, raising productivity.
 Why: They enabled global supply chains. Crediting aircraft.
 
 Type: recall
 Q: How did computing change business?
 A: Automated calculation and data handling, raising productivity.
-Choices: Standard boxes cut loading costs and time. ; They cut transport costs and integrated markets.
+Choices: A firm financed by selling shares to many investors. ; They cut transport costs and integrated markets.
 Why: It created new industries. Assuming instant gains.
 
 Type: short
 Q: What did the commercial internet enable?
 A: Instant communication and e-commerce.
-Choices: Factory redesign, lighting and new appliances. ; Trade liberalization, cheaper transport and communication.
+Choices: Trade liberalization, cheaper transport and communication. ; Henry Ford.
 Why: It reshaped industries. Dating it to the 1960s.
 
 Type: short
@@ -89,13 +89,13 @@ Why: It increased interdependence. Crediting one cause.
 Type: recall
 Q: What triggered the 2008 financial crisis?
 A: A housing bust and failures in mortgage-linked securities.
-Choices: They cut transport costs and integrated markets. ; Standard boxes cut loading costs and time.
+Choices: The US ended dollar convertibility to gold. ; Large models trained on data enabling language, image and code tasks.
 Why: It spread through banks worldwide. Blaming a single bank.
 
 Type: recall
 Q: How did smartphones change the economy?
 A: They created app economies and mobile services.
-Choices: A firm financed by selling shares to many investors. ; Using bronze, an alloy of copper and tin, for tools and weapons.
+Choices: Large models trained on data enabling language, image and code tasks. ; Workers who destroyed machines threatening their jobs in early industrial Britain.
 Why: They shifted work and commerce. Treating them as only phones.
 
 Type: explain

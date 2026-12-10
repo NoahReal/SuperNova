@@ -31,42 +31,42 @@ Trinidad and Tobago: Twin-island nation near Venezuela, birthplace of the steelp
 Type: short
 Q: Which countries & region fits this description: Known for rainforests, eco-tourism and having no army since 1948. Capital is San José.
 A: Costa Rica
-Choices: Nunavut ; Cuba
+Choices: Indiana ; Nevada
 
 Type: short
 Q: Which countries & region fits this description: Home of the Panama Canal linking the Atlantic and Pacific. Capital is Panama City.
 A: Panama
-Choices: Indiana ; Nevada
+Choices: Bahamas ; Washington, D.C.
 
 Type: short
 Q: Which countries & region fits this description: Largest Caribbean island, a communist state since 1959. Capital is Havana.
 A: Cuba
-Choices: Bahamas ; Washington, D.C.
+Choices: Saint Pierre and Miquelon ; Newfoundland and Labrador
 
 Type: short
 Q: Which countries & region fits this description: English-speaking island known for reggae, Bob Marley and sprinters. Capital is Kingston.
 A: Jamaica
-Choices: Saint Pierre and Miquelon ; Newfoundland and Labrador
+Choices: Guatemala ; Kentucky
 
 Type: short
 Q: Which countries & region fits this description: Shares Hispaniola with the Dominican Republic, first independent Black republic (1804). Capital is Port-au-Prince.
 A: Haiti
-Choices: Guatemala ; Kentucky
+Choices: Trinidad and Tobago ; New Brunswick
 
 Type: short
 Q: Which countries & region fits this description: Eastern part of Hispaniola, a major tourism and baseball nation. Capital is Santo Domingo.
 A: Dominican Republic
-Choices: Trinidad and Tobago ; New Brunswick
+Choices: Nevada ; Arctic Archipelago
 
 Type: short
 Q: Which countries & region fits this description: Chain of about 700 islands off Florida. Capital is Nassau.
 A: Bahamas
-Choices: Nevada ; Arctic Archipelago
+Choices: Nunavut ; British Columbia
 
 Type: short
 Q: Which countries & region fits this description: Twin-island nation near Venezuela, birthplace of the steelpan and calypso. Capital is Port of Spain.
 A: Trinidad and Tobago
-Choices: Nunavut ; British Columbia
+Choices: British Columbia ; Tennessee
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Costa Rica, Panama, Cuba, Jamaica).

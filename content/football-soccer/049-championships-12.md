@@ -71,52 +71,52 @@ Ballon d'Or (men) 1964: Denis Law (Scotland).
 Type: short
 Q: Which championship fits this description: Lyon's seventh straight
 A: Ligue 1 (France) 2007-08
-Choices: West Germany ; Sevilla
+Choices: Ballon d'Or (men) 1990 ; Ballon d'Or (men) 1994
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2009-10?
 A: Marseille
-Choices: Ballon d'Or (men) 1990 ; Ballon d'Or (men) 1994
+Choices: Ballon d'Or (men) 1960 ; Copa América 2021
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2012-13?
 A: Paris Saint-Germain
-Choices: Ballon d'Or (men) 1960 ; Copa América 2021
+Choices: Ballon d'Or (men) 1987 ; MLS Cup 2025
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2015-16?
 A: Paris Saint-Germain
-Choices: Ballon d'Or (men) 1987 ; MLS Cup 2025
+Choices: Eintracht Frankfurt ; UEFA European Championship (Euros) 2008
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2018-19?
 A: Paris Saint-Germain
-Choices: Eintracht Frankfurt ; UEFA European Championship (Euros) 2008
+Choices: MLS Cup 2021 ; Barcelona
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2021-22?
 A: Paris Saint-Germain
-Choices: MLS Cup 2021 ; Barcelona
+Choices: Aston Villa ; Premier League (England) 2003-04
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2023-24?
 A: Paris Saint-Germain
-Choices: Aston Villa ; Premier League (England) 2003-04
+Choices: Mexico ; Copa América 2015
 
 Type: short
 Q: Which championship fits this description: Stanley Matthews (England)
 A: Ballon d'Or (men) 1956
-Choices: Mexico ; Copa América 2015
+Choices: USA ; Ballon d'Or (men) 2026
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 1959?
 A: Alfredo Di Stéfano (Spain)
-Choices: USA ; Ballon d'Or (men) 2026
+Choices: UEFA European Championship (Euros) 2020 ; Portugal
 
 Type: short
 Q: Which championship fits this description: Josef Masopust (Czechoslovakia)
 A: Ballon d'Or (men) 1962
-Choices: UEFA European Championship (Euros) 2020 ; Portugal
+Choices: Premier League (England) 2023-24 ; Ballon d'Or (men) 1969
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09, Ligue 1 (France) 2009-10, Ligue 1 (France) 2010-11).

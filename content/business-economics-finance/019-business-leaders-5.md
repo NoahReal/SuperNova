@@ -31,42 +31,42 @@ Sobey family: Stellarton-based grocery giant; namesake of the Sobey School of Bu
 Type: short
 Q: Which business leader fits this description: Grocery and retail family dynasty.
 A: Galen Weston
-Choices: Mukesh Ambani ; K. C. Irving
+Choices: Bill Gates ; Ray Dalio
 
 Type: short
 Q: Which business leader fits this description: Canada (Austrian-born)
 A: Frank Stronach
-Choices: J. P. Morgan ; Larry Fink
+Choices: Tobias Lütke ; Jeff Bezos
 
 Type: short
 Q: Which business leader fits this description: Vancouver billionaire, Ripley's, Save-On-Foods.
 A: Jim Pattison
-Choices: Richard Branson ; Indra Nooyi
+Choices: Walt Disney ; Ratan Tata
 
 Type: short
 Q: Which business leader fits this description: Invented the snowmobile.
 A: Joseph-Armand Bombardier
-Choices: Tobias Lütke ; Jeff Bezos
+Choices: Jack Ma ; Lord Thomson of Fleet
 
 Type: short
 Q: Which business leader fits this description: Built Canada's coffee chain (Horton was an NHL star).
 A: Ron Joyce and Tim Horton
-Choices: Bill Gates ; Ray Dalio
+Choices: John D. Rockefeller ; Jeff Bezos
 
 Type: short
 Q: Which business leader fits this description: Wild blueberry and telecom empire.
 A: John Bragg
-Choices: Tobias Lütke ; Jeff Bezos
+Choices: Ted Rogers ; Lord Thomson of Fleet
 
 Type: short
 Q: Which business leader fits this description: Built Canada's biggest tech company.
 A: Tobias Lütke
-Choices: Walt Disney ; Ratan Tata
+Choices: Sobey family ; Charlie Munger
 
 Type: short
 Q: Which business leader fits this description: Stellarton-based grocery giant, namesake of the Sobey School of Business.
 A: Sobey family
-Choices: Jack Ma ; Lord Thomson of Fleet
+Choices: Bill Gates ; Ingvar Kamprad
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Galen Weston, Frank Stronach, Jim Pattison, Joseph-Armand Bombardier).

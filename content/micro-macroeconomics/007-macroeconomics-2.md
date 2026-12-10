@@ -65,49 +65,49 @@ GDP formula: Imports are subtracted so only domestic production counts.
 Type: recall
 Q: What did Friedman argue about money?
 A: Inflation is always a monetary phenomenon driven by money supply growth.
-Choices: A short-run trade-off between inflation and unemployment. ; It adjusts for price changes so growth reflects output, not inflation.
+Choices: Productivity from technology, human capital and capital. ; No, it can reflect strong investment inflows or consumption.
 Why: Rules for money growth. Money demand proved unstable.
 
 Type: short
 Q: What does the Phillips curve suggest?
 A: A trade-off between inflation and unemployment.
-Choices: Expansion, peak, contraction and trough. ; Expansion, peak, contraction, trough.
+Choices: Expansion, peak, contraction, trough. ; Expansion, peak, contraction and trough.
 Why: Broke down in the 1970s stagflation. Expectations shift the curve.
 
 Type: recall
 Q: Why does a country's currency usually fall when its inflation is high?
 A: Its goods lose value, reducing foreign demand.
-Choices: They raise interest rates to cool borrowing and spending. ; Policy rate, open market operations, reserve requirements and asset purchases.
+Choices: Inflation is always a monetary phenomenon driven by money supply growth. ; When interest costs outpace growth and investors lose confidence.
 Why: Purchasing power parity idea. Short run moves are noisy.
 
 Type: recall
 Q: Is a trade deficit always bad?
 A: No, it can reflect strong investment inflows or consumption.
-Choices: A situation where interest rates are near zero and monetary policy cannot stimulate spending further. ; Government spending and taxation to influence the economy.
+Choices: Growth in labour, capital and especially productivity from technology and human capital. ; A short-run trade-off between inflation and unemployment.
 Why: Matters if financed unsustainably. Politicised.
 
 Type: recall
 Q: What drives long-run growth?
 A: Productivity from technology, human capital and capital.
-Choices: Central bank control of the money supply and interest rates to hit inflation and employment goals. ; Growth in labour, capital and especially productivity from technology and human capital.
+Choices: A short-run trade-off between inflation and unemployment. ; Growth in labour, capital and especially productivity from technology and human capital.
 Why: Solow model. Growth has environmental costs.
 
 Type: recall
 Q: What is quantitative easing?
 A: Central bank buys assets to lower long-term rates and inject money.
-Choices: When interest costs outpace growth and investors lose confidence. ; The nominal interest rate minus expected inflation.
+Choices: By lending out deposits, which become new deposits elsewhere in the system. ; The market value of final goods and services produced in a country in a period.
 Why: Used after 2008. Risk of asset bubbles.
 
 Type: recall
 Q: When does government debt become a problem?
 A: When interest costs outpace growth and investors lose confidence.
-Choices: He argued demand shortfalls can persist, so governments should stabilise demand. ; The cost of a fixed basket of goods and services over time.
+Choices: By lending out deposits, which become new deposits elsewhere in the system. ; The nominal interest rate minus expected inflation.
 Why: Debt-to-GDP matters. Currency issuers face different limits.
 
 Type: recall
 Q: What are the components of GDP by expenditure?
 A: Consumption + investment + government spending + net exports.
-Choices: The idea that an increase in spending raises income by more than the initial amount. ; The nominal interest rate minus expected inflation.
+Choices: Frictional is job searching, structural is skills mismatch, cyclical is from recessions. ; Trade and income flows in the current account, investment flows in the capital and financial account.
 Why: Every unit produced is bought by one of these groups. Imports are subtracted so only domestic production counts.
 
 Type: explain

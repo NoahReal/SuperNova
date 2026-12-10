@@ -41,25 +41,25 @@ Combined arms: Using one arm.
 Type: short
 Q: What is key in counterinsurgency?
 A: Securing and winning over the population.
-Choices: Hiroshima and Nagasaki. ; Mutually assured destruction.
+Choices: Mobility, horse archers and discipline. ; British naval supremacy.
 Why: Force alone fails. Killing alone.
 
 Type: recall
 Q: What is asymmetric warfare?
 A: Conflict between very unequal forces using unconventional methods.
-Choices: The many small difficulties that make simple things hard in war. ; The German Sixth Army was lost in 1943.
+Choices: Hannibal's double envelopment destroyed a larger Roman army in 216 BC. ; It ended Lee's invasion of the North in July 1863.
 Why: The weak exploit gaps. Equal armies.
 
 Type: recall
 Q: Why is logistics decisive?
 A: Armies cannot fight without supplies and transport.
-Choices: Costly attrition in 1916 with huge casualties. ; Combined arms of phalanx and cavalry with tactical flexibility.
+Choices: The German Sixth Army was lost in 1943. ; A small Greek force held a pass against Persia in 480 BC.
 Why: Amateurs talk tactics, professionals logistics. Calling it secondary.
 
 Type: recall
 Q: What is combined arms?
 A: Integrating infantry, armour, artillery and air for mutual support.
-Choices: Hannibal's double envelopment destroyed a larger Roman army in 216 BC. ; Combined arms of phalanx and cavalry with tactical flexibility.
+Choices: Armies cannot fight without supplies and transport. ; Fast combined arms offensives using armour and air power.
 Why: It covers weaknesses. Using one arm.
 
 Type: explain

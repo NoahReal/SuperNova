@@ -65,49 +65,49 @@ Gravity: Saying heavy falls faster.
 Type: short
 Q: Is sound faster in air or water?
 A: Water.
-Choices: They extend stopping time, reducing force. ; A vacuum limits conduction and convection.
+Choices: About 2. ; Lower pressure lowers boiling point.
 Why: Denser media transmit faster. Saying air.
 
 Type: short
 Q: What is an echo?
 A: Sound reflected back from a surface.
-Choices: It reverses front to back. ; It ferments sugar, producing carbon dioxide.
+Choices: Water. ; A vacuum limits conduction and convection.
 Why: Delay needs distance. Calling it new sound.
 
 Type: recall
 Q: Why is the sky blue?
 A: Air scatters blue light more than red.
-Choices: It needs a medium to travel through. ; You get two smaller magnets with both poles.
+Choices: Molecules bind oil on one end and water on the other. ; They make water molecules rotate, producing heat.
 Why: It is Rayleigh scattering. Saying it reflects the ocean.
 
 Type: recall
 Q: Why are sunsets red?
 A: Light passes through more atmosphere, scattering blue away.
-Choices: No, all fall at the same rate. ; It needs a medium to travel through.
+Choices: Liquid rising in narrow tubes due to adhesion and cohesion. ; A force resisting relative motion between surfaces.
 Why: Red remains. Blaming pollution only.
 
 Type: recall
 Q: How does a rainbow form?
 A: Raindrops refract and reflect sunlight into colours.
-Choices: Light passes through more atmosphere, scattering blue away. ; You get two smaller magnets with both poles.
+Choices: Reduces the force needed by increasing rope length. ; Air scatters blue light more than red.
 Why: You see it with the sun behind you. Blaming prisms in clouds.
 
 Type: short
 Q: Does a mirror flip left to right?
 A: It reverses front to back.
-Choices: Lower pressure lowers boiling point. ; Higher pressure raises the boiling point.
+Choices: It ferments sugar, producing carbon dioxide. ; Bends light to enlarge the image.
 Why: Our brains interpret as flip. Saying it flips sides.
 
 Type: short
 Q: What does a magnifying glass do?
 A: Bends light to enlarge the image.
-Choices: Conduction, convection and radiation. ; It expands about 9 percent.
+Choices: It reverses front to back. ; Lower pressure lowers boiling point.
 Why: It is a convex lens. Saying it adds light.
 
 Type: recall
 Q: Do heavier objects fall faster in a vacuum?
 A: No, all fall at the same rate.
-Choices: It needs a medium to travel through. ; AC reverses direction, DC flows one way.
+Choices: A force resisting relative motion between surfaces. ; The tendency of liquid surfaces to resist stretching.
 Why: Air resistance causes differences. Saying heavy falls faster.
 
 Type: explain

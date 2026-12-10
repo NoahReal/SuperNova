@@ -29,37 +29,37 @@ Iodine: Thyroid health.
 Type: short
 Q: Which key element fits this description: Bones and teeth.
 A: Calcium
-Choices: Sodium ; Silicon
+Choices: Chlorine ; Tin
 
 Type: short
 Q: Which key element fits this description: Steel, blood's hemoglobin, Earth's core.
 A: Iron
-Choices: Plutonium ; Neon
+Choices: Platinum ; Sodium
 
 Type: short
 Q: Which key element fits this description: Wiring.
 A: Copper
-Choices: Lithium ; Oxygen
+Choices: Tin ; Chlorine
 
 Type: short
 Q: Which key element fits this description: Galvanising steel.
 A: Zinc
-Choices: Mercury ; Plutonium
+Choices: Phosphorus ; Helium
 
 Type: short
 Q: Which key element fits this description: Best electrical conductor.
 A: Silver
-Choices: Iron ; Helium
+Choices: Iron ; Phosphorus
 
 Type: short
 Q: Which key element fits this description: Combined with copper to make bronze.
 A: Tin
-Choices: Mercury ; Helium
+Choices: Sodium ; Platinum
 
 Type: short
 Q: Which key element fits this description: Thyroid health.
 A: Iodine
-Choices: Uranium ; Phosphorus
+Choices: Gold ; Nitrogen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Calcium, Iron, Copper, Zinc).

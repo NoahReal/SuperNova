@@ -43,52 +43,52 @@ Newfoundland: Large Atlantic island, the main part of Newfoundland and Labrador.
 Type: short
 Q: Which nature & landmark fits this description: Canada's first national park in the Alberta Rockies, with Lake Louise.
 A: Banff National Park
-Choices: Parliament Hill ; Everglades
+Choices: Hubbard Glacier ; Mexican Plateau
 
 Type: short
 Q: Which nature & landmark fits this description: California park with granite cliffs like El Capitan.
 A: Yosemite National Park
-Choices: Kīlauea ; Greater Antilles
+Choices: Rio Grande ; Tropic of Cancer
 
 Type: short
 Q: Which nature & landmark fits this description: Newfoundland UNESCO site with fjords and exposed Earth's mantle.
 A: Gros Morne National Park
-Choices: Niagara Falls ; Columbia Icefield
+Choices: Lake Nicaragua ; Cascade Range
 
 Type: short
 Q: Which nature & landmark fits this description: Hottest, driest and lowest place in North America.
 A: Death Valley
-Choices: Atlantic Coastal Plain ; Hoover Dam
+Choices: Hubbard Glacier ; Denali
 
 Type: short
 Q: Which nature & landmark fits this description: Desert in California and Nevada containing Las Vegas.
 A: Mojave Desert
-Choices: Aleutian Islands ; Hurricane Alley
+Choices: Great Basin Desert ; Mount Logan
 
 Type: short
 Q: Which nature & landmark fits this description: Huge subtropical wetland in southern Florida.
 A: Everglades
-Choices: Sierra Madre Occidental ; Panama Canal
+Choices: Continental Divide ; Appalachian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Peninsula with Mayan ruins like Chichén Itzá and resorts like Cancún.
 A: Yucatán Peninsula
-Choices: Victoria Island ; Mojave Desert
+Choices: Panama Canal ; Denali
 
 Type: short
 Q: Which nature & landmark fits this description: Long, narrow peninsula south of California.
 A: Baja California
-Choices: Lake Athabasca ; St. Lawrence River
+Choices: Rio Grande ; Lake Winnipeg
 
 Type: short
 Q: Which nature & landmark fits this description: Largest Pacific island in North America, home to Victoria.
 A: Vancouver Island
-Choices: Percé Rock ; Mexican Plateau
+Choices: Sable Island ; Appalachian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Nova Scotia island with Celtic culture.
 A: Cape Breton Island
-Choices: Florida Keys ; Cenotes
+Choices: Parliament Hill ; New Madrid Seismic Zone
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Banff National Park, Yosemite National Park, Gros Morne National Park, Cabot Trail).

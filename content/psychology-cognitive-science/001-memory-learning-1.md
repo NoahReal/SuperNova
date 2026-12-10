@@ -62,43 +62,43 @@ False memory: Vivid confidence is not proof of accuracy.
 Type: recall
 Q: What is working memory and roughly how much can it hold?
 A: A short-term workspace for manipulating information, holding about four chunks at once.
-Choices: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes. ; Grouping items into meaningful units to fit more into working memory.
+Choices: Learning conditions that slow initial performance but improve long-term retention. ; Memory for new material drops steeply at first, then levels off.
 Why: Chunking packs more into each slot. Overload makes reasoning collapse, so break material into steps.
 
 Type: recall
 Q: What does Ebbinghaus's forgetting curve show?
 A: Memory for new material drops steeply at first, then levels off.
-Choices: A short-term workspace for manipulating information, holding about four chunks at once. ; Retrieval after a delay strengthens memory more than massed repetition.
+Choices: A limited system that holds and manipulates information for a few seconds. ; Retrieval after a delay strengthens memory more than massed repetition.
 Why: Each review flattens the curve. Cramming gives fast gains that fade quickly.
 
 Type: recall
 Q: Why does spaced practice beat massed practice?
 A: Retrieving after some forgetting strengthens memory more than repeating while it is fresh.
-Choices: Memory for skills and habits, such as riding a bike. ; Learning conditions that slow initial performance but improve long-term retention.
+Choices: Spaced practice, retrieval practice, interleaving and elaboration. ; Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
 Why: Effortful recall tags the memory as important. It feels harder, so learners wrongly judge it as worse.
 
 Type: recall
 Q: Why does retrieval practice beat rereading?
 A: Pulling information out of memory strengthens it more than seeing it again.
-Choices: Memory for skills and habits, such as riding a bike. ; It builds familiarity, which feels like understanding but does not test recall.
+Choices: Grouping items into meaningful units to fit more into working memory. ; Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes.
 Why: Retrieval rebuilds and reinforces the trace. Rereading creates a false sense of fluency.
 
 Type: recall
 Q: What does encoding specificity say?
 A: Recall is best when retrieval cues match the conditions during learning.
-Choices: Retrieval after a delay strengthens memory more than massed repetition. ; It consolidates new learning, replaying and stabilising it.
+Choices: Later misleading information alters the memory of an earlier event. ; A short-term workspace for manipulating information, holding about four chunks at once.
 Why: Context and mood act as cues. Studying in one setting may not transfer fully to another.
 
 Type: recall
 Q: What does the levels of processing idea claim?
 A: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes.
-Choices: It consolidates new learning, replaying and stabilising it. ; Memory for skills and habits, such as riding a bike.
+Choices: Pulling information out of memory strengthens it more than seeing it again. ; Memory for new material drops steeply at first, then levels off.
 Why: Meaning links to existing knowledge. Depth needs time and effort.
 
 Type: recall
 Q: How can false memories form?
 A: Memory is reconstructed, so suggestion and imagination can add events that never happened.
-Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; Recalling information from memory strengthens it more than re-reading.
+Choices: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts. ; Explaining new ideas in your own words and linking them to what you know improves recall.
 Why: Loftus showed leading questions alter recall. Vivid confidence is not proof of accuracy.
 
 Type: explain

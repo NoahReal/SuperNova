@@ -65,49 +65,49 @@ Deep sleep: Dreaming.
 Type: short
 Q: What is HIIT?
 A: Alternating hard bursts and rest.
-Choices: Signals night to the body. ; Energy in versus energy out.
+Choices: The maximum oxygen use during exercise. ; 4, 4 and 9.
 Why: Time-efficient. Steady.
 
 Type: short
 Q: What is VO2 max?
 A: The maximum oxygen use during exercise.
-Choices: Light, deep and REM. ; Signals night to the body.
+Choices: Energy in versus energy out. ; Raises temperature and prepares muscles.
 Why: It indicates fitness. Heart rate.
 
 Type: short
 Q: Why is recovery important?
 A: Adaptation occurs during rest.
-Choices: After exercise to maintain flexibility. ; Signals night to the body.
+Choices: 4, 4 and 9. ; It raises LDL and lowers HDL.
 Why: Overtraining harms. None.
 
 Type: short
 Q: Why warm up?
 A: Raises temperature and prepares muscles.
-Choices: Adaptation occurs during rest. ; Light, deep and REM.
+Choices: Fatty fish, flax and walnuts. ; Only partly.
 Why: Reduces injury risk. Stretch cold.
 
 Type: short
 Q: What is static stretching best for?
 A: After exercise to maintain flexibility.
-Choices: Light, deep and REM. ; Gradually increasing training stress.
+Choices: It raises blood pressure. ; 4, 4 and 9.
 Why: Not before power work. Warm-up.
 
 Type: short
 Q: How much sleep do adults need?
 A: About 7 to 9 hours.
-Choices: Physical restoration and hormone release. ; Linked to better heart health.
+Choices: About 7. ; After exercise to maintain flexibility.
 Why: Needs vary. 4.
 
 Type: short
 Q: What are sleep stages?
 A: Light, deep and REM.
-Choices: Fatty fish, flax and walnuts. ; Calories burned at rest.
+Choices: It raises blood pressure. ; Linked to better heart health.
 Why: Cycles repeat. One.
 
 Type: short
 Q: What happens in deep sleep?
 A: Physical restoration and hormone release.
-Choices: It raises LDL cholesterol. ; It fragments sleep and reduces REM.
+Choices: Lower reps with heavy loads. ; Carbohydrates, protein and fat.
 Why: Early night dominant. Dreaming.
 
 Type: explain

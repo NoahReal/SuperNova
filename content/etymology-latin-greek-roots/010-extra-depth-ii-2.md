@@ -65,49 +65,49 @@ spect: Using speak.
 Type: short
 Q: What does tele mean?
 A: Far.
-Choices: To say. ; Under.
+Choices: Self. ; One.
 Why: Television is far sight. Using near.
 
 Type: short
 Q: What does micro mean?
 A: Small.
-Choices: Far. ; Wrongly.
+Choices: Under. ; Water.
 Why: Microscope views small things. Using large.
 
 Type: short
 Q: What does macro mean?
 A: Large.
-Choices: To send. ; Two.
+Choices: Air. ; Sound.
 Why: Macroeconomics studies the whole. Using small.
 
 Type: short
 Q: What does anthrop mean?
 A: Human.
-Choices: Child. ; Life.
+Choices: Life. ; Earth.
 Why: Anthropology studies humans. Using animal.
 
 Type: short
 Q: What does chron mean?
 A: Time.
-Choices: Self. ; One.
+Choices: Over or excessive. ; To lead.
 Why: Chronology orders time. Using colour.
 
 Type: short
 Q: What does ped mean in Latin?
 A: Foot.
-Choices: Under. ; Water.
+Choices: To hear. ; Two.
 Why: Pedestrian walks on foot. Using child.
 
 Type: short
 Q: What does ped mean in Greek words like pediatric?
 A: Child.
-Choices: Air. ; Sound.
+Choices: To say. ; To pull.
 Why: Pediatrics treats children. Using foot.
 
 Type: short
 Q: What does spect mean?
 A: To look.
-Choices: Life. ; Earth.
+Choices: To see. ; Under.
 Why: Inspect means look into. Using speak.
 
 Type: explain

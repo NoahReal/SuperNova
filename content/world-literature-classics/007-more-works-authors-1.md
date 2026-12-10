@@ -68,49 +68,49 @@ Euripides: Saying he wrote comedies.
 Type: short
 Q: What are the two epics attributed to Homer?
 A: The Iliad and the Odyssey.
-Choices: Mary Shelley. ; Justice and the ideal state.
+Choices: Charles Dickens. ; Old English.
 Why: They shaped Western literature. Mixing them with Virgil.
 
 Type: recall
 Q: What is the Iliad about?
 A: The wrath of Achilles during the Trojan War.
-Choices: Pride and Prejudice, Emma and Sense and Sensibility. ; A collection of tales told by Scheherazade.
+Choices: A collection of tales told by people avoiding the plague. ; Dickens's novel about Pip's rise and moral growth.
 Why: It explores glory and fate. Saying it covers the whole war.
 
 Type: short
 Q: What is the Odyssey about?
 A: Odysseus's ten-year journey home after Troy.
-Choices: Mrs Dalloway and To the Lighthouse. ; Lord Byron.
+Choices: Old English. ; Sophocles.
 Why: It explores cunning and homecoming. Confusing it with the Aeneid.
 
 Type: short
 Q: What did Virgil write?
 A: The Aeneid, Rome's epic about Aeneas.
-Choices: Sophocles. ; The Oresteia trilogy.
+Choices: Bram Stoker. ; Sophocles.
 Why: It linked Rome to Troy. Crediting Ovid.
 
 Type: short
 Q: What is Ovid's best known work?
 A: Metamorphoses.
-Choices: Spare, direct prose. ; The Iliad and the Odyssey.
+Choices: Short stories like Labyrinths. ; Harper Lee.
 Why: It retells myths of transformation. Mixing with Virgil.
 
 Type: short
 Q: Who wrote Oedipus Rex?
 A: Sophocles.
-Choices: Charles Dickens. ; Hamlet, Othello, King Lear and Macbeth.
+Choices: Harper Lee. ; Old English.
 Why: It is a model of tragedy. Crediting Euripides.
 
 Type: short
 Q: What is Aeschylus known for?
 A: The Oresteia trilogy.
-Choices: Bram Stoker. ; Justice and the ideal state.
+Choices: A dystopia of engineered conformity. ; Sophocles.
 Why: He is the earliest great tragedian. Naming Sophocles.
 
 Type: short
 Q: What marks Euripides?
 A: Psychologically complex plays like Medea.
-Choices: The Aeneid, Rome's epic about Aeneas. ; Metamorphoses.
+Choices: Sophocles. ; Haiku in Edo-period Japan.
 Why: He questioned conventions. Saying he wrote comedies.
 
 Type: explain

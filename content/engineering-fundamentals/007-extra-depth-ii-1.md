@@ -68,13 +68,13 @@ Tension compression: Pulling.
 Type: short
 Q: What is stress in materials?
 A: Force per unit area.
-Choices: Mainly through compression. ; Limits current flow.
+Choices: Designing whole systems and interfaces. ; Deformation relative to original length.
 Why: Pascals. Deformation.
 
 Type: short
 Q: What is strain?
 A: Deformation relative to original length.
-Choices: Voltage equals current times resistance. ; Force per unit area.
+Choices: Adds energy to move fluid. ; Eliminate, substitute, engineer, administrate, protect.
 Why: Unitless. Force.
 
 Type: recall
@@ -86,31 +86,31 @@ Why: Spring. Permanent.
 Type: short
 Q: What is plastic deformation?
 A: Permanent change after yielding.
-Choices: Switches or amplifies signals. ; Computer-aided design.
+Choices: Stress at which permanent deformation begins. ; Transfers heat between fluids.
 Why: Bending. Elastic.
 
 Type: short
 Q: What is yield strength?
 A: Stress at which permanent deformation begins.
-Choices: Transfers heat between fluids. ; Adjusting output based on measured error.
+Choices: Cables in tension hold the deck. ; Compression but weak in tension.
 Why: Design limit. Break.
 
 Type: recall
 Q: What is fatigue failure?
 A: Failure from repeated cyclic loading below ultimate strength.
-Choices: Reversible change that recovers when load is removed. ; Failure rate high early, low in service life, rising at wear-out.
+Choices: To test and learn before full production. ; Reversible change that recovers when load is removed.
 Why: Aircraft. One load.
 
 Type: short
 Q: What is a factor of safety?
 A: Ratio of strength to expected load.
-Choices: Allowable variation in a dimension. ; Limits current flow.
+Choices: Deformation relative to original length. ; Adds energy to move fluid.
 Why: Margin. Cost.
 
 Type: short
 Q: What is compression?
 A: A pushing force shortening a member.
-Choices: Stores electric charge. ; Energy is conserved.
+Choices: Energy is conserved. ; Limits current flow.
 Why: Columns. Pulling.
 
 Type: explain

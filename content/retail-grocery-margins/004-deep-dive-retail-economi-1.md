@@ -68,49 +68,49 @@ Basket size: Larger baskets can mean longer queues.
 Type: recall
 Q: What is the difference between gross margin and net margin in retail?
 A: Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs.
-Choices: Real-time sales data allowed tighter inventory and pricing decisions. ; Picking, packing and the last mile add cost on thin margins.
+Choices: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. ; Lost sale, lost trust and possibly a lost customer.
 Why: Grocers earn roughly 25 to 30 percent gross but only 1 to 3 percent net. High gross margin can still mean thin profit if operating costs are heavy.
 
 Type: recall
 Q: Why is a 50 percent markup not a 50 percent margin?
 A: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin.
-Choices: People need them, so price rises cut demand less than proportionally. ; Employee theft, shoplifting, administrative error and supplier fraud.
+Choices: A diagram that specifies where each product sits on a shelf. ; Treating each product category as a business unit managed for profit by role and space.
 Why: Cost 100, price 150: profit 50 is half of cost but a third of price. Confusing them leads to underpricing.
 
 Type: recall
 Q: What is cost of goods sold (COGS) in retail?
 A: The direct cost of the products a store actually sold in a period.
-Choices: Lost sale, lost trust and possibly a lost customer. ; Revenue growth from stores open at least a year, excluding new openings.
+Choices: On higher-margin items like drinks, snacks and tobacco, not fuel. ; Revenue growth from stores open at least a year, excluding new openings.
 Why: Beginning inventory plus purchases minus ending inventory. It excludes rent and wages.
 
 Type: recall
 Q: What are the main causes of retail shrink?
 A: Employee theft, shoplifting, administrative error and supplier fraud.
-Choices: It saves labour but raises theft risk and some customers dislike it. ; Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs.
+Choices: People need them, so price rises cut demand less than proportionally. ; Revenue growth from stores open at least a year, excluding new openings.
 Why: Shrink typically runs 1 to 2 percent of sales. Lock-ups reduce theft but also reduce sales.
 
 Type: recall
 Q: What is a planogram?
 A: A diagram that specifies where each product sits on a shelf.
-Choices: Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs. ; Revenue growth from stores open at least a year, excluding new openings.
+Choices: Lost sale, lost trust and possibly a lost customer. ; Employee theft, shoplifting, administrative error and supplier fraud.
 Why: Eye-level shelves sell most, so placement is sold or negotiated. Rigid plans may ignore local tastes.
 
 Type: recall
 Q: What is category management?
 A: Treating each product category as a business unit managed for profit by role and space.
-Choices: Revenue growth from stores open at least a year, excluding new openings. ; The direct cost of the products a store actually sold in a period.
+Choices: Revenue growth from stores open at least a year, excluding new openings. ; Small shifts in consumer demand cause larger swings upstream in orders.
 Why: A lead supplier (category captain) often advises the retailer. Captains may favour their own brands.
 
 Type: recall
 Q: Why do stores sell milk and eggs cheaply?
 A: They attract traffic, and customers buy higher-margin items too.
-Choices: Hub distribution, data sharing and bargaining power gave consistently lower costs. ; It saves labour but raises theft risk and some customers dislike it.
+Choices: Employee theft, shoplifting, administrative error and supplier fraud. ; Treating each product category as a business unit managed for profit by role and space.
 Why: Basket profit matters more than item profit. Cherry-pickers buy only the deals.
 
 Type: recall
 Q: Why do retailers track average basket size?
 A: Higher spend per visit raises sales without needing more visits.
-Choices: The direct cost of the products a store actually sold in a period. ; Lost sale, lost trust and possibly a lost customer.
+Choices: Moving goods straight from inbound to outbound trucks with almost no storage. ; Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs.
 Why: Upselling and bundles raise it. Larger baskets can mean longer queues.
 
 Type: explain

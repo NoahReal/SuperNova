@@ -56,13 +56,13 @@ Virgil's Aeneid: Commissioned under Augustus.
 Type: recall
 Q: Why is the Epic of Gilgamesh significant?
 A: It is one of the oldest surviving literary works, from Mesopotamia.
-Choices: It gave Rome a founding epic linking it to Troy. ; Purging pity and fear through watching suffering on stage.
+Choices: It gave Rome a founding epic linking it to Troy. ; A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
 Why: Explores friendship and mortality. Preserved on clay tablets.
 
 Type: recall
 Q: What is the Iliad about?
 A: The wrath of Achilles during the Trojan War.
-Choices: A vast Indian epic about a dynastic war, containing the Bhagavad Gita. ; Nine circles of Hell, with sinners placed by sin.
+Choices: Often called the first novel, written by Murasaki Shikibu in Heian Japan. ; It gave Rome a founding epic linking it to Troy.
 Why: Themes of honour and fate. Oral tradition shaped it.
 
 Type: short
@@ -73,19 +73,19 @@ Why: Cunning over strength. Told partly in flashback.
 Type: recall
 Q: What is catharsis in Aristotle's account of tragedy?
 A: Purging pity and fear through watching suffering on stage.
-Choices: A vast Indian epic about a dynastic war, containing the Bhagavad Gita. ; Often called the first novel, written by Murasaki Shikibu in Heian Japan.
+Choices: It gave Rome a founding epic linking it to Troy. ; An Old English epic of a hero fighting monsters.
 Why: Tragic flaw drives the plot. Interpretation debated.
 
 Type: recall
 Q: What is the irony in Oedipus Rex?
 A: Oedipus's efforts to avoid his fate bring it about.
-Choices: The wrath of Achilles during the Trojan War. ; It is one of the oldest surviving literary works, from Mesopotamia.
+Choices: The wrath of Achilles during the Trojan War. ; Purging pity and fear through watching suffering on stage.
 Why: Dramatic irony. Fate versus responsibility.
 
 Type: recall
 Q: What did the Aeneid do for Rome?
 A: It gave Rome a founding epic linking it to Troy.
-Choices: It is one of the oldest surviving literary works, from Mesopotamia. ; Often called the first novel, written by Murasaki Shikibu in Heian Japan.
+Choices: A vast Indian epic about a dynastic war, containing the Bhagavad Gita. ; Often called the first novel, written by Murasaki Shikibu in Heian Japan.
 Why: Duty over desire. Commissioned under Augustus.
 
 Type: explain

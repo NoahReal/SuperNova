@@ -50,31 +50,31 @@ Brazil's rise: Dependence on raw materials caused sharp downturns.
 Type: recall
 Q: What did Deng Xiaoping's reforms do from 1978?
 A: Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty.
-Choices: Saudi Arabia, the UAE and Qatar invest oil income in finance, tourism, logistics and sovereign wealth funds. ; A 2013 program financing ports, railways and roads across Asia, Africa and Europe.
+Choices: A 2013 program financing ports, railways and roads across Asia, Africa and Europe. ; Its position next to Hong Kong gave access to capital and shipping.
 Why: Household farming and export zones released productivity. One-party control stayed and inequality grew.
 
 Type: recall
 Q: Why was Shenzhen chosen as a special economic zone?
 A: Its position next to Hong Kong gave access to capital and shipping.
-Choices: A balance of payments crisis led to liberalization, ending the License Raj and opening to trade. ; Saudi Arabia, the UAE and Qatar invest oil income in finance, tourism, logistics and sovereign wealth funds.
+Choices: US aid, land reform, close government-industry coordination and high savings rebuilt the economy. ; Commodity exports, industrial policy and social programs like Bolsa Familia.
 Why: A testing ground limited the risk of failure for national reform. Fast growth brought labor and environmental pressures.
 
 Type: recall
 Q: What happened in India in 1991?
 A: A balance of payments crisis led to liberalization, ending the License Raj and opening to trade.
-Choices: Commodity exports, industrial policy and social programs like Bolsa Familia. ; Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty.
+Choices: Its position next to Hong Kong gave access to capital and shipping. ; Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty.
 Why: Cutting licenses and tariffs let private firms compete. Services grew faster than manufacturing, leaving jobs gaps.
 
 Type: recall
 Q: Why did Japan recover so fast after 1945?
 A: US aid, land reform, close government-industry coordination and high savings rebuilt the economy.
-Choices: A balance of payments crisis led to liberalization, ending the License Raj and opening to trade. ; Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty.
+Choices: Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty. ; A young population, mobile technology and commodity trade, but weak infrastructure and debt.
 Why: MITI guided investment into steel, cars and electronics. The 1990s bubble burst began decades of stagnation.
 
 Type: recall
 Q: What shaped Brazil's economic rise?
 A: Commodity exports, industrial policy and social programs like Bolsa Familia.
-Choices: A balance of payments crisis led to liberalization, ending the License Raj and opening to trade. ; A young population, mobile technology and commodity trade, but weak infrastructure and debt.
+Choices: A balance of payments crisis led to liberalization, ending the License Raj and opening to trade. ; US aid, land reform, close government-industry coordination and high savings rebuilt the economy.
 Why: Commodity booms financed growth and social spending. Dependence on raw materials caused sharp downturns.
 
 Type: explain

@@ -47,31 +47,31 @@ Singapore: Calling it part of Malaysia.
 Type: recall
 Q: What is the Ring of Fire?
 A: A Pacific zone of intense volcanic and earthquake activity.
-Choices: Jerusalem, though its status is disputed internationally. ; It is a key shipping lane between the Indian and Pacific oceans.
+Choices: A sacred river flowing from the Himalayas across northern India and Bangladesh. ; A city-state and major trade hub at the tip of the Malay Peninsula.
 Why: Japan and Indonesia sit on it. Calling it a fault.
 
 Type: short
 Q: Where is Mount Fuji?
 A: On Honshu, Japan.
-Choices: Bangkok. ; Tokyo.
+Choices: Riyadh. ; Hanoi.
 Why: It is Japan's highest peak. Placing it in Korea.
 
 Type: short
 Q: Who governed Hong Kong before 1997?
 A: The United Kingdom.
-Choices: Manila. ; Riyadh.
+Choices: Hanoi. ; Taipei.
 Why: It became a special administrative region of China. Saying Portugal.
 
 Type: short
 Q: What is Taiwan's capital?
 A: Taipei.
-Choices: Manila. ; Hanoi.
+Choices: Baghdad. ; Hanoi.
 Why: Its status is politically contested. Naming Kaohsiung.
 
 Type: recall
 Q: What is Singapore?
 A: A city-state and major trade hub at the tip of the Malay Peninsula.
-Choices: A major river flowing through Southeast Asia to the South China Sea. ; A giant sandstone monolith in central Australia, sacred to Anangu people.
+Choices: A major river flowing through Southeast Asia to the South China Sea. ; Jakarta, with Nusantara being developed as the new capital.
 Why: It has a high income. Calling it part of Malaysia.
 
 Type: explain

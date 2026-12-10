@@ -31,42 +31,42 @@ Which story is this: Prince Siddhartha sees an old man, a sick man, a corpse and
 Type: short
 Q: Which story is this: A fleeing prophet is swallowed by a great fish.
 A: Jonah and the whale
-Choices: Osiris and Isis ; The Trojan Horse
+Choices: Ragnarök ; Pandora's box
 
 Type: short
 Q: Which story is this: Daniel prays despite a ban and survives the lions.
 A: Daniel in the lions' den
-Choices: Rama and Sita ; The Twelve Labours of Heracles
+Choices: Creation in Genesis ; The Twelve Labours of Heracles
 
 Type: short
 Q: Which story is this: Jesus is born in Bethlehem, shepherds and magi visit.
 A: The Nativity
-Choices: The Twelve Labours of Heracles ; Binding of Isaac
+Choices: The Twelve Labours of Heracles ; The Trojan Horse
 
 Type: short
 Q: Which story is this: A father welcomes home a son who wasted his inheritance.
 A: The Prodigal Son
-Choices: Creation in Genesis ; The Trojan Horse
+Choices: The Nativity ; Prometheus
 
 Type: short
 Q: Which story is this: A despised foreigner helps a wounded man whom religious leaders passed by.
 A: The Good Samaritan
-Choices: Krishna and Arjuna at Kurukshetra ; The Nativity
+Choices: The Four Sights of the Buddha ; The Exodus
 
 Type: short
 Q: Which story is this: Last Supper, betrayal, trial, crucifixion and empty tomb.
 A: The Passion and Resurrection
-Choices: Krishna and Arjuna at Kurukshetra ; Ragnarök
+Choices: Ragnarök ; The Prodigal Son
 
 Type: short
 Q: Which story is this: Muhammad travels by night to Jerusalem and ascends through the heavens.
 A: The Night Journey (Isra and Mi'raj)
-Choices: Krishna and Arjuna at Kurukshetra ; Daniel in the lions' den
+Choices: The Trojan Horse ; The Nativity
 
 Type: short
 Q: Which story is this: Prince Siddhartha sees an old man, a sick man, a corpse and an ascetic, and leaves home.
 A: The Four Sights of the Buddha
-Choices: Prometheus ; Rama and Sita
+Choices: Binding of Isaac ; Narcissus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jonah and the whale, Daniel in the lions' den, The Nativity, The Prodigal Son).

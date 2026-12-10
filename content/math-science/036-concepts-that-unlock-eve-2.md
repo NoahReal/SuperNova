@@ -59,43 +59,43 @@ Plate tectonics: Predicting timing is not possible.
 Type: recall
 Q: What does conservation of energy say?
 A: Energy cannot be created or destroyed, only transformed.
-Choices: With skew or outliers, such as incomes. ; Mass and energy are equivalent, a little mass is a huge energy.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; Fossils, DNA similarity, anatomy and observed changes.
 Why: Total stays constant in closed systems. Accounting for heat losses is tricky.
 
 Type: recall
 Q: What is entropy?
 A: A measure of disorder, isolated systems tend to increase entropy.
-Choices: They represent unknowns so one rule fits many cases. ; Fossils, DNA similarity, anatomy and observed changes.
+Choices: Quantity increases by a constant percentage each period, so growth accelerates. ; They represent unknowns so one rule fits many cases.
 Why: Many disordered states outnumber ordered ones. Local decreases need energy input.
 
 Type: recall
 Q: Why is the speed of light special?
 A: Nothing with mass can reach it, and it is the same for all observers.
-Choices: A way to write very large or small numbers as a times 10 to a power. ; Energy cannot be created or destroyed, only transformed.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; A way to write very large or small numbers as a times 10 to a power.
 Why: Relativity builds on this. Time dilation follows.
 
 Type: recall
 Q: What does E equals mc squared mean?
 A: Mass and energy are equivalent, a little mass is a huge energy.
-Choices: Fossils, DNA similarity, anatomy and observed changes. ; Inertia, F equals ma and equal and opposite reactions.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; Fossils, DNA similarity, anatomy and observed changes.
 Why: C squared is enormous. Nuclear reactions convert small mass.
 
 Type: recall
 Q: What does the uncertainty principle say?
 A: Position and momentum cannot both be known exactly.
-Choices: Plates move and stick at boundaries, releasing energy suddenly. ; With skew or outliers, such as incomes.
+Choices: Quantity increases by a constant percentage each period, so growth accelerates. ; With skew or outliers, such as incomes.
 Why: Nature of waves limits knowledge. It is not just a measurement flaw.
 
 Type: recall
 Q: How is the periodic table organized?
 A: By atomic number, with columns sharing chemical behavior.
-Choices: Plates move and stick at boundaries, releasing energy suddenly. ; Mass and energy are equivalent, a little mass is a huge energy.
+Choices: Each number is the sum of the two before, and ratios approach about 1.618. ; Energy cannot be created or destroyed, only transformed.
 Why: Valence electrons set properties. Transition metals vary less predictably.
 
 Type: recall
 Q: How does plate tectonics explain earthquakes?
 A: Plates move and stick at boundaries, releasing energy suddenly.
-Choices: Quantity increases by a constant percentage each period, so growth accelerates. ; The exponent needed to reach a number, so log base 10 of 1000 is 3.
+Choices: A way to write very large or small numbers as a times 10 to a power. ; Every integer factors uniquely into primes, and cryptography relies on factoring being hard.
 Why: Strain builds until slip. Predicting timing is not possible.
 
 Type: explain

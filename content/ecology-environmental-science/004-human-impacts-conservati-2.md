@@ -53,37 +53,37 @@ Sixth extinction: Exact numbers are uncertain.
 Type: recall
 Q: What does the IUCN Red List do?
 A: It assesses the extinction risk of species into categories from Least Concern to Extinct.
-Choices: Current species loss rates are far above natural background levels, driven by human activity. ; Breaking continuous habitat into isolated patches, reducing populations and gene flow.
+Choices: A region with exceptional numbers of endemic species that is losing habitat. ; They outcompete native species without natural predators or controls.
 Why: It guides conservation priorities. Many species lack data.
 
 Type: recall
 Q: What is overfishing?
 A: Catching fish faster than populations can replenish.
-Choices: They outcompete native species without natural predators or controls. ; A region with exceptional numbers of endemic species that is losing habitat.
+Choices: Toxins like DDT and mercury become more concentrated at higher trophic levels. ; It assesses the extinction risk of species into categories from Least Concern to Extinct.
 Why: It collapsed the Atlantic cod fishery off Newfoundland in the early 1990s. Quotas and moratoria can allow recovery.
 
 Type: recall
 Q: Why does deforestation matter for climate?
 A: Trees store carbon, so clearing releases CO2 and removes a sink.
-Choices: They limit development and harvest, preserving habitat and populations. ; It assesses the extinction risk of species into categories from Least Concern to Extinct.
+Choices: Current species loss rates are far above natural background levels, driven by human activity. ; Benefits nature provides, like pollination, clean water and climate regulation.
 Why: It also destroys habitat. Replanting does not restore old-growth diversity.
 
 Type: recall
 Q: Why are coral reefs vulnerable?
 A: Corals bleach when stressed by heat and suffer from acidification.
-Choices: Catching fish faster than populations can replenish. ; It assesses the extinction risk of species into categories from Least Concern to Extinct.
+Choices: They outcompete native species without natural predators or controls. ; Toxins like DDT and mercury become more concentrated at higher trophic levels.
 Why: Reefs shelter a quarter of marine species. Some corals may adapt slowly.
 
 Type: recall
 Q: How do protected areas help biodiversity?
 A: They limit development and harvest, preserving habitat and populations.
-Choices: Trees store carbon, so clearing releases CO2 and removes a sink. ; A region with exceptional numbers of endemic species that is losing habitat.
+Choices: It assesses the extinction risk of species into categories from Least Concern to Extinct. ; Trees store carbon, so clearing releases CO2 and removes a sink.
 Why: Size and connectivity matter. Enforcement is often weak.
 
 Type: recall
 Q: What does the sixth mass extinction claim mean?
 A: Current species loss rates are far above natural background levels, driven by human activity.
-Choices: They limit development and harvest, preserving habitat and populations. ; They outcompete native species without natural predators or controls.
+Choices: They limit development and harvest, preserving habitat and populations. ; Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.
 Why: Habitat loss is the main driver. Exact numbers are uncertain.
 
 Type: explain

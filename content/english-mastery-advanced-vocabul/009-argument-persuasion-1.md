@@ -62,43 +62,43 @@ Disparage: Implies unfair belittling.
 Type: recall
 Q: What does “refute” (rih-FYOOT) mean?
 A: To prove a statement or claim to be wrong.
-Choices: Insisting that one's views are correct and not open to question. ; A remark that is overused and lacks originality.
+Choices: To speak of something as being of little worth. ; To clear of blame or show to be right.
 Why: Example: The data refutes his theory. Stronger than deny, it implies evidence.
 
 Type: recall
 Q: What does “concede” (kun-SEED) mean?
 A: To admit something is true after first resisting.
-Choices: A typical model or framework of ideas. ; To clear of blame or show to be right.
+Choices: Based on a mistaken belief or faulty reasoning. ; To justify behaviour with plausible but possibly false reasons.
 Why: Example: She conceded that the plan had flaws. Good move in diplomatic debate.
 
 Type: recall
 Q: What does “vindicate” (VIN-dih-kayt) mean?
 A: To clear of blame or show to be right.
-Choices: Based on a mistaken belief or faulty reasoning. ; To admit something is true after first resisting.
+Choices: A remark that is overused and lacks originality. ; To justify behaviour with plausible but possibly false reasons.
 Why: Example: The evidence vindicated her. Often used when someone was doubted.
 
 Type: short
 Q: What does “exonerate” (ig-ZON-uh-rayt) mean?
 A: To officially clear someone of blame.
-Choices: Equivalent in seriousness to something bad. ; To express sharp disapproval.
+Choices: Causing or likely to cause disagreement. ; Equivalent in seriousness to something bad.
 Why: Example: DNA evidence exonerated him. More formal and legal than excuse.
 
 Type: short
 Q: What does “castigate” (KAS-tih-gayt) mean?
 A: To criticize someone severely.
-Choices: Self-evident or unquestionable. ; Seeming plausible but actually wrong.
+Choices: Self-evident or unquestionable. ; To express sharp disapproval.
 Why: Example: The press castigated the minister. Strong and formal.
 
 Type: short
 Q: What does “extol” (ik-STOHL) mean?
 A: To praise enthusiastically.
-Choices: Causing or likely to cause disagreement. ; Seeming plausible but actually wrong.
+Choices: Self-evident or unquestionable. ; To officially clear someone of blame.
 Why: Example: She extolled the virtues of walking. Positive, formal.
 
 Type: recall
 Q: What does “disparage” (dih-SPAR-ij) mean?
 A: To speak of something as being of little worth.
-Choices: To admit something is true after first resisting. ; To prove a statement or claim to be wrong.
+Choices: To justify behaviour with plausible but possibly false reasons. ; Based on a mistaken belief or faulty reasoning.
 Why: Example: He disparaged her efforts. Implies unfair belittling.
 
 Type: explain

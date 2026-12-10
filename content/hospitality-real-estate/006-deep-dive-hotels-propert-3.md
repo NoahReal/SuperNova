@@ -59,43 +59,43 @@ Real estate crowdfunding: Returns are illiquid and not guaranteed.
 Type: recall
 Q: Why are timeshares criticised?
 A: High upfront cost, rising fees and poor resale value.
-Choices: Commercial leases are longer and valued on income, residential is valued on comparable sales. ; Many investors pool small amounts to buy property online.
+Choices: NOI divided by annual debt payments, lenders want above about 1.25. ; They charge commissions of 15 to 25 percent.
 Why: Sellers use heavy sales tactics. Some owners use them happily.
 
 Type: recall
 Q: Why do cities regulate short-term rentals?
 A: They can reduce housing supply and raise rents.
-Choices: Rental income minus operating expenses, before debt and taxes. ; Fixed costs remain, so any revenue above variable cost helps.
+Choices: Fixed costs remain, so any revenue above variable cost helps. ; NOI divided by annual debt payments, lenders want above about 1.25.
 Why: Hosts earn extra income. Enforcement is difficult.
 
 Type: recall
 Q: Why does location drive land value?
 A: Scarce well-located land is bid up by many users.
-Choices: Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue. ; Service is people-intensive and hard to automate.
+Choices: High upfront cost, rising fees and poor resale value. ; Fixed costs remain, so any revenue above variable cost helps.
 Why: Buildings depreciate but land often does not. Zoning and infrastructure changes can shift values.
 
 Type: recall
 Q: Why is depreciation a tax shield in real estate?
 A: Owners deduct a building's wear on paper even if it gains value.
-Choices: They can reduce housing supply and raise rents. ; Commercial leases are longer and valued on income, residential is valued on comparable sales.
+Choices: The tenant pays property taxes, insurance and maintenance on top of rent. ; Commercial leases are longer and valued on income, residential is valued on comparable sales.
 Why: It reduces taxable income. Recapture rules may apply on sale.
 
 Type: recall
 Q: Why is hospitality labour a major cost?
 A: Service is people-intensive and hard to automate.
-Choices: NOI divided by annual debt payments, lenders want above about 1.25. ; Monthly payments rise, lowering what buyers can afford.
+Choices: Owners deduct a building's wear on paper even if it gains value. ; They offer a distinctive experience at premium prices.
 Why: Labour is often 30 percent or more of revenue. Automation may reduce service quality.
 
 Type: recall
 Q: How do boutique hotels compete with chains?
 A: They offer a distinctive experience at premium prices.
-Choices: Monthly payments rise, lowering what buyers can afford. ; The mortgage amount as a share of the property's value.
+Choices: An owner pays a brand to run the hotel for a fee while owning the property. ; The tenant pays property taxes, insurance and maintenance on top of rent.
 Why: Chains rely on scale and loyalty programs. Boutiques lack distribution and buying power.
 
 Type: recall
 Q: What is real estate crowdfunding?
 A: Many investors pool small amounts to buy property online.
-Choices: They can reduce housing supply and raise rents. ; RevPAR equals average daily rate multiplied by occupancy rate.
+Choices: Commercial leases are longer and valued on income, residential is valued on comparable sales. ; Service is people-intensive and hard to automate.
 Why: It opens access to smaller investors. Returns are illiquid and not guaranteed.
 
 Type: explain

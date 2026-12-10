@@ -31,42 +31,42 @@ Absolute zero: −273.15 °C (0 kelvin), the lowest possible temperature.
 Type: short
 Q: Which physic fits this description: Nucleus of protons and neutrons, surrounded by electrons.
 A: Atom structure
-Choices: Special relativity ; Conservation of energy
+Choices: Special relativity ; General relativity
 
 Type: short
 Q: Which physic fits this description: Splitting heavy atoms (uranium) to release energy, power plants and atomic bombs.
 A: Nuclear fission
-Choices: Quantum entanglement ; Nuclear fusion
+Choices: Waves ; Entropy
 
 Type: short
 Q: Which physic fits this description: Joining light atoms (hydrogen) into heavier ones, powers the Sun.
 A: Nuclear fusion
-Choices: Dark matter and dark energy ; Big Bang
+Choices: Magnetism ; Waves
 
 Type: short
 Q: Which physic fits this description: Unstable atoms decaying, emitting alpha, beta or gamma radiation, half-life.
 A: Radioactivity
-Choices: Schrödinger's cat ; General relativity
+Choices: Atom structure ; Newton's 2nd law
 
 Type: short
 Q: Which physic fits this description: Universe began about 13.8 billion years ago from an extremely hot, dense state.
 A: Big Bang
-Choices: Atom structure ; Electricity
+Choices: Special relativity ; Speed of light
 
 Type: short
 Q: Which physic fits this description: Regions where gravity is so strong not even light escapes, first imaged in 2019.
 A: Black holes
-Choices: Special relativity ; General relativity
+Choices: Momentum ; Absolute zero
 
 Type: short
 Q: Which physic fits this description: Unseen matter (about 27%) and energy driving expansion (about 68%), ordinary matter is about 5%.
 A: Dark matter and dark energy
-Choices: Waves ; Entropy
+Choices: Momentum ; Special relativity
 
 Type: short
 Q: Which physic fits this description: −273.15 °C (0 kelvin), the lowest possible temperature.
 A: Absolute zero
-Choices: Magnetism ; Waves
+Choices: Laws of thermodynamics ; Radioactivity
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atom structure, Nuclear fission, Nuclear fusion, Radioactivity).

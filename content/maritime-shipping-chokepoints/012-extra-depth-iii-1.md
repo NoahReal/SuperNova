@@ -44,25 +44,25 @@ Feeder: Saying ocean liner.
 Type: recall
 Q: Why does ship draft matter?
 A: It limits which ports and channels a vessel can use.
-Choices: A small vessel carrying containers between hubs and smaller ports. ; The largest ship able to transit the Suez Canal fully loaded.
+Choices: A ship sized to fit the original Panama Canal locks. ; The largest ship able to transit the Suez Canal fully loaded.
 Why: Depth constraint. Saying length.
 
 Type: recall
 Q: What is a Panamax vessel?
 A: A ship sized to fit the original Panama Canal locks.
-Choices: The largest ship able to transit the Suez Canal fully loaded. ; A small vessel carrying containers between hubs and smaller ports.
+Choices: It limits which ports and channels a vessel can use. ; A small vessel carrying containers between hubs and smaller ports.
 Why: Size limit. Saying Suez.
 
 Type: recall
 Q: What is a Suezmax vessel?
 A: The largest ship able to transit the Suez Canal fully loaded.
-Choices: A small vessel carrying containers between hubs and smaller ports. ; A ship sized to fit the original Panama Canal locks.
+Choices: A ship sized to fit the original Panama Canal locks. ; A small vessel carrying containers between hubs and smaller ports.
 Why: Size class. Saying Panama.
 
 Type: recall
 Q: What is a feeder ship?
 A: A small vessel carrying containers between hubs and smaller ports.
-Choices: A ship sized to fit the original Panama Canal locks. ; It limits which ports and channels a vessel can use.
+Choices: It limits which ports and channels a vessel can use. ; A ship sized to fit the original Panama Canal locks.
 Why: Hub model. Saying ocean liner.
 
 Type: explain

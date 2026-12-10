@@ -31,42 +31,42 @@ Three domains: Bacteria, Archaea and Eukarya.
 Type: short
 Q: Which biology fits this description: Gene-editing tool (Doudna and Charpentier, Nobel 2020).
 A: CRISPR
-Choices: Photosynthesis ; DNA
+Choices: Homeostasis ; Photosynthesis
 
 Type: short
 Q: Which biology fits this description: Organisms with traits suited to their environment survive and reproduce more (Darwin and Wallace).
 A: Evolution by natural selection
-Choices: Mendelian inheritance ; Cell theory
+Choices: Prokaryotes vs eukaryotes ; Genes and chromosomes
 
 Type: short
 Q: Which biology fits this description: All life shares a common ancestor, humans and chimps share about 98-99% of DNA.
 A: Common ancestry
-Choices: Symbiosis ; RNA and protein synthesis
+Choices: Symbiosis ; Immune system
 
 Type: short
 Q: Which biology fits this description: Plants use sunlight, CO₂ and water to make sugar and release oxygen.
 A: Photosynthesis
-Choices: DNA ; CRISPR
+Choices: Genes and chromosomes ; Food chain / web
 
 Type: short
 Q: Which biology fits this description: Cells break down glucose with oxygen to make energy (ATP).
 A: Cellular respiration
-Choices: Photosynthesis ; Mendelian inheritance
+Choices: Viruses ; Cell theory
 
 Type: short
 Q: Which biology fits this description: Cell division making identical cells vs sex cells with half the chromosomes.
 A: Mitosis vs meiosis
-Choices: Cell theory ; Organelles
+Choices: Evolution by natural selection ; Photosynthesis
 
 Type: short
 Q: Which biology fits this description: Domain, kingdom, phylum, class, order, family, genus, species ("Dear King Philip Came Over For Good Soup"), Linnaeus.
 A: Classification
-Choices: Mutation ; CRISPR
+Choices: Organelles ; Photosynthesis
 
 Type: short
 Q: Which biology fits this description: Bacteria, Archaea and Eukarya.
 A: Three domains
-Choices: Organelles ; Homeostasis
+Choices: Mitosis vs meiosis ; Classification
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CRISPR, Evolution by natural selection, Common ancestry, Photosynthesis).

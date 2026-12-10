@@ -1,0 +1,45 @@
+---
+id: historical-figures-11
+title: Kwame Nkrumah, Queen Elizabeth II and 2 more
+unit: historical-figures
+visuals: cmap:Kwame Nkrumah ; Queen Elizabeth II ; Anne Frank ; Terry Fox | map:Canada ; Ghana | links
+builds_on: historical-figures-10
+---
+
+## The basic idea
+
+Kwame Nkrumah: Led Ghana to independence (1957).
+
+Queen Elizabeth II: Longest-reigning British monarch (70 years); Canada's head of state.
+
+## More to know
+
+Anne Frank: Her diary is one of the most-read accounts of the Holocaust.
+
+Terry Fox: Ran across Canada on one leg for cancer research (Marathon of Hope).
+
+## Questions
+
+Type: short
+Q: Which historical figure fits this description: Led Ghana to independence (1957).
+A: Kwame Nkrumah
+Choices: Ronald Reagan ; Peter the Great
+
+Type: short
+Q: Which historical figure fits this description: Longest-reigning British monarch (70 years), Canada's head of state.
+A: Queen Elizabeth II
+Choices: Cyrus the Great ; Simón Bolívar
+
+Type: short
+Q: Which historical figure fits this description: Her diary is one of the most-read accounts of the Holocaust.
+A: Anne Frank
+Choices: Cleopatra VII ; Akbar the Great
+
+Type: short
+Q: Which historical figure fits this description: Ran across Canada on one leg for cancer research (Marathon of Hope).
+A: Terry Fox
+Choices: Saladin ; Karl Marx
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Kwame Nkrumah, Queen Elizabeth II, Anne Frank, Terry Fox).
+Model: Kwame Nkrumah: Led Ghana to independence (1957). Queen Elizabeth II: Longest-reigning British monarch (70 years), Canada's head of state. Anne Frank: Her diary is one of the most-read accounts of the Holocaust.

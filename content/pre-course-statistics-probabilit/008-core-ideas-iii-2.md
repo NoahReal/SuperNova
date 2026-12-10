@@ -1,0 +1,119 @@
+---
+id: core-ideas-iii-2
+title: Standard normal, Probability rules and 6 more
+unit: core-ideas-iii
+visuals: cmap:Standard normal ; Probability rules ; Binomial ; Expected value ; Sampling methods ; Confidence level ; t distribution ; One-sample test | links
+builds_on: core-ideas-iii-1
+---
+
+## Why it matters
+
+Z-scores map to it. It avoids double counting.
+
+## The basic idea
+
+What is the standard normal distribution? A normal with mean 0 and standard deviation 1.
+
+What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B).
+
+What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence.
+
+How do you compute expected value of a discrete variable? Sum each value times its probability.
+
+What is stratified sampling? Dividing the population into groups and sampling from each.
+
+What does a higher confidence level do to the interval? It widens the interval.
+
+When use the t distribution instead of z? When the population standard deviation is unknown and the sample is small.
+
+What does a one-sample t test check? Whether a mean differs from a hypothesized value.
+
+## How it works
+
+Standard normal: Z-scores map to it.
+
+Probability rules: It avoids double counting.
+
+Binomial: It models counts of successes.
+
+Expected value: It gives long-run average.
+
+Sampling methods: It improves representation.
+
+Confidence level: Certainty costs precision.
+
+t distribution: It has heavier tails.
+
+One-sample test: It uses sample mean and standard error.
+
+## Watch out for
+
+Standard normal: Using raw values.
+
+Probability rules: Forgetting the overlap.
+
+Binomial: Using it without independence.
+
+Expected value: Using the most likely value.
+
+Sampling methods: Mixing with cluster sampling.
+
+Confidence level: Believing it narrows.
+
+t distribution: Using z always.
+
+One-sample test: Using it for two groups.
+
+## Questions
+
+Type: recall
+Q: What is the standard normal distribution?
+A: A normal with mean 0 and standard deviation 1.
+Choices: Categorical data labels groups, quantitative data are numbers measuring amounts. ; A long tail on the high side with mean above median.
+Why: Z-scores map to it. Using raw values.
+
+Type: recall
+Q: What is the addition rule?
+A: P(A or B) = P(A) + P(B) minus P(A and B).
+Choices: A long tail on the high side with mean above median. ; A normal with mean 0 and standard deviation 1.
+Why: It avoids double counting. Forgetting the overlap.
+
+Type: recall
+Q: What conditions define a binomial setting?
+A: Fixed trials, two outcomes, constant probability and independence.
+Choices: Whether three or more group means differ. ; The distribution of quantitative data in bins.
+Why: It models counts of successes. Using it without independence.
+
+Type: short
+Q: How do you compute expected value of a discrete variable?
+A: Sum each value times its probability.
+Choices: Misuse can mislead or harm. ; Groups may differ in other ways.
+Why: It gives long-run average. Using the most likely value.
+
+Type: recall
+Q: What is stratified sampling?
+A: Dividing the population into groups and sampling from each.
+Choices: Symmetric and bell-shaped, described by mean and standard deviation. ; The distribution of quantitative data in bins.
+Why: It improves representation. Mixing with cluster sampling.
+
+Type: short
+Q: What does a higher confidence level do to the interval?
+A: It widens the interval.
+Choices: Sum each value times its probability. ; The sum of squared residuals.
+Why: Certainty costs precision. Believing it narrows.
+
+Type: recall
+Q: When use the t distribution instead of z?
+A: When the population standard deviation is unknown and the sample is small.
+Choices: Fixed trials, two outcomes, constant probability and independence. ; The share of variation in y explained by x.
+Why: It has heavier tails. Using z always.
+
+Type: recall
+Q: What does a one-sample t test check?
+A: Whether a mean differs from a hypothesized value.
+Choices: A long tail on the high side with mean above median. ; Fixed trials, two outcomes, constant probability and independence.
+Why: It uses sample mean and standard error. Using it for two groups.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard normal, Probability rules, Binomial, Expected value).
+Model: What is the standard normal distribution? A normal with mean 0 and standard deviation 1. What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B). What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence.

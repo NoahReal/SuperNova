@@ -43,52 +43,52 @@ Eswatini: One of the world's last absolute monarchies, formerly Swaziland.
 Type: short
 Q: Which countrie fits this description: Landlocked heart of Central Europe, famous for beer and castles.
 A: Czechia
-Choices: Ecuador ; Armenia
+Choices: Dominican Republic ; Senegal
 
 Type: short
 Q: Which countrie fits this description: World's largest cocoa producer, Abidjan is the economic capital.
 A: Côte d'Ivoire (Ivory Coast)
-Choices: Peru ; Pakistan
+Choices: Czechia ; Palau
 
 Type: short
 Q: Which countrie fits this description: Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth.
 A: Democratic Republic of the Congo
-Choices: Poland ; Burkina Faso
+Choices: Burkina Faso ; Belgium
 
 Type: short
 Q: Which countrie fits this description: Strategic port at the mouth of the Red Sea, hosting several foreign military bases.
 A: Djibouti
-Choices: Saint Lucia ; Panama
+Choices: Kazakhstan ; Bhutan
 
 Type: short
 Q: Which countrie fits this description: Green with a cross of yellow, black and white and a sisserou parrot
 A: Dominica
-Choices: Iraq ; Chile
+Choices: Bulgaria ; Peru
 
 Type: short
 Q: Which countrie fits this description: Named after the equator, owns the Galápagos Islands.
 A: Ecuador
-Choices: Rwanda ; Guyana
+Choices: Iceland ; United Kingdom
 
 Type: short
 Q: Which countrie fits this description: Red, white and black stripes with the golden Eagle of Saladin
 A: Egypt
-Choices: Somalia ; Mexico
+Choices: Denmark ; Saint Kitts and Nevis
 
 Type: short
 Q: Which countrie fits this description: Smallest Central American country, first to make Bitcoin legal tender (2021).
 A: El Salvador
-Choices: Sweden ; North Korea
+Choices: Bolivia ; Sudan
 
 Type: short
 Q: Which countrie fits this description: Red triangle with green and blue triangles and a gold olive wreath
 A: Eritrea
-Choices: Democratic Republic of the Congo ; Indonesia
+Choices: Equatorial Guinea ; Democratic Republic of the Congo
 
 Type: short
 Q: Which countrie fits this description: One of the most digital societies in the world, birthplace of Skype.
 A: Estonia
-Choices: Lesotho ; Malaysia
+Choices: Mauritius ; Jamaica
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Czechia, Côte d'Ivoire (Ivory Coast), Democratic Republic of the Congo, Denmark).

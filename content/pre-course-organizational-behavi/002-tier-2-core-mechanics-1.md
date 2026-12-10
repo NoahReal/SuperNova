@@ -56,13 +56,13 @@ Leadership styles: Treating them as mutually exclusive.
 Type: recall
 Q: How does Herzberg differ from Maslow?
 A: Herzberg separates hygiene factors (prevent dissatisfaction) from motivators (create satisfaction).
-Choices: Transactional uses rewards for performance, transformational inspires beyond self-interest. ; A drive for consensus that suppresses critical thinking.
+Choices: They seek to restore balance by reducing effort or seeking more rewards. ; Effort leads to performance, performance leads to rewards, and rewards are valued.
 Why: Motivation theory comparison. Calling pay a motivator under Herzberg.
 
 Type: recall
 Q: What three beliefs drive effort in expectancy theory?
 A: Effort leads to performance, performance leads to rewards, and rewards are valued.
-Choices: A drive for consensus that suppresses critical thinking. ; Herzberg separates hygiene factors (prevent dissatisfaction) from motivators (create satisfaction).
+Choices: Herzberg separates hygiene factors (prevent dissatisfaction) from motivators (create satisfaction). ; Transactional uses rewards for performance, transformational inspires beyond self-interest.
 Why: Applied motivation questions. Ignoring valence.
 
 Type: recall
@@ -79,13 +79,13 @@ Why: Team development questions. Skipping storming.
 Type: recall
 Q: What is groupthink?
 A: A drive for consensus that suppresses critical thinking.
-Choices: Transactional uses rewards for performance, transformational inspires beyond self-interest. ; Effort leads to performance, performance leads to rewards, and rewards are valued.
+Choices: Transactional uses rewards for performance, transformational inspires beyond self-interest. ; They seek to restore balance by reducing effort or seeking more rewards.
 Why: Decision-making topics. Equating cohesion with always good.
 
 Type: recall
 Q: What is the difference between transactional and transformational leadership?
 A: Transactional uses rewards for performance, transformational inspires beyond self-interest.
-Choices: Herzberg separates hygiene factors (prevent dissatisfaction) from motivators (create satisfaction). ; They seek to restore balance by reducing effort or seeking more rewards.
+Choices: Effort leads to performance, performance leads to rewards, and rewards are valued. ; They seek to restore balance by reducing effort or seeking more rewards.
 Why: Leadership topics. Treating them as mutually exclusive.
 
 Type: explain

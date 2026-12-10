@@ -27,32 +27,32 @@ Tooth Fairy, Santa Claus: Santa evolved from Saint Nicholas and Dutch Sinterklaa
 Type: short
 Q: Which world myths & folklore fits this description: Cannibal spirit of winter hunger.
 A: The Wendigo
-Choices: Robin Hood ; Golem
+Choices: Loch Ness Monster ; Ramayana
 
 Type: short
 Q: Which world myths & folklore fits this description: Ape-like creature of the forest, name from Halkomelem.
 A: Bigfoot / Sasquatch
-Choices: King Arthur ; Golem
+Choices: Ganesha ; Loch Ness Monster
 
 Type: short
 Q: Which world myths & folklore fits this description: Legendary lake creature.
 A: Loch Ness Monster
-Choices: Popol Vuh ; Cú Chulainn
+Choices: Raven ; Sky Woman
 
 Type: short
 Q: Which world myths & folklore fits this description: Undead blood-drinkers and shape-shifters.
 A: Vampires and werewolves
-Choices: Brahma, Vishnu, Shiva ; Amaterasu
+Choices: The Wendigo ; Nanabozho
 
 Type: short
 Q: Which world myths & folklore fits this description: Clay figure brought to life to protect Prague's Jews.
 A: Golem
-Choices: Anansi ; Tooth Fairy, Santa Claus
+Choices: Sun Wukong (Monkey King) ; Loch Ness Monster
 
 Type: short
 Q: Which world myths & folklore fits this description: Santa evolved from Saint Nicholas and Dutch Sinterklaas.
 A: Tooth Fairy, Santa Claus
-Choices: Amaterasu ; Sun Wukong (Monkey King)
+Choices: Ramayana ; Bigfoot / Sasquatch
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Wendigo, Bigfoot / Sasquatch, Loch Ness Monster, Vampires and werewolves).

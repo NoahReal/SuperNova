@@ -31,42 +31,42 @@ Katsushika Hokusai: The Great Wave off Kanagawa; influenced Impressionists.
 Type: short
 Q: Which artist fits this description: The Night Watch, dozens of honest self-portraits.
 A: Rembrandt van Rijn
-Choices: Peter Paul Rubens ; Edvard Munch
+Choices: Michelangelo ; Claude Monet
 
 Type: short
 Q: Which artist fits this description: Girl with a Pearl Earring, The Milkmaid, quiet light.
 A: Johannes Vermeer
-Choices: Wassily Kandinsky ; Gustave Courbet
+Choices: Pablo Picasso ; Leonardo da Vinci
 
 Type: short
 Q: Which artist fits this description: The Third of May 1808, dark "Black Paintings."
 A: Francisco Goya
-Choices: Salvador Dalí ; Diego Velázquez
+Choices: Paul Gauguin ; Jacques-Louis David
 
 Type: short
 Q: Which artist fits this description: The Death of Marat, Napoleon Crossing the Alps.
 A: Jacques-Louis David
-Choices: Jan van Eyck ; Andy Warhol
+Choices: Katsushika Hokusai ; Leonardo da Vinci
 
 Type: short
 Q: Which artist fits this description: Stormy seas and light, The Fighting Temeraire.
 A: J. M. W. Turner
-Choices: Michelangelo ; Claude Monet
+Choices: Paul Cézanne ; Vincent van Gogh
 
 Type: short
 Q: Which artist fits this description: Wanderer above the Sea of Fog.
 A: Caspar David Friedrich
-Choices: Pablo Picasso ; Leonardo da Vinci
+Choices: Lawren Harris ; Pablo Picasso
 
 Type: short
 Q: Which artist fits this description: Liberty Leading the People.
 A: Eugène Delacroix
-Choices: Paul Gauguin ; Francisco Goya
+Choices: Donatello ; Diego Rivera
 
 Type: short
 Q: Which artist fits this description: The Great Wave off Kanagawa, influenced Impressionists.
 A: Katsushika Hokusai
-Choices: Eugène Delacroix ; Leonardo da Vinci
+Choices: Sandro Botticelli ; Frida Kahlo
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rembrandt van Rijn, Johannes Vermeer, Francisco Goya, Jacques-Louis David).

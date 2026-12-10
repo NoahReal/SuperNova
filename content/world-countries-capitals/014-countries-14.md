@@ -45,52 +45,52 @@ Zimbabwe: Green, gold, red and black stripes with a white triangle and Zimbabwe 
 Type: short
 Q: Which countrie fits this description: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain.
 A: Tuvalu
-Choices: Timor-Leste ; Brazil
+Choices: Panama ; Sweden
 
 Type: short
 Q: Which countrie fits this description: Black, yellow and red stripes with a grey crowned crane
 A: Uganda
-Choices: Panama ; Sweden
+Choices: Finland ; Benin
 
 Type: short
 Q: Which countrie fits this description: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.
 A: United Arab Emirates
-Choices: Finland ; Benin
+Choices: Republic of the Congo ; Namibia
 
 Type: short
 Q: Which countrie fits this description: The Union Jack, combining the crosses of England, Scotland and Ireland
 A: United Kingdom
-Choices: Republic of the Congo ; Namibia
+Choices: Dominican Republic ; Honduras
 
 Type: short
 Q: Which countrie fits this description: Won the first World Cup (1930), one of the most stable democracies in Latin America.
 A: Uruguay
-Choices: Dominican Republic ; Honduras
+Choices: Tonga ; Moldova
 
 Type: short
 Q: Which countrie fits this description: Silk Road cities Samarkand and Bukhara, one of two double-landlocked countries.
 A: Uzbekistan
-Choices: Tonga ; Moldova
+Choices: Bangladesh ; Vietnam
 
 Type: short
 Q: Which countrie fits this description: World's smallest country, run by the Pope, inside Rome, one of two square flags.
 A: Vatican City
-Choices: Bangladesh ; Vietnam
+Choices: Netherlands ; Portugal
 
 Type: short
 Q: Which countrie fits this description: Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
 A: Venezuela
-Choices: Netherlands ; Portugal
+Choices: Qatar ; Burundi
 
 Type: short
 Q: Which countrie fits this description: At the southern tip of Arabia, in a long civil war.
 A: Yemen
-Choices: Qatar ; Burundi
+Choices: Tanzania ; Uzbekistan
 
 Type: short
 Q: Which countrie fits this description: Green with an orange eagle and red, black and orange bars
 A: Zambia
-Choices: Tanzania ; Uzbekistan
+Choices: Angola ; Czechia
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tuvalu, Uganda, Ukraine, United Arab Emirates).

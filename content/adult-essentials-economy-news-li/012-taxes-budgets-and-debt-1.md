@@ -62,31 +62,31 @@ Income vs sales tax: Rebates can offset it.
 Type: recall
 Q: What is a progressive tax system?
 A: Higher income is taxed at higher rates.
-Choices: The rate on your next dollar of income. ; A credit reduces tax owed dollar for dollar, a deduction reduces taxable income.
+Choices: The trade agreement between Canada, the US and Mexico that replaced NAFTA. ; It compares debt to the size of the economy.
 Why: Marginal rates apply to slices of income. Marginal rate is not your overall rate.
 
 Type: recall
 Q: What is a marginal tax rate?
 A: The rate on your next dollar of income.
-Choices: Deficit is the yearly gap between spending and revenue, debt is the accumulated total. ; Profit from selling an asset for more than you paid.
+Choices: It compares debt to the size of the economy. ; Government support that lowers a producer's or consumer's costs.
 Why: Moving into a higher bracket does not tax all income at the higher rate. People confuse it with average rate.
 
 Type: recall
 Q: What is the GST?
 A: A federal 5 percent sales tax, and harmonized taxes combine it with provincial sales taxes.
-Choices: One that takes a larger share of income from lower earners. ; Higher income is taxed at higher rates.
+Choices: It compares debt to the size of the economy. ; A credit reduces tax owed dollar for dollar, a deduction reduces taxable income.
 Why: HST is used in several provinces. Quebec has GST plus QST.
 
 Type: recall
 Q: What is the difference between a deficit and a debt?
 A: Deficit is the yearly gap between spending and revenue, debt is the accumulated total.
-Choices: The trade agreement between Canada, the US and Mexico that replaced NAFTA. ; A federal 5 percent sales tax, and harmonized taxes combine it with provincial sales taxes.
+Choices: One that takes a larger share of income from lower earners. ; The rate on your next dollar of income.
 Why: Deficits add to debt. A shrinking deficit still adds to debt.
 
 Type: recall
 Q: Why do economists look at debt-to-GDP?
 A: It compares debt to the size of the economy.
-Choices: Higher income is taxed at higher rates. ; Government support that lowers a producer's or consumer's costs.
+Choices: The rate on your next dollar of income. ; Higher income is taxed at higher rates.
 Why: A higher ratio can be harder to service. Interest rates matter as much as the ratio.
 
 Type: short
@@ -97,7 +97,7 @@ Why: Rises when rates rise. It competes with other spending.
 Type: recall
 Q: What is a regressive tax?
 A: One that takes a larger share of income from lower earners.
-Choices: A credit reduces tax owed dollar for dollar, a deduction reduces taxable income. ; Deficit is the yearly gap between spending and revenue, debt is the accumulated total.
+Choices: The rate on your next dollar of income. ; Deficit is the yearly gap between spending and revenue, debt is the accumulated total.
 Why: Sales taxes are partly regressive. Rebates can offset it.
 
 Type: explain

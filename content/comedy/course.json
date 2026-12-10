@@ -24,11 +24,6 @@
    "question": "What should you know about comedy films?"
   },
   {
-   "id": "comedy-history",
-   "title": "Comedy History",
-   "question": "What should you know about comedy history?"
-  },
-  {
    "id": "why-things-are-funny",
    "title": "Why Things Are Funny",
    "question": "What should you know about why things are funny?"
@@ -37,6 +32,11 @@
    "id": "famous-bits",
    "title": "Famous Bits",
    "question": "What should you know about famous bits?"
+  },
+  {
+   "id": "comedy-history",
+   "title": "Comedy History",
+   "question": "What should you know about comedy history?"
   },
   {
    "id": "craft-history",

@@ -65,49 +65,49 @@ Agnosticism vs atheism: People mix the labels.
 Type: recall
 Q: What is the mind-body problem?
 A: How mental states relate to physical brain states.
-Choices: People mistake shadows for reality until education turns them to truth. ; Existence precedes essence: people create meaning through choices, per Sartre.
+Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; If God is all-good and all-powerful, why is there suffering?
 Why: Dualists see them as distinct, physicalists as one. Consciousness remains unexplained.
 
 Type: recall
 Q: How did Locke view the mind at birth?
 A: As a blank slate (tabula rasa) filled by experience.
-Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; Existence precedes essence: people create meaning through choices, per Sartre.
+Choices: Traditional religious values lost authority, leaving a need to create new meaning. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
 Why: Rejects innate ideas. Evidence shows some innate structure.
 
 Type: recall
 Q: What distinguishes Catholicism and Protestantism?
 A: Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone.
-Choices: Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness. ; If every event is caused, can choices be free? Compatibilists say yes, determinists say no.
+Choices: The natural way underlying all things, in the Tao Te Ching. ; Doubting everything leaves the thinking self as certain.
 Why: Reformation split them. Many Protestant groups exist.
 
 Type: recall
 Q: What is the Sunni-Shia split?
 A: It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.
-Choices: Filial piety, social harmony and moral cultivation. ; If every event is caused, can choices be free? Compatibilists say yes, determinists say no.
+Choices: The principle that intentional actions have consequences shaping future lives. ; Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness.
 Why: Succession defined branches. Political rivalry hardened differences.
 
 Type: recall
 Q: How do Theravada and Mahayana differ?
 A: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
-Choices: Many ground ethics in divine command, natural law or compassion and karma. ; Life involves suffering, its cause is craving, it can end, the path is the Eightfold Path.
+Choices: If God is all-good and all-powerful, why is there suffering? ; Believing in God has infinite upside and little cost, so it is rational to believe.
 Why: Texts and practices diverged. Both teach the Middle Way.
 
 Type: recall
 Q: What is karma?
 A: The principle that intentional actions have consequences shaping future lives.
-Choices: How mental states relate to physical brain states. ; People mistake shadows for reality until education turns them to truth.
+Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius.
 Why: Moral cause and effect. Misread as fate or punishment.
 
 Type: recall
 Q: What is secularism?
 A: Separation of religion and state, ensuring neutrality in public institutions.
-Choices: If God is all-good and all-powerful, why is there suffering? ; Life involves suffering, its cause is craving, it can end, the path is the Eightfold Path.
+Choices: A monotheistic faith founded by Guru Nanak in the 15th century Punjab. ; Existence precedes essence: people create meaning through choices, per Sartre.
 Why: Protects freedom of belief. Interpretations differ, as in France versus the US.
 
 Type: recall
 Q: How do agnosticism and atheism differ?
 A: Agnostics hold that God's existence is unknown, atheists disbelieve.
-Choices: Believing in God has infinite upside and little cost, so it is rational to believe. ; Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone.
+Choices: Empiricists say knowledge comes from experience, rationalists from reason. ; As a blank slate (tabula rasa) filled by experience.
 Why: One is about knowledge, the other belief. People mix the labels.
 
 Type: explain

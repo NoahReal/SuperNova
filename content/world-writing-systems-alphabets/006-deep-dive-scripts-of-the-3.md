@@ -53,37 +53,37 @@ Script direction: Mixed text needs bidirectional support.
 Type: recall
 Q: What are radicals in Chinese characters?
 A: Components that hint at meaning and organise dictionaries.
-Choices: An early Greek script found on Crete and mainland tablets. ; The alphabet used by early Germanic peoples.
+Choices: Letters connect and take different forms by position. ; The alphabet used by early Germanic peoples.
 Why: There are 214 traditional radicals. Not all hint reliably.
 
 Type: recall
 Q: What is Pinyin?
 A: A system for writing Chinese sounds in the Latin alphabet.
-Choices: It has 44 consonants and tone marks and no spaces between words. ; One of the oldest living scripts, with 12 vowels and 18 consonants.
+Choices: An early Irish script made of lines on a stem. ; Wedge-shaped writing on clay used in Mesopotamia.
 Why: Introduced in the 1950s. Tone marks show pitch.
 
 Type: recall
 Q: Why do Arabic letters change shape?
 A: Letters connect and take different forms by position.
-Choices: An early Irish script made of lines on a stem. ; An early Greek script found on Crete and mainland tablets.
+Choices: One of the oldest living scripts, with 12 vowels and 18 consonants. ; The alphabet used by early Germanic peoples.
 Why: Written right to left. Short vowels are often omitted.
 
 Type: recall
 Q: Who is Cyrillic named after?
 A: Saint Cyril, who with Methodius created a script for the Slavs.
-Choices: It's the ancestor of Greek, Latin and Arabic scripts. ; The alphabet used by early Germanic peoples.
+Choices: The alphabet used by early Germanic peoples. ; It's the ancestor of Greek, Latin and Arabic scripts.
 Why: Based on Greek letters. Used in Russia and Bulgaria.
 
 Type: recall
 Q: Are emojis a writing system?
 A: No, but they work as pictographic symbols.
-Choices: Components that hint at meaning and organise dictionaries. ; An early Greek script found on Crete and mainland tablets.
+Choices: Letters connect and take different forms by position. ; It has 44 consonants and tone marks and no spaces between words.
 Why: Unicode standardises them. Meaning varies across cultures.
 
 Type: short
 Q: Which scripts are written right to left?
 A: Arabic, Hebrew and Persian.
-Choices: Vowel letters. ; Sequoyah in the 1820s.
+Choices: Jean-François Champollion, in the 1820s. ; Mesrop Mashtots around 405 CE.
 Why: Numbers still run left to right. Mixed text needs bidirectional support.
 
 Type: explain

@@ -31,42 +31,42 @@ Cryptocurrency: Digital money on blockchains (Bitcoin, Ethereum); highly volatil
 Type: short
 Q: Which finance fits this description: Funding high-growth startups for equity.
 A: Venture capital
-Choices: Market capitalisation ; Leveraged buyout
+Choices: Time value of money ; Index funds
 
 Type: short
 Q: Which finance fits this description: Advising on deals, raising capital (Goldman Sachs, JPMorgan, Morgan Stanley).
 A: Investment banking
-Choices: Leveraged buyout ; Credit rating
+Choices: Discounted cash flow (DCF) ; Capital structure
 
 Type: short
 Q: Which finance fits this description: RBC, TD, Scotiabank, BMO, CIBC, National Bank is sixth.
 A: Big Five Canadian banks
-Choices: Stock exchanges ; Hedge funds
+Choices: Capital structure ; Dividends and buybacks
 
 Type: short
 Q: Which finance fits this description: Lightly regulated funds using varied strategies for wealthy investors.
 A: Hedge funds
-Choices: IPO ; Derivatives
+Choices: Dividends and buybacks ; P/E ratio
 
 Type: short
 Q: Which finance fits this description: Advising clients on investments, taxes and estate planning.
 A: Wealth management
-Choices: Efficient market hypothesis ; Credit rating
+Choices: Venture capital ; Capital structure
 
 Type: short
 Q: Which finance fits this description: AAA to junk, agencies S&P, Moody's, Fitch, DBRS Morningstar (Canadian).
 A: Credit rating
-Choices: Investment banking ; Dividends and buybacks
+Choices: Diversification ; NPV and IRR
 
 Type: short
 Q: Which finance fits this description: An inverted yield curve (short rates above long rates) has often preceded recessions.
 A: Interest rates and the yield curve
-Choices: WACC ; Stock exchanges
+Choices: Index funds ; Diversification
 
 Type: short
 Q: Which finance fits this description: Digital money on blockchains (Bitcoin, Ethereum), highly volatile.
 A: Cryptocurrency
-Choices: P/E ratio ; Stocks (equities)
+Choices: Derivatives ; Stock exchanges
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venture capital, Investment banking, Big Five Canadian banks, Hedge funds).

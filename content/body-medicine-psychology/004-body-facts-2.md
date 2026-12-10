@@ -29,37 +29,37 @@ Sleep: Adults need about 7–9 hours; REM sleep is when most dreaming happens.
 Type: short
 Q: Which body fact fits this description: The body is about 60% water.
 A: Water
-Choices: Cells ; Vitamins
+Choices: Bones at birth ; Strongest muscle
 
 Type: short
 Q: Which body fact fits this description: About the size of a fist, four chambers (two atria, two ventricles).
 A: Heart
-Choices: Water ; Brain energy
+Choices: Liver ; Bones at birth
 
 Type: short
 Q: Which body fact fits this description: Largest internal organ, can regenerate.
 A: Liver
-Choices: Blood types ; DNA length
+Choices: Bones at birth ; Macronutrients
 
 Type: short
 Q: Which body fact fits this description: Hydrochloric acid with pH 1–3.
 A: Stomach acid
-Choices: Liver ; Sleep
+Choices: Blood volume ; Brain energy
 
 Type: short
 Q: Which body fact fits this description: A (vision), B (energy), C (immunity, scurvy), D (bones, from sunlight), K (clotting).
 A: Vitamins
-Choices: Liver ; Water
+Choices: Heart ; Water
 
 Type: short
 Q: Which body fact fits this description: Carbohydrates, proteins and fats.
 A: Macronutrients
-Choices: Heart ; Stomach acid
+Choices: Strongest muscle ; Cells
 
 Type: short
 Q: Which body fact fits this description: Adults need about 7–9 hours, REM sleep is when most dreaming happens.
 A: Sleep
-Choices: Blood types ; Heart
+Choices: Cells ; Strongest muscle
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Water, Heart, Liver, Stomach acid).

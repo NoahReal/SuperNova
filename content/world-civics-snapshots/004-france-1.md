@@ -50,7 +50,7 @@ Laïcité: Different from religious hostility.
 Type: short
 Q: Which system governs France?
 A: The Fifth Republic, established in 1958.
-Choices: France's principle of state secularism. ; The National Assembly and the Senate.
+Choices: The National Assembly and the Senate. ; France's principle of state secularism.
 Why: Semi-presidential: president and prime minister. Not a pure presidential system.
 
 Type: recall
@@ -61,7 +61,7 @@ Why: Appoints the prime minister. Term was cut from seven years in 2002.
 Type: short
 Q: What are the two houses of the French Parliament?
 A: The National Assembly and the Senate.
-Choices: France's principle of state secularism. ; The Fifth Republic, established in 1958.
+Choices: The Fifth Republic, established in 1958. ; France's principle of state secularism.
 Why: Assembly is directly elected. Senators are chosen by electors.
 
 Type: recall
@@ -72,7 +72,7 @@ Why: Occurs when voters give the Assembly to another side. Shifts power from the
 Type: short
 Q: What is laïcité?
 A: France's principle of state secularism.
-Choices: The Fifth Republic, established in 1958. ; The National Assembly and the Senate.
+Choices: The National Assembly and the Senate. ; The Fifth Republic, established in 1958.
 Why: Separation of church and state in 1905. Different from religious hostility.
 
 Type: explain

@@ -68,49 +68,49 @@ First Crusade: It brought massacres, including of Jews in the Rhineland and Jeru
 Type: recall
 Q: Why did Charlemagne's coronation in 800 matter?
 A: Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power.
-Choices: Ottoman conquest ended the Byzantine Empire, with Hagia Sophia becoming a mosque. ; Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split.
+Choices: Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III. ; Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty.
 Why: Rome turned from Byzantium to the Franks. Constantinople saw it as usurpation.
 
 Type: recall
 Q: What is the filioque dispute?
 A: The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects.
-Choices: It deposed Emperor Frederick II and organized a crusade. ; It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
+Choices: Reunion with the Greek church and the establishment of papal election rules. ; Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099.
 Why: Added in Spain and adopted at Rome in 1014. The East objected to both the content and the unilateral change.
 
 Type: recall
 Q: What was the Photian schism?
 A: A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
-Choices: A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077). ; The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage.
+Choices: Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty. ; A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077).
 Why: Bulgaria's conversion was contested. Foreshadowed the later Great Schism.
 
 Type: recall
 Q: What did the Fourth Council of Constantinople do?
 A: It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it.
-Choices: It addressed reform and condemned conciliarism, ending as Luther began. ; He founded the Franciscans (approved 1209-10), embracing poverty and simple preaching.
+Choices: It ended the Western Schism by electing Martin V and condemned Wycliffe and Hus. ; Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power.
 Why: Photius returned later and another council annulled it in 879-80. The East-West split shows in the council count.
 
 Type: recall
 Q: What was the Cluniac reform?
 A: Monastic reform from Cluny abbey (founded 910) that freed monasteries from local lords and stressed discipline.
-Choices: A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque. ; His Summa Theologiae synthesized Aristotle with Christian doctrine.
+Choices: Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099. ; Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split.
 Why: Direct papal protection kept independence. Reform later spread to the whole church.
 
 Type: recall
 Q: What happened in 1054?
 A: Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split.
-Choices: It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it. ; It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope.
+Choices: Seven popes lived in Avignon under French influence instead of Rome. ; It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
 Why: Disputes over papal authority, the filioque and customs had accumulated. The break was gradual, mutual excommunications were lifted in 1965.
 
 Type: recall
 Q: What was the Investiture Controversy?
 A: A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077).
-Choices: It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians. ; It addressed reform and condemned conciliarism, ending as Luther began.
+Choices: Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III. ; They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415.
 Why: Gregory VII asserted papal supremacy over rulers. Settled by the Concordat of Worms in 1122.
 
 Type: recall
 Q: What launched the First Crusade?
 A: Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099.
-Choices: His Summa Theologiae synthesized Aristotle with Christian doctrine. ; It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
+Choices: Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas. ; It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid.
 Why: Byzantine appeals and religious zeal drove it. It brought massacres, including of Jews in the Rhineland and Jerusalem.
 
 Type: explain

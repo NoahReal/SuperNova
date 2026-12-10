@@ -59,43 +59,43 @@ Lucy: A Neanderthal.
 Type: short
 Q: What did plate tectonics change?
 A: It explained continental drift and earthquakes.
-Choices: An early bird-like dinosaur with feathers. ; Rapid burial in sediment.
+Choices: Paleozoic, Mesozoic and Cenozoic. ; About 300,000 years ago in Africa.
 Why: Wegener proposed drift. Fixed continents.
 
 Type: recall
 Q: What was Pangaea?
 A: A supercontinent about 300 million years ago.
-Choices: Very old rocks, millions to billions of years. ; About 6 to 7 million years ago.
+Choices: A gap in the rock record from erosion or no deposition. ; In undisturbed layers, the oldest are at the bottom.
 Why: It later split. Present geography.
 
 Type: recall
 Q: What is Tiktaalik?
 A: A fish with limb-like fins, a transitional form.
-Choices: An extinct human relative in Europe and Asia. ; Upright walking, fire use and spread out of Africa.
+Choices: Very old rocks, millions to billions of years. ; A 3.2 million year old Australopithecus afarensis.
 Why: It links fish and tetrapods. A dinosaur.
 
 Type: short
 Q: What is Archaeopteryx?
 A: An early bird-like dinosaur with feathers.
-Choices: A mass extinction tied to glaciation. ; Dinosaurs and early mammals.
+Choices: Giant dinosaurs and early birds. ; It explained continental drift and earthquakes.
 Why: It links dinosaurs and birds. A mammal.
 
 Type: short
 Q: When did mammals first appear?
 A: In the late Triassic.
-Choices: About 300,000 years ago in Africa. ; Giant dinosaurs and early birds.
+Choices: Giant dinosaurs and early birds. ; Five.
 Why: They coexisted with dinosaurs. After dinosaurs.
 
 Type: recall
 Q: When did the human lineage split from chimps?
 A: About 6 to 7 million years ago.
-Choices: A supercontinent about 300 million years ago. ; The worst, killing about 90 percent of marine species.
+Choices: It uses known decay rates of radioactive isotopes. ; A supercontinent about 300 million years ago.
 Why: Common ancestor. 60 million.
 
 Type: recall
 Q: What is Lucy?
 A: A 3.2 million year old Australopithecus afarensis.
-Choices: Very old rocks, millions to billions of years. ; The impact crater in Mexico tied to the dinosaur extinction.
+Choices: A feature that cuts another is younger. ; Very old rocks, millions to billions of years.
 Why: She walked upright. A Neanderthal.
 
 Type: explain

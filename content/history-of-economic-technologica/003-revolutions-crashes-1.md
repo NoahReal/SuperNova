@@ -50,25 +50,25 @@ Oil shocks: Policymakers lacked tools for both problems.
 Type: recall
 Q: What did farming change?
 A: Settled farming created surpluses, cities and specialization.
-Choices: It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments. ; Internet stock valuations soared and crashed in 2000-02.
+Choices: It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments. ; Cheap shipping let factories move to low-wage countries.
 Why: Stored grain supported non-farmers. Diets worsened and diseases spread.
 
 Type: recall
 Q: How did the steam engine change production?
 A: It freed factories from rivers and powered railways and ships.
-Choices: Subprime mortgage losses spread through leveraged banks holding securitized debt. ; Internet stock valuations soared and crashed in 2000-02.
+Choices: Internet stock valuations soared and crashed in 2000-02. ; Settled farming created surpluses, cities and specialization.
 Why: Coal turned heat into work anywhere. Pollution and harsh factory conditions followed.
 
 Type: recall
 Q: What was Britain's railway mania?
 A: A 1840s investment bubble in railways that built the network but ruined many investors.
-Choices: Settled farming created surpluses, cities and specialization. ; Bank failures, falling demand, gold standard rigidity and policy errors.
+Choices: Cheap shipping let factories move to low-wage countries. ; Subprime mortgage losses spread through leveraged banks holding securitized debt.
 Why: Easy speculation drove excess building. Bubbles can still leave useful infrastructure.
 
 Type: recall
 Q: What caused the Great Depression's depth?
 A: Bank failures, falling demand, gold standard rigidity and policy errors.
-Choices: Subprime mortgage losses spread through leveraged banks holding securitized debt. ; Cheap shipping let factories move to low-wage countries.
+Choices: A 1840s investment bubble in railways that built the network but ruined many investors. ; It freed factories from rivers and powered railways and ships.
 Why: Bank runs destroyed money supply. Recovery came after countries left gold and spent more.
 
 Type: short

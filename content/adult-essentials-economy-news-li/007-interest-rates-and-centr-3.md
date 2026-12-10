@@ -60,13 +60,13 @@ Why: The Bank of Canada has a single inflation target. Goals can conflict.
 Type: recall
 Q: What is a lender of last resort?
 A: The central bank lends to solvent banks during a crisis.
-Choices: The rate banks use to set variable loan rates. ; Insures eligible deposits up to 100,000 dollars per category at member banks.
+Choices: Variable moves with prime, fixed stays set for the term. ; Short-term rates are higher than long-term rates, which often precedes recessions.
 Why: Prevents bank runs. Not a bailout of insolvent firms.
 
 Type: recall
 Q: What does CDIC do?
 A: Insures eligible deposits up to 100,000 dollars per category at member banks.
-Choices: Borrowing gets cheaper, boosting spending and growth. ; Variable moves with prime, fixed stays set for the term.
+Choices: Short-term rates are higher than long-term rates, which often precedes recessions. ; Variable moves with prime, fixed stays set for the term.
 Why: Protects savings if a bank fails. Investments are not covered.
 
 Type: short

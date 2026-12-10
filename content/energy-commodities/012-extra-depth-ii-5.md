@@ -53,37 +53,37 @@ Carbon price: Subsidy.
 Type: short
 Q: What role do speculators play?
 A: Provide liquidity but can add volatility.
-Choices: Uranium. ; Weather and export policy.
+Choices: Stainless steel and batteries. ; Cost and emissions.
 Why: Market. None.
 
 Type: recall
 Q: What happened to WTI in April 2020?
 A: It briefly went negative due to storage limits.
-Choices: Raise demand for lithium, cobalt and copper. ; A heavy crude benchmark trading at a discount.
+Choices: Injecting fluid to crack rock and release oil or gas. ; West Texas Intermediate, the US oil benchmark.
 Why: Pandemic. Never.
 
 Type: short
 Q: What is the cost trend of solar?
 A: Falling sharply over a decade.
-Choices: Brazil leads. ; Futures prices above spot prices.
+Choices: A charge on greenhouse emissions. ; The US natural gas pricing point.
 Why: Learning curve. Rising.
 
 Type: recall
 Q: How do EVs change commodity demand?
 A: Raise demand for lithium, cobalt and copper.
-Choices: A heavy crude benchmark trading at a discount. ; Shift from fossil fuels to low-carbon sources.
+Choices: A heavy crude benchmark trading at a discount. ; An agreement to buy or sell at a set price on a future date.
 Why: Transition. Lower.
 
 Type: recall
 Q: What is the energy transition?
 A: Shift from fossil fuels to low-carbon sources.
-Choices: An agreement to buy or sell at a set price on a future date. ; Raise demand for lithium, cobalt and copper.
+Choices: A heavy crude benchmark trading at a discount. ; It briefly went negative due to storage limits.
 Why: Decades. Done.
 
 Type: short
 Q: What is a carbon price?
 A: A charge on greenhouse emissions.
-Choices: Steelmaking. ; Uranium.
+Choices: A Saskatchewan uranium producer. ; Weather and export policy.
 Why: Tax or cap. Subsidy.
 
 Type: explain

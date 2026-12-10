@@ -56,37 +56,37 @@ Niche: Niches overlap partially.
 Type: recall
 Q: What is an ecosystem?
 A: A community of living things interacting with each other and their physical environment.
-Choices: The maximum population an environment can sustain. ; A species' role and the conditions it needs to survive.
+Choices: The gradual change of species after a disturbance, from pioneers to a climax community. ; Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species.
 Why: Energy flows and matter cycles through it. Boundaries are somewhat arbitrary.
 
 Type: recall
 Q: What are trophic levels?
 A: The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on.
-Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; The gradual change of species after a disturbance, from pioneers to a climax community.
+Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
 Why: Energy moves up as organisms eat. Real food webs are tangled.
 
 Type: recall
 Q: What is the ten percent rule?
 A: Only about ten percent of energy passes from one trophic level to the next.
-Choices: A species' role and the conditions it needs to survive. ; Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas.
+Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
 Why: The rest is lost as heat and waste. It is a rough average.
 
 Type: recall
 Q: What is a keystone species?
 A: One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
-Choices: The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on. ; A community of living things interacting with each other and their physical environment.
+Choices: A large region defined by climate and its characteristic plants and animals. ; A community of living things interacting with each other and their physical environment.
 Why: Removing it can collapse the system. Identifying one is difficult.
 
 Type: recall
 Q: What did wolves do in Yellowstone?
 A: Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species.
-Choices: Only about ten percent of energy passes from one trophic level to the next. ; The maximum population an environment can sustain.
+Choices: A species' role and the conditions it needs to survive. ; The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on.
 Why: Predators regulate herbivores. The size of the effect is debated.
 
 Type: recall
 Q: What is an ecological niche?
 A: A species' role and the conditions it needs to survive.
-Choices: One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins. ; The gradual change of species after a disturbance, from pioneers to a climax community.
+Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A large region defined by climate and its characteristic plants and animals.
 Why: Two species rarely occupy the same niche long. Niches overlap partially.
 
 Type: explain

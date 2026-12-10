@@ -47,31 +47,31 @@ After 1.e4 e5 2.Bc4: 2...Bc5 is fine and symmetrical.
 Type: short
 Q: After 1.c4 (English), what is Black's most direct reply?
 A: 1...e5 reversing the Sicilian.
-Choices: 6.Nc3 defending e4 and developing. ; 1...d5 or 1...Nf6 (Indian defences).
+Choices: 2...Nf6 counterattacking e4. ; 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance).
 Why: It claims the centre and keeps symmetrical balance. 1...c5 (Symmetrical) copies White.
 
 Type: short
 Q: After 1.Nf3, how can Black respond?
 A: 1...d5, 1...Nf6 or 1...c5.
-Choices: 2.c4 (the Queen's Gambit). ; 2.Nf3 followed by d4 (Open Sicilian).
+Choices: 2.Nf3 followed by d4 (Open Sicilian). ; 1...d5 or 1...Nf6 (Indian defences).
 Why: Flexible development keeps transposition options. 1...f5 allows 2.e4!? tricky ideas.
 
 Type: recall
 Q: After 2...Nf6 (Petroff), what should White play?
 A: 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 (main line).
-Choices: 3...Bc5 (Giuoco Piano) or 3...Nf6 (Two Knights). ; 3...a6 questioning the bishop (the Morphy Defence).
+Choices: 2.exd5 Qxd5 3.Nc3, gaining time against the queen. ; 2.d4 d5 and then 3.Nc3 or 3.e5.
 Why: It captures the centre pawn and hits when Black retreats. 3.Nxe5 Nxe4?? loses to 4.Qe2 trap.
 
 Type: recall
 Q: After 1.e4 d5, how should White react?
 A: 2.exd5 Qxd5 3.Nc3, gaining time against the queen.
-Choices: 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav). ; 3...Bc5 (Giuoco Piano) or 3...Nf6 (Two Knights).
+Choices: 2.c4 claiming more centre and keeping options. ; 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
 Why: Developing with tempo is a core opening principle. Moving the same piece repeatedly loses time.
 
 Type: short
 Q: After 1.e4 e5 2.Bc4 (Bishop's Opening), what is Black's best reply?
 A: 2...Nf6 counterattacking e4.
-Choices: 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance). ; 1...d5 or 1...Nf6 (Indian defences).
+Choices: 1...e5 reversing the Sicilian. ; 2...Nc6 (also 2...Nf6 Petroff).
 Why: It develops with tempo against the centre pawn. 2...Bc5 is fine and symmetrical.
 
 Type: explain

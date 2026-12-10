@@ -53,7 +53,7 @@ Notwithstanding clause: Controversial use.
 Type: recall
 Q: What is mediation?
 A: A neutral helps the parties reach their own settlement.
-Choices: A promise can bind when someone reasonably relies on it to their detriment. ; Everyone, including government, is subject to law applied fairly.
+Choices: The guilty mind, or intent required for a crime. ; It blocks outside evidence that contradicts a complete written contract.
 Why: Non-binding until agreed. Needs willingness to compromise.
 
 Type: short
@@ -64,25 +64,25 @@ Why: Supreme Court binds all below. Other jurisdictions are persuasive only.
 Type: recall
 Q: What does the rule of law mean?
 A: Everyone, including government, is subject to law applied fairly.
-Choices: The guilty mind, or intent required for a crime. ; A promise can bind when someone reasonably relies on it to their detriment.
+Choices: It sets a deadline for starting a claim. ; Legislatures can override certain rights for five years.
 Why: Prevents arbitrary power. Needs independent courts.
 
 Type: recall
 Q: What are the two main principles of natural justice?
 A: The right to be heard and the right to an unbiased decision-maker.
-Choices: Criminal needs beyond a reasonable doubt, civil needs balance of probabilities. ; It lets many people with similar claims sue together.
+Choices: Fundamental rights like expression, equality and legal rights. ; It blocks outside evidence that contradicts a complete written contract.
 Why: Applies in administrative decisions. Procedure vs substance.
 
 Type: recall
 Q: What does the Canadian Charter protect?
 A: Fundamental rights like expression, equality and legal rights.
-Choices: The right to be heard and the right to an unbiased decision-maker. ; A neutral helps the parties reach their own settlement.
+Choices: It sets a deadline for starting a claim. ; Only parties to a contract can enforce it.
 Why: Applies to government action. Section 1 allows reasonable limits.
 
 Type: recall
 Q: What does section 33 of the Charter allow?
 A: Legislatures can override certain rights for five years.
-Choices: A private arbitrator decides the dispute instead of a court. ; They make it voidable because consent was not free.
+Choices: They make it voidable because consent was not free. ; It excuses performance when extraordinary events outside control occur.
 Why: Renewable. Controversial use.
 
 Type: explain

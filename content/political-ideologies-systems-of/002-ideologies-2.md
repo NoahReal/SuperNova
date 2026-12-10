@@ -52,25 +52,25 @@ Why: They oppose coercion in economic and personal life. Critics say it ignores 
 Type: recall
 Q: What marks fascism?
 A: Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence.
-Choices: An ideology advocating collective or social ownership and reducing inequality. ; Communism aims for a classless, stateless society with common ownership, as in Marx's theory.
+Choices: Individual rights, limited government, rule of law and free markets. ; Politics that pits a pure people against a corrupt elite.
 Why: Mussolini's Italy was the first example. Definitions are debated.
 
 Type: recall
 Q: What do anarchists argue?
 A: That rule by the state is unnecessary and harmful, favouring voluntary cooperation.
-Choices: From seating in the French National Assembly of 1789. ; Politics that pits a pure people against a corrupt elite.
+Choices: An ideology advocating collective or social ownership and reducing inequality. ; Communism aims for a classless, stateless society with common ownership, as in Marx's theory.
 Why: It has individualist and collectivist forms. Critics doubt it can maintain order.
 
 Type: recall
 Q: What is nationalism?
 A: Loyalty to a nation and the belief it deserves self-rule.
-Choices: Communism aims for a classless, stateless society with common ownership, as in Marx's theory. ; Capitalism combined with strong welfare and regulation, as in Nordic countries.
+Choices: An ideology advocating collective or social ownership and reducing inequality. ; Capitalism combined with strong welfare and regulation, as in Nordic countries.
 Why: It drove independence and unification movements. It can fuel exclusion and conflict.
 
 Type: recall
 Q: What defines populism?
 A: Politics that pits a pure people against a corrupt elite.
-Choices: Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence. ; Loyalty to a nation and the belief it deserves self-rule.
+Choices: Individual rights, limited government, rule of law and free markets. ; Loyalty to a nation and the belief it deserves self-rule.
 Why: It appears on both left and right. It can erode institutions and minority protections.
 
 Type: explain

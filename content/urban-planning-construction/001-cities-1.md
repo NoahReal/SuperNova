@@ -50,31 +50,31 @@ Urban heat island: Trees and cool roofs help but need space and water.
 Type: recall
 Q: Why does widening a highway rarely fix congestion?
 A: More capacity attracts more driving until congestion returns.
-Choices: Mandated spaces spread buildings apart and subsidise driving. ; Fixed lines serve many riders only if homes and jobs cluster near stations.
+Choices: Separating sewage from drinking water prevents cholera and typhoid. ; Fixed lines serve many riders only if homes and jobs cluster near stations.
 Why: Lower travel cost increases trips, longer commutes and sprawl. Pricing and transit can manage demand, but are politically harder.
 
 Type: recall
 Q: Why does transit need density?
 A: Fixed lines serve many riders only if homes and jobs cluster near stations.
-Choices: Separating sewage from drinking water prevents cholera and typhoid. ; Dark surfaces absorb heat and lack of vegetation reduces cooling by evapotranspiration.
+Choices: Mandated spaces spread buildings apart and subsidise driving. ; Separating sewage from drinking water prevents cholera and typhoid.
 Why: Transit cost per rider falls as ridership per line rises. Density needs zoning change and invites local opposition.
 
 Type: recall
 Q: How do parking minimums shape cities?
 A: Mandated spaces spread buildings apart and subsidise driving.
-Choices: More capacity attracts more driving until congestion returns. ; Dark surfaces absorb heat and lack of vegetation reduces cooling by evapotranspiration.
+Choices: More capacity attracts more driving until congestion returns. ; Separating sewage from drinking water prevents cholera and typhoid.
 Why: Parking takes land, raising housing cost and sprawl. Removing minimums can cause spillover parking fights.
 
 Type: recall
 Q: Why is sanitation a bigger public health step than medicine?
 A: Separating sewage from drinking water prevents cholera and typhoid.
-Choices: Mandated spaces spread buildings apart and subsidise driving. ; More capacity attracts more driving until congestion returns.
+Choices: Mandated spaces spread buildings apart and subsidise driving. ; Fixed lines serve many riders only if homes and jobs cluster near stations.
 Why: Pathogens spread through contaminated water, so clean water breaks transmission. Ageing pipes cost fortunes to replace.
 
 Type: recall
 Q: Why are cities hotter than surrounding areas?
 A: Dark surfaces absorb heat and lack of vegetation reduces cooling by evapotranspiration.
-Choices: Separating sewage from drinking water prevents cholera and typhoid. ; Mandated spaces spread buildings apart and subsidise driving.
+Choices: Fixed lines serve many riders only if homes and jobs cluster near stations. ; Separating sewage from drinking water prevents cholera and typhoid.
 Why: Concrete stores heat and releases at night. Trees and cool roofs help but need space and water.
 
 Type: explain

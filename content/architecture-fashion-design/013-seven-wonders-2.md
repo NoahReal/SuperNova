@@ -29,37 +29,37 @@ What is the list for Christ the Redeemer? New Seven Wonders.
 Type: short
 Q: Which seven wonder fits this description: New Seven Wonders (2007)
 A: Great Wall of China
-Choices: Great Pyramid of Giza ; New Seven Wonders
+Choices: New Seven Wonders ; Ancient
 
 Type: short
 Q: What is the list for Petra?
 A: New Seven Wonders
-Choices: Hanging Gardens of Babylon ; Ancient
+Choices: Lighthouse of Alexandria ; Great Wall of China
 
 Type: short
 Q: What is the list for Colosseum?
 A: New Seven Wonders
-Choices: Mausoleum at Halicarnassus ; Hanging Gardens of Babylon
+Choices: Great Pyramid of Giza ; Ancient
 
 Type: short
 Q: What is the list for Chichén Itzá?
 A: New Seven Wonders
-Choices: Great Pyramid of Giza ; Lighthouse of Alexandria
+Choices: Lighthouse of Alexandria ; Mausoleum at Halicarnassus
 
 Type: short
 Q: What is the list for Machu Picchu?
 A: New Seven Wonders
-Choices: Hanging Gardens of Babylon ; Ancient
+Choices: Mausoleum at Halicarnassus ; Great Pyramid of Giza
 
 Type: short
 Q: What is the list for Taj Mahal?
 A: New Seven Wonders
-Choices: Mausoleum at Halicarnassus ; Great Wall of China
+Choices: Lighthouse of Alexandria ; Ancient
 
 Type: short
 Q: What is the list for Christ the Redeemer?
 A: New Seven Wonders
-Choices: Great Wall of China ; Hanging Gardens of Babylon
+Choices: Great Wall of China ; Mausoleum at Halicarnassus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Wall of China, Petra, Colosseum, Chichén Itzá).

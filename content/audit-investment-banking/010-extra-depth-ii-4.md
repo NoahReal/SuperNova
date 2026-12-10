@@ -59,43 +59,43 @@ Fairness opinion: Legal ruling.
 Type: recall
 Q: What does an M&A advisor do?
 A: Helps buyers or sellers structure and negotiate deals.
-Choices: A presentation banks use to win mandates. ; The auditor could not obtain enough evidence.
+Choices: To prevent one person controlling a transaction. ; A presentation banks use to win mandates.
 Why: Fee on success. Lending.
 
 Type: recall
 Q: What is underwriting?
 A: Buying securities from issuers to resell to investors.
-Choices: The auditor could not obtain enough evidence. ; Strengthened corporate governance and auditing after Enron.
+Choices: Creating a new company by distributing shares to owners. ; Collecting investor orders to set an IPO price.
 Why: Takes risk. Auditing.
 
 Type: recall
 Q: What is bookbuilding?
 A: Collecting investor orders to set an IPO price.
-Choices: Helps buyers or sellers structure and negotiate deals. ; EPS accretion or dilution after a deal.
+Choices: A bank's view that deal price is fair financially. ; The US regulator overseeing public company auditors.
 Why: Price discovery. Fixed.
 
 Type: recall
 Q: What is a greenshoe?
 A: An option to sell extra shares to stabilize IPO prices.
-Choices: A presentation banks use to win mandates. ; Creating a new company by distributing shares to owners.
+Choices: Collecting investor orders to set an IPO price. ; Strengthened corporate governance and auditing after Enron.
 Why: About 15 percent. Discount.
 
 Type: short
 Q: What is an IPO roadshow?
 A: Presentations to investors before pricing.
-Choices: Selling a business unit. ; Advises on deals and raises capital.
+Choices: To keep opinions objective. ; Fair except for a specific issue.
 Why: Gauges demand. Press.
 
 Type: recall
 Q: What is a pitchbook?
 A: A presentation banks use to win mandates.
-Choices: The US regulator overseeing public company auditors. ; The size of error that would influence users' decisions.
+Choices: To prevent one person controlling a transaction. ; Helps buyers or sellers structure and negotiate deals.
 Why: Marketing. Audit file.
 
 Type: recall
 Q: What is a fairness opinion?
 A: A bank's view that deal price is fair financially.
-Choices: A presentation banks use to win mandates. ; Strengthened corporate governance and auditing after Enron.
+Choices: The auditor could not obtain enough evidence. ; Creating a new company by distributing shares to owners.
 Why: Board uses it. Legal ruling.
 
 Type: explain

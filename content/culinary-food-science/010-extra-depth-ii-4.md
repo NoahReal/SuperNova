@@ -65,50 +65,50 @@ Chocolate: Melting.
 Type: short
 Q: Why keep knives sharp?
 A: Sharp knives are safer and cleaner.
-Choices: 4 to 60 degrees Celsius. ; Simmering bones and aromatics slowly.
+Choices: The savoury fifth taste. ; Juices redistribute.
 Why: Less slipping. Dull.
 
 Type: short
 Q: What is mise en place?
 A: Having ingredients prepared before cooking.
-Choices: Juices redistribute. ; The savoury fifth taste.
+Choices: Microbial growth and shelf life. ; Browning of sugar from heat.
 Why: Organization. Plating.
 
 Type: recall
 Q: What is sous vide?
 A: Cooking vacuum-sealed food in precise water baths.
-Choices: Acts as an emulsifier from egg yolk. ; Flour cooked in fat to thicken sauces.
+Choices: Ingredients that make dough rise by gas. ; Separate raw and cooked foods and clean tools.
 Why: Even doneness. Frying.
 
 Type: short
 Q: What is blanching?
 A: Briefly boiling then chilling vegetables.
-Choices: Five. ; Sweet, sour, salty, bitter and umami.
+Choices: Gives astringency and structure. ; 4 to 60 degrees Celsius.
 Why: Keeps colour. Deep fry.
 
 Type: short
 Q: What is braising?
 A: Slow cooking in liquid after searing.
-Choices: Gives astringency and structure. ; Grind size, temperature and time.
+Choices: 4 to 60 degrees Celsius. ; Browning of sugar from heat.
 Why: Tough cuts. Quick grill.
 
 Type: short
 Q: Why do tough cuts become tender when braised?
 A: Collagen converts to gelatin.
 Also: Collagen
-Choices: The savoury fifth taste. ; Juices redistribute.
+Choices: Tenderizes, browns and retains moisture. ; Five.
 Why: Time. Burns.
 
 Type: short
 Q: How is cheese made?
 A: Milk is curdled, drained and aged.
-Choices: Microbial growth and shelf life. ; Browning of sugar from heat.
+Choices: Briefly boiling then chilling vegetables. ; Tenderizes, browns and retains moisture.
 Why: Rennet. Churned.
 
 Type: recall
 Q: What is tempering chocolate?
 A: Controlled heating and cooling for snap and shine.
-Choices: Ingredients that make dough rise by gas. ; Separate raw and cooked foods and clean tools.
+Choices: Ingredients that make dough rise by gas. ; It draws out water and inhibits microbes.
 Why: Crystals. Melting.
 
 Type: explain

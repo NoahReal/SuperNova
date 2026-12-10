@@ -68,31 +68,31 @@ Aging societies: Immigration and automation help.
 Type: recall
 Q: Why is Russia vulnerable to invasion?
 A: Flat open plains offer few natural barriers.
-Choices: Economic growth from a large working-age share of population. ; They isolate regions and make borders hard to cross.
+Choices: Surrounding seas give natural defence but limit land and resources. ; Resource exports raise the currency and hurt other industries.
 Why: It trades space for depth. Defence depth requires huge forces.
 
 Type: recall
 Q: Why do chokepoints matter in geopolitics?
 A: A few narrow passages carry much of the world's trade and energy.
-Choices: Surrounding seas give natural defence but limit land and resources. ; It saved oil income in a sovereign wealth fund.
+Choices: It saved oil income in a sovereign wealth fund. ; A 1960 agreement sharing the Indus rivers between India and Pakistan.
 Why: Controlling them gives leverage. Blockades risk wider conflict.
 
 Type: recall
 Q: Why did early civilisations rise on rivers?
 A: Rivers gave water, fertile soil and transport.
-Choices: Flat open plains offer few natural barriers. ; The Antarctic Treaty freezes claims and bans military use.
+Choices: A 1960 agreement sharing the Indus rivers between India and Pakistan. ; The arc of fertile land in the Middle East where agriculture began.
 Why: Egypt, Mesopotamia and the Indus grew this way. Floods and politics caused conflict.
 
 Type: recall
 Q: How does geography shape island nations?
 A: Surrounding seas give natural defence but limit land and resources.
-Choices: Economic growth from a large working-age share of population. ; They isolate regions and make borders hard to cross.
+Choices: A state funded mainly by resource rents, not taxes. ; Rivers gave water, fertile soil and transport.
 Why: Britain and Japan used navies. Island economies depend on trade.
 
 Type: recall
 Q: How do mountain ranges shape politics?
 A: They isolate regions and make borders hard to cross.
-Choices: Flat open plains offer few natural barriers. ; A few narrow passages carry much of the world's trade and energy.
+Choices: The Antarctic Treaty freezes claims and bans military use. ; It saved oil income in a sovereign wealth fund.
 Why: The Himalayas separate India and China. Passes become strategic.
 
 Type: short
@@ -104,7 +104,7 @@ Why: Water security is a state priority. Energy-intensive.
 Type: recall
 Q: What is a demographic dividend?
 A: Economic growth from a large working-age share of population.
-Choices: They isolate regions and make borders hard to cross. ; Rivers gave water, fertile soil and transport.
+Choices: It saved oil income in a sovereign wealth fund. ; Surrounding seas give natural defence but limit land and resources.
 Why: It needs jobs and education. It can turn into unrest.
 
 Type: short

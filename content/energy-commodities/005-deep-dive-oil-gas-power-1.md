@@ -62,43 +62,43 @@ Levelized cost of energy: It ignores system costs like storage.
 Type: recall
 Q: What do WTI and Brent represent?
 A: WTI is US crude priced at Cushing, Oklahoma, Brent is a North Sea benchmark used globally.
-Choices: A long-term contract to buy electricity at a fixed price. ; Production drops steeply in the first year, requiring constant drilling.
+Choices: A long-term contract to buy electricity at a fixed price. ; A tradable certificate for reducing or removing one tonne of CO2.
 Why: Brent prices much of the world's oil. Spreads reflect transport and quality.
 
 Type: recall
 Q: What are upstream, midstream and downstream in oil?
 A: Exploration and production, transport and storage, then refining and sales.
-Choices: Batteries, wind turbines and grids need large amounts of metals. ; They buy futures or options to lock in future fuel prices.
+Choices: The average lifetime cost per unit of electricity generated. ; It is used in jewellery and also in solar panels and electronics.
 Why: Different margins at each stage. Integrated majors span all three.
 
 Type: recall
 Q: Why do shale wells decline quickly?
 A: Production drops steeply in the first year, requiring constant drilling.
-Choices: Output varies with weather, so other supply or storage is needed. ; High upfront capital, long construction and regulation.
+Choices: WTI is US crude priced at Cushing, Oklahoma, Brent is a North Sea benchmark used globally. ; High upfront capital, long construction and regulation.
 Why: Producers keep drilling to hold output. Sweet spots get used first.
 
 Type: recall
 Q: What is a breakeven oil price?
 A: The price at which production covers its costs.
-Choices: Production drops steeply in the first year, requiring constant drilling. ; Output varies with weather, so other supply or storage is needed.
+Choices: High upfront capital, long construction and regulation. ; Electrolysis needs cheap power and the gas is costly to store and move.
 Why: Saudi and Gulf producers have the lowest. Fiscal budgets need higher prices.
 
 Type: recall
 Q: Why do gas prices differ by region?
 A: Gas is costly to move, so regional markets price separately.
-Choices: A tradable certificate for reducing or removing one tonne of CO2. ; Most comes from the Democratic Republic of the Congo, with labour concerns.
+Choices: A tradable certificate for reducing or removing one tonne of CO2. ; High upfront capital, long construction and regulation.
 Why: LNG links markets. Pipelines lock in local pricing.
 
 Type: recall
 Q: What is a power purchase agreement (PPA)?
 A: A long-term contract to buy electricity at a fixed price.
-Choices: Production drops steeply in the first year, requiring constant drilling. ; They are used in magnets for motors, electronics and defence.
+Choices: Gas is costly to move, so regional markets price separately. ; Exploration and production, transport and storage, then refining and sales.
 Why: Developers use PPAs to secure financing. Buyers risk paying above market.
 
 Type: recall
 Q: What is levelized cost of energy?
 A: The average lifetime cost per unit of electricity generated.
-Choices: They buy futures or options to lock in future fuel prices. ; The price at which production covers its costs.
+Choices: It stores surplus power for when generation is low. ; Production drops steeply in the first year, requiring constant drilling.
 Why: It compares technologies. It ignores system costs like storage.
 
 Type: explain

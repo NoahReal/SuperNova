@@ -1,0 +1,119 @@
+---
+id: extended-core-6
+title: Magnetism, Induction and 6 more
+unit: extended-core
+visuals: cmap:Magnetism ; Induction ; Waves ; Frequency ; Light ; Reflection ; Refraction ; Doppler | links
+builds_on: extended-core-5
+---
+
+## Why it matters
+
+Magnets and currents produce it. Generators use it.
+
+## The basic idea
+
+What creates a magnetic field? Moving electric charge.
+
+What does Faraday's law describe? Changing magnetic flux induces voltage.
+
+What is the difference between transverse and longitudinal waves? Transverse oscillate perpendicular to travel; longitudinal oscillate along it.
+
+What is frequency? Cycles per second, in hertz.
+
+What is the speed of light? About 300,000 kilometres per second.
+
+What does the law of reflection say? Angle of incidence equals angle of reflection.
+
+Why does light bend in water? Its speed changes between media.
+
+What is the Doppler effect? Change in observed frequency due to relative motion.
+
+## How it works
+
+Magnetism: Magnets and currents produce it.
+
+Induction: Generators use it.
+
+Waves: Sound is longitudinal.
+
+Frequency: Pitch depends on it.
+
+Light: It is the cosmic speed limit.
+
+Reflection: It governs mirrors.
+
+Refraction: It explains lenses.
+
+Doppler: Sirens show it.
+
+## Watch out for
+
+Magnetism: Thinking it needs iron.
+
+Induction: Saying a static field induces current.
+
+Waves: Calling sound transverse.
+
+Frequency: Mixing with amplitude.
+
+Light: Saying it varies freely.
+
+Reflection: Using refraction.
+
+Refraction: Blaming absorption.
+
+Doppler: Saying the source changes pitch.
+
+## Questions
+
+Type: short
+Q: What creates a magnetic field?
+A: Moving electric charge.
+Choices: Its speed changes between media. ; Force per unit area.
+Why: Magnets and currents produce it. Thinking it needs iron.
+
+Type: short
+Q: What does Faraday's law describe?
+A: Changing magnetic flux induces voltage.
+Choices: Matter, energy, motion and forces. ; No acceleration, so constant velocity.
+Why: Generators use it. Saying a static field induces current.
+
+Type: recall
+Q: What is the difference between transverse and longitudinal waves?
+A: Transverse oscillate perpendicular to travel, longitudinal oscillate along it.
+Choices: Mass is amount of matter, weight is the gravitational force on it. ; The buoyant force equals the weight of fluid displaced.
+Why: Sound is longitudinal. Calling sound transverse.
+
+Type: short
+Q: What is frequency?
+A: Cycles per second, in hertz.
+Choices: It is the same across each. ; They repel.
+Why: Pitch depends on it. Mixing with amplitude.
+
+Type: short
+Q: What is the speed of light?
+A: About 300,000 kilometres per second.
+Choices: Energy transferred due to temperature difference. ; Opposes motion between surfaces.
+Why: It is the cosmic speed limit. Saying it varies freely.
+
+Type: recall
+Q: What does the law of reflection say?
+A: Angle of incidence equals angle of reflection.
+Choices: The tendency of an object to resist changes in motion. ; The force per unit charge at a point.
+Why: It governs mirrors. Using refraction.
+
+Type: short
+Q: Why does light bend in water?
+A: Its speed changes between media.
+Choices: The flow of charge, in amperes. ; Distance divided by time.
+Why: It explains lenses. Blaming absorption.
+
+Type: recall
+Q: What is the Doppler effect?
+A: Change in observed frequency due to relative motion.
+Choices: Force times time, equal to change in momentum. ; The turning effect of a force, force times lever arm.
+Why: Sirens show it. Saying the source changes pitch.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Magnetism, Induction, Waves, Frequency).
+Model: What creates a magnetic field? Moving electric charge. What does Faraday's law describe? Changing magnetic flux induces voltage. What is the difference between transverse and longitudinal waves? Transverse oscillate perpendicular to travel, longitudinal oscillate along it.

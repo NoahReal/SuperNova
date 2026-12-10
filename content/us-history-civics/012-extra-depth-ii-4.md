@@ -65,49 +65,49 @@ Vietnam: 1960.
 Type: short
 Q: What was the Progressive Era?
 A: Reform of industry, politics and society.
-Choices: 1973 withdrawal, 1975 fall of Saigon. ; Voting rights regardless of race.
+Choices: Religion, speech, press, assembly and petition. ; The first ten amendments.
 Why: Early 1900s. 1800s.
 
 Type: short
 Q: When was the Great Depression?
 A: 1929 through the 1930s.
-Choices: 1973 withdrawal, 1975 fall of Saigon. ; Voting rights regardless of race.
+Choices: December 7, 1941. ; The post-war rebuilding and integration era.
 Why: Stock crash 1929. 1950.
 
 Type: short
 Q: What was the New Deal?
 A: Roosevelt's relief, recovery and reform programs.
-Choices: The post-war rebuilding and integration era. ; Abolished slavery.
+Choices: 1787. ; Voting rights regardless of race.
 Why: Social Security. War.
 
 Type: short
 Q: When was Pearl Harbor attacked?
 A: December 7, 1941.
-Choices: Against unreasonable searches and seizures. ; Due process and protection against self-incrimination.
+Choices: Due process and protection against self-incrimination. ; Nine.
 Why: US entered WWII. 1939.
 
 Type: recall
 Q: What was the Cold War?
 A: Rivalry between the US and USSR without direct war.
-Choices: The system electing the president by state electors. ; A weak central government without taxing power.
+Choices: Declared enslaved people in rebel states free. ; A weak central government without taxing power.
 Why: 1947 to 1991. Hot war.
 
 Type: recall
 Q: What did the 1964 Civil Rights Act do?
 A: Banned discrimination in public places and employment.
-Choices: The system electing the president by state electors. ; A weak central government without taxing power.
+Choices: A weak central government without taxing power. ; A scandal leading to Nixon's 1974 resignation.
 Why: LBJ signed it. Vote.
 
 Type: short
 Q: What did the 1965 act do?
 A: Outlawed discriminatory voting practices.
-Choices: Voting rights regardless of race. ; Reform of industry, politics and society.
+Choices: Judicial review. ; Segregated schools were unconstitutional.
 Why: Selma. Housing.
 
 Type: short
 Q: When did US involvement in Vietnam end?
 A: 1973 withdrawal, 1975 fall of Saigon.
-Choices: Due process and protection against self-incrimination. ; Roosevelt's relief, recovery and reform programs.
+Choices: Nine. ; 1861 to 1865.
 Why: Controversial. 1960.
 
 Type: explain

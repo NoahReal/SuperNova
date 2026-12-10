@@ -59,19 +59,19 @@ To some extent: Diplomatic.
 Type: short
 Q: What does with regard to signal?
 A: It introduces a topic.
-Choices: Briefly. ; A contrast between two facts.
+Choices: A contrast between two facts. ; A concession before a contrast.
 Why: Example: With regard to your question, the answer is yes. Formal, about is informal.
 
 Type: short
 Q: What does that said signal?
 A: A concession before a contrast.
-Choices: Distances you from a claim. ; Briefly.
+Choices: Adds a further, usually stronger point. ; Briefly.
 Why: Example: It's risky. That said, it could pay off. Conversational and polished.
 
 Type: short
 Q: What does to be fair signal?
 A: A softening concession before criticism.
-Choices: Adds a further, usually stronger point. ; Introduces a result by that means.
+Choices: Partial agreement. ; You accept a point.
 Why: Example: To be fair, he did try. Conversational.
 
 Type: recall
@@ -82,19 +82,19 @@ Why: Example: She is arguably the best player. Hedging device.
 Type: short
 Q: Why use tend to when speaking?
 A: To generalise without sounding absolute.
-Choices: It introduces a topic. ; A polite disagreement.
+Choices: Briefly. ; In spite of.
 Why: Example: Prices tend to rise in summer. Softens claims.
 
 Type: short
 Q: What does it seems that do?
 A: Distances you from a claim.
-Choices: Although. ; I'd push back on that.
+Choices: You accept a point. ; A concession.
 Why: Example: It seems that the plan failed. Cautious and polite.
 
 Type: short
 Q: What does to some extent signal?
 A: Partial agreement.
-Choices: To generalise without sounding absolute. ; You acknowledge their argument before disagreeing.
+Choices: In spite of. ; A softening concession before criticism.
 Why: Example: I agree with you to some extent. Diplomatic.
 
 Type: explain

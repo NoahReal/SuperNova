@@ -9,14 +9,14 @@
  "imported": true,
  "units": [
   {
-   "id": "airline-economics",
-   "title": "Airline Economics",
-   "question": "What should you know about airline economics?"
-  },
-  {
    "id": "how-flight-works",
    "title": "How Flight Works",
    "question": "What should you know about how flight works?"
+  },
+  {
+   "id": "airline-economics",
+   "title": "Airline Economics",
+   "question": "What should you know about airline economics?"
   },
   {
    "id": "air-traffic-safety",

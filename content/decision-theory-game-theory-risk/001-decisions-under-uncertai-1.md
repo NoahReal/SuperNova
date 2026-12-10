@@ -61,31 +61,31 @@ Why: It guides repeated decisions. Ignores risk and one-off stakes.
 Type: recall
 Q: What is risk aversion?
 A: Preferring a certain outcome over a gamble with equal expected value.
-Choices: Imperfectly correlated assets offset each other's swings. ; It sizes bets to maximize long-run growth based on edge and odds.
+Choices: A rare, high-impact event that seems predictable only in hindsight. ; Ignoring how common something is when judging evidence.
 Why: Utility curves are concave. Extreme aversion can forgo good bets.
 
 Type: recall
 Q: What does prospect theory say about losses?
 A: People weigh losses more heavily than equal gains.
-Choices: The loss not exceeded with given probability over a period. ; Ignoring how common something is when judging evidence.
+Choices: It sizes bets to maximize long-run growth based on edge and odds. ; Choices, chance events and payoffs, with expected values at each branch.
 Why: Kahneman and Tversky found loss aversion. Reference points shift framing.
 
 Type: recall
 Q: What is the sunk cost fallacy?
 A: Continuing something because of past investment rather than future value.
-Choices: Imperfectly correlated assets offset each other's swings. ; People weigh losses more heavily than equal gains.
+Choices: The loss not exceeded with given probability over a period. ; Preferring a certain outcome over a gamble with equal expected value.
 Why: Past costs are unrecoverable. Reputation concerns can matter.
 
 Type: recall
 Q: How does Bayes' rule update beliefs?
 A: Posterior is proportional to prior times likelihood.
-Choices: Imperfectly correlated assets offset each other's swings. ; The loss not exceeded with given probability over a period.
+Choices: The loss not exceeded with given probability over a period. ; People weigh losses more heavily than equal gains.
 Why: Evidence shifts probabilities. Poor priors give poor answers.
 
 Type: recall
 Q: What is base rate neglect?
 A: Ignoring how common something is when judging evidence.
-Choices: Posterior is proportional to prior times likelihood. ; The loss not exceeded with given probability over a period.
+Choices: Continuing something because of past investment rather than future value. ; Imperfectly correlated assets offset each other's swings.
 Why: A positive test for a rare disease is often false. Always combine with base rates.
 
 Type: explain

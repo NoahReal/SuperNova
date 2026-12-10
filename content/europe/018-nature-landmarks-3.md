@@ -43,52 +43,52 @@ Lake Como: Famous Italian lake at the foot of the Alps.
 Type: short
 Q: Which nature & landmark fits this description: Narrow strait connecting the Mediterranean and Atlantic.
 A: Strait of Gibraltar
-Choices: Moselle ; Kola Peninsula
+Choices: Meseta Central ; Aegean Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Strait through Istanbul linking the Black Sea to the Mediterranean.
 A: Bosphorus
-Choices: Jura Mountains ; Corsica
+Choices: Benelux ; Elbe
 
 Type: short
 Q: Which nature & landmark fits this description: Southwestern peninsula of Spain and Portugal.
 A: Iberian Peninsula
-Choices: North Sea ; Zuiderzee and Dutch polders
+Choices: Jutland ; Ireland (island)
 
 Type: short
 Q: Which nature & landmark fits this description: Boot-shaped peninsula.
 A: Italian Peninsula
-Choices: Giant's Causeway ; Strait of Messina
+Choices: Santorini ; Brittany
 
 Type: short
 Q: Which nature & landmark fits this description: Southeastern peninsula, see Balkans.
 A: Balkan Peninsula
-Choices: Alhambra ; Great Hungarian Plain
+Choices: White Cliffs of Dover ; Adriatic Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Large Italian island with beaches.
 A: Sardinia
-Choices: Continental climate ; Jutland
+Choices: North Sea ; Danube
 
 Type: short
 Q: Which nature & landmark fits this description: French Mediterranean island, Napoleon's birthplace.
 A: Corsica
-Choices: Tyrrhenian Sea ; Louvre
+Choices: Thames ; Vistula
 
 Type: short
 Q: Which nature & landmark fits this description: Largest Greek island, home of the Minoan civilization.
 A: Crete
-Choices: Dniester ; Ruhr
+Choices: Hagia Sophia ; Aegean Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Deep glacier-carved inlets along Norway's coast.
 A: Norwegian fjords
-Choices: Low Countries ; Strait of Messina
+Choices: Pontic-Caspian Steppe ; Cantabrian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Large Alpine lake shared by Switzerland and France.
 A: Lake Geneva
-Choices: Strait of Dover ; Steppe
+Choices: Italian Peninsula ; White Cliffs of Dover
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strait of Gibraltar, Bosphorus, Iberian Peninsula, Scandinavian Peninsula).

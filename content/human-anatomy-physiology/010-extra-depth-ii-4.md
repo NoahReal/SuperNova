@@ -65,50 +65,50 @@ Muscle contraction: Salt.
 Type: short
 Q: What does the hippocampus do?
 A: Forms new memories.
-Choices: Defend against infection. ; The gap where neurons communicate.
+Choices: Blood flow between heart and lungs. ; Adrenaline and cortisol.
 Why: Limbic. Vision.
 
 Type: short
 Q: What does the sympathetic system do?
 A: Triggers fight or flight.
-Choices: Alveoli. ; The small intestine.
+Choices: A nerve cell transmitting signals. ; Defend against infection.
 Why: Parasympathetic rests. Digests.
 
 Type: short
 Q: What is a reflex?
 A: An automatic response bypassing the brain.
-Choices: Forms new memories. ; Keep blood flowing one way.
+Choices: Calcium and actin-myosin sliding. ; Alveoli.
 Why: Spinal arc. Choice.
 
 Type: short
 Q: How many bones does an adult have?
 A: 206.
-Choices: Digestive enzymes and insulin. ; Defend against infection.
+Choices: Protection, temperature control and sensation. ; Freely movable joints with fluid.
 Why: Babies have more. 300.
 
 Type: short
 Q: What do bones store?
 A: Calcium and marrow produces blood cells.
-Choices: The small intestine. ; Oxygen using hemoglobin.
+Choices: Metabolism. ; Blood flow between heart and lungs.
 Why: Support. Fat only.
 
 Type: short
 Q: What are synovial joints?
 A: Freely movable joints with fluid.
 Also: Joints
-Choices: A nerve cell transmitting signals. ; Triggers fight or flight.
+Choices: Rising carbon dioxide in blood. ; Coordinates movement and balance.
 Why: Knee. Skull.
 
 Type: short
 Q: What are the three muscle types?
 A: Skeletal, smooth and cardiac.
-Choices: Alveoli. ; Freely movable joints with fluid.
+Choices: Forms new memories. ; Kills microbes and aids protein digestion.
 Why: Control differs. Two.
 
 Type: short
 Q: What triggers muscle contraction?
 A: Calcium and actin-myosin sliding.
-Choices: Four. ; Coordinates movement and balance.
+Choices: Blood flow between heart and lungs. ; An automatic response bypassing the brain.
 Why: ATP. Salt.
 
 Type: explain

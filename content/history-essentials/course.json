@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "terms",
+   "title": "Terms",
+   "question": "What should you know about terms?"
+  },
+  {
    "id": "eras",
    "title": "Eras",
    "question": "What should you know about eras?"
@@ -34,24 +39,24 @@
    "question": "What should you know about wars?"
   },
   {
-   "id": "terms",
-   "title": "Terms",
-   "question": "What should you know about terms?"
-  },
-  {
    "id": "canada-pms",
    "title": "Canada PMs",
    "question": "What should you know about canada pms?"
   },
   {
-   "id": "canada-history",
-   "title": "Canada History",
-   "question": "What should you know about canada history?"
-  },
-  {
    "id": "us-presidents",
    "title": "US Presidents",
    "question": "What should you know about us presidents?"
+  },
+  {
+   "id": "causes-turning-points",
+   "title": "Causes & Turning Points",
+   "question": "What should you know about causes & turning points?"
+  },
+  {
+   "id": "canada-history",
+   "title": "Canada History",
+   "question": "What should you know about canada history?"
   },
   {
    "id": "us-history",
@@ -72,11 +77,6 @@
    "id": "latin-america-history",
    "title": "Latin America History",
    "question": "What should you know about latin america history?"
-  },
-  {
-   "id": "causes-turning-points",
-   "title": "Causes & Turning Points",
-   "question": "What should you know about causes & turning points?"
   }
  ]
 }

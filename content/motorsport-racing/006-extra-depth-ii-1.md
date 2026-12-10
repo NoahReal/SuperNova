@@ -68,49 +68,49 @@ Downforce: Lift.
 Type: recall
 Q: Who has won the most F1 world titles?
 A: Michael Schumacher and Lewis Hamilton, with seven each.
-Choices: A long off-road endurance event now held in Saudi Arabia. ; Turbulence reduces downforce for the car behind.
+Choices: Pitting earlier to gain track position on fresh tyres. ; Top ten finishers score, with 25 for the winner.
 Why: Tied. Senna.
 
 Type: recall
 Q: How are F1 points awarded?
 A: Top ten finishers score, with 25 for the winner.
-Choices: Starting first on the grid after qualifying. ; A Brazilian three-time champion killed in 1994.
+Choices: A famed Canadian F1 driver of the 1970s and early 1980s. ; A Dutch multiple-time champion with Red Bull.
 Why: Plus fastest lap rules changed. Top three.
 
 Type: recall
 Q: What is pole position?
 A: Starting first on the grid after qualifying.
-Choices: Turbulence reduces downforce for the car behind. ; A turbo hybrid V6 with energy recovery.
+Choices: A long off-road endurance event now held in Saudi Arabia. ; Turbulence reduces downforce for the car behind.
 Why: Fastest lap. Winner.
 
 Type: recall
 Q: What is DRS?
 A: A drag reduction system letting a following car open its rear wing.
-Choices: A tight street circuit where qualifying is vital. ; A Dutch multiple-time champion with Red Bull.
+Choices: A famed Canadian F1 driver of the 1970s and early 1980s. ; A protective structure over the F1 cockpit.
 Why: Overtaking aid. Engine mode.
 
 Type: short
 Q: Why do F1 teams pit?
 A: To change tyres and sometimes repair.
-Choices: A French four-time champion. ; Faster but wearing quicker.
+Choices: Disqualification of a driver. ; The premier motorcycle road racing class.
 Why: Strategy. Rest.
 
 Type: recall
 Q: What is an undercut?
 A: Pitting earlier to gain track position on fresh tyres.
-Choices: Racing on closed public roads against the clock. ; A 500-mile race held each May in Indiana.
+Choices: Aerodynamic force pushing the car onto the track. ; Awards for teams based on combined driver points.
 Why: Strategy. Overtaking.
 
 Type: short
 Q: What are soft tyres?
 A: Faster but wearing quicker.
-Choices: To change tyres and sometimes repair. ; Circuit Gilles Villeneuve in Montreal.
+Choices: A US stock car racing series. ; Circuit Gilles Villeneuve in Montreal.
 Why: Trade-off. Slower.
 
 Type: recall
 Q: What is downforce?
 A: Aerodynamic force pushing the car onto the track.
-Choices: Racing on closed public roads against the clock. ; Turbulence reduces downforce for the car behind.
+Choices: A 500-mile race held each May in Indiana. ; Michael Schumacher and Lewis Hamilton, with seven each.
 Why: Grip. Lift.
 
 Type: explain

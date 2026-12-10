@@ -56,19 +56,19 @@ Stalemate trap: Always check that the opponent has a legal move before you play.
 Type: recall
 Q: How does the queen deliver mate against a lone king?
 A: Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge.
-Choices: Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks. ; If the attacking king reaches a key square in front of the pawn, or has the opposition.
+Choices: Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks. ; Keep the rook on the sixth rank until the pawn advances, then check from behind.
 Why: The queen cuts off ranks and files while the king takes opposition squares. Careless queen moves cause stalemate.
 
 Type: recall
 Q: What is the opposition?
 A: Kings face each other with one square between, the side not to move holds the opposition and can force the other king back.
-Choices: If the king has no legal move and is not in check, the game is drawn. ; Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge.
+Choices: Keep the rook on the sixth rank until the pawn advances, then check from behind. ; Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks.
 Why: Kings cannot touch, so one must give way when forced to move. In some endings the opposition is not enough (triangulation, outside passed pawn).
 
 Type: recall
 Q: How do you win the Lucena rook ending?
 A: Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks.
-Choices: If the attacking king reaches a key square in front of the pawn, or has the opposition. ; Keep the rook on the sixth rank until the pawn advances, then check from behind.
+Choices: Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. ; Keep the rook on the sixth rank until the pawn advances, then check from behind.
 Why: The rook on the fourth rank blocks side checks so the king can escape and promote. It only works if the defender's king is cut off on the far side.
 
 Type: recall
@@ -80,13 +80,13 @@ Why: Cutting off the enemy king from advancing and then using checks from behind
 Type: recall
 Q: When can a king and pawn win against a lone king?
 A: If the attacking king reaches a key square in front of the pawn, or has the opposition.
-Choices: Keep the rook on the sixth rank until the pawn advances, then check from behind. ; Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge.
+Choices: Keep the rook on the sixth rank until the pawn advances, then check from behind. ; Kings face each other with one square between, the side not to move holds the opposition and can force the other king back.
 Why: Key squares let the king escort the pawn to promotion. Rook pawns are often drawn because the defender reaches the corner.
 
 Type: recall
 Q: Why can a lone queen stalemate a king in the corner?
 A: If the king has no legal move and is not in check, the game is drawn.
-Choices: Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. ; If the attacking king reaches a key square in front of the pawn, or has the opposition.
+Choices: Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks. ; If the attacking king reaches a key square in front of the pawn, or has the opposition.
 Why: A queen that covers all squares but not the king itself leaves no moves. Always check that the opponent has a legal move before you play.
 
 Type: explain

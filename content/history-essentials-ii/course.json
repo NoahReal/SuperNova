@@ -24,11 +24,6 @@
    "question": "What should you know about inventions & discoveries?"
   },
   {
-   "id": "military-history",
-   "title": "Military History",
-   "question": "What should you know about military history?"
-  },
-  {
    "id": "disasters-pandemics",
    "title": "Disasters & Pandemics",
    "question": "What should you know about disasters & pandemics?"
@@ -42,6 +37,11 @@
    "id": "themes-systems",
    "title": "Themes & Systems",
    "question": "What should you know about themes & systems?"
+  },
+  {
+   "id": "military-history",
+   "title": "Military History",
+   "question": "What should you know about military history?"
   }
  ]
 }

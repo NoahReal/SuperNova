@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "how-government-works",
+   "title": "How Government Works",
+   "question": "What should you know about how government works?"
+  },
+  {
    "id": "founding-early-republic",
    "title": "Founding & Early Republic",
    "question": "What should you know about founding & early republic?"
@@ -22,11 +27,6 @@
    "id": "industrial-age-to-modern",
    "title": "Industrial Age to Modern",
    "question": "What should you know about industrial age to modern?"
-  },
-  {
-   "id": "how-government-works",
-   "title": "How Government Works",
-   "question": "What should you know about how government works?"
   },
   {
    "id": "deep-dive-institutions",

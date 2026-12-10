@@ -65,49 +65,49 @@ US Senate vs House: Small states gain disproportionate power.
 Type: recall
 Q: What is notable about Alaska?
 A: The largest US state, bought from Russia in 1867, rich in oil and fisheries.
-Choices: The world's longest international border, about 8,900 km, with large trade flows. ; It drains much of the continent, carrying grain and goods to New Orleans.
+Choices: Finance, media and immigration with Wall Street at its core. ; Stanford, venture capital, talent mobility and a culture of startups.
 Why: Resource wealth funds a dividend. Remote and harsh climate raises costs.
 
 Type: recall
 Q: Why is Hawaii unique?
 A: A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
-Choices: The largest US state, bought from Russia in 1867, rich in oil and fisheries. ; Coal mining, mountain communities and economic hardship.
+Choices: Energy, tech, agriculture and a business-friendly climate. ; Rain-fed farming means dry years sharply cut grain output.
 Why: Isolation shapes costs and ecology. Housing costs and land use are tense.
 
 Type: recall
 Q: What is Nunavut?
 A: A Canadian territory created in 1999 with an Inuit majority.
-Choices: Energy, tech, agriculture and a business-friendly climate. ; A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
+Choices: Midwest industrial region that lost manufacturing from the 1970s. ; Governments with inherent sovereignty recognized by treaties and federal law.
 Why: It reflects land claim agreements. Remote, with high costs of living.
 
 Type: recall
 Q: What is the Canada-US border known for?
 A: The world's longest international border, about 8,900 km, with large trade flows.
-Choices: A planned economy and US embargo limit trade and investment. ; A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
+Choices: A Canadian territory created in 1999 with an Inuit majority. ; Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables.
 Why: Trade flows over a few bridges, like Ambassador. Disruptions at crossings cost billions.
 
 Type: recall
 Q: What replaced NAFTA?
 A: The USMCA, in force in 2020, with tighter auto rules of origin.
-Choices: A 1910-20 civil war that overthrew Diaz and produced the 1917 constitution with land reform. ; The Senate has two members per state, the House is apportioned by population.
+Choices: Coal mining, mountain communities and economic hardship. ; Descendants of Acadians expelled from Nova Scotia in the 1750s who settled in Louisiana.
 Why: Rules push more regional content. Compliance costs vary by sector.
 
 Type: recall
 Q: What are tribal nations in the US?
 A: Governments with inherent sovereignty recognized by treaties and federal law.
-Choices: The prime minister appoints nine judges, with regional representation required by law. ; The world's longest international border, about 8,900 km, with large trade flows.
+Choices: Deposits of bitumen mined or heated to produce crude, among the world's largest reserves. ; Low birth rates and an aging population mean immigration drives labour growth.
 Why: Treaties created a nation-to-nation relationship. Federal control and land loss still shape life.
 
 Type: recall
 Q: How are Canadian Supreme Court judges chosen?
 A: The prime minister appoints nine judges, with regional representation required by law.
-Choices: A volcanic island chain and the only US state in Oceania, with tourism central to its economy. ; Stanford, venture capital, talent mobility and a culture of startups.
+Choices: Deposits of bitumen mined or heated to produce crude, among the world's largest reserves. ; A mountain range running from Canada to New Mexico forming the continental divide.
 Why: Regional seats reflect federal balance. Appointments are less public than in the US.
 
 Type: recall
 Q: How do the US Senate and House differ?
 A: The Senate has two members per state, the House is apportioned by population.
-Choices: The prime minister appoints nine judges, with regional representation required by law. ; Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
+Choices: The prime minister appoints nine judges, with regional representation required by law. ; Manufacturing exports to the US under USMCA, oil and remittances.
 Why: The Great Compromise balanced large and small states. Small states gain disproportionate power.
 
 Type: explain

@@ -59,43 +59,43 @@ Mass timber: Fire and moisture rules limit height.
 Type: recall
 Q: What did Jane Jacobs argue about cities?
 A: Lively mixed-use streets create safe, thriving neighbourhoods.
-Choices: Roads and pipes must stretch further per resident. ; Building components are made in a factory and assembled on site.
+Choices: A line around a city limiting sprawl. ; Streets designed for walking, cycling, transit and cars.
 Why: She opposed large urban renewal. Her ideas are criticised for ignoring affordability.
 
 Type: recall
 Q: What are superblocks?
 A: Groups of city blocks closed to through traffic, as in Barcelona.
-Choices: Streets designed for walking, cycling, transit and cars. ; A line around a city limiting sprawl.
+Choices: They insulate, absorb rain and reduce heat. ; To protect safety, health and structural integrity.
 Why: They reduce pollution. Traffic can shift to other streets.
 
 Type: recall
 Q: Why was concrete popular for postwar buildings?
 A: It was cheap, strong and moulded into any shape.
-Choices: Rules requiring developers to include affordable units. ; They insulate, absorb rain and reduce heat.
+Choices: Rules requiring developers to include affordable units. ; Streets designed for walking, cycling, transit and cars.
 Why: Brutalism used raw concrete. Weathering and demolition risks remain.
 
 Type: recall
 Q: Why did steel frames enable skyscrapers?
 A: They carry loads on a skeleton, so walls need not be thick.
-Choices: Roads and pipes must stretch further per resident. ; Groups of city blocks closed to through traffic, as in Barcelona.
+Choices: Engineered wood panels used for tall buildings. ; It was cheap, strong and moulded into any shape.
 Why: Elevators made height usable. Fire protection is needed.
 
 Type: recall
 Q: What is prefabricated construction?
 A: Building components are made in a factory and assembled on site.
-Choices: They insulate, absorb rain and reduce heat. ; Streets designed for walking, cycling, transit and cars.
+Choices: They insulate, absorb rain and reduce heat. ; It was cheap, strong and moulded into any shape.
 Why: It cuts time and waste. Transport and design limits apply.
 
 Type: recall
 Q: Why is modular housing not yet mainstream?
 A: Scale is small and zoning, financing and transport are hard.
-Choices: Reducing car lanes to add bike lanes or sidewalks. ; Adding duplexes and small apartments in low-rise areas.
+Choices: It was cheap, strong and moulded into any shape. ; Roads and pipes must stretch further per resident.
 Why: Factory building can lower costs. Early firms have failed.
 
 Type: recall
 Q: What is mass timber?
 A: Engineered wood panels used for tall buildings.
-Choices: Scale is small and zoning, financing and transport are hard. ; Groups of city blocks closed to through traffic, as in Barcelona.
+Choices: Roads and pipes must stretch further per resident. ; They carry loads on a skeleton, so walls need not be thick.
 Why: It stores carbon and is lighter than concrete. Fire and moisture rules limit height.
 
 Type: explain

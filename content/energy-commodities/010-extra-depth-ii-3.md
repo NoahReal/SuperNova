@@ -65,49 +65,49 @@ Potash: Oil.
 Type: short
 Q: What is Cameco?
 A: A Saskatchewan uranium producer.
-Choices: Locking in prices with futures. ; Separates crude into fuels and products.
+Choices: Falling sharply over a decade. ; Steelmaking.
 Why: Canadian. Oil.
 
 Type: short
 Q: Why is copper called Dr Copper?
 A: Its price signals economic health.
-Choices: They move oil and gas cheaply. ; Feed, food and ethanol.
+Choices: Falling sharply over a decade. ; A Saskatchewan uranium producer.
 Why: Industrial use. Medicine.
 
 Type: recall
 Q: Why is gold a safe haven?
 A: It tends to hold value in crises.
-Choices: A potassium fertilizer, with Saskatchewan a top producer. ; West Texas Intermediate, the US oil benchmark.
+Choices: It briefly went negative due to storage limits. ; Natural gas cooled to liquid for shipping.
 Why: Store of value. Productive.
 
 Type: short
 Q: What drives silver demand?
 A: Industrial use and investment.
-Choices: US output surged via fracking. ; Coal used to make steel.
+Choices: Its price signals economic health. ; Provide liquidity but can add volatility.
 Why: Solar. Jewellery only.
 
 Type: short
 Q: What drives lithium demand?
 A: Batteries.
-Choices: Steelmaking. ; Provide liquidity but can add volatility.
+Choices: Provide liquidity but can add volatility. ; Weather and export policy.
 Why: EVs. Gold.
 
 Type: short
 Q: What is nickel used for?
 A: Stainless steel and batteries.
-Choices: Uranium. ; Steelmaking.
+Choices: Provide liquidity but can add volatility. ; They move oil and gas cheaply.
 Why: Indonesia. Cables.
 
 Type: short
 Q: What is iron ore used for?
 A: Steelmaking.
-Choices: Futures prices above spot prices. ; The US natural gas pricing point.
+Choices: They move oil and gas cheaply. ; Futures prices above spot prices.
 Why: Australia, Brazil. Wire.
 
 Type: recall
 Q: What is potash?
 A: A potassium fertilizer, with Saskatchewan a top producer.
-Choices: It tends to hold value in crises. ; The margin between crude and refined products.
+Choices: The margin between crude and refined products. ; Shift from fossil fuels to low-carbon sources.
 Why: Canada. Oil.
 
 Type: explain

@@ -68,50 +68,50 @@ War of 1812: Saying Canada was conquered.
 Type: recall
 Q: What did Jacques Cartier do?
 A: Explored the St Lawrence for France in the 1530s.
-Choices: The French colony in North America from 1534 to 1763. ; A sea route through Arctic waters linking Atlantic and Pacific.
+Choices: Rapid secularization and modernization of Quebec in the 1960s. ; Uprisings in Upper and Lower Canada demanding responsible government.
 Why: He claimed the region. Dating it to 1600s.
 
 Type: short
 Q: Who founded Quebec City?
 A: Samuel de Champlain in 1608.
 Also: Champlain
-Choices: John A. Macdonald. ; 1980 and 1995.
+Choices: John A. Macdonald. ; 1905.
 Why: It was a French settlement. Naming Cartier.
 
 Type: recall
 Q: What was New France?
 A: The French colony in North America from 1534 to 1763.
-Choices: Uprisings in Upper and Lower Canada demanding responsible government. ; The 1970 FLQ kidnappings, leading to the War Measures Act.
+Choices: Canadian forces captured it in 1917, a symbol of national unity. ; It allowed French civil law and Catholic religion.
 Why: The fur trade drove it. Calling it British.
 
 Type: recall
 Q: What happened on the Plains of Abraham?
 A: Britain won the 1759 battle that led to the conquest of New France.
-Choices: British North America remained separate from the US. ; A failed 1987 constitutional accord to bring Quebec into the constitution.
+Choices: A Metis leader who led the Red River and North-West resistance. ; Canadian forces captured it in 1917, a symbol of national unity.
 Why: Wolfe and Montcalm died. Saying France won.
 
 Type: short
 Q: What did the Treaty of Paris (1763) do?
 A: France ceded New France to Britain.
-Choices: Six. ; 1999.
+Choices: Samuel de Champlain in 1608. ; Six.
 Why: It shaped Canadian history. Dating it to 1783.
 
 Type: recall
 Q: What did the Quebec Act of 1774 do?
 A: It allowed French civil law and Catholic religion.
-Choices: Colonists who stayed loyal to Britain and moved north after the American Revolution. ; Responsible government and unification of the Canadas.
+Choices: The 1970 FLQ kidnappings, leading to the War Measures Act. ; A sea route through Arctic waters linking Atlantic and Pacific.
 Why: It secured loyalty. Imposing British law.
 
 Type: recall
 Q: Who were the Loyalists?
 A: Colonists who stayed loyal to Britain and moved north after the American Revolution.
-Choices: To link British Columbia and bind the country together. ; Canadian forces captured it in 1917, a symbol of national unity.
+Choices: The Medical Care Act of 1966 led to nationwide coverage by 1972. ; Canadian forces captured it in 1917, a symbol of national unity.
 Why: They shaped Ontario and the Maritimes. Calling them rebels.
 
 Type: recall
 Q: What was the outcome of the War of 1812 for Canada?
 A: British North America remained separate from the US.
-Choices: Colonists who stayed loyal to Britain and moved north after the American Revolution. ; Rapid secularization and modernization of Quebec in the 1960s.
+Choices: Rapid secularization and modernization of Quebec in the 1960s. ; Colonists who stayed loyal to Britain and moved north after the American Revolution.
 Why: It built identity. Saying Canada was conquered.
 
 Type: explain

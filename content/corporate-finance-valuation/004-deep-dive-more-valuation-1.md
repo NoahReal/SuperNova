@@ -56,37 +56,37 @@ Payback period: Can reject valuable projects.
 Type: recall
 Q: What is the trade-off between debt and equity?
 A: Debt is cheaper and tax-deductible but raises distress risk.
-Choices: Capital structure does not affect firm value. ; Reduces shares outstanding, raising earnings per share.
+Choices: Expected return equals the risk-free rate plus beta times the market premium. ; The minimum return a project must earn.
 Why: Optimal mix balances them. Too much debt can sink a firm.
 
 Type: recall
 Q: What does Modigliani-Miller say in perfect markets?
 A: Capital structure does not affect firm value.
-Choices: Expected return equals the risk-free rate plus beta times the market premium. ; Reduces shares outstanding, raising earnings per share.
+Choices: They return surplus cash and signal confidence. ; Debt is cheaper and tax-deductible but raises distress risk.
 Why: Taxes and distress costs break it. Frames real-world trade-offs.
 
 Type: short
 Q: What does beta measure?
 A: A stock's sensitivity to market movements.
-Choices: Interest is tax-deductible. ; Market cap plus debt minus cash.
+Choices: Optimism about synergies and competitive bidding. ; Market cap plus debt minus cash.
 Why: Beta above one means more volatile. Historical beta may not hold.
 
 Type: recall
 Q: What does the CAPM say?
 A: Expected return equals the risk-free rate plus beta times the market premium.
-Choices: Debt is cheaper and tax-deductible but raises distress risk. ; It ignores cash flows after payback and time value.
+Choices: How results change when key assumptions change. ; The discount rate that makes NPV zero.
 Why: Only systematic risk is rewarded. Assumptions are unrealistic.
 
 Type: recall
 Q: What is the internal rate of return?
 A: The discount rate that makes NPV zero.
-Choices: The minimum return a project must earn. ; Expected return equals the risk-free rate plus beta times the market premium.
+Choices: They limit borrower actions to protect lenders. ; Capital structure does not affect firm value.
 Why: Compare with the hurdle rate. Multiple IRRs possible with changing signs.
 
 Type: recall
 Q: What is a weakness of the payback period?
 A: It ignores cash flows after payback and time value.
-Choices: The discount rate that makes NPV zero. ; It often makes up most of the valuation and depends on growth assumptions.
+Choices: Debt is cheaper and tax-deductible but raises distress risk. ; Days to turn inventory and receivables into cash less payables period.
 Why: Simple liquidity measure. Can reject valuable projects.
 
 Type: explain

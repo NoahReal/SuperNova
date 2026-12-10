@@ -56,37 +56,37 @@ Proportional representation: Smaller parties gain influence.
 Type: recall
 Q: What is federalism?
 A: Power is divided between national and regional governments.
-Choices: Limit opposition, control media and use coercion. ; Divide authority among legislative, executive and judicial branches.
+Choices: Limit opposition, control media and use coercion. ; Minimum vote share a party needs for seats.
 Why: Canada, US and Germany. Overlaps cause disputes.
 
 Type: short
 Q: What is a unitary state?
 A: Central government holds ultimate authority.
-Choices: Citizens vote on laws themselves. ; Individual rights, liberty and limited government.
+Choices: Tradition, gradual change and institutions. ; Citizens vote on laws themselves.
 Why: France and Japan. Regions may have delegated powers.
 
 Type: recall
 Q: How does a parliamentary system choose the executive?
 A: The legislature selects the government, led by a prime minister.
-Choices: A classless society with shared ownership of production. ; The president is elected separately from the legislature.
+Choices: A classless society with shared ownership of production. ; Limit opposition, control media and use coercion.
 Why: Fused powers. Can fall on a no-confidence vote.
 
 Type: recall
 Q: How does a presidential system differ?
 A: The president is elected separately from the legislature.
-Choices: Divide authority among legislative, executive and judicial branches. ; Limit opposition, control media and use coercion.
+Choices: The candidate with most votes in a riding wins. ; Limit opposition, control media and use coercion.
 Why: Fixed terms. Gridlock possible.
 
 Type: recall
 Q: How does first past the post work?
 A: The candidate with most votes in a riding wins.
-Choices: Divide authority among legislative, executive and judicial branches. ; A classless society with shared ownership of production.
+Choices: Market economy with strong welfare and regulation. ; The legislature selects the government, led by a prime minister.
 Why: Tends to produce majorities. Many votes do not count.
 
 Type: short
 Q: How does proportional representation work?
 A: Seats match parties' vote shares.
-Choices: Citizens vote on laws themselves. ; Free markets, deregulation and privatisation.
+Choices: Tradition, gradual change and institutions. ; Central government holds ultimate authority.
 Why: Encourages coalitions. Smaller parties gain influence.
 
 Type: explain

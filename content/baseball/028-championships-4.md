@@ -37,52 +37,52 @@ Who was the winner of World Series (MLB) 1946? St. Louis Cardinals.
 Type: short
 Q: Who was the winner of World Series (MLB) 1936?
 A: New York Yankees
-Choices: World Series (MLB) 2025 ; MLB MVP 2016
+Choices: World Series (MLB) 2024 ; MLB MVP 2018
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1937?
 A: New York Yankees
-Choices: World Series (MLB) 2024 ; MLB MVP 2018
+Choices: World Series (MLB) 2026 ; World Series (MLB) 2016
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1938?
 A: New York Yankees
-Choices: World Series (MLB) 2026 ; World Series (MLB) 2016
+Choices: Japan ; USA
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1939?
 A: New York Yankees
-Choices: Japan ; USA
+Choices: Boston Braves ; World Series (MLB) 2007
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1940?
 A: Cincinnati Reds
-Choices: Boston Braves ; World Series (MLB) 2007
+Choices: USA ; World Series (MLB) 1957
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1941?
 A: New York Yankees
-Choices: USA ; World Series (MLB) 1957
+Choices: Houston Astros ; Olympic baseball 2020
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1942?
 A: St. Louis Cardinals
-Choices: Houston Astros ; Olympic baseball 2020
+Choices: New York Yankees ; College World Series 2022
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1943?
 A: New York Yankees
-Choices: Washington Senators ; College World Series 2022
+Choices: College World Series 2022 ; World Series (MLB) 2007
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1944?
 A: St. Louis Cardinals
-Choices: College World Series 2022 ; World Series (MLB) 2007
+Choices: Cuba ; College World Series 2023
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1945?
 A: Detroit Tigers
-Choices: Cuba ; College World Series 2023
+Choices: MLB MVP 2017 ; World Series (MLB) 1993
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1936, World Series (MLB) 1937, World Series (MLB) 1938, World Series (MLB) 1939).

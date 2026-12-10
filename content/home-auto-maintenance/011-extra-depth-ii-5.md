@@ -59,43 +59,43 @@ DIY limits: Always DIY.
 Type: short
 Q: What is key to a good paint job?
 A: Cleaning, sanding and priming surfaces.
-Choices: CO is odourless and deadly. ; It evens out wear.
+Choices: Every one to three months. ; Trips to stop overload current.
 Why: Prep matters. Skip.
 
 Type: recall
 Q: What basic tools suit a home kit?
 A: Hammer, screwdrivers, tape measure, level and pliers.
-Choices: Soft rubber grips cold, icy roads better. ; It lubricates and cleans, old oil degrades.
+Choices: A clean filter improves airflow and efficiency. ; Positive to positive, then negative to metal ground on the dead car.
 Why: Core set. Chainsaw.
 
 Type: short
 Q: How reduce heating costs?
 A: Seal drafts and add insulation.
-Choices: A plunger or drain snake. ; It evens out wear.
+Choices: Reduces heat and moisture buildup. ; It evens out wear.
 Why: Cheap gains. Open windows.
 
 Type: short
 Q: How does a programmable thermostat save energy?
 A: It lowers heating when away.
-Choices: Trips to stop overload current. ; A plunger or drain snake.
+Choices: It evens out wear. ; A worn washer or cartridge.
 Why: Saves money. Raises.
 
 Type: recall
 Q: How reduce pests at home?
 A: Seal entry points and remove food sources.
-Choices: Hammer, screwdrivers, tape measure, level and pliers. ; Positive to positive, then negative to metal ground on the dead car.
+Choices: Positive to positive, then negative to metal ground on the dead car. ; For gas, major electrical and structural work.
 Why: Prevention first. Spray only.
 
 Type: short
 Q: Why inspect chimneys?
 A: Creosote buildup causes fires.
-Choices: Seal drafts and add insulation. ; At least yearly and test monthly.
+Choices: It keeps water out of walls. ; The system detected a fault.
 Why: Yearly sweep. Never.
 
 Type: recall
 Q: When hire a professional?
 A: For gas, major electrical and structural work.
-Choices: A clean filter improves airflow and efficiency. ; Positive to positive, then negative to metal ground on the dead car.
+Choices: Wrong pressure hurts safety, wear and fuel economy. ; It lubricates and cleans, old oil degrades.
 Why: Safety and code. Always DIY.
 
 Type: explain

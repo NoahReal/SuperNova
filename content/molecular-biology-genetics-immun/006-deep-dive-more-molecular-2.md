@@ -59,43 +59,43 @@ Prions: No nucleic acid.
 Type: recall
 Q: What is an autoimmune disease?
 A: The immune system attacks the body's own tissues.
-Choices: The fast, nonspecific first line of defense. ; Misfolded proteins that cause others to misfold.
+Choices: They deliver instructions for cells to make an antigen, prompting immunity. ; They bind specific antigens to neutralise or mark pathogens.
 Why: Type 1 diabetes is an example. Causes are complex.
 
 Type: short
 Q: Why does antibiotic resistance arise?
 A: Resistant bacteria survive treatment and multiply.
-Choices: They can self-renew and differentiate. ; Carriers resist malaria.
+Choices: Silent, missense and nonsense. ; Regulatory proteins binding promoters and enhancers.
 Why: Overuse accelerates it. New drugs are scarce.
 
 Type: short
 Q: What makes stem cells special?
 A: They can self-renew and differentiate.
-Choices: Carriers resist malaria. ; Regulatory proteins binding promoters and enhancers.
+Choices: Resistant bacteria survive treatment and multiply. ; Carriers resist malaria.
 Why: Embryonic are pluripotent. Ethical and safety challenges.
 
 Type: short
 Q: What controls whether a gene is expressed?
 A: Regulatory proteins binding promoters and enhancers.
-Choices: Resistant bacteria survive treatment and multiply. ; Silent, missense and nonsense.
+Choices: Carriers resist malaria. ; They can self-renew and differentiate.
 Why: Cells share DNA but differ in expression. Many layers of control.
 
 Type: short
 Q: Why did sickle cell persist?
 A: Carriers resist malaria.
-Choices: Regulatory proteins binding promoters and enhancers. ; Resistant bacteria survive treatment and multiply.
+Choices: Silent, missense and nonsense. ; Regulatory proteins binding promoters and enhancers.
 Why: Heterozygote advantage. Two copies cause disease.
 
 Type: recall
 Q: What did the Human Genome Project achieve?
 A: It mapped the roughly 3 billion base pairs of human DNA.
-Choices: A slower, specific response that remembers pathogens. ; They deliver instructions for cells to make an antigen, prompting immunity.
+Choices: A slower, specific response that remembers pathogens. ; The fast, nonspecific first line of defense.
 Why: Completed in 2003, with gaps filled in 2022. Knowing sequence is not understanding function.
 
 Type: recall
 Q: What are prions?
 A: Misfolded proteins that cause others to misfold.
-Choices: A slower, specific response that remembers pathogens. ; The immune system attacks the body's own tissues.
+Choices: It mapped the roughly 3 billion base pairs of human DNA. ; They deliver instructions for cells to make an antigen, prompting immunity.
 Why: Cause mad cow disease. No nucleic acid.
 
 Type: explain

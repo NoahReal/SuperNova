@@ -30,37 +30,37 @@ Louis Sullivan: "Father of skyscrapers"; "form follows function.".
 Type: short
 Q: Which architect fits this description: Step Pyramid of Djoser, first known architect.
 A: Imhotep
-Choices: Bjarke Ingels ; Frank Gehry
+Choices: Filippo Brunelleschi ; Ludwig Mies van der Rohe
 
 Type: short
 Q: Which architect fits this description: Wrote De Architectura: firmness, commodity, delight.
 A: Vitruvius
-Choices: Frank Lloyd Wright ; Norman Foster
+Choices: Le Corbusier ; Louis Sullivan
 
 Type: short
 Q: Which architect fits this description: Dome of Florence Cathedral, linear perspective.
 A: Filippo Brunelleschi
-Choices: Norman Foster ; Bjarke Ingels
+Choices: Bjarke Ingels ; Le Corbusier
 
 Type: short
 Q: Which architect fits this description: Villas that inspired Georgian and US architecture.
 A: Andrea Palladio
-Choices: Walter Gropius ; Zaha Hadid
+Choices: Vitruvius ; Antoni Gaudí
 
 Type: short
 Q: Which architect fits this description: St Paul's Cathedral after the Great Fire of London.
 A: Christopher Wren
-Choices: Filippo Brunelleschi ; Vitruvius
+Choices: Arthur Erickson ; Zaha Hadid
 
 Type: short
 Q: Which architect fits this description: Sagrada Família, still being finished.
 A: Antoni Gaudí
-Choices: Andrea Palladio ; Arthur Erickson
+Choices: Norman Foster ; Frank Gehry
 
 Type: short
 Q: Which architect fits this description: "Father of skyscrapers", "form follows function."
 A: Louis Sullivan
-Choices: Bjarke Ingels ; Andrea Palladio
+Choices: Ludwig Mies van der Rohe ; Vitruvius
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Imhotep, Vitruvius, Filippo Brunelleschi, Andrea Palladio).

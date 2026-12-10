@@ -41,53 +41,53 @@ Dhaka: Anchor Dhaka to Bangladesh first, then to Lalbagh Fort.
 Type: recall
 Q: Where is Karachi, and what is it best known for?
 A: Pakistan. Pakistan's largest city and main port.
-Choices: India. The City of Joy, with colonial heritage and literature. ; India. A capital of Mughal monuments, the Red Fort and India Gate.
+Choices: Afghanistan. A high-altitude capital in a valley ringed by mountains. ; Sri Lanka. The Temple of the Tooth and tea-covered hills.
 Why: Karachi sits on a coast, as a major port and with a big skyline, at about 24.9°N, 67°E. Place it on the map before you recall the country. Not Pakistan's capital, which is Islamabad.
 
 Type: recall
 Q: Where is Lahore, and what is it best known for?
 A: Pakistan. The Badshahi Mosque, food and Mughal gardens.
-Choices: India. The Blue City below Mehrangarh Fort. ; Pakistan. Pakistan's largest city and main port.
+Choices: Sri Lanka. A commercial port on the island's west coast. ; Sri Lanka. The Temple of the Tooth and tea-covered hills.
 Why: Lahore sits with a historic old town, at about 31.5°N, 74.35°E. Place it on the map before you recall the country. Anchor Lahore to Pakistan first, then to Badshahi Mosque.
 
 Type: recall
 Q: Where is Islamabad, and what is it best known for?
 A: Pakistan. A planned capital under the Margalla Hills.
-Choices: India. The Blue City below Mehrangarh Fort. ; India. A capital of Mughal monuments, the Red Fort and India Gate.
+Choices: India. Goa's capital with Portuguese-era houses and beaches. ; Bhutan. A capital with no traffic lights in the Himalayan kingdom.
 Why: Islamabad sits near mountains and as a national capital, at about 33.7°N, 73.05°E. Place it on the map before you recall the country. Anchor Islamabad to Pakistan first, then to Faisal Mosque.
 
 Type: recall
 Q: Where is Dhaka, and what is it best known for?
 A: Bangladesh. One of the densest cities, a river capital known for rickshaws.
-Choices: India. The Blue City below Mehrangarh Fort. ; India. The Charminar, biryani and tech parks.
+Choices: India. The Golden Temple, the holiest Sikh shrine. ; Afghanistan. A high-altitude capital in a valley ringed by mountains.
 Why: Dhaka sits on a river and as a national capital, at about 23.8°N, 90.4°E. Place it on the map before you recall the country. Anchor Dhaka to Bangladesh first, then to Lalbagh Fort.
 
 Type: short
 Q: Which city is known for this: pakistan's largest city and main port?
 A: Karachi, Pakistan.
 Also: Karachi
-Choices: Srinagar, India. ; Kabul, Afghanistan.
+Choices: Kathmandu, Nepal. ; Udaipur, India.
 Why: Karachi sits on a coast, as a major port and with a big skyline, at about 24.9°N, 67°E. Place it on the map before you recall the country. Not Pakistan's capital, which is Islamabad.
 
 Type: short
 Q: Which city is known for this: the Badshahi Mosque, food and Mughal gardens?
 A: Lahore, Pakistan.
 Also: Lahore
-Choices: Kathmandu, Nepal. ; Hyderabad, India.
+Choices: Chennai, India. ; Kochi, India.
 Why: Lahore sits with a historic old town, at about 31.5°N, 74.35°E. Place it on the map before you recall the country. Anchor Lahore to Pakistan first, then to Badshahi Mosque.
 
 Type: short
 Q: Which city is known for this: a planned capital under the Margalla Hills?
 A: Islamabad, Pakistan.
 Also: Islamabad
-Choices: Kabul, Afghanistan. ; Karachi, Pakistan.
+Choices: Varanasi, India. ; Dhaka, Bangladesh.
 Why: Islamabad sits near mountains and as a national capital, at about 33.7°N, 73.05°E. Place it on the map before you recall the country. Anchor Islamabad to Pakistan first, then to Faisal Mosque.
 
 Type: short
 Q: Which city is known for this: one of the densest cities, a river capital known for rickshaws?
 A: Dhaka, Bangladesh.
 Also: Dhaka
-Choices: Malé, Maldives. ; Jodhpur, India.
+Choices: Hyderabad, India. ; Leh, India.
 Why: Dhaka sits on a river and as a national capital, at about 23.8°N, 90.4°E. Place it on the map before you recall the country. Anchor Dhaka to Bangladesh first, then to Lalbagh Fort.
 
 Type: explain

@@ -68,13 +68,13 @@ Investment bank roles: Conflicts arise between advice and trading.
 Type: recall
 Q: What does an external audit provide?
 A: Independent assurance that financial statements are fairly presented.
-Choices: Sell-side banks create and sell products, buy-side funds invest. ; Overpaying and failing to realize promised synergies and integration.
+Choices: A buyer's investigation of a target's finances, legal and operations before closing. ; Information barriers between bank divisions to avoid conflicts and insider trading.
 Why: Reduces investor information risk. It is not a guarantee against fraud.
 
 Type: recall
 Q: What is materiality?
 A: The size of misstatement that would influence a reader's decisions.
-Choices: Selling borrowed shares to profit from a price fall. ; A price adjustment so the buyer gets a normal level of working capital.
+Choices: Pooled private funds using varied strategies and leverage for absolute returns. ; Sell-side banks create and sell products, buy-side funds invest.
 Why: Sets audit scope. Qualitative factors can make small items material.
 
 Type: recall
@@ -86,31 +86,31 @@ Why: Third-party confirmations beat internal records. Cost limits how much is te
 Type: recall
 Q: What are internal controls?
 A: Procedures that prevent or detect errors and fraud, like separation of duties.
-Choices: Likelihood of default, with AAA the safest. ; Advise on mergers, underwrite securities and trade markets.
+Choices: Advise on mergers, underwrite securities and trade markets. ; Value equals the present value of forecast free cash flows.
 Why: Dual approval reduces theft. Collusion defeats them.
 
 Type: recall
 Q: What is the fraud triangle?
 A: Pressure, opportunity and rationalization combine to drive fraud.
-Choices: A bank buys the issue and resells it, bearing price risk. ; Independent assurance that financial statements are fairly presented.
+Choices: Pooled private funds using varied strategies and leverage for absolute returns. ; Selling borrowed shares to profit from a price fall.
 Why: Removing opportunity helps. Rationalization is hard to observe.
 
 Type: recall
 Q: What did Enron show about auditing?
 A: Auditor independence and off-balance-sheet structures can hide risk.
-Choices: A price adjustment so the buyer gets a normal level of working capital. ; Pooled private funds using varied strategies and leverage for absolute returns.
+Choices: A price adjustment so the buyer gets a normal level of working capital. ; A buyer's investigation of a target's finances, legal and operations before closing.
 Why: Consulting fees compromised independence. Led to Sarbanes-Oxley in 2002.
 
 Type: recall
 Q: What is a going concern opinion?
 A: Auditors warn there is substantial doubt a company can continue.
-Choices: A buyer's investigation of a target's finances, legal and operations before closing. ; It comes from independent external sources and is obtained directly by the auditor.
+Choices: A bank buys the issue and resells it, bearing price risk. ; Information barriers between bank divisions to avoid conflicts and insider trading.
 Why: Signals insolvency risk. It can itself trigger collapse.
 
 Type: recall
 Q: What do investment banks do?
 A: Advise on mergers, underwrite securities and trade markets.
-Choices: Auditor independence and off-balance-sheet structures can hide risk. ; A retainer plus a success fee, a percentage of deal value.
+Choices: Overpaying and failing to realize promised synergies and integration. ; The size of misstatement that would influence a reader's decisions.
 Why: Fees come from deals. Conflicts arise between advice and trading.
 
 Type: explain

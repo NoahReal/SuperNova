@@ -41,25 +41,25 @@ Productivity: Concluding tech is useless.
 Type: recall
 Q: What defines the current AI wave?
 A: Large models trained on data enabling language, image and code tasks.
-Choices: A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank. ; Machines raised output and moved work to factories.
+Choices: Machines raised output and moved work to factories. ; A system tying currencies to a fixed amount of gold.
 Why: It may reshape work. Assuming it is general intelligence.
 
 Type: recall
 Q: What is creative destruction?
 A: New innovations replace old industries and jobs.
-Choices: Machines raised output and moved work to factories. ; An economic policy aiming for exports over imports to accumulate wealth.
+Choices: It sent messages across distances in minutes. ; The US ended dollar convertibility to gold.
 Why: Schumpeter described it. Treating it as only harm.
 
 Type: recall
 Q: Who were the Luddites?
 A: Workers who destroyed machines threatening their jobs in early industrial Britain.
-Choices: A housing bust and failures in mortgage-linked securities. ; An economic policy aiming for exports over imports to accumulate wealth.
+Choices: They cut transport costs and integrated markets. ; Machines raised output and moved work to factories.
 Why: They protested labour conditions. Calling them anti-technology fools.
 
 Type: recall
 Q: What is the productivity paradox?
 A: Technology investment sometimes shows slow measurable gains.
-Choices: A network of trade routes linking China, Central Asia and the Mediterranean. ; Standard boxes cut loading costs and time.
+Choices: New innovations replace old industries and jobs. ; They created app economies and mobile services.
 Why: Benefits can lag. Concluding tech is useless.
 
 Type: explain

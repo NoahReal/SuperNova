@@ -44,53 +44,53 @@ Perth: Anchor Perth to Australia first, then to what it is known for.
 Type: recall
 Q: Where is Sydney, and what is it best known for?
 A: Australia. The Opera House and Harbour Bridge.
-Choices: New Caledonia. A French Pacific city beside a huge lagoon. ; New Zealand. The Garden City rebuilt after earthquakes.
+Choices: Turkmenistan. A white-marble capital in the Karakum desert. ; Russia. Siberia's largest city on the Ob River.
 Why: Sydney sits on a coast, with a big skyline and as a major port, at about 33.9°S, 151.2°E. Place it on the map before you recall the country. Not Australia's capital, which is Canberra.
 
 Type: recall
 Q: Where is Melbourne, and what is it best known for?
 A: Australia. Laneway cafés, trams and sport culture.
-Choices: New Zealand. The Garden City rebuilt after earthquakes. ; Australia. Festivals and the Barossa wine region.
+Choices: New Caledonia. A French Pacific city beside a huge lagoon. ; Papua New Guinea. The capital of a very linguistically diverse country.
 Why: Melbourne sits on a coast and on a river, at about 37.8°S, 145°E. Place it on the map before you recall the country. Not Australia's capital, which is Canberra.
 
 Type: recall
 Q: Where is Brisbane, and what is it best known for?
 A: Australia. A sunny river city in Queensland.
-Choices: Georgia. Sulphur baths and wooden balconies in a river gorge. ; Australia. The Opera House and Harbour Bridge.
+Choices: Armenia. A pink-tuff city beneath Mount Ararat. ; Australia. One of the world's most isolated big cities.
 Why: Brisbane sits on a river and in a tropical climate, at about 27.5°S, 153°E. Place it on the map before you recall the country. Anchor Brisbane to Australia first, then to what it is known for.
 
 Type: recall
 Q: Where is Perth, and what is it best known for?
 A: Australia. One of the world's most isolated big cities.
-Choices: New Zealand. Windy waterfront capital with a cable car. ; New Caledonia. A French Pacific city beside a huge lagoon.
+Choices: Armenia. A pink-tuff city beneath Mount Ararat. ; Australia. The base for the Great Barrier Reef.
 Why: Perth sits on a coast, at about 31.95°S, 115.85°E. Place it on the map before you recall the country. Anchor Perth to Australia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the Opera House and Harbour Bridge?
 A: Sydney, Australia.
 Also: Sydney
-Choices: Bishkek, Kyrgyzstan. ; Australia. The outback town near Uluru.
+Choices: Astana, Kazakhstan. ; Christchurch, New Zealand.
 Why: Sydney sits on a coast, with a big skyline and as a major port, at about 33.9°S, 151.2°E. Place it on the map before you recall the country. Not Australia's capital, which is Canberra.
 
 Type: short
 Q: Which city is known for this: laneway cafés, trams and sport culture?
 A: Melbourne, Australia.
 Also: Melbourne
-Choices: Almaty, Kazakhstan. ; Tbilisi, Georgia.
+Choices: Rotorua, New Zealand. ; Suva, Fiji.
 Why: Melbourne sits on a coast and on a river, at about 37.8°S, 145°E. Place it on the map before you recall the country. Not Australia's capital, which is Canberra.
 
 Type: short
 Q: Which city is known for this: a sunny river city in Queensland?
 A: Brisbane, Australia.
 Also: Brisbane
-Choices: Bukhara, Uzbekistan. ; Novosibirsk, Russia.
+Choices: Papeete, French Polynesia. ; Auckland, New Zealand.
 Why: Brisbane sits on a river and in a tropical climate, at about 27.5°S, 153°E. Place it on the map before you recall the country. Anchor Brisbane to Australia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: one of the world's most isolated big cities?
 A: Perth, Australia.
 Also: Perth
-Choices: Canberra, Australia. ; Bukhara, Uzbekistan.
+Choices: Australia. Tasmania's capital under Mount Wellington. ; Papeete, French Polynesia.
 Why: Perth sits on a coast, at about 31.95°S, 115.85°E. Place it on the map before you recall the country. Anchor Perth to Australia first, then to what it is known for.
 
 Type: explain

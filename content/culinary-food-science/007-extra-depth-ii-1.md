@@ -68,49 +68,49 @@ Fermentation: Spoilage.
 Type: recall
 Q: What is the Maillard reaction?
 A: Browning from amino acids reacting with sugars under heat.
-Choices: It draws out water and inhibits microbes. ; Spices come from seeds, bark or roots, herbs from leaves.
+Choices: Controlled heating and cooling for snap and shine. ; A mixture of oil and water held together by an emulsifier.
 Why: Creates flavour. Caramelization.
 
 Type: short
 Q: What is caramelization?
 A: Browning of sugar from heat.
-Choices: Onion, carrot and celery base. ; Five.
+Choices: Microbial growth and shelf life. ; Having ingredients prepared before cooking.
 Why: About 160 C. Maillard.
 
 Type: recall
 Q: What is an emulsion?
 A: A mixture of oil and water held together by an emulsifier.
-Choices: Microbes converting sugars into acids, gas or alcohol. ; Flour cooked in fat to thicken sauces.
+Choices: Microbes converting sugars into acids, gas or alcohol. ; A protein network formed from wheat flour and water.
 Why: Mayonnaise. Solution.
 
 Type: recall
 Q: What does lecithin do in mayo?
 A: Acts as an emulsifier from egg yolk.
-Choices: A mixture of oil and water held together by an emulsifier. ; Controlled heating and cooling for snap and shine.
+Choices: Controlled heating and cooling for snap and shine. ; Microbes converting sugars into acids, gas or alcohol.
 Why: Binds oil and water. Thickens.
 
 Type: recall
 Q: What is gluten?
 A: A protein network formed from wheat flour and water.
-Choices: Browning from amino acids reacting with sugars under heat. ; Separate raw and cooked foods and clean tools.
+Choices: Ingredients that make dough rise by gas. ; It draws out water and inhibits microbes.
 Why: Gives bread structure. Starch.
 
 Type: recall
 Q: What are leavening agents?
 A: Ingredients that make dough rise by gas.
-Choices: A protein network formed from wheat flour and water. ; Cooking vacuum-sealed food in precise water baths.
+Choices: Microbes converting sugars into acids, gas or alcohol. ; Browning from amino acids reacting with sugars under heat.
 Why: Yeast, baking powder. Fat.
 
 Type: short
 Q: What is baking powder?
 A: Baking soda plus acid and starch.
-Choices: Milk is curdled, drained and aged. ; Brightens and balances flavour.
+Choices: Slow cooking in liquid after searing. ; Gives astringency and structure.
 Why: Releases gas when wet. Yeast.
 
 Type: recall
 Q: What is fermentation?
 A: Microbes converting sugars into acids, gas or alcohol.
-Choices: Spices come from seeds, bark or roots, herbs from leaves. ; Controlled heating and cooling for snap and shine.
+Choices: Acts as an emulsifier from egg yolk. ; A mixture of oil and water held together by an emulsifier.
 Why: Bread, yogurt. Spoilage.
 
 Type: explain

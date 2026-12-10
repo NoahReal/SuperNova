@@ -1,0 +1,67 @@
+---
+id: legal-concepts-1
+title: Rule of law, Common law vs civil law and 5 more
+unit: legal-concepts
+visuals: cmap:Rule of law ; Common law vs civil law ; Stare decisis ; Criminal vs civil law ; Burden of proof ; Presumption of innocence ; Habeas corpus | map:France ; Canada | links
+---
+
+## Why it matters
+
+How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
+
+## The basic idea
+
+Rule of law: Everyone, including government, is subject to the law.
+
+Common law vs civil law: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe).
+
+Stare decisis: Courts follow precedent from higher courts.
+
+Criminal vs civil law: Crimes prosecuted by the state vs disputes between private parties.
+
+Burden of proof: "Beyond a reasonable doubt" in criminal cases; "balance of probabilities" in civil cases.
+
+Presumption of innocence: Accused are innocent until proven guilty.
+
+Habeas corpus: Right to challenge unlawful detention.
+
+## Questions
+
+Type: short
+Q: Which legal concept fits this description: Everyone, including government, is subject to the law.
+A: Rule of law
+Choices: Stare decisis ; Jurisdiction
+
+Type: short
+Q: Which legal concept fits this description: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe).
+A: Common law vs civil law
+Choices: Burden of proof ; International law
+
+Type: short
+Q: Which legal concept fits this description: Courts follow precedent from higher courts.
+A: Stare decisis
+Choices: Negligence ; Common law vs civil law
+
+Type: short
+Q: Which legal concept fits this description: Crimes prosecuted by the state vs disputes between private parties.
+A: Criminal vs civil law
+Choices: Contract ; Rule of law
+
+Type: short
+Q: Which legal concept fits this description: "Beyond a reasonable doubt" in criminal cases, "balance of probabilities" in civil cases.
+A: Burden of proof
+Choices: Contract ; Negligence
+
+Type: short
+Q: Which legal concept fits this description: Accused are innocent until proven guilty.
+A: Presumption of innocence
+Choices: Intellectual property ; Contract
+
+Type: short
+Q: Which legal concept fits this description: Right to challenge unlawful detention.
+A: Habeas corpus
+Choices: Jurisdiction ; Appeal
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of law, Common law vs civil law, Stare decisis, Criminal vs civil law).
+Model: Rule of law: Everyone, including government, is subject to the law. Common law vs civil law: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe). Stare decisis: Courts follow precedent from higher courts.

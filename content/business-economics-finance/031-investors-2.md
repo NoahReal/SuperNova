@@ -27,32 +27,32 @@ Kevin O'Leary: Canadian investor on Shark Tank and Dragons' Den.
 Type: short
 Q: Which investor fits this description: Bridgewater, "All Weather" portfolio.
 A: Ray Dalio
-Choices: George Soros ; Prem Watsa
+Choices: Kevin O'Leary ; Prem Watsa
 
 Type: short
 Q: Which investor fits this description: Activist investor.
 A: Carl Icahn
-Choices: Warren Buffett ; Prem Watsa
+Choices: Peter Lynch ; Benjamin Graham
 
 Type: short
 Q: Which investor fits this description: ARK Invest, disruptive-tech bets.
 A: Cathie Wood
-Choices: Michael Burry ; Benjamin Graham
+Choices: Warren Buffett ; Michael Burry
 
 Type: short
 Q: Which investor fits this description: Bet against US housing before 2008 (The Big Short).
 A: Michael Burry
-Choices: Warren Buffett ; Kevin O'Leary
+Choices: Benjamin Graham ; Kevin O'Leary
 
 Type: short
 Q: Which investor fits this description: Fairfax Financial, "Canada's Warren Buffett."
 A: Prem Watsa
-Choices: Jim Simons ; Benjamin Graham
+Choices: Peter Lynch ; Carl Icahn
 
 Type: short
 Q: Which investor fits this description: Canadian investor on Shark Tank and Dragons' Den.
 A: Kevin O'Leary
-Choices: Michael Burry ; George Soros
+Choices: Benjamin Graham ; Cathie Wood
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ray Dalio, Carl Icahn, Cathie Wood, Michael Burry).

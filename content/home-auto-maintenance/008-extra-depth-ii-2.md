@@ -65,49 +65,49 @@ CO alarm: Smell.
 Type: short
 Q: What does a check engine light mean?
 A: The system detected a fault.
-Choices: Protects circuits by breaking on overload. ; A worn washer or cartridge.
+Choices: Protects circuits by breaking on overload. ; A measure of thermal resistance.
 Why: Scan the code. Ignore.
 
 Type: recall
 Q: Why use winter tires?
 A: Soft rubber grips cold, icy roads better.
-Choices: Seal entry points and remove food sources. ; A clean filter improves airflow and efficiency.
+Choices: Wrong pressure hurts safety, wear and fuel economy. ; Seal entry points and remove food sources.
 Why: Use below 7 degrees. All season.
 
 Type: recall
 Q: What is the safe cable order?
 A: Positive to positive, then negative to metal ground on the dead car.
-Choices: Soft rubber grips cold, icy roads better. ; For hanging items where no stud exists.
+Choices: Use a stud finder or tap for solid sound. ; For hanging items where no stud exists.
 Why: Prevents sparks. Any order.
 
 Type: short
 Q: What does a fuse do?
 A: Protects circuits by breaking on overload.
-Choices: Trips to stop overload current. ; A worn washer or cartridge.
+Choices: Control moisture and ventilate. ; Removes groundwater from basements.
 Why: Replace with the same rating. Higher rating.
 
 Type: short
 Q: What does a breaker do?
 A: Trips to stop overload current.
-Choices: A worn washer or cartridge. ; Cleaning, sanding and priming surfaces.
+Choices: Cleaning, sanding and priming surfaces. ; Control moisture and ventilate.
 Why: Reset after fixing. Ignores.
 
 Type: recall
 Q: What does a GFCI outlet do?
 A: Cuts power on ground faults for shock protection.
-Choices: Wrong pressure hurts safety, wear and fuel economy. ; Hammer, screwdrivers, tape measure, level and pliers.
+Choices: Positive to positive, then negative to metal ground on the dead car. ; Clogs cause water damage and ice dams.
 Why: Needed near water. Surge.
 
 Type: short
 Q: How often replace batteries?
 A: At least yearly and test monthly.
-Choices: CO is odourless and deadly. ; The system detected a fault.
+Choices: Every one to three months. ; Control moisture and ventilate.
 Why: Replace units after 10 years. Never.
 
 Type: short
 Q: Why have a carbon monoxide alarm?
 A: CO is odourless and deadly.
-Choices: Every one to three months. ; Removes groundwater from basements.
+Choices: Reduces heat and moisture buildup. ; Prevents overheating and freezing.
 Why: Place near bedrooms. Smell.
 
 Type: explain

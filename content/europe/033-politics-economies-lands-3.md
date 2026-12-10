@@ -65,49 +65,49 @@ Greece debt crisis: Output fell about a quarter.
 Type: recall
 Q: Why is Russia treated as European and Asian?
 A: Its population lives mostly west of the Urals but it spans to the Pacific.
-Choices: Financial services, low taxes and EU institutions. ; Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
+Choices: Dikes and pumps drained polders, with about a quarter of the country below sea level. ; A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists.
 Why: The Urals mark the traditional boundary. Political identity is contested.
 
 Type: recall
 Q: Why is the Danube special?
 A: It flows through ten countries, more than any river, from Germany to the Black Sea.
-Choices: Its population lives mostly west of the Urals but it spans to the Pacific. ; Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
+Choices: A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists. ; Its population lives mostly west of the Urals but it spans to the Pacific.
 Why: The river links Central Europe to the sea. Pollution and dams affect the river.
 
 Type: recall
 Q: How does Norway's coast differ from Denmark's?
 A: Norway has deep fjords and mountains, Denmark is flat and low.
-Choices: They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel. ; Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports.
+Choices: Low corporate taxes, English-speaking workers and EU access drew multinationals. ; EU subsidies to farmers, historically the largest share of the EU budget.
 Why: Glaciers carved fjords. Terrain shapes where people live.
 
 Type: recall
 Q: Why is northern Italy richer than the south?
 A: Industrial development, institutions and infrastructure differ historically.
-Choices: A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
+Choices: High taxes funding universal welfare, with flexible labor markets and strong unions. ; Winding streets around a cathedral and old walls, unlike planned grids.
 Why: Northern cities developed manufacturing earlier. Subsidies have not closed the gap.
 
 Type: recall
 Q: What are the main language families in Europe?
 A: Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers.
-Choices: It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy. ; Winding streets around a cathedral and old walls, unlike planned grids.
+Choices: The group of EU countries that use the euro, with monetary policy set by the ECB. ; Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal.
 Why: Latin, Germanic and Slavic roots diverged. Basque is unrelated to its neighbors.
 
 Type: recall
 Q: Why is Catalonia seeking independence?
 A: Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal.
-Choices: The group of EU countries that use the euro, with monetary policy set by the ECB. ; Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
+Choices: A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists. ; High taxes funding universal welfare, with flexible labor markets and strong unions.
 Why: Regional identity and economy motivate it. Spain's constitution forbids secession.
 
 Type: recall
 Q: Why is Venice at risk?
 A: Built on lagoon islands, it sinks and faces rising seas, protected by the MOSE barrier.
-Choices: Small and medium family firms, often global leaders in niche manufacturing. ; Its population lives mostly west of the Urals but it spans to the Pacific.
+Choices: High taxes funding universal welfare, with flexible labor markets and strong unions. ; Small and medium family firms, often global leaders in niche manufacturing.
 Why: Subsidence and sea level rise combine. Cruise tourism strains the city.
 
 Type: recall
 Q: What caused the Greek debt crisis?
 A: Excess borrowing and hidden deficits exposed in 2009 led to bailouts with austerity.
-Choices: It hosts the European Commission, Council and NATO headquarters. ; They moved from communism to markets and joined NATO and the EU.
+Choices: Reunification restored it as capital after Cold War division. ; Norway has deep fjords and mountains, Denmark is flat and low.
 Why: Euro membership removed devaluation. Output fell about a quarter.
 
 Type: explain

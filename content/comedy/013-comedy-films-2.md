@@ -27,32 +27,32 @@ Anchorman: Adam McKay; Will Ferrell.
 Type: short
 Q: Which comedy film fits this description: Ivan Reitman (Canadian), Bill Murray, Dan Aykroyd
 A: Ghostbusters
-Choices: Anchorman ; The Hangover
+Choices: Airplane! ; Annie Hall
 
 Type: short
 Q: Which comedy film fits this description: Teen skipping school in style.
 A: Ferris Bueller's Day Off
-Choices: Dumb and Dumber ; Anchorman
+Choices: Ghostbusters ; Dr. Strangelove
 
 Type: short
 Q: Which comedy film fits this description: Man relives the same day, also a philosophy favourite.
 A: Groundhog Day
-Choices: Monty Python and the Holy Grail ; Anchorman
+Choices: Borat ; Dumb and Dumber
 
 Type: short
 Q: Which comedy film fits this description: Farrelly brothers, Jim Carrey
 A: Dumb and Dumber
-Choices: The Hangover ; Ferris Bueller's Day Off
+Choices: Borat ; Groundhog Day
 
 Type: short
 Q: Which comedy film fits this description: Cult slacker comedy, "The Dude."
 A: The Big Lebowski
-Choices: Borat ; Anchorman
+Choices: Barbie ; Monty Python and the Holy Grail
 
 Type: short
 Q: Which comedy film fits this description: Adam McKay, Will Ferrell
 A: Anchorman
-Choices: Barbie ; Ferris Bueller's Day Off
+Choices: The Big Lebowski ; The Gold Rush
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ghostbusters, Ferris Bueller's Day Off, Groundhog Day, Dumb and Dumber).

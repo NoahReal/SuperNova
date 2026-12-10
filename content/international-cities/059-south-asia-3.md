@@ -41,53 +41,53 @@ Jodhpur: Anchor Jodhpur to India first, then to what it is known for.
 Type: recall
 Q: Where is Varanasi, and what is it best known for?
 A: India. The holy Ganges ghats and one of the oldest living cities.
-Choices: Sri Lanka. The Temple of the Tooth and tea-covered hills. ; Bangladesh. A hilly port city on the Bay of Bengal.
+Choices: India. A capital of Mughal monuments, the Red Fort and India Gate. ; Pakistan. Pakistan's largest city and main port.
 Why: Varanasi sits on a river and with a historic old town, at about 25.3°N, 83°E. Place it on the map before you recall the country. Anchor Varanasi to India first, then to Dashashwamedh Ghat.
 
 Type: recall
 Q: Where is Amritsar, and what is it best known for?
 A: India. The Golden Temple, the holiest Sikh shrine.
-Choices: India. The Pink City with Hawa Mahal and forts. ; Afghanistan. A high-altitude capital in a valley ringed by mountains.
+Choices: India. The Blue City below Mehrangarh Fort. ; India. A capital of Mughal monuments, the Red Fort and India Gate.
 Why: Amritsar sits on open plains and with a historic old town, at about 31.6°N, 74.9°E. Place it on the map before you recall the country. Anchor Amritsar to India first, then to Golden Temple.
 
 Type: recall
 Q: Where is Udaipur, and what is it best known for?
 A: India. The City of Lakes and a floating palace.
-Choices: India. Chinese fishing nets and spice-trade heritage. ; India. Dal Lake houseboats in a Himalayan valley.
+Choices: India. Dal Lake houseboats in a Himalayan valley. ; India. India's technology capital, a Silicon Valley of India.
 Why: Udaipur sits with a historic old town and near mountains, at about 24.6°N, 73.7°E. Place it on the map before you recall the country. Anchor Udaipur to India first, then to City Palace.
 
 Type: recall
 Q: Where is Jodhpur, and what is it best known for?
 A: India. The Blue City below Mehrangarh Fort.
-Choices: India. A high-altitude Ladakh town of Buddhist monasteries. ; India. India's technology capital, a Silicon Valley of India.
+Choices: Maldives. A dense island capital in the Indian Ocean. ; Afghanistan. A high-altitude capital in a valley ringed by mountains.
 Why: Jodhpur sits in or beside a desert and with a historic old town, at about 26.3°N, 73°E. Place it on the map before you recall the country. Anchor Jodhpur to India first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the holy Ganges ghats and one of the oldest living cities?
 A: Varanasi, India.
 Also: Varanasi
-Choices: Dhaka, Bangladesh. ; Lahore, Pakistan.
+Choices: Chennai, India. ; Kathmandu, Nepal.
 Why: Varanasi sits on a river and with a historic old town, at about 25.3°N, 83°E. Place it on the map before you recall the country. Anchor Varanasi to India first, then to Dashashwamedh Ghat.
 
 Type: short
 Q: Which city is known for this: the Golden Temple, the holiest Sikh shrine?
 A: Amritsar, India.
 Also: Amritsar
-Choices: Delhi, India. ; Dhaka, Bangladesh.
+Choices: Kandy, Sri Lanka. ; Lahore, Pakistan.
 Why: Amritsar sits on open plains and with a historic old town, at about 31.6°N, 74.9°E. Place it on the map before you recall the country. Anchor Amritsar to India first, then to Golden Temple.
 
 Type: short
 Q: Which city is known for this: the City of Lakes and a floating palace?
 A: Udaipur, India.
 Also: Udaipur
-Choices: Kabul, Afghanistan. ; Srinagar, India.
+Choices: Kolkata, India. ; Delhi, India.
 Why: Udaipur sits with a historic old town and near mountains, at about 24.6°N, 73.7°E. Place it on the map before you recall the country. Anchor Udaipur to India first, then to City Palace.
 
 Type: short
 Q: Which city is known for this: the Blue City below Mehrangarh Fort?
 A: Jodhpur, India.
 Also: Jodhpur
-Choices: Kathmandu, Nepal. ; Jaipur, India.
+Choices: Kochi, India. ; Lahore, Pakistan.
 Why: Jodhpur sits in or beside a desert and with a historic old town, at about 26.3°N, 73°E. Place it on the map before you recall the country. Anchor Jodhpur to India first, then to what it is known for.
 
 Type: explain

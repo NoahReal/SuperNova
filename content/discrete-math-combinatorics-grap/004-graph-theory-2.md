@@ -47,7 +47,7 @@ Hash collision: Good hashes make them rare.
 Type: recall
 Q: What does the four color theorem state?
 A: Any planar map can be colored with four colors so neighbors differ.
-Choices: When it is connected and every vertex has even degree. ; Two inputs mapping to the same hash value.
+Choices: A tree connecting all vertices with the smallest total edge weight. ; When it is connected and every vertex has even degree.
 Why: Proven with computer assistance in 1976. General coloring is NP-hard.
 
 Type: recall
@@ -59,19 +59,19 @@ Why: It has no odd cycles. Used in matching problems.
 Type: recall
 Q: How does BFS differ from DFS?
 A: BFS explores level by level, DFS goes deep before backtracking.
-Choices: A graph whose vertices split into two sets with edges only between sets. ; Two inputs mapping to the same hash value.
+Choices: Two inputs mapping to the same hash value. ; When it is connected and every vertex has even degree.
 Why: BFS finds shortest unweighted paths. DFS uses less memory on wide graphs.
 
 Type: recall
 Q: What does max-flow min-cut say?
 A: The maximum flow equals the capacity of the minimum cut.
-Choices: Vertices are nodes and edges are connections between them. ; The sum of vertex degrees equals twice the number of edges.
+Choices: A graph whose vertices split into two sets with edges only between sets. ; A tree connecting all vertices with the smallest total edge weight.
 Why: Bottlenecks limit flow. Applies to pipelines and matching.
 
 Type: recall
 Q: What is a hash collision?
 A: Two inputs mapping to the same hash value.
-Choices: The maximum flow equals the capacity of the minimum cut. ; A tree connecting all vertices with the smallest total edge weight.
+Choices: BFS explores level by level, DFS goes deep before backtracking. ; The sum of vertex degrees equals twice the number of edges.
 Why: Birthday paradox makes them likelier than expected. Good hashes make them rare.
 
 Type: explain

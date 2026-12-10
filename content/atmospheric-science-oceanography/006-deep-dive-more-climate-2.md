@@ -59,13 +59,13 @@ Cloud feedback: Largest uncertainty in sensitivity.
 Type: recall
 Q: What conditions let hurricanes form?
 A: Warm ocean water, moist air and low wind shear.
-Choices: Seasonal temperature differences between land and sea reverse wind direction. ; A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
+Choices: They can both cool by reflecting sunlight and warm by trapping heat. ; A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
 Why: Heat is the fuel. Warming may increase intensity more than frequency.
 
 Type: recall
 Q: What causes a monsoon?
 A: Seasonal temperature differences between land and sea reverse wind direction.
-Choices: It dissolves to form carbonic acid, lowering pH. ; A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
+Choices: The fraction of sunlight reflected, ice reflects a lot. ; A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
 Why: Summer land heats and draws moist air in. Timing varies year to year.
 
 Type: short
@@ -76,25 +76,25 @@ Why: CFCs destroyed it, prompting the Montreal Protocol. Ozone near the ground i
 Type: recall
 Q: What is the difference between climate and weather?
 A: Weather is short-term conditions, climate is the long-term average.
-Choices: Warm ocean water, moist air and low wind shear. ; The gravity of the Moon and Sun pulling on the oceans.
+Choices: They can both cool by reflecting sunlight and warm by trapping heat. ; Differences in water density from temperature and salinity.
 Why: One cold day does not disprove warming. Predicting weather is harder beyond days than climate trends.
 
 Type: recall
 Q: How do aerosols affect climate?
 A: They reflect sunlight and seed clouds, usually cooling.
-Choices: Weather is short-term conditions, climate is the long-term average. ; Seasonal temperature differences between land and sea reverse wind direction.
+Choices: Differences in water density from temperature and salinity. ; The fraction of sunlight reflected, ice reflects a lot.
 Why: Volcanic eruptions can cool the planet temporarily. Soot can absorb and warm.
 
 Type: recall
 Q: What causes ocean tides?
 A: The gravity of the Moon and Sun pulling on the oceans.
-Choices: Warm ocean water, moist air and low wind shear. ; They can both cool by reflecting sunlight and warm by trapping heat.
+Choices: Seasonal temperature differences between land and sea reverse wind direction. ; They can both cool by reflecting sunlight and warm by trapping heat.
 Why: Spring tides occur when they align. Local geography changes the range.
 
 Type: recall
 Q: Why are clouds hard to model?
 A: They can both cool by reflecting sunlight and warm by trapping heat.
-Choices: Warm ocean water, moist air and low wind shear. ; The fraction of sunlight reflected, ice reflects a lot.
+Choices: They absorb outgoing infrared and re-emit some of it downward. ; The gravity of the Moon and Sun pulling on the oceans.
 Why: The effect depends on type and height. Largest uncertainty in sensitivity.
 
 Type: explain

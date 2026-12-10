@@ -56,25 +56,25 @@ Why: Everything is analysed as an algorithm. Confusing an algorithm with a progr
 Type: recall
 Q: Why do data types matter?
 A: They determine what values a variable can hold and what operations are valid.
-Choices: Loops repeat code and conditionals choose between paths. ; A finite, step-by-step procedure that solves a problem.
+Choices: A finite, step-by-step procedure that solves a problem. ; To reuse code, hide detail and reduce errors.
 Why: Type errors are common bugs. Mixing types, such as adding a string and number.
 
 Type: recall
 Q: Why do computers use binary?
 A: Two-state circuits are reliable and simple to build.
-Choices: To reuse code, hide detail and reduce errors. ; They determine what values a variable can hold and what operations are valid.
+Choices: To reuse code, hide detail and reduce errors. ; A finite, step-by-step procedure that solves a problem.
 Why: Data representation questions. Thinking binary is the only possible representation.
 
 Type: recall
 Q: What do loops and conditionals do?
 A: Loops repeat code and conditionals choose between paths.
-Choices: To reuse code, hide detail and reduce errors. ; They determine what values a variable can hold and what operations are valid.
+Choices: A finite, step-by-step procedure that solves a problem. ; Two-state circuits are reliable and simple to build.
 Why: Basic control flow. Off-by-one errors in loops.
 
 Type: recall
 Q: Why use functions?
 A: To reuse code, hide detail and reduce errors.
-Choices: Two-state circuits are reliable and simple to build. ; Loops repeat code and conditionals choose between paths.
+Choices: They determine what values a variable can hold and what operations are valid. ; Loops repeat code and conditionals choose between paths.
 Why: Abstraction and decomposition. Duplicating code instead.
 
 Type: explain

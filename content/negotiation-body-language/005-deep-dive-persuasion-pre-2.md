@@ -59,43 +59,43 @@ Active listening cues: Fake listening is detectable.
 Type: recall
 Q: Should you make the first offer?
 A: If you know the market, yes, it anchors the range.
-Choices: The same gesture can mean different things. ; Reciprocity, commitment, social proof, authority, liking and scarcity.
+Choices: Naming the other person's feelings to defuse tension. ; The same gesture can mean different things.
 Why: Research first. An extreme anchor can backfire.
 
 Type: recall
 Q: What should concessions signal?
 A: Smaller each time, signalling you're near your limit.
-Choices: If you know the market, yes, it anchors the range. ; The way a choice is described changes how it's valued.
+Choices: Continuing a failing course because of past investment. ; An open how or what question that makes the other side solve your problem.
 Why: Don't concede for free. Trade for something.
 
 Type: recall
 Q: What is escalation of commitment?
 A: Continuing a failing course because of past investment.
-Choices: Some cultures see it as respect, others as rude. ; An open how or what question that makes the other side solve your problem.
+Choices: Some cultures see it as respect, others as rude. ; Reciprocity, commitment, social proof, authority, liking and scarcity.
 Why: It traps negotiators. Set limits beforehand.
 
 Type: short
 Q: What does open posture signal?
 A: Confidence and receptiveness.
-Choices: Research finds few reliable cues. ; A good alternative, information and time.
+Choices: A good alternative, information and time. ; Nodding, summarising and asking follow-ups.
 Why: Crossed arms may read as closed. Context matters.
 
 Type: recall
 Q: Why do eye contact norms vary by culture?
 A: Some cultures see it as respect, others as rude.
-Choices: It pressures the other side to fill the gap. ; An open how or what question that makes the other side solve your problem.
+Choices: Wrongly assuming the other side wants exactly what you do. ; Naming the other person's feelings to defuse tension.
 Why: Know the norms. Avoid assumptions.
 
 Type: recall
 Q: Why can gestures be risky abroad?
 A: The same gesture can mean different things.
-Choices: If you know the market, yes, it anchors the range. ; The way a choice is described changes how it's valued.
+Choices: An open how or what question that makes the other side solve your problem. ; Continuing a failing course because of past investment.
 Why: The thumbs-up is offensive in some places. Learn local norms.
 
 Type: short
 Q: What are active listening cues?
 A: Nodding, summarising and asking follow-ups.
-Choices: A calm, slower voice conveys confidence. ; Confidence and receptiveness.
+Choices: Confidence and receptiveness. ; A good alternative, information and time.
 Why: They show attention. Fake listening is detectable.
 
 Type: explain

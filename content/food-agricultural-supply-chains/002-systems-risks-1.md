@@ -50,7 +50,7 @@ Supermarket just-in-time: Buffer stock raises cost, so resilience is under-suppl
 Type: recall
 Q: Why are monoculture crops fragile?
 A: Uniform genetics means one disease can devastate entire crops.
-Choices: Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost. ; Animals convert only a small fraction of feed calories to meat.
+Choices: Animals convert only a small fraction of feed calories to meat. ; Stores hold days of inventory because lean supply chains minimise storage cost.
 Why: Lack of diversity removes natural resistance (Irish potato famine, banana Gros Michel). Diversification lowers yield and efficiency in normal years.
 
 Type: recall
@@ -67,13 +67,13 @@ Why: Ancient groundwater refills over centuries. Yields collapse once wells run 
 Type: recall
 Q: Why is beef so resource intensive?
 A: Animals convert only a small fraction of feed calories to meat.
-Choices: Uniform genetics means one disease can devastate entire crops. ; Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
+Choices: Stores hold days of inventory because lean supply chains minimise storage cost. ; Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
 Why: Each trophic step loses most energy as heat. Pasture and feed need land, so demand growth drives deforestation.
 
 Type: recall
 Q: Why do shelves empty fast in a crisis?
 A: Stores hold days of inventory because lean supply chains minimise storage cost.
-Choices: Uniform genetics means one disease can devastate entire crops. ; Animals convert only a small fraction of feed calories to meat.
+Choices: Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost. ; Animals convert only a small fraction of feed calories to meat.
 Why: Inventory is replenished frequently, so shocks propagate immediately. Buffer stock raises cost, so resilience is under-supplied.
 
 Type: explain

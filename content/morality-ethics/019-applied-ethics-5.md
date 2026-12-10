@@ -1,0 +1,59 @@
+---
+id: applied-ethics-5
+title: Human cloning, Deepfakes and misinformation and 4 more
+unit: applied-ethics
+visuals: cmap:Human cloning ; Deepfakes and misinformation ; Data ownership ; Social media and well-being ; Nuclear deterrence ; Psychedelic therapy | links
+builds_on: applied-ethics-4
+---
+
+## The basic idea
+
+Human cloning: Concerns about dignity, safety and identity versus procreative liberty.
+
+Deepfakes and misinformation: Free expression versus harm to trust and individuals.
+
+Data ownership: Individual property rights versus public-interest and commercial uses.
+
+## More to know
+
+Social media and well-being: Corporate responsibility versus personal choice and parental duty.
+
+Nuclear deterrence: Deterrence keeps peace versus the immorality of threatening civilians.
+
+Psychedelic therapy: Should supervised psychedelic treatment be widely available.
+
+## Questions
+
+Type: short
+Q: Which applied ethic fits this description: Concerns about dignity, safety and identity versus procreative liberty
+A: Human cloning
+Choices: Immigration and borders ; Climate justice
+
+Type: short
+Q: Which applied ethic fits this description: Free expression versus harm to trust and individuals
+A: Deepfakes and misinformation
+Choices: Organ markets ; Stakeholder versus shareholder capitalism
+
+Type: short
+Q: Which applied ethic fits this description: Individual property rights versus public-interest and commercial uses
+A: Data ownership
+Choices: Animal testing ; Organ markets
+
+Type: short
+Q: Which applied ethic fits this description: Corporate responsibility versus personal choice and parental duty
+A: Social media and well-being
+Choices: Data ownership ; Just war
+
+Type: short
+Q: Which applied ethic fits this description: Deterrence keeps peace versus the immorality of threatening civilians
+A: Nuclear deterrence
+Choices: Deepfakes and misinformation ; Immigration and borders
+
+Type: short
+Q: Which applied ethic fits this description: Should supervised psychedelic treatment be widely available?
+A: Psychedelic therapy
+Choices: Immigration and borders ; Affirmative action
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Human cloning, Deepfakes and misinformation, Data ownership, Social media and well-being).
+Model: Human cloning: Concerns about dignity, safety and identity versus procreative liberty. Deepfakes and misinformation: Free expression versus harm to trust and individuals. Data ownership: Individual property rights versus public-interest and commercial uses.

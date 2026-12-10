@@ -31,42 +31,42 @@ Shell and BP: European oil majors.
 Type: short
 Q: Which companies & brand fits this description: Largest US bank.
 A: JPMorgan Chase
-Choices: Unilever ; Canada Goose
+Choices: Canadian Pacific Kansas City (CPKC) ; Volkswagen
 
 Type: short
 Q: Which companies & brand fits this description: Global card payment networks.
 A: Visa and Mastercard
-Choices: Bombardier ; IKEA
+Choices: Berkshire Hathaway ; Cavendish Farms
 
 Type: short
 Q: Which companies & brand fits this description: Medical products and drugs.
 A: Johnson & Johnson
-Choices: PepsiCo ; Canadian National Railway (CN)
+Choices: Irving Oil ; Hermès
 
 Type: short
 Q: Which companies & brand fits this description: COVID-19 vaccine with BioNTech.
 A: Pfizer
-Choices: Canadian Pacific Kansas City (CPKC) ; Volkswagen
+Choices: Cavendish Farms ; Louis Vuitton (LVMH)
 
 Type: short
 Q: Which companies & brand fits this description: Ozempic and Wegovy.
 A: Novo Nordisk
-Choices: Berkshire Hathaway ; Cavendish Farms
+Choices: Pfizer ; Canadian National Railway (CN)
 
 Type: short
 Q: Which companies & brand fits this description: 1870 (Standard Oil roots)
 A: ExxonMobil
-Choices: Irving Oil ; Hermès
+Choices: Berkshire Hathaway ; Canadian National Railway (CN)
 
 Type: short
 Q: Which companies & brand fits this description: Most profitable company in the world for several years.
 A: Saudi Aramco
-Choices: Cavendish Farms ; Louis Vuitton (LVMH)
+Choices: Hermès ; Brookfield
 
 Type: short
 Q: Which companies & brand fits this description: European oil majors.
 A: Shell and BP
-Choices: Pfizer ; Canadian National Railway (CN)
+Choices: Couche-Tard ; Brookfield
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (JPMorgan Chase, Visa and Mastercard, Johnson & Johnson, Pfizer).

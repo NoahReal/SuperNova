@@ -41,53 +41,53 @@ Kandy: Anchor Kandy to Sri Lanka first, then to Temple of the Tooth.
 Type: recall
 Q: Where is Chittagong, and what is it best known for?
 A: Bangladesh. A hilly port city on the Bay of Bengal.
-Choices: India. The Blue City below Mehrangarh Fort. ; Pakistan. The Badshahi Mosque, food and Mughal gardens.
+Choices: Bhutan. A capital with no traffic lights in the Himalayan kingdom. ; India. The Charminar, biryani and tech parks.
 Why: Chittagong sits on a coast and as a major port, at about 22.35°N, 91.8°E. Place it on the map before you recall the country. Anchor Chittagong to Bangladesh first, then to what it is known for.
 
 Type: recall
 Q: Where is Kathmandu, and what is it best known for?
 A: Nepal. Temples in a Himalayan valley, the gateway to Everest treks.
-Choices: India. A Tamil culture hub with the Marina Beach. ; Pakistan. The Badshahi Mosque, food and Mughal gardens.
+Choices: India. The Golden Temple, the holiest Sikh shrine. ; Pakistan. Pakistan's largest city and main port.
 Why: Kathmandu sits near mountains, with a historic old town and as a national capital, at about 27.7°N, 85.3°E. Place it on the map before you recall the country. Anchor Kathmandu to Nepal first, then to Boudhanath Stupa.
 
 Type: recall
 Q: Where is Colombo, and what is it best known for?
 A: Sri Lanka. A commercial port on the island's west coast.
-Choices: Afghanistan. A high-altitude capital in a valley ringed by mountains. ; Sri Lanka. The Temple of the Tooth and tea-covered hills.
+Choices: Sri Lanka. The Temple of the Tooth and tea-covered hills. ; India. Goa's capital with Portuguese-era houses and beaches.
 Why: Colombo sits on a coast, in a tropical climate and as a major port, at about 6.9°N, 79.85°E. Place it on the map before you recall the country. Not the legislative capital, which is Sri Jayawardenepura Kotte.
 
 Type: recall
 Q: Where is Kandy, and what is it best known for?
 A: Sri Lanka. The Temple of the Tooth and tea-covered hills.
-Choices: Nepal. Temples in a Himalayan valley, the gateway to Everest treks. ; Sri Lanka. A commercial port on the island's west coast.
+Choices: India. The City of Joy, with colonial heritage and literature. ; Pakistan. A planned capital under the Margalla Hills.
 Why: Kandy sits near mountains, with a historic old town and in a tropical climate, at about 7.3°N, 80.65°E. Place it on the map before you recall the country. Anchor Kandy to Sri Lanka first, then to Temple of the Tooth.
 
 Type: short
 Q: Which city is known for this: a hilly port city on the Bay of Bengal?
 A: Chittagong, Bangladesh.
 Also: Chittagong
-Choices: Panaji, India. ; Thimphu, Bhutan.
+Choices: Kolkata, India. ; Kandy, Sri Lanka.
 Why: Chittagong sits on a coast and as a major port, at about 22.35°N, 91.8°E. Place it on the map before you recall the country. Anchor Chittagong to Bangladesh first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: temples in a Himalayan valley, the gateway to Everest treks?
 A: Kathmandu, Nepal.
 Also: Kathmandu
-Choices: Amritsar, India. ; Kabul, Afghanistan.
+Choices: Srinagar, India. ; Jodhpur, India.
 Why: Kathmandu sits near mountains, with a historic old town and as a national capital, at about 27.7°N, 85.3°E. Place it on the map before you recall the country. Anchor Kathmandu to Nepal first, then to Boudhanath Stupa.
 
 Type: short
 Q: Which city is known for this: a commercial port on the island's west coast?
 A: Colombo, Sri Lanka.
 Also: Colombo
-Choices: Chittagong, Bangladesh. ; Udaipur, India.
+Choices: Jodhpur, India. ; Bengaluru, India.
 Why: Colombo sits on a coast, in a tropical climate and as a major port, at about 6.9°N, 79.85°E. Place it on the map before you recall the country. Not the legislative capital, which is Sri Jayawardenepura Kotte.
 
 Type: short
 Q: Which city is known for this: the Temple of the Tooth and tea-covered hills?
 A: Kandy, Sri Lanka.
 Also: Kandy
-Choices: Chennai, India. ; Kochi, India.
+Choices: Dhaka, Bangladesh. ; Agra, India.
 Why: Kandy sits near mountains, with a historic old town and in a tropical climate, at about 7.3°N, 80.65°E. Place it on the map before you recall the country. Anchor Kandy to Sri Lanka first, then to Temple of the Tooth.
 
 Type: explain

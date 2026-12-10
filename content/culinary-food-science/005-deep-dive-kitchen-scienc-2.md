@@ -59,43 +59,43 @@ Knife care: Dishwashers dull blades.
 Type: recall
 Q: How does kneading affect bread?
 A: It aligns gluten proteins to create elasticity.
-Choices: Dry browns and crisps, moist tenderises tough cuts. ; It removes surface starch for separate grains.
+Choices: Lecithin in egg yolk binds oil and water. ; Briefly boiling food then plunging it into ice water.
 Why: Rest builds structure. Overworking can toughen cakes.
 
 Type: recall
 Q: What is the difference between baking soda and baking powder?
 A: Soda needs an acid to react, powder already contains one.
-Choices: It removes surface starch for separate grains. ; Dry browns and crisps, moist tenderises tough cuts.
+Choices: Food keeps cooking from residual heat after removal. ; Equal parts fat and flour cooked together to thicken sauces.
 Why: Both release CO2. Wrong swap ruins taste.
 
 Type: recall
 Q: What is a smoke point?
 A: The temperature at which oil starts to smoke and degrade.
-Choices: Lecithin in egg yolk binds oil and water. ; Water must evaporate before browning can occur above 140 C.
+Choices: Adding liquid to a hot pan to lift browned bits into a sauce. ; It suppresses bitterness and boosts other tastes.
 Why: Avocado oil has a high one. Burnt oil tastes bitter.
 
 Type: recall
 Q: When use dry heat versus moist heat cooking?
 A: Dry browns and crisps, moist tenderises tough cuts.
-Choices: Salt changes proteins so they hold more water. ; Herbs are leaves, spices come from seeds, bark or roots.
+Choices: It suppresses bitterness and boosts other tastes. ; Briefly boiling food then plunging it into ice water.
 Why: Method matches cut. Wrong method dries food.
 
 Type: recall
 Q: What is carryover cooking?
 A: Food keeps cooking from residual heat after removal.
-Choices: Soda needs an acid to react, powder already contains one. ; Salt changes proteins so they hold more water.
+Choices: Dry browns and crisps, moist tenderises tough cuts. ; It eats sugar and produces carbon dioxide that makes dough rise.
 Why: Remove steaks before target temperature. Large cuts rise more.
 
 Type: recall
 Q: How does brining keep poultry juicy?
 A: Salt changes proteins so they hold more water.
-Choices: Lecithin in egg yolk binds oil and water. ; Briefly boiling food then plunging it into ice water.
+Choices: Honing realigns the edge, sharpening removes metal. ; Lecithin in egg yolk binds oil and water.
 Why: Dry brining works too. Too long makes meat salty.
 
 Type: recall
 Q: Why hone and sharpen knives?
 A: Honing realigns the edge, sharpening removes metal.
-Choices: Dry browns and crisps, moist tenderises tough cuts. ; Equal parts fat and flour cooked together to thicken sauces.
+Choices: Salt changes proteins so they hold more water. ; Food keeps cooking from residual heat after removal.
 Why: Sharp knives are safer. Dishwashers dull blades.
 
 Type: explain

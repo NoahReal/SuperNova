@@ -59,43 +59,43 @@ Player agents: Being the team's staff.
 Type: recall
 Q: How has streaming changed sports rights?
 A: Tech platforms now bid for exclusive events.
-Choices: A company pays to name a venue. ; A system where teams select new players in order, often worst record first.
+Choices: A system where teams select new players in order, often worst record first. ; Live sport draws large audiences that advertisers pay for.
 Why: It fragments viewing. Saying cable still dominates.
 
 Type: short
 Q: What is dynamic pricing?
 A: Adjusting prices based on demand.
-Choices: Organized competitive video gaming. ; A limit on total team payroll.
+Choices: Costs of venues exceed revenue. ; Athletes lend credibility and reach.
 Why: It raises revenue on big games. Using fixed prices.
 
 Type: short
 Q: What do sponsors pay for?
 A: Brand exposure and association.
-Choices: Adjusting prices based on demand. ; It increased sponsorship and media revenue.
+Choices: Organized competitive video gaming. ; Sales, subscriptions and in-game purchases.
 Why: It funds teams and events. Treating it as charity.
 
 Type: recall
 Q: What are stadium naming rights?
 A: A company pays to name a venue.
-Choices: Platforms pay small amounts per stream, split among rights holders. ; Negotiates contracts and deals for a player.
+Choices: A team licensed to operate within a league. ; A penalty on payroll above a threshold.
 Why: They provide income. Assuming ownership.
 
 Type: recall
 Q: Why is merchandise profitable?
 A: Fans buy branded goods with high margins.
-Choices: A team licensed to operate within a league. ; A company pays to name a venue.
+Choices: A contract between a league and players' union on pay and conditions. ; Platforms pay small amounts per stream, split among rights holders.
 Why: It extends the brand. Ignoring licensing.
 
 Type: short
 Q: Why do firms use athlete endorsements?
 A: Athletes lend credibility and reach.
-Choices: Brand exposure and association. ; A limit on total team payroll.
+Choices: A limit on total team payroll. ; Organized competitive video gaming.
 Why: They influence buying. Assuming all work.
 
 Type: recall
 Q: What does an agent do?
 A: Negotiates contracts and deals for a player.
-Choices: Characters and stories can be licensed across many products. ; A team licensed to operate within a league.
+Choices: When a player's contract ends and they can sign with any team. ; A penalty on payroll above a threshold.
 Why: They earn a percentage. Being the team's staff.
 
 Type: explain

@@ -65,49 +65,49 @@ Texas economy: Grid reliability and weather risk matter.
 Type: recall
 Q: Why do hurricanes hit the Gulf and Atlantic coasts?
 A: Warm ocean water fuels storms between June and November.
-Choices: Rain-fed farming means dry years sharply cut grain output. ; Coal mining, mountain communities and economic hardship.
+Choices: A volcanic island chain and the only US state in Oceania, with tourism central to its economy. ; Coal mining, mountain communities and economic hardship.
 Why: Heat provides energy. Coastal growth raises damage.
 
 Type: recall
 Q: Why do tornadoes concentrate in the Great Plains?
 A: Warm moist Gulf air collides with cold dry air from Canada.
-Choices: French is the official language and civil law tradition, with strong autonomy. ; A mountain range running from Canada to New Mexico forming the continental divide.
+Choices: Superior, Michigan, Huron, Erie and Ontario, holding about a fifth of the world's fresh surface water. ; Rain-fed farming means dry years sharply cut grain output.
 Why: Flat land allows air masses to mix. Early warning has reduced deaths.
 
 Type: recall
 Q: What is Appalachia known for?
 A: Coal mining, mountain communities and economic hardship.
-Choices: Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables. ; It drains much of the continent, carrying grain and goods to New Orleans.
+Choices: Warm ocean water fuels storms between June and November. ; States get electors equal to their senators plus representatives, and most award all to the state winner.
 Why: Mining boomed then declined. Poverty and health challenges persist.
 
 Type: recall
 Q: What is the Sun Belt?
 A: The warm southern and western US, which has grown quickly since the 1950s.
-Choices: A volcanic island chain and the only US state in Oceania, with tourism central to its economy. ; Energy, tech, agriculture and a business-friendly climate.
+Choices: Coal mining, mountain communities and economic hardship. ; The USMCA, in force in 2020, with tighter auto rules of origin.
 Why: Air conditioning, jobs and low taxes drew people. Water and heat are rising constraints.
 
 Type: recall
 Q: What is the Rust Belt?
 A: Midwest industrial region that lost manufacturing from the 1970s.
-Choices: It has the world's highest tides, up to about 16 metres. ; The warm southern and western US, which has grown quickly since the 1950s.
+Choices: The world's longest international border, about 8,900 km, with large trade flows. ; Warm ocean water fuels storms between June and November.
 Why: Globalization and automation cut jobs. Cities shrank but some reinvented with services.
 
 Type: recall
 Q: Why is New York a global city?
 A: Finance, media and immigration with Wall Street at its core.
-Choices: The USMCA, in force in 2020, with tighter auto rules of origin. ; The largest US state, bought from Russia in 1867, rich in oil and fisheries.
+Choices: Warm moist Gulf air collides with cold dry air from Canada. ; The largest US state, bought from Russia in 1867, rich in oil and fisheries.
 Why: Large markets cluster firms and talent. High costs and inequality challenge it.
 
 Type: recall
 Q: Why did film cluster in Los Angeles?
 A: Sunny weather, varied terrain and distance from Edison's patent enforcers.
-Choices: French is the official language and civil law tradition, with strong autonomy. ; Low birth rates and an aging population mean immigration drives labour growth.
+Choices: A volcanic island chain and the only US state in Oceania, with tourism central to its economy. ; A 1910-20 civil war that overthrew Diaz and produced the 1917 constitution with land reform.
 Why: Early filmmakers moved west. Production now moves for tax incentives.
 
 Type: recall
 Q: What drives Texas's economy?
 A: Energy, tech, agriculture and a business-friendly climate.
-Choices: A mountain range running from Canada to New Mexico forming the continental divide. ; Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
+Choices: It let French Canadians keep their language, religion and civil law. ; Manufacturing exports to the US under USMCA, oil and remittances.
 Why: Oil money and low taxes attracted firms. Grid reliability and weather risk matter.
 
 Type: explain

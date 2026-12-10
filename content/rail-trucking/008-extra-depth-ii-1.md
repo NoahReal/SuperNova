@@ -68,49 +68,49 @@ Short line: Long.
 Type: recall
 Q: What is intermodal transport?
 A: Moving cargo in containers across multiple modes.
-Choices: Short-haul trucking of containers to or from ports or rail. ; A key trade crossing between Windsor and Detroit.
+Choices: A key trade crossing between Windsor and Detroit. ; Running fewer longer trains on fixed schedules to cut costs.
 Why: Standardized. One mode.
 
 Type: short
 Q: Why did containers transform shipping?
 A: They cut handling costs and time.
-Choices: 1,435 millimetres. ; Battery weight, range and charging time.
+Choices: It links regions for goods. ; Feed traffic to larger railroads.
 Why: Malcolm McLean. Larger.
 
 Type: recall
 Q: What is a TEU?
 A: A twenty-foot equivalent unit, a container measure.
-Choices: Containers stacked two high on rail cars. ; Running fewer longer trains on fixed schedules to cut costs.
+Choices: Short-haul trucking of containers to or from ports or rail. ; A key trade crossing between Windsor and Detroit.
 Why: Standard. Tonne.
 
 Type: recall
 Q: Why is rail efficient for bulk freight?
 A: Low rolling resistance moves heavy loads cheaply.
-Choices: The Canadian Pacific Kansas City railway linking Canada, the US and Mexico. ; A yard where cars are sorted into trains.
+Choices: Running fewer longer trains on fixed schedules to cut costs. ; A twenty-foot equivalent unit, a container measure.
 Why: Steel wheels. Fast.
 
 Type: short
 Q: What are Class I railroads?
 A: The largest freight railroads by revenue.
-Choices: Operating expenses divided by revenue. ; To move containers inland efficiently.
+Choices: They cut handling costs and time. ; One-time prices for immediate freight.
 Why: CN, CPKC. Short lines.
 
 Type: recall
 Q: What is CN Rail?
 A: Canada's largest railway, running coast to coast.
-Choices: Linked trucks driving closely to save fuel. ; A key trade crossing between Windsor and Detroit.
+Choices: A train carrying one commodity from one origin to one destination. ; Running fewer longer trains on fixed schedules to cut costs.
 Why: Montreal. Calgary.
 
 Type: recall
 Q: What is CPKC?
 A: The Canadian Pacific Kansas City railway linking Canada, the US and Mexico.
-Choices: Linked trucks driving closely to save fuel. ; Canada's largest railway, running coast to coast.
+Choices: Running fewer longer trains on fixed schedules to cut costs. ; A fee for keeping containers or cars beyond allowed time.
 Why: 2023. Passenger.
 
 Type: short
 Q: What do short line railroads do?
 A: Feed traffic to larger railroads.
-Choices: High energy density and efficiency. ; The largest freight railroads by revenue.
+Choices: Truck usually for shorter distances. ; They cut handling costs and time.
 Why: Local. Long.
 
 Type: explain

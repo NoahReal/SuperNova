@@ -32,42 +32,42 @@ Ares: Violent and unpopular among Greeks.
 Type: short
 Q: Which greek & roman myth fits this description: Overthrew his father Cronus, rules from Mount Olympus.
 A: Zeus
-Choices: Aphrodite ; Heracles
+Choices: Apollo ; Prometheus
 
 Type: short
 Q: Which greek & roman myth fits this description: Queen of the gods, marriage
 A: Hera
-Choices: Orpheus ; Odysseus
+Choices: Aphrodite ; Midas
 
 Type: short
 Q: Which greek & roman myth fits this description: Carries a trident, causes earthquakes.
 A: Poseidon
-Choices: Hera ; Heracles
+Choices: Heracles ; Perseus
 
 Type: short
 Q: Which greek & roman myth fits this description: Kidnapped Persephone, causing the seasons.
 A: Hades
-Choices: Theseus ; Dionysus
+Choices: Aphrodite ; Oedipus
 
 Type: short
 Q: Which greek & roman myth fits this description: Born from Zeus's head, patron of Athens.
 A: Athena
-Choices: Narcissus ; Hera
+Choices: Oedipus ; Poseidon
 
 Type: short
 Q: Which greek & roman myth fits this description: God of the sun, music and prophecy
 A: Apollo
-Choices: Artemis ; Sisyphus
+Choices: Hera ; Hades
 
 Type: short
 Q: Which greek & roman myth fits this description: Goddess of the hunt and moon
 A: Artemis
-Choices: Zeus ; Hera
+Choices: Perseus ; Theseus
 
 Type: short
 Q: Which greek & roman myth fits this description: Violent and unpopular among Greeks.
 A: Ares
-Choices: Athena ; Hermes
+Choices: Theseus ; Hermes
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Zeus, Hera, Poseidon, Hades).

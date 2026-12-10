@@ -56,37 +56,37 @@ Loss aversion: Reframing can shift choices.
 Type: recall
 Q: What is confirmation bias?
 A: Favouring evidence that supports what you already believe.
-Choices: They weigh past unrecoverable investment in current decisions. ; The same facts lead to different choices depending on how they are presented.
+Choices: Losses feel about twice as painful as equal gains feel good. ; Continuing something because of past investment rather than future value.
 Why: It shapes what we search for and remember. Seeking disconfirming evidence is the cure.
 
 Type: recall
 Q: What is anchoring?
 A: Judgments are pulled toward an initial number or idea, even if irrelevant.
-Choices: Overemphasizing personality and underestimating situation when explaining others' behaviour. ; The belief that abilities can be developed through effort and strategy.
+Choices: They weigh past unrecoverable investment in current decisions. ; Favouring evidence that supports what you already believe.
 Why: Experts are susceptible too. Make your own estimate before hearing others.
 
 Type: recall
 Q: What is the availability heuristic?
 A: Judging how common something is by how easily examples come to mind.
-Choices: The belief that abilities can be developed through effort and strategy. ; Judgments are pulled toward an initial number or idea, even if irrelevant.
+Choices: Overemphasizing personality and underestimating situation when explaining others' behaviour. ; Judgments are pulled toward an initial number or idea, even if irrelevant.
 Why: Vivid news inflates perceived risk. Check base rates instead.
 
 Type: recall
 Q: What does the Dunning-Kruger effect describe?
 A: Low skill can come with overestimating one's ability because the skill to judge is missing.
-Choices: Judgments are pulled toward an initial number or idea, even if irrelevant. ; Continuing something because of past investment rather than future value.
+Choices: Judging how common something is by how easily examples come to mind. ; System 1 is fast and intuitive, System 2 is slow and deliberate.
 Why: Experts may underestimate relative skill. The popular graph overstates the original findings.
 
 Type: recall
 Q: What is the sunk cost fallacy?
 A: Continuing something because of past investment rather than future value.
-Choices: The same facts lead to different choices depending on how they are presented. ; Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise.
+Choices: Overemphasizing personality and underestimating situation when explaining others' behaviour. ; Judging how common something is by how easily examples come to mind.
 Why: Past costs cannot be recovered. Ask what you would choose starting fresh.
 
 Type: recall
 Q: What is loss aversion?
 A: Losses feel about twice as painful as equal gains feel good.
-Choices: Judgments are pulled toward an initial number or idea, even if irrelevant. ; They weigh past unrecoverable investment in current decisions.
+Choices: Overemphasizing personality and underestimating situation when explaining others' behaviour. ; Judging one's own accuracy as higher than it is.
 Why: Explains holding losing investments. Reframing can shift choices.
 
 Type: explain

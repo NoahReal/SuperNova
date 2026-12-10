@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "deep-dive-more-foundatio",
+   "title": "Deep Dive: More Foundations",
+   "question": "What should you know about deep dive: more foundations?"
+  },
+  {
    "id": "number-theory",
    "title": "Number Theory",
    "question": "What should you know about number theory?"
@@ -17,11 +22,6 @@
    "id": "algebra-geometry",
    "title": "Algebra & Geometry",
    "question": "What should you know about algebra & geometry?"
-  },
-  {
-   "id": "deep-dive-more-foundatio",
-   "title": "Deep Dive: More Foundations",
-   "question": "What should you know about deep dive: more foundations?"
   },
   {
    "id": "deep-dive-reasoning",

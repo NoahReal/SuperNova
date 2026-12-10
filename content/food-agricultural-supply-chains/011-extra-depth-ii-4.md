@@ -65,49 +65,49 @@ Palm oil: Healthy.
 Type: short
 Q: Why have crop insurance?
 A: Protects against weather and price loss.
-Choices: Roughly 15 percent. ; They spike global prices.
+Choices: Not necessarily, production methods matter. ; A marketing monopoly ended in 2012.
 Why: Risk. Waste.
 
 Type: recall
 Q: What is HACCP?
 A: A system identifying and controlling food hazards.
-Choices: It speeds recalls and finds contamination sources. ; Fresh produce from Mexico and the US.
+Choices: A business buying in bulk and selling to retailers. ; It speeds recalls and finds contamination sources.
 Why: Preventive. Tax.
 
 Type: short
 Q: What does the CFIA do?
 A: Canada's food safety and inspection regulator.
-Choices: Distance food travels to reach consumers. ; They spike global prices.
+Choices: They spike global prices. ; Supply varies with growing season.
 Why: Agency. Tax.
 
 Type: recall
 Q: Why is traceability valuable?
 A: It speeds recalls and finds contamination sources.
-Choices: A business buying in bulk and selling to retailers. ; One firm controlling several supply chain stages.
+Choices: One firm controlling several supply chain stages. ; Farmers produce under agreed terms for a buyer.
 Why: Safety. Costly only.
 
 Type: short
 Q: What triggers a food recall?
 A: Contamination or mislabeling risks.
-Choices: Supply varies with growing season. ; It exports prairie grain to Asia.
+Choices: Many sellers of a similar product. ; To lock in prices before harvest.
 Why: Public safety. Sales.
 
 Type: short
 Q: What is food fortification?
 A: Adding nutrients to food.
-Choices: They spike global prices. ; Production, processing, distribution, retail and consumption.
+Choices: It drives tropical deforestation. ; Natural gas and trade disruptions.
 Why: Iodized salt. Removing.
 
 Type: short
 Q: What does packaging do?
 A: Protects food and extends shelf life.
-Choices: Distributes food to restaurants and institutions. ; Supply varies with growing season.
+Choices: About one third. ; Global sourcing and processing.
 Why: Preservation. Marketing only.
 
 Type: short
 Q: Why is palm oil controversial?
 A: It drives tropical deforestation.
-Choices: They spike global prices. ; A few firms process most beef.
+Choices: Extreme weather disrupts yields and logistics. ; Protects against weather and price loss.
 Why: Indonesia. Healthy.
 
 Type: explain

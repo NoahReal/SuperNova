@@ -19,6 +19,11 @@
    "question": "What should you know about tier 2 · core mechanics?"
   },
   {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
    "id": "tier-3-pre-exam-readines",
    "title": "Tier 3 · Pre-Exam Readiness",
    "question": "What should you know about tier 3 · pre-exam readiness?"
@@ -27,11 +32,6 @@
    "id": "extra-practice",
    "title": "Extra Practice",
    "question": "What should you know about extra practice?"
-  },
-  {
-   "id": "extended-core",
-   "title": "Extended Core",
-   "question": "What should you know about extended core?"
   }
  ]
 }

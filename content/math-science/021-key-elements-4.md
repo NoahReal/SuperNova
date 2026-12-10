@@ -27,32 +27,32 @@ Plutonium: Nuclear weapons fuel.
 Type: short
 Q: Which key element fits this description: Catalytic converters and jewellery.
 A: Platinum
-Choices: Silicon ; Calcium
+Choices: Silver ; Nitrogen
 
 Type: short
 Q: Which key element fits this description: Precious, unreactive metal.
 A: Gold
-Choices: Copper ; Calcium
+Choices: Aluminum ; Potassium
 
 Type: short
 Q: Which key element fits this description: Only metal liquid at room temperature.
 A: Mercury
-Choices: Silicon ; Chlorine
+Choices: Sodium ; Zinc
 
 Type: short
 Q: Which key element fits this description: Heavy, toxic metal, once in paint and gasoline.
 A: Lead
-Choices: Sodium ; Nitrogen
+Choices: Platinum ; Neon
 
 Type: short
 Q: Which key element fits this description: Nuclear fuel, Canada is a top producer.
 A: Uranium
-Choices: Platinum ; Zinc
+Choices: Calcium ; Mercury
 
 Type: short
 Q: Which key element fits this description: Nuclear weapons fuel.
 A: Plutonium
-Choices: Mercury ; Helium
+Choices: Carbon ; Calcium
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Platinum, Gold, Mercury, Lead).

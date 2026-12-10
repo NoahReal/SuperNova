@@ -31,42 +31,42 @@ Countries with the most neighbours: Each borders 14 countries.
 Type: short
 Q: Which world geography fact fits this description: About 2.17 million km² (Australia counts as a continent).
 A: Largest island
-Choices: Lowest point on land ; Countries with the most neighbours
+Choices: Number of countries ; Largest lake
 
 Type: short
 Q: Which world geography fact fits this description: Over 17,000 islands.
 A: Largest archipelago country
-Choices: Largest country with no coastline ; Most densely populated country
+Choices: Number of countries ; Lowest point on land
 
 Type: short
 Q: Which world geography fact fits this description: 979 m tall.
 A: Highest waterfall
-Choices: Largest country ; Largest river by volume
+Choices: Number of continents ; Largest desert
 
 Type: short
 Q: Which world geography fact fits this description: About 1.7 km wide and 108 m tall, Niagara Falls has the highest flow rate in North America.
 A: Largest waterfall (single sheet of water)
-Choices: Countries with the most neighbours ; Plate tectonics
+Choices: Largest island ; Deepest point in the ocean
 
 Type: short
 Q: Which world geography fact fits this description: About 7,000 km along the west coast of South America (the Mid-Ocean Ridge is longer, but underwater).
 A: Longest mountain range
-Choices: Number of countries ; Largest archipelago country
+Choices: Lowest point on land ; Largest country with no coastline
 
 Type: short
 Q: Which world geography fact fits this description: The biggest landlocked country.
 A: Largest country with no coastline
-Choices: Largest hot desert ; Longest mountain range
+Choices: Most populous country ; Tropics
 
 Type: short
 Q: Which world geography fact fits this description: Surrounded only by other landlocked countries.
 A: Double-landlocked countries
-Choices: Highest peaks by continent (Seven Summits) ; Most populous country
+Choices: Tropics ; Deepest point in the ocean
 
 Type: short
 Q: Which world geography fact fits this description: Each borders 14 countries.
 A: Countries with the most neighbours
-Choices: Largest rainforest ; Least populous country
+Choices: Plate tectonics ; Highest waterfall
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Largest island, Largest archipelago country, Highest waterfall, Largest waterfall (single sheet of water).

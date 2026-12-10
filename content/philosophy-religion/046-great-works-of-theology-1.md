@@ -32,42 +32,42 @@ Which work is this: Sovereignty of God, predestination. Institutes of the Christ
 Type: short
 Q: Which work is this: About 25,000 couplets, opens with the song of the reed.
 A: Masnavi
-Choices: Guide for the Perplexed ; City of God
+Choices: Ihya Ulum al-Din ; City of God
 
 Type: short
 Q: Which work is this: The Revival of the Religious Sciences, 40 books.
 A: Ihya Ulum al-Din
-Choices: Summa Theologica ; Institutes of the Christian Religion
+Choices: Guide for the Perplexed ; Summa Theologica
 
 Type: short
 Q: Which work is this: Foundation of Kabbalah.
 A: Zohar
-Choices: Masnavi ; Guide for the Perplexed
+Choices: Institutes of the Christian Religion ; Summa Theologica
 
 Type: short
 Q: Which work is this: Negative theology, prophecy, reasons for the commandments.
 A: Guide for the Perplexed
-Choices: City of God ; Confessions
+Choices: Masnavi ; Summa Theologica
 
 Type: short
 Q: Which work is this: "Our heart is restless until it rests in you".
 A: Confessions
-Choices: Guide for the Perplexed ; Ihya Ulum al-Din
+Choices: Ihya Ulum al-Din ; Guide for the Perplexed
 
 Type: short
 Q: Which work is this: 22 books.
 A: City of God
-Choices: Confessions ; Guide for the Perplexed
+Choices: Confessions ; Summa Theologica
 
 Type: short
 Q: Which work is this: Unfinished, still central to Catholic thought.
 A: Summa Theologica
-Choices: Institutes of the Christian Religion ; Confessions
+Choices: Ihya Ulum al-Din ; Institutes of the Christian Religion
 
 Type: short
 Q: Which work is this: Sovereignty of God, predestination.
 A: Institutes of the Christian Religion
-Choices: Masnavi ; Zohar
+Choices: Zohar ; Summa Theologica
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Masnavi, Ihya Ulum al-Din, Zohar, Guide for the Perplexed).

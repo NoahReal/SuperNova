@@ -59,43 +59,43 @@ Demurrage: Fuel.
 Type: short
 Q: Why is the Trans-Canada important to trucking?
 A: It links regions for goods.
-Choices: The largest freight railroads by revenue. ; Limits on driving time for safety.
+Choices: Cost advantages on long hauls. ; 1,435 millimetres.
 Why: Freight corridor. Rail.
 
 Type: recall
 Q: What is the Ambassador Bridge?
 A: A key trade crossing between Windsor and Detroit.
-Choices: A fee for keeping containers or cars beyond allowed time. ; A yard where cars are sorted into trains.
+Choices: Full truckload moving a whole trailer for one shipper. ; Long hours, low pay and an aging workforce.
 Why: Auto trade. Canal.
 
 Type: short
 Q: Why do ports connect to rail?
 A: To move containers inland efficiently.
-Choices: The largest freight railroads by revenue. ; Less-than-truckload, sharing trailer space.
+Choices: Less-than-truckload, sharing trailer space. ; The largest freight railroads by revenue.
 Why: Double stack. Roads.
 
 Type: recall
 Q: What is double-stack rail?
 A: Containers stacked two high on rail cars.
-Choices: Transferring goods directly from inbound to outbound without storage. ; Moving cargo in containers across multiple modes.
+Choices: Low rolling resistance moves heavy loads cheaply. ; A yard where cars are sorted into trains.
 Why: Efficiency. Single.
 
 Type: short
 Q: Why is intermodal growing?
 A: Cost advantages on long hauls.
-Choices: Less-than-truckload, sharing trailer space. ; The largest freight railroads by revenue.
+Choices: High energy density and efficiency. ; 1,435 millimetres.
 Why: Cheaper. Slower.
 
 Type: recall
 Q: What is PTC?
 A: A system that prevents certain train collisions and overspeed.
-Choices: Canada's largest railway, running coast to coast. ; Short-haul trucking of containers to or from ports or rail.
+Choices: A twenty-foot equivalent unit, a container measure. ; Canada's largest railway, running coast to coast.
 Why: Safety. Fuel.
 
 Type: recall
 Q: What is demurrage?
 A: A fee for keeping containers or cars beyond allowed time.
-Choices: An added fee tied to diesel prices. ; A yard where cars are sorted into trains.
+Choices: Transferring goods directly from inbound to outbound without storage. ; Long hours, low pay and an aging workforce.
 Why: Penalty. Fuel.
 
 Type: explain

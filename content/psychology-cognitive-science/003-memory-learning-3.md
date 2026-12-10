@@ -59,43 +59,43 @@ Memory consolidation: Sleep loss impairs it.
 Type: recall
 Q: What is the testing effect?
 A: Recalling information from memory strengthens it more than re-reading.
-Choices: A limited system that holds and manipulates information for a few seconds. ; Memory declines rapidly at first and then levels off unless reviewed.
+Choices: Learning conditions that slow initial performance but improve long-term retention. ; Deeper, meaning-based processing produces better memory than shallow processing.
 Why: Retrieval itself reconsolidates the memory. It works best with feedback and when retrieval is challenging but possible.
 
 Type: recall
 Q: What is interleaving?
 A: Mixing different problem types in practice instead of blocking one type.
-Choices: Later misleading information alters the memory of an earlier event. ; Pulling information out of memory strengthens it more than seeing it again.
+Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; A short-term workspace for manipulating information, holding about four chunks at once.
 Why: It forces learners to choose strategies, not just apply the last one. It feels less fluent but improves later transfer.
 
 Type: recall
 Q: What are desirable difficulties?
 A: Learning conditions that slow initial performance but improve long-term retention.
-Choices: Memory for skills and habits, such as riding a bike. ; Deeper, meaning-based processing produces better memory than shallow processing.
+Choices: Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. ; A short-term workspace for manipulating information, holding about four chunks at once.
 Why: Effort during encoding strengthens memory. Too much difficulty without the necessary background becomes unhelpful.
 
 Type: recall
 Q: What is chunking?
 A: Grouping items into meaningful units to fit more into working memory.
-Choices: The process of stabilizing new memories, especially during sleep. ; Recalling information from memory strengthens it more than re-reading.
+Choices: Learning conditions that slow initial performance but improve long-term retention. ; It builds familiarity, which feels like understanding but does not test recall.
 Why: Experts see patterns as single chunks. Chunks depend on prior knowledge.
 
 Type: recall
 Q: What do levels of processing say about memory?
 A: Deeper, meaning-based processing produces better memory than shallow processing.
-Choices: Recall is best when retrieval cues match the conditions during learning. ; It builds familiarity, which feels like understanding but does not test recall.
+Choices: Mixing different problem types in practice instead of blocking one type. ; Spaced practice, retrieval practice, interleaving and elaboration.
 Why: Thinking about meaning links information to existing knowledge. Depth is hard to measure independently.
 
 Type: recall
 Q: How does elaborative encoding help?
 A: Explaining new ideas in your own words and linking them to what you know improves recall.
-Choices: Memory for new material drops steeply at first, then levels off. ; Retrieval after a delay strengthens memory more than massed repetition.
+Choices: It consolidates new learning, replaying and stabilising it. ; Encoding takes information in, storage keeps it, and retrieval brings it back.
 Why: It builds more retrieval routes. Incorrect elaborations can embed misconceptions.
 
 Type: recall
 Q: What is memory consolidation?
 A: The process of stabilizing new memories, especially during sleep.
-Choices: Grouping items into meaningful units to fit more into working memory. ; Recalling information from memory strengthens it more than re-reading.
+Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; Retrieval after a delay strengthens memory more than massed repetition.
 Why: Neural replay strengthens connections overnight. Sleep loss impairs it.
 
 Type: explain

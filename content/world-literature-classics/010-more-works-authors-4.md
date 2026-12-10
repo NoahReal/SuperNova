@@ -65,49 +65,49 @@ Huxley: Mixing authors.
 Type: recall
 Q: What is War and Peace?
 A: Tolstoy's epic of Russian society during the Napoleonic wars.
-Choices: A Spanish novel about a man inspired by chivalric tales. ; A Mesopotamian epic about a king seeking immortality.
+Choices: A poem journeying through Hell, Purgatory and Paradise. ; The wrath of Achilles during the Trojan War.
 Why: It blends history and fiction. Crediting Dostoevsky.
 
 Type: recall
 Q: What is Crime and Punishment about?
 A: A student who murders and struggles with guilt.
-Choices: Chinua Achebe's novel of Igbo society and colonialism. ; A poem journeying through Hell, Purgatory and Paradise.
+Choices: Southern novels like The Sound and the Fury. ; An epic poem about the fall of Adam and Eve.
 Why: It probes morality. Crediting Tolstoy.
 
 Type: recall
 Q: What is Madame Bovary?
 A: Flaubert's realist novel about a woman's romantic delusions.
-Choices: Emily Bronte's novel of passion and revenge. ; A Spanish novel about a man inspired by chivalric tales.
+Choices: The wrath of Achilles during the Trojan War. ; A collection of tales told by Scheherazade.
 Why: It shaped the modern novel. Crediting Balzac.
 
 Type: recall
 Q: What is The Trial about?
 A: A man arrested and prosecuted without knowing the charge.
-Choices: A vast Indian epic including the Bhagavad Gita. ; Flaubert's realist novel about a woman's romantic delusions.
+Choices: A collection of tales told by people avoiding the plague. ; A poem journeying through Hell, Purgatory and Paradise.
 Why: It shows bureaucratic absurdity. Calling it a thriller.
 
 Type: recall
 Q: What is Ulysses?
 A: Joyce's novel following one day in Dublin.
-Choices: A vast Indian epic including the Bhagavad Gita. ; Pride and Prejudice, Emma and Sense and Sensibility.
+Choices: Pride and Prejudice, Emma and Sense and Sensibility. ; A collection of tales told by Scheherazade.
 Why: It mirrors the Odyssey. Mixing with Finnegans Wake.
 
 Type: short
 Q: What did Virginia Woolf write?
 A: Mrs Dalloway and To the Lighthouse.
-Choices: Psychologically complex plays like Medea. ; Old English.
+Choices: The Iliad and the Odyssey. ; Harper Lee.
 Why: She used stream of consciousness. Crediting Joyce only.
 
 Type: short
 Q: What are Orwell's famous novels?
 A: Animal Farm and Nineteen Eighty-Four.
-Choices: Mary Shelley. ; Herman Melville.
+Choices: Hamlet, Othello, King Lear and Macbeth. ; French comedies such as Tartuffe.
 Why: They critique totalitarianism. Naming Huxley.
 
 Type: short
 Q: What is Brave New World?
 A: A dystopia of engineered conformity.
-Choices: Justice and the ideal state. ; Lord Byron.
+Choices: Sophocles. ; Harper Lee.
 Why: It differs from Orwell's. Mixing authors.
 
 Type: explain

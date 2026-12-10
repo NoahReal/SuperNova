@@ -41,25 +41,25 @@ Get the ball rolling: Business-casual.
 Type: short
 Q: What does the idiom “miss the boat” mean?
 A: To lose an opportunity.
-Choices: To give up. ; Informed about what is happening.
+Choices: To take on too much. ; Something with both benefits and drawbacks.
 Why: Example: If you wait any longer, you'll miss the boat. Informal.
 
 Type: short
 Q: What does the idiom “add insult to injury” mean?
 A: To make a bad situation worse.
-Choices: Something with both benefits and drawbacks. ; To give up.
+Choices: To describe exactly what is true. ; To attract the most attention.
 Why: Example: The airline lost my bag and added insult to injury by charging a fee. Used for complaints.
 
 Type: short
 Q: What does the idiom “call it a day” mean?
 A: To stop working for the day.
-Choices: To avoid the main point. ; To understand the hidden meaning.
+Choices: Normal and expected. ; To act too soon.
 Why: Example: Let's call it a day. Casual.
 
 Type: short
 Q: What does the idiom “get the ball rolling” mean?
 A: To start a process.
-Choices: To reveal a secret. ; Something with both benefits and drawbacks.
+Choices: To reveal a secret. ; Normal and expected.
 Why: Example: I'll get the ball rolling with an email. Business-casual.
 
 Type: explain

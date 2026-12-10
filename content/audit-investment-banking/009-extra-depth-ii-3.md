@@ -59,43 +59,43 @@ Glass-Steagall: Auditing.
 Type: short
 Q: Why must auditors be independent?
 A: To keep opinions objective.
-Choices: Fair except for a specific issue. ; Presentations to investors before pricing.
+Choices: An offer made without board approval. ; Advises on deals and raises capital.
 Why: Fee and relationship limits. Not needed.
 
 Type: recall
 Q: What did Sarbanes-Oxley do?
 A: Strengthened corporate governance and auditing after Enron.
-Choices: The risk of issuing a wrong opinion. ; Helps buyers or sellers structure and negotiate deals.
+Choices: Helps buyers or sellers structure and negotiate deals. ; The US regulator overseeing public company auditors.
 Why: 2002. Banks.
 
 Type: recall
 Q: What is the PCAOB?
 A: The US regulator overseeing public company auditors.
-Choices: The size of error that would influence users' decisions. ; An option to sell extra shares to stabilize IPO prices.
+Choices: A presentation banks use to win mandates. ; The auditor could not obtain enough evidence.
 Why: Created by SOX. Bank.
 
 Type: short
 Q: Who are the Big Four?
 A: Deloitte, PwC, EY and KPMG.
-Choices: Debt for highly indebted borrowers. ; Assumption the entity will continue operating.
+Choices: Investigating financial records for fraud. ; An offer made without board approval.
 Why: Dominant firms. Goldman.
 
 Type: short
 Q: What is forensic accounting?
 A: Investigating financial records for fraud.
-Choices: Fair except for a specific issue. ; Analyzes companies and issues recommendations.
+Choices: Analyzes companies and issues recommendations. ; Make markets and execute client orders.
 Why: Courts use it. Tax.
 
 Type: short
 Q: What does investment banking do?
 A: Advises on deals and raises capital.
-Choices: Make markets and execute client orders. ; Analyzes companies and issues recommendations.
+Choices: Selling a business unit. ; Commercial and investment banking.
 Why: M&A and underwriting. Taking deposits.
 
 Type: short
 Q: What did Glass-Steagall separate?
 A: Commercial and investment banking.
-Choices: Debt for highly indebted borrowers. ; To keep opinions objective.
+Choices: A loan shared among several lenders. ; A deal raising acquirer EPS.
 Why: 1933. Auditing.
 
 Type: explain

@@ -56,37 +56,37 @@ Satire (deep dive): Misread satire can be taken literally.
 Type: recall
 Q: What is the rule of three in comedy?
 A: Setup, setup, punchline: two similar items then a surprise third.
-Choices: Humor drawn from everyday life, as Seinfeld popularized. ; A tradition of mock insults delivered in good humor at a guest of honor.
+Choices: Delivering absurd lines with a straight face. ; Humor drawn from everyday life, as Seinfeld popularized.
 Why: Pattern then break gives surprise. Overuse becomes predictable.
 
 Type: recall
 Q: How does misdirection create jokes?
 A: It leads the audience to expect one meaning then reveals another.
-Choices: Returning to an earlier joke later for a bigger laugh. ; Satire of social conventions, as in Wilde's The Importance of Being Earnest.
+Choices: Returning to an earlier joke later for a bigger laugh. ; Short scenes built on one premise, as on Saturday Night Live and Monty Python.
 Why: Garden path setup creates surprise. Too obvious a setup deflates it.
 
 Type: recall
 Q: Why do jokes work as release?
 A: Building tension then relieving it triggers laughter.
-Choices: A recurring cast in familiar settings solves a small problem each episode. ; Parody imitates a work for humor, satire targets society or ideas.
+Choices: Satire of social conventions, as in Wilde's The Importance of Being Earnest. ; Delivering absurd lines with a straight face.
 Why: Surprise reduces perceived threat. Poor timing misses the release.
 
 Type: recall
 Q: What is yes-and in improv?
 A: Accept your partner's idea and add to it.
-Choices: Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon. ; Strong opener, escalating bits, callbacks and a closer.
+Choices: Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon. ; Parody imitates a work for humor, satire targets society or ideas.
 Why: Building on offers keeps scenes moving. Blocking kills momentum.
 
 Type: recall
 Q: How is a stand-up set built?
 A: Strong opener, escalating bits, callbacks and a closer.
-Choices: Humor that exposes folly or vice through irony and exaggeration, like Swift's A Modest Proposal. ; It leads the audience to expect one meaning then reveals another.
+Choices: It leads the audience to expect one meaning then reveals another. ; Humor drawn from everyday life, as Seinfeld popularized.
 Why: Callbacks reward attention. Weak middle loses the room.
 
 Type: recall
 Q: What is satire?
 A: Humor that exposes folly or vice through irony and exaggeration, like Swift's A Modest Proposal.
-Choices: Humor about grim subjects like death, creating discomfort and laughter. ; A tradition of mock insults delivered in good humor at a guest of honor.
+Choices: Humor drawn from everyday life, as Seinfeld popularized. ; Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon.
 Why: Exaggeration reveals truth. Misread satire can be taken literally.
 
 Type: explain

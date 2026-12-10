@@ -44,52 +44,52 @@ Rhine: Major commercial river from the Swiss Alps to the North Sea.
 Type: short
 Q: Which nature & landmark fits this description: Europe's great mountain range across eight countries, home of Mont Blanc and the Matterhorn.
 A: Alps
-Choices: Sardinia ; Eiffel Tower
+Choices: North Atlantic Drift ; Sagrada Família
 
 Type: short
 Q: Which nature & landmark fits this description: Range forming the French-Spanish border.
 A: Pyrenees
-Choices: Kaliningrad ; Eiffel Tower
+Choices: Balearic Islands ; Apennines
 
 Type: short
 Q: Which nature & landmark fits this description: Long arc of mountains through Slovakia, Poland, Ukraine and Romania.
 A: Carpathian Mountains
-Choices: Lake Onega ; Andalusia
+Choices: Rhine ; Santorini
 
 Type: short
 Q: Which nature & landmark fits this description: Traditional boundary between Europe and Asia.
 A: Ural Mountains
-Choices: Isle of Skye ; Stonehenge
+Choices: Irish Sea ; Baltic states
 
 Type: short
 Q: Which nature & landmark fits this description: Range between the Black and Caspian seas, with Mount Elbrus.
 A: Caucasus Mountains
-Choices: Lake Lucerne ; Cyclades
+Choices: Wadden Sea ; Iron Curtain
 
 Type: short
 Q: Which nature & landmark fits this description: Highest peak in the Alps at about 4,806 m.
 A: Mont Blanc
-Choices: Shannon ; Mediterranean climate
+Choices: Big Ben ; Gotland
 
 Type: short
 Q: Which nature & landmark fits this description: Europe's highest mountain at 5,642 m, in the Caucasus.
 A: Mount Elbrus
-Choices: Lake Garda ; Europe-Asia boundary
+Choices: Europe-Asia boundary ; Camargue
 
 Type: short
 Q: Which nature & landmark fits this description: Iconic pyramid-shaped Alpine peak.
 A: Matterhorn
-Choices: Loch Ness ; Channel Tunnel
+Choices: Black Forest ; Neva
 
 Type: short
 Q: Which nature & landmark fits this description: Volcano that buried Pompeii in 79 AD.
 A: Mount Vesuvius
-Choices: Rock of Gibraltar ; Kjölen
+Choices: Arno ; Adriatic Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Flows through 10 countries and four capitals, from Germany to the Black Sea.
 A: Danube
-Choices: Arctic Ocean (Europe) ; Brittany
+Choices: Wallonia ; Rhodope Mountains
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alps, Pyrenees, Carpathian Mountains, Apennines).

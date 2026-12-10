@@ -59,43 +59,43 @@ Fall of the Berlin Wall: Transitions caused hardship.
 Type: recall
 Q: How did mass production create a consumer society?
 A: Cheaper goods and rising wages let ordinary people buy more.
-Choices: Workers who smashed machines in the early 1800s to protect jobs. ; A decentralised digital currency without a central bank.
+Choices: Messages moved at the speed of electricity across continents. ; US aid that helped rebuild Western Europe after World War II.
 Why: Credit expanded spending. Debt and waste grew.
 
 Type: recall
 Q: What did Keynes argue in the Great Depression?
 A: Governments should spend to lift demand in downturns.
-Choices: Eastern Europe moved from planning towards markets. ; It let one worker spin multiple threads, boosting textile output.
+Choices: It disrupted supply chains and accelerated remote work and e-commerce. ; It cut car production time and cost.
 Why: Deficits can stabilise output. Critics warn about inflation and debt.
 
 Type: recall
 Q: What was the Marshall Plan?
 A: US aid that helped rebuild Western Europe after World War II.
-Choices: Governments should spend to lift demand in downturns. ; It cut car production time and cost.
+Choices: It disrupted supply chains and accelerated remote work and e-commerce. ; Workers who smashed machines in the early 1800s to protect jobs.
 Why: It aided recovery and stability. It also built US influence.
 
 Type: recall
 Q: What was the Green Revolution?
 A: New crop varieties and fertiliser raised yields from the 1960s.
-Choices: It let one worker spin multiple threads, boosting textile output. ; It disrupted supply chains and accelerated remote work and e-commerce.
+Choices: The fencing off of common land in Britain into private farms. ; High inflation with high unemployment and slow growth.
 Why: It averted famines in Asia. It needed heavy inputs and water.
 
 Type: recall
 Q: What was stagflation in the 1970s?
 A: High inflation with high unemployment and slow growth.
-Choices: A policy of maximising exports and hoarding gold to build national wealth. ; It let one worker spin multiple threads, boosting textile output.
+Choices: It cut car production time and cost. ; Policies of deregulation, privatisation and free trade from the 1980s.
 Why: Oil shocks contributed. It challenged Keynesian ideas.
 
 Type: recall
 Q: What is neoliberalism?
 A: Policies of deregulation, privatisation and free trade from the 1980s.
-Choices: That specialisation and markets create wealth through the invisible hand. ; It disrupted supply chains and accelerated remote work and e-commerce.
+Choices: It could affect many industries like electricity did. ; That specialisation and markets create wealth through the invisible hand.
 Why: Reagan and Thatcher promoted it. Critics link it to inequality.
 
 Type: recall
 Q: How did 1989 reshape economies?
 A: Eastern Europe moved from planning towards markets.
-Choices: The fencing off of common land in Britain into private farms. ; It could affect many industries like electricity did.
+Choices: A policy of maximising exports and hoarding gold to build national wealth. ; That specialisation and markets create wealth through the invisible hand.
 Why: Global labour supply surged. Transitions caused hardship.
 
 Type: explain

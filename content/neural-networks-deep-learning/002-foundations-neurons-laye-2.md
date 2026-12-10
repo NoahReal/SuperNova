@@ -53,37 +53,37 @@ Tensor: Getting the shapes to line up is the most common source of bugs.
 Type: recall
 Q: What are the three kinds of layers in a basic network?
 A: The input layer takes in the data, hidden layers transform it, and the output layer gives the prediction.
-Choices: A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions. ; Rectified Linear Unit: output = max(0, x).
+Choices: A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions. ; They add non-linearity, so stacked layers can model curved, complex relationships.
 Why: Each hidden layer builds features out of the one before it, from simple patterns to more abstract ones. More layers add power but also make training harder and the model harder to interpret.
 
 Type: recall
 Q: What is a multilayer perceptron?
 A: A fully connected feed-forward network with one or more hidden layers.
-Choices: A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions. ; Input data flows through the layers to produce a prediction.
+Choices: They add non-linearity, so stacked layers can model curved, complex relationships. ; The adjustable numbers (parameters) the network learns during training.
 Why: Every neuron in a layer connects to every neuron in the next, and data flows in one direction from input to output. It ignores structure such as the layout of pixels or word order, so CNNs and transformers do better on images and text.
 
 Type: recall
 Q: What happens in a forward pass?
 A: Input data flows through the layers to produce a prediction.
-Choices: Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1. ; A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
+Choices: A network with even one wide enough hidden layer can approximate any continuous function to any accuracy. ; A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
 Why: Each layer multiplies by its weights, adds biases and applies its activation, then hands the result on. A forward pass alone learns nothing, learning needs the backward pass.
 
 Type: recall
 Q: What does the universal approximation theorem say?
 A: A network with even one wide enough hidden layer can approximate any continuous function to any accuracy.
-Choices: They add non-linearity, so stacked layers can model curved, complex relationships. ; A weighted sum of its inputs plus a bias, passed through an activation function.
+Choices: The adjustable numbers (parameters) the network learns during training. ; A weighted sum of its inputs plus a bias, passed through an activation function.
 Why: Enough non-linear neurons, combined, can bend into any shape of function. It proves such a network exists, not that training will find it or that it will generalise.
 
 Type: recall
 Q: How close are artificial neural networks to real brains?
 A: Loosely inspired by them, but far simpler: real neurons spike, rewire and use chemistry.
-Choices: Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1. ; A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
+Choices: The adjustable numbers (parameters) the network learns during training. ; Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
 Why: The shared idea is many simple units whose connection strengths change with experience. Treating ANNs as brain models can mislead, they learn very differently, using backprop and huge amounts of data.
 
 Type: recall
 Q: What is a tensor in deep learning?
 A: A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
-Choices: The adjustable numbers (parameters) the network learns during training. ; A network with even one wide enough hidden layer can approximate any continuous function to any accuracy.
+Choices: They add non-linearity, so stacked layers can model curved, complex relationships. ; Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
 Why: Images, batches and weights are all stored as tensors, and GPUs process tensor maths in parallel. Getting the shapes to line up is the most common source of bugs.
 
 Type: explain

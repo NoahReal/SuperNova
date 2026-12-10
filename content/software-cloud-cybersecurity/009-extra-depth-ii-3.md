@@ -65,49 +65,49 @@ Phishing: Hardware.
 Type: short
 Q: What is symmetric encryption?
 A: One shared key encrypts and decrypts.
-Choices: Manipulating people to reveal access. ; Attackers exploit known vulnerabilities.
+Choices: Three copies, two media, one offsite. ; Encrypted, authenticated connections.
 Why: Fast. Two keys.
 
 Type: recall
 Q: What is asymmetric encryption?
 A: A public key encrypts and a private key decrypts.
-Choices: An isolated data centre within a region. ; Encoding data so only authorized parties read it.
+Choices: Encoding data so only authorized parties read it. ; Infrastructure, platform and software as a service.
 Why: Used for key exchange. One key.
 
 Type: short
 Q: What is a hash?
 A: A fixed-length fingerprint of data.
-Choices: A geographic area with data centres. ; A lightweight packaged app environment.
+Choices: Attackers exploit known vulnerabilities. ; Confidentiality, integrity and availability.
 Why: One-way. Reversible.
 
 Type: short
 Q: What does TLS provide?
 A: Encrypted, authenticated connections.
-Choices: An architectural style using HTTP resources. ; Filters network traffic by rules.
+Choices: Giving only the access needed. ; Automated build, test and deployment pipelines.
 Why: HTTPS uses it. Speed.
 
 Type: recall
 Q: What does a digital certificate prove?
 A: That a public key belongs to an entity.
-Choices: Scaling resources up or down with demand. ; An isolated data centre within a region.
+Choices: Infrastructure, platform and software as a service. ; A defined interface for software to communicate.
 Why: CA signs it. Password.
 
 Type: short
 Q: What is multi-factor authentication?
 A: Using two or more proof types.
-Choices: An architectural style using HTTP resources. ; Inserting malicious queries through input.
+Choices: Confidentiality, integrity and availability. ; Encrypted, authenticated connections.
 Why: Blocks stolen passwords. Longer password.
 
 Type: short
 Q: Why use a password manager?
 A: Unique strong passwords for every site.
-Choices: A flaw unknown to the vendor. ; Confidentiality, integrity and availability.
+Choices: Orchestrates containers at scale. ; Deceptive messages stealing credentials.
 Why: Reduces reuse. Memory.
 
 Type: short
 Q: What is phishing?
 A: Deceptive messages stealing credentials.
-Choices: Manipulating people to reveal access. ; A flaw unknown to the vendor.
+Choices: Using two or more proof types. ; A lightweight packaged app environment.
 Why: Check senders and links. Hardware.
 
 Type: explain

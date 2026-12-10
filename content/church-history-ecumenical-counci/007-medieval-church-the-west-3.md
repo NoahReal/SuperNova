@@ -65,49 +65,49 @@ Council of Constance (1414-18): Popes later rejected conciliarism.
 Type: recall
 Q: What was the medieval Inquisition?
 A: Church courts begun in the 1230s to find and judge heresy, using torture from 1252.
-Choices: Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power. ; Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
+Choices: A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077). ; Monastic reform from Cluny abbey (founded 910) that freed monasteries from local lords and stressed discipline.
 Why: Pope Gregory IX formalized it. Reputation for brutality is partly deserved, partly exaggerated.
 
 Type: recall
 Q: What did the First Council of Lyon (1245) do?
 A: It deposed Emperor Frederick II and organized a crusade.
-Choices: His Summa Theologiae synthesized Aristotle with Christian doctrine. ; It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it.
+Choices: Seven popes lived in Avignon under French influence instead of Rome. ; It addressed reform and condemned conciliarism, ending as Luther began.
 Why: Innocent IV fled imperial forces to Lyon. Showed the peak of papal-imperial conflict.
 
 Type: recall
 Q: What did the Second Council of Lyon (1274) attempt?
 A: Reunion with the Greek church and the establishment of papal election rules.
-Choices: A royal-controlled tribunal from 1478 that investigated conversos and later Protestants. ; Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty.
+Choices: Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III. ; Church courts begun in the 1230s to find and judge heresy, using torture from 1252.
 Why: Byzantium sought help against enemies. Union was repudiated in the East after 1282.
 
 Type: recall
 Q: What did the Council of Vienne do?
 A: It suppressed the Knights Templar at the urging of Philip IV of France.
-Choices: Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099. ; His Summa Theologiae synthesized Aristotle with Christian doctrine.
+Choices: It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope. ; He founded the Franciscans (approved 1209-10), embracing poverty and simple preaching.
 Why: Philip wanted their wealth. Templar leaders were burned, including Jacques de Molay in 1314.
 
 Type: recall
 Q: What was the Avignon papacy (1309-77)?
 A: Seven popes lived in Avignon under French influence instead of Rome.
-Choices: Reunion with the Greek church and the establishment of papal election rules. ; A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
+Choices: They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415. ; A royal-controlled tribunal from 1478 that investigated conversos and later Protestants.
 Why: Rome was unsafe and the French king was powerful. Critics called it the Babylonian captivity.
 
 Type: recall
 Q: What was the Western Schism (1378-1417)?
 A: Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty.
-Choices: A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077). ; Monastic reform from Cluny abbey (founded 910) that freed monasteries from local lords and stressed discipline.
+Choices: Seven popes lived in Avignon under French influence instead of Rome. ; It ended the Western Schism by electing Martin V and condemned Wycliffe and Hus.
 Why: Disputed election after Gregory XI's return to Rome. Damaged papal prestige and fueled conciliarism.
 
 Type: recall
 Q: What did John Wycliffe and Jan Hus teach?
 A: They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415.
-Choices: It suppressed the Knights Templar at the urging of Philip IV of France. ; It addressed reform and condemned conciliarism, ending as Luther began.
+Choices: Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099. ; It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
 Why: Early reformers anticipated Luther. Hus's death sparked the Hussite wars.
 
 Type: recall
 Q: What did the Council of Constance do?
 A: It ended the Western Schism by electing Martin V and condemned Wycliffe and Hus.
-Choices: Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III. ; Church courts begun in the 1230s to find and judge heresy, using torture from 1252.
+Choices: Pope Urban II's call at Clermont in 1095 for armed pilgrimage to free Jerusalem, taken in 1099. ; Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
 Why: Decree Haec Sancta asserted conciliar authority. Popes later rejected conciliarism.
 
 Type: explain

@@ -65,37 +65,37 @@ Lester B. Pearson: Maple Leaf flag: Many policies span governments; this is the 
 Type: short
 Q: Which prime minister is linked to Equalization (began in 1957)?
 A: Louis St. Laurent.
-Choices: Mackenzie Bowell. ; Maple Leaf flag, Medicare
+Choices: Canada Child Benefit, Cannabis legalisation ; Arthur Meighen.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Louis St. Laurent is remembered for.
 A: Newfoundland joins, NATO
-Choices: Mackenzie Bowell. ; Patronage appointments, Free trade debate
+Choices: Canada-US Free Trade Agreement, GST ; Bank of Canada, CBC precursor
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Canadian Bill of Rights (statute passed in 1960)?
 A: John Diefenbaker.
-Choices: Clarity Act, Kyoto Protocol ; William Lyon Mackenzie King.
+Choices: Newfoundland joins, NATO ; John Thompson.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to First Nations federal vote (status Indians given the vote in 1960)?
 A: John Diefenbaker.
-Choices: Jean Chrétien. ; Newfoundland joins, NATO
+Choices: Canada-US Free Trade Agreement, GST ; John A. Macdonald.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Avro Arrow (cancelled in 1959)?
 A: John Diefenbaker.
-Choices: John Turner. ; Maple Leaf flag, Medicare
+Choices: First World War leadership, Conscription ; Manitoba Schools Question, Cabinet revolt
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Women in cabinet (Ellen Fairclough became first woman cabinet minister in 1957)?
 A: John Diefenbaker.
-Choices: Canada-US Free Trade Agreement, GST ; Patronage appointments, Free trade debate
+Choices: Clarity Act, Kyoto Protocol ; Louis St. Laurent.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: recall
@@ -106,7 +106,7 @@ Why: Pick the two that fit best and repeat them. Remember the context as well as
 Type: short
 Q: Which prime minister is linked to Maple Leaf flag (adopted in 1965)?
 A: Lester B. Pearson.
-Choices: Brian Mulroney. ; Patronage appointments, Free trade debate
+Choices: Supreme Court of Canada, Secret ballot ; First World War leadership, Conscription
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

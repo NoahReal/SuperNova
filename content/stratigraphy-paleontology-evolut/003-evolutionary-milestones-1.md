@@ -56,37 +56,37 @@ Land plants: Fungal partnerships helped them root.
 Type: recall
 Q: When does the earliest evidence of life appear?
 A: Around 3.5 billion years ago, as microbial mats and stromatolites.
-Choices: Around 470 million years ago in the Ordovician. ; A rapid diversification of animal body plans about 540 million years ago.
+Choices: A rapid diversification of animal body plans about 540 million years ago. ; Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods.
 Why: Prokaryotes dominated for billions of years. Some claims of older life remain contested.
 
 Type: recall
 Q: What was the Great Oxidation Event?
 A: About 2.4 billion years ago cyanobacteria raised atmospheric oxygen.
-Choices: A rapid diversification of animal body plans about 540 million years ago. ; Around 470 million years ago in the Ordovician.
+Choices: Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells. ; Around 3.5 billion years ago, as microbial mats and stromatolites.
 Why: Photosynthesis released free O2 faster than it was absorbed. It poisoned many anaerobes and rusted ocean iron into banded formations.
 
 Type: recall
 Q: What is the endosymbiotic theory?
 A: Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells.
-Choices: About 2.4 billion years ago cyanobacteria raised atmospheric oxygen. ; After the Cretaceous extinction, in the Paleocene and Eocene.
+Choices: A rapid diversification of animal body plans about 540 million years ago. ; Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods.
 Why: They have their own circular DNA and double membranes. It explains eukaryotes but the host cell's origin is debated.
 
 Type: recall
 Q: What was the Cambrian explosion?
 A: A rapid diversification of animal body plans about 540 million years ago.
-Choices: Around 3.5 billion years ago, as microbial mats and stromatolites. ; Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods.
+Choices: It let vertebrates reproduce away from water. ; Species stay stable for long periods, with change concentrated in short bursts around speciation.
 Why: Predation, oxygen and ecology likely fueled it. It was rapid on geological scales, still tens of millions of years.
 
 Type: recall
 Q: Why is Tiktaalik important?
 A: It is a fish with limb-like fins and a neck, showing the transition to land vertebrates.
-Choices: Around 470 million years ago in the Ordovician. ; Species stay stable for long periods, with change concentrated in short bursts around speciation.
+Choices: A rapid diversification of animal body plans about 540 million years ago. ; Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells.
 Why: Fins with wrist-like bones allowed propping in shallows. It is a transitional form, not a direct ancestor.
 
 Type: recall
 Q: When did plants colonize land?
 A: Around 470 million years ago in the Ordovician.
-Choices: Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods. ; After the Cretaceous extinction, in the Paleocene and Eocene.
+Choices: It let vertebrates reproduce away from water. ; It is a fish with limb-like fins and a neck, showing the transition to land vertebrates.
 Why: Mosses and liverwort-like forms came first. Fungal partnerships helped them root.
 
 Type: explain

@@ -50,31 +50,31 @@ Permitting bottleneck: Faster permitting risks community and ecological harm, so
 Type: recall
 Q: Why do mega-projects almost always run over budget?
 A: Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation.
-Choices: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity. ; Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
+Choices: Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto. ; Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
 Why: Winning approval often requires low estimates, and once sunk costs are large, cancelling is politically hard. Reference-class forecasting (using similar past projects) improves estimates but is rarely used.
 
 Type: recall
 Q: What do giant dams trade off?
 A: They provide power, flood control and water storage but alter rivers and displace people.
-Choices: Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. ; Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
+Choices: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity. ; Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
 Why: Dam height creates head pressure that spins turbines, reservoirs also store water across seasons. Sedimentation, ecological damage and relocation costs can outweigh benefits.
 
 Type: recall
 Q: Why do new nuclear plants in the West cost so much and take so long?
 A: Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
-Choices: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity. ; Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
+Choices: Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. ; They provide power, flood control and water storage but alter rivers and displace people.
 Why: Each plant is a one-off with huge safety requirements, so learning curves do not compound. Standardised designs and fleet building (as in South Korea) lower cost but need sustained pipelines.
 
 Type: recall
 Q: Why do countries build cross-border power links?
 A: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity.
-Choices: Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs. ; Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
+Choices: Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs. ; Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation.
 Why: Weather and demand differ across regions, so combined variance is smaller than separate variance. Interconnectors expose grids to neighbours' problems and need political agreement on cost sharing.
 
 Type: recall
 Q: Why does building transmission lines take a decade?
 A: Multiple jurisdictions, environmental reviews and landowner opposition each hold a veto.
-Choices: Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs. ; Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation.
+Choices: Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity. ; Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation.
 Why: Costs fall on one place but benefits flow elsewhere, making local approval hard. Faster permitting risks community and ecological harm, so reforms balance speed and consent.
 
 Type: explain

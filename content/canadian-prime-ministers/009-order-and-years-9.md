@@ -59,43 +59,43 @@ After Trudeau: Short reigns like Abbott to Tupper blur together.
 Type: short
 Q: Who became prime minister immediately after John Turner?
 A: Brian Mulroney.
-Choices: Lester B. Pearson. ; 1948-1957.
+Choices: Charles Tupper. ; William Lyon Mackenzie King.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Brian Mulroney?
 A: Kim Campbell.
-Choices: Charles Tupper. ; John Diefenbaker.
+Choices: Jean Chrétien. ; John Diefenbaker.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Kim Campbell?
 A: Jean Chrétien.
-Choices: John Thompson. ; 1979-1980.
+Choices: John Diefenbaker. ; Arthur Meighen.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Jean Chrétien?
 A: Paul Martin.
-Choices: William Lyon Mackenzie King. ; Kim Campbell.
+Choices: 1891-1892. ; R. B. Bennett.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Paul Martin?
 A: Stephen Harper.
-Choices: Charles Tupper. ; Joe Clark.
+Choices: Lester B. Pearson. ; Mark Carney.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Stephen Harper?
 A: Justin Trudeau.
-Choices: 1984. ; 1963-1968.
+Choices: 1984. ; Robert Borden.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Justin Trudeau?
 A: Mark Carney.
-Choices: Charles Tupper. ; William Lyon Mackenzie King.
+Choices: Joe Clark. ; 1873-1878.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: explain

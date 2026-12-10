@@ -41,25 +41,25 @@ Heat islands: Trees and reflective roofs cool cities but cost money.
 Type: recall
 Q: Why are US construction costs high?
 A: Low productivity growth, regulation and labor costs.
-Choices: It puts homes, jobs and shops close, cutting travel. ; Making it releases CO2 from limestone and fuel, about 8% of global emissions.
+Choices: Poor maintenance and isolation, as with Pruitt-Igoe, led to decay. ; Elevators, structure and wind loads take space and money as height increases.
 Why: Each project is custom, with little standardization. Prefab could cut costs but faces codes and scale problems.
 
 Type: recall
 Q: What is transit-oriented development?
 A: Dense housing and shops built around stations to boost ridership.
-Choices: Cities are hotter than surroundings because of dark surfaces and few trees. ; It puts homes, jobs and shops close, cutting travel.
+Choices: Making it releases CO2 from limestone and fuel, about 8% of global emissions. ; Safety brakes like Otis's made tall buildings usable, letting cities grow upward.
 Why: Land near transit gains value. Rising land prices can displace residents.
 
 Type: recall
 Q: How did high-rise public housing go wrong?
 A: Poor maintenance and isolation, as with Pruitt-Igoe, led to decay.
-Choices: Elevators, structure and wind loads take space and money as height increases. ; It puts homes, jobs and shops close, cutting travel.
+Choices: Safety brakes like Otis's made tall buildings usable, letting cities grow upward. ; Low productivity growth, regulation and labor costs.
 Why: Funding cuts left buildings neglected. Mixed-income designs replaced them.
 
 Type: recall
 Q: What is an urban heat island?
 A: Cities are hotter than surroundings because of dark surfaces and few trees.
-Choices: Dense housing and shops built around stations to boost ridership. ; It puts homes, jobs and shops close, cutting travel.
+Choices: Safety brakes like Otis's made tall buildings usable, letting cities grow upward. ; Making it releases CO2 from limestone and fuel, about 8% of global emissions.
 Why: Concrete absorbs and re-emits heat. Trees and reflective roofs cool cities but cost money.
 
 Type: explain

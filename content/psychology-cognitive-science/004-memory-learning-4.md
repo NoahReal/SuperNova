@@ -53,25 +53,25 @@ Exam plan: Choosing cramming because it feels productive.
 Type: recall
 Q: What is the misinformation effect?
 A: Later misleading information alters the memory of an earlier event.
-Choices: Learning conditions that slow initial performance but improve long-term retention. ; Memory for new material drops steeply at first, then levels off.
+Choices: Memory for skills and habits, such as riding a bike. ; The process of stabilizing new memories, especially during sleep.
 Why: Memories are reconstructed at recall. It undermines eyewitness reliability.
 
 Type: recall
 Q: What is the difference between procedural and declarative memory?
 A: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
-Choices: Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. ; It consolidates new learning, replaying and stabilising it.
+Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; The process of stabilizing new memories, especially during sleep.
 Why: Procedural memory is acquired through practice and is often unconscious. Skills can be hard to verbalize.
 
 Type: recall
 Q: Why is re-reading a poor study strategy?
 A: It builds familiarity, which feels like understanding but does not test recall.
-Choices: Memory for new material drops steeply at first, then levels off. ; Spaced practice, retrieval practice, interleaving and elaboration.
+Choices: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts. ; Old learning disrupts new learning in proactive, new learning disrupts old in retroactive.
 Why: Fluency is mistaken for mastery. Self-testing exposes gaps.
 
 Type: recall
 Q: Which study strategies are strongly supported by research?
 A: Spaced practice, retrieval practice, interleaving and elaboration.
-Choices: A limited system that holds and manipulates information for a few seconds. ; Learning conditions that slow initial performance but improve long-term retention.
+Choices: It consolidates new learning, replaying and stabilising it. ; Recalling information from memory strengthens it more than re-reading.
 Why: They create effortful processing that strengthens memory. They feel harder than re-reading.
 
 Type: short

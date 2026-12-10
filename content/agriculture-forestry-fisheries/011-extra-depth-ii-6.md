@@ -53,37 +53,37 @@ Food security: Farm size.
 Type: short
 Q: What is bottom trawling?
 A: Dragging nets along the seabed.
-Choices: Reliable access to sufficient nutritious food. ; Catching fish faster than stocks replenish.
+Choices: Synthetic fertilizers and pesticides. ; Disease, escapes and pollution risks.
 Why: It damages habitats. Hook and line.
 
 Type: recall
 Q: What happened to Atlantic cod?
 A: The northern stock collapsed and was closed in 1992.
-Choices: Combining biological, cultural and limited chemical control. ; Growing plants in nutrient solution without soil.
+Choices: Controls production of dairy and poultry to stabilize prices. ; It breaks pest cycles and restores soil nutrients.
 Why: Newfoundland impact. Thrived.
 
 Type: short
 Q: What does the MSC label certify?
 A: Sustainable wild-caught fisheries.
-Choices: Across northern Canada, Russia and Scandinavia. ; Removing all trees in an area.
+Choices: Cattle through enteric fermentation. ; Reliable access to sufficient nutritious food.
 Why: Consumer guide. Farmed only.
 
 Type: recall
 Q: What is an exclusive economic zone?
 A: Waters extending 200 nautical miles where a state controls resources.
-Choices: Weather and demand shocks with inelastic supply. ; Controls production of dairy and poultry to stabilize prices.
+Choices: Protect soil and add nutrients between cash crops. ; Feed needed per unit of weight gain.
 Why: Fish rights. Territorial.
 
 Type: short
 Q: Why are salmon farms controversial?
 A: Disease, escapes and pollution risks.
-Choices: Removing all trees in an area. ; Synthetic fertilizers and pesticides.
+Choices: Wood from responsibly managed forests. ; It holds biodiversity and stores carbon.
 Why: Wild stocks affected. None.
 
 Type: short
 Q: What is food security?
 A: Reliable access to sufficient nutritious food.
-Choices: Nitrogen, phosphorus and potassium. ; Unwanted species caught accidentally.
+Choices: Synthetic fertilizers and pesticides. ; Nitrogen, phosphorus and potassium.
 Why: Four pillars. Farm size.
 
 Type: explain

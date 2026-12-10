@@ -56,25 +56,25 @@ Why: Fatigue impairs reaction time, so regulators enforce driving and rest limit
 Type: recall
 Q: Why is the last mile the most expensive stage of delivery?
 A: Dense stops, failed deliveries and low drop sizes spread cost over little cargo.
-Choices: Fuel is a major trucking cost, so carriers add surcharges that float with diesel prices. ; Rules cap daily driving to reduce fatigue crashes.
+Choices: Freight flows are imbalanced between regions, so trucks often have no backhaul load. ; Long hours, time away from home and pay structure drive high turnover.
 Why: Long-haul legs carry full trucks, while final delivery carries one parcel per stop through congested streets. Faster delivery promises raise cost further, and consolidation hubs or lockers shift cost to customers.
 
 Type: recall
 Q: Why do many trucks return empty?
 A: Freight flows are imbalanced between regions, so trucks often have no backhaul load.
-Choices: Long hours, time away from home and pay structure drive high turnover. ; Fuel is a major trucking cost, so carriers add surcharges that float with diesel prices.
+Choices: Fuel is a major trucking cost, so carriers add surcharges that float with diesel prices. ; Rules cap daily driving to reduce fatigue crashes.
 Why: Trade is directional: more goods move from factories to consumers than the reverse. Empty miles waste fuel and money, so load boards and brokers try to match backhauls.
 
 Type: recall
 Q: Why does trucking report chronic driver shortages?
 A: Long hours, time away from home and pay structure drive high turnover.
-Choices: Rules cap daily driving to reduce fatigue crashes. ; Dense stops, failed deliveries and low drop sizes spread cost over little cargo.
+Choices: Freight flows are imbalanced between regions, so trucks often have no backhaul load. ; Dense stops, failed deliveries and low drop sizes spread cost over little cargo.
 Why: Carriers hire and lose drivers constantly, so shortage is partly a retention problem. Autonomous trucks promise relief but face regulation, safety and edge-case challenges.
 
 Type: recall
 Q: Why does the price of diesel pass through to shipping rates?
 A: Fuel is a major trucking cost, so carriers add surcharges that float with diesel prices.
-Choices: Freight flows are imbalanced between regions, so trucks often have no backhaul load. ; Rules cap daily driving to reduce fatigue crashes.
+Choices: Freight flows are imbalanced between regions, so trucks often have no backhaul load. ; Long hours, time away from home and pay structure drive high turnover.
 Why: Surcharges index to a published average, protecting carriers from volatility. Customers see unpredictable total cost, and surcharges can become hidden profit.
 
 Type: explain

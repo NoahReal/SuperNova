@@ -56,25 +56,25 @@ Why: Only about one in ten drugs entering clinical trials gains approval. High p
 Type: recall
 Q: What happens when a drug patent expires?
 A: Generics enter and prices fall by 80% or more within a year or two.
-Choices: Most candidates fail in trials, so successes must pay for many failures. ; Biologics are made in living cells so each batch has natural variation.
+Choices: They negotiate drug prices with manufacturers and manage formularies for insurers. ; Most candidates fail in trials, so successes must pay for many failures.
 Why: Generics skip R&D costs and compete on price. Firms must replace revenue with new drugs or acquisitions.
 
 Type: recall
 Q: Why are biosimilars not identical copies?
 A: Biologics are made in living cells so each batch has natural variation.
-Choices: Small patient populations mean costs are spread over few buyers. ; Most candidates fail in trials, so successes must pay for many failures.
+Choices: Generics enter and prices fall by 80% or more within a year or two. ; They negotiate drug prices with manufacturers and manage formularies for insurers.
 Why: Complex proteins cannot be copied exactly, so biosimilars must prove similarity. Developing them is costly, so savings are smaller than generics.
 
 Type: recall
 Q: What do PBMs do?
 A: They negotiate drug prices with manufacturers and manage formularies for insurers.
-Choices: Biologics are made in living cells so each batch has natural variation. ; Generics enter and prices fall by 80% or more within a year or two.
+Choices: Generics enter and prices fall by 80% or more within a year or two. ; Most candidates fail in trials, so successes must pay for many failures.
 Why: Rebates tied to list price can create incentives for high list prices. Opaque rebates and vertical integration draw antitrust scrutiny.
 
 Type: recall
 Q: Why are rare disease drugs so expensive?
 A: Small patient populations mean costs are spread over few buyers.
-Choices: Most candidates fail in trials, so successes must pay for many failures. ; Generics enter and prices fall by 80% or more within a year or two.
+Choices: Biologics are made in living cells so each batch has natural variation. ; Generics enter and prices fall by 80% or more within a year or two.
 Why: Incentives such as market exclusivity attract developers to rare diseases. Prices of hundreds of thousands per year strain payers.
 
 Type: explain

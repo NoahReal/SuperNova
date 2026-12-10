@@ -65,49 +65,49 @@ Capacity factor: Price.
 Type: recall
 Q: What is the Bruce Power station?
 A: One of the world's largest nuclear plants, in Ontario.
-Choices: A cascading failure affecting Ontario and the US. ; Imbalance changes frequency and can cause blackouts.
+Choices: The world's longest railway tunnel, in Switzerland. ; A concrete arch dam on the Colorado River finished in 1936.
 Why: CANDU. Quebec.
 
 Type: short
 Q: What was Chernobyl?
 A: The 1986 nuclear disaster in Ukraine.
-Choices: It reduces losses over distance. ; A large hydro station in Labrador.
+Choices: Complexity, optimism bias and scope change. ; Intermittency and storage needs.
 Why: Worst accident. Japan.
 
 Type: recall
 Q: What caused Fukushima?
 A: A 2011 earthquake and tsunami damaging reactors.
-Choices: The world's longest railway tunnel, in Switzerland. ; One of the world's largest nuclear plants, in Ontario.
+Choices: A plant run only at high demand. ; A huge hydroelectric development in northern Quebec.
 Why: Japan. Fire.
 
 Type: short
 Q: What limits solar power?
 A: Intermittency and storage needs.
-Choices: Mostly hydroelectricity. ; 60 Hz.
+Choices: Complexity, optimism bias and scope change. ; It reduces losses over distance.
 Why: Night. Fuel.
 
 Type: short
 Q: Why is wind variable?
 A: It depends on weather.
-Choices: Mostly hydroelectricity. ; Batteries and pumped hydro.
+Choices: A highway across all ten provinces. ; A large hydro station in Labrador.
 Why: Intermittent. Constant.
 
 Type: short
 Q: What helps balance renewables?
 A: Batteries and pumped hydro.
-Choices: Low-carbon steady power. ; Complexity, optimism bias and scope change.
+Choices: The 1986 nuclear disaster in Ukraine. ; Low-carbon steady power.
 Why: Flexibility. None.
 
 Type: recall
 Q: What is pumped hydro?
 A: Pumping water uphill to store energy for later.
-Choices: Continuous minimum supply, such as nuclear or hydro. ; A huge hydroelectric development in northern Quebec.
+Choices: Imbalance changes frequency and can cause blackouts. ; The world's largest hydropower station, in China.
 Why: Large scale. Battery.
 
 Type: short
 Q: What is a capacity factor?
 A: Actual output relative to maximum possible.
-Choices: A large hydro station in Labrador. ; 60 Hz.
+Choices: Levelized cost of electricity. ; It reduces losses over distance.
 Why: Utilization. Price.
 
 Type: explain

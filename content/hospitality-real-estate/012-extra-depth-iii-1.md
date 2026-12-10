@@ -44,25 +44,25 @@ Price to rent: Saying mortgage rate.
 Type: recall
 Q: What is gross operating profit in hotels?
 A: Revenue minus departmental and undistributed operating expenses before fixed charges.
-Choices: Purchase price against annual rent for similar homes. ; The pace at which available units are sold or leased.
+Choices: Purchase price against annual rent for similar homes. ; The occupancy at which revenue covers costs.
 Why: Shows operator performance. Saying net income.
 
 Type: recall
 Q: What is break-even occupancy in a hotel?
 A: The occupancy at which revenue covers costs.
-Choices: Purchase price against annual rent for similar homes. ; Revenue minus departmental and undistributed operating expenses before fixed charges.
+Choices: Revenue minus departmental and undistributed operating expenses before fixed charges. ; The pace at which available units are sold or leased.
 Why: High fixed costs raise it. Saying zero.
 
 Type: recall
 Q: What is the absorption rate in real estate?
 A: The pace at which available units are sold or leased.
-Choices: Revenue minus departmental and undistributed operating expenses before fixed charges. ; Purchase price against annual rent for similar homes.
+Choices: The occupancy at which revenue covers costs. ; Revenue minus departmental and undistributed operating expenses before fixed charges.
 Why: Shows demand relative to supply. Saying the price.
 
 Type: recall
 Q: What does the price-to-rent ratio compare?
 A: Purchase price against annual rent for similar homes.
-Choices: The pace at which available units are sold or leased. ; The occupancy at which revenue covers costs.
+Choices: The occupancy at which revenue covers costs. ; Revenue minus departmental and undistributed operating expenses before fixed charges.
 Why: High values favour renting. Saying mortgage rate.
 
 Type: explain

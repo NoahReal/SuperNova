@@ -56,13 +56,13 @@ Social democracy (deep dive): Sustainability depends on economic growth and trus
 Type: recall
 Q: Where do the terms left and right come from?
 A: From seating in the French National Assembly of 1789.
-Choices: Politics that pits a pure people against a corrupt elite. ; An ideology advocating collective or social ownership and reducing inequality.
+Choices: Capitalism combined with strong welfare and regulation, as in Nordic countries. ; Loyalty to a nation and the belief it deserves self-rule.
 Why: Supporters of the king sat on the right. The spectrum oversimplifies positions.
 
 Type: recall
 Q: What are core ideas of classical liberalism?
 A: Individual rights, limited government, rule of law and free markets.
-Choices: Loyalty to a nation and the belief it deserves self-rule. ; Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence.
+Choices: That rule by the state is unnecessary and harmful, favouring voluntary cooperation. ; Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence.
 Why: Locke influenced it. Modern liberals favour more state action.
 
 Type: short
@@ -73,19 +73,19 @@ Why: Burke shaped it. Critics say it can resist needed reform.
 Type: recall
 Q: What is socialism?
 A: An ideology advocating collective or social ownership and reducing inequality.
-Choices: Politics that pits a pure people against a corrupt elite. ; Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence.
+Choices: From seating in the French National Assembly of 1789. ; Loyalty to a nation and the belief it deserves self-rule.
 Why: It ranges from democratic to state-run forms. Central planning faces incentive and information problems.
 
 Type: recall
 Q: How does communism differ from socialism?
 A: Communism aims for a classless, stateless society with common ownership, as in Marx's theory.
-Choices: Loyalty to a nation and the belief it deserves self-rule. ; Politics that pits a pure people against a corrupt elite.
+Choices: Loyalty to a nation and the belief it deserves self-rule. ; An ideology advocating collective or social ownership and reducing inequality.
 Why: Real states ruled by communist parties were one-party systems. Practice diverged from theory.
 
 Type: recall
 Q: What is social democracy?
 A: Capitalism combined with strong welfare and regulation, as in Nordic countries.
-Choices: Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence. ; Communism aims for a classless, stateless society with common ownership, as in Marx's theory.
+Choices: Communism aims for a classless, stateless society with common ownership, as in Marx's theory. ; Politics that pits a pure people against a corrupt elite.
 Why: It relies on high taxes. Sustainability depends on economic growth and trust.
 
 Type: explain

@@ -65,49 +65,49 @@ La Nina: Warm.
 Type: short
 Q: What is the dew point?
 A: Temperature at which air becomes saturated.
-Choices: Toward the equator from the east. ; Warm ocean water.
+Choices: Hurricane wind intensity. ; Cooler than normal eastern Pacific waters.
 Why: Condensation. Freezing.
 
 Type: recall
 Q: How do clouds form?
 A: Rising air cools and water vapour condenses on particles.
-Choices: It traps far more heat per molecule than CO2. ; Cold nutrient-rich water rising to the surface.
+Choices: Moisture as a share of the maximum the air can hold. ; A warm Atlantic current warming Western Europe.
 Why: Condensation nuclei. Smoke.
 
 Type: short
 Q: What fuels a hurricane?
 A: Warm ocean water.
-Choices: Warm Pacific waters affecting global weather. ; Melting ice lowers reflectivity, increasing warming.
+Choices: Toward the equator from the east. ; Thermal expansion and melting ice.
 Why: Above 26.5 C. Cold.
 
 Type: short
 Q: What does the Saffir-Simpson scale rate?
 A: Hurricane wind intensity.
-Choices: It releases stored carbon and methane. ; Trapped air bubbles record past gases.
+Choices: Thermal expansion and melting ice. ; Warming from doubling CO2.
 Why: Categories 1 to 5. Rainfall.
 
 Type: recall
 Q: What is a tornado?
 A: A rotating column of air touching the ground.
-Choices: A cold current flowing south off eastern Canada. ; Rising air cools and water vapour condenses on particles.
+Choices: Deflection of moving air or water due to Earth's rotation. ; Ocean circulation driven by temperature and salinity.
 Why: Fujita. Cloud.
 
 Type: recall
 Q: What is a monsoon?
 A: A seasonal wind reversal bringing heavy rain.
-Choices: Rising air cools and water vapour condenses on particles. ; It traps far more heat per molecule than CO2.
+Choices: Cold nutrient-rich water rising to the surface. ; It traps far more heat per molecule than CO2.
 Why: Asia. Storm.
 
 Type: short
 Q: What is El Nino?
 A: Warm Pacific waters affecting global weather.
-Choices: Toward the equator from the east. ; The reflectivity of a surface.
+Choices: The ozone layer. ; About 280 parts per million.
 Why: ENSO cycle. Cold.
 
 Type: short
 Q: What is La Nina?
 A: Cooler than normal eastern Pacific waters.
-Choices: About 280 parts per million. ; Temperature at which air becomes saturated.
+Choices: Fast high-altitude winds steering weather. ; Limiting warming well below 2 C.
 Why: Opposite. Warm.
 
 Type: explain

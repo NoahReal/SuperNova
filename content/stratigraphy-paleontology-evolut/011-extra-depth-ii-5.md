@@ -59,43 +59,43 @@ Mass extinctions: Three.
 Type: recall
 Q: What marks Homo erectus?
 A: Upright walking, fire use and spread out of Africa.
-Choices: A rapid diversification of animal life about 540 million years ago. ; Heritable traits that aid survival and reproduction become more common.
+Choices: Very old rocks, millions to billions of years. ; A widespread, short-lived fossil used to date layers.
 Why: It lived about 2 million years ago. Modern humans.
 
 Type: recall
 Q: What are Neanderthals?
 A: An extinct human relative in Europe and Asia.
-Choices: A supercontinent about 300 million years ago. ; A gap in the rock record from erosion or no deposition.
+Choices: A supercontinent about 300 million years ago. ; A rapid diversification of animal life about 540 million years ago.
 Why: Many people carry some DNA. Our direct ancestors.
 
 Type: short
 Q: When did Homo sapiens appear?
 A: About 300,000 years ago in Africa.
-Choices: In the late Triassic. ; The Age of Fishes.
+Choices: The formation of new species. ; Sediment layers are deposited flat.
 Why: We spread globally later. 2 million.
 
 Type: recall
 Q: How does natural selection work?
 A: Heritable traits that aid survival and reproduction become more common.
-Choices: A feature that cuts another is younger. ; In undisturbed layers, the oldest are at the bottom.
+Choices: The worst, killing about 90 percent of marine species. ; A feature that cuts another is younger.
 Why: Variation is needed. Individuals change.
 
 Type: short
 Q: What is speciation?
 A: The formation of new species.
-Choices: The age of mammals. ; Sediment layers are deposited flat.
+Choices: Paleozoic, Mesozoic and Cenozoic. ; Repeated ice ages and human evolution.
 Why: Isolation drives it. Individuals mutating.
 
 Type: short
 Q: What conditions favour fossilization?
 A: Rapid burial in sediment.
-Choices: The age of mammals. ; In the late Triassic.
+Choices: An early bird-like dinosaur with feathers. ; In the late Triassic.
 Why: Hard parts preserve best. Open air.
 
 Type: short
 Q: How many major mass extinctions are recognized?
 A: Five.
-Choices: Paleozoic, Mesozoic and Cenozoic. ; In the late Triassic.
+Choices: Vast coal forests. ; Paleozoic, Mesozoic and Cenozoic.
 Why: They reshaped life. Three.
 
 Type: explain

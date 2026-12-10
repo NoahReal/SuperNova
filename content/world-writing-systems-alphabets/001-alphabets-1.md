@@ -62,43 +62,43 @@ Devanagari: Conjunct consonants make complex shapes.
 Type: recall
 Q: Which writing system is the most widely used in the world?
 A: The Latin alphabet, used for English, Spanish, French, German and hundreds of other languages.
-Choices: Right to left, an abjad of 22 letters with optional vowel points. ; It was the first alphabet to write vowels as separate letters.
+Choices: It was the first alphabet to write vowels as separate letters. ; The script for Hindi, Sanskrit and Nepali, an abugida with a horizontal line on top of letters.
 Why: It descends from the Greek alphabet via the Etruscans and Romans. The same letters represent different sounds across languages.
 
 Type: recall
 Q: Which languages use Cyrillic and who created it?
 A: Russian, Ukrainian, Bulgarian, Serbian and others, derived from Greek by disciples of Saints Cyril and Methodius.
-Choices: Right to left, an abjad of 22 letters with optional vowel points. ; The Latin alphabet, used for English, Spanish, French, German and hundreds of other languages.
+Choices: King Sejong the Great in 1443, its letters are built from shapes of the mouth and tongue. ; It was the first alphabet to write vowels as separate letters.
 Why: Letters like Б, Д, Ж and Я encode Slavic sounds. Some letters look Latin but sound different (В is v, Н is n).
 
 Type: recall
 Q: What is special about the Greek alphabet?
 A: It was the first alphabet to write vowels as separate letters.
-Choices: The script for Hindi, Sanskrit and Nepali, an abugida with a horizontal line on top of letters. ; Russian, Ukrainian, Bulgarian, Serbian and others, derived from Greek by disciples of Saints Cyril and Methodius.
+Choices: The Latin alphabet, used for English, Spanish, French, German and hundreds of other languages. ; Right to left, an abjad of 22 letters with optional vowel points.
 Why: Greeks adapted Phoenician consonants and used unused letters for vowels. Greek letters feed science notation (alpha, beta, pi).
 
 Type: recall
 Q: Who designed Hangul and why is it special?
 A: King Sejong the Great in 1443, its letters are built from shapes of the mouth and tongue.
-Choices: Right to left, an abjad of 22 letters with optional vowel points. ; Russian, Ukrainian, Bulgarian, Serbian and others, derived from Greek by disciples of Saints Cyril and Methodius.
+Choices: Right to left, an abjad of 22 letters with optional vowel points. ; It is written right to left, letters connect and change shape by position, and short vowels are usually omitted.
 Why: A featural alphabet: letters are grouped into syllable blocks. Few scripts were designed by one person on purpose.
 
 Type: recall
 Q: How does Arabic script work?
 A: It is written right to left, letters connect and change shape by position, and short vowels are usually omitted.
-Choices: It was the first alphabet to write vowels as separate letters. ; The script for Hindi, Sanskrit and Nepali, an abugida with a horizontal line on top of letters.
+Choices: The script for Hindi, Sanskrit and Nepali, an abugida with a horizontal line on top of letters. ; The Latin alphabet, used for English, Spanish, French, German and hundreds of other languages.
 Why: It is an abjad: mainly consonants are written. Readers use context to supply vowels.
 
 Type: recall
 Q: How is Hebrew written?
 A: Right to left, an abjad of 22 letters with optional vowel points.
-Choices: It is written right to left, letters connect and change shape by position, and short vowels are usually omitted. ; It was the first alphabet to write vowels as separate letters.
+Choices: The script for Hindi, Sanskrit and Nepali, an abugida with a horizontal line on top of letters. ; Russian, Ukrainian, Bulgarian, Serbian and others, derived from Greek by disciples of Saints Cyril and Methodius.
 Why: Like Arabic it writes consonants and relies on context. Vowel marks appear in children's books and scripture.
 
 Type: recall
 Q: What is Devanagari?
 A: The script for Hindi, Sanskrit and Nepali, an abugida with a horizontal line on top of letters.
-Choices: Right to left, an abjad of 22 letters with optional vowel points. ; It is written right to left, letters connect and change shape by position, and short vowels are usually omitted.
+Choices: Right to left, an abjad of 22 letters with optional vowel points. ; Russian, Ukrainian, Bulgarian, Serbian and others, derived from Greek by disciples of Saints Cyril and Methodius.
 Why: Each consonant has an inherent vowel that can be modified by marks. Conjunct consonants make complex shapes.
 
 Type: explain

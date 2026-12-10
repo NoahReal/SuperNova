@@ -53,38 +53,38 @@ Sugar: Only sweet.
 Type: short
 Q: What affects coffee extraction?
 A: Grind size, temperature and time.
-Choices: Gives astringency and structure. ; 4 to 60 degrees Celsius.
+Choices: No, it creates flavour through browning. ; It suppresses bitterness and boosts taste.
 Why: Balance. Colour.
 
 Type: short
 Q: What does tannin do in wine?
 A: Gives astringency and structure.
-Choices: 4 to 60 degrees Celsius. ; Browning of sugar from heat.
+Choices: Lactic acid bacteria in the starter. ; Briefly boiling then chilling vegetables.
 Why: Red wine. Sweetness.
 
 Type: recall
 Q: What are spices vs herbs?
 A: Spices come from seeds, bark or roots, herbs from leaves.
-Choices: Microbes converting sugars into acids, gas or alcohol. ; A protein network formed from wheat flour and water.
+Choices: Flour cooked in fat to thicken sauces. ; Browning from amino acids reacting with sugars under heat.
 Why: Distinction. Same.
 
 Type: recall
 Q: How does salting preserve food?
 A: It draws out water and inhibits microbes.
-Choices: Cooking vacuum-sealed food in precise water baths. ; A protein network formed from wheat flour and water.
+Choices: Microbes converting sugars into acids, gas or alcohol. ; Cooking vacuum-sealed food in precise water baths.
 Why: Curing. Heats.
 
 Type: short
 Q: What does water activity affect?
 A: Microbial growth and shelf life.
 Also: Shelf life
-Choices: 74 degrees Celsius. ; Sweet, sour, salty, bitter and umami.
+Choices: Browning of sugar from heat. ; Sweet, sour, salty, bitter and umami.
 Why: Lower is safer. Colour.
 
 Type: short
 Q: What does sugar do in baking beyond sweetness?
 A: Tenderizes, browns and retains moisture.
-Choices: Brightens and balances flavour. ; Grind size, temperature and time.
+Choices: It suppresses bitterness and boosts taste. ; Gives astringency and structure.
 Why: Function. Only sweet.
 
 Type: explain

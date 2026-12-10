@@ -59,43 +59,43 @@ Leveraged finance: Safe.
 Type: short
 Q: What is due diligence?
 A: Investigating a target before a deal.
-Choices: An offer made without board approval. ; Debt for highly indebted borrowers.
+Choices: Statements are materially misstated. ; Assumption the entity will continue operating.
 Why: Reduces surprises. After closing.
 
 Type: recall
 Q: What does a merger model test?
 A: EPS accretion or dilution after a deal.
-Choices: Strengthened corporate governance and auditing after Enron. ; Creating a new company by distributing shares to owners.
+Choices: A presentation banks use to win mandates. ; Collecting investor orders to set an IPO price.
 Why: Key analysis. Audit.
 
 Type: short
 Q: What is accretive?
 A: A deal raising acquirer EPS.
-Choices: To keep opinions objective. ; Procedures verifying balances and transactions.
+Choices: Deloitte, PwC, EY and KPMG. ; An information barrier between departments.
 Why: Positive. Dilutive.
 
 Type: short
 Q: What is a hostile takeover?
 A: An offer made without board approval.
-Choices: Statements are materially misstated. ; Testing everything is impractical.
+Choices: Investigating a target before a deal. ; Debt for highly indebted borrowers.
 Why: Tender offer. Friendly.
 
 Type: short
 Q: What is a divestiture?
 A: Selling a business unit.
-Choices: Procedures verifying balances and transactions. ; Debt for highly indebted borrowers.
+Choices: An information barrier between departments. ; Short-term financing until long-term funds arrive.
 Why: Focus. Merger.
 
 Type: recall
 Q: What is a spin-off?
 A: Creating a new company by distributing shares to owners.
-Choices: An option to sell extra shares to stabilize IPO prices. ; The risk of issuing a wrong opinion.
+Choices: EPS accretion or dilution after a deal. ; Strengthened corporate governance and auditing after Enron.
 Why: Separation. Sale.
 
 Type: short
 Q: What is leveraged finance?
 A: Debt for highly indebted borrowers.
-Choices: Advises on deals and raises capital. ; To keep opinions objective.
+Choices: Presentations to investors before pricing. ; A deal raising acquirer EPS.
 Why: High yield. Safe.
 
 Type: explain

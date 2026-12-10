@@ -71,52 +71,52 @@ Who was the winner of Premier League (England) 2009-10? Chelsea.
 Type: short
 Q: Who was the winner of MLS Cup 2016?
 A: Seattle Sounders
-Choices: Argentina ; FIFA Women's World Cup 2003
+Choices: UEFA Women's Champions League 2025 ; Ballon d'Or (men) 1990
 
 Type: short
 Q: Which championship fits this description: Atlanta United
 A: MLS Cup 2018
-Choices: MLS Cup 2025 ; Paris Saint-Germain
+Choices: Olympic football (men) 2020 ; FIFA World Cup 1986
 
 Type: short
 Q: Which championship fits this description: New York City FC
 A: MLS Cup 2021
-Choices: Ballon d'Or (men) 2003 ; Cameroon
+Choices: Premier League (England) 1992-93 ; Ballon d'Or (men) 1958
 
 Type: short
 Q: Which championship fits this description: LA Galaxy
 A: MLS Cup 2024
-Choices: Palmeiras ; Ballon d'Or (men) 1966
+Choices: FIFA World Cup 1990 ; Bundesliga (Germany) 2023-24
 
 Type: short
 Q: Who was the winner of Premier League (England) 1993-94?
 A: Manchester United
-Choices: Ballon d'Or (men) 2026 ; FIFA Women's World Cup 2003
+Choices: UEFA Women's Euro 2017 ; Inter Milan
 
 Type: short
 Q: Who was the winner of Premier League (England) 1996-97?
 A: Manchester United
-Choices: Argentina ; FIFA World Cup 1938
+Choices: Ballon d'Or (men) 2006 ; FIFA World Cup 1986
 
 Type: short
 Q: Who was the winner of Premier League (England) 1998-99?
 A: Manchester United
-Choices: FIFA Women's World Cup 2011 ; Africa Cup of Nations (AFCON) 2012
+Choices: FIFA World Cup 1998 ; Ballon d'Or (men) 1995
 
 Type: short
 Q: Who was the winner of Premier League (England) 2001-02?
 A: Arsenal
-Choices: Ronaldo Nazário (Brazil) ; Ballon d'Or (men) 1996
+Choices: Mexico ; Olympic football (men) 2016
 
 Type: short
 Q: Who was the winner of Premier League (England) 2004-05?
 A: Chelsea
-Choices: UEFA Women's Euro 2025 ; FIFA World Cup 1958
+Choices: Ballon d'Or (men) 2006 ; Premier League (England) 2019-20
 
 Type: short
 Q: Who was the winner of Premier League (England) 2007-08?
 A: Manchester United
-Choices: Africa Cup of Nations (AFCON) 2012 ; Africa Cup of Nations (AFCON) 2015
+Choices: Lyon ; FIFA World Cup 2018
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (MLS Cup 2016, MLS Cup 2017, MLS Cup 2018, MLS Cup 2019).

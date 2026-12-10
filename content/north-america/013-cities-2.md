@@ -31,42 +31,42 @@ Fredericton: New Brunswick's capital on the Saint John River.
 Type: short
 Q: Which citie fits this description: Nova Scotia's capital and Atlantic Canada's largest city, with a major port.
 A: Halifax
-Choices: Chicago ; Houston
+Choices: Portland (Oregon) ; Los Angeles
 
 Type: short
 Q: Which citie fits this description: PEI's capital, called the "Birthplace of Confederation" for the 1864 conference.
 A: Charlottetown
-Choices: Austin ; Atlanta
+Choices: Quebec City ; Mexico City
 
 Type: short
 Q: Which citie fits this description: Newfoundland's colourful capital, the oldest English-founded city in North America.
 A: St. John's
-Choices: Portland (Oregon) ; Los Angeles
+Choices: Halifax ; San Antonio
 
 Type: short
 Q: Which citie fits this description: BC's capital on Vancouver Island, known for gardens and British character.
 A: Victoria
-Choices: Quebec City ; Mexico City
+Choices: Saskatoon ; Panama City
 
 Type: short
 Q: Which citie fits this description: Saskatchewan's largest city, known as the "City of Bridges."
 A: Saskatoon
-Choices: Halifax ; San Antonio
+Choices: Las Vegas ; Portland (Oregon)
 
 Type: short
 Q: Which citie fits this description: Saskatchewan's capital and RCMP training centre.
 A: Regina
-Choices: Victoria ; Panama City
+Choices: Los Angeles ; Philadelphia
 
 Type: short
 Q: Which citie fits this description: New Brunswick's largest city and a bilingual hub.
 A: Moncton
-Choices: Las Vegas ; Portland (Oregon)
+Choices: Ottawa ; San Francisco
 
 Type: short
 Q: Which citie fits this description: New Brunswick's capital on the Saint John River.
 A: Fredericton
-Choices: Los Angeles ; Philadelphia
+Choices: Detroit ; Victoria
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Halifax, Charlottetown, St. John's, Victoria).

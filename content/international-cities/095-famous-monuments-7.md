@@ -245,61 +245,61 @@ Church of the Saviour on Blood: what it is: Link Church of the Saviour on Blood 
 Type: short
 Q: In which city would you find Grand Place?
 A: Brussels, Belgium.
-Choices: Mecca, Saudi Arabia. ; Phnom Penh, Cambodia.
+Choices: Granada, Spain. ; New York City, United States.
 Why: A guild-hall square ranked among Europe's finest. It stands in Brussels, Belgium (50.85°N, 4.35°E). Link Grand Place to Brussels and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Belfry of Bruges, and why is it famous?
 A: A 83-metre medieval bell tower. It is in Bruges.
-Choices: The former royal residence with Wat Phra Kaew. It is in Bangkok. ; A great museum of Spanish painting. It is in Madrid.
+Choices: Where the Declaration of Independence was signed. It is in Philadelphia. ; A museum designed by I. M. Pei on the waterfront. It is in Doha.
 Why: Picture it in Bruges, Belgium. Link Belfry of Bruges to Bruges and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Tivoli Gardens, and why is it famous?
 A: One of the world's oldest amusement parks. It is in Copenhagen.
-Choices: A 1971 monument at the city's western gateway. It is in Tehran. ; A mosaic-filled park by Gaudí. It is in Barcelona.
+Choices: The highest point on Hong Kong Island with a famous view. It is in Hong Kong. ; A limestone cave temple reached by 272 steps. It is in Kuala Lumpur.
 Why: Picture it in Copenhagen, Denmark. Link Tivoli Gardens to Copenhagen and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Vigeland Sculpture Park, and why is it famous?
 A: A park of more than 200 granite and bronze sculptures. It is in Oslo.
-Choices: A 49-metre bronze statue, one of the tallest in the world. It is in Dakar. ; At 508 metres, it was the world's tallest building from 2004 to 2010. It is in Taipei.
+Choices: The volcano that buried Pompeii in AD 79. It is in Naples. ; The Palace of Winds with 953 windows. It is in Jaipur.
 Why: Picture it in Oslo, Norway. Link Vigeland Sculpture Park to Oslo and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Hallgrímskirkja, and why is it famous?
 A: A towering church inspired by basalt columns. It is in Reykjavík.
-Choices: A golden-domed Islamic shrine on the Temple Mount. It is in Jerusalem. ; A royal fortress that holds the Crown Jewels. It is in London.
+Choices: A white Lutheran cathedral above Senate Square. It is in Helsinki. ; A cathedral crowned by Brunelleschi's huge dome. It is in Florence.
 Why: Picture it in Reykjavík, Iceland. Link Hallgrímskirkja to Reykjavík and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Trinity College Library, and why is it famous?
 A: Home of the Book of Kells. It is in Dublin.
-Choices: A tent-shaped mosque with four tall minarets. It is in Islamabad. ; A mosque with a green dome over the Prophet's tomb. It is in Medina.
+Choices: A neo-Gothic basilica with spires. It is in Quito. ; An 18th-century gate that symbolised division and reunification. It is in Berlin.
 Why: Picture it in Dublin, Ireland. Link Trinity College Library to Dublin and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Blue Mosque?
 A: Istanbul, Turkey.
-Choices: Mombasa, Kenya. ; Ulaanbaatar, Mongolia.
+Choices: Mexico City, Mexico. ; Abuja, Nigeria.
 Why: A mosque with six minarets and blue tiles. It stands in Istanbul, Turkey (41°N, 29°E). Link Blue Mosque to Istanbul and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Topkapı Palace?
 A: Istanbul, Turkey.
-Choices: Wellington, New Zealand. ; Casablanca, Morocco.
+Choices: Medina, Saudi Arabia. ; Bruges, Belgium.
 Why: The Ottoman sultans' palace. It stands in Istanbul, Turkey (41°N, 29°E). Link Topkapı Palace to Istanbul and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find The Kremlin?
 A: Moscow, Russia.
-Choices: Beirut, Lebanon. ; Barcelona, Spain.
+Choices: Pyongyang, North Korea. ; Helsinki, Finland.
 Why: A fortified complex at the heart of Moscow. It stands in Moscow, Russia (55.75°N, 37.6°E). Link The Kremlin to Moscow and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Hermitage Museum?
 A: Saint Petersburg, Russia.
-Choices: Budapest, Hungary. ; Yogyakarta, Indonesia.
+Choices: New York City, United States. ; Brussels, Belgium.
 Why: A museum in the Winter Palace. It stands in Saint Petersburg, Russia (59.9°N, 30.3°E). Link Hermitage Museum to Saint Petersburg and to what it looks like, not just its name.
 
 Type: explain

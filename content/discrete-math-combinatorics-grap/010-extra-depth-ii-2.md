@@ -65,49 +65,49 @@ Fibonacci: Starting from zero only.
 Type: short
 Q: What is 5 factorial?
 A: 120.
-Choices: n choose 2. ; 1.
+Choices: All elements in either set. ; It assumes all earlier cases hold.
 Why: It counts arrangements. Giving 25.
 
 Type: recall
 Q: How many arrangements of the word LEVEL?
 A: 30, which is 5 factorial divided by 2 factorial times 2 factorial.
-Choices: n factorial divided by k factorial times n minus k factorial. ; A formula defining terms from earlier terms.
+Choices: A graph with no loops or multiple edges. ; A tree connecting all vertices of a graph.
 Why: Repeats reduce count. Using 120.
 
 Type: recall
 Q: What is n choose k?
 A: n factorial divided by k factorial times n minus k factorial.
-Choices: A formula defining terms from earlier terms. ; Each term is the sum of the previous two.
+Choices: A tree connecting all vertices of a graph. ; A minimum spanning tree by adding the cheapest non-cycle edges.
 Why: It counts selections. Ignoring the divisor.
 
 Type: recall
 Q: What does the binomial theorem give?
 A: The expansion of (a + b)^n with coefficients n choose k.
-Choices: One where different inputs give different outputs. ; If tasks have m and n ways, doing both has m times n ways.
+Choices: A tree connecting all vertices of a graph. ; A minimum spanning tree by adding the cheapest non-cycle edges.
 Why: It links counting and algebra. Forgetting coefficients.
 
 Type: recall
 Q: What does Pascal's triangle contain?
 A: Binomial coefficients, each the sum of the two above.
-Choices: Everything in the universe not in the set. ; Any planar map can be coloured with four colours.
+Choices: Everything in the universe not in the set. ; The sum of degrees equals twice the number of edges.
 Why: It reveals patterns. Calling it Fibonacci.
 
 Type: recall
 Q: What does stars and bars count?
 A: Ways to distribute identical items into groups.
-Choices: If tasks cannot occur together, ways add. ; Prove not Q implies not P instead of P implies Q.
+Choices: The expansion of (a + b)^n with coefficients n choose k. ; Each term is the sum of the previous two.
 Why: It solves allocation problems. Using permutations.
 
 Type: recall
 Q: What is a recurrence relation?
 A: A formula defining terms from earlier terms.
-Choices: Each term is the sum of the previous two. ; A relation that is reflexive, symmetric and transitive.
+Choices: One where different inputs give different outputs. ; The number of elements in a set.
 Why: Fibonacci uses one. Giving a closed form only.
 
 Type: recall
 Q: What is the Fibonacci rule?
 A: Each term is the sum of the previous two.
-Choices: n factorial divided by k factorial times n minus k factorial. ; Binomial coefficients, each the sum of the two above.
+Choices: If tasks have m and n ways, doing both has m times n ways. ; A minimum spanning tree by adding the cheapest non-cycle edges.
 Why: It appears in nature. Starting from zero only.
 
 Type: explain

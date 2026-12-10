@@ -44,7 +44,7 @@ Oil and the modern Middle East: Oil wealth can entrench authoritarian rule (rent
 Type: recall
 Q: How did the Islamic caliphates expand so fast in the 7th century?
 A: Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples.
-Choices: A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine. ; The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military.
+Choices: The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military. ; Huge reserves gave rulers revenue independent of taxation and made the region a strategic prize.
 Why: Conquered populations often paid taxes rather than being forced to convert. Succession disputes caused the Sunni-Shia split.
 
 Type: recall
@@ -56,7 +56,7 @@ Why: Patronage and paper made knowledge cheap to copy and share. Its decline fol
 Type: recall
 Q: How did the Ottomans rule a diverse empire for 600 years?
 A: The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military.
-Choices: Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples. ; A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine.
+Choices: A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine. ; Huge reserves gave rulers revenue independent of taxation and made the region a strategic prize.
 Why: Flexible local rule kept cost low while loyalty flowed to the sultan. Failure to modernise and nationalist movements led to decline.
 
 Type: recall

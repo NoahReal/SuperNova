@@ -62,19 +62,19 @@ Turing test: Searle's Chinese Room disputes this.
 Type: recall
 Q: What is the existentialist claim about meaning?
 A: Existence precedes essence, so we create meaning through choices.
-Choices: Meaning comes from use in language games. ; If a machine can converse indistinguishably from a human, treat it as thinking.
+Choices: An idea is true if it works in practice and survives inquiry. ; Tension between consequentialist and duty-based intuitions about killing versus letting die.
 Why: Sartre and de Beauvoir. Brings anxiety and responsibility.
 
 Type: recall
 Q: What is Camus's absurd?
 A: The clash between our search for meaning and a silent universe.
-Choices: The conflict between human need for meaning and a silent universe. ; A revolution in a field's basic framework, described by Kuhn.
+Choices: Interests, including suffering, matter regardless of species, so animal suffering counts. ; Moral thinking centred on relationships and responsibility to those dependent on us.
 Why: Camus urged revolt without false hope. Different from nihilism.
 
 Type: recall
 Q: What did Nietzsche mean by God is dead?
 A: Traditional religious foundations of morality had lost credibility, creating a crisis of values.
-Choices: Manipulating symbols by rules is not understanding. ; Interests, including suffering, matter regardless of species, so animal suffering counts.
+Choices: How gender shapes knowledge, ethics and politics. ; Justice is respecting individual rights and fair acquisition and transfer, redistribution violates rights.
 Why: Calls for creating new values. Often misread as celebration.
 
 Type: short
@@ -85,19 +85,19 @@ Why: Peirce, James and Dewey. Can seem to reduce truth to usefulness.
 Type: recall
 Q: What is Rawls's veil of ignorance?
 A: Choosing principles of justice without knowing your place in society.
-Choices: If a machine can converse indistinguishably from a human, treat it as thinking. ; The conflict between human need for meaning and a silent universe.
+Choices: Moral thinking centred on relationships and responsibility to those dependent on us. ; Science proceeds by normal science within paradigms punctuated by revolutions.
 Why: Leads to fairness protecting the worst off. Assumes risk-averse choosers.
 
 Type: recall
 Q: What does the trolley problem test?
 A: Intuitions about doing harm versus allowing it.
-Choices: A theory is scientific only if it can be falsified by evidence. ; An idea is true if it works in practice and survives inquiry.
+Choices: Tension between consequentialist and duty-based intuitions about killing versus letting die. ; Manipulating symbols by rules is not understanding.
 Why: Pulling a lever versus pushing a person. Real ethics are messier.
 
 Type: recall
 Q: What does the Turing test propose?
 A: If a machine can converse indistinguishably from a human, treat it as thinking.
-Choices: Tension between consequentialist and duty-based intuitions about killing versus letting die. ; A revolution in a field's basic framework, described by Kuhn.
+Choices: Only statements verifiable by experience or true by definition are meaningful. ; Belief in God no longer anchors Western values, leaving a need to create meaning.
 Why: Behaviour as criterion. Searle's Chinese Room disputes this.
 
 Type: explain

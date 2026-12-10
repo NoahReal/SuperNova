@@ -56,37 +56,37 @@ Marcus Aurelius: Calling him Greek.
 Type: recall
 Q: What is central to Confucian ethics?
 A: Ren (humaneness), li (ritual propriety) and filial piety.
-Choices: Stoic Meditations written as a Roman emperor. ; One is not born but becomes a woman.
+Choices: Rulers should be effective, even ruthless, to maintain power. ; Legitimate authority rests on the general will.
 Why: It shaped East Asian society. Calling it a religion only.
 
 Type: recall
 Q: What is the Dao in Daoism?
 A: The underlying natural way of the universe.
-Choices: Society may limit liberty only to prevent harm to others. ; Ren (humaneness), li (ritual propriety) and filial piety.
+Choices: Traditional religious foundations of morality have lost credibility. ; Legitimate authority rests on the general will.
 Why: It values harmony and wu wei. Saying it is a god.
 
 Type: short
 Q: What does wu wei mean?
 A: Effortless action in accord with nature.
-Choices: Committing to belief beyond rational proof. ; God is identical with nature.
+Choices: God is identical with nature. ; Reconcile Aristotle with Christian faith.
 Why: It avoids forcing outcomes. Reading it as doing nothing.
 
 Type: short
 Q: What did Mencius believe about human nature?
 A: It is basically good.
-Choices: God is identical with nature. ; Effortless action in accord with nature.
+Choices: Committing to belief beyond rational proof. ; Effortless action in accord with nature.
 Why: Education cultivates it. Mixing with Xunzi.
 
 Type: recall
 Q: What did Epicurus teach?
 A: The good life is pleasure as freedom from pain and disturbance.
-Choices: Evil is the absence of good rather than a substance. ; The underlying natural way of the universe.
+Choices: This is the best of all possible worlds. ; Meaning comes from use in language games.
 Why: Simple pleasures matter. Equating it with indulgence.
 
 Type: recall
 Q: What is Marcus Aurelius known for?
 A: Stoic Meditations written as a Roman emperor.
-Choices: Evil is the absence of good rather than a substance. ; One is not born but becomes a woman.
+Choices: The underlying natural way of the universe. ; Meaning comes from use in language games.
 Why: It teaches self-discipline. Calling him Greek.
 
 Type: explain

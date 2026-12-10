@@ -41,53 +41,53 @@ Tbilisi: Not Atlanta's Georgia, which is a US state.
 Type: recall
 Q: Where is Astana, and what is it best known for?
 A: Kazakhstan. A futuristic capital built on the steppe.
-Choices: Australia. Laneway cafés, trams and sport culture. ; Australia. A tropical northern gateway to Asia.
+Choices: Australia. A planned capital designed by Walter Burley Griffin. ; New Zealand. Geothermal geysers and Māori culture.
 Why: Astana sits on open plains, in a cold climate and as a national capital, at about 51.15°N, 71.45°E. Place it on the map before you recall the country. Anchor Astana to Kazakhstan first, then to Bayterek Tower.
 
 Type: recall
 Q: Where is Bishkek, and what is it best known for?
 A: Kyrgyzstan. A leafy capital in front of the Tian Shan.
-Choices: Armenia. A pink-tuff city beneath Mount Ararat. ; Turkmenistan. A white-marble capital in the Karakum desert.
+Choices: Uzbekistan. Registan Square's blue domes, a Silk Road jewel. ; New Zealand. Geothermal geysers and Māori culture.
 Why: Bishkek sits near mountains and as a national capital, at about 42.85°N, 74.6°E. Place it on the map before you recall the country. Anchor Bishkek to Kyrgyzstan first, then to what it is known for.
 
 Type: recall
 Q: Where is Ashgabat, and what is it best known for?
 A: Turkmenistan. A white-marble capital in the Karakum desert.
-Choices: Kyrgyzstan. A leafy capital in front of the Tian Shan. ; Uzbekistan. A medieval trading city with minarets.
+Choices: New Caledonia. A French Pacific city beside a huge lagoon. ; Fiji. The Pacific's largest city, on Viti Levu.
 Why: Ashgabat sits in or beside a desert and as a national capital, at about 37.95°N, 58.4°E. Place it on the map before you recall the country. Anchor Ashgabat to Turkmenistan first, then to what it is known for.
 
 Type: recall
 Q: Where is Tbilisi, and what is it best known for?
 A: Georgia. Sulphur baths and wooden balconies in a river gorge.
-Choices: French Polynesia. The Tahitian capital in the South Pacific. ; Australia. Festivals and the Barossa wine region.
+Choices: Australia. A tropical northern gateway to Asia. ; Russia. Siberia's largest city on the Ob River.
 Why: Tbilisi sits on a river, with a historic old town, near mountains and as a national capital, at about 41.7°N, 44.8°E. Place it on the map before you recall the country. Not Atlanta's Georgia, which is a US state.
 
 Type: short
 Q: Which city is known for this: a futuristic capital built on the steppe?
 A: Astana, Kazakhstan.
 Also: Astana
-Choices: Canberra, Australia. ; Auckland, New Zealand.
+Choices: Alice Springs, Australia. ; Cairns, Australia.
 Why: Astana sits on open plains, in a cold climate and as a national capital, at about 51.15°N, 71.45°E. Place it on the map before you recall the country. Anchor Astana to Kazakhstan first, then to Bayterek Tower.
 
 Type: short
 Q: Which city is known for this: a leafy capital in front of the Tian Shan?
 A: Bishkek, Kyrgyzstan.
 Also: Bishkek
-Choices: Papeete, French Polynesia. ; Yerevan, Armenia.
+Choices: Samarkand, Uzbekistan. ; Russia. The Trans-Siberian railway's Pacific terminus.
 Why: Bishkek sits near mountains and as a national capital, at about 42.85°N, 74.6°E. Place it on the map before you recall the country. Anchor Bishkek to Kyrgyzstan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a white-marble capital in the Karakum desert?
 A: Ashgabat, Turkmenistan.
 Also: Ashgabat
-Choices: Russia. The Trans-Siberian railway's Pacific terminus. ; Almaty, Kazakhstan.
+Choices: Yerevan, Armenia. ; Australia. Tasmania's capital under Mount Wellington.
 Why: Ashgabat sits in or beside a desert and as a national capital, at about 37.95°N, 58.4°E. Place it on the map before you recall the country. Anchor Ashgabat to Turkmenistan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: sulphur baths and wooden balconies in a river gorge?
 A: Tbilisi, Georgia.
 Also: Tbilisi
-Choices: Adelaide, Australia. ; Christchurch, New Zealand.
+Choices: Adelaide, Australia. ; Sydney, Australia.
 Why: Tbilisi sits on a river, with a historic old town, near mountains and as a national capital, at about 41.7°N, 44.8°E. Place it on the map before you recall the country. Not Atlanta's Georgia, which is a US state.
 
 Type: explain

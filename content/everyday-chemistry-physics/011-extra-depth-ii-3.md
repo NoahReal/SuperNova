@@ -65,49 +65,49 @@ Sound: Saying it is too cold.
 Type: short
 Q: What is the pH of lemon juice?
 A: About 2.
-Choices: It releases carbon dioxide. ; Chemical reactions move electrons between terminals.
+Choices: They extend stopping time, reducing force. ; 100 degrees Celsius.
 Why: It is acidic. Saying 9.
 
 Type: short
 Q: Why must bleach and ammonia not be mixed?
 A: They produce toxic gas.
-Choices: It releases carbon dioxide. ; Chemical reactions move electrons between terminals.
+Choices: Higher pressure raises the boiling point. ; They extend stopping time, reducing force.
 Why: Mixing cleaners is dangerous. Assuming stronger cleaning.
 
 Type: recall
 Q: What causes static shocks?
 A: A buildup of electric charge from friction.
-Choices: No, all fall at the same rate. ; Raindrops refract and reflect sunlight into colours.
+Choices: Reduces the force needed by increasing rope length. ; They make water molecules rotate, producing heat.
 Why: Dry air increases it. Blaming magnetism.
 
 Type: short
 Q: How does a battery produce current?
 A: Chemical reactions move electrons between terminals.
-Choices: Mass times velocity. ; Iron reacting with oxygen and water.
+Choices: Conduction, convection and radiation. ; Water.
 Why: Cells convert chemical to electrical energy. Storing electricity as such.
 
 Type: recall
 Q: What is the difference between AC and DC?
 A: AC reverses direction, DC flows one way.
-Choices: Raindrops refract and reflect sunlight into colours. ; It lowers the freezing point of water.
+Choices: Molecules bind oil on one end and water on the other. ; It lowers the freezing point of water.
 Why: Grids use AC. Reversing them.
 
 Type: short
 Q: Why do bulbs in series dim when you add more?
 A: Voltage is shared among them.
-Choices: Water. ; Conduction, convection and radiation.
+Choices: Iron reacting with oxygen and water. ; About 2.
 Why: Parallel keeps full voltage. Saying current rises.
 
 Type: recall
 Q: What happens when you cut a magnet in half?
 A: You get two smaller magnets with both poles.
-Choices: Molecules bind oil on one end and water on the other. ; It needs a medium to travel through.
+Choices: AC reverses direction, DC flows one way. ; Air scatters blue light more than red.
 Why: Monopoles are not found. Isolating poles.
 
 Type: recall
 Q: Why does sound not travel in space?
 A: It needs a medium to travel through.
-Choices: A buildup of electric charge from friction. ; Molecules bind oil on one end and water on the other.
+Choices: You get two smaller magnets with both poles. ; Light passes through more atmosphere, scattering blue away.
 Why: Space is a near vacuum. Saying it is too cold.
 
 Type: explain

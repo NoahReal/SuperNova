@@ -65,49 +65,49 @@ Louis St. Laurent: election story: Do not assume every win was a majority.
 Type: short
 Q: In which election did William Lyon Mackenzie King lose power or lose as leader?
 A: 1930.
-Choices: 1963, 1965. ; 1896.
+Choices: 1984. ; 2004.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on William Lyon Mackenzie King?
 A: Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power.
-Choices: No. Served 79 days and lost the 1984 election. ; Led a minority government and became PM at 39, then lost the 1980 election.
+Choices: Governed through the worst of the Great Depression and was defeated in 1935. ; The Liberals under Mark Carney, with a minority of 169 seats.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did R. B. Bennett win government as leader?
 A: 1930.
-Choices: 1980. ; Wilfrid Laurier in 1896.
+Choices: Kim Campbell in 1993. ; 2015.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: short
 Q: In which election did R. B. Bennett lose power or lose as leader?
 A: 1935.
-Choices: 1984, 1988. ; 1911.
+Choices: 2015, 2019, 2021. ; 1921, 1926.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on R. B. Bennett?
 A: Governed through the worst of the Great Depression and was defeated in 1935.
-Choices: First Catholic PM, he died suddenly at Windsor Castle in December 1894. ; Led a minority government weakened by the Sponsorship Scandal.
+Choices: No. Never led his party to an election win, he resigned in 1892 due to ill health. ; The Liberals under Mark Carney, with a minority of 169 seats.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Louis St. Laurent win government as leader?
 A: 1949, 1953.
-Choices: 1980. ; 1921, 1926.
+Choices: 1896, 1900, 1904, 1908. ; 1979.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: short
 Q: In which election did Louis St. Laurent lose power or lose as leader?
 A: 1957.
-Choices: 2011. ; 1896, 1900, 1904, 1908.
+Choices: 1911. ; 1935.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Louis St. Laurent?
 A: Known as Uncle Louis, the Pipeline Debate helped end his government.
-Choices: Won a majority in 2015 and minorities in 2019 and 2021, he announced his resignation in January 2025. ; Took over as Liberal leader in March 2025, then won a minority government with 169 seats in the April 2025 election.
+Choices: No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. ; Served 79 days and lost the 1984 election.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: explain

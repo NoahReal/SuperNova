@@ -65,49 +65,49 @@ Brain regions: Memory.
 Type: short
 Q: What does the liver do?
 A: Detoxifies, makes bile and stores glycogen.
-Choices: Blood clotting. ; Freely movable joints with fluid.
+Choices: Contracts to draw air into lungs. ; Defend against infection.
 Why: Many roles. Filters blood.
 
 Type: short
 Q: What does the pancreas produce?
 A: Digestive enzymes and insulin.
-Choices: The small intestine. ; Contracts to draw air into lungs.
+Choices: Drains fluid and supports immunity. ; Contracts to draw air into lungs.
 Why: Dual role. Bile.
 
 Type: recall
 Q: What does insulin do?
 A: Lowers blood glucose by moving it into cells.
-Choices: Blood flow from the heart to the body and back. ; Cell division making gametes with half the chromosomes.
+Choices: Exchange of gases and nutrients with tissue. ; Filter blood and regulate water and salts.
 Why: Hormone. Raises.
 
 Type: recall
 Q: What do kidneys do?
 A: Filter blood and regulate water and salts.
-Choices: Arteries carry blood away from the heart under higher pressure. ; Lowers blood glucose by moving it into cells.
+Choices: Lowers blood glucose by moving it into cells. ; Exchange of gases and nutrients with tissue.
 Why: Nephrons. Digest.
 
 Type: short
 Q: What is a nephron?
 A: The kidney's filtering unit.
-Choices: Triggers fight or flight. ; Coordinates movement and balance.
+Choices: An automatic response bypassing the brain. ; Calcium and marrow produces blood cells.
 Why: Millions. Neuron.
 
 Type: short
 Q: What is a neuron?
 A: A nerve cell transmitting signals.
-Choices: Drains fluid and supports immunity. ; Contracts to draw air into lungs.
+Choices: Skeletal, smooth and cardiac. ; Calcium and actin-myosin sliding.
 Why: Axon and dendrites. Muscle.
 
 Type: short
 Q: What is a synapse?
 A: The gap where neurons communicate.
-Choices: Coordinates movement and balance. ; Drains fluid and supports immunity.
+Choices: The kidney's filtering unit. ; Skeletal, smooth and cardiac.
 Why: Neurotransmitters. Fibre.
 
 Type: short
 Q: What does the cerebellum do?
 A: Coordinates movement and balance.
-Choices: Protection, temperature control and sensation. ; Calcium and actin-myosin sliding.
+Choices: The kidney's filtering unit. ; 206.
 Why: Back of brain. Memory.
 
 Type: explain

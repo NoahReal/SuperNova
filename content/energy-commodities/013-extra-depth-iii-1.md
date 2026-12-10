@@ -60,7 +60,7 @@ Why: Cushions supply shocks. Saying a company stockpile.
 Type: recall
 Q: What distinguishes crude oil from refined products?
 A: Crude is the raw input, refined products like gasoline are processed outputs.
-Choices: Output that can be quickly added when needed. ; A plant selling electricity at market prices rather than regulated rates.
+Choices: A plant selling electricity at market prices rather than regulated rates. ; Output that can be quickly added when needed.
 Why: Refining adds value. Treating as same.
 
 Type: recall

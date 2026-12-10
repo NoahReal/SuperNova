@@ -56,7 +56,7 @@ Credit score: Believing checking your own score lowers it.
 Type: recall
 Q: How big an emergency fund do many planners suggest?
 A: Three to six months of essential expenses.
-Choices: It erodes purchasing power if the interest earned is lower than inflation. ; To transfer the risk of large, unlikely losses to an insurer for a premium.
+Choices: Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income. ; Payment history and how much of your available credit you use.
 Why: It prevents debt when income stops. Counting it as part of long-term investing.
 
 Type: recall
@@ -68,25 +68,25 @@ Why: It shows the power of compounding. Using it for simple interest.
 Type: recall
 Q: What is special about a TFSA in Canada?
 A: Growth and withdrawals are tax-free, though contributions are not deductible.
-Choices: Three to six months of essential expenses. ; Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income.
+Choices: They give broad diversification at low fees, and fees compound against you. ; Paying it off is a guaranteed return equal to the interest rate.
 Why: It suits flexible long-term saving. Believing it is only for savings accounts.
 
 Type: recall
 Q: How does an RRSP reduce tax?
 A: Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income.
-Choices: It erodes purchasing power if the interest earned is lower than inflation. ; It usually lowers the premium because you take more of the risk.
+Choices: It erodes purchasing power if the interest earned is lower than inflation. ; Years to double money, about 72 divided by the interest rate in percent.
 Why: It favours people who expect a lower tax rate later. Thinking withdrawals are tax-free.
 
 Type: recall
 Q: What does a marginal tax rate apply to?
 A: Only the next dollar of income within a bracket, not all your income.
-Choices: Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income. ; It erodes purchasing power if the interest earned is lower than inflation.
+Choices: To transfer the risk of large, unlikely losses to an insurer for a premium. ; They give broad diversification at low fees, and fees compound against you.
 Why: A raise never lowers take-home pay because of brackets alone. Thinking a higher bracket taxes all income at that rate.
 
 Type: recall
 Q: What most affects a credit score?
 A: Payment history and how much of your available credit you use.
-Choices: It erodes purchasing power if the interest earned is lower than inflation. ; Three to six months of essential expenses.
+Choices: Paying it off is a guaranteed return equal to the interest rate. ; They give broad diversification at low fees, and fees compound against you.
 Why: It sets borrowing costs. Believing checking your own score lowers it.
 
 Type: explain

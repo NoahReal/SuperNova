@@ -1,0 +1,52 @@
+---
+id: global-conflicts-3
+title: Venezuela crisis, China-Taiwan tensions and 3 more
+unit: global-conflicts
+visuals: cmap:Venezuela crisis ; China-Taiwan tensions ; India-Pakistan (Kashmir) ; Korean Peninsula ; Armenia-Azerbaijan | map:Azerbaijan ; Venezuela ; Pakistan ; Armenia ; Taiwan ; India ; China | links
+builds_on: global-conflicts-2
+---
+
+## The basic idea
+
+Venezuela crisis: US forces captured Maduro in January 2026; transition under US oversight.
+
+China-Taiwan tensions: Frequent military drills; no war.
+
+India-Pakistan (Kashmir): Brief military clashes in May 2025.
+
+## More to know
+
+Korean Peninsula: Technically still at war (armistice only).
+
+Armenia-Azerbaijan: Azerbaijan retook Nagorno-Karabakh in 2023; US-brokered peace deal in 2025.
+
+## Questions
+
+Type: short
+Q: Which global conflict fits this description: US forces captured Maduro in January 2026, transition under US oversight.
+A: Venezuela crisis
+Choices: Israel-Gaza war ; Sudan civil war
+
+Type: short
+Q: Which global conflict fits this description: Frequent military drills, no war.
+A: China-Taiwan tensions
+Choices: India-Pakistan (Kashmir) ; Iran war
+
+Type: short
+Q: Which global conflict fits this description: Brief military clashes in May 2025.
+A: India-Pakistan (Kashmir)
+Choices: Yemen ; China-Taiwan tensions
+
+Type: short
+Q: Which global conflict fits this description: Technically still at war (armistice only).
+A: Korean Peninsula
+Choices: Armenia-Azerbaijan ; Myanmar civil war
+
+Type: short
+Q: Which global conflict fits this description: Azerbaijan retook Nagorno-Karabakh in 2023, US-brokered peace deal in 2025.
+A: Armenia-Azerbaijan
+Choices: Israel-Lebanon (Hezbollah) ; Haiti gang crisis
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Venezuela crisis, China-Taiwan tensions, India-Pakistan (Kashmir), Korean Peninsula).
+Model: Venezuela crisis: US forces captured Maduro in January 2026, transition under US oversight. China-Taiwan tensions: Frequent military drills, no war. India-Pakistan (Kashmir): Brief military clashes in May 2025.

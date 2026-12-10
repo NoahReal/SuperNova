@@ -65,49 +65,49 @@ Stomach: Fat.
 Type: short
 Q: What do red blood cells carry?
 A: Oxygen using hemoglobin.
-Choices: An automatic response bypassing the brain. ; Contracts to draw air into lungs.
+Choices: Skeletal, smooth and cardiac. ; A nerve cell transmitting signals.
 Why: No nucleus. Defence.
 
 Type: short
 Q: What do white blood cells do?
 A: Defend against infection.
-Choices: Four. ; 206.
+Choices: 206. ; An automatic response bypassing the brain.
 Why: Immune. Carry O2.
 
 Type: short
 Q: What are platelets for?
 A: Blood clotting.
-Choices: Calcium and marrow produces blood cells. ; Keep blood flowing one way.
+Choices: Forms new memories. ; The gap where neurons communicate.
 Why: Fragments. Oxygen.
 
 Type: short
 Q: Where does gas exchange occur in lungs?
 A: Alveoli.
-Choices: Metabolism. ; Chemical messengers regulating body functions.
+Choices: Triggers fight or flight. ; Chemical messengers regulating body functions.
 Why: Thin walls. Bronchi.
 
 Type: short
 Q: What does the diaphragm do?
 A: Contracts to draw air into lungs.
-Choices: The gap where neurons communicate. ; The kidney's filtering unit.
+Choices: Oxygen using hemoglobin. ; Defend against infection.
 Why: Main muscle. Digests.
 
 Type: short
 Q: What triggers the urge to breathe?
 A: Rising carbon dioxide in blood.
-Choices: Coordinates movement and balance. ; Freely movable joints with fluid.
+Choices: Coordinates movement and balance. ; Drains fluid and supports immunity.
 Why: Not low oxygen. Hunger.
 
 Type: short
 Q: Where does most nutrient absorption occur?
 A: The small intestine.
-Choices: Rising carbon dioxide in blood. ; Maintaining a stable internal environment.
+Choices: Blood clotting. ; Skeletal, smooth and cardiac.
 Why: Villi. Stomach.
 
 Type: short
 Q: What does stomach acid do?
 A: Kills microbes and aids protein digestion.
-Choices: Four. ; An automatic response bypassing the brain.
+Choices: Contracts to draw air into lungs. ; Maintaining a stable internal environment.
 Why: Pepsin. Fat.
 
 Type: explain

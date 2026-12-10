@@ -32,42 +32,42 @@ Winnipeg: Manitoba's capital at the junction of the Red and Assiniboine rivers.
 Type: short
 Q: Which citie fits this description: Canada's largest city and financial centre, one of the most multicultural cities on Earth.
 A: Toronto
-Choices: Charlottetown ; Philadelphia
+Choices: Guadalajara ; Los Angeles
 
 Type: short
 Q: Which citie fits this description: Quebec's largest city and one of the world's biggest French-speaking cities.
 A: Montreal
-Choices: Monterrey ; Houston
+Choices: Atlanta ; Mexico City
 
 Type: short
 Q: Which citie fits this description: Pacific port city between mountains and ocean, regularly ranked among the most liveable.
 A: Vancouver
-Choices: San Francisco ; Winnipeg
+Choices: Mexico City ; Las Vegas
 
 Type: short
 Q: Which citie fits this description: Alberta's oil and business hub, host of the Calgary Stampede.
 A: Calgary
-Choices: Seattle ; Houston
+Choices: Atlanta ; Edmonton
 
 Type: short
 Q: Which citie fits this description: Alberta's capital and the gateway to the north, with one of the largest malls in North America.
 A: Edmonton
-Choices: Guadalajara ; Minneapolis
+Choices: Charlottetown ; Cancún
 
 Type: short
 Q: Which citie fits this description: Canada's capital on the Ottawa River, with Parliament Hill and the Rideau Canal.
 A: Ottawa
-Choices: Cancún ; Victoria
+Choices: Philadelphia ; Montreal
 
 Type: short
 Q: Which citie fits this description: Walled old city, the cradle of French North America, founded in 1608.
 A: Quebec City
-Choices: Miami ; Las Vegas
+Choices: Chicago ; Houston
 
 Type: short
 Q: Which citie fits this description: Manitoba's capital at the junction of the Red and Assiniboine rivers.
 A: Winnipeg
-Choices: San Antonio ; Montreal
+Choices: Austin ; Atlanta
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Toronto, Montreal, Vancouver, Calgary).

@@ -62,43 +62,43 @@ Productivity: Hours worked is not the same as productivity.
 Type: recall
 Q: What is GDP?
 A: The total value of goods and services produced in a country in a period.
-Choices: Working fewer hours or in jobs below your skill level. ; Short-term or freelance work arranged through platforms.
+Choices: High inflation combined with weak growth and high unemployment. ; Provinces and territories, plus the federal government for federally regulated work.
 Why: Used to measure the size of the economy. It ignores unpaid work and inequality.
 
 Type: recall
 Q: What is a recession?
 A: A significant decline in economic activity across the economy lasting months.
-Choices: The total value of goods and services produced in a country in a period. ; A program that gives temporary income to eligible unemployed workers.
+Choices: Share of working-age people who are working or looking. ; A program that gives temporary income to eligible unemployed workers.
 Why: Often shown by falling GDP and rising unemployment. The two-quarters rule is a rough guide.
 
 Type: recall
 Q: How is the unemployment rate calculated?
 A: Unemployed people divided by the labour force.
-Choices: Provinces and territories, plus the federal government for federally regulated work. ; The total value of goods and services produced in a country in a period.
+Choices: Working fewer hours or in jobs below your skill level. ; A significant decline in economic activity across the economy lasting months.
 Why: Only counts those actively looking. Discouraged workers are not counted.
 
 Type: recall
 Q: What is the participation rate?
 A: Share of working-age people who are working or looking.
-Choices: High inflation combined with weak growth and high unemployment. ; Working fewer hours or in jobs below your skill level.
+Choices: Unemployed people divided by the labour force. ; The total value of goods and services produced in a country in a period.
 Why: Aging lowers it. A low unemployment rate can hide low participation.
 
 Type: recall
 Q: What is Employment Insurance?
 A: A program that gives temporary income to eligible unemployed workers.
-Choices: Many job openings relative to job seekers. ; The total value of goods and services produced in a country in a period.
+Choices: Short-term or freelance work arranged through platforms. ; Share of working-age people who are working or looking.
 Why: Funded by premiums. Not everyone qualifies.
 
 Type: recall
 Q: Who sets minimum wage in Canada?
 A: Provinces and territories, plus the federal government for federally regulated work.
-Choices: Working fewer hours or in jobs below your skill level. ; High inflation combined with weak growth and high unemployment.
+Choices: Many job openings relative to job seekers. ; Short-term or freelance work arranged through platforms.
 Why: Rates differ. Federal rate applies only to some industries.
 
 Type: short
 Q: What is productivity?
 A: Output per hour worked.
-Choices: Prices rise. ; Expansion, peak, contraction and trough.
+Choices: Expansion, peak, contraction and trough. ; Prices rise.
 Why: Long-term wage growth depends on it. Hours worked is not the same as productivity.
 
 Type: explain

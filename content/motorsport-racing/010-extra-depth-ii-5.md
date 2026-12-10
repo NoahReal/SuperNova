@@ -65,49 +65,49 @@ Aerodynamics: Helps.
 Type: short
 Q: What does the safety car do?
 A: Slows the field after an incident.
-Choices: Using underbody airflow to create downforce. ; High-tech engineering and logistics.
+Choices: A French four-time champion. ; High-speed racing and the Italian GP.
 Why: Bunches cars. Races.
 
 Type: short
 Q: What does a red flag mean?
 A: The race is stopped.
-Choices: Silverstone. ; An endurance race in France.
+Choices: An electric single-seater championship. ; Let a faster car pass.
 Why: Safety. Start.
 
 Type: short
 Q: What does a black flag mean?
 A: Disqualification of a driver.
-Choices: The race is stopped. ; Faster but wearing quicker.
+Choices: An endurance race in France. ; A French four-time champion.
 Why: Penalty. Start.
 
 Type: short
 Q: What does a blue flag mean?
 A: Let a faster car pass.
-Choices: Silverstone. ; Slows the field after an incident.
+Choices: Recovering braking energy as electricity. ; High-tech engineering and logistics.
 Why: Lapping. Danger.
 
 Type: recall
 Q: What is the F1 power unit?
 A: A turbo hybrid V6 with energy recovery.
-Choices: A Brazilian three-time champion killed in 1994. ; A famed Canadian F1 driver of the 1970s and early 1980s.
+Choices: Awards for teams based on combined driver points. ; Pitting earlier to gain track position on fresh tyres.
 Why: 1.6 litre. V12.
 
 Type: short
 Q: What is regenerative braking?
 A: Recovering braking energy as electricity.
-Choices: Using underbody airflow to create downforce. ; The race is stopped.
+Choices: The race is stopped. ; A US stock car racing series.
 Why: ERS. Waste.
 
 Type: short
 Q: Why is motorsport expensive?
 A: High-tech engineering and logistics.
-Choices: Slows the field after an incident. ; An endurance race in France.
+Choices: Using underbody airflow to create downforce. ; Faster but wearing quicker.
 Why: Budgets. Cheap.
 
 Type: recall
 Q: Why do cars follow in dirty air?
 A: Turbulence reduces downforce for the car behind.
-Choices: A Brazilian three-time champion killed in 1994. ; Awards for teams based on combined driver points.
+Choices: Winning Monaco, Indy 500 and Le Mans. ; A limit on team spending introduced in 2021.
 Why: Overtaking hard. Helps.
 
 Type: explain

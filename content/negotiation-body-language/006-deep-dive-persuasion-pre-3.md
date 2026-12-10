@@ -47,31 +47,31 @@ Persuasion principles: Use ethically.
 Type: short
 Q: Are there reliable body-language signs of lying?
 A: Research finds few reliable cues.
-Choices: Competing, collaborating, compromising, avoiding and accommodating. ; A calm, slower voice conveys confidence.
+Choices: Competing, collaborating, compromising, avoiding and accommodating. ; Your walk-away limit in a negotiation.
 Why: Baselines help. Don't trust a single sign.
 
 Type: short
 Q: How does voice tone affect persuasion?
 A: A calm, slower voice conveys confidence.
-Choices: Confidence and receptiveness. ; Nodding, summarising and asking follow-ups.
+Choices: Competing, collaborating, compromising, avoiding and accommodating. ; Your walk-away limit in a negotiation.
 Why: Lower pitch signals authority. Monotone loses attention.
 
 Type: short
 Q: What gives negotiation power?
 A: A good alternative, information and time.
-Choices: Competing, collaborating, compromising, avoiding and accommodating. ; Confidence and receptiveness.
+Choices: Research finds few reliable cues. ; A calm, slower voice conveys confidence.
 Why: BATNA is key. Overconfidence is a risk.
 
 Type: short
 Q: What are the Thomas-Kilmann conflict styles?
 A: Competing, collaborating, compromising, avoiding and accommodating.
-Choices: Research finds few reliable cues. ; Confidence and receptiveness.
+Choices: Research finds few reliable cues. ; A calm, slower voice conveys confidence.
 Why: No style fits all. Match to situation.
 
 Type: recall
 Q: What are Cialdini's principles of influence?
 A: Reciprocity, commitment, social proof, authority, liking and scarcity.
-Choices: Trading things you value less for ones you value more. ; An open how or what question that makes the other side solve your problem.
+Choices: Some cultures see it as respect, others as rude. ; An open how or what question that makes the other side solve your problem.
 Why: They explain compliance. Use ethically.
 
 Type: explain

@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "everyday-phrases-ii",
+   "title": "Everyday Phrases II",
+   "question": "What should you know about everyday phrases ii?"
+  },
+  {
    "id": "mandarin-chinese",
    "title": "Mandarin Chinese",
    "question": "What should you know about mandarin chinese?"
@@ -22,11 +27,6 @@
    "id": "arabic",
    "title": "Arabic",
    "question": "What should you know about arabic?"
-  },
-  {
-   "id": "everyday-phrases-ii",
-   "title": "Everyday Phrases II",
-   "question": "What should you know about everyday phrases ii?"
   }
  ]
 }

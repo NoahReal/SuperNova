@@ -66,49 +66,49 @@ Type: short
 Q: What is the dividend payout ratio?
 A: Dividends as a share of earnings.
 Also: Dividends
-Choices: It is capital-structure neutral. ; Current assets minus current liabilities.
+Choices: Time to recover the initial investment. ; Amplifies gains and losses.
 Why: It shows distribution policy. Yield.
 
 Type: recall
 Q: Why do firms repurchase shares?
 A: To return cash and raise per-share metrics.
-Choices: Firms prefer internal funds, then debt, then equity. ; Value of cash flows beyond the forecast period.
+Choices: Firms prefer internal funds, then debt, then equity. ; Lenders have priority and interest is tax deductible.
 Why: Flexible vs dividends. Dilute.
 
 Type: short
 Q: What does a dividend cut signal?
 A: Possible trouble.
-Choices: Prices and sells new securities. ; Extra paid for controlling stake.
+Choices: Price relative to earnings per share. ; A defence making hostile takeovers costly.
 Why: Markets react. Growth.
 
 Type: recall
 Q: What is an IPO?
 A: First sale of shares to the public.
-Choices: Next cash flow divided by discount rate minus growth. ; Cost of equity as risk-free rate plus beta times market premium.
+Choices: Days to turn inventory into cash received. ; Cost of equity as risk-free rate plus beta times market premium.
 Why: It raises capital. A merger.
 
 Type: short
 Q: What does an underwriter do?
 A: Prices and sells new securities.
-Choices: Time to recover the initial investment. ; Sensitivity to market movements.
+Choices: Equity value plus debt minus cash. ; Sensitivity to market movements.
 Why: It takes risk. Audits.
 
 Type: recall
 Q: What is a seasoned equity offering?
 A: New shares issued by a listed company.
-Choices: Present value of cash inflows minus outflows. ; Discounting forecast free cash flows to present value.
+Choices: To return cash and raise per-share metrics. ; Value created beyond the sum of merged firms.
 Why: It dilutes holders. IPO.
 
 Type: short
 Q: What is working capital?
 A: Current assets minus current liabilities.
-Choices: Possible trouble. ; Operating cash flow less capital expenditure.
+Choices: Prices and sells new securities. ; Dividends as a share of earnings.
 Why: It measures liquidity. Total equity.
 
 Type: recall
 Q: What is the cash conversion cycle?
 A: Days to turn inventory into cash received.
-Choices: Present value of cash inflows minus outflows. ; To reduce the effect of exchange rate swings.
+Choices: To return cash and raise per-share metrics. ; The mix of debt and equity financing.
 Why: Shorter is better. Longer.
 
 Type: explain

@@ -29,37 +29,37 @@ Bernhard Riemann: Riemann geometry and the Riemann Hypothesis.
 Type: short
 Q: Which mathematician fits this description: Calculus notation still used today, binary.
 A: Gottfried Leibniz
-Choices: Brahmagupta ; Hypatia
+Choices: Eratosthenes ; Pierre de Fermat
 
 Type: short
 Q: Which mathematician fits this description: Most prolific mathematician ever, e, i, f(x) and π notation, graph theory.
 A: Leonhard Euler
-Choices: Évariste Galois ; Andrew Wiles
+Choices: Gottfried Leibniz ; Hypatia
 
 Type: short
 Q: Which mathematician fits this description: "Prince of Mathematicians", number theory, statistics (Gaussian curve).
 A: Carl Friedrich Gauss
-Choices: Euclid ; John von Neumann
+Choices: Archimedes ; Bernhard Riemann
 
 Type: short
 Q: Which mathematician fits this description: Group theory, died in a duel at 20.
 A: Évariste Galois
-Choices: Euclid ; Blaise Pascal
+Choices: Alan Turing ; George Boole
 
 Type: short
 Q: Which mathematician fits this description: Wrote the first computer program for Babbage's Analytical Engine.
 A: Ada Lovelace
-Choices: Aryabhata ; Benoit Mandelbrot
+Choices: Aryabhata ; Hypatia
 
 Type: short
 Q: Which mathematician fits this description: Boolean logic.
 A: George Boole
-Choices: Pierre de Fermat ; Archimedes
+Choices: Leonhard Euler ; Bernhard Riemann
 
 Type: short
 Q: Which mathematician fits this description: Riemann geometry and the Riemann Hypothesis.
 A: Bernhard Riemann
-Choices: Srinivasa Ramanujan ; Archimedes
+Choices: Archimedes ; Carl Friedrich Gauss
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gottfried Leibniz, Leonhard Euler, Carl Friedrich Gauss, Évariste Galois).

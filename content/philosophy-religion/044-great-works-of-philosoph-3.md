@@ -29,37 +29,37 @@ Which work is this: Division of labour; the invisible hand. The Wealth of Nation
 Type: short
 Q: Which work is this: The mind as a blank slate.
 A: An Essay Concerning Human Understanding
-Choices: Fear and Trembling ; Groundwork of the Metaphysics of Morals
+Choices: Beyond Good and Evil ; The Communist Manifesto
 
 Type: short
 Q: Which work is this: Causation and the problem of induction.
 A: A Treatise of Human Nature
-Choices: Thus Spoke Zarathustra ; Essays
+Choices: The Republic ; Leviathan
 
 Type: short
 Q: Which work is this: "Man is born free, and everywhere he is in chains".
 A: The Social Contract
-Choices: Pensées ; Candide
+Choices: Phenomenology of Spirit ; Essays
 
 Type: short
 Q: Which work is this: "We must cultivate our garden".
 A: Candide
-Choices: The Social Contract ; Pensées
+Choices: An Essay Concerning Human Understanding ; The Wealth of Nations
 
 Type: short
 Q: Which work is this: Synthetic a priori, categories.
 A: Critique of Pure Reason
-Choices: Utopia ; Phenomenology of Spirit
+Choices: An Essay Concerning Human Understanding ; Meditations
 
 Type: short
 Q: Which work is this: The categorical imperative.
 A: Groundwork of the Metaphysics of Morals
-Choices: On Liberty ; The Republic
+Choices: Leviathan ; Two Treatises of Government
 
 Type: short
 Q: Which work is this: Division of labour, the invisible hand.
 A: The Wealth of Nations
-Choices: Pensées ; Consolation of Philosophy
+Choices: Meditations ; Politics
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (An Essay Concerning Human Understanding, A Treatise of Human Nature, The Social Contract, Candide).

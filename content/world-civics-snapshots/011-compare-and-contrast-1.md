@@ -56,13 +56,13 @@ Upper house selection: Do not assume all senates are elected.
 Type: recall
 Q: What is the main difference between parliamentary and presidential systems?
 A: In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected.
-Choices: Canada appoints, Australia elects, Germany uses state delegates. ; Power is concentrated in a central government.
+Choices: Head of state is ceremonial or symbolic, head of government runs the executive. ; Power is concentrated in a central government.
 Why: Canada, UK and Australia are parliamentary, the US and Brazil are presidential. France is semi-presidential.
 
 Type: recall
 Q: What is a unitary state?
 A: Power is concentrated in a central government.
-Choices: Canada appoints, Australia elects, Germany uses state delegates. ; Head of state is ceremonial or symbolic, head of government runs the executive.
+Choices: Head of state is ceremonial or symbolic, head of government runs the executive. ; In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected.
 Why: France and Japan are largely unitary. Federal countries like Canada, Germany and the US share power constitutionally.
 
 Type: recall

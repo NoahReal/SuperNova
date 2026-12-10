@@ -65,49 +65,49 @@ Revenue recognition: Early recognition inflates current results.
 Type: recall
 Q: How is cost of goods sold computed?
 A: Beginning inventory plus purchases minus ending inventory.
-Choices: Customers have not paid yet (receivables) and cash went into inventory or equipment. ; Provides an independent opinion on whether financial statements are fairly presented.
+Choices: Customers have not paid yet (receivables) and cash went into inventory or equipment. ; Revenues and expenses over a period, ending in net income.
 Why: Links inventory to profit. Inventory errors flow to income.
 
 Type: recall
 Q: What does double-entry bookkeeping require?
 A: Every transaction is recorded with equal debits and credits.
-Choices: A list of all account balances to verify total debits equal credits. ; Obligations kept off the balance sheet via structures like special purpose entities.
+Choices: It charges more expense early and less later. ; Recording revenue and expenses when earned or incurred, not when cash moves.
 Why: Each entry affects at least two accounts. Balanced books can still hold wrong entries.
 
 Type: recall
 Q: How do debits and credits affect asset and liability accounts?
 A: Debits increase assets and expenses, credits increase liabilities, equity and revenue.
-Choices: It charges more expense early and less later. ; Assets expected to be turned into cash or used within one year or operating cycle.
+Choices: Recorded at acquisition and tested annually for impairment. ; The excess of an acquisition price over the fair value of identifiable net assets.
 Why: The normal balance of each account type differs. Debit does not mean good or bad, only the left side.
 
 Type: recall
 Q: What does the balance sheet show?
 A: A snapshot of assets, liabilities and equity at a point in time.
-Choices: To show performance by business line or region. ; Current assets divided by current liabilities, a liquidity measure.
+Choices: The excess of an acquisition price over the fair value of identifiable net assets. ; Expenses are recorded in the same period as the revenues they help produce.
 Why: It lists what the firm owns and owes. Historical cost values can differ widely from current market value.
 
 Type: recall
 Q: What does the income statement show?
 A: Revenues and expenses over a period, ending in net income.
-Choices: An estimate of receivables that won't be collected. ; Expenses are recorded in the same period as the revenues they help produce.
+Choices: Recording revenue and expenses when earned or incurred, not when cash moves. ; GAAP is rules-based and US, IFRS is principles-based and global.
 Why: It matches costs to the revenue they helped earn. Net income is not cash flow.
 
 Type: recall
 Q: Why does the cash flow statement matter?
 A: It shows actual cash movement from operating, investing and financing activities.
-Choices: Straight-line spreads cost evenly, declining balance takes more early. ; To show performance by business line or region.
+Choices: Recognize revenue when control of goods or services transfers to the customer. ; Beginning inventory plus purchases minus ending inventory.
 Why: It reconciles accrual income to cash. A profitable firm can still run out of cash.
 
 Type: recall
 Q: What does the statement of retained earnings or equity show?
 A: Changes in owners' equity from income, dividends and share issues.
-Choices: Balance sheet, income statement, cash flow statement and statement of equity. ; They disclose accounting policies, contingencies and details behind numbers.
+Choices: The proportion of financing from creditors versus owners. ; It charges more expense early and less later.
 Why: It links the income statement to the balance sheet. It shows book equity, not market capitalization.
 
 Type: recall
 Q: When is revenue generally recognized?
 A: When control of goods or services transfers to the customer.
-Choices: The proportion of financing from creditors versus owners. ; How well reported profit reflects sustainable cash-generating performance.
+Choices: GAAP is rules-based and US, IFRS is principles-based and global. ; A list of all account balances to verify total debits equal credits.
 Why: IFRS 15 and ASC 606 use a five-step model. Early recognition inflates current results.
 
 Type: explain

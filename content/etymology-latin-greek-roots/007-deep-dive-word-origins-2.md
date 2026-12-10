@@ -59,43 +59,43 @@ Root path: Apathy is without feeling.
 Type: recall
 Q: What does rupt mean?
 A: To break, as in rupture and interrupt.
-Choices: Feeling or suffering, as in sympathy and pathology. ; To believe, as in credit and incredible.
+Choices: To send, as in submit and mission. ; To know, as in recognise and cognition.
 Why: Disrupt breaks apart. Erupt breaks out.
 
 Type: recall
 Q: What does struct mean?
 A: To build, as in structure and construct.
-Choices: To believe, as in credit and incredible. ; Un attaches to Germanic words, in to Latin ones.
+Choices: To throw, as in project and reject. ; To go, as in proceed and recede.
 Why: Instruct builds knowledge. Obstruct builds a barrier.
 
 Type: recall
 Q: What does scope mean in Greek roots?
 A: To look at, as in telescope and microscope.
-Choices: A word named after a person, like sandwich from the Earl of Sandwich. ; To believe, as in credit and incredible.
+Choices: To build, as in structure and construct. ; Un attaches to Germanic words, in to Latin ones.
 Why: Horoscope looks at the hour. Kaleidoscope looks at beautiful forms.
 
 Type: short
 Q: What does phon mean?
 A: Sound, as in phone and symphony.
-Choices: Earth, as in geography and geology. ; Data and criteria.
+Choices: Data and criteria. ; Earth, as in geography and geology.
 Why: Microphone makes small sounds loud. Euphony is pleasant sound.
 
 Type: short
 Q: What does geo mean?
 A: Earth, as in geography and geology.
-Choices: Water, as in hydrate and hydroelectric. ; Sound, as in phone and symphony.
+Choices: Sound, as in phone and symphony. ; Data and criteria.
 Why: Geometry measures the earth. Geothermal is earth heat.
 
 Type: short
 Q: What does hydr mean?
 A: Water, as in hydrate and hydroelectric.
-Choices: Data and criteria. ; Sound, as in phone and symphony.
+Choices: Data and criteria. ; Earth, as in geography and geology.
 Why: Dehydrate removes water. Hydrant gives water.
 
 Type: recall
 Q: What does path mean?
 A: Feeling or suffering, as in sympathy and pathology.
-Choices: To know, as in recognise and cognition. ; To lead, as in educate and conduct.
+Choices: To hear, as in audience and audible. ; To lead, as in educate and conduct.
 Why: Empathy feels in. Apathy is without feeling.
 
 Type: explain

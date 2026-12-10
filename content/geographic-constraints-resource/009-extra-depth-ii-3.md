@@ -65,49 +65,49 @@ Natural harbour: Costs.
 Type: short
 Q: What share of Earth's land is arable?
 A: About 10 percent.
-Choices: They encourage overuse and cost taxpayers. ; Reliable access to affordable energy.
+Choices: Reliable access to affordable energy. ; Water scarcity.
 Why: Limited. Half.
 
 Type: short
 Q: Why do people cluster?
 A: Fertile land and trade access.
-Choices: The point of maximum extraction. ; Resource-rich countries often grow slowly.
+Choices: Wealth concentrates in core regions. ; The point of maximum extraction.
 Why: Cities. Random.
 
 Type: short
 Q: What drives urbanization?
 A: Jobs and services in cities.
-Choices: Limited resources against unlimited wants. ; Wealth concentrates in core regions.
+Choices: Narrow passages concentrate trade risk. ; They shelter ships and enable ports.
 Why: Agglomeration. Rural.
 
 Type: short
 Q: What are agglomeration economies?
 A: Benefits from firms clustering together.
-Choices: Narrow passages concentrate trade risk. ; The point of maximum extraction.
+Choices: Narrow passages concentrate trade risk. ; They encourage overuse and cost taxpayers.
 Why: Silicon Valley. Costs.
 
 Type: short
 Q: What is the core-periphery model?
 A: Wealth concentrates in core regions.
-Choices: A large US aquifer being depleted. ; Narrow passages concentrate trade risk.
+Choices: Disease and soil issues. ; The DRC.
 Why: Unequal. Even.
 
 Type: recall
 Q: What does the gravity model say about trade?
 A: Trade rises with size and falls with distance.
-Choices: Producing at lower opportunity cost than others. ; About a fifth of oil passes through it.
+Choices: Higher trade costs and reliance on neighbours. ; The harvest rate a resource can sustain.
 Why: Empirical. Random.
 
 Type: short
 Q: Why does distance still matter in trade?
 A: Transport cost and cultural links.
-Choices: The point of maximum extraction. ; They encourage overuse and cost taxpayers.
+Choices: The point of maximum extraction. ; Ethiopia's dam and downstream water share.
 Why: Not dead. Never.
 
 Type: short
 Q: Why are natural harbours valuable?
 A: They shelter ships and enable ports.
-Choices: Reliable access to affordable energy. ; Water scarcity.
+Choices: Venezuela, then Saudi Arabia. ; About 10 percent.
 Why: Halifax. Costs.
 
 Type: explain

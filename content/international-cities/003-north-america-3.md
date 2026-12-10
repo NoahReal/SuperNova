@@ -47,66 +47,66 @@ Denver: Anchor Denver to United States first, then to what it is known for.
 Type: recall
 Q: Where is Atlanta, and what is it best known for?
 A: United States. Civil rights history, Coca-Cola, CNN and a mega airport hub.
-Choices: United States. Headquarters of the Latter-day Saints, below the Wasatch Range. ; Haiti. Capital of the first free Black republic, with vibrant art.
+Choices: United States. Hot-air balloon fiesta and desert mountains. ; Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities.
 Why: Atlanta sits on open plains and with a historic old town, at about 33.7°N, 84.4°W. Place it on the map before you recall the country. Anchor Atlanta to United States first, then to what it is known for.
 
 Type: recall
 Q: Where is Philadelphia, and what is it best known for?
 A: United States. Independence Hall and the Liberty Bell.
-Choices: Panama. Skyscrapers at the Pacific entrance to the Panama Canal. ; United States. Birthplace of the skyscraper, on Lake Michigan.
+Choices: United States. Alaska's biggest city and the gateway to wilderness. ; Mexico. Rich indigenous culture, mezcal and food.
 Why: Philadelphia sits on a river and with a historic old town, at about 40°N, 75.2°W. Place it on the map before you recall the country. Anchor Philadelphia to United States first, then to Liberty Bell.
 
 Type: recall
 Q: Where is New Orleans, and what is it best known for?
 A: United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth.
-Choices: United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu. ; Canada. Cold prairie crossroads at the Forks where two rivers meet.
+Choices: United States. Casinos and entertainment in the Mojave Desert. ; Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities.
 Why: New Orleans sits on a river, on a coast and in a tropical climate, at about 30°N, 90.1°W. Place it on the map before you recall the country. Anchor New Orleans to United States first, then to St. Louis Cathedral.
 
 Type: recall
 Q: Where is Las Vegas, and what is it best known for?
 A: United States. Casinos and entertainment in the Mojave Desert.
-Choices: United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley. ; United States. Antebellum houses and harbour forts.
+Choices: United States. Independence Hall and the Liberty Bell. ; United States. Music City, the home of country music.
 Why: Las Vegas sits in or beside a desert and with a big skyline, at about 36.2°N, 115.1°W. Place it on the map before you recall the country. Anchor Las Vegas to United States first, then to STRAT Tower.
 
 Type: recall
 Q: Where is Denver, and what is it best known for?
 A: United States. The Mile High City at the foot of the Rocky Mountains.
-Choices: United States. Rose city of food carts, bridges and Mount Hood views. ; United States. Hollywood and the film industry, with a sprawling freeway grid.
+Choices: United States. A capital reachable only by sea or air, beside glaciers. ; Canada. The Stampede and an oil-industry hub near the Rockies.
 Why: Denver sits near mountains, at about 39.7°N, 105°W. Place it on the map before you recall the country. Anchor Denver to United States first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: civil rights history, Coca-Cola, CNN and a mega airport hub?
 A: Atlanta, United States.
 Also: Atlanta
-Choices: Baltimore, United States. ; Cancún, Mexico.
+Choices: St. John's, Canada. ; Monterrey, Mexico.
 Why: Atlanta sits on open plains and with a historic old town, at about 33.7°N, 84.4°W. Place it on the map before you recall the country. Anchor Atlanta to United States first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: independence Hall and the Liberty Bell?
 A: Philadelphia, United States.
 Also: Philadelphia
-Choices: Whitehorse, Canada. ; Santa Fe, United States.
+Choices: Calgary, Canada. ; Santa Fe, United States.
 Why: Philadelphia sits on a river and with a historic old town, at about 40°N, 75.2°W. Place it on the map before you recall the country. Anchor Philadelphia to United States first, then to Liberty Bell.
 
 Type: short
 Q: Which city is known for this: jazz, Mardi Gras and the French Quarter near the Mississippi mouth?
 A: New Orleans, United States.
 Also: New Orleans
-Choices: Santo Domingo, Dominican Republic. ; Honolulu, United States.
+Choices: Houston, United States. ; Nashville, United States.
 Why: New Orleans sits on a river, on a coast and in a tropical climate, at about 30°N, 90.1°W. Place it on the map before you recall the country. Anchor New Orleans to United States first, then to St. Louis Cathedral.
 
 Type: short
 Q: Which city is known for this: casinos and entertainment in the Mojave Desert?
 A: Las Vegas, United States.
 Also: Las Vegas
-Choices: Pittsburgh, United States. ; Yellowknife, Canada.
+Choices: Austin, United States. ; Chicago, United States.
 Why: Las Vegas sits in or beside a desert and with a big skyline, at about 36.2°N, 115.1°W. Place it on the map before you recall the country. Anchor Las Vegas to United States first, then to STRAT Tower.
 
 Type: short
 Q: Which city is known for this: the Mile High City at the foot of the Rocky Mountains?
 A: Denver, United States.
 Also: Denver
-Choices: St. John's, Canada. ; Monterrey, Mexico.
+Choices: Portland, United States. ; Puebla, Mexico.
 Why: Denver sits near mountains, at about 39.7°N, 105°W. Place it on the map before you recall the country. Anchor Denver to United States first, then to what it is known for.
 
 Type: explain

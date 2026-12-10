@@ -1,0 +1,71 @@
+---
+id: canada-history-8
+title: October Crisis, Summit Series and 5 more
+unit: canada-history
+visuals: cmap:October Crisis ; Summit Series ; Quebec referendum ; Constitution Act ; Oka Crisis ; Meech Lake and Charlottetown Accords fai ; Confederation Bridge opens | map:Canada | links
+builds_on: canada-history-7
+---
+
+## The basic idea
+
+October Crisis: FLQ kidnappings; War Measures Act invoked.
+
+Summit Series: Canada beat the USSR in hockey; Henderson's goal.
+
+Quebec referendum: 60% voted No to sovereignty-association.
+
+Constitution Act: Patriated the Constitution with the Charter of Rights and Freedoms.
+
+## More to know
+
+Oka Crisis: 78-day Mohawk standoff over land near Oka, Quebec.
+
+Meech Lake and Charlottetown Accords fail: Attempts to bring Quebec into the Constitution failed.
+
+Confederation Bridge opens: 12.9 km link between PEI and New Brunswick.
+
+## Questions
+
+Type: short
+Q: Which canada history fits this description: FLQ kidnappings, War Measures Act invoked.
+A: October Crisis
+Choices: Rebellions in Upper and Lower Canada ; Island renamed Prince Edward Island
+
+Type: short
+Q: Which canada history fits this description: Canada beat the USSR in hockey, Henderson's goal.
+A: Summit Series
+Choices: Halifax Explosion ; Halifax founded
+
+Type: short
+Q: Which canada history fits this description: 60% voted No to sovereignty-association.
+A: Quebec referendum
+Choices: Responsible government ; World War II
+
+Type: short
+Q: Which canada history fits this description: Patriated the Constitution with the Charter of Rights and Freedoms.
+A: Constitution Act
+Choices: Statute of Westminster ; Île Sainte-Croix and Port-Royal (1605)
+
+Type: short
+Q: Which canada history fits this description: 78-day Mohawk standoff over land near Oka, Quebec.
+A: Oka Crisis
+Choices: Residential schools apology ; Numbered Treaties 1-11
+
+Type: short
+Q: Which canada history fits this description: Attempts to bring Quebec into the Constitution failed.
+A: Meech Lake and Charlottetown Accords fail
+Choices: Jacques Cartier claims Gaspé for France ; War of 1812
+
+Type: short
+Q: Which canada history fits this description: 12.9 km link between PEI and New Brunswick.
+A: Confederation Bridge opens
+Choices: First Peoples arrive ; French settle Île Saint-Jean
+
+Type: short
+Q: Which canada history fits this description: No won 50.58% to 49.42%.
+A: Quebec referendum
+Choices: Constitutional Act ; Red River Resistance
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (October Crisis, Summit Series, Quebec referendum, Constitution Act).
+Model: October Crisis: FLQ kidnappings, War Measures Act invoked. Summit Series: Canada beat the USSR in hockey, Henderson's goal. Quebec referendum: 60% voted No to sovereignty-association.

@@ -43,52 +43,52 @@ Dardanelles: Strait linking the Aegean to the Sea of Marmara, site of the Gallip
 Type: short
 Q: Which nature & landmark fits this description: Ocean north of Norway and Russia.
 A: Arctic Ocean (Europe)
-Choices: Tatra Mountains ; Gulf of Bothnia
+Choices: Lake Lucerne ; Triglav
 
 Type: short
 Q: Which nature & landmark fits this description: Sea between Norway and Iceland.
 A: Norwegian Sea
-Choices: Stonehenge ; Colosseum
+Choices: Eyjafjallajökull ; Acropolis
 
 Type: short
 Q: Which nature & landmark fits this description: Arctic sea north of Norway and Russia.
 A: Barents Sea
-Choices: English Channel ; Pompeii
+Choices: Alpine passes ; Ionian Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Sea south of Ireland.
 A: Celtic Sea
-Choices: Barents Sea ; Neuschwanstein Castle
+Choices: Eurozone ; Jungfrau-Aletsch
 
 Type: short
 Q: Which nature & landmark fits this description: Rough bay between France and Spain.
 A: Bay of Biscay
-Choices: Rock of Gibraltar ; Lake Ohrid
+Choices: Pennines ; Balearic Islands
 
 Type: short
 Q: Which nature & landmark fits this description: Sea between southern Italy and Greece.
 A: Ionian Sea
-Choices: Cliffs of Moher ; Øresund
+Choices: Santorini ; Elbe
 
 Type: short
 Q: Which nature & landmark fits this description: Sea off Genoa and the Riviera.
 A: Ligurian Sea
-Choices: Balkan Peninsula ; Carpathian Mountains
+Choices: Louvre ; Hagia Sophia
 
 Type: short
 Q: Which nature & landmark fits this description: Shallow sea north of the Black Sea.
 A: Sea of Azov
-Choices: Giant's Causeway ; Eurozone
+Choices: Loch Ness ; Lapland
 
 Type: short
 Q: Which nature & landmark fits this description: Eastern arm of the Baltic.
 A: Gulf of Finland
-Choices: Thames ; Lake Lucerne
+Choices: Lake Vänern ; Caucasus Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Narrowest point of the English Channel, about 33 km.
 A: Strait of Dover
-Choices: Council of Europe ; Zuiderzee and Dutch polders
+Choices: Lake Bled ; Volga
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arctic Ocean (Europe), Norwegian Sea, Barents Sea, Irish Sea).

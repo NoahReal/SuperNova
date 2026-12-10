@@ -71,52 +71,52 @@ Who was the winner of CONCACAF Gold Cup 2021? USA.
 Type: short
 Q: Who was the winner of Copa América 1999?
 A: Brazil
-Choices: Premier League (England) 2025-26 ; Juventus
+Choices: FIFA Women's World Cup 1995 ; USA
 
 Type: short
 Q: Who was the winner of Copa América 2004?
 A: Brazil
-Choices: Ballon d'Or Féminin (women) 2018 ; FIFA World Cup 1990
+Choices: Ballon d'Or (men) 1999 ; Premier League (England) 2019-20
 
 Type: short
 Q: Which championship fits this description: Chile
 A: Copa América 2015
-Choices: Paris Saint-Germain ; Ballon d'Or (men) 2020
+Choices: Aitana Bonmatí (Spain) ; UEFA Europa League 2023
 
 Type: short
 Q: Which championship fits this description: Messi's first major international trophy
 A: Copa América 2021
-Choices: Premier League (England) 1994-95 ; Columbus Crew
+Choices: FIFA Women's World Cup 2023 ; Kevin Keegan (England)
 
 Type: short
 Q: Who was the winner of Africa Cup of Nations (AFCON) 2002?
 A: Cameroon
-Choices: Ballon d'Or (men) 1986 ; Cristiano Ronaldo (Portugal)
+Choices: Ballon d'Or (men) 1977 ; UEFA European Championship (Euros) 2008
 
 Type: short
 Q: Who was the winner of Africa Cup of Nations (AFCON) 2008?
 A: Egypt
-Choices: Marco van Basten (Netherlands) ; Italy
+Choices: Ballon d'Or (men) 2007 ; Nottingham Forest
 
 Type: short
 Q: Which championship fits this description: Zambia
 A: Africa Cup of Nations (AFCON) 2012
-Choices: UEFA Nations League 2021 ; Ballon d'Or (men) 1975
+Choices: Porto ; UEFA European Championship (Euros) 1996
 
 Type: short
 Q: Who was the winner of Africa Cup of Nations (AFCON) 2017?
 A: Cameroon
-Choices: FIFA World Cup 2010 ; MLS Cup 2018
+Choices: Nottingham Forest ; UEFA Women's Euro 2022
 
 Type: short
 Q: Which championship fits this description: Played in 2024 as hosts
 A: Africa Cup of Nations (AFCON) 2023
-Choices: FIFA World Cup 1958 ; Ballon d'Or (men) 2001
+Choices: Karl-Heinz Rummenigge (West Germany) ; Borussia Dortmund
 
 Type: short
 Q: Who was the winner of CONCACAF Gold Cup 2017?
 A: USA
-Choices: Ballon d'Or (men) 2018 ; Olympic football (women) 2016
+Choices: UEFA Europa League 2021 ; Cameroon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Copa América 1999, Copa América 2001, Copa América 2004, Copa América 2007).

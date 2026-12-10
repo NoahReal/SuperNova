@@ -68,49 +68,49 @@ Food safety temperatures: Leaving food out over two hours is risky.
 Type: recall
 Q: What is the Maillard reaction?
 A: Amino acids and sugars react at high heat to brown food and make flavor.
-Choices: Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat. ; Dry well and keep it seasoned with a thin oil layer.
+Choices: Microbes produce acid or alcohol that inhibit spoilage. ; Balances richness and brightens flavor, like lemon or vinegar.
 Why: Occurs above about 140 C. Wet surfaces steam instead of browning.
 
 Type: recall
 Q: How does caramelization differ?
 A: It is the browning of sugar alone at high heat.
-Choices: Balances richness and brightens flavor, like lemon or vinegar. ; Salt draws moisture out and back in, seasoning deeply and aiding tenderness.
+Choices: Prepping and arranging all ingredients before cooking. ; Controlled heating and cooling sets stable crystals for snap and shine.
 Why: Sugars break down into new flavors. Burns quickly if overheated.
 
 Type: recall
 Q: Why salt meat ahead of time?
 A: Salt draws moisture out and back in, seasoning deeply and aiding tenderness.
-Choices: Balances richness and brightens flavor, like lemon or vinegar. ; Prepping and arranging all ingredients before cooking.
+Choices: Lower air pressure makes gases expand and liquids evaporate faster. ; Prepping and arranging all ingredients before cooking.
 Why: Brining improves water holding. Too long makes meat salty or cured.
 
 Type: recall
 Q: Why rest meat after cooking?
 A: Juices redistribute and don't run out when cut.
-Choices: Proteins denature and link, setting the egg. ; Lower air pressure makes gases expand and liquids evaporate faster.
+Choices: Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat. ; Cooking sealed food in a precisely controlled water bath.
 Why: Fibers relax. Long rests cool the meat.
 
 Type: recall
 Q: What is gluten?
 A: Proteins in wheat that form elastic networks when kneaded with water.
-Choices: Sharp knives need less force and slip less often. ; A stable mix of oil and water held by an emulsifier like egg yolk in mayonnaise.
+Choices: Between about 4 and 60 C, where bacteria multiply fast. ; The savory fifth taste from glutamates in foods like tomatoes and parmesan.
 Why: Gives bread structure. Overworking makes pastry tough.
 
 Type: recall
 Q: How do yeast and baking powder differ?
 A: Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat.
-Choices: It is the browning of sugar alone at high heat. ; The savory fifth taste from glutamates in foods like tomatoes and parmesan.
+Choices: Proteins in wheat that form elastic networks when kneaded with water. ; Controlled heating and cooling sets stable crystals for snap and shine.
 Why: Both create gas bubbles. Old leaveners fail.
 
 Type: recall
 Q: What is an emulsion?
 A: A stable mix of oil and water held by an emulsifier like egg yolk in mayonnaise.
-Choices: Salt draws moisture out and back in, seasoning deeply and aiding tenderness. ; Proteins denature and link, setting the egg.
+Choices: Juices redistribute and don't run out when cut. ; The savory fifth taste from glutamates in foods like tomatoes and parmesan.
 Why: Lecithin binds both phases. Adding oil too fast breaks it.
 
 Type: recall
 Q: What is the danger zone for food?
 A: Between about 4 and 60 C, where bacteria multiply fast.
-Choices: The savory fifth taste from glutamates in foods like tomatoes and parmesan. ; Controlled heating and cooling sets stable crystals for snap and shine.
+Choices: Lower air pressure makes gases expand and liquids evaporate faster. ; Sharp knives need less force and slip less often.
 Why: Keep cold foods cold and hot foods hot. Leaving food out over two hours is risky.
 
 Type: explain

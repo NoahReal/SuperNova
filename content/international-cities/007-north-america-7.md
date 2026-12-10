@@ -54,65 +54,65 @@ Type: short
 Q: Which city is known for this: cold prairie crossroads at the Forks where two rivers meet?
 A: Winnipeg, Canada.
 Also: Winnipeg
-Choices: Pittsburgh, United States. ; Whitehorse, Canada.
+Choices: Vancouver, Canada. ; Fredericton, Canada.
 Why: Winnipeg sits on open plains and in a cold climate, at about 49.9°N, 97.1°W. Place it on the map before you recall the country. Anchor Winnipeg to Canada first, then to what it is known for.
 
 Type: recall
 Q: Where is Halifax, and what is it best known for?
 A: Canada. Atlantic port with a hilltop citadel and a famous harbour.
-Choices: Mexico. Birthplace of tequila and mariachi music. ; United States. Revolutionary War history, plus Harvard and MIT across the river.
+Choices: United States. Independence Hall and the Liberty Bell. ; Canada. Canada's largest city, the CN Tower and a very diverse population.
 Why: Halifax sits on a coast, as a major port and with a historic old town, at about 44.6°N, 63.6°W. Place it on the map before you recall the country. Anchor Halifax to Canada first, then to Citadel Hill.
 
 Type: recall
 Q: Where is Quebec City, and what is it best known for?
 A: Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
-Choices: United States. Independence Hall and the Liberty Bell. ; Canada. The capital of New Brunswick on the Saint John River.
+Choices: Mexico. Rich indigenous culture, mezcal and food. ; Canada. Alberta's capital, with the huge West Edmonton Mall.
 Why: Quebec City sits on a river and with a historic old town, at about 46.8°N, 71.2°W. Place it on the map before you recall the country. Not the capital of Canada, though it is the provincial capital.
 
 Type: recall
 Q: Where is Charlottetown, and what is it best known for?
 A: Canada. Birthplace of Confederation, the capital of Prince Edward Island.
-Choices: United States. Motor City, the heart of the US auto industry. ; Canada. Alberta's capital, with the huge West Edmonton Mall.
+Choices: United States. A capital reachable only by sea or air, beside glaciers. ; Canada. Saskatchewan's capital on the open prairie.
 Why: Charlottetown sits on an island, on a coast and with a historic old town, at about 46.2°N, 63.1°W. Place it on the map before you recall the country. Anchor Charlottetown to Canada first, then to Province House.
 
 Type: recall
 Q: Where is St. John's, and what is it best known for?
 A: Canada. Newfoundland's colourful harbour city and one of North America's oldest.
-Choices: Canada. French-speaking island city of festivals and Old Montreal. ; United States. Hot-air balloon fiesta and desert mountains.
+Choices: United States. US capital with the White House, Capitol and Smithsonian museums. ; Mexico. Caribbean resort strip near Maya ruins.
 Why: St. John's sits on a coast, as a major port and in a cold climate, at about 47.6°N, 52.7°W. Place it on the map before you recall the country. Not Saint John, New Brunswick.
 
 Type: recall
 Q: Where is Victoria, and what is it best known for?
 A: Canada. British Columbia's capital with gardens and a British feel on Vancouver Island.
-Choices: United States. Independence Hall and the Liberty Bell. ; Canada. Canada's largest city, the CN Tower and a very diverse population.
+Choices: United States. Spanish-moss squares and Southern charm. ; United States. Art deco South Beach and the gateway to Latin America.
 Why: Victoria sits on an island and on a coast, at about 48.4°N, 123.4°W. Place it on the map before you recall the country. Not Vancouver, which is on the mainland.
 
 Type: short
 Q: Which city is known for this: atlantic port with a hilltop citadel and a famous harbour?
 A: Halifax, Canada.
 Also: Halifax
-Choices: Honolulu, United States. ; San Diego, United States.
+Choices: Guatemala City, Guatemala. ; Los Angeles, United States.
 Why: Halifax sits on a coast, as a major port and with a historic old town, at about 44.6°N, 63.6°W. Place it on the map before you recall the country. Anchor Halifax to Canada first, then to Citadel Hill.
 
 Type: short
 Q: Which city is known for this: walled old town above the St. Lawrence River and the Château Frontenac?
 A: Quebec City, Canada.
 Also: Quebec City
-Choices: Orlando, United States. ; Baltimore, United States.
+Choices: Kelowna, Canada. ; Salt Lake City, United States.
 Why: Quebec City sits on a river and with a historic old town, at about 46.8°N, 71.2°W. Place it on the map before you recall the country. Not the capital of Canada, though it is the provincial capital.
 
 Type: short
 Q: Which city is known for this: birthplace of Confederation, the capital of Prince Edward Island?
 A: Charlottetown, Canada.
 Also: Charlottetown
-Choices: Cancún, Mexico. ; Honolulu, United States.
+Choices: Portland, United States. ; Cancún, Mexico.
 Why: Charlottetown sits on an island, on a coast and with a historic old town, at about 46.2°N, 63.1°W. Place it on the map before you recall the country. Anchor Charlottetown to Canada first, then to Province House.
 
 Type: short
 Q: Which city is known for this: newfoundland's colourful harbour city and one of North America's oldest?
 A: St. John's, Canada.
 Also: St. John's
-Choices: Denver, United States. ; Nassau, Bahamas.
+Choices: Kansas City, United States. ; Savannah, United States.
 Why: St. John's sits on a coast, as a major port and in a cold climate, at about 47.6°N, 52.7°W. Place it on the map before you recall the country. Not Saint John, New Brunswick.
 
 Type: explain

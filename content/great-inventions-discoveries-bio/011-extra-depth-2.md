@@ -59,7 +59,7 @@ Evolution: Crediting Lamarck.
 Type: short
 Q: Who made the first powered airplane flight?
 A: The Wright brothers, in 1903.
-Choices: Developing alternating current systems. ; James Naismith, a Canadian, in 1891.
+Choices: Guglielmo Marconi. ; Charles Babbage, with Ada Lovelace's programs.
 Why: It launched aviation. Crediting Santos-Dumont only.
 
 Type: short
@@ -71,31 +71,31 @@ Why: It began the antibiotic era. Crediting Pasteur.
 Type: short
 Q: Who developed the first smallpox vaccine?
 A: Edward Jenner.
-Choices: Alexander Fleming, in 1928. ; Guglielmo Marconi.
+Choices: Alexander Graham Bell, in 1876. ; Alexander Fleming, in 1928.
 Why: He used cowpox. Crediting Pasteur.
 
 Type: short
 Q: Who is associated with germ theory?
 A: Louis Pasteur and Robert Koch.
-Choices: Developing alternating current systems. ; Guglielmo Marconi.
+Choices: Bell Labs, in 1947. ; Dmitri Mendeleev.
 Why: It linked microbes to disease. Crediting Lister only.
 
 Type: recall
 Q: Who proposed the double helix?
 A: Watson and Crick, with key data from Rosalind Franklin.
-Choices: Banting and Best at the University of Toronto in 1921. ; The theory of computation and codebreaking in WWII.
+Choices: The theory of computation and codebreaking in WWII. ; John Hopps developed an early one in 1950.
 Why: It explained heredity. Omitting Franklin.
 
 Type: short
 Q: Who developed the theory of relativity?
 A: Albert Einstein.
-Choices: Tim Berners-Lee. ; Marie Curie.
+Choices: Alexander Graham Bell, in 1876. ; Thomas Edison and his team.
 Why: It reshaped physics. Crediting Bohr.
 
 Type: short
 Q: Who proposed natural selection?
 A: Charles Darwin and Alfred Russel Wallace.
-Choices: Tim Berners-Lee. ; Developing alternating current systems.
+Choices: Marie Curie. ; Charles Babbage, with Ada Lovelace's programs.
 Why: It explains adaptation. Crediting Lamarck.
 
 Type: explain

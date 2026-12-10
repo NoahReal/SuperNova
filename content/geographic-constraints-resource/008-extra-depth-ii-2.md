@@ -65,50 +65,50 @@ Aquifer: River.
 Type: short
 Q: Why do navigable rivers aid development?
 A: Cheap transport inland.
-Choices: Reliable access to affordable energy. ; The point of maximum extraction.
+Choices: Transport cost and cultural links. ; Benefits from firms clustering together.
 Why: Mississippi. Hinder.
 
 Type: short
 Q: How does climate shape agriculture?
 A: It limits crops and seasons.
-Choices: Venezuela, then Saudi Arabia. ; Terrain and access influence power.
+Choices: Venezuela, then Saudi Arabia. ; Fertile land and trade access.
 Why: Growing season. None.
 
 Type: short
 Q: Why are tropics economically challenged?
 A: Disease and soil issues.
-Choices: Reliable access to affordable energy. ; Water scarcity.
+Choices: It cuts transport costs. ; Cheap transport inland.
 Why: Debated. Richer.
 
 Type: short
 Q: How do mountains affect economies?
 A: Raise transport costs and limit land.
-Choices: Reliable access to affordable energy. ; Ethiopia's dam and downstream water share.
+Choices: Water scarcity. ; Venezuela, then Saudi Arabia.
 Why: Isolation. Help.
 
 Type: short
 Q: Why are deserts sparsely settled?
 A: Water scarcity.
-Choices: Venezuela, then Saudi Arabia. ; About 10 percent.
+Choices: It cuts transport costs. ; Transport cost and cultural links.
 Why: Oases. Rich.
 
 Type: short
 Q: Why is water a strategic resource?
 A: Essential and unevenly distributed.
-Choices: Narrow passages concentrate trade risk. ; Ethiopia's dam and downstream water share.
+Choices: Wealth concentrates in core regions. ; They encourage overuse and cost taxpayers.
 Why: Conflicts. Free.
 
 Type: short
 Q: What is the Nile dispute about?
 A: Ethiopia's dam and downstream water share.
-Choices: Benefits from firms clustering together. ; Wealth concentrates in core regions.
+Choices: The point of maximum extraction. ; Wealth concentrates in core regions.
 Why: GERD. Oil.
 
 Type: short
 Q: What is the Ogallala?
 A: A large US aquifer being depleted.
 Also: Aquifer
-Choices: Wealth concentrates in core regions. ; Essential and unevenly distributed.
+Choices: They prevent overuse. ; Resource-rich countries often grow slowly.
 Why: Plains. River.
 
 Type: explain

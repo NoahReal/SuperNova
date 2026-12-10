@@ -29,37 +29,37 @@ Virginia Woolf: Modernist novels and essays (A Room of One's Own).
 Type: short
 Q: Which author fits this description: Leaves of Grass, free verse.
 A: Walt Whitman
-Choices: Margaret Atwood ; Gabriel García Márquez
+Choices: Leonard Cohen ; Ernest Buckler and Hugh MacLennan
 
 Type: short
 Q: Which author fits this description: Gothic horror, invented the detective story, The Raven.
 A: Edgar Allan Poe
-Choices: L. M. Montgomery ; Leo Tolstoy
+Choices: Arthur Conan Doyle ; Gabriel García Márquez
 
 Type: short
 Q: Which author fits this description: The Picture of Dorian Gray, famous wit.
 A: Oscar Wilde
-Choices: Ernest Hemingway ; Toni Morrison
+Choices: Jane Austen ; Margaret Atwood
 
 Type: short
 Q: Which author fits this description: Sherlock Holmes.
 A: Arthur Conan Doyle
-Choices: Chinua Achebe ; F. Scott Fitzgerald
+Choices: Margaret Atwood ; Ernest Hemingway
 
 Type: short
 Q: Which author fits this description: Best-selling novelist ever, Poirot and Miss Marple.
 A: Agatha Christie
-Choices: William Shakespeare ; Farley Mowat
+Choices: F. Scott Fitzgerald ; Oscar Wilde
 
 Type: short
 Q: Which author fits this description: Ulysses, modernism.
 A: James Joyce
-Choices: Leonard Cohen ; Ernest Buckler and Hugh MacLennan
+Choices: Mordecai Richler ; Virginia Woolf
 
 Type: short
 Q: Which author fits this description: Modernist novels and essays (A Room of One's Own).
 A: Virginia Woolf
-Choices: Oscar Wilde ; Gabriel García Márquez
+Choices: Oscar Wilde ; Fyodor Dostoevsky
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Walt Whitman, Edgar Allan Poe, Oscar Wilde, Arthur Conan Doyle).

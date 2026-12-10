@@ -65,49 +65,49 @@ Wall anchors: Never.
 Type: short
 Q: What is R-value?
 A: A measure of thermal resistance.
-Choices: A plunger or drain snake. ; Every one to three months.
+Choices: At least yearly and test monthly. ; With a tread gauge or coin.
 Why: Higher means better. Colour.
 
 Type: short
 Q: Why ventilate an attic?
 A: Reduces heat and moisture buildup.
-Choices: Protects circuits by breaking on overload. ; Missing, curled or cracked shingles.
+Choices: A worn washer or cartridge. ; It lowers heating when away.
 Why: Prevents ice dams. Seal.
 
 Type: recall
 Q: Why clean gutters?
 A: Clogs cause water damage and ice dams.
-Choices: Cuts power on ground faults for shock protection. ; Hammer, screwdrivers, tape measure, level and pliers.
+Choices: Use a stud finder or tap for solid sound. ; Wrong pressure hurts safety, wear and fuel economy.
 Why: Twice a year. Never.
 
 Type: short
 Q: What signals roof wear?
 A: Missing, curled or cracked shingles.
-Choices: Protects circuits by breaking on overload. ; Prevents overheating and freezing.
+Choices: A measure of thermal resistance. ; Seal drafts and add insulation.
 Why: Inspect regularly. Clean.
 
 Type: short
 Q: Why clean dryer vents?
 A: Lint is a fire hazard.
-Choices: A worn washer or cartridge. ; A plunger or drain snake.
+Choices: With a tread gauge or coin. ; Reduces heat and moisture buildup.
 Why: Clean yearly. Never.
 
 Type: short
 Q: What does a sump pump do?
 A: Removes groundwater from basements.
-Choices: Trips to stop overload current. ; Typically three to five years.
+Choices: It keeps water out of walls. ; At least yearly and test monthly.
 Why: Test it. Heats.
 
 Type: recall
 Q: How find studs?
 A: Use a stud finder or tap for solid sound.
-Choices: Hammer, screwdrivers, tape measure, level and pliers. ; Cuts power on ground faults for shock protection.
+Choices: Seal entry points and remove food sources. ; For gas, major electrical and structural work.
 Why: Anchors need them. Anywhere.
 
 Type: recall
 Q: When use wall anchors?
 A: For hanging items where no stud exists.
-Choices: Soft rubber grips cold, icy roads better. ; Use a stud finder or tap for solid sound.
+Choices: A clean filter improves airflow and efficiency. ; Seal entry points and remove food sources.
 Why: Match weight rating. Never.
 
 Type: explain

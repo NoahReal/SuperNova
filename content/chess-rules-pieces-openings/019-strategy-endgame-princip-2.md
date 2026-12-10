@@ -53,37 +53,37 @@ Fianchetto: Weakens squares if the bishop is traded.
 Type: recall
 Q: What is a knight outpost?
 A: A square in enemy territory that cannot be attacked by pawns, ideal for a knight.
-Choices: Control the center, develop pieces quickly and castle early for king safety. ; One move of development or time, gaining tempo means forcing the opponent to waste moves.
+Choices: Two bishops cover both colors and are strong in open positions. ; Pawns shape open lines and weak squares, and cannot move backward.
 Why: Knights thrive on stable squares. Needs support from pawns.
 
 Type: recall
 Q: Why is the bishop pair an advantage?
 A: Two bishops cover both colors and are strong in open positions.
-Choices: One move of development or time, gaining tempo means forcing the opponent to waste moves. ; Developing a bishop to b2 or g2 (or b7, g7) along the long diagonal.
+Choices: No enemy pawns can stop them, so they threaten to promote. ; A winning rook endgame technique using a bridge to shelter the king.
 Why: Long-range coordination. Closed positions blunt them.
 
 Type: recall
 Q: Why put rooks on open files?
 A: Rooks gain power on files without pawns and can invade the seventh rank.
-Choices: One move of development or time, gaining tempo means forcing the opponent to waste moves. ; A position where any legal move worsens your position, so passing would be better.
+Choices: A winning rook endgame technique using a bridge to shelter the king. ; Developing a bishop to b2 or g2 (or b7, g7) along the long diagonal.
 Why: Open lines let heavy pieces act. Opponent can contest the file.
 
 Type: recall
 Q: What is a tempo in chess?
 A: One move of development or time, gaining tempo means forcing the opponent to waste moves.
-Choices: A position where any legal move worsens your position, so passing would be better. ; Preventing the opponent's plan before it begins.
+Choices: Two bishops cover both colors and are strong in open positions. ; No enemy pawns can stop them, so they threaten to promote.
 Why: Initiative matters in openings. Over-chasing can weaken structure.
 
 Type: recall
 Q: What is prophylaxis?
 A: Preventing the opponent's plan before it begins.
-Choices: No enemy pawns can stop them, so they threaten to promote. ; Control the center, develop pieces quickly and castle early for king safety.
+Choices: If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between. ; One move of development or time, gaining tempo means forcing the opponent to waste moves.
 Why: Anticipating threats saves later trouble. Passive play can lose initiative.
 
 Type: recall
 Q: What is a fianchetto?
 A: Developing a bishop to b2 or g2 (or b7, g7) along the long diagonal.
-Choices: No enemy pawns can stop them, so they threaten to promote. ; A winning rook endgame technique using a bridge to shelter the king.
+Choices: One move of development or time, gaining tempo means forcing the opponent to waste moves. ; Pawns shape open lines and weak squares, and cannot move backward.
 Why: The bishop eyes the center. Weakens squares if the bishop is traded.
 
 Type: explain

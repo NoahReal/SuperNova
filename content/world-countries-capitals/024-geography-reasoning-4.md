@@ -53,37 +53,37 @@ Sub-Saharan capitals: Many guess the largest city.
 Type: recall
 Q: Which are the most populous countries?
 A: India and China, each over 1.4 billion, then the US and Indonesia.
-Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; Brasilia, planned and built in the 1950s.
+Choices: Sweden has the most, about 267,000, though Indonesia is the largest island nation. ; South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial).
 Why: India passed China in 2023. Fertility declines are slowing growth.
 
 Type: recall
 Q: What are Earth's highest and lowest land points?
 A: Everest at about 8,849 m and the shores of the Dead Sea at about 430 m below sea level.
-Choices: Sweden has the most, about 267,000, though Indonesia is the largest island nation. ; Brasilia, planned and built in the 1950s.
+Choices: Russia, Canada, China, the United States and Brazil. ; An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico.
 Why: Plate collision raises mountains. The Dead Sea is shrinking.
 
 Type: short
 Q: Which countries border the most neighbors?
 A: China and Russia border 14 each.
-Choices: Vatican City, Monaco and Nauru. ; Canberra, not Sydney.
+Choices: The Rio Grande. ; Around 44.
 Why: Large size and history create many borders. Many border disputes follow.
 
 Type: recall
 Q: Name three countries whose capital is not the largest city.
 A: Australia (Canberra), Canada (Ottawa), Brazil (Brasilia), Turkey (Ankara) or the US (Washington).
-Choices: India and China, each over 1.4 billion, then the US and Indonesia. ; Brasilia, planned and built in the 1950s.
+Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; Nepal, Bhutan, India, Pakistan and China, with Nepal holding Everest.
 Why: Capitals were often chosen as compromises. Guessing the biggest city gives wrong answers.
 
 Type: recall
 Q: Which are the main island nations of Oceania?
 A: Fiji, Samoa, Tonga, Vanuatu, Papua New Guinea and others.
-Choices: Russia, Canada, China, the United States and Brazil. ; India and China, each over 1.4 billion, then the US and Indonesia.
+Choices: Fifteen, including Russia, Ukraine, Kazakhstan and the Baltic states. ; India and China, each over 1.4 billion, then the US and Indonesia.
 Why: Tiny populations spread over vast ocean. Rising seas threaten atolls like Tuvalu.
 
 Type: short
 Q: What are the capitals of Nigeria, Kenya and Ethiopia?
 A: Abuja, Nairobi and Addis Ababa.
-Choices: Myanmar, Thailand, Laos, Cambodia and Vietnam. ; Indonesia, with over 17,000 islands.
+Choices: Canberra, not Sydney. ; Vatican City, Monaco and Nauru.
 Why: Nigeria moved its capital from Lagos in 1991. Many guess the largest city.
 
 Type: explain

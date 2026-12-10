@@ -65,49 +65,49 @@ De minimis: Always.
 Type: short
 Q: Why do sanctions often fall short?
 A: Evasion and workarounds.
-Choices: Selling below cost abroad. ; Shielding domestic industry from imports.
+Choices: Escalating tariffs between countries. ; Panels and an appellate process.
 Why: Mixed. Always work.
 
 Type: recall
 Q: What did sanctions on Russia target?
 A: Banks, energy and elites after the invasion.
-Choices: A ban on trade with a country. ; Oil and finance over the nuclear programme.
+Choices: Raised US tariffs in 1930 and worsened trade collapse. ; A US law allowing tariffs on national security grounds.
 Why: Broad. Food.
 
 Type: recall
 Q: What did Iran sanctions target?
 A: Oil and finance over the nuclear programme.
-Choices: A US law allowing tariffs on national security grounds. ; Raised US tariffs in 1930 and worsened trade collapse.
+Choices: A trade pact among Pacific Rim countries. ; Penalties on third parties dealing with a target.
 Why: Pressure. Tourism.
 
 Type: recall
 Q: What is the US embargo on Cuba?
 A: A long-running trade embargo since the 1960s.
-Choices: A ban on trade with a country. ; A US law allowing tariffs on national security grounds.
+Choices: A ban on trade with a country. ; Banks, energy and elites after the invasion.
 Why: Controversial. Ended.
 
 Type: short
 Q: What are export controls?
 A: Limits on exporting sensitive technology.
-Choices: Trade, income and transfers. ; Criteria determining a product's nationality.
+Choices: Sets trade rules and settles disputes. ; Temporarily protect new industries.
 Why: Chips. Imports.
 
 Type: short
 Q: What is a dual-use good?
 A: One with civilian and military applications.
-Choices: A tax on imported goods. ; Tariffs offsetting foreign subsidies.
+Choices: A limit on quantity imported. ; The US agency administering sanctions.
 Why: Control. Weapons only.
 
 Type: short
 Q: What do customs officers do?
 A: Collect duties and enforce import rules.
-Choices: Relocating supply chains to allies. ; Measures aimed at individuals or sectors.
+Choices: A deal reducing barriers among members. ; Criteria determining a product's nationality.
 Why: Border. Tax only.
 
 Type: short
 Q: What is the de minimis rule?
 A: Low-value imports are exempt from duties.
-Choices: A long Canada-US dispute over duties. ; Criteria determining a product's nationality.
+Choices: Giving all members equal tariff treatment. ; Evasion and workarounds.
 Why: E-commerce. Always.
 
 Type: explain

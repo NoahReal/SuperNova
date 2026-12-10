@@ -65,49 +65,49 @@ Cardio: 10.
 Type: short
 Q: What is basal metabolic rate?
 A: Calories burned at rest.
-Choices: Memory consolidation and emotional processing. ; Signals night to the body.
+Choices: Half-life around five hours. ; About 7 to 9 hours.
 Why: It is the largest part of expenditure. Exercise calories.
 
 Type: short
 Q: What is TDEE?
 A: Total daily energy expenditure.
-Choices: About 7. ; Lower reps with heavy loads.
+Choices: Mechanical tension, volume and adequate protein. ; Calories burned at rest.
 Why: BMR plus activity. Intake.
 
 Type: short
 Q: What determines weight change?
 A: Energy in versus energy out.
-Choices: Physical restoration and hormone release. ; Signals night to the body.
+Choices: 4, 4 and 9. ; Only partly.
 Why: Quality still matters. Only exercise.
 
 Type: recall
 Q: How big a deficit supports steady loss?
 A: About 300 to 500 calories a day.
-Choices: About 2 to 3 litres of fluids daily. ; About 150 minutes of moderate activity weekly.
+Choices: Consistent times, dark cool room, limited screens. ; About 2 to 3 litres of fluids daily.
 Why: Slow is sustainable. 2000.
 
 Type: short
 Q: What is progressive overload?
 A: Gradually increasing training stress.
-Choices: Alternating hard bursts and rest. ; Only partly.
+Choices: Light, deep and REM. ; Mechanical tension, volume and adequate protein.
 Why: It drives adaptation. Same weight.
 
 Type: short
 Q: What drives muscle growth?
 A: Mechanical tension, volume and adequate protein.
-Choices: Calories burned at rest. ; Linked to better heart health.
+Choices: Physical restoration and hormone release. ; Linked to better heart health.
 Why: Rest also matters. Cardio only.
 
 Type: short
 Q: What rep range suits strength?
 A: Lower reps with heavy loads.
-Choices: Total daily energy expenditure. ; After exercise to maintain flexibility.
+Choices: Fatty fish, flax and walnuts. ; Calories burned at rest.
 Why: About 1 to 5. 20.
 
 Type: recall
 Q: What are exercise guidelines?
 A: About 150 minutes of moderate activity weekly.
-Choices: Consistent times, dark cool room, limited screens. ; About 0.8 grams per kilogram for adults.
+Choices: Consistent times, dark cool room, limited screens. ; About 300 to 500 calories a day.
 Why: Plus strength twice. 10.
 
 Type: explain

@@ -43,52 +43,52 @@ Pompeii: Roman city preserved by Vesuvius's eruption.
 Type: short
 Q: Which nature & landmark fits this description: British territory on Spain's southern tip, with the Rock of Gibraltar.
 A: Gibraltar
-Choices: Sirocco ; Baltic Sea
+Choices: Mont-Saint-Michel ; NATO
 
 Type: short
 Q: Which nature & landmark fits this description: Russian exclave between Poland and Lithuania.
 A: Kaliningrad
-Choices: Kremlin and Red Square ; Mount Etna
+Choices: Big Ben ; Wallachian Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Land reclaimed from the sea using dikes and pumps.
 A: Zuiderzee and Dutch polders
-Choices: Crimea ; Cliffs of Moher
+Choices: Vatnajökull ; Elbe
 
 Type: short
 Q: Which nature & landmark fits this description: Dramatic Atlantic sea cliffs.
 A: Cliffs of Moher
-Choices: Continental climate ; Gotland
+Choices: Giant's Causeway ; Neva
 
 Type: short
 Q: Which nature & landmark fits this description: Basalt column coastline in Northern Ireland.
 A: Giant's Causeway
-Choices: Harz Mountains ; Guadalquivir
+Choices: Lake Ladoga ; Auschwitz-Birkenau
 
 Type: short
 Q: Which nature & landmark fits this description: Chain of turquoise lakes and waterfalls.
 A: Plitvice Lakes
-Choices: Mulhacén ; Iron Curtain
+Choices: Arno ; Dardanelles
 
 Type: short
 Q: Which nature & landmark fits this description: Largest glacier in the Alps.
 A: Jungfrau-Aletsch
-Choices: Canary Islands ; Vistula
+Choices: Mount Olympus ; Big Ben
 
 Type: short
 Q: Which nature & landmark fits this description: Largest glacier in Europe by volume.
 A: Vatnajökull
-Choices: Iberia ; Faroe Islands
+Choices: Zuiderzee and Dutch polders ; Danube
 
 Type: short
 Q: Which nature & landmark fits this description: Limestone rock guarding the Strait of Gibraltar.
 A: Rock of Gibraltar
-Choices: Lake Como ; Rhine
+Choices: Gulf of Finland ; Wallachian Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Island abbey cut off by tides.
 A: Mont-Saint-Michel
-Choices: Iberia ; Pompeii
+Choices: Aegean Sea ; Santorini
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gibraltar, Kaliningrad, Zuiderzee and Dutch polders, Wadden Sea).

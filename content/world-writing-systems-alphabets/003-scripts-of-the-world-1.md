@@ -68,13 +68,13 @@ Right-to-left scripts: Mixed-direction text needs special handling.
 Type: recall
 Q: What is an abjad?
 A: A script writing mainly consonants, such as Arabic and Hebrew.
-Choices: The Rosetta Stone had the same text in Greek and Egyptian, letting Champollion crack them in 1822. ; Letters reflect the shape of speech organs and combine into syllable blocks.
+Choices: Letters reflect the shape of speech organs and combine into syllable blocks. ; Roman expansion, later colonial and Christian missions carried it worldwide.
 Why: Vowels are inferred or marked with small signs. Reading needs knowledge of the language.
 
 Type: recall
 Q: What is an abugida?
 A: A script where consonants carry an inherent vowel, modified by marks, as in Devanagari.
-Choices: The Rosetta Stone had the same text in Greek and Egyptian, letting Champollion crack them in 1822. ; The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE.
+Choices: The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE. ; The Rosetta Stone had the same text in Greek and Egyptian, letting Champollion crack them in 1822.
 Why: Each symbol is a consonant plus a vowel. Conjunct consonants make it complex.
 
 Type: short
@@ -85,25 +85,25 @@ Why: Kanji carry meaning, hiragana grammar and katakana foreign words. Reading r
 Type: recall
 Q: Why is the Latin alphabet so widespread?
 A: Roman expansion, later colonial and Christian missions carried it worldwide.
-Choices: The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE. ; Letters reflect the shape of speech organs and combine into syllable blocks.
+Choices: A script writing mainly consonants, such as Arabic and Hebrew. ; The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE.
 Why: It was adapted to many languages. Spelling often fails to match sounds, as in English.
 
 Type: recall
 Q: What was cuneiform?
 A: The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE.
-Choices: A script where consonants carry an inherent vowel, modified by marks, as in Devanagari. ; Roman expansion, later colonial and Christian missions carried it worldwide.
+Choices: Roman expansion, later colonial and Christian missions carried it worldwide. ; A script writing mainly consonants, such as Arabic and Hebrew.
 Why: Wedge-shaped marks recorded accounts. It was deciphered in the 1800s.
 
 Type: recall
 Q: How were hieroglyphs deciphered?
 A: The Rosetta Stone had the same text in Greek and Egyptian, letting Champollion crack them in 1822.
-Choices: The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE. ; A script where consonants carry an inherent vowel, modified by marks, as in Devanagari.
+Choices: A script where consonants carry an inherent vowel, modified by marks, as in Devanagari. ; The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE.
 Why: A known language unlocked the unknown one. Many scripts without bilingual texts remain undeciphered.
 
 Type: recall
 Q: Why is Hangul considered scientific?
 A: Letters reflect the shape of speech organs and combine into syllable blocks.
-Choices: A script writing mainly consonants, such as Arabic and Hebrew. ; The earliest known writing, pressed into clay in Mesopotamia from about 3400 BCE.
+Choices: Roman expansion, later colonial and Christian missions carried it worldwide. ; The Rosetta Stone had the same text in Greek and Egyptian, letting Champollion crack them in 1822.
 Why: Systematic design makes it easy to learn. Created by decree rather than evolving naturally.
 
 Type: short

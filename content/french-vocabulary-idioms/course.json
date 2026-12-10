@@ -14,6 +14,16 @@
    "question": "What should you know about everyday expressions?"
   },
   {
+   "id": "everyday-french",
+   "title": "Everyday French",
+   "question": "What should you know about everyday french?"
+  },
+  {
+   "id": "more-essentials",
+   "title": "More Essentials",
+   "question": "What should you know about more essentials?"
+  },
+  {
    "id": "false-friends",
    "title": "False Friends",
    "question": "What should you know about false friends?"
@@ -29,19 +39,9 @@
    "question": "What should you know about idioms & slang?"
   },
   {
-   "id": "everyday-french",
-   "title": "Everyday French",
-   "question": "What should you know about everyday french?"
-  },
-  {
    "id": "deep-dive-french-in-use",
    "title": "Deep Dive: French in Use",
    "question": "What should you know about deep dive: french in use?"
-  },
-  {
-   "id": "more-essentials",
-   "title": "More Essentials",
-   "question": "What should you know about more essentials?"
   },
   {
    "id": "extra-depth",

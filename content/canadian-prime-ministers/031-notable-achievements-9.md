@@ -65,49 +65,49 @@ Brian Mulroney: Canada-US Free Trade Agreement: Many policies span governments; 
 Type: short
 Q: Name two things Pierre Trudeau is remembered for.
 A: Official Languages Act, Constitution Act 1982
-Choices: Justin Trudeau. ; Alexander Mackenzie.
+Choices: Stephen Harper. ; John Turner.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Petro-Canada plan (promised to sell Petro-Canada and cut taxes on mortgage interest)?
 A: Joe Clark.
-Choices: Justin Trudeau. ; Manitoba Schools Question, Cabinet revolt
+Choices: Clarity Act, Kyoto Protocol ; Mark Carney.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Budget defeat (lost a confidence vote on the December 1979 budget)?
 A: Joe Clark.
-Choices: Petro-Canada plan, Budget defeat ; First World War leadership, Conscription
+Choices: First woman PM, Gun control ; Criminal Code, Bering Sea arbitration
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Joe Clark is remembered for.
 A: Petro-Canada plan, Budget defeat
-Choices: Stephen Harper. ; Residential schools apology, GST cut
+Choices: Clarity Act, Kyoto Protocol ; Joe Clark.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Patronage appointments (had to approve Trudeau's appointments which hurt him)?
 A: John Turner.
-Choices: John Abbott. ; Pierre Trudeau.
+Choices: Official Languages Act, Constitution Act 1982 ; First World War leadership, Conscription
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Free trade debate (fought Mulroney on free trade in 1988 as opposition leader)?
 A: John Turner.
-Choices: Old age pensions, Unemployment insurance ; Maple Leaf flag, Medicare
+Choices: Bank of Canada, CBC precursor ; Patronage appointments, Free trade debate
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things John Turner is remembered for.
 A: Patronage appointments, Free trade debate
-Choices: Supreme Court of Canada, Secret ballot ; Newfoundland joins, NATO
+Choices: First woman PM, Gun control ; Paul Martin.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Canada-US Free Trade Agreement (signed in 1988)?
 A: Brian Mulroney.
-Choices: William Lyon Mackenzie King. ; Old age pensions, Unemployment insurance
+Choices: Pierre Trudeau. ; Paul Martin.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

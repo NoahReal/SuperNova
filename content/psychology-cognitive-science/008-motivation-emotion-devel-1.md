@@ -56,7 +56,7 @@ Piaget stages: Later research shows abilities appear earlier.
 Type: recall
 Q: What is Maslow's hierarchy of needs?
 A: A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
-Choices: Needs progress from physiological and safety to belonging, esteem and self-actualization. ; Early bonds with caregivers shape later relationships.
+Choices: A state of full absorption in a challenging task matched to skill. ; People return to a baseline level of happiness after positive or negative events.
 Why: Lower needs press first. Research does not support strict ordering.
 
 Type: short
@@ -67,25 +67,25 @@ Why: Meeting them boosts intrinsic motivation. External rewards can undermine in
 Type: recall
 Q: What is the overjustification effect?
 A: Rewards for an enjoyable activity can reduce intrinsic interest in it.
-Choices: Changing how you interpret a situation to alter its emotional impact. ; Early bonds with caregivers shape expectations about relationships later in life.
+Choices: Needs progress from physiological and safety to belonging, esteem and self-actualization. ; People return to a baseline level of happiness after positive or negative events.
 Why: People attribute effort to the reward. Use rewards sparingly for activities already enjoyed.
 
 Type: recall
 Q: What is a growth mindset?
 A: The belief that abilities can be developed through effort.
-Choices: Early bonds with caregivers shape later relationships. ; Needs progress from physiological and safety to belonging, esteem and self-actualization.
+Choices: Early bonds with caregivers shape expectations about relationships later in life. ; Repeating a behaviour in a stable context links cue to action until it becomes automatic.
 Why: Associated with Carol Dweck. Effects of interventions are modest.
 
 Type: recall
 Q: What does attachment theory say?
 A: Early bonds with caregivers shape later relationships.
-Choices: Repeating a behaviour in a stable context links cue to action until it becomes automatic. ; The range of tasks a learner can do with help but not yet alone.
+Choices: People return to a baseline level of happiness after positive or negative events. ; Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background.
 Why: Bowlby and Ainsworth. Patterns can change over time.
 
 Type: recall
 Q: What are Piaget's four stages of cognitive development?
 A: Sensorimotor, preoperational, concrete operational and formal operational.
-Choices: Changing how you interpret a situation to alter its emotional impact. ; People return to a baseline level of happiness after positive or negative events.
+Choices: Early bonds with caregivers shape later relationships. ; A person's belief in their ability to succeed at a task.
 Why: Children construct understanding actively. Later research shows abilities appear earlier.
 
 Type: explain

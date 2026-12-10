@@ -59,43 +59,43 @@ Framing: Facts.
 Type: recall
 Q: What does the Mehrabian 7-38-55 claim misrepresent?
 A: It applied only to feelings in ambiguous messages.
-Choices: Asking for small extras at the end. ; Separate people from problem, focus on interests, options and criteria.
+Choices: Asking for small extras at the end. ; Meaning relies on context and implicit cues.
 Why: Often misquoted. All talk.
 
 Type: short
 Q: What is proxemics?
 A: Use of personal space.
-Choices: Defensiveness or just comfort. ; Deviations from normal behaviour are informative.
+Choices: Expanding value through trade-offs. ; Calm, slower speech signals authority.
 Why: Edward Hall. Touch.
 
 Type: short
 Q: What does a firm handshake convey?
 A: Confidence in many cultures.
-Choices: Use of personal space. ; The worst deal you would accept.
+Choices: Lost trust and reputation. ; The overlap between parties' acceptable ranges.
 Why: Norms. Rudeness.
 
 Type: short
 Q: How does tone affect persuasion?
 A: Calm, slower speech signals authority.
-Choices: Confidence and attention, varying by culture. ; Paraphrasing and probing to understand.
+Choices: Dividing a fixed pie. ; Underlying needs rather than stated positions.
 Why: Delivery. None.
 
 Type: short
 Q: Why build rapport?
 A: Trust eases agreement.
-Choices: Understanding perspective to influence. ; Lost trust and reputation.
+Choices: Understanding perspective to influence. ; The worst deal you would accept.
 Why: Small talk. Waste.
 
 Type: short
 Q: What is reciprocity?
 A: Feeling obliged to return favours.
-Choices: Deviations from normal behaviour are informative. ; Repeating key words to encourage elaboration.
+Choices: Defensiveness or just comfort. ; Deviations from normal behaviour are informative.
 Why: Cialdini. Revenge.
 
 Type: recall
 Q: How does framing affect decisions?
 A: Presenting as gain or loss changes choices.
-Choices: Separate people from problem, focus on interests, options and criteria. ; Meaning relies on context and implicit cues.
+Choices: Separate people from problem, focus on interests, options and criteria. ; It applied only to feelings in ambiguous messages.
 Why: Kahneman. Facts.
 
 Type: explain

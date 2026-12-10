@@ -43,52 +43,52 @@ Ring of Fire: Volcanic and earthquake belt circling the Pacific, including Alask
 Type: short
 Q: Which nature & landmark fits this description: Canada's largest island, in Nunavut.
 A: Baffin Island
-Choices: Anticosti Island ; Gulf of California
+Choices: Caribbean Sea ; Parliament Hill
 
 Type: short
 Q: Which nature & landmark fits this description: Ancient Mayan city with the El Castillo pyramid, a New Wonder of the World.
 A: Chichén Itzá
-Choices: Algonquin Provincial Park ; Mount Rainier
+Choices: Anticosti Island ; Ottawa River
 
 Type: short
 Q: Which nature & landmark fits this description: Ancient city with the Pyramids of the Sun and Moon near Mexico City.
 A: Teotihuacan
-Choices: Avalon Peninsula ; CN Tower
+Choices: Time zones of North America ; Monument Valley
 
 Type: short
 Q: Which nature & landmark fits this description: Iconic red suspension bridge in San Francisco.
 A: Golden Gate Bridge
-Choices: Glacier National Park ; Great Slave Lake
+Choices: Arctic tundra ; Florida Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Giant carvings of four presidents in South Dakota.
 A: Mount Rushmore
-Choices: Alaska Range ; Columbia Plateau
+Choices: Florida Keys ; Colorado Plateau
 
 Type: short
 Q: Which nature & landmark fits this description: Seat of Canada's government in Ottawa.
 A: Parliament Hill
-Choices: Ohio River ; Great Basin
+Choices: Columbia River ; Silicon Valley
 
 Type: short
 Q: Which nature & landmark fits this description: UNESCO-listed walled city with the Château Frontenac.
 A: Old Quebec
-Choices: Nelson River ; Caribbean Sea
+Choices: Trans-Mexican Volcanic Belt ; Mojave Desert
 
 Type: short
 Q: Which nature & landmark fits this description: Charlottetown building where the 1864 Confederation conference took place.
 A: Province House
-Choices: Lake Superior ; Sierra Nevada
+Choices: Colorado Plateau ; Lake Nicaragua
 
 Type: short
 Q: Which nature & landmark fits this description: Huge dam on the Colorado River that created Lake Mead.
 A: Hoover Dam
-Choices: Lesser Antilles ; Northumberland Strait
+Choices: Florida Keys ; Great Lakes-St. Lawrence Lowlands
 
 Type: short
 Q: Which nature & landmark fits this description: Major fault line in California responsible for big earthquakes.
 A: San Andreas Fault
-Choices: Permafrost ; Rocky Mountains
+Choices: Sierra Madre Oriental ; Great Basin Desert
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Baffin Island, Chichén Itzá, Teotihuacan, Statue of Liberty).

@@ -65,49 +65,49 @@ Berlin Airlift: Naval.
 Type: short
 Q: What is pre-positioning?
 A: Storing equipment near likely theatres.
-Choices: Efficient distribution. ; The Royal Canadian Navy's Pacific base.
+Choices: Dispersal, redundancy and stockpiles. ; They supply flexible support services.
 Why: Speed. None.
 
 Type: short
 Q: Why is fuel a major logistical burden?
 A: Modern forces consume huge amounts.
-Choices: Dispersal, redundancy and stockpiles. ; They can be cut or stretched.
+Choices: Disruption can halt operations. ; Sovereignty and surveillance.
 Why: Convoys. Small.
 
 Type: short
 Q: What is the ammunition challenge?
 A: Heavy, bulky and quickly consumed.
-Choices: Combat troops relative to support troops. ; Dispersal, redundancy and stockpiles.
+Choices: They supply flexible support services. ; Storing equipment near likely theatres.
 Why: Stockpiles. Light.
 
 Type: short
 Q: Why does maintenance matter?
 A: Readiness depends on spares and repair.
-Choices: Combat troops relative to support troops. ; Heavy, bulky and quickly consumed.
+Choices: Forward presence and rapid response. ; Combat troops relative to support troops.
 Why: Availability. Minor.
 
 Type: recall
 Q: What is the golden hour?
 A: The critical period after trauma for treatment.
-Choices: Ability to deploy force far from home. ; A US-UK base in the Indian Ocean.
+Choices: They threaten depots and can deliver supplies. ; Ability to deploy force far from home.
 Why: Evacuation. Day.
 
 Type: short
 Q: Why use contractors in logistics?
 A: They supply flexible support services.
-Choices: Extends range of aircraft. ; The Royal Canadian Navy's Pacific base.
+Choices: Efficient distribution. ; A small base near the front.
 Why: Cost. Combat.
 
 Type: recall
 Q: What was the Red Ball Express?
 A: A truck convoy system supplying Allied forces in 1944.
-Choices: Anti-access area denial to keep forces out. ; Supplying West Berlin by air 1948 to 1949.
+Choices: It hosts several foreign bases near Bab-el-Mandeb. ; A status of forces agreement defining legal status of troops.
 Why: WWII. Rail.
 
 Type: recall
 Q: What was the Berlin Airlift?
 A: Supplying West Berlin by air 1948 to 1949.
-Choices: The critical period after trauma for treatment. ; A truck convoy system supplying Allied forces in 1944.
+Choices: A truck convoy system supplying Allied forces in 1944. ; Air route supplying China over the Himalayas in WWII.
 Why: Soviet blockade. Naval.
 
 Type: explain

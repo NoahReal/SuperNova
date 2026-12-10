@@ -65,49 +65,49 @@ Rule of law: Rule by decree.
 Type: recall
 Q: How does parliamentary government differ?
 A: The executive comes from and answers to the legislature.
-Choices: A market economy with strong welfare and regulation. ; Everyone is subject to publicly known laws.
+Choices: A monarch with powers limited by a constitution. ; The candidate with most votes wins the seat.
 Why: Fusion of powers. Separate.
 
 Type: short
 Q: How does presidential government differ?
 A: The executive is elected separately.
-Choices: Courts can strike down unconstitutional laws. ; Power centred in the national government.
+Choices: Government by religious authority. ; Legislative, executive and judicial.
 Why: Separation. Fused.
 
 Type: recall
 Q: What is first-past-the-post?
 A: The candidate with most votes wins the seat.
-Choices: Power divided between central and regional governments. ; A scale from equality emphasis to tradition and markets.
+Choices: A monarch with powers limited by a constitution. ; Everyone is subject to publicly known laws.
 Why: Favours big parties. Proportional.
 
 Type: short
 Q: What does proportional representation do?
 A: Allocates seats by vote share.
-Choices: Citizens vote on decisions themselves. ; The monarch holds ultimate power.
+Choices: Individual liberty and minimal state. ; Loyalty and identity based on nation.
 Why: More parties. Winner takes all.
 
 Type: short
 Q: What is Duverger's law?
 A: Plurality voting tends toward two parties.
-Choices: A classless society with common ownership. ; Concentrated power with limited freedoms.
+Choices: Tradition, order and gradual change. ; Policy centred on ecological sustainability.
 Why: Systems shape parties. Many parties.
 
 Type: recall
 Q: What is the left-right spectrum?
 A: A scale from equality emphasis to tradition and markets.
-Choices: The executive comes from and answers to the legislature. ; Power divided between central and regional governments.
+Choices: Elections with protected rights and rule of law. ; A monarch with powers limited by a constitution.
 Why: Simplified. Complete.
 
 Type: short
 Q: What is a welfare state?
 A: Government provides social protection and services.
-Choices: Individual liberty and minimal state. ; Tradition, order and gradual change.
+Choices: Elected officials make decisions. ; Concentrated power with limited freedoms.
 Why: Funded by taxes. None.
 
 Type: recall
 Q: What is rule of law?
 A: Everyone is subject to publicly known laws.
-Choices: Collective or public ownership and greater equality. ; A monarch with powers limited by a constitution.
+Choices: Individual rights, limited government and free markets. ; The candidate with most votes wins the seat.
 Why: Including rulers. Rule by decree.
 
 Type: explain

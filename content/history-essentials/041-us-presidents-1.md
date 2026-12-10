@@ -1,0 +1,74 @@
+---
+id: us-presidents-1
+title: George Washington, John Adams and 6 more
+unit: us-presidents
+visuals: cmap:George Washington ; John Adams ; Thomas Jefferson ; James Madison ; James Monroe ; John Quincy Adams ; Andrew Jackson ; Martin Van Buren | links
+---
+
+## Why it matters
+
+From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
+
+## The basic idea
+
+George Washington: Led the Revolution; set the two-term tradition.
+
+John Adams: First to live in the White House.
+
+Thomas Jefferson: Declaration of Independence; Louisiana Purchase (1803).
+
+James Madison: "Father of the Constitution"; War of 1812.
+
+James Monroe: Monroe Doctrine against European meddling in the Americas.
+
+John Quincy Adams: Son of John Adams; later anti-slavery congressman.
+
+Andrew Jackson: Populist; Indian Removal Act and Trail of Tears.
+
+Martin Van Buren: Panic of 1837.
+
+## Questions
+
+Type: short
+Q: Which us president fits this description: Led the Revolution, set the two-term tradition.
+A: George Washington
+Choices: Woodrow Wilson ; Martin Van Buren
+
+Type: short
+Q: Which us president fits this description: First to live in the White House.
+A: John Adams
+Choices: Dwight D. Eisenhower ; John F. Kennedy
+
+Type: short
+Q: Which us president fits this description: Declaration of Independence, Louisiana Purchase (1803).
+A: Thomas Jefferson
+Choices: Richard Nixon ; James Monroe
+
+Type: short
+Q: Which us president fits this description: "Father of the Constitution", War of 1812.
+A: James Madison
+Choices: Woodrow Wilson ; Grover Cleveland
+
+Type: short
+Q: Which us president fits this description: Monroe Doctrine against European meddling in the Americas.
+A: James Monroe
+Choices: Richard Nixon ; Harry S. Truman
+
+Type: short
+Q: Which us president fits this description: Son of John Adams, later anti-slavery congressman.
+A: John Quincy Adams
+Choices: Zachary Taylor ; George H. W. Bush
+
+Type: short
+Q: Which us president fits this description: Populist, Indian Removal Act and Trail of Tears.
+A: Andrew Jackson
+Choices: Calvin Coolidge ; Gerald Ford
+
+Type: short
+Q: Which us president fits this description: Panic of 1837.
+A: Martin Van Buren
+Choices: Rutherford B. Hayes ; James Monroe
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (George Washington, John Adams, Thomas Jefferson, James Madison).
+Model: George Washington: Led the Revolution, set the two-term tradition. John Adams: First to live in the White House. Thomas Jefferson: Declaration of Independence, Louisiana Purchase (1803).

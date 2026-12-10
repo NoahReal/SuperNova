@@ -25,27 +25,27 @@ Fenrir: Loki's son; kills Odin at Ragnarök.
 Type: short
 Q: Which norse myth fits this description: Giant ash tree linking nine worlds.
 A: Yggdrasil
-Choices: Loki ; Ragnarök
+Choices: Valkyries ; Fenrir
 
 Type: short
 Q: Which norse myth fits this description: Home of the gods, hall where slain warriors feast.
 A: Asgard and Valhalla
-Choices: Yggdrasil ; Thor
+Choices: Odin ; Ragnarök
 
 Type: short
 Q: Which norse myth fits this description: Choose who dies in battle.
 A: Valkyries
-Choices: Frigg ; Loki
+Choices: Baldr ; Loki
 
 Type: short
 Q: Which norse myth fits this description: Final battle where gods die and the world is reborn.
 A: Ragnarök
-Choices: Fenrir ; Thor
+Choices: Loki ; Valkyries
 
 Type: short
 Q: Which norse myth fits this description: Loki's son, kills Odin at Ragnarök.
 A: Fenrir
-Choices: Thor ; Yggdrasil
+Choices: Ragnarök ; Thor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yggdrasil, Asgard and Valhalla, Valkyries, Ragnarök).

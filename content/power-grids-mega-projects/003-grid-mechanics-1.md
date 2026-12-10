@@ -50,31 +50,31 @@ Transmission losses: High voltage needs expensive lines and permits.
 Type: recall
 Q: What is the difference between baseload and peaking plants?
 A: Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost.
-Choices: Higher voltage means lower current for the same power, so resistive losses fall. ; Extreme cold froze gas supply and plants, and the isolated grid could not import enough power.
+Choices: Optimism bias, scope changes and underestimated complexity, research finds nine in ten overrun. ; Higher voltage means lower current for the same power, so resistive losses fall.
 Why: Nuclear and coal have low marginal cost but slow ramping, gas turbines ramp quickly. Peakers sit idle most of the year, so they earn high prices when needed.
 
 Type: recall
 Q: What is the merit order?
 A: Dispatching generation from cheapest marginal cost upward until demand is met.
-Choices: Extreme cold froze gas supply and plants, and the isolated grid could not import enough power. ; For very long distances and undersea links, where it has lower losses and avoids reactive power.
+Choices: Projects wait years for grid studies and upgrades, delaying new generation. ; A market paying generators to be available in future years to ensure reliability.
 Why: Wind and solar bid near zero, so they run first. The last plant sets the price paid to all generators.
 
 Type: recall
 Q: Why must grid frequency stay at 50 or 60 Hz?
 A: Supply and demand must match every second, a mismatch changes frequency and can damage equipment.
-Choices: Actual output divided by maximum possible output over time. ; Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost.
+Choices: Actual output divided by maximum possible output over time. ; For very long distances and undersea links, where it has lower losses and avoids reactive power.
 Why: Spinning generators store inertia that resists changes. Solar and wind lack inertia, so grids add batteries and synchronous condensers.
 
 Type: recall
 Q: What is capacity factor?
 A: Actual output divided by maximum possible output over time.
-Choices: Supply and demand must match every second, a mismatch changes frequency and can damage equipment. ; Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost.
+Choices: Supply and demand must match every second, a mismatch changes frequency and can damage equipment. ; Optimism bias, scope changes and underestimated complexity, research finds nine in ten overrun.
 Why: Nuclear runs above 90%, wind about 35%, solar about 25%. A low factor means more installed capacity is needed per unit of energy.
 
 Type: recall
 Q: Why transmit electricity at high voltage?
 A: Higher voltage means lower current for the same power, so resistive losses fall.
-Choices: A market paying generators to be available in future years to ensure reliability. ; Extreme cold froze gas supply and plants, and the isolated grid could not import enough power.
+Choices: Supply and demand must match every second, a mismatch changes frequency and can damage equipment. ; Projects wait years for grid studies and upgrades, delaying new generation.
 Why: Losses scale with the square of current. High voltage needs expensive lines and permits.
 
 Type: explain

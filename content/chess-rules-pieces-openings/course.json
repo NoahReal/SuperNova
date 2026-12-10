@@ -9,14 +9,14 @@
  "imported": true,
  "units": [
   {
-   "id": "the-board-pieces",
-   "title": "The Board & Pieces",
-   "question": "What should you know about the board & pieces?"
-  },
-  {
    "id": "special-rules-ways-to-en",
    "title": "Special Rules & Ways to End",
    "question": "What should you know about special rules & ways to end?"
+  },
+  {
+   "id": "the-board-pieces",
+   "title": "The Board & Pieces",
+   "question": "What should you know about the board & pieces?"
   },
   {
    "id": "openings-first-five-move",

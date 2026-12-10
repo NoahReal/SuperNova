@@ -28,32 +28,32 @@ Nervous: Controls the body with electrical and chemical signals; brain has about
 Type: short
 Q: Which body system fits this description: Support, protection, movement, blood cell production in marrow, the femur is the longest bone, the stapes (ear) the smallest.
 A: Skeletal
-Choices: Senses ; Endocrine
+Choices: Urinary ; Immune / lymphatic
 
 Type: short
 Q: Which body system fits this description: Movement and posture, skeletal (voluntary), smooth (organs) and cardiac (heart) muscle.
 A: Muscular
-Choices: Urinary ; Skeletal
+Choices: Reproductive ; Respiratory
 
 Type: short
 Q: Which body system fits this description: Pumps blood carrying oxygen and nutrients, the heart beats about 100,000 times a day.
 A: Circulatory
-Choices: Integumentary ; Nervous
+Choices: Endocrine ; Skeletal
 
 Type: short
 Q: Which body system fits this description: Brings in oxygen and removes carbon dioxide, gas exchange in alveoli.
 A: Respiratory
-Choices: Reproductive ; Integumentary
+Choices: Endocrine ; Urinary
 
 Type: short
 Q: Which body system fits this description: Breaks down food and absorbs nutrients, small intestine is about 6 m long.
 A: Digestive
-Choices: Skeletal ; Immune / lymphatic
+Choices: Endocrine ; Immune / lymphatic
 
 Type: short
 Q: Which body system fits this description: Controls the body with electrical and chemical signals, brain has about 86 billion neurons.
 A: Nervous
-Choices: Circulatory ; Endocrine
+Choices: Integumentary ; Digestive
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Skeletal, Muscular, Circulatory, Respiratory).

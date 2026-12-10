@@ -59,43 +59,43 @@ Nudge: Effects vary and can be small outside the original setting.
 Type: recall
 Q: What is an operational definition?
 A: A precise description of how a concept is measured in a study.
-Choices: Reliability is consistency, validity is whether a measure captures what it should. ; Many published findings failed to reproduce when repeated.
+Choices: Most participants obeyed authority even when told to give painful shocks. ; Many people give an obviously wrong answer to match a group.
 Why: It makes vague ideas testable. Measures may not capture the full concept.
 
 Type: recall
 Q: How do reliability and validity differ?
 A: Reliability is consistency, validity is whether a measure captures what it should.
-Choices: Many people give wrong answers to match a group. ; Most participants gave what they believed were severe shocks when told to by an authority.
+Choices: Most participants gave what they believed were severe shocks when told to by an authority. ; A third variable or reverse direction may explain the link.
 Why: A scale can be consistently wrong. Reliability is necessary but not sufficient for validity.
 
 Type: recall
 Q: What did Asch's experiments show?
 A: Many people give an obviously wrong answer to match a group.
-Choices: Many people give wrong answers to match a group. ; Neither participants nor researchers know group assignment, preventing expectation effects.
+Choices: Participants were coached and the design lacked controls. ; Automatic associations can shape judgements without conscious intent.
 Why: Social pressure shapes judgement. One dissenter greatly reduces conformity.
 
 Type: recall
 Q: What did Milgram's study suggest?
 A: Most participants obeyed authority even when told to give painful shocks.
-Choices: Automatic associations can shape judgements without conscious intent. ; Most participants gave what they believed were severe shocks when told to by an authority.
+Choices: Many people give wrong answers to match a group. ; Many published findings failed to reproduce when repeated.
 Why: Situational pressures can override personal conscience. Ethical concerns and interpretations are debated.
 
 Type: recall
 Q: What is groupthink?
 A: Group pressure for consensus suppresses critical evaluation.
-Choices: Most participants gave what they believed were severe shocks when told to by an authority. ; A precise description of how a concept is measured in a study.
+Choices: Many people give wrong answers to match a group. ; People are less likely to help when others are present.
 Why: Dissent is discouraged. Appointing a devil's advocate can counteract it.
 
 Type: recall
 Q: How do implicit biases affect behaviour?
 A: Automatic associations can shape judgements without conscious intent.
-Choices: Many published findings failed to reproduce when repeated. ; Many published psychology findings failed to reproduce in repeat studies.
+Choices: Participants were coached and the design lacked controls. ; People are less likely to help when others are present.
 Why: They come from repeated cultural exposure. The predictive power of implicit tests for behaviour is modest.
 
 Type: recall
 Q: What is a nudge?
 A: A change in choice architecture that steers behaviour without restricting options.
-Choices: Automatic associations can shape judgements without conscious intent. ; Participants were coached and the design lacked controls.
+Choices: Automatic associations can shape judgements without conscious intent. ; Many published findings failed to reproduce when repeated.
 Why: Defaults exploit inertia. Effects vary and can be small outside the original setting.
 
 Type: explain

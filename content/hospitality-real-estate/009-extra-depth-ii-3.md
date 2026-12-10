@@ -65,49 +65,49 @@ Mortgage: Unsecured.
 Type: short
 Q: Why is hospitality labour hard to retain?
 A: Low pay and irregular hours.
-Choices: Demand swings against fixed costs. ; Estimates a property's market value.
+Choices: Lower supply and quality over time. ; It strongly drives value.
 Why: Turnover. Easy.
 
 Type: short
 Q: What drives the real estate cycle?
 A: Interest rates, credit and supply lags.
-Choices: Fees for brand and systems. ; Adds supply and competes on price.
+Choices: Lower supply and quality over time. ; Low pay and irregular hours.
 Why: Boom bust. Random.
 
 Type: short
 Q: What does location mean in real estate?
 A: It strongly drives value.
-Choices: Net operating income before debt service. ; Pricing rooms dynamically with demand.
+Choices: Amplifies gains and losses. ; An online travel agency like Booking.com.
 Why: Accessibility. Minor.
 
 Type: recall
 Q: What is a cap rate?
 A: Net operating income divided by property value.
-Choices: Provides mortgage insurance and housing research in Canada. ; Qualifying at a higher rate than the offered one.
+Choices: A company owning income-producing real estate listed for investors. ; Provides mortgage insurance and housing research in Canada.
 Why: Yield. Mortgage.
 
 Type: short
 Q: What is NOI?
 A: Net operating income before debt service.
-Choices: Land use and building density. ; Fees for brand and systems.
+Choices: Tight market and rising rents. ; Demand swings against fixed costs.
 Why: Property profit. Cash flow.
 
 Type: short
 Q: What does an appraisal do?
 A: Estimates a property's market value.
-Choices: Share of rooms sold. ; Designing menus to promote profitable items.
+Choices: About 3 to 5 percent. ; An online travel agency like Booking.com.
 Why: Lenders. Sets price.
 
 Type: short
 Q: What are comps?
 A: Recent sales of similar properties.
-Choices: Average daily rate per occupied room. ; Net operating income before debt service.
+Choices: Demand swings against fixed costs. ; Estimates a property's market value.
 Why: Valuation. Listings.
 
 Type: short
 Q: What is a mortgage?
 A: A loan secured by property.
-Choices: Lower supply and quality over time. ; It reduces loan size and risk.
+Choices: Assessed value of land and buildings. ; Amplifies gains and losses.
 Why: Amortized. Unsecured.
 
 Type: explain

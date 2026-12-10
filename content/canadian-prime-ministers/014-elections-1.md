@@ -68,49 +68,49 @@ John Abbott: election story: Do not assume every win was a majority.
 Type: short
 Q: In which federal elections did John A. Macdonald win government as leader?
 A: 1867, 1872, 1878, 1882, 1887, 1891.
-Choices: 1896, 1900, 1904, 1908. ; 2006, 2008, 2011.
+Choices: 1963, 1965. ; 1930.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: short
 Q: In which election did John A. Macdonald lose power or lose as leader?
 A: 1874.
-Choices: 1957, 1958, 1962. ; 2011.
+Choices: 1878. ; 1968, 1972, 1974, 1980.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on John A. Macdonald?
 A: Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891.
-Choices: Never led his party to an election win, he resigned in 1892 due to ill health. ; Won 211 of 282 seats in 1984, the largest majority in Canadian history, Meech Lake and Charlottetown both failed.
+Choices: Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM. ; Led a minority government weakened by the Sponsorship Scandal.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Alexander Mackenzie win government as leader?
 A: 1874.
-Choices: 1957, 1958, 1962. ; 1979.
+Choices: 2015. ; 1957.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: short
 Q: In which election did Alexander Mackenzie lose power or lose as leader?
 A: 1878.
-Choices: 1968, 1972, 1974, 1980. ; 2011.
+Choices: Alexander Mackenzie from 1873. ; 1949, 1953.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Alexander Mackenzie?
 A: First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal.
-Choices: Known as Uncle Louis, the Pipeline Debate helped end his government. ; Took over as Liberal leader in March 2025, then won a minority government with 169 seats in the April 2025 election.
+Choices: Macdonald in 1891 and Thompson in 1894. ; Her party fell from a majority to two seats in the 1993 election.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: recall
 Q: Did John Abbott win a federal election as leader?
 A: No. Never led his party to an election win, he resigned in 1892 due to ill health.
-Choices: Led a Unionist coalition of Conservatives and pro-conscription Liberals in 1917, he retired in 1920. ; Led a minority government and became PM at 39, then lost the 1980 election.
+Choices: Held two very short terms, losing both elections to Mackenzie King. ; Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
 Why: The short terms are the clue. People assume every PM won at least once.
 
 Type: recall
 Q: What is the key election note on John Abbott?
 A: Never led his party to an election win, he resigned in 1892 due to ill health.
-Choices: No. Never led his party to an election win, he resigned in 1892 due to ill health. ; Charles Tupper with 68 days in 1896.
+Choices: Held two very short terms, losing both elections to Mackenzie King. ; No. First Catholic PM, he died suddenly at Windsor Castle in December 1894.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: explain

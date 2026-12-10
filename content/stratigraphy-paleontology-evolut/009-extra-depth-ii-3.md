@@ -59,43 +59,43 @@ Quaternary: Age of dinosaurs.
 Type: recall
 Q: What was the Permian extinction?
 A: The worst, killing about 90 percent of marine species.
-Choices: Heritable traits that aid survival and reproduction become more common. ; A rapid diversification of animal life about 540 million years ago.
+Choices: Very old rocks, millions to billions of years. ; The impact crater in Mexico tied to the dinosaur extinction.
 Why: It ended the Paleozoic. Dinosaur extinction.
 
 Type: short
 Q: What began in the Triassic?
 A: Dinosaurs and early mammals.
-Choices: Sediment layers are deposited flat. ; The Age of Fishes.
+Choices: About 50,000 years. ; A mass extinction tied to glaciation.
 Why: Pangaea was whole. Flowering plants.
 
 Type: short
 Q: What is the Jurassic known for?
 A: Giant dinosaurs and early birds.
-Choices: Rapid burial in sediment. ; The formation of new species.
+Choices: It explained continental drift and earthquakes. ; The Age of Fishes.
 Why: Pangaea split. Ice ages.
 
 Type: recall
 Q: How did the Cretaceous end?
 A: With an asteroid impact extinction about 66 million years ago.
-Choices: The time for half a radioactive sample to decay. ; An extinct human relative in Europe and Asia.
+Choices: About 6 to 7 million years ago. ; It uses known decay rates of radioactive isotopes.
 Why: Non-avian dinosaurs vanished. Volcano only.
 
 Type: recall
 Q: What is Chicxulub?
 A: The impact crater in Mexico tied to the dinosaur extinction.
-Choices: Upright walking, fire use and spread out of Africa. ; A widespread, short-lived fossil used to date layers.
+Choices: A feature that cuts another is younger. ; In undisturbed layers, the oldest are at the bottom.
 Why: Iridium evidence supports it. A volcano.
 
 Type: short
 Q: What marks the Cenozoic?
 A: The age of mammals.
-Choices: Vast coal forests. ; Rapid burial in sediment.
+Choices: Repeated ice ages and human evolution. ; Sediment layers are deposited flat.
 Why: Birds and mammals radiated. Age of reptiles.
 
 Type: short
 Q: What defines the Quaternary?
 A: Repeated ice ages and human evolution.
-Choices: The formation of new species. ; An early bird-like dinosaur with feathers.
+Choices: The age of mammals. ; About 300,000 years ago in Africa.
 Why: It is the current period. Age of dinosaurs.
 
 Type: explain

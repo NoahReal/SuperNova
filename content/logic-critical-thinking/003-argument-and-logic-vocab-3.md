@@ -31,42 +31,42 @@ De Morgan's laws: Rules for negating conjunctions and disjunctions: not(A and B)
 Type: short
 Q: Which item fits this description: A statement that is true in every possible case
 A: Tautology
-Choices: Law of identity ; Cogent argument
+Choices: Modus ponens ; Existential quantifier
 
 Type: short
 Q: Which item fits this description: A statement that is false in every possible case
 A: Contradiction
-Choices: Inference to the best explanation ; Truth table
+Choices: Sufficient condition ; Modus ponens
 
 Type: short
 Q: Which item fits this description: Something that must be true for another thing to be true
 A: Necessary condition
-Choices: Hitchens's razor ; De Morgan's laws
+Choices: Inference to the best explanation ; Abductive reasoning
 
 Type: short
 Q: Which item fits this description: Being a square is sufficient for being a rectangle
 A: Sufficient condition
-Choices: Truth table ; Syllogism
+Choices: Affirming the consequent ; Law of non-contradiction
 
 Type: short
 Q: Which item fits this description: A statement cannot be both true and false in the same way at once
 A: Law of non-contradiction
-Choices: Argument ; Conclusion
+Choices: Existential quantifier ; Inference to the best explanation
 
 Type: short
 Q: Which item fits this description: Every statement is either true or false
 A: Law of excluded middle
-Choices: Premise ; Modus tollens
+Choices: Contrapositive ; De Morgan's laws
 
 Type: short
 Q: Which item fits this description: Everything is identical to itself
 A: Law of identity
-Choices: Modus ponens ; Existential quantifier
+Choices: Affirming the consequent ; Cogent argument
 
 Type: short
 Q: Which item fits this description: Rules for negating conjunctions and disjunctions: not(A and B) equals (not A) or (not B)
 A: De Morgan's laws
-Choices: Necessary condition ; Modus ponens
+Choices: Law of non-contradiction ; Necessary condition
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tautology, Contradiction, Necessary condition, Sufficient condition).

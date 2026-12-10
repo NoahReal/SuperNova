@@ -41,13 +41,13 @@ Decision tree: Estimating probabilities without checking them.
 Type: recall
 Q: What is the sunk cost fallacy?
 A: Continuing something because of past costs that cannot be recovered.
-Choices: Ignoring how common something is when judging evidence. ; Multiply each outcome by its probability and add the results.
+Choices: A set of strategies where no player gains by changing alone. ; Choices, chance events and outcomes with their values, evaluated from the end backward.
 Why: Good decisions look only at future costs and benefits. Counting past spending as a reason.
 
 Type: recall
 Q: What is base rate neglect?
 A: Ignoring how common something is when judging evidence.
-Choices: Defecting is the best response whatever the other does, though both end worse than if they cooperated. ; Continuing something because of past costs that cannot be recovered.
+Choices: Defecting is the best response whatever the other does, though both end worse than if they cooperated. ; Multiply each outcome by its probability and add the results.
 Why: It leads to overestimating rare events after a positive test. Focusing only on the test accuracy.
 
 Type: short
@@ -58,7 +58,7 @@ Why: It suits cautious decisions against a worst case. Using it when probabiliti
 Type: recall
 Q: What does a decision tree show?
 A: Choices, chance events and outcomes with their values, evaluated from the end backward.
-Choices: Preferring a certain outcome to a gamble with the same expected value. ; Defecting is the best response whatever the other does, though both end worse than if they cooperated.
+Choices: Preferring a certain outcome to a gamble with the same expected value. ; Future punishment and reward make short-term defection costly.
 Why: It makes complex decisions systematic. Estimating probabilities without checking them.
 
 Type: explain

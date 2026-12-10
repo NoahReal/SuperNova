@@ -29,37 +29,37 @@ Figaro: The Barber of Seville / Marriage of Figaro.
 Type: short
 Q: Which character fits this description: Hamilton's rival and narrator, who kills him in a duel.
 A: Aaron Burr
-Choices: Blanche DuBois ; Alexander Hamilton
+Choices: Willy Loman ; Figaro
 
 Type: short
 Q: Which character fits this description: Rodgers and Hammerstein
 A: Maria von Trapp
-Choices: Puck ; Blanche DuBois
+Choices: Romeo and Juliet ; Alexander Hamilton
 
 Type: short
 Q: Which character fits this description: Milkman who talks to God about "Tradition."
 A: Tevye
-Choices: King Lear ; Figaro
+Choices: Lady Macbeth ; Javert
 
 Type: short
 Q: Which character fits this description: Lion cub who must face his past.
 A: Simba
-Choices: Hamlet ; Alexander Hamilton
+Choices: Elphaba and Glinda ; Oedipus
 
 Type: short
 Q: Which character fits this description: Imaginative red-haired PEI orphan, Canada's most famous fictional character.
 A: Anne Shirley
-Choices: Lady Macbeth ; Javert
+Choices: Tevye ; Elphaba and Glinda
 
 Type: short
 Q: Which character fits this description: Fiery free spirit.
 A: Carmen
-Choices: Nora Helmer ; Hamlet
+Choices: Aaron Burr ; Tevye
 
 Type: short
 Q: Which character fits this description: The Barber of Seville / Marriage of Figaro
 A: Figaro
-Choices: The Phantom ; Anne Shirley
+Choices: Iago ; Hamlet
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aaron Burr, Maria von Trapp, Tevye, Simba).

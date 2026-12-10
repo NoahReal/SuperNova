@@ -65,37 +65,37 @@ Why: Low down payments may need mortgage insurance. Saving takes time.
 Type: recall
 Q: Why are early mortgage payments mostly interest?
 A: Interest is charged on a large balance first.
-Choices: Half of the gain is taxable at your marginal rate. ; A lender's check when you apply, which can lower your score slightly.
+Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; Pressure to act fast and guaranteed returns.
 Why: Principal grows later. Extra payments save interest.
 
 Type: recall
 Q: What is a Registered Education Savings Plan?
 A: A Canadian plan with government grants for education savings.
-Choices: Interest is charged on a large balance first. ; It costs more than most investments earn.
+Choices: It costs more than most investments earn. ; The share of your credit limit you use.
 Why: The CESG matches 20 percent. Withdrawals are taxable to the student.
 
 Type: recall
 Q: What is the First Home Savings Account?
 A: A Canadian account combining deductible contributions and tax-free withdrawal for a first home.
-Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; Small fees compound into large costs over decades.
+Choices: Bad returns early in retirement hurt more. ; A Canadian plan with government grants for education savings.
 Why: Annual limit is 8,000 dollars. Only first-time buyers qualify.
 
 Type: recall
 Q: How are capital gains taxed in Canada?
 A: Half of the gain is taxable at your marginal rate.
-Choices: Small fees compound into large costs over decades. ; How much loss you can accept without panic.
+Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; Pressure to act fast and guaranteed returns.
 Why: Rules for large gains have changed. TFSA gains are tax-free.
 
 Type: recall
 Q: What is the difference between a deduction and a credit?
 A: A deduction lowers taxable income, a credit lowers tax directly.
-Choices: A Canadian account combining deductible contributions and tax-free withdrawal for a first home. ; Half of the gain is taxable at your marginal rate.
+Choices: Small fees compound into large costs over decades. ; A Canadian account combining deductible contributions and tax-free withdrawal for a first home.
 Why: Credits are more valuable per dollar. Some credits are non-refundable.
 
 Type: short
 Q: Why take employer pension matching?
 A: It's free money that boosts savings.
-Choices: Save automatically before spending the rest. ; Pay smallest debts first for motivation.
+Choices: Pay smallest debts first for motivation. ; Save automatically before spending the rest.
 Why: Contribute enough to get the full match. Vesting rules may apply.
 
 Type: explain

@@ -1,0 +1,74 @@
+---
+id: ethical-theories-1
+title: Utilitarianism, Act utilitarianism and 6 more
+unit: ethical-theories
+visuals: cmap:Utilitarianism ; Act utilitarianism ; Rule utilitarianism ; Preference utilitarianism ; Consequentialism ; Deontology ; Categorical imperative ; Prima facie duties | links
+---
+
+## Why it matters
+
+How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
+
+## The basic idea
+
+Utilitarianism: The right action is the one that produces the greatest good for the greatest number.
+
+Act utilitarianism: Judge each individual act by its consequences for overall happiness.
+
+Rule utilitarianism: Follow the rules that would produce the most good if generally adopted.
+
+Preference utilitarianism: The right act best satisfies the preferences of those affected.
+
+Consequentialism: G. E. M. Anscombe (coined the term, critically), Henry Sidgwick.
+
+Deontology: Some acts are right or wrong in themselves regardless of consequences; duty comes first.
+
+Categorical imperative: Act only on maxims you could will to become universal laws; treat people as ends, never merely as means.
+
+Prima facie duties: Several real duties (fidelity, justice, beneficence and others) each binding unless outweighed.
+
+## Questions
+
+Type: short
+Q: Which ethical theorie fits this description: The right action is the one that produces the greatest good for the greatest number
+A: Utilitarianism
+Choices: Justice as fairness ; Prima facie duties
+
+Type: short
+Q: Which ethical theorie fits this description: Judge each individual act by its consequences for overall happiness
+A: Act utilitarianism
+Choices: Natural law theory ; Preference utilitarianism
+
+Type: short
+Q: Which ethical theorie fits this description: Follow the rules that would produce the most good if generally adopted
+A: Rule utilitarianism
+Choices: Golden mean ; Doctrine of double effect
+
+Type: short
+Q: Which ethical theorie fits this description: The right act best satisfies the preferences of those affected
+A: Preference utilitarianism
+Choices: Speciesism ; Hedonism
+
+Type: short
+Q: Which ethical theorie fits this description: G. E. M. Anscombe (coined the term, critically), Henry Sidgwick
+A: Consequentialism
+Choices: Moral relativism ; Ethics of care
+
+Type: short
+Q: Which ethical theorie fits this description: Some acts are right or wrong in themselves regardless of consequences, duty comes first
+A: Deontology
+Choices: Particularism ; Existentialist ethics
+
+Type: short
+Q: Which ethical theorie fits this description: Act only on maxims you could will to become universal laws, treat people as ends, never merely as means
+A: Categorical imperative
+Choices: Hedonism ; Prescriptivism
+
+Type: short
+Q: Which ethical theorie fits this description: Several real duties (fidelity, justice, beneficence and others) each binding unless outweighed
+A: Prima facie duties
+Choices: Divine command theory ; Moral relativism
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism, Act utilitarianism, Rule utilitarianism, Preference utilitarianism).
+Model: Utilitarianism: The right action is the one that produces the greatest good for the greatest number. Act utilitarianism: Judge each individual act by its consequences for overall happiness. Rule utilitarianism: Follow the rules that would produce the most good if generally adopted.

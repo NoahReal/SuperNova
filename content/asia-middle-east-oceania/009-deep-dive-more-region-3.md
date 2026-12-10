@@ -53,37 +53,37 @@ India's demography: Jobs.
 Type: short
 Q: How long have Aboriginal peoples lived in Australia?
 A: Over 50,000 years.
-Choices: Arid climate and growing demand. ; Off Queensland, Australia.
+Choices: Arid climate and growing demand. ; Sea level rise.
 Why: Oldest continuous cultures. Land rights.
 
 Type: short
 Q: Why are Pacific islands vulnerable to climate?
 A: Sea level rise.
-Choices: Off Queensland, Australia. ; The Mediterranean and Red Sea.
+Choices: It produces most advanced chips. ; Arid climate and growing demand.
 Why: Low-lying atolls. Relocation.
 
 Type: short
 Q: What defines Central Asia?
 A: Landlocked former Soviet republics.
-Choices: Sea level rise. ; It produces most advanced chips.
+Choices: Over 50,000 years. ; Indigenous Polynesian people of New Zealand.
 Why: Resources. Geopolitics.
 
 Type: short
 Q: Why is water scarce in the Middle East?
 A: Arid climate and growing demand.
-Choices: Sea level rise. ; Indigenous Polynesian people of New Zealand.
+Choices: Oil and gas revenue. ; Indigenous Polynesian people of New Zealand.
 Why: Desalination. Conflict.
 
 Type: short
 Q: Why is Taiwan strategically important?
 A: It produces most advanced chips.
-Choices: India colliding with Eurasia. ; Landlocked former Soviet republics.
+Choices: Landlocked former Soviet republics. ; It sits on several plate boundaries.
 Why: Disputed status. Flashpoint.
 
 Type: recall
 Q: Why is India's population significant?
 A: It is now the world's most populous country.
-Choices: A fifth of oil passes through it. ; Trade routes linking China and the Mediterranean.
+Choices: It shrank after irrigation diverted its rivers. ; Trade routes linking China and the Mediterranean.
 Why: Young workforce. Jobs.
 
 Type: explain

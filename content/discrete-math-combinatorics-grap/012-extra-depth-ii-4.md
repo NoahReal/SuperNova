@@ -59,43 +59,43 @@ Minimum spanning tree: Finding shortest paths.
 Type: recall
 Q: What does the handshake lemma say?
 A: The sum of degrees equals twice the number of edges.
-Choices: Everything in the universe not in the set. ; Each term is the sum of the previous two.
+Choices: A tree connecting all vertices of a graph. ; 30, which is 5 factorial divided by 2 factorial times 2 factorial.
 Why: Odd-degree vertices come in pairs. Using edges.
 
 Type: short
 Q: How many edges are in a complete graph on n vertices?
 A: n choose 2.
-Choices: 120. ; One drawable without crossing edges.
+Choices: All elements in either set. ; It assumes all earlier cases hold.
 Why: Every pair is connected. Using n squared.
 
 Type: recall
 Q: What is a bipartite graph?
 A: One whose vertices split into two sets with edges only between them.
-Choices: The number of elements in a set. ; A relation that is reflexive, symmetric and transitive.
+Choices: One where different inputs give different outputs. ; Counting unions by adding sets and subtracting overlaps.
 Why: It models matching. Allowing edges inside sets.
 
 Type: short
 Q: What is a planar graph?
 A: One drawable without crossing edges.
-Choices: n choose 2. ; It assumes all earlier cases hold.
+Choices: Elements in both sets. ; 120.
 Why: Maps are planar. Calling all graphs planar.
 
 Type: recall
 Q: What does the four colour theorem say?
 A: Any planar map can be coloured with four colours.
-Choices: The sum of degrees equals twice the number of edges. ; Each term is the sum of the previous two.
+Choices: Binomial coefficients, each the sum of the two above. ; A formula defining terms from earlier terms.
 Why: It was proven by computer. Saying three.
 
 Type: recall
 Q: What is a spanning tree?
 A: A tree connecting all vertices of a graph.
-Choices: If tasks have m and n ways, doing both has m times n ways. ; A minimum spanning tree by adding the cheapest non-cycle edges.
+Choices: The sum of degrees equals twice the number of edges. ; A relation that is reflexive, symmetric and transitive.
 Why: It gives minimum connections. Allowing cycles.
 
 Type: recall
 Q: What does Kruskal's algorithm find?
 A: A minimum spanning tree by adding the cheapest non-cycle edges.
-Choices: A formula defining terms from earlier terms. ; The number of elements in a set.
+Choices: Everything in the universe not in the set. ; A tree connecting all vertices of a graph.
 Why: It lowers network cost. Finding shortest paths.
 
 Type: explain

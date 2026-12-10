@@ -66,65 +66,65 @@ Type: short
 Q: Which city is known for this: thermal baths and the Danube-split twin cities?
 A: Budapest, Hungary.
 Also: Budapest
-Choices: Verona, Italy. ; Munich, Germany.
+Choices: Bern, Switzerland. ; Sweden. Sweden's west-coast port with canals.
 Why: Budapest sits on a river, with a historic old town and as a national capital, at about 47.5°N, 19.05°E. Place it on the map before you recall the country. Anchor Budapest to Hungary first, then to Hungarian Parliament Building.
 
 Type: recall
 Q: Where is Bucharest, and what is it best known for?
 A: Romania. The Palace of the Parliament, one of the largest buildings.
-Choices: Luxembourg. A fortress-capital and a banking centre. ; France. France's oldest city and a major Mediterranean port.
+Choices: United Kingdom. Industrial Revolution cotton city and football giants. ; Italy. Romeo and Juliet's setting and an ancient arena.
 Why: Bucharest sits on open plains and as a national capital, at about 44.4°N, 26.1°E. Place it on the map before you recall the country. Anchor Bucharest to Romania first, then to what it is known for.
 
 Type: recall
 Q: Where is Belgrade, and what is it best known for?
 A: Serbia. Where the Sava meets the Danube.
-Choices: Greece. A seaside city with a White Tower. ; France. The French Riviera and the Promenade des Anglais.
+Choices: Belgium. Diamond trade and a major port. ; Netherlands. Europe's largest port and modern architecture.
 Why: Belgrade sits on a river and as a national capital, at about 44.8°N, 20.45°E. Place it on the map before you recall the country. Anchor Belgrade to Serbia first, then to what it is known for.
 
 Type: recall
 Q: Where is Zagreb, and what is it best known for?
 A: Croatia. Funiculars, cafés and a historic Upper Town.
-Choices: Germany. A medieval city and a Christmas market tradition. ; Bosnia and Herzegovina. Where east meets west, and the 1914 assassination.
+Choices: United Kingdom. Titanic Quarter and the capital of Northern Ireland. ; Belgium. Diamond trade and a major port.
 Why: Zagreb sits with a historic old town and as a national capital, at about 45.8°N, 16°E. Place it on the map before you recall the country. Anchor Zagreb to Croatia first, then to what it is known for.
 
 Type: short
 Q: Where is Dubrovnik, and what is it best known for?
 A: Croatia. Walled Adriatic pearl.
-Choices: The Hague, Netherlands. ; Moscow, Russia.
+Choices: Innsbruck, Austria. ; Sarajevo, Bosnia and Herzegovina.
 Why: Dubrovnik sits on a coast and with a historic old town, at about 42.65°N, 18.1°E. Place it on the map before you recall the country. Anchor Dubrovnik to Croatia first, then to City Walls.
 
 Type: recall
 Q: Where is Ljubljana, and what is it best known for?
 A: Slovenia. A green, car-light capital with a castle.
-Choices: Turkey. Atatürk's mausoleum and the republic's capital. ; United Kingdom. Big Ben, the Thames, the Tower and a global financial centre.
+Choices: Bosnia and Herzegovina. Where east meets west, and the 1914 assassination. ; Croatia. A palace-city built within Roman Diocletian's walls.
 Why: Ljubljana sits on a river, with a historic old town and as a national capital, at about 46.05°N, 14.5°E. Place it on the map before you recall the country. Anchor Ljubljana to Slovenia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: an old capital below Mount Vitosha?
 A: Sofia, Bulgaria.
 Also: Sofia
-Choices: Austria. Old-town Renaissance courtyards and design. ; Naples, Italy.
+Choices: York, United Kingdom. ; Ljubljana, Slovenia.
 Why: Sofia sits near mountains and as a national capital, at about 42.7°N, 23.3°E. Place it on the map before you recall the country. Anchor Sofia to Bulgaria first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: where the Sava meets the Danube?
 A: Belgrade, Serbia.
 Also: Belgrade
-Choices: Italy. Sicily's capital with Arab-Norman architecture. ; Reykjavík, Iceland.
+Choices: Bruges, Belgium. ; Paris, France.
 Why: Belgrade sits on a river and as a national capital, at about 44.8°N, 20.45°E. Place it on the map before you recall the country. Anchor Belgrade to Serbia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a palace-city built within Roman Diocletian's walls?
 A: Split, Croatia.
 Also: Split
-Choices: Tirana, Albania. ; Geneva, Switzerland.
+Choices: Valletta, Malta. ; Dresden, Germany.
 Why: Split sits on a coast and with a historic old town, at about 43.5°N, 16.4°E. Place it on the map before you recall the country. Anchor Split to Croatia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: walled Adriatic pearl?
 A: Dubrovnik, Croatia.
 Also: Dubrovnik
-Choices: Oslo, Norway. ; Warsaw, Poland.
+Choices: Ukraine. Golden-domed monasteries on the Dnieper. ; Austria. Mozart's birthplace under a fortress.
 Why: Dubrovnik sits on a coast and with a historic old town, at about 42.65°N, 18.1°E. Place it on the map before you recall the country. Anchor Dubrovnik to Croatia first, then to City Walls.
 
 Type: explain

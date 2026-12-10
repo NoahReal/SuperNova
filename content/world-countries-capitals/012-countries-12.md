@@ -43,52 +43,52 @@ Switzerland: Neutral, with four national languages; one of only two square natio
 Type: short
 Q: Which countrie fits this description: City-state and one of the world's busiest ports and richest countries.
 A: Singapore
-Choices: Mozambique ; Bolivia
+Choices: Tanzania ; Burkina Faso
 
 Type: short
 Q: Which countrie fits this description: Has more castles per person than almost anywhere, Bratislava borders two countries.
 A: Slovakia
-Choices: Tanzania ; Burkina Faso
+Choices: Russia ; Liberia
 
 Type: short
 Q: Which countrie fits this description: White, blue and red stripes with a shield showing Triglav
 A: Slovenia
-Choices: Russia ; Liberia
+Choices: North Macedonia ; Sweden
 
 Type: short
 Q: Which countrie fits this description: Has mainland Africa's longest coastline, on the Horn of Africa.
 A: Somalia
-Choices: North Macedonia ; Sweden
+Choices: Namibia ; Côte d'Ivoire (Ivory Coast)
 
 Type: short
 Q: Which countrie fits this description: Has three capitals, known for Table Mountain, Kruger Park and Nelson Mandela.
 A: South Africa
-Choices: Namibia ; Côte d'Ivoire (Ivory Coast)
+Choices: Kiribati ; Nigeria
 
 Type: short
 Q: Which countrie fits this description: Black, red and green stripes with a blue triangle and gold star
 A: South Sudan
-Choices: Kiribati ; Nigeria
+Choices: Yemen ; Nigeria
 
 Type: short
 Q: Which countrie fits this description: Second most visited country, includes the Canary and Balearic islands, 2026 world football champions.
 A: Spain
-Choices: Yemen ; Nigeria
+Choices: Burkina Faso ; Malaysia
 
 Type: short
 Q: Which countrie fits this description: Sri Jayawardenepura Kotte (official), Colombo (commercial)
 A: Sri Lanka
-Choices: Burkina Faso ; Malaysia
+Choices: Romania ; Palau
 
 Type: short
 Q: Which countrie fits this description: Smallest South American country, Dutch-speaking and mostly rainforest.
 A: Suriname
-Choices: Romania ; Palau
+Choices: Liechtenstein ; Algeria
 
 Type: short
 Q: Which countrie fits this description: Largest Nordic country by population, home of IKEA and the Nobel Prizes.
 A: Sweden
-Choices: Liechtenstein ; Algeria
+Choices: Monaco ; Eswatini
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Singapore, Slovakia, Slovenia, Solomon Islands).

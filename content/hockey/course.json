@@ -9,6 +9,16 @@
  "imported": true,
  "units": [
   {
+   "id": "rules",
+   "title": "Rules",
+   "question": "What should you know about rules?"
+  },
+  {
+   "id": "positions",
+   "title": "Positions",
+   "question": "What should you know about positions?"
+  },
+  {
    "id": "teams",
    "title": "Teams",
    "question": "What should you know about teams?"
@@ -17,16 +27,6 @@
    "id": "players-legends",
    "title": "Players & Legends",
    "question": "What should you know about players & legends?"
-  },
-  {
-   "id": "positions",
-   "title": "Positions",
-   "question": "What should you know about positions?"
-  },
-  {
-   "id": "rules",
-   "title": "Rules",
-   "question": "What should you know about rules?"
   },
   {
    "id": "championships",

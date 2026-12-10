@@ -56,25 +56,25 @@ Why: Checks and balances. Not a parliamentary system.
 Type: recall
 Q: What are the two houses of Congress?
 A: The Senate and the House of Representatives.
-Choices: Nominated by the president and confirmed by the Senate. ; Through the Electoral College of 538 electors.
+Choices: The first ten amendments to the US Constitution. ; Nominated by the president and confirmed by the Senate.
 Why: Senate has 100, House has 435 voting seats. Both need to pass bills.
 
 Type: recall
 Q: How is the US president chosen?
 A: Through the Electoral College of 538 electors.
-Choices: The first ten amendments to the US Constitution. ; Federal powers are listed and the rest go to states.
+Choices: Federal powers are listed and the rest go to states. ; Elections two years into a presidential term for Congress.
 Why: 270 votes wins. A candidate can win the popular vote but lose.
 
 Type: short
 Q: How many terms can a president serve?
 A: Two elected terms.
-Choices: Between legislative, executive and judicial branches. ; A two-thirds vote in both houses.
+Choices: A two-thirds vote in both houses. ; Between legislative, executive and judicial branches.
 Why: 22nd Amendment. A person can serve at most ten years if they first take over mid-term.
 
 Type: recall
 Q: How are powers split in the US?
 A: Federal powers are listed and the rest go to states.
-Choices: Nominated by the president and confirmed by the Senate. ; Elections two years into a presidential term for Congress.
+Choices: Elections two years into a presidential term for Congress. ; The Senate and the House of Representatives.
 Why: 10th Amendment. Concurrent powers like taxation exist.
 
 Type: explain

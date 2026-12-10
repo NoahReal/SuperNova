@@ -65,49 +65,49 @@ Hedging: Speculate.
 Type: short
 Q: What affects wheat prices?
 A: Weather and export policy.
-Choices: Steelmaking. ; Separates crude into fuels and products.
+Choices: US output surged via fracking. ; Uranium.
 Why: Black Sea. Gold.
 
 Type: short
 Q: What are corn's main uses?
 A: Feed, food and ethanol.
-Choices: Batteries. ; Brazil leads.
+Choices: Industrial use and investment. ; Steelmaking.
 Why: US top. Fuel only.
 
 Type: short
 Q: Which country is the top soybean exporter?
 A: Brazil.
-Choices: A charge on greenhouse emissions. ; Provide liquidity but can add volatility.
+Choices: Industrial use and investment. ; Weather and export policy.
 Why: China imports. US.
 
 Type: short
 Q: Where is most coffee grown?
 A: Brazil leads.
-Choices: Its price signals economic health. ; Provide liquidity but can add volatility.
+Choices: Coal used to make steel. ; A Saskatchewan uranium producer.
 Why: Arabica. Canada.
 
 Type: recall
 Q: What is a futures contract?
 A: An agreement to buy or sell at a set price on a future date.
-Choices: West Texas Intermediate, the US oil benchmark. ; It tends to hold value in crises.
+Choices: Injecting fluid to crack rock and release oil or gas. ; West Texas Intermediate, the US oil benchmark.
 Why: Hedging. Spot.
 
 Type: short
 Q: What is contango?
 A: Futures prices above spot prices.
-Choices: Stainless steel and batteries. ; Batteries.
+Choices: They move oil and gas cheaply. ; Feed, food and ethanol.
 Why: Storage cost. Backwardation.
 
 Type: short
 Q: What is backwardation?
 A: Futures prices below spot prices.
-Choices: US output surged via fracking. ; A Saskatchewan uranium producer.
+Choices: Weather and export policy. ; Coal used to make steel.
 Why: Supply tight. Contango.
 
 Type: short
 Q: How do producers hedge?
 A: Locking in prices with futures.
-Choices: Weather and export policy. ; Cost and emissions.
+Choices: The US natural gas pricing point. ; Coal used to make steel.
 Why: Risk. Speculate.
 
 Type: explain

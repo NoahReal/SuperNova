@@ -65,49 +65,49 @@ Gender: Saying none.
 Type: short
 Q: What does hallo mean in German?
 A: Hello.
-Choices: How much does it cost. ; Germanic.
+Choices: Like k. ; Goodbye.
 Why: It is informal. Saying thanks.
 
 Type: short
 Q: What does danke mean?
 A: Thank you.
-Choices: Like a throaty h. ; Eins, zwei, drei.
+Choices: Like ts. ; Four: nominative, accusative, dative and genitive.
 Why: Danke schon is thanks very much. Saying please.
 
 Type: short
 Q: What does bitte mean?
 A: Please or you are welcome.
-Choices: A trilled consonant. ; Uno, due, tre.
+Choices: Like ts. ; Three, masculine, feminine and neuter.
 Why: It does both. Saying thanks.
 
 Type: short
 Q: What does guten Morgen mean?
 A: Good morning.
-Choices: Usted. ; Lei.
+Choices: Lei. ; Where is.
 Why: Used until late morning. Saying good night.
 
 Type: short
 Q: What does wo ist mean?
 A: Where is.
-Choices: Like English f. ; Thank you in Spanish.
+Choices: Hello in Spanish. ; Goodbye.
 Why: Used for directions. Saying who is.
 
 Type: short
 Q: What does wie viel kostet mean?
 A: How much does it cost.
-Choices: Like k. ; Goodbye.
+Choices: Four: nominative, accusative, dative and genitive. ; Like ts.
 Why: Shopping phrase. Saying what time.
 
 Type: short
 Q: What does Wasser mean?
 A: Water.
-Choices: Like ts. ; Four: nominative, accusative, dative and genitive.
+Choices: Usted. ; Hello or goodbye informally.
 Why: German nouns are capitalised. Saying beer.
 
 Type: short
 Q: Do Spanish nouns have gender?
 A: Yes, masculine or feminine.
-Choices: Like ts. ; Three, masculine, feminine and neuter.
+Choices: Like English v. ; Goodbye.
 Why: Articles agree with gender. Saying none.
 
 Type: explain

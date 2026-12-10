@@ -1,0 +1,127 @@
+---
+id: causes-turning-points-8
+title: Imperialism motives, Interwar economy and 7 more
+unit: causes-turning-points
+visuals: cmap:Imperialism motives ; Interwar economy ; Lend-Lease ; D-Day (deep dive) ; Bretton Woods institutions ; Decolonization wave ; Treaty of Tordesillas (deep dive) ; Suffrage in Canada | map:Portugal ; Canada ; Spain | links
+builds_on: causes-turning-points-7
+---
+
+## The basic idea
+
+Why did European powers expand empires? Economic gain, strategic rivalry, national prestige and a belief in civilizing missions.
+
+Why did the Weimar Republic suffer hyperinflation? Printing money to pay war debts and reparations collapsed the mark in 1923.
+
+What was Lend-Lease? A US program supplying Allies with war materiel from 1941.
+
+What was D-Day? The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
+
+What are the IMF and World Bank? Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
+
+How did decolonization reshape the world after 1945? Dozens of colonies became independent, tripling the number of states.
+
+What did the Treaty of Tordesillas do? In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
+
+When did Canadian women gain the federal vote? Most in 1918, with Indigenous people gaining it unconditionally in 1960.
+
+How did Canada become a country in 1867? The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+
+## How it works
+
+Imperialism motives: Industrialization needed raw materials and markets.
+
+Interwar economy: Occupation of the Ruhr cut output.
+
+Lend-Lease: America became the arsenal of democracy.
+
+D-Day (deep dive): Deception plans and air power helped the landings.
+
+Bretton Woods institutions: They lend to countries with conditions.
+
+Decolonization wave: Weakened European powers and nationalist movements drove it.
+
+Treaty of Tordesillas (deep dive): Papal mediation avoided conflict.
+
+Suffrage in Canada: Wartime service built support.
+
+Confederation of Canada: Fear of American expansion and railway needs drove union.
+
+## Watch out for
+
+Imperialism motives: Imperial rule cost colonized peoples enormously.
+
+Interwar economy: Middle-class savings were wiped out.
+
+Lend-Lease: It tied Allied supply to US industrial capacity.
+
+D-Day (deep dive): Heavy casualties on beaches like Omaha.
+
+Bretton Woods institutions: Conditions often drew criticism.
+
+Decolonization wave: Borders drawn by colonizers caused conflicts.
+
+Treaty of Tordesillas (deep dive): Other powers ignored it, as Brazil became Portuguese.
+
+Suffrage in Canada: Quebec women waited until 1940 for provincial votes.
+
+Confederation of Canada: Provinces still debate the balance of powers.
+
+## Questions
+
+Type: recall
+Q: Why did European powers expand empires?
+A: Economic gain, strategic rivalry, national prestige and a belief in civilizing missions.
+Choices: Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles. ; Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey.
+Why: Industrialization needed raw materials and markets. Imperial rule cost colonized peoples enormously.
+
+Type: recall
+Q: Why did the Weimar Republic suffer hyperinflation?
+A: Printing money to pay war debts and reparations collapsed the mark in 1923.
+Choices: Most in 1918, with Indigenous people gaining it unconditionally in 1960. ; The weak Articles of Confederation lacked taxing power and central authority.
+Why: Occupation of the Ruhr cut output. Middle-class savings were wiped out.
+
+Type: recall
+Q: What was Lend-Lease?
+A: A US program supplying Allies with war materiel from 1941.
+Choices: Search for spices and gold, plus new ships and navigation tools. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Why: America became the arsenal of democracy. It tied Allied supply to US industrial capacity.
+
+Type: recall
+Q: What was D-Day?
+A: The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
+Choices: A system where monarchs held total power, exemplified by Louis XIV. ; The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970.
+Why: Deception plans and air power helped the landings. Heavy casualties on beaches like Omaha.
+
+Type: recall
+Q: What are the IMF and World Bank?
+A: Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
+Choices: The US sought to end the war without invasion of Japan. ; Trade wealth in cities like Florence, patronage by families like the Medici and rediscovery of classical texts.
+Why: They lend to countries with conditions. Conditions often drew criticism.
+
+Type: recall
+Q: How did decolonization reshape the world after 1945?
+A: Dozens of colonies became independent, tripling the number of states.
+Choices: It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom. ; It set principles such as written codes and legal equality that shaped European law.
+Why: Weakened European powers and nationalist movements drove it. Borders drawn by colonizers caused conflicts.
+
+Type: recall
+Q: What did the Treaty of Tordesillas do?
+A: In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
+Choices: The weak Articles of Confederation lacked taxing power and central authority. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Why: Papal mediation avoided conflict. Other powers ignored it, as Brazil became Portuguese.
+
+Type: recall
+Q: When did Canadian women gain the federal vote?
+A: Most in 1918, with Indigenous people gaining it unconditionally in 1960.
+Choices: Economic stagnation, nationalism, reforms under Gorbachev and a failed coup. ; It gave about 13 billion dollars to rebuild Western Europe after 1947.
+Why: Wartime service built support. Quebec women waited until 1940 for provincial votes.
+
+Type: recall
+Q: How did Canada become a country in 1867?
+A: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Choices: Mounting casualties, the draft and televised coverage eroded support. ; Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
+Why: Fear of American expansion and railway needs drove union. Provinces still debate the balance of powers.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Imperialism motives, Interwar economy, Lend-Lease, D-Day (deep dive)).
+Model: Why did European powers expand empires? Economic gain, strategic rivalry, national prestige and a belief in civilizing missions. Why did the Weimar Republic suffer hyperinflation? Printing money to pay war debts and reparations collapsed the mark in 1923. What was Lend-Lease? A US program supplying Allies with war materiel from 1941.

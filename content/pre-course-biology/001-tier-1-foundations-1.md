@@ -50,7 +50,7 @@ Cell respiration: Thinking plants do not respire.
 Type: recall
 Q: What does cell theory state?
 A: All living things are made of cells, and cells come from existing cells.
-Choices: Light, water and CO2 give glucose and oxygen. ; DNA is transcribed to RNA, which is translated to protein.
+Choices: DNA is transcribed to RNA, which is translated to protein. ; Light, water and CO2 give glucose and oxygen.
 Why: Foundation for the course. Thinking viruses are cells.
 
 Type: short
@@ -61,7 +61,7 @@ Why: Cell structure comparisons. Saying prokaryotes lack DNA.
 Type: recall
 Q: What is the central dogma?
 A: DNA is transcribed to RNA, which is translated to protein.
-Choices: All living things are made of cells, and cells come from existing cells. ; Light, water and CO2 give glucose and oxygen.
+Choices: Light, water and CO2 give glucose and oxygen. ; All living things are made of cells, and cells come from existing cells.
 Why: Genetics modules. Reversing the flow.
 
 Type: recall

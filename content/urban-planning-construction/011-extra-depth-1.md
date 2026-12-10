@@ -62,43 +62,43 @@ Affordable housing: Blaming one factor.
 Type: recall
 Q: What is zoning?
 A: Rules dividing land by permitted uses and density.
-Choices: Combining homes, shops and offices in one area. ; By channelling forces into compression to its supports.
+Choices: They let rain soak in, reducing flooding. ; Requiring some affordable units in new developments.
 Why: It shapes cities. Treating it as permanent.
 
 Type: recall
 Q: Why does density matter for transit?
 A: More riders per stop make service viable.
-Choices: Rules dividing land by permitted uses and density. ; Not in my backyard, opposition to local development.
+Choices: Building information modelling, a shared digital model of a building. ; Requiring some affordable units in new developments.
 Why: It lowers costs per rider. Assuming it causes congestion alone.
 
 Type: recall
 Q: What is mixed-use development?
 A: Combining homes, shops and offices in one area.
-Choices: Land prices, construction costs and limited supply. ; The longest sequence of tasks determining project duration.
+Choices: Requiring some affordable units in new developments. ; By channelling forces into compression to its supports.
 Why: It reduces travel. Calling it only commercial.
 
 Type: short
 Q: What is urban sprawl?
 A: Low-density development spreading outward.
-Choices: Rising neighbourhood costs displacing lower-income residents. ; A green building certification.
+Choices: Steel frames, elevators and fire protection. ; Design, procurement, construction and handover.
 Why: It increases car dependence. Calling it growth.
 
 Type: short
 Q: What is transit-oriented development?
 A: Dense development around transit stations.
-Choices: A green building certification. ; Low-density development spreading outward.
+Choices: It resists bending between supports. ; A green building certification.
 Why: It supports ridership. Building parking lots.
 
 Type: recall
 Q: What are complete streets?
 A: Streets designed for all users, including walking, cycling and transit.
-Choices: The longest sequence of tasks determining project duration. ; Rules dividing land by permitted uses and density.
+Choices: They let rain soak in, reducing flooding. ; Combining homes, shops and offices in one area.
 Why: They improve safety. Designing for cars only.
 
 Type: recall
 Q: What drives housing costs?
 A: Land prices, construction costs and limited supply.
-Choices: They spread loads into the ground safely. ; They let rain soak in, reducing flooding.
+Choices: By channelling forces into compression to its supports. ; They let rain soak in, reducing flooding.
 Why: Policy can ease supply. Blaming one factor.
 
 Type: explain

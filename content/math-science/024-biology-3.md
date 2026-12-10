@@ -31,42 +31,42 @@ Symbiosis: Close relationships: mutualism (both benefit), commensalism, parasiti
 Type: short
 Q: Which biology fits this description: Not cells, need a host to replicate, antibiotics don't work on them.
 A: Viruses
-Choices: Ecosystem ; Cell theory
+Choices: Symbiosis ; Mutation
 
 Type: short
 Q: Which biology fits this description: Single-celled, many helpful (gut), some cause disease, treated with antibiotics.
 A: Bacteria
-Choices: Immune system ; Mutation
+Choices: Food chain / web ; CRISPR
 
 Type: short
 Q: Which biology fits this description: White blood cells and antibodies defend the body, vaccines train it.
 A: Immune system
-Choices: Cellular respiration ; Bacteria
+Choices: Photosynthesis ; DNA
 
 Type: short
 Q: Which biology fits this description: Keeping internal conditions stable, like body temperature.
 A: Homeostasis
-Choices: Evolution by natural selection ; DNA
+Choices: Mitosis vs meiosis ; Organelles
 
 Type: short
 Q: Which biology fits this description: Living things and their environment interacting.
 A: Ecosystem
-Choices: Mendelian inheritance ; Cellular respiration
+Choices: Organelles ; Food chain / web
 
 Type: short
 Q: Which biology fits this description: Producers (plants) → herbivores → carnivores → decomposers.
 A: Food chain / web
-Choices: Cell theory ; RNA and protein synthesis
+Choices: Homeostasis ; Mutation
 
 Type: short
 Q: Which biology fits this description: Variety of life, about 8.7 million species estimated, most undescribed.
 A: Biodiversity
-Choices: Symbiosis ; Prokaryotes vs eukaryotes
+Choices: CRISPR ; Photosynthesis
 
 Type: short
 Q: Which biology fits this description: Close relationships: mutualism (both benefit), commensalism, parasitism.
 A: Symbiosis
-Choices: Viruses ; Classification
+Choices: Immune system ; Genes and chromosomes
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Viruses, Bacteria, Immune system, Homeostasis).

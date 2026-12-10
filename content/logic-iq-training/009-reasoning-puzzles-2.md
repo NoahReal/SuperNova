@@ -64,31 +64,31 @@ Why: Lit means the second switch, warm but off means the first and cold means th
 Type: short
 Q: A drawer has 10 black and 10 white socks in the dark. How many must you take to guarantee a matching pair?
 A: 3
-Choices: 2 ; Read, restate, set up, solve, check.
+Choices: Second ; Thursday
 Why: With 3 socks, two must share a colour by the pigeonhole principle. Saying 11 or 2.
 
 Type: short
 Q: A farmer has a wolf, a goat and a cabbage and a boat for himself plus one item. What must he take first?
 A: The goat
-Choices: 2/3 ; 3
+Choices: 45 ; 6:00
 Why: Wolf and goat or goat and cabbage cannot be left alone, so the goat goes first and he brings others back and forth. Taking the wolf first.
 
 Type: short
 Q: Eight balls look identical but one is heavier. Using a balance scale, what is the minimum number of weighings to find it?
 A: 2
-Choices: The goat ; Read, restate, set up, solve, check.
+Choices: The goat ; Day 47
 Why: Weigh 3 against 3: if equal, the heavy one is in the remaining 2, otherwise narrow the 3 with one more weighing. Weighing 4 against 4 and needing more.
 
 Type: short
 Q: If a train leaves at 3:00 going 60 km/h and another leaves the same place at 4:00 going 90 km/h, when does the second catch up?
 A: 6:00
-Choices: 5 cents ; 90 degrees
+Choices: Thursday ; 90 degrees
 Why: At 4:00 the first is 60 km ahead and the second closes 30 km per hour, taking 2 hours. Using average speeds wrongly.
 
 Type: short
 Q: A father is four times as old as his son. In 20 years he will be twice as old. How old is the son now?
 A: 10
-Choices: 6:00 ; 2
+Choices: Day 47 ; 5 minutes
 Why: Son s, father 4s: 4s + 20 = 2(s + 20), so 2s = 20 and s = 10. Setting the equation up with the wrong time shift.
 
 Type: short

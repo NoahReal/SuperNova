@@ -59,43 +59,43 @@ Who vs whom: Whom sounds formal; many speakers drop it in speech.
 Type: recall
 Q: When is farther used rather than further?
 A: Farther for physical distance, further for degree or extra.
-Choices: Discreet means careful and tactful, discrete means separate and distinct. ; Flattery is insincere praise to gain advantage, a compliment is sincere.
+Choices: Historic means important in history, historical means related to the past. ; Alternate means every other, alternative means another option.
 Why: Example: Walk farther, discuss it further. Many speakers use further for both.
 
 Type: recall
 Q: What is the difference between historic and historical?
 A: Historic means important in history, historical means related to the past.
-Choices: Flaunt means to show off, flout means to disregard a rule openly. ; Principal means main or head of a school, principle is a rule or belief.
+Choices: Disinterested means impartial, uninterested means not interested. ; Elicit means to draw out, illicit means illegal.
 Why: Example: A historic victory, historical records. Easy to swap by mistake.
 
 Type: short
 Q: In British English, which is the verb: practice or practise?
 A: Practise.
-Choices: It is or it has. ; Worried or uneasy.
+Choices: Affect. ; The speaker implies, the listener infers.
 Why: Example: I practise piano, piano practice. American English uses practice for both.
 
 Type: recall
 Q: When do you use than instead of then?
 A: Than for comparisons, then for time or sequence.
-Choices: Ensure means make certain, insure means protect with insurance, assure means promise to someone. ; Complement completes or goes well with, compliment is praise.
+Choices: Lie means to recline, lay means to put something down. ; Principal means main or head of a school, principle is a rule or belief.
 Why: Example: Better than yesterday, first this, then that. Common typing error.
 
 Type: short
 Q: What does who's mean?
 A: Who is or who has.
-Choices: Worried or uneasy. ; Practise.
+Choices: Worried or uneasy. ; Affect.
 Why: Example: Who's coming? Whose book is this? Whose shows possession.
 
 Type: short
 Q: What does it's mean?
 A: It is or it has.
-Choices: Who is or who has. ; The speaker implies, the listener infers.
+Choices: Worried or uneasy. ; The speaker implies, the listener infers.
 Why: Example: It's cold, the dog wagged its tail. Its with no apostrophe shows possession.
 
 Type: recall
 Q: When should you use whom?
 A: When it is the object of a verb or preposition.
-Choices: Bring toward the speaker or listener, take away from them. ; Lie means to recline, lay means to put something down.
+Choices: In a literal sense, it is often misused for emphasis. ; Historic means important in history, historical means related to the past.
 Why: Example: To whom did you speak? Whom sounds formal, many speakers drop it in speech.
 
 Type: explain

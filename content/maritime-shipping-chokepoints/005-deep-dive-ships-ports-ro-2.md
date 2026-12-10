@@ -59,31 +59,31 @@ Shipping alliances: Regulators watch for collusion.
 Type: recall
 Q: Why is LNG shipping special?
 A: Gas is cooled to minus 162 C to cut its volume by about 600 times.
-Choices: Premiums spike in conflict zones and some routes become uneconomic. ; Time charter hires a ship for a period, voyage charter hires it for a trip.
+Choices: Ship sizes that fit the Panama and Suez Canals. ; A route along Russia's Arctic coast cutting Asia-Europe distances.
 Why: Special insulated tankers are needed. Boil-off loses a little cargo.
 
 Type: recall
 Q: Why are seafarers vulnerable?
 A: Long contracts at sea and registry under flags with weak enforcement.
-Choices: The St. Lawrence Seaway lets ships carry bulk goods deep inland. ; To share vessels and cut costs on routes.
+Choices: A cap on sulphur in marine fuel at 0.5 percent. ; A route along Russia's Arctic coast cutting Asia-Europe distances.
 Why: The Maritime Labour Convention sets standards. Enforcement varies widely.
 
 Type: recall
 Q: Where are modern piracy risks highest?
 A: Off Somalia, the Gulf of Guinea and parts of Southeast Asia.
-Choices: Gas is cooled to minus 162 C to cut its volume by about 600 times. ; They sail around Africa, adding about 10 to 14 days.
+Choices: The St. Lawrence Seaway lets ships carry bulk goods deep inland. ; Beaching yards offer low costs for steel recovery.
 Why: Naval patrols and armed guards reduced attacks. Hijack risk raises insurance.
 
 Type: recall
 Q: How does war risk insurance affect shipping?
 A: Premiums spike in conflict zones and some routes become uneconomic.
-Choices: Gas is cooled to minus 162 C to cut its volume by about 600 times. ; A cap on sulphur in marine fuel at 0.5 percent.
+Choices: A route along Russia's Arctic coast cutting Asia-Europe distances. ; Off Somalia, the Gulf of Guinea and parts of Southeast Asia.
 Why: Underwriters price the risk. Costs pass to consumers.
 
 Type: recall
 Q: What is slow steaming?
 A: Ships sail slower to save fuel and cut emissions.
-Choices: About 2 to 3 percent of global CO2. ; Automated cranes and trucks raise productivity but cut labour demand.
+Choices: Gas is cooled to minus 162 C to cut its volume by about 600 times. ; A route along Russia's Arctic coast cutting Asia-Europe distances.
 Why: Fuel use rises with the cube of speed. Deliveries take longer.
 
 Type: short
@@ -94,7 +94,7 @@ Why: Dredging is costly. Siltation requires constant upkeep.
 Type: recall
 Q: Why do liner companies form alliances?
 A: To share vessels and cut costs on routes.
-Choices: Automated cranes and trucks raise productivity but cut labour demand. ; Too many ships, limited berths, labour or truck shortages.
+Choices: Long contracts at sea and registry under flags with weak enforcement. ; They sail around Africa, adding about 10 to 14 days.
 Why: Alliances raise capacity use. Regulators watch for collusion.
 
 Type: explain

@@ -65,49 +65,49 @@ Central bank tools: Near zero rates, conventional tools weaken.
 Type: recall
 Q: What is crowding out?
 A: Government borrowing raising interest rates and reducing private investment.
-Choices: Consumption + investment + government spending + net exports. ; Productivity from technology, human capital and capital.
+Choices: He argued demand shortfalls can persist, so governments should stabilise demand. ; Government spending and taxation to influence the economy.
 Why: Higher demand for funds pushes up their price. It is weaker when the economy has slack.
 
 Type: recall
 Q: What drives long-run economic growth?
 A: Growth in labour, capital and especially productivity from technology and human capital.
-Choices: Its goods lose value, reducing foreign demand. ; A situation where interest rates are near zero and monetary policy cannot stimulate spending further.
+Choices: He argued demand shortfalls can persist, so governments should stabilise demand. ; Inflation is always a monetary phenomenon driven by money supply growth.
 Why: Output per worker rises with better tools and skills. Capital has diminishing returns, so growth needs innovation.
 
 Type: recall
 Q: What is the real interest rate?
 A: The nominal interest rate minus expected inflation.
-Choices: Exports become cheaper for foreigners and imports become more expensive. ; Features like progressive taxes and unemployment insurance that dampen swings without new legislation.
+Choices: Frictional is job searching, structural is skills mismatch, cyclical is from recessions. ; Central bank buys assets to lower long-term rates and inject money.
 Why: It shows the true cost of borrowing in purchasing power. It depends on expectations, which are hard to measure.
 
 Type: recall
 Q: What are automatic stabilizers?
 A: Features like progressive taxes and unemployment insurance that dampen swings without new legislation.
-Choices: A situation where interest rates are near zero and monetary policy cannot stimulate spending further. ; Changes in consumption, investment, government spending or net exports.
+Choices: Unemployed people divided by the labour force. ; Central bank buys assets to lower long-term rates and inject money.
 Why: Tax revenue falls and benefits rise in recessions. They soften but do not eliminate downturns.
 
 Type: recall
 Q: What is a liquidity trap?
 A: A situation where interest rates are near zero and monetary policy cannot stimulate spending further.
-Choices: Government borrowing raising interest rates and reducing private investment. ; A short-run trade-off between inflation and unemployment.
+Choices: No, it can reflect strong investment inflows or consumption. ; The market value of final goods and services produced in a country in a period.
 Why: People hold cash instead of bonds when rates cannot fall. Fiscal policy or unconventional measures are needed.
 
 Type: short
 Q: What is the order of the business cycle?
 A: Expansion, peak, contraction, trough.
-Choices: A trade-off between inflation and unemployment. ; Expansion, peak, contraction and trough.
+Choices: Government spending and taxation. ; A trade-off between inflation and unemployment.
 Why: Output rises, tops out, falls, then bottoms out. Timing is only clear afterwards.
 
 Type: short
 Q: Which are tools of fiscal policy?
 A: Government spending and taxation.
-Choices: Expansion, peak, contraction, trough. ; Expansion, peak, contraction and trough.
+Choices: Expansion, peak, contraction and trough. ; Expansion, peak, contraction, trough.
 Why: They change aggregate demand directly. Lags and crowding out reduce effectiveness.
 
 Type: recall
 Q: Which are central bank tools?
 A: Policy rate, open market operations, reserve requirements and asset purchases.
-Choices: Government spending and taxation to influence the economy. ; The nominal interest rate minus expected inflation.
+Choices: Policy interest rate, open market operations, reserve requirements and balance sheet purchases. ; Central bank control of the money supply and interest rates to hit inflation and employment goals.
 Why: They shift interest rates and credit. Near zero rates, conventional tools weaken.
 
 Type: explain

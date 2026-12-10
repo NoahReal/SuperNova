@@ -29,37 +29,37 @@ Schitt's Creek: Rich family loses everything and moves to a small town; record E
 Type: short
 Q: Which comedy show fits this description: Six friends in New York, huge global syndication.
 A: Friends
-Choices: Curb Your Enthusiasm ; The Bear
+Choices: Frasier ; Seinfeld
 
 Type: short
 Q: Which comedy show fits this description: Pompous psychiatrist, Cheers spin-off.
 A: Frasier
-Choices: Kim's Convenience ; I Love Lucy
+Choices: 30 Rock ; Parks and Recreation
 
 Type: short
 Q: Which comedy show fits this description: Ricky, Julian and Bubbles' schemes in Sunnyvale Trailer Park.
 A: Trailer Park Boys
-Choices: The Office (UK / US) ; Letterkenny
+Choices: All in the Family ; Friends
 
 Type: short
 Q: Which comedy show fits this description: Life in tiny Dog River, Saskatchewan.
 A: Corner Gas
-Choices: M*A*S*H ; Fawlty Towers
+Choices: SCTV ; Parks and Recreation
 
 Type: short
 Q: Which comedy show fits this description: Rapid-fire wordplay among hicks, skids and hockey players in rural Ontario.
 A: Letterkenny
-Choices: Monty Python's Flying Circus ; Brooklyn Nine-Nine
+Choices: This Hour Has 22 Minutes ; Corner Gas
 
 Type: short
 Q: Which comedy show fits this description: Korean-Canadian family's Toronto store.
 A: Kim's Convenience
-Choices: M*A*S*H ; Veep
+Choices: The Honeymooners ; Arrested Development
 
 Type: short
 Q: Which comedy show fits this description: Rich family loses everything and moves to a small town, record Emmy sweep.
 A: Schitt's Creek
-Choices: Corner Gas ; All in the Family
+Choices: The Bear ; The Simpsons
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Friends, Frasier, Trailer Park Boys, Corner Gas).

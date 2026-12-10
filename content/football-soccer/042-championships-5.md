@@ -71,52 +71,52 @@ Which championship fits this description: Two injury-time goals vs Bayern. Europ
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1972?
 A: Ajax
-Choices: Ballon d'Or (men) 2005 ; Porto
+Choices: Ballon d'Or (men) 1975 ; Ballon d'Or (men) 1990
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1974?
 A: Bayern Munich
-Choices: UEFA European Championship (Euros) 1968 ; FIFA World Cup 1966
+Choices: FIFA Women's World Cup 2011 ; Ballon d'Or (men) 1969
 
 Type: recall
 Q: Which championship fits this description: Borussia Mönchengladbach
 A: European Cup / UEFA Champions League 1977
-Choices: European Cup / UEFA Champions League 1983 ; European Cup / UEFA Champions League 1992
+Choices: European Cup / UEFA Champions League 2023 ; European Cup / UEFA Champions League 1971
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1980?
 A: Nottingham Forest
-Choices: UEFA European Championship (Euros) 2012 ; Borussia Dortmund
+Choices: UEFA European Championship (Euros) 2000 ; Africa Cup of Nations (AFCON) 2010
 
 Type: recall
 Q: Which championship fits this description: Hamburger SV
 A: European Cup / UEFA Champions League 1983
-Choices: European Cup / UEFA Champions League 2018 ; European Cup / UEFA Champions League 1999
+Choices: European Cup / UEFA Champions League 1978 ; European Cup / UEFA Champions League 1992
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1986?
 A: Steaua Bucharest
-Choices: Manchester City ; UEFA European Championship (Euros) 2024
+Choices: FIFA World Cup 1982 ; Ballon d'Or (men) 2026
 
 Type: recall
 Q: Which championship fits this description: 0-0 (6-5 pens)
 A: European Cup / UEFA Champions League 1988
-Choices: European Cup / UEFA Champions League 1999 ; European Cup / UEFA Champions League 2003
+Choices: European Cup / UEFA Champions League 1992 ; European Cup / UEFA Champions League 1970
 
 Type: recall
 Q: Which championship fits this description: Red Star Belgrade
 A: European Cup / UEFA Champions League 1991
-Choices: European Cup / UEFA Champions League 1999 ; European Cup / UEFA Champions League 2023
+Choices: European Cup / UEFA Champions League 1983 ; European Cup / UEFA Champions League 2023
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1994?
 A: AC Milan
-Choices: UEFA Women's Champions League 2025 ; Africa Cup of Nations (AFCON) 2010
+Choices: Johan Cruyff (Netherlands) ; FIFA World Cup 1998
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1997?
 A: Borussia Dortmund
-Choices: UEFA Nations League 2021 ; Ballon d'Or (men) 1962
+Choices: Aitana Bonmatí (Spain) ; Ballon d'Or (men) 1998
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197).

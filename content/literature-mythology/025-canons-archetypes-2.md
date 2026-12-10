@@ -58,31 +58,31 @@ Why: Characters' flaws drive plots. Language is difficult for modern readers.
 Type: recall
 Q: What is Jane Austen known for?
 A: Social satire of marriage and class in novels like Pride and Prejudice.
-Choices: The first part of the Divine Comedy describing nine circles of Hell. ; Cervantes's 1605 novel, often called the first modern novel, about an idealist mistaking windmills for giants.
+Choices: The Trojan War's final weeks and Odysseus's ten-year journey home. ; One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality.
 Why: Free indirect style conveys irony. Narrow social settings.
 
 Type: recall
 Q: What do 1984 and Brave New World warn about?
 A: Surveillance and control in Orwell, pleasure and conditioning in Huxley.
-Choices: Cervantes's 1605 novel, often called the first modern novel, about an idealist mistaking windmills for giants. ; King Arthur, Merlin, Guinevere, Lancelot and the Round Table.
+Choices: Odin, Thor and Loki, with Ragnarok as the end of the world. ; Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude.
 Why: Different routes to control. Both are invoked loosely in politics.
 
 Type: recall
 Q: What is magical realism?
 A: Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude.
-Choices: Stories and phrases shaped English and Western writing, including the King James Version. ; King Arthur, Merlin, Guinevere, Lancelot and the Round Table.
+Choices: One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality. ; Surveillance and control in Orwell, pleasure and conditioning in Huxley.
 Why: Fantastic blends with ordinary life. Can obscure political themes.
 
 Type: recall
 Q: Why is the Epic of Gilgamesh significant?
 A: One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality.
-Choices: Social satire of marriage and class in novels like Pride and Prejudice. ; The Trojan War's final weeks and Odysseus's ten-year journey home.
+Choices: Tolstoy's War and Peace and Anna Karenina, Dostoevsky's Crime and Punishment. ; The Trojan War's final weeks and Odysseus's ten-year journey home.
 Why: Themes of friendship and mortality endure. Fragmentary tablets leave gaps.
 
 Type: recall
 Q: What is tragic flaw?
 A: A character trait, like hubris, that leads to downfall.
-Choices: The first part of the Divine Comedy describing nine circles of Hell. ; A story pattern from Campbell: call, trials, return transformed.
+Choices: An Old English epic of a hero fighting Grendel, a dragon and more. ; Cervantes's 1605 novel, often called the first modern novel, about an idealist mistaking windmills for giants.
 Why: Aristotle called it hamartia. Modern readers debate fate versus choice.
 
 Type: explain

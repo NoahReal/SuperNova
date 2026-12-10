@@ -47,31 +47,31 @@ Postcolonial literature: Language choice.
 Type: recall
 Q: Why is Lu Xun important?
 A: A pioneer of modern Chinese literature critiquing society.
-Choices: An indifferent man tried for murder in Algeria. ; Fantastical events presented as ordinary in a realistic setting.
+Choices: The impact of colonialism on an Igbo community. ; Fantastical events presented as ordinary in a realistic setting.
 Why: Diary of a Madman. Cultural reform.
 
 Type: recall
 Q: What marks Murakami's fiction?
 A: Surreal, dreamlike elements in everyday Japanese life.
-Choices: An indifferent man tried for murder in Algeria. ; The impact of colonialism on an Igbo community.
+Choices: A pioneer of modern Chinese literature critiquing society. ; A novel tracing one day in Dublin, parallel to the Odyssey.
 Why: Global popularity. Loneliness.
 
 Type: short
 Q: What does Beloved explore?
 A: The legacy of slavery and memory.
-Choices: Identity, power and legacies of empire. ; Bewildering, oppressive bureaucracy and absurd powerlessness.
+Choices: Bewildering, oppressive bureaucracy and absurd powerlessness. ; Totalitarian surveillance and control of truth.
 Why: Won Nobel. Ghost story.
 
 Type: recall
 Q: What is Camus's The Stranger about?
 A: An indifferent man tried for murder in Algeria.
-Choices: Fantastical events presented as ordinary in a realistic setting. ; Surreal, dreamlike elements in everyday Japanese life.
+Choices: A pioneer of modern Chinese literature critiquing society. ; A novel tracing one day in Dublin, parallel to the Odyssey.
 Why: The absurd. Alienation.
 
 Type: short
 Q: What does postcolonial literature address?
 A: Identity, power and legacies of empire.
-Choices: Bewildering, oppressive bureaucracy and absurd powerlessness. ; The legacy of slavery and memory.
+Choices: Totalitarian surveillance and control of truth. ; The legacy of slavery and memory.
 Why: Rushdie, Adichie. Language choice.
 
 Type: explain

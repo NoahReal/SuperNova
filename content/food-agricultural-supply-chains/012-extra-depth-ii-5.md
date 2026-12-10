@@ -59,43 +59,43 @@ Climate risk: None.
 Type: short
 Q: Which region grows most rice?
 A: Asia.
-Choices: It drives tropical deforestation. ; Production, processing, distribution, retail and consumption.
+Choices: Protects food and extends shelf life. ; Distance food travels to reach consumers.
 Why: Staple. Canada.
 
 Type: short
 Q: How do tariffs affect food trade?
 A: Raise import prices and shift flows.
-Choices: Distance food travels to reach consumers. ; Protects food and extends shelf life.
+Choices: Not necessarily, production methods matter. ; Asia.
 Why: Policy. None.
 
 Type: short
 Q: Why do export bans matter?
 A: They spike global prices.
-Choices: About one third. ; Contamination or mislabeling risks.
+Choices: Global sourcing and processing. ; About one third.
 Why: 2008 crisis. Help.
 
 Type: recall
 Q: What is the FAO Food Price Index?
 A: A measure of global food commodity prices.
-Choices: A business buying in bulk and selling to retailers. ; One firm controlling several supply chain stages.
+Choices: Farmers produce under agreed terms for a buyer. ; A refrigerated supply chain keeping perishables safe.
 Why: Monitoring. Retail.
 
 Type: recall
 Q: What is vertical integration?
 A: One firm controlling several supply chain stages.
-Choices: Ukraine and Russia export much of the world's wheat. ; A Hudson Bay port used for grain.
+Choices: Fresh produce from Mexico and the US. ; A refrigerated supply chain keeping perishables safe.
 Why: Poultry. Horizontal.
 
 Type: short
 Q: Why is seafood supply chain complex?
 A: Global sourcing and processing.
-Choices: About one third. ; They spike global prices.
+Choices: Distance food travels to reach consumers. ; They spike global prices.
 Why: Traceability. Simple.
 
 Type: short
 Q: How does climate threaten supply chains?
 A: Extreme weather disrupts yields and logistics.
-Choices: Global sourcing and processing. ; Protects against weather and price loss.
+Choices: Many sellers of a similar product. ; Raise import prices and shift flows.
 Why: Volatility. None.
 
 Type: explain

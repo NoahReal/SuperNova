@@ -245,61 +245,61 @@ Valle de la Luna: what it is: Link Valle de la Luna to La Paz and to what it loo
 Type: short
 Q: In which city would you find Chichén Itzá?
 A: Mérida, Mexico.
-Choices: Lahore, Pakistan. ; Kyoto, Japan.
+Choices: Istanbul, Turkey. ; Singapore, Singapore.
 Why: A Maya city with the pyramid El Castillo. It stands in Mérida, Mexico (21°N, 89.6°W). Link Chichén Itzá to Mérida and to what it looks like, not just its name.
 
 Type: recall
 Q: What is El Capitolio, and why is it famous?
 A: A grand domed building that echoes the US Capitol. It is in Havana.
-Choices: A mirror-bean sculpture in Millennium Park. It is in Chicago. ; A Moorish royal palace. It is in Seville.
+Choices: The world's largest Buddhist temple, a stepped stone mandala. It is in Yogyakarta. ; The Palace of Winds with 953 windows. It is in Jaipur.
 Why: Picture it in Havana, Cuba. Link El Capitolio to Havana and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Panama Canal, and why is it famous?
 A: A shipping canal linking the Atlantic and Pacific. It is in Panama City.
-Choices: A flat-topped mountain above the city. It is in Cape Town. ; A downtown observation tower from 1968. It is in Calgary.
+Choices: A 12th-century tower in the walled city. It is in Baku. ; A 1937 suspension bridge painted International Orange. It is in San Francisco.
 Why: Picture it in Panama City, Panama. Link Panama Canal to Panama City and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Sacsayhuamán, and why is it famous?
 A: An Inca fortress of enormous stones. It is in Cusco.
-Choices: A forested Shinto shrine. It is in Tokyo. ; A 1962 World's Fair tower with a saucer-shaped top. It is in Seattle.
+Choices: The pink presidential palace on the Plaza de Mayo. It is in Buenos Aires. ; A 12th-century tower that Genghis Khan spared. It is in Bukhara.
 Why: Picture it in Cusco, Peru. Link Sacsayhuamán to Cusco and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Sugarloaf Mountain, and why is it famous?
 A: A granite peak reached by cable car. It is in Rio de Janeiro.
-Choices: A bell tower that was once a minaret. It is in Seville. ; A Gothic cathedral with 3,400 statues. It is in Milan.
+Choices: The monarch's London residence. It is in London. ; A Maya city with the pyramid El Castillo. It is in Mérida.
 Why: Picture it in Rio de Janeiro, Brazil. Link Sugarloaf Mountain to Rio de Janeiro and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Cathedral of Brasília, and why is it famous?
 A: A hyperboloid church designed by Oscar Niemeyer. It is in Brasília.
-Choices: A hilltop observatory with a view of the Hollywood sign. It is in Los Angeles. ; A curving beach with wave-pattern pavement. It is in Rio de Janeiro.
+Choices: The oldest bridge over the Grand Canal. It is in Venice. ; The ancient centre of public life. It is in Rome.
 Why: Picture it in Brasília, Brazil. Link Cathedral of Brasília to Brasília and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Casa Rosada?
 A: Buenos Aires, Argentina.
-Choices: Jaipur, India. ; Pyongyang, North Korea.
+Choices: Fez, Morocco. ; Istanbul, Turkey.
 Why: The pink presidential palace on the Plaza de Mayo. It stands in Buenos Aires, Argentina (34.6°S, 58.4°W). Link Casa Rosada to Buenos Aires and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Monserrate?
 A: Bogotá, Colombia.
-Choices: Lisbon, Portugal. ; Novosibirsk, Russia.
+Choices: Astana, Kazakhstan. ; Beirut, Lebanon.
 Why: A church on a mountaintop above the city. It stands in Bogotá, Colombia (4.7°N, 74.1°W). Link Monserrate to Bogotá and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Basílica del Voto Nacional?
 A: Quito, Ecuador.
-Choices: San Francisco, United States. ; Lahore, Pakistan.
+Choices: Chongqing, China. ; Barcelona, Spain.
 Why: A neo-Gothic basilica with spires. It stands in Quito, Ecuador (0.2°S, 78.5°W). Link Basílica del Voto Nacional to Quito and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Costanera Center?
 A: Santiago, Chile.
-Choices: Hiroshima, Japan. ; Kolkata, India.
+Choices: Cologne, Germany. ; Bruges, Belgium.
 Why: The tallest tower in Latin America. It stands in Santiago, Chile (33.4°S, 70.7°W). Link Costanera Center to Santiago and to what it looks like, not just its name.
 
 Type: explain

@@ -65,49 +65,49 @@ Weight limits: Speed.
 Type: recall
 Q: What is cross-docking?
 A: Transferring goods directly from inbound to outbound without storage.
-Choices: A train carrying one commodity from one origin to one destination. ; A key trade crossing between Windsor and Detroit.
+Choices: Short-haul trucking of containers to or from ports or rail. ; Moving cargo in containers across multiple modes.
 Why: Speed. Warehouse.
 
 Type: recall
 Q: What is drayage?
 A: Short-haul trucking of containers to or from ports or rail.
-Choices: A train carrying one commodity from one origin to one destination. ; The Canadian Pacific Kansas City railway linking Canada, the US and Mexico.
+Choices: Canada's largest railway, running coast to coast. ; Full truckload moving a whole trailer for one shipper.
 Why: Port. Long.
 
 Type: short
 Q: Which is faster, truck or rail?
 A: Truck usually for shorter distances.
-Choices: One-time prices for immediate freight. ; Feed traffic to larger railroads.
+Choices: Operating expenses divided by revenue. ; To protect roads and bridges.
 Why: Flexibility. Rail.
 
 Type: recall
 Q: What is a fuel surcharge?
 A: An added fee tied to diesel prices.
-Choices: Moving cargo in containers across multiple modes. ; Full truckload moving a whole trailer for one shipper.
+Choices: Linked trucks driving closely to save fuel. ; A yard where cars are sorted into trains.
 Why: Pass-through. Tax.
 
 Type: short
 Q: Why do trucks use diesel?
 A: High energy density and efficiency.
-Choices: Cost advantages on long hauls. ; It links regions for goods.
+Choices: 1,435 millimetres. ; Limits on driving time for safety.
 Why: Torque. Gas.
 
 Type: short
 Q: What limits electric trucks?
 A: Battery weight, range and charging time.
-Choices: To move containers inland efficiently. ; Cost advantages on long hauls.
+Choices: Pre-agreed prices over a period. ; To move containers inland efficiently.
 Why: Developing. None.
 
 Type: recall
 Q: What is truck platooning?
 A: Linked trucks driving closely to save fuel.
-Choices: Moving cargo in containers across multiple modes. ; An electronic logging device recording driver hours.
+Choices: The final delivery leg to the customer. ; Long hours, low pay and an aging workforce.
 Why: Aerodynamics. Convoy.
 
 Type: short
 Q: Why have truck weight limits?
 A: To protect roads and bridges.
-Choices: To move containers inland efficiently. ; Less-than-truckload, sharing trailer space.
+Choices: 1,435 millimetres. ; Matches shippers with carriers.
 Why: Safety. Speed.
 
 Type: explain

@@ -245,61 +245,61 @@ Alhambra: what it is: Link Alhambra to Granada and to what it looks like, not ju
 Type: short
 Q: In which city would you find St Mark's Basilica?
 A: Venice, Italy.
-Choices: Lalibela, Ethiopia. ; Paris, France.
+Choices: Budapest, Hungary. ; Timbuktu, Mali.
 Why: A Byzantine-style basilica on the main square. It stands in Venice, Italy (45.4°N, 12.3°E). Link St Mark's Basilica to Venice and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Rialto Bridge, and why is it famous?
 A: The oldest bridge over the Grand Canal. It is in Venice.
-Choices: A 15th-century Inca citadel high in the Andes. It is in Cusco. ; The volcano that buried Pompeii in AD 79. It is in Naples.
+Choices: A 1962 World's Fair tower with a saucer-shaped top. It is in Seattle. ; A medieval stone tower with a city panorama. It is in Istanbul.
 Why: Picture it in Venice, Italy. Link Rialto Bridge to Venice and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Florence Cathedral, and why is it famous?
 A: A cathedral crowned by Brunelleschi's huge dome. It is in Florence.
-Choices: The official residence of the Spanish monarch. It is in Madrid. ; A 6th-century church, later mosque, with a huge dome. It is in Istanbul.
+Choices: A skyscraper with a large opening at the top. It is in Riyadh. ; A towering church inspired by basalt columns. It is in Reykjavík.
 Why: Picture it in Florence, Italy. Link Florence Cathedral to Florence and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Uffizi Gallery, and why is it famous?
 A: A museum of Renaissance masterpieces. It is in Florence.
-Choices: A tilted bell tower beside the cathedral. It is in Pisa. ; A communications tower on Namsan hill. It is in Seoul.
+Choices: A mosque with a golden dome on a lagoon. It is in Bandar Seri Begawan. ; A shipping canal linking the Atlantic and Pacific. It is in Panama City.
 Why: Picture it in Florence, Italy. Link Uffizi Gallery to Florence and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Milan Cathedral, and why is it famous?
 A: A Gothic cathedral with 3,400 statues. It is in Milan.
-Choices: At 508 metres, it was the world's tallest building from 2004 to 2010. It is in Taipei. ; A monument celebrating Ghana's 1957 independence. It is in Accra.
+Choices: A 16th-century fortress tower on the Tagus. It is in Lisbon. ; A 12th-century tower that Genghis Khan spared. It is in Bukhara.
 Why: Picture it in Milan, Italy. Link Milan Cathedral to Milan and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Parthenon, and why is it famous?
 A: A temple to Athena on the Acropolis. It is in Athens.
-Choices: A neo-Gothic basilica with spires. It is in Quito. ; A granite tower on the Taedong River. It is in Pyongyang.
+Choices: A huge sandstone monolith sacred to Anangu people. It is in Alice Springs. ; A limestone lion with a human head. It is in Cairo.
 Why: Picture it in Athens, Greece. Link Parthenon to Athens and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Temple of Olympian Zeus?
 A: Athens, Greece.
-Choices: Tehran, Iran. ; Mandalay, Myanmar.
+Choices: Osaka, Japan. ; Hanoi, Vietnam.
 Why: A huge ancient temple whose columns still stand. It stands in Athens, Greece (38°N, 23.7°E). Link Temple of Olympian Zeus to Athens and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Prado Museum?
 A: Madrid, Spain.
-Choices: Abuja, Nigeria. ; Buenos Aires, Argentina.
+Choices: Jerusalem, Israel. ; St. Louis, United States.
 Why: A great museum of Spanish painting. It stands in Madrid, Spain (40.4°N, 3.7°W). Link Prado Museum to Madrid and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Park Güell?
 A: Barcelona, Spain.
-Choices: Casablanca, Morocco. ; Bangkok, Thailand.
+Choices: Nara, Japan. ; Samarkand, Uzbekistan.
 Why: A mosaic-filled park by Gaudí. It stands in Barcelona, Spain (41.4°N, 2.2°E). Link Park Güell to Barcelona and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Real Alcázar?
 A: Seville, Spain.
-Choices: Granada, Spain. ; Berlin, Germany.
+Choices: Hiroshima, Japan. ; Bogotá, Colombia.
 Why: A Moorish royal palace. It stands in Seville, Spain (37.4°N, 6°W). Link Real Alcázar to Seville and to what it looks like, not just its name.
 
 Type: explain

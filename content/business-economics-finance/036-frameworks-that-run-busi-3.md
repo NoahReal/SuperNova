@@ -65,49 +65,49 @@ Blue ocean strategy: Success attracts copycats.
 Type: recall
 Q: What does a balance sheet show?
 A: Assets, liabilities and equity at a moment in time.
-Choices: The added value a brand name gives a product. ; A cheaper, simpler product that starts in low-end markets and improves until it displaces incumbents, per Christensen.
+Choices: Fixed costs divided by contribution margin per unit. ; When demand is inelastic, such as necessities or brands with loyalty.
 Why: Equation must balance. Book values may differ from market values.
 
 Type: recall
 Q: What is working capital?
 A: Current assets minus current liabilities, showing short-term liquidity.
-Choices: Creating uncontested market space instead of competing in crowded markets. ; The premium paid over fair value of assets in an acquisition.
+Choices: Funds back risky startups hoping a few big winners return the fund. ; Without competitors they restrict output and charge above cost.
 Why: Cash must cover near-term bills. Growth consumes working capital.
 
 Type: recall
 Q: What is goodwill in accounting?
 A: The premium paid over fair value of assets in an acquisition.
-Choices: Assets, liabilities and equity at a moment in time. ; By the present value of expected future earnings or dividends.
+Choices: Fixed costs divided by contribution margin per unit. ; The steady yearly growth rate that links a start value to an end value over time.
 Why: Reflects brand and synergies. Impairment charges follow bad deals.
 
 Type: recall
 Q: What is moral hazard?
 A: Taking more risk because someone else bears the cost.
-Choices: Current assets minus current liabilities, showing short-term liquidity. ; The simplest version that tests a core assumption with real customers.
+Choices: A product becomes more valuable as more people use it. ; Debt is cheaper and keeps ownership but must be repaid, equity shares ownership but has no repayment.
 Why: Insurance and bailouts change behavior. Deductibles and rules reduce it.
 
 Type: short
 Q: What phases make up the business cycle?
 A: Expansion, peak, contraction and trough.
-Choices: Product, price, place and promotion. ; Strengths, weaknesses, opportunities and threats.
+Choices: Strengths, weaknesses, opportunities and threats. ; Product, price, place and promotion.
 Why: Demand and credit fluctuate. Timing is hard to predict.
 
 Type: recall
 Q: What are common startup funding sources?
 A: Bootstrapping, angels, venture capital and loans or grants.
-Choices: Without competitors they restrict output and charge above cost. ; Assets, liabilities and equity at a moment in time.
+Choices: Current assets minus current liabilities, showing short-term liquidity. ; Rivalry, new entrants, substitutes, buyer power and supplier power.
 Why: Each trades control for capital. Dilution reduces founder ownership.
 
 Type: recall
 Q: How do they differ?
 A: A corporation is a separate legal entity with limited liability, a sole proprietorship is not.
-Choices: Gross margin is revenue minus cost of goods, net margin is after all expenses and taxes. ; By raising interest rates to cool borrowing and spending.
+Choices: The added value a brand name gives a product. ; By the present value of expected future earnings or dividends.
 Why: Incorporation shields personal assets. More paperwork and cost.
 
 Type: recall
 Q: What is blue ocean strategy?
 A: Creating uncontested market space instead of competing in crowded markets.
-Choices: By raising interest rates to cool borrowing and spending. ; The premium paid over fair value of assets in an acquisition.
+Choices: Every resource used on one project can't be used on another. ; When demand is inelastic, such as necessities or brands with loyalty.
 Why: Value innovation makes rivals irrelevant. Success attracts copycats.
 
 Type: explain

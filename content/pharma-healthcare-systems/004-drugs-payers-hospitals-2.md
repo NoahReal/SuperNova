@@ -41,25 +41,25 @@ Telemedicine: Licensing rules and the digital divide limit access.
 Type: recall
 Q: What is an orphan drug?
 A: A drug for a rare disease, given incentives like market exclusivity.
-Choices: Remote visits cut travel and wait times, growing quickly after 2020. ; Single-payer pays through one public fund, multi-payer uses many insurers.
+Choices: Remote visits cut travel and wait times, growing quickly after 2020. ; They negotiate drug prices and run formularies for insurers, taking rebates and fees.
 Why: Small markets would not support development without incentives. Prices can be extremely high.
 
 Type: recall
 Q: What does the FDA review?
 A: Safety and effectiveness from clinical trials before a drug can be marketed.
-Choices: Remote visits cut travel and wait times, growing quickly after 2020. ; Paying per procedure rewards volume, not outcomes.
+Choices: They negotiate drug prices and run formularies for insurers, taking rebates and fees. ; Hospitals receive a fixed payment per diagnosis category.
 Why: Phase III trials compare drug to placebo or standard care. Accelerated approvals can rely on surrogate endpoints later found weak.
 
 Type: recall
 Q: Why do hospitals earn thin margins?
 A: High fixed costs, labor, and many patients on low-paying public insurance.
-Choices: After patents expire, multiple makers sell the same molecule, driving prices toward cost. ; Single-payer pays through one public fund, multi-payer uses many insurers.
+Choices: Single-payer pays through one public fund, multi-payer uses many insurers. ; Hospitals receive a fixed payment per diagnosis category.
 Why: Commercial insurers pay more and subsidize others. Rural hospitals with few patients often close.
 
 Type: recall
 Q: How did telemedicine change care?
 A: Remote visits cut travel and wait times, growing quickly after 2020.
-Choices: Single-payer pays through one public fund, multi-payer uses many insurers. ; Hospitals receive a fixed payment per diagnosis category.
+Choices: Single-payer pays through one public fund, multi-payer uses many insurers. ; High fixed costs, labor, and many patients on low-paying public insurance.
 Why: Video and remote monitoring replaced simple visits. Licensing rules and the digital divide limit access.
 
 Type: explain

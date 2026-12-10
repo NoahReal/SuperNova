@@ -74,6 +74,12 @@ def countries_in(text):
             found.append(c)
     return found[:12]
 
+# Basics first: units about rules, positions and fundamentals come before teams, players and deep dives
+FIRST = re.compile(r'\b(rules?|positions?|basics?|fundamentals?|core|essentials?|introduction|intro|how .* works|foundations?|overview|key concepts?|terms|vocabulary|everyday|getting started|scoring|equipment|pieces|order and years)\b', re.I)
+LAST = re.compile(r'\b(extra|deep dive|depth|advanced|more|beyond|legends|records|trivia|famous monuments|champions|championships|history)\b', re.I)
+def unit_rank(name):
+    return -1 if re.search(r'\brules?\b|basics', name, re.I) else 0 if FIRST.search(name) else 2 if LAST.search(name) else 1
+
 def chunk(cards):
     n = len(cards)
     k = min(MAX_LESSONS_PER_UNIT, max(1, math.ceil(n / 8)))
@@ -167,6 +173,7 @@ def main():
             if len(cs) < 3 and decks: decks[-1]['cards'] = decks[-1]['cards'] + cs
             else: decks.append({'name': d['name'], 'cards': cs})
         if not decks: continue
+        decks = sorted(decks, key=lambda d: unit_rank(d['name']))  # stable: keeps the old order inside each rank
         cdir = os.path.join(CONTENT, cid); os.makedirs(cdir)
         open(os.path.join(cdir, '.imported'), 'w').write('made by tools/import_legacy.py\n')
         units, n = [], 0

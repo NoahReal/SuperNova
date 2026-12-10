@@ -65,49 +65,49 @@ Futures hedging: Gambling.
 Type: short
 Q: How much food is wasted globally?
 A: About one third.
-Choices: Extreme weather disrupts yields and logistics. ; A refrigerated container or truck.
+Choices: They spike global prices. ; Natural gas and trade disruptions.
 Why: Loss. Ten percent.
 
 Type: recall
 Q: What is a food hub?
 A: A facility aggregating local produce for buyers.
-Choices: Ukraine and Russia export much of the world's wheat. ; A system identifying and controlling food hazards.
+Choices: It speeds recalls and finds contamination sources. ; Fresh produce from Mexico and the US.
 Why: Local. Port.
 
 Type: recall
 Q: What is a wholesaler?
 A: A business buying in bulk and selling to retailers.
-Choices: A Hudson Bay port used for grain. ; A refrigerated supply chain keeping perishables safe.
+Choices: Ukraine and Russia export much of the world's wheat. ; A measure of global food commodity prices.
 Why: Intermediary. Consumer.
 
 Type: short
 Q: What does Sysco do?
 A: Distributes food to restaurants and institutions.
-Choices: A marketing monopoly ended in 2012. ; Distance food travels to reach consumers.
+Choices: Extreme weather disrupts yields and logistics. ; Supply varies with growing season.
 Why: Foodservice. Farms.
 
 Type: recall
 Q: What is contract farming?
 A: Farmers produce under agreed terms for a buyer.
-Choices: A business buying in bulk and selling to retailers. ; Fresh produce from Mexico and the US.
+Choices: A system identifying and controlling food hazards. ; A facility aggregating local produce for buyers.
 Why: Risk sharing. Open.
 
 Type: short
 Q: What is an agricultural cooperative?
 A: A farmer-owned business pooling marketing.
-Choices: Distributes food to restaurants and institutions. ; To lock in prices before harvest.
+Choices: Canada's food safety and inspection regulator. ; Extreme weather disrupts yields and logistics.
 Why: Scale. Corporation.
 
 Type: short
 Q: Why are farmers price takers?
 A: Many sellers of a similar product.
-Choices: Extreme weather disrupts yields and logistics. ; Production, processing, distribution, retail and consumption.
+Choices: They spike global prices. ; Asia.
 Why: Commodity. Set.
 
 Type: short
 Q: How do farmers use futures?
 A: To lock in prices before harvest.
-Choices: Protects against weather and price loss. ; It drives tropical deforestation.
+Choices: Not necessarily, production methods matter. ; Protects food and extends shelf life.
 Why: Risk. Gambling.
 
 Type: explain

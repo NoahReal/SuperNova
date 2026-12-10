@@ -50,31 +50,31 @@ Orwell: Terms entered everyday language.
 Type: short
 Q: What does Kafkaesque mean?
 A: Bewildering, oppressive bureaucracy and absurd powerlessness.
-Choices: Identity, power and legacies of empire. ; Totalitarian surveillance and control of truth.
+Choices: The legacy of slavery and memory. ; Totalitarian surveillance and control of truth.
 Why: The Trial. Anxiety.
 
 Type: recall
 Q: What is Joyce's Ulysses?
 A: A novel tracing one day in Dublin, parallel to the Odyssey.
-Choices: An indifferent man tried for murder in Algeria. ; A pioneer of modern Chinese literature critiquing society.
+Choices: A pioneer of modern Chinese literature critiquing society. ; An indifferent man tried for murder in Algeria.
 Why: Stream of consciousness. Notoriously difficult.
 
 Type: recall
 Q: What is magical realism?
 A: Fantastical events presented as ordinary in a realistic setting.
-Choices: Surreal, dreamlike elements in everyday Japanese life. ; A novel tracing one day in Dublin, parallel to the Odyssey.
+Choices: Surreal, dreamlike elements in everyday Japanese life. ; The impact of colonialism on an Igbo community.
 Why: One Hundred Years of Solitude. Latin American tradition.
 
 Type: recall
 Q: What is Things Fall Apart about?
 A: The impact of colonialism on an Igbo community.
-Choices: An indifferent man tried for murder in Algeria. ; Surreal, dreamlike elements in everyday Japanese life.
+Choices: Surreal, dreamlike elements in everyday Japanese life. ; A novel tracing one day in Dublin, parallel to the Odyssey.
 Why: Chinua Achebe. Challenged colonial narratives.
 
 Type: short
 Q: What does 1984 warn about?
 A: Totalitarian surveillance and control of truth.
-Choices: The legacy of slavery and memory. ; Identity, power and legacies of empire.
+Choices: Identity, power and legacies of empire. ; Bewildering, oppressive bureaucracy and absurd powerlessness.
 Why: Newspeak. Terms entered everyday language.
 
 Type: explain

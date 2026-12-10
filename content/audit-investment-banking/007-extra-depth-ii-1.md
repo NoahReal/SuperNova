@@ -62,43 +62,43 @@ Audit risk: Business risk.
 Type: recall
 Q: What is the purpose of an external audit?
 A: To give an opinion on whether financials are fairly presented.
-Choices: Buying securities from issuers to resell to investors. ; Processes ensuring reliable reporting and asset protection.
+Choices: The auditor could not obtain enough evidence. ; Collecting investor orders to set an IPO price.
 Why: It adds credibility. Detecting all fraud.
 
 Type: recall
 Q: What is an unqualified opinion?
 A: A clean opinion that statements are fairly presented.
-Choices: To give an opinion on whether financials are fairly presented. ; An option to sell extra shares to stabilize IPO prices.
+Choices: Processes ensuring reliable reporting and asset protection. ; A bank's view that deal price is fair financially.
 Why: Best outcome. Disagreement.
 
 Type: short
 Q: What is a qualified opinion?
 A: Fair except for a specific issue.
-Choices: Investigating a target before a deal. ; Selling a business unit.
+Choices: Procedures verifying balances and transactions. ; Testing everything is impractical.
 Why: Limited exception. Adverse.
 
 Type: short
 Q: What is an adverse opinion?
 A: Statements are materially misstated.
-Choices: Presentations to investors before pricing. ; Procedures checking controls operate effectively.
+Choices: Fair except for a specific issue. ; An information barrier between departments.
 Why: Serious. Clean.
 
 Type: recall
 Q: What is a disclaimer of opinion?
 A: The auditor could not obtain enough evidence.
-Choices: The risk of issuing a wrong opinion. ; An option to sell extra shares to stabilize IPO prices.
+Choices: To give an opinion on whether financials are fairly presented. ; The size of error that would influence users' decisions.
 Why: Scope limit. Fraud.
 
 Type: recall
 Q: What is materiality?
 A: The size of error that would influence users' decisions.
-Choices: Helps buyers or sellers structure and negotiate deals. ; To prevent one person controlling a transaction.
+Choices: Processes ensuring reliable reporting and asset protection. ; To prevent one person controlling a transaction.
 Why: Sets audit focus. All errors.
 
 Type: recall
 Q: What is audit risk?
 A: The risk of issuing a wrong opinion.
-Choices: Processes ensuring reliable reporting and asset protection. ; Buying securities from issuers to resell to investors.
+Choices: Buying securities from issuers to resell to investors. ; Helps buyers or sellers structure and negotiate deals.
 Why: Inherent, control and detection. Business risk.
 
 Type: explain

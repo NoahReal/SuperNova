@@ -47,19 +47,19 @@ Fishing quotas: Enforcement and illegal fishing undermine them.
 Type: recall
 Q: How do supermarkets shape farming?
 A: Large buyers demand standards and low prices, squeezing growers.
-Choices: Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food. ; A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms).
+Choices: To protect domestic prices in a crisis, as India did with rice in 2023. ; They sell futures contracts to lock in a price before harvest.
 Why: Few buyers face many suppliers. Contracts require costly investments for suppliers.
 
 Type: recall
 Q: Why do countries ban food exports?
 A: To protect domestic prices in a crisis, as India did with rice in 2023.
-Choices: They sell futures contracts to lock in a price before harvest. ; Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food.
+Choices: Agriculture uses about 70% of freshwater, and aquifers like Ogallala are being depleted. ; A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms).
 Why: Governments prioritize local consumers. Bans raise world prices and hurt poorer importers.
 
 Type: recall
 Q: How do seed patents affect farmers?
 A: Companies own patented varieties, so farmers must buy new seed each season.
-Choices: They sell futures contracts to lock in a price before harvest. ; Agriculture uses about 70% of freshwater, and aquifers like Ogallala are being depleted.
+Choices: Large buyers demand standards and low prices, squeezing growers. ; Ethylene ripening in the destination controls timing to avoid spoilage.
 Why: Hybrid and patented seeds can't be saved legally. Farmers lose independence but gain yield.
 
 Type: recall
@@ -71,7 +71,7 @@ Why: Cold chain slows ripening. Disruption leads to losses of whole shipments.
 Type: recall
 Q: How do catch quotas protect fish?
 A: They limit total catch to sustainable levels, sometimes tradable as shares.
-Choices: Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food. ; A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms).
+Choices: A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms). ; Ethylene ripening in the destination controls timing to avoid spoilage.
 Why: Property rights reduce the race to fish. Enforcement and illegal fishing undermine them.
 
 Type: explain

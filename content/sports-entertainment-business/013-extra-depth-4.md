@@ -47,31 +47,31 @@ Sports betting: Assuming no effect.
 Type: short
 Q: How do games earn revenue?
 A: Sales, subscriptions and in-game purchases.
-Choices: Adjusting prices based on demand. ; Athletes lend credibility and reach.
+Choices: Brand exposure and association. ; Organized competitive video gaming.
 Why: Live service models dominate. Counting only boxed copies.
 
 Type: recall
 Q: Why is intellectual property valuable in entertainment?
 A: Characters and stories can be licensed across many products.
-Choices: When a player's contract ends and they can sign with any team. ; Owners stop play during a labour dispute.
+Choices: A system where teams select new players in order, often worst record first. ; Negotiates contracts and deals for a player.
 Why: It builds franchises. Treating films as one-offs.
 
 Type: short
 Q: What is esports?
 A: Organized competitive video gaming.
-Choices: Adjusting prices based on demand. ; Sales, subscriptions and in-game purchases.
+Choices: Total ticket sales for a film. ; It increased sponsorship and media revenue.
 Why: It draws large audiences. Calling it a fad.
 
 Type: short
 Q: Why do host cities often lose money?
 A: Costs of venues exceed revenue.
-Choices: A limit on total team payroll. ; Distributing league income among teams.
+Choices: It attracts and retains subscribers. ; Organized competitive video gaming.
 Why: Benefits are debated. Assuming profit.
 
 Type: short
 Q: How has legalization affected sports business?
 A: It increased sponsorship and media revenue.
-Choices: Brand exposure and association. ; Organized competitive video gaming.
+Choices: Sales, subscriptions and in-game purchases. ; Distributing league income among teams.
 Why: It raises integrity concerns. Assuming no effect.
 
 Type: explain

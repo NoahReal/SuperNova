@@ -56,7 +56,7 @@ Binomial theorem: Large n needs formulas.
 Type: recall
 Q: What is the multiplication principle?
 A: If tasks have m and n ways, doing both can be done in m times n ways.
-Choices: Assume the opposite and derive an impossibility. ; n! divided by r!(n-r)!, selecting r from n without order.
+Choices: The terms of (a+b)^n, found in Pascal's triangle. ; Assume the opposite and derive an impossibility.
 Why: Independent choices multiply. Dependence changes counts.
 
 Type: short
@@ -67,19 +67,19 @@ Why: Each position has fewer choices. Repeated items reduce the count.
 Type: recall
 Q: What is the combination formula nCr?
 A: n! divided by r!(n-r)!, selecting r from n without order.
-Choices: Prove a base case, then show each case implies the next. ; If tasks have m and n ways, doing both can be done in m times n ways.
+Choices: If more items than boxes, some box holds at least two. ; It counts a union by adding sets and subtracting overlaps.
 Why: Dividing removes order. Confusing it with permutations overcounts.
 
 Type: recall
 Q: What is the pigeonhole principle?
 A: If more items than boxes, some box holds at least two.
-Choices: n! divided by r!(n-r)!, selecting r from n without order. ; Each term is the sum of the previous two.
+Choices: If tasks have m and n ways, doing both can be done in m times n ways. ; It counts a union by adding sets and subtracting overlaps.
 Why: Simple but powerful for existence proofs. It shows existence, not which box.
 
 Type: recall
 Q: What does inclusion-exclusion do?
 A: It counts a union by adding sets and subtracting overlaps.
-Choices: Prove a base case, then show each case implies the next. ; If more items than boxes, some box holds at least two.
+Choices: Only when P is true and Q is false. ; If more items than boxes, some box holds at least two.
 Why: Overlaps would be double counted. Gets complex with many sets.
 
 Type: recall

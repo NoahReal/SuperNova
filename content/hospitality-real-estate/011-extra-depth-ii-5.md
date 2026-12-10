@@ -59,43 +59,43 @@ Development: Audit.
 Type: short
 Q: What is a typical effect of strict rent control?
 A: Lower supply and quality over time.
-Choices: A loan secured by property. ; Fees for brand and systems.
+Choices: Demand swings against fixed costs. ; Estimates a property's market value.
 Why: Debated. Cheaper always.
 
 Type: short
 Q: What does low vacancy imply?
 A: Tight market and rising rents.
-Choices: Assessed value of land and buildings. ; Land use and building density.
+Choices: Wealthier residents moving into lower-income areas. ; Share of rooms sold.
 Why: Supply. Slack.
 
 Type: short
 Q: What is gentrification?
 A: Wealthier residents moving into lower-income areas.
-Choices: Fees for brand and systems. ; Demand swings against fixed costs.
+Choices: Amplifies gains and losses. ; It reduces loan size and risk.
 Why: Displacement. Decline.
 
 Type: short
 Q: What is land transfer tax?
 A: A tax on property purchases.
-Choices: Revenue per available room. ; Pricing rooms dynamically with demand.
+Choices: Recent sales of similar properties. ; Pricing rooms dynamically with demand.
 Why: Closing cost. Annual.
 
 Type: short
 Q: What is property tax based on?
 A: Assessed value of land and buildings.
-Choices: Interest rates, credit and supply lags. ; Pricing rooms dynamically with demand.
+Choices: An online travel agency like Booking.com. ; Estimates a property's market value.
 Why: Municipal. Income.
 
 Type: short
 Q: What are triple net leases?
 A: Tenants pay taxes, insurance and maintenance.
-Choices: Pricing rooms dynamically with demand. ; It reduces loan size and risk.
+Choices: Food plus labour. ; Fees for brand and systems.
 Why: Landlord. Gross.
 
 Type: recall
 Q: What is a pro forma?
 A: A projection of a project's costs and returns.
-Choices: A company owning income-producing real estate listed for investors. ; About 28 to 35 percent of sales.
+Choices: Provides mortgage insurance and housing research in Canada. ; Paying a loan down via scheduled payments.
 Why: Developers. Audit.
 
 Type: explain

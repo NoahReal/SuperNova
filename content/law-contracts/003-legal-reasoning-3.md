@@ -59,43 +59,43 @@ Search warrants: Exceptions include exigent circumstances.
 Type: recall
 Q: Why are class actions used?
 A: They let many small claims be pursued together.
-Choices: Intestacy rules distribute assets to relatives in set order. ; An obligation to act in another's best interest, such as directors to a company.
+Choices: Courts hold owners personally liable when the corporation is a sham or fraud. ; It excuses performance when extraordinary events outside control occur.
 Why: Aggregation makes suits economical. Settlements may favor lawyers over members.
 
 Type: recall
 Q: What is a limitation period?
 A: A deadline after which a claim can't be brought.
-Choices: They let many small claims be pursued together. ; Prosecutors and defendants trade certainty for lighter charges, clearing dockets.
+Choices: An obligation to act in another's best interest, such as directors to a company. ; Intestacy rules distribute assets to relatives in set order.
 Why: Evidence fades and defendants need finality. Missing it loses the case regardless of merit.
 
 Type: recall
 Q: What must be shown for defamation?
 A: A false statement of fact, published to others, harming reputation.
-Choices: A private neutral decides a dispute under agreed rules, with limited appeal. ; Intestacy rules distribute assets to relatives in set order.
+Choices: Courts follow earlier decisions on similar facts for consistency. ; A private neutral decides a dispute under agreed rules, with limited appeal.
 Why: Truth is a defense. Opinion and public-interest defenses vary.
 
 Type: recall
 Q: What is a typical residential lease issue?
 A: Rent, deposits, repairs and notice for termination, governed by statute.
-Choices: A false statement of fact, published to others, harming reputation. ; Courts hold owners personally liable when the corporation is a sham or fraud.
+Choices: It excuses performance when extraordinary events outside control occur. ; Generally to search private places, based on reasonable grounds and judicial approval.
 Why: Tenancy law protects tenants. Rules differ by province or state.
 
 Type: recall
 Q: What happens without a will?
 A: Intestacy rules distribute assets to relatives in set order.
-Choices: A false statement of fact, published to others, harming reputation. ; Balance of probabilities in civil cases, beyond a reasonable doubt in criminal.
+Choices: Damages that put the innocent party where performance would have left them. ; Issue, Rule, Application, Conclusion: a structure for legal analysis.
 Why: The state decides. Disputes and delays follow.
 
 Type: recall
 Q: Why do most criminal cases end in plea deals?
 A: Prosecutors and defendants trade certainty for lighter charges, clearing dockets.
-Choices: They let many small claims be pursued together. ; Generally to search private places, based on reasonable grounds and judicial approval.
+Choices: Rent, deposits, repairs and notice for termination, governed by statute. ; Typically the author's life plus 50 to 70 years, depending on the country.
 Why: Trials are costly and risky. Innocent defendants can be pressured to plead.
 
 Type: recall
 Q: When do police need a warrant?
 A: Generally to search private places, based on reasonable grounds and judicial approval.
-Choices: Intestacy rules distribute assets to relatives in set order. ; Courts follow earlier decisions on similar facts for consistency.
+Choices: Names and logos that identify the source of goods, preventing confusion. ; Typically the author's life plus 50 to 70 years, depending on the country.
 Why: Protects privacy. Exceptions include exigent circumstances.
 
 Type: explain

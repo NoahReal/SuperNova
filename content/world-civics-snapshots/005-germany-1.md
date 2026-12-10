@@ -50,7 +50,7 @@ Bundesrat: Not elected directly.
 Type: recall
 Q: What kind of state is Germany?
 A: A federal parliamentary republic with 16 states.
-Choices: Parliament can only remove a chancellor by electing a successor. ; The upper house representing the state governments.
+Choices: A mixed system combining constituency seats and party lists. ; Parliament can only remove a chancellor by electing a successor.
 Why: The Länder have strong powers. It is not a presidential system.
 
 Type: short
@@ -62,7 +62,7 @@ Why: Elected by the Bundestag. The president is a mostly ceremonial head of stat
 Type: recall
 Q: How are Bundestag members elected?
 A: A mixed system combining constituency seats and party lists.
-Choices: The upper house representing the state governments. ; Parliament can only remove a chancellor by electing a successor.
+Choices: A federal parliamentary republic with 16 states. ; The upper house representing the state governments.
 Why: Voters get two votes. Different from Canada's first past the post.
 
 Type: recall
@@ -74,7 +74,7 @@ Why: Prevents instability. A simple loss of confidence is not enough.
 Type: recall
 Q: What is the Bundesrat?
 A: The upper house representing the state governments.
-Choices: A mixed system combining constituency seats and party lists. ; A federal parliamentary republic with 16 states.
+Choices: A federal parliamentary republic with 16 states. ; Parliament can only remove a chancellor by electing a successor.
 Why: Members are appointed by Länder governments. Not elected directly.
 
 Type: explain

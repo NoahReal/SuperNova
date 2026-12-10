@@ -54,65 +54,65 @@ Type: short
 Q: Which city is known for this: british Columbia's capital with gardens and a British feel on Vancouver Island?
 A: Victoria, Canada.
 Also: Victoria
-Choices: Cleveland, United States. ; Kingston, Jamaica.
+Choices: New Orleans, United States. ; Charleston, United States.
 Why: Victoria sits on an island and on a coast, at about 48.4°N, 123.4°W. Place it on the map before you recall the country. Not Vancouver, which is on the mainland.
 
 Type: recall
 Q: Where is Yellowknife, and what is it best known for?
 A: Canada. Aurora viewing capital on Great Slave Lake in the Northwest Territories.
-Choices: Canada. French-speaking island city of festivals and Old Montreal. ; Canada. The Stampede and an oil-industry hub near the Rockies.
+Choices: United States. The Mile High City at the foot of the Rocky Mountains. ; United States. Live music capital and a growing tech hub, and the Texas capital.
 Why: Yellowknife sits in a cold climate, at about 62.5°N, 114.4°W. Place it on the map before you recall the country. Anchor Yellowknife to Canada first, then to what it is known for.
 
 Type: recall
 Q: Where is Mexico City, and what is it best known for?
 A: Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities.
-Choices: United States. Rose city of food carts, bridges and Mount Hood views. ; Canada. British Columbia's capital with gardens and a British feel on Vancouver Island.
+Choices: United States. Theme parks including Walt Disney World. ; Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
 Why: Mexico City sits on open plains, with a big skyline and with a historic old town, at about 19.4°N, 99.1°W. Place it on the map before you recall the country. Anchor Mexico City to Mexico first, then to Metropolitan Cathedral.
 
 Type: recall
 Q: Where is Guadalajara, and what is it best known for?
 A: Mexico. Birthplace of tequila and mariachi music.
-Choices: United States. A capital reachable only by sea or air, beside glaciers. ; Canada. Cold prairie crossroads at the Forks where two rivers meet.
+Choices: United States. Headquarters of the Latter-day Saints, below the Wasatch Range. ; Bahamas. Pastel colonial streets and cruise-ship harbour.
 Why: Guadalajara sits on open plains and with a historic old town, at about 20.7°N, 103.3°W. Place it on the map before you recall the country. Anchor Guadalajara to Mexico first, then to what it is known for.
 
 Type: recall
 Q: Where is Monterrey, and what is it best known for?
 A: Mexico. Industrial powerhouse ringed by the Sierra Madre mountains.
-Choices: Canada. Walled old town above the St. Lawrence River and the Château Frontenac. ; United States. Barbecue and jazz in the middle of the country.
+Choices: Panama. Skyscrapers at the Pacific entrance to the Panama Canal. ; Guatemala. Largest city in Central America, near Maya heritage and volcanoes.
 Why: Monterrey sits near mountains, at about 25.7°N, 100.3°W. Place it on the map before you recall the country. Anchor Monterrey to Mexico first, then to what it is known for.
 
 Type: recall
 Q: Where is Cancún, and what is it best known for?
 A: Mexico. Caribbean resort strip near Maya ruins.
-Choices: United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley. ; United States. The Alamo and the River Walk.
+Choices: United States. A major banking centre in the Carolinas. ; Mexico. Rich indigenous culture, mezcal and food.
 Why: Cancún sits on a coast and in a tropical climate, at about 21.2°N, 86.8°W. Place it on the map before you recall the country. Anchor Cancún to Mexico first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: aurora viewing capital on Great Slave Lake in the Northwest Territories?
 A: Yellowknife, Canada.
 Also: Yellowknife
-Choices: Whitehorse, Canada. ; San Antonio, United States.
+Choices: Orlando, United States. ; New Orleans, United States.
 Why: Yellowknife sits in a cold climate, at about 62.5°N, 114.4°W. Place it on the map before you recall the country. Anchor Yellowknife to Canada first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities?
 A: Mexico City, Mexico.
 Also: Mexico City
-Choices: Albuquerque, United States. ; Houston, United States.
+Choices: Charleston, United States. ; Honolulu, United States.
 Why: Mexico City sits on open plains, with a big skyline and with a historic old town, at about 19.4°N, 99.1°W. Place it on the map before you recall the country. Anchor Mexico City to Mexico first, then to Metropolitan Cathedral.
 
 Type: short
 Q: Which city is known for this: birthplace of tequila and mariachi music?
 A: Guadalajara, Mexico.
 Also: Guadalajara
-Choices: Las Vegas, United States. ; Whitehorse, Canada.
+Choices: Port-au-Prince, Haiti. ; Phoenix, United States.
 Why: Guadalajara sits on open plains and with a historic old town, at about 20.7°N, 103.3°W. Place it on the map before you recall the country. Anchor Guadalajara to Mexico first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: industrial powerhouse ringed by the Sierra Madre mountains?
 A: Monterrey, Mexico.
 Also: Monterrey
-Choices: Salt Lake City, United States. ; Orlando, United States.
+Choices: Nashville, United States. ; Chicago, United States.
 Why: Monterrey sits near mountains, at about 25.7°N, 100.3°W. Place it on the map before you recall the country. Anchor Monterrey to Mexico first, then to what it is known for.
 
 Type: explain

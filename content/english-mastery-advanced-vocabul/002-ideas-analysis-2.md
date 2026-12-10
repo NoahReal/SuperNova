@@ -59,43 +59,43 @@ Disparate: Don't confuse with desperate.
 Type: recall
 Q: What does “nuanced” (NOO-ahnst) mean?
 A: Showing subtle distinctions rather than black-and-white views.
-Choices: To combine two separate things into one, wrongly. ; To make a problem or bad situation worse.
+Choices: Open to more than one interpretation, often deliberately vague. ; To cause a feeling or situation to exist.
 Why: Example: A nuanced analysis avoids easy answers. Praise in academic and professional speech.
 
 Type: recall
 Q: What does “esoteric” (es-uh-TER-ik) mean?
 A: Understood by only a small, specialized group.
-Choices: To prevent something from happening or make it impossible. ; Open to more than one interpretation, often deliberately vague.
+Choices: Stated or appearing to be true, but not necessarily so. ; Having mixed or conflicting feelings about something.
 Why: Example: The debate turned to esoteric points of linguistics. Can sound mildly dismissive.
 
 Type: short
 Q: What does “laconic” (luh-KON-ik) mean?
 A: Using very few words.
-Choices: To make something bad better. ; To provide evidence supporting a claim.
+Choices: To increase rapidly in number. ; To describe or outline something precisely.
 Why: Example: His laconic reply was simply "Fine.". Describes speech or writing style, can imply dry humour.
 
 Type: recall
 Q: What does “pernicious” (per-NISH-us) mean?
 A: Having a harmful effect, especially in a gradual or subtle way.
-Choices: To prevent something from happening or make it impossible. ; Dealing with things sensibly and practically rather than ideally.
+Choices: To cause something, often bad, to continue. ; To make something deliberately unclear or confusing.
 Why: Example: The pernicious influence of misinformation. Formal, stronger than harmful.
 
 Type: short
 Q: What does “tenuous” (TEN-yoo-us) mean?
 A: Very weak or slight.
-Choices: Most noticeable or important. ; To provide evidence supporting a claim.
+Choices: Seeming to be everywhere at once. ; To describe or outline something precisely.
 Why: Example: The link between the two events is tenuous. Common with links, connections and grips.
 
 Type: short
 Q: What does “salient” (SAY-lee-ent) mean?
 A: Most noticeable or important.
-Choices: Showing great attention to detail. ; To make something bad better.
+Choices: Using very few words. ; To become less intense or widespread.
 Why: Example: She summarised the salient points. Formal, often paired with points, features or facts.
 
 Type: recall
 Q: What does “disparate” (DIS-per-it) mean?
 A: Essentially different and not able to be compared.
-Choices: To make something less severe or harmful. ; Having a harmful effect, especially in a gradual or subtle way.
+Choices: Making a certain outcome likely or possible. ; To place two things side by side to highlight a contrast.
 Why: Example: A team drawn from disparate backgrounds. Don't confuse with desperate.
 
 Type: explain

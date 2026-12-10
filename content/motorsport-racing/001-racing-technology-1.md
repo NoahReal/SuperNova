@@ -68,49 +68,49 @@ Monaco Grand Prix: Modern cars strain the layout.
 Type: recall
 Q: What is Formula 1?
 A: The top single-seater racing series with constructors and drivers championships.
-Choices: Softer tires give more grip but wear faster. ; A three-time F1 champion killed at Imola in 1994.
+Choices: The halo, HANS device, crash structures and barriers. ; Tire changes in about two seconds can decide race strategy.
 Why: Teams build their own cars. Costs are capped to curb spending.
 
 Type: recall
 Q: How are F1 points awarded?
 A: 25 to the winner, then 18, 15, 12, 10, 8, 6, 4, 2, 1 for tenth.
-Choices: The halo, HANS device, crash structures and barriers. ; A three-time F1 champion killed at Imola in 1994.
+Choices: A US stock-car series known for oval tracks and drafting. ; Timed stages on closed public roads with a driver and co-driver reading pace notes.
 Why: Top ten score. A fastest-lap point was dropped in 2025.
 
 Type: recall
 Q: What is downforce?
 A: Aerodynamic force pushing the car onto the track, increasing cornering grip.
-Choices: Seven world titles, five with Ferrari from 2000 to 2004. ; An all-electric single-seater series racing on city circuits.
+Choices: Teams trade downforce versus top speed for each circuit. ; A 500-mile race at Indianapolis, held since 1911.
 Why: Wings and the floor generate it. It adds drag, cutting straight-line speed.
 
 Type: recall
 Q: What is DRS?
 A: Drag Reduction System opens the rear wing flap to ease overtaking on straights.
-Choices: Neutralizes the race, bunching cars after an incident. ; Timed stages on closed public roads with a driver and co-driver reading pace notes.
+Choices: Following closely to reduce air resistance and gain speed. ; A limit on team spending, introduced in 2021, to level competition.
 Why: Cuts drag temporarily. Allowed only within one second of the car ahead.
 
 Type: recall
 Q: Why do pit stops matter?
 A: Tire changes in about two seconds can decide race strategy.
-Choices: Following closely to reduce air resistance and gain speed. ; Teams trade downforce versus top speed for each circuit.
+Choices: A limit on team spending, introduced in 2021, to level competition. ; The top single-seater racing series with constructors and drivers championships.
 Why: Undercut gains track position. A slow stop loses places.
 
 Type: recall
 Q: What do soft, medium and hard tires trade off?
 A: Softer tires give more grip but wear faster.
-Choices: A three-time F1 champion killed at Imola in 1994. ; Following closely to reduce air resistance and gain speed.
+Choices: A US stock-car series known for oval tracks and drafting. ; Three knockout qualifying sessions, with fastest lap setting pole.
 Why: Strategy balances speed and stops. Wrong choice loses time.
 
 Type: recall
 Q: What is an F1 power unit?
 A: A turbocharged V6 with energy recovery systems for heat and kinetic energy.
-Choices: A US stock-car series known for oval tracks and drafting. ; Following closely to reduce air resistance and gain speed.
+Choices: Drag Reduction System opens the rear wing flap to ease overtaking on straights. ; A three-time F1 champion killed at Imola in 1994.
 Why: Recovers braking energy. Complexity limits manufacturers.
 
 Type: recall
 Q: Why is Monaco special?
 A: A tight street circuit where overtaking is hard and qualifying is critical.
-Choices: Following closely to reduce air resistance and gain speed. ; Softer tires give more grip but wear faster.
+Choices: Timed stages on closed public roads with a driver and co-driver reading pace notes. ; A 500-mile race at Indianapolis, held since 1911.
 Why: Barriers leave no error margin. Modern cars strain the layout.
 
 Type: explain

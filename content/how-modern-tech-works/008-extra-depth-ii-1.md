@@ -62,43 +62,43 @@ Operating system: App.
 Type: recall
 Q: Why do computers use binary?
 A: Two states are easy to represent electronically.
-Choices: How often a display updates per second. ; The smallest unit of a digital image.
+Choices: Small files that sites store to remember you. ; A model trained on text to predict and generate language.
 Why: Bits. Decimal.
 
 Type: short
 Q: How many bits are in a byte?
 A: Eight.
-Choices: Reducing file size by removing redundancy. ; A global network of networks.
+Choices: A global network of networks. ; Executes program instructions.
 Why: Storage unit. Four.
 
 Type: short
 Q: What does a CPU do?
 A: Executes program instructions.
-Choices: Chemical degradation over charge cycles. ; Faster speeds and lower latency.
+Choices: Wireless local networking using radio waves. ; A global network of networks.
 Why: Brain. Stores.
 
 Type: recall
 Q: What are GPUs good at?
 A: Many parallel calculations, like graphics and AI.
-Choices: How often a display updates per second. ; The smallest unit of a digital image.
+Choices: They encode data in a 2D pattern read by cameras. ; The smallest unit of a digital image.
 Why: Cores. Single.
 
 Type: short
 Q: What is RAM?
 A: Fast temporary memory for active tasks.
-Choices: Reducing file size by removing redundancy. ; Directs packets between networks.
+Choices: Flash storage with no moving parts. ; Using remote servers over the internet.
 Why: Volatile. Permanent.
 
 Type: short
 Q: What is an SSD?
 A: Flash storage with no moving parts.
-Choices: Reducing file size by removing redundancy. ; Only endpoints hold the keys.
+Choices: Systems that learn patterns from data. ; Translates names to IP addresses.
 Why: Fast. Spinning.
 
 Type: short
 Q: What does an OS do?
 A: Manages hardware and runs applications.
-Choices: Only endpoints hold the keys. ; Systems that learn patterns from data.
+Choices: Magnetic induction between coils. ; Using remote servers over the internet.
 Why: Windows, macOS. App.
 
 Type: explain

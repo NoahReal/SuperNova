@@ -27,32 +27,32 @@ Nowruz: Persian New Year at the spring equinox.
 Type: short
 Q: Which holy sites & holiday fits this description: Festival of lights, victory of light over darkness.
 A: Diwali
-Choices: Easter ; Yom Kippur
+Choices: Bethlehem ; Holi
 
 Type: short
 Q: Which holy sites & holiday fits this description: Spring festival of colours.
 A: Holi
-Choices: Medina ; Diwali
+Choices: Medina ; Vatican City
 
 Type: short
 Q: Which holy sites & holiday fits this description: Buddha's birth, enlightenment and death.
 A: Vesak
-Choices: Lunar New Year ; Amritsar (Golden Temple)
+Choices: Diwali ; Rosh Hashanah
 
 Type: short
 Q: Which holy sites & holiday fits this description: Founding of the Khalsa (1699) and harvest festival.
 A: Vaisakhi
-Choices: Diwali ; Amritsar (Golden Temple)
+Choices: Medina ; Bodh Gaya
 
 Type: short
 Q: Which holy sites & holiday fits this description: Spring Festival with family reunions and red envelopes.
 A: Lunar New Year
-Choices: Diwali ; Nowruz
+Choices: Mecca ; Rosh Hashanah
 
 Type: short
 Q: Which holy sites & holiday fits this description: Persian New Year at the spring equinox.
 A: Nowruz
-Choices: Medina ; Vesak
+Choices: Bodh Gaya ; Bethlehem
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diwali, Holi, Vesak, Vaisakhi).

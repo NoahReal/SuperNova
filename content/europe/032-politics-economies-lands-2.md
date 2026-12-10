@@ -65,43 +65,43 @@ UK nations: The UK has no single written constitution.
 Type: recall
 Q: What do Spain and Portugal share?
 A: The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires.
-Choices: Low corporate taxes, English-speaking workers and EU access drew multinationals. ; Neutrality since 1815, backed by armed defense, mountains and consensus politics.
+Choices: Dikes and pumps drained polders, with about a quarter of the country below sea level. ; Deep water, Rhine access and large hinterland.
 Why: Geography isolated them from Europe. Language and culture diverged.
 
 Type: recall
 Q: Why is the Balkans called a powder keg?
 A: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
-Choices: Low corporate taxes, English-speaking workers and EU access drew multinationals. ; High income and consumption taxes with broad participation, including women in the workforce.
+Choices: They moved from communism to markets and joined NATO and the EU. ; Hot, dry summers and mild, wet winters.
 Why: Borders did not match peoples. Yugoslav breakup led to wars.
 
 Type: recall
 Q: How did Poland and the Baltics change after 1989?
 A: They moved from communism to markets and joined NATO and the EU.
-Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; Low corporate taxes, English-speaking workers and EU access drew multinationals.
+Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
 Why: Western integration offered security. Energy dependence on Russia remained.
 
 Type: recall
 Q: Why is Switzerland neutral?
 A: Neutrality since 1815, backed by armed defense, mountains and consensus politics.
-Choices: They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel. ; EU subsidies to farmers, historically the largest share of the EU budget.
+Choices: High income and consumption taxes with broad participation, including women in the workforce. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
 Why: Neutrality kept it out of world wars. It trades with all but pays reputational costs.
 
 Type: recall
 Q: How did the Netherlands reclaim land?
 A: Dikes and pumps drained polders, with about a quarter of the country below sea level.
-Choices: Neutrality since 1815, backed by armed defense, mountains and consensus politics. ; The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires.
+Choices: Winding streets around a cathedral and old walls, unlike planned grids. ; Reunification restored it as capital after Cold War division.
 Why: Windmills and later engines pumped water out. Sea level rise raises costs.
 
 Type: recall
 Q: Why did Ireland grow so quickly?
 A: Low corporate taxes, English-speaking workers and EU access drew multinationals.
-Choices: Built on lagoon islands, it sinks and faces rising seas, protected by the MOSE barrier. ; It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo.
+Choices: Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports. ; Financial services, low taxes and EU institutions.
 Why: Foreign firms boosted output. Profit shifting inflates figures.
 
 Type: recall
 Q: Why is Brussels important?
 A: It hosts the European Commission, Council and NATO headquarters.
-Choices: Excess borrowing and hidden deficits exposed in 2009 led to bailouts with austerity. ; Dikes and pumps drained polders, with about a quarter of the country below sea level.
+Choices: Low corporate taxes, English-speaking workers and EU access drew multinationals. ; Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers.
 Why: A small neutral country was a compromise site. Many institutions are also in Strasbourg and Luxembourg.
 
 Type: short

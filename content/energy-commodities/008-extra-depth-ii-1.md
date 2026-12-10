@@ -68,49 +68,49 @@ Shale: Fell.
 Type: recall
 Q: What is Brent crude?
 A: A global oil price benchmark from the North Sea.
-Choices: Natural gas cooled to liquid for shipping. ; A potassium fertilizer, with Saskatchewan a top producer.
+Choices: A heavy crude benchmark trading at a discount. ; An agreement to buy or sell at a set price on a future date.
 Why: Reference. Canadian.
 
 Type: recall
 Q: What is WTI?
 A: West Texas Intermediate, the US oil benchmark.
-Choices: OPEC plus allied producers like Russia coordinating output. ; It briefly went negative due to storage limits.
+Choices: A potassium fertilizer, with Saskatchewan a top producer. ; It tends to hold value in crises.
 Why: Cushing. Brent.
 
 Type: recall
 Q: What is Western Canadian Select?
 A: A heavy crude benchmark trading at a discount.
-Choices: An agreement to buy or sell at a set price on a future date. ; Injecting fluid to crack rock and release oil or gas.
+Choices: It briefly went negative due to storage limits. ; Raise demand for lithium, cobalt and copper.
 Why: Alberta. Light.
 
 Type: recall
 Q: What are oil sands?
 A: Bitumen deposits in Alberta needing heavy processing.
-Choices: Shift from fossil fuels to low-carbon sources. ; An agreement to buy or sell at a set price on a future date.
+Choices: Shift from fossil fuels to low-carbon sources. ; Raise demand for lithium, cobalt and copper.
 Why: Costly. Easy.
 
 Type: short
 Q: What does refining do?
 A: Separates crude into fuels and products.
-Choices: Coal used to make steel. ; Its price signals economic health.
+Choices: Provide liquidity but can add volatility. ; The US natural gas pricing point.
 Why: Distillation. Drilling.
 
 Type: recall
 Q: What is the crack spread?
 A: The margin between crude and refined products.
-Choices: It briefly went negative due to storage limits. ; Bitumen deposits in Alberta needing heavy processing.
+Choices: It emits about half the CO2 when burned. ; It tends to hold value in crises.
 Why: Refiner profit. Tax.
 
 Type: recall
 Q: What is OPEC+?
 A: OPEC plus allied producers like Russia coordinating output.
-Choices: A global oil price benchmark from the North Sea. ; Injecting fluid to crack rock and release oil or gas.
+Choices: Raise demand for lithium, cobalt and copper. ; An agreement to buy or sell at a set price on a future date.
 Why: Cartel. Importers.
 
 Type: short
 Q: What changed with shale oil?
 A: US output surged via fracking.
-Choices: The US natural gas pricing point. ; Separates crude into fuels and products.
+Choices: Locking in prices with futures. ; Separates crude into fuels and products.
 Why: Swing producer. Fell.
 
 Type: explain

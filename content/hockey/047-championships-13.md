@@ -39,52 +39,52 @@ Who was the winner of Memorial Cup (CHL) 2025? London Knights.
 Type: short
 Q: Who was the winner of World Junior Championship (U20) 2024?
 A: USA
-Choices: Philadelphia Flyers ; Olympic hockey (men) 1980
+Choices: Hart Trophy (NHL MVP) 2025-26 ; Canada
 
 Type: short
 Q: Which championship fits this description: Back-to-back
 A: World Junior Championship (U20) 2025
-Choices: Hart Trophy (NHL MVP) 2025-26 ; Canada
+Choices: Stanley Cup (NHL) 1997-98 ; Hart Trophy (NHL MVP) 2011-12
 
 Type: short
 Q: Which championship fits this description: First PWHL season
 A: PWHL Walter Cup 2024
-Choices: Stanley Cup (NHL) 1997-98 ; Hart Trophy (NHL MVP) 2011-12
+Choices: Connor McDavid ; Stanley Cup (NHL) 2004-05
 
 Type: short
 Q: Which championship fits this description: Minnesota Frost
 A: PWHL Walter Cup 2025
-Choices: Connor McDavid ; Stanley Cup (NHL) 2004-05
+Choices: Stanley Cup (NHL) 1970-71 ; Stanley Cup (NHL) 2024-25
 
 Type: short
 Q: Who was the winner of Memorial Cup (CHL) 2016?
 A: London Knights
-Choices: Stanley Cup (NHL) 1970-71 ; Stanley Cup (NHL) 2024-25
+Choices: Stanley Cup (NHL) 1980-81 ; Memorial Cup (CHL) 2023
 
 Type: short
 Q: Which championship fits this description: Acadie-Bathurst Titan
 A: Memorial Cup (CHL) 2018
-Choices: Stanley Cup (NHL) 1980-81 ; Memorial Cup (CHL) 2023
+Choices: Olympic hockey (women) 2014 ; Hart Trophy (NHL MVP) 2015-16
 
 Type: short
 Q: Which championship fits this description: Rouyn-Noranda Huskies
 A: Memorial Cup (CHL) 2019
-Choices: Olympic hockey (women) 2014 ; Hart Trophy (NHL MVP) 2015-16
+Choices: Stanley Cup (NHL) 1983-84 ; Stanley Cup (NHL) 2001-02
 
 Type: short
 Q: Which championship fits this description: Saint John Sea Dogs
 A: Memorial Cup (CHL) 2022
-Choices: Stanley Cup (NHL) 1983-84 ; Stanley Cup (NHL) 2001-02
+Choices: Hart Trophy (NHL MVP) 2023-24 ; Stanley Cup (NHL) 1982-83
 
 Type: short
 Q: Which championship fits this description: Coached by Patrick Roy
 A: Memorial Cup (CHL) 2023
-Choices: Hart Trophy (NHL MVP) 2023-24 ; Stanley Cup (NHL) 1982-83
+Choices: Hart Trophy (NHL MVP) 2010-11 ; Stanley Cup (NHL) 1994-95
 
 Type: short
 Q: Which championship fits this description: Saginaw Spirit
 A: Memorial Cup (CHL) 2024
-Choices: Hart Trophy (NHL MVP) 2010-11 ; Stanley Cup (NHL) 1994-95
+Choices: Memorial Cup (CHL) 2023 ; Stanley Cup (NHL) 2020-21
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Junior Championship (U20) 2024, World Junior Championship (U20) 2025, PWHL Walter Cup 2024, PWHL Walter Cup 2025).

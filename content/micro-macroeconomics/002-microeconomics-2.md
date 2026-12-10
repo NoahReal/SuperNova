@@ -65,49 +65,49 @@ Shift vs movement: Mixing up the two is a common exam error.
 Type: recall
 Q: Why do markets underprovide public goods?
 A: People can free ride because use is non-excludable and non-rival.
-Choices: Changes in income, tastes, related prices, expectations or number of buyers. ; Producing more adds more revenue than cost until that point.
+Choices: A state where no firm benefits from changing its price alone. ; The value of the next best alternative you give up when making a choice.
 Why: Government or cooperation provides them. Hard to measure demand.
 
 Type: recall
 Q: How does asymmetric information cause market failure?
 A: When one side knows more, bad products or risks can drive out good ones, as in the market for lemons.
-Choices: The loss of total surplus from trades that do not happen because of a tax, quota or market power. ; Externalities, public goods, market power and asymmetric information.
+Choices: Many close substitutes, luxury status, a large share of income and a long time horizon. ; Higher prices make production more profitable, and rising marginal costs require them to supply more.
 Why: Warranties and signals help. Regulation adds costs.
 
 Type: recall
 Q: What is comparative advantage?
 A: Producing at lower opportunity cost than others, so trade benefits both.
-Choices: It sets a tax equal to the external cost so the producer pays the full social cost. ; Taking more risk because someone else bears the cost.
+Choices: Produce where marginal revenue equals marginal cost. ; Charging different prices to different customers for the same good based on willingness to pay.
 Why: Ricardo's insight. Gains are unevenly shared within countries.
 
 Type: recall
 Q: What is a Nash equilibrium in pricing?
 A: A state where no firm benefits from changing its price alone.
-Choices: A shortage, because quantity demanded exceeds quantity supplied. ; They restrict output to raise price above marginal cost.
+Choices: The difference between the price sellers receive and their minimum acceptable price. ; People can free ride because use is non-excludable and non-rival.
 Why: Explains stable but not optimal outcomes. Needs rational players.
 
 Type: recall
 Q: What is opportunity cost?
 A: The value of the next best alternative you give up when making a choice.
-Choices: Each gains by undercutting the others, as in the prisoner's dilemma. ; Many small firms, identical products, free entry and exit, and price takers.
+Choices: When one side knows more, bad products or risks can drive out good ones, as in the market for lemons. ; The difference between the price sellers receive and their minimum acceptable price.
 Why: Resources are scarce, so every choice excludes something. It is not always a money cost, and ignoring it makes options look free.
 
 Type: recall
 Q: Why does the demand curve slope downward?
 A: As price falls, buyers want more because of substitution and income effects.
-Choices: Higher prices make production more profitable, and rising marginal costs require them to supply more. ; A tax on an activity equal to the external harm it causes.
+Choices: They restrict output to raise price above marginal cost. ; Externalities, public goods, market power and asymmetric information.
 Why: Cheaper goods look better relative to alternatives and stretch purchasing power. Exceptions like Giffen goods are rare and debated.
 
 Type: recall
 Q: Why does the supply curve usually slope upward?
 A: Higher prices make production more profitable, and rising marginal costs require them to supply more.
-Choices: Changes in income, tastes, related prices, expectations or number of buyers. ; Produce where marginal revenue equals marginal cost.
+Choices: The loss of total surplus from trades that do not happen because of a tax, quota or market power. ; It sets a tax equal to the external cost so the producer pays the full social cost.
 Why: Producers expand output until marginal cost equals price. In the short run, capacity limits make supply inelastic.
 
 Type: recall
 Q: What is the difference between a shift of the demand curve and a movement along it?
 A: A price change moves along the curve, changes in income, tastes, related prices or expectations shift the curve.
-Choices: Produce where marginal revenue equals marginal cost. ; Producing more adds more revenue than cost until that point.
+Choices: The value of the next best alternative you give up when making a choice. ; Revenue falls, because the quantity lost outweighs the higher price.
 Why: Only the good's own price moves along the curve. Mixing up the two is a common exam error.
 
 Type: explain

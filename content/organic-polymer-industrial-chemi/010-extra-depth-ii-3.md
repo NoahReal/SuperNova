@@ -59,7 +59,7 @@ Nylon: Natural.
 Type: short
 Q: What is polyethylene made from?
 A: Ethylene monomers by addition.
-Choices: Pipes and building materials. ; Breaking large hydrocarbons into smaller ones.
+Choices: Chlorine and sodium hydroxide from brine. ; Breaking large hydrocarbons into smaller ones.
 Why: Plastic. Condensation.
 
 Type: recall
@@ -71,31 +71,31 @@ Why: Nylon. Polyethylene.
 Type: recall
 Q: What is a thermoplastic?
 A: A plastic that softens on heating and can be remoulded.
-Choices: A plastic that sets permanently when cured. ; A system shifts to counteract imposed change.
+Choices: A plastic that sets permanently when cured. ; A polymer plus small molecules like water.
 Why: Recyclable. Thermoset.
 
 Type: recall
 Q: What is a thermoset?
 A: A plastic that sets permanently when cured.
-Choices: The structure of molecules via hydrogen environments. ; A plastic that softens on heating and can be remoulded.
+Choices: An atom group giving a molecule characteristic reactions. ; A compound with a nitrogen group derived from ammonia.
 Why: Epoxy. Remold.
 
 Type: short
 Q: What is PET used for?
 A: Drink bottles and fibres.
-Choices: Molecules that are non-superimposable mirror images. ; Chemicals derived from oil and gas.
+Choices: One microbes can break down. ; Hydrocarbons with a carbon double bond.
 Why: Recyclable. Pipes.
 
 Type: short
 Q: What is PVC used for?
 A: Pipes and building materials.
-Choices: One microbes can break down. ; Molecules that are non-superimposable mirror images.
+Choices: Mass-to-charge ratio of ions. ; Hydration reactions with water.
 Why: Chlorine. Bags.
 
 Type: short
 Q: What is nylon?
 A: A synthetic polyamide used in fibres.
-Choices: Heating rubber with sulphur for strength. ; Mass-to-charge ratio of ions.
+Choices: Plastic particles under 5 mm. ; Saponification of fats with a base.
 Why: Condensation. Natural.
 
 Type: explain

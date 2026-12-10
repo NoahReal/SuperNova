@@ -65,37 +65,37 @@ Milky Way: Placing us at the centre.
 Type: recall
 Q: What is the event horizon?
 A: The boundary beyond which nothing can return.
-Choices: The dense remnant core of a low-mass star. ; Our barred spiral galaxy with hundreds of billions of stars.
+Choices: A hypothesized shell of icy bodies far beyond the planets. ; The region from which light has had time to reach us.
 Why: It is not a surface. Calling it the singularity.
 
 Type: recall
 Q: What is Hawking radiation?
 A: Predicted faint radiation from black holes due to quantum effects.
-Choices: Small stars, because massive ones burn fuel fast. ; The galaxy cluster including the Milky Way and Andromeda.
+Choices: By the apparent shift of a star as Earth orbits the Sun. ; The galaxy cluster including the Milky Way and Andromeda.
 Why: It implies evaporation. Calling it observed.
 
 Type: recall
 Q: How are exoplanets often found?
 A: By the transit method, detecting dips in starlight.
-Choices: A hypothesized shell of icy bodies far beyond the planets. ; A region of icy bodies beyond Neptune including Pluto.
+Choices: Small stars, because massive ones burn fuel fast. ; The orbit range where liquid water could exist.
 Why: Kepler used it. Seeing them directly.
 
 Type: recall
 Q: What is the habitable zone?
 A: The orbit range where liquid water could exist.
-Choices: Orbital period squared is proportional to semi-major axis cubed. ; Small stars, because massive ones burn fuel fast.
+Choices: Predicted faint radiation from black holes due to quantum effects. ; About 3.26 light-years, the distance at which a star shows one arcsecond of parallax.
 Why: It depends on the star. Guaranteeing life.
 
 Type: short
 Q: What does the Hertzsprung-Russell diagram plot?
 A: Stellar luminosity against temperature.
-Choices: Spiral, elliptical and irregular. ; A mysterious component driving accelerating expansion.
+Choices: Spiral, elliptical and irregular. ; Unseen matter detected by gravitational effects.
 Why: It shows stellar types. Plotting distance.
 
 Type: recall
 Q: What is the spectral class order?
 A: O, B, A, F, G, K, M from hot to cool.
-Choices: The universe expanded from a hot, dense state about 13.8 billion years ago. ; An expanded cooler star after core hydrogen runs out.
+Choices: By the transit method, detecting dips in starlight. ; The orbit range where liquid water could exist.
 Why: The Sun is G. Reversing it.
 
 Type: short
@@ -107,7 +107,7 @@ Why: The Milky Way is spiral. Calling it elliptical.
 Type: recall
 Q: What is the Milky Way?
 A: Our barred spiral galaxy with hundreds of billions of stars.
-Choices: About 3.26 light-years, the distance at which a star shows one arcsecond of parallax. ; An extremely dense remnant left by a supernova.
+Choices: By the apparent shift of a star as Earth orbits the Sun. ; Predicted faint radiation from black holes due to quantum effects.
 Why: The Sun lies in an arm. Placing us at the centre.
 
 Type: explain

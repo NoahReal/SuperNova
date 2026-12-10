@@ -50,7 +50,7 @@ Graph: Confusing it with a chart.
 Type: short
 Q: How many ways can 5 distinct items be arranged in a line?
 A: 5 factorial, which is 120.
-Choices: 10, from 5 choose 2. ; When every vertex has even degree.
+Choices: When every vertex has even degree. ; 10, from 5 choose 2.
 Why: Counting arrangements underlies probability and algorithms. Using combinations when order matters.
 
 Type: short
@@ -68,13 +68,13 @@ Why: It proves existence without finding the item. Thinking it tells you which b
 Type: recall
 Q: What are the two steps of mathematical induction?
 A: Prove the base case, then prove that if it holds for n it holds for n+1.
-Choices: A set of vertices joined by edges. ; If more than n items go into n boxes, some box holds at least two.
+Choices: The number of edges attached to it. ; A set of vertices joined by edges.
 Why: It proves statements for all whole numbers. Skipping the base case.
 
 Type: recall
 Q: What is a graph in graph theory?
 A: A set of vertices joined by edges.
-Choices: If more than n items go into n boxes, some box holds at least two. ; The number of edges attached to it.
+Choices: The number of edges attached to it. ; If more than n items go into n boxes, some box holds at least two.
 Why: It models networks like roads, friendships and the web. Confusing it with a chart.
 
 Type: explain

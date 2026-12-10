@@ -56,19 +56,19 @@ Cribbage: 121: The skunk line at 91 doubles the loss.
 Type: recall
 Q: How do you value a bridge hand?
 A: Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding.
-Choices: 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs. ; Bet on player, banker or tie, the closer total to 9 (last digit of sum) wins.
+Choices: Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties. ; Players alternately play cards totalling up to 31, scoring for 15, 31, pairs and runs.
 Why: Points estimate trick-taking strength. Distribution (long suits) adds value that points alone ignore.
 
 Type: recall
 Q: How does a bridge contract work?
 A: Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it.
-Choices: The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump. ; Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
+Choices: Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding. ; Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
 Why: Auction conveys hand information within the rules. Overbidding costs penalty points while underbidding wastes game bonuses.
 
 Type: recall
 Q: What does a 1NT opening bid show?
 A: A balanced hand with 15-17 high-card points.
-Choices: Build four foundation piles from ace to king by suit, moving cards between tableau columns in descending alternating colours. ; Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
+Choices: 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs. ; Build four foundation piles from ace to king by suit, moving cards between tableau columns in descending alternating colours.
 Why: Narrow range makes responder's decisions easier. Needs agreed conventions (Stayman, transfers) to explore suits.
 
 Type: recall
@@ -80,13 +80,13 @@ Why: Scoring rewards combinations, so choosing the discard to the crib matters. 
 Type: recall
 Q: How does pegging work?
 A: Players alternately play cards totalling up to 31, scoring for 15, 31, pairs and runs.
-Choices: The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump. ; Each heart is 1 point and the queen of spades 13, lowest score wins.
+Choices: Reach 121 points first by pegging along the board. ; Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
 Why: Scoring during play adds up without counting hands. Leading a card that gives a 15 to opponent hands them points.
 
 Type: recall
 Q: What is the goal in cribbage?
 A: Reach 121 points first by pegging along the board.
-Choices: Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding. ; 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs.
+Choices: Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it. ; Each heart is 1 point and the queen of spades 13, lowest score wins.
 Why: Points accumulate from pegging, hands and the crib. The skunk line at 91 doubles the loss.
 
 Type: explain

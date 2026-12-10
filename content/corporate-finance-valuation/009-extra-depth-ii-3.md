@@ -65,49 +65,49 @@ Synergies: Guaranteed.
 Type: recall
 Q: What is the Gordon growth formula?
 A: Next cash flow divided by discount rate minus growth.
-Choices: Value created beyond the sum of merged firms. ; Days to turn inventory into cash received.
+Choices: To reduce the effect of exchange rate swings. ; The mix of debt and equity financing.
 Why: It values perpetuities. Using plus.
 
 Type: short
 Q: What does a P/E ratio show?
 A: Price relative to earnings per share.
-Choices: Time to recover the initial investment. ; Tax savings from deductible interest.
+Choices: Testing how outputs change with inputs. ; The discount rate making NPV zero.
 Why: It compares valuations. Debt.
 
 Type: short
 Q: What is enterprise value?
 A: Equity value plus debt minus cash.
-Choices: Flexibility to expand, delay or abandon. ; Dividends as a share of earnings.
+Choices: Time to recover the initial investment. ; Prices and sells new securities.
 Why: It values the whole business. Market cap.
 
 Type: short
 Q: Why use EV/EBITDA?
 A: It is capital-structure neutral.
-Choices: Prices and sells new securities. ; Amplifies gains and losses.
+Choices: Dividends as a share of earnings. ; Flexibility to expand, delay or abandon.
 Why: It compares firms. Ignores earnings.
 
 Type: short
 Q: What are comparable company analysis?
 A: Valuing by multiples of similar firms.
-Choices: Current assets minus current liabilities. ; Price relative to earnings per share.
+Choices: Operating cash flow less capital expenditure. ; Possible trouble.
 Why: Market-based. Intrinsic.
 
 Type: recall
 Q: What are precedent transactions?
 A: Valuing using prices paid in past deals.
-Choices: Acquiring a firm using mostly debt secured by its assets. ; New shares issued by a listed company.
+Choices: Capital structure does not affect firm value. ; The mix of debt and equity financing.
 Why: They include control premium. Public trading.
 
 Type: short
 Q: What is a control premium?
 A: Extra paid for controlling stake.
-Choices: Possible trouble. ; It is capital-structure neutral.
+Choices: Dividends as a share of earnings. ; The discount rate making NPV zero.
 Why: Acquirers pay it. A discount.
 
 Type: recall
 Q: What are synergies?
 A: Value created beyond the sum of merged firms.
-Choices: The weighted average cost of debt and equity. ; Next cash flow divided by discount rate minus growth.
+Choices: Cost of equity as risk-free rate plus beta times market premium. ; The mix of debt and equity financing.
 Why: Often overestimated. Guaranteed.
 
 Type: explain

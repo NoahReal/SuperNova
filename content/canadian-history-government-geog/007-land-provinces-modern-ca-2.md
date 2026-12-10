@@ -53,37 +53,37 @@ CUSMA: It is reviewed every six years.
 Type: recall
 Q: Why is Vimy Ridge significant?
 A: In April 1917 the four Canadian divisions fought together and captured the ridge in World War I.
-Choices: A cancer survivor who began the Marathon of Hope in 1980 to raise cancer research funds. ; The FLQ kidnapped a British diplomat and a Quebec minister, and Ottawa invoked the War Measures Act.
+Choices: A huge region of ancient Precambrian rock covering much of eastern and central Canada. ; The Canada-United States-Mexico Agreement, effective 2020, replacing NAFTA.
 Why: It became a symbol of national identity. The battle cost over 3,500 Canadian lives.
 
 Type: recall
 Q: What was the October Crisis of 1970?
 A: The FLQ kidnapped a British diplomat and a Quebec minister, and Ottawa invoked the War Measures Act.
-Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; It carries ships and trade from the Atlantic deep into North America and holds a fifth of the world's fresh surface water.
+Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; A huge region of ancient Precambrian rock covering much of eastern and central Canada.
 Why: It suspended civil liberties. The use of the Act remains controversial.
 
 Type: recall
 Q: What is Canada's multiculturalism policy?
 A: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law.
-Choices: A cancer survivor who began the Marathon of Hope in 1980 to raise cancer research funds. ; The Canada-United States-Mexico Agreement, effective 2020, replacing NAFTA.
+Choices: The FLQ kidnapped a British diplomat and a Quebec minister, and Ottawa invoked the War Measures Act. ; Prince Edward Island is smallest, Quebec is the largest province by area.
 Why: It encourages integration while preserving heritage. Critics debate whether it divides or unites.
 
 Type: recall
 Q: Which past policies discriminated against immigrants?
 A: The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
-Choices: It has the highest tides in the world. ; In April 1917 the four Canadian divisions fought together and captured the ridge in World War I.
+Choices: It carries ships and trade from the Atlantic deep into North America and holds a fifth of the world's fresh surface water. ; It has the highest tides in the world.
 Why: They reflect racialized immigration rules. Governments have since apologized.
 
 Type: recall
 Q: Who was Terry Fox?
 A: A cancer survivor who began the Marathon of Hope in 1980 to raise cancer research funds.
-Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; The Canada-United States-Mexico Agreement, effective 2020, replacing NAFTA.
+Choices: The Canada-United States-Mexico Agreement, effective 2020, replacing NAFTA. ; In April 1917 the four Canadian divisions fought together and captured the ridge in World War I.
 Why: He ran 5,373 km before the cancer returned. The annual Terry Fox Run has raised hundreds of millions of dollars.
 
 Type: recall
 Q: What is CUSMA?
 A: The Canada-United States-Mexico Agreement, effective 2020, replacing NAFTA.
-Choices: Prince Edward Island is smallest, Quebec is the largest province by area. ; In April 1917 the four Canadian divisions fought together and captured the ridge in World War I.
+Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
 Why: It governs trade among the three countries. It is reviewed every six years.
 
 Type: explain

@@ -50,31 +50,31 @@ Fatimids and Cairo: Their Shia rule was ended by Saladin in 1171.
 Type: recall
 Q: Why did Egyptian civilization depend on the Nile?
 A: Annual floods deposited fertile silt in an otherwise arid land.
-Choices: Mountain terrain, a strong Christian state identity and capable leadership. ; A Shia caliphate founded in North Africa that took Egypt in 969 and founded Cairo and Al-Azhar.
+Choices: He united Egypt and Syria and retook Jerusalem from Crusaders in 1187. ; An Ethiopian trading empire that minted coins and adopted Christianity around the 4th century under Ezana.
 Why: Predictable flooding allowed surplus grain and a centralized state to manage it. Weak flood years brought famine and political instability.
 
 Type: recall
 Q: Who were the Kushites?
 A: A Nubian kingdom south of Egypt whose kings ruled Egypt as the 25th Dynasty around 744-656 BCE.
-Choices: He built a conscript army, state factories and cotton exports from 1805. ; A Shia caliphate founded in North Africa that took Egypt in 969 and founded Cairo and Al-Azhar.
+Choices: Mountain terrain, a strong Christian state identity and capable leadership. ; Annual floods deposited fertile silt in an otherwise arid land.
 Why: Gold, trade and iron working gave Kush wealth and strength. Assyrian iron weapons drove them back to Meroe.
 
 Type: recall
 Q: Why did Carthage and Rome clash?
 A: Both sought control of Mediterranean trade, Rome won three Punic Wars, ending with Carthage destroyed in 146 BCE.
-Choices: Annual floods deposited fertile silt in an otherwise arid land. ; A Nubian kingdom south of Egypt whose kings ruled Egypt as the 25th Dynasty around 744-656 BCE.
+Choices: Mountain terrain, a strong Christian state identity and capable leadership. ; It was the first sub-Saharan colony to gain independence, led by Kwame Nkrumah.
 Why: Rome built a navy and outlasted Hannibal's invasion by attacking Carthage itself. Carthage's mercenary armies depended on its wealth.
 
 Type: recall
 Q: What was Aksum?
 A: An Ethiopian trading empire that minted coins and adopted Christianity around the 4th century under Ezana.
-Choices: Both sought control of Mediterranean trade, Rome won three Punic Wars, ending with Carthage destroyed in 146 BCE. ; He built a conscript army, state factories and cotton exports from 1805.
+Choices: Algeria was legally part of France with about a million settlers, so France fought a long counterinsurgency. ; Both sought control of Mediterranean trade, Rome won three Punic Wars, ending with Carthage destroyed in 146 BCE.
 Why: Red Sea ports linked Africa, Arabia and India. It declined when trade routes shifted and the Arab conquests changed the Red Sea.
 
 Type: recall
 Q: What did the Fatimids build?
 A: A Shia caliphate founded in North Africa that took Egypt in 969 and founded Cairo and Al-Azhar.
-Choices: He united Egypt and Syria and retook Jerusalem from Crusaders in 1187. ; Mountain terrain, a strong Christian state identity and capable leadership.
+Choices: It was the first sub-Saharan colony to gain independence, led by Kwame Nkrumah. ; He built a conscript army, state factories and cotton exports from 1805.
 Why: A rival caliphate legitimized itself by building a capital and a center of learning. Their Shia rule was ended by Saladin in 1171.
 
 Type: explain

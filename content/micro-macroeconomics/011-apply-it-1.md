@@ -56,25 +56,25 @@ Why: Shifts in supply move you along the demand curve, and a higher price of a s
 Type: recall
 Q: A city caps rents well below the market rate. What happens over time?
 A: Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply.
-Choices: Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate. ; Buyers bear most of the burden, quantity falls little and tax revenue rises.
+Choices: Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate. ; Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right.
 Why: A binding price ceiling creates excess demand and lowers incentives to supply. Assuming everyone who wants a lower rent gets it.
 
 Type: recall
 Q: A government raises the tax on a good with inelastic demand. Who bears most of the tax, and what happens to revenue?
 A: Buyers bear most of the burden, quantity falls little and tax revenue rises.
-Choices: No, rent is a sunk cost, it should open only if revenue exceeds the extra costs of opening that day. ; Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate.
+Choices: Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply. ; Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right.
 Why: The side with fewer alternatives cannot escape the tax, and inelastic demand means little quantity is lost. Assuming the seller always pays.
 
 Type: recall
 Q: A cafe has already paid for a year of rent. Should rent affect whether it opens on a quiet Monday?
 A: No, rent is a sunk cost, it should open only if revenue exceeds the extra costs of opening that day.
-Choices: Buyers bear most of the burden, quantity falls little and tax revenue rises. ; Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right.
+Choices: Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply. ; Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate.
 Why: Only marginal costs and benefits matter for the decision. Including rent in the daily decision.
 
 Type: recall
 Q: The central bank raises its policy rate to fight inflation. Predict the effect on borrowing, spending and the exchange rate.
 A: Borrowing and spending fall, inflation pressure eases and the currency tends to appreciate.
-Choices: Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply. ; No, rent is a sunk cost, it should open only if revenue exceeds the extra costs of opening that day.
+Choices: Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply. ; Buyers bear most of the burden, quantity falls little and tax revenue rises.
 Why: Higher rates make credit costlier and attract foreign capital. Expecting immediate effects instead of lagged ones.
 
 Type: explain

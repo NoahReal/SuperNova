@@ -53,37 +53,37 @@ SIGINT and HUMINT: Sources can be deceived.
 Type: recall
 Q: What does persona non grata mean?
 A: A diplomat the host government declares unwelcome.
-Choices: It suppresses dissent, leading to flawed conclusions. ; Formal approval that makes a country bound by a treaty.
+Choices: Newsrooms decide content free of owner or advertiser pressure. ; Checking other sources to verify a claim.
 Why: Must be recalled. Used in spy scandals.
 
 Type: short
 Q: What is track two diplomacy?
 A: Unofficial contacts between non-government actors.
-Choices: Disinformation is false information spread deliberately. ; It enables accountability of the powerful.
+Choices: Disinformation is false information spread deliberately. ; It lets readers judge reliability.
 Why: Builds trust. No power to bind.
 
 Type: recall
 Q: What is ratification?
 A: Formal approval that makes a country bound by a treaty.
-Choices: Publishing justified because the information benefits society. ; Checking other sources to verify a claim.
+Choices: Newsrooms decide content free of owner or advertiser pressure. ; Information released early on condition it is not published until a set time.
 Why: Legislatures often must approve. Signing alone does not bind.
 
 Type: short
 Q: What is soft power?
 A: Influence through attraction rather than coercion.
-Choices: It enables accountability of the powerful. ; Protection of diplomats from host-country prosecution.
+Choices: To protect people who report wrongdoing. ; Disinformation is false information spread deliberately.
 Why: Joseph Nye coined it. Hard to measure.
 
 Type: short
 Q: What are the steps of the intelligence cycle?
 A: Planning, collection, processing, analysis and dissemination.
-Choices: Disinformation is false information spread deliberately. ; To protect people who report wrongdoing.
+Choices: Disinformation is false information spread deliberately. ; It lets readers judge reliability.
 Why: Feedback loops refine it. Analysis failures matter most.
 
 Type: recall
 Q: What do SIGINT and HUMINT mean?
 A: Intelligence from signals and from human sources.
-Choices: Formal approval that makes a country bound by a treaty. ; An intelligence-sharing alliance of the US, UK, Canada, Australia and New Zealand.
+Choices: Newsrooms decide content free of owner or advertiser pressure. ; Formal approval that makes a country bound by a treaty.
 Why: Different strengths. Sources can be deceived.
 
 Type: explain

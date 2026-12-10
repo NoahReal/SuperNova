@@ -28,7 +28,7 @@ Baldr: Killed by mistletoe through Loki's trick.
 Type: short
 Q: Which norse myth fits this description: Gave an eye for wisdom, rides the eight-legged horse Sleipnir.
 A: Odin
-Choices: Thor ; Frigg
+Choices: Freya ; Fenrir
 
 Type: short
 Q: Which norse myth fits this description: Wields the hammer Mjölnir, protector of humans.
@@ -38,22 +38,22 @@ Choices: Ragnarök ; Fenrir
 Type: short
 Q: Which norse myth fits this description: Shape-shifter who causes chaos and Baldr's death.
 A: Loki
-Choices: Ragnarök ; Frigg
+Choices: Freya ; Ragnarök
 
 Type: short
 Q: Which norse myth fits this description: Chooses half the slain for her hall.
 A: Freya
-Choices: Asgard and Valhalla ; Baldr
+Choices: Ragnarök ; Frigg
 
 Type: short
 Q: Which norse myth fits this description: Goddess of marriage and foresight.
 A: Frigg
-Choices: Loki ; Thor
+Choices: Asgard and Valhalla ; Baldr
 
 Type: short
 Q: Which norse myth fits this description: Killed by mistletoe through Loki's trick.
 A: Baldr
-Choices: Frigg ; Fenrir
+Choices: Frigg ; Thor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Odin, Thor, Loki, Freya).

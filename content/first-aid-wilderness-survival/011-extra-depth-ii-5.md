@@ -53,37 +53,37 @@ Trip plan: Not needed.
 Type: short
 Q: What gear helps avalanche rescue?
 A: Beacon, probe and shovel.
-Choices: Face, arms, speech, time. ; Navigating without electronics.
+Choices: Rest, ice, compression and elevation. ; Apply firm direct pressure.
 Why: Companions dig fast. Phone.
 
 Type: recall
 Q: How should you cross a river?
 A: Face upstream, unbuckle pack and use poles.
-Choices: A life-threatening high body temperature with confusion. ; It delivers a shock to restore a heart rhythm.
+Choices: Boiling for one minute, filtering or chemical treatment. ; Dressings, tape, gloves, antiseptic and a CPR mask.
 Why: Be careful. Run.
 
 Type: short
 Q: Why be careful foraging plants?
 A: Many look like poisonous species.
-Choices: Thirst, dark urine, dizziness and headache. ; Navigating without electronics.
+Choices: Epinephrine and emergency care. ; Principles for minimizing outdoor impact.
 Why: Only eat what you identify. Taste test.
 
 Type: short
 Q: What is Leave No Trace?
 A: Principles for minimizing outdoor impact.
-Choices: Thirst, dark urine, dizziness and headache. ; It holds water and loses insulation.
+Choices: Immobilize the limb and seek care. ; Dangerously low body temperature.
 Why: Pack out waste. Leave rubbish.
 
 Type: recall
 Q: What goes in a basic first aid kit?
 A: Dressings, tape, gloves, antiseptic and a CPR mask.
-Choices: Freezing of body tissue, often fingers and toes. ; Chest pressure, arm or jaw pain and sweating.
+Choices: Three of anything, like whistle blasts or fires. ; A life-threatening high body temperature with confusion.
 Why: Tailor to the trip. Food.
 
 Type: recall
 Q: Why leave a trip plan?
 A: Others can start a search if you are overdue.
-Choices: Three minutes without air, three days without water, three weeks without food. ; A life-threatening high body temperature with confusion.
+Choices: A life-threatening high body temperature with confusion. ; Freezing of body tissue, often fingers and toes.
 Why: It saves lives. Not needed.
 
 Type: explain

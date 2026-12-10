@@ -56,37 +56,37 @@ Inventory methods: Assuming LIFO is permitted everywhere (it is not under IFRS).
 Type: recall
 Q: Why do we adjust accounts before preparing statements?
 A: To record revenue and expenses in the right period so the matching principle holds.
-Choices: No, it allocates cost over the useful life, it is a non-cash expense. ; Selling price minus variable cost per unit.
+Choices: Selling price minus variable cost per unit. ; Fixed costs divided by contribution margin per unit.
 Why: Adjusting entries are a standard exam problem at period end. Forgetting accruals such as wages owed or prepaid expenses used up.
 
 Type: recall
 Q: Does depreciation provide cash to replace the asset?
 A: No, it allocates cost over the useful life, it is a non-cash expense.
-Choices: Fixed costs divided by contribution margin per unit. ; Total fixed cost stays the same within the relevant range, per-unit fixed cost halves.
+Choices: Selling price minus variable cost per unit. ; Fixed costs divided by contribution margin per unit.
 Why: It appears in income, balance sheet and cash flow reconciliation. Believing depreciation funds replacement or reflects market value.
 
 Type: recall
 Q: What is contribution margin per unit?
 A: Selling price minus variable cost per unit.
-Choices: To record revenue and expenses in the right period so the matching principle holds. ; No, it allocates cost over the useful life, it is a non-cash expense.
+Choices: Fixed costs divided by contribution margin per unit. ; To record revenue and expenses in the right period so the matching principle holds.
 Why: It drives break-even, CVP and pricing decisions in managerial accounting. Subtracting fixed costs per unit, which gives a misleading number.
 
 Type: recall
 Q: If volume doubles, what happens to total fixed cost and fixed cost per unit?
 A: Total fixed cost stays the same within the relevant range, per-unit fixed cost halves.
-Choices: Fixed costs divided by contribution margin per unit. ; To record revenue and expenses in the right period so the matching principle holds.
+Choices: FIFO, because older cheaper costs go to cost of goods sold. ; No, it allocates cost over the useful life, it is a non-cash expense.
 Why: Cost behaviour underlies budgeting, CVP and make-or-buy. Mixing totals with per-unit behaviour.
 
 Type: recall
 Q: How many units must be sold to break even?
 A: Fixed costs divided by contribution margin per unit.
-Choices: Total fixed cost stays the same within the relevant range, per-unit fixed cost halves. ; To record revenue and expenses in the right period so the matching principle holds.
+Choices: Selling price minus variable cost per unit. ; No, it allocates cost over the useful life, it is a non-cash expense.
 Why: Break-even and target profit are core CVP questions. Using selling price instead of contribution margin per unit.
 
 Type: recall
 Q: In rising prices, which method gives higher profit: FIFO or LIFO?
 A: FIFO, because older cheaper costs go to cost of goods sold.
-Choices: Selling price minus variable cost per unit. ; To record revenue and expenses in the right period so the matching principle holds.
+Choices: No, it allocates cost over the useful life, it is a non-cash expense. ; Total fixed cost stays the same within the relevant range, per-unit fixed cost halves.
 Why: Inventory costing links cost of goods sold to taxes and profit. Assuming LIFO is permitted everywhere (it is not under IFRS).
 
 Type: explain

@@ -53,37 +53,37 @@ Rosalind Franklin: Watson and Crick used it.
 Type: recall
 Q: Why is Ada Lovelace notable?
 A: She wrote what is considered the first algorithm for Babbage's machine.
-Choices: Alexander Fleming noticed mold killing bacteria in 1928. ; Our view of space, time and gravity.
+Choices: Shift from hunting to farming about 10,000 years ago. ; Her X-ray image revealed the helix structure.
 Why: Saw computing beyond arithmetic. Debate over credit.
 
 Type: short
 Q: What did Alan Turing contribute?
 A: Foundations of computing and wartime codebreaking.
-Choices: Microbes cause disease. ; It gave reliable direction at sea.
+Choices: Tim Berners-Lee in 1989. ; Marie Curie.
 Why: Turing machine. Persecuted for homosexuality.
 
 Type: short
 Q: How did the compass aid exploration?
 A: It gave reliable direction at sea.
-Choices: Dynamite, funding the Nobel Prizes. ; Alexander Graham Bell in 1876.
+Choices: Wilhelm Roentgen in 1895. ; Faraday and Maxwell.
 Why: Invented in China. Magnetic variation.
 
 Type: recall
 Q: What was the Neolithic revolution?
 A: Shift from hunting to farming about 10,000 years ago.
-Choices: Her X-ray image revealed the helix structure. ; The first powered, controlled flight in 1903.
+Choices: Our view of space, time and gravity. ; The first powered, controlled flight in 1903.
 Why: Led to settlements. Health costs.
 
 Type: short
 Q: What did Alfred Nobel invent?
 A: Dynamite, funding the Nobel Prizes.
-Choices: Marie Curie. ; Wilhelm Roentgen in 1895.
+Choices: Marie Curie. ; It gave reliable direction at sea.
 Why: Wanted to be remembered for peace. Prizes reflect biases.
 
 Type: recall
 Q: What was Franklin's role in DNA discovery?
 A: Her X-ray image revealed the helix structure.
-Choices: The first powered, controlled flight in 1903. ; Shift from hunting to farming about 10,000 years ago.
+Choices: Shift from hunting to farming about 10,000 years ago. ; Alexander Fleming noticed mold killing bacteria in 1928.
 Why: Not credited fairly at the time. Watson and Crick used it.
 
 Type: explain

@@ -65,49 +65,49 @@ Maintenance: Daily check.
 Type: short
 Q: Why do airlines lease planes?
 A: It preserves capital and adds flexibility.
-Choices: Airbus and Boeing. ; Maintenance, repair and overhaul.
+Choices: Cost per available seat kilometre. ; Revenue per passenger kilometre.
 Why: Lessors own many aircraft. Never buying.
 
 Type: recall
 Q: What is a narrowbody aircraft?
 A: A single-aisle plane like the 737 or A320.
-Choices: Fees airlines pay for landing and facilities. ; A heavy maintenance inspection done every couple of years.
+Choices: A heavy maintenance inspection done every couple of years. ; One airline sells seats on another's flight.
 Why: It serves short to medium routes. Widebody.
 
 Type: recall
 Q: What is a widebody?
 A: A twin-aisle plane used for long routes.
-Choices: Fees airlines pay for landing and facilities. ; Routes funnel through central airports to connect many cities.
+Choices: Seats times distance flown, a capacity measure. ; It adds revenue using spare capacity on passenger flights.
 Why: Examples are 777 and A350. Single aisle.
 
 Type: recall
 Q: What is ETOPS?
 A: Rules allowing twin-engine planes to fly far from diversion airports.
-Choices: Seats times distance flown, a capacity measure. ; Single aircraft type, quick turns, no frills and secondary airports.
+Choices: Carrying passengers between two foreign countries on a route to your own. ; A twin-aisle plane used for long routes.
 Why: It opened ocean routes. A fuel rule.
 
 Type: short
 Q: Who dominates large airliners?
 A: Airbus and Boeing.
-Choices: They generate high-margin revenue from partners. ; Revenue per passenger kilometre.
+Choices: Revenue per available seat kilometre. ; Maintenance, repair and overhaul.
 Why: Barriers are high. Embraer.
 
 Type: short
 Q: What do regional jets do?
 A: Feed hubs from smaller cities.
-Choices: It preserves capital and adds flexibility. ; Paying passengers times distance flown.
+Choices: Low single digits. ; Revenue per passenger kilometre.
 Why: They carry fewer seats. Long haul.
 
 Type: recall
 Q: What are airport charges?
 A: Fees airlines pay for landing and facilities.
-Choices: High fixed costs, volatility and thin margins. ; A single-aisle plane like the 737 or A320.
+Choices: The fill rate at which revenue equals cost. ; It adds revenue using spare capacity on passenger flights.
 Why: They affect route economics. Taxes only.
 
 Type: recall
 Q: What is a C-check?
 A: A heavy maintenance inspection done every couple of years.
-Choices: Sustainable aviation fuel made from non-fossil sources. ; Freed airlines to set routes and fares.
+Choices: Freed airlines to set routes and fares. ; Rules allowing twin-engine planes to fly far from diversion airports.
 Why: Planes are grounded. Daily check.
 
 Type: explain

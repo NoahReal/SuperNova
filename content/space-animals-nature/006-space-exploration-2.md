@@ -29,37 +29,37 @@ Mars rovers: Sojourner, Spirit, Opportunity, Curiosity, Perseverance (with the I
 Type: short
 Q: Which space exploration fits this description: Grand tour of outer planets, Voyager 1 is the farthest human-made object, in interstellar space.
 A: Voyager 1 and 2
-Choices: Artemis II ; James Webb Space Telescope
+Choices: Mars rovers ; Valentina Tereshkova
 
 Type: short
 Q: Which space exploration fits this description: Reusable spacecraft, Challenger (1986) and Columbia (2003) disasters.
 A: Space Shuttle
-Choices: Apollo 11 ; James Webb Space Telescope
+Choices: Mars rovers ; Apollo 11
 
 Type: short
 Q: Which space exploration fits this description: Robotic arm on the Space Shuttle, Canadarm2 on the ISS.
 A: Canadarm
-Choices: James Webb Space Telescope ; Apollo 11
+Choices: James Webb Space Telescope ; Hubble Space Telescope
 
 Type: short
 Q: Which space exploration fits this description: First Canadian in space.
 A: Marc Garneau
-Choices: Valentina Tereshkova ; Voyager 1 and 2
+Choices: Artemis II ; James Webb Space Telescope
 
 Type: short
 Q: Which space exploration fits this description: Revolutionised astronomy.
 A: Hubble Space Telescope
-Choices: Sputnik 1 ; Starship
+Choices: Valentina Tereshkova ; SpaceX reusable rockets
 
 Type: short
 Q: Which space exploration fits this description: Continuously crewed since 2000.
 A: International Space Station
-Choices: Apollo 11 ; Mars rovers
+Choices: Sputnik 1 ; Chris Hadfield
 
 Type: short
 Q: Which space exploration fits this description: Sojourner, Spirit, Opportunity, Curiosity, Perseverance (with the Ingenuity helicopter).
 A: Mars rovers
-Choices: International Space Station ; Artemis II
+Choices: Apollo 13 ; Canadarm
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Voyager 1 and 2, Space Shuttle, Canadarm, Marc Garneau).

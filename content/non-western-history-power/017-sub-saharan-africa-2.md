@@ -53,37 +53,37 @@ Apartheid: Sanctions, internal resistance and economic strain led to negotiated 
 Type: recall
 Q: What are the Benin Bronzes?
 A: Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897.
-Choices: South African system of legal racial segregation imposed from 1948 until the early 1990s. ; King Leopold II's personal colony, notorious for rubber atrocities that killed millions.
+Choices: He introduced the short stabbing spear, tight formations and a regimental system around the 1810s. ; King Leopold II's personal colony, notorious for rubber atrocities that killed millions.
 Why: Court guilds cast metal in a lost-wax technique. Their ownership by Western museums is central to restitution debates.
 
 Type: recall
 Q: How did Shaka transform Zulu warfare?
 A: He introduced the short stabbing spear, tight formations and a regimental system around the 1810s.
-Choices: Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897. ; In 1884-85 European powers set rules for claiming African territory, without African participation.
+Choices: Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897. ; A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa.
 Why: Close-quarters tactics beat looser spear throwers. Wars called the Mfecane displaced many peoples.
 
 Type: recall
 Q: What was the Berlin Conference's role?
 A: In 1884-85 European powers set rules for claiming African territory, without African participation.
-Choices: Gold and slaves went north, salt, cloth and horses went south by camel caravan. ; South African system of legal racial segregation imposed from 1948 until the early 1990s.
+Choices: Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897. ; Gold and slaves went north, salt, cloth and horses went south by camel caravan.
 Why: Effective occupation rules sped up the land grab. Borders ignored ethnic and linguistic lines, a source of later conflict.
 
 Type: recall
 Q: What was the Congo Free State?
 A: King Leopold II's personal colony, notorious for rubber atrocities that killed millions.
-Choices: Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning. ; A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean.
+Choices: Gold and slaves went north, salt, cloth and horses went south by camel caravan. ; He introduced the short stabbing spear, tight formations and a regimental system around the 1810s.
 Why: Quotas enforced by hostages and mutilation extracted rubber. Exposure by activists forced Belgium to take over in 1908.
 
 Type: recall
 Q: Why was the 1896 Battle of Adwa significant?
 A: Ethiopia under Menelik II defeated Italy, preserving independence while the rest of Africa was colonized.
-Choices: Gold and slaves went north, salt, cloth and horses went south by camel caravan. ; He introduced the short stabbing spear, tight formations and a regimental system around the 1810s.
+Choices: Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning. ; King Afonso I converted to Christianity around 1506 and tried to trade as an equal, but the slave trade undermined the kingdom.
 Why: Modern rifles from rivals and a unified army beat an overextended invader. Italy returned in 1935, and Ethiopia was occupied until 1941.
 
 Type: recall
 Q: What was apartheid?
 A: South African system of legal racial segregation imposed from 1948 until the early 1990s.
-Choices: A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean. ; A West African empire that grew rich taxing the gold-salt trade until the 11th century.
+Choices: King Leopold II's personal colony, notorious for rubber atrocities that killed millions. ; A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa.
 Why: Laws classified people by race and controlled land, jobs and movement. Sanctions, internal resistance and economic strain led to negotiated transition under Mandela in 1994.
 
 Type: explain

@@ -59,43 +59,43 @@ Premature closure: Gathering more data.
 Type: recall
 Q: Why does correlation not imply causation?
 A: Confounders or reverse causation may explain it.
-Choices: The proportion of sick people a test correctly identifies. ; Signs suggesting serious conditions needing urgent attention.
+Choices: Sticking to an early impression despite new data. ; A list of possible causes ranked by likelihood and danger.
 Why: Studies need design. Assuming link.
 
 Type: recall
 Q: What is relative risk reduction?
 A: The proportional drop in risk with treatment.
-Choices: Indirect protection when enough people are immune. ; Improvement from belief in treatment rather than active ingredient.
+Choices: Acute is sudden and short, chronic is long-lasting. ; Temperature, pulse, respiratory rate, blood pressure and oxygen saturation.
 Why: Absolute risk may be small. Ignoring baseline.
 
 Type: short
 Q: What is number needed to treat?
 A: People treated for one to benefit.
-Choices: Stopping the diagnostic search too early. ; Capacity, information and voluntariness.
+Choices: Prioritizing patients by urgency. ; Capacity, information and voluntariness.
 Why: Lower is better. Using percentages.
 
 Type: short
 Q: Which sits above an RCT?
 A: Systematic reviews and meta-analyses.
-Choices: Bacterial infections, not viruses. ; Disease prevalence along with test accuracy.
+Choices: Autonomy, beneficence, non-maleficence and justice. ; Capacity, information and voluntariness.
 Why: They pool evidence. Case reports.
 
 Type: short
 Q: What is a risk of overscreening?
 A: False positives and overdiagnosis.
-Choices: Prioritizing patients by urgency. ; 60 to 100 beats per minute.
+Choices: People treated for one to benefit. ; Bacterial infections, not viruses.
 Why: Not all detection helps. Saying none.
 
 Type: recall
 Q: What is anchoring bias in medicine?
 A: Sticking to an early impression despite new data.
-Choices: Temperature, pulse, respiratory rate, blood pressure and oxygen saturation. ; It sets the prior probability of disease.
+Choices: Confounders or reverse causation may explain it. ; Indirect protection when enough people are immune.
 Why: It causes misdiagnosis. Updating freely.
 
 Type: short
 Q: What is premature closure?
 A: Stopping the diagnostic search too early.
-Choices: About 38 degrees Celsius or above. ; Disease prevalence along with test accuracy.
+Choices: Bacterial infections, not viruses. ; About 120 over 80 mmHg.
 Why: It misses other causes. Gathering more data.
 
 Type: explain

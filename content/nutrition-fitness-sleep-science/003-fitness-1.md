@@ -68,49 +68,49 @@ Exercise guidelines: Any movement beats none.
 Type: recall
 Q: What is progressive overload?
 A: Gradually increasing training demand so the body keeps adapting.
-Choices: Muscles repair and grow during recovery, not during the workout. ; Easy-effort cardio at a pace where you can still talk, building aerobic endurance.
+Choices: Short bursts of hard effort alternated with recovery. ; At least 150 minutes of moderate aerobic activity plus muscle-strengthening twice a week.
 Why: Muscles grow in response to stress. Too fast an increase causes injury.
 
 Type: recall
 Q: What is zone 2 training?
 A: Easy-effort cardio at a pace where you can still talk, building aerobic endurance.
-Choices: It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting. ; At least 150 minutes of moderate aerobic activity plus muscle-strengthening twice a week.
+Choices: The maximum rate the body can use oxygen during exercise. ; Short bursts of hard effort alternated with recovery.
 Why: It improves mitochondrial function. It takes more time than high intensity work.
 
 Type: recall
 Q: What is high-intensity interval training?
 A: Short bursts of hard effort alternated with recovery.
-Choices: Gradually increasing training demand so the body keeps adapting. ; At least 150 minutes of moderate aerobic activity plus muscle-strengthening twice a week.
+Choices: It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting. ; Easy-effort cardio at a pace where you can still talk, building aerobic endurance.
 Why: It improves fitness in less time. It is demanding and raises injury risk.
 
 Type: recall
 Q: What does VO2 max measure?
 A: The maximum rate the body can use oxygen during exercise.
-Choices: Loss of muscle and bone density, especially with age. ; Easy-effort cardio at a pace where you can still talk, building aerobic endurance.
+Choices: Muscles repair and grow during recovery, not during the workout. ; It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting.
 Why: It predicts endurance capacity. Genetics set part of it.
 
 Type: recall
 Q: Why is rest important in training?
 A: Muscles repair and grow during recovery, not during the workout.
-Choices: The maximum rate the body can use oxygen during exercise. ; It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting.
+Choices: Gradually increasing training demand so the body keeps adapting. ; Loss of muscle and bone density, especially with age.
 Why: Sleep and protein support it. Overtraining reduces performance.
 
 Type: recall
 Q: What does strength training protect against?
 A: Loss of muscle and bone density, especially with age.
-Choices: It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting. ; At least 150 minutes of moderate aerobic activity plus muscle-strengthening twice a week.
+Choices: The maximum rate the body can use oxygen during exercise. ; It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting.
 Why: It improves metabolism. Technique matters for safety.
 
 Type: recall
 Q: What does research suggest about static stretching?
 A: It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting.
-Choices: Short bursts of hard effort alternated with recovery. ; The maximum rate the body can use oxygen during exercise.
+Choices: Loss of muscle and bone density, especially with age. ; Muscles repair and grow during recovery, not during the workout.
 Why: Dynamic warm-ups suit pre-workout. Static stretching suits after exercise.
 
 Type: recall
 Q: What weekly activity do health bodies recommend?
 A: At least 150 minutes of moderate aerobic activity plus muscle-strengthening twice a week.
-Choices: It improves flexibility but does not reliably prevent injury, and may briefly reduce power before lifting. ; The maximum rate the body can use oxygen during exercise.
+Choices: Short bursts of hard effort alternated with recovery. ; Muscles repair and grow during recovery, not during the workout.
 Why: More brings extra benefit. Any movement beats none.
 
 Type: explain

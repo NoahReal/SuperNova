@@ -65,49 +65,49 @@ Debt-to-equity: Leverage raises bankruptcy risk.
 Type: recall
 Q: What is the matching principle?
 A: Expenses are recorded in the same period as the revenues they help produce.
-Choices: How well reported profit reflects sustainable cash-generating performance. ; FIFO uses oldest costs for goods sold, LIFO uses newest.
+Choices: Revenues and expenses over a period, ending in net income. ; Recognize revenue when control of goods or services transfers to the customer.
 Why: It gives a truer measure of profit per period. Allocating costs like depreciation involves estimates.
 
 Type: recall
 Q: What is depreciation?
 A: The systematic allocation of an asset's cost over its useful life.
-Choices: Recording revenue and expenses when earned or incurred, not when cash moves. ; Revenues and expenses over a period, ending in net income.
+Choices: Provides an independent opinion on whether financial statements are fairly presented. ; The excess of an acquisition price over the fair value of identifiable net assets.
 Why: Straight-line spreads equal amounts each year. It is not a measure of market value decline and is a non-cash expense.
 
 Type: recall
 Q: How does declining balance depreciation differ from straight-line?
 A: It charges more expense early and less later.
-Choices: Every transaction is recorded with equal debits and credits. ; Period-end entries for accruals and deferrals, such as accrued wages or prepaid expenses.
+Choices: Return on assets and return on equity. ; Provides an independent opinion on whether financial statements are fairly presented.
 Why: A fixed percentage applies to the remaining book value. Early profits are lower, though taxes may be deferred.
 
 Type: recall
 Q: What are current assets?
 A: Assets expected to be turned into cash or used within one year or operating cycle.
-Choices: It shows actual cash movement from operating, investing and financing activities. ; Debits increase assets and expenses, credits increase liabilities, equity and revenue.
+Choices: Recognize revenue when control of goods or services transfers to the customer. ; The excess of an acquisition price over the fair value of identifiable net assets.
 Why: Cash, receivables and inventory are examples. Classification depends on intent and timing.
 
 Type: short
 Q: What is working capital?
 A: Current assets minus current liabilities.
-Choices: Net income divided by revenue. ; Operating, investing and financing activities.
+Choices: It excludes inventory from current assets. ; Operating, investing and financing activities.
 Why: It measures short-term liquidity. Too much tied up in inventory or receivables is inefficient.
 
 Type: recall
 Q: What does the current ratio measure?
 A: Current assets divided by current liabilities, a liquidity measure.
-Choices: It averages costs of all units available. ; Assets expected to be turned into cash or used within one year or operating cycle.
+Choices: The excess of an acquisition price over the fair value of identifiable net assets. ; It explains differences between books and the bank statement.
 Why: It shows ability to cover short-term obligations. A high ratio may hide slow-moving inventory.
 
 Type: short
 Q: How does the quick ratio differ from the current ratio?
 A: It excludes inventory from current assets.
-Choices: Net income divided by revenue. ; Unqualified (clean), qualified, adverse and disclaimer.
+Choices: Operating, investing and financing activities. ; Net income divided by revenue.
 Why: Inventory is the least liquid current asset. Industries differ in what is normal.
 
 Type: recall
 Q: What does debt-to-equity show?
 A: The proportion of financing from creditors versus owners.
-Choices: GAAP is rules-based and US, IFRS is principles-based and global. ; Assets expected to be turned into cash or used within one year or operating cycle.
+Choices: Revenues and expenses over a period, ending in net income. ; Cash received before goods or services are delivered, recorded as a liability.
 Why: Higher leverage magnifies returns and risk. Leverage raises bankruptcy risk.
 
 Type: explain

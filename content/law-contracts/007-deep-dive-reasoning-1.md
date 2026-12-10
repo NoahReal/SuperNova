@@ -68,49 +68,49 @@ Negligence: Using hindsight to judge.
 Type: recall
 Q: Why do courts follow precedent?
 A: It keeps the law consistent and predictable.
-Choices: The plaintiff, who must prove the claim on a balance of probabilities. ; When an offer is accepted unconditionally and the other elements are present.
+Choices: When damages are inadequate, often for unique goods like land. ; A duty of loyalty to act in the beneficiary's best interests.
 Why: People can plan their affairs knowing how courts decided similar cases. Believing precedent can never change.
 
 Type: recall
 Q: Who carries the burden of proof in most civil cases?
 A: The plaintiff, who must prove the claim on a balance of probabilities.
-Choices: When damages are inadequate, often for unique goods like land. ; Damages to put the innocent party in the position they would have been in.
+Choices: It keeps the law consistent and predictable. ; When an offer is accepted unconditionally and the other elements are present.
 Why: It decides who loses if the evidence is unclear. Assuming the defendant must prove innocence.
 
 Type: recall
 Q: When does a contract generally form?
 A: When an offer is accepted unconditionally and the other elements are present.
-Choices: When damages are inadequate, often for unique goods like land. ; What a reasonable person would do in the circumstances.
+Choices: When damages are inadequate, often for unique goods like land. ; The plaintiff, who must prove the claim on a balance of probabilities.
 Why: It fixes the moment obligations begin. Treating a counter-offer as acceptance.
 
 Type: recall
 Q: Why is a gift promise usually unenforceable as a contract?
 A: There is no consideration, nothing is given in exchange.
-Choices: When damages are inadequate, often for unique goods like land. ; It keeps the law consistent and predictable.
+Choices: It keeps the law consistent and predictable. ; What a reasonable person would do in the circumstances.
 Why: Contracts require a bargain. Thinking all promises are enforceable.
 
 Type: recall
 Q: What is the usual remedy for breach of contract?
 A: Damages to put the innocent party in the position they would have been in.
-Choices: What a reasonable person would do in the circumstances. ; There is no consideration, nothing is given in exchange.
+Choices: The plaintiff, who must prove the claim on a balance of probabilities. ; What a reasonable person would do in the circumstances.
 Why: It compensates rather than punishes. Expecting punitive damages as the default.
 
 Type: recall
 Q: When may a court order specific performance?
 A: When damages are inadequate, often for unique goods like land.
-Choices: A duty of loyalty to act in the beneficiary's best interests. ; What a reasonable person would do in the circumstances.
+Choices: There is no consideration, nothing is given in exchange. ; What a reasonable person would do in the circumstances.
 Why: It forces the promise to be carried out. Thinking it is available for any contract.
 
 Type: recall
 Q: What does a fiduciary owe?
 A: A duty of loyalty to act in the beneficiary's best interests.
-Choices: What a reasonable person would do in the circumstances. ; When an offer is accepted unconditionally and the other elements are present.
+Choices: What a reasonable person would do in the circumstances. ; When damages are inadequate, often for unique goods like land.
 Why: It applies to directors, trustees and agents. Confusing it with a duty of care alone.
 
 Type: recall
 Q: What is the standard of care in negligence?
 A: What a reasonable person would do in the circumstances.
-Choices: When damages are inadequate, often for unique goods like land. ; There is no consideration, nothing is given in exchange.
+Choices: There is no consideration, nothing is given in exchange. ; When an offer is accepted unconditionally and the other elements are present.
 Why: It sets the line between accident and fault. Using hindsight to judge.
 
 Type: explain

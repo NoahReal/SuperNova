@@ -62,43 +62,43 @@ Down payment: Using all savings.
 Type: recall
 Q: What is the 50/30/20 rule?
 A: About 50% needs, 30% wants and 20% savings and debt.
-Choices: A credit reducing tax on eligible Canadian dividends. ; A Canadian registered education savings plan with government grants.
+Choices: Pays a benefit if you die within a set term. ; A system with rising rates on higher income slices.
 Why: It is a rough guide. Treating it as law.
 
 Type: short
 Q: What does pay yourself first mean?
 A: Saving before spending.
-Choices: Assets minus liabilities. ; More time lets compounding work.
+Choices: More time lets compounding work. ; They compound against returns.
 Why: It builds the habit. Saving what is left.
 
 Type: short
 Q: How is net worth calculated?
 A: Assets minus liabilities.
-Choices: They compound against returns. ; April 30.
+Choices: Investing fixed amounts regularly. ; The mix of asset classes.
 Why: It tracks progress. Using income.
 
 Type: recall
 Q: What is credit utilization?
 A: The share of available credit you use.
-Choices: A loan whose interest changes with market rates. ; It replaces income if you cannot work.
+Choices: Pays a benefit if you die within a set term. ; A monthly payment to most seniors in Canada.
 Why: Lower is better. Using total debt.
 
 Type: recall
 Q: What is a fixed-rate mortgage?
 A: A loan whose rate stays constant for the term.
-Choices: The share of available credit you use. ; Adjusting a portfolio back to target mix.
+Choices: A system with rising rates on higher income slices. ; Pressure to act urgently or pay by gift card.
 Why: It gives payment certainty. Calling it variable.
 
 Type: recall
 Q: What is a variable-rate loan?
 A: A loan whose interest changes with market rates.
-Choices: The share of available credit you use. ; It lowers the loan and interest cost.
+Choices: A monthly payment to most seniors in Canada. ; A public pension funded by workers and employers.
 Why: Payments can rise. Assuming lower always.
 
 Type: recall
 Q: Why does a larger down payment help?
 A: It lowers the loan and interest cost.
-Choices: A Canadian registered education savings plan with government grants. ; A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
+Choices: Pressure to act urgently or pay by gift card. ; A system with rising rates on higher income slices.
 Why: Insurance may be avoided. Using all savings.
 
 Type: explain

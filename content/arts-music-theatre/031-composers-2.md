@@ -29,37 +29,37 @@ Giacomo Puccini: La Bohème; Tosca; "Nessun dorma" (Turandot).
 Type: short
 Q: Which composer fits this description: Piano nocturnes, études and waltzes.
 A: Frédéric Chopin
-Choices: George Frideric Handel ; John Williams
+Choices: Ludwig van Beethoven ; Wolfgang Amadeus Mozart
 
 Type: short
 Q: Which composer fits this description: The Ring Cycle, Bridal Chorus.
 A: Richard Wagner
-Choices: Giacomo Puccini ; Johann Sebastian Bach
+Choices: George Frideric Handel ; John Williams
 
 Type: short
 Q: Which composer fits this description: Aida, La Traviata, Rigoletto.
 A: Giuseppe Verdi
-Choices: Ludwig van Beethoven ; Johann Sebastian Bach
+Choices: Richard Wagner ; Frédéric Chopin
 
 Type: short
 Q: Which composer fits this description: Lullaby, Hungarian Dances.
 A: Johannes Brahms
-Choices: Joseph Haydn ; Giuseppe Verdi
+Choices: Franz Schubert ; George Gershwin
 
 Type: short
 Q: Which composer fits this description: Swan Lake, The Nutcracker, 1812 Overture.
 A: Pyotr Ilyich Tchaikovsky
-Choices: Giuseppe Verdi ; Glenn Gould
+Choices: George Frideric Handel ; Giuseppe Verdi
 
 Type: short
 Q: Which composer fits this description: "New World" Symphony.
 A: Antonín Dvořák
-Choices: Antonio Vivaldi ; George Gershwin
+Choices: Richard Wagner ; George Frideric Handel
 
 Type: short
 Q: Which composer fits this description: La Bohème, Tosca, "Nessun dorma" (Turandot).
 A: Giacomo Puccini
-Choices: Antonín Dvořák ; Johannes Brahms
+Choices: John Williams ; Johann Sebastian Bach
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Frédéric Chopin, Richard Wagner, Giuseppe Verdi, Johannes Brahms).

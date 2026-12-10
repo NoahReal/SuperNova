@@ -31,42 +31,42 @@ Ali Wong: Raunchy confessional.
 Type: short
 Q: Which comedian fits this description: Podcast and specials, F Is for Family.
 A: Bill Burr
-Choices: Laurel and Hardy ; Shane Gillis
+Choices: Jerry Seinfeld ; Stephen Colbert
 
 Type: short
 Q: Which comedian fits this description: Louie, career hit by 2017 misconduct admission.
 A: Louis C.K.
-Choices: Russell Peters ; Tina Fey and Amy Poehler
+Choices: The Marx Brothers ; Monty Python
 
 Type: short
 Q: Which comedian fits this description: SNL "Weekend Update", 30 Rock, Parks and Recreation.
 A: Tina Fey and Amy Poehler
-Choices: Dave Chappelle ; Richard Pryor
+Choices: Hannah Gadsby ; Mel Brooks
 
 Type: short
 Q: Which comedian fits this description: Late-night host, podcast, hosted the 2025 Oscars.
 A: Conan O'Brien
-Choices: George Carlin ; Ali Wong
+Choices: Chris Rock ; Lenny Bruce
 
 Type: short
 Q: Which comedian fits this description: The Colbert Report, The Late Show (cancelled to end in 2026).
 A: Stephen Colbert
-Choices: Woody Allen ; Mel Brooks
+Choices: Bob Hope ; Louis C.K.
 
 Type: short
 Q: Which comedian fits this description: The Daily Show.
 A: Jon Stewart
-Choices: Jerry Seinfeld ; Conan O'Brien
+Choices: Ali Wong ; Eddie Murphy
 
 Type: short
 Q: Which comedian fits this description: Among the highest-grossing stand-ups.
 A: Kevin Hart
-Choices: The Marx Brothers ; Monty Python
+Choices: Norm Macdonald ; Seth Rogen
 
 Type: short
 Q: Which comedian fits this description: Raunchy confessional
 A: Ali Wong
-Choices: Hannah Gadsby ; Mel Brooks
+Choices: Chris Rock ; Louis C.K.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bill Burr, Louis C.K., Tina Fey and Amy Poehler, Conan O'Brien).

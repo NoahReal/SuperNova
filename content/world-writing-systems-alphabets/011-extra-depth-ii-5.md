@@ -65,49 +65,49 @@ Unicode: Font.
 Type: short
 Q: What is the Ge'ez script?
 A: An abugida for Amharic and Tigrinya.
-Choices: Alternating direction by line. ; Japanese syllabaries.
+Choices: The conventions for spelling a language. ; Latin.
 Why: Ethiopia. Arabic.
 
 Type: short
 Q: What is Tifinagh?
 A: A script used for Berber languages.
-Choices: Two letters representing one sound. ; A script writing consonants only.
+Choices: It standardized spelling and spread literacy. ; Chinese characters used in Japanese.
 Why: North Africa. Greek.
 
 Type: short
 Q: What is boustrophedon?
 A: Alternating direction by line.
-Choices: Mesrop Mashtots around 405. ; Ancient Egyptian pictorial writing.
+Choices: It standardized spelling and spread literacy. ; The conventions for spelling a language.
 Why: Ancient Greek. Always right.
 
 Type: short
 Q: What is orthography?
 A: The conventions for spelling a language.
-Choices: Early Germanic alphabet characters. ; A script used for Berber languages.
+Choices: Latin. ; In syllabics or Latin letters.
 Why: Rules. Grammar.
 
 Type: short
 Q: What is a digraph?
 A: Two letters representing one sound.
-Choices: A script used for Berber languages. ; King Sejong in 1443.
+Choices: An early Irish alphabet of notches. ; It standardized spelling and spread literacy.
 Why: Th. Single.
 
 Type: recall
 Q: What are diacritics?
 A: Marks added to letters to change sound.
-Choices: A standard assigning code points to characters of most scripts. ; A writing system with letters for consonants and vowels.
+Choices: A script where each symbol represents a syllable. ; A writing system for Cree, Inuktitut and others.
 Why: Accents. Spaces.
 
 Type: short
 Q: How did the printing press affect writing?
 A: It standardized spelling and spread literacy.
-Choices: Right to left. ; Two letters representing one sound.
+Choices: The conventions for spelling a language. ; An early script for Mycenaean Greek.
 Why: Gutenberg. Reduced.
 
 Type: recall
 Q: What is Unicode?
 A: A standard assigning code points to characters of most scripts.
-Choices: A writing system with letters for consonants and vowels. ; A pictographic system once used by the Mi'kmaq.
+Choices: One of the earliest writing systems, from Mesopotamia. ; A writing system for Cree, Inuktitut and others.
 Why: Computing. Font.
 
 Type: explain

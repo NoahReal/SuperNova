@@ -59,43 +59,43 @@ Mechanism design: Calling it game solving.
 Type: recall
 Q: What is a real option?
 A: The flexibility to expand, delay or abandon an investment.
-Choices: An outcome where no one can be better off without making someone worse off. ; Uninformed parties designing tests to reveal information.
+Choices: A rare, high-impact event that seems predictable only afterwards. ; How much people give when the receiver cannot respond.
 Why: It has value under uncertainty. Ignoring flexibility.
 
 Type: recall
 Q: What is Monte Carlo simulation?
 A: Using random sampling to estimate outcome distributions.
-Choices: People violate expected utility in certain choices. ; Overweighting outcomes that are certain relative to probable ones.
+Choices: A gamble with infinite expected value that people value modestly. ; The highest bidder wins but pays the second-highest bid.
 Why: It models complex risk. Treating it as certain.
 
 Type: recall
 Q: How does expected utility differ from expected value?
 A: It weighs outcomes by their subjective value to the decision maker.
-Choices: Overweighting outcomes that are certain relative to probable ones. ; Less correlated assets reduce portfolio volatility more.
+Choices: An outcome where no one can be better off without making someone worse off. ; The flexibility to expand, delay or abandon an investment.
 Why: It captures risk attitudes. Using money only.
 
 Type: short
 Q: What is diminishing marginal utility?
 A: Each extra unit adds less satisfaction.
-Choices: The chance of rare extreme outcomes. ; It makes threats and promises credible.
+Choices: The chance of rare extreme outcomes. ; Sizes bets to maximize long-run growth.
 Why: It explains risk aversion. Assuming linear.
 
 Type: recall
 Q: How do rational decision makers update beliefs?
 A: They revise probabilities using new evidence by Bayes rule.
-Choices: People violate expected utility in certain choices. ; A strategy that is best regardless of what others do.
+Choices: People prefer known risks to unknown ambiguity. ; A conflict where each prefers the other to back down, but mutual stubbornness is worst.
 Why: It prevents anchoring. Ignoring priors.
 
 Type: short
 Q: What strategy did Axelrod find strong in repeated dilemmas?
 A: Tit for tat.
-Choices: The winning bidder tends to overpay. ; Sizes bets to maximize long-run growth.
+Choices: The chance of rare extreme outcomes. ; Randomizing among actions with set probabilities.
 Why: It is nice, retaliatory, forgiving and clear. Calling it cunning.
 
 Type: recall
 Q: What is mechanism design?
 A: Designing rules so self-interested players produce a desired outcome.
-Choices: The highest bidder wins but pays the second-highest bid. ; The loss not exceeded with a given probability over a period.
+Choices: The loss not exceeded with a given probability over a period. ; Overweighting outcomes that are certain relative to probable ones.
 Why: Auctions use it. Calling it game solving.
 
 Type: explain

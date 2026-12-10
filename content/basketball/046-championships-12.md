@@ -47,52 +47,52 @@ Who was the winner of NCAA men's basketball (March Madness) 2005? North Carolina
 Type: short
 Q: Who was the winner of EuroLeague 2017?
 A: Fenerbahçe
-Choices: Olympic basketball (men) 2024 ; Nikola Jokić
+Choices: NBA Finals 1949 ; NCAA women's basketball 2012
 
 Type: short
 Q: Who was the winner of EuroLeague 2018?
 A: Real Madrid
-Choices: NBA Finals 1949 ; NCAA women's basketball 2012
+Choices: NBA MVP (regular season) 2007-08 ; NCAA men's basketball (March Madness) 2019
 
 Type: short
 Q: Who was the winner of EuroLeague 2020?
 A: Cancelled
-Choices: NBA MVP (regular season) 2007-08 ; NCAA men's basketball (March Madness) 2019
+Choices: Duke ; Olympic basketball (women) 2024
 
 Type: short
 Q: Who was the winner of EuroLeague 2021?
 A: Anadolu Efes
-Choices: Duke ; Olympic basketball (women) 2024
+Choices: USA ; NBA Finals 2019
 
 Type: short
 Q: Who was the winner of EuroLeague 2023?
 A: Real Madrid
-Choices: USA ; NBA Finals 2019
+Choices: Olympic basketball (men) 2004 ; NBA Finals 1977
 
 Type: short
 Q: Who was the winner of EuroLeague 2025?
 A: Fenerbahçe
-Choices: Olympic basketball (men) 2004 ; NBA Finals 1977
+Choices: NBA Finals 2025 ; NBA MVP (regular season) 1999-00
 
 Type: short
 Q: Which championship fits this description: Beat Real Madrid 92-85 in Athens, Evan Fournier Final Four MVP
 A: EuroLeague 2026
-Choices: NBA Finals 2025 ; NBA MVP (regular season) 1999-00
+Choices: South Carolina ; EuroLeague 2001
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2001?
 A: Duke
-Choices: South Carolina ; EuroLeague 2001
+Choices: NBA Finals 1996 ; NBA MVP (regular season) 2013-14
 
 Type: short
 Q: Which championship fits this description: Maryland
 A: NCAA men's basketball (March Madness) 2002
-Choices: NBA Finals 1996 ; NBA MVP (regular season) 2013-14
+Choices: WNBA Finals 2024 ; NBA Finals 1977
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2004?
 A: UConn
-Choices: WNBA Finals 2024 ; NBA Finals 1977
+Choices: NBA MVP (regular season) 2003-04 ; WNBA Finals 2005
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (EuroLeague 2017, EuroLeague 2018, EuroLeague 2019, EuroLeague 2020).

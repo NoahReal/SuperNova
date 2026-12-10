@@ -31,42 +31,42 @@ Chicago School / early skyscrapers: Home Insurance Building (1885).
 Type: short
 Q: Which architecture style fits this description: Drama, curves, gilding, grand scale
 A: Baroque
-Choices: High-tech ; Gothic
+Choices: Sustainable / green ; Renaissance
 
 Type: short
 Q: Which architecture style fits this description: Return to Greek and Roman forms
 A: Neoclassical
-Choices: Islamic ; Victorian
+Choices: Beaux-Arts ; Postmodernism
 
 Type: short
 Q: Which architecture style fits this description: UK Parliament, Canada's Parliament buildings in Ottawa.
 A: Gothic Revival
-Choices: Bauhaus / International Style ; Romanesque
+Choices: Postmodernism ; Bauhaus / International Style
 
 Type: short
 Q: Which architecture style fits this description: Province House in Charlottetown (1847, neoclassical).
 A: Georgian / Colonial
-Choices: Romanesque ; Beaux-Arts
+Choices: Chicago School / early skyscrapers ; Gothic Revival
 
 Type: short
 Q: Which architecture style fits this description: Ornate details, gables, bay windows, colourful houses
 A: Victorian
-Choices: Art Deco ; Byzantine
+Choices: Baroque ; Postmodernism
 
 Type: short
 Q: Which architecture style fits this description: Grand classical buildings
 A: Beaux-Arts
-Choices: Romanesque ; High-tech
+Choices: Brutalism ; Gothic
 
 Type: short
 Q: Which architecture style fits this description: Gaudí's Casa Batlló, Paris Métro entrances.
 A: Art Nouveau
-Choices: Deconstructivism ; Victorian
+Choices: Beaux-Arts ; Sustainable / green
 
 Type: short
 Q: Which architecture style fits this description: Home Insurance Building (1885).
 A: Chicago School / early skyscrapers
-Choices: Classical Greek ; Postmodernism
+Choices: Romanesque ; Gothic Revival
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Baroque, Neoclassical, Gothic Revival, Georgian / Colonial).

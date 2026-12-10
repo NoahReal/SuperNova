@@ -65,49 +65,49 @@ Overbooking: Greed only.
 Type: recall
 Q: What is point-to-point flying?
 A: Direct flights between city pairs without a hub.
-Choices: A twin-aisle plane used for long routes. ; Sustainable aviation fuel made from non-fossil sources.
+Choices: A single-aisle plane like the 737 or A320. ; Price classes within a cabin with limited seats each.
 Why: Low-cost airlines use it. Hub model.
 
 Type: recall
 Q: What drives low-cost carrier cost advantage?
 A: Single aircraft type, quick turns, no frills and secondary airports.
-Choices: Rights to land or take off at set times. ; One airline sells seats on another's flight.
+Choices: The share of available seats filled by passengers. ; It adds revenue using spare capacity on passenger flights.
 Why: Utilization is high. Cheap pilots.
 
 Type: short
 Q: What share of airline costs is fuel?
 A: Roughly 20 to 30 percent.
-Choices: Domestic transport reserved for national carriers. ; Treaties liberalizing international air service.
+Choices: Low single digits. ; Maintenance, repair and overhaul.
 Why: Hedging reduces volatility. Saying 5.
 
 Type: recall
 Q: Why do airlines hedge fuel?
 A: To lock in prices and cut volatility.
-Choices: Groups like Star Alliance sharing routes and loyalty. ; Carrying passengers between two foreign countries on a route to your own.
+Choices: Direct flights between city pairs without a hub. ; The fill rate at which revenue equals cost.
 Why: It can lose if prices fall. Guaranteeing profit.
 
 Type: recall
 Q: Why is labour a big cost?
 A: Pilots, crew and ground staff are numerous and skilled.
-Choices: To lock in prices and cut volatility. ; High fixed costs, volatility and thin margins.
+Choices: Price classes within a cabin with limited seats each. ; Carrying passengers between two foreign countries on a route to your own.
 Why: It is a large share. Saying minimal.
 
 Type: short
 Q: What is yield management?
 A: Adjusting prices by demand over time.
-Choices: No-shows would otherwise leave empty seats. ; Airbus and Boeing.
+Choices: Feed hubs from smaller cities. ; Domestic transport reserved for national carriers.
 Why: It fills seats at max revenue. Fixed pricing.
 
 Type: recall
 Q: What are fare buckets?
 A: Price classes within a cabin with limited seats each.
-Choices: Fees airlines pay for landing and facilities. ; Groups like Star Alliance sharing routes and loyalty.
+Choices: Pilots, crew and ground staff are numerous and skilled. ; To lock in prices and cut volatility.
 Why: They segment customers. Seat numbers.
 
 Type: short
 Q: Why do airlines overbook?
 A: No-shows would otherwise leave empty seats.
-Choices: Revenue per passenger kilometre. ; Adjusting prices by demand over time.
+Choices: Cost per available seat kilometre. ; Adjusting prices by demand over time.
 Why: It manages risk. Greed only.
 
 Type: explain

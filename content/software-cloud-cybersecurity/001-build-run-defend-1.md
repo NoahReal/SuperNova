@@ -62,43 +62,43 @@ Caching: Stale data and invalidation are hard.
 Type: recall
 Q: Why does algorithm complexity matter?
 A: Slow algorithms break at scale even if fine on small data.
-Choices: Shortcuts that speed delivery now but add future cost. ; Overwhelming a service with traffic from many sources.
+Choices: Never trust by network location, verify every request. ; Atomicity, consistency, isolation and durability for transactions.
 Why: O(n squared) becomes unusable for millions of items. Constants and caches matter for small inputs.
 
 Type: recall
 Q: What does a database index do?
 A: It speeds lookups by keeping a sorted structure of key values.
-Choices: They let work proceed in parallel and merge later. ; As salted slow hashes like bcrypt, never plain text.
+Choices: Injecting scripts into pages viewed by others. ; Atomicity, consistency, isolation and durability for transactions.
 Why: Avoids scanning every row. Indexes slow writes and use space.
 
 Type: recall
 Q: When pick SQL over NoSQL?
 A: When data is structured with relationships and needs transactions.
-Choices: At rest protects stored data, in transit protects data moving over networks. ; Prepare, detect, contain, eradicate, recover and review.
+Choices: Capping requests per client to prevent abuse. ; Prepare, detect, contain, eradicate, recover and review.
 Why: Schemas enforce consistency. NoSQL scales horizontally for flexible data.
 
 Type: recall
 Q: What does ACID guarantee?
 A: Atomicity, consistency, isolation and durability for transactions.
-Choices: Independent deployable services scale teams but add network and operational complexity. ; It speeds lookups by keeping a sorted structure of key values.
+Choices: Give users and programs only the access needed. ; Overwhelming a service with traffic from many sources.
 Why: A transfer either fully happens or not. Strict guarantees limit scale.
 
 Type: recall
 Q: What does the CAP theorem say?
 A: A distributed system facing a partition must choose between consistency and availability.
-Choices: Lightweight packaged environments that run the same everywhere. ; Storing results near the user avoids repeated expensive work.
+Choices: At rest protects stored data, in transit protects data moving over networks. ; Understanding system state from logs, metrics and traces.
 Why: Network failures force trade-offs. Real systems tune per use.
 
 Type: recall
 Q: What does a load balancer do?
 A: Distributes requests across servers to improve capacity and resilience.
-Choices: Shortcuts that speed delivery now but add future cost. ; Catches bugs, spreads knowledge and keeps standards.
+Choices: When data is structured with relationships and needs transactions. ; Catches bugs, spreads knowledge and keeps standards.
 Why: Failed servers are skipped. The balancer itself can be a single point of failure.
 
 Type: recall
 Q: Why use caching?
 A: Storing results near the user avoids repeated expensive work.
-Choices: It encrypts files and demands payment for the key. ; Lightweight packaged environments that run the same everywhere.
+Choices: Prepare, detect, contain, eradicate, recover and review. ; Lightweight packaged environments that run the same everywhere.
 Why: Speed and cost fall. Stale data and invalidation are hard.
 
 Type: explain

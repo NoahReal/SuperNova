@@ -31,42 +31,42 @@ Game theory: Strategic interaction; Nash equilibrium.
 Type: short
 Q: Which economic fits this description: Deficit is one year's shortfall, debt is the accumulated total.
 A: National debt vs deficit
-Choices: Perfect competition / monopoly / oligopoly ; Comparative advantage
+Choices: Gini coefficient ; Opportunity cost
 
 Type: short
 Q: Which economic fits this description: Governments should spend to fight recessions (John Maynard Keynes).
 A: Keynesian economics
-Choices: Diminishing returns ; Perfect competition / monopoly / oligopoly
+Choices: Comparative advantage ; Business cycle
 
 Type: short
 Q: Which economic fits this description: Control the money supply to control inflation (Milton Friedman).
 A: Monetarism
-Choices: GDP ; Balance of trade
+Choices: Invisible hand ; National debt vs deficit
 
 Type: short
 Q: Which economic fits this description: Free markets, sceptical of central planning (Hayek, Mises).
 A: Austrian school
-Choices: Fiscal policy ; Perfect competition / monopoly / oligopoly
+Choices: Diminishing returns ; National debt vs deficit
 
 Type: short
 Q: Which economic fits this description: Capitalism exploits labour and will collapse (Karl Marx).
 A: Marxian economics
-Choices: Quantitative easing ; National debt vs deficit
+Choices: Exchange rates ; Comparative advantage
 
 Type: short
 Q: Which economic fits this description: Free markets self-correct (Adam Smith, Ricardo).
 A: Classical economics
-Choices: Gini coefficient ; Opportunity cost
+Choices: Behavioural economics ; Central bank
 
 Type: short
 Q: Which economic fits this description: People aren't fully rational: loss aversion, anchoring (Kahneman, Thaler).
 A: Behavioural economics
-Choices: Comparative advantage ; Business cycle
+Choices: Public goods ; Classical economics
 
 Type: short
 Q: Which economic fits this description: Strategic interaction, Nash equilibrium.
 A: Game theory
-Choices: Invisible hand ; National debt vs deficit
+Choices: Monetarism ; Supply and demand
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (National debt vs deficit, Keynesian economics, Monetarism, Austrian school).

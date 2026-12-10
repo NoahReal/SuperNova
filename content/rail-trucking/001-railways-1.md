@@ -50,7 +50,7 @@ Precision scheduled railroading: Longer trains block crossings, reduce service f
 Type: recall
 Q: Why is rail far more fuel-efficient than trucking for heavy freight?
 A: Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads.
-Choices: Different rail widths force cargo transfers or wheel changes at borders. ; PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains.
+Choices: Tunnels and bridges are tall enough and well cars are lowered to carry two layers. ; PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains.
 Why: Contact area is tiny, so friction is low, long trains also spread aerodynamic drag over many cars. Rail is inflexible, tied to fixed tracks and schedules, and needs terminals that add handling steps.
 
 Type: recall
@@ -68,13 +68,13 @@ Why: Standard corner castings allow locking and stacking on any compatible vehic
 Type: recall
 Q: Why are North American freight trains able to stack containers two high?
 A: Tunnels and bridges are tall enough and well cars are lowered to carry two layers.
-Choices: Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads. ; Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
+Choices: PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains. ; Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
 Why: Doubling the boxes per train nearly halves cost per container. Double-stacking requires high clearances, so older infrastructure in Europe cannot adopt it easily.
 
 Type: recall
 Q: Why do railroads run fewer, longer trains on fixed schedules?
 A: PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains.
-Choices: Tunnels and bridges are tall enough and well cars are lowered to carry two layers. ; Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
+Choices: Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads. ; Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
 Why: It increases asset utilisation, cutting operating ratio (costs as a share of revenue). Longer trains block crossings, reduce service flexibility and lower resilience to disruption.
 
 Type: explain

@@ -43,52 +43,52 @@ Qatar: Peninsula with very high income per person; hosted the 2022 World Cup.
 Type: short
 Q: Which countrie fits this description: Landlocked Balkan country renamed in 2019, home of Lake Ohrid.
 A: North Macedonia
-Choices: Algeria ; United Kingdom
+Choices: Malaysia ; Samoa
 
 Type: short
 Q: Which countrie fits this description: Famous for fjords, oil wealth and its huge sovereign wealth fund.
 A: Norway
-Choices: Czechia ; Cameroon
+Choices: Angola ; Slovakia
 
 Type: short
 Q: Which countrie fits this description: White, red and green stripes with a red vertical band and emblem
 A: Oman
-Choices: Antigua and Barbuda ; Uruguay
+Choices: Dominica ; Eswatini
 
 Type: short
 Q: Which countrie fits this description: Pacific island country known for Jellyfish Lake.
 A: Palau
-Choices: Qatar ; Namibia
+Choices: Cameroon ; Serbia
 
 Type: short
 Q: Which countrie fits this description: Made up of the West Bank and Gaza, recognized as a state by most UN members.
 A: Palestine
-Choices: Norway ; Cabo Verde
+Choices: Eswatini ; Saint Kitts and Nevis
 
 Type: short
 Q: Which countrie fits this description: Red and black halves with a bird of paradise and Southern Cross
 A: Papua New Guinea
-Choices: Togo ; Netherlands
+Choices: Qatar ; New Zealand
 
 Type: short
 Q: Which countrie fits this description: Landlocked, one of the few flags with a different design on each side.
 A: Paraguay
-Choices: Ecuador ; Israel
+Choices: Malta ; Zambia
 
 Type: short
 Q: Which countrie fits this description: Home of Machu Picchu and the source of the Amazon.
 A: Peru
-Choices: Kiribati ; Tajikistan
+Choices: Tajikistan ; Montenegro
 
 Type: short
 Q: Which countrie fits this description: Central European country with one of the fastest-growing EU economies.
 A: Poland
-Choices: Republic of the Congo ; Fiji
+Choices: Comoros ; Maldives
 
 Type: short
 Q: Which countrie fits this description: Westernmost country in mainland Europe, once ruled a global empire.
 A: Portugal
-Choices: Japan ; Belgium
+Choices: Grenada ; San Marino
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (North Macedonia, Norway, Oman, Pakistan).

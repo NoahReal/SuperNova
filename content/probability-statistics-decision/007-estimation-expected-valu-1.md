@@ -56,37 +56,37 @@ Mean, median, mode: The mean is better for further calculation, but misleads for
 Type: recall
 Q: How do you compute expected value?
 A: Multiply each outcome by its probability and sum.
-Choices: Random fluctuations average out as sample size grows. ; Risk has known probabilities, uncertainty has unknown or unknowable ones.
+Choices: A model fits noise in the training data and performs worse on new data. ; Simple models have high bias but low variance, complex models have low bias but high variance.
 Why: It gives the long-run average result of a repeated gamble. A positive EV bet can still ruin you if the stake is too large for your bankroll.
 
 Type: recall
 Q: How does Fermi estimation work?
 A: Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
-Choices: The number of pairs grows quadratically (about 253 pairs for 23 people). ; The central limit theorem makes sums and averages of many independent effects approximately normal.
+Choices: A model fits noise in the training data and performs worse on new data. ; Standard error measures the variability of a sample statistic, standard deviation measures the variability of the data.
 Why: Overestimates and underestimates in independent factors partly offset. It gives order of magnitude, not precision, and relies on honest guesses.
 
 Type: recall
 Q: Why does the average of many trials converge to the expected value?
 A: Random fluctuations average out as sample size grows.
-Choices: Simple models have high bias but low variance, complex models have low bias but high variance. ; Risk has known probabilities, uncertainty has unknown or unknowable ones.
+Choices: It measures how widely outcomes vary, a common proxy for risk. ; Simple models have high bias but low variance, complex models have low bias but high variance.
 Why: Variance of the sample mean shrinks proportionally to 1/n. It says nothing about short runs, so small samples can mislead.
 
 Type: recall
 Q: How much should you bet when you have an edge?
 A: Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.
-Choices: The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape. ; The number of pairs grows quadratically (about 253 pairs for 23 people).
+Choices: How spread out values are around the mean. ; Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
 Why: Betting too much risks ruin and too little wastes edge. It assumes known probabilities, uncertainty in your edge means bet less (fractional Kelly).
 
 Type: recall
 Q: Why do only 23 people give about a 50% chance of a shared birthday?
 A: The number of pairs grows quadratically (about 253 pairs for 23 people).
-Choices: When data are skewed or have outliers, because the median is not pulled by extremes. ; How spread out values are around the mean.
+Choices: Standard error measures the variability of a sample statistic, standard deviation measures the variability of the data. ; The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
 Why: Many pairs each have a small chance, and they add up. People think about their own birthday matching, not any pair.
 
 Type: recall
 Q: When is the median better than the mean?
 A: When data are skewed or have outliers, because the median is not pulled by extremes.
-Choices: Standard error measures the variability of a sample statistic, standard deviation measures the variability of the data. ; Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
+Choices: The number of pairs grows quadratically (about 253 pairs for 23 people). ; Risk has known probabilities, uncertainty has unknown or unknowable ones.
 Why: The median is the middle value, the mean is the arithmetic average. The mean is better for further calculation, but misleads for incomes or house prices.
 
 Type: explain

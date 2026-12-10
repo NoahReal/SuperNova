@@ -56,37 +56,37 @@ Current ratio: Inventory may be slow to sell.
 Type: recall
 Q: Why do public and private Canadian companies follow different standards?
 A: Public companies use IFRS, private companies may use ASPE, which is simpler.
-Choices: Combining a parent and its subsidiaries as one entity. ; Most leases now appear on the balance sheet.
+Choices: How often inventory is sold and replaced. ; Accounting and tax rules recognise income and expenses at different times.
 Why: Reduces cost for small firms. Comparability suffers.
 
 Type: recall
 Q: When is revenue recognised?
 A: When control of goods or services passes to the customer.
-Choices: Most leases now appear on the balance sheet. ; Combining a parent and its subsidiaries as one entity.
+Choices: Cost minus residual value divided by useful life. ; How often inventory is sold and replaced.
 Why: Five-step model in IFRS 15. Early recognition inflates results.
 
 Type: recall
 Q: How does accrual differ from cash accounting?
 A: Accrual records when earned or incurred, not when cash moves.
-Choices: Profits boosted by accounting choices or one-offs. ; How often inventory is sold and replaced.
+Choices: Most leases now appear on the balance sheet. ; FIFO gives higher profit, LIFO gives lower profit and tax.
 Why: Matches revenue and expense. Needs estimates.
 
 Type: recall
 Q: How do FIFO and LIFO differ in rising prices?
 A: FIFO gives higher profit, LIFO gives lower profit and tax.
-Choices: Public companies use IFRS, private companies may use ASPE, which is simpler. ; Profits boosted by accounting choices or one-offs.
+Choices: Public companies use IFRS, private companies may use ASPE, which is simpler. ; Most leases now appear on the balance sheet.
 Why: IFRS bans LIFO. Choice affects ratios.
 
 Type: recall
 Q: How is straight-line depreciation computed?
 A: Cost minus residual value divided by useful life.
-Choices: Current assets divided by current liabilities, indicating liquidity. ; Accrual records when earned or incurred, not when cash moves.
+Choices: Profits boosted by accounting choices or one-offs. ; Accrual records when earned or incurred, not when cash moves.
 Why: Same expense each year. Ignores usage patterns.
 
 Type: recall
 Q: What does the current ratio show?
 A: Current assets divided by current liabilities, indicating liquidity.
-Choices: Combining a parent and its subsidiaries as one entity. ; How often inventory is sold and replaced.
+Choices: Most leases now appear on the balance sheet. ; When control of goods or services passes to the customer.
 Why: Above one is usually safer. Inventory may be slow to sell.
 
 Type: explain

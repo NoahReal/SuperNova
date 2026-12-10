@@ -32,42 +32,42 @@ Johnny Carson: The Tonight Show for 30 years; launched countless careers.
 Type: short
 Q: Which comedian fits this description: The Tramp, The Gold Rush, Modern Times, The Great Dictator.
 A: Charlie Chaplin
-Choices: John Mulaney ; Louis C.K.
+Choices: Shane Gillis ; John Candy
 
 Type: short
 Q: Which comedian fits this description: "The Great Stone Face", The General.
 A: Buster Keaton
-Choices: Dan Aykroyd ; Ricky Gervais
+Choices: Louis C.K. ; Ali Wong
 
 Type: short
 Q: Which comedian fits this description: Thin, childlike Stan and pompous Ollie.
 A: Laurel and Hardy
-Choices: Kevin Hart ; Lenny Bruce
+Choices: Nate Bargatze ; Louis C.K.
 
 Type: short
 Q: Which comedian fits this description: Duck Soup, Groucho's moustache and cigar.
 A: The Marx Brothers
-Choices: George Carlin ; Bob Hope
+Choices: Charlie Chaplin ; Eddie Murphy
 
 Type: short
 Q: Which comedian fits this description: I Love Lucy, first woman to run a major TV studio (Desilu).
 A: Lucille Ball
-Choices: Louis C.K. ; Ricky Gervais
+Choices: Charlie Chaplin ; Buster Keaton
 
 Type: short
 Q: Which comedian fits this description: Entertained troops for decades, hosted the Oscars 19 times.
 A: Bob Hope
-Choices: Shane Gillis ; John Candy
+Choices: Martin Short ; Seth Rogen
 
 Type: short
 Q: Which comedian fits this description: Arrested for obscenity, free-speech icon for comedians.
 A: Lenny Bruce
-Choices: Louis C.K. ; Ali Wong
+Choices: Stephen Colbert ; Joan Rivers
 
 Type: short
 Q: Which comedian fits this description: The Tonight Show for 30 years, launched countless careers.
 A: Johnny Carson
-Choices: Nate Bargatze ; Louis C.K.
+Choices: Dan Aykroyd ; Kevin Hart
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Charlie Chaplin, Buster Keaton, Laurel and Hardy, The Marx Brothers).

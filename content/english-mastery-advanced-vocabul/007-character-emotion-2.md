@@ -65,49 +65,49 @@ Audacious: Can be admiring or disapproving.
 Type: short
 Q: What does “tenacious” (tih-NAY-shus) mean?
 A: Persistent and determined.
-Choices: Bad-tempered and argumentative. ; Reserved and saying little.
+Choices: Easily angered. ; Appearing calm and unconcerned.
 Why: Example: A tenacious negotiator. Positive about persistence.
 
 Type: recall
 Q: What does “sycophant” (SIK-uh-fant) mean?
 A: A person who flatters important people to gain advantage.
-Choices: Modest or shy because of a lack of confidence. ; Showing a willingness to take bold risks.
+Choices: Modest or shy because of a lack of confidence. ; Generous and forgiving, especially towards a rival.
 Why: Example: He surrounded himself with sycophants. Strongly insulting.
 
 Type: short
 Q: What does “nonchalant” (non-shuh-LONT) mean?
 A: Appearing calm and unconcerned.
-Choices: Stubbornly refusing to change one's mind. ; Persistent and determined.
+Choices: Calm and unemotional. ; Sluggish and lacking energy.
 Why: Example: She stayed nonchalant despite the pressure. Can suggest lack of care.
 
 Type: short
 Q: What does “pensive” (PEN-siv) mean?
 A: Engaged in deep, serious thought.
-Choices: Talking a lot. ; Stubbornly refusing to change one's mind.
+Choices: Having a strong desire for revenge. ; Reserved and saying little.
 Why: Example: He looked pensive by the window. Gentle, slightly literary.
 
 Type: short
 Q: What does “jubilant” (JOO-bih-lunt) mean?
 A: Feeling or expressing great joy.
-Choices: Easily angered. ; Calm and unemotional.
+Choices: Fond of company and sociable. ; Appearing calm and unconcerned.
 Why: Example: Jubilant fans poured into the street. Stronger than happy.
 
 Type: short
 Q: What does “cantankerous” (kan-TANG-ker-us) mean?
 A: Bad-tempered and argumentative.
-Choices: Enduring pain or hardship without complaint. ; Having a strong desire for revenge.
+Choices: Talking a lot. ; Feeling or expressing great joy.
 Why: Example: A cantankerous neighbour. Often humorous.
 
 Type: short
 Q: What does “affable” (AF-uh-bul) mean?
 A: Friendly and easy to talk to.
-Choices: Easily angered. ; Calm and unemotional.
+Choices: Engaged in deep, serious thought. ; Reserved and saying little.
 Why: Example: An affable host. Positive.
 
 Type: recall
 Q: What does “audacious” (aw-DAY-shus) mean?
 A: Showing a willingness to take bold risks.
-Choices: Mental calmness, especially in a difficult situation. ; Modest or shy because of a lack of confidence.
+Choices: Mental calmness, especially in a difficult situation. ; Generous and forgiving, especially towards a rival.
 Why: Example: An audacious plan to cross the desert. Can be admiring or disapproving.
 
 Type: explain

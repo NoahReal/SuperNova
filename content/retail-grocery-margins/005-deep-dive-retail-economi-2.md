@@ -65,49 +65,49 @@ Bullwhip effect: Information sharing reduces it.
 Type: recall
 Q: What is cross-docking?
 A: Moving goods straight from inbound to outbound trucks with almost no storage.
-Choices: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. ; Picking, packing and the last mile add cost on thin margins.
+Choices: Higher spend per visit raises sales without needing more visits. ; Picking, packing and the last mile add cost on thin margins.
 Why: It cuts inventory and handling cost. It needs precise timing and tight supplier coordination.
 
 Type: recall
 Q: What cost advantage did Walmart build from its supply chain?
 A: Hub distribution, data sharing and bargaining power gave consistently lower costs.
-Choices: Treating each product category as a business unit managed for profit by role and space. ; Retailers sell ad space to brands using their shopper data.
+Choices: Higher spend per visit raises sales without needing more visits. ; A diagram that specifies where each product sits on a shelf.
 Why: Scale lets it pass savings into everyday low prices. Supplier pressure and local competitor closures draw criticism.
 
 Type: recall
 Q: How do Aldi and Lidl keep prices low?
 A: Few products, mostly private label, small stores and minimal staffing.
-Choices: Moving goods straight from inbound to outbound trucks with almost no storage. ; Hub distribution, data sharing and bargaining power gave consistently lower costs.
+Choices: They attract traffic, and customers buy higher-margin items too. ; It ties up cash, costs storage and may become obsolete.
 Why: Fewer SKUs means higher volume per item. Less choice can drive some shoppers away.
 
 Type: recall
 Q: What is the trade-off of self-checkout?
 A: It saves labour but raises theft risk and some customers dislike it.
-Choices: Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs. ; Treating each product category as a business unit managed for profit by role and space.
+Choices: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. ; They mark them down to recover some value and avoid waste.
 Why: Fewer cashiers lower costs. Shrink can offset savings.
 
 Type: recall
 Q: Why is online grocery delivery hard to make profitable?
 A: Picking, packing and the last mile add cost on thin margins.
-Choices: It saves labour but raises theft risk and some customers dislike it. ; Retailers sell ad space to brands using their shopper data.
+Choices: They attract traffic, and customers buy higher-margin items too. ; Real-time sales data allowed tighter inventory and pricing decisions.
 Why: A typical order costs far more to fulfil than a store trip. Fees and minimum baskets help only partly.
 
 Type: recall
 Q: How do grocers handle products near expiry?
 A: They mark them down to recover some value and avoid waste.
-Choices: Revenue growth from stores open at least a year, excluding new openings. ; Picking, packing and the last mile add cost on thin margins.
+Choices: They attract traffic, and customers buy higher-margin items too. ; Real-time sales data allowed tighter inventory and pricing decisions.
 Why: Dynamic markdown tools use data to time cuts. Deep discounts can train shoppers to wait.
 
 Type: recall
 Q: Why is a stockout costly?
 A: Lost sale, lost trust and possibly a lost customer.
-Choices: It saves labour but raises theft risk and some customers dislike it. ; Retailers sell ad space to brands using their shopper data.
+Choices: Few products, mostly private label, small stores and minimal staffing. ; They attract traffic, and customers buy higher-margin items too.
 Why: Safety stock reduces the risk. Too much stock ties up cash.
 
 Type: recall
 Q: What is the bullwhip effect?
 A: Small shifts in consumer demand cause larger swings upstream in orders.
-Choices: Picking, packing and the last mile add cost on thin margins. ; Revenue growth from stores open at least a year, excluding new openings.
+Choices: Higher spend per visit raises sales without needing more visits. ; Few products, mostly private label, small stores and minimal staffing.
 Why: Each tier adds safety stock and delay. Information sharing reduces it.
 
 Type: explain

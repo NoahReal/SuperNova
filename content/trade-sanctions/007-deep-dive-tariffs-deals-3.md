@@ -47,13 +47,13 @@ Digital trade: It raises costs for firms.
 Type: recall
 Q: What do Magnitsky sanctions target?
 A: Individuals responsible for human rights abuses and corruption.
-Choices: Tariffs were raised on hundreds of billions of goods starting in 2018. ; Panels rule on complaints and can authorise retaliation.
+Choices: It showed reserves held abroad can be blocked. ; Rules like standards and licences that limit imports.
 Why: They freeze assets and ban visas. Their scope is political.
 
 Type: short
 Q: Why did the US restrict advanced chip exports to China?
 A: To limit military and AI capabilities.
-Choices: Quotas cap quantity, tariffs tax price. ; Members share a common external tariff.
+Choices: Tariffs that offset foreign subsidies. ; CUSMA, effective in 2020.
 Why: Chip tools are hard to replace. China is building domestic supply.
 
 Type: recall
@@ -65,13 +65,13 @@ Why: Supply chains shifted. Costs were borne by firms and consumers.
 Type: recall
 Q: What is a special economic zone?
 A: An area with special rules to attract investment.
-Choices: Rules requiring data be stored within a country. ; Mostly domestic consumers and importers, through higher prices.
+Choices: Using trade or finance pressure to force political change. ; Individuals responsible for human rights abuses and corruption.
 Why: Shenzhen is a famous example. Benefits may not spread.
 
 Type: recall
 Q: What is data localisation?
 A: Rules requiring data be stored within a country.
-Choices: Individuals responsible for human rights abuses and corruption. ; Mostly domestic consumers and importers, through higher prices.
+Choices: Using shell companies, third countries and crypto. ; Individuals responsible for human rights abuses and corruption.
 Why: It aims at privacy and control. It raises costs for firms.
 
 Type: explain

@@ -31,42 +31,42 @@ Who was the winner of College football national champion 2016 season? Clemson.
 Type: short
 Q: Who was the winner of Grey Cup (CFL) 2022?
 A: Toronto Argonauts
-Choices: Super Bowl LI (2017) ; Grey Cup (CFL) 2020
+Choices: Super Bowl XXX (1996) ; Heisman Trophy 2022
 
 Type: short
 Q: Who was the winner of Grey Cup (CFL) 2023?
 A: Montreal Alouettes
-Choices: Super Bowl XXX (1996) ; Heisman Trophy 2022
+Choices: Grey Cup (CFL) 2011 ; Heisman Trophy 2018
 
 Type: short
 Q: Which championship fits this description: Record 19th Grey Cup
 A: Grey Cup (CFL) 2024
-Choices: Montreal Alouettes ; Heisman Trophy 2018
+Choices: Super Bowl LI (2017) ; Super Bowl XLII (2008)
 
 Type: short
 Q: Which championship fits this description: Beat Montreal 25-17, MVP Trevor Harris
 A: Grey Cup (CFL) 2025
-Choices: Super Bowl LI (2017) ; Super Bowl XLII (2008)
+Choices: Alabama ; Super Bowl LIII (2019)
 
 Type: short
 Q: Which championship fits this description: Beat Montreal 37-30 in Calgary, MVP Cody Fajardo
 A: Grey Cup (CFL) 2026
-Choices: Alabama ; Super Bowl LIII (2019)
+Choices: Super Bowl XXXVII (2003) ; Super Bowl XXXI (1997)
 
 Type: short
 Q: Which championship fits this description: First College Football Playoff
 A: College football national champion 2014 season
-Choices: Super Bowl XXXVII (2003) ; Super Bowl XXXI (1997)
+Choices: Super Bowl X (1976) ; Lamar Jackson
 
 Type: short
 Q: Who was the winner of College football national champion 2015 season?
 A: Alabama
-Choices: Super Bowl X (1976) ; Lamar Jackson
+Choices: Montreal Alouettes ; Super Bowl LV (2021)
 
 Type: short
 Q: Who was the winner of College football national champion 2016 season?
 A: Clemson
-Choices: Montreal Alouettes ; Super Bowl LV (2021)
+Choices: NFL MVP (AP) 2015 season ; Super Bowl XXXIX (2005)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Grey Cup (CFL) 2022, Grey Cup (CFL) 2023, Grey Cup (CFL) 2024, Grey Cup (CFL) 2025).

@@ -27,32 +27,32 @@ Starship: Largest rocket ever; designed to be fully reusable.
 Type: short
 Q: Which space exploration fits this description: First Canadian ISS commander, viral space music video.
 A: Chris Hadfield
-Choices: Valentina Tereshkova ; Space Shuttle
+Choices: Artemis II ; Apollo 11
 
 Type: short
 Q: Which space exploration fits this description: Falcon 9 landings slashed launch costs.
 A: SpaceX reusable rockets
-Choices: Apollo 11 ; Apollo 13
+Choices: Apollo 11 ; Valentina Tereshkova
 
 Type: short
 Q: Which space exploration fits this description: Most powerful space telescope, Canada supplied its guidance sensor.
 A: James Webb Space Telescope
-Choices: Canadarm ; Hubble Space Telescope
+Choices: Chandrayaan-3 ; Artemis II
 
 Type: short
 Q: Which space exploration fits this description: First landing near the Moon's south pole.
 A: Chandrayaan-3
-Choices: Apollo 11 ; International Space Station
+Choices: Alouette 1 ; SpaceX reusable rockets
 
 Type: short
 Q: Which space exploration fits this description: First crewed Moon flyby since 1972, Canadian Jeremy Hansen became the first non-American to travel to the Moon.
 A: Artemis II
-Choices: Apollo 11 ; Voyager 1 and 2
+Choices: Starship ; SpaceX reusable rockets
 
 Type: short
 Q: Which space exploration fits this description: Largest rocket ever, designed to be fully reusable.
 A: Starship
-Choices: Apollo 13 ; James Webb Space Telescope
+Choices: Valentina Tereshkova ; Marc Garneau
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chris Hadfield, SpaceX reusable rockets, James Webb Space Telescope, Chandrayaan-3).

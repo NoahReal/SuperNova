@@ -1,0 +1,73 @@
+---
+id: military-history-2
+title: Blitzkrieg, Battle of Britain and 6 more
+unit: military-history
+visuals: cmap:Blitzkrieg ; Battle of Britain ; Battle of Stalingrad ; Battle of Midway ; D-Day (Operation Overlord) ; Battle of the Atlantic ; Vimy Ridge ; Battle of the Somme | map:Canada | links
+builds_on: military-history-1
+---
+
+## The basic idea
+
+Blitzkrieg: German "lightning war" combining tanks, aircraft and speed.
+
+Battle of Britain: RAF defeated the Luftwaffe; first major air campaign.
+
+Battle of Stalingrad: Turning point on the Eastern Front; among the bloodiest battles ever.
+
+Battle of Midway: US navy turned the tide in the Pacific.
+
+## More to know
+
+D-Day (Operation Overlord): Largest seaborne invasion; Canada at Juno Beach.
+
+Battle of the Atlantic: U-boat war; Halifax was the key convoy port.
+
+Vimy Ridge: Canadian Corps captured the ridge together; birth of national identity.
+
+Battle of the Somme: Over a million casualties; Newfoundland Regiment devastated at Beaumont-Hamel on July 1.
+
+## Questions
+
+Type: short
+Q: Which military history fits this description: German "lightning war" combining tanks, aircraft and speed.
+A: Blitzkrieg
+Choices: Drone warfare ; Battle of the Somme
+
+Type: short
+Q: Which military history fits this description: RAF defeated the Luftwaffe, first major air campaign.
+A: Battle of Britain
+Choices: Guerrilla warfare ; Famous generals
+
+Type: short
+Q: Which military history fits this description: Turning point on the Eastern Front, among the bloodiest battles ever.
+A: Battle of Stalingrad
+Choices: Peacekeeping ; Sun Tzu's Art of War
+
+Type: short
+Q: Which military history fits this description: US navy turned the tide in the Pacific.
+A: Battle of Midway
+Choices: Phalanx ; Mongol cavalry
+
+Type: short
+Q: Which military history fits this description: Largest seaborne invasion, Canada at Juno Beach.
+A: D-Day (Operation Overlord)
+Choices: Battle of Stalingrad ; Nuclear deterrence
+
+Type: short
+Q: Which military history fits this description: U-boat war, Halifax was the key convoy port.
+A: Battle of the Atlantic
+Choices: Blitzkrieg ; Phalanx
+
+Type: short
+Q: Which military history fits this description: Canadian Corps captured the ridge together, birth of national identity.
+A: Vimy Ridge
+Choices: Guerrilla warfare ; Roman legion
+
+Type: short
+Q: Which military history fits this description: Over a million casualties, Newfoundland Regiment devastated at Beaumont-Hamel on July 1.
+A: Battle of the Somme
+Choices: Phalanx ; Famous generals
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Blitzkrieg, Battle of Britain, Battle of Stalingrad, Battle of Midway).
+Model: Blitzkrieg: German "lightning war" combining tanks, aircraft and speed. Battle of Britain: RAF defeated the Luftwaffe, first major air campaign. Battle of Stalingrad: Turning point on the Eastern Front, among the bloodiest battles ever.

@@ -30,37 +30,37 @@ Apollo 13: Successful failure; crew returned safely after an explosion.
 Type: short
 Q: Which space exploration fits this description: First artificial satellite.
 A: Sputnik 1
-Choices: Alouette 1 ; Chandrayaan-3
+Choices: Space Shuttle ; Chris Hadfield
 
 Type: short
 Q: Which space exploration fits this description: First animal to orbit Earth.
 A: Laika
-Choices: Yuri Gagarin (Vostok 1) ; Apollo 13
+Choices: Alouette 1 ; Marc Garneau
 
 Type: short
 Q: Which space exploration fits this description: First human in space.
 A: Yuri Gagarin (Vostok 1)
-Choices: Mars rovers ; Starship
+Choices: Artemis II ; Chris Hadfield
 
 Type: short
 Q: Which space exploration fits this description: Canada became the third nation with a satellite in orbit.
 A: Alouette 1
-Choices: SpaceX reusable rockets ; International Space Station
+Choices: Sputnik 1 ; Marc Garneau
 
 Type: short
 Q: Which space exploration fits this description: First woman in space.
 A: Valentina Tereshkova
-Choices: SpaceX reusable rockets ; Space Shuttle
+Choices: James Webb Space Telescope ; Laika
 
 Type: short
 Q: Which space exploration fits this description: First Moon landing: Armstrong and Aldrin.
 A: Apollo 11
-Choices: Chandrayaan-3 ; Mars rovers
+Choices: International Space Station ; Marc Garneau
 
 Type: short
 Q: Which space exploration fits this description: Successful failure, crew returned safely after an explosion.
 A: Apollo 13
-Choices: Space Shuttle ; Apollo 11
+Choices: Artemis II ; Starship
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sputnik 1, Laika, Yuri Gagarin (Vostok 1), Alouette 1).

@@ -53,37 +53,37 @@ Oligarchy and theocracy: Few systems are pure examples.
 Type: recall
 Q: What is gerrymandering?
 A: Drawing district lines to favour a party or group.
-Choices: Totalitarian regimes try to control all aspects of life and ideology, authoritarian ones mainly restrict politics. ; In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature.
+Choices: Courts can strike down laws that violate the constitution, established in the US by Marbury v. Madison in 1803. ; In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature.
 Why: It can lock in advantages. Independent commissions are one fix.
 
 Type: recall
 Q: How does the US Electoral College work?
 A: Voters choose electors who formally elect the president, with each state getting votes by representation.
-Choices: Drawing district lines to favour a party or group. ; Courts can strike down laws that violate the constitution, established in the US by Marbury v. Madison in 1803.
+Choices: The idea that people give up some freedom to the state in return for order and protection. ; Single-member plurality systems tend to produce two-party systems.
 Why: A candidate can win the popular vote and lose. Reform needs constitutional change or state compacts.
 
 Type: recall
 Q: What is judicial review?
 A: Courts can strike down laws that violate the constitution, established in the US by Marbury v. Madison in 1803.
-Choices: A monarch is head of state with powers limited by a constitution, while elected officials govern. ; In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature.
+Choices: In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature. ; Single-member plurality systems tend to produce two-party systems.
 Why: It guards constitutional limits. Critics call it unelected power.
 
 Type: recall
 Q: How does totalitarianism differ from authoritarianism?
 A: Totalitarian regimes try to control all aspects of life and ideology, authoritarian ones mainly restrict politics.
-Choices: Federal states divide power constitutionally between levels, unitary states concentrate it centrally. ; The candidate with the most votes in a district wins, even without a majority.
+Choices: Seats are allocated roughly in line with parties' vote shares. ; In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature.
 Why: Nazi Germany and Stalinist USSR were totalitarian. The line is not always clear.
 
 Type: recall
 Q: What is a constitutional monarchy?
 A: A monarch is head of state with powers limited by a constitution, while elected officials govern.
-Choices: Federal states divide power constitutionally between levels, unitary states concentrate it centrally. ; The idea that people give up some freedom to the state in return for order and protection.
+Choices: Voters choose electors who formally elect the president, with each state getting votes by representation. ; Seats are allocated roughly in line with parties' vote shares.
 Why: Canada and the UK are examples. The monarch's role is mostly symbolic.
 
 Type: recall
 Q: What are oligarchy and theocracy?
 A: Oligarchy is rule by a small elite, theocracy is rule by religious authority.
-Choices: Voters choose electors who formally elect the president, with each state getting votes by representation. ; Totalitarian regimes try to control all aspects of life and ideology, authoritarian ones mainly restrict politics.
+Choices: Federal states divide power constitutionally between levels, unitary states concentrate it centrally. ; The idea that people give up some freedom to the state in return for order and protection.
 Why: Power concentrates in a few hands or in clerics. Few systems are pure examples.
 
 Type: explain

@@ -66,49 +66,49 @@ Type: short
 Q: What is DALY?
 A: Disability-adjusted life year measuring disease burden.
 Also: Burden
-Choices: Remote care via technology. ; Insured people may overuse care.
+Choices: Sicker people more likely buy insurance. ; Mixed private insurance and public programs.
 Why: Metric. Cost.
 
 Type: recall
 Q: What is a QALY?
 A: A quality-adjusted life year used to evaluate treatments.
-Choices: First point of contact for routine care. ; Phase I safety, II efficacy, III large confirmation.
+Choices: Revenue drop when a drug loses exclusivity. ; First point of contact for routine care.
 Why: HTA. Cost.
 
 Type: short
 Q: What is health technology assessment?
 A: Evaluating the value of treatments.
-Choices: Drugs made from living cells. ; US public insurance for low-income people.
+Choices: Remote care via technology. ; Paying per procedure.
 Why: CADTH. Approval.
 
 Type: short
 Q: What is telehealth?
 A: Remote care via technology.
-Choices: One public entity pays for care. ; Mixed private insurance and public programs.
+Choices: Sicker people more likely buy insurance. ; Drugs made from living cells.
 Why: Access. In person.
 
 Type: short
 Q: Why do drug shortages occur?
 A: Fragile supply chains and low margins.
-Choices: Disability-adjusted life year measuring disease burden. ; Population-level prevention.
+Choices: Personal health information in Ontario. ; Regulates drugs and devices in Canada.
 Why: Global. Never.
 
 Type: short
 Q: What is a risk of AI in healthcare?
 A: Bias and errors in models.
-Choices: Paying for outcomes not volume. ; Evaluating the value of treatments.
+Choices: Government funds and provides care. ; Negotiate drug prices for insurers.
 Why: Oversight. None.
 
 Type: short
 Q: What does PHIPA protect?
 A: Personal health information in Ontario.
-Choices: A near copy of a biologic. ; Capacity limits against demand.
+Choices: Paying a fixed amount per patient. ; Controls referral to specialists.
 Why: Privacy. Billing.
 
 Type: short
 Q: Why are nurse shortages a problem?
 A: Burnout and demographic pressures.
-Choices: Bias and errors in models. ; Sicker people more likely buy insurance.
+Choices: Remote care via technology. ; A near copy of a biologic.
 Why: Capacity. Surplus.
 
 Type: explain

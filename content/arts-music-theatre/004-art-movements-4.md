@@ -31,42 +31,42 @@ Mexican Muralism: Giant public murals about history and workers.
 Type: short
 Q: Which art movement fits this description: Objects broken into shapes, seen from many angles at once.
 A: Cubism
-Choices: Realism ; Mexican Muralism
+Choices: Classical Greek art ; Surrealism
 
 Type: short
 Q: Which art movement fits this description: Speed, machines and modern life.
 A: Futurism
-Choices: Rococo ; Romanticism
+Choices: Art Nouveau ; Baroque
 
 Type: short
 Q: Which art movement fits this description: Lawren Harris, A. Y. Jackson, J. E. H. MacDonald (with Tom Thomson's influence)
 A: Group of Seven
-Choices: Abstract Expressionism ; Roman art
+Choices: Street art ; De Stijl / Bauhaus
 
 Type: short
 Q: Which art movement fits this description: Anti-art protest against WWI, Duchamp's urinal "Fountain."
 A: Dada
-Choices: Abstract Expressionism ; Roman art
+Choices: Roman art ; Islamic art
 
 Type: short
 Q: Which art movement fits this description: Dalí, Magritte, Miró, Max Ernst, Frida Kahlo (often linked)
 A: Surrealism
-Choices: Futurism ; Roman art
+Choices: Dada ; Cubism
 
 Type: short
 Q: Which art movement fits this description: Primary colours, grids and design that unites art and function.
 A: De Stijl / Bauhaus
-Choices: Islamic art ; Prehistoric art
+Choices: Fauvism ; Realism
 
 Type: short
 Q: Which art movement fits this description: Sleek geometric glamour in design and architecture.
 A: Art Deco
-Choices: Classical Greek art ; Dada
+Choices: De Stijl / Bauhaus ; Romanticism
 
 Type: short
 Q: Which art movement fits this description: Giant public murals about history and workers.
 A: Mexican Muralism
-Choices: Art Nouveau ; Baroque
+Choices: Expressionism ; Futurism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cubism, Futurism, Group of Seven, Dada).

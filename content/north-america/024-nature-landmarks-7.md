@@ -43,52 +43,52 @@ Badlands: Eroded, dinosaur-rich terrain in Alberta (Drumheller) and South Dakota
 Type: short
 Q: Which nature & landmark fits this description: Low flat land around the Gulf of Mexico.
 A: Gulf Coastal Plain
-Choices: Lake Tahoe ; Hurricane Alley
+Choices: Great Basin ; Isthmus of Panama
 
 Type: short
 Q: Which nature & landmark fits this description: One of the world's largest wetlands, around Hudson Bay.
 A: Hudson Bay Lowlands
-Choices: Long Island ; Hopewell Rocks
+Choices: Great Basin ; Sable Island
 
 Type: short
 Q: Which nature & landmark fits this description: Canada's most populated region, from Windsor to Quebec City, with rich farmland.
 A: Great Lakes-St. Lawrence Lowlands
-Choices: PEI National Park ; Gulf of St. Lawrence
+Choices: Latitude 49th parallel ; Columbia Icefield
 
 Type: short
 Q: Which nature & landmark fits this description: Fertile, low land where the Mississippi meets the Gulf.
 A: Mississippi Delta
-Choices: Appalachian Mountains ; Coast Mountains
+Choices: Mauna Kea ; Isthmus of Panama
 
 Type: short
 Q: Which nature & landmark fits this description: California's farm valley producing a large share of US fruits and vegetables.
 A: Central Valley
-Choices: Parliament Hill ; White Mountains
+Choices: Hudson River ; Manitoulin Island
 
 Type: short
 Q: Which nature & landmark fits this description: Nova Scotia farming valley famous for apples.
 A: Annapolis Valley
-Choices: Adirondack Mountains ; Cape Spear
+Choices: Lake Athabasca ; Everglades
 
 Type: short
 Q: Which nature & landmark fits this description: Tech hub in the San Francisco Bay Area.
 A: Silicon Valley
-Choices: Saint Elias Mountains ; Mauna Kea
+Choices: Mauna Kea ; Churchill River
 
 Type: short
 Q: Which nature & landmark fits this description: High plateau of red-rock canyons in the Four Corners region.
 A: Colorado Plateau
-Choices: Hopewell Rocks ; Ozark Mountains
+Choices: Snake River ; Rocky Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: High central plateau where most Mexicans live.
 A: Mexican Plateau
-Choices: Anticosti Island ; Nelson River
+Choices: PEI National Park ; Hudson River
 
 Type: short
 Q: Which nature & landmark fits this description: Desert region in Nevada and Utah where rivers drain to no ocean.
 A: Great Basin
-Choices: Labrador Current ; San Francisco Bay
+Choices: Ellesmere Island ; Ohio River
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gulf Coastal Plain, Hudson Bay Lowlands, Great Lakes-St. Lawrence Lowlands, Arctic Lowlands).

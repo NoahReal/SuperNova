@@ -66,49 +66,49 @@ Type: short
 Q: Which port is the world's busiest by containers?
 A: Shanghai.
 Also: Shanghai
-Choices: Strategic location and efficiency. ; Over a million.
+Choices: Crude oil. ; A deep ice-free Atlantic container port.
 Why: China. Rotterdam.
 
 Type: short
 Q: What is Rotterdam?
 A: Europe's largest port.
-Choices: Carriers sharing vessels to cut costs. ; Running ships slower to save fuel.
+Choices: Water levels and lock size. ; Red Sea attacks.
 Why: Netherlands. Hamburg.
 
 Type: short
 Q: What is notable about Port of Halifax?
 A: A deep ice-free Atlantic container port.
-Choices: Shorter Asia-Europe distance. ; Supply, demand and congestion.
+Choices: Extra cover for conflict zones. ; Roll-on roll-off for vehicles.
 Why: Canadian. Pacific.
 
 Type: short
 Q: Why is Prince Rupert notable?
 A: Closest North American port to Asia.
-Choices: Running ships slower to save fuel. ; Shanghai.
+Choices: A deep ice-free Atlantic container port. ; About 80 percent by volume.
 Why: Fast. Slow.
 
 Type: short
 Q: What is the Arctic route's appeal?
 A: Shorter Asia-Europe distance.
-Choices: Roll-on roll-off for vehicles. ; LNG, methanol and ammonia.
+Choices: Extra cover for conflict zones. ; Roll-on roll-off for vehicles.
 Why: Melt. Longer.
 
 Type: short
 Q: How many seafarers work globally?
 A: Over a million.
-Choices: About a fifth of global oil. ; Small demand changes amplify upstream.
+Choices: Water levels and lock size. ; Crude oil.
 Why: Crew. Few.
 
 Type: short
 Q: Why were crew changes hard in 2020?
 A: Pandemic border restrictions.
-Choices: Water levels and lock size. ; Europe's largest port.
+Choices: Crude oil. ; Carriers sharing vessels to cut costs.
 Why: Stranded. Easy.
 
 Type: short
 Q: Why do owners choose open registries?
 A: Lower costs and fewer rules.
-Choices: Red Sea attacks. ; A major Danish container carrier.
+Choices: Crude oil. ; Extra cover for conflict zones.
 Why: Panama. Higher.
 
 Type: explain

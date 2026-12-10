@@ -30,37 +30,37 @@ RRSP: Registered Retirement Savings Plan: contributions are tax-deductible; taxe
 Type: short
 Q: Which personal finance fits this description: Track income and spending, the 50/30/20 rule (needs/wants/saving) is a common start.
 A: Budgeting
-Choices: Insurance ; Non-registered account
+Choices: FIRE ; Inflation
 
 Type: short
 Q: Which personal finance fits this description: Cash for 3–6 months of expenses in a high-interest savings account.
 A: Emergency fund
-Choices: Non-registered account ; Dollar-cost averaging
+Choices: CPP and OAS ; RESP
 
 Type: short
 Q: Which personal finance fits this description: Automatically save or invest a fixed amount each payday.
 A: Pay yourself first
-Choices: RRSP ; Good vs bad debt
+Choices: FHSA ; Student loans
 
 Type: short
 Q: Which personal finance fits this description: Starting early matters most because growth compounds on itself.
 A: Compound growth
-Choices: Robo-advisors ; Taxes (Canada)
+Choices: Scams ; Net worth
 
 Type: short
 Q: Which personal finance fits this description: Cash loses buying power over time, investing aims to beat it.
 A: Inflation
-Choices: Insurance ; TFSA
+Choices: RRSP ; Net worth
 
 Type: short
 Q: Which personal finance fits this description: Tax-Free Savings Account: no tax on growth or withdrawals, room accumulates from age 18, 2026 annual limit $7,000.
 A: TFSA
-Choices: Dividend investing ; CPP and OAS
+Choices: Good vs bad debt ; Index investing
 
 Type: short
 Q: Which personal finance fits this description: Registered Retirement Savings Plan: contributions are tax-deductible, taxed when withdrawn, limit 18% of last year's income up to a yearly maximum.
 A: RRSP
-Choices: Inflation ; Credit score
+Choices: Budgeting ; Asset allocation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Budgeting, Emergency fund, Pay yourself first, Compound growth).

@@ -31,42 +31,42 @@ Which work is this: Pilgrims tell stories on the way to Becket's shrine: the Kni
 Type: short
 Q: Which work is this: Beowulf kills Grendel and Grendel's mother, then as an old king dies killing a dragon.
 A: Beowulf
-Choices: Hamlet ; Great Expectations
+Choices: The Great Gatsby ; Divine Comedy
 
 Type: short
 Q: Which work is this: Scheherazade tells a king a story each night to delay her execution: Sinbad, Aladdin and Ali Baba (the last two added by Antoine Galland).
 A: One Thousand and One Nights
-Choices: King Lear ; Beowulf
+Choices: Romeo and Juliet ; The Metamorphosis
 
 Type: short
 Q: Which work is this: History of Iran's kings and heroes, including Rostam and the tragedy of Rostam and Sohrab.
 A: Shahnameh
-Choices: Journey to the West ; Don Quixote
+Choices: Things Fall Apart ; Hamlet
 
 Type: short
 Q: Which work is this: The loves and life of the "shining prince" Genji.
 A: The Tale of Genji
-Choices: Hamlet ; Shahnameh
+Choices: The Aeneid ; Beowulf
 
 Type: short
 Q: Which work is this: Roland dies defending Charlemagne's rearguard at Roncevaux, refusing to blow his horn until too late.
 A: Song of Roland
-Choices: The Metamorphosis ; The Brothers Karamazov
+Choices: Pride and Prejudice ; The Aeneid
 
 Type: short
 Q: Which work is this: Dante, guided by Virgil and Beatrice, travels through Hell, Purgatory and Paradise.
 A: Divine Comedy
-Choices: Shahnameh ; Romeo and Juliet
+Choices: Journey to the West ; A Christmas Carol
 
 Type: short
 Q: Which work is this: Ten young people fleeing the plague tell 100 stories.
 A: The Decameron
-Choices: Crime and Punishment ; Things Fall Apart
+Choices: Alice's Adventures in Wonderland ; Beowulf
 
 Type: short
 Q: Which work is this: Pilgrims tell stories on the way to Becket's shrine: the Knight, the Miller, the Wife of Bath, the Pardoner.
 A: The Canterbury Tales
-Choices: Great Expectations ; Divine Comedy
+Choices: Oedipus Rex ; Animal Farm
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Beowulf, One Thousand and One Nights, Shahnameh, The Tale of Genji).

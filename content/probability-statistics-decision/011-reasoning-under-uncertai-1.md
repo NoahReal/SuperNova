@@ -44,25 +44,25 @@ Expected value decisions: One-off big losses may matter more than averages.
 Type: recall
 Q: Why are randomized controlled trials the gold standard?
 A: Random assignment balances other factors, so differences are due to the treatment.
-Choices: Compute probability-weighted payoffs and consider risk tolerance. ; 23 people give about a 50% chance.
+Choices: 23 people give about a 50% chance. ; Yes, switching wins two thirds of the time.
 Why: It controls hidden variables. Costly and sometimes unethical or impractical.
 
 Type: recall
 Q: How many people make a shared birthday more likely than not?
 A: 23 people give about a 50% chance.
-Choices: Compute probability-weighted payoffs and consider risk tolerance. ; Yes, switching wins two thirds of the time.
+Choices: Yes, switching wins two thirds of the time. ; Random assignment balances other factors, so differences are due to the treatment.
 Why: Many pairs exist: 253 pairs among 23 people. Intuition underestimates pairs.
 
 Type: recall
 Q: Should you switch in the Monty Hall problem?
 A: Yes, switching wins two thirds of the time.
-Choices: 23 people give about a 50% chance. ; Compute probability-weighted payoffs and consider risk tolerance.
+Choices: Random assignment balances other factors, so differences are due to the treatment. ; Compute probability-weighted payoffs and consider risk tolerance.
 Why: The host's reveal gives information. Many reject it because it feels like 50/50.
 
 Type: recall
 Q: How do you choose between uncertain options?
 A: Compute probability-weighted payoffs and consider risk tolerance.
-Choices: Yes, switching wins two thirds of the time. ; Random assignment balances other factors, so differences are due to the treatment.
+Choices: Random assignment balances other factors, so differences are due to the treatment. ; Yes, switching wins two thirds of the time.
 Why: Expected value averages outcomes. One-off big losses may matter more than averages.
 
 Type: explain

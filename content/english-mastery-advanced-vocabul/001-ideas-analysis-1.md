@@ -62,43 +62,43 @@ Cogent: Describes arguments, not people.
 Type: short
 Q: What does “ephemeral” (ih-FEM-er-ul) mean?
 A: Lasting a very short time.
-Choices: To describe or outline something precisely. ; Most noticeable or important.
+Choices: Showing great attention to detail. ; Most noticeable or important.
 Why: Example: The fame of a viral video is ephemeral. Neutral to formal, often describes beauty, fashion or digital trends.
 
 Type: short
 Q: What does “ubiquitous” (yoo-BIK-wih-tus) mean?
 A: Seeming to be everywhere at once.
-Choices: Most noticeable or important. ; Clear, logical and convincing.
+Choices: To make something bad better. ; Very weak or slight.
 Why: Example: Smartphones are now ubiquitous. Formal, it implies presence, not importance.
 
 Type: recall
 Q: What does “pragmatic” (prag-MAT-ik) mean?
 A: Dealing with things sensibly and practically rather than ideally.
-Choices: To place two things side by side to highlight a contrast. ; Stated or appearing to be true, but not necessarily so.
+Choices: To cause something, often bad, to continue. ; To estimate or conclude something by extending known facts.
 Why: Example: She took a pragmatic approach to the budget cuts. Usually positive, can hint at lacking principle.
 
 Type: short
 Q: What does “meticulous” (muh-TIK-yuh-lus) mean?
 A: Showing great attention to detail.
-Choices: To make something bad better. ; Most noticeable or important.
+Choices: Not harmful or offensive. ; Seeming to be everywhere at once.
 Why: Example: He kept meticulous records of every expense. Positive, extreme versions sound obsessive.
 
 Type: recall
 Q: What does “equivocal” (ih-KWIV-uh-kul) mean?
 A: Open to more than one interpretation, often deliberately vague.
-Choices: To place two things side by side to highlight a contrast. ; Understood by only a small, specialized group.
+Choices: To confirm or support a statement with additional evidence. ; To estimate or conclude something by extending known facts.
 Why: Example: The minister gave an equivocal answer. Formal, the opposite is unequivocal, meaning clear.
 
 Type: recall
 Q: What does “ambivalent” (am-BIV-uh-lent) mean?
 A: Having mixed or conflicting feelings about something.
-Choices: Open to more than one interpretation, often deliberately vague. ; Essentially different and not able to be compared.
+Choices: Open to more than one interpretation, often deliberately vague. ; To prevent something from happening or make it impossible.
 Why: Example: I feel ambivalent about moving abroad. Not the same as indifferent, which means not caring.
 
 Type: short
 Q: What does “cogent” (KOH-jent) mean?
 A: Clear, logical and convincing.
-Choices: Using very few words. ; Not harmful or offensive.
+Choices: To make something bad better. ; To provide evidence supporting a claim.
 Why: Example: She made a cogent case for reform. Describes arguments, not people.
 
 Type: explain

@@ -62,43 +62,43 @@ mRNA vaccines: Cold storage needed.
 Type: short
 Q: What are the types of point mutation?
 A: Silent, missense and nonsense.
-Choices: They can self-renew and differentiate. ; Carriers resist malaria.
+Choices: Carriers resist malaria. ; Regulatory proteins binding promoters and enhancers.
 Why: They differ in effect on protein. Most are neutral or harmful.
 
 Type: recall
 Q: How does gel electrophoresis separate DNA?
 A: Electric current moves fragments through a gel, smaller ones move farther.
-Choices: They deliver instructions for cells to make an antigen, prompting immunity. ; It mapped the roughly 3 billion base pairs of human DNA.
+Choices: The immune system attacks the body's own tissues. ; The fast, nonspecific first line of defense.
 Why: Used for fingerprinting. Needs a size ladder.
 
 Type: recall
 Q: What is innate immunity?
 A: The fast, nonspecific first line of defense.
-Choices: The immune system attacks the body's own tissues. ; They deliver instructions for cells to make an antigen, prompting immunity.
+Choices: Electric current moves fragments through a gel, smaller ones move farther. ; They bind specific antigens to neutralise or mark pathogens.
 Why: Includes skin and phagocytes. No memory.
 
 Type: recall
 Q: What is adaptive immunity?
 A: A slower, specific response that remembers pathogens.
-Choices: It mapped the roughly 3 billion base pairs of human DNA. ; They train memory cells without causing disease.
+Choices: They bind specific antigens to neutralise or mark pathogens. ; They train memory cells without causing disease.
 Why: T cells and B cells. Basis of vaccines.
 
 Type: recall
 Q: What do antibodies do?
 A: They bind specific antigens to neutralise or mark pathogens.
-Choices: Electric current moves fragments through a gel, smaller ones move farther. ; The fast, nonspecific first line of defense.
+Choices: The fast, nonspecific first line of defense. ; The immune system attacks the body's own tissues.
 Why: Produced by B cells. Specific to one target.
 
 Type: recall
 Q: How do vaccines protect?
 A: They train memory cells without causing disease.
-Choices: Electric current moves fragments through a gel, smaller ones move farther. ; A slower, specific response that remembers pathogens.
+Choices: Misfolded proteins that cause others to misfold. ; It mapped the roughly 3 billion base pairs of human DNA.
 Why: Types include mRNA and inactivated. Boosters maintain immunity.
 
 Type: recall
 Q: How do mRNA vaccines work?
 A: They deliver instructions for cells to make an antigen, prompting immunity.
-Choices: Electric current moves fragments through a gel, smaller ones move farther. ; They bind specific antigens to neutralise or mark pathogens.
+Choices: They bind specific antigens to neutralise or mark pathogens. ; A slower, specific response that remembers pathogens.
 Why: MRNA degrades quickly. Cold storage needed.
 
 Type: explain

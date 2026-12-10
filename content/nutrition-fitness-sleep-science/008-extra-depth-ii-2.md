@@ -65,43 +65,43 @@ Hydration: Ten.
 Type: short
 Q: What is a common sugar limit?
 A: Under 10 percent of calories.
-Choices: It raises blood pressure. ; Sunlight on skin and some foods.
+Choices: Memory consolidation and emotional processing. ; Signals night to the body.
 Why: Lower is better. 50.
 
 Type: short
 Q: Why limit saturated fat?
 A: It raises LDL cholesterol.
-Choices: Alternating hard bursts and rest. ; Fatty fish, flax and walnuts.
+Choices: About 7. ; Lower reps with heavy loads.
 Why: Replace with unsaturated. Increase.
 
 Type: short
 Q: Why avoid trans fat?
 A: It raises LDL and lowers HDL.
-Choices: After exercise to maintain flexibility. ; Gradually increasing training stress.
+Choices: Physical restoration and hormone release. ; Signals night to the body.
 Why: Banned in many places. Healthy.
 
 Type: short
 Q: What is a source of omega-3?
 A: Fatty fish, flax and walnuts.
-Choices: Half-life around five hours. ; Calories burned at rest.
+Choices: About 7. ; Raises temperature and prepares muscles.
 Why: Supports heart health. Candy.
 
 Type: short
 Q: Where does vitamin D come from?
 A: Sunlight on skin and some foods.
-Choices: Only partly. ; About 7 to 9 hours.
+Choices: Adaptation occurs during rest. ; The roughly 24-hour body clock.
 Why: Helps calcium absorption. Salt.
 
 Type: short
 Q: Who is most at risk of iron deficiency?
 A: Menstruating women and vegetarians.
-Choices: Only partly. ; The roughly 24-hour body clock.
+Choices: Memory consolidation and emotional processing. ; Energy in versus energy out.
 Why: Pair with vitamin C. Men.
 
 Type: short
 Q: Why limit sodium?
 A: It raises blood pressure.
-Choices: Carbohydrates, protein and fat. ; Half-life around five hours.
+Choices: Half-life around five hours. ; About 7 to 9 hours.
 Why: Most comes from processed food. Needs more.
 
 Type: recall

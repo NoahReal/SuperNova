@@ -59,44 +59,44 @@ Property tax: Cities cannot levy income tax.
 Type: recall
 Q: What are the Canada Health Act principles?
 A: Public administration, comprehensiveness, universality, portability and accessibility.
-Choices: A distinct Indigenous people with mixed First Nations and European ancestry. ; Local roads, transit, water, policing, parks and zoning.
+Choices: A federal law of 1876 governing First Nations status and bands. ; Quebec uses civil law, the other provinces common law.
 Why: Medicare is delivered by provinces. Pharmacare and dental are not covered by the act.
 
 Type: short
 Q: What is the Canada Health Transfer?
 A: Federal funding for provincial health care.
-Choices: Provincial governments. ; Property taxes.
+Choices: Represents the Crown in each province. ; The head of a provincial government.
 Why: Largest transfer to provinces. Does not equal Medicare itself.
 
 Type: recall
 Q: What legal system does Quebec use for private law?
 A: Quebec uses civil law, the other provinces common law.
-Choices: Their powers are delegated by Parliament, not constitutionally guaranteed. ; Elected citywide, with councillors elected by ward or at large.
+Choices: A federal law of 1876 governing First Nations status and bands. ; Public administration, comprehensiveness, universality, portability and accessibility.
 Why: Civil Code in Quebec. Criminal law is federal and common law across the country.
 
 Type: short
 Q: Who creates municipalities?
 A: Provincial governments.
-Choices: No, provincial legislatures are unicameral. ; Federal funding for provincial health care.
+Choices: Federal funding for provincial health care. ; The head of a provincial government.
 Why: Municipal powers are delegated. Cities cannot control their own existence.
 
 Type: recall
 Q: What do municipalities handle?
 A: Local roads, transit, water, policing, parks and zoning.
-Choices: A comprehensive land claim agreement like Nunavut's. ; Elected citywide, with councillors elected by ward or at large.
+Choices: Crown must consult Indigenous peoples before actions that affect their rights. ; Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
 Why: Property taxes fund most of it. Health and education are provincial.
 
 Type: recall
 Q: How are most mayors chosen?
 A: Elected citywide, with councillors elected by ward or at large.
-Choices: Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north. ; A system without political parties used in Nunavut and the NWT.
+Choices: Local roads, transit, water, policing, parks and zoning. ; Federal payments that help poorer provinces provide comparable services.
 Why: Powers vary by province. Ontario mayors have strong-mayor powers in some cities.
 
 Type: short
 Q: What is the main municipal revenue source?
 A: Property taxes.
 Also: Property tax
-Choices: Federal funding for provincial health care. ; The head of a provincial government.
+Choices: No, provincial legislatures are unicameral. ; Provincial governments.
 Why: Plus fees and transfers. Cities cannot levy income tax.
 
 Type: explain

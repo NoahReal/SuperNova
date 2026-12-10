@@ -65,49 +65,49 @@ inter: Using within.
 Type: short
 Q: What does vert mean?
 A: To turn.
-Choices: Within. ; To carry.
+Choices: Again or back. ; All.
 Why: Convert turns into another form. Using look.
 
 Type: short
 Q: What does tract mean?
 A: To pull.
-Choices: Over or excessive. ; Before.
+Choices: Under. ; Sound.
 Why: Tractor pulls. Using push.
 
 Type: short
 Q: What does cred mean?
 A: To believe.
-Choices: To say. ; To build.
+Choices: Under or below. ; Water.
 Why: Credible can be believed. Using give.
 
 Type: short
 Q: What does vid or vis mean?
 A: To see.
-Choices: After. ; To build.
+Choices: One. ; Under or below.
 Why: Video means I see. Using hear.
 
 Type: short
 Q: What does aud mean?
 A: To hear.
-Choices: Again or back. ; All.
+Choices: Against. ; Large.
 Why: Audience hears. Using see.
 
 Type: short
 Q: What does ante mean?
 A: Before.
-Choices: Under. ; Sound.
+Choices: Again or back. ; To say.
 Why: Anteroom is before. Using after.
 
 Type: short
 Q: What does post mean?
 A: After.
-Choices: Under or below. ; Water.
+Choices: Water. ; Sound.
 Why: Postpone puts off until after. Using before.
 
 Type: short
 Q: What does inter mean?
 A: Between.
-Choices: One. ; Under or below.
+Choices: Under. ; Within.
 Why: International is between nations. Using within.
 
 Type: explain

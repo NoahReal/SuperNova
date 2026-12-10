@@ -71,52 +71,52 @@ Who was the winner of Ligue 1 (France) 2006-07? Lyon.
 Type: short
 Q: Who was the winner of Serie A (Italy) 2023-24?
 A: Inter Milan
-Choices: Ballon d'Or (men) 1961 ; Bayern Munich
+Choices: AC Milan ; Karl-Heinz Rummenigge (West Germany)
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2025-26?
 A: Inter Milan
-Choices: AC Milan ; Karl-Heinz Rummenigge (West Germany)
+Choices: Premier League (England) 2015-16 ; FIFA World Cup 1994
 
 Type: short
 Q: Which championship fits this description: VfB Stuttgart
 A: Bundesliga (Germany) 2006-07
-Choices: Manchester City ; FIFA World Cup 1994
+Choices: UEFA Women's Champions League 2022 ; Karl-Heinz Rummenigge (West Germany)
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2009-10?
 A: Bayern Munich
-Choices: UEFA Women's Champions League 2025 ; Karl-Heinz Rummenigge (West Germany)
+Choices: UEFA European Championship (Euros) 1988 ; Ajax
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2012-13?
 A: Bayern Munich
-Choices: UEFA European Championship (Euros) 1988 ; Ajax
+Choices: Alexia Putellas (Spain) ; Ballon d'Or (men) 1998
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2015-16?
 A: Bayern Munich
-Choices: Alexia Putellas (Spain) ; Ballon d'Or (men) 1998
+Choices: UEFA European Championship (Euros) 2012 ; FIFA World Cup 1998
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2017-18?
 A: Bayern Munich
-Choices: UEFA European Championship (Euros) 2012 ; FIFA World Cup 1998
+Choices: Ballon d'Or (men) 2005 ; FIFA World Cup 1930
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2020-21?
 A: Bayern Munich
-Choices: Ballon d'Or (men) 2005 ; FIFA World Cup 1930
+Choices: FIFA World Cup 2022 ; Ballon d'Or (men) 2005
 
 Type: short
 Q: Which championship fits this description: Leverkusen went unbeaten under Xabi Alonso
 A: Bundesliga (Germany) 2023-24
-Choices: FIFA World Cup 2022 ; Ballon d'Or (men) 2005
+Choices: Palmeiras ; Serie A (Italy) 2005-06
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2004-05?
 A: Lyon
-Choices: Copa Libertadores 2023 ; Serie A (Italy) 2019-20
+Choices: West Germany ; Atlético Madrid
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Serie A (Italy) 2023-24, Serie A (Italy) 2024-25, Serie A (Italy) 2025-26, Bundesliga (Germany) 2004-05).

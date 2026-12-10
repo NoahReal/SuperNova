@@ -62,7 +62,7 @@ Chronic vs acute: Assuming acute is worse.
 Type: recall
 Q: What is the difference between bacteria and viruses?
 A: Bacteria are living cells, viruses need host cells to reproduce.
-Choices: The body's release of hormones that prepare it to react. ; They train the immune system to recognise a pathogen before real exposure.
+Choices: They train the immune system to recognise a pathogen before real exposure. ; The force of blood against artery walls.
 Why: Infection basics. Using antibiotics for viruses.
 
 Type: recall
@@ -86,7 +86,7 @@ Why: Anatomy. Thinking the stomach absorbs most.
 Type: short
 Q: What does energy balance mean?
 A: Calories in versus calories out.
-Choices: Absorbing most nutrients. ; Chronic lasts long, acute begins suddenly.
+Choices: Chronic lasts long, acute begins suddenly. ; Absorbing most nutrients.
 Why: Nutrition. Ignoring food quality.
 
 Type: recall

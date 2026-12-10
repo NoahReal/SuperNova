@@ -47,31 +47,31 @@ Deferred tax: Complex to forecast.
 Type: recall
 Q: How did IFRS 16 change leases?
 A: Most leases now appear on the balance sheet.
-Choices: Cost minus residual value divided by useful life. ; Accounting and tax rules recognise income and expenses at different times.
+Choices: Current assets divided by current liabilities, indicating liquidity. ; Profits boosted by accounting choices or one-offs.
 Why: Raises assets and debt. Complicates comparison.
 
 Type: short
 Q: Why do public companies issue quarterly reports?
 A: Investors need timely information.
-Choices: Whether statements are fairly presented. ; Operating, investing and financing.
+Choices: Financial leverage. ; Net income divided by shareholders' equity.
 Why: Short-term focus risk. Costs.
 
 Type: short
 Q: What does an auditor's report tell users?
 A: Whether statements are fairly presented.
-Choices: Financial leverage. ; Net income divided by shareholders' equity.
+Choices: Operating, investing and financing. ; Financial leverage.
 Why: Key audit matters noted. Not a guarantee.
 
 Type: recall
 Q: What does inventory turnover show?
 A: How often inventory is sold and replaced.
-Choices: Public companies use IFRS, private companies may use ASPE, which is simpler. ; Combining a parent and its subsidiaries as one entity.
+Choices: Accrual records when earned or incurred, not when cash moves. ; Most leases now appear on the balance sheet.
 Why: High means efficient. Too high risks stockouts.
 
 Type: recall
 Q: Why do deferred taxes arise?
 A: Accounting and tax rules recognise income and expenses at different times.
-Choices: Accrual records when earned or incurred, not when cash moves. ; Current assets divided by current liabilities, indicating liquidity.
+Choices: Accrual records when earned or incurred, not when cash moves. ; Combining a parent and its subsidiaries as one entity.
 Why: Timing differences reverse. Complex to forecast.
 
 Type: explain

@@ -1,0 +1,66 @@
+---
+id: rules-4
+title: Officials, Equipment and 5 more
+unit: rules
+visuals: cmap:Officials ; Equipment ; NHL season ; Body checking ; Plus-minus ; Shutout ; Save percentage / GAA | links
+builds_on: rules-3
+---
+
+## The basic idea
+
+Officials: Two referees call penalties and goals; two linesmen call offside and icing and break up fights. The NHL uses video review and coach's challenges.
+
+Equipment: Skates, stick, helmet, gloves, pads; goalies wear much bigger pads, a blocker and a catching glove.
+
+NHL season: 82 regular-season games, then 16 teams in four best-of-seven rounds for the Stanley Cup.
+
+Body checking: Hitting an opponent who has the puck with hip or shoulder is legal in men's pro hockey but not in women's or youth leagues (the PWHL allows more contact than pa.
+
+## More to know
+
+Plus-minus: +1 when on ice for a team even-strength goal, -1 when on ice for a goal against.
+
+Shutout: A goalie allowing no goals in a game.
+
+Save percentage / GAA: Key goalie stats: share of shots stopped, and goals allowed per 60 minutes.
+
+## Questions
+
+Type: short
+Q: Which rule fits this description: Two referees call penalties and goals, two linesmen call offside and icing and break up fights. The NHL uses video review and coach's challenges.
+A: Officials
+Choices: Game length ; The aim
+
+Type: short
+Q: Which rule fits this description: Skates, stick, helmet, gloves, pads, goalies wear much bigger pads, a blocker and a catching glove.
+A: Equipment
+Choices: The aim ; Misconduct and game misconduct
+
+Type: short
+Q: Which rule fits this description: 82 regular-season games, then 16 teams in four best-of-seven rounds for the Stanley Cup.
+A: NHL season
+Choices: Penalty shot ; Shutout
+
+Type: short
+Q: Which rule fits this description: Hitting an opponent who has the puck with hip or shoulder is legal in men's pro hockey but not in women's or youth leagues (the PWHL allows more contact than pa
+A: Body checking
+Choices: Pulling the goalie ; Icing
+
+Type: short
+Q: Which rule fits this description: +1 when on ice for a team even-strength goal, -1 when on ice for a goal against.
+A: Plus-minus
+Choices: Body checking ; Offside
+
+Type: short
+Q: Which rule fits this description: A goalie allowing no goals in a game.
+A: Shutout
+Choices: Line changes ; Penalty shot
+
+Type: short
+Q: Which rule fits this description: Key goalie stats: share of shots stopped, and goals allowed per 60 minutes.
+A: Save percentage / GAA
+Choices: Playoff OT ; Rink
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Officials, Equipment, NHL season, Body checking).
+Model: Officials: Two referees call penalties and goals, two linesmen call offside and icing and break up fights. The NHL uses video review and coach's challenges. Equipment: Skates, stick, helmet, gloves, pads, goalies wear much bigger pads, a blocker and a catching glove. NHL season: 82 regular-season games, then 16 teams in four best-of-seven rounds for the Stanley Cup.

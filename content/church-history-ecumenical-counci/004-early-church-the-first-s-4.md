@@ -53,37 +53,37 @@ Pentarchy: Rome claimed primacy of jurisdiction; the East saw primacy of honor.
 Type: recall
 Q: How did monasticism begin?
 A: Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius.
-Choices: A North African movement that held sacraments from clergy who had betrayed the faith were invalid. ; It reaffirmed Nicaea, affirmed the divinity of the Holy Spirit and gave the creed its Nicene-Constantinopolitan form.
+Choices: It condemned monothelitism and affirmed Christ has two wills, divine and human. ; It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person.
 Why: Seeking holiness apart from worldly Christianity. Benedict later gave the West a rule.
 
 Type: recall
 Q: What is the Rule of Benedict?
 A: A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
-Choices: It condemned the Three Chapters, writings seen as Nestorian, to win back anti-Chalcedonians. ; It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person.
+Choices: The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles. ; A North African movement that held sacraments from clergy who had betrayed the faith were invalid.
 Why: It balanced moderate discipline. Benedictines preserved learning in the West.
 
 Type: recall
 Q: Why was Pope Gregory I (590-604) significant?
 A: He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration.
-Choices: Teaching associated with Nestorius that stressed the distinction of Christ's two natures, seeming to split him into two persons. ; Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this.
+Choices: Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius. ; The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church.
 Why: Rome filled the gap left by imperial decline. Gregorian chant is named after him by tradition.
 
 Type: recall
 Q: What was the Synod of Whitby (664)?
 A: It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition.
-Choices: A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora. ; The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles.
+Choices: A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora. ; Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
 Why: King Oswiu chose Roman practice. Tied the English church to the Roman world.
 
 Type: recall
 Q: How did the Arab conquests affect Christianity?
 A: They took Egypt, Syria and North Africa by the 640s, shrinking the Christian heartland and Chalcedonian influence.
-Choices: It reaffirmed Nicaea, affirmed the divinity of the Holy Spirit and gave the creed its Nicene-Constantinopolitan form. ; A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
+Choices: It restored icons, distinguishing veneration (proskynesis) from worship due to God alone. ; The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church.
 Why: Christians became dhimmi minorities. Constantinople and Rome grew apart.
 
 Type: recall
 Q: What was the pentarchy?
 A: The five patriarchates of Rome, Constantinople, Alexandria, Antioch and Jerusalem.
-Choices: Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith. ; Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this.
+Choices: He shaped Western theology on grace, original sin and the City of God, and fought Pelagius and the Donatists. ; Teaching associated with Nestorius that stressed the distinction of Christ's two natures, seeming to split him into two persons.
 Why: Authority was shared by five major sees. Rome claimed primacy of jurisdiction, the East saw primacy of honor.
 
 Type: explain

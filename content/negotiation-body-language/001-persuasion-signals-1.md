@@ -68,31 +68,31 @@ Active listening: Faking attention is obvious.
 Type: recall
 Q: What is a BATNA?
 A: Your best alternative to a negotiated agreement, setting your walk-away power.
-Choices: Posture may affect feelings but hormone claims failed replication. ; No: evidence shows people are poor lie detectors, and cues are weak.
+Choices: Make smaller and slower concessions, and trade them for something. ; High-context cultures rely on relationships and indirect messages, low-context on explicit terms.
 Why: Strong alternatives give leverage. Overestimating your BATNA causes failed deals.
 
 Type: recall
 Q: What is a ZOPA?
 A: The zone of possible agreement where both sides' acceptable ranges overlap.
-Choices: People feel obliged to return favors and concessions. ; Your best alternative to a negotiated agreement, setting your walk-away power.
+Choices: The party under more time pressure concedes more. ; Separate people from the problem, focus on interests, generate options and use objective criteria.
 Why: Deals exist only inside it. Hidden reservation prices make it hard to see.
 
 Type: recall
 Q: Why make the first offer?
 A: It anchors the range around your number.
-Choices: Separate people from the problem, focus on interests, generate options and use objective criteria. ; Moderate steady contact signals confidence and honesty.
+Choices: The party under more time pressure concedes more. ; The zone of possible agreement where both sides' acceptable ranges overlap.
 Why: Initial values pull later offers. An extreme anchor can end talks.
 
 Type: recall
 Q: What is the difference between interests and positions?
 A: Positions are what people demand, interests are why they want it.
-Choices: Your best alternative to a negotiated agreement, setting your walk-away power. ; The zone of possible agreement where both sides' acceptable ranges overlap.
+Choices: Repeating the last few words to encourage elaboration, per Chris Voss. ; No: evidence shows people are poor lie detectors, and cues are weak.
 Why: Interests allow creative trades. Fixating on positions yields stalemate.
 
 Type: recall
 Q: What are the four points of Getting to Yes?
 A: Separate people from the problem, focus on interests, generate options and use objective criteria.
-Choices: People follow what others do, especially when uncertain. ; Paraphrasing and asking questions to confirm understanding.
+Choices: Observing normal behavior first so deviations stand out. ; People feel obliged to return favors and concessions.
 Why: Reduces haggling. Needs a cooperative counterpart.
 
 Type: short
@@ -105,13 +105,13 @@ Type: short
 Q: Why is silence powerful in negotiation?
 A: People fill silence with concessions.
 Also: Silence
-Choices: Trade items each side values differently. ; Tendency to defer to perceived experts.
+Choices: Tendency to defer to perceived experts. ; Trade items each side values differently.
 Why: Pauses invite information. Awkward for many.
 
 Type: recall
 Q: What is active listening?
 A: Paraphrasing and asking questions to confirm understanding.
-Choices: Be clear, brief and offer an alternative if possible. ; Posture may affect feelings but hormone claims failed replication.
+Choices: High-context cultures rely on relationships and indirect messages, low-context on explicit terms. ; People feel obliged to return favors and concessions.
 Why: Shows respect and uncovers needs. Faking attention is obvious.
 
 Type: explain

@@ -56,37 +56,37 @@ Circuits series and parallel: One failure breaks series.
 Type: recall
 Q: What do stress and strain describe?
 A: Stress is force per area, strain is relative deformation.
-Choices: Pressure is transmitted equally in a fluid, so a larger piston gives more force. ; Cracks grow from repeated loading below ultimate strength.
+Choices: Pressure is transmitted equally in a fluid, so a larger piston gives more force. ; Material at top and bottom resists bending efficiently.
 Why: Their ratio is stiffness. Materials fail at yield or fracture.
 
 Type: recall
 Q: What is fatigue failure?
 A: Cracks grow from repeated loading below ultimate strength.
-Choices: Stress is force per area, strain is relative deformation. ; Integrating parts into a whole that meets requirements.
+Choices: It changes AC voltage using coupled coils. ; Backup components keep systems working when one fails.
 Why: Aircraft are inspected for it. Hard to see until sudden.
 
 Type: recall
 Q: Why is no heat engine perfectly efficient?
 A: The second law means some heat must be rejected.
-Choices: Material at top and bottom resists bending efficiently. ; Cracks grow from repeated loading below ultimate strength.
+Choices: Integrating parts into a whole that meets requirements. ; Material at top and bottom resists bending efficiently.
 Why: Carnot limit depends on temperatures. Real engines fall short.
 
 Type: short
 Q: How are torque and power related?
 A: Power equals torque times rotational speed.
-Choices: Wind-induced resonance can destroy bridges. ; Strength versus weight versus cost.
+Choices: Series adds, parallel lowers the total. ; Strength versus weight versus cost.
 Why: Gearing trades one for the other. High torque is not high power.
 
 Type: recall
 Q: What does the Nyquist rate say?
 A: Sample at more than twice the highest frequency to capture a signal.
-Choices: Reducing defects to about 3.4 per million. ; Backup components keep systems working when one fails.
+Choices: It changes AC voltage using coupled coils. ; Material at top and bottom resists bending efficiently.
 Why: Prevents aliasing. Higher rates cost data.
 
 Type: short
 Q: How does resistance combine in series versus parallel?
 A: Series adds, parallel lowers the total.
-Choices: Eliminating waste to deliver value efficiently. ; Power equals torque times rotational speed.
+Choices: Power equals torque times rotational speed. ; Concrete resists compression, steel resists tension.
 Why: Current splits in parallel. One failure breaks series.
 
 Type: explain

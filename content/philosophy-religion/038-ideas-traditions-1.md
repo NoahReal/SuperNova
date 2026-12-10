@@ -68,49 +68,49 @@ Hinduism (deep dive): Diverse beliefs and practices.
 Type: short
 Q: What is the Socratic method?
 A: Teaching through questions that expose contradictions.
-Choices: The Torah and the Talmud. ; Catholic, Orthodox and Protestant.
+Choices: The Torah and the Talmud. ; Dharma, karma, samsara and moksha.
 Why: Dialogue draws out assumptions. Can frustrate those who want answers.
 
 Type: recall
 Q: What does the allegory of the cave mean?
 A: People mistake shadows for reality until education turns them to truth.
-Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; Shahada, prayer, almsgiving, fasting in Ramadan and Hajj.
+Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; Traditional religious values lost authority, leaving a need to create new meaning.
 Why: Knowledge requires leaving comfort. Elitist reading is debated.
 
 Type: recall
 Q: What did Descartes mean by I think, therefore I am?
 A: Doubting everything leaves the thinking self as certain.
-Choices: Western philosophy stresses analysis and debate, Eastern often stresses harmony and practice. ; Shahada, prayer, almsgiving, fasting in Ramadan and Hajj.
+Choices: A monotheistic faith founded by Guru Nanak in the 15th century Punjab. ; Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness.
 Why: Foundation for rationalism. Mind-body dualism creates problems.
 
 Type: recall
 Q: How do empiricism and rationalism differ?
 A: Empiricists say knowledge comes from experience, rationalists from reason.
-Choices: Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness. ; Separation of religion and state, ensuring neutrality in public institutions.
+Choices: Doubting everything leaves the thinking self as certain. ; How mental states relate to physical brain states.
 Why: Locke and Hume versus Descartes. Kant tried to combine them.
 
 Type: recall
 Q: What does existentialism claim?
 A: Existence precedes essence: people create meaning through choices, per Sartre.
-Choices: The principle that intentional actions have consequences shaping future lives. ; Act only on principles you could will as universal laws.
+Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
 Why: Freedom brings responsibility. Can lead to anxiety.
 
 Type: recall
 Q: What is Stoicism?
 A: A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius.
-Choices: The principle that intentional actions have consequences shaping future lives. ; Doubting everything leaves the thinking self as certain.
+Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
 Why: Judgments cause distress. Can be read as passive.
 
 Type: recall
 Q: What are the Four Noble Truths?
 A: Life involves suffering, its cause is craving, it can end, the path is the Eightfold Path.
-Choices: Act only on principles you could will as universal laws. ; Believing in God has infinite upside and little cost, so it is rational to believe.
+Choices: How mental states relate to physical brain states. ; People mistake shadows for reality until education turns them to truth.
 Why: Ending craving ends suffering. Interpretations vary by school.
 
 Type: short
 Q: What are core Hindu concepts?
 A: Dharma, karma, samsara and moksha.
-Choices: The Torah and the Talmud. ; Catholic, Orthodox and Protestant.
+Choices: Teaching through questions that expose contradictions. ; Catholic, Orthodox and Protestant.
 Why: Cycle of rebirth ends in liberation. Diverse beliefs and practices.
 
 Type: explain

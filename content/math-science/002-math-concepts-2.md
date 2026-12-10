@@ -31,42 +31,42 @@ Trigonometry: Relationships of angles and sides (sine, cosine, tangent).
 Type: short
 Q: Which math concept fits this description: 1, 1, 2, 3, 5, 8, 13…: each number is the sum of the two before, ratio approaches φ.
 A: Fibonacci sequence
-Choices: Statistics ; Euler's identity
+Choices: Golden ratio (φ) ; Boolean logic
 
 Type: short
 Q: Which math concept fits this description: a² + b² = c² in a right triangle.
 A: Pythagorean theorem
-Choices: Bayes' theorem ; Functions
+Choices: Irrational numbers ; Statistics
 
 Type: short
 Q: Which math concept fits this description: Geometry of flat space built from five axioms (Euclid's Elements).
 A: Euclidean geometry
-Choices: Infinity ; Euler's identity
+Choices: Topology ; Probability
 
 Type: short
 Q: Which math concept fits this description: Curved spaces where parallel lines can meet, used in relativity.
 A: Non-Euclidean geometry
-Choices: Pi (π) ; Poincaré conjecture
+Choices: Riemann Hypothesis ; Statistics
 
 Type: short
 Q: Which math concept fits this description: Using symbols for unknowns to solve equations, from al-Khwarizmi's al-jabr.
 A: Algebra
-Choices: Golden ratio (φ) ; Euler's identity
+Choices: Fermat's Last Theorem ; Calculus
 
 Type: short
 Q: Which math concept fits this description: A rule that gives exactly one output for each input.
 A: Functions
-Choices: Irrational numbers ; Statistics
+Choices: Pi (π) ; Calculus
 
 Type: short
 Q: Which math concept fits this description: The inverse of exponents: log₁₀(1000) = 3, invented by Napier to speed up calculation.
 A: Logarithms
-Choices: Topology ; Probability
+Choices: Imaginary and complex numbers ; Calculus
 
 Type: short
 Q: Which math concept fits this description: Relationships of angles and sides (sine, cosine, tangent).
 A: Trigonometry
-Choices: Riemann Hypothesis ; Statistics
+Choices: Euclidean geometry ; Calculus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fibonacci sequence, Pythagorean theorem, Euclidean geometry, Non-Euclidean geometry).

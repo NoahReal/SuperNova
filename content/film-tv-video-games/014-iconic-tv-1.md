@@ -30,37 +30,37 @@ The X-Files: Filmed in Vancouver for its first five seasons.
 Type: short
 Q: Which iconic tv fits this description: Twist-ending morality tales.
 A: The Twilight Zone
-Choices: The Sopranos ; Hockey Night in Canada
+Choices: Hockey Night in Canada ; The Simpsons
 
 Type: short
 Q: Which iconic tv fits this description: Optimistic future, Canadian William Shatner as Captain Kirk.
 A: Star Trek
-Choices: The Wire ; The X-Files
+Choices: The X-Files ; Twin Peaks
 
 Type: short
 Q: Which iconic tv fits this description: Educational TV with Jim Henson's Muppets.
 A: Sesame Street
-Choices: The X-Files ; Hockey Night in Canada
+Choices: Schitt's Creek ; Star Trek
 
 Type: short
 Q: Which iconic tv fits this description: Canadian Saturday-night institution.
 A: Hockey Night in Canada
-Choices: The Wire ; Breaking Bad
+Choices: Anne with an E ; The X-Files
 
 Type: short
 Q: Which iconic tv fits this description: Longest-running US scripted primetime show.
 A: The Simpsons
-Choices: Twin Peaks ; The Last of Us
+Choices: Stranger Things ; Lost
 
 Type: short
 Q: Which iconic tv fits this description: David Lynch's surreal small-town murder.
 A: Twin Peaks
-Choices: The Wire ; The Sopranos
+Choices: The Sopranos ; The Last of Us
 
 Type: short
 Q: Which iconic tv fits this description: Filmed in Vancouver for its first five seasons.
 A: The X-Files
-Choices: Succession ; Game of Thrones
+Choices: Squid Game ; Schitt's Creek
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Twilight Zone, Star Trek, Sesame Street, Hockey Night in Canada).

@@ -59,43 +59,43 @@ Music industry: Assuming large payments.
 Type: recall
 Q: What is a collective bargaining agreement?
 A: A contract between a league and players' union on pay and conditions.
-Choices: Clubs move between divisions based on results. ; A penalty on payroll above a threshold.
+Choices: A company pays to name a venue. ; Platforms pay small amounts per stream, split among rights holders.
 Why: It sets rules. Individual negotiations only.
 
 Type: recall
 Q: What is a lockout?
 A: Owners stop play during a labour dispute.
-Choices: Live sport draws large audiences that advertisers pay for. ; A system where teams select new players in order, often worst record first.
+Choices: A system where teams select new players in order, often worst record first. ; A team licensed to operate within a league.
 Why: It pressures players. Calling it a strike.
 
 Type: recall
 Q: What is promotion and relegation?
 A: Clubs move between divisions based on results.
-Choices: A company pays to name a venue. ; When a player's contract ends and they can sign with any team.
+Choices: Tech platforms now bid for exclusive events. ; A team licensed to operate within a league.
 Why: Used in European soccer. Applying it to the NFL.
 
 Type: recall
 Q: What is a closed league?
 A: One with fixed membership and no relegation, as in North American majors.
-Choices: Live sport draws large audiences that advertisers pay for. ; Clubs move between divisions based on results.
+Choices: A system where teams select new players in order, often worst record first. ; A team licensed to operate within a league.
 Why: It protects franchise value. Assuming open.
 
 Type: short
 Q: What is box office gross?
 A: Total ticket sales for a film.
-Choices: A limit on total team payroll. ; It attracts and retains subscribers.
+Choices: Sales, subscriptions and in-game purchases. ; It attracts and retains subscribers.
 Why: It measures popularity. Equating it with profit.
 
 Type: short
 Q: Why do streamers invest in original content?
 A: It attracts and retains subscribers.
-Choices: Organized competitive video gaming. ; Sales, subscriptions and in-game purchases.
+Choices: Brand exposure and association. ; Organized competitive video gaming.
 Why: Content is costly. Assuming profit comes first.
 
 Type: recall
 Q: How do streaming royalties work?
 A: Platforms pay small amounts per stream, split among rights holders.
-Choices: Characters and stories can be licensed across many products. ; Clubs move between divisions based on results.
+Choices: A penalty on payroll above a threshold. ; Tech platforms now bid for exclusive events.
 Why: Artists earn little per stream. Assuming large payments.
 
 Type: explain

@@ -62,43 +62,43 @@ Root cred: Creed is a belief.
 Type: recall
 Q: What does the Latin root aud mean?
 A: To hear, as in audience and audible.
-Choices: Un attaches to Germanic words, in to Latin ones. ; To send, as in submit and mission.
+Choices: Feeling or suffering, as in sympathy and pathology. ; To believe, as in credit and incredible.
 Why: Auditorium means a place for hearing. Audit relates to hearing accounts.
 
 Type: recall
 Q: What does the root vid or vis mean?
 A: To see, as in video and vision.
-Choices: A word blending two others, like brunch. ; To build, as in structure and construct.
+Choices: Un attaches to Germanic words, in to Latin ones. ; To hear, as in audience and audible.
 Why: Evidence is what is seen. Provide means to see ahead.
 
 Type: recall
 Q: What does ject mean?
 A: To throw, as in project and reject.
-Choices: To look at, as in telescope and microscope. ; To hear, as in audience and audible.
+Choices: Feeling or suffering, as in sympathy and pathology. ; To lead, as in educate and conduct.
 Why: Eject throws out. Subject is thrown under.
 
 Type: recall
 Q: What does duc or duct mean?
 A: To lead, as in educate and conduct.
-Choices: To go, as in proceed and recede. ; To see, as in video and vision.
+Choices: To go, as in proceed and recede. ; To build, as in structure and construct.
 Why: Produce leads forward. Aqueduct leads water.
 
 Type: recall
 Q: What does ced or cess mean?
 A: To go, as in proceed and recede.
-Choices: To know, as in recognise and cognition. ; To send, as in submit and mission.
+Choices: To send, as in submit and mission. ; Un attaches to Germanic words, in to Latin ones.
 Why: Exceed goes beyond. Access is going toward.
 
 Type: recall
 Q: What does mit or miss mean?
 A: To send, as in submit and mission.
-Choices: To see, as in video and vision. ; To go, as in proceed and recede.
+Choices: To hear, as in audience and audible. ; To throw, as in project and reject.
 Why: Transmit sends across. Permit sends through.
 
 Type: recall
 Q: What does cred mean?
 A: To believe, as in credit and incredible.
-Choices: To know, as in recognise and cognition. ; Un attaches to Germanic words, in to Latin ones.
+Choices: To know, as in recognise and cognition. ; A word named after a person, like sandwich from the Earl of Sandwich.
 Why: Credentials are things to believe. Creed is a belief.
 
 Type: explain

@@ -47,6 +47,7 @@ def explain_from(sections, answer):
             if sc > score: best, score = (s['h'], p), sc
     return best
 
+covers = json.load(open(os.path.join(IMG, 'covers.json'))) if os.path.exists(os.path.join(IMG, 'covers.json')) else {}
 photos = json.load(open(os.path.join(IMG, 'photos.json'))) if os.path.exists(os.path.join(IMG, 'photos.json')) else {}
 os.makedirs(OUT, exist_ok=True)
 index = []
@@ -133,7 +134,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
                   'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True),
                   'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit']} for l in lessons],
-                  'cover': next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
+                  'cover': covers.get(cid) or next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))
 json.dump(index, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for w in warnings: print('note:', w)

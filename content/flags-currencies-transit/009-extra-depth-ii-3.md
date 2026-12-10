@@ -59,47 +59,47 @@ Toonie: One dollar.
 Type: short
 Q: Which countries use rupees?
 A: India, Pakistan, Sri Lanka and others.
-Choices: Oil sales priced in US dollars. ; 20 as of 2023.
+Choices: Atlanta Hartsfield-Jackson. ; London's smart travel card.
 Why: South Asia. China.
 
 Type: short
 Q: Which currency does Switzerland use?
 A: The Swiss franc.
 Also: Franc
-Choices: Oil sales priced in US dollars. ; Extreme punctuality and very high ridership.
+Choices: The yen. ; Oil sales priced in US dollars.
 Why: Safe haven. Euro.
 
 Type: recall
 Q: Which countries use pesos?
 A: Mexico, Argentina and others in Latin America.
-Choices: Buses using dedicated lanes for fast service. ; Crosses of St George, St Andrew and St Patrick.
+Choices: Italy is green, white, red, Ireland is green, white, orange. ; Share of operating costs covered by fares.
 Why: Name. Brazil.
 
 Type: short
 Q: What is Brazil's currency?
 A: The real.
 Also: Real
-Choices: The loonie. ; A red circle on white.
+Choices: 24-hour service and many stations. ; Fares rarely cover costs.
 Why: Plural reais. Peso.
 
 Type: short
 Q: What is South Africa's currency?
 A: The rand.
 Also: Rand
-Choices: Red, black, white and green. ; The distance between rails.
+Choices: The distance between rails. ; Dense mixed-use development near stations.
 Why: Named for gold. Pound.
 
 Type: short
 Q: What is the Canadian one-dollar coin nickname?
 A: The loonie.
 Also: Loonie
-Choices: The distance between rails. ; Fixing a currency's value to another.
+Choices: Blue, white and red vertical stripes. ; The yen.
 Why: Bears a loon. Toonie.
 
 Type: short
 Q: What is the toonie?
 A: The Canadian two-dollar coin.
-Choices: 20 as of 2023. ; Atlanta Hartsfield-Jackson.
+Choices: Red, black, white and green. ; Blue, white and red vertical stripes.
 Why: Bi-metallic. One dollar.
 
 Type: explain

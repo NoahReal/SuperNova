@@ -65,50 +65,50 @@ Doping: Allowed.
 Type: short
 Q: What is an eagle?
 A: Two strokes under par.
-Choices: Grass. ; Nadia Comaneci in 1976.
+Choices: The union of five continents. ; 1896 in Athens.
 Why: Great. Albatross three.
 
 Type: recall
 Q: What is a golf handicap?
 A: A measure letting players of different skill compete.
-Choices: A team golf contest between the US and Europe. ; Masters, PGA Championship, US Open and Open Championship.
+Choices: A game played at 6-6 to decide a set. ; The expected number of strokes for a hole.
 Why: Equity. Score.
 
 Type: recall
 Q: What is the Ryder Cup?
 A: A team golf contest between the US and Europe.
-Choices: Australian Open, French Open, Wimbledon and US Open. ; The expected number of strokes for a hole.
+Choices: Masters, PGA Championship, US Open and Open Championship. ; The expected number of strokes for a hole.
 Why: Biennial. Individual.
 
 Type: short
 Q: How many majors has Tiger Woods won?
 A: 15.
-Choices: 18. ; 1988.
+Choices: Brooke Henderson. ; Nadia Comaneci in 1976.
 Why: Second to Nicklaus. 20.
 
 Type: short
 Q: How many majors did Jack Nicklaus win?
 A: 18.
-Choices: 2010. ; 1988.
+Choices: Hard, clay, grass and hard. ; Love, 15, 30, 40.
 Why: Record. 15.
 
 Type: short
 Q: Who is Canada's best-known LPGA golfer?
 A: Brooke Henderson.
 Also: Brooke Henderson
-Choices: 14. ; Augusta National in Georgia.
+Choices: A serve the opponent cannot touch. ; Every four years.
 Why: Won two major titles. Naming a men's player.
 
 Type: short
 Q: Which Canadian won the 2019 US Open?
 A: Bianca Andreescu.
-Choices: Brooke Henderson. ; Games for athletes with disabilities.
+Choices: Eight. ; Clay.
 Why: Toronto. Raonic.
 
 Type: short
 Q: Why is doping banned?
 A: It is unfair and harms health.
-Choices: The home of golf in Scotland. ; 14.
+Choices: Grass. ; Michael Phelps with 23.
 Why: WADA enforces. Allowed.
 
 Type: explain

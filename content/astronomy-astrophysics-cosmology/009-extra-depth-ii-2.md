@@ -65,49 +65,49 @@ Black hole: Calling it a hole in space.
 Type: short
 Q: What is dark energy?
 A: A mysterious component driving accelerating expansion.
-Choices: Unseen matter detected by gravitational effects. ; Stellar luminosity against temperature.
+Choices: Unseen matter detected by gravitational effects. ; Between Mars and Jupiter.
 Why: It makes up about 68 percent of the universe. Confusing it with dark matter.
 
 Type: recall
 Q: What is the main sequence?
 A: The stage when stars fuse hydrogen into helium.
-Choices: Small stars, because massive ones burn fuel fast. ; By the transit method, detecting dips in starlight.
+Choices: Relic radiation from about 380,000 years after the Big Bang. ; The region from which light has had time to reach us.
 Why: The Sun is on it. Calling it a final phase.
 
 Type: recall
 Q: Which stars live longer, massive or small?
 A: Small stars, because massive ones burn fuel fast.
-Choices: Jupiter and Saturn, with Uranus and Neptune as ice giants. ; The stage when stars fuse hydrogen into helium.
+Choices: An expanded cooler star after core hydrogen runs out. ; The nearest large spiral galaxy, about 2.5 million light-years away.
 Why: Mass sets lifetime. Assuming big lasts longer.
 
 Type: recall
 Q: What is a red giant?
 A: An expanded cooler star after core hydrogen runs out.
-Choices: Small stars, because massive ones burn fuel fast. ; The galaxy cluster including the Milky Way and Andromeda.
+Choices: A hypothesized shell of icy bodies far beyond the planets. ; A region of icy bodies beyond Neptune including Pluto.
 Why: The Sun will become one. Calling it a young star.
 
 Type: recall
 Q: What is a white dwarf?
 A: The dense remnant core of a low-mass star.
-Choices: Relic radiation from about 380,000 years after the Big Bang. ; Small stars, because massive ones burn fuel fast.
+Choices: Orbital period squared is proportional to semi-major axis cubed. ; Small stars, because massive ones burn fuel fast.
 Why: It cools over time. Calling it a supernova.
 
 Type: recall
 Q: What is a supernova?
 A: The explosive death of a massive star or a white dwarf accretion.
-Choices: The nearest large spiral galaxy, about 2.5 million light-years away. ; A region of icy bodies beyond Neptune including Pluto.
+Choices: O, B, A, F, G, K, M from hot to cool. ; The universe expanded from a hot, dense state about 13.8 billion years ago.
 Why: It seeds heavy elements. Calling it a nova.
 
 Type: recall
 Q: What is a neutron star?
 A: An extremely dense remnant left by a supernova.
-Choices: The speed needed to break free of gravity without further thrust. ; The region from which light has had time to reach us.
+Choices: The orbit range where liquid water could exist. ; The distance light travels in one year, about 9.46 trillion km.
 Why: Pulsars are spinning ones. Calling it a black hole.
 
 Type: recall
 Q: What defines a black hole?
 A: A region where gravity prevents light from escaping.
-Choices: Small stars, because massive ones burn fuel fast. ; The orbit range where liquid water could exist.
+Choices: A region of icy bodies beyond Neptune including Pluto. ; The region from which light has had time to reach us.
 Why: The event horizon marks the boundary. Calling it a hole in space.
 
 Type: explain

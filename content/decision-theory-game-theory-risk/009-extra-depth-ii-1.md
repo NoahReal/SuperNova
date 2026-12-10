@@ -68,49 +68,49 @@ Winner's curse: Calling it bad luck.
 Type: recall
 Q: What is a dominant strategy?
 A: A strategy that is best regardless of what others do.
-Choices: People violate expected utility in certain choices. ; An action showing hidden quality, like a degree.
+Choices: A solution people choose by default without communication. ; The flexibility to expand, delay or abandon an investment.
 Why: It simplifies a game. Assuming every game has one.
 
 Type: short
 Q: What is a mixed strategy?
 A: Randomizing among actions with set probabilities.
-Choices: The winning bidder tends to overpay. ; Sizes bets to maximize long-run growth.
+Choices: Sizes bets to maximize long-run growth. ; The winning bidder tends to overpay.
 Why: It prevents exploitation. Calling it indecision.
 
 Type: recall
 Q: What is the game of chicken?
 A: A conflict where each prefers the other to back down, but mutual stubbornness is worst.
-Choices: Designing rules so self-interested players produce a desired outcome. ; People violate expected utility in certain choices.
+Choices: Uninformed parties designing tests to reveal information. ; The flexibility to expand, delay or abandon an investment.
 Why: It models brinkmanship. Treating it as cooperative.
 
 Type: recall
 Q: What does the stag hunt show?
 A: Cooperation yields the best result but needs trust.
-Choices: How much people give when the receiver cannot respond. ; The highest bidder wins but pays the second-highest bid.
+Choices: People prefer known risks to unknown ambiguity. ; The flexibility to expand, delay or abandon an investment.
 Why: It models coordination. Treating defection as dominant.
 
 Type: short
 Q: What happens in the ultimatum game?
 A: Responders often reject very unfair offers.
-Choices: Tit for tat. ; Sizes bets to maximize long-run growth.
+Choices: The chance of rare extreme outcomes. ; The winning bidder tends to overpay.
 Why: It shows fairness concerns. Predicting acceptance of any amount.
 
 Type: recall
 Q: What does the dictator game test?
 A: How much people give when the receiver cannot respond.
-Choices: The flexibility to expand, delay or abandon an investment. ; A solution people choose by default without communication.
+Choices: Using random sampling to estimate outcome distributions. ; An outcome where no one can be better off without making someone worse off.
 Why: It measures generosity. Mixing with the ultimatum game.
 
 Type: recall
 Q: What is a second-price auction?
 A: The highest bidder wins but pays the second-highest bid.
-Choices: How much people give when the receiver cannot respond. ; People violate expected utility in certain choices.
+Choices: A solution people choose by default without communication. ; Shared resources get overused when individuals act in self-interest.
 Why: It encourages honest bidding. Saying winner pays own bid.
 
 Type: short
 Q: What is the winner's curse?
 A: The winning bidder tends to overpay.
-Choices: It makes threats and promises credible. ; Each extra unit adds less satisfaction.
+Choices: The chance of rare extreme outcomes. ; It makes threats and promises credible.
 Why: It follows from noisy estimates. Calling it bad luck.
 
 Type: explain

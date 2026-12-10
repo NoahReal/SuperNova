@@ -56,7 +56,7 @@ Batteries: Costs of cobalt, fire risk and degradation limit lifespan.
 Type: recall
 Q: Why did chips get faster for decades?
 A: Shrinking transistors fit more on a chip using less power each.
-Choices: They store lots of energy per weight and recharge many times. ; It predicts the next token from patterns learned over huge text datasets.
+Choices: A hash lets sites verify a password without keeping the password itself. ; They store lots of energy per weight and recharge many times.
 Why: Smaller gates switch faster and cost less per transistor. Physical limits and heat slow gains, so designers use more cores and specialised chips.
 
 Type: recall
@@ -68,25 +68,25 @@ Why: Thousands of simple cores run the same operation on different data. Trainin
 Type: recall
 Q: How does a language model produce text?
 A: It predicts the next token from patterns learned over huge text datasets.
-Choices: They store lots of energy per weight and recharge many times. ; Cloud converts fixed capital costs into variable use-based costs and shares capacity.
+Choices: They store lots of energy per weight and recharge many times. ; Shrinking transistors fit more on a chip using less power each.
 Why: Attention lets each token weigh relevant earlier tokens. It can produce fluent errors (hallucinations) because it models patterns, not verified facts.
 
 Type: recall
 Q: Why do companies rent servers instead of owning them?
 A: Cloud converts fixed capital costs into variable use-based costs and shares capacity.
-Choices: Shrinking transistors fit more on a chip using less power each. ; A hash lets sites verify a password without keeping the password itself.
+Choices: Neural networks rely on massive parallel matrix multiplications that GPUs do well. ; It predicts the next token from patterns learned over huge text datasets.
 Why: Pooling many customers raises utilisation of hardware. Vendor lock-in and outages concentrate risk.
 
 Type: recall
 Q: Why are passwords stored as hashes?
 A: A hash lets sites verify a password without keeping the password itself.
-Choices: Neural networks rely on massive parallel matrix multiplications that GPUs do well. ; They store lots of energy per weight and recharge many times.
+Choices: It predicts the next token from patterns learned over huge text datasets. ; Neural networks rely on massive parallel matrix multiplications that GPUs do well.
 Why: One-way functions cannot easily be reversed, and salting stops precomputed attacks. Weak hashes or reused passwords still enable breaches.
 
 Type: recall
 Q: Why have lithium-ion batteries dominated phones and cars?
 A: They store lots of energy per weight and recharge many times.
-Choices: Shrinking transistors fit more on a chip using less power each. ; A hash lets sites verify a password without keeping the password itself.
+Choices: Neural networks rely on massive parallel matrix multiplications that GPUs do well. ; A hash lets sites verify a password without keeping the password itself.
 Why: Lithium ions shuttle between electrodes, storing energy in chemical potential. Costs of cobalt, fire risk and degradation limit lifespan.
 
 Type: explain

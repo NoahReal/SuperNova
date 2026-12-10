@@ -65,49 +65,49 @@ API: Breaking changes to an API break everything that depends on it.
 Type: recall
 Q: What does an IP address do?
 A: It identifies a device on a network so data can be routed to it.
-Choices: A public key encrypts and only the matching private key decrypts. ; Manages hardware, memory, processes and files for programs.
+Choices: DNS lookup, TCP connection, TLS handshake, HTTP request, response, render. ; A compiler translates a program ahead of time, an interpreter executes it step by step.
 Why: Routers forward packets based on destination addresses. IPv4 addresses are scarce, which led to IPv6 and NAT.
 
 Type: recall
 Q: What is DNS?
 A: The system that translates domain names into IP addresses.
-Choices: A compiler translates a program ahead of time, an interpreter executes it step by step. ; It removes redundant data by splitting tables, reducing update anomalies.
+Choices: TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees. ; A technique giving each process its own address space, mapped to physical RAM or disk by the OS.
 Why: Resolvers query a hierarchy of name servers and cache answers. DNS failures make sites unreachable even if servers are up.
 
 Type: recall
 Q: How do TCP and UDP differ?
 A: TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees.
-Choices: Atomicity, consistency, isolation and durability of transactions. ; A compiler translates a program ahead of time, an interpreter executes it step by step.
+Choices: Manages hardware, memory, processes and files for programs. ; Hashing is one-way and cannot be reversed, encryption is reversible with a key.
 Why: TCP retransmits lost packets, UDP leaves loss to the application. TCP adds latency, and UDP can lose or reorder data.
 
 Type: recall
 Q: What is HTTP?
 A: The request-response protocol browsers and servers use to exchange web content.
-Choices: Atomicity, consistency, isolation and durability of transactions. ; Hashing is one-way and cannot be reversed, encryption is reversible with a key.
+Choices: It delivers data reliably and in order over an unreliable network. ; A defined interface through which software components or services communicate.
 Why: A client sends a request with a method like GET and the server returns a status and body. It is stateless, so cookies or tokens are needed to remember users.
 
 Type: recall
 Q: How does public-key encryption work?
 A: Data encrypted with a public key can only be decrypted with the matching private key.
-Choices: A compiler translates a program ahead of time, an interpreter executes it step by step. ; When you need flexible schemas or huge horizontal scale for simple access patterns.
+Choices: It delivers data reliably and in order over an unreliable network. ; Atomicity, consistency, isolation and durability of transactions.
 Why: Security relies on math problems that are hard to reverse. It is slower than symmetric encryption, so it is used to exchange symmetric keys.
 
 Type: recall
 Q: What is the difference between hashing and encryption?
 A: Hashing is one-way and cannot be reversed, encryption is reversible with a key.
-Choices: As salted hashes using a slow algorithm like bcrypt or Argon2. ; It delivers data reliably and in order over an unreliable network.
+Choices: Two or more tasks each wait for a resource the other holds, so none can continue. ; It stores sorted references to rows so lookups avoid scanning the whole table.
 Why: Hashes verify integrity and store passwords. Unsalted fast hashes of weak passwords can be cracked by guessing.
 
 Type: recall
 Q: How should passwords be stored?
 A: As salted hashes using a slow algorithm like bcrypt or Argon2.
-Choices: A technique giving each process its own address space, mapped to physical RAM or disk by the OS. ; Atomicity, consistency, isolation and durability of transactions.
+Choices: Processes have separate memory, threads share memory within a process. ; It identifies a device on a network so data can be routed to it.
 Why: Salt makes identical passwords hash differently and slowness limits guessing. Slow hashing costs server time, and weak passwords remain weak.
 
 Type: recall
 Q: What is an API?
 A: A defined interface through which software components or services communicate.
-Choices: The system that translates domain names into IP addresses. ; It identifies a device on a network so data can be routed to it.
+Choices: Data encrypted with a public key can only be decrypted with the matching private key. ; A primary key uniquely identifies a row, a foreign key references a primary key in another table.
 Why: It specifies requests and responses so callers need not know internals. Breaking changes to an API break everything that depends on it.
 
 Type: explain

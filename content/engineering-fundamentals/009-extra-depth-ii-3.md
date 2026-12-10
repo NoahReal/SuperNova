@@ -65,49 +65,49 @@ Ohm's law: P=IV.
 Type: recall
 Q: What does the second law say?
 A: Entropy of an isolated system tends to increase.
-Choices: Triangles distribute load through tension and compression. ; Failure from repeated cyclic loading below ultimate strength.
+Choices: Triangles distribute load through tension and compression. ; To test and learn before full production.
 Why: Heat flows hot to cold. Perpetual motion.
 
 Type: recall
 Q: What limits heat engine efficiency?
 A: The temperatures of hot and cold reservoirs.
-Choices: By deflecting air and creating pressure differences. ; Reversible change that recovers when load is removed.
+Choices: Entropy of an isolated system tends to increase. ; Triangles distribute load through tension and compression.
 Why: Carnot. Design only.
 
 Type: short
 Q: What does a heat exchanger do?
 A: Transfers heat between fluids.
-Choices: Faster fluid flow means lower pressure. ; Bending from loads.
+Choices: Force per unit area. ; Deformation relative to original length.
 Why: Radiator. Creates.
 
 Type: short
 Q: What does Bernoulli's principle say?
 A: Faster fluid flow means lower pressure.
-Choices: Stores electric charge. ; Eliminate, substitute, engineer, administrate, protect.
+Choices: Voltage times current. ; Mainly through compression.
 Why: Lift. Higher.
 
 Type: recall
 Q: How do wings generate lift?
 A: By deflecting air and creating pressure differences.
-Choices: Reversible change that recovers when load is removed. ; Entropy of an isolated system tends to increase.
+Choices: The temperatures of hot and cold reservoirs. ; Reversible change that recovers when load is removed.
 Why: Angle of attack. Heat.
 
 Type: short
 Q: What is drag?
 A: Resistance to motion through a fluid.
-Choices: Limits current flow. ; Mainly through compression.
+Choices: Designing whole systems and interfaces. ; Changes AC voltage levels.
 Why: Reduces with streamlining. Thrust.
 
 Type: short
 Q: What does a pump do?
 A: Adds energy to move fluid.
-Choices: Cables in tension hold the deck. ; Faster fluid flow means lower pressure.
+Choices: Faster fluid flow means lower pressure. ; Deformation relative to original length.
 Why: Pressure. Removes.
 
 Type: short
 Q: What is Ohm's law?
 A: Voltage equals current times resistance.
-Choices: Designing whole systems and interfaces. ; Limits current flow.
+Choices: Cables in tension hold the deck. ; Stores electric charge.
 Why: V=IR. P=IV.
 
 Type: explain

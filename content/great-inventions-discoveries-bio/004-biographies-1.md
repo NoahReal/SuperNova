@@ -56,37 +56,37 @@ Napoleon (deep dive): His wars cost millions of lives.
 Type: recall
 Q: Who was Alexander the Great?
 A: The Macedonian king who conquered the Persian Empire and reached India before dying at 32 in 323 BC.
-Choices: The leader of India's independence movement who used nonviolent civil disobedience. ; The leader who helped liberate much of northern South America from Spain in the early 1800s.
+Choices: The US president who led the Union in the Civil War and issued the Emancipation Proclamation. ; A Roman general and dictator whose crossing of the Rubicon in 49 BC started a civil war, assassinated in 44 BC.
 Why: His campaigns spread Greek culture. His empire split among his generals.
 
 Type: recall
 Q: Who was Julius Caesar?
 A: A Roman general and dictator whose crossing of the Rubicon in 49 BC started a civil war, assassinated in 44 BC.
-Choices: The British prime minister who led Britain through most of World War II. ; The English queen from 1558 to 1603 who defeated the Spanish Armada.
+Choices: A French general who became emperor, spread legal reforms, and was defeated at Waterloo in 1815. ; The US president who led the Union in the Civil War and issued the Emancipation Proclamation.
 Why: He undermined the Republic. His death led to the Empire under Augustus.
 
 Type: recall
 Q: Who was Genghis Khan?
 A: The founder of the Mongol Empire, unified the tribes in 1206.
-Choices: The English queen from 1558 to 1603 who defeated the Spanish Armada. ; The ruler of the Mali Empire famed for his wealth and 1324 pilgrimage to Mecca.
+Choices: A Baptist minister and leader of the US civil rights movement, assassinated in 1968. ; The British prime minister who led Britain through most of World War II.
 Why: His armies built the largest contiguous land empire. Conquests killed millions.
 
 Type: recall
 Q: Who was Joan of Arc?
 A: A French peasant girl who led armies in the Hundred Years' War and was burned at the stake in 1431.
-Choices: The US president who led the Union in the Civil War and issued the Emancipation Proclamation. ; The founder of modern nursing, who improved hygiene and used statistics during the Crimean War.
+Choices: The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994. ; The naturalist who proposed evolution by natural selection in On the Origin of Species (1859).
 Why: She helped crown Charles VII. She was declared a saint in 1920.
 
 Type: recall
 Q: Who was Elizabeth I?
 A: The English queen from 1558 to 1603 who defeated the Spanish Armada.
-Choices: A French peasant girl who led armies in the Hundred Years' War and was burned at the stake in 1431. ; The naturalist who proposed evolution by natural selection in On the Origin of Species (1859).
+Choices: The British prime minister who led Britain through most of World War II. ; The leader of India's independence movement who used nonviolent civil disobedience.
 Why: She settled the Protestant church. She never married, leaving the succession open.
 
 Type: recall
 Q: Who was Napoleon Bonaparte?
 A: A French general who became emperor, spread legal reforms, and was defeated at Waterloo in 1815.
-Choices: The British prime minister who led Britain through most of World War II. ; The founder of the Mongol Empire, unified the tribes in 1206.
+Choices: The English queen from 1558 to 1603 who defeated the Spanish Armada. ; The leader who helped liberate much of northern South America from Spain in the early 1800s.
 Why: The Napoleonic Code influenced many legal systems. His wars cost millions of lives.
 
 Type: explain

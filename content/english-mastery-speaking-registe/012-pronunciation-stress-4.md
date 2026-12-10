@@ -42,7 +42,7 @@ Type: short
 Q: How does intonation change a statement into a question?
 A: Rising intonation at the end.
 Also: Intonation
-Choices: rih-SEET, the p is silent. ; ih-PIT-uh-mee.
+Choices: uh-RYE. ; FEB-roo-air-ee, or FEB-yoo-air-ee.
 Why: Example: You're coming? versus You're coming. Falling pitch signals certainty.
 
 Type: recall
@@ -54,13 +54,13 @@ Why: Example: I WANT to BUY a NEW CAR. Function words are often weak.
 Type: recall
 Q: What is linking in connected speech?
 A: Joining sounds across words, such as pick it up pronounced pi-ki-tup.
-Choices: Content words such as nouns and main verbs. ; Words that differ by one sound, such as ship and sheep.
+Choices: The weak vowel /ə/ found in unstressed syllables, like the a in about. ; Words that differ by one sound, such as ship and sheep.
 Why: Example: An apple sounds like a-napple. Essential for natural fluency.
 
 Type: recall
 Q: What are minimal pairs?
 A: Words that differ by one sound, such as ship and sheep.
-Choices: Content words such as nouns and main verbs. ; Joining sounds across words, such as pick it up pronounced pi-ki-tup.
+Choices: The weak vowel /ə/ found in unstressed syllables, like the a in about. ; Joining sounds across words, such as pick it up pronounced pi-ki-tup.
 Why: Example: Bit and beat. Used to train hearing.
 
 Type: explain

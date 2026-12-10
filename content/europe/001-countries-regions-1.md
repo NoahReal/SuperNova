@@ -32,42 +32,42 @@ Switzerland: Neutral Alpine country with four national languages, outside the EU
 Type: short
 Q: Which countries & region fits this description: Island nation of England, Scotland, Wales and Northern Ireland, left the EU in 2020. Capital is London.
 A: United Kingdom
-Choices: Ireland ; Bulgaria
+Choices: Tuscany ; Poland
 
 Type: short
 Q: Which countries & region fits this description: Republic covering most of the island of Ireland, an EU member and tech hub. Capital is Dublin.
 A: Ireland
-Choices: Italy ; Armenia
+Choices: Georgia ; Romania
 
 Type: short
 Q: Which countries & region fits this description: Large EU founding member known for food, wine and culture. Capital is Paris.
 A: France
-Choices: Albania ; Norway
+Choices: Georgia ; Monaco
 
 Type: short
 Q: Which countries & region fits this description: Europe's largest economy and most populous EU country, reunified in 1990. Capital is Berlin.
 A: Germany
-Choices: Montenegro ; Belarus
+Choices: Andorra ; Latvia
 
 Type: short
 Q: Which countries & region fits this description: Low-lying country famous for canals, windmills and dikes, much of it lies below sea level. Capital is Amsterdam, government sits in The Hague.
 A: Netherlands
-Choices: Georgia ; Monaco
+Choices: Albania ; San Marino
 
 Type: short
 Q: Which countries & region fits this description: Divided between Dutch-speaking Flanders and French-speaking Wallonia, Brussels hosts the EU. Capital is Brussels.
 A: Belgium
-Choices: Andorra ; Latvia
+Choices: Romania ; Serbia
 
 Type: short
 Q: Which countries & region fits this description: Tiny, very wealthy grand duchy and EU financial hub. Capital is Luxembourg City.
 A: Luxembourg
-Choices: Albania ; San Marino
+Choices: Latvia ; North Macedonia
 
 Type: short
 Q: Which countries & region fits this description: Neutral Alpine country with four national languages, outside the EU. Capital is Bern.
 A: Switzerland
-Choices: Romania ; Serbia
+Choices: Norway ; Luxembourg
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (United Kingdom, Ireland, France, Germany).

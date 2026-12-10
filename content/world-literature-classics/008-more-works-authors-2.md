@@ -65,49 +65,49 @@ Shakespeare: Including Romeo and Juliet as the only one.
 Type: recall
 Q: What did Aristophanes write?
 A: Comedies such as Lysistrata and The Frogs.
-Choices: Pride and Prejudice, Emma and Sense and Sensibility. ; Flaubert's realist novel about a woman's romantic delusions.
+Choices: Pride and Prejudice, Emma and Sense and Sensibility. ; A vast Indian epic including the Bhagavad Gita.
 Why: He satirized Athens. Calling him a tragedian.
 
 Type: short
 Q: What is Plato's Republic about?
 A: Justice and the ideal state.
-Choices: Charles Dickens. ; Bram Stoker.
+Choices: A thirteenth-century Persian poet and mystic. ; The Oresteia trilogy.
 Why: It remains a philosophy cornerstone. Treating it as a novel.
 
 Type: recall
 Q: What is Dante's Divine Comedy?
 A: A poem journeying through Hell, Purgatory and Paradise.
-Choices: Flaubert's realist novel about a woman's romantic delusions. ; An epic poem about the fall of Adam and Eve.
+Choices: An early Japanese novel by Murasaki Shikibu. ; Joyce's novel following one day in Dublin.
 Why: It shaped Italian. Confusing with Paradise Lost.
 
 Type: recall
 Q: What is the Decameron?
 A: A collection of tales told by people avoiding the plague.
-Choices: Comedies such as Lysistrata and The Frogs. ; A Spanish novel about a man inspired by chivalric tales.
+Choices: A collection of tales told by Scheherazade. ; A Spanish novel about a man inspired by chivalric tales.
 Why: It is a prose milestone. Placing it in the Renaissance proper.
 
 Type: recall
 Q: What is The Canterbury Tales?
 A: Stories told by pilgrims on the way to Canterbury.
-Choices: A novel of a family displaced during the Depression. ; A scholar who makes a pact with the devil.
+Choices: A student who murders and struggles with guilt. ; A vast Indian epic including the Bhagavad Gita.
 Why: It is a landmark of English. Naming Shakespeare.
 
 Type: short
 Q: What language is Beowulf in?
 A: Old English.
-Choices: Lord Byron. ; Prince Rama's rescue of Sita.
+Choices: The Oresteia trilogy. ; Lord Byron.
 Why: It is an epic of a hero fighting monsters. Calling it Middle English.
 
 Type: recall
 Q: What is Don Quixote?
 A: A Spanish novel about a man inspired by chivalric tales.
-Choices: A collection of tales told by people avoiding the plague. ; A man arrested and prosecuted without knowing the charge.
+Choices: Chinua Achebe's novel of Igbo society and colonialism. ; A poem journeying through Hell, Purgatory and Paradise.
 Why: It is often called the first modern novel. Crediting Lope de Vega.
 
 Type: short
 Q: What are Shakespeare's major tragedies?
 A: Hamlet, Othello, King Lear and Macbeth.
-Choices: Mary Shelley. ; A thirteenth-century Persian poet and mystic.
+Choices: French comedies such as Tartuffe. ; The Oresteia trilogy.
 Why: They explore ambition and doubt. Including Romeo and Juliet as the only one.
 
 Type: explain

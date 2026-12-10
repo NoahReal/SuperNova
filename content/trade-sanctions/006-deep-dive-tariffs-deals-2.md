@@ -59,43 +59,43 @@ Frozen reserves: The dollar remains dominant.
 Type: recall
 Q: What was the GATT?
 A: A 1947 trade agreement that lowered tariffs and became the WTO in 1995.
-Choices: Using trade or finance pressure to force political change. ; Using shell companies, third countries and crypto.
+Choices: Blocking a person's or state's access to funds in a jurisdiction. ; Using shell companies, third countries and crypto.
 Why: Rounds of talks cut barriers. Services came later.
 
 Type: short
 Q: What replaced NAFTA?
 A: CUSMA, effective in 2020.
-Choices: To limit military and AI capabilities. ; Members share a common external tariff.
+Choices: Members share a common external tariff. ; Tariffs that offset foreign subsidies.
 Why: It tightened auto rules of origin. It has a review clause.
 
 Type: recall
 Q: What is economic coercion?
 A: Using trade or finance pressure to force political change.
-Choices: A 1947 trade agreement that lowered tariffs and became the WTO in 1995. ; It showed reserves held abroad can be blocked.
+Choices: Requirements deciding where a product counts as made. ; Panels rule on complaints and can authorise retaliation.
 Why: Examples include embargoes. Targets adapt and find substitutes.
 
 Type: recall
 Q: How do embargoes differ from sanctions?
 A: An embargo bans trade with a country, sanctions can be targeted measures.
-Choices: Requirements deciding where a product counts as made. ; Individuals responsible for human rights abuses and corruption.
+Choices: Mostly domestic consumers and importers, through higher prices. ; Tariffs were raised on hundreds of billions of goods starting in 2018.
 Why: Smart sanctions aim at elites. Broad embargoes hurt civilians.
 
 Type: recall
 Q: What is an asset freeze?
 A: Blocking a person's or state's access to funds in a jurisdiction.
-Choices: A 1947 trade agreement that lowered tariffs and became the WTO in 1995. ; Rules requiring data be stored within a country.
+Choices: Panels rule on complaints and can authorise retaliation. ; Rules like standards and licences that limit imports.
 Why: It targets oligarchs and banks. Evasion through shells is common.
 
 Type: recall
 Q: How do states evade sanctions?
 A: Using shell companies, third countries and crypto.
-Choices: Rules requiring data be stored within a country. ; Requirements deciding where a product counts as made.
+Choices: Rules like standards and licences that limit imports. ; An embargo bans trade with a country, sanctions can be targeted measures.
 Why: Enforcement chases loopholes. Costs for evaders rise.
 
 Type: recall
 Q: Why did freezing Russia's central bank assets matter?
 A: It showed reserves held abroad can be blocked.
-Choices: Mostly domestic consumers and importers, through higher prices. ; Requirements deciding where a product counts as made.
+Choices: An embargo bans trade with a country, sanctions can be targeted measures. ; A 1947 trade agreement that lowered tariffs and became the WTO in 1995.
 Why: It raised de-dollarisation talk. The dollar remains dominant.
 
 Type: explain

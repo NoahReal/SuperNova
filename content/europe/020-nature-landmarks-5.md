@@ -43,52 +43,52 @@ Jura Mountains: Range that gave its name to the Jurassic period.
 Type: short
 Q: Which nature & landmark fits this description: Moorish palace in Granada.
 A: Alhambra
-Choices: Mount Etna ; Mont-Saint-Michel
+Choices: Isle of Skye ; Arctic Ocean (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: Rail tunnel under the English Channel, opened in 1994.
 A: Channel Tunnel
-Choices: Faroe Islands ; Iron Curtain
+Choices: Steppe ; Rhône
 
 Type: short
 Q: Which nature & landmark fits this description: Former Nazi death camp, now a memorial and museum.
 A: Auschwitz-Birkenau
-Choices: East European Plain ; Prime Meridian
+Choices: Mount Elbrus ; Mount Vesuvius
 
 Type: short
 Q: Which nature & landmark fits this description: Group of European countries without internal border checks.
 A: Schengen Area
-Choices: Low Countries ; Tyrrhenian Sea
+Choices: Lake Bled ; Mediterranean climate
 
 Type: short
 Q: Which nature & landmark fits this description: Military alliance founded in 1949, including Canada and the US.
 A: NATO
-Choices: Loire ; Steppe
+Choices: Lake Garda ; Mount Elbrus
 
 Type: short
 Q: Which nature & landmark fits this description: Range across Bulgaria that gave the Balkan Peninsula its name.
 A: Balkan Mountains
-Choices: Eyjafjallajökull ; Strait of Gibraltar
+Choices: Dardanelles ; Prime Meridian
 
 Type: short
 Q: Which nature & landmark fits this description: Southern Balkan range with deep gorges.
 A: Rhodope Mountains
-Choices: Channel Tunnel ; Seine
+Choices: Continental climate ; Harz Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Backbone mountain range of mainland Greece.
 A: Pindus Mountains
-Choices: Tundra (Europe) ; Vosges
+Choices: Danube ; Pompeii
 
 Type: short
 Q: Which nature & landmark fits this description: Range along Spain's northern coast.
 A: Cantabrian Mountains
-Choices: Continental climate ; Celtic Sea
+Choices: Shannon ; Andalusia
 
 Type: short
 Q: Which nature & landmark fits this description: Old volcanic highlands in south-central France.
 A: Massif Central
-Choices: Baltic states ; Dinaric Alps
+Choices: Zugspitze ; European Union
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alhambra, Channel Tunnel, Auschwitz-Birkenau, European Union).

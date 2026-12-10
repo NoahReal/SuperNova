@@ -65,49 +65,49 @@ PM number 24: Canada counts people, so Macdonald and King appear once.
 Type: short
 Q: Who was Canada's 17th prime minister?
 A: John Turner.
-Choices: Jean Chrétien. ; 1993.
+Choices: Justin Trudeau. ; 1894-1896.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 18th prime minister?
 A: Brian Mulroney.
-Choices: 1957-1963. ; 1896.
+Choices: Kim Campbell. ; 1930-1935.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 19th prime minister?
 A: Kim Campbell.
-Choices: 1930-1935. ; 1891-1892.
+Choices: 1896. ; William Lyon Mackenzie King.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 20th prime minister?
 A: Jean Chrétien.
-Choices: 1993. ; Lester B. Pearson.
+Choices: Kim Campbell. ; 1948-1957.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 21st prime minister?
 A: Paul Martin.
-Choices: Mackenzie Bowell. ; 1993.
+Choices: Robert Borden. ; Charles Tupper.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 22nd prime minister?
 A: Stephen Harper.
-Choices: Pierre Trudeau. ; R. B. Bennett.
+Choices: 1896. ; Arthur Meighen.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 23rd prime minister?
 A: Justin Trudeau.
-Choices: Stephen Harper. ; 1894-1896.
+Choices: John Diefenbaker. ; 1896.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 24th prime minister?
 A: Mark Carney.
-Choices: Brian Mulroney. ; 1930-1935.
+Choices: John Diefenbaker. ; 2025 to present.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: explain

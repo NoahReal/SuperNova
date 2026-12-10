@@ -68,31 +68,31 @@ Linear independence: Dependence means redundancy.
 Type: recall
 Q: What is a vector?
 A: A quantity with magnitude and direction, or an ordered list of numbers.
-Choices: How much they point in the same direction, equal to the product of their lengths times cos of the angle between them. ; It undoes A, so A times its inverse is the identity matrix.
+Choices: Write the augmented matrix, row reduce, check consistency, back-substitute. ; Applying transformations in a different order gives different results.
 Why: Can be added and scaled. Position vs direction vectors differ in meaning.
 
 Type: recall
 Q: What does the dot product tell you?
 A: How aligned two vectors are, zero means perpendicular.
-Choices: How much they point in the same direction, equal to the product of their lengths times cos of the angle between them. ; A linearly independent set of vectors that spans the space, the number of them is the dimension.
+Choices: Its eigenvalues are real and its eigenvectors can be chosen orthogonal. ; The set of all vectors x with Ax = 0.
 Why: Sum of products of components. Depends on length too.
 
 Type: recall
 Q: What does a matrix represent?
 A: A linear transformation or a table of numbers.
-Choices: No vector in the set can be built from the others. ; All vectors that can be built as linear combinations of them.
+Choices: Finds directions of greatest variance to reduce dimensions. ; Nonzero determinant, full rank, independent columns and trivial null space.
 Why: Multiplying applies the transformation. Order of multiplication matters.
 
 Type: recall
 Q: Why is matrix multiplication not commutative?
 A: Applying transformations in a different order gives different results.
-Choices: The set of all vectors x with Ax = 0. ; A nonzero vector whose direction is unchanged by A, only scaled, so Av = lambda v.
+Choices: Applies a linear transformation, such as a rotation, stretch or projection. ; The orthogonal directions along which data varies most, which are eigenvectors of the covariance matrix.
 Why: Composition of operations. Dimensions must match.
 
 Type: recall
 Q: What does a determinant tell you?
 A: How a transformation scales area or volume, and whether it is invertible.
-Choices: The factor by which the transformation scales area or volume, with a sign for orientation flips. ; No vector in the set can be built from the others.
+Choices: They describe stretching along key directions, such as the stability of a system or principal axes of data. ; All vectors that can be built as linear combinations of them.
 Why: Zero means collapse to lower dimension. Costly to compute for big matrices.
 
 Type: short
@@ -104,13 +104,13 @@ Why: The inverse undoes the transformation. Numerically unstable if nearly singu
 Type: recall
 Q: What is an eigenvector?
 A: A direction that a transformation only stretches, not rotates.
-Choices: A quantity with magnitude and direction, or an ordered list of numbers. ; The component of the first vector along the direction of the second.
+Choices: Applying transformations in a different order gives different results. ; Which vector x the transformation A maps onto b.
 Why: Eigenvalue is the stretch factor. Not all matrices have real eigenvectors.
 
 Type: recall
 Q: What does linear independence mean?
 A: No vector in the set can be built from the others.
-Choices: The component of the first vector along the direction of the second. ; Which vector x the transformation A maps onto b.
+Choices: Which vector x the transformation A maps onto b. ; No, AB and BA are generally different.
 Why: Basis vectors are independent. Dependence means redundancy.
 
 Type: explain

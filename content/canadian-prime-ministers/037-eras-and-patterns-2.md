@@ -41,25 +41,25 @@ King-Byng affair: Scandals shaped many early elections.
 Type: short
 Q: Which PM was a premier of Nova Scotia before leading Canada?
 A: Charles Tupper.
-Choices: Pierre Trudeau and Justin Trudeau. ; Macdonald through Tupper: six names.
+Choices: Lester Pearson, in 1957. ; Pierre Trudeau and Justin Trudeau.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: short
 Q: Which PM won the Nobel Peace Prize, and when?
 A: Lester Pearson, in 1957.
-Choices: Charles Tupper. ; Pierre Trudeau and Justin Trudeau.
+Choices: Charles Tupper. ; Laurier, Borden, Meighen, King, Bennett.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: recall
 Q: Which scandal forced Macdonald out in 1873?
 A: The Pacific Scandal over railway contract campaign donations.
-Choices: Governor General Byng refused King's request for dissolution and let Meighen try to govern. ; St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
+Choices: Mulroney, Campbell, Chrétien, Martin, Harper, J. Trudeau, Carney. ; St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: recall
 Q: What was the 1926 King-Byng affair about?
 A: Governor General Byng refused King's request for dissolution and let Meighen try to govern.
-Choices: St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner. ; The Pacific Scandal over railway contract campaign donations.
+Choices: Mulroney, Campbell, Chrétien, Martin, Harper, J. Trudeau, Carney. ; St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: explain

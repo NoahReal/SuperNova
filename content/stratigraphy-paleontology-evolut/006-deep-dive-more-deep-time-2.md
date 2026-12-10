@@ -71,31 +71,31 @@ Why: Boundaries marked by extinctions. Precambrian covers most time.
 Type: recall
 Q: What was Snowball Earth?
 A: Periods when ice may have covered much of the planet.
-Choices: It has both reptilian and bird features, linking dinosaurs to birds. ; In undisturbed layers, older strata lie beneath younger ones.
+Choices: A 3.2 million-year-old Australopithecus showing upright walking. ; In undisturbed layers, older strata lie beneath younger ones.
 Why: Evidence in glacial deposits. Extent debated.
 
 Type: recall
 Q: What is convergent evolution?
 A: Unrelated species evolve similar traits under similar pressures.
-Choices: A reduced feature that lost its original function. ; Periods when ice may have covered much of the planet.
+Choices: The end-Permian extinction killed about 90 percent of marine species. ; Vast swamp forests were buried before decay.
 Why: Wings of bats and birds. Shows adaptation shapes form.
 
 Type: recall
 Q: What is a vestigial structure?
 A: A reduced feature that lost its original function.
-Choices: It has both reptilian and bird features, linking dinosaurs to birds. ; The end-Permian extinction killed about 90 percent of marine species.
+Choices: Vast swamp forests were buried before decay. ; Matching fossils and rock across oceans and seafloor spreading.
 Why: Whale hip bones. Evidence of descent.
 
 Type: recall
 Q: Why is the Carboniferous known for coal?
 A: Vast swamp forests were buried before decay.
-Choices: Matching fossils and rock across oceans and seafloor spreading. ; Periods when ice may have covered much of the planet.
+Choices: In undisturbed layers, older strata lie beneath younger ones. ; The end-Permian extinction killed about 90 percent of marine species.
 Why: Lacked wood-decaying fungi to a degree. Takes millions of years.
 
 Type: short
 Q: What drives ice ages?
 A: Orbital cycles amplified by feedbacks.
-Choices: Rapid burial and mineralization are needed. ; Five major ones.
+Choices: Rapid burial and mineralization are needed. ; Paleozoic, Mesozoic and Cenozoic.
 Why: We are in an interglacial. Human emissions may delay the next.
 
 Type: explain

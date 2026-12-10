@@ -59,37 +59,37 @@ Strait chokepoints in Asia: Closure risks global shocks.
 Type: recall
 Q: What is the Great Barrier Reef?
 A: The world's largest coral system off Queensland, about 2,300 km long.
-Choices: Fertile alluvial soil and monsoon rain support intensive farming. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
+Choices: Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people. ; A federal union of 28 states and 8 union territories.
 Why: Warm shallow water supports corals. Bleaching events threaten it.
 
 Type: recall
 Q: What defines New Zealand's geography?
 A: Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
-Choices: It spans Europe and Asia, controlling the Bosporus and Dardanelles. ; Huge oil, gas and mineral reserves but harsh cold and distance.
+Choices: Rugged terrain isolated groups, giving over 800 languages. ; It spans Europe and Asia, controlling the Bosporus and Dardanelles.
 Why: Isolation produced unique birds. Earthquakes strike often.
 
 Type: recall
 Q: Why is Papua New Guinea so diverse?
 A: Rugged terrain isolated groups, giving over 800 languages.
-Choices: The Demilitarized Zone near the 38th parallel set by the 1953 armistice. ; A low-lying delta prone to floods and cyclones, with huge population density.
+Choices: A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
 Why: Mountains block contact. Poor roads limit development.
 
 Type: recall
 Q: What is the Ring of Fire?
 A: A Pacific belt of volcanoes and earthquakes where plates collide.
-Choices: Oil reserves and the holy cities of Mecca and Medina. ; An archipelago of more than 7,000 islands in a typhoon belt.
+Choices: Rugged terrain isolated groups, giving over 800 languages. ; It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
 Why: About 75% of volcanoes lie along it. Many major cities sit on it.
 
 Type: recall
 Q: What are major Central Asian features?
 A: The Kyzylkum and Karakum deserts and the shrunken Aral Sea.
-Choices: A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water. ; The world's largest coral system off Queensland, about 2,300 km long.
+Choices: Two main islands on the Pacific Ring of Fire with mountains and volcanoes. ; A Pacific belt of volcanoes and earthquakes where plates collide.
 Why: Irrigation diverted rivers. Aral Sea disaster killed fishing.
 
 Type: recall
 Q: Why is Siberia economically important but sparse?
 A: Huge oil, gas and mineral reserves but harsh cold and distance.
-Choices: Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people. ; A federal union of 28 states and 8 union territories.
+Choices: A deep port on the Strait of Malacca, low taxes and strong institutions. ; About 70% is mountainous, so people crowd onto coastal plains.
 Why: Permafrost complicates building. Population is scarce.
 
 Type: short

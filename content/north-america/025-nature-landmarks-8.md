@@ -43,52 +43,52 @@ Saskatchewan River: Prairie river system flowing into Lake Winnipeg.
 Type: short
 Q: Which nature & landmark fits this description: Big river flowing from BC through Washington and Oregon, heavily dammed for hydro.
 A: Columbia River
-Choices: Athabasca River ; Baffin Island
+Choices: Mississippi Delta ; Wood Buffalo National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Major Mississippi tributary from Pittsburgh to Illinois.
 A: Ohio River
-Choices: Mount Logan ; Great Basin Desert
+Choices: Sierra Madre ; Avalon Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Long Mississippi tributary from the Rockies.
 A: Arkansas River
-Choices: New Madrid Seismic Zone ; Isthmus of Chignecto
+Choices: Ottawa River ; Gulf of Maine
 
 Type: short
 Q: Which nature & landmark fits this description: River flowing past New York City.
 A: Hudson River
-Choices: Churchill River ; Rocky Mountain Trench
+Choices: Gulf of St. Lawrence ; Gulf of Mexico
 
 Type: short
 Q: Which nature & landmark fits this description: River flowing through Washington, D.C.
 A: Potomac River
-Choices: Northumberland Strait ; Missouri River
+Choices: Tennessee River ; Badlands
 
 Type: short
 Q: Which nature & landmark fits this description: Columbia tributary through Idaho's Hells Canyon.
 A: Snake River
-Choices: Hudson Bay ; L'Anse aux Meadows
+Choices: Lake Michigan ; Saint Elias Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: California's largest river.
 A: Sacramento River
-Choices: Arctic Circle ; Isthmus of Panama
+Choices: Lesser Antilles ; Glacier National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Forms much of the Ontario-Quebec border.
 A: Ottawa River
-Choices: Alaska Range ; Canada-US border
+Choices: Tropic of Cancer ; Banff National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Manitoba river draining Lake Winnipeg into Hudson Bay.
 A: Nelson River
-Choices: San Andreas Fault ; Okanagan Valley
+Choices: Statue of Liberty ; Greater Antilles
 
 Type: short
 Q: Which nature & landmark fits this description: River across the Prairies to Hudson Bay, another in Labrador has huge hydro dams.
 A: Churchill River
-Choices: Fundy National Park ; Laurentian Mountains
+Choices: Mount Rainier ; Tallgrass prairie
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Columbia River, Ohio River, Arkansas River, Tennessee River).

@@ -59,43 +59,43 @@ Metro oldest: Paris.
 Type: recall
 Q: What is an exchange rate?
 A: The price of one currency in another.
-Choices: It is the only non-rectangular national flag. ; Square with a white cross on red.
+Choices: Italy is green, white, red, Ireland is green, white, orange. ; Rail transit with lighter capacity than metro.
 Why: Floating or fixed. Interest.
 
 Type: recall
 Q: What is a floating exchange rate?
 A: A rate set by market supply and demand.
-Choices: Japan's high-speed bullet train network, opened 1964. ; The price of one currency in another.
+Choices: The price of one currency in another. ; Japan's high-speed bullet train network, opened 1964.
 Why: Canada's dollar. Fixed.
 
 Type: short
 Q: What is a currency peg?
 A: Fixing a currency's value to another.
-Choices: Oil sales priced in US dollars. ; The rand.
+Choices: London's smart travel card. ; Dense mixed-use development near stations.
 Why: Hong Kong dollar. Floating.
 
 Type: short
 Q: Why does inflation hurt currency value?
 A: It erodes purchasing power.
-Choices: The London Underground, opened 1863. ; Dense mixed-use development near stations.
+Choices: The distance between rails. ; Oil sales priced in US dollars.
 Why: Prices rise. Strengthens.
 
 Type: short
 Q: What is the petrodollar?
 A: Oil sales priced in US dollars.
-Choices: India, Pakistan, Sri Lanka and others. ; It erodes purchasing power.
+Choices: 24-hour service and many stations. ; France's high-speed train.
 Why: Dollar demand. Euro.
 
 Type: short
 Q: What is bitcoin?
 A: A decentralized digital currency.
-Choices: The distance between rails. ; Dense mixed-use development near stations.
+Choices: India, Pakistan, Sri Lanka and others. ; The rand.
 Why: Blockchain. Central bank.
 
 Type: short
 Q: Which is the world's oldest metro system?
 A: The London Underground, opened 1863.
-Choices: Blue, white and red vertical stripes. ; The yen.
+Choices: Extreme punctuality and very high ridership. ; India, Pakistan, Sri Lanka and others.
 Why: The Tube. Paris.
 
 Type: explain

@@ -31,42 +31,42 @@ Mark Rothko: Huge blocks of glowing colour.
 Type: short
 Q: Which artist fits this description: The Jack Pine, The West Wind, died mysteriously on Canoe Lake.
 A: Tom Thomson
-Choices: El Greco ; Claude Monet
+Choices: Caspar David Friedrich ; Eugène Delacroix
 
 Type: short
 Q: Which artist fits this description: Stylised Arctic and Rocky landscapes.
 A: Lawren Harris
-Choices: Jan van Eyck ; Berthe Morisot
+Choices: Édouard Manet ; Caravaggio
 
 Type: short
 Q: Which artist fits this description: BC forests and Indigenous villages.
 A: Emily Carr
-Choices: Andy Warhol ; Lawren Harris
+Choices: Frida Kahlo ; Edgar Degas
 
 Type: short
 Q: Which artist fits this description: Horse and Train, precise, uneasy scenes of Maritime life.
 A: Alex Colville
-Choices: Peter Paul Rubens ; Edgar Degas
+Choices: Yayoi Kusama ; Gian Lorenzo Bernini
 
 Type: short
 Q: Which artist fits this description: Cheerful paintings on her tiny painted house, now in the Art Gallery of Nova Scotia.
 A: Maud Lewis
-Choices: Caspar David Friedrich ; Eugène Delacroix
+Choices: Mary Cassatt ; Henri Matisse
 
 Type: short
 Q: Which artist fits this description: Founded the Woodland style of bold lines and colour.
 A: Norval Morrisseau
-Choices: Édouard Manet ; Caravaggio
+Choices: Pierre-Auguste Renoir ; Rembrandt van Rijn
 
 Type: short
 Q: Which artist fits this description: Abstract Expressionism
 A: Jackson Pollock
-Choices: Frida Kahlo ; Edgar Degas
+Choices: Rembrandt van Rijn ; Roy Lichtenstein
 
 Type: short
 Q: Which artist fits this description: Huge blocks of glowing colour.
 A: Mark Rothko
-Choices: Yayoi Kusama ; Gian Lorenzo Bernini
+Choices: Piet Mondrian ; Peter Paul Rubens
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tom Thomson, Lawren Harris, Emily Carr, Alex Colville).

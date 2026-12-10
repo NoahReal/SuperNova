@@ -65,50 +65,50 @@ Epidemiology: Cure.
 Type: short
 Q: What is capitation?
 A: Paying a fixed amount per patient.
-Choices: Paying per procedure. ; Sicker people more likely buy insurance.
+Choices: Fragile supply chains and low margins. ; US public insurance for low-income people.
 Why: Prevention. Per test.
 
 Type: short
 Q: What is value-based care?
 A: Paying for outcomes not volume.
-Choices: Insurance funded by employers and employees. ; Bias and errors in models.
+Choices: Remote care via technology. ; Sicker people more likely buy insurance.
 Why: Quality. Volume.
 
 Type: short
 Q: What do pharmacy benefit managers do?
 A: Negotiate drug prices for insurers.
-Choices: Sicker people more likely buy insurance. ; Disability-adjusted life year measuring disease burden.
+Choices: Paying per procedure. ; A list of covered drugs.
 Why: Rebates. Make drugs.
 
 Type: short
 Q: What is a formulary?
 A: A list of covered drugs.
-Choices: Remote care via technology. ; Government funds and provides care.
+Choices: A near copy of a biologic. ; Evaluating the value of treatments.
 Why: Insurance. Recipe.
 
 Type: short
 Q: What is adverse selection?
 A: Sicker people more likely buy insurance.
 Also: Insurance
-Choices: Paying for outcomes not volume. ; Paying per procedure.
+Choices: Insurance funded by employers and employees. ; Burnout and demographic pressures.
 Why: Pool. Healthy.
 
 Type: short
 Q: What is moral hazard in health insurance?
 A: Insured people may overuse care.
-Choices: Paying a fixed amount per patient. ; Evaluating the value of treatments.
+Choices: US public insurance for low-income people. ; Population-level prevention.
 Why: Behaviour. None.
 
 Type: short
 Q: What does public health focus on?
 A: Population-level prevention.
-Choices: Evaluating the value of treatments. ; About 10 to 15 years.
+Choices: Mixed private insurance and public programs. ; Personal health information in Ontario.
 Why: Vaccines. Individual.
 
 Type: recall
 Q: What is epidemiology?
 A: The study of disease patterns in populations.
-Choices: Phase I safety, II efficacy, III large confirmation. ; R and D risk, failures and monopoly periods.
+Choices: Revenue drop when a drug loses exclusivity. ; A copy with the same active ingredient after patent expiry.
 Why: Outbreaks. Cure.
 
 Type: explain

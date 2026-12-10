@@ -32,42 +32,42 @@ Mona Lisa: Woman with a famous faint smile; the world's most famous painting.
 Type: short
 Q: Which famous work fits this description: Tiny limestone figure of a woman, one of the oldest artworks.
 A: Venus of Willendorf
-Choices: Salvator Mundi ; Wanderer above the Sea of Fog
+Choices: Lascaux cave paintings ; The Jack Pine
 
 Type: short
 Q: Which famous work fits this description: Hundreds of painted horses, bulls and deer.
 A: Lascaux cave paintings
-Choices: Impression, Sunrise ; The Garden of Earthly Delights
+Choices: Las Meninas ; Nighthawks
 
 Type: short
 Q: Which famous work fits this description: Painted bust of the Egyptian queen.
 A: Bust of Nefertiti
-Choices: The Kiss ; Winged Victory of Samothrace
+Choices: Las Meninas ; The Great Wave off Kanagawa
 
 Type: short
 Q: Which famous work fits this description: Armless Greek marble goddess.
 A: Venus de Milo
-Choices: Liberty Leading the People ; Guernica
+Choices: Statue of Liberty ; Venus of Willendorf
 
 Type: short
 Q: Which famous work fits this description: Headless winged goddess on a ship's prow.
 A: Winged Victory of Samothrace
-Choices: Liberty Leading the People ; Nighthawks
+Choices: Campbell's Soup Cans ; The Garden of Earthly Delights
 
 Type: short
 Q: Which famous work fits this description: Goddess Venus arriving on a shell.
 A: The Birth of Venus
-Choices: Guernica ; Christ the Redeemer
+Choices: The Jack Pine ; The Thinker
 
 Type: short
 Q: Which famous work fits this description: Jesus announcing a betrayal to the apostles, a mural.
 A: The Last Supper
-Choices: The Kiss ; Venus de Milo
+Choices: The Jack Pine ; Sunflowers
 
 Type: short
 Q: Which famous work fits this description: Woman with a famous faint smile, the world's most famous painting.
 A: Mona Lisa
-Choices: The Thinker ; The Jack Pine
+Choices: American Gothic ; Guernica
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venus of Willendorf, Lascaux cave paintings, Bust of Nefertiti, Venus de Milo).

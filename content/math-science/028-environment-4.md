@@ -25,27 +25,27 @@ Post-tropical storms (Fiona 2022): Fiona was the costliest storm in Atlantic Can
 Type: short
 Q: Which environment fits this description: Meeting present needs without harming future generations.
 A: Sustainability
-Choices: Climate change ; Extinction and the sixth mass extinction
+Choices: Renewable energy ; Air pollution
 
 Type: short
 Q: Which environment fits this description: Total greenhouse gases caused by a person or product.
 A: Carbon footprint
-Choices: Fossil fuels ; Deforestation
+Choices: Kyoto Protocol (1997) ; Paris Agreement (2015)
 
 Type: short
 Q: Which environment fits this description: Reusing and recycling materials instead of throwing them away.
 A: Circular economy
-Choices: Climate change ; Nuclear power
+Choices: Carbon footprint ; Paris Agreement (2015)
 
 Type: short
 Q: Which environment fits this description: Canada's 2023 season was its worst on record (about 15 million hectares burned).
 A: Wildfires
-Choices: Nuclear power ; Kyoto Protocol (1997)
+Choices: Air pollution ; Coral bleaching
 
 Type: short
 Q: Which environment fits this description: Fiona was the costliest storm in Atlantic Canada, severely hitting PEI.
 A: Post-tropical storms (Fiona 2022)
-Choices: Deforestation ; Carbon pricing
+Choices: Carbon pricing ; Deforestation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sustainability, Carbon footprint, Circular economy, Wildfires).

@@ -65,49 +65,49 @@ Food security: Conflict drives hunger.
 Type: short
 Q: What is aquaculture?
 A: Farming fish and shellfish.
-Choices: Plants without plowing, preserving soil structure. ; Evaporation leaves salts that reduce fertility.
+Choices: Plants without plowing, preserving soil structure. ; Reliable access to enough nutritious food.
 Why: Supplies about half of seafood. Disease and pollution risks.
 
 Type: recall
 Q: What happened to Newfoundland cod?
 A: Stocks collapsed and a 1992 moratorium ended the fishery.
-Choices: Killed vast areas of BC pine forest. ; To add traits like pest or herbicide resistance.
+Choices: They cap catch per boat or fleet. ; It stores huge carbon and supports wildlife and timber.
 Why: Thousands lost jobs. Recovery remains partial.
 
 Type: recall
 Q: How do fishing quotas work?
 A: They cap catch per boat or fleet.
-Choices: Killed vast areas of BC pine forest. ; It removes certain trees and leaves the rest.
+Choices: It stores huge carbon and supports wildlife and timber. ; It removes certain trees and leaves the rest.
 Why: Aim to protect stocks. Can shift ownership to large firms.
 
 Type: short
 Q: Why does irrigation harm soil?
 A: Evaporation leaves salts that reduce fertility.
-Choices: Plants without plowing, preserving soil structure. ; Nitrogen, phosphorus and potassium content.
+Choices: Plants without plowing, preserving soil structure. ; Reliable access to enough nutritious food.
 Why: Ancient Mesopotamia suffered. Drainage is costly.
 
 Type: short
 Q: What do NPK numbers on fertiliser mean?
 A: Nitrogen, phosphorus and potassium content.
-Choices: Fewer, larger farms. ; Reliable access to enough nutritious food.
+Choices: Harvest rates that allow regrowth. ; Fewer, larger farms.
 Why: Plant growth needs all three. Runoff harms water.
 
 Type: recall
 Q: Why are some crops genetically modified?
 A: To add traits like pest or herbicide resistance.
-Choices: Stocks collapsed and a 1992 moratorium ended the fishery. ; It removes certain trees and leaves the rest.
+Choices: It stores huge carbon and supports wildlife and timber. ; Killed vast areas of BC pine forest.
 Why: Can raise yields. Debates on safety and corporate control.
 
 Type: short
 Q: What trend shapes farming today?
 A: Fewer, larger farms.
-Choices: Harvest rates that allow regrowth. ; Plants without plowing, preserving soil structure.
+Choices: Evaporation leaves salts that reduce fertility. ; Farming fish and shellfish.
 Why: Economies of scale. Rural communities shrink.
 
 Type: short
 Q: What does food security mean?
 A: Reliable access to enough nutritious food.
-Choices: Fewer, larger farms. ; Nitrogen, phosphorus and potassium content.
+Choices: Evaporation leaves salts that reduce fertility. ; Fewer, larger farms.
 Why: Four pillars: availability, access, use, stability. Conflict drives hunger.
 
 Type: explain

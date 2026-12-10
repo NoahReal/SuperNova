@@ -68,49 +68,49 @@ Vancouver: 1988.
 Type: short
 Q: When were the first modern Olympics?
 A: 1896 in Athens.
-Choices: Hard, clay, grass and hard. ; 2010.
+Choices: Eight Olympic golds in sprints. ; A serve the opponent cannot touch.
 Why: Coubertin. 1900.
 
 Type: short
 Q: What do the Olympic rings represent?
 A: The union of five continents.
-Choices: 18. ; Two strokes under par.
+Choices: Love, 15, 30, 40. ; The home of golf in Scotland.
 Why: Symbol. Sports.
 
 Type: short
 Q: How often are Summer Games held?
 A: Every four years.
-Choices: 15. ; Two strokes under par.
+Choices: Faster, Higher, Stronger, Together. ; Augusta National in Georgia.
 Why: Winter too. Two.
 
 Type: short
 Q: What is the Olympic motto?
 A: Faster, Higher, Stronger, Together.
-Choices: 15. ; 1988.
+Choices: A US-led boycott. ; Clay.
 Why: Citius Altius Fortius. Win.
 
 Type: short
 Q: What are the Paralympics?
 A: Games for athletes with disabilities.
-Choices: Novak Djokovic. ; 1896 in Athens.
+Choices: The home of golf in Scotland. ; 15.
 Why: Held after. Winter only.
 
 Type: short
 Q: Which Canadian cities hosted Summer Olympics?
 A: Montreal in 1976.
-Choices: Clay. ; A serve the opponent cannot touch.
+Choices: Eight Olympic golds in sprints. ; A serve the opponent cannot touch.
 Why: Also Winter in Calgary and Vancouver. Toronto.
 
 Type: short
 Q: When did Calgary host the Winter Olympics?
 A: 1988.
-Choices: Love, 15, 30, 40. ; Augusta National in Georgia.
+Choices: One stroke over par. ; 1896 in Athens.
 Why: Canada. 2010.
 
 Type: short
 Q: When did Vancouver host the Winter Olympics?
 A: 2010.
-Choices: 18. ; The home of golf in Scotland.
+Choices: 1896 in Athens. ; One stroke under par.
 Why: Canada. 1988.
 
 Type: explain

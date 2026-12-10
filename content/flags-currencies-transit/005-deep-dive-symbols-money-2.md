@@ -59,43 +59,43 @@ Central bank digital currency: Privacy concerns arise.
 Type: recall
 Q: What is Canada's currency nicknamed?
 A: The loonie, from the loon on the one-dollar coin.
-Choices: Users rent bikes from docks or by app. ; Fifty stars for states and thirteen stripes for the original colonies.
+Choices: Users rent bikes from docks or by app. ; It is the only non-rectangular national flag, made of two stacked pennants.
 Why: The two-dollar coin is the toonie. Banknotes are polymer.
 
 Type: recall
 Q: What is a reserve currency?
 A: A currency held by central banks for international trade and reserves.
-Choices: It is the only non-rectangular national flag, made of two stacked pennants. ; The crosses of England, Scotland and Ireland.
+Choices: Three-letter codes like YYZ for Toronto Pearson. ; Users rent bikes from docks or by app.
 Why: The US dollar is dominant. Dominance gives borrowing advantages.
 
 Type: recall
 Q: What is a currency peg?
 A: A government fixes its currency to another.
-Choices: They cross steep terrain over traffic and are cheap to build. ; A currency held by central banks for international trade and reserves.
+Choices: The crosses of England, Scotland and Ireland. ; The currency's value is set by market supply and demand.
 Why: Hong Kong pegs to the US dollar. Defending a peg requires reserves.
 
 Type: recall
 Q: What is a floating exchange rate?
 A: The currency's value is set by market supply and demand.
-Choices: Three-letter codes like YYZ for Toronto Pearson. ; A currency held by central banks for international trade and reserves.
+Choices: A red maple leaf on a white square between red bars, adopted in 1965. ; It is the only non-rectangular national flag, made of two stacked pennants.
 Why: Canada and the UK float. It can be volatile.
 
 Type: short
 Q: What is the Eurozone?
 A: The countries that use the euro.
-Choices: Shanghai. ; The study of flags.
+Choices: Black, white, green and red. ; The study of flags.
 Why: Monetary policy is set by the ECB. Fiscal policy stays national.
 
 Type: recall
 Q: What is hyperinflation?
 A: Prices rising over 50 percent a month.
-Choices: Three-letter codes like YYZ for Toronto Pearson. ; The currency's value is set by market supply and demand.
+Choices: Users rent bikes from docks or by app. ; A currency held by central banks for international trade and reserves.
 Why: Weimar Germany and Zimbabwe are examples. It wipes out savings.
 
 Type: recall
 Q: What is a CBDC?
 A: A digital form of a country's currency issued by the central bank.
-Choices: Prices rising over 50 percent a month. ; It is the only non-rectangular national flag, made of two stacked pennants.
+Choices: The crosses of England, Scotland and Ireland. ; A red maple leaf on a white square between red bars, adopted in 1965.
 Why: It could improve payments. Privacy concerns arise.
 
 Type: explain

@@ -31,42 +31,42 @@ Null hypothesis: The default assumption that there is no effect.
 Type: short
 Q: Which scientific reasoning fits this description: A false positive: rejecting a true null hypothesis
 A: Type I error
-Choices: Selection bias ; Confounding variable
+Choices: Simpson's paradox ; Double-blind study
 
 Type: short
 Q: Which scientific reasoning fits this description: A false negative: failing to reject a false null hypothesis
 A: Type II error
-Choices: Placebo effect ; Statistical significance
+Choices: Simpson's paradox ; Null hypothesis
 
 Type: short
 Q: Which scientific reasoning fits this description: A range likely to contain the true value
 A: Confidence interval
-Choices: Sample size ; Effect size
+Choices: Law of large numbers ; Null hypothesis
 
 Type: short
 Q: Which scientific reasoning fits this description: Extreme results tend to move closer to average on retest
 A: Regression to the mean
-Choices: Correlation versus causation ; Base rate
+Choices: p-value ; Pseudoscience
 
 Type: short
 Q: Which scientific reasoning fits this description: A trend in groups reverses when the groups are combined
 A: Simpson's paradox
-Choices: Pseudoscience ; Systematic review
+Choices: Type II error ; Selection bias
 
 Type: short
 Q: Which scientific reasoning fits this description: Averages approach the expected value as trials increase
 A: Law of large numbers
-Choices: Double-blind study ; Simpson's paradox
+Choices: Regression to the mean ; Type I error
 
 Type: short
 Q: Which scientific reasoning fits this description: People change behaviour when they know they are observed
 A: Hawthorne effect
-Choices: Statistical significance ; Replication crisis
+Choices: Base rate ; Replication crisis
 
 Type: short
 Q: Which scientific reasoning fits this description: The default assumption that there is no effect
 A: Null hypothesis
-Choices: Survivorship bias in data ; Law of large numbers
+Choices: Meta-analysis ; Confidence interval
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Type I error, Type II error, Confidence interval, Regression to the mean).

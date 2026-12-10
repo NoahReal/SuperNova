@@ -68,50 +68,50 @@ Hebrew: Left.
 Type: recall
 Q: What is an alphabet?
 A: A writing system with letters for consonants and vowels.
-Choices: A script where consonants carry an inherent vowel. ; A pictographic system once used by the Mi'kmaq.
+Choices: A pictographic system once used by the Mi'kmaq. ; It was an ancestor of Greek and Latin letters.
 Why: Latin, Greek. Pictures.
 
 Type: short
 Q: Which script do English and French use?
 A: Latin.
 Also: Latin
-Choices: It added vowel letters. ; Early Germanic alphabet characters.
+Choices: A script used for Berber languages. ; Reduced-stroke forms used in mainland China.
 Why: Spread from Rome. Greek.
 
 Type: short
 Q: Which languages use Cyrillic?
 A: Russian, Ukrainian, Bulgarian and others.
-Choices: An early script for Mycenaean Greek. ; Two letters representing one sound.
+Choices: Hindi, Sanskrit and Nepali. ; It added vowel letters.
 Why: Based on Greek. Chinese.
 
 Type: short
 Q: What is special about the Greek alphabet?
 A: It added vowel letters.
-Choices: Russian, Ukrainian, Bulgarian and others. ; An early Irish alphabet of notches.
+Choices: Right to left. ; A script writing consonants only.
 Why: Ancestor of Latin and Cyrillic. No vowels.
 
 Type: recall
 Q: Why is the Phoenician alphabet important?
 A: It was an ancestor of Greek and Latin letters.
-Choices: A tactile writing system using raised dots. ; A writing system with letters for consonants and vowels.
+Choices: A script where each symbol represents a syllable. ; A writing system with letters for consonants and vowels.
 Why: Consonants. Chinese.
 
 Type: short
 Q: What is an abjad?
 A: A script writing consonants only.
-Choices: A romanization system for Mandarin. ; Hindi, Sanskrit and Nepali.
+Choices: Two letters representing one sound. ; Sequoyah invented it around 1821.
 Why: Arabic and Hebrew. Syllabary.
 
 Type: short
 Q: Which direction is Arabic written?
 A: Right to left.
-Choices: It has no spaces between words. ; Morphemes or words, not sounds alone.
+Choices: Morphemes or words, not sounds alone. ; The conventions for spelling a language.
 Why: Cursive. Left.
 
 Type: short
 Q: Which direction is Hebrew written?
 A: Right to left.
-Choices: Ancient Egyptian pictorial writing. ; An early Irish alphabet of notches.
+Choices: Russian, Ukrainian, Bulgarian and others. ; King Sejong in 1443.
 Why: Abjad. Left.
 
 Type: explain

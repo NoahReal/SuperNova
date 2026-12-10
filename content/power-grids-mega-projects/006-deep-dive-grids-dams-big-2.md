@@ -59,43 +59,43 @@ Capital intensity: Policy changes can strand assets.
 Type: recall
 Q: What is net metering?
 A: Owners get credit for power they send to the grid.
-Choices: A rail tunnel linking Britain and France, opened in 1994. ; Hydro ramps up quickly, thermal plants are slower.
+Choices: Underestimating costs and time while overestimating benefits. ; A software failure and overgrown trees triggered a cascade affecting 50 million people.
 Why: It speeds solar adoption. Utilities say it shifts costs to non-solar customers.
 
 Type: recall
 Q: Why do rolling blackouts happen?
 A: Demand exceeds supply, so utilities cut areas in turn to prevent collapse.
-Choices: Deviations damage equipment and signal supply-demand imbalance. ; Projects cost billions upfront and pay back over decades.
+Choices: Underestimating costs and time while overestimating benefits. ; Paying users to cut usage during peaks.
 Why: Short controlled outages protect the grid. Repeated outages hurt trust.
 
 Type: recall
 Q: What caused the 2003 Northeast blackout?
 A: A software failure and overgrown trees triggered a cascade affecting 50 million people.
-Choices: The world's largest hydroelectric dam, on China's Yangtze River. ; Deviations damage equipment and signal supply-demand imbalance.
+Choices: Permits, land rights and local opposition delay projects. ; The world's largest hydroelectric dam, on China's Yangtze River.
 Why: It led to reliability rules. Complex grids can fail suddenly.
 
 Type: recall
 Q: What is the Three Gorges Dam?
 A: The world's largest hydroelectric dam, on China's Yangtze River.
-Choices: Projects cost billions upfront and pay back over decades. ; Water is pumped uphill when power is cheap and released to generate when needed.
+Choices: Estimating a project's cost by looking at similar past projects. ; Water is pumped uphill when power is cheap and released to generate when needed.
 Why: It controls floods and makes power. It displaced over a million people.
 
 Type: recall
 Q: How do hydro and thermal power differ in flexibility?
 A: Hydro ramps up quickly, thermal plants are slower.
-Choices: Deviations damage equipment and signal supply-demand imbalance. ; A 1969 contract sells Labrador power cheaply to Quebec for decades.
+Choices: The world's largest hydroelectric dam, on China's Yangtze River. ; Owners get credit for power they send to the grid.
 Why: Water is a free fuel. Droughts cut hydro output.
 
 Type: recall
 Q: Why is offshore wind attractive?
 A: Winds are stronger and steadier at sea.
-Choices: Paying users to cut usage during peaks. ; Closing nuclear plants and old mines costs billions.
+Choices: Deviations damage equipment and signal supply-demand imbalance. ; Paying users to cut usage during peaks.
 Why: Turbines can be huge. Installation and maintenance are costly.
 
 Type: recall
 Q: Why does energy infrastructure need patient capital?
 A: Projects cost billions upfront and pay back over decades.
-Choices: Water is pumped uphill when power is cheap and released to generate when needed. ; Restarting a grid after a total blackout without outside power.
+Choices: Extra generating capacity kept running to cover sudden outages. ; Owners get credit for power they send to the grid.
 Why: Financing costs dominate. Policy changes can strand assets.
 
 Type: explain

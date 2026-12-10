@@ -29,37 +29,37 @@ One Battle After Another: A washed-up ex-revolutionary is forced back into actio
 Type: short
 Q: Which best picture winner fits this description: A poor Seoul family cons its way into working for a wealthy household, until a hidden secret in the house turns the scheme violent.
 A: Parasite
-Choices: The Godfather ; Gladiator
+Choices: Green Book ; American Beauty
 
 Type: short
 Q: Which best picture winner fits this description: After losing her job and husband, a widow lives in her van and travels the American West among modern-day nomads.
 A: Nomadland
-Choices: Anora ; Everything Everywhere All at Once
+Choices: Forrest Gump ; Wings
 
 Type: short
 Q: Which best picture winner fits this description: The only hearing member of a deaf fishing family in Massachusetts must choose between helping the family business and pursuing singing.
 A: CODA
-Choices: American Beauty ; Oppenheimer
+Choices: Million Dollar Baby ; Slumdog Millionaire
 
 Type: short
 Q: Which best picture winner fits this description: A laundromat owner under a tax audit discovers she can tap into her parallel-universe selves to stop a threat to the multiverse.
 A: Everything Everywhere All at Once
-Choices: 12 Years a Slave ; The Shape of Water
+Choices: Argo ; The Shape of Water
 
 Type: short
 Q: Which best picture winner fits this description: J. Robert Oppenheimer leads the Manhattan Project to build the atomic bomb, then faces a political reckoning over his legacy.
 A: Oppenheimer
-Choices: American Beauty ; Green Book
+Choices: The Godfather Part II ; A Beautiful Mind
 
 Type: short
 Q: Which best picture winner fits this description: A Brooklyn sex worker impulsively marries the son of a Russian oligarch, and his family sends enforcers to annul the marriage.
 A: Anora
-Choices: Parasite ; The Hurt Locker
+Choices: One Battle After Another ; Schindler's List
 
 Type: short
 Q: Which best picture winner fits this description: A washed-up ex-revolutionary is forced back into action when an old enemy resurfaces and his daughter goes missing.
 A: One Battle After Another
-Choices: Wings ; Everything Everywhere All at Once
+Choices: CODA ; No Country for Old Men
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parasite, Nomadland, CODA, Everything Everywhere All at Once).

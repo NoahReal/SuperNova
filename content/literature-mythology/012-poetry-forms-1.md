@@ -30,37 +30,37 @@ Metaphor vs simile: Saying something is something else vs saying it is "like" so
 Type: short
 Q: Which poetry & form fits this description: Long narrative poem about heroic deeds (The Iliad, Beowulf).
 A: Epic
-Choices: Metaphor vs simile ; Foreshadowing
+Choices: Metaphor vs simile ; Free verse
 
 Type: short
 Q: Which poetry & form fits this description: 14-line poem, Petrarchan (Italian) or Shakespearean (English).
 A: Sonnet
-Choices: Haiku ; Unreliable narrator
+Choices: Allegory ; Magical realism
 
 Type: short
 Q: Which poetry & form fits this description: Japanese 5-7-5 syllable poem about nature (Bashō).
 A: Haiku
-Choices: Foreshadowing ; Metaphor vs simile
+Choices: Allegory ; Iambic pentameter
 
 Type: short
 Q: Which poetry & form fits this description: Humorous five-line AABBA poem.
 A: Limerick
-Choices: Dystopia vs utopia ; Stream of consciousness
+Choices: Metaphor vs simile ; Dystopia vs utopia
 
 Type: short
 Q: Which poetry & form fits this description: Poetry without regular metre or rhyme (Whitman).
 A: Free verse
-Choices: Unreliable narrator ; Iambic pentameter
+Choices: Stream of consciousness ; Personification
 
 Type: short
 Q: Which poetry & form fits this description: Ten syllables alternating unstressed and stressed, Shakespeare's rhythm.
 A: Iambic pentameter
-Choices: Foreshadowing ; Haiku
+Choices: Protagonist / antagonist ; Epic
 
 Type: short
 Q: Which poetry & form fits this description: Saying something is something else vs saying it is "like" something.
 A: Metaphor vs simile
-Choices: Unreliable narrator ; Epic
+Choices: Tragic flaw (hamartia) ; Alliteration
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Epic, Sonnet, Haiku, Limerick).

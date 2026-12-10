@@ -62,43 +62,43 @@ Union Jack: Two.
 Type: recall
 Q: What is on the Canadian flag?
 A: A red maple leaf on white between red bars.
-Choices: Crosses of St George, St Andrew and St Patrick. ; It is the only non-rectangular national flag.
+Choices: A fare card used across transit agencies. ; It is the only non-rectangular national flag.
 Why: Adopted 1965. Union Jack.
 
 Type: short
 Q: What is on Japan's flag?
 A: A red circle on white.
-Choices: Fixing a currency's value to another. ; The rand.
+Choices: The US dollar. ; The London Underground, opened 1863.
 Why: Hinomaru. Star.
 
 Type: short
 Q: What colours are France's flag?
 A: Blue, white and red vertical stripes.
-Choices: Charging drivers to enter busy zones. ; The loonie.
+Choices: The rand. ; The US dollar.
 Why: Tricolore. Horizontal.
 
 Type: recall
 Q: How does Italy's flag differ from Ireland's?
 A: Italy is green, white, red, Ireland is green, white, orange.
-Choices: Japan's high-speed bullet train network, opened 1964. ; A rate set by market supply and demand.
+Choices: The price of one currency in another. ; A fare card used across transit agencies.
 Why: Both tricolours. Same.
 
 Type: recall
 Q: What is unique about Nepal's flag?
 A: It is the only non-rectangular national flag.
-Choices: Mexico, Argentina and others in Latin America. ; Buses using dedicated lanes for fast service.
+Choices: The price of one currency in another. ; Renminbi, with the yuan as its unit.
 Why: Two pennants. Square.
 
 Type: recall
 Q: What shape is the Swiss flag?
 A: Square with a white cross on red.
-Choices: Share of operating costs covered by fares. ; A fare card used across transit agencies.
+Choices: A fare card used across transit agencies. ; Italy is green, white, red, Ireland is green, white, orange.
 Why: Also Vatican. Rectangular.
 
 Type: recall
 Q: What does the Union Jack combine?
 A: Crosses of St George, St Andrew and St Patrick.
-Choices: A red maple leaf on white between red bars. ; Rail transit with lighter capacity than metro.
+Choices: It is the only non-rectangular national flag. ; Square with a white cross on red.
 Why: UK. Two.
 
 Type: explain

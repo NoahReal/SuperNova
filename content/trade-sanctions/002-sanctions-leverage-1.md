@@ -50,19 +50,19 @@ Energy as leverage: Diversification is expensive but reduces coercion risk.
 Type: recall
 Q: How are sanctions supposed to change behaviour?
 A: They raise the cost of policies by cutting access to finance, trade and technology.
-Choices: Most global trade finance clears through dollars and US banks. ; Pipelines tie buyers to one supplier so cutting flow imposes costs.
+Choices: Pipelines tie buyers to one supplier so cutting flow imposes costs. ; They penalise third-country firms that trade with a sanctioned state.
 Why: Targeting banks and key exports imposes pain that may shift decisions. They rarely topple regimes, can harden resolve and harm civilians.
 
 Type: recall
 Q: Why do US financial sanctions bite so hard?
 A: Most global trade finance clears through dollars and US banks.
-Choices: They raise the cost of policies by cutting access to finance, trade and technology. ; Pipelines tie buyers to one supplier so cutting flow imposes costs.
+Choices: They penalise third-country firms that trade with a sanctioned state. ; They raise the cost of policies by cutting access to finance, trade and technology.
 Why: Banks avoid dollar access loss, enforcing sanctions beyond US borders. It encourages rivals to build alternatives and de-dollarise.
 
 Type: recall
 Q: What are secondary sanctions?
 A: They penalise third-country firms that trade with a sanctioned state.
-Choices: They raise the cost of policies by cutting access to finance, trade and technology. ; Most global trade finance clears through dollars and US banks.
+Choices: They raise the cost of policies by cutting access to finance, trade and technology. ; Advanced chips enable military and AI capabilities, so denying them slows rivals.
 Why: Firms must choose between the US market and the target. They strain allies and push targets to alternative systems.
 
 Type: recall
@@ -74,7 +74,7 @@ Why: Choke-point technologies (EUV machines) are made by few firms. Controls spu
 Type: recall
 Q: Why was European dependence on Russian gas a vulnerability?
 A: Pipelines tie buyers to one supplier so cutting flow imposes costs.
-Choices: They raise the cost of policies by cutting access to finance, trade and technology. ; Advanced chips enable military and AI capabilities, so denying them slows rivals.
+Choices: They raise the cost of policies by cutting access to finance, trade and technology. ; Most global trade finance clears through dollars and US banks.
 Why: Switching needs LNG terminals and alternative supply, which take time. Diversification is expensive but reduces coercion risk.
 
 Type: explain

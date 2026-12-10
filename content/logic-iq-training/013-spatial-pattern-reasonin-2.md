@@ -59,43 +59,43 @@ Matrix rule: Looking only at columns.
 Type: short
 Q: What letter do you get by reflecting a lowercase b left to right?
 A: d
-Choices: 5 km ; 12
+Choices: 4 ; 5 km
 Why: A horizontal flip swaps left and right and turns b into d. Confusing with a vertical flip, which gives p.
 
 Type: short
 Q: An arrow points up. After a 90 degree clockwise rotation, where does it point?
 A: Right
-Choices: 30 ; d
+Choices: Triangle ; 12
 Why: Clockwise from up goes to the right. Rotating anticlockwise.
 
 Type: short
 Q: An arrow points up. It rotates 90 degrees clockwise, then 180 degrees. Where does it point?
 A: Left
-Choices: Triangle ; 30
+Choices: 1 ; Right
 Why: Right rotated half a turn points left. Applying only one rotation.
 
 Type: short
 Q: Fold a sheet in half twice, making four layers, then punch one hole. How many holes when unfolded?
 A: 4
-Choices: 14 ; 8
+Choices: 6 faces, 12 edges, 8 vertices ; 14
 Why: Each layer receives the hole. Assuming one hole.
 
 Type: short
 Q: How many different square faces must a net of a cube contain?
 A: 6
-Choices: Triangle ; 12
+Choices: 12 ; 14
 Why: Each net is made of 6 connected squares that fold into the cube. Counting visible faces of a drawn cube.
 
 Type: short
 Q: You walk 3 km north, 4 km east, then return in a straight line. How long is the straight-line way back?
 A: 5 km
-Choices: 14 ; 8
+Choices: Triangle ; 30
 Why: It is the hypotenuse of a 3-4-5 right triangle. Adding 3 and 4.
 
 Type: short
 Q: A matrix puzzle shows rows that each contain one circle, one square and one triangle. What does the missing cell in a row of circle and square need to be?
 A: Triangle
-Choices: 8 ; d
+Choices: d ; 5 km
 Why: Each row has all three shapes once, so the missing shape is the one absent. Looking only at columns.
 
 Type: explain

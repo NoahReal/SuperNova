@@ -59,43 +59,43 @@ Métis: Recognition came in the Powley case.
 Type: recall
 Q: What is the Indian Act?
 A: A federal law of 1876 governing First Nations status and bands.
-Choices: Existing Aboriginal and treaty rights of First Nations, Inuit and Métis. ; A system without political parties used in Nunavut and the NWT.
+Choices: Crown must consult Indigenous peoples before actions that affect their rights. ; A system without political parties used in Nunavut and the NWT.
 Why: Gives bands limited self-government. Does not cover Inuit or Métis the same way.
 
 Type: recall
 Q: What does section 35 recognise?
 A: Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
-Choices: A comprehensive land claim agreement like Nunavut's. ; A system without political parties used in Nunavut and the NWT.
+Choices: Public administration, comprehensiveness, universality, portability and accessibility. ; Crown must consult Indigenous peoples before actions that affect their rights.
 Why: Part of the Constitution Act, 1982. Rights are not defined fully in the text.
 
 Type: recall
 Q: What are the numbered treaties?
 A: Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north.
-Choices: Existing Aboriginal and treaty rights of First Nations, Inuit and Métis. ; Crown must consult Indigenous peoples before actions that affect their rights.
+Choices: A comprehensive land claim agreement like Nunavut's. ; Elected citywide, with councillors elected by ward or at large.
 Why: Cover land and rights. Some regions have modern treaties instead.
 
 Type: recall
 Q: What is a modern treaty?
 A: A comprehensive land claim agreement like Nunavut's.
-Choices: Public administration, comprehensiveness, universality, portability and accessibility. ; Local roads, transit, water, policing, parks and zoning.
+Choices: Their powers are delegated by Parliament, not constitutionally guaranteed. ; A federal law of 1876 governing First Nations status and bands.
 Why: Nisga'a Treaty 2000 was the first in BC. Different from historic numbered treaties.
 
 Type: recall
 Q: What is the duty to consult?
 A: Crown must consult Indigenous peoples before actions that affect their rights.
-Choices: Existing Aboriginal and treaty rights of First Nations, Inuit and Métis. ; Quebec uses civil law, the other provinces common law.
+Choices: Elected citywide, with councillors elected by ward or at large. ; A distinct Indigenous people with mixed First Nations and European ancestry.
 Why: From Haida Nation 2004. Consultation is not the same as consent.
 
 Type: short
 Q: What did the Truth and Reconciliation Commission produce?
 A: 94 Calls to Action.
-Choices: No, provincial legislatures are unicameral. ; Federal funding for provincial health care.
+Choices: Represents the Crown in each province. ; Federal funding for provincial health care.
 Why: Report in 2015 about residential schools. Many remain unfulfilled.
 
 Type: recall
 Q: Who are the Métis?
 A: A distinct Indigenous people with mixed First Nations and European ancestry.
-Choices: A federal law of 1876 governing First Nations status and bands. ; Quebec uses civil law, the other provinces common law.
+Choices: Federal payments that help poorer provinces provide comparable services. ; Their powers are delegated by Parliament, not constitutionally guaranteed.
 Why: Recognised in section 35. Recognition came in the Powley case.
 
 Type: explain

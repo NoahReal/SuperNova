@@ -31,42 +31,42 @@ Sofia: Bulgarian capital at the foot of Mount Vitosha.
 Type: short
 Q: Which citie fits this description: Riviera resort city.
 A: Nice
-Choices: Reykjavík ; Oslo
+Choices: Zurich ; Helsinki
 
 Type: short
 Q: Which citie fits this description: Andalusian city of flamenco and the Alcázar.
 A: Seville
-Choices: Edinburgh ; Brussels
+Choices: Venice ; Munich
 
 Type: short
 Q: Which citie fits this description: Riverside city famous for port wine.
 A: Porto
-Choices: Zurich ; Helsinki
+Choices: Munich ; Kraków
 
 Type: short
 Q: Which citie fits this description: Historic Polish city near Auschwitz.
 A: Kraków
-Choices: Venice ; Munich
+Choices: Florence ; Vienna
 
 Type: short
 Q: Which citie fits this description: Walled Adriatic city, a Game of Thrones filming location.
 A: Dubrovnik
-Choices: Munich ; Porto
+Choices: Reykjavík ; Warsaw
 
 Type: short
 Q: Which citie fits this description: Serbian capital at the meeting of the Sava and Danube.
 A: Belgrade
-Choices: Florence ; Vienna
+Choices: Paris ; Edinburgh
 
 Type: short
 Q: Which citie fits this description: Romanian capital with the enormous Palace of the Parliament.
 A: Bucharest
-Choices: Reykjavík ; Warsaw
+Choices: Reykjavík ; Riga
 
 Type: short
 Q: Which citie fits this description: Bulgarian capital at the foot of Mount Vitosha.
 A: Sofia
-Choices: Paris ; Edinburgh
+Choices: Seville ; Florence
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nice, Seville, Porto, Kraków).

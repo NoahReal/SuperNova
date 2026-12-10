@@ -62,37 +62,37 @@ Hegemony: Political; can be critical.
 Type: short
 Q: What does “paramount” (PAIR-uh-mount) mean?
 A: More important than anything else.
-Choices: To exclude someone from a group. ; Careful about spending money.
+Choices: Well meaning and kind. ; Mercy shown in punishing.
 Why: Example: Safety is paramount. Formal.
 
 Type: short
 Q: What does “scrutiny” (SKROO-tih-nee) mean?
 A: Critical, careful examination.
-Choices: Mercy shown in punishing. ; More important than anything else.
+Choices: Unreasonably high, especially of a price. ; A temporary ban on an activity.
 Why: Example: The policy came under scrutiny. Often with under or close.
 
 Type: recall
 Q: What does “autonomy” (aw-TON-uh-mee) mean?
 A: The right or ability to govern oneself.
-Choices: The official power to make legal decisions in an area. ; Believing everyone should have equal rights and opportunities.
+Choices: An earlier event used as a guide for later decisions. ; An official order or authority to carry out a policy.
 Why: Example: Employees want autonomy. Positive.
 
 Type: short
 Q: What does “legitimate” (lih-JIT-ih-mit) mean?
 A: Conforming to law or accepted standards.
-Choices: Careful about spending money. ; To formally approve an agreement.
+Choices: Careful about spending money. ; Unreasonably high, especially of a price.
 Why: Example: A legitimate concern. Also used for rightful authority.
 
 Type: short
 Q: What does “ostracize” (OS-truh-syz) mean?
 A: To exclude someone from a group.
-Choices: Conforming to law or accepted standards. ; A temporary ban on an activity.
+Choices: Having a great deal of money. ; Careful about spending money.
 Why: Example: He was ostracized by colleagues. Social exclusion.
 
 Type: recall
 Q: What does “egalitarian” (ih-gal-ih-TAIR-ee-un) mean?
 A: Believing everyone should have equal rights and opportunities.
-Choices: An official order or authority to carry out a policy. ; An earlier event used as a guide for later decisions.
+Choices: An official order or authority to carry out a policy. ; Favouring relatives in giving jobs or advantages.
 Why: Example: An egalitarian society. Positive.
 
 Type: recall

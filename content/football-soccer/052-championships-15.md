@@ -43,52 +43,52 @@ Who was the winner of Ballon d'Or Féminin (women) 2026? Alexia Putellas (Spain)
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 2021?
 A: Lionel Messi (Argentina)
-Choices: Olympic football (women) 2020 ; Arsenal
+Choices: Bayern Munich ; Manchester United
 
 Type: short
 Q: Which championship fits this description: Karim Benzema (France)
 A: Ballon d'Or (men) 2022
-Choices: Bayern Munich ; Manchester United
+Choices: Serie A (Italy) 2024-25 ; Olympic football (men) 2016
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 2023?
 A: Lionel Messi (Argentina)
-Choices: Serie A (Italy) 2024-25 ; Olympic football (men) 2016
+Choices: USA ; Premier League (England) 2011-12
 
 Type: short
 Q: Which championship fits this description: Ousmane Dembélé (France)
 A: Ballon d'Or (men) 2025
-Choices: USA ; Premier League (England) 2011-12
+Choices: Africa Cup of Nations (AFCON) 2019 ; CONCACAF Gold Cup 2000
 
 Type: short
 Q: Which championship fits this description: First Englishman since Owen in 2001, ceremony held in London
 A: Ballon d'Or (men) 2026
-Choices: Africa Cup of Nations (AFCON) 2019 ; CONCACAF Gold Cup 2000
+Choices: Juventus ; Copa América 2021
 
 Type: short
 Q: Which championship fits this description: Megan Rapinoe (USA)
 A: Ballon d'Or Féminin (women) 2019
-Choices: Juventus ; Copa América 2021
+Choices: Serie A (Italy) 2019-20 ; FIFA World Cup 2010
 
 Type: short
 Q: Who was the winner of Ballon d'Or Féminin (women) 2021?
 A: Alexia Putellas (Spain)
-Choices: Serie A (Italy) 2019-20 ; FIFA World Cup 2010
+Choices: UEFA European Championship (Euros) 1968 ; Ballon d'Or (men) 1991
 
 Type: short
 Q: Who was the winner of Ballon d'Or Féminin (women) 2022?
 A: Alexia Putellas (Spain)
-Choices: UEFA European Championship (Euros) 1968 ; Ballon d'Or (men) 1991
+Choices: UEFA Women's Champions League 2022 ; Brazil
 
 Type: short
 Q: Who was the winner of Ballon d'Or Féminin (women) 2024?
 A: Aitana Bonmatí (Spain)
-Choices: UEFA Women's Champions League 2022 ; Brazil
+Choices: Ballon d'Or (men) 2004 ; Ligue 1 (France) 2007-08
 
 Type: short
 Q: Who was the winner of Ballon d'Or Féminin (women) 2025?
 A: Aitana Bonmatí (Spain)
-Choices: Ballon d'Or (men) 2004 ; Ligue 1 (France) 2007-08
+Choices: Olympic football (men) 2016 ; Ballon d'Or (men) 1991
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 2021, Ballon d'Or (men) 2022, Ballon d'Or (men) 2023, Ballon d'Or (men) 2024).

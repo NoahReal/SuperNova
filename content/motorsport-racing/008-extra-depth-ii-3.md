@@ -65,49 +65,49 @@ Daytona 500: Indy.
 Type: short
 Q: Who was Alain Prost?
 A: A French four-time champion.
-Choices: Cheap training for many top drivers. ; To change tyres and sometimes repair.
+Choices: Cheap training for many top drivers. ; Slows the field after an incident.
 Why: Rival to Senna. Italian.
 
 Type: recall
 Q: Who is Max Verstappen?
 A: A Dutch multiple-time champion with Red Bull.
-Choices: A limit on team spending introduced in 2021. ; Awards for teams based on combined driver points.
+Choices: Racing on closed public roads against the clock. ; A drag reduction system letting a following car open its rear wing.
 Why: Youngest winner. British.
 
 Type: recall
 Q: What is the constructors' championship?
 A: Awards for teams based on combined driver points.
-Choices: A limit on team spending introduced in 2021. ; The oldest and most successful F1 team.
+Choices: Winning Monaco, Indy 500 and Le Mans. ; A protective structure over the F1 cockpit.
 Why: Team title. Driver.
 
 Type: recall
 Q: What is notable about Ferrari?
 A: The oldest and most successful F1 team.
-Choices: A Brazilian three-time champion killed in 1994. ; Winning Monaco, Indy 500 and Le Mans.
+Choices: Aerodynamic force pushing the car onto the track. ; A 500-mile race held each May in Indiana.
 Why: Since 1950. New.
 
 Type: recall
 Q: What is the F1 budget cap?
 A: A limit on team spending introduced in 2021.
-Choices: Winning Monaco, Indy 500 and Le Mans. ; Racing on closed public roads against the clock.
+Choices: A Brazilian three-time champion killed in 1994. ; Starting first on the grid after qualifying.
 Why: Cost control. Salary.
 
 Type: recall
 Q: What is the Indianapolis 500?
 A: A 500-mile race held each May in Indiana.
-Choices: A limit on team spending introduced in 2021. ; A protective structure over the F1 cockpit.
+Choices: The oldest and most successful F1 team. ; A drag reduction system letting a following car open its rear wing.
 Why: Open-wheel. Stock car.
 
 Type: short
 Q: What is NASCAR?
 A: A US stock car racing series.
-Choices: Silverstone. ; High-tech engineering and logistics.
+Choices: NASCAR's season-opening premier race. ; An electric single-seater championship.
 Why: Ovals. Open-wheel.
 
 Type: short
 Q: What is the Daytona 500?
 A: NASCAR's season-opening premier race.
-Choices: Let a faster car pass. ; To change tyres and sometimes repair.
+Choices: Using underbody airflow to create downforce. ; High-tech engineering and logistics.
 Why: Florida. Indy.
 
 Type: explain

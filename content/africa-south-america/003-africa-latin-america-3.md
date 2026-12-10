@@ -59,43 +59,43 @@ Chile model: Inequality sparked protests in 2019.
 Type: recall
 Q: What are the Andes?
 A: The longest continental mountain range, running 7,000 km along South America's west coast.
-Choices: Heavy dependence on oil, mismanagement and sanctions led to hyperinflation and mass emigration. ; A high plateau, never colonized, with the source of the Blue Nile and coffee origin.
+Choices: The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m. ; A 55-member continental body formed in 2002, succeeding the OAU.
 Why: Plate collision uplifted them. Mining and altitude shape life.
 
 Type: recall
 Q: What is special about the Atacama?
 A: One of the driest places on Earth, rich in copper and lithium.
-Choices: North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming). ; A 55-member continental body formed in 2002, succeeding the OAU.
+Choices: A road network from Alaska to Argentina, broken by the Darien Gap. ; The longest continental mountain range, running 7,000 km along South America's west coast.
 Why: Rain shadow and cold current. Water for mining is scarce.
 
 Type: recall
 Q: What is Patagonia?
 A: The southern region of Argentina and Chile with glaciers, steppe and wind.
-Choices: Larger lung capacity and more red blood cells in long-resident populations. ; A high plateau, never colonized, with the source of the Blue Nile and coffee origin.
+Choices: Chile, Argentina and Bolivia hold much of the world's lithium in salt flats. ; The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m.
 Why: Sparse population, sheep and tourism. Climate change retreats glaciers.
 
 Type: recall
 Q: Why are the Pampas important?
 A: Fertile grasslands of Argentina and Uruguay producing grain and beef.
-Choices: The longest continental mountain range, running 7,000 km along South America's west coast. ; One of the driest places on Earth, rich in copper and lithium.
+Choices: It holds the world's second-largest rainforest and vast mineral wealth, including cobalt. ; Poverty, climate stress, weak states and jihadist groups.
 Why: Deep soils and flat land. Commodity swings affect the economy.
 
 Type: recall
 Q: What are Brazil's main regions?
 A: North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming).
-Choices: Over a million wildebeest and zebra circle the Serengeti-Mara following rain. ; A road network from Alaska to Argentina, broken by the Darien Gap.
+Choices: Mining, finance and manufacturing, the continent's most industrialized economy. ; European powers drew them at the Berlin Conference without regard to peoples.
 Why: Wealth is concentrated in the southeast. Regional inequality persists.
 
 Type: recall
 Q: Why did Venezuela's economy collapse?
 A: Heavy dependence on oil, mismanagement and sanctions led to hyperinflation and mass emigration.
-Choices: The southern region of Argentina and Chile with glaciers, steppe and wind. ; Africa's most populous country and a major oil producer.
+Choices: Fertile grasslands of Argentina and Uruguay producing grain and beef. ; One of the driest places on Earth, rich in copper and lithium.
 Why: Oil price falls exposed weak policy. Millions left the country.
 
 Type: recall
 Q: What is notable about Chile's economy?
 A: Copper exports and market reforms made it among Latin America's richest.
-Choices: The southern region of Argentina and Chile with glaciers, steppe and wind. ; A high plateau, never colonized, with the source of the Blue Nile and coffee origin.
+Choices: Larger lung capacity and more red blood cells in long-resident populations. ; Africa's highest peak at 5,895 m in Tanzania, a volcano with shrinking glaciers.
 Why: Free trade deals. Inequality sparked protests in 2019.
 
 Type: explain

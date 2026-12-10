@@ -41,25 +41,25 @@ Shortest path: Using it with negative weights.
 Type: recall
 Q: What is the degree of a vertex?
 A: The number of edges attached to it.
-Choices: Prove the base case, then prove that if it holds for n it holds for n+1. ; If more than n items go into n boxes, some box holds at least two.
+Choices: If more than n items go into n boxes, some box holds at least two. ; A set of vertices joined by edges.
 Why: The sum of degrees equals twice the number of edges. Counting vertices instead.
 
 Type: short
 Q: When does a connected graph have an Euler circuit?
 A: When every vertex has even degree.
-Choices: A connected graph with no cycles. ; 10, from 5 choose 2.
+Choices: 10, from 5 choose 2. ; 5 factorial, which is 120.
 Why: It solved the Konigsberg bridges puzzle. Mixing it up with a Hamiltonian path.
 
 Type: short
 Q: What defines a tree?
 A: A connected graph with no cycles.
-Choices: 10, from 5 choose 2. ; 5 factorial, which is 120.
+Choices: 5 factorial, which is 120. ; When every vertex has even degree.
 Why: Trees model hierarchies and give minimal connections. Allowing loops.
 
 Type: recall
 Q: What does Dijkstra's algorithm find?
 A: The shortest paths from a start vertex in a graph with non-negative edge weights.
-Choices: A set of vertices joined by edges. ; If more than n items go into n boxes, some box holds at least two.
+Choices: If more than n items go into n boxes, some box holds at least two. ; The number of edges attached to it.
 Why: It powers route finding. Using it with negative weights.
 
 Type: explain

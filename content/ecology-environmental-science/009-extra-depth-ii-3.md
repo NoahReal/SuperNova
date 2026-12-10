@@ -65,49 +65,49 @@ Biomagnification: Dilution.
 Type: short
 Q: What is exponential growth?
 A: Growth proportional to current size.
-Choices: A position in the food chain. ; Overuse of shared resources by individuals.
+Choices: Overuse of shared resources by individuals. ; Genetic, species and ecosystem diversity.
 Why: J-shaped curve. Linear.
 
 Type: short
 Q: What is logistic growth?
 A: Growth levelling off at carrying capacity.
-Choices: Toxins concentrating up the food chain. ; Preserving habitats and species.
+Choices: Break down dead matter, recycling nutrients. ; Genetic, species and ecosystem diversity.
 Why: S-curve. J-curve.
 
 Type: short
 Q: What are r-selected species?
 A: Many offspring, little care, fast growth.
-Choices: Growth levelling off at carrying capacity. ; Benefits nature gives people.
+Choices: Preserving habitats and species. ; Growth proportional to current size.
 Why: Insects. Elephants.
 
 Type: recall
 Q: What is the carbon cycle?
 A: Movement of carbon through air, life, oceans and rocks.
-Choices: Climate is long-term average, weather is short-term. ; Sulfur and nitrogen oxides from burning fuel.
+Choices: One that replenishes naturally on human timescales. ; Sulfur and nitrogen oxides from burning fuel.
 Why: Balance. Linear.
 
 Type: recall
 Q: What do nitrifying bacteria do?
 A: Convert ammonia into nitrates plants can use.
-Choices: A species' role and conditions it needs. ; Climate is long-term average, weather is short-term.
+Choices: Water with too little oxygen to support life. ; Climate is long-term average, weather is short-term.
 Why: Soil. Fix air.
 
 Type: recall
 Q: What is eutrophication?
 A: Excess nutrients causing algal blooms and oxygen loss.
-Choices: An organism making food from sunlight or chemicals. ; Filter water, absorb floods and store carbon.
+Choices: About 10 percent of energy passes to the next trophic level. ; Filter water, absorb floods and store carbon.
 Why: Fertilizer runoff. Clean.
 
 Type: recall
 Q: What is a dead zone?
 A: Water with too little oxygen to support life.
-Choices: The maximum population an environment can sustain. ; One with outsized effect on its ecosystem.
+Choices: About 10 percent of energy passes to the next trophic level. ; A species' role and conditions it needs.
 Why: Gulf of Mexico. Desert.
 
 Type: short
 Q: What is biomagnification?
 A: Toxins concentrating up the food chain.
-Choices: Genetic, species and ecosystem diversity. ; Break down dead matter, recycling nutrients.
+Choices: Warming and acidification cause bleaching. ; Habitat loss.
 Why: DDT. Dilution.
 
 Type: explain

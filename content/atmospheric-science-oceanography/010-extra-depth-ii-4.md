@@ -65,49 +65,49 @@ CO2 level: 280.
 Type: short
 Q: What drives sea level rise?
 A: Thermal expansion and melting ice.
-Choices: Orbital changes driving ice ages. ; Melting ice lowers reflectivity, increasing warming.
+Choices: The ozone layer. ; Orbital changes driving ice ages.
 Why: Warming. Rain.
 
 Type: recall
 Q: Why are Fundy tides high?
 A: The bay's shape resonates with tidal timing.
-Choices: Tropical circulation of rising and sinking air. ; Moisture as a share of the maximum the air can hold.
+Choices: Ocean circulation driven by temperature and salinity. ; Moisture as a share of the maximum the air can hold.
 Why: Over 15 m. Wind.
 
 Type: short
 Q: What generates ocean waves?
 A: Wind blowing over water.
-Choices: A pressure pattern affecting Atlantic weather. ; Thermal expansion and melting ice.
+Choices: Warming from doubling CO2. ; A threshold causing abrupt, hard-to-reverse change.
 Why: Fetch. Tides.
 
 Type: short
 Q: What causes a tsunami?
 A: Sudden seafloor displacement from quakes.
-Choices: Warm ocean water. ; The ozone layer.
+Choices: The ozone layer. ; The Atlantic overturning circulation.
 Why: Long wavelength. Wind.
 
 Type: short
 Q: What is albedo?
 A: The reflectivity of a surface.
-Choices: Melting ice lowers reflectivity, increasing warming. ; Warming from doubling CO2.
+Choices: Melting ice lowers reflectivity, increasing warming. ; Warm ocean water.
 Why: Ice is high. Heat.
 
 Type: short
 Q: What is the ice-albedo feedback?
 A: Melting ice lowers reflectivity, increasing warming.
-Choices: About 35 parts per thousand. ; Fast high-altitude winds steering weather.
+Choices: About 280 parts per million. ; The reflectivity of a surface.
 Why: Positive. Negative.
 
 Type: short
 Q: What is radiative forcing?
 A: A change in Earth's energy balance.
-Choices: A threshold causing abrupt, hard-to-reverse change. ; Melting ice lowers reflectivity, increasing warming.
+Choices: Cooler than normal eastern Pacific waters. ; Warm Pacific waters affecting global weather.
 Why: Watts per square metre. Temperature.
 
 Type: short
 Q: What is the approximate atmospheric CO2 now?
 A: About 420 parts per million.
-Choices: The Atlantic overturning circulation. ; Temperature at which air becomes saturated.
+Choices: Warm ocean water. ; Sudden seafloor displacement from quakes.
 Why: Rising. 280.
 
 Type: explain

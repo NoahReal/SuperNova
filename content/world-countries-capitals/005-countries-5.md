@@ -43,52 +43,52 @@ Guyana: Only English-speaking country in South America, with a new oil boom.
 Type: short
 Q: Which countrie fits this description: Never colonized (apart from a brief Italian occupation), Africa's second most populous country and home of coffee.
 A: Ethiopia
-Choices: Cyprus ; Mauritania
+Choices: North Korea ; Israel
 
 Type: short
 Q: Which countrie fits this description: Light blue with the Union Jack and a shield
 A: Fiji
-Choices: Austria ; Comoros
+Choices: Cyprus ; Mexico
 
 Type: short
 Q: Which countrie fits this description: "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys.
 A: Finland
-Choices: China ; South Sudan
+Choices: Chad ; Egypt
 
 Type: short
 Q: Which countrie fits this description: Nearly 90% covered by rainforest.
 A: Gabon
-Choices: Nigeria ; Philippines
+Choices: Mexico ; Tuvalu
 
 Type: short
 Q: Which countrie fits this description: Caucasus country often called the birthplace of wine.
 A: Georgia
-Choices: Panama ; Denmark
+Choices: Armenia ; Slovakia
 
 Type: short
 Q: Which countrie fits this description: First sub-Saharan colony to gain independence (1957), Lake Volta is one of the largest reservoirs.
 A: Ghana
-Choices: Spain ; Cameroon
+Choices: Indonesia ; Australia
 
 Type: short
 Q: Which countrie fits this description: About 6,000 islands, birthplace of democracy and the Olympics.
 A: Greece
-Choices: Indonesia ; Georgia
+Choices: Czechia ; Ghana
 
 Type: short
 Q: Which countrie fits this description: Red border with yellow and green triangles and a nutmeg
 A: Grenada
-Choices: North Korea ; Jamaica
+Choices: Zambia ; Sudan
 
 Type: short
 Q: Which countrie fits this description: Source of the Niger, Senegal and Gambia rivers, major bauxite producer.
 A: Guinea
-Choices: Barbados ; Iran
+Choices: Egypt ; South Africa
 
 Type: short
 Q: Which countrie fits this description: Small West African country with the Bijagós island archipelago.
 A: Guinea-Bissau
-Choices: Zambia ; Kuwait
+Choices: Venezuela ; Grenada
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethiopia, Fiji, Finland, France).

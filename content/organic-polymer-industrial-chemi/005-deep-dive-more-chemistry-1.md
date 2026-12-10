@@ -62,19 +62,19 @@ Nylon: Strong but absorbs moisture.
 Type: recall
 Q: What is a functional group?
 A: A specific cluster of atoms that gives a molecule characteristic reactions.
-Choices: A molecule that cannot be superimposed on its mirror image. ; It is cheap, flexible and chemically resistant.
+Choices: Lithium ions shuttle between electrodes through an electrolyte. ; Sulfur cross-links made it elastic and durable.
 Why: Alcohols have OH, acids have COOH. Same group, similar chemistry, but size changes properties.
 
 Type: recall
 Q: What are isomers?
 A: Molecules with the same formula but different structures.
-Choices: Breaks large hydrocarbons into smaller, more valuable ones like gasoline. ; They cut fossil carbon but can compete with food and land.
+Choices: A specific cluster of atoms that gives a molecule characteristic reactions. ; Design processes that reduce waste and hazard.
 Why: Structure changes properties. Some drugs have harmful mirror-image forms.
 
 Type: recall
 Q: What is chirality?
 A: A molecule that cannot be superimposed on its mirror image.
-Choices: They cut fossil carbon but can compete with food and land. ; Sulfur cross-links made it elastic and durable.
+Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; It is cheap, flexible and chemically resistant.
 Why: Left and right hands are the classic analogy. Enantiomers can act very differently in the body.
 
 Type: short
@@ -86,19 +86,19 @@ Why: Esters often smell fruity. The reaction is reversible.
 Type: recall
 Q: What is polymerization?
 A: Joining many small monomers into a long chain.
-Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; Sulfur cross-links made it elastic and durable.
+Choices: It fixes nitrogen from air into ammonia for fertiliser. ; Design processes that reduce waste and hazard.
 Why: Addition and condensation are the main types. Chain length changes strength.
 
 Type: recall
 Q: Why is polyethylene so widely used?
 A: It is cheap, flexible and chemically resistant.
-Choices: Breaks large hydrocarbons into smaller, more valuable ones like gasoline. ; Molecules with the same formula but different structures.
+Choices: Lithium ions shuttle between electrodes through an electrolyte. ; Joining many small monomers into a long chain.
 Why: Made from ethylene monomers. Persists in the environment.
 
 Type: recall
 Q: How is nylon made?
 A: By condensation polymerization of a diamine and a diacid.
-Choices: They cut fossil carbon but can compete with food and land. ; Breaks large hydrocarbons into smaller, more valuable ones like gasoline.
+Choices: Design processes that reduce waste and hazard. ; Thermoplastics soften when heated, thermosets harden permanently.
 Why: It releases water as chains form. Strong but absorbs moisture.
 
 Type: explain

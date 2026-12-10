@@ -29,37 +29,37 @@ Toni Morrison: Beloved; Nobel 1993.
 Type: short
 Q: Which author fits this description: Spare style, The Old Man and the Sea, Nobel 1954.
 A: Ernest Hemingway
-Choices: Jane Austen ; Margaret Atwood
+Choices: Michael Ondaatje ; Ernest Buckler and Hugh MacLennan
 
 Type: short
 Q: Which author fits this description: The Great Gatsby, Jazz Age chronicler.
 A: F. Scott Fitzgerald
-Choices: Margaret Atwood ; Virginia Woolf
+Choices: Alice Munro ; Edgar Allan Poe
 
 Type: short
 Q: Which author fits this description: 1984 and Animal Farm, "Orwellian."
 A: George Orwell
-Choices: Ernest Hemingway ; Oscar Wilde
+Choices: C. S. Lewis ; Haruki Murakami
 
 Type: short
 Q: Which author fits this description: The Hobbit and The Lord of the Rings.
 A: J. R. R. Tolkien
-Choices: Mordecai Richler ; James Joyce
+Choices: Alice Munro ; Mordecai Richler
 
 Type: short
 Q: Which author fits this description: The Chronicles of Narnia.
 A: C. S. Lewis
-Choices: Oscar Wilde ; Fyodor Dostoevsky
+Choices: William Shakespeare ; Robertson Davies
 
 Type: short
 Q: Which author fits this description: Magical realism, Nobel 1982.
 A: Gabriel García Márquez
-Choices: Michael Ondaatje ; Ernest Buckler and Hugh MacLennan
+Choices: James Joyce ; Arthur Conan Doyle
 
 Type: short
 Q: Which author fits this description: Beloved, Nobel 1993.
 A: Toni Morrison
-Choices: Alice Munro ; Edgar Allan Poe
+Choices: Leo Tolstoy ; Ernest Hemingway
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ernest Hemingway, F. Scott Fitzgerald, George Orwell, J. R. R. Tolkien).

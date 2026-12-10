@@ -31,42 +31,42 @@ Charles Darwin: Evolution by natural selection; On the Origin of Species (1859).
 Type: short
 Q: Which scientist fits this description: Laws of motion and gravity, optics, Principia.
 A: Isaac Newton
-Choices: Albert Einstein ; Robert Hooke
+Choices: Niels Bohr ; David Suzuki
 
 Type: short
 Q: Which scientist fits this description: First to see bacteria through a microscope.
 A: Antonie van Leeuwenhoek
-Choices: James Watson and Francis Crick ; Niels Bohr
+Choices: Rosalind Franklin ; Carl Linnaeus
 
 Type: short
 Q: Which scientist fits this description: Two-part species names (Homo sapiens).
 A: Carl Linnaeus
-Choices: Stephen Hawking ; Rosalind Franklin
+Choices: Enrico Fermi ; Isaac Newton
 
 Type: short
 Q: Which scientist fits this description: Father of modern chemistry, named oxygen, conservation of mass.
 A: Antoine Lavoisier
-Choices: David Suzuki ; Carl Linnaeus
+Choices: Max Planck ; Donna Strickland
 
 Type: short
 Q: Which scientist fits this description: First vaccine (smallpox).
 A: Edward Jenner
-Choices: James Watson and Francis Crick ; Thomas Edison
+Choices: Louis Pasteur ; Frederick Banting and Charles Best
 
 Type: short
 Q: Which scientist fits this description: Atomic theory.
 A: John Dalton
-Choices: James Clerk Maxwell ; Jane Goodall
+Choices: Marie Curie ; Jennifer Doudna
 
 Type: short
 Q: Which scientist fits this description: Electromagnetic induction, electric motor.
 A: Michael Faraday
-Choices: Charles Darwin ; Frederick Banting and Charles Best
+Choices: John Dalton ; Isaac Newton
 
 Type: short
 Q: Which scientist fits this description: Evolution by natural selection, On the Origin of Species (1859).
 A: Charles Darwin
-Choices: Nicolaus Copernicus ; Isaac Newton
+Choices: James Clerk Maxwell ; Richard Feynman
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Isaac Newton, Antonie van Leeuwenhoek, Carl Linnaeus, Antoine Lavoisier).

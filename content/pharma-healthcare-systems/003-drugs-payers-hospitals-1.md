@@ -50,31 +50,31 @@ DRG payment: Hospitals may discharge early or avoid costly patients.
 Type: recall
 Q: How do generics lower prices?
 A: After patents expire, multiple makers sell the same molecule, driving prices toward cost.
-Choices: High fixed costs, labor, and many patients on low-paying public insurance. ; A drug for a rare disease, given incentives like market exclusivity.
+Choices: Remote visits cut travel and wait times, growing quickly after 2020. ; Safety and effectiveness from clinical trials before a drug can be marketed.
 Why: Generics skip expensive clinical trials. Thin margins cause shortages when makers exit.
 
 Type: recall
 Q: What do pharmacy benefit managers do?
 A: They negotiate drug prices and run formularies for insurers, taking rebates and fees.
-Choices: High fixed costs, labor, and many patients on low-paying public insurance. ; A drug for a rare disease, given incentives like market exclusivity.
+Choices: Hospitals receive a fixed payment per diagnosis category. ; High fixed costs, labor, and many patients on low-paying public insurance.
 Why: Volume gives leverage on list prices. Opaque rebates create incentives for high list prices.
 
 Type: recall
 Q: How do health systems differ in financing?
 A: Single-payer pays through one public fund, multi-payer uses many insurers.
-Choices: Hospitals receive a fixed payment per diagnosis category. ; A drug for a rare disease, given incentives like market exclusivity.
+Choices: High fixed costs, labor, and many patients on low-paying public insurance. ; They negotiate drug prices and run formularies for insurers, taking rebates and fees.
 Why: Single payers negotiate prices with bargaining power. Wait times or higher taxes can result, multi-payer has administrative cost.
 
 Type: recall
 Q: What is the problem with fee-for-service?
 A: Paying per procedure rewards volume, not outcomes.
-Choices: Hospitals receive a fixed payment per diagnosis category. ; After patents expire, multiple makers sell the same molecule, driving prices toward cost.
+Choices: After patents expire, multiple makers sell the same molecule, driving prices toward cost. ; Single-payer pays through one public fund, multi-payer uses many insurers.
 Why: Doctors earn more by doing more. Value-based pay has measurement challenges.
 
 Type: recall
 Q: What are diagnosis-related groups?
 A: Hospitals receive a fixed payment per diagnosis category.
-Choices: Paying per procedure rewards volume, not outcomes. ; A drug for a rare disease, given incentives like market exclusivity.
+Choices: High fixed costs, labor, and many patients on low-paying public insurance. ; After patents expire, multiple makers sell the same molecule, driving prices toward cost.
 Why: Fixed payment rewards efficiency. Hospitals may discharge early or avoid costly patients.
 
 Type: explain

@@ -65,49 +65,49 @@ Pascal's wager: Many objections, such as which god to bet on.
 Type: recall
 Q: What are the Five Pillars of Islam?
 A: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj.
-Choices: Life involves suffering, its cause is craving, it can end, the path is the Eightfold Path. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
+Choices: People mistake shadows for reality until education turns them to truth. ; Existence precedes essence: people create meaning through choices, per Sartre.
 Why: They structure Muslim practice. Practice varies by community.
 
 Type: short
 Q: What are central texts of Judaism?
 A: The Torah and the Talmud.
-Choices: Catholic, Orthodox and Protestant. ; Teaching through questions that expose contradictions.
+Choices: Teaching through questions that expose contradictions. ; Dharma, karma, samsara and moksha.
 Why: Law and interpretation guide life. Movements differ on observance.
 
 Type: short
 Q: What are main branches of Christianity?
 A: Catholic, Orthodox and Protestant.
-Choices: Teaching through questions that expose contradictions. ; The Torah and the Talmud.
+Choices: The Torah and the Talmud. ; Dharma, karma, samsara and moksha.
 Why: Split by the 1054 schism and Reformation. Doctrinal differences remain.
 
 Type: recall
 Q: What does Confucius emphasize?
 A: Filial piety, social harmony and moral cultivation.
-Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; The natural way underlying all things, in the Tao Te Ching.
+Choices: If God is all-good and all-powerful, why is there suffering? ; Believing in God has infinite upside and little cost, so it is rational to believe.
 Why: Relationships create order. Hierarchy can be rigid.
 
 Type: recall
 Q: What is the Tao?
 A: The natural way underlying all things, in the Tao Te Ching.
-Choices: Past patterns do not logically guarantee future ones, as Hume argued. ; A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius.
+Choices: People mistake shadows for reality until education turns them to truth. ; As a blank slate (tabula rasa) filled by experience.
 Why: Wu wei means acting without force. Hard to define in words.
 
 Type: recall
 Q: What is Sikhism?
 A: A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
-Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; People mistake shadows for reality until education turns them to truth.
+Choices: Traditional religious values lost authority, leaving a need to create new meaning. ; Filial piety, social harmony and moral cultivation.
 Why: Equality and service are central. Often confused with other faiths.
 
 Type: recall
 Q: What is the problem of evil?
 A: If God is all-good and all-powerful, why is there suffering?
-Choices: Perfect abstract forms exist beyond the physical world, and physical things imitate them. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
+Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; The principle that intentional actions have consequences shaping future lives.
 Why: Theodicies offer responses. No answer satisfies everyone.
 
 Type: recall
 Q: What is Pascal's wager?
 A: Believing in God has infinite upside and little cost, so it is rational to believe.
-Choices: Past patterns do not logically guarantee future ones, as Hume argued. ; It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.
+Choices: Many ground ethics in divine command, natural law or compassion and karma. ; The principle that intentional actions have consequences shaping future lives.
 Why: A decision-theory argument. Many objections, such as which god to bet on.
 
 Type: explain

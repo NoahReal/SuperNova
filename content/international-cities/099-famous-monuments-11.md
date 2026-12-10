@@ -245,61 +245,61 @@ Great Wall of China: what it is: Link Great Wall of China to Beijing and to what
 Type: short
 Q: In which city would you find Hawa Mahal?
 A: Jaipur, India.
-Choices: Fez, Morocco. ; Doha, Qatar.
+Choices: Prague, Czechia. ; Luxor, Egypt.
 Why: The Palace of Winds with 953 windows. It stands in Jaipur, India (26.9°N, 75.8°E). Link Hawa Mahal to Jaipur and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Amber Fort, and why is it famous?
 A: A hilltop fortress of sandstone and marble. It is in Jaipur.
-Choices: A 1962 World's Fair tower with a saucer-shaped top. It is in Seattle. ; A 16th-century fortress tower on the Tagus. It is in Lisbon.
+Choices: A white marble mausoleum completed around 1653 for Mumtaz Mahal. It is in Agra. ; A Tang-dynasty Buddhist pagoda. It is in Xi'an.
 Why: Picture it in Jaipur, India. Link Amber Fort to Jaipur and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Golden Temple, and why is it famous?
 A: The holiest Sikh shrine, set in a sacred pool. It is in Amritsar.
-Choices: Hillside letters that began as a 1923 real-estate ad. It is in Los Angeles. ; A square with three grand madrasas. It is in Samarkand.
+Choices: A giant rock outcrop behind the presidential complex. It is in Abuja. ; A museum designed by I. M. Pei on the waterfront. It is in Doha.
 Why: Picture it in Amritsar, India. Link Golden Temple to Amritsar and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Victoria Memorial, and why is it famous?
 A: A white marble memorial to Queen Victoria. It is in Kolkata.
-Choices: A park of more than 200 granite and bronze sculptures. It is in Oslo. ; Gaudí's unfinished basilica under construction since 1882. It is in Barcelona.
+Choices: A museum of Renaissance masterpieces. It is in Florence. ; A Gothic Revival church in Old Montreal. It is in Montreal.
 Why: Picture it in Kolkata, India. Link Victoria Memorial to Kolkata and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Charminar, and why is it famous?
 A: A 1591 monument with four minarets. It is in Hyderabad.
-Choices: The highest point on Hong Kong Island with a famous view. It is in Hong Kong. ; A war memorial arch. It is in Delhi.
+Choices: Cantilevered fishing nets on the Kochi waterfront. It is in Kochi. ; A surviving wall section covered in murals. It is in Berlin.
 Why: Picture it in Hyderabad, India. Link Charminar to Hyderabad and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Boudhanath Stupa, and why is it famous?
 A: One of the largest spherical stupas in the world. It is in Kathmandu.
-Choices: A 67-metre obelisk at the 9 de Julio Avenue. It is in Buenos Aires. ; A wooden temple on a hillside stage. It is in Kyoto.
+Choices: A remnant of the Second Temple's retaining wall. It is in Jerusalem. ; A grand domed building that echoes the US Capitol. It is in Havana.
 Why: Picture it in Kathmandu, Nepal. Link Boudhanath Stupa to Kathmandu and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Temple of the Tooth?
 A: Kandy, Sri Lanka.
-Choices: Rio de Janeiro, Brazil. ; Copenhagen, Denmark.
+Choices: Casablanca, Morocco. ; Seattle, United States.
 Why: A temple holding a relic of the Buddha's tooth. It stands in Kandy, Sri Lanka (7.3°N, 80.65°E). Link Temple of the Tooth to Kandy and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Lahore Fort?
 A: Lahore, Pakistan.
-Choices: Abu Dhabi, United Arab Emirates. ; Amman, Jordan.
+Choices: Madrid, Spain. ; Bruges, Belgium.
 Why: A Mughal citadel with a palace complex. It stands in Lahore, Pakistan (31.5°N, 74.35°E). Link Lahore Fort to Lahore and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Lalbagh Fort?
 A: Dhaka, Bangladesh.
-Choices: Damascus, Syria. ; Kyoto, Japan.
+Choices: Kuala Lumpur, Malaysia. ; Saint Petersburg, Russia.
 Why: An incomplete 17th-century Mughal fort. It stands in Dhaka, Bangladesh (23.8°N, 90.4°E). Link Lalbagh Fort to Dhaka and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Forbidden City?
 A: Beijing, China.
-Choices: Santo Domingo, Dominican Republic. ; Abu Dhabi, United Arab Emirates.
+Choices: Aswan, Egypt. ; Pisa, Italy.
 Why: An imperial palace complex with nearly 1,000 buildings. It stands in Beijing, China (39.9°N, 116.4°E). Link Forbidden City to Beijing and to what it looks like, not just its name.
 
 Type: explain

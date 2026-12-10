@@ -68,49 +68,49 @@ Philippines: Naming Cebu.
 Type: short
 Q: What is the capital of Japan?
 A: Tokyo.
-Choices: The Bosphorus. ; Riyadh.
+Choices: Manila. ; The United Kingdom.
 Why: It is one of the world's largest metro areas. Naming Kyoto.
 
 Type: short
 Q: What is the capital of South Korea?
 A: Seoul.
-Choices: Bangkok. ; New Delhi.
+Choices: In northern China and southern Mongolia. ; Hanoi.
 Why: It is the political and economic centre. Naming Busan.
 
 Type: short
 Q: What is the capital of India?
 A: New Delhi.
-Choices: The Bosphorus. ; Manila.
+Choices: Islamabad. ; Tehran.
 Why: It is the seat of government. Naming Mumbai.
 
 Type: short
 Q: What is the capital of Pakistan?
 A: Islamabad.
-Choices: On Honshu, Japan. ; Manila.
+Choices: Tehran. ; The United Kingdom.
 Why: It is a planned city. Naming Karachi.
 
 Type: recall
 Q: What is Indonesia's capital?
 A: Jakarta, with Nusantara being developed as the new capital.
-Choices: Jerusalem, though its status is disputed internationally. ; A city-state and major trade hub at the tip of the Malay Peninsula.
+Choices: A city-state and major trade hub at the tip of the Malay Peninsula. ; It is a key shipping lane between the Indian and Pacific oceans.
 Why: It is the world's largest archipelago nation. Naming Bali.
 
 Type: short
 Q: What is the capital of Thailand?
 A: Bangkok.
-Choices: Seoul. ; Tehran.
+Choices: Off the coast of Queensland, Australia. ; Baghdad.
 Why: It is a major Southeast Asian hub. Naming Phuket.
 
 Type: short
 Q: What is the capital of Vietnam?
 A: Hanoi.
-Choices: Seoul. ; Off the coast of Queensland, Australia.
+Choices: The United Arab Emirates. ; Sydney.
 Why: Ho Chi Minh City is the largest city. Naming Ho Chi Minh City.
 
 Type: short
 Q: What is the capital of the Philippines?
 A: Manila.
-Choices: Islamabad. ; New Delhi.
+Choices: Tokyo. ; The Bosphorus.
 Why: It sits on Luzon island. Naming Cebu.
 
 Type: explain

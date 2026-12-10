@@ -65,50 +65,50 @@ Scoring: 1,2,3.
 Type: short
 Q: What surface is the French Open?
 A: Clay.
-Choices: One stroke over par. ; The home of golf in Scotland.
+Choices: 1896 in Athens. ; It is unfair and harms health.
 Why: Roland Garros. Grass.
 
 Type: short
 Q: How many French Opens did Nadal win?
 A: 14.
-Choices: 24. ; A serve the opponent cannot touch.
+Choices: A US-led boycott. ; Grass.
 Why: King of clay. 10.
 
 Type: short
 Q: How many Wimbledon titles did Federer win?
 A: Eight.
-Choices: Hard, clay, grass and hard. ; Grass.
+Choices: Grass. ; 15.
 Why: Men's record. Four.
 
 Type: short
 Q: Who holds the men's record for Grand Slam singles titles?
 A: Novak Djokovic.
 Also: Djokovic
-Choices: Won four gold medals in Berlin. ; Every four years.
+Choices: Hard, clay, grass and hard. ; One stroke under par.
 Why: He holds the record (24 as of 2023). Federer.
 
 Type: short
 Q: How many Grand Slam singles did Serena Williams win?
 A: 23.
-Choices: 15. ; Faster, Higher, Stronger, Together.
+Choices: Every four years. ; Love, 15, 30, 40.
 Why: Open era record. 10.
 
 Type: short
 Q: How many Slams did Margaret Court win?
 A: 24.
-Choices: Eight Olympic golds in sprints. ; One stroke under par.
+Choices: Love, 15, 30, 40. ; Two strokes under par.
 Why: All-time record. Saying 23.
 
 Type: recall
 Q: What is a tennis tiebreak?
 A: A game played at 6-6 to decide a set.
-Choices: A team golf contest between the US and Europe. ; Masters, PGA Championship, US Open and Open Championship.
+Choices: Masters, PGA Championship, US Open and Open Championship. ; A measure letting players of different skill compete.
 Why: First to seven. Deuce.
 
 Type: short
 Q: What are tennis points called?
 A: Love, 15, 30, 40.
-Choices: 1896 in Athens. ; One stroke under par.
+Choices: Eight. ; 1988.
 Why: Deuce at 40-40. 1,2,3.
 
 Type: explain

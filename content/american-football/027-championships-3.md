@@ -31,42 +31,42 @@ Super Bowl XXIV (1990): Beat Denver Broncos; MVP: Joe Montana.
 Type: short
 Q: Which championship fits this description: Beat Miami Dolphins, MVP: John Riggins
 A: Super Bowl XVII (1983)
-Choices: Heisman Trophy 2019 ; Super Bowl X (1976)
+Choices: Super Bowl XXIV (1990) ; Super Bowl XXXI (1997)
 
 Type: short
 Q: Which championship fits this description: Beat Washington, MVP: Marcus Allen
 A: Super Bowl XVIII (1984)
-Choices: Lamar Jackson ; Aaron Rodgers
+Choices: Super Bowl XXI (1987) ; Super Bowl XLIX (2015)
 
 Type: short
 Q: Which championship fits this description: Beat Miami Dolphins, MVP: Joe Montana
 A: Super Bowl XIX (1985)
-Choices: Super Bowl XLIX (2015) ; Aaron Rodgers
+Choices: Super Bowl LX (2026) ; Super Bowl XVIII (1984)
 
 Type: short
 Q: Which championship fits this description: Beat New England Patriots, MVP: Richard Dent
 A: Super Bowl XX (1986)
-Choices: Lamar Jackson ; Grey Cup (CFL) 2020
+Choices: Super Bowl LII (2018) ; Super Bowl XXX (1996)
 
 Type: short
 Q: Which championship fits this description: Beat Denver Broncos, MVP: Phil Simms
 A: Super Bowl XXI (1987)
-Choices: Patrick Mahomes ; Grey Cup (CFL) 2015
+Choices: Super Bowl XLIX (2015) ; Super Bowl XLVII (2013)
 
 Type: short
 Q: Which championship fits this description: Beat Denver Broncos, MVP: Doug Williams
 A: Super Bowl XXII (1988)
-Choices: Super Bowl XLVII (2013) ; Super Bowl LI (2017)
+Choices: Grey Cup (CFL) 2016 ; Super Bowl XXXVIII (2004)
 
 Type: short
 Q: Which championship fits this description: Beat Cincinnati Bengals, MVP: Jerry Rice
 A: Super Bowl XXIII (1989)
-Choices: Grey Cup (CFL) 2020 ; Super Bowl XX (1986)
+Choices: Super Bowl XXXII (1998) ; College football national champion 2019 season
 
 Type: short
 Q: Which championship fits this description: Beat Denver Broncos, MVP: Joe Montana
 A: Super Bowl XXIV (1990)
-Choices: Super Bowl XVIII (1984) ; Super Bowl LVII (2023)
+Choices: Super Bowl XXVI (1992) ; Heisman Trophy 2023
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl XVII (1983), Super Bowl XVIII (1984), Super Bowl XIX (1985), Super Bowl XX (1986)).

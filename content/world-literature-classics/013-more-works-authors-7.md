@@ -71,55 +71,55 @@ Mockingbird: Crediting Capote.
 Type: short
 Q: What is the Ramayana about?
 A: Prince Rama's rescue of Sita.
-Choices: Mrs Dalloway and To the Lighthouse. ; Short stories like Labyrinths.
+Choices: Animal Farm and Nineteen Eighty-Four. ; Lewis Carroll.
 Why: It is a pillar of Indian culture. Confusing with the Mahabharata.
 
 Type: short
 Q: Who wrote A Tale of Two Cities?
 A: Charles Dickens.
-Choices: Metamorphoses. ; Old English.
+Choices: The Iliad and the Odyssey. ; Prince Rama's rescue of Sita.
 Why: It is set during the French Revolution. Crediting Hugo.
 
 Type: short
 Q: Who wrote Frankenstein?
 A: Mary Shelley.
-Choices: Odysseus's ten-year journey home after Troy. ; Lewis Carroll.
+Choices: French comedies such as Tartuffe. ; Charles Dickens.
 Why: It explores creation and responsibility. Calling the monster Frankenstein.
 
 Type: short
 Q: Who wrote Dracula?
 A: Bram Stoker.
-Choices: Lord Byron. ; A thirteenth-century Persian poet and mystic.
+Choices: French comedies such as Tartuffe. ; Sophocles.
 Why: It is a Gothic classic. Crediting Shelley.
 
 Type: short
 Q: Who wrote Moby-Dick?
 A: Herman Melville.
-Choices: Justice and the ideal state. ; Charles Dickens.
+Choices: Metamorphoses. ; Lord Byron.
 Why: It follows Captain Ahab's obsession. Crediting Hawthorne.
 
 Type: short
 Q: Who wrote Adventures of Huckleberry Finn?
 A: Mark Twain.
-Choices: Animal Farm and Nineteen Eighty-Four. ; Metamorphoses.
+Choices: Haiku in Edo-period Japan. ; Hamlet, Othello, King Lear and Macbeth.
 Why: It tackles race and conscience. Crediting Dickens.
 
 Type: short
 Q: Who wrote Alice's Adventures in Wonderland?
 A: Lewis Carroll.
-Choices: Prince Rama's rescue of Sita. ; Sophocles.
+Choices: Bram Stoker. ; A satire of optimism by Voltaire.
 Why: It uses logic and nonsense. Crediting Barrie.
 
 Type: short
 Q: Who wrote Don Juan?
 A: Lord Byron.
-Choices: Haiku in Edo-period Japan. ; Hamlet, Othello, King Lear and Macbeth.
+Choices: Mrs Dalloway and To the Lighthouse. ; Metamorphoses.
 Why: It is a satirical epic. Crediting Shelley.
 
 Type: short
 Q: Who wrote To Kill a Mockingbird?
 A: Harper Lee.
-Choices: Haiku in Edo-period Japan. ; Justice and the ideal state.
+Choices: The Iliad and the Odyssey. ; Short stories like Labyrinths.
 Why: It treats racial injustice. Crediting Capote.
 
 Type: explain

@@ -27,32 +27,32 @@ National parks: Banff (1885) was Canada's first; PEI National Park protects dune
 Type: short
 Q: Which plants & ecosystem fits this description: Great Barrier Reef is the largest living structure.
 A: Coral reef
-Choices: Invasive species ; Red oak
+Choices: Endangered species ; National parks
 
 Type: short
 Q: Which plants & ecosystem fits this description: Producers → consumers → decomposers.
 A: Food web
-Choices: Trees ; Fungi
+Choices: Temperate forest ; Tundra
 
 Type: short
 Q: Which plants & ecosystem fits this description: Species with outsized impact, like sea otters and beavers.
 A: Keystone species
-Choices: Endangered species ; Trees
+Choices: Desert ; Food web
 
 Type: short
 Q: Which plants & ecosystem fits this description: Non-native species that spread harmfully, like green crabs in PEI waters.
 A: Invasive species
-Choices: Boreal forest (taiga) ; Grassland / prairie
+Choices: Tundra ; Temperate forest
 
 Type: short
 Q: Which plants & ecosystem fits this description: IUCN Red List tracks extinction risk.
 A: Endangered species
-Choices: Desert ; Keystone species
+Choices: Desert ; Sugar maple
 
 Type: short
 Q: Which plants & ecosystem fits this description: Banff (1885) was Canada's first, PEI National Park protects dunes and beaches.
 A: National parks
-Choices: Temperate forest ; Grassland / prairie
+Choices: Red oak ; Temperate forest
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coral reef, Food web, Keystone species, Invasive species).

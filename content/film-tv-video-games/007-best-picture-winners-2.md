@@ -31,42 +31,42 @@ Chicago: In Jazz Age Chicago, two murderesses compete for fame and freedom with 
 Type: short
 Q: Which best picture winner fits this description: FBI trainee Clarice Starling seeks help from imprisoned cannibal psychiatrist Hannibal Lecter to catch the serial killer "Buffalo Bill".
 A: The Silence of the Lambs
-Choices: A Beautiful Mind ; American Beauty
+Choices: Chicago ; The Departed
 
 Type: short
 Q: Which best picture winner fits this description: German businessman Oskar Schindler saves more than a thousand Jewish workers from the Holocaust by employing them in his factories.
 A: Schindler's List
-Choices: Birdman ; Casablanca
+Choices: The Sound of Music ; The Departed
 
 Type: short
 Q: Which best picture winner fits this description: A kind man with a low IQ drifts through decades of American history while never losing his love for his childhood friend Jenny.
 A: Forrest Gump
-Choices: Titanic ; Gone with the Wind
+Choices: The Hurt Locker ; Argo
 
 Type: short
 Q: Which best picture winner fits this description: Poor artist Jack and engaged aristocrat Rose fall in love aboard the Titanic on its doomed 1912 maiden voyage.
 A: Titanic
-Choices: The Godfather Part II ; The Hurt Locker
+Choices: Chicago ; Spotlight
 
 Type: short
 Q: Which best picture winner fits this description: A suburban father in midlife crisis upends his life, exposing the dissatisfaction behind his family's and neighbours' perfect facades.
 A: American Beauty
-Choices: Anora ; A Beautiful Mind
+Choices: The Hurt Locker ; Crash
 
 Type: short
 Q: Which best picture winner fits this description: Roman general Maximus is betrayed by the new emperor Commodus, sold into slavery, and fights his way through the arena toward revenge.
 A: Gladiator
-Choices: The Hurt Locker ; Titanic
+Choices: A Beautiful Mind ; The Silence of the Lambs
 
 Type: short
 Q: Which best picture winner fits this description: Brilliant mathematician John Nash makes groundbreaking discoveries while struggling with schizophrenia.
 A: A Beautiful Mind
-Choices: Anora ; The Sound of Music
+Choices: One Battle After Another ; The Artist
 
 Type: short
 Q: Which best picture winner fits this description: In Jazz Age Chicago, two murderesses compete for fame and freedom with the help of a slick lawyer.
 A: Chicago
-Choices: Argo ; The Artist
+Choices: Green Book ; Anora
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Silence of the Lambs, Schindler's List, Forrest Gump, Titanic).

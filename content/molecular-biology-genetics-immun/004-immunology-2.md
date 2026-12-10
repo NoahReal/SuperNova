@@ -47,31 +47,31 @@ Antibiotics: Overuse drives resistance.
 Type: recall
 Q: What is herd immunity?
 A: When enough people are immune that disease spread falters, protecting others.
-Choices: Antigenic drift changes surface proteins so old antibodies fit poorly. ; Innate is fast and general, adaptive is slower, specific and remembers.
+Choices: Overreaction to harmless antigens via IgE antibodies and mast cell histamine release. ; Antigenic drift changes surface proteins so old antibodies fit poorly.
 Why: The threshold rises with R0. Pockets of low vaccination break it.
 
 Type: recall
 Q: What causes an allergy?
 A: Overreaction to harmless antigens via IgE antibodies and mast cell histamine release.
-Choices: It binds a specific antigen, marking it for destruction or neutralizing it. ; Helper T cells coordinate responses, cytotoxic T cells kill infected cells.
+Choices: Helper T cells coordinate responses, cytotoxic T cells kill infected cells. ; Innate is fast and general, adaptive is slower, specific and remembers.
 Why: Prior sensitization is needed. Anaphylaxis is life-threatening.
 
 Type: recall
 Q: What is autoimmune disease?
 A: The immune system attacks the body's own tissues.
-Choices: Proteins that display antigen fragments on cell surfaces to T cells. ; It binds a specific antigen, marking it for destruction or neutralizing it.
+Choices: Antigenic drift changes surface proteins so old antibodies fit poorly. ; They expose the immune system to an antigen safely, creating memory cells.
 Why: Self-tolerance fails. Examples include type 1 diabetes and lupus.
 
 Type: recall
 Q: Why does flu need a new vaccine yearly?
 A: Antigenic drift changes surface proteins so old antibodies fit poorly.
-Choices: Helper T cells coordinate responses, cytotoxic T cells kill infected cells. ; Antigen-matching lymphocytes multiply into effector and memory clones.
+Choices: Overreaction to harmless antigens via IgE antibodies and mast cell histamine release. ; They target bacterial structures like cell walls or ribosomes that viruses lack.
 Why: Viruses mutate rapidly. Predictions can miss.
 
 Type: recall
 Q: Why do antibiotics not work on viruses?
 A: They target bacterial structures like cell walls or ribosomes that viruses lack.
-Choices: Antigen-matching lymphocytes multiply into effector and memory clones. ; The immune system attacks the body's own tissues.
+Choices: Overreaction to harmless antigens via IgE antibodies and mast cell histamine release. ; When enough people are immune that disease spread falters, protecting others.
 Why: Viruses use host machinery. Overuse drives resistance.
 
 Type: explain

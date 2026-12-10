@@ -245,61 +245,61 @@ Flinders Street Station: what it is: Link Flinders Street Station to Melbourne a
 Type: short
 Q: In which city would you find Imperial City?
 A: Hue, Vietnam.
-Choices: Xi'an, China. ; Manila, Philippines.
+Choices: Phnom Penh, Cambodia. ; Calgary, Canada.
 Why: The walled royal enclosure of the Nguyen dynasty. It stands in Hue, Vietnam (16.45°N, 107.6°E). Link Imperial City to Hue and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Marina Bay Sands, and why is it famous?
 A: A three-tower hotel with a rooftop SkyPark. It is in Singapore.
-Choices: An incomplete 17th-century Mughal fort. It is in Dhaka. ; Thousands of life-size clay soldiers guarding an emperor's tomb. It is in Xi'an.
+Choices: An incomplete 17th-century Mughal fort. It is in Dhaka. ; The oldest bridge over the Grand Canal. It is in Venice.
 Why: Picture it in Singapore, Singapore. Link Marina Bay Sands to Singapore and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Gardens by the Bay, and why is it famous?
 A: Giant Supertrees and domed conservatories. It is in Singapore.
-Choices: A flat-topped mountain above the city. It is in Cape Town. ; A wooden temple on a hillside stage. It is in Kyoto.
+Choices: New Zealand's national museum on the waterfront. It is in Wellington. ; One of Europe's largest medieval castles. It is in Salzburg.
 Why: Picture it in Singapore, Singapore. Link Gardens by the Bay to Singapore and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Batu Caves, and why is it famous?
 A: A limestone cave temple reached by 272 steps. It is in Kuala Lumpur.
-Choices: A steel arch bridge nicknamed the Coathanger. It is in Sydney. ; The tallest tower in Latin America. It is in Santiago.
+Choices: A giant model of an iron crystal from the 1958 World's Fair. It is in Brussels. ; A cathedral crowned by Brunelleschi's huge dome. It is in Florence.
 Why: Picture it in Kuala Lumpur, Malaysia. Link Batu Caves to Kuala Lumpur and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Mandalay Palace, and why is it famous?
 A: The last royal palace of Burma. It is in Mandalay.
-Choices: An ancient city nearby with the Pyramid of the Sun. It is in Mexico City. ; An imperial palace complex with nearly 1,000 buildings. It is in Beijing.
+Choices: A shrine with a torii gate that appears to float. It is in Hiroshima. ; A 9th-century Hindu temple complex. It is in Yogyakarta.
 Why: Picture it in Mandalay, Myanmar. Link Mandalay Palace to Mandalay and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Borobudur, and why is it famous?
 A: The world's largest Buddhist temple, a stepped stone mandala. It is in Yogyakarta.
-Choices: At 632 metres, China's tallest building. It is in Shanghai. ; The world's longest cable-stayed bridge span. It is in Vladivostok.
+Choices: An imperial palace complex with nearly 1,000 buildings. It is in Beijing. ; A vast temple complex with a hypostyle hall. It is in Luxor.
 Why: Picture it in Yogyakarta, Indonesia. Link Borobudur to Yogyakarta and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find National Monument (Monas)?
 A: Jakarta, Indonesia.
-Choices: Stockholm, Sweden. ; St. Louis, United States.
+Choices: Marrakesh, Morocco. ; Barcelona, Spain.
 Why: A 132-metre tower celebrating independence. It stands in Jakarta, Indonesia (6.2°S, 106.8°E). Link National Monument (Monas) to Jakarta and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Omar Ali Saifuddien Mosque?
 A: Bandar Seri Begawan, Brunei.
-Choices: Damascus, Syria. ; Yangon, Myanmar.
+Choices: Chongqing, China. ; Brasília, Brazil.
 Why: A mosque with a golden dome on a lagoon. It stands in Bandar Seri Begawan, Brunei (4.9°N, 114.95°E). Link Omar Ali Saifuddien Mosque to Bandar Seri Begawan and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find A Famosa?
 A: Malacca, Malaysia.
-Choices: Jerusalem, Israel. ; London, United Kingdom.
+Choices: Halifax, Canada. ; Casablanca, Morocco.
 Why: A surviving Portuguese fortress gate from 1511. It stands in Malacca, Malaysia (2.2°N, 102.25°E). Link A Famosa to Malacca and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Sydney Harbour Bridge?
 A: Sydney, Australia.
-Choices: Halifax, Canada. ; Casablanca, Morocco.
+Choices: Stockholm, Sweden. ; Santo Domingo, Dominican Republic.
 Why: A steel arch bridge nicknamed the Coathanger. It stands in Sydney, Australia (33.9°S, 151.2°E). Link Sydney Harbour Bridge to Sydney and to what it looks like, not just its name.
 
 Type: explain

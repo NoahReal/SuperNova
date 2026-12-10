@@ -50,13 +50,13 @@ Why: Prime minister leads the government. The president acts on cabinet advice.
 Type: recall
 Q: What is the Lok Sabha?
 A: The directly elected lower house with 543 seats.
-Choices: A federal parliamentary republic with a president as head of state. ; By the Election Commission using electronic voting in phases.
+Choices: By the Election Commission using electronic voting in phases. ; A federal parliamentary republic with a president as head of state.
 Why: Majority needs 272. Rajya Sabha is the upper house.
 
 Type: recall
 Q: How are India's national elections run?
 A: By the Election Commission using electronic voting in phases.
-Choices: The directly elected lower house with 543 seats. ; A federal parliamentary republic with a president as head of state.
+Choices: A federal parliamentary republic with a president as head of state. ; The directly elected lower house with 543 seats.
 Why: Largest democratic exercise in the world. Takes weeks to complete.
 
 Type: short

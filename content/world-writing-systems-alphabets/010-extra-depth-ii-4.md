@@ -65,49 +65,49 @@ Armenian: Greek.
 Type: short
 Q: What is Morse code?
 A: Dots and dashes encoding letters.
-Choices: Hindi, Sanskrit and Nepali. ; A script used for Berber languages.
+Choices: Reduced-stroke forms used in mainland China. ; Alternating direction by line.
 Why: Telegraph. Script.
 
 Type: short
 Q: What is Ogham?
 A: An early Irish alphabet of notches.
-Choices: King Sejong in 1443. ; Russian, Ukrainian, Bulgarian and others.
+Choices: A script writing consonants only. ; An early script for Mycenaean Greek.
 Why: Stones. Latin.
 
 Type: short
 Q: What is special about the Cherokee syllabary?
 A: Sequoyah invented it around 1821.
-Choices: A script used for Berber languages. ; Alternating direction by line.
+Choices: Early Germanic alphabet characters. ; King Sejong in 1443.
 Why: Literacy. Ancient.
 
 Type: recall
 Q: What are Canadian Aboriginal syllabics?
 A: A writing system for Cree, Inuktitut and others.
-Choices: A standard assigning code points to characters of most scripts. ; A script where consonants carry an inherent vowel.
+Choices: A standard assigning code points to characters of most scripts. ; A tactile writing system using raised dots.
 Why: James Evans. Latin.
 
 Type: short
 Q: How is Inuktitut often written?
 A: In syllabics or Latin letters.
-Choices: A script writing consonants only. ; Russian, Ukrainian, Bulgarian and others.
+Choices: It is a unique alphabet. ; Hindi, Sanskrit and Nepali.
 Why: Nunavut. Cyrillic.
 
 Type: recall
 Q: What is Mi'kmaw hieroglyphic writing?
 A: A pictographic system once used by the Mi'kmaq.
-Choices: Marks added to letters to change sound. ; A writing system with letters for consonants and vowels.
+Choices: A writing system for Cree, Inuktitut and others. ; A standard assigning code points to characters of most scripts.
 Why: Maritimes. Alphabet.
 
 Type: short
 Q: What is notable about the Georgian script?
 A: It is a unique alphabet.
-Choices: Latin. ; Right to left.
+Choices: A script writing consonants only. ; It standardized spelling and spread literacy.
 Why: Distinct. Latin.
 
 Type: short
 Q: Who created the Armenian alphabet?
 A: Mesrop Mashtots around 405.
-Choices: An early script for Mycenaean Greek. ; Latin.
+Choices: It added vowel letters. ; Sequoyah invented it around 1821.
 Why: Distinct. Greek.
 
 Type: explain

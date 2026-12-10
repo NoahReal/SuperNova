@@ -56,13 +56,13 @@ Cape route and rerouting: Costs, emissions and delivery times rise, and just-in-
 Type: recall
 Q: Why does the Suez Canal matter so much?
 A: It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa.
-Choices: It is the shortest route between the Indian and Pacific Oceans, carrying much of China's oil imports. ; The Bab-el-Mandeb strait is the southern gateway to the Red Sea and Suez Canal.
+Choices: The Bab-el-Mandeb strait is the southern gateway to the Red Sea and Suez Canal. ; It is the shortest route between the Indian and Pacific Oceans, carrying much of China's oil imports.
 Why: Cutting the Cape of Good Hope detour reduces voyage time by about 10-14 days between Europe and Asia. One blocked ship or a security crisis can halt about 12% of global trade and force costly rerouting.
 
 Type: recall
 Q: How does the Panama Canal move ships over land?
 A: Locks raise ships to Gatun Lake and lower them again using gravity-fed fresh water.
-Choices: Ships divert around the Cape of Good Hope, effectively absorbing a share of the global fleet capacity. ; About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest.
+Choices: It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa. ; About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest.
 Why: Each transit uses tens of millions of gallons drawn from lake water. Droughts lower the lake and limit transits, and ships above canal size cannot pass.
 
 Type: recall
@@ -74,19 +74,19 @@ Why: Gulf producers have few alternative export routes by pipeline, so tankers m
 Type: recall
 Q: Why is the Malacca Strait critical to Asia?
 A: It is the shortest route between the Indian and Pacific Oceans, carrying much of China's oil imports.
-Choices: About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest. ; It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa.
+Choices: The Bab-el-Mandeb strait is the southern gateway to the Red Sea and Suez Canal. ; Locks raise ships to Gatun Lake and lower them again using gravity-fed fresh water.
 Why: A narrow, shallow channel concentrates traffic between Sumatra and Malaysia. China's dependence on it (the Malacca dilemma) drives pipelines, ports and naval investment.
 
 Type: recall
 Q: Why do Houthi attacks near Yemen reroute global shipping?
 A: The Bab-el-Mandeb strait is the southern gateway to the Red Sea and Suez Canal.
-Choices: It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa. ; About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest.
+Choices: Locks raise ships to Gatun Lake and lower them again using gravity-fed fresh water. ; It is the shortest route between the Indian and Pacific Oceans, carrying much of China's oil imports.
 Why: Ships avoid the threat zone by sailing around Africa, adding about 10 days and extra fuel. Rerouting soaks up capacity, raising freight rates and insurance, and lengthening supply chains.
 
 Type: recall
 Q: What happens to trade when a chokepoint closes?
 A: Ships divert around the Cape of Good Hope, effectively absorbing a share of the global fleet capacity.
-Choices: It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa. ; About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest.
+Choices: About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest. ; Locks raise ships to Gatun Lake and lower them again using gravity-fed fresh water.
 Why: Longer voyages mean each ship completes fewer round trips per year, tightening supply of ships. Costs, emissions and delivery times rise, and just-in-time supply chains are hit hardest.
 
 Type: explain

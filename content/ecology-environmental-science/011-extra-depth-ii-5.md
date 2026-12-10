@@ -59,43 +59,43 @@ Tragedy commons: Cooperation.
 Type: short
 Q: Why are pollinators important?
 A: Many crops depend on them.
-Choices: Genetic, species and ecosystem diversity. ; Environmental, social and economic.
+Choices: Preserving habitats and species. ; Break down dead matter, recycling nutrients.
 Why: Bees. Not.
 
 Type: recall
 Q: What do wetlands do?
 A: Filter water, absorb floods and store carbon.
-Choices: Sulfur and nitrogen oxides from burning fuel. ; Climate is long-term average, weather is short-term.
+Choices: Convert ammonia into nitrates plants can use. ; Two species cannot occupy the same niche indefinitely.
 Why: Valuable. Wasteland.
 
 Type: short
 Q: Why are coral reefs threatened?
 A: Warming and acidification cause bleaching.
-Choices: Preserving habitats and species. ; Many offspring, little care, fast growth.
+Choices: Growth levelling off at carrying capacity. ; Absorbs harmful UV radiation.
 Why: Biodiverse. Sand.
 
 Type: recall
 Q: What do mangroves protect?
 A: Coasts from storms and nurseries for fish.
-Choices: Filter water, absorb floods and store carbon. ; Living things and their physical environment interacting.
+Choices: Effects of predators rippling down food webs. ; An organism making food from sunlight or chemicals.
 Why: Carbon. Deserts.
 
 Type: short
 Q: What are protected areas for?
 A: Preserving habitats and species.
-Choices: Benefits nature gives people. ; Gases trapping heat in the atmosphere.
+Choices: Habitat loss. ; Environmental, social and economic.
 Why: National parks. Mining.
 
 Type: short
 Q: What are the three pillars of sustainability?
 A: Environmental, social and economic.
-Choices: Overuse of shared resources by individuals. ; Phased out ozone-depleting substances.
+Choices: Warming and acidification cause bleaching. ; They outcompete natives without natural predators.
 Why: Balance. One.
 
 Type: short
 Q: What is the tragedy of the commons?
 A: Overuse of shared resources by individuals.
-Choices: Many offspring, little care, fast growth. ; Absorbs harmful UV radiation.
+Choices: Benefits nature gives people. ; Preserving habitats and species.
 Why: Fisheries. Cooperation.
 
 Type: explain

@@ -68,13 +68,13 @@ Vicarious liability: Personal frolics are outside.
 Type: recall
 Q: What is IRAC?
 A: Issue, Rule, Application, Conclusion: a structure for legal analysis.
-Choices: Rent, deposits, repairs and notice for termination, governed by statute. ; Prosecutors and defendants trade certainty for lighter charges, clearing dockets.
+Choices: It excuses performance when extraordinary events outside control occur. ; A false statement of fact, published to others, harming reputation.
 Why: Forces reasoning from rule to facts. Skipping application is the common weakness.
 
 Type: recall
 Q: What is stare decisis?
 A: Courts follow earlier decisions on similar facts for consistency.
-Choices: Rent, deposits, repairs and notice for termination, governed by statute. ; An obligation to act in another's best interest, such as directors to a company.
+Choices: Typically the author's life plus 50 to 70 years, depending on the country. ; Prosecutors and defendants trade certainty for lighter charges, clearing dockets.
 Why: Predictability supports the rule of law. Rigidity can preserve bad law until overruled.
 
 Type: short
@@ -85,31 +85,31 @@ Why: Missing any element weakens the claim. Oral contracts are valid but hard to
 Type: recall
 Q: What is the usual remedy for breach of contract?
 A: Damages that put the innocent party where performance would have left them.
-Choices: It excuses performance when extraordinary events outside control occur. ; A deadline after which a claim can't be brought.
+Choices: Generally to search private places, based on reasonable grounds and judicial approval. ; Names and logos that identify the source of goods, preventing confusion.
 Why: Expectation measure. Specific performance is rare.
 
 Type: recall
 Q: What are liquidated damages?
 A: A pre-agreed sum payable on breach, enforceable if a genuine estimate, not a penalty.
-Choices: When it happens in the course of employment. ; Intestacy rules distribute assets to relatives in set order.
+Choices: Duty of care, breach, causation and damage. ; Courts follow earlier decisions on similar facts for consistency.
 Why: Cuts proof costs. Excessive sums are struck as penalties.
 
 Type: recall
 Q: What is a force majeure clause?
 A: It excuses performance when extraordinary events outside control occur.
-Choices: Duty of care, breach, causation and damage. ; When it happens in the course of employment.
+Choices: Issue, Rule, Application, Conclusion: a structure for legal analysis. ; They let many small claims be pursued together.
 Why: Wording decides what counts. Rising cost alone usually isn't enough.
 
 Type: recall
 Q: What must a plaintiff prove in negligence?
 A: Duty of care, breach, causation and damage.
-Choices: A private neutral decides a dispute under agreed rules, with limited appeal. ; Damages that put the innocent party where performance would have left them.
+Choices: Courts hold owners personally liable when the corporation is a sham or fraud. ; Intestacy rules distribute assets to relatives in set order.
 Why: Failure on one element defeats the claim. Remoteness limits recoverable loss.
 
 Type: recall
 Q: When is an employer liable for an employee's wrong?
 A: When it happens in the course of employment.
-Choices: Generally to search private places, based on reasonable grounds and judicial approval. ; A pre-agreed sum payable on breach, enforceable if a genuine estimate, not a penalty.
+Choices: It excuses performance when extraordinary events outside control occur. ; A pre-agreed sum payable on breach, enforceable if a genuine estimate, not a penalty.
 Why: Employers control risk and can insure. Personal frolics are outside.
 
 Type: explain

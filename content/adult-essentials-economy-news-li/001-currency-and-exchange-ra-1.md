@@ -62,43 +62,43 @@ Purchasing power: Nominal income can rise while purchasing power falls.
 Type: recall
 Q: What is an exchange rate?
 A: The price of one currency in terms of another.
-Choices: Higher rates attract foreign capital and tend to strengthen the currency. ; How much a unit of money can buy.
+Choices: A rate set by market supply and demand, not fixed by government. ; A government fixes its currency to another currency or gold.
 Why: If one US dollar costs 1.40 Canadian dollars, the CAD is worth about 71 US cents. Quotes can be written either way round.
 
 Type: recall
 Q: What happens to imported goods when the Canadian dollar weakens?
 A: They get more expensive in Canadian dollars.
-Choices: The price of one currency in terms of another. ; Locking in an exchange rate to reduce risk.
+Choices: Higher rates attract foreign capital and tend to strengthen the currency. ; A government fixes its currency to another currency or gold.
 Why: Importers pay more CAD per US dollar of cost. Prices do not rise at once, contracts and hedges delay it.
 
 Type: recall
 Q: Why does a weaker CAD make US travel pricier?
 A: You need more Canadian dollars to get the same US dollars.
-Choices: Higher rates attract foreign capital and tend to strengthen the currency. ; Locking in an exchange rate to reduce risk.
+Choices: The price of one currency in terms of another. ; A rate set by market supply and demand, not fixed by government.
 Why: Everything priced in USD costs more. Domestic staycations become relatively cheaper.
 
 Type: recall
 Q: Who benefits when the Canadian dollar falls?
 A: Exporters, since their goods become cheaper abroad and USD revenue converts into more CAD.
-Choices: You need more Canadian dollars to get the same US dollars. ; Money migrants send to families in other countries.
+Choices: How much a unit of money can buy. ; You need more Canadian dollars to get the same US dollars.
 Why: Lumber, oil and manufacturing gain competitiveness. Costs of imported inputs also rise.
 
 Type: recall
 Q: Why is the Canadian dollar called a commodity currency?
 A: Because oil and other commodity prices strongly influence its value.
-Choices: Oil is priced in USD so it becomes costlier for other countries. ; Higher rates attract foreign capital and tend to strengthen the currency.
+Choices: Investors pulling money out because of fear, debt or political risk. ; A government fixes its currency to another currency or gold.
 Why: Higher oil prices tend to strengthen the CAD. The link is looser than it used to be.
 
 Type: recall
 Q: How do interest rates affect a currency?
 A: Higher rates attract foreign capital and tend to strengthen the currency.
-Choices: You need more Canadian dollars to get the same US dollars. ; A rate set by market supply and demand, not fixed by government.
+Choices: How much a unit of money can buy. ; Because oil and other commodity prices strongly influence its value.
 Why: Investors chase higher returns. Rate expectations matter more than the current level.
 
 Type: recall
 Q: What does purchasing power mean?
 A: How much a unit of money can buy.
-Choices: You need more Canadian dollars to get the same US dollars. ; A government fixes its currency to another currency or gold.
+Choices: Investors pulling money out because of fear, debt or political risk. ; Oil is priced in USD so it becomes costlier for other countries.
 Why: Inflation lowers it. Nominal income can rise while purchasing power falls.
 
 Type: explain

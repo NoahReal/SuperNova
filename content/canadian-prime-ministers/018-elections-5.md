@@ -65,49 +65,49 @@ Pierre Trudeau: election story: Do not assume every win was a majority.
 Type: short
 Q: In which federal elections did John Diefenbaker win government as leader?
 A: 1957, 1958, 1962.
-Choices: 1979. ; 1993, 1997, 2000.
+Choices: 1993. ; 1957.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: short
 Q: In which election did John Diefenbaker lose power or lose as leader?
 A: 1963.
-Choices: 1984. ; 2004.
+Choices: 1921, 1926. ; Kim Campbell in 1993.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on John Diefenbaker?
 A: Won the biggest majority then recorded in 1958, with 208 of 265 seats, but lost in 1963.
-Choices: Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power. ; The Liberals under Mark Carney, with a minority of 169 seats.
+Choices: No. Held two very short terms, losing both elections to Mackenzie King. ; Won three straight majorities and balanced the budget with Paul Martin as finance minister.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Lester B. Pearson win government as leader?
 A: 1963, 1965.
-Choices: Kim Campbell in 1993. ; 2015.
+Choices: 2004. ; Alexander Mackenzie from 1873.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: recall
 Q: What is the key election note on Lester B. Pearson?
 A: Won the Nobel Peace Prize in 1957 for Suez and led two minority governments.
-Choices: Won a majority in 2015 and minorities in 2019 and 2021, he announced his resignation in January 2025. ; Replaced by Charles Tupper after a cabinet revolt.
+Choices: Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891. ; Took over as Liberal leader in March 2025, then won a minority government with 169 seats in the April 2025 election.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Pierre Trudeau win government as leader?
 A: 1968, 1972, 1974, 1980.
-Choices: 1949, 1953. ; 2015.
+Choices: 1979. ; 1921, 1925, 1926, 1935, 1940, 1945.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: short
 Q: In which election did Pierre Trudeau lose power or lose as leader?
 A: 1979.
-Choices: 1911. ; 1896.
+Choices: 1930. ; 1896.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Pierre Trudeau?
 A: Won a majority in 1968, a minority in 1972, a majority in 1974, then lost in 1979 before returning in 1980.
-Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; Known as Uncle Louis, the Pipeline Debate helped end his government.
+Choices: Won two minorities then a majority in 2011, before losing in 2015. ; Macdonald in 1891 and Thompson in 1894.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: explain

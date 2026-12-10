@@ -68,49 +68,49 @@ NASCAR: Drafting is key.
 Type: recall
 Q: How do Formula One points work?
 A: Top ten finishers score points, with 25 for a win.
-Choices: By totalling points from both of a team's cars. ; A strong frame protecting the driver's head.
+Choices: Shaped underfloor tunnels create low pressure that sucks the car down. ; Seven world championships, tied with Michael Schumacher.
 Why: Drivers and constructors both compete. Sprint races add points.
 
 Type: recall
 Q: What is DRS in Formula One?
 A: A flap that opens to reduce drag and help overtaking.
-Choices: An endurance race where cars run for 24 hours in France. ; Seven world championships, tied with Michael Schumacher.
+Choices: A limit on team spending to level competition. ; Fresh tyres cost time in the pit lane but gain pace on track.
 Why: Usable within one second of the car ahead in zones. Sometimes makes passes too easy.
 
 Type: recall
 Q: What is ground effect in racing?
 A: Shaped underfloor tunnels create low pressure that sucks the car down.
-Choices: Fresh tyres cost time in the pit lane but gain pace on track. ; Cars race one at a time against the clock on varied roads.
+Choices: A limit on team spending to level competition. ; A strong frame protecting the driver's head.
 Why: Returned to F1 in 2022. Porpoising can occur.
 
 Type: recall
 Q: Why does pit stop timing matter?
 A: Fresh tyres cost time in the pit lane but gain pace on track.
-Choices: An endurance race where cars run for 24 hours in France. ; Seven world championships, tied with Michael Schumacher.
+Choices: A three-time champion renowned for qualifying skill who died at Imola in 1994. ; Shaped underfloor tunnels create low pressure that sucks the car down.
 Why: Undercuts and overcuts exploit it. Safety cars change calculations.
 
 Type: recall
 Q: How do tyre compounds differ?
 A: Softer tyres grip more but wear faster.
-Choices: The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans. ; Stock car racing on ovals, especially in the United States.
+Choices: A flap that opens to reduce drag and help overtaking. ; Cars race one at a time against the clock on varied roads.
 Why: Teams must use more than one. Choice shapes strategy.
 
 Type: recall
 Q: What is Le Mans?
 A: An endurance race where cars run for 24 hours in France.
-Choices: A limit on team spending to level competition. ; Softer tyres grip more but wear faster.
+Choices: Fresh tyres cost time in the pit lane but gain pace on track. ; A three-time champion renowned for qualifying skill who died at Imola in 1994.
 Why: Teams share drivers. Reliability matters as much as speed.
 
 Type: recall
 Q: What makes up the Triple Crown?
 A: The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans.
-Choices: Cars race one at a time against the clock on varied roads. ; An endurance race where cars run for 24 hours in France.
+Choices: A strong frame protecting the driver's head. ; A limit on team spending to level competition.
 Why: Only Graham Hill has won all three. Rare today.
 
 Type: recall
 Q: What is NASCAR known for?
 A: Stock car racing on ovals, especially in the United States.
-Choices: An endurance race where cars run for 24 hours in France. ; It teaches racecraft cheaply at an early age.
+Choices: It teaches racecraft cheaply at an early age. ; A limit on team spending to level competition.
 Why: Daytona 500 is its biggest race. Drafting is key.
 
 Type: explain

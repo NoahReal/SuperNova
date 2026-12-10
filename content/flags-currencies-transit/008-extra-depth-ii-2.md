@@ -59,46 +59,46 @@ Yuan: Won.
 Type: recall
 Q: What do the US stars and stripes represent?
 A: 50 states and the 13 original colonies.
-Choices: It is the only non-rectangular national flag. ; A fare card used across transit agencies.
+Choices: A fare card used across transit agencies. ; Crosses of St George, St Andrew and St Patrick.
 Why: Thirteen stripes. Fifty stripes.
 
 Type: short
 Q: What are the Pan-Arab colours?
 A: Red, black, white and green.
-Choices: The Swiss franc. ; The real.
+Choices: Oil sales priced in US dollars. ; Extreme punctuality and very high ridership.
 Why: Many flags. Blue.
 
 Type: short
 Q: Which currency is the world's main reserve currency?
 A: The US dollar.
 Also: Dollar
-Choices: A decentralized digital currency. ; Fixing a currency's value to another.
+Choices: The pound sterling. ; France's high-speed train.
 Why: Held by central banks. Euro.
 
 Type: short
 Q: How many countries use the euro?
 A: 20 as of 2023.
-Choices: Atlanta Hartsfield-Jackson. ; Extreme punctuality and very high ridership.
+Choices: Extreme punctuality and very high ridership. ; It erodes purchasing power.
 Why: Eurozone. 27.
 
 Type: short
 Q: What is the UK currency?
 A: The pound sterling.
 Also: Pound
-Choices: The US dollar. ; Charging drivers to enter busy zones.
+Choices: Dense mixed-use development near stations. ; Blue, white and red vertical stripes.
 Why: Oldest still in use. Euro.
 
 Type: short
 Q: What is Japan's currency?
 A: The yen.
 Also: Yen
-Choices: The pound sterling. ; London's smart travel card.
+Choices: The US dollar. ; Extreme punctuality and very high ridership.
 Why: Third most traded. Yuan.
 
 Type: recall
 Q: What is China's currency called?
 A: Renminbi, with the yuan as its unit.
-Choices: A fare card used across transit agencies. ; Italy is green, white, red, Ireland is green, white, orange.
+Choices: Italy is green, white, red, Ireland is green, white, orange. ; Crosses of St George, St Andrew and St Patrick.
 Why: Controlled. Won.
 
 Type: explain

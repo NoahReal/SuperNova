@@ -29,37 +29,37 @@ Ai Weiwei: Political installations; Sunflower Seeds.
 Type: short
 Q: Which artist fits this description: Campbell's Soup Cans, Marilyn Diptych, "15 minutes of fame."
 A: Andy Warhol
-Choices: Mary Cassatt ; Henri Matisse
+Choices: Diego Velázquez ; Giotto
 
 Type: short
 Q: Which artist fits this description: Comic-strip paintings with dots.
 A: Roy Lichtenstein
-Choices: Pierre-Auguste Renoir ; Rembrandt van Rijn
+Choices: Salvador Dalí ; Henri Matisse
 
 Type: short
 Q: Which artist fits this description: Raw, text-filled paintings, a record-price American artist.
 A: Jean-Michel Basquiat
-Choices: Rembrandt van Rijn ; Andy Warhol
+Choices: Maud Lewis ; René Magritte
 
 Type: short
 Q: Which artist fits this description: Polka dots and Infinity Mirror Rooms.
 A: Yayoi Kusama
-Choices: Piet Mondrian ; Peter Paul Rubens
+Choices: Edward Hopper ; Claude Monet
 
 Type: short
 Q: Which artist fits this description: Swimming pools, A Bigger Splash.
 A: David Hockney
-Choices: Diego Velázquez ; Giotto
+Choices: Salvador Dalí ; Giotto
 
 Type: short
 Q: Which artist fits this description: Anonymous stencils, Girl with Balloon shredded itself at auction.
 A: Banksy
-Choices: Salvador Dalí ; Henri Matisse
+Choices: Yayoi Kusama ; Katsushika Hokusai
 
 Type: short
 Q: Which artist fits this description: Political installations, Sunflower Seeds.
 A: Ai Weiwei
-Choices: Maud Lewis ; René Magritte
+Choices: Berthe Morisot ; Jackson Pollock
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Andy Warhol, Roy Lichtenstein, Jean-Michel Basquiat, Yayoi Kusama).

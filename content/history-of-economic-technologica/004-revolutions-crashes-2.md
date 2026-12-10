@@ -41,25 +41,25 @@ Smartphone era: Attention economy and privacy concerns grew.
 Type: recall
 Q: How did containers reshape economies?
 A: Cheap shipping let factories move to low-wage countries.
-Choices: A 1840s investment bubble in railways that built the network but ruined many investors. ; Subprime mortgage losses spread through leveraged banks holding securitized debt.
+Choices: Bank failures, falling demand, gold standard rigidity and policy errors. ; It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments.
 Why: Distance mattered less for goods. Manufacturing jobs left some regions.
 
 Type: recall
 Q: What happened in the dot-com bubble?
 A: Internet stock valuations soared and crashed in 2000-02.
-Choices: Cheap shipping let factories move to low-wage countries. ; Subprime mortgage losses spread through leveraged banks holding securitized debt.
+Choices: Settled farming created surpluses, cities and specialization. ; A 1840s investment bubble in railways that built the network but ruined many investors.
 Why: Speculation outran revenue. Survivors like Amazon built lasting firms.
 
 Type: recall
 Q: What triggered the 2008 crisis?
 A: Subprime mortgage losses spread through leveraged banks holding securitized debt.
-Choices: A 1840s investment bubble in railways that built the network but ruined many investors. ; Internet stock valuations soared and crashed in 2000-02.
+Choices: It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments. ; Bank failures, falling demand, gold standard rigidity and policy errors.
 Why: Opaque securities hid risk. Bailouts saved the system but fueled public anger.
 
 Type: recall
 Q: How did the smartphone shift the economy?
 A: It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments.
-Choices: Cheap shipping let factories move to low-wage countries. ; Settled farming created surpluses, cities and specialization.
+Choices: It freed factories from rivers and powered railways and ships. ; Bank failures, falling demand, gold standard rigidity and policy errors.
 Why: Cheap chips and networks made it possible. Attention economy and privacy concerns grew.
 
 Type: explain

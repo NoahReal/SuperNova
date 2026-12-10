@@ -65,49 +65,49 @@ Fee for service: Salary.
 Type: short
 Q: What features the US system?
 A: Mixed private insurance and public programs.
-Choices: Burnout and demographic pressures. ; Bias and errors in models.
+Choices: Paying for outcomes not volume. ; Insured people may overuse care.
 Why: Costly. Single.
 
 Type: recall
 Q: What is US Medicare?
 A: Federal insurance for people 65 and over.
-Choices: R and D risk, failures and monopoly periods. ; The study of disease patterns in populations.
+Choices: The study of disease patterns in populations. ; A copy with the same active ingredient after patent expiry.
 Why: Elderly. Poor.
 
 Type: short
 Q: What is Medicaid?
 A: US public insurance for low-income people.
-Choices: Remote care via technology. ; Fragile supply chains and low margins.
+Choices: Government funds and provides care. ; Negotiate drug prices for insurers.
 Why: Joint. Elderly.
 
 Type: short
 Q: What drives rising health costs?
 A: Aging, technology and prices.
-Choices: Population-level prevention. ; Controls referral to specialists.
+Choices: Disability-adjusted life year measuring disease burden. ; Paying a fixed amount per patient.
 Why: Trends. Falling.
 
 Type: short
 Q: Why do wait times arise in public systems?
 A: Capacity limits against demand.
-Choices: About 10 to 15 years. ; Disability-adjusted life year measuring disease burden.
+Choices: Remote care via technology. ; Negotiate drug prices for insurers.
 Why: Rationing. None.
 
 Type: recall
 Q: What is primary care?
 A: First point of contact for routine care.
-Choices: Phase I safety, II efficacy, III large confirmation. ; A drug for a rare disease with incentives.
+Choices: Approves drugs and devices in the US. ; Phase I safety, II efficacy, III large confirmation.
 Why: Family doctors. Surgery.
 
 Type: short
 Q: What does a gatekeeper do?
 A: Controls referral to specialists.
-Choices: About 10 to 15 years. ; Sicker people more likely buy insurance.
+Choices: Public coverage of prescription drugs. ; Personal health information in Ontario.
 Why: Cost. Open.
 
 Type: short
 Q: What is fee-for-service?
 A: Paying per procedure.
-Choices: Bias and errors in models. ; Paying for outcomes not volume.
+Choices: A near copy of a biologic. ; About 10 to 15 years.
 Why: Volume. Salary.
 
 Type: explain

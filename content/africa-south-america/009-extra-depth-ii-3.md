@@ -65,49 +65,49 @@ African Union: Nairobi.
 Type: short
 Q: When did Nelson Mandela become president?
 A: 1994.
-Choices: Nigeria. ; Copper.
+Choices: The world's second-largest rainforest. ; Cote d'Ivoire.
 Why: After 27 years of imprisonment. 1980.
 
 Type: recall
 Q: How were many African borders drawn?
 A: By European powers at the Berlin Conference.
-Choices: The world's largest hot desert, across North Africa. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
+Choices: It resisted colonization, defeating Italy at Adwa in 1896. ; A medieval stone city of southern Africa.
 Why: Ignored ethnic lines. By locals.
 
 Type: short
 Q: When was the Berlin Conference?
 A: 1884 to 1885.
-Choices: Addis Ababa, Ethiopia. ; Nigeria.
+Choices: Tanzania, Africa's highest peak. ; Cusco.
 Why: Scramble for Africa. 1914.
 
 Type: recall
 Q: What is special about Ethiopia's history?
 A: It resisted colonization, defeating Italy at Adwa in 1896.
-Choices: The southern tip of Argentina and Chile. ; A tectonic zone where Africa is splitting.
+Choices: By European powers at the Berlin Conference. ; The longest continental mountain range, along western South America.
 Why: Independent. Colonized.
 
 Type: short
 Q: Which country is the top cocoa producer?
 A: Cote d'Ivoire.
-Choices: A leader of independence from Spain. ; Algeria.
+Choices: Chile, Argentina and Bolivia. ; Cobalt, copper and coltan.
 Why: Ghana second. Brazil.
 
 Type: short
 Q: What is the DRC rich in?
 A: Cobalt, copper and coltan.
-Choices: Brazil's largest city and economic hub. ; Fertile grasslands of Argentina.
+Choices: Copper. ; Portuguese.
 Why: Battery metals. Oil only.
 
 Type: short
 Q: What does Nigeria export most?
 A: Crude oil.
-Choices: Argentina's capital and largest city. ; The wealthy 14th-century ruler of Mali.
+Choices: Peru's capital on the Pacific coast. ; The Amazon.
 Why: Niger Delta. Cocoa.
 
 Type: short
 Q: Where is the African Union headquartered?
 A: Addis Ababa, Ethiopia.
-Choices: The wealthy 14th-century ruler of Mali. ; Portuguese.
+Choices: Brazil. ; Peru's capital on the Pacific coast.
 Why: 55 members. Nairobi.
 
 Type: explain

@@ -47,31 +47,31 @@ Lithium triangle: Water use affects communities.
 Type: recall
 Q: How do people adapt to high altitude?
 A: Larger lung capacity and more red blood cells in long-resident populations.
-Choices: North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming). ; Heavy dependence on oil, mismanagement and sanctions led to hyperinflation and mass emigration.
+Choices: The longest continental mountain range, running 7,000 km along South America's west coast. ; It holds the world's second-largest rainforest and vast mineral wealth, including cobalt.
 Why: Thin air reduces oxygen. Visitors risk altitude sickness.
 
 Type: recall
 Q: What is Lake Titicaca?
 A: The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m.
-Choices: Larger lung capacity and more red blood cells in long-resident populations. ; European powers drew them at the Berlin Conference without regard to peoples.
+Choices: It lies next to Bab el-Mandeb and the Red Sea route. ; Africa's highest peak at 5,895 m in Tanzania, a volcano with shrinking glaciers.
 Why: Home to floating Uros islands. Pollution threatens it.
 
 Type: recall
 Q: What is the Pan-American Highway?
 A: A road network from Alaska to Argentina, broken by the Darien Gap.
-Choices: A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique. ; Africa's highest peak at 5,895 m in Tanzania, a volcano with shrinking glaciers.
+Choices: It holds the world's second-largest rainforest and vast mineral wealth, including cobalt. ; North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming).
 Why: Rainforest and swamps block it. Environmental and security concerns prevent a link.
 
 Type: recall
 Q: Why are African borders often straight lines?
 A: European powers drew them at the Berlin Conference without regard to peoples.
-Choices: Poverty, climate stress, weak states and jihadist groups. ; Africa's highest peak at 5,895 m in Tanzania, a volcano with shrinking glaciers.
+Choices: The southern region of Argentina and Chile with glaciers, steppe and wind. ; It holds the world's second-largest rainforest and vast mineral wealth, including cobalt.
 Why: Maps came first. Ethnic groups were split or combined.
 
 Type: recall
 Q: What is the lithium triangle?
 A: Chile, Argentina and Bolivia hold much of the world's lithium in salt flats.
-Choices: The longest continental mountain range, running 7,000 km along South America's west coast. ; The southern region of Argentina and Chile with glaciers, steppe and wind.
+Choices: It holds the largest tropical rainforest, huge biodiversity and major carbon storage. ; A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique.
 Why: Brine evaporates to concentrate lithium. Water use affects communities.
 
 Type: explain

@@ -9,14 +9,19 @@
  "imported": true,
  "units": [
   {
+   "id": "ai-basics",
+   "title": "AI Basics",
+   "question": "What should you know about ai basics?"
+  },
+  {
    "id": "how-tech-works",
    "title": "How Tech Works",
    "question": "What should you know about how tech works?"
   },
   {
-   "id": "ai-basics",
-   "title": "AI Basics",
-   "question": "What should you know about ai basics?"
+   "id": "tech-terms",
+   "title": "Tech Terms",
+   "question": "What should you know about tech terms?"
   },
   {
    "id": "tech-companies",
@@ -32,11 +37,6 @@
    "id": "tech-timeline",
    "title": "Tech Timeline",
    "question": "What should you know about tech timeline?"
-  },
-  {
-   "id": "tech-terms",
-   "title": "Tech Terms",
-   "question": "What should you know about tech terms?"
   },
   {
    "id": "concepts-consequences",

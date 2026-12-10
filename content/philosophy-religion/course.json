@@ -9,6 +9,16 @@
  "imported": true,
  "units": [
   {
+   "id": "religions-overview",
+   "title": "Religions Overview",
+   "question": "What should you know about religions overview?"
+  },
+  {
+   "id": "theology-terms",
+   "title": "Theology Terms",
+   "question": "What should you know about theology terms?"
+  },
+  {
    "id": "philosophers",
    "title": "Philosophers",
    "question": "What should you know about philosophers?"
@@ -17,11 +27,6 @@
    "id": "branches-concepts",
    "title": "Branches & Concepts",
    "question": "What should you know about branches & concepts?"
-  },
-  {
-   "id": "religions-overview",
-   "title": "Religions Overview",
-   "question": "What should you know about religions overview?"
   },
   {
    "id": "abrahamic-branches",
@@ -42,11 +47,6 @@
    "id": "religious-figures",
    "title": "Religious Figures",
    "question": "What should you know about religious figures?"
-  },
-  {
-   "id": "theology-terms",
-   "title": "Theology Terms",
-   "question": "What should you know about theology terms?"
   },
   {
    "id": "holy-sites-holidays",

@@ -62,19 +62,19 @@ Why: It tests validity mechanically. Grows fast with variables.
 Type: recall
 Q: When is if P then Q false?
 A: Only when P is true and Q is false.
-Choices: Necessary must be present, sufficient guarantees the outcome. ; The truth value of a compound statement for all combinations of inputs.
+Choices: Prefer the simplest explanation that fits the facts. ; Judging likelihood by how easily examples come to mind.
 Why: Material conditional. It differs from everyday if.
 
 Type: recall
 Q: What do De Morgan's laws say?
 A: Not (A and B) equals (not A) or (not B), and similarly for or.
-Choices: A claim is scientific if some observation could prove it wrong, per Popper. ; Judging likelihood by how easily examples come to mind.
+Choices: Relying too heavily on the first number or piece of information. ; The truth value of a compound statement for all combinations of inputs.
 Why: Negation swaps and/or. Common slip when negating compound conditions.
 
 Type: recall
 Q: What is a syllogism?
 A: A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal.
-Choices: Relying too heavily on the first number or piece of information. ; Prefer the simplest explanation that fits the facts.
+Choices: Only when P is true and Q is false. ; Necessary must be present, sufficient guarantees the outcome.
 Why: Valid forms guarantee conclusions. Undistributed middle is invalid.
 
 Type: short
@@ -86,7 +86,7 @@ Why: Strength is a matter of degree. Hasty generalization is weak.
 Type: recall
 Q: What is Occam's razor?
 A: Prefer the simplest explanation that fits the facts.
-Choices: Not (A and B) equals (not A) or (not B), and similarly for or. ; Relying too heavily on the first number or piece of information.
+Choices: Not (A and B) equals (not A) or (not B), and similarly for or. ; A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal.
 Why: Fewer assumptions mean fewer chances to be wrong. Simple is not always true.
 
 Type: explain

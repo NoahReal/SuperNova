@@ -56,37 +56,37 @@ What was introduced in 2014? Generative adversarial networks, by Ian Goodfellow 
 Type: recall
 Q: What did McCulloch and Pitts propose in 1943?
 A: A mathematical model of a neuron as a logic unit, the first formal artificial neuron.
-Choices: Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks. ; A chat interface on an RLHF-tuned model brought LLMs to the mass public.
+Choices: Yann LeCun's convolutional network that read handwritten digits on bank cheques. ; At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning.
 Why: It showed that networks of simple threshold units could compute logical functions. It had no learning rule, its weights were set by hand.
 
 Type: recall
 Q: What was built in 1958?
 A: Rosenblatt's perceptron, a machine that learned to classify simple images.
-Choices: The transformer architecture, built entirely on attention. ; It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs.
+Choices: Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks. ; Yann LeCun's convolutional network that read handwritten digits on bank cheques.
 Why: It updated its weights when it made a mistake: the first practical learning rule. Its single layer couldn't solve non-linear problems.
 
 Type: recall
 Q: Why is 1986 a landmark year?
 A: Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
-Choices: A mathematical model of a neuron as a logic unit, the first formal artificial neuron. ; It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs.
+Choices: At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning. ; It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs.
 Why: Hidden layers could finally learn useful internal features automatically. Computers and datasets were still too small for deep networks to shine.
 
 Type: recall
 Q: What was LeNet-5?
 A: Yann LeCun's convolutional network that read handwritten digits on bank cheques.
-Choices: It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs. ; Hopfield and Hinton won the Physics prize, Hassabis and Jumper shared Chemistry for AlphaFold's protein-structure predictions.
+Choices: It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play. ; Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
 Why: It established the CNN pattern of convolution, pooling and fully connected layers. It worked on small, simple images, scaling up needed GPUs and more data.
 
 Type: recall
 Q: Why was AlexNet (2012) a turning point?
 A: It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs.
-Choices: Rosenblatt's perceptron, a machine that learned to classify simple images. ; It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play.
+Choices: Yann LeCun's convolutional network that read handwritten digits on bank cheques. ; Hopfield and Hinton won the Physics prize, Hassabis and Jumper shared Chemistry for AlphaFold's protein-structure predictions.
 Why: ReLU, dropout and GPU training together made deep networks practical, which set off the deep learning boom. It needed millions of labelled images, data labelling became a major cost.
 
 Type: recall
 Q: What was introduced in 2014?
 A: Generative adversarial networks, by Ian Goodfellow and colleagues.
-Choices: A chat interface on an RLHF-tuned model brought LLMs to the mass public. ; It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play.
+Choices: At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning. ; Rosenblatt's perceptron, a machine that learned to classify simple images.
 Why: Two networks competing made realistic image generation possible. They were unstable to train, diffusion models later overtook them for image generation.
 
 Type: explain

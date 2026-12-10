@@ -31,7 +31,7 @@ Dracula: Count Dracula travels to England to spread his curse.
 Type: short
 Q: Which novels & book fits this description: Captain Ahab obsessively hunts a white whale.
 A: Moby-Dick
-Choices: Jane Eyre ; The Epic of Gilgamesh
+Choices: The Canterbury Tales ; The Catcher in the Rye
 
 Type: recall
 Q: Which novels & book fits this description: Revolution-era sacrifice, orphan Pip's rise and lessons.
@@ -40,32 +40,32 @@ A: A Tale of Two Cities / Great Expectations
 Type: short
 Q: Which novels & book fits this description: Poor student murders a pawnbroker and is consumed by guilt.
 A: Crime and Punishment
-Choices: Dracula ; Brave New World
+Choices: Harry Potter series ; Dracula
 
 Type: short
 Q: Which novels & book fits this description: Russian families during Napoleon's invasion.
 A: War and Peace
-Choices: The Iliad ; The Catcher in the Rye
+Choices: Ulysses ; Moby-Dick
 
 Type: short
 Q: Which novels & book fits this description: A married woman's doomed affair, opens with a famous line about unhappy families.
 A: Anna Karenina
-Choices: Harry Potter series ; The Handmaid's Tale
+Choices: Les Misérables ; The Metamorphosis
 
 Type: short
 Q: Which novels & book fits this description: Huck and escaped slave Jim raft down the Mississippi.
 A: Adventures of Huckleberry Finn
-Choices: The Canterbury Tales ; The Catcher in the Rye
+Choices: To Kill a Mockingbird ; Nineteen Eighty-Four
 
 Type: short
 Q: Which novels & book fits this description: Imaginative orphan Anne Shirley transforms life at Green Gables in Avonlea, PEI, tens of millions of copies sold.
 A: Anne of Green Gables
-Choices: Harry Potter series ; Dracula
+Choices: Life of Pi ; Wuthering Heights
 
 Type: short
 Q: Which novels & book fits this description: Count Dracula travels to England to spread his curse.
 A: Dracula
-Choices: Ulysses ; Moby-Dick
+Choices: The Lord of the Rings ; Anna Karenina
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moby-Dick, A Tale of Two Cities / Great Expectation, Crime and Punishment, War and Peace).

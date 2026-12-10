@@ -47,31 +47,31 @@ GPS (deep dive): Relativity corrections are needed for accuracy.
 Type: recall
 Q: Why was the transistor important?
 A: Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
-Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; The laws of motion and universal gravitation.
+Choices: Edward Jenner in 1796, using cowpox against smallpox. ; Alexander Fleming noticed it in 1928, Florey and Chain later developed it as a drug.
 Why: It switches and amplifies signals. Shrinking limits are being reached.
 
 Type: recall
 Q: Who discovered the structure of DNA?
 A: Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins.
-Choices: The Earth and planets orbit the Sun, in a book of 1543. ; Special (1905) tied space and time to light speed, general (1915) described gravity as curved spacetime.
+Choices: Movable-type printing around 1440 made books cheap and spread literacy and ideas. ; Edward Jenner in 1796, using cowpox against smallpox.
 Why: X-ray diffraction images revealed the helix. Franklin's credit was long overlooked.
 
 Type: recall
 Q: Why was Alan Turing important?
 A: He formalized computation in 1936 and helped break Enigma in WWII.
-Choices: Alexander Fleming noticed it in 1928, Florey and Chain later developed it as a drug. ; Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
+Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; Edward Jenner in 1796, using cowpox against smallpox.
 Why: The Turing machine defines what is computable. He was persecuted for being gay.
 
 Type: short
 Q: Who invented the World Wide Web?
 A: Tim Berners-Lee at CERN in 1989.
-Choices: Alexander Graham Bell, patented in 1876. ; That specific microbes cause specific diseases.
+Choices: That specific microbes cause specific diseases. ; Alexander Graham Bell, patented in 1876.
 Why: He combined hypertext with the internet. The internet and the web are not the same thing.
 
 Type: recall
 Q: How does GPS work?
 A: Receivers use signals from several satellites to calculate position by timing.
-Choices: The laws of motion and universal gravitation. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
+Choices: Jupiter's moons, Venus's phases and lunar mountains. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
 Why: Atomic clocks keep time precise. Relativity corrections are needed for accuracy.
 
 Type: explain

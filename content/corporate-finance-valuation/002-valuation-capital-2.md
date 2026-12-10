@@ -65,43 +65,43 @@ Sharpe ratio: Assumes normal returns.
 Type: recall
 Q: What does Modigliani-Miller say?
 A: In a world without taxes or frictions, capital structure doesn't change firm value.
-Choices: European option values from price, strike, time, volatility and rates. ; Estimate extra cash flows from the combination and discount them.
+Choices: The right to buy an asset at a set price before expiry. ; Operating cash flow minus capital expenditure, cash available to investors.
 Why: Value comes from assets. Taxes and distress costs break the result.
 
 Type: recall
 Q: What is the trade-off theory of capital structure?
 A: Firms balance the tax benefit of debt against bankruptcy costs.
-Choices: The weighted average of debt and equity costs, the firm's hurdle rate. ; Operating cash flow minus capital expenditure, cash available to investors.
+Choices: When net present value is positive, since it adds value above the cost of capital. ; Operating cash flow minus capital expenditure, cash available to investors.
 Why: Optimal leverage exists. Pecking order suggests firms prefer internal funds.
 
 Type: recall
 Q: Why do firms pay dividends or buy back shares?
 A: To return cash when there are no better investments.
-Choices: The value of flexibility to expand, delay or abandon a project. ; Short rates above long rates, often preceding recessions.
+Choices: Conflicts between managers and shareholders, such as empire building. ; With non-conventional cash flows or when ranking mutually exclusive projects of different scale.
 Why: Buybacks are flexible and tax-efficient. Cutting dividends signals trouble.
 
 Type: recall
 Q: What are real options?
 A: The value of flexibility to expand, delay or abandon a project.
-Choices: Testing how value changes when key assumptions change. ; The weighted average of debt and equity costs, the firm's hurdle rate.
+Choices: Operating cash flow minus capital expenditure, cash available to investors. ; Firms balance the tax benefit of debt against bankruptcy costs.
 Why: Uncertainty adds value to options. Hard to estimate inputs.
 
 Type: recall
 Q: What is sensitivity analysis?
 A: Testing how value changes when key assumptions change.
-Choices: When net present value is positive, since it adds value above the cost of capital. ; The value of flexibility to expand, delay or abandon a project.
+Choices: To return cash when there are no better investments. ; Price to earnings and enterprise value to EBITDA, quick comparisons across firms.
 Why: Shows which inputs matter. Ignores correlation of variables.
 
 Type: recall
 Q: How is Monte Carlo used in finance?
 A: Simulating many random scenarios to see a range of outcomes.
-Choices: The cost of equity: risk-free rate plus beta times the market premium. ; When net present value is positive, since it adds value above the cost of capital.
+Choices: To return cash when there are no better investments. ; The time needed to recover the initial investment.
 Why: Captures uncertainty distributions. Garbage inputs give garbage output.
 
 Type: recall
 Q: What is the efficient frontier?
 A: Portfolios with the highest return for each level of risk.
-Choices: Estimate extra cash flows from the combination and discount them. ; Firms balance the tax benefit of debt against bankruptcy costs.
+Choices: Operating cash flow minus capital expenditure, cash available to investors. ; European option values from price, strike, time, volatility and rates.
 Why: Diversification lowers risk. Estimation error undermines optimization.
 
 Type: short

@@ -65,49 +65,49 @@ Ro-ro: Bulk.
 Type: short
 Q: What is the Strait of Gibraltar?
 A: The Atlantic-Mediterranean entrance.
-Choices: Water levels and lock size. ; Europe's largest port.
+Choices: Roll-on roll-off for vehicles. ; Water levels and lock size.
 Why: Narrow. Pacific.
 
 Type: recall
 Q: Why are Danish straits important?
 A: They link the Baltic to the North Sea.
-Choices: The Ever Given blocked the Suez Canal for six days. ; Gulf of Aden and Gulf of Guinea.
+Choices: A strait linking the Red Sea and Gulf of Aden. ; Time a container stays in a terminal.
 Why: Russia. Black.
 
 Type: short
 Q: Why did ships reroute around the Cape of Good Hope in 2024?
 A: Red Sea attacks.
-Choices: Grain, ore and coal. ; Roll-on roll-off for vehicles.
+Choices: Grain, ore and coal. ; Water levels and lock size.
 Why: Longer. Canal.
 
 Type: short
 Q: What is the largest container ship class?
 A: About 24,000 TEU.
-Choices: Supply, demand and congestion. ; Lower costs and fewer rules.
+Choices: Carriers sharing vessels to cut costs. ; Water levels and lock size.
 Why: Ultra large. 5,000.
 
 Type: short
 Q: What do bulk carriers carry?
 A: Grain, ore and coal.
-Choices: Small demand changes amplify upstream. ; Shanghai.
+Choices: LNG, methanol and ammonia. ; Carriers sharing vessels to cut costs.
 Why: Dry bulk. Cars.
 
 Type: short
 Q: What do VLCCs carry?
 A: Crude oil.
-Choices: A deep ice-free Atlantic container port. ; About a fifth of global oil.
+Choices: Pandemic border restrictions. ; Roll-on roll-off for vehicles.
 Why: Very large crude carriers. Gas.
 
 Type: recall
 Q: What do LNG carriers carry?
 A: Liquefied natural gas at minus 162 C.
-Choices: A strait through Istanbul linking the Black Sea and Mediterranean. ; It links Asia and Europe, saving a trip around Africa.
+Choices: Gulf of Aden and Gulf of Guinea. ; A strait linking the Red Sea and Gulf of Aden.
 Why: Cryogenic. Oil.
 
 Type: short
 Q: What is a ro-ro ship?
 A: Roll-on roll-off for vehicles.
-Choices: LNG, methanol and ammonia. ; Crude oil.
+Choices: Supply, demand and congestion. ; Lower costs and fewer rules.
 Why: Cars. Bulk.
 
 Type: explain

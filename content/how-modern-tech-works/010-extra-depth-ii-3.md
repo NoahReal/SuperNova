@@ -59,43 +59,43 @@ Encryption: Provider reads.
 Type: short
 Q: What does 5G offer?
 A: Faster speeds and lower latency.
-Choices: They sense the finger's electrical charge. ; Directs packets between networks.
+Choices: They sense the finger's electrical charge. ; Magnetic induction between coils.
 Why: Cellular. Satellite.
 
 Type: short
 Q: How does GPS find your position?
 A: By timing signals from several satellites.
-Choices: Using remote servers over the internet. ; Eight.
+Choices: Systems that learn patterns from data. ; Directs packets between networks.
 Why: Trilateration. Towers.
 
 Type: short
 Q: What is Bluetooth for?
 A: Short-range wireless connections.
-Choices: Directs packets between networks. ; Flash storage with no moving parts.
+Choices: Wireless local networking using radio waves. ; Eight.
 Why: Headphones. Long.
 
 Type: short
 Q: How do capacitive touchscreens work?
 A: They sense the finger's electrical charge.
-Choices: Executes program instructions. ; Fast temporary memory for active tasks.
+Choices: Flash storage with no moving parts. ; Reducing file size by removing redundancy.
 Why: Smartphones. Pressure.
 
 Type: short
 Q: Why do lithium-ion batteries lose capacity?
 A: Chemical degradation over charge cycles.
-Choices: A global network of networks. ; By timing signals from several satellites.
+Choices: Fast temporary memory for active tasks. ; Only endpoints hold the keys.
 Why: Heat. Memory.
 
 Type: short
 Q: What is cloud computing?
 A: Using remote servers over the internet.
-Choices: Manages hardware and runs applications. ; Chemical degradation over charge cycles.
+Choices: Directs packets between networks. ; A global network of networks.
 Why: On demand. Local.
 
 Type: short
 Q: Why does end-to-end encryption protect messages?
 A: Only endpoints hold the keys.
-Choices: By timing signals from several satellites. ; Using remote servers over the internet.
+Choices: Fast temporary memory for active tasks. ; Wireless local networking using radio waves.
 Why: Privacy. Provider reads.
 
 Type: explain

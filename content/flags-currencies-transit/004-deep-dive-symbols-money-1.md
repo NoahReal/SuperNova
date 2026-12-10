@@ -62,43 +62,43 @@ Flag of Canada: The maple leaf is a national symbol.
 Type: recall
 Q: What is distinctive about Switzerland's flag?
 A: It is square with a white cross on red.
-Choices: They cross steep terrain over traffic and are cheap to build. ; A government fixes its currency to another.
+Choices: Fifty stars for states and thirteen stripes for the original colonies. ; It is the only non-rectangular national flag, made of two stacked pennants.
 Why: Only Switzerland and Vatican City have square flags. It resembles the Red Cross emblem, which reverses its colours.
 
 Type: recall
 Q: What makes Nepal's flag unique?
 A: It is the only non-rectangular national flag, made of two stacked pennants.
-Choices: The currency's value is set by market supply and demand. ; Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes.
+Choices: A digital form of a country's currency issued by the central bank. ; The crosses of England, Scotland and Ireland.
 Why: It has a moon and sun. Proportions are defined mathematically.
 
 Type: recall
 Q: What does the Union Jack combine?
 A: The crosses of England, Scotland and Ireland.
-Choices: Three-letter codes like YYZ for Toronto Pearson. ; The loonie, from the loon on the one-dollar coin.
+Choices: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes. ; It is square with a white cross on red.
 Why: It represents the United Kingdom. Wales isn't separately represented.
 
 Type: recall
 Q: What do the US flag's stars and stripes represent?
 A: Fifty stars for states and thirteen stripes for the original colonies.
-Choices: The loonie, from the loon on the one-dollar coin. ; Prices rising over 50 percent a month.
+Choices: A red maple leaf on a white square between red bars, adopted in 1965. ; A government fixes its currency to another.
 Why: It has changed 27 times. Star layout changes with new states.
 
 Type: short
 Q: What are the Pan-Arab colours?
 A: Black, white, green and red.
-Choices: Shanghai. ; The countries that use the euro.
+Choices: The study of flags. ; The countries that use the euro.
 Why: Used in many Arab flags. They originate in the Arab Revolt.
 
 Type: short
 Q: What is vexillology?
 A: The study of flags.
-Choices: Shanghai. ; Black, white, green and red.
+Choices: The countries that use the euro. ; Shanghai.
 Why: Flag design principles include simplicity. Complex flags are hard to recognise.
 
 Type: recall
 Q: What does Canada's flag feature?
 A: A red maple leaf on a white square between red bars, adopted in 1965.
-Choices: A currency held by central banks for international trade and reserves. ; A government fixes its currency to another.
+Choices: The crosses of England, Scotland and Ireland. ; It is square with a white cross on red.
 Why: It replaced the Red Ensign. The maple leaf is a national symbol.
 
 Type: explain

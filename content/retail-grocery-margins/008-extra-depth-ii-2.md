@@ -65,49 +65,49 @@ Big box: Boutique.
 Type: short
 Q: Why do perishables matter in grocery?
 A: High waste but they drive visits.
-Choices: Receiving goods only as needed. ; Premium shelf space that boosts sales.
+Choices: Membership fees with low markups. ; To enter grocery with physical stores.
 Why: Fresh. Cheap.
 
 Type: short
 Q: What is eye-level placement?
 A: Premium shelf space that boosts sales.
-Choices: Integrating online and in-store shopping. ; Revenue divided by selling area.
+Choices: A Quebec-based grocery and pharmacy company. ; They sell before paying suppliers.
 Why: Pay for it. Bottom.
 
 Type: recall
 Q: What is a planogram?
 A: A diagram of product placement on shelves.
-Choices: Reduce labour costs, but shrink can rise. ; Revenue minus cost of goods sold, as a share of revenue.
+Choices: A few chains hold most market share. ; Reduce labour costs, but shrink can rise.
 Why: Merchandising. Budget.
 
 Type: short
 Q: What is basket size?
 A: Average amount spent per transaction.
-Choices: Revenue divided by selling area. ; To enter grocery with physical stores.
+Choices: A Quebec-based grocery and pharmacy company. ; To enter grocery with physical stores.
 Why: Metric. Visits.
 
 Type: short
 Q: Why does location matter in retail?
 A: It drives customer traffic.
-Choices: Training customers to wait for sales. ; To enter grocery with physical stores.
+Choices: Delivery cost and thin margins. ; Data and repeat business.
 Why: Rent. Irrelevant.
 
 Type: short
 Q: What is sales per square foot?
 A: Revenue divided by selling area.
-Choices: Limited assortment and mostly private label. ; High waste but they drive visits.
+Choices: Location drives sales. ; Higher margins and loyalty.
 Why: Productivity. Profit.
 
 Type: recall
 Q: What are same-store sales?
 A: Sales growth at stores open over a year.
-Choices: A major Canadian grocer owned by Empire Company. ; Inventory loss from theft, damage and error.
+Choices: Reduce labour costs, but shrink can rise. ; A diagram of product placement on shelves.
 Why: Comparable. Total.
 
 Type: recall
 Q: What is a big-box retailer?
 A: A large store offering wide selection at low prices.
-Choices: Sales growth at stores open over a year. ; A hub that stores and ships goods to stores.
+Choices: How often stock is sold and replaced. ; A few chains hold most market share.
 Why: Scale. Boutique.
 
 Type: explain

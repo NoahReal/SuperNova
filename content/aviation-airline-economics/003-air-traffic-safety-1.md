@@ -50,19 +50,19 @@ Crew resource management: It depends on culture; in strongly hierarchical settin
 Type: recall
 Q: How do aircraft avoid midair collisions even when pilots do not see each other?
 A: TCAS lets aircraft transponders interrogate each other and issue coordinated climb or descend commands.
-Choices: The flight data recorder logs hundreds of parameters and the cockpit voice recorder logs audio so investigators can reconstruct accidents. ; Heavy aircraft shed powerful counter-rotating vortices from the wingtips that can flip following planes.
+Choices: The flight data recorder logs hundreds of parameters and the cockpit voice recorder logs audio so investigators can reconstruct accidents. ; Standards guarantee a vertical or horizontal buffer, such as 1,000 ft vertical or about 5 nautical miles lateral.
 Why: Each transponder broadcasts altitude and identity, onboard computers compute closing trajectories and tell one aircraft to climb and the other to descend. It relies on both aircraft carrying working transponders, and conflicting human instructions have caused collisions (Überlingen 2002).
 
 Type: recall
 Q: Why does air traffic control keep planes miles apart?
 A: Standards guarantee a vertical or horizontal buffer, such as 1,000 ft vertical or about 5 nautical miles lateral.
-Choices: Heavy aircraft shed powerful counter-rotating vortices from the wingtips that can flip following planes. ; CRM trains crews to communicate, challenge captains and share workload, reducing human-error accidents.
+Choices: CRM trains crews to communicate, challenge captains and share workload, reducing human-error accidents. ; TCAS lets aircraft transponders interrogate each other and issue coordinated climb or descend commands.
 Why: Buffer sizes account for navigation error, wake turbulence and controller reaction time. Bigger buffers mean fewer flights per runway and airspace, tightening them needs better surveillance like ADS-B.
 
 Type: recall
 Q: Why must a small plane wait behind a heavy jet?
 A: Heavy aircraft shed powerful counter-rotating vortices from the wingtips that can flip following planes.
-Choices: The flight data recorder logs hundreds of parameters and the cockpit voice recorder logs audio so investigators can reconstruct accidents. ; Standards guarantee a vertical or horizontal buffer, such as 1,000 ft vertical or about 5 nautical miles lateral.
+Choices: TCAS lets aircraft transponders interrogate each other and issue coordinated climb or descend commands. ; The flight data recorder logs hundreds of parameters and the cockpit voice recorder logs audio so investigators can reconstruct accidents.
 Why: Lift creates pressure difference that rolls up into vortices that sink and drift with wind for minutes. Waiting times cut runway capacity, and busy airports balance safety with throughput.
 
 Type: recall

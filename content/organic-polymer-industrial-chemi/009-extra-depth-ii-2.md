@@ -59,43 +59,43 @@ Polymerization: Breaking.
 Type: short
 Q: What is a carboxylic acid group?
 A: COOH.
-Choices: Heating rubber with sulphur for strength. ; Making ammonia from nitrogen and hydrogen.
+Choices: Breaking large hydrocarbons into smaller ones. ; Separating liquids by boiling point.
 Why: Acetic acid. OH.
 
 Type: recall
 Q: What are esters?
 A: Compounds from acids and alcohols, often fruity.
-Choices: To shield a functional group during a reaction. ; A ring of six carbons with delocalized electrons.
+Choices: A compound of hydrogen and carbon only. ; A system shifts to counteract imposed change.
 Why: Flavours. Salts.
 
 Type: recall
 Q: What is an amine?
 A: A compound with a nitrogen group derived from ammonia.
-Choices: A system shifts to counteract imposed change. ; Compounds with the same formula but different structure.
+Choices: The structure of molecules via hydrogen environments. ; Compounds with the same formula but different structure.
 Why: Proteins. Alcohol.
 
 Type: recall
 Q: What are isomers?
 A: Compounds with the same formula but different structure.
-Choices: A polymer plus small molecules like water. ; Compounds from acids and alcohols, often fruity.
+Choices: Compounds from acids and alcohols, often fruity. ; A compound of hydrogen and carbon only.
 Why: Butane. Isotopes.
 
 Type: short
 Q: What is chirality?
 A: Molecules that are non-superimposable mirror images.
-Choices: Linking small monomers into long chains. ; Breaking large hydrocarbons into smaller ones.
+Choices: One enantiomer was harmful. ; Plastic particles under 5 mm.
 Why: Hands. Same.
 
 Type: short
 Q: Why did thalidomide teach chirality's importance?
 A: One enantiomer was harmful.
-Choices: A synthetic polyamide used in fibres. ; Chlorine and sodium hydroxide from brine.
+Choices: Mass-to-charge ratio of ions. ; A hydroxyl, OH.
 Why: Drug safety. None.
 
 Type: short
 Q: What is polymerization?
 A: Linking small monomers into long chains.
-Choices: Forward and reverse rates are equal. ; A synthetic polyamide used in fibres.
+Choices: Drink bottles and fibres. ; Chemicals derived from oil and gas.
 Why: Plastics. Breaking.
 
 Type: explain

@@ -59,13 +59,13 @@ Live event insurance: Premiums can be high.
 Type: recall
 Q: Why does opening weekend matter in film?
 A: Studios take a larger share of early ticket revenue.
-Choices: A penalty on teams whose payroll exceeds a threshold. ; To cover losses from cancellations due to weather or crises.
+Choices: They give weak teams first pick to promote balance. ; Owners and the players' union negotiate pay, salary caps and rules.
 Why: Reviews and word of mouth then shape the run. Big openings can fade quickly.
 
 Type: recall
 Q: How are big films financed?
 A: Studio funds, pre-sales, investors and tax credits.
-Choices: They increase engagement across games, not just the favourite team. ; Owners and the players' union negotiate pay, salary caps and rules.
+Choices: Ticket and merch revenue exceeds streaming income. ; Scarcity and bots let resellers charge above face value.
 Why: Risk is spread across slates. Hits must cover many flops.
 
 Type: short
@@ -76,25 +76,25 @@ Why: Lowering it needs steady content. Binge-and-cancel behaviour is common.
 Type: recall
 Q: How do streaming royalties flow to artists?
 A: Platforms pay rights holders a share of revenue per stream, then labels pay artists.
-Choices: The game is free and earns from in-game purchases. ; Studio funds, pre-sales, investors and tax credits.
+Choices: Owners seek better stadium deals or bigger markets. ; Athletes can earn money from their own identity, US college athletes gained them in 2021.
 Why: Per-stream rates are tiny. Small artists earn little without volume.
 
 Type: recall
 Q: Why do artists earn more from touring than recordings?
 A: Ticket and merch revenue exceeds streaming income.
-Choices: Platforms pay rights holders a share of revenue per stream, then labels pay artists. ; Players can sell their services to the highest bidder, raising salaries.
+Choices: A penalty on teams whose payroll exceeds a threshold. ; To cover losses from cancellations due to weather or crises.
 Why: Tours have high costs too. Touring is physically demanding.
 
 Type: recall
 Q: What is the free-to-play model?
 A: The game is free and earns from in-game purchases.
-Choices: They increase engagement across games, not just the favourite team. ; Platforms pay rights holders a share of revenue per stream, then labels pay artists.
+Choices: Scarcity and bots let resellers charge above face value. ; Ticket and merch revenue exceeds streaming income.
 Why: A small share of players spend heavily. It can encourage manipulative design.
 
 Type: recall
 Q: Why do big events buy cancellation insurance?
 A: To cover losses from cancellations due to weather or crises.
-Choices: Platforms pay rights holders a share of revenue per stream, then labels pay artists. ; The event delivers the largest guaranteed live audience in the US.
+Choices: Studio funds, pre-sales, investors and tax credits. ; Brands pay for rights to use a team's or studio's logos and characters.
 Why: Pandemic exclusions surprised many. Premiums can be high.
 
 Type: explain

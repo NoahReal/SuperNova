@@ -32,42 +32,42 @@ Renaissance: Florence Cathedral dome (Brunelleschi), St. Peter's.
 Type: short
 Q: Which architecture style fits this description: Massive stone, pyramids, obelisks, columned temples
 A: Ancient Egyptian
-Choices: Chicago School / early skyscrapers ; Beaux-Arts
+Choices: Art Nouveau ; Sustainable / green
 
 Type: short
 Q: Which architecture style fits this description: Columns in Doric, Ionic and Corinthian orders, symmetry
 A: Classical Greek
-Choices: Byzantine ; Art Deco
+Choices: Roman ; Byzantine
 
 Type: short
 Q: Which architecture style fits this description: Arches, domes, concrete, aqueducts
 A: Roman
-Choices: High-tech ; Classical Greek
+Choices: Romanesque ; Classical Greek
 
 Type: short
 Q: Which architecture style fits this description: Huge domes on pendentives, gold mosaics
 A: Byzantine
-Choices: Bauhaus / International Style ; Victorian
+Choices: Gothic ; Sustainable / green
 
 Type: short
 Q: Which architecture style fits this description: Domes, minarets, arches, geometric tilework, courtyards
 A: Islamic
-Choices: Deconstructivism ; Postmodernism
+Choices: Deconstructivism ; Beaux-Arts
 
 Type: short
 Q: Which architecture style fits this description: Thick walls, round arches, small windows
 A: Romanesque
-Choices: Brutalism ; Beaux-Arts
+Choices: Classical Greek ; Postmodernism
 
 Type: short
 Q: Which architecture style fits this description: Pointed arches, ribbed vaults, flying buttresses, stained glass
 A: Gothic
-Choices: Sustainable / green ; Art Nouveau
+Choices: Beaux-Arts ; Neoclassical
 
 Type: short
 Q: Which architecture style fits this description: Florence Cathedral dome (Brunelleschi), St. Peter's.
 A: Renaissance
-Choices: Georgian / Colonial ; Victorian
+Choices: Brutalism ; Postmodernism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancient Egyptian, Classical Greek, Roman, Byzantine).

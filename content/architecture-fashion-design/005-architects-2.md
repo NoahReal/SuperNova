@@ -29,37 +29,37 @@ Moshe Safdie: Habitat 67; Marina Bay Sands; National Gallery of Canada.
 Type: short
 Q: Which architect fits this description: Fallingwater, Guggenheim New York, organic architecture.
 A: Frank Lloyd Wright
-Choices: Vitruvius ; Arthur Erickson
+Choices: Louis Sullivan ; Ludwig Mies van der Rohe
 
 Type: short
 Q: Which architect fits this description: Villa Savoye, modernist pioneer.
 A: Le Corbusier
-Choices: Zaha Hadid ; I. M. Pei
+Choices: Christopher Wren ; Frank Gehry
 
 Type: short
 Q: Which architect fits this description: "Less is more", Seagram Building, Toronto-Dominion Centre.
 A: Ludwig Mies van der Rohe
-Choices: Bjarke Ingels ; Imhotep
+Choices: Frank Gehry ; Bjarke Ingels
 
 Type: short
 Q: Which architect fits this description: Founded the Bauhaus.
 A: Walter Gropius
-Choices: Filippo Brunelleschi ; Imhotep
+Choices: Ludwig Mies van der Rohe ; Le Corbusier
 
 Type: short
 Q: Which architect fits this description: Louvre glass pyramid.
 A: I. M. Pei
-Choices: Christopher Wren ; Le Corbusier
+Choices: Norman Foster ; Moshe Safdie
 
 Type: short
 Q: Which architect fits this description: Museum of Anthropology (UBC), Robson Square.
 A: Arthur Erickson
-Choices: Christopher Wren ; Renzo Piano
+Choices: Zaha Hadid ; Bjarke Ingels
 
 Type: short
 Q: Which architect fits this description: Habitat 67, Marina Bay Sands, National Gallery of Canada.
 A: Moshe Safdie
-Choices: Antoni Gaudí ; Frank Lloyd Wright
+Choices: Walter Gropius ; Arthur Erickson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Frank Lloyd Wright, Le Corbusier, Ludwig Mies van der Rohe, Walter Gropius).

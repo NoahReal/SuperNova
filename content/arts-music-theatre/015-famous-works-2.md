@@ -31,42 +31,42 @@ The Third of May 1808: French soldiers executing Spanish civilians; a landmark a
 Type: short
 Q: Which famous work fits this description: 5-metre marble of the biblical hero before fighting Goliath.
 A: David
-Choices: Venus de Milo ; The Starry Night
+Choices: Venus de Milo ; The Jack Pine
 
 Type: short
 Q: Which famous work fits this description: Genesis scenes, including God reaching out to Adam (The Creation of Adam).
 A: Sistine Chapel ceiling
-Choices: Les Demoiselles d'Avignon ; American Gothic
+Choices: Bust of Nefertiti ; Venus de Milo
 
 Type: short
 Q: Which famous work fits this description: Ancient philosophers gathered with Plato and Aristotle at the centre.
 A: The School of Athens
-Choices: Bust of Nefertiti ; The Scream
+Choices: The Kiss ; Salvator Mundi
 
 Type: short
 Q: Which famous work fits this description: Three panels: Eden, a strange paradise, and hell.
 A: The Garden of Earthly Delights
-Choices: The Great Wave off Kanagawa ; Impression, Sunrise
+Choices: Les Demoiselles d'Avignon ; Statue of Liberty
 
 Type: short
 Q: Which famous work fits this description: A militia company bursting into action in dramatic light.
 A: The Night Watch
-Choices: Lascaux cave paintings ; The Last Supper
+Choices: Liberty Leading the People ; The Great Wave off Kanagawa
 
 Type: short
 Q: Which famous work fits this description: Princess with maids, the painter himself and the king and queen in a mirror.
 A: Las Meninas
-Choices: The Kiss ; The Thinker
+Choices: The Great Wave off Kanagawa ; Venus of Willendorf
 
 Type: short
 Q: Which famous work fits this description: A girl in a turban glancing over her shoulder.
 A: Girl with a Pearl Earring
-Choices: Fountain ; Sistine Chapel ceiling
+Choices: Lascaux cave paintings ; The School of Athens
 
 Type: short
 Q: Which famous work fits this description: French soldiers executing Spanish civilians, a landmark anti-war image.
 A: The Third of May 1808
-Choices: The Scream ; The Last Supper
+Choices: Girl with a Pearl Earring ; Impression, Sunrise
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (David, Sistine Chapel ceiling, The School of Athens, The Garden of Earthly Delights).

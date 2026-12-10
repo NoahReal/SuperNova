@@ -59,19 +59,19 @@ Lateral reading: Staying on the page can mislead.
 Type: recall
 Q: Why can charts with truncated axes mislead?
 A: They exaggerate small changes by not starting at zero.
-Choices: To remove regular seasonal patterns like holiday hiring. ; Paid content designed to look like news.
+Choices: Ignoring how common something is when judging probability. ; Favouring information that agrees with your existing beliefs.
 Why: Check the axis labels. Sometimes truncation is justified for line charts.
 
 Type: recall
 Q: What is cherry picking?
 A: Showing only the data that supports a point.
-Choices: Paid content designed to look like news. ; Favouring information that agrees with your existing beliefs.
+Choices: Bad samples, nonresponse, wording and late changes in opinion. ; GDP, inflation, unemployment, interest rates and retail sales.
 Why: Pick start and end dates carefully. Always ask what was left out.
 
 Type: recall
 Q: What is a primary source?
 A: Original evidence like official data or direct records.
-Choices: News reports facts, opinion argues a view. ; Check source, reverse-search images and look for oddities.
+Choices: A few very high incomes pull the mean up. ; Ignoring how common something is when judging probability.
 Why: Secondary sources interpret it. Many news stories only cite secondary sources.
 
 Type: short
@@ -82,19 +82,19 @@ Why: Details often add caveats. Social media shares headlines most.
 Type: recall
 Q: How is opinion different from news reporting?
 A: News reports facts, opinion argues a view.
-Choices: Going from 4 to 5 percent is one percentage point and a 25 percent rise. ; They exaggerate small changes by not starting at zero.
+Choices: GDP, inflation, unemployment, interest rates and retail sales. ; Showing only the data that supports a point.
 Why: Editorial pages are labelled. Mixed formats blur the line.
 
 Type: recall
 Q: What is sponsored content?
 A: Paid content designed to look like news.
-Choices: Original evidence like official data or direct records. ; To remove regular seasonal patterns like holiday hiring.
+Choices: To remove regular seasonal patterns like holiday hiring. ; The range within which the true value likely lies, usually with 95 percent confidence.
 Why: Look for labels like sponsored. Disclosures may be small.
 
 Type: recall
 Q: What is lateral reading?
 A: Checking what other sources say about a claim or site.
-Choices: Check source, reverse-search images and look for oddities. ; Showing only the data that supports a point.
+Choices: Going from 4 to 5 percent is one percentage point and a 25 percent rise. ; Two things can move together because of a third factor or chance.
 Why: Used by professional fact-checkers. Staying on the page can mislead.
 
 Type: explain

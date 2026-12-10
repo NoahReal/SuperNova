@@ -53,19 +53,19 @@ Punctuated equilibrium: Debated versus gradualism; both patterns appear.
 Type: recall
 Q: Why was the amniotic egg a milestone?
 A: It let vertebrates reproduce away from water.
-Choices: About 2.4 billion years ago cyanobacteria raised atmospheric oxygen. ; Around 470 million years ago in the Ordovician.
+Choices: Around 3.5 billion years ago, as microbial mats and stromatolites. ; About 2.4 billion years ago cyanobacteria raised atmospheric oxygen.
 Why: A shell and membranes protect the embryo. It costs more energy per offspring.
 
 Type: recall
 Q: What links birds to dinosaurs?
 A: Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods.
-Choices: Around 470 million years ago in the Ordovician. ; Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells.
+Choices: After the Cretaceous extinction, in the Paleocene and Eocene. ; Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells.
 Why: Shared skeletal features and feathers. Which traits came first is still debated.
 
 Type: recall
 Q: When did mammals diversify?
 A: After the Cretaceous extinction, in the Paleocene and Eocene.
-Choices: Around 3.5 billion years ago, as microbial mats and stromatolites. ; It is a fish with limb-like fins and a neck, showing the transition to land vertebrates.
+Choices: Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods. ; About 2.4 billion years ago cyanobacteria raised atmospheric oxygen.
 Why: Empty ecological niches opened. Early mammals existed alongside dinosaurs but stayed small.
 
 Type: short
@@ -81,7 +81,7 @@ Why: Traits that aid survival spread. It acts on populations, not individuals.
 Type: recall
 Q: What is punctuated equilibrium?
 A: Species stay stable for long periods, with change concentrated in short bursts around speciation.
-Choices: About 2.4 billion years ago cyanobacteria raised atmospheric oxygen. ; After the Cretaceous extinction, in the Paleocene and Eocene.
+Choices: It is a fish with limb-like fins and a neck, showing the transition to land vertebrates. ; A rapid diversification of animal body plans about 540 million years ago.
 Why: Proposed by Eldredge and Gould. Debated versus gradualism, both patterns appear.
 
 Type: explain

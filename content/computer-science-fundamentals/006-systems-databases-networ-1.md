@@ -68,49 +68,49 @@ CAP theorem: Real systems tune trade-offs.
 Type: recall
 Q: What is the fetch-decode-execute cycle?
 A: The CPU fetches an instruction, decodes it and executes it, repeatedly.
-Choices: Fast small memory near the CPU hides the slowness of main memory. ; One that stores data in tables with rows and columns linked by keys.
+Choices: Small fast memory near the CPU holds recently used data to avoid slow trips to main memory. ; It stores sorted references to rows so lookups avoid scanning the whole table.
 Why: Clock speed sets the pace. Pipelining overlaps steps.
 
 Type: recall
 Q: Why do computers have caches?
 A: Fast small memory near the CPU hides the slowness of main memory.
-Choices: It removes redundant data by splitting tables, reducing update anomalies. ; The request-response protocol browsers and servers use to exchange web content.
+Choices: It identifies a device on a network so data can be routed to it. ; One that stores data in tables with rows and columns linked by keys.
 Why: Locality makes it work. Cache misses are costly.
 
 Type: recall
 Q: What does an operating system do?
 A: Manages hardware, memory, processes and files for programs.
-Choices: It identifies a device on a network so data can be routed to it. ; A compiler translates a whole program to machine code ahead of time, an interpreter runs it step by step.
+Choices: When you need flexible schemas or huge horizontal scale for simple access patterns. ; Data encrypted with a public key can only be decrypted with the matching private key.
 Why: Provides abstractions. Bugs affect everything.
 
 Type: recall
 Q: How do processes and threads differ?
 A: Processes have separate memory, threads share memory within a process.
-Choices: Latency is time for one operation, throughput is operations completed per unit of time. ; The CPU fetches an instruction, decodes it and executes it, repeatedly.
+Choices: Data in tables with rows and columns linked by keys. ; The system that translates domain names into IP addresses.
 Why: Threads are lighter. Shared memory risks race conditions.
 
 Type: recall
 Q: How do compilers and interpreters differ?
 A: A compiler translates a program ahead of time, an interpreter executes it step by step.
-Choices: A distributed system cannot guarantee consistency, availability and partition tolerance all at once. ; Data encrypted with a public key can only be decrypted with the matching private key.
+Choices: RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power. ; Manages hardware, memory, processes and files for programs.
 Why: Compiled code is usually faster. Interpreted code is more flexible.
 
 Type: recall
 Q: What does a relational database store?
 A: Data in tables with rows and columns linked by keys.
-Choices: The request-response protocol browsers and servers use to exchange web content. ; It spreads incoming requests across multiple servers.
+Choices: It identifies a device on a network so data can be routed to it. ; Manages hardware, memory, processes and files for programs.
 Why: SQL queries it. Scaling horizontally is harder.
 
 Type: recall
 Q: What does ACID guarantee in databases?
 A: Atomicity, consistency, isolation and durability of transactions.
-Choices: The request-response protocol browsers and servers use to exchange web content. ; A distributed system cannot guarantee consistency, availability and partition tolerance all at once.
+Choices: As salted hashes using a slow algorithm like bcrypt or Argon2. ; Small fast memory near the CPU holds recently used data to avoid slow trips to main memory.
 Why: Protects against partial updates. Costs performance.
 
 Type: recall
 Q: What does the CAP theorem say?
 A: A distributed system cannot guarantee consistency, availability and partition tolerance all at once.
-Choices: A primary key uniquely identifies a row, a foreign key references a primary key in another table. ; Small fast memory near the CPU holds recently used data to avoid slow trips to main memory.
+Choices: A defined interface through which software components or services communicate. ; TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees.
 Why: Partitions force a choice. Real systems tune trade-offs.
 
 Type: explain

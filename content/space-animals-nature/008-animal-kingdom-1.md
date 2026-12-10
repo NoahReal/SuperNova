@@ -26,27 +26,27 @@ Fish: Gills and fins; largest vertebrate group.
 Type: short
 Q: Which animal kingdom fits this description: Warm-blooded, hair, nurse young with milk, about 6,500 species.
 A: Mammals
-Choices: Molluscs ; Birds
+Choices: Reptiles ; Molluscs
 
 Type: short
 Q: Which animal kingdom fits this description: Feathers, beaks, lay eggs, descended from dinosaurs.
 A: Birds
-Choices: Amphibians ; Reptiles
+Choices: Insects ; Arachnids
 
 Type: short
 Q: Which animal kingdom fits this description: Snakes, lizards, turtles, crocodiles
 A: Reptiles
-Choices: Cnidarians ; Fish
+Choices: Fish ; Amphibians
 
 Type: short
 Q: Which animal kingdom fits this description: Live in water and on land, many are endangered.
 A: Amphibians
-Choices: Reptiles ; Arachnids
+Choices: Arachnids ; Crustaceans
 
 Type: short
 Q: Which animal kingdom fits this description: Gills and fins, largest vertebrate group.
 A: Fish
-Choices: Arachnids ; Molluscs
+Choices: Molluscs ; Mammals
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mammals, Birds, Reptiles, Amphibians).

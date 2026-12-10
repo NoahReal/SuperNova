@@ -65,49 +65,49 @@ Factoring: Giving (x minus 3) squared.
 Type: recall
 Q: What is a perfect number?
 A: A number equal to the sum of its proper divisors, like 6.
-Choices: The average of x values and the average of y values. ; When its digits sum to a multiple of 9.
+Choices: By showing a product of primes plus one has a new prime factor. ; A number with more than two factors.
 Why: 28 is another. Calling any even number.
 
 Type: recall
 Q: How did Euclid prove infinitely many primes?
 A: By showing a product of primes plus one has a new prime factor.
-Choices: Rewriting a quadratic as a perfect square plus a constant. ; Corresponding angles are equal and sides proportional.
+Choices: If p is prime and a not divisible by p, a^(p-1) is 1 mod p. ; Use prime factors or the Euclidean algorithm.
 Why: It is a contradiction proof. Listing primes.
 
 Type: recall
 Q: What is clock arithmetic?
 A: Arithmetic where values wrap around a modulus.
-Choices: Any side is less than the sum of the other two. ; A number with more than two factors.
+Choices: The average of x values and the average of y values. ; Two sides and the included angle equal makes triangles congruent.
 Why: It uses congruences. Using ordinary addition.
 
 Type: recall
 Q: What does Fermat's little theorem say?
 A: If p is prime and a not divisible by p, a^(p-1) is 1 mod p.
-Choices: V minus E plus F equals 2. ; A number equal to the sum of its proper divisors, like 6.
+Choices: Two sides and the included angle equal makes triangles congruent. ; Arithmetic where values wrap around a modulus.
 Why: It supports primality tests. Applying to composites always.
 
 Type: short
 Q: Why is RSA secure?
 A: Factoring large semiprimes is hard.
-Choices: y equals mx plus b. ; 2 pi times radius.
+Choices: 1 and 0. ; y equals mx plus b.
 Why: Keys rely on primes. Saying encryption is random.
 
 Type: recall
 Q: What is the quadratic formula?
 A: x equals negative b plus or minus the square root of b squared minus 4ac, over 2a.
-Choices: a to the power m plus n. ; V minus E plus F equals 2.
+Choices: A number equal to the sum of its proper divisors, like 6. ; When its digits sum to a multiple of 3.
 Why: It solves ax squared plus bx plus c. Forgetting the 2a.
 
 Type: short
 Q: What does the discriminant tell you?
 A: The number and type of roots.
-Choices: log a plus log b. ; They are equal.
+Choices: log a plus log b. ; y equals mx plus b.
 Why: Positive gives two real roots. Using the sum.
 
 Type: short
 Q: How do you factor x squared minus 9?
 A: (x minus 3)(x plus 3).
-Choices: 180 degrees. ; Repeated division with remainders until zero.
+Choices: 1 divided by a^n. ; They are equal.
 Why: It is a difference of squares. Giving (x minus 3) squared.
 
 Type: explain

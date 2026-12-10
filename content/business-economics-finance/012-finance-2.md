@@ -31,42 +31,42 @@ P/E ratio: Price ÷ earnings per share; how much investors pay per dollar of pro
 Type: short
 Q: Which finance fits this description: Loans to governments or companies paying interest, prices fall when rates rise.
 A: Bonds (fixed income)
-Choices: Venture capital ; Efficient market hypothesis
+Choices: Wealth management ; Bull and bear markets
 
 Type: short
 Q: Which finance fits this description: Pooled investments, ETFs trade like stocks and are usually low-cost.
 A: Mutual funds and ETFs
-Choices: Interest rates and the yield curve ; Capital structure
+Choices: Hedge funds ; NPV and IRR
 
 Type: short
 Q: Which finance fits this description: Track a market index like the S&P 500 or TSX, popularised by Vanguard's John Bogle.
 A: Index funds
-Choices: P/E ratio ; Compound interest
+Choices: Wealth management ; Leveraged buyout
 
 Type: short
 Q: Which finance fits this description: Contracts based on other assets: options, futures, swaps.
 A: Derivatives
-Choices: CAPM and beta ; Wealth management
+Choices: Present / future value ; Dividends and buybacks
 
 Type: short
 Q: Which finance fits this description: Initial public offering: a company's first sale of shares on a stock exchange.
 A: IPO
-Choices: Hedge funds ; NPV and IRR
+Choices: Stock exchanges ; Risk and return
 
 Type: short
 Q: Which finance fits this description: NYSE and Nasdaq (US), TSX (Toronto), LSE (London), Tokyo, Shanghai.
 A: Stock exchanges
-Choices: Discounted cash flow (DCF) ; IPO
+Choices: Index funds ; Big Five Canadian banks
 
 Type: short
 Q: Which finance fits this description: Share price × number of shares.
 A: Market capitalisation
-Choices: Mutual funds and ETFs ; Risk and return
+Choices: Stocks (equities) ; IPO
 
 Type: short
 Q: Which finance fits this description: Price ÷ earnings per share, how much investors pay per dollar of profit.
 A: P/E ratio
-Choices: Index funds ; Cryptocurrency
+Choices: Discounted cash flow (DCF) ; Stocks (equities)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bonds (fixed income), Mutual funds and ETFs, Index funds, Derivatives).

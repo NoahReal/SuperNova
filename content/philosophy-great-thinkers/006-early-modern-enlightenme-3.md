@@ -47,31 +47,31 @@ Empiricists: Descartes and Leibniz were rationalists.
 Type: recall
 Q: What does utilitarianism hold?
 A: The right action produces the greatest happiness for the greatest number.
-Choices: The mind starts as a blank slate and is filled by experience. ; The common interest of the people that law should express.
+Choices: Without a sovereign, life is a war of all against all, so people consent to authority. ; The mind starts as a blank slate and is filled by experience.
 Why: Consequences determine morality. It can justify sacrificing individuals.
 
 Type: recall
 Q: What did Mill add to utilitarianism?
 A: A distinction between higher and lower pleasures and strong defence of liberty.
-Choices: The view that mind and body are distinct substances. ; I think, therefore I am, which he took as indubitable.
+Choices: The right action produces the greatest happiness for the greatest number. ; I think, therefore I am, which he took as indubitable.
 Why: Quality of pleasure matters as well as quantity. Judging quality is subjective.
 
 Type: recall
 Q: What is Spinoza's view of God and nature?
 A: God is identical with nature, everything follows necessarily.
-Choices: Government rests on consent and protects life, liberty and property, people may resist tyranny. ; Act only on principles you could will as universal law.
+Choices: Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights. ; The right action produces the greatest happiness for the greatest number.
 Why: A single substance has attributes like thought and extension. It was condemned as atheism.
 
 Type: recall
 Q: What did Leibniz claim about the world?
 A: That this is the best of all possible worlds, with a pre-established harmony.
-Choices: Experience is shaped by mental categories, knowledge needs both senses and understanding. ; The mind starts as a blank slate and is filled by experience.
+Choices: The common interest of the people that law should express. ; I think, therefore I am, which he took as indubitable.
 Why: God chose the world with most good. Voltaire mocked it in Candide.
 
 Type: short
 Q: Which philosophers were British empiricists?
 A: Locke, Berkeley and Hume.
-Choices: Right actions maximise overall happiness. ; Reason alone can give substantial knowledge.
+Choices: Reason alone can give substantial knowledge. ; It comes from sense experience.
 Why: They held that knowledge comes from experience. Descartes and Leibniz were rationalists.
 
 Type: explain

@@ -19,11 +19,6 @@
    "question": "What should you know about body facts?"
   },
   {
-   "id": "medicine-history",
-   "title": "Medicine History",
-   "question": "What should you know about medicine history?"
-  },
-  {
    "id": "diseases",
    "title": "Diseases",
    "question": "What should you know about diseases?"
@@ -42,6 +37,11 @@
    "id": "how-the-body-mind-work",
    "title": "How the Body & Mind Work",
    "question": "What should you know about how the body & mind work?"
+  },
+  {
+   "id": "medicine-history",
+   "title": "Medicine History",
+   "question": "What should you know about medicine history?"
   }
  ]
 }

@@ -31,42 +31,42 @@ Job-order vs process costing: Costing unique jobs vs mass-produced identical uni
 Type: short
 Q: Which accounting fits this description: Return on equity / return on assets.
 A: ROE / ROA
-Choices: Debits and credits ; Accounts receivable / payable
+Choices: CPA ; Variance analysis
 
 Type: short
 Q: Which accounting fits this description: Earnings before interest, taxes, depreciation and amortization, rough operating cash proxy.
 A: EBITDA
-Choices: Cash flow statement ; Revenue recognition
+Choices: Amortization ; Revenue recognition
 
 Type: short
 Q: Which accounting fits this description: Internal decision-making: budgets, costing, variance analysis.
 A: Managerial accounting
-Choices: Double-entry bookkeeping ; CVP analysis
+Choices: CPA ; Current vs non-current
 
 Type: short
 Q: Which accounting fits this description: Fixed costs stay the same, variable costs change with volume, mixed costs have both.
 A: Cost behaviour
-Choices: Accounting equation ; Contribution margin
+Choices: Goodwill ; Debt-to-equity
 
 Type: short
 Q: Which accounting fits this description: Sales − variable costs, covers fixed costs then profit.
 A: Contribution margin
-Choices: CPA ; Accrual vs cash basis
+Choices: Accounts receivable / payable ; Debits and credits
 
 Type: short
 Q: Which accounting fits this description: Fixed costs ÷ contribution margin per unit.
 A: Break-even point
-Choices: CPA ; Variance analysis
+Choices: Debt-to-equity ; Income statement
 
 Type: short
 Q: Which accounting fits this description: Cost-volume-profit: how changes in cost and volume affect profit.
 A: CVP analysis
-Choices: Amortization ; Revenue recognition
+Choices: EBITDA ; Job-order vs process costing
 
 Type: short
 Q: Which accounting fits this description: Costing unique jobs vs mass-produced identical units.
 A: Job-order vs process costing
-Choices: CPA ; Current vs non-current
+Choices: Cash flow statement ; Current ratio
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (ROE / ROA, EBITDA, Managerial accounting, Cost behaviour).

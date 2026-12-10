@@ -31,42 +31,42 @@ Jimi Hendrix: Widely seen as the greatest rock guitarist.
 Type: short
 Q: Which music artist fits this description: "Man in Black", "Ring of Fire."
 A: Johnny Cash
-Choices: Rush ; Billie Eilish
+Choices: Elvis Presley ; Kanye West (Ye)
 
 Type: short
 Q: Which music artist fits this description: Pioneer of soul music.
 A: Ray Charles
-Choices: Jay-Z ; Louis Armstrong
+Choices: Metallica ; Pink Floyd
 
 Type: short
 Q: Which music artist fits this description: "Queen of Soul", "Respect."
 A: Aretha Franklin
-Choices: The Beatles ; Radiohead
+Choices: Beyoncé ; Pink Floyd
 
 Type: short
 Q: Which music artist fits this description: Best-selling act ever, Lennon and McCartney, Sgt. Pepper, Abbey Road.
 A: The Beatles
-Choices: Drake ; Joni Mitchell
+Choices: Bruno Mars ; Oscar Peterson
 
 Type: short
 Q: Which music artist fits this description: Mick Jagger and Keith Richards, one of the longest-running bands.
 A: The Rolling Stones
-Choices: Bob Dylan ; Jay-Z
+Choices: ABBA ; Bruce Springsteen
 
 Type: short
 Q: Which music artist fits this description: Songwriter who won the Nobel Prize in Literature (2016).
 A: Bob Dylan
-Choices: Queen ; Eminem
+Choices: Eminem ; Louis Armstrong
 
 Type: short
 Q: Which music artist fits this description: Pet Sounds, California surf sound.
 A: The Beach Boys
-Choices: Bob Marley ; Jay-Z
+Choices: Anne Murray ; Adele
 
 Type: short
 Q: Which music artist fits this description: Widely seen as the greatest rock guitarist.
 A: Jimi Hendrix
-Choices: Coldplay ; The Notorious B.I.G.
+Choices: Stan Rogers ; Bruce Springsteen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Johnny Cash, Ray Charles, Aretha Franklin, The Beatles).

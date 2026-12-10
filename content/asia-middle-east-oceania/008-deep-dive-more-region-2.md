@@ -53,37 +53,37 @@ Maori: Language revival.
 Type: recall
 Q: What was the Silk Road?
 A: Trade routes linking China and the Mediterranean.
-Choices: It shrank after irrigation diverted its rivers. ; It is now the world's most populous country.
+Choices: It is now the world's most populous country. ; The largest archipelago with the biggest Muslim population.
 Why: Ideas spread. Revived by Belt and Road.
 
 Type: short
 Q: Why is Japan prone to disasters?
 A: It sits on several plate boundaries.
-Choices: Indigenous Polynesian people of New Zealand. ; The Mediterranean and Red Sea.
+Choices: Over 50,000 years. ; India colliding with Eurasia.
 Why: Earthquakes and tsunamis. Preparedness.
 
 Type: short
 Q: How did Singapore become rich?
 A: Port location, trade and policy.
-Choices: Off Queensland, Australia. ; India colliding with Eurasia.
+Choices: It feeds agriculture for billions. ; Oil and gas revenue.
 Why: Small area. Dependence.
 
 Type: short
 Q: What does the Suez Canal link?
 A: The Mediterranean and Red Sea.
-Choices: Over 50,000 years. ; India colliding with Eurasia.
+Choices: Over 50,000 years. ; It sits on several plate boundaries.
 Why: Shortens Europe-Asia trips. Blockages cost billions.
 
 Type: recall
 Q: What happened to the Aral Sea?
 A: It shrank after irrigation diverted its rivers.
-Choices: The largest archipelago with the biggest Muslim population. ; A fifth of oil passes through it.
+Choices: The largest archipelago with the biggest Muslim population. ; Trade routes linking China and the Mediterranean.
 Why: Ecological disaster. Partial recovery.
 
 Type: short
 Q: Who are the Maori?
 A: Indigenous Polynesian people of New Zealand.
-Choices: India colliding with Eurasia. ; Arid climate and growing demand.
+Choices: Port location, trade and policy. ; Oil and gas revenue.
 Why: Treaty of Waitangi. Language revival.
 
 Type: explain

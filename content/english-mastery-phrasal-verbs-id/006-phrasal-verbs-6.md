@@ -41,25 +41,25 @@ Zero in on: Informal.
 Type: short
 Q: What does the phrasal verb “take on” mean?
 A: To accept responsibility, or to hire.
-Choices: To choose not to take part. ; To stop using something gradually.
+Choices: To gradually disappear. ; To consider the pros and cons.
 Why: Example: She took on extra duties. Also to compete against.
 
 Type: short
 Q: What does the phrasal verb “wear off” mean?
 A: To gradually disappear.
-Choices: To fail to happen. ; To cancel something that was planned.
+Choices: To make something seem less important. ; To focus attention precisely on something.
 Why: Example: The effects of the drug wore off. Used for feelings and effects.
 
 Type: short
 Q: What does the phrasal verb “weigh up” mean?
 A: To consider the pros and cons.
-Choices: To make something seem less important. ; To meet expectations.
+Choices: To tolerate something annoying. ; To die, said gently.
 Why: Example: Weigh up your options before deciding. British flavour, weigh is common elsewhere.
 
 Type: short
 Q: What does the phrasal verb “zero in on” mean?
 A: To focus attention precisely on something.
-Choices: To fail to happen. ; To make something seem less important.
+Choices: To take further action about something. ; To review or examine something carefully.
 Why: Example: Investigators zeroed in on one suspect. Informal.
 
 Type: explain

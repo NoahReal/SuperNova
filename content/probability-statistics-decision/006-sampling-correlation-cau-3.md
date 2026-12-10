@@ -53,25 +53,25 @@ Causation evidence: Correlation alone is never enough.
 Type: recall
 Q: Why are randomized controlled trials the strongest evidence for causation?
 A: Random assignment makes groups comparable on average, so differences are due to the treatment.
-Choices: Every member has a known chance of selection, so the sample represents the population without systematic bias. ; The range within which the true population value likely falls, given sampling variation.
+Choices: Two variables may move together because of chance, reverse causation or a third factor. ; Random assignment balances known and unknown confounders across groups on average.
 Why: Randomization balances known and unknown factors. They can be costly, unethical or unrepresentative of real-world use.
 
 Type: recall
 Q: Why use placebos and blinding?
 A: They prevent expectations of participants and researchers from influencing outcomes.
-Choices: A population is the whole group of interest, a sample is the subset actually measured. ; The sample is not representative because of how people were chosen or who responded.
+Choices: The range within which the true population value likely falls, given sampling variation. ; A trend in several groups reverses when the groups are combined.
 Why: Everyone is treated the same apart from the active ingredient. Blinding is sometimes impossible, as in surgery trials.
 
 Type: recall
 Q: What is Simpson's paradox?
 A: A trend in several groups reverses when the groups are combined.
-Choices: Random assignment makes groups comparable on average, so differences are due to the treatment. ; Trying many analyses until one gives a significant result and reporting only that.
+Choices: Random assignment makes groups comparable on average, so differences are due to the treatment. ; Two things can move together because of a hidden third factor, reverse causation or coincidence.
 Why: Group sizes and a hidden variable change the weighted average. It shows why aggregated data can mislead without context.
 
 Type: recall
 Q: What is regression to the mean?
 A: Extreme outcomes tend to be followed by more average ones.
-Choices: Random assignment makes groups comparable on average, so differences are due to the treatment. ; If there were no real effect, data at least this extreme would occur about 3% of the time.
+Choices: The probability of seeing data at least this extreme if the null hypothesis were true. ; A third factor that influences both the supposed cause and the effect, creating a misleading association.
 Why: Extremes partly reflect luck that does not repeat. It is often mistaken for the effect of an intervention.
 
 Type: short
@@ -82,7 +82,7 @@ Why: The sample differs systematically from the population. Bigger samples do no
 Type: recall
 Q: What helps support a causal claim?
 A: Randomization, controls, a plausible mechanism and replication.
-Choices: Every member has a known chance of selection, so the sample represents the population without systematic bias. ; If there were no real effect, data at least this extreme would occur about 3% of the time.
+Choices: Extreme outcomes tend to be followed by more average ones. ; A trend in several groups reverses when the groups are combined.
 Why: These rule out confounders and chance. Correlation alone is never enough.
 
 Type: explain

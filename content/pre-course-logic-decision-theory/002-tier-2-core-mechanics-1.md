@@ -56,37 +56,37 @@ Prisoner's dilemma: Assuming cooperation is rational one-shot.
 Type: recall
 Q: Why is if P then Q, Q, therefore P invalid?
 A: Q could be caused by something else.
-Choices: Defecting is the best response regardless, giving a worse joint outcome. ; Multiply branch probabilities by payoffs, then choose the highest expected value.
+Choices: The truth of a claim does not depend on who says it. ; Multiply branch probabilities by payoffs, then choose the highest expected value.
 Why: Common fallacy. Treating it as modus ponens.
 
 Type: recall
 Q: What are modus ponens and tollens?
 A: If P then Q, P, so Q, If P then Q, not Q, so not P.
-Choices: The truth of a claim does not depend on who says it. ; Defecting is the best response regardless, giving a worse joint outcome.
+Choices: Multiply branch probabilities by payoffs, then choose the highest expected value. ; Value of money is diminishing, so risk-averse choices can be rational.
 Why: Core valid forms. Swapping direction.
 
 Type: recall
 Q: Why is attacking the arguer a fallacy?
 A: The truth of a claim does not depend on who says it.
-Choices: Defecting is the best response regardless, giving a worse joint outcome. ; Multiply branch probabilities by payoffs, then choose the highest expected value.
+Choices: Q could be caused by something else. ; Defecting is the best response regardless, giving a worse joint outcome.
 Why: Argument critique. Ignoring relevant credibility questions.
 
 Type: recall
 Q: How do you use a decision tree?
 A: Multiply branch probabilities by payoffs, then choose the highest expected value.
-Choices: If P then Q, P, so Q, If P then Q, not Q, so not P. ; Value of money is diminishing, so risk-averse choices can be rational.
+Choices: Defecting is the best response regardless, giving a worse joint outcome. ; The truth of a claim does not depend on who says it.
 Why: Decision analysis. Forgetting to fold back from the end.
 
 Type: recall
 Q: Why is utility different from money?
 A: Value of money is diminishing, so risk-averse choices can be rational.
-Choices: If P then Q, P, so Q, If P then Q, not Q, so not P. ; Multiply branch probabilities by payoffs, then choose the highest expected value.
+Choices: Defecting is the best response regardless, giving a worse joint outcome. ; Multiply branch probabilities by payoffs, then choose the highest expected value.
 Why: Risk attitudes. Maximising dollars only.
 
 Type: recall
 Q: Why do both players defect?
 A: Defecting is the best response regardless, giving a worse joint outcome.
-Choices: Multiply branch probabilities by payoffs, then choose the highest expected value. ; The truth of a claim does not depend on who says it.
+Choices: The truth of a claim does not depend on who says it. ; Value of money is diminishing, so risk-averse choices can be rational.
 Why: Game theory basics. Assuming cooperation is rational one-shot.
 
 Type: explain

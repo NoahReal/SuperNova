@@ -31,17 +31,17 @@ Largest rainforest: Covers about 5.5 million km² across nine countries, mostly 
 Type: short
 Q: Which world geography fact fits this description: Carries about a fifth of all river water flowing into the oceans.
 A: Largest river by volume
-Choices: Largest hot desert ; Largest island
+Choices: Hemispheres ; Largest island
 
 Type: short
 Q: Which world geography fact fits this description: About 371,000 km², technically a salty lake.
 A: Largest lake
-Choices: Double-landlocked countries ; Most densely populated country
+Choices: Longest mountain range ; Second-largest country
 
 Type: short
 Q: Which world geography fact fits this description: About 82,100 km².
 A: Largest freshwater lake by area
-Choices: Most densely populated country ; Second-largest country
+Choices: Polar circles ; Plate tectonics
 
 Type: recall
 Q: Which world geography fact fits this description: Over 1,600 m deep, holds about 20% of the world's unfrozen fresh surface water.
@@ -50,22 +50,22 @@ A: Deepest and largest freshwater lake by volume
 Type: short
 Q: Which world geography fact fits this description: Deserts are defined by low precipitation, the largest hot desert is the Sahara.
 A: Largest desert
-Choices: Number of countries ; Highest peaks by continent (Seven Summits)
+Choices: Least populous country ; Lowest point on land
 
 Type: short
 Q: Which world geography fact fits this description: About 9.2 million km², almost as big as the US.
 A: Largest hot desert
-Choices: Plate tectonics ; Largest rainforest
+Choices: Number of oceans ; Largest archipelago country
 
 Type: short
 Q: Which world geography fact fits this description: Some weather stations have never recorded rain.
 A: Driest place
-Choices: Largest desert ; Polar circles
+Choices: Longest river ; Number of oceans
 
 Type: short
 Q: Which world geography fact fits this description: Covers about 5.5 million km² across nine countries, mostly Brazil.
 A: Largest rainforest
-Choices: World population ; Smallest continent
+Choices: Smallest country ; Most densely populated country
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Largest river by volume, Largest lake, Largest freshwater lake by area, Deepest and largest freshwater lake by v).

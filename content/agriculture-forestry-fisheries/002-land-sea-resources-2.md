@@ -65,49 +65,49 @@ Irrigation methods: Costs more to install.
 Type: recall
 Q: What drives tropical deforestation?
 A: Clearing for cattle, soy and palm oil.
-Choices: It avoids synthetic pesticides and fertilizers, using rotation and compost. ; Ruminants produce methane, a potent greenhouse gas.
+Choices: Organic matter, microbes and structure that hold water and nutrients. ; They filter water, buffer floods and store carbon.
 Why: Global demand pays for conversion. Loses carbon storage and biodiversity.
 
 Type: recall
 Q: Why do forests need controlled burns?
 A: Fire clears fuel and some species depend on it, suppression builds up fuel.
-Choices: Catching fish faster than populations can replace them. ; Combining monitoring, biological control and targeted pesticides.
+Choices: Catching fish faster than populations can replace them. ; Nutrient pollution produces algal blooms and dead zones.
 Why: Smokey Bear era suppression increased megafires. Burns carry escape risk.
 
 Type: recall
 Q: What is overfishing?
 A: Catching fish faster than populations can replace them.
-Choices: Combining monitoring, biological control and targeted pesticides. ; Fire clears fuel and some species depend on it, suppression builds up fuel.
+Choices: Fishers own shares of the total catch, tradable like property. ; It breaks pest cycles and restores nutrients, as legumes fix nitrogen.
 Why: Open access leads to a race to fish. Collapse of Atlantic cod in 1992 closed fisheries.
 
 Type: recall
 Q: Why is fish farming growing?
 A: Wild catch has plateaued, and farmed fish now supply about half of seafood.
-Choices: Fire clears fuel and some species depend on it, suppression builds up fuel. ; Catching fish faster than populations can replace them.
+Choices: Clearing for cattle, soy and palm oil. ; Drip irrigation delivers water to roots with little loss.
 Why: Controlled breeding raises output. Disease, pollution and feed from wild fish are issues.
 
 Type: recall
 Q: How do individual transferable quotas work?
 A: Fishers own shares of the total catch, tradable like property.
-Choices: To stabilize income and secure food supply. ; Drip irrigation delivers water to roots with little loss.
+Choices: Hybrid seeds don't breed true and patents restrict reuse. ; Drip irrigation delivers water to roots with little loss.
 Why: Ownership encourages stewardship. Consolidation can push out small boats.
 
 Type: recall
 Q: Why create marine reserves?
 A: Protected zones let fish stocks recover and spill over.
-Choices: Organic matter, microbes and structure that hold water and nutrients. ; They filter water, buffer floods and store carbon.
+Choices: About a third of food crops depend on animal pollination. ; It breaks pest cycles and restores nutrients, as legumes fix nitrogen.
 Why: Spawning stock grows. Enforcement is difficult.
 
 Type: recall
 Q: Why does cattle farming affect the climate?
 A: Ruminants produce methane, a potent greenhouse gas.
-Choices: Fire clears fuel and some species depend on it, suppression builds up fuel. ; Nutrient pollution produces algal blooms and dead zones.
+Choices: Planting without plowing, to keep soil structure and cut erosion. ; It avoids synthetic pesticides and fertilizers, using rotation and compost.
 Why: Fermentation in the gut releases it. Feed additives and breeding can reduce it.
 
 Type: recall
 Q: Which irrigation is most efficient?
 A: Drip irrigation delivers water to roots with little loss.
-Choices: Wild catch has plateaued, and farmed fish now supply about half of seafood. ; It breaks pest cycles and restores nutrients, as legumes fix nitrogen.
+Choices: Using GPS and sensors to apply seed, water and fertilizer exactly where needed. ; Hybrid seeds don't breed true and patents restrict reuse.
 Why: Less evaporation. Costs more to install.
 
 Type: explain

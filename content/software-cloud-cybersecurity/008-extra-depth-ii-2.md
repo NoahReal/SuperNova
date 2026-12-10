@@ -65,50 +65,50 @@ Encryption: Hash.
 Type: recall
 Q: What is an API?
 A: A defined interface for software to communicate.
-Choices: Joining development and operations for faster reliable delivery. ; An isolated data centre within a region.
+Choices: An isolated data centre within a region. ; Never trust, always verify every access request.
 Why: REST is common. Database.
 
 Type: short
 Q: What is REST?
 A: An architectural style using HTTP resources.
-Choices: Orchestrates containers at scale. ; Automated build, test and deployment pipelines.
+Choices: Manipulating people to reveal access. ; A distributed version control system.
 Why: Stateless. Query.
 
 Type: short
 Q: What are microservices?
 A: Small independent services forming an app.
-Choices: Malware encrypting files for payment. ; One shared key encrypts and decrypts.
+Choices: One shared key encrypts and decrypts. ; Manipulating people to reveal access.
 Why: Scale separately. Monolith.
 
 Type: short
 Q: What is CI/CD?
 A: Automated build, test and deployment pipelines.
-Choices: Small independent services forming an app. ; An architectural style using HTTP resources.
+Choices: A geographic area with data centres. ; A lightweight packaged app environment.
 Why: Speeds delivery. Manual.
 
 Type: short
 Q: What is Git?
 A: A distributed version control system.
 Also: Version control
-Choices: An architectural style using HTTP resources. ; Encrypts traffic through a secure tunnel.
+Choices: An architectural style using HTTP resources. ; Filters network traffic by rules.
 Why: Tracks changes. Cloud host.
 
 Type: short
 Q: What is agile development?
 A: Iterative delivery with feedback.
-Choices: Attackers exploit known vulnerabilities. ; Layered security controls.
+Choices: Encrypted, authenticated connections. ; Layered security controls.
 Why: Sprints. Waterfall.
 
 Type: recall
 Q: What is DevOps?
 A: Joining development and operations for faster reliable delivery.
-Choices: An isolated data centre within a region. ; Never trust, always verify every access request.
+Choices: Encoding data so only authorized parties read it. ; A public key encrypts and a private key decrypts.
 Why: Culture and tools. Role.
 
 Type: recall
 Q: What is encryption?
 A: Encoding data so only authorized parties read it.
-Choices: Prepare, detect, contain, eradicate, recover and review. ; Infrastructure, platform and software as a service.
+Choices: Prepare, detect, contain, eradicate, recover and review. ; That a public key belongs to an entity.
 Why: Keys required. Hash.
 
 Type: explain

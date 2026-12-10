@@ -68,7 +68,7 @@ CDN: Encrypts.
 Type: recall
 Q: What are IaaS, PaaS and SaaS?
 A: Infrastructure, platform and software as a service.
-Choices: Never trust, always verify every access request. ; Joining development and operations for faster reliable delivery.
+Choices: An isolated data centre within a region. ; Never trust, always verify every access request.
 Why: They differ by abstraction. Hardware.
 
 Type: recall
@@ -80,37 +80,37 @@ Why: Pay for use. Fixed.
 Type: short
 Q: What is a cloud region?
 A: A geographic area with data centres.
-Choices: Confidentiality, integrity and availability. ; Giving only the access needed.
+Choices: Manipulating people to reveal access. ; Automated build, test and deployment pipelines.
 Why: Affects latency and law. One server.
 
 Type: recall
 Q: What is an availability zone?
 A: An isolated data centre within a region.
-Choices: Injecting scripts into pages other users view. ; That a public key belongs to an entity.
+Choices: A defined interface for software to communicate. ; That a public key belongs to an entity.
 Why: Improves resilience. Country.
 
 Type: short
 Q: What is a container?
 A: A lightweight packaged app environment.
-Choices: A fixed-length fingerprint of data. ; An architectural style using HTTP resources.
+Choices: Malware encrypting files for payment. ; One shared key encrypts and decrypts.
 Why: Docker is common. Hardware.
 
 Type: short
 Q: What does Kubernetes do?
 A: Orchestrates containers at scale.
-Choices: A distributed version control system. ; One shared key encrypts and decrypts.
+Choices: Automated build, test and deployment pipelines. ; Small independent services forming an app.
 Why: Automates deployment. Stores data.
 
 Type: short
 Q: What does serverless mean?
 A: Code runs without managing servers.
-Choices: Small independent services forming an app. ; Orchestrates containers at scale.
+Choices: Small independent services forming an app. ; Encrypts traffic through a secure tunnel.
 Why: Billing per execution. No servers.
 
 Type: short
 Q: What does a CDN do?
 A: Caches content near users.
-Choices: A distributed version control system. ; Small independent services forming an app.
+Choices: Attackers exploit known vulnerabilities. ; Layered security controls.
 Why: Reduces latency. Encrypts.
 
 Type: explain

@@ -65,49 +65,49 @@ Showdown: Winning without it.
 Type: recall
 Q: What is bankroll management?
 A: Playing stakes that limit risk of ruin.
-Choices: Multiply outs by 4 on the flop or 2 on the turn to estimate percentage to hit. ; A small forced bet from every player.
+Choices: Get closer to 21 than the dealer without going over. ; Avoid taking hearts and the queen of spades.
 Why: It protects survival. Playing above means.
 
 Type: short
 Q: What is tilt?
 A: Emotional frustration causing poor play.
-Choices: Acting later gives more information. ; A flush.
+Choices: Forced bets that start the pot. ; Revealing hands to decide the pot.
 Why: It costs money. Playing on.
 
 Type: short
 Q: How many hole cards in Texas Hold'em?
 A: Two.
-Choices: Checking then raising after a bet. ; Form sets and runs.
+Choices: A card that improves your hand. ; Form sets and runs.
 Why: Five community cards follow. Using four.
 
 Type: short
 Q: What are the four betting rounds in Hold'em?
 A: Preflop, flop, turn and river.
-Choices: A card that improves your hand. ; Acting later gives more information.
+Choices: A card that improves your hand. ; Mathematically optimal decisions for each hand.
 Why: Information builds. Missing preflop.
 
 Type: short
 Q: What are blinds?
 A: Forced bets that start the pot.
-Choices: A one-player card game. ; Acting later gives more information.
+Choices: Checking then raising after a bet. ; Adjusting to an opponent's weaknesses.
 Why: They rotate. Calling them ante.
 
 Type: recall
 Q: What is an ante?
 A: A small forced bet from every player.
-Choices: Tracking high and low cards to estimate advantage. ; A balanced strategy that is hard to exploit.
+Choices: When the story fits the board and opponents can fold. ; Get closer to 21 than the dealer without going over.
 Why: It builds the pot. Using blinds.
 
 Type: short
 Q: What is a check-raise?
 A: Checking then raising after a bet.
-Choices: Two. ; Emotional frustration causing poor play.
+Choices: Form sets and runs. ; A flush.
 Why: It shows strength or bluffs. Calling it a fold.
 
 Type: short
 Q: What is a showdown?
 A: Revealing hands to decide the pot.
-Choices: Checking then raising after a bet. ; A card that improves your hand.
+Choices: Mathematically optimal decisions for each hand. ; A card that improves your hand.
 Why: The best hand wins. Winning without it.
 
 Type: explain

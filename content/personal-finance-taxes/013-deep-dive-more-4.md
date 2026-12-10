@@ -53,37 +53,37 @@ Fees: Ignoring MER.
 Type: recall
 Q: What does term life insurance do?
 A: Pays a benefit if you die within a set term.
-Choices: A deduction lowers taxable income, a credit lowers tax owed. ; A public pension funded by workers and employers.
+Choices: Pressure to act urgently or pay by gift card. ; It replaces income if you cannot work.
 Why: It protects dependants. Building cash value.
 
 Type: recall
 Q: Why consider disability insurance?
 A: It replaces income if you cannot work.
-Choices: Pressure to act urgently or pay by gift card. ; A credit reducing tax on eligible Canadian dividends.
+Choices: A loan whose rate stays constant for the term. ; A Canadian registered education savings plan with government grants.
 Why: Disability risk is real. Skipping it.
 
 Type: recall
 Q: How can you reduce identity theft risk?
 A: Use strong passwords, monitor accounts and avoid sharing sensitive data.
-Choices: Pays a benefit if you die within a set term. ; A loan whose rate stays constant for the term.
+Choices: A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals. ; A monthly payment to most seniors in Canada.
 Why: Protection is ongoing. Using the same password.
 
 Type: recall
 Q: What is a common scam warning sign?
 A: Pressure to act urgently or pay by gift card.
-Choices: Pays a benefit if you die within a set term. ; A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
+Choices: A loan whose rate stays constant for the term. ; It replaces income if you cannot work.
 Why: Legitimate groups do not. Trusting unsolicited calls.
 
 Type: short
 Q: How does starting early help investing?
 A: More time lets compounding work.
-Choices: April 30. ; Saving before spending.
+Choices: Investing fixed amounts regularly. ; Saving before spending.
 Why: Early small amounts can beat late large ones. Waiting for bigger income.
 
 Type: short
 Q: Why do fees matter?
 A: They compound against returns.
-Choices: More time lets compounding work. ; The mix of asset classes.
+Choices: April 30. ; Investing fixed amounts regularly.
 Why: Low-cost funds help. Ignoring MER.
 
 Type: explain

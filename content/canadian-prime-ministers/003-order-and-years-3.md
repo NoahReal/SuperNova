@@ -65,49 +65,49 @@ Mark Carney: Do not mix up non-consecutive terms; count people, not terms.
 Type: short
 Q: When did John Turner serve as prime minister?
 A: 1984.
-Choices: Paul Martin. ; 2006-2015.
+Choices: 1896. ; Pierre Trudeau.
 Why: Number 17 on the list, so anchor it between Joe Clark and Brian Mulroney. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Brian Mulroney serve as prime minister?
 A: 1984-1993.
-Choices: Charles Tupper. ; 1948-1957.
+Choices: 1993. ; 2025 to present.
 Why: Number 18 on the list, so anchor it between John Turner and Kim Campbell. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Kim Campbell serve as prime minister?
 A: 1993.
-Choices: 2025 to present. ; 1891-1892.
+Choices: Brian Mulroney. ; 1894-1896.
 Why: Number 19 on the list, so anchor it between Brian Mulroney and Jean Chrétien. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Jean Chrétien serve as prime minister?
 A: 1993-2003.
-Choices: Charles Tupper. ; 1892-1894.
+Choices: 2015-2025. ; John Diefenbaker.
 Why: Number 20 on the list, so anchor it between Kim Campbell and Paul Martin. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Paul Martin serve as prime minister?
 A: 2003-2006.
-Choices: William Lyon Mackenzie King. ; 1891-1892.
+Choices: 1920-1921 and 1926. ; 1948-1957.
 Why: Number 21 on the list, so anchor it between Jean Chrétien and Stephen Harper. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Stephen Harper serve as prime minister?
 A: 2006-2015.
-Choices: Wilfrid Laurier. ; 1984.
+Choices: Mackenzie Bowell. ; Stephen Harper.
 Why: Number 22 on the list, so anchor it between Paul Martin and Justin Trudeau. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Justin Trudeau serve as prime minister?
 A: 2015-2025.
-Choices: 1896. ; Pierre Trudeau.
+Choices: 1963-1968. ; 1930-1935.
 Why: Number 23 on the list, so anchor it between Stephen Harper and Mark Carney. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Mark Carney serve as prime minister?
 A: 2025 to present.
-Choices: 1984-1993. ; 2015-2025.
+Choices: William Lyon Mackenzie King. ; Wilfrid Laurier.
 Why: Number 24 on the list, so anchor it between Justin Trudeau and today. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: explain

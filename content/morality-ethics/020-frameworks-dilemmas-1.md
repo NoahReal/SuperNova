@@ -68,49 +68,49 @@ Rights theory: Disagreement over which rights exist.
 Type: recall
 Q: What is utilitarianism?
 A: The right act produces the greatest good for the greatest number, from Bentham and Mill.
-Choices: Equal consideration of interests means animal suffering counts. ; Distributive concerns fair allocation of goods, retributive concerns fair punishment.
+Choices: When serious harm is revealed after internal channels fail. ; Whether people accept sacrificing one to save five, and how action versus inaction matters.
 Why: Consequences decide morality. It can justify harming minorities.
 
 Type: recall
 Q: What is deontology?
 A: Morality is about duties and rules, such as Kant's categorical imperative.
-Choices: When serious harm is revealed after internal channels fail. ; The view that moral truths depend on culture or individuals.
+Choices: Rights people have by nature, such as life and liberty, per Locke. ; The idea that people accept government authority in exchange for protection, from Hobbes, Locke and Rousseau.
 Why: Some acts are wrong regardless of results. Rules can conflict.
 
 Type: recall
 Q: What is virtue ethics?
 A: Focus on character traits like courage and honesty, from Aristotle.
-Choices: The right act produces the greatest good for the greatest number, from Bentham and Mill. ; Choosing principles of justice without knowing your place in society.
+Choices: The right act produces the greatest good for the greatest number, from Bentham and Mill. ; The view that moral truths depend on culture or individuals.
 Why: The good life is developed through habit. Gives less guidance in dilemmas.
 
 Type: recall
 Q: What does the trolley problem test?
 A: Whether people accept sacrificing one to save five, and how action versus inaction matters.
-Choices: Rights people have by nature, such as life and liberty, per Locke. ; The idea that people accept government authority in exchange for protection, from Hobbes, Locke and Rousseau.
+Choices: When serious harm is revealed after internal channels fail. ; The idea that people accept government authority in exchange for protection, from Hobbes, Locke and Rousseau.
 Why: Intuitions differ between pulling a lever and pushing a person. Real decisions are rarely this clean.
 
 Type: recall
 Q: What is the social contract?
 A: The idea that people accept government authority in exchange for protection, from Hobbes, Locke and Rousseau.
-Choices: When serious harm is revealed after internal channels fail. ; The right act produces the greatest good for the greatest number, from Bentham and Mill.
+Choices: Distributive concerns fair allocation of goods, retributive concerns fair punishment. ; Morality is about duties and rules, such as Kant's categorical imperative.
 Why: Legitimacy rests on consent. Few actually consent explicitly.
 
 Type: recall
 Q: What is Rawls's veil of ignorance?
 A: Choosing principles of justice without knowing your place in society.
-Choices: Rights people have by nature, such as life and liberty, per Locke. ; Judging people by outcomes beyond their control, such as a drunk driver who hits someone.
+Choices: Judging people by outcomes beyond their control, such as a drunk driver who hits someone. ; Morality is about duties and rules, such as Kant's categorical imperative.
 Why: Fairness arises from impartiality. Hard to imagine true ignorance.
 
 Type: recall
 Q: What is moral relativism?
 A: The view that moral truths depend on culture or individuals.
-Choices: Firms should consider employees, customers and communities, not only shareholders. ; Focus on character traits like courage and honesty, from Aristotle.
+Choices: Morality centers on relationships and responsibility to those who depend on us. ; Rights people have by nature, such as life and liberty, per Locke.
 Why: Respects diversity. Hard to condemn atrocities.
 
 Type: recall
 Q: What are natural rights?
 A: Rights people have by nature, such as life and liberty, per Locke.
-Choices: Whether people accept sacrificing one to save five, and how action versus inaction matters. ; The idea that people accept government authority in exchange for protection, from Hobbes, Locke and Rousseau.
+Choices: Distributive concerns fair allocation of goods, retributive concerns fair punishment. ; When serious harm is revealed after internal channels fail.
 Why: They limit government. Disagreement over which rights exist.
 
 Type: explain

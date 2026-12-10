@@ -65,43 +65,43 @@ Caribbean economies: Hurricanes and debt threaten stability.
 Type: recall
 Q: What provinces make up Atlantic Canada?
 A: Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
-Choices: A Canadian territory created in 1999 with an Inuit majority. ; Superior, Michigan, Huron, Erie and Ontario, holding about a fifth of the world's fresh surface water.
+Choices: Finance, media and immigration with Wall Street at its core. ; Warm moist Gulf air collides with cold dry air from Canada.
 Why: Fishing, shipping and tourism shape the region. Out-migration and an aging population challenge it.
 
 Type: recall
 Q: What is PEI known for?
 A: Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables.
-Choices: An isthmus where the canal connects oceans. ; The Senate has two members per state, the House is apportioned by population.
+Choices: Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba. ; A mountain range running from Canada to New Mexico forming the continental divide.
 Why: Agriculture and tourism dominate. The Confederation Bridge links it to New Brunswick.
 
 Type: recall
 Q: What is special about the Bay of Fundy?
 A: It has the world's highest tides, up to about 16 metres.
-Choices: It drains much of the continent, carrying grain and goods to New Orleans. ; Governments with inherent sovereignty recognized by treaties and federal law.
+Choices: It drains much of the continent, carrying grain and goods to New Orleans. ; Midwest industrial region that lost manufacturing from the 1970s.
 Why: Funnel shape amplifies tidal rise. Tidal power is hard to harness.
 
 Type: recall
 Q: What drives the Prairie economy?
 A: Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
-Choices: Descendants of Acadians expelled from Nova Scotia in the 1750s who settled in Louisiana. ; A mountain range running from Canada to New Mexico forming the continental divide.
+Choices: The USMCA, in force in 2020, with tighter auto rules of origin. ; Manufacturing exports to the US under USMCA, oil and remittances.
 Why: Flat fertile land suits large farms. Commodity price swings hit hard.
 
 Type: recall
 Q: What are Alberta's oil sands?
 A: Deposits of bitumen mined or heated to produce crude, among the world's largest reserves.
-Choices: Finance, media and immigration with Wall Street at its core. ; A 1910-20 civil war that overthrew Diaz and produced the 1917 constitution with land reform.
+Choices: Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador. ; Rain-fed farming means dry years sharply cut grain output.
 Why: Steam injection frees heavy oil. High emissions and costs affect profit.
 
 Type: recall
 Q: What drives Mexico's economy?
 A: Manufacturing exports to the US under USMCA, oil and remittances.
-Choices: In 1803 the US bought about 2.1 million square kilometres from France for 15 million dollars, doubling its size. ; Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
+Choices: The world's longest international border, about 8,900 km, with large trade flows. ; On 31 December 1999 under the 1977 Torrijos-Carter treaties.
 Why: Proximity and trade deals integrate it with the US. Dependence on the US and security problems limit growth.
 
 Type: recall
 Q: What links the Americas at Panama?
 A: An isthmus where the canal connects oceans.
-Choices: It let French Canadians keep their language, religion and civil law. ; Rain-fed farming means dry years sharply cut grain output.
+Choices: It has the world's highest tides, up to about 16 metres. ; It drains much of the continent, carrying grain and goods to New Orleans.
 Why: The canal shortens routes. Control was disputed until 1999.
 
 Type: short

@@ -43,52 +43,52 @@ Hagia Sophia: Istanbul's 6th-century church turned mosque.
 Type: short
 Q: Which nature & landmark fits this description: Europe's largest lake.
 A: Lake Ladoga
-Choices: Mulhacén ; Dniester
+Choices: Snowdonia (Eryri) ; Wallachian Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Dense forest region in southwest Germany.
 A: Black Forest
-Choices: Italian Peninsula ; Scottish Highlands
+Choices: Lake Balaton ; Danube Delta
 
 Type: short
 Q: Which nature & landmark fits this description: Iron tower in Paris built for the 1889 World's Fair.
 A: Eiffel Tower
-Choices: Strait of Messina ; Massif Central
+Choices: Pompeii ; Cornwall
 
 Type: short
 Q: Which nature & landmark fits this description: Ancient citadel above Athens with the Parthenon.
 A: Acropolis
-Choices: Ebro ; Lake Saimaa
+Choices: Danube Delta ; North European Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Gaudí's unfinished basilica in Barcelona.
 A: Sagrada Família
-Choices: Alpine passes ; Peloponnese
+Choices: Tyrrhenian Sea ; Basque Country
 
 Type: short
 Q: Which nature & landmark fits this description: Prehistoric stone circle in England.
 A: Stonehenge
-Choices: Lake Bled ; Pyrenees
+Choices: Strait of Gibraltar ; Rhône
 
 Type: short
 Q: Which nature & landmark fits this description: Berlin landmark and symbol of German reunification.
 A: Brandenburg Gate
-Choices: Pyrenees ; Rock of Gibraltar
+Choices: Alhambra ; Sagrada Família
 
 Type: short
 Q: Which nature & landmark fits this description: Fairy-tale Bavarian castle that inspired Disney.
 A: Neuschwanstein Castle
-Choices: North European Plain ; Mount Elbrus
+Choices: Baltic Sea ; Elbe
 
 Type: short
 Q: Which nature & landmark fits this description: World's most visited museum, home of the Mona Lisa.
 A: Louvre
-Choices: Wallachian Plain ; Ebro
+Choices: Meseta Central ; Wallonia
 
 Type: short
 Q: Which nature & landmark fits this description: Seat of Russian power in Moscow, with St. Basil's Cathedral.
 A: Kremlin and Red Square
-Choices: Colosseum ; Strait of Dover
+Choices: Mount Olympus ; Stonehenge
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lake Ladoga, Black Forest, Eiffel Tower, Colosseum).

@@ -68,49 +68,49 @@ Alliteration: Makes phrases memorable.
 Type: recall
 Q: What is a metaphor?
 A: A figure of speech that describes something as being something else.
-Choices: A sudden drop from the elevated to the trivial. ; A statement that seems contradictory but may be true.
+Choices: A question asked for effect, not an answer. ; A reversal of grammatical structure in successive phrases.
 Why: Example: Time is a thief. Stronger than a simile.
 
 Type: short
 Q: What is a simile?
 A: A comparison using like or as.
-Choices: Deliberate exaggeration for effect. ; Repeating initial consonant sounds.
+Choices: Two contradictory terms combined. ; A mild word replacing something harsh.
 Why: Example: As brave as a lion. Explicit comparison.
 
 Type: short
 Q: What is hyperbole (hy-PER-buh-lee)?
 A: Deliberate exaggeration for effect.
-Choices: Two contradictory terms combined. ; A mild word replacing something harsh.
+Choices: Giving human qualities to non-human things. ; Repeating initial consonant sounds.
 Why: Example: I've told you a million times. Often humorous.
 
 Type: recall
 Q: What is understatement?
 A: Presenting something as less important than it is.
-Choices: An indirect reference to a person, event or work. ; Aristotle's three appeals: credibility, emotion and logic.
+Choices: An indirect reference to a person, event or work. ; A statement that seems contradictory but may be true.
 Why: Example: It's a bit chilly at minus thirty. British humour staple.
 
 Type: short
 Q: What is litotes (LY-tuh-teez)?
 A: Understatement by negating the opposite.
-Choices: Two contradictory terms combined. ; Putting contrasting ideas in balanced phrases.
+Choices: Two contradictory terms combined. ; Repeating initial consonant sounds.
 Why: Example: Not bad at all means very good. Subtle and ironic.
 
 Type: recall
 Q: What is verbal irony?
 A: Saying the opposite of what you mean.
-Choices: Presenting something as less important than it is. ; A sudden drop from the elevated to the trivial.
+Choices: Using a part to represent the whole. ; A joke exploiting a word with two meanings or sounds.
 Why: Example: What lovely weather, said in the rain. Sarcasm is harsher.
 
 Type: short
 Q: What is an oxymoron?
 A: Two contradictory terms combined.
-Choices: Omitting conjunctions for speed or emphasis. ; Repeating initial consonant sounds.
+Choices: A series of three parallel items. ; Giving human qualities to non-human things.
 Why: Example: Deafening silence. Creates striking effect.
 
 Type: short
 Q: What is alliteration?
 A: Repeating initial consonant sounds.
-Choices: Omitting conjunctions for speed or emphasis. ; A comparison using like or as.
+Choices: Two contradictory terms combined. ; A mild word replacing something harsh.
 Why: Example: Peter Piper picked. Makes phrases memorable.
 
 Type: explain

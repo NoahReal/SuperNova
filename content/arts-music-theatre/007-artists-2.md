@@ -31,42 +31,42 @@ Diego Velázquez: Las Meninas, a puzzle of who is looking at whom.
 Type: short
 Q: Which artist fits this description: Self-portraits, woodcuts and engravings like Melencolia I.
 A: Albrecht Dürer
-Choices: Gian Lorenzo Bernini ; Edvard Munch
+Choices: Marcel Duchamp ; Katsushika Hokusai
 
 Type: short
 Q: Which artist fits this description: The Garden of Earthly Delights, strange, nightmarish scenes.
 A: Hieronymus Bosch
-Choices: Eugène Delacroix ; Jan van Eyck
+Choices: Gustav Klimt ; Katsushika Hokusai
 
 Type: short
 Q: Which artist fits this description: Hunters in the Snow, peasant life.
 A: Pieter Bruegel the Elder
-Choices: Wassily Kandinsky ; Gian Lorenzo Bernini
+Choices: Yayoi Kusama ; Titian
 
 Type: short
 Q: Which artist fits this description: The Burial of the Count of Orgaz, stretched spiritual figures.
 A: El Greco
-Choices: Georgia O'Keeffe ; Emily Carr
+Choices: Jean-Michel Basquiat ; Hieronymus Bosch
 
 Type: short
 Q: Which artist fits this description: The Calling of Saint Matthew, dramatic light, violent life.
 A: Caravaggio
-Choices: Paul Gauguin ; Tom Thomson
+Choices: Gian Lorenzo Bernini ; Edvard Munch
 
 Type: short
 Q: Which artist fits this description: Energetic religious and mythological scenes.
 A: Peter Paul Rubens
-Choices: Berthe Morisot ; Titian
+Choices: Wassily Kandinsky ; Gustave Courbet
 
 Type: short
 Q: Which artist fits this description: Ecstasy of Saint Teresa, St. Peter's Square colonnade.
 A: Gian Lorenzo Bernini
-Choices: Hieronymus Bosch ; Titian
+Choices: Salvador Dalí ; Rembrandt van Rijn
 
 Type: short
 Q: Which artist fits this description: Las Meninas, a puzzle of who is looking at whom.
 A: Diego Velázquez
-Choices: Jean-Michel Basquiat ; Hieronymus Bosch
+Choices: Jan van Eyck ; Andy Warhol
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Albrecht Dürer, Hieronymus Bosch, Pieter Bruegel the Elder, El Greco).

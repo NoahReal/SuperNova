@@ -47,25 +47,25 @@ Moby-Dick: Underappreciated at the time.
 Type: recall
 Q: What was Dickens's concern?
 A: Poverty and social injustice in Victorian England.
-Choices: A panorama of Russian society during the Napoleonic wars with reflections on history. ; Its exploration of doubt, revenge and mortality.
+Choices: Marriage, class and manners in Regency England. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
 Why: Serial publication. Sentimentality.
 
 Type: recall
 Q: What does Crime and Punishment explore?
 A: Guilt, conscience and redemption after a murder.
-Choices: Marriage, class and manners in Regency England. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
+Choices: It parodies romances and explores illusion versus reality with psychological depth. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
 Why: Psychological realism. Philosophy in fiction.
 
 Type: recall
 Q: What does War and Peace combine?
 A: A panorama of Russian society during the Napoleonic wars with reflections on history.
-Choices: Poverty and social injustice in Victorian England. ; The responsibility of creators for their creations.
+Choices: Guilt, conscience and redemption after a murder. ; To justify the ways of God to man through the Fall.
 Why: Hundreds of characters. Length.
 
 Type: short
 Q: What was Madame Bovary's innovation?
 A: Realist style with precise, impersonal prose.
-Choices: Hypocrisy and social pretension. ; Obsession and humanity's struggle with nature.
+Choices: Obsession and humanity's struggle with nature. ; Hypocrisy and social pretension.
 Why: Trial for obscenity. Emma's romantic illusions.
 
 Type: short

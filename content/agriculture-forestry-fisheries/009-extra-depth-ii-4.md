@@ -59,43 +59,43 @@ Boreal forest: Tropics.
 Type: recall
 Q: What does supply management do in Canada?
 A: Controls production of dairy and poultry to stabilize prices.
-Choices: Waters extending 200 nautical miles where a state controls resources. ; Harvesting chosen trees while keeping the canopy.
+Choices: Growing plants in nutrient solution without soil. ; Vigour and uniformity but must be repurchased.
 Why: Quotas apply. Free market.
 
 Type: recall
 Q: Why are crop prices volatile?
 A: Weather and demand shocks with inelastic supply.
-Choices: Harvesting so forests regrow and stay healthy. ; Mid-century high-yield crops, fertilizer and irrigation boosting output.
+Choices: Vigour and uniformity but must be repurchased. ; It breaks pest cycles and restores soil nutrients.
 Why: Harvests vary. Stable.
 
 Type: recall
 Q: What is sustainable forestry?
 A: Harvesting so forests regrow and stay healthy.
-Choices: Protect soil and add nutrients between cash crops. ; Controls production of dairy and poultry to stabilize prices.
+Choices: Feed needed per unit of weight gain. ; Harvesting chosen trees while keeping the canopy.
 Why: Replanting matters. Clear cut forever.
 
 Type: short
 Q: What is clearcutting?
 A: Removing all trees in an area.
-Choices: Planting without plowing to protect soil. ; Heats milk to kill pathogens.
+Choices: Catching fish faster than stocks replenish. ; Output per unit of land.
 Why: It is cheap but disruptive. Selective cutting.
 
 Type: recall
 Q: What is selective logging?
 A: Harvesting chosen trees while keeping the canopy.
-Choices: Mid-century high-yield crops, fertilizer and irrigation boosting output. ; Waters extending 200 nautical miles where a state controls resources.
+Choices: Harvesting so forests regrow and stay healthy. ; Protect soil and add nutrients between cash crops.
 Why: Less damage. Cutting everything.
 
 Type: short
 Q: Why is old growth forest valuable?
 A: It holds biodiversity and stores carbon.
-Choices: Wind and water removing bare soil. ; Sustainable wild-caught fisheries.
+Choices: Synthetic fertilizers and pesticides. ; Wind and water removing bare soil.
 Why: It takes centuries to recover. Replaceable quickly.
 
 Type: short
 Q: Where is the boreal forest?
 A: Across northern Canada, Russia and Scandinavia.
-Choices: To stabilize income and food supply. ; They extend seasons and control climate.
+Choices: Sustainable wild-caught fisheries. ; Agriculture, like cattle and soy.
 Why: It is the largest land biome. Tropics.
 
 Type: explain

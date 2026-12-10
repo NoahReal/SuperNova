@@ -59,25 +59,25 @@ Mobilisation and reserves: Readiness varies.
 Type: recall
 Q: Why did mobilisation schedules contribute to WWI?
 A: Fixed plans left little time for diplomacy.
-Choices: Supply systems depend on networks that can be disrupted. ; A carrier, escort cruisers and destroyers, submarines and supply ships.
+Choices: An attack on one member is an attack on all. ; Preventing ships from reaching an enemy's ports.
 Why: Delay risked defeat. Plans reduced flexibility.
 
 Type: recall
 Q: Why do countries keep bases abroad?
 A: To project power, deter rivals and reassure allies.
-Choices: Vehicles, aircraft and generators consume vast amounts. ; An agreement setting legal rules for troops stationed abroad.
+Choices: Grouped ships with escorts were harder for submarines to find. ; Destroy industry and morale far behind the front.
 Why: The US has hundreds of overseas sites. Host countries sometimes object.
 
 Type: recall
 Q: What is a SOFA?
 A: An agreement setting legal rules for troops stationed abroad.
-Choices: A large share of personnel and equipment is needed to support combat forces. ; It out-produced the Axis in ships, planes and tanks.
+Choices: Fixed plans left little time for diplomacy. ; To project power, deter rivals and reassure allies.
 Why: It covers jurisdiction and taxes. Disputes arise after incidents.
 
 Type: recall
 Q: What does a carrier strike group include?
 A: A carrier, escort cruisers and destroyers, submarines and supply ships.
-Choices: They moved troops and supplies far faster than horses. ; Convincing an adversary an attack won't succeed.
+Choices: They moved troops and supplies far faster than horses. ; A small base close to the front for supply and operations.
 Why: It gives mobile air power. It needs protection from missiles.
 
 Type: recall
@@ -95,7 +95,7 @@ Why: GPS guides munitions. Anti-satellite weapons threaten them.
 Type: recall
 Q: What are military reserves?
 A: Part-time forces that can be called up in emergencies.
-Choices: Destroy industry and morale far behind the front. ; They moved troops and supplies far faster than horses.
+Choices: Grouped ships with escorts were harder for submarines to find. ; Supply systems depend on networks that can be disrupted.
 Why: They expand capacity cheaply. Readiness varies.
 
 Type: explain

@@ -28,32 +28,32 @@ Tropical rainforest: Most biodiverse biome; the Amazon is the largest.
 Type: short
 Q: Which plants & ecosystem fits this description: Plants turn sunlight, water and CO₂ into sugar and oxygen.
 A: Photosynthesis
-Choices: Coral reef ; Boreal forest (taiga)
+Choices: Tundra ; Sugar maple
 
 Type: short
 Q: Which plants & ecosystem fits this description: Coniferous (evergreen needles) vs deciduous (lose leaves in fall).
 A: Trees
-Choices: Temperate forest ; Boreal forest (taiga)
+Choices: Red oak ; Sugar maple
 
 Type: short
 Q: Which plants & ecosystem fits this description: Symbol of Canada, source of maple syrup.
 A: Sugar maple
-Choices: Photosynthesis ; Fungi
+Choices: Invasive species ; Wetlands
 
 Type: short
 Q: Which plants & ecosystem fits this description: PEI's provincial tree.
 A: Red oak
-Choices: Photosynthesis ; Fungi
+Choices: Desert ; Grassland / prairie
 
 Type: short
 Q: Which plants & ecosystem fits this description: Neither plant nor animal, mushrooms, yeast, mould, underground networks link trees.
 A: Fungi
-Choices: Keystone species ; Tropical rainforest
+Choices: Boreal forest (taiga) ; National parks
 
 Type: short
 Q: Which plants & ecosystem fits this description: Most biodiverse biome, the Amazon is the largest.
 A: Tropical rainforest
-Choices: Wetlands ; Desert
+Choices: Tundra ; Desert
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Photosynthesis, Trees, Sugar maple, Red oak).

@@ -31,42 +31,42 @@ Inference to the best explanation: Choosing the hypothesis that best explains th
 Type: short
 Q: Which item fits this description: One black swan refutes "all swans are white"
 A: Counterexample
-Choices: Falsifiability ; Syllogism
+Choices: Sound argument ; Sufficient condition
 
 Type: short
 Q: Which item fits this description: Prefer the explanation that makes the fewest assumptions
 A: Occam's razor
-Choices: Modus ponens ; Converse
+Choices: Dilemma ; Modus ponens
 
 Type: short
 Q: Which item fits this description: Never attribute to malice what can be explained by stupidity
 A: Hanlon's razor
-Choices: Valid argument ; Contrapositive
+Choices: Premise ; Inference to the best explanation
 
 Type: short
 Q: Which item fits this description: What can be asserted without evidence can be dismissed without evidence
 A: Hitchens's razor
-Choices: Law of non-contradiction ; Affirming the consequent
+Choices: Falsifiability ; Cogent argument
 
 Type: short
 Q: Which item fits this description: Extraordinary claims require extraordinary evidence
 A: Sagan standard
-Choices: Law of identity ; Affirming the consequent
+Choices: Premise ; Valid argument
 
 Type: short
 Q: Which item fits this description: A claim is scientific only if it could in principle be proven wrong
 A: Falsifiability
-Choices: Conjunction ; Hanlon's razor
+Choices: Universal quantifier ; Sagan standard
 
 Type: short
 Q: Which item fits this description: Reasoning that two things alike in some ways are alike in another
 A: Argument from analogy
-Choices: Sound argument ; Sufficient condition
+Choices: Cogent argument ; Counterexample
 
 Type: short
 Q: Which item fits this description: Choosing the hypothesis that best explains the evidence
 A: Inference to the best explanation
-Choices: Dilemma ; Modus ponens
+Choices: Hanlon's razor ; Affirming the consequent
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Counterexample, Occam's razor, Hanlon's razor, Hitchens's razor).

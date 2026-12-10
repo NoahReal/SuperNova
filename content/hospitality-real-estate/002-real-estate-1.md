@@ -50,31 +50,31 @@ Property cycle: Cycles leave stranded projects and banks with bad loans.
 Type: recall
 Q: Why does a mortgage amplify gains and losses in property?
 A: A small down payment controls a large asset, so price changes hit equity multiplied.
-Choices: Buildings depreciate while land near jobs and amenities is scarce. ; Credit availability, long build times and herd expectations create cycles.
+Choices: Credit availability, long build times and herd expectations create cycles. ; Zoning limits housing supply while demand grows, so prices bid up.
 Why: With 20% down, a 10% price rise doubles equity gains, a 20% fall wipes it out. Rising rates or falling prices create negative equity and forced selling.
 
 Type: recall
 Q: What does the capitalization rate tell investors?
 A: It is net operating income divided by property value, a yield before financing.
-Choices: Buildings depreciate while land near jobs and amenities is scarce. ; Credit availability, long build times and herd expectations create cycles.
+Choices: Buildings depreciate while land near jobs and amenities is scarce. ; Zoning limits housing supply while demand grows, so prices bid up.
 Why: Lower cap rates imply investors accept lower yield for safety or growth. Cap rates move with interest rates, so values can fall when rates rise.
 
 Type: recall
 Q: Why is land, not buildings, usually what gains value?
 A: Buildings depreciate while land near jobs and amenities is scarce.
-Choices: Credit availability, long build times and herd expectations create cycles. ; Zoning limits housing supply while demand grows, so prices bid up.
+Choices: Credit availability, long build times and herd expectations create cycles. ; It is net operating income divided by property value, a yield before financing.
 Why: Supply of well-located land is fixed, so demand growth pushes price. Zoning and local shocks can lower land value fast.
 
 Type: recall
 Q: Why do rents rise in cities that restrict building?
 A: Zoning limits housing supply while demand grows, so prices bid up.
-Choices: A small down payment controls a large asset, so price changes hit equity multiplied. ; Credit availability, long build times and herd expectations create cycles.
+Choices: Buildings depreciate while land near jobs and amenities is scarce. ; Credit availability, long build times and herd expectations create cycles.
 Why: Constrained supply makes the market price rise rather than quantity. Loosening zoning may face neighbourhood opposition and infrastructure strain.
 
 Type: recall
 Q: Why do real estate booms and busts happen?
 A: Credit availability, long build times and herd expectations create cycles.
-Choices: It is net operating income divided by property value, a yield before financing. ; Zoning limits housing supply while demand grows, so prices bid up.
+Choices: It is net operating income divided by property value, a yield before financing. ; A small down payment controls a large asset, so price changes hit equity multiplied.
 Why: Supply lags demand by years, so developers overbuild into downturns. Cycles leave stranded projects and banks with bad loans.
 
 Type: explain

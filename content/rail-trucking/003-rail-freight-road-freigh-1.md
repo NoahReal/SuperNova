@@ -56,31 +56,31 @@ Trucker hours of service: Rules reduce capacity and encourage paying by the mile
 Type: recall
 Q: What is an operating ratio?
 A: Operating expenses divided by revenue, showing how much of each dollar is spent running the railway.
-Choices: They cap driving time at 11 hours a day to reduce fatigue. ; Stacking containers two high doubles capacity per train.
+Choices: Between large cities 200-800 km apart with high density and steady demand. ; Long hours away from home and pay by the mile lead many to quit within a year.
 Why: Precision scheduled railroading cut costs by running longer trains. Cutting too deep hurts service and resilience.
 
 Type: recall
 Q: What is intermodal freight?
 A: Containers moved by rail and truck without unloading cargo.
-Choices: Long hours away from home and pay by the mile lead many to quit within a year. ; They cap driving time at 11 hours a day to reduce fatigue.
+Choices: Delivering to individual addresses requires many stops per route. ; Different track widths force transshipment or bogie changes at borders, as between Spain and France.
 Why: Rail handles the long haul cheaply, trucks cover the first and last mile. Terminal handoffs add delay and cost on short routes.
 
 Type: recall
 Q: Why are US freight railroads highly profitable per mile?
 A: They own their track, have scale and face few competitors on many routes.
-Choices: Containers moved by rail and truck without unloading cargo. ; Between large cities 200-800 km apart with high density and steady demand.
+Choices: Long hours away from home and pay by the mile lead many to quit within a year. ; Stacking containers two high doubles capacity per train.
 Why: Fixed network costs are spread over heavy cargo. Limited competition raises regulatory scrutiny.
 
 Type: recall
 Q: Why does double stacking matter?
 A: Stacking containers two high doubles capacity per train.
-Choices: Truckload carries one shipper's full trailer, LTL combines smaller shipments through terminals. ; Containers moved by rail and truck without unloading cargo.
+Choices: Containers moved by rail and truck without unloading cargo. ; Truckload carries one shipper's full trailer, LTL combines smaller shipments through terminals.
 Why: Taller clearances cut cost per box. Tunnels and bridges limit it, as in the northeast corridor.
 
 Type: recall
 Q: How do truckload and LTL differ?
 A: Truckload carries one shipper's full trailer, LTL combines smaller shipments through terminals.
-Choices: Between large cities 200-800 km apart with high density and steady demand. ; Different track widths force transshipment or bogie changes at borders, as between Spain and France.
+Choices: Long hours away from home and pay by the mile lead many to quit within a year. ; Rules reserving domestic transport, such as the Jones Act, for local operators.
 Why: LTL uses hub networks to consolidate freight. Handling at terminals adds time and damage risk.
 
 Type: recall

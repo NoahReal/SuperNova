@@ -31,42 +31,42 @@ Tornado Alley: Central US area with the world's most frequent tornadoes.
 Type: short
 Q: Which countries & region fits this description: Appalachian mountain state with coal-mining heritage. Capital is Charleston.
 A: West Virginia
-Choices: Vermont ; Louisiana
+Choices: Tornado Alley ; Louisiana
 
 Type: short
 Q: Which countries & region fits this description: Dairy state known for cheese and the Green Bay Packers. Capital is Madison.
 A: Wisconsin
-Choices: Tornado Alley ; Louisiana
+Choices: Utah ; Minnesota
 
 Type: short
 Q: Which countries & region fits this description: Least populous state, with Yellowstone National Park. Capital is Cheyenne.
 A: Wyoming
-Choices: Utah ; Minnesota
+Choices: British Columbia ; Nebraska
 
 Type: short
 Q: Which countries & region fits this description: US capital, home of the White House, Congress and Supreme Court, not part of any state.
 A: Washington, D.C.
-Choices: British Columbia ; Nebraska
+Choices: Quebec ; Arkansas
 
 Type: short
 Q: Which countries & region fits this description: Huge area of ancient rock, lakes and forest covering about half of Canada.
 A: Canadian Shield
-Choices: Quebec ; Arkansas
+Choices: Alabama ; Newfoundland and Labrador
 
 Type: short
 Q: Which countries & region fits this description: Flat grassland stretching from the Prairies to Texas, major farming region.
 A: Great Plains
-Choices: Alabama ; Newfoundland and Labrador
+Choices: West Virginia ; Arizona
 
 Type: short
 Q: Which countries & region fits this description: Thousands of Arctic islands in northern Canada, including Baffin and Ellesmere islands.
 A: Arctic Archipelago
-Choices: West Virginia ; Arizona
+Choices: Michigan ; Utah
 
 Type: short
 Q: Which countries & region fits this description: Central US area with the world's most frequent tornadoes.
 A: Tornado Alley
-Choices: Michigan ; Utah
+Choices: British Columbia ; Oregon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (West Virginia, Wisconsin, Wyoming, Washington, D.C.).

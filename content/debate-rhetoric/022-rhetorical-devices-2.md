@@ -29,37 +29,37 @@ Analogy: Explaining one idea by comparing it to another.
 Type: short
 Q: Which rhetorical device fits this description: Reversing the order of words in two parallel clauses
 A: Chiasmus
-Choices: Euphemism ; Tricolon
+Choices: Pleonasm ; Antithesis
 
 Type: short
 Q: Which rhetorical device fits this description: A series of three parallel words, phrases or clauses
 A: Tricolon
-Choices: Analogy ; Hypophora
+Choices: Rule of three ; Paradox
 
 Type: short
 Q: Which rhetorical device fits this description: Deliberate exaggeration for emphasis
 A: Hyperbole
-Choices: Oxymoron ; Ethos
+Choices: Logos ; Antithesis
 
 Type: short
 Q: Which rhetorical device fits this description: Understatement by negating the opposite
 A: Litotes
-Choices: Metonymy ; Anecdote
+Choices: Hyperbole ; Antithesis
 
 Type: short
 Q: Which rhetorical device fits this description: Describing one thing as if it were another
 A: Metaphor
-Choices: Aposiopesis ; Litotes
+Choices: Oxymoron ; Logos
 
 Type: short
 Q: Which rhetorical device fits this description: Comparing two things using "like" or "as"
 A: Simile
-Choices: Polysyndeton ; Hyperbole
+Choices: Synecdoche ; Euphemism
 
 Type: short
 Q: Which rhetorical device fits this description: Explaining one idea by comparing it to another
 A: Analogy
-Choices: Understatement (meiosis) ; Ad nauseam
+Choices: Euphemism ; Litotes
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chiasmus, Tricolon, Hyperbole, Litotes).

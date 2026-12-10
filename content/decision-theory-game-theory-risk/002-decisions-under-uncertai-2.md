@@ -47,31 +47,31 @@ Value at risk: Says nothing about losses beyond the threshold.
 Type: recall
 Q: What does a decision tree show?
 A: Choices, chance events and payoffs, with expected values at each branch.
-Choices: People weigh losses more heavily than equal gains. ; Imperfectly correlated assets offset each other's swings.
+Choices: Imperfectly correlated assets offset each other's swings. ; The loss not exceeded with given probability over a period.
 Why: Fold back from the end. Probabilities are often estimates.
 
 Type: recall
 Q: What does the Kelly criterion do?
 A: It sizes bets to maximize long-run growth based on edge and odds.
-Choices: A rare, high-impact event that seems predictable only in hindsight. ; Imperfectly correlated assets offset each other's swings.
+Choices: People weigh losses more heavily than equal gains. ; A rare, high-impact event that seems predictable only in hindsight.
 Why: Bet fraction equals edge divided by odds. Full Kelly is volatile, so many bet half.
 
 Type: recall
 Q: Why does diversification reduce risk?
 A: Imperfectly correlated assets offset each other's swings.
-Choices: Choices, chance events and payoffs, with expected values at each branch. ; Posterior is proportional to prior times likelihood.
+Choices: It sizes bets to maximize long-run growth based on edge and odds. ; Preferring a certain outcome over a gamble with equal expected value.
 Why: Idiosyncratic risk averages out. Systematic risk cannot be diversified away.
 
 Type: recall
 Q: What is a black swan event?
 A: A rare, high-impact event that seems predictable only in hindsight.
-Choices: Preferring a certain outcome over a gamble with equal expected value. ; Ignoring how common something is when judging evidence.
+Choices: Posterior is proportional to prior times likelihood. ; People weigh losses more heavily than equal gains.
 Why: Popularized by Nassim Taleb. Models underestimate tail risk.
 
 Type: recall
 Q: What does value at risk estimate?
 A: The loss not exceeded with given probability over a period.
-Choices: It sizes bets to maximize long-run growth based on edge and odds. ; Preferring a certain outcome over a gamble with equal expected value.
+Choices: Choices, chance events and payoffs, with expected values at each branch. ; Posterior is proportional to prior times likelihood.
 Why: Ninety-five percent VaR is common. Says nothing about losses beyond the threshold.
 
 Type: explain

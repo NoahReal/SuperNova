@@ -62,7 +62,7 @@ Rule of law: Equating it with harsh law.
 Type: recall
 Q: What does continuity and change mean?
 A: What stayed the same and what shifted over time.
-Choices: Dividing government into legislative, executive and judicial branches. ; Sets out how power is organised and limited.
+Choices: Dividing government into legislative, executive and judicial branches. ; Everyone, including government, is subject to the law.
 Why: Common essay frame. Telling only change.
 
 Type: short
@@ -73,7 +73,7 @@ Why: Needed for fair analysis. Treating one perspective as the story.
 Type: recall
 Q: What are common causes of revolution?
 A: Inequality, weak government, new ideas and crisis.
-Choices: Sets out how power is organised and limited. ; What stayed the same and what shifted over time.
+Choices: Sets out how power is organised and limited. ; Dividing government into legislative, executive and judicial branches.
 Why: Compare cases. One cause only.
 
 Type: short
@@ -90,13 +90,13 @@ Why: Civics core. Thinking it guarantees outcomes.
 Type: recall
 Q: What is separation of powers?
 A: Dividing government into legislative, executive and judicial branches.
-Choices: Inequality, weak government, new ideas and crisis. ; Sets out how power is organised and limited.
+Choices: What stayed the same and what shifted over time. ; Everyone, including government, is subject to the law.
 Why: Compare systems. Treating all branches as equal in every system.
 
 Type: recall
 Q: What is the rule of law?
 A: Everyone, including government, is subject to the law.
-Choices: Dividing government into legislative, executive and judicial branches. ; Sets out how power is organised and limited.
+Choices: Inequality, weak government, new ideas and crisis. ; Sets out how power is organised and limited.
 Why: Foundation for civics. Equating it with harsh law.
 
 Type: explain

@@ -59,43 +59,43 @@ Circumvent: Often slightly negative when applied to rules.
 Type: short
 Q: What does “substantiate” (sub-STAN-shee-ayt) mean?
 A: To provide evidence supporting a claim.
-Choices: Very weak or slight. ; Showing great attention to detail.
+Choices: To make something bad better. ; Lasting a very short time.
 Why: Example: Can you substantiate that figure? Formal, common in law and research.
 
 Type: recall
 Q: What does “corroborate” (kuh-ROB-uh-rayt) mean?
 A: To confirm or support a statement with additional evidence.
-Choices: Making a certain outcome likely or possible. ; To make something less severe or harmful.
+Choices: To make something deliberately unclear or confusing. ; To make something less severe or harmful.
 Why: Example: Two witnesses corroborated her account. Adds support, it does not prove alone.
 
 Type: recall
 Q: What does “juxtapose” (JUK-stuh-pohz) mean?
 A: To place two things side by side to highlight a contrast.
-Choices: Understood by only a small, specialized group. ; Having mixed or conflicting feelings about something.
+Choices: To combine two separate things into one, wrongly. ; To estimate or conclude something by extending known facts.
 Why: Example: The film juxtaposes wealth and poverty. Common in arts and analysis.
 
 Type: recall
 Q: What does “conflate” (kun-FLAYT) mean?
 A: To combine two separate things into one, wrongly.
-Choices: To confirm or support a statement with additional evidence. ; To make something deliberately unclear or confusing.
+Choices: Essentially different and not able to be compared. ; To confirm or support a statement with additional evidence.
 Why: Example: Don't conflate correlation with causation. Implies a mistake.
 
 Type: short
 Q: What does “delineate” (dih-LIN-ee-ayt) mean?
 A: To describe or outline something precisely.
-Choices: Showing great attention to detail. ; Lasting a very short time.
+Choices: To increase rapidly in number. ; Very weak or slight.
 Why: Example: The contract delineates each party's duties. Formal, used for boundaries and roles.
 
 Type: recall
 Q: What does “extrapolate” (ik-STRAP-uh-layt) mean?
 A: To estimate or conclude something by extending known facts.
-Choices: To make something less severe or harmful. ; Making a certain outcome likely or possible.
+Choices: To make something less severe or harmful. ; Stated or appearing to be true, but not necessarily so.
 Why: Example: We extrapolated next year's sales from trends. Risky when conditions change.
 
 Type: recall
 Q: What does “circumvent” (SUR-kum-vent) mean?
 A: To find a way around a rule or obstacle.
-Choices: Stated or appearing to be true, but not necessarily so. ; To place two things side by side to highlight a contrast.
+Choices: To place two things side by side to highlight a contrast. ; To cause a feeling or situation to exist.
 Why: Example: They circumvented the ban by using a loophole. Often slightly negative when applied to rules.
 
 Type: explain

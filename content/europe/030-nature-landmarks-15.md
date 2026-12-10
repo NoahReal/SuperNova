@@ -37,52 +37,52 @@ Council of Europe: 46-member human rights body based in Strasbourg, separate fro
 Type: short
 Q: Which nature & landmark fits this description: English national park of lakes and fells.
 A: Lake District
-Choices: Lake Balaton ; Isle of Skye
+Choices: Harz Mountains ; Brittany
 
 Type: short
 Q: Which nature & landmark fits this description: Europe's best-preserved delta.
 A: Danube Delta
-Choices: Giant's Causeway ; Tyrrhenian Sea
+Choices: Jura Mountains ; Camargue
 
 Type: short
 Q: Which nature & landmark fits this description: Rhône delta with flamingos and wild horses.
 A: Camargue
-Choices: Øresund ; Seine
+Choices: Plitvice Lakes ; Andalusia
 
 Type: short
 Q: Which nature & landmark fits this description: Routes like the Brenner and St. Gotthard used for centuries to cross the Alps.
 A: Alpine passes
-Choices: Rhine ; Isle of Skye
+Choices: Giant's Causeway ; White Cliffs of Dover
 
 Type: short
 Q: Which nature & landmark fits this description: Plate boundary visible above sea level in Iceland.
 A: Mid-Atlantic Ridge
-Choices: Gibraltar ; Adriatic Sea
+Choices: Isle of Skye ; Atlantic Ocean (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: 0° longitude, passing through Greenwich in London.
 A: Prime Meridian
-Choices: Council of Europe ; Galdhøpiggen
+Choices: Crete ; Snowdonia (Eryri)
 
 Type: short
 Q: Which nature & landmark fits this description: Time zone (UTC+1) used by most of mainland Europe.
 A: Central European Time
-Choices: Lake Bled ; Council of Europe
+Choices: Cornwall ; Louvre
 
 Type: short
 Q: Which nature & landmark fits this description: Usually drawn along the Urals, Ural River, Caspian, Caucasus and Turkish straits.
 A: Europe-Asia boundary
-Choices: Crimea ; Giant's Causeway
+Choices: Strait of Dover ; Pompeii
 
 Type: short
 Q: Which nature & landmark fits this description: Cold War division between communist East and capitalist West Europe, ended 1989-91.
 A: Iron Curtain
-Choices: Benelux ; Eiffel Tower
+Choices: Scottish Highlands ; Barents Sea
 
 Type: short
 Q: Which nature & landmark fits this description: EU countries using the euro currency.
 A: Eurozone
-Choices: Low Countries ; Wallonia
+Choices: Aegean Sea ; Moselle
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lake District, Danube Delta, Camargue, Alpine passes).

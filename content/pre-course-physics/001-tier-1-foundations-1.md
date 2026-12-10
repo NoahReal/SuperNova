@@ -50,7 +50,7 @@ Weight vs mass: Using them interchangeably.
 Type: recall
 Q: What is the difference between speed and velocity?
 A: Speed has magnitude only, velocity includes direction.
-Choices: Inertia: no net force means no change in motion. ; Mass is amount of matter, weight is gravitational force on it.
+Choices: Mass is amount of matter, weight is gravitational force on it. ; Inertia: no net force means no change in motion.
 Why: Kinematics. Ignoring direction.
 
 Type: short
@@ -61,7 +61,7 @@ Why: All motion topics. Saying it means speeding up only.
 Type: recall
 Q: Why does an object keep moving without a force?
 A: Inertia: no net force means no change in motion.
-Choices: Mass is amount of matter, weight is gravitational force on it. ; Speed has magnitude only, velocity includes direction.
+Choices: Speed has magnitude only, velocity includes direction. ; Mass is amount of matter, weight is gravitational force on it.
 Why: Dynamics. Thinking force is needed to maintain motion.
 
 Type: short

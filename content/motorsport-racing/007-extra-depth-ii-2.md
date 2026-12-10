@@ -65,51 +65,51 @@ Senna: German.
 Type: short
 Q: What is ground effect?
 A: Using underbody airflow to create downforce.
-Choices: Disqualification of a driver. ; Circuit Gilles Villeneuve in Montreal.
+Choices: An electric single-seater championship. ; An endurance race in France.
 Why: Reintroduced 2022. Wing only.
 
 Type: recall
 Q: What is Monaco known for?
 A: A tight street circuit where qualifying is vital.
-Choices: A protective structure over the F1 cockpit. ; Michael Schumacher and Lewis Hamilton, with seven each.
+Choices: A limit on team spending introduced in 2021. ; The oldest and most successful F1 team.
 Why: Prestige. Fast straights.
 
 Type: short
 Q: What is Monza known for?
 A: High-speed racing and the Italian GP.
-Choices: A French four-time champion. ; NASCAR's season-opening premier race.
+Choices: NASCAR's season-opening premier race. ; Slows the field after an incident.
 Why: Temple of speed. Slow.
 
 Type: short
 Q: Where is the British GP held?
 A: Silverstone.
 Also: Silverstone
-Choices: Disqualification of a driver. ; High-tech engineering and logistics.
+Choices: Slows the field after an incident. ; The race is stopped.
 Why: First F1 race 1950. Monza.
 
 Type: short
 Q: Where is the Canadian GP held?
 A: Circuit Gilles Villeneuve in Montreal.
 Also: Montreal
-Choices: A French four-time champion. ; Let a faster car pass.
+Choices: Cheap training for many top drivers. ; Let a faster car pass.
 Why: Island circuit. Toronto.
 
 Type: recall
 Q: Who was Gilles Villeneuve?
 A: A famed Canadian F1 driver of the 1970s and early 1980s.
-Choices: A long off-road endurance event now held in Saudi Arabia. ; The oldest and most successful F1 team.
+Choices: Pitting earlier to gain track position on fresh tyres. ; Turbulence reduces downforce for the car behind.
 Why: Father of Jacques. Hockey.
 
 Type: short
 Q: When did Jacques Villeneuve win the F1 title?
 A: 1997.
-Choices: Silverstone. ; An endurance race in France.
+Choices: Let a faster car pass. ; To change tyres and sometimes repair.
 Why: Canadian. 1980.
 
 Type: recall
 Q: Who was Ayrton Senna?
 A: A Brazilian three-time champion killed in 1994.
-Choices: A famed Canadian F1 driver of the 1970s and early 1980s. ; Pitting earlier to gain track position on fresh tyres.
+Choices: Top ten finishers score, with 25 for the winner. ; The oldest and most successful F1 team.
 Why: Legend. German.
 
 Type: explain

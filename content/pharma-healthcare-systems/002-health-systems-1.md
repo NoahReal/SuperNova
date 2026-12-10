@@ -50,31 +50,31 @@ Cost disease: Technology can add costs by creating new treatments.
 Type: recall
 Q: How do healthcare systems differ in who pays?
 A: Single-payer systems fund care through taxes, others rely on insurers or mixes.
-Choices: ERs maintain 24/7 capacity and must treat everyone regardless of ability to pay. ; Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out.
+Choices: Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out. ; ERs maintain 24/7 capacity and must treat everyone regardless of ability to pay.
 Why: One purchaser has bargaining power over prices, multiple payers add choice but admin cost. Single payer can mean waits, multi payer can leave gaps in coverage.
 
 Type: recall
 Q: Why can voluntary health insurance unravel?
 A: Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out.
-Choices: Single-payer systems fund care through taxes, others rely on insurers or mixes. ; Services like care see slow productivity growth while wages rise with the wider economy.
+Choices: ERs maintain 24/7 capacity and must treat everyone regardless of ability to pay. ; Fee-for-service pays per procedure and rewards volume, capitation pays per patient and rewards efficiency.
 Why: Insurers cannot see individual risk, so average-priced plans attract high-risk buyers. Mandates and subsidies counter it but are politically contested.
 
 Type: recall
 Q: How do payment methods shape care?
 A: Fee-for-service pays per procedure and rewards volume, capitation pays per patient and rewards efficiency.
-Choices: Single-payer systems fund care through taxes, others rely on insurers or mixes. ; Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out.
+Choices: Single-payer systems fund care through taxes, others rely on insurers or mixes. ; Services like care see slow productivity growth while wages rise with the wider economy.
 Why: Providers respond to financial incentives, so payment design shifts behaviour. Volume payment encourages overuse, capitation can encourage undertreatment.
 
 Type: recall
 Q: Why are emergency visits costly?
 A: ERs maintain 24/7 capacity and must treat everyone regardless of ability to pay.
-Choices: Services like care see slow productivity growth while wages rise with the wider economy. ; Fee-for-service pays per procedure and rewards volume, capitation pays per patient and rewards efficiency.
+Choices: Fee-for-service pays per procedure and rewards volume, capitation pays per patient and rewards efficiency. ; Single-payer systems fund care through taxes, others rely on insurers or mixes.
 Why: Standby capacity and uncompensated care raise fixed costs. Crowding delays care and non-urgent use is inefficient.
 
 Type: recall
 Q: Why does healthcare rise faster than inflation?
 A: Services like care see slow productivity growth while wages rise with the wider economy.
-Choices: Fee-for-service pays per procedure and rewards volume, capitation pays per patient and rewards efficiency. ; Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out.
+Choices: Single-payer systems fund care through taxes, others rely on insurers or mixes. ; Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out.
 Why: Baumol effect: labour-intensive services cannot be automated as easily as goods. Technology can add costs by creating new treatments.
 
 Type: explain

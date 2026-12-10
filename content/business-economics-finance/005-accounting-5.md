@@ -25,27 +25,27 @@ Enron scandal (2001): Accounting fraud that collapsed Enron and auditor Arthur A
 Type: short
 Q: Which accounting fits this description: Assigning overhead by activities that drive costs.
 A: Activity-based costing (ABC)
-Choices: Goodwill ; Debt-to-equity
+Choices: Accounts receivable / payable ; Inventory methods
 
 Type: short
 Q: Which accounting fits this description: Comparing actual to budgeted (standard) results.
 A: Variance analysis
-Choices: Accounts receivable / payable ; Debits and credits
+Choices: Conservatism / prudence ; Current vs non-current
 
 Type: short
 Q: Which accounting fits this description: Independent check that statements are fairly presented, Big Four: Deloitte, PwC, EY, KPMG.
 A: Audit
-Choices: Debt-to-equity ; Income statement
+Choices: Double-entry bookkeeping ; Goodwill
 
 Type: short
 Q: Which accounting fits this description: Chartered Professional Accountant, Canada's unified designation since 2014.
 A: CPA
-Choices: EBITDA ; CVP analysis
+Choices: GAAP / IFRS / ASPE ; Activity-based costing (ABC)
 
 Type: short
 Q: Which accounting fits this description: Accounting fraud that collapsed Enron and auditor Arthur Andersen, led to the Sarbanes-Oxley Act.
 A: Enron scandal (2001)
-Choices: Cash flow statement ; Current ratio
+Choices: Revenue recognition ; Contribution margin
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Activity-based costing (ABC), Variance analysis, Audit, CPA).

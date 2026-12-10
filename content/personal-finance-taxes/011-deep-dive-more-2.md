@@ -59,43 +59,43 @@ Dollar cost averaging: Timing the market.
 Type: recall
 Q: What is the difference between subsidized and unsubsidized loans?
 A: Subsidized loans do not accrue interest while in school.
-Choices: Adjusting a portfolio back to target mix. ; About 50% needs, 30% wants and 20% savings and debt.
+Choices: Pays a benefit if you die within a set term. ; The share of available credit you use.
 Why: It affects cost. Ignoring interest.
 
 Type: recall
 Q: What is an RESP?
 A: A Canadian registered education savings plan with government grants.
-Choices: A public pension funded by workers and employers. ; Half of the gain is generally taxable.
+Choices: A public pension funded by workers and employers. ; Pressure to act urgently or pay by gift card.
 Why: It encourages saving for school. Calling it a TFSA.
 
 Type: recall
 Q: What is the FHSA?
 A: A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
-Choices: Pays a benefit if you die within a set term. ; A credit reducing tax on eligible Canadian dividends.
+Choices: A public pension funded by workers and employers. ; Use strong passwords, monitor accounts and avoid sharing sensitive data.
 Why: It helps first-time buyers. Mixing with the RRSP.
 
 Type: recall
 Q: What is the Canada Pension Plan?
 A: A public pension funded by workers and employers.
-Choices: A loan whose rate stays constant for the term. ; About 50% needs, 30% wants and 20% savings and debt.
+Choices: A deduction lowers taxable income, a credit lowers tax owed. ; It lowers the loan and interest cost.
 Why: It replaces part of income. Calling it welfare.
 
 Type: recall
 Q: What is Old Age Security?
 A: A monthly payment to most seniors in Canada.
-Choices: A Canadian registered education savings plan with government grants. ; It lowers the loan and interest cost.
+Choices: Adjusting a portfolio back to target mix. ; A system with rising rates on higher income slices.
 Why: It is funded from general revenue. Needing contributions.
 
 Type: recall
 Q: What is a GIC?
 A: A guaranteed investment certificate paying fixed interest over a term.
-Choices: It replaces income if you cannot work. ; A credit reducing tax on eligible Canadian dividends.
+Choices: A Canadian registered education savings plan with government grants. ; The share of available credit you use.
 Why: It is low risk. Expecting high returns.
 
 Type: short
 Q: What is dollar-cost averaging?
 A: Investing fixed amounts regularly.
-Choices: They compound against returns. ; Saving before spending.
+Choices: Assets minus liabilities. ; April 30.
 Why: It smooths entry prices. Timing the market.
 
 Type: explain

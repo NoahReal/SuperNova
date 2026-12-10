@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "everyday-money",
+   "title": "Everyday Money",
+   "question": "What should you know about everyday money?"
+  },
+  {
    "id": "growing-money",
    "title": "Growing Money",
    "question": "What should you know about growing money?"
@@ -22,11 +27,6 @@
    "id": "credit-debt-insurance",
    "title": "Credit, Debt & Insurance",
    "question": "What should you know about credit, debt & insurance?"
-  },
-  {
-   "id": "everyday-money",
-   "title": "Everyday Money",
-   "question": "What should you know about everyday money?"
   },
   {
    "id": "deep-dive-money-skills",

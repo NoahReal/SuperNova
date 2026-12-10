@@ -59,43 +59,43 @@ Oversight: Secrecy.
 Type: short
 Q: What is IMINT?
 A: Intelligence from imagery.
-Choices: Influence through attraction rather than coercion. ; Planning, collection, processing, analysis and dissemination.
+Choices: Serves citizens and handles visas. ; Intelligence from open sources.
 Why: Satellites. Signals.
 
 Type: recall
 Q: What is counterintelligence?
 A: Efforts to detect and stop enemy spying.
-Choices: Intelligence alliance of the US, UK, Canada, Australia and New Zealand. ; The opening sentence or paragraph of a news story.
+Choices: A hold on publishing until a set time. ; Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
 Why: Defence. Offence.
 
 Type: recall
 Q: What is Five Eyes?
 A: Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
-Choices: An agency supplying news to many outlets. ; The opening sentence or paragraph of a news story.
+Choices: The opening sentence or paragraph of a news story. ; An agency supplying news to many outlets.
 Why: Sharing. NATO.
 
 Type: short
 Q: What is CSIS?
 A: Canada's civilian security intelligence agency.
-Choices: Reporters' confidential sources. ; Helps parties reach agreement.
+Choices: Helps parties reach agreement. ; Influence through attraction rather than coercion.
 Why: Domestic. Police.
 
 Type: short
 Q: What is confirmation bias in analysis?
 A: Favouring evidence that fits prior beliefs.
-Choices: A diplomat declared unwelcome and expelled. ; A binding agreement between states.
+Choices: Written defamation. ; A binding agreement between states.
 Why: Danger. Objective.
 
 Type: short
 Q: Why use calibrated probability words?
 A: To avoid ambiguity in judgments.
-Choices: It holds power to account. ; Reporters' confidential sources.
+Choices: Serves citizens and handles visas. ; Planning, collection, processing, analysis and dissemination.
 Why: Clarity. Vague.
 
 Type: short
 Q: Why do intelligence agencies need oversight?
 A: To prevent abuse and ensure accountability.
-Choices: A meeting of heads of state. ; Planning, collection, processing, analysis and dissemination.
+Choices: Compare sources and check evidence. ; Information not to be published.
 Why: Democracy. Secrecy.
 
 Type: explain

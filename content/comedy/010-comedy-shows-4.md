@@ -29,37 +29,37 @@ Brooklyn Nine-Nine: Goofy detectives in a police precinct.
 Type: short
 Q: Which comedy show fits this description: Awkward boss David Brent / Michael Scott, US version is a streaming giant.
 A: The Office (UK / US)
-Choices: Friends ; Seinfeld
+Choices: Corner Gas ; Fawlty Towers
 
 Type: short
 Q: Which comedy show fits this description: Larry David's petty social battles.
 A: Curb Your Enthusiasm
-Choices: 30 Rock ; Parks and Recreation
+Choices: Frasier ; The Honeymooners
 
 Type: short
 Q: Which comedy show fits this description: Wealthy dysfunctional Bluth family, dense running gags.
 A: Arrested Development
-Choices: All in the Family ; Friends
+Choices: Fleabag ; Cheers
 
 Type: short
 Q: Which comedy show fits this description: Terrible people running a bar, longest-running US live-action sitcom.
 A: It's Always Sunny in Philadelphia
-Choices: SCTV ; Parks and Recreation
+Choices: SCTV ; Seinfeld
 
 Type: short
 Q: Which comedy show fits this description: Behind the scenes of a sketch show.
 A: 30 Rock
-Choices: This Hour Has 22 Minutes ; Corner Gas
+Choices: Corner Gas ; The Bear
 
 Type: short
 Q: Which comedy show fits this description: Optimistic Leslie Knope in small-town government.
 A: Parks and Recreation
-Choices: The Honeymooners ; Curb Your Enthusiasm
+Choices: This Hour Has 22 Minutes ; The Simpsons
 
 Type: short
 Q: Which comedy show fits this description: Goofy detectives in a police precinct.
 A: Brooklyn Nine-Nine
-Choices: The Bear ; The Simpsons
+Choices: Frasier ; The Bear
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Office (UK / US), Curb Your Enthusiasm, Arrested Development, It's Always Sunny in Philadelphia).

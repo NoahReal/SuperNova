@@ -245,61 +245,61 @@ Roman Forum: what it is: Link Roman Forum to Rome and to what it looks like, not
 Type: short
 Q: In which city would you find Alcázar de Colón?
 A: Santo Domingo, Dominican Republic.
-Choices: Warsaw, Poland. ; Prague, Czechia.
+Choices: Kyoto, Japan. ; Shanghai, China.
 Why: A palace built for Columbus's son. It stands in Santo Domingo, Dominican Republic (18.5°N, 69.9°W). Link Alcázar de Colón to Santo Domingo and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Big Ben, and why is it famous?
 A: The nickname for the bell in the Elizabeth Tower. It is in London.
-Choices: A 17th-century church facade that remains. It is in Macau. ; A cross-shaped church carved from a single rock. It is in Lalibela.
+Choices: A rocky citadel above the city. It is in Athens. ; A limestone lion with a human head. It is in Cairo.
 Why: Picture it in London, United Kingdom. Link Big Ben to London and to what it looks like, not just its name.
 
 Type: recall
 Q: What is London Eye, and why is it famous?
 A: A 135-metre riverside observation wheel. It is in London.
-Choices: A vast temple complex with a hypostyle hall. It is in Luxor. ; A museum in the Winter Palace. It is in Saint Petersburg.
+Choices: The Palace of Winds with 953 windows. It is in Jaipur. ; A parliament building with a flagpole on top. It is in Canberra.
 Why: Picture it in London, United Kingdom. Link London Eye to London and to what it looks like, not just its name.
 
 Type: recall
 Q: What is St Paul's Cathedral, and why is it famous?
 A: Christopher Wren's domed cathedral. It is in London.
-Choices: A mosque with a golden dome on a lagoon. It is in Bandar Seri Begawan. ; A cross-shaped church carved from a single rock. It is in Lalibela.
+Choices: A temple with a gigantic reclining Buddha. It is in Bangkok. ; The monarch's London residence. It is in London.
 Why: Picture it in London, United Kingdom. Link St Paul's Cathedral to London and to what it looks like, not just its name.
 
 Type: recall
 Q: What is British Museum, and why is it famous?
 A: A giant museum with the Rosetta Stone. It is in London.
-Choices: At 634 metres, the tallest tower in Japan. It is in Tokyo. ; The seat of Venice's rulers. It is in Venice.
+Choices: A Moorish royal palace. It is in Seville. ; A 49-metre bronze statue, one of the tallest in the world. It is in Dakar.
 Why: Picture it in London, United Kingdom. Link British Museum to London and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Arc de Triomphe, and why is it famous?
 A: A triumphal arch at the centre of twelve avenues. It is in Paris.
-Choices: A gift from France dedicated in 1886 on Liberty Island. It is in New York City. ; A tent-shaped mosque with four tall minarets. It is in Islamabad.
+Choices: The monarch's London residence. It is in London. ; A medieval clock that has run since 1410. It is in Prague.
 Why: Picture it in Paris, France. Link Arc de Triomphe to Paris and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Louvre Pyramid?
 A: Paris, France.
-Choices: Lima, Peru. ; Budapest, Hungary.
+Choices: San Francisco, United States. ; Samarkand, Uzbekistan.
 Why: A glass pyramid entrance to the world's most visited museum. It stands in Paris, France (48.9°N, 2.35°E). Link Louvre Pyramid to Paris and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Palace of Versailles?
 A: Paris, France.
-Choices: Kyoto, Japan. ; Alice Springs, Australia.
+Choices: Dubrovnik, Croatia. ; Agra, India.
 Why: A royal palace just outside the city. It stands in Paris, France (48.9°N, 2.35°E). Link Palace of Versailles to Paris and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Pantheon?
 A: Rome, Italy.
-Choices: Amman, Jordan. ; Abuja, Nigeria.
+Choices: Jerusalem, Israel. ; Nanjing, China.
 Why: An ancient temple with a concrete dome and an oculus. It stands in Rome, Italy (41.9°N, 12.5°E). Link Pantheon to Rome and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find St. Peter's Basilica?
 A: Rome, Italy.
-Choices: Kuala Lumpur, Malaysia. ; Amritsar, India.
+Choices: Islamabad, Pakistan. ; Seattle, United States.
 Why: The Vatican's Renaissance church with Michelangelo's dome. It stands in Rome, Italy (41.9°N, 12.5°E). Link St. Peter's Basilica to Rome and to what it looks like, not just its name.
 
 Type: explain

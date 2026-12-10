@@ -62,43 +62,43 @@ Categorical imperative: Rigid in conflicts of duties.
 Type: recall
 Q: What is Descartes' cogito?
 A: I think, therefore I am, which he took as indubitable.
-Choices: The right action produces the greatest happiness for the greatest number. ; That this is the best of all possible worlds, with a pre-established harmony.
+Choices: The common interest of the people that law should express. ; Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights.
 Why: Foundation after radical doubt. Critics say it assumes an I.
 
 Type: recall
 Q: What is dualism?
 A: The view that mind and body are distinct substances.
-Choices: A distinction between higher and lower pleasures and strong defence of liberty. ; Past patterns give no logical guarantee for the future.
+Choices: The common interest of the people that law should express. ; That this is the best of all possible worlds, with a pre-established harmony.
 Why: Interaction is the puzzle. Neuroscience favours mind as brain activity.
 
 Type: short
 Q: What do empiricists say about knowledge?
 A: It comes from sense experience.
-Choices: Reason alone can give substantial knowledge. ; Right actions maximise overall happiness.
+Choices: Right actions maximise overall happiness. ; Locke, Berkeley and Hume.
 Why: Locke, Berkeley and Hume. Struggles with maths and causation.
 
 Type: short
 Q: What do rationalists claim?
 A: Reason alone can give substantial knowledge.
-Choices: Locke, Berkeley and Hume. ; It comes from sense experience.
+Choices: Locke, Berkeley and Hume. ; Right actions maximise overall happiness.
 Why: Descartes, Spinoza, Leibniz. Can lose touch with experience.
 
 Type: recall
 Q: What is the problem of induction?
 A: Past patterns give no logical guarantee for the future.
-Choices: God is identical with nature, everything follows necessarily. ; I think, therefore I am, which he took as indubitable.
+Choices: Without a sovereign, life is a war of all against all, so people consent to authority. ; The view that mind and body are distinct substances.
 Why: Science relies on it anyway. Practical habit not proof.
 
 Type: recall
 Q: What was Kant's synthesis?
 A: Experience is shaped by mental categories, knowledge needs both senses and understanding.
-Choices: Past patterns give no logical guarantee for the future. ; The mind starts as a blank slate and is filled by experience.
+Choices: Past patterns give no logical guarantee for the future. ; A distinction between higher and lower pleasures and strong defence of liberty.
 Why: We know appearances, not things in themselves. Hard to read.
 
 Type: recall
 Q: What is the categorical imperative?
 A: Act only on principles you could will as universal law.
-Choices: Without a sovereign, life is a war of all against all, so people consent to authority. ; That this is the best of all possible worlds, with a pre-established harmony.
+Choices: The view that mind and body are distinct substances. ; A distinction between higher and lower pleasures and strong defence of liberty.
 Why: Treat people as ends, never merely as means. Rigid in conflicts of duties.
 
 Type: explain

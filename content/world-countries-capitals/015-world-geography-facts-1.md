@@ -32,37 +32,37 @@ Smallest continent: Australia is the smallest continental landmass.
 Type: short
 Q: Which world geography fact fits this description: About 17.1 million km², more than 1.7 times the size of Canada.
 A: Largest country
-Choices: Largest waterfall (single sheet of water) ; Longest mountain range
+Choices: Highest mountain ; Number of countries
 
 Type: short
 Q: Which world geography fact fits this description: About 9.98 million km², also has the longest coastline in the world.
 A: Second-largest country
-Choices: Largest country with no coastline ; Largest lake
+Choices: Countries with the most neighbours ; Polar circles
 
 Type: short
 Q: Which world geography fact fits this description: About 0.49 km², inside Rome.
 A: Smallest country
-Choices: Plate tectonics ; International Date Line
+Choices: Number of countries ; Longest international border
 
 Type: short
 Q: Which world geography fact fits this description: About 1.45 billion people, passing China in 2023.
 A: Most populous country
-Choices: Largest rainforest ; Most densely populated country
+Choices: Driest place ; World population
 
 Type: short
 Q: Which world geography fact fits this description: Fewer than 1,000 residents.
 A: Least populous country
-Choices: Lowest point on land ; Longest river
+Choices: Most densely populated country ; Equator
 
 Type: short
 Q: Which world geography fact fits this description: Over 18,000 people per km², Singapore is next among sizeable countries.
 A: Most densely populated country
-Choices: Longest river ; Second-highest mountain
+Choices: Number of continents ; Smallest country
 
 Type: short
 Q: Which world geography fact fits this description: About 30% of Earth's land and about 60% of its people.
 A: Largest continent
-Choices: Most densely populated country ; Polar circles
+Choices: Least populous country ; Second-largest country
 
 Type: short
 Q: Which world geography fact fits this description: Australia is the smallest continental landmass.

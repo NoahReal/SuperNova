@@ -50,13 +50,13 @@ Crop price shocks: Price spikes hurt import-dependent poor countries and can spa
 Type: recall
 Q: Why do futures exist for crops and metals?
 A: They let producers and users lock in prices and shift risk to speculators.
-Choices: Processing is concentrated in a few countries, so supply can be restricted. ; Demand is inelastic and stocks are limited, so lost supply lifts prices sharply.
+Choices: Demand is inelastic and stocks are limited, so lost supply lifts prices sharply. ; It is used in construction, electronics and wiring so demand tracks economic activity.
 Why: Standardised contracts allow hedging and price discovery. Basis risk and margin calls can hurt hedgers.
 
 Type: recall
 Q: What do futures curve shapes signal?
 A: Contango means future prices exceed spot, indicating storage and ample supply, backwardation signals scarcity.
-Choices: Processing is concentrated in a few countries, so supply can be restricted. ; Demand is inelastic and stocks are limited, so lost supply lifts prices sharply.
+Choices: They let producers and users lock in prices and shift risk to speculators. ; Demand is inelastic and stocks are limited, so lost supply lifts prices sharply.
 Why: Storage costs and convenience yield shape the curve. Rolling contracts in contango erodes returns for commodity funds.
 
 Type: recall
@@ -68,13 +68,13 @@ Why: Copper's wide industrial use ties price to global growth. Speculation and s
 Type: recall
 Q: Why do rare earths and lithium create geopolitical risk?
 A: Processing is concentrated in a few countries, so supply can be restricted.
-Choices: Demand is inelastic and stocks are limited, so lost supply lifts prices sharply. ; Contango means future prices exceed spot, indicating storage and ample supply, backwardation signals scarcity.
+Choices: It is used in construction, electronics and wiring so demand tracks economic activity. ; Demand is inelastic and stocks are limited, so lost supply lifts prices sharply.
 Why: Mining may be diverse but refining capacity sits largely in China. Building alternative supply chains takes years and subsidies.
 
 Type: recall
 Q: Why does one drought raise global food prices?
 A: Demand is inelastic and stocks are limited, so lost supply lifts prices sharply.
-Choices: Processing is concentrated in a few countries, so supply can be restricted. ; Contango means future prices exceed spot, indicating storage and ample supply, backwardation signals scarcity.
+Choices: Processing is concentrated in a few countries, so supply can be restricted. ; It is used in construction, electronics and wiring so demand tracks economic activity.
 Why: Food is a necessity, and exporters may impose export bans. Price spikes hurt import-dependent poor countries and can spark unrest.
 
 Type: explain

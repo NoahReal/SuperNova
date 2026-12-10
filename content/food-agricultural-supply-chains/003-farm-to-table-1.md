@@ -56,37 +56,37 @@ Water and irrigation: When wells run dry, farmland goes out of production.
 Type: recall
 Q: Who dominates world grain trade?
 A: A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms).
-Choices: To protect domestic prices in a crisis, as India did with rice in 2023. ; Agriculture uses about 70% of freshwater, and aquifers like Ogallala are being depleted.
+Choices: Large buyers demand standards and low prices, squeezing growers. ; They limit total catch to sustainable levels, sometimes tradable as shares.
 Why: They control storage, shipping and finance. Concentration raises questions about market power.
 
 Type: recall
 Q: Why does fertilizer matter for food supply?
 A: Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food.
-Choices: They sell futures contracts to lock in a price before harvest. ; Large buyers demand standards and low prices, squeezing growers.
+Choices: To protect domestic prices in a crisis, as India did with rice in 2023. ; Improved seeds, fertilizer, irrigation and machinery in the Green Revolution.
 Why: Gas feeds ammonia production. Gas price spikes raise food costs.
 
 Type: recall
 Q: What drove the rise in crop yields?
 A: Improved seeds, fertilizer, irrigation and machinery in the Green Revolution.
-Choices: Companies own patented varieties, so farmers must buy new seed each season. ; Large buyers demand standards and low prices, squeezing growers.
+Choices: Economies of scale favor a few large plants, with four firms processing most US beef. ; To protect domestic prices in a crisis, as India did with rice in 2023.
 Why: Higher output per hectare spared land. Intensive farming damages soil and water.
 
 Type: recall
 Q: Why is meatpacking concentrated?
 A: Economies of scale favor a few large plants, with four firms processing most US beef.
-Choices: Companies own patented varieties, so farmers must buy new seed each season. ; Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food.
+Choices: To protect domestic prices in a crisis, as India did with rice in 2023. ; A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms).
 Why: Big plants lower unit cost. Plant shutdowns like COVID outbreaks caused shortages.
 
 Type: recall
 Q: How do farmers hedge prices?
 A: They sell futures contracts to lock in a price before harvest.
-Choices: Ethylene ripening in the destination controls timing to avoid spoilage. ; Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food.
+Choices: To protect domestic prices in a crisis, as India did with rice in 2023. ; Large buyers demand standards and low prices, squeezing growers.
 Why: Gains on futures offset a price fall. Margin calls and basis risk complicate hedging.
 
 Type: recall
 Q: Why is irrigation a concern?
 A: Agriculture uses about 70% of freshwater, and aquifers like Ogallala are being depleted.
-Choices: They limit total catch to sustainable levels, sometimes tradable as shares. ; Large buyers demand standards and low prices, squeezing growers.
+Choices: Companies own patented varieties, so farmers must buy new seed each season. ; Improved seeds, fertilizer, irrigation and machinery in the Green Revolution.
 Why: Pumping exceeds recharge. When wells run dry, farmland goes out of production.
 
 Type: explain

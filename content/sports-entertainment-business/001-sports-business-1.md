@@ -50,31 +50,31 @@ Stadium subsidies: Public money is committed while owners keep franchise appreci
 Type: recall
 Q: Why are TV rights the main revenue for big leagues?
 A: Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity.
-Choices: Competitive balance keeps the product attractive, because a league needs rivals. ; Teams move between divisions based on results, so no one is guaranteed a place.
+Choices: Caps limit spending so small-market teams can compete. ; Local officials gain political benefits and threats to move teams create bargaining leverage.
 Why: Live events are watched in real time, resisting skipping ads and holding cable bundles together. Streaming shifts raise bidding but fragment viewership.
 
 Type: recall
 Q: Why do some leagues impose salary caps?
 A: Caps limit spending so small-market teams can compete.
-Choices: Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity. ; Local officials gain political benefits and threats to move teams create bargaining leverage.
+Choices: Local officials gain political benefits and threats to move teams create bargaining leverage. ; Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity.
 Why: A shared revenue and cap system equalises resources across teams. Players' share is constrained, causing labour disputes and loopholes.
 
 Type: recall
 Q: Why do leagues share revenue?
 A: Competitive balance keeps the product attractive, because a league needs rivals.
-Choices: Teams move between divisions based on results, so no one is guaranteed a place. ; Caps limit spending so small-market teams can compete.
+Choices: Local officials gain political benefits and threats to move teams create bargaining leverage. ; Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity.
 Why: Shared national TV money gives weak clubs resources to compete. Strong clubs may resist sharing, and some owners pocket the money.
 
 Type: recall
 Q: How does the European soccer pyramid differ from US leagues?
 A: Teams move between divisions based on results, so no one is guaranteed a place.
-Choices: Caps limit spending so small-market teams can compete. ; Competitive balance keeps the product attractive, because a league needs rivals.
+Choices: Local officials gain political benefits and threats to move teams create bargaining leverage. ; Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity.
 Why: Open leagues create stakes for every match. Relegation can bankrupt clubs, causing parachute payments and risky spending.
 
 Type: recall
 Q: Why do cities fund stadiums that studies say do not pay off?
 A: Local officials gain political benefits and threats to move teams create bargaining leverage.
-Choices: Teams move between divisions based on results, so no one is guaranteed a place. ; Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity.
+Choices: Competitive balance keeps the product attractive, because a league needs rivals. ; Teams move between divisions based on results, so no one is guaranteed a place.
 Why: Spending shifts from other local entertainment rather than adding new activity. Public money is committed while owners keep franchise appreciation.
 
 Type: explain

@@ -32,42 +32,42 @@ Oedipus: Tragic hero; source of Freud's "Oedipus complex.".
 Type: short
 Q: Which character fits this description: Brooding Danish prince torn over avenging his father, "To be, or not to be."
 A: Hamlet
-Choices: Aaron Burr ; Willy Loman
+Choices: Oedipus ; Iago
 
 Type: short
 Q: Which character fits this description: Ambitious wife who pushes Macbeth to murder, then goes mad with guilt.
 A: Lady Macbeth
-Choices: Oedipus ; Aaron Burr
+Choices: Aaron Burr ; Jean Valjean
 
 Type: short
 Q: Which character fits this description: One of theatre's greatest villains, a master manipulator.
 A: Iago
-Choices: Alexander Hamilton ; Hamlet
+Choices: Tevye ; Prospero
 
 Type: short
 Q: Which character fits this description: Archetypal star-crossed lovers.
 A: Romeo and Juliet
-Choices: Elphaba and Glinda ; Carmen
+Choices: Blanche DuBois ; Simba
 
 Type: short
 Q: Which character fits this description: Old king driven mad by ingratitude.
 A: King Lear
-Choices: Lady Macbeth ; Prospero
+Choices: Iago ; Romeo and Juliet
 
 Type: short
 Q: Which character fits this description: Magician duke often seen as Shakespeare's farewell.
 A: Prospero
-Choices: Puck ; Alexander Hamilton
+Choices: Anne Shirley ; Willy Loman
 
 Type: short
 Q: Which character fits this description: Mischievous fairy who causes the lovers' mix-ups.
 A: Puck
-Choices: Oedipus ; Jean Valjean
+Choices: Aaron Burr ; Jean Valjean
 
 Type: short
 Q: Which character fits this description: Tragic hero, source of Freud's "Oedipus complex."
 A: Oedipus
-Choices: Alexander Hamilton ; The Phantom
+Choices: Jean Valjean ; Aaron Burr
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hamlet, Lady Macbeth, Iago, Romeo and Juliet).

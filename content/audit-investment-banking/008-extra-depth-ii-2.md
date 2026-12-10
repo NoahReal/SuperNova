@@ -59,43 +59,43 @@ Going concern: Closing.
 Type: recall
 Q: What are internal controls?
 A: Processes ensuring reliable reporting and asset protection.
-Choices: The risk of issuing a wrong opinion. ; A bank's view that deal price is fair financially.
+Choices: EPS accretion or dilution after a deal. ; Buying securities from issuers to resell to investors.
 Why: Segregation of duties. Marketing.
 
 Type: recall
 Q: Why segregate duties?
 A: To prevent one person controlling a transaction.
-Choices: EPS accretion or dilution after a deal. ; Collecting investor orders to set an IPO price.
+Choices: To give an opinion on whether financials are fairly presented. ; Helps buyers or sellers structure and negotiate deals.
 Why: Reduces fraud. Efficiency.
 
 Type: short
 Q: What is the fraud triangle?
 A: Pressure, opportunity and rationalization.
-Choices: A deal raising acquirer EPS. ; Presentations to investors before pricing.
+Choices: A loan shared among several lenders. ; Assumption the entity will continue operating.
 Why: Explains why fraud occurs. Cost.
 
 Type: short
 Q: What are substantive tests?
 A: Procedures verifying balances and transactions.
-Choices: Fair except for a specific issue. ; Pressure, opportunity and rationalization.
+Choices: Testing everything is impractical. ; Investigating financial records for fraud.
 Why: Direct evidence. Control tests.
 
 Type: short
 Q: What are tests of controls?
 A: Procedures checking controls operate effectively.
-Choices: Investigating a target before a deal. ; A deal raising acquirer EPS.
+Choices: To keep opinions objective. ; Testing everything is impractical.
 Why: Reliance decision. Balances.
 
 Type: short
 Q: Why do auditors sample?
 A: Testing everything is impractical.
-Choices: Investigating a target before a deal. ; Selling a business unit.
+Choices: Procedures verifying balances and transactions. ; Investigating financial records for fraud.
 Why: Select representative items. Never.
 
 Type: short
 Q: What is going concern?
 A: Assumption the entity will continue operating.
-Choices: Advises on deals and raises capital. ; Make markets and execute client orders.
+Choices: Pressure, opportunity and rationalization. ; Testing everything is impractical.
 Why: Auditors assess it. Closing.
 
 Type: explain

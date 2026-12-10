@@ -65,49 +65,49 @@ Opposition: Third parties need 12 seats for official status.
 Type: recall
 Q: What does the Speaker of the House do?
 A: Presides over debates, enforces rules and is chosen by secret ballot of MPs.
-Choices: The Governor General reads the government's plan at the start of a session. ; The final step that turns a bill passed by both houses into law.
+Choices: It resigns or asks for an election. ; The final step that turns a bill passed by both houses into law.
 Why: Elected since 1986 by secret ballot. Speakers usually give up party partisanship.
 
 Type: recall
 Q: What is the cabinet?
 A: The PM and ministers who direct government policy.
-Choices: 105 senators, appointed by the Governor General on the PM's advice. ; The Senate reviews and amends Commons bills rather than blocking them outright.
+Choices: The party with the second most seats, led by the Leader of the Opposition. ; MPs study a bill clause by clause and may amend it.
 Why: Ministers answer to the House. Cabinet is not written in the Constitution Act.
 
 Type: recall
 Q: What is responsible government?
 A: The cabinet must keep the confidence of the House of Commons to govern.
-Choices: The Senate reviews and amends Commons bills rather than blocking them outright. ; Ending a session of Parliament without an election.
+Choices: The governing party has the most seats but not a majority. ; MPs study a bill clause by clause and may amend it.
 Why: Lose confidence and the government falls. Confidence is not the same as passing every bill.
 
 Type: recall
 Q: What happens when a government loses a confidence vote?
 A: It resigns or asks for an election.
-Choices: The Governor General reads the government's plan at the start of a session. ; The governing party has the most seats but not a majority.
+Choices: Two or more parties share cabinet seats. ; The PM and ministers who direct government policy.
 Why: Budgets and throne speeches are confidence matters. Losing a private member's vote is not a confidence loss.
 
 Type: recall
 Q: What is the Speech from the Throne?
 A: The Governor General reads the government's plan at the start of a session.
-Choices: The final step that turns a bill passed by both houses into law. ; The governing party has the most seats but not a majority.
+Choices: To represent the Crown, give royal assent, open Parliament and swear in governments. ; A smaller party agrees to support the government on key votes in exchange for policy commitments.
 Why: Opens each new session of Parliament. It is written by the PM's office.
 
 Type: recall
 Q: What is prorogation?
 A: Ending a session of Parliament without an election.
-Choices: The PM and ministers who direct government policy. ; It resigns or asks for an election.
+Choices: The cabinet must keep the confidence of the House of Commons to govern. ; The Governor General reads the government's plan at the start of a session.
 Why: Bills die and Parliament restarts later. It differs from dissolution, which triggers an election.
 
 Type: recall
 Q: What is dissolution?
 A: Ending a Parliament so an election can be held.
-Choices: The party with the second most seats, led by the Leader of the Opposition. ; The Senate reviews and amends Commons bills rather than blocking them outright.
+Choices: A bill introduced by an MP who is not a cabinet minister. ; The final step that turns a bill passed by both houses into law.
 Why: Writs of election follow. Not the same as prorogation.
 
 Type: recall
 Q: What is the Official Opposition?
 A: The party with the second most seats, led by the Leader of the Opposition.
-Choices: The governing party has the most seats but not a majority. ; The final step that turns a bill passed by both houses into law.
+Choices: A smaller party agrees to support the government on key votes in exchange for policy commitments. ; The Governor General reads the government's plan at the start of a session.
 Why: Holds government to account in Question Period. Third parties need 12 seats for official status.
 
 Type: explain

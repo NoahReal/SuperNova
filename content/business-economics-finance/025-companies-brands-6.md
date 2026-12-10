@@ -35,52 +35,52 @@ Cavendish Farms: Irving-owned frozen-potato maker based on PEI.
 Type: short
 Q: Which companies & brand fits this description: North America's oldest company, went bankrupt and closed in 2025.
 A: Hudson's Bay Company
-Choices: Pfizer ; Costco
+Choices: IKEA ; Sobeys (Empire)
 
 Type: short
 Q: Which companies & brand fits this description: Loblaws, No Frills, Shoppers Drug Mart, President's Choice.
 A: Loblaw
-Choices: Canadian Pacific Kansas City (CPKC) ; Starbucks
+Choices: Coca-Cola ; ExxonMobil
 
 Type: short
 Q: Which companies & brand fits this description: Founded in Stellarton, Nova Scotia.
 A: Sobeys (Empire)
-Choices: Toyota ; ExxonMobil
+Choices: Enbridge ; Couche-Tard
 
 Type: short
 Q: Which companies & brand fits this description: Canadian icon, now owned by Restaurant Brands International.
 A: Tim Hortons
-Choices: IKEA ; Loblaw
+Choices: McDonald's ; Coca-Cola
 
 Type: short
 Q: Which companies & brand fits this description: Vancouver athleisure brand.
 A: Lululemon
-Choices: Coca-Cola ; ExxonMobil
+Choices: Shell and BP ; Tim Hortons
 
 Type: short
 Q: Which companies & brand fits this description: Toronto luxury parkas.
 A: Canada Goose
-Choices: Enbridge ; Couche-Tard
+Choices: Samsung ; Nestlé
 
 Type: short
 Q: Which companies & brand fits this description: Owns Circle K.
 A: Couche-Tard
-Choices: McDonald's ; Coca-Cola
+Choices: IKEA ; Hermès
 
 Type: short
 Q: Which companies & brand fits this description: Business jets, formerly trains and snowmobiles.
 A: Bombardier
-Choices: Shell and BP ; Tim Hortons
+Choices: Visa and Mastercard ; JPMorgan Chase
 
 Type: short
 Q: Which companies & brand fits this description: Saint John, NB, Canada's largest refinery.
 A: Irving Oil
-Choices: Samsung ; Nestlé
+Choices: Procter & Gamble ; Nestlé
 
 Type: short
 Q: Which companies & brand fits this description: Irving-owned frozen-potato maker based on PEI.
 A: Cavendish Farms
-Choices: IKEA ; Hermès
+Choices: Tim Hortons ; Samsung
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hudson's Bay Company, Loblaw, Sobeys (Empire), Tim Hortons).

@@ -53,31 +53,31 @@ Ammunition stockpiles: Rebuilding takes years.
 Type: short
 Q: What is conscription?
 A: Compulsory military service.
-Choices: Consumption can far exceed peacetime production. ; They provide navigation, communication and reconnaissance.
+Choices: They provide navigation, communication and reconnaissance. ; Consumption can far exceed peacetime production.
 Why: It supplies large forces. It's politically controversial.
 
 Type: recall
 Q: What does NATO's Article 5 say?
 A: An attack on one member is an attack on all.
-Choices: To project power, deter rivals and reassure allies. ; Grouped ships with escorts were harder for submarines to find.
+Choices: A carrier, escort cruisers and destroyers, submarines and supply ships. ; Part-time forces that can be called up in emergencies.
 Why: It was invoked once, after 9/11. Credibility depends on will.
 
 Type: recall
 Q: What is deterrence by denial?
 A: Convincing an adversary an attack won't succeed.
-Choices: A small base close to the front for supply and operations. ; A carrier, escort cruisers and destroyers, submarines and supply ships.
+Choices: Supply systems depend on networks that can be disrupted. ; A small base close to the front for supply and operations.
 Why: It relies on defence. Costly to maintain.
 
 Type: recall
 Q: What did the US industrial buildup do in WWII?
 A: It out-produced the Axis in ships, planes and tanks.
-Choices: An agreement setting legal rules for troops stationed abroad. ; Grouped ships with escorts were harder for submarines to find.
+Choices: Convincing an adversary an attack won't succeed. ; A small base close to the front for supply and operations.
 Why: Production was decisive. It reshaped the US economy.
 
 Type: recall
 Q: Why was the Berlin Airlift significant?
 A: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade.
-Choices: Convincing an adversary an attack won't succeed. ; They moved troops and supplies far faster than horses.
+Choices: It out-produced the Axis in ships, planes and tanks. ; To project power, deter rivals and reassure allies.
 Why: It avoided war. It was enormously costly.
 
 Type: short

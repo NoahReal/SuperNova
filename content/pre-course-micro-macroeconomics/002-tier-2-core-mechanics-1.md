@@ -62,43 +62,43 @@ Monetary policy: Thinking it sets all prices directly.
 Type: recall
 Q: What does price elasticity of demand measure?
 A: How sensitive quantity demanded is to price changes.
-Choices: Government use of spending and taxes to influence the economy. ; Central bank control of interest rates and money supply.
+Choices: Central bank control of interest rates and money supply. ; Income, tastes, prices of related goods, expectations and population.
 Why: Used for pricing and tax incidence. Confusing steep slope with inelastic.
 
 Type: recall
 Q: What shifts the demand curve?
 A: Income, tastes, prices of related goods, expectations and population.
-Choices: Government use of spending and taxes to influence the economy. ; Central bank control of interest rates and money supply.
+Choices: Central bank control of interest rates and money supply. ; Many price-taking firms versus a single firm with price power.
 Why: Standard exam question. Treating a price change as a shift.
 
 Type: recall
 Q: What is marginal thinking?
 A: Deciding based on the extra benefit versus the extra cost of one more unit.
-Choices: Income, tastes, prices of related goods, expectations and population. ; How sensitive quantity demanded is to price changes.
+Choices: How sensitive quantity demanded is to price changes. ; Many price-taking firms versus a single firm with price power.
 Why: Applies to firms and consumers. Using average or sunk costs.
 
 Type: recall
 Q: How does perfect competition differ from monopoly?
 A: Many price-taking firms versus a single firm with price power.
-Choices: Central bank control of interest rates and money supply. ; A cost imposed on third parties not reflected in price.
+Choices: Deciding based on the extra benefit versus the extra cost of one more unit. ; How sensitive quantity demanded is to price changes.
 Why: Core micro framework. Assuming monopoly always earns profits forever.
 
 Type: recall
 Q: What is a negative externality?
 A: A cost imposed on third parties not reflected in price.
-Choices: Many price-taking firms versus a single firm with price power. ; How sensitive quantity demanded is to price changes.
+Choices: How sensitive quantity demanded is to price changes. ; Deciding based on the extra benefit versus the extra cost of one more unit.
 Why: Rationale for taxes and regulation. Thinking markets always handle it.
 
 Type: recall
 Q: What is fiscal policy?
 A: Government use of spending and taxes to influence the economy.
-Choices: Many price-taking firms versus a single firm with price power. ; Income, tastes, prices of related goods, expectations and population.
+Choices: Central bank control of interest rates and money supply. ; A cost imposed on third parties not reflected in price.
 Why: Macro policy toolkit. Confusing with monetary policy.
 
 Type: recall
 Q: What is monetary policy?
 A: Central bank control of interest rates and money supply.
-Choices: A cost imposed on third parties not reflected in price. ; How sensitive quantity demanded is to price changes.
+Choices: Government use of spending and taxes to influence the economy. ; A cost imposed on third parties not reflected in price.
 Why: Works through the economy with lags. Thinking it sets all prices directly.
 
 Type: explain

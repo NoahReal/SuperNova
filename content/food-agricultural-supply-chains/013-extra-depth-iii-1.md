@@ -50,7 +50,7 @@ Why: It is the producer's share. Saying the retail price.
 Type: recall
 Q: Why do intermediaries exist in food supply chains?
 A: They aggregate, store, transport and finance goods between many farms and buyers.
-Choices: In developing countries lacking storage and cold chains. ; The price a farmer receives at the farm before transport and processing.
+Choices: The price a farmer receives at the farm before transport and processing. ; In developing countries lacking storage and cold chains.
 Why: They add cost and service. Saying they add nothing.
 
 Type: short
@@ -61,7 +61,7 @@ Why: Reduces risk for both sides. Saying spot buying only.
 Type: recall
 Q: Where is post-harvest loss highest?
 A: In developing countries lacking storage and cold chains.
-Choices: The price a farmer receives at the farm before transport and processing. ; They aggregate, store, transport and finance goods between many farms and buyers.
+Choices: They aggregate, store, transport and finance goods between many farms and buyers. ; The price a farmer receives at the farm before transport and processing.
 Why: Spoilage between farm and market. Saying retail waste only.
 
 Type: explain

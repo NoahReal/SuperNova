@@ -65,49 +65,49 @@ Grocery oligopoly: Many.
 Type: short
 Q: Why is Walmart cost-competitive?
 A: Scale and logistics.
-Choices: Prices like 9.99 to seem lower. ; Better forecasting and markdowns.
+Choices: Canada's largest food retailer. ; Premium shelf space that boosts sales.
 Why: Purchasing power. Luxury.
 
 Type: short
 Q: How does Costco make money?
 A: Membership fees with low markups.
-Choices: Location drives sales. ; A Quebec-based grocery and pharmacy company.
+Choices: Labour. ; Prices like 9.99 to seem lower.
 Why: Fee income. High markup.
 
 Type: short
 Q: What is Aldi's model?
 A: Limited assortment and mostly private label.
-Choices: Receiving goods only as needed. ; They sell before paying suppliers.
+Choices: Average amount spent per transaction. ; Receiving goods only as needed.
 Why: Cost. Variety.
 
 Type: recall
 Q: What drives dollar store economics?
 A: Small boxes, low prices and high volume.
-Choices: Sales growth at stores open over a year. ; A diagram of product placement on shelves.
+Choices: How often stock is sold and replaced. ; Revenue minus cost of goods sold, as a share of revenue.
 Why: Rural. Online.
 
 Type: short
 Q: What is Loblaw?
 A: Canada's largest food retailer.
-Choices: Premium shelf space that boosts sales. ; Store closures driven by online shopping.
+Choices: Data and repeat business. ; High waste but they drive visits.
 Why: Shoppers. US.
 
 Type: recall
 Q: What is Sobeys?
 A: A major Canadian grocer owned by Empire Company.
-Choices: A few chains hold most market share. ; A product sold at a loss to attract customers.
+Choices: Reduce labour costs, but shrink can rise. ; A product sold at a loss to attract customers.
 Why: Nova Scotia. Quebec.
 
 Type: short
 Q: What is Metro Inc?
 A: A Quebec-based grocery and pharmacy company.
-Choices: Location drives sales. ; Canada's largest food retailer.
+Choices: Integrating online and in-store shopping. ; Membership fees with low markups.
 Why: Canadian. US.
 
 Type: recall
 Q: Why is Canadian grocery concentrated?
 A: A few chains hold most market share.
-Choices: Costs rise and they pass them on partly. ; A diagram of product placement on shelves.
+Choices: Inventory loss from theft, damage and error. ; Revenue minus cost of goods sold, as a share of revenue.
 Why: Scrutiny. Many.
 
 Type: explain

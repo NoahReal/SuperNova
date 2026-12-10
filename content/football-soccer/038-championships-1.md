@@ -72,52 +72,52 @@ FIFA Women's World Cup 2007: Beat Brazil.
 Type: short
 Q: Which championship fits this description: Beat Argentina, first World Cup, hosted by Uruguay
 A: FIFA World Cup 1930
-Choices: Copa América 2011 ; MLS Cup 2018
+Choices: Africa Cup of Nations (AFCON) 2012 ; Ballon d'Or (men) 1964
 
 Type: short
 Q: Which championship fits this description: Beat Hungary
 A: FIFA World Cup 1938
-Choices: FIFA World Cup 2026 ; Bundesliga (Germany) 2008-09
+Choices: FIFA World Cup 1990 ; Marco van Basten (Netherlands)
 
 Type: short
 Q: Which championship fits this description: Beat Sweden, 17-year-old Pelé starred
 A: FIFA World Cup 1958
-Choices: Spain ; FIFA World Cup 2026
+Choices: Porto ; Olympic football (men) 2016
 
 Type: short
 Q: Which championship fits this description: Beat Italy 4-1, Pelé's third title
 A: FIFA World Cup 1970
-Choices: FIFA World Cup 1938 ; MLS Cup 2025
+Choices: UEFA Women's Euro 2017 ; Barcelona
 
 Type: short
 Q: Which championship fits this description: Beat West Germany, Paolo Rossi top scorer
 A: FIFA World Cup 1982
-Choices: Premier League (England) 2003-04 ; Ballon d'Or (men) 2025
+Choices: Manchester City ; UEFA Women's Euro 2025
 
 Type: short
 Q: Which championship fits this description: Beat Italy on penalties
 A: FIFA World Cup 1994
-Choices: Manchester City ; UEFA Women's Champions League 2022
+Choices: Ballon d'Or (men) 1977 ; Chelsea
 
 Type: short
 Q: Which championship fits this description: Beat Germany, Ronaldo scored twice
 A: FIFA World Cup 2002
-Choices: Premier League (England) 2003-04 ; Premier League (England) 2019-20
+Choices: UEFA European Championship (Euros) 2016 ; FIFA Women's World Cup 1991
 
 Type: short
 Q: Which championship fits this description: Beat Argentina 1-0 in extra time, Götze goal
 A: FIFA World Cup 2014
-Choices: Copa América 2016 ; Copa América 2011
+Choices: Ronaldo Nazário (Brazil) ; Sevilla
 
 Type: short
 Q: Which championship fits this description: Beat Argentina 1-0 after extra time in New Jersey, Ferran Torres goal. First 48-team World Cup, hosted by Canada, USA and Mexico
 A: FIFA World Cup 2026
-Choices: Ballon d'Or Féminin (women) 2018 ; AC Milan
+Choices: Franz Beckenbauer (West Germany) ; UEFA European Championship (Euros) 1992
 
 Type: short
 Q: Which championship fits this description: Beat China on penalties at the Rose Bowl
 A: FIFA Women's World Cup 1999
-Choices: Bundesliga (Germany) 2023-24 ; Manchester City
+Choices: Cristiano Ronaldo (Portugal) ; FIFA World Cup 1998
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (FIFA World Cup 1930, FIFA World Cup 1934, FIFA World Cup 1938, FIFA World Cup 1950).

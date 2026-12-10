@@ -68,49 +68,49 @@ Capillaries: Pumping.
 Type: short
 Q: What is homeostasis?
 A: Maintaining a stable internal environment.
-Choices: Calcium and marrow produces blood cells. ; Coordinates movement and balance.
+Choices: An automatic response bypassing the brain. ; Contracts to draw air into lungs.
 Why: Feedback loops. Change.
 
 Type: short
 Q: What is negative feedback?
 A: A response reversing a change.
-Choices: Kills microbes and aids protein digestion. ; Triggers fight or flight.
+Choices: Keep blood flowing one way. ; 206.
 Why: Thermostat. Amplify.
 
 Type: short
 Q: How many chambers does the heart have?
 A: Four.
-Choices: Calcium and actin-myosin sliding. ; Contracts to draw air into lungs.
+Choices: Calcium and marrow produces blood cells. ; Blood flow between heart and lungs.
 Why: Two atria and two ventricles. Three.
 
 Type: short
 Q: What do heart valves do?
 A: Keep blood flowing one way.
-Choices: Detoxifies, makes bile and stores glycogen. ; A nerve cell transmitting signals.
+Choices: Metabolism. ; Chemical messengers regulating body functions.
 Why: Lub-dub. Pump.
 
 Type: recall
 Q: What is systemic circulation?
 A: Blood flow from the heart to the body and back.
-Choices: Exchange of gases and nutrients with tissue. ; They bind specific antigens to mark them for destruction.
+Choices: They bind specific antigens to mark them for destruction. ; Lowers blood glucose by moving it into cells.
 Why: Left ventricle. Lungs.
 
 Type: short
 Q: What is pulmonary circulation?
 A: Blood flow between heart and lungs.
-Choices: Skeletal, smooth and cardiac. ; Coordinates movement and balance.
+Choices: Contracts to draw air into lungs. ; Triggers fight or flight.
 Why: Oxygenation. Body.
 
 Type: recall
 Q: How do arteries differ from veins?
 A: Arteries carry blood away from the heart under higher pressure.
-Choices: They bind specific antigens to mark them for destruction. ; Filter blood and regulate water and salts.
+Choices: Filter blood and regulate water and salts. ; They bind specific antigens to mark them for destruction.
 Why: Veins have valves. Reverse.
 
 Type: recall
 Q: What happens in capillaries?
 A: Exchange of gases and nutrients with tissue.
-Choices: Arteries carry blood away from the heart under higher pressure. ; Lowers blood glucose by moving it into cells.
+Choices: Arteries carry blood away from the heart under higher pressure. ; Blood flow from the heart to the body and back.
 Why: Thin walls. Pumping.
 
 Type: explain

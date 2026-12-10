@@ -43,52 +43,52 @@ Monaco: Second-smallest country and most densely populated; hosts a famous F1 Gr
 Type: short
 Q: Which countrie fits this description: Among the world's richest countries per person, the last grand duchy.
 A: Luxembourg
-Choices: Mongolia ; Mozambique
+Choices: Saint Vincent and the Grenadines ; Colombia
 
 Type: short
 Q: Which countrie fits this description: World's fourth-largest island, about 90% of its wildlife, like lemurs, is found nowhere else.
 A: Madagascar
-Choices: Iraq ; North Macedonia
+Choices: Syria ; Colombia
 
 Type: short
 Q: Which countrie fits this description: Black, red and green stripes with a red rising sun
 A: Malawi
-Choices: Morocco ; Egypt
+Choices: Palestine ; Nicaragua
 
 Type: short
 Q: Which countrie fits this description: World's lowest-lying country, about 1.5 m above sea level on average.
 A: Maldives
-Choices: Tonga ; Sri Lanka
+Choices: Barbados ; Colombia
 
 Type: short
 Q: Which countrie fits this description: Home of historic Timbuktu and the Great Mosque of Djenné.
 A: Mali
-Choices: Djibouti ; Chad
+Choices: Malawi ; Andorra
 
 Type: short
 Q: Which countrie fits this description: Coral atolls including Bikini, site of US nuclear tests.
 A: Marshall Islands
-Choices: Oman ; Panama
+Choices: Zambia ; Guinea
 
 Type: short
 Q: Which countrie fits this description: Mostly Sahara, home of the giant "Eye of the Sahara" rock formation.
 A: Mauritania
-Choices: Vanuatu ; Algeria
+Choices: Sri Lanka ; Zambia
 
 Type: short
 Q: Which countrie fits this description: Indian Ocean island famous as the dodo's only home.
 A: Mauritius
-Choices: Eritrea ; Sri Lanka
+Choices: Guatemala ; Liberia
 
 Type: short
 Q: Which countrie fits this description: About 600 islands spread across the western Pacific.
 A: Micronesia
-Choices: Saint Kitts and Nevis ; Germany
+Choices: Myanmar ; Guinea-Bissau
 
 Type: short
 Q: Which countrie fits this description: Blue, yellow and red stripes with an eagle coat of arms
 A: Moldova
-Choices: Monaco ; Bangladesh
+Choices: Democratic Republic of the Congo ; Qatar
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Luxembourg, Madagascar, Malawi, Malaysia).

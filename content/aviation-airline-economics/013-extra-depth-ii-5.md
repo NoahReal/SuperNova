@@ -65,49 +65,49 @@ Sustainable fuel: Hydrogen.
 Type: short
 Q: What does MRO stand for?
 A: Maintenance, repair and overhaul.
-Choices: Roughly 20 to 30 percent. ; Income from bags, seats and extras.
+Choices: Airbus and Boeing. ; No-shows would otherwise leave empty seats.
 Why: It is a large industry. Management.
 
 Type: recall
 Q: Why is belly cargo useful?
 A: It adds revenue using spare capacity on passenger flights.
-Choices: A heavy maintenance inspection done every couple of years. ; To lock in prices and cut volatility.
+Choices: A twin-aisle plane used for long routes. ; The share of available seats filled by passengers.
 Why: It lowers costs. Separate fleets.
 
 Type: recall
 Q: Why do airlines often go bankrupt?
 A: High fixed costs, volatility and thin margins.
-Choices: A single-aisle plane like the 737 or A320. ; To lock in prices and cut volatility.
+Choices: Pilots, crew and ground staff are numerous and skilled. ; Sustainable aviation fuel made from non-fossil sources.
 Why: Many restructure. Poor planes.
 
 Type: short
 Q: What is a typical airline margin?
 A: Low single digits.
-Choices: Maintenance, repair and overhaul. ; Domestic transport reserved for national carriers.
+Choices: Keeping safe separation and orderly flow. ; Revenue per available seat kilometre.
 Why: The industry is cyclical. Twenty percent.
 
 Type: short
 Q: Why do loyalty programs matter?
 A: They generate high-margin revenue from partners.
-Choices: Cost per available seat kilometre. ; Revenue per passenger kilometre.
+Choices: No-shows would otherwise leave empty seats. ; Revenue per available seat kilometre.
 Why: They retain customers. Free gifts.
 
 Type: recall
 Q: What did the 1978 US Airline Deregulation Act do?
 A: Freed airlines to set routes and fares.
-Choices: Fees airlines pay for landing and facilities. ; One airline sells seats on another's flight.
+Choices: To lock in prices and cut volatility. ; The fill rate at which revenue equals cost.
 Why: Competition rose. Regulated fares.
 
 Type: short
 Q: What is the role of ATC?
 A: Keeping safe separation and orderly flow.
-Choices: Airbus and Boeing. ; Paying passengers times distance flown.
+Choices: Airbus and Boeing. ; Maintenance, repair and overhaul.
 Why: It limits capacity. Selling tickets.
 
 Type: recall
 Q: What is SAF?
 A: Sustainable aviation fuel made from non-fossil sources.
-Choices: One airline sells seats on another's flight. ; A heavy maintenance inspection done every couple of years.
+Choices: Direct flights between city pairs without a hub. ; Rules allowing twin-engine planes to fly far from diversion airports.
 Why: It cuts lifecycle emissions. Hydrogen.
 
 Type: explain

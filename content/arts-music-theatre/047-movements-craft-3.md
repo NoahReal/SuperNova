@@ -65,49 +65,49 @@ Expressionism (deep dive): Hard to interpret consistently.
 Type: recall
 Q: What is a major versus minor scale?
 A: Major sounds bright and minor sounds darker due to the third note.
-Choices: MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s. ; How many beats per measure and which note gets a beat.
+Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; An 1800-1850 movement valuing emotion, nature and the individual over reason.
 Why: Intervals set the mood. Cultural associations vary.
 
 Type: recall
 Q: What are rhythm, melody and harmony?
 A: Rhythm is timing, melody is the tune and harmony is chords supporting it.
-Choices: The 12-bar form and blue notes with themes of hardship. ; Public art outside galleries, such as graffiti and murals, like Banksy's.
+Choices: Wealthy families and the Church commissioned works and paid for materials. ; Postwar New York style using gesture and color, as in Pollock and Rothko.
 Why: Together they form music. Different traditions emphasize different elements.
 
 Type: recall
 Q: What is Pop Art?
 A: 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
-Choices: Major sounds bright and minor sounds darker due to the third note. ; Bold color and swirling brushwork, as in The Starry Night, with little success in his lifetime.
+Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; The New York theatre district known for large commercial musicals.
 Why: Consumer culture became subject matter. Critics debated whether it was art or advertising.
 
 Type: recall
 Q: How did photography change painting?
 A: It took over realism, pushing painters toward impression and abstraction.
-Choices: How many beats per measure and which note gets a beat. ; The New York theatre district known for large commercial musicals.
+Choices: To express the unconscious through dreamlike imagery, as with Dali and Magritte. ; Bach, Handel and Vivaldi, known for counterpoint and ornament.
 Why: A machine could record accurately. Photography itself became an art form.
 
 Type: recall
 Q: What is street art?
 A: Public art outside galleries, such as graffiti and murals, like Banksy's.
-Choices: The New York theatre district known for large commercial musicals. ; David, the Pieta and the Sistine Chapel ceiling.
+Choices: The 12-bar form and blue notes with themes of hardship. ; Rhythm is timing, melody is the tune and harmony is chords supporting it.
 Why: Walls provide free audiences. Legality varies, and removal erases it.
 
 Type: recall
 Q: What defined Romanticism?
 A: An 1800-1850 movement valuing emotion, nature and the individual over reason.
-Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; Public art outside galleries, such as graffiti and murals, like Banksy's.
+Choices: Bach, Handel and Vivaldi, known for counterpoint and ornament. ; How many beats per measure and which note gets a beat.
 Why: Reaction against the Enlightenment and industrialization. Idealized nationalism sometimes followed.
 
 Type: recall
 Q: What is Realism?
 A: Mid-1800s art depicting ordinary life without idealization, as with Courbet.
-Choices: Wealthy families and the Church commissioned works and paid for materials. ; Postwar New York style using gesture and color, as in Pollock and Rothko.
+Choices: The 12-bar form and blue notes with themes of hardship. ; Over 600 works including operas, symphonies and concertos by age 35.
 Why: Everyday subjects replaced myths. Critics found it vulgar.
 
 Type: recall
 Q: What is Expressionism?
 A: Art using distorted forms and color to convey inner feeling, as in Munch's The Scream.
-Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; The New York theatre district known for large commercial musicals.
+Choices: Traditional songs passed down orally, often telling community stories. ; 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry.
 Why: Emotion outweighs accuracy. Hard to interpret consistently.
 
 Type: explain

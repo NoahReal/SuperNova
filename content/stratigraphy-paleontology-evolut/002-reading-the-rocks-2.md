@@ -69,31 +69,31 @@ Why: Dated from meteorites and the oldest Earth minerals. Earth's oldest rocks a
 Type: recall
 Q: What conditions favor fossilization?
 A: Rapid burial of hard parts in low-oxygen sediment away from scavengers and decay.
-Choices: An asteroid impact at Chicxulub, with Deccan volcanism contributing. ; It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life.
+Choices: A fossil site with exceptional preservation, often including soft tissue. ; Five: Ordovician, Late Devonian, Permian, Triassic and Cretaceous.
 Why: Burial slows decay, minerals then replace or fill tissue. The fossil record is biased toward marine, hard-bodied life.
 
 Type: recall
 Q: What is a Lagerstatte?
 A: A fossil site with exceptional preservation, often including soft tissue.
-Choices: Rapid burial of hard parts in low-oxygen sediment away from scavengers and decay. ; A buried surface of erosion or non-deposition representing a gap in the rock record.
+Choices: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. ; Five: Ordovician, Late Devonian, Permian, Triassic and Cretaceous.
 Why: Anoxic, fine sediment preserves delicate detail. They are rare, so they distort our view of ancient diversity.
 
 Type: recall
 Q: How many major mass extinctions are in the Big Five?
 A: Five: Ordovician, Late Devonian, Permian, Triassic and Cretaceous.
-Choices: It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life. ; A species that was widespread, abundant, easy to identify and existed for a short geological time.
+Choices: Its half-life is about 5,730 years, so too little remains after about nine half-lives. ; An asteroid impact at Chicxulub, with Deccan volcanism contributing.
 Why: Each wiped out a large share of species. Counting depends on the thresholds used.
 
 Type: recall
 Q: What was the Permian-Triassic extinction?
 A: The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species.
-Choices: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. ; A buried surface of erosion or non-deposition representing a gap in the rock record.
+Choices: A buried surface of erosion or non-deposition representing a gap in the rock record. ; In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top.
 Why: Siberian Traps volcanism drove warming, acidification and anoxia. Recovery took millions of years.
 
 Type: recall
 Q: What ended the non-avian dinosaurs about 66 million years ago?
 A: An asteroid impact at Chicxulub, with Deccan volcanism contributing.
-Choices: A species that was widespread, abundant, easy to identify and existed for a short geological time. ; Five: Ordovician, Late Devonian, Permian, Triassic and Cretaceous.
+Choices: The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species. ; A buried surface of erosion or non-deposition representing a gap in the rock record.
 Why: Impact winter collapsed food chains. Volcanism's exact role is debated.
 
 Type: explain

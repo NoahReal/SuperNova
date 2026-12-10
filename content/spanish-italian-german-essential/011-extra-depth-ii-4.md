@@ -65,49 +65,49 @@ German formal: Using ihr.
 Type: short
 Q: Do Italian nouns have gender?
 A: Yes, masculine or feminine.
-Choices: Lei. ; Good morning.
+Choices: Germanic. ; Hello.
 Why: Endings often show it. Saying neutral only.
 
 Type: short
 Q: How many genders does German have?
 A: Three, masculine, feminine and neuter.
-Choices: Hello in Spanish. ; Goodbye.
+Choices: Usted. ; Lei.
 Why: Der, die and das mark them. Saying two.
 
 Type: short
 Q: How many cases does German have?
 A: Four: nominative, accusative, dative and genitive.
-Choices: Three, masculine, feminine and neuter. ; Like ts.
+Choices: Like English v. ; Like ts.
 Why: Case changes articles. Saying two.
 
 Type: short
 Q: Where does the verb go in a German subordinate clause?
 A: At the end.
-Choices: Usted. ; For states, location and temporary conditions.
+Choices: Uno, due, tre. ; Like ts.
 Why: Word order changes. Putting it second.
 
 Type: recall
 Q: What is the verb-second rule in German?
 A: The conjugated verb is the second element in a main clause.
-Choices: Words in different languages with a shared origin and similar form. ; A verb whose action returns to the subject.
+Choices: Words in different languages with a shared origin and similar form. ; A word that looks similar but means something different.
 Why: It fixes order. Verb last.
 
 Type: short
 Q: How do Spanish speakers say formal you?
 A: Usted.
-Choices: Good morning or good day. ; Hello or goodbye informally.
+Choices: Thank you in Spanish. ; Three, masculine, feminine and neuter.
 Why: Tu is informal. Using vosotros only.
 
 Type: short
 Q: How do Italians say formal you?
 A: Lei.
-Choices: Eins, zwei, drei. ; Please.
+Choices: Eins, zwei, drei. ; A trilled consonant.
 Why: Tu is informal. Using voi.
 
 Type: short
 Q: How do Germans say formal you?
 A: Sie.
-Choices: Water. ; Yes, masculine or feminine.
+Choices: Eins, zwei, drei. ; A trilled consonant.
 Why: Du is informal. Using ihr.
 
 Type: explain

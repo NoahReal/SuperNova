@@ -30,32 +30,32 @@ Lighthouse of Alexandria: Destroyed by earthquakes.
 Type: short
 Q: Which seven wonder fits this description: Only one still standing.
 A: Great Pyramid of Giza
-Choices: New Seven Wonders ; Great Wall of China
+Choices: Ancient ; New Seven Wonders
 
 Type: short
 Q: Which seven wonder fits this description: Existence unproven.
 A: Hanging Gardens of Babylon
-Choices: New Seven Wonders ; Ancient
+Choices: Mausoleum at Halicarnassus ; Colossus of Rhodes
 
 Type: short
 Q: What is the list for Statue of Zeus at Olympia?
 A: Ancient
-Choices: New Seven Wonders ; Lighthouse of Alexandria
+Choices: Mausoleum at Halicarnassus ; New Seven Wonders
 
 Type: short
 Q: What is the list for Temple of Artemis?
 A: Ancient
-Choices: Hanging Gardens of Babylon ; Lighthouse of Alexandria
+Choices: Colossus of Rhodes ; Mausoleum at Halicarnassus
 
 Type: short
 Q: Which seven wonder fits this description: Destroyed, gave us the word "mausoleum."
 A: Mausoleum at Halicarnassus
-Choices: New Seven Wonders ; Ancient
+Choices: Great Wall of China ; Hanging Gardens of Babylon
 
 Type: short
 Q: Which seven wonder fits this description: Toppled by an earthquake.
 A: Colossus of Rhodes
-Choices: Lighthouse of Alexandria ; Great Pyramid of Giza
+Choices: Great Pyramid of Giza ; Great Wall of China
 
 Type: short
 Q: Which seven wonder fits this description: Destroyed by earthquakes.

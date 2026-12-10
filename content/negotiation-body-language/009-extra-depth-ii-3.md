@@ -65,50 +65,50 @@ Cross-cultural: Same.
 Type: short
 Q: How do deadlines affect negotiation?
 A: They pressure parties toward concessions.
-Choices: Confidence in many cultures. ; The first number influences the outcome.
+Choices: Understanding perspective to influence. ; Feeling obliged to return favours.
 Why: Time. None.
 
 Type: short
 Q: What is good cop bad cop?
 A: Contrasting tones to extract concessions.
-Choices: Understanding perspective to influence. ; Confidence in many cultures.
+Choices: Brief involuntary facial expressions. ; Preparation.
 Why: Tactic. Honest.
 
 Type: recall
 Q: What is nibbling?
 A: Asking for small extras at the end.
-Choices: Open how or what questions that invite problem solving. ; Meaning relies on context and implicit cues.
+Choices: It applied only to feelings in ambiguous messages. ; It pressures the other side to fill the gap.
 Why: Tactic. Opening.
 
 Type: short
 Q: Why must you be willing to walk away?
 A: It protects against bad deals.
-Choices: Receptiveness. ; It creates more trade-off opportunities.
+Choices: The first number influences the outcome. ; One cue alone is unreliable.
 Why: Power. Weak.
 
 Type: short
 Q: What is the key to negotiation success?
 A: Preparation.
 Also: Preparation
-Choices: Dividing a fixed pie. ; They pressure parties toward concessions.
+Choices: The overlap between parties' acceptable ranges. ; Deviations from normal behaviour are informative.
 Why: Know BATNA. Luck.
 
 Type: short
 Q: Why negotiate several issues together?
 A: It creates more trade-off opportunities.
-Choices: Understanding perspective to influence. ; Brief involuntary facial expressions.
+Choices: Preparation. ; Barely better than chance.
 Why: Packages. One.
 
 Type: short
 Q: What is a risk of deception?
 A: Lost trust and reputation.
-Choices: Underlying needs rather than stated positions. ; They pressure parties toward concessions.
+Choices: Best alternative to a negotiated agreement. ; Preparation.
 Why: Repeated games. None.
 
 Type: short
 Q: How do cultures differ in negotiation?
 A: In directness, time and relationships.
-Choices: Trust eases agreement. ; Feeling obliged to return favours.
+Choices: One cue alone is unreliable. ; They pressure parties toward concessions.
 Why: Context. Same.
 
 Type: explain

@@ -32,42 +32,42 @@ Which story is this: A shepherd boy kills the Philistine giant with a sling. Dav
 Type: short
 Q: Which story is this: God creates the world in six days and rests on the seventh, Adam and Eve in Eden.
 A: Creation in Genesis
-Choices: Ragnarök ; Osiris and Isis
+Choices: Narcissus ; Rama and Sita
 
 Type: short
 Q: Which story is this: Adam and Eve eat the forbidden fruit and are expelled from Eden.
 A: The Fall
-Choices: Narcissus ; The Prodigal Son
+Choices: Jonah and the whale ; Persephone and Hades
 
 Type: short
 Q: Which story is this: God floods the earth, Noah saves his family and the animals, the rainbow covenant.
 A: Noah's Ark
-Choices: Narcissus ; David and Goliath
+Choices: Creation in Genesis ; Jonah and the whale
 
 Type: short
 Q: Which story is this: Humans build a tower to heaven, God confuses their languages.
 A: Tower of Babel
-Choices: Osiris and Isis ; Daniel in the lions' den
+Choices: The Night Journey (Isra and Mi'raj) ; The Twelve Labours of Heracles
 
 Type: short
 Q: Which story is this: Abraham is told to sacrifice Isaac, an angel stops him.
 A: Binding of Isaac
-Choices: Pandora's box ; The Four Sights of the Buddha
+Choices: Creation in Genesis ; The Fall
 
 Type: short
 Q: Which story is this: Sold into slavery, Joseph rises to rule Egypt and forgives his brothers.
 A: Joseph and his brothers
-Choices: The Four Sights of the Buddha ; The Exodus
+Choices: The Four Sights of the Buddha ; Romulus and Remus
 
 Type: short
 Q: Which story is this: Moses leads Israel out of Egypt through the plagues and the parted sea.
 A: The Exodus
-Choices: Jonah and the whale ; Joseph and his brothers
+Choices: The Four Sights of the Buddha ; Rama and Sita
 
 Type: short
 Q: Which story is this: A shepherd boy kills the Philistine giant with a sling.
 A: David and Goliath
-Choices: Pandora's box ; Prometheus
+Choices: Osiris and Isis ; Pandora's box
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Creation in Genesis, The Fall, Noah's Ark, Tower of Babel).

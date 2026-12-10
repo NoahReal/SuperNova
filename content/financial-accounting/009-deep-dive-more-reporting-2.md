@@ -53,37 +53,37 @@ Consolidation: Hides segment detail.
 Type: short
 Q: What does debt-to-equity measure?
 A: Financial leverage.
-Choices: Operating, investing and financing. ; Whether statements are fairly presented.
+Choices: Operating, investing and financing. ; Investors need timely information.
 Why: High ratios mean more risk. Industry norms vary.
 
 Type: short
 Q: What is ROE?
 A: Net income divided by shareholders' equity.
-Choices: Whether statements are fairly presented. ; Financial leverage.
+Choices: Whether statements are fairly presented. ; Operating, investing and financing.
 Why: DuPont breaks it into margin, turnover and leverage. Leverage can inflate it.
 
 Type: short
 Q: What are the three cash flow categories?
 A: Operating, investing and financing.
-Choices: Net income divided by shareholders' equity. ; Financial leverage.
+Choices: Financial leverage. ; Whether statements are fairly presented.
 Why: Reconciles net income to cash. Profit does not equal cash.
 
 Type: recall
 Q: When is a contingent liability recorded?
 A: When loss is probable and can be estimated.
-Choices: Cost minus residual value divided by useful life. ; FIFO gives higher profit, LIFO gives lower profit and tax.
+Choices: Accounting and tax rules recognise income and expenses at different times. ; Most leases now appear on the balance sheet.
 Why: Otherwise disclosed in notes. Judgement involved.
 
 Type: recall
 Q: What is low-quality earnings?
 A: Profits boosted by accounting choices or one-offs.
-Choices: FIFO gives higher profit, LIFO gives lower profit and tax. ; When loss is probable and can be estimated.
+Choices: When control of goods or services passes to the customer. ; Accrual records when earned or incurred, not when cash moves.
 Why: Compare to cash flow. Hard to spot.
 
 Type: recall
 Q: What is consolidated reporting?
 A: Combining a parent and its subsidiaries as one entity.
-Choices: How often inventory is sold and replaced. ; Profits boosted by accounting choices or one-offs.
+Choices: How often inventory is sold and replaced. ; Accrual records when earned or incurred, not when cash moves.
 Why: Eliminates intercompany items. Hides segment detail.
 
 Type: explain

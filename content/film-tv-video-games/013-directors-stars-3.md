@@ -31,42 +31,42 @@ Michael B. Jordan: Won Best Actor in 2026 for Sinners.
 Type: short
 Q: Which directors & star fits this description: Forrest Gump, Toy Story.
 A: Tom Hanks
-Choices: Alfred Hitchcock ; James Cameron
+Choices: Charlie Chaplin ; Ryan Reynolds and Ryan Gosling
 
 Type: short
 Q: Which directors & star fits this description: Glory, Training Day.
 A: Denzel Washington
-Choices: Ryan Reynolds and Ryan Gosling ; Steven Spielberg
+Choices: Christopher Nolan ; Meryl Streep
 
 Type: short
 Q: Which directors & star fits this description: Titanic, The Revenant.
 A: Leonardo DiCaprio
-Choices: David Cronenberg ; Steven Spielberg
+Choices: Quentin Tarantino ; Ryan Reynolds and Ryan Gosling
 
 Type: short
 Q: Which directors & star fits this description: Canadian stars: Deadpool, La La Land and Barbie's Ken.
 A: Ryan Reynolds and Ryan Gosling
-Choices: Stanley Kubrick ; Steven Spielberg
+Choices: Meryl Streep ; Greta Gerwig
 
 Type: short
 Q: Which directors & star fits this description: Raised in Toronto, The Matrix, John Wick.
 A: Keanu Reeves
-Choices: Denis Villeneuve ; Marilyn Monroe
+Choices: Martin Scorsese ; Marilyn Monroe
 
 Type: short
 Q: Which directors & star fits this description: Only man with three Best Actor Oscars.
 A: Daniel Day-Lewis
-Choices: Keanu Reeves ; Hayao Miyazaki
+Choices: Katharine Hepburn ; Steven Spielberg
 
 Type: short
 Q: Which directors & star fits this description: Record four Best Actress Oscars.
 A: Katharine Hepburn
-Choices: Denzel Washington ; Tom Hanks
+Choices: David Cronenberg ; Keanu Reeves
 
 Type: short
 Q: Which directors & star fits this description: Won Best Actor in 2026 for Sinners.
 A: Michael B. Jordan
-Choices: Marilyn Monroe ; Meryl Streep
+Choices: Martin Scorsese ; Denzel Washington
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tom Hanks, Denzel Washington, Leonardo DiCaprio, Ryan Reynolds and Ryan Gosling).

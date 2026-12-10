@@ -59,43 +59,43 @@ Supreme Court: Twelve.
 Type: recall
 Q: What was Watergate?
 A: A scandal leading to Nixon's 1974 resignation.
-Choices: Declared enslaved people in rebel states free. ; Banned discrimination in public places and employment.
+Choices: The belief in US expansion across the continent. ; European colonization in the Americas was unwelcome.
 Why: Cover-up. War.
 
 Type: recall
 Q: What is the Electoral College?
 A: The system electing the president by state electors.
-Choices: European colonization in the Americas was unwelcome. ; The right to keep and bear arms.
+Choices: Declared enslaved people in rebel states free. ; Banned discrimination in public places and employment.
 Why: 270 to win. Popular vote.
 
 Type: short
 Q: What are checks and balances?
 A: Each branch limits the others.
-Choices: 1861 to 1865. ; Abolished slavery.
+Choices: 1929 through the 1930s. ; Reform of industry, politics and society.
 Why: Prevents tyranny. None.
 
 Type: short
 Q: How can Congress override a veto?
 A: Two-thirds vote of both houses.
-Choices: By state population. ; 1929 through the 1930s.
+Choices: By state population. ; Roosevelt's relief, recovery and reform programs.
 Why: Limits the president. Simple.
 
 Type: short
 Q: How many senators does each state have?
 A: Two.
-Choices: Two-thirds vote of both houses. ; Segregation laws in the South.
+Choices: July 4, 1776. ; Due process and protection against self-incrimination.
 Why: Equal representation. By population.
 
 Type: short
 Q: How is House representation set?
 A: By state population.
-Choices: Outlawed discriminatory voting practices. ; 1973 withdrawal, 1975 fall of Saigon.
+Choices: The first ten amendments. ; Balanced slave and free states.
 Why: 435 seats. Equal.
 
 Type: short
 Q: How many justices sit on the Supreme Court?
 A: Nine.
-Choices: Religion, speech, press, assembly and petition. ; The first ten amendments.
+Choices: 1861 to 1865. ; The first ten amendments.
 Why: Appointed for life. Twelve.
 
 Type: explain

@@ -62,43 +62,43 @@ Fixed vs variable mortgage: Prepayment penalties differ.
 Type: recall
 Q: What is the 50/30/20 budgeting rule?
 A: Fifty percent needs, thirty wants, twenty savings and debt.
-Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; Small fees compound into large costs over decades.
+Choices: Half of the gain is taxable at your marginal rate. ; A deduction lowers taxable income, a credit lowers tax directly.
 Why: A rough guide. High-cost cities may not fit.
 
 Type: short
 Q: What does pay yourself first mean?
 A: Save automatically before spending the rest.
-Choices: It's free money that boosts savings. ; Inflation erodes purchasing power.
+Choices: Pay smallest debts first for motivation. ; It lowers the loan and interest.
 Why: It builds habit. Needs a realistic income plan.
 
 Type: recall
 Q: Why pay off high-interest debt first?
 A: It costs more than most investments earn.
-Choices: A lender's check when you apply, which can lower your score slightly. ; The share of your credit limit you use.
+Choices: The share of your credit limit you use. ; Half of the gain is taxable at your marginal rate.
 Why: The avalanche method targets highest rates. Small wins matter too.
 
 Type: short
 Q: What is the debt snowball method?
 A: Pay smallest debts first for motivation.
-Choices: It's free money that boosts savings. ; Inflation erodes purchasing power.
+Choices: It's free money that boosts savings. ; It lowers the loan and interest.
 Why: Cost more than avalanche. Psychology matters.
 
 Type: recall
 Q: What is credit utilisation?
 A: The share of your credit limit you use.
-Choices: A Canadian account combining deductible contributions and tax-free withdrawal for a first home. ; A Canadian plan with government grants for education savings.
+Choices: A lender's check when you apply, which can lower your score slightly. ; Fifty percent needs, thirty wants, twenty savings and debt.
 Why: Keep it under about 30 percent. High use lowers scores.
 
 Type: recall
 Q: What is a hard credit inquiry?
 A: A lender's check when you apply, which can lower your score slightly.
-Choices: A Canadian account combining deductible contributions and tax-free withdrawal for a first home. ; Bad returns early in retirement hurt more.
+Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; A Canadian plan with government grants for education savings.
 Why: Soft checks don't. Many hard inquiries hurt.
 
 Type: recall
 Q: What is the trade-off between fixed and variable mortgages?
 A: Fixed gives certainty, variable can be cheaper but risks rate rises.
-Choices: Fifty percent needs, thirty wants, twenty savings and debt. ; Interest is charged on a large balance first.
+Choices: Small fees compound into large costs over decades. ; How much loss you can accept without panic.
 Why: Rates change at renewal. Prepayment penalties differ.
 
 Type: explain

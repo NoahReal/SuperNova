@@ -62,7 +62,7 @@ Road diet: Drivers may protest.
 Type: recall
 Q: What is floor area ratio (FAR)?
 A: Total building floor area divided by lot size.
-Choices: Building components are made in a factory and assembled on site. ; Groups of city blocks closed to through traffic, as in Barcelona.
+Choices: Lively mixed-use streets create safe, thriving neighbourhoods. ; Reducing car lanes to add bike lanes or sidewalks.
 Why: It limits building bulk. Strict FAR constrains housing supply.
 
 Type: short
@@ -73,31 +73,31 @@ Why: It limits density. It raises housing costs.
 Type: recall
 Q: What is gentle density?
 A: Adding duplexes and small apartments in low-rise areas.
-Choices: They carry loads on a skeleton, so walls need not be thick. ; Scale is small and zoning, financing and transport are hard.
+Choices: They insulate, absorb rain and reduce heat. ; Reducing car lanes to add bike lanes or sidewalks.
 Why: It adds homes without towers. It needs zoning changes.
 
 Type: recall
 Q: What is inclusionary zoning?
 A: Rules requiring developers to include affordable units.
-Choices: Roads and pipes must stretch further per resident. ; Building components are made in a factory and assembled on site.
+Choices: Lively mixed-use streets create safe, thriving neighbourhoods. ; Adding duplexes and small apartments in low-rise areas.
 Why: It adds affordable homes without public money. It may reduce overall building.
 
 Type: recall
 Q: What is an urban growth boundary?
 A: A line around a city limiting sprawl.
-Choices: Roads and pipes must stretch further per resident. ; Rain can't soak in, so runoff overwhelms drains.
+Choices: Engineered wood panels used for tall buildings. ; It was cheap, strong and moulded into any shape.
 Why: Portland, Oregon uses one. It can raise land prices inside.
 
 Type: recall
 Q: What are complete streets?
 A: Streets designed for walking, cycling, transit and cars.
-Choices: Groups of city blocks closed to through traffic, as in Barcelona. ; Total building floor area divided by lot size.
+Choices: Engineered wood panels used for tall buildings. ; Total building floor area divided by lot size.
 Why: They improve safety. They can reduce parking.
 
 Type: recall
 Q: What is a road diet?
 A: Reducing car lanes to add bike lanes or sidewalks.
-Choices: Adding duplexes and small apartments in low-rise areas. ; Building components are made in a factory and assembled on site.
+Choices: They insulate, absorb rain and reduce heat. ; They carry loads on a skeleton, so walls need not be thick.
 Why: It lowers crashes. Drivers may protest.
 
 Type: explain

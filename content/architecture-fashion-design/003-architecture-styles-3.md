@@ -29,37 +29,37 @@ Sustainable / green: Energy efficiency, green roofs, mass timber.
 Type: short
 Q: Which architecture style fits this description: Chrysler Building, Empire State Building.
 A: Art Deco
-Choices: Victorian ; Baroque
+Choices: Roman ; Chicago School / early skyscrapers
 
 Type: short
 Q: Which architecture style fits this description: "Form follows function," glass, steel, no ornament
 A: Bauhaus / International Style
-Choices: Brutalism ; Postmodernism
+Choices: Deconstructivism ; Victorian
 
 Type: short
 Q: Which architecture style fits this description: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall.
 A: Brutalism
-Choices: Sustainable / green ; Renaissance
+Choices: Roman ; Baroque
 
 Type: short
 Q: Which architecture style fits this description: Playful references, colour, mixing styles
 A: Postmodernism
-Choices: Victorian ; Brutalism
+Choices: Byzantine ; Renaissance
 
 Type: short
 Q: Which architecture style fits this description: Guggenheim Bilbao (Frank Gehry, Toronto-born).
 A: Deconstructivism
-Choices: Brutalism ; Art Deco
+Choices: Brutalism ; Ancient Egyptian
 
 Type: short
 Q: Which architecture style fits this description: Centre Pompidou, Lloyd's building.
 A: High-tech
-Choices: Art Nouveau ; Gothic Revival
+Choices: Roman ; Ancient Egyptian
 
 Type: short
 Q: Which architecture style fits this description: Energy efficiency, green roofs, mass timber
 A: Sustainable / green
-Choices: Baroque ; Brutalism
+Choices: Chicago School / early skyscrapers ; Renaissance
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Art Deco, Bauhaus / International Style, Brutalism, Postmodernism).

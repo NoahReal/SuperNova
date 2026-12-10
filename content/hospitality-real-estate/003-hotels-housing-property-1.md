@@ -62,13 +62,13 @@ Casino economics: Regulation and high licensing costs limit entry.
 Type: recall
 Q: How do hotel brands make money?
 A: Mostly by fees from owners under franchise or management contracts, not by owning hotels.
-Choices: Payments stay constant, with early payments mostly interest and later ones mostly principal. ; A company owning income-producing property that must distribute most of its income to shareholders.
+Choices: Payments stay constant, with early payments mostly interest and later ones mostly principal. ; Debt amplifies returns on equity when property income exceeds interest.
 Why: Asset-light models grow fast with little capital. Owners bear the risk when revenue drops.
 
 Type: recall
 Q: Why do investors use leverage?
 A: Debt amplifies returns on equity when property income exceeds interest.
-Choices: House edge guarantees a small average profit on each bet, plus hotel, food and entertainment. ; Payments stay constant, with early payments mostly interest and later ones mostly principal.
+Choices: Mostly by fees from owners under franchise or management contracts, not by owning hotels. ; Remote work cut demand, lowering occupancy and values, especially in older buildings.
 Why: A small down payment controls a large asset. Falling values or rising rates can wipe out equity.
 
 Type: recall
@@ -80,25 +80,25 @@ Why: Tax advantages require passing income through. Payout rules limit retained 
 Type: recall
 Q: How does zoning affect housing costs?
 A: Restricting density limits supply, raising prices in high-demand cities.
-Choices: Payments stay constant, with early payments mostly interest and later ones mostly principal. ; Debt amplifies returns on equity when property income exceeds interest.
+Choices: House edge guarantees a small average profit on each bet, plus hotel, food and entertainment. ; Mostly by fees from owners under franchise or management contracts, not by owning hotels.
 Why: Minimum lot sizes and height limits cap building. Relaxing zoning faces local opposition.
 
 Type: recall
 Q: How does a fixed-rate mortgage work?
 A: Payments stay constant, with early payments mostly interest and later ones mostly principal.
-Choices: House edge guarantees a small average profit on each bet, plus hotel, food and entertainment. ; Mostly by fees from owners under franchise or management contracts, not by owning hotels.
+Choices: House edge guarantees a small average profit on each bet, plus hotel, food and entertainment. ; Remote work cut demand, lowering occupancy and values, especially in older buildings.
 Why: Amortization schedule front-loads interest. Fixed rates carry a premium over variable rates, with refinancing risk.
 
 Type: recall
 Q: Why did offices struggle after 2020?
 A: Remote work cut demand, lowering occupancy and values, especially in older buildings.
-Choices: A company owning income-producing property that must distribute most of its income to shareholders. ; Restricting density limits supply, raising prices in high-demand cities.
+Choices: Payments stay constant, with early payments mostly interest and later ones mostly principal. ; A company owning income-producing property that must distribute most of its income to shareholders.
 Why: Leases roll over slowly, so the effect unfolds over years. Conversion to housing is costly and often impractical.
 
 Type: recall
 Q: How do casinos earn money?
 A: House edge guarantees a small average profit on each bet, plus hotel, food and entertainment.
-Choices: Mostly by fees from owners under franchise or management contracts, not by owning hotels. ; Remote work cut demand, lowering occupancy and values, especially in older buildings.
+Choices: Restricting density limits supply, raising prices in high-demand cities. ; Mostly by fees from owners under franchise or management contracts, not by owning hotels.
 Why: Large volume makes returns predictable. Regulation and high licensing costs limit entry.
 
 Type: explain

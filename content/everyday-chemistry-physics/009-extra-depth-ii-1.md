@@ -68,49 +68,49 @@ Capillary action: Blaming pumps.
 Type: short
 Q: At what temperature does water boil at sea level?
 A: 100 degrees Celsius.
-Choices: Trades force for distance. ; A vacuum limits conduction and convection.
+Choices: Sound reflected back from a surface. ; Water.
 Why: Pressure changes it. Using 90.
 
 Type: short
 Q: What happens to water as it freezes?
 A: It expands about 9 percent.
-Choices: Voltage is shared among them. ; Trades force for distance.
+Choices: Trades force for distance. ; A vacuum limits conduction and convection.
 Why: Ice floats. Saying it shrinks.
 
 Type: short
 Q: Why does food cook slower at altitude?
 A: Lower pressure lowers boiling point.
-Choices: Conduction, convection and radiation. ; About 2.
+Choices: A vacuum limits conduction and convection. ; It expands about 9 percent.
 Why: Water boils cooler. Blaming oxygen.
 
 Type: short
 Q: Why does a pressure cooker cook faster?
 A: Higher pressure raises the boiling point.
-Choices: Voltage is shared among them. ; It ferments sugar, producing carbon dioxide.
+Choices: A vacuum limits conduction and convection. ; About 2.
 Why: Hotter water cooks faster. Saying steam only.
 
 Type: recall
 Q: Why is salt spread on icy roads?
 A: It lowers the freezing point of water.
-Choices: The tendency of liquid surfaces to resist stretching. ; Reduces the force needed by increasing rope length.
+Choices: AC reverses direction, DC flows one way. ; No, all fall at the same rate.
 Why: Brine melts ice. Saying it warms.
 
 Type: recall
 Q: How does soap clean?
 A: Molecules bind oil on one end and water on the other.
-Choices: It needs a medium to travel through. ; The acidity or alkalinity of a solution.
+Choices: Reduces the force needed by increasing rope length. ; A force resisting relative motion between surfaces.
 Why: It lifts grease. Saying it kills dirt.
 
 Type: recall
 Q: What is surface tension?
 A: The tendency of liquid surfaces to resist stretching.
-Choices: Liquid rising in narrow tubes due to adhesion and cohesion. ; It needs a medium to travel through.
+Choices: Air scatters blue light more than red. ; They make water molecules rotate, producing heat.
 Why: It lets insects walk on water. Calling it density.
 
 Type: recall
 Q: What is capillary action?
 A: Liquid rising in narrow tubes due to adhesion and cohesion.
-Choices: Light passes through more atmosphere, scattering blue away. ; AC reverses direction, DC flows one way.
+Choices: Light passes through more atmosphere, scattering blue away. ; A buildup of electric charge from friction.
 Why: Plants use it. Blaming pumps.
 
 Type: explain

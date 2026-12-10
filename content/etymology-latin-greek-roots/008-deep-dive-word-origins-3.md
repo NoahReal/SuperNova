@@ -53,37 +53,37 @@ Portmanteau: Many are informal.
 Type: recall
 Q: What does cogn mean?
 A: To know, as in recognise and cognition.
-Choices: To send, as in submit and mission. ; To build, as in structure and construct.
+Choices: To hear, as in audience and audible. ; To send, as in submit and mission.
 Why: Incognito means unknown. Cognizant means aware.
 
 Type: recall
 Q: How do negative prefixes differ?
 A: Un attaches to Germanic words, in to Latin ones.
-Choices: To know, as in recognise and cognition. ; To hear, as in audience and audible.
+Choices: To see, as in video and vision. ; To send, as in submit and mission.
 Why: Unhappy versus inactive. Exceptions exist.
 
 Type: recall
 Q: Why does English have so many French words?
 A: The Norman Conquest of 1066 made French the language of power.
-Choices: To look at, as in telescope and microscope. ; To throw, as in project and reject.
+Choices: To believe, as in credit and incredible. ; To throw, as in project and reject.
 Why: Law and food words are French. English kept Germanic basics.
 
 Type: short
 Q: What are the plurals of datum and criterion?
 A: Data and criteria.
-Choices: Earth, as in geography and geology. ; Sound, as in phone and symphony.
+Choices: Sound, as in phone and symphony. ; Water, as in hydrate and hydroelectric.
 Why: Latin plurals persist in science. Many now use data as singular.
 
 Type: recall
 Q: What is an eponym?
 A: A word named after a person, like sandwich from the Earl of Sandwich.
-Choices: To lead, as in educate and conduct. ; To know, as in recognise and cognition.
+Choices: Un attaches to Germanic words, in to Latin ones. ; To build, as in structure and construct.
 Why: Boycott comes from Captain Boycott. Many scientific units are eponyms.
 
 Type: recall
 Q: What is a portmanteau?
 A: A word blending two others, like brunch.
-Choices: To go, as in proceed and recede. ; To know, as in recognise and cognition.
+Choices: To send, as in submit and mission. ; To know, as in recognise and cognition.
 Why: Smog is smoke and fog. Many are informal.
 
 Type: explain

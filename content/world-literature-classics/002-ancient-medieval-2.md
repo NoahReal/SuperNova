@@ -47,31 +47,31 @@ Beowulf: Christian and pagan elements.
 Type: recall
 Q: What is the Mahabharata?
 A: A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
-Choices: Nine circles of Hell, with sinners placed by sin. ; The wrath of Achilles during the Trojan War.
+Choices: It is one of the oldest surviving literary works, from Mesopotamia. ; Nine circles of Hell, with sinners placed by sin.
 Why: Longest epic poem. Explores dharma.
 
 Type: recall
 Q: What is the frame of One Thousand and One Nights?
 A: Scheherazade tells stories to delay her execution.
-Choices: It gave Rome a founding epic linking it to Troy. ; A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
+Choices: Nine circles of Hell, with sinners placed by sin. ; An Old English epic of a hero fighting monsters.
 Why: Stories nested within stories. Compiled over centuries.
 
 Type: recall
 Q: How is Dante's Inferno structured?
 A: Nine circles of Hell, with sinners placed by sin.
-Choices: An Old English epic of a hero fighting monsters. ; Purging pity and fear through watching suffering on stage.
+Choices: It gave Rome a founding epic linking it to Troy. ; Scheherazade tells stories to delay her execution.
 Why: Part of the Divine Comedy. Reflects medieval politics.
 
 Type: recall
 Q: Why is The Tale of Genji important?
 A: Often called the first novel, written by Murasaki Shikibu in Heian Japan.
-Choices: It is one of the oldest surviving literary works, from Mesopotamia. ; The wrath of Achilles during the Trojan War.
+Choices: The wrath of Achilles during the Trojan War. ; Nine circles of Hell, with sinners placed by sin.
 Why: Court life and emotion. Hard to translate.
 
 Type: recall
 Q: What is Beowulf?
 A: An Old English epic of a hero fighting monsters.
-Choices: Oedipus's efforts to avoid his fate bring it about. ; Nine circles of Hell, with sinners placed by sin.
+Choices: Scheherazade tells stories to delay her execution. ; Purging pity and fear through watching suffering on stage.
 Why: Oral origin. Christian and pagan elements.
 
 Type: explain

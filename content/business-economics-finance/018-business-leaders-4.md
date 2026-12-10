@@ -31,42 +31,42 @@ Ted Rogers: Cable and wireless giant.
 Type: short
 Q: Which business leader fits this description: Fast fashion pioneer.
 A: Amancio Ortega
-Choices: Tobias Lütke ; Jack Welch
+Choices: Mukesh Ambani ; Warren Buffett
 
 Type: short
 Q: Which business leader fits this description: Airlines, music, space tourism.
 A: Richard Branson
-Choices: Mukesh Ambani ; Sam Walton
+Choices: Bill Gates ; Warren Buffett
 
 Type: short
 Q: Which business leader fits this description: Asia's richest person for much of the 2010s–2020s.
 A: Mukesh Ambani
-Choices: Lord Thomson of Fleet ; Jeff Bezos
+Choices: Masayoshi Son ; John D. Rockefeller
 
 Type: short
 Q: Which business leader fits this description: Expanded Tata globally (Jaguar Land Rover).
 A: Ratan Tata
-Choices: Sam Walton ; Jeff Bezos
+Choices: Jamie Dimon ; Larry Fink
 
 Type: short
 Q: Which business leader fits this description: Huge tech investor (Vision Fund).
 A: Masayoshi Son
-Choices: Richard Branson ; Warren Buffett
+Choices: Mukesh Ambani ; Ted Rogers
 
 Type: short
 Q: Which business leader fits this description: Newspaper empire, family now controls Thomson Reuters.
 A: Lord Thomson of Fleet
-Choices: Bill Gates ; Warren Buffett
+Choices: J. P. Morgan ; Larry Fink
 
 Type: short
 Q: Which business leader fits this description: Built a Maritime empire in oil, forestry and shipping.
 A: K. C. Irving
-Choices: Ratan Tata ; John D. Rockefeller
+Choices: Richard Branson ; Indra Nooyi
 
 Type: short
 Q: Which business leader fits this description: Cable and wireless giant.
 A: Ted Rogers
-Choices: Jamie Dimon ; Larry Fink
+Choices: Tobias Lütke ; Jeff Bezos
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amancio Ortega, Richard Branson, Mukesh Ambani, Ratan Tata).

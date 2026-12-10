@@ -31,42 +31,42 @@ Nighthawks: Late-night diner seen through a big window.
 Type: short
 Q: Which famous work fits this description: Figure clutching its face under a blood-red sky.
 A: The Scream
-Choices: Salvator Mundi ; A Sunday on La Grande Jatte
+Choices: Venus of Willendorf ; The Starry Night
 
 Type: short
 Q: Which famous work fits this description: Embracing couple wrapped in gold patterns.
 A: The Kiss
-Choices: The Scream ; The Third of May 1808
+Choices: Winged Victory of Samothrace ; Nighthawks
 
 Type: short
 Q: Which famous work fits this description: Five fractured female figures that launched Cubism.
 A: Les Demoiselles d'Avignon
-Choices: Sunflowers ; The Last Supper
+Choices: Fountain ; Nighthawks
 
 Type: short
 Q: Which famous work fits this description: Black-and-white scream against the bombing of a Basque town.
 A: Guernica
-Choices: Les Demoiselles d'Avignon ; Impression, Sunrise
+Choices: Venus of Willendorf ; The Persistence of Memory
 
 Type: short
 Q: Which famous work fits this description: A urinal signed "R. Mutt" that asked "what is art?"
 A: Fountain
-Choices: The School of Athens ; Campbell's Soup Cans
+Choices: The Night Watch ; Christ the Redeemer
 
 Type: short
 Q: Which famous work fits this description: Melting pocket watches in a dreamlike landscape.
 A: The Persistence of Memory
-Choices: Christ the Redeemer ; The Jack Pine
+Choices: Venus de Milo ; Sistine Chapel ceiling
 
 Type: short
 Q: Which famous work fits this description: Stern farmer with pitchfork beside a woman.
 A: American Gothic
-Choices: Venus of Willendorf ; The Starry Night
+Choices: David ; Guernica
 
 Type: short
 Q: Which famous work fits this description: Late-night diner seen through a big window.
 A: Nighthawks
-Choices: Winged Victory of Samothrace ; American Gothic
+Choices: Winged Victory of Samothrace ; The Jack Pine
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Scream, The Kiss, Les Demoiselles d'Avignon, Guernica).

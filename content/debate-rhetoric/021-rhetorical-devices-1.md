@@ -30,37 +30,37 @@ Antithesis: Placing contrasting ideas side by side in parallel structure.
 Type: short
 Q: Which rhetorical device fits this description: An appeal to the speaker's credibility or character
 A: Ethos
-Choices: Alliteration ; Tricolon
+Choices: Understatement (meiosis) ; Antithesis
 
 Type: short
 Q: Which rhetorical device fits this description: An appeal to the audience's emotions
 A: Pathos
-Choices: Antithesis ; Ethos
+Choices: Chiasmus ; Understatement (meiosis)
 
 Type: short
 Q: Which rhetorical device fits this description: Presenting statistics and a clear argument
 A: Logos
-Choices: Rule of three ; Understatement (meiosis)
+Choices: Pleonasm ; Hyperbole
 
 Type: short
 Q: Which rhetorical device fits this description: Making an argument at the right moment or using the opportune time
 A: Kairos
-Choices: Pathos ; Tricolon
+Choices: Epistrophe ; Antithesis
 
 Type: short
 Q: Which rhetorical device fits this description: Repeating a word or phrase at the start of successive clauses
 A: Anaphora
-Choices: Hypophora ; Ethos
+Choices: Epistrophe ; Metaphor
 
 Type: short
 Q: Which rhetorical device fits this description: "of the people, by the people, for the people"-style endings
 A: Epistrophe
-Choices: Zeugma ; Pathos
+Choices: Rule of three ; Asyndeton
 
 Type: short
 Q: Which rhetorical device fits this description: Placing contrasting ideas side by side in parallel structure
 A: Antithesis
-Choices: Irony ; Parallelism
+Choices: Rhetorical question ; Zeugma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethos, Pathos, Logos, Kairos).

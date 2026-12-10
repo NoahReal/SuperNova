@@ -59,43 +59,43 @@ Carboniferous: Desert.
 Type: recall
 Q: What is a half-life?
 A: The time for half a radioactive sample to decay.
-Choices: A rapid diversification of animal life about 540 million years ago. ; With an asteroid impact extinction about 66 million years ago.
+Choices: It uses known decay rates of radioactive isotopes. ; A gap in the rock record from erosion or no deposition.
 Why: It is constant. Total decay time.
 
 Type: recall
 Q: What is uranium-lead dating good for?
 A: Very old rocks, millions to billions of years.
-Choices: A rapid diversification of animal life about 540 million years ago. ; A gap in the rock record from erosion or no deposition.
+Choices: A fish with limb-like fins, a transitional form. ; A rapid diversification of animal life about 540 million years ago.
 Why: Zircon is used. Recent items.
 
 Type: short
 Q: What are the eras of the Phanerozoic?
 A: Paleozoic, Mesozoic and Cenozoic.
-Choices: Sediment layers are deposited flat. ; A mass extinction tied to glaciation.
+Choices: Giant dinosaurs and early birds. ; The Age of Fishes.
 Why: They follow Precambrian. Naming Archean.
 
 Type: recall
 Q: What was the Cambrian explosion?
 A: A rapid diversification of animal life about 540 million years ago.
-Choices: A gap in the rock record from erosion or no deposition. ; It uses known decay rates of radioactive isotopes.
+Choices: A 3.2 million year old Australopithecus afarensis. ; The impact crater in Mexico tied to the dinosaur extinction.
 Why: Hard parts appeared. Saying first life.
 
 Type: short
 Q: What ended the Ordovician?
 A: A mass extinction tied to glaciation.
-Choices: Vast coal forests. ; Five.
+Choices: The formation of new species. ; Paleozoic, Mesozoic and Cenozoic.
 Why: It was one of the big five. Saying asteroid.
 
 Type: short
 Q: What is the Devonian known as?
 A: The Age of Fishes.
-Choices: Sediment layers are deposited flat. ; About 50,000 years.
+Choices: The formation of new species. ; Repeated ice ages and human evolution.
 Why: Tetrapods emerged. Age of reptiles.
 
 Type: short
 Q: What formed in the Carboniferous?
 A: Vast coal forests.
-Choices: Repeated ice ages and human evolution. ; The Age of Fishes.
+Choices: An early bird-like dinosaur with feathers. ; About 50,000 years.
 Why: Oxygen was high. Desert.
 
 Type: explain

@@ -68,49 +68,49 @@ Biosimilar: Identical.
 Type: short
 Q: How long does drug development usually take?
 A: About 10 to 15 years.
-Choices: Paying a fixed amount per patient. ; Sicker people more likely buy insurance.
+Choices: Capacity limits against demand. ; Government funds and provides care.
 Why: Costly. Two.
 
 Type: recall
 Q: What are the clinical trial phases?
 A: Phase I safety, II efficacy, III large confirmation.
-Choices: Approves drugs and devices in the US. ; Federal insurance for people 65 and over.
+Choices: A quality-adjusted life year used to evaluate treatments. ; First point of contact for routine care.
 Why: Then approval. One.
 
 Type: recall
 Q: What does the FDA do?
 A: Approves drugs and devices in the US.
-Choices: A quality-adjusted life year used to evaluate treatments. ; A drug for a rare disease with incentives.
+Choices: Revenue drop when a drug loses exclusivity. ; A quality-adjusted life year used to evaluate treatments.
 Why: Regulator. Insurer.
 
 Type: short
 Q: What does Health Canada do?
 A: Regulates drugs and devices in Canada.
-Choices: Insured people may overuse care. ; Population-level prevention.
+Choices: Aging, technology and prices. ; Drugs made from living cells.
 Why: Federal. Provincial.
 
 Type: recall
 Q: What is a generic drug?
 A: A copy with the same active ingredient after patent expiry.
-Choices: Approves drugs and devices in the US. ; Public administration, comprehensiveness, universality, portability and accessibility.
+Choices: Phase I safety, II efficacy, III large confirmation. ; Public administration, comprehensiveness, universality, portability and accessibility.
 Why: Cheaper. New.
 
 Type: recall
 Q: What is a patent cliff?
 A: Revenue drop when a drug loses exclusivity.
-Choices: A copy with the same active ingredient after patent expiry. ; Phase I safety, II efficacy, III large confirmation.
+Choices: A quality-adjusted life year used to evaluate treatments. ; Approves drugs and devices in the US.
 Why: Generics. Rise.
 
 Type: short
 Q: What are biologics?
 A: Drugs made from living cells.
-Choices: Evaluating the value of treatments. ; Government funds and provides care.
+Choices: Insured people may overuse care. ; Sicker people more likely buy insurance.
 Why: Complex. Chemical.
 
 Type: short
 Q: What is a biosimilar?
 A: A near copy of a biologic.
-Choices: Burnout and demographic pressures. ; Bias and errors in models.
+Choices: Regulates drugs and devices in Canada. ; A list of covered drugs.
 Why: Cheaper. Identical.
 
 Type: explain

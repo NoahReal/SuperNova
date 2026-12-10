@@ -65,49 +65,49 @@ Exponential growth: Real systems saturate, so pure exponentials only hold for li
 Type: recall
 Q: What formula does integration by parts use?
 A: The integral of u dv equals uv minus the integral of v du.
-Choices: A point where f'(x) = 0 or f'(x) does not exist. ; The net signed area between the graph of f and the x-axis from a to b.
+Choices: The value a function approaches as input approaches a point. ; The accumulated total, such as area under a curve.
 Why: It is the product rule run backwards. A poor choice of u and dv can make the integral harder, not easier.
 
 Type: recall
 Q: What makes an integral improper?
 A: An infinite limit of integration or an integrand that is unbounded on the interval.
-Choices: The accumulated total, such as area under a curve. ; Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a).
+Choices: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a). ; It approximates a function near a point as a polynomial built from its derivatives at that point.
 Why: It is defined as a limit of ordinary integrals. Some converge to a finite value and others diverge, like 1/x^2 versus 1/x from 1 to infinity.
 
 Type: recall
 Q: When can L'Hopital's rule be applied?
 A: To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
-Choices: The rate of change in one variable holding others fixed. ; A corner, a vertical tangent, a jump or a cusp.
+Choices: The rate of change in one variable holding others fixed. ; A point where the concavity of the graph changes, typically where f'' changes sign.
 Why: Near the limit point both functions change in proportion to their derivatives. It is invalid if the form is not indeterminate, and it does not use the quotient rule.
 
 Type: recall
 Q: What does a Taylor series do?
 A: It approximates a function near a point as a polynomial built from its derivatives at that point.
-Choices: When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral. ; Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a).
+Choices: A 25 by 25 square, area 625. ; The rate of change is proportional to the current amount, giving y = y0 e^(kt).
 Why: Each higher derivative adds a correction term matching the function's shape more closely. The approximation is only good near the centre and may not converge everywhere.
 
 Type: recall
 Q: What are the three conditions for continuity at a point?
 A: The function is defined there, the limit exists there, and the limit equals the function value.
-Choices: A function F whose derivative is f. ; The rate of change is proportional to the current amount.
+Choices: It approximates a function near a point as a polynomial built from its derivatives at that point. ; When differentiating a function inside another function.
 Why: The graph has no hole, jump or break at the point. Continuous does not imply differentiable.
 
 Type: recall
 Q: What does the gradient vector of a function point toward?
 A: The direction of steepest increase of the function.
-Choices: The instantaneous rate of change, which is the slope of the tangent line at that point. ; The instantaneous rate of change, or slope of the tangent line.
+Choices: The rate of change in one variable holding others fixed. ; The instantaneous rate of change, or slope of the tangent line.
 Why: Its components are the partial derivatives, and its length is the steepest slope. It is zero at critical points, which can be maxima, minima or saddles.
 
 Type: recall
 Q: How does gradient descent minimize a function?
 A: It repeatedly steps in the direction opposite the gradient.
-Choices: Composite functions such as sin(3x) and e^(x^2). ; The function is defined there, the limit exists there, and the limit equals the function value.
+Choices: An equation relating a function to its derivatives, modelling change. ; The instantaneous rate of change, which is the slope of the tangent line at that point.
 Why: Each small step decreases the function value when the step size is small enough. Too large a step overshoots, and non-convex functions can trap it in a local minimum.
 
 Type: recall
 Q: What does dy/dt = ky say about y?
 A: The rate of change is proportional to the current amount, giving y = y0 e^(kt).
-Choices: The accumulated total, such as area under a curve. ; To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
+Choices: The rate of change in one variable holding others fixed. ; The derivative of y = f(x) with respect to x.
 Why: Growth feeds on itself, so the larger y gets, the faster it grows. Real systems saturate, so pure exponentials only hold for limited periods.
 
 Type: explain

@@ -68,49 +68,49 @@ Gettysburg: The war lasted almost two more years.
 Type: recall
 Q: What happened at Thermopylae in 480 BC?
 A: A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked.
-Choices: Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy. ; US forces sank four Japanese carriers, turning the Pacific War.
+Choices: The 1066 battle in which William of Normandy defeated Harold and became king of England. ; Longbowmen cut down French knights stuck in mud on a narrow front.
 Why: The narrow pass negated numbers. Greek losses were heavy.
 
 Type: recall
 Q: Why is Cannae a classic battle?
 A: At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
-Choices: The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front. ; A 1916 World War I offensive with over a million casualties and little territorial gain.
+Choices: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule. ; A coordinated North Vietnamese and Viet Cong attack across South Vietnam.
 Why: His weak centre drew Romans in while the wings closed. Rome refused to make peace and won the war.
 
 Type: recall
 Q: What was the Battle of Hastings?
 A: The 1066 battle in which William of Normandy defeated Harold and became king of England.
-Choices: A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean. ; A US-led coalition expelled Iraq from Kuwait in a brief campaign built on air power.
+Choices: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule. ; Longbowmen cut down French knights stuck in mud on a narrow front.
 Why: Norman cavalry broke the Saxon shield wall. It transformed English language and aristocracy.
 
 Type: recall
 Q: How did the English win at Agincourt in 1415?
 A: Longbowmen cut down French knights stuck in mud on a narrow front.
-Choices: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule. ; US forces sank four Japanese carriers, turning the Pacific War.
+Choices: US forces sank four Japanese carriers, turning the Pacific War. ; The June 6, 1944 Allied landing in Normandy, including Canadians at Juno Beach.
 Why: Terrain favoured the defenders. It did not secure lasting victory in the war.
 
 Type: recall
 Q: What was the Battle of Lepanto?
 A: A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
-Choices: The June 6, 1944 Allied landing in Normandy, including Canadians at Juno Beach. ; A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked.
+Choices: The June 6, 1944 Allied landing in Normandy, including Canadians at Juno Beach. ; Longbowmen cut down French knights stuck in mud on a narrow front.
 Why: It was among the last major galley battles. Ottoman power recovered quickly.
 
 Type: recall
 Q: What was the result of Trafalgar in 1805?
 A: Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy.
-Choices: The Union victory in July 1863 ended Lee's invasion of the North and began a Confederate decline. ; A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked.
+Choices: A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. ; The Union victory in July 1863 ended Lee's invasion of the North and began a Confederate decline.
 Why: Nelson died in the battle. Napoleon turned his focus to the continent.
 
 Type: recall
 Q: What happened at Waterloo?
 A: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule.
-Choices: A coordinated North Vietnamese and Viet Cong attack across South Vietnam. ; US forces sank four Japanese carriers, turning the Pacific War.
+Choices: A US-led coalition expelled Iraq from Kuwait in a brief campaign built on air power. ; A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
 Why: Prussian arrival turned the day. It started a long period of relative European peace.
 
 Type: recall
 Q: Why was Gettysburg a turning point in the American Civil War?
 A: The Union victory in July 1863 ended Lee's invasion of the North and began a Confederate decline.
-Choices: A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. ; The June 6, 1944 Allied landing in Normandy, including Canadians at Juno Beach.
+Choices: Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy. ; A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
 Why: It had huge casualties. The war lasted almost two more years.
 
 Type: explain

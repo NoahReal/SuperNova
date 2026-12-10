@@ -53,37 +53,37 @@ Overbooking: Bumping angers passengers.
 Type: recall
 Q: What is the commercial aircraft duopoly?
 A: Boeing and Airbus dominate large aircraft production.
-Choices: Adjusting prices by demand to maximise revenue per seat. ; Airflow separates from the wing at a high angle of attack, and lift drops.
+Choices: Wide-bodies have two aisles and fly long routes. ; An aircraft meets safety standards and is fit to fly.
 Why: High barriers to entry. Delays affect airlines.
 
 Type: recall
 Q: What did the 1978 US Airline Deregulation Act do?
 A: Ended government control of fares and routes.
-Choices: Permission to land or take off at a set time. ; Fuel made from waste or biomass to cut lifecycle emissions.
+Choices: An aircraft meets safety standards and is fit to fly. ; The share of seats filled with paying passengers.
 Why: Fares fell and competition grew. Led to consolidation.
 
 Type: short
 Q: What does air traffic control do?
 A: Keeps aircraft safely separated and sequenced.
-Choices: Fatigue reduces performance. ; No-shows would otherwise leave seats empty.
+Choices: Cockpit audio and flight data. ; Shared networks, codeshares and loyalty programs.
 Why: Controllers manage handoffs between sectors. Capacity limits cause delays.
 
 Type: short
 Q: Why is air cargo valuable?
 A: It moves high-value, time-sensitive goods fast.
-Choices: Cockpit audio and flight data. ; Shared networks, codeshares and loyalty programs.
+Choices: Fatigue reduces performance. ; Cockpit audio and flight data.
 Why: Belly space in passenger planes. Costs more than sea.
 
 Type: recall
 Q: What is sustainable aviation fuel?
 A: Fuel made from waste or biomass to cut lifecycle emissions.
-Choices: Flights go directly between cities without connecting. ; Airflow separates from the wing at a high angle of attack, and lift drops.
+Choices: Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up. ; The share of seats filled with paying passengers.
 Why: Can blend with jet fuel. Costly and limited supply.
 
 Type: short
 Q: Why do airlines overbook?
 A: No-shows would otherwise leave seats empty.
-Choices: Shared networks, codeshares and loyalty programs. ; Fatigue reduces performance.
+Choices: Fatigue reduces performance. ; Shared networks, codeshares and loyalty programs.
 Why: Statistical models guide it. Bumping angers passengers.
 
 Type: explain

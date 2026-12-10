@@ -65,49 +65,49 @@ Joe Clark: Do not mix up non-consecutive terms; count people, not terms.
 Type: short
 Q: When did Arthur Meighen serve as prime minister?
 A: 1920-1921 and 1926.
-Choices: 1867-1873 and 1878-1891. ; Jean Chrétien.
+Choices: 2006-2015. ; John Abbott.
 Why: Number 9 on the list, so anchor it between Robert Borden and William Lyon Mackenzie King. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did William Lyon Mackenzie King serve as prime minister?
 A: 1921-1926, 1926-1930, 1935-1948.
-Choices: 1993-2003. ; 2003-2006.
+Choices: 1867-1873 and 1878-1891. ; Justin Trudeau.
 Why: Number 10 on the list, so anchor it between Arthur Meighen and R. B. Bennett. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did R. B. Bennett serve as prime minister?
 A: 1930-1935.
-Choices: 1891-1892. ; Louis St. Laurent.
+Choices: 1963-1968. ; 1968-1979 and 1980-1984.
 Why: Number 11 on the list, so anchor it between William Lyon Mackenzie King and Louis St. Laurent. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Louis St. Laurent serve as prime minister?
 A: 1948-1957.
-Choices: 1892-1894. ; Wilfrid Laurier.
+Choices: Mackenzie Bowell. ; Charles Tupper.
 Why: Number 12 on the list, so anchor it between R. B. Bennett and John Diefenbaker. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did John Diefenbaker serve as prime minister?
 A: 1957-1963.
-Choices: Pierre Trudeau. ; 1911-1920.
+Choices: 2025 to present. ; 1891-1892.
 Why: Number 13 on the list, so anchor it between Louis St. Laurent and Lester B. Pearson. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Lester B. Pearson serve as prime minister?
 A: 1963-1968.
-Choices: John Thompson. ; Robert Borden.
+Choices: Charles Tupper. ; 1892-1894.
 Why: Number 14 on the list, so anchor it between John Diefenbaker and Pierre Trudeau. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Pierre Trudeau serve as prime minister?
 A: 1968-1979 and 1980-1984.
-Choices: 1930-1935. ; William Lyon Mackenzie King.
+Choices: William Lyon Mackenzie King. ; 1891-1892.
 Why: Number 15 on the list, so anchor it between Lester B. Pearson and Joe Clark. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Joe Clark serve as prime minister?
 A: 1979-1980.
-Choices: Stephen Harper. ; 1993.
+Choices: Wilfrid Laurier. ; 1984-1993.
 Why: Number 16 on the list, so anchor it between Pierre Trudeau and John Turner. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: explain

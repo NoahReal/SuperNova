@@ -56,37 +56,37 @@ Diplomatic immunity: Can be waived or lead to expulsion.
 Type: short
 Q: Why attribute information to sources?
 A: It lets readers judge reliability.
-Choices: Protection of diplomats from host-country prosecution. ; Planning, collection, processing, analysis and dissemination.
+Choices: To protect people who report wrongdoing. ; It enables accountability of the powerful.
 Why: Anonymous sources need justification. Overuse erodes trust.
 
 Type: recall
 Q: What is libel?
 A: Publishing a false statement that harms reputation.
-Choices: Information released early on condition it is not published until a set time. ; It suppresses dissent, leading to flawed conclusions.
+Choices: Checking other sources to verify a claim. ; Intelligence from signals and from human sources.
 Why: Truth is a defence. Fear can chill reporting.
 
 Type: recall
 Q: What does lateral reading mean?
 A: Checking other sources to verify a claim.
-Choices: It suppresses dissent, leading to flawed conclusions. ; A diplomat the host government declares unwelcome.
+Choices: It suppresses dissent, leading to flawed conclusions. ; Newsrooms decide content free of owner or advertiser pressure.
 Why: Faster than inspecting one site. Echo chambers mislead.
 
 Type: short
 Q: Why does press freedom matter?
 A: It enables accountability of the powerful.
-Choices: Unofficial contacts between non-government actors. ; Protection of diplomats from host-country prosecution.
+Choices: Disinformation is false information spread deliberately. ; Planning, collection, processing, analysis and dissemination.
 Why: Threatened by censorship and violence. Rankings vary.
 
 Type: recall
 Q: What is a news embargo?
 A: Information released early on condition it is not published until a set time.
-Choices: Intelligence from signals and from human sources. ; Newsrooms decide content free of owner or advertiser pressure.
+Choices: Formal approval that makes a country bound by a treaty. ; A diplomat the host government declares unwelcome.
 Why: Helps reporters prepare. Can be abused for control.
 
 Type: short
 Q: What does diplomatic immunity provide?
 A: Protection of diplomats from host-country prosecution.
-Choices: To protect people who report wrongdoing. ; Influence through attraction rather than coercion.
+Choices: It lets readers judge reliability. ; Influence through attraction rather than coercion.
 Why: Vienna Convention 1961. Can be waived or lead to expulsion.
 
 Type: explain

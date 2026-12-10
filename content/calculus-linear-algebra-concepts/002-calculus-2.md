@@ -65,49 +65,49 @@ Quotient rule: It is easy to flip the order of the numerator terms, so many peop
 Type: recall
 Q: What defines exponential growth?
 A: The rate of change is proportional to the current amount.
-Choices: The function is defined there, the limit exists there, and the limit equals the function value. ; It approximates a function near a point as a polynomial built from its derivatives at that point.
+Choices: For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval. ; A point where the concavity of the graph changes, typically where f'' changes sign.
 Why: Doubling time is constant. Real growth hits limits.
 
 Type: recall
 Q: What is a partial derivative?
 A: The rate of change in one variable holding others fixed.
-Choices: The function is defined there, the limit exists there, and the limit equals the function value. ; The instantaneous rate of change, which is the slope of the tangent line at that point.
+Choices: It approximates a function near a point as a polynomial built from its derivatives at that point. ; When differentiating a function inside another function.
 Why: Gradient collects them. Order of limits matters.
 
 Type: recall
 Q: What does gradient descent do?
 A: It moves downhill along the negative gradient to minimise a function.
-Choices: The rate of change is proportional to the current amount. ; An infinite limit of integration or an integrand that is unbounded on the interval.
+Choices: When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral. ; Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a).
 Why: Core of machine learning training. Can get stuck in local minima.
 
 Type: recall
 Q: What does the derivative of a function at a point measure?
 A: The instantaneous rate of change, which is the slope of the tangent line at that point.
-Choices: At t = 2 seconds, 20 metres. ; For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
+Choices: The accumulated total, such as area under a curve. ; For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
 Why: It is the limit of the slope of secant lines as the two points get closer together. It does not exist at corners, cusps or jumps, so a continuous function can still fail to be differentiable.
 
 Type: recall
 Q: What do f'(x) and dy/dx both express?
 A: The derivative of y = f(x) with respect to x.
-Choices: A corner, a vertical tangent, a jump or a cusp. ; The function is defined there, the limit exists there, and the limit equals the function value.
+Choices: The direction of steepest increase of the function. ; The accumulated total, such as area under a curve.
 Why: Leibniz notation reads as a tiny change in y divided by a tiny change in x, prime notation names the derived function. Dy/dx looks like a fraction but is a single operator, so cancelling the d's carelessly gives wrong results.
 
 Type: short
 Q: What is the derivative of x^n?
 A: n times x^(n-1).
-Choices: x^(n+1) divided by (n+1), plus C. ; Its derivative is f'(g(x)) times g'(x).
+Choices: Its derivative is f'(g(x)) times g'(x). ; 1/x.
 Why: Bring the exponent down as a multiplier and reduce the exponent by one. It applies to constant exponents only, an exponential like 2^x needs a different rule.
 
 Type: short
 Q: How do you differentiate f(x)g(x)?
 A: f'(x)g(x) + f(x)g'(x).
-Choices: 1/x. ; (f'g - f g') / g^2.
+Choices: Differentiation and integration are inverse processes. ; (f'g - f g') / g^2.
 Why: Each factor changes while the other is held fixed, and the two effects add. The derivative of a product is not the product of the derivatives, which is the most common mistake.
 
 Type: short
 Q: How do you differentiate f(x)/g(x)?
 A: (f'g - f g') / g^2.
-Choices: n times x^(n-1). ; x^(n+1) divided by (n+1), plus C.
+Choices: Differentiation and integration are inverse processes. ; e^x itself.
 Why: It follows from the product rule applied to f times 1/g. It is easy to flip the order of the numerator terms, so many people rewrite as a product instead.
 
 Type: explain

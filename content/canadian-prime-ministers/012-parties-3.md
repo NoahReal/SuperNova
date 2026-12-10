@@ -59,43 +59,43 @@ Paul Martin: party: Parties changed names; Borden's 1917 coalition was Unionist.
 Type: short
 Q: Which party did Pierre Trudeau lead as prime minister?
 A: Liberal.
-Choices: The Liberal-Conservative Party. ; Liberal-Conservative.
+Choices: Conservative, later Unionist. ; Liberal-Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Joe Clark lead as prime minister?
 A: Progressive Conservative.
-Choices: Conservative, later Unionist. ; Liberal.
+Choices: Conservative. ; Liberal-Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did John Turner lead as prime minister?
 A: Liberal.
-Choices: The Liberal-Conservative Party. ; Conservative.
+Choices: Liberal-Conservative. ; Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Brian Mulroney lead as prime minister?
 A: Progressive Conservative.
-Choices: Conservative. ; Liberal.
+Choices: Conservative, later Unionist. ; Liberal-Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Kim Campbell lead as prime minister?
 A: Progressive Conservative.
-Choices: The Liberal-Conservative Party. ; Conservative.
+Choices: Liberal-Conservative. ; The Liberal-Conservative Party.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Jean Chrétien lead as prime minister?
 A: Liberal.
-Choices: The Liberal-Conservative Party. ; Liberal-Conservative.
+Choices: Conservative. ; The Liberal-Conservative Party.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Paul Martin lead as prime minister?
 A: Liberal.
-Choices: Progressive Conservative. ; Conservative.
+Choices: Conservative, later Unionist. ; Liberal-Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: explain

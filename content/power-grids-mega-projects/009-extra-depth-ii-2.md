@@ -65,49 +65,49 @@ CANDU: Wind.
 Type: recall
 Q: What happened in Texas in February 2021?
 A: A winter storm caused large grid failures.
-Choices: A grid using digital sensors and controls. ; A route between the Mediterranean and Red Sea.
+Choices: A concrete arch dam on the Colorado River finished in 1936. ; One of the world's largest nuclear plants, in Ontario.
 Why: ERCOT. Heat.
 
 Type: short
 Q: What powers Quebec?
 A: Mostly hydroelectricity.
-Choices: Delays and cost overruns are common. ; It depends on weather.
+Choices: It reduces losses over distance. ; It depends on weather.
 Why: Large dams. Coal.
 
 Type: recall
 Q: What is the James Bay project?
 A: A huge hydroelectric development in northern Quebec.
-Choices: A 2011 earthquake and tsunami damaging reactors. ; The world's largest hydropower station, in China.
+Choices: A link between the Atlantic and Pacific. ; A concrete arch dam on the Colorado River finished in 1936.
 Why: 1970s. Wind.
 
 Type: recall
 Q: What is the Three Gorges Dam?
 A: The world's largest hydropower station, in China.
-Choices: A grid using digital sensors and controls. ; Linked Canada from coast to coast by 1885.
+Choices: A route between the Mediterranean and Red Sea. ; One of the world's largest nuclear plants, in Ontario.
 Why: Yangtze. India.
 
 Type: recall
 Q: What is Hoover Dam?
 A: A concrete arch dam on the Colorado River finished in 1936.
-Choices: Pumping water uphill to store energy for later. ; A winter storm caused large grid failures.
+Choices: A rail tunnel between England and France opened in 1994. ; A huge hydroelectric development in northern Quebec.
 Why: Nevada and Arizona. Columbia.
 
 Type: short
 Q: What is Churchill Falls?
 A: A large hydro station in Labrador.
-Choices: Batteries and pumped hydro. ; Delays and cost overruns are common.
+Choices: A highway across all ten provinces. ; It reduces losses over distance.
 Why: Newfoundland. Ontario.
 
 Type: short
 Q: What is nuclear power's main advantage?
 A: Low-carbon steady power.
-Choices: A Canadian heavy-water nuclear reactor design. ; Batteries and pumped hydro.
+Choices: The world's tallest building, in Dubai. ; Complexity, optimism bias and scope change.
 Why: Waste issues. Cheap.
 
 Type: short
 Q: What is CANDU?
 A: A Canadian heavy-water nuclear reactor design.
-Choices: The world's tallest building, in Dubai. ; It depends on weather.
+Choices: The world's tallest building, in Dubai. ; Batteries and pumped hydro.
 Why: Uses natural uranium. Wind.
 
 Type: explain

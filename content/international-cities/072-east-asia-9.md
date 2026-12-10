@@ -47,52 +47,52 @@ Kaohsiung: Anchor Kaohsiung to Taiwan first, then to what it is known for.
 Type: recall
 Q: Where is Guilin, and what is it best known for?
 A: China. Karst peaks along the Li River.
-Choices: Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views. ; China. A former capital with a Ming wall.
+Choices: China. A Yangtze and Han River hub. ; South Korea. Volcanic island known as Korea's Hawaii.
 Why: Guilin sits on a river and near mountains, at about 25.3°N, 110.3°E. Place it on the map before you recall the country. Anchor Guilin to China first, then to what it is known for.
 
 Type: recall
 Q: Where is Lhasa, and what is it best known for?
 A: China. The Potala Palace on the Tibetan Plateau.
-Choices: Japan. Okinawa's capital, with a Ryukyu kingdom castle. ; Japan. Snow festival and beer in Hokkaido.
+Choices: North Korea. A showpiece capital with monumental architecture. ; Taiwan. Taipei 101, night markets and hot springs.
 Why: Lhasa sits near mountains and with a historic old town, at about 29.65°N, 91.1°E. Place it on the map before you recall the country. Anchor Lhasa to China first, then to Potala Palace.
 
 Type: short
 Q: Where is Qingdao, and what is it best known for?
 A: China. A German-heritage brewery port.
-Choices: China. Casinos and Portuguese-influenced streets. ; Kaohsiung, Taiwan.
+Choices: Seoul, South Korea. ; Tokyo, Japan.
 Why: Qingdao sits on a coast, at about 36.1°N, 120.4°E. Place it on the map before you recall the country. Anchor Qingdao to China first, then to what it is known for.
 
 Type: recall
 Q: Where is Taipei, and what is it best known for?
 A: Taiwan. Taipei 101, night markets and hot springs.
-Choices: China. A former capital with a Ming wall. ; Japan. Thousands of temples and shrines, and the former imperial capital.
+Choices: South Korea. Palaces beside skyscrapers on the Han River, plus K-pop culture. ; Taiwan. A southern port and the Dragon and Tiger Pagodas.
 Why: Taipei sits near mountains, with a big skyline and as a national capital, at about 25.05°N, 121.55°E. Place it on the map before you recall the country. Anchor Taipei to Taiwan first, then to Taipei 101.
 
 Type: recall
 Q: Where is Kaohsiung, and what is it best known for?
 A: Taiwan. A southern port and the Dragon and Tiger Pagodas.
-Choices: China. Giant pandas and fiery Sichuan food. ; China. Karst peaks along the Li River.
+Choices: China. A mountain megacity with multilevel roads. ; Japan. Street food and the Castle, a merchant city.
 Why: Kaohsiung sits on a coast and as a major port, at about 22.6°N, 120.3°E. Place it on the map before you recall the country. Anchor Kaohsiung to Taiwan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: karst peaks along the Li River?
 A: Guilin, China.
 Also: Guilin
-Choices: Sapporo, Japan. ; Beijing, China.
+Choices: Pyongyang, North Korea. ; Japan. Kyushu's hub with ramen stalls.
 Why: Guilin sits on a river and near mountains, at about 25.3°N, 110.3°E. Place it on the map before you recall the country. Anchor Guilin to China first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the Potala Palace on the Tibetan Plateau?
 A: Lhasa, China.
 Also: Lhasa
-Choices: Fukuoka, Japan. ; Seoul, South Korea.
+Choices: Suzhou, China. ; Yokohama, Japan.
 Why: Lhasa sits near mountains and with a historic old town, at about 29.65°N, 91.1°E. Place it on the map before you recall the country. Anchor Lhasa to China first, then to Potala Palace.
 
 Type: short
 Q: Which city is known for this: a German-heritage brewery port?
 A: Qingdao, China.
 Also: Qingdao
-Choices: Hong Kong, China. ; Fukuoka, Japan.
+Choices: Nagoya, Japan. ; Seoul, South Korea.
 Why: Qingdao sits on a coast, at about 36.1°N, 120.4°E. Place it on the map before you recall the country. Anchor Qingdao to China first, then to what it is known for.
 
 Type: explain

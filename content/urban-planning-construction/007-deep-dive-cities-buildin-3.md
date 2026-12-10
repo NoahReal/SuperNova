@@ -53,37 +53,37 @@ Stormwater: Retrofits are costly.
 Type: recall
 Q: Why do building codes exist?
 A: To protect safety, health and structural integrity.
-Choices: Scale is small and zoning, financing and transport are hard. ; Total building floor area divided by lot size.
+Choices: Roads and pipes must stretch further per resident. ; They insulate, absorb rain and reduce heat.
 Why: Codes follow past disasters. Heavy rules raise cost.
 
 Type: recall
 Q: What is a passive house?
 A: A very airtight, well-insulated building needing little heating.
-Choices: They insulate, absorb rain and reduce heat. ; It was cheap, strong and moulded into any shape.
+Choices: Building components are made in a factory and assembled on site. ; A line around a city limiting sprawl.
 Why: Heat recovery ventilation helps. Higher upfront cost.
 
 Type: recall
 Q: Why is sprawl costly for cities?
 A: Roads and pipes must stretch further per resident.
-Choices: A line around a city limiting sprawl. ; Streets designed for walking, cycling, transit and cars.
+Choices: Rules requiring developers to include affordable units. ; Streets designed for walking, cycling, transit and cars.
 Why: Services cost more per household. Many residents prefer space.
 
 Type: recall
 Q: What is tax increment financing?
 A: Future property tax gains from a project pay for it today.
-Choices: They insulate, absorb rain and reduce heat. ; Engineered wood panels used for tall buildings.
+Choices: Building components are made in a factory and assembled on site. ; A very airtight, well-insulated building needing little heating.
 Why: It funds redevelopment. Benefits may not materialise.
 
 Type: recall
 Q: What do green roofs do?
 A: They insulate, absorb rain and reduce heat.
-Choices: Rules requiring developers to include affordable units. ; Streets designed for walking, cycling, transit and cars.
+Choices: Roads and pipes must stretch further per resident. ; Scale is small and zoning, financing and transport are hard.
 Why: They cool cities. They cost more and need upkeep.
 
 Type: recall
 Q: Why does pavement cause flooding?
 A: Rain can't soak in, so runoff overwhelms drains.
-Choices: Scale is small and zoning, financing and transport are hard. ; It was cheap, strong and moulded into any shape.
+Choices: Groups of city blocks closed to through traffic, as in Barcelona. ; Total building floor area divided by lot size.
 Why: Permeable surfaces help. Retrofits are costly.
 
 Type: explain

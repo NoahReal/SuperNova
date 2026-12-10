@@ -78,25 +78,25 @@ Why: Drives price premiums. Thinking only large firms have it.
 Type: short
 Q: What is a distribution channel?
 A: The route from producer to consumer.
-Choices: The step that limits total output. ; Eliminating waste to deliver value efficiently.
+Choices: Adding a markup to cost. ; Eliminating waste to deliver value efficiently.
 Why: Part of the place decision. Assuming shorter is always better.
 
 Type: short
 Q: What is a bottleneck?
 A: The step that limits total output.
-Choices: Reduces stockouts but increases carrying costs. ; Eliminating waste to deliver value efficiently.
+Choices: The route from producer to consumer. ; Adding a markup to cost.
 Why: Theory of constraints. Improving non-bottleneck steps for system gain.
 
 Type: short
 Q: What is the trade-off in holding inventory?
 A: Reduces stockouts but increases carrying costs.
-Choices: The route from producer to consumer. ; Eliminating waste to deliver value efficiently.
+Choices: Eliminating waste to deliver value efficiently. ; The route from producer to consumer.
 Why: Core operations trade-off. Treating inventory as free.
 
 Type: short
 Q: What is lean operations?
 A: Eliminating waste to deliver value efficiently.
-Choices: Adding a markup to cost. ; Reduces stockouts but increases carrying costs.
+Choices: Reduces stockouts but increases carrying costs. ; The step that limits total output.
 Why: Toyota-style systems. Treating it as just cutting costs.
 
 Type: explain

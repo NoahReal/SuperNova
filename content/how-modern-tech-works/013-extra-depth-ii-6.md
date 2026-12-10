@@ -53,37 +53,37 @@ Chips: Software.
 Type: recall
 Q: How does a phone camera sense light?
 A: A sensor converts light into electrical signals.
-Choices: A material that conducts under certain conditions. ; A step-by-step procedure to solve a problem.
+Choices: A material that conducts under certain conditions. ; Many parallel calculations, like graphics and AI.
 Why: CMOS. Film.
 
 Type: recall
 Q: How does noise cancelling work?
 A: It produces opposite sound waves to cancel noise.
-Choices: It fabricates many of the world's advanced chips. ; Small files that sites store to remember you.
+Choices: The smallest unit of a digital image. ; Many parallel calculations, like graphics and AI.
 Why: Phase. Blocks.
 
 Type: short
 Q: How does wireless charging work?
 A: Magnetic induction between coils.
-Choices: By timing signals from several satellites. ; Systems that learn patterns from data.
+Choices: A global network of networks. ; Chemical degradation over charge cycles.
 Why: Qi. Radio.
 
 Type: recall
 Q: What is Moore's law?
 A: Transistor counts roughly double every two years.
-Choices: A material that conducts under certain conditions. ; It produces opposite sound waves to cancel noise.
+Choices: A sensor converts light into electrical signals. ; A shared ledger of linked, tamper-resistant records.
 Why: Slowing. Law.
 
 Type: recall
 Q: What is a semiconductor?
 A: A material that conducts under certain conditions.
-Choices: Transistor counts roughly double every two years. ; A model of connected layers that learns weights.
+Choices: A small unit of data sent across a network. ; Using a trained model to make predictions.
 Why: Silicon. Metal.
 
 Type: recall
 Q: Why is TSMC important?
 A: It fabricates many of the world's advanced chips.
-Choices: A model trained on text to predict and generate language. ; A small unit of data sent across a network.
+Choices: A numeric label identifying a device on a network. ; A sensor converts light into electrical signals.
 Why: Taiwan. Software.
 
 Type: explain

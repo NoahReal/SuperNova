@@ -62,43 +62,43 @@ Trucking deregulation: Wages and margins fell.
 Type: recall
 Q: When is rail cheaper than trucking?
 A: For heavy bulk goods over long distances.
-Choices: A line linking Moscow and the Russian Far East, about 9,200 km. ; Time spent waiting at docks, often unpaid or underpaid.
+Choices: A line linking Moscow and the Russian Far East, about 9,200 km. ; A train carrying one commodity from one origin to one destination.
 Why: Trains move a tonne far on little fuel. Trucks win on door-to-door flexibility.
 
 Type: recall
 Q: What is a unit train?
 A: A train carrying one commodity from one origin to one destination.
-Choices: It deregulated US trucking, cutting rates and increasing competition. ; Railways must offer service to shippers at reasonable rates.
+Choices: Railways must offer service to shippers at reasonable rates. ; For heavy bulk goods over long distances.
 Why: Coal and grain move this way. Needs high volume to pay off.
 
 Type: recall
 Q: Why do gauge differences hinder rail trade?
 A: Cargo must be transferred or wheels changed at borders.
-Choices: For heavy bulk goods over long distances. ; Freight owns most tracks and prioritises its own trains.
+Choices: They cap driving time to reduce fatigue crashes. ; A line linking Moscow and the Russian Far East, about 9,200 km.
 Why: Russia and China have different gauges. Changing adds delay.
 
 Type: short
 Q: What does a classification yard do?
 A: It sorts railcars into new trains.
-Choices: Independent drivers who own their trucks. ; Electric trains are efficient and cleaner.
+Choices: Electric trains are efficient and cleaner. ; Independent drivers who own their trucks.
 Why: Hump yards use gravity. Yards can be bottlenecks.
 
 Type: recall
 Q: What is the common carrier obligation for railways?
 A: Railways must offer service to shippers at reasonable rates.
-Choices: Time spent waiting at docks, often unpaid or underpaid. ; Fares rarely cover costs, but benefits include congestion and land value.
+Choices: It deregulated US trucking, cutting rates and increasing competition. ; Cargo must be transferred or wheels changed at borders.
 Why: It prevents refusing customers. It limits flexibility.
 
 Type: recall
 Q: Why do freight trains delay Amtrak in the US?
 A: Freight owns most tracks and prioritises its own trains.
-Choices: Fares rarely cover costs, but benefits include congestion and land value. ; Cargo must be transferred or wheels changed at borders.
+Choices: Between large cities 300 to 800 km apart with high demand. ; They united the country and moved grain, lumber and minerals.
 Why: Law requires passenger priority. Enforcement is weak.
 
 Type: recall
 Q: What did the 1980 Motor Carrier Act do?
 A: It deregulated US trucking, cutting rates and increasing competition.
-Choices: A line linking Moscow and the Russian Far East, about 9,200 km. ; Freight owns most tracks and prioritises its own trains.
+Choices: They could run longer hours and cut labour costs. ; They united the country and moved grain, lumber and minerals.
 Why: Entry became easy. Wages and margins fell.
 
 Type: explain

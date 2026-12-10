@@ -53,37 +53,37 @@ Clarity Act: It does not define the percentage.
 Type: recall
 Q: What is the general amending formula?
 A: Seven provinces with 50 percent of the population plus Parliament.
-Choices: A test of whether a Charter limit is a reasonable limit. ; Created the Dominion and set up its federal structure.
+Choices: Conscience and religion, thought and expression, peaceful assembly and association. ; Health care, education, property and civil rights, municipalities.
 Why: The 7/50 rule. Some changes need unanimity.
 
 Type: recall
 Q: What did the Constitution Act, 1867 do?
 A: Created the Dominion and set up its federal structure.
-Choices: Seven provinces with 50 percent of the population plus Parliament. ; A 1987 deal to bring Quebec in that failed in 1990.
+Choices: Life, liberty and security of the person. ; Seven provinces with 50 percent of the population plus Parliament.
 Why: Formerly the British North America Act. Not the same as the 1982 act.
 
 Type: recall
 Q: What was patriation?
 A: Bringing the constitution home from Britain in 1982.
-Choices: A test of whether a Charter limit is a reasonable limit. ; A clear question and a clear majority before Ottawa negotiates secession.
+Choices: When federal and provincial laws conflict, the federal one prevails. ; The Governor General on the PM's advice.
 Why: Trudeau and nine premiers agreed, Quebec did not sign. Quebec is still bound by it.
 
 Type: recall
 Q: What was Meech Lake?
 A: A 1987 deal to bring Quebec in that failed in 1990.
-Choices: Created the Dominion and set up its federal structure. ; Sections 91 and 92 split federal and provincial powers.
+Choices: Created the Dominion and set up its federal structure. ; When federal and provincial laws conflict, the federal one prevails.
 Why: Needed all legislatures within three years. Manitoba and Newfoundland blocked it.
 
 Type: recall
 Q: What happened to the Charlottetown Accord?
 A: Voters rejected it in a 1992 referendum.
-Choices: When federal and provincial laws conflict, the federal one prevails. ; Seven provinces with 50 percent of the population plus Parliament.
+Choices: Conscience and religion, thought and expression, peaceful assembly and association. ; A clear question and a clear majority before Ottawa negotiates secession.
 Why: Package of constitutional changes. It failed nationally and in Quebec.
 
 Type: recall
 Q: What does the Clarity Act require?
 A: A clear question and a clear majority before Ottawa negotiates secession.
-Choices: A 1987 deal to bring Quebec in that failed in 1990. ; Health care, education, property and civil rights, municipalities.
+Choices: The Governor General on the PM's advice. ; A 1987 deal to bring Quebec in that failed in 1990.
 Why: Passed in 2000 after a Supreme Court reference. It does not define the percentage.
 
 Type: explain

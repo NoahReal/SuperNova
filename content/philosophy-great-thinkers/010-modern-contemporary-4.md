@@ -41,25 +41,25 @@ Ethics of care: Can conflict with impartial justice.
 Type: recall
 Q: What does the trolley problem illustrate?
 A: Tension between consequentialist and duty-based intuitions about killing versus letting die.
-Choices: Choosing principles of justice without knowing your place in society. ; Traditional religious foundations of morality had lost credibility, creating a crisis of values.
+Choices: Belief in God no longer anchors Western values, leaving a need to create meaning. ; A revolution in a field's basic framework, described by Kuhn.
 Why: Pulling a lever feels different from pushing a person. Thought experiments may not map to real choices.
 
 Type: recall
 Q: What is Peter Singer's argument on animals?
 A: Interests, including suffering, matter regardless of species, so animal suffering counts.
-Choices: An idea is true if it works in practice and survives inquiry. ; How gender shapes knowledge, ethics and politics.
+Choices: Traditional religious foundations of morality had lost credibility, creating a crisis of values. ; The clash between our search for meaning and a silent universe.
 Why: Equal consideration of similar interests. Critics reject extending moral status this far.
 
 Type: recall
 Q: What do feminist philosophers examine?
 A: How gender shapes knowledge, ethics and politics.
-Choices: A theory is scientific only if it can be falsified by evidence. ; Explaining why physical processes give rise to subjective experience.
+Choices: Meaning comes from use in language games. ; Manipulating symbols by rules is not understanding.
 Why: They question assumptions that male experience is universal. Approaches differ widely.
 
 Type: recall
 Q: What is the ethics of care?
 A: Moral thinking centred on relationships and responsibility to those dependent on us.
-Choices: Meaning comes from use in language games. ; The clash between our search for meaning and a silent universe.
+Choices: Belief in God no longer anchors Western values, leaving a need to create meaning. ; If a machine can converse indistinguishably from a human, treat it as thinking.
 Why: Care and context matter alongside abstract principles. Can conflict with impartial justice.
 
 Type: explain

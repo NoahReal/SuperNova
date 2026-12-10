@@ -68,49 +68,49 @@ Opportunity cost business: Ignoring it hides real costs.
 Type: short
 Q: What does SWOT stand for?
 A: Strengths, weaknesses, opportunities and threats.
-Choices: Product, price, place and promotion. ; Expansion, peak, contraction and trough.
+Choices: Expansion, peak, contraction and trough. ; Product, price, place and promotion.
 Why: Combines internal and external factors. Lists without action are useless.
 
 Type: recall
 Q: What are Porter's five forces?
 A: Rivalry, new entrants, substitutes, buyer power and supplier power.
-Choices: Taking more risk because someone else bears the cost. ; Average cost falls as output rises because fixed costs are spread.
+Choices: Average cost falls as output rises because fixed costs are spread. ; The revenue and cost of one customer, including CAC and lifetime value.
 Why: They determine industry profitability. Static view of changing industries.
 
 Type: recall
 Q: What are economies of scale?
 A: Average cost falls as output rises because fixed costs are spread.
-Choices: Small demand changes amplify up the supply chain into big swings in orders. ; A cheaper, simpler product that starts in low-end markets and improves until it displaces incumbents, per Christensen.
+Choices: A product becomes more valuable as more people use it. ; Assets, liabilities and equity at a moment in time.
 Why: Bulk buying and specialization help. Beyond a point, diseconomies appear.
 
 Type: recall
 Q: What are network effects?
 A: A product becomes more valuable as more people use it.
-Choices: Fixed costs divided by contribution margin per unit. ; Without competitors they restrict output and charge above cost.
+Choices: The added value a brand name gives a product. ; Assets, liabilities and equity at a moment in time.
 Why: Social networks and marketplaces benefit. Winner-take-most markets can entrench power.
 
 Type: recall
 Q: What is the difference between gross and net margin?
 A: Gross margin is revenue minus cost of goods, net margin is after all expenses and taxes.
-Choices: By the present value of expected future earnings or dividends. ; Rivalry, new entrants, substitutes, buyer power and supplier power.
+Choices: A corporation is a separate legal entity with limited liability, a sole proprietorship is not. ; Taking more risk because someone else bears the cost.
 Why: Shows profit at different levels. High gross margin can hide heavy overhead.
 
 Type: recall
 Q: What does discounting mean?
 A: Converting future money to present value using a rate.
-Choices: The premium paid over fair value of assets in an acquisition. ; Bootstrapping, angels, venture capital and loans or grants.
+Choices: Assets, liabilities and equity at a moment in time. ; Every resource used on one project can't be used on another.
 Why: Money today can earn returns. Choice of discount rate drives results.
 
 Type: recall
 Q: What is the bullwhip effect?
 A: Small demand changes amplify up the supply chain into big swings in orders.
-Choices: Funds back risky startups hoping a few big winners return the fund. ; The simplest version that tests a core assumption with real customers.
+Choices: Average cost falls as output rises because fixed costs are spread. ; The added value a brand name gives a product.
 Why: Each stage over-orders for safety. Information sharing reduces it.
 
 Type: recall
 Q: How does opportunity cost shape strategy?
 A: Every resource used on one project can't be used on another.
-Choices: Average cost falls as output rises because fixed costs are spread. ; The simplest version that tests a core assumption with real customers.
+Choices: Gross margin is revenue minus cost of goods, net margin is after all expenses and taxes. ; Converting future money to present value using a rate.
 Why: Compare to the best alternative. Ignoring it hides real costs.
 
 Type: explain

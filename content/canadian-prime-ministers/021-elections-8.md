@@ -71,55 +71,55 @@ Record: Harper 2011: Distinguish most seats from longest term.
 Type: recall
 Q: Which PM held office the longest?
 A: William Lyon Mackenzie King at 21 years and 154 days.
-Choices: Held two very short terms, losing both elections to Mackenzie King. ; No. Her party fell from a majority to two seats in the 1993 election.
+Choices: No. Replaced by Charles Tupper after a cabinet revolt. ; Served 79 days and lost the 1984 election.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: recall
 Q: Who is the shortest-serving PM?
 A: Charles Tupper with 68 days in 1896.
-Choices: Won a majority in 1968, a minority in 1972, a majority in 1974, then lost in 1979 before returning in 1980. ; No. Her party fell from a majority to two seats in the 1993 election.
+Choices: Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891. ; First French-Canadian PM, and he lost in 1911 on the reciprocity issue.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: short
 Q: Who was the first Liberal PM?
 A: Alexander Mackenzie from 1873.
-Choices: 2004. ; 2006, 2008, 2011.
+Choices: 1957, 1958, 1962. ; 1984, 1988.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: recall
 Q: Which two PMs died in office?
 A: Macdonald in 1891 and Thompson in 1894.
-Choices: Won a majority in 2015 and minorities in 2019 and 2021, he announced his resignation in January 2025. ; First French-Canadian PM, and he lost in 1911 on the reciprocity issue.
+Choices: Won the Nobel Peace Prize in 1957 for Suez and led two minority governments. ; First French-Canadian PM, and he lost in 1911 on the reciprocity issue.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: short
 Q: Who was the first woman PM?
 A: Kim Campbell in 1993.
-Choices: 1867, 1872, 1878, 1882, 1887, 1891. ; 1896.
+Choices: 1957. ; 2004.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: short
 Q: Who was the first French-Canadian PM?
 A: Wilfrid Laurier in 1896.
-Choices: 1963. ; 1984.
+Choices: 2006, 2008, 2011. ; 1957.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: short
 Q: Who won three straight majorities from 1993 to 2000?
 A: Jean Chrétien.
-Choices: 1921, 1926. ; 1963.
+Choices: 1963. ; 1921, 1926.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: recall
 Q: Which party won the 2025 federal election?
 A: The Liberals under Mark Carney, with a minority of 169 seats.
-Choices: No. Never led his party to an election win, he resigned in 1892 due to ill health. ; First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal.
+Choices: Served 79 days and lost the 1984 election. ; No. Held two very short terms, losing both elections to Mackenzie King.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: short
 Q: What year did Harper win his majority?
 A: 2011.
-Choices: 1980. ; 1930.
+Choices: 1949, 1953. ; 1984, 1988.
 Why: Records stick when tied to a person and a year. Distinguish most seats from longest term.
 
 Type: explain

@@ -59,43 +59,43 @@ Soap: Cracking.
 Type: short
 Q: What does the chlor-alkali process make?
 A: Chlorine and sodium hydroxide from brine.
-Choices: Pipes and building materials. ; Linking small monomers into long chains.
+Choices: A hydroxyl, OH. ; Hydrocarbons with a carbon double bond.
 Why: Electrolysis. Gas.
 
 Type: short
 Q: What does a catalyst do?
 A: Speeds a reaction without being consumed.
-Choices: Linking small monomers into long chains. ; One microbes can break down.
+Choices: Saturated hydrocarbons with single bonds. ; Hydrocarbons with a carbon double bond.
 Why: Lower activation. Changes.
 
 Type: recall
 Q: What does Le Chatelier's principle say?
 A: A system shifts to counteract imposed change.
-Choices: A polymer plus small molecules like water. ; A plastic that softens on heating and can be remoulded.
+Choices: Actual product over theoretical product times 100. ; The structure of molecules via hydrogen environments.
 Why: Equilibrium. Rate.
 
 Type: short
 Q: What is chemical equilibrium?
 A: Forward and reverse rates are equal.
-Choices: Making ammonia from nitrogen and hydrogen. ; Linking small monomers into long chains.
+Choices: Separating liquids by boiling point. ; Saponification of fats with a base.
 Why: Dynamic. Stops.
 
 Type: recall
 Q: What is percent yield?
 A: Actual product over theoretical product times 100.
-Choices: Compounds with the same formula but different structure. ; A compound with a nitrogen group derived from ammonia.
+Choices: A plastic that sets permanently when cured. ; A polymer plus small molecules like water.
 Why: Efficiency. Mass.
 
 Type: short
 Q: What is green chemistry?
 A: Designing processes that reduce hazardous substances.
-Choices: Molecules that are non-superimposable mirror images. ; COOH.
+Choices: Breaking large hydrocarbons into smaller ones. ; Separating liquids by boiling point.
 Why: Sustainability. Cost.
 
 Type: short
 Q: How is soap made?
 A: Saponification of fats with a base.
-Choices: Drink bottles and fibres. ; Separating liquids by boiling point.
+Choices: Mass-to-charge ratio of ions. ; Speeds a reaction without being consumed.
 Why: Hydrolysis. Cracking.
 
 Type: explain

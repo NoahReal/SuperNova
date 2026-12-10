@@ -31,42 +31,42 @@ Which story is this: Flying too close to the sun on wax wings. Icarus.
 Type: short
 Q: Which story is this: Rama rescues Sita from Ravana with Hanuman's help.
 A: Rama and Sita
-Choices: Jonah and the whale ; Narcissus
+Choices: The Trojan Horse ; Jonah and the whale
 
 Type: short
 Q: Which story is this: Krishna teaches Arjuna on the battlefield (the Gita).
 A: Krishna and Arjuna at Kurukshetra
-Choices: Romulus and Remus ; The Passion and Resurrection
+Choices: Persephone and Hades ; Daniel in the lions' den
 
 Type: short
 Q: Which story is this: The Titan steals fire for humans and is chained to a rock.
 A: Prometheus
-Choices: The Exodus ; Osiris and Isis
+Choices: Tower of Babel ; Romulus and Remus
 
 Type: short
 Q: Which story is this: Pandora opens a jar releasing evils, hope remains.
 A: Pandora's box
-Choices: The Good Samaritan ; Icarus
+Choices: Icarus ; The Exodus
 
 Type: short
 Q: Which story is this: The Greeks hide soldiers in a wooden horse to take Troy.
 A: The Trojan Horse
-Choices: The Good Samaritan ; Noah's Ark
+Choices: Tower of Babel ; The Exodus
 
 Type: short
 Q: Which story is this: Orpheus nearly rescues his wife from the underworld but looks back.
 A: Orpheus and Eurydice
-Choices: Noah's Ark ; The Twelve Labours of Heracles
+Choices: Romulus and Remus ; The Nativity
 
 Type: short
 Q: Which story is this: Persephone's abduction explains the seasons.
 A: Persephone and Hades
-Choices: Romulus and Remus ; The Prodigal Son
+Choices: Tower of Babel ; The Good Samaritan
 
 Type: short
 Q: Which story is this: Flying too close to the sun on wax wings.
 A: Icarus
-Choices: Prometheus ; The Fall
+Choices: The Trojan Horse ; Orpheus and Eurydice
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rama and Sita, Krishna and Arjuna at Kurukshetra, Prometheus, Pandora's box).

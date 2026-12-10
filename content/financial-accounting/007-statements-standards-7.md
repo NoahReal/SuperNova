@@ -65,49 +65,49 @@ Profit but no cash: Assuming profit and cash flow are the same.
 Type: recall
 Q: How do modern lease standards treat leases?
 A: Most leases are put on the balance sheet as a right-of-use asset and liability.
-Choices: Every transaction is recorded with equal debits and credits. ; Profits rising while cash flow lags, aggressive recognition or frequent one-offs.
+Choices: Recording revenue and expenses when earned or incurred, not when cash moves. ; Recognize revenue when control of goods or services transfers to the customer.
 Why: IFRS 16 and ASC 842 reduce off-balance-sheet financing. Metrics like leverage rise after adoption.
 
 Type: recall
 Q: What does an external auditor do?
 A: Provides an independent opinion on whether financial statements are fairly presented.
-Choices: An estimate of receivables that won't be collected. ; It explains differences between books and the bank statement.
+Choices: Return on assets and return on equity. ; An estimate of receivables that won't be collected.
 Why: It gives users reasonable, not absolute, assurance. Audits can miss fraud.
 
 Type: recall
 Q: What is earnings quality?
 A: How well reported profit reflects sustainable cash-generating performance.
-Choices: Obligations kept off the balance sheet via structures like special purpose entities. ; A list of all account balances to verify total debits equal credits.
+Choices: Record transactions, post to ledger, trial balance, adjust, statements, close. ; Assets expected to be turned into cash or used within one year or operating cycle.
 Why: High-quality earnings are backed by cash and conservative estimates. Aggressive accruals signal risk.
 
 Type: short
 Q: What is free cash flow?
 A: Operating cash flow minus capital expenditures.
-Choices: Net income divided by shareholders' equity. ; Operating, investing and financing activities.
+Choices: Cash, receivables, inventory and prepaid expenses. ; Unqualified (clean), qualified, adverse and disclaimer.
 Why: It is cash available to investors after maintaining the asset base. Definitions vary and can be gamed by delaying spending.
 
 Type: recall
 Q: Which are the main financial statements?
 A: Balance sheet, income statement, cash flow statement and statement of equity.
-Choices: An estimate of receivables that won't be collected. ; Debits increase assets and expenses, credits increase liabilities, equity and revenue.
+Choices: To show performance by business line or region. ; Movements in share capital, retained earnings and other reserves.
 Why: Each shows a different view of performance and position. They are linked.
 
 Type: short
 Q: Which are current assets?
 A: Cash, receivables, inventory and prepaid expenses.
-Choices: Operating cash flow minus capital expenditures. ; Current assets minus current liabilities.
+Choices: Assets equal liabilities plus equity. ; Current assets minus current liabilities.
 Why: They convert to cash or are used within a year. Classification depends on timing.
 
 Type: recall
 Q: What is the order of the accounting cycle?
 A: Record transactions, post to ledger, trial balance, adjust, statements, close.
-Choices: Changes in owners' equity from income, dividends and share issues. ; Customers have not paid yet (receivables) and cash went into inventory or equipment.
+Choices: When control of goods or services transfers to the customer. ; Debits increase assets and expenses, credits increase liabilities, equity and revenue.
 Why: Each step prepares the next. Skipping adjustments misstates income.
 
 Type: recall
 Q: A firm shows a profit but is short of cash. Name two likely reasons.
 A: Customers have not paid yet (receivables) and cash went into inventory or equipment.
-Choices: Provides an independent opinion on whether financial statements are fairly presented. ; Assets expected to be turned into cash or used within one year or operating cycle.
+Choices: Most leases are put on the balance sheet as a right-of-use asset and liability. ; Firms estimate uncollectible receivables and record an allowance.
 Why: Accrual profit counts revenue when earned, not when cash arrives. Assuming profit and cash flow are the same.
 
 Type: explain

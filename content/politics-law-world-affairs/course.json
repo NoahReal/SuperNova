@@ -9,6 +9,16 @@
  "imported": true,
  "units": [
   {
+   "id": "political-terms",
+   "title": "Political Terms",
+   "question": "What should you know about political terms?"
+  },
+  {
+   "id": "how-power-works",
+   "title": "How Power Works",
+   "question": "What should you know about how power works?"
+  },
+  {
    "id": "political-systems",
    "title": "Political Systems",
    "question": "What should you know about political systems?"
@@ -52,16 +62,6 @@
    "id": "global-conflicts",
    "title": "Global Conflicts",
    "question": "What should you know about global conflicts?"
-  },
-  {
-   "id": "political-terms",
-   "title": "Political Terms",
-   "question": "What should you know about political terms?"
-  },
-  {
-   "id": "how-power-works",
-   "title": "How Power Works",
-   "question": "What should you know about how power works?"
   }
  ]
 }

@@ -65,49 +65,49 @@ Lie detection: Perfect.
 Type: recall
 Q: What is a high-context culture?
 A: Meaning relies on context and implicit cues.
-Choices: Asking for small extras at the end. ; Presenting as gain or loss changes choices.
+Choices: Presenting as gain or loss changes choices. ; It pressures the other side to fill the gap.
 Why: Japan. Direct.
 
 Type: short
 Q: What does steady eye contact generally signal?
 A: Confidence and attention, varying by culture.
-Choices: It protects against bad deals. ; Calm, slower speech signals authority.
+Choices: Paraphrasing and probing to understand. ; Confidence in many cultures.
 Why: Norms. Lying.
 
 Type: short
 Q: What does open posture signal?
 A: Receptiveness.
-Choices: It protects against bad deals. ; Paraphrasing and probing to understand.
+Choices: Trust eases agreement. ; In directness, time and relationships.
 Why: Non-verbal. Hostility.
 
 Type: short
 Q: What can crossed arms mean?
 A: Defensiveness or just comfort.
-Choices: Preparation. ; Naming the other party's emotions.
+Choices: Contrasting tones to extract concessions. ; Paraphrasing and probing to understand.
 Why: Context. Always anger.
 
 Type: short
 Q: Why establish a baseline?
 A: Deviations from normal behaviour are informative.
-Choices: Use of personal space. ; One cue alone is unreliable.
+Choices: Slowly and reciprocally. ; Underlying needs rather than stated positions.
 Why: Reading. Fixed.
 
 Type: short
 Q: Why read gesture clusters?
 A: One cue alone is unreliable.
-Choices: Calm, slower speech signals authority. ; Barely better than chance.
+Choices: Calm, slower speech signals authority. ; Feeling obliged to return favours.
 Why: Several. Single.
 
 Type: short
 Q: What are microexpressions?
 A: Brief involuntary facial expressions.
-Choices: Use of personal space. ; Paraphrasing and probing to understand.
+Choices: The worst deal you would accept. ; Naming the other party's emotions.
 Why: Debated reliability. Long.
 
 Type: short
 Q: How accurate are people at spotting lies?
 A: Barely better than chance.
-Choices: Contrasting tones to extract concessions. ; Confidence in many cultures.
+Choices: It creates more trade-off opportunities. ; Slowly and reciprocally.
 Why: Myths. Perfect.
 
 Type: explain

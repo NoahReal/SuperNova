@@ -50,31 +50,31 @@ Indian textiles: India shifted to exporting raw cotton and importing cloth.
 Type: recall
 Q: What was mercantilism?
 A: Policy of accumulating gold by exporting more than importing and keeping colonies as captive markets.
-Choices: Heavy taxation, grain exports and war priorities worsened shortages. ; Ships carried goods to Africa, enslaved people to the Americas and sugar or cotton back to Europe.
+Choices: Tariffs and machine cloth from Lancashire undermined Indian handloom exports in the 1800s. ; Silver from Potosi (Bolivia) flowed to Spain and onward to China, which demanded silver for taxes.
 Why: Colonies supplied cheap raw materials and bought finished goods. It encouraged smuggling and was later challenged by free trade ideas.
 
 Type: recall
 Q: How did the triangular trade work?
 A: Ships carried goods to Africa, enslaved people to the Americas and sugar or cotton back to Europe.
-Choices: Tariffs and machine cloth from Lancashire undermined Indian handloom exports in the 1800s. ; Silver from Potosi (Bolivia) flowed to Spain and onward to China, which demanded silver for taxes.
+Choices: Heavy taxation, grain exports and war priorities worsened shortages. ; It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882.
 Why: Each leg made profit for merchants, financing growth in port cities. About 12 million Africans were forced across the Atlantic, with great loss of life.
 
 Type: recall
 Q: Why did sugar plantations drive slavery?
 A: Sugar needed intense labor and fast processing, so planters bought enslaved workers for scale.
-Choices: The tire boom made wild rubber valuable, and quotas were enforced by violence in the Congo. ; India grew opium sold in China, and the silver earned paid for tea and Indian administration.
+Choices: Heavy taxation, grain exports and war priorities worsened shortages. ; Colonies specialized in one export such as cocoa or cotton, leaving them exposed to price swings.
 Why: Labor was cheap to the owner because the cost was shifted onto the enslaved. Concentrated wealth in Europe and underdevelopment in the Caribbean persisted.
 
 Type: recall
 Q: How did Potosi change the world economy?
 A: Silver from Potosi (Bolivia) flowed to Spain and onward to China, which demanded silver for taxes.
-Choices: Sugar needed intense labor and fast processing, so planters bought enslaved workers for scale. ; India grew opium sold in China, and the silver earned paid for tea and Indian administration.
+Choices: Colonies specialized in one export such as cocoa or cotton, leaving them exposed to price swings. ; It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882.
 Why: Silver was the common currency linking Europe, the Americas and China. Spanish inflation and mita forced labor in the mines followed.
 
 Type: recall
 Q: How did British policy affect Indian textiles?
 A: Tariffs and machine cloth from Lancashire undermined Indian handloom exports in the 1800s.
-Choices: Colonies specialized in one export such as cocoa or cotton, leaving them exposed to price swings. ; Heavy taxation, grain exports and war priorities worsened shortages.
+Choices: The tire boom made wild rubber valuable, and quotas were enforced by violence in the Congo. ; India grew opium sold in China, and the silver earned paid for tea and Indian administration.
 Why: Colonial tariffs reversed the earlier trade flow. India shifted to exporting raw cotton and importing cloth.
 
 Type: explain

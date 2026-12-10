@@ -65,49 +65,49 @@ Italian ch: Like ch.
 Type: recall
 Q: What are cognates?
 A: Words in different languages with a shared origin and similar form.
-Choices: A word that looks similar but means something different. ; A verb whose action returns to the subject.
+Choices: A word that looks similar but means something different. ; The conjugated verb is the second element in a main clause.
 Why: They speed learning. False friends.
 
 Type: recall
 Q: What is a false friend?
 A: A word that looks similar but means something different.
-Choices: Words in different languages with a shared origin and similar form. ; The conjugated verb is the second element in a main clause.
+Choices: Words in different languages with a shared origin and similar form. ; A verb whose action returns to the subject.
 Why: Embarazada means pregnant. Embarrassed.
 
 Type: short
 Q: What is the rolled r in Spanish and Italian?
 A: A trilled consonant.
-Choices: Where is. ; Germanic.
+Choices: Like a throaty h. ; At the end.
 Why: It is a sound feature. Silent.
 
 Type: short
 Q: How is j pronounced in Spanish?
 A: Like a throaty h.
-Choices: Usted. ; Water.
+Choices: Romance, from Latin. ; Like English f.
 Why: Jamon sounds like hamon. Like English j.
 
 Type: short
 Q: How is German w pronounced?
 A: Like English v.
-Choices: Four: nominative, accusative, dative and genitive. ; Where is.
+Choices: Hello or goodbye informally. ; Like k.
 Why: Wasser starts with v. Like w.
 
 Type: short
 Q: How is German v often pronounced?
 A: Like English f.
-Choices: Yes, masculine or feminine. ; Please or you are welcome.
+Choices: Like ts. ; Like English v.
 Why: Vater starts with f. Like v.
 
 Type: short
 Q: How is German z pronounced?
 A: Like ts.
-Choices: Thank you in Spanish. ; Like English v.
+Choices: Like a throaty h. ; Like English f.
 Why: Zeit starts with ts. Like z.
 
 Type: short
 Q: How is ch pronounced in Italian?
 A: Like k.
-Choices: Thank you. ; Like ts.
+Choices: Thank you. ; A trilled consonant.
 Why: Chi sounds like key. Like ch.
 
 Type: explain

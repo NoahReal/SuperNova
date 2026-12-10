@@ -50,7 +50,7 @@ Group vs team: Treating any group as a team.
 Type: recall
 Q: What does organizational behaviour study?
 A: How individuals, groups and structure affect behaviour inside organizations.
-Choices: A team has interdependent work and shared accountability. ; Overweighting personality and underweighting situation when explaining others' behaviour.
+Choices: Overweighting personality and underweighting situation when explaining others' behaviour. ; A team has interdependent work and shared accountability.
 Why: Frames every module. Treating it as pure psychology without context.
 
 Type: short
@@ -61,7 +61,7 @@ Why: Used in selection and performance topics. Confusing them with MBTI types.
 Type: recall
 Q: What is the fundamental attribution error?
 A: Overweighting personality and underweighting situation when explaining others' behaviour.
-Choices: How individuals, groups and structure affect behaviour inside organizations. ; A team has interdependent work and shared accountability.
+Choices: A team has interdependent work and shared accountability. ; How individuals, groups and structure affect behaviour inside organizations.
 Why: Perception topics test it. Blaming people instead of context.
 
 Type: short
@@ -72,7 +72,7 @@ Why: Theories build on it. Equating motivation with ability.
 Type: recall
 Q: How does a team differ from a group?
 A: A team has interdependent work and shared accountability.
-Choices: How individuals, groups and structure affect behaviour inside organizations. ; Overweighting personality and underweighting situation when explaining others' behaviour.
+Choices: Overweighting personality and underweighting situation when explaining others' behaviour. ; How individuals, groups and structure affect behaviour inside organizations.
 Why: Team effectiveness topics. Treating any group as a team.
 
 Type: explain

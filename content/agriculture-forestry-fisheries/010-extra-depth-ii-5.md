@@ -59,43 +59,43 @@ Bycatch: Targeted.
 Type: short
 Q: What does FSC certification mean?
 A: Wood from responsibly managed forests.
-Choices: Delivering water slowly to plant roots. ; Nitrogen, phosphorus and potassium.
+Choices: Wind and water removing bare soil. ; Nitrogen, phosphorus and potassium.
 Why: Consumers can check. Organic.
 
 Type: short
 Q: What is the top driver of tropical deforestation?
 A: Agriculture, like cattle and soy.
-Choices: They extend seasons and control climate. ; Wind and water removing bare soil.
+Choices: They extend seasons and control climate. ; To stabilize income and food supply.
 Why: Palm oil too. Mining only.
 
 Type: recall
 Q: How does fire suppression affect forests?
 A: It can build fuel and worsen later fires.
-Choices: A limit on catch to protect stocks. ; Mid-century high-yield crops, fertilizer and irrigation boosting output.
+Choices: Harvesting chosen trees while keeping the canopy. ; Root bacteria convert atmospheric nitrogen into usable forms.
 Why: Controlled burns help. Always safer.
 
 Type: short
 Q: What is aquaculture?
 A: Farming fish and shellfish.
-Choices: Agriculture, like cattle and soy. ; Disease, escapes and pollution risks.
+Choices: Disease, escapes and pollution risks. ; Reliable access to sufficient nutritious food.
 Why: It supplies half of seafood. Hunting.
 
 Type: short
 Q: What is overfishing?
 A: Catching fish faster than stocks replenish.
-Choices: Planting without plowing to protect soil. ; It holds biodiversity and stores carbon.
+Choices: Wind and water removing bare soil. ; Unwanted species caught accidentally.
 Why: Cod collapse. Sustainable.
 
 Type: recall
 Q: What is a fishing quota?
 A: A limit on catch to protect stocks.
-Choices: Growing plants in nutrient solution without soil. ; It breaks pest cycles and restores soil nutrients.
+Choices: Controls production of dairy and poultry to stabilize prices. ; Vigour and uniformity but must be repurchased.
 Why: Often tradable. Unlimited.
 
 Type: short
 Q: What is bycatch?
 A: Unwanted species caught accidentally.
-Choices: Across northern Canada, Russia and Scandinavia. ; Nitrogen, phosphorus and potassium.
+Choices: Nitrogen, phosphorus and potassium. ; Delivering water slowly to plant roots.
 Why: Trawling creates it. Targeted.
 
 Type: explain

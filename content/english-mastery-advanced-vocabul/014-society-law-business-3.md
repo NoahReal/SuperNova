@@ -59,37 +59,37 @@ Jurisdiction: Legal.
 Type: recall
 Q: What does “mandate” (MAN-dayt) mean?
 A: An official order or authority to carry out a policy.
-Choices: Favouring relatives in giving jobs or advantages. ; An earlier event used as a guide for later decisions.
+Choices: Dominance of one group or state over others. ; An earlier event used as a guide for later decisions.
 Why: Example: The government has a clear mandate. Also a verb.
 
 Type: short
 Q: What does “ratify” (RAT-ih-fy) mean?
 A: To formally approve an agreement.
-Choices: Showing selfless concern for others. ; Having a great deal of money.
+Choices: More important than anything else. ; Having a great deal of money.
 Why: Example: Parliament ratified the treaty. Legal.
 
 Type: short
 Q: What does “moratorium” (mor-uh-TOR-ee-um) mean?
 A: A temporary ban on an activity.
-Choices: Careful about spending money. ; Producing a great deal of profit.
+Choices: Mercy shown in punishing. ; To exclude someone from a group.
 Why: Example: A moratorium on new drilling. Formal.
 
 Type: recall
 Q: What does “nepotism” (NEP-uh-tiz-um) mean?
 A: Favouring relatives in giving jobs or advantages.
-Choices: The right or ability to govern oneself. ; An earlier event used as a guide for later decisions.
+Choices: The official power to make legal decisions in an area. ; Having more assets than liabilities and able to pay debts.
 Why: Example: Accusations of nepotism. Negative.
 
 Type: short
 Q: What does “clemency” (KLEM-un-see) mean?
 A: Mercy shown in punishing.
-Choices: Money paid for work or services. ; Having a great deal of money.
+Choices: Strict economic conditions through government cuts. ; To exclude someone from a group.
 Why: Example: The judge showed clemency. Legal.
 
 Type: recall
 Q: What does “precedent” (PRES-ih-dunt) mean?
 A: An earlier event used as a guide for later decisions.
-Choices: The official power to make legal decisions in an area. ; Having more assets than liabilities and able to pay debts.
+Choices: Favouring relatives in giving jobs or advantages. ; Dominance of one group or state over others.
 Why: Example: The ruling set a precedent. Stress on the first syllable as a noun.
 
 Type: recall

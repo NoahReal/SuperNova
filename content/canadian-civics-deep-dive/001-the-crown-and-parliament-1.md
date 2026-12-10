@@ -68,49 +68,49 @@ Money bills: The Senate can amend but not originate them.
 Type: recall
 Q: What kind of government does Canada have?
 A: A constitutional monarchy with a parliamentary democracy and a federal system.
-Choices: MPs study a bill clause by clause and may amend it. ; The governing party has the most seats but not a majority.
+Choices: A bill introduced by an MP who is not a cabinet minister. ; MPs study a bill clause by clause and may amend it.
 Why: The King is head of state, the PM is head of government. Monarch is not the one who runs day-to-day government.
 
 Type: recall
 Q: What is the Governor General's main role?
 A: To represent the Crown, give royal assent, open Parliament and swear in governments.
-Choices: Presides over debates, enforces rules and is chosen by secret ballot of MPs. ; It resigns or asks for an election.
+Choices: Two or more parties share cabinet seats. ; The Governor General reads the government's plan at the start of a session.
 Why: Acts on the advice of the PM and cabinet in almost all cases. Reserve powers exist but are rarely used.
 
 Type: recall
 Q: What is royal assent?
 A: The final step that turns a bill passed by both houses into law.
-Choices: A smaller party agrees to support the government on key votes in exchange for policy commitments. ; Two or more parties share cabinet seats.
+Choices: A constitutional monarchy with a parliamentary democracy and a federal system. ; Presides over debates, enforces rules and is chosen by secret ballot of MPs.
 Why: Granted by the Governor General or a deputy. Bills that miss it never become law even if both houses pass them.
 
 Type: short
 Q: How many seats are in the House of Commons since 2025?
 A: 343 seats.
-Choices: In the House of Commons. ; Three.
+Choices: Three. ; In the House of Commons.
 Why: Seats are redistributed after each census. Majority needs 172, not half of 338.
 
 Type: recall
 Q: How many senators are there and how are they chosen?
 A: 105 senators, appointed by the Governor General on the PM's advice.
-Choices: The governing party has the most seats but not a majority. ; Keeps party discipline and organizes attendance and voting.
+Choices: A constitutional monarchy with a parliamentary democracy and a federal system. ; The party with the second most seats, led by the Leader of the Opposition.
 Why: Appointed until age 75 and from regional divisions. Senators are not elected, so the Senate is not equal to the Commons in practice.
 
 Type: recall
 Q: What are the Senate's regional divisions?
 A: Ontario 24, Quebec 24, Maritimes 24, West 24, plus Newfoundland and Labrador 6 and the territories 3.
-Choices: The PM and ministers who direct government policy. ; Ending a Parliament so an election can be held.
+Choices: Ending a session of Parliament without an election. ; Ending a Parliament so an election can be held.
 Why: Four equal regions of 24 is the core pattern. Alberta and BC are in the West with 6 each.
 
 Type: recall
 Q: What does sober second thought mean?
 A: The Senate reviews and amends Commons bills rather than blocking them outright.
-Choices: The party with the second most seats, led by the Leader of the Opposition. ; It resigns or asks for an election.
+Choices: Ending a Parliament so an election can be held. ; The governing party has the most seats but not a majority.
 Why: Reflects its role as a revising chamber. It can delay but rarely defeats government bills.
 
 Type: short
 Q: Where must money bills start?
 A: In the House of Commons.
-Choices: Three. ; 343 seats.
+Choices: 343 seats. ; Three.
 Why: Only the elected house can introduce taxation and spending. The Senate can amend but not originate them.
 
 Type: explain

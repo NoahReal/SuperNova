@@ -27,32 +27,32 @@ Reggaeton: Dembow beat; Latin pop crossover.
 Type: short
 Q: Which music genre fits this description: Four-on-the-floor dance beat.
 A: Disco
-Choices: Jazz ; Gospel
+Choices: Classical ; Punk
 
 Type: short
 Q: Which music genre fits this description: DJing, rapping, sampling, now the most-consumed US genre.
 A: Hip hop
-Choices: Reggaeton ; Punk
+Choices: Gospel ; Folk
 
 Type: short
 Q: Which music genre fits this description: Synths and drum machines, house and techno.
 A: Electronic / EDM
-Choices: Jazz ; Hard rock and metal
+Choices: Jazz ; Hip hop
 
 Type: short
 Q: Which music genre fits this description: Heavy, gloomy alt-rock, Nirvana.
 A: Grunge
-Choices: Electronic / EDM ; Gospel
+Choices: Classical ; Hard rock and metal
 
 Type: short
 Q: Which music genre fits this description: Highly produced idol groups with choreography.
 A: K-pop
-Choices: Celtic / Maritime folk ; Gospel
+Choices: Blues ; Disco
 
 Type: short
 Q: Which music genre fits this description: Dembow beat, Latin pop crossover.
 A: Reggaeton
-Choices: Folk ; Jazz
+Choices: Hip hop ; Gospel
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Disco, Hip hop, Electronic / EDM, Grunge).

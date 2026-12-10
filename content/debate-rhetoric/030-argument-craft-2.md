@@ -65,49 +65,49 @@ Ad populum: Consensus among experts is different.
 Type: short
 Q: What are the stock issues in policy debate?
 A: Harms, inherency, solvency and topicality.
-Choices: Presenting two options when more exist. ; An irrelevant point introduced to distract.
+Choices: Stories make arguments concrete and memorable. ; Check expertise, bias, methods and corroboration.
 Why: They test whether a change is needed. Fast speaking can be inaccessible.
 
 Type: recall
 Q: How does parliamentary debate differ?
 A: Teams get a motion shortly before and speak without evidence files.
-Choices: A conclusion assumed in its own premise. ; The choice of words and context shapes how issues are viewed.
+Choices: Different judges value speed, evidence or style. ; Arguing against the strongest version of the opponent's position.
 Why: It rewards reasoning and delivery. Weak research can pass if confident.
 
 Type: short
 Q: How do great speakers use stories?
 A: Stories make arguments concrete and memorable.
-Choices: An irrelevant point introduced to distract. ; Presenting two options when more exist.
+Choices: Presenting two options when more exist. ; Check expertise, bias, methods and corroboration.
 Why: Narrative aids memory. Anecdotes are not evidence.
 
 Type: recall
 Q: What are anaphora and tricolon?
 A: Repeating opening words and grouping in threes, as in Churchill's speeches.
-Choices: Different judges value speed, evidence or style. ; A conclusion assumed in its own premise.
+Choices: Aristotle's appeals to credibility, emotion and logic. ; The choice of words and context shapes how issues are viewed.
 Why: Rhythm aids recall. Overuse sounds theatrical.
 
 Type: recall
 Q: When is appeal to authority valid?
 A: When the authority is a genuine expert in the field and others agree.
-Choices: Arguing against the strongest version of the opponent's position. ; Selecting only evidence that supports your case.
+Choices: Arguing that something is true because many believe it. ; Arguing against the strongest version of the opponent's position.
 Why: Expert consensus is evidence. Fame is not expertise.
 
 Type: recall
 Q: How does framing influence arguments?
 A: The choice of words and context shapes how issues are viewed.
-Choices: Teams get a motion shortly before and speak without evidence files. ; Selecting only evidence that supports your case.
+Choices: The side making the claim, especially one challenging the status quo. ; When the authority is a genuine expert in the field and others agree.
 Why: Death tax versus estate tax frames feelings. Shifting frames can be spin.
 
 Type: short
 Q: What helps a speech land?
 A: Clear structure, pauses and eye contact.
-Choices: Stories make arguments concrete and memorable. ; Presenting two options when more exist.
+Choices: Stories make arguments concrete and memorable. ; Harms, inherency, solvency and topicality.
 Why: Audiences remember openings and endings. Reading from notes loses engagement.
 
 Type: recall
 Q: What is the bandwagon fallacy?
 A: Arguing that something is true because many believe it.
-Choices: Short pointed questions expose weaknesses or set up later arguments. ; Using a word with two meanings in the same argument.
+Choices: The side making the claim, especially one challenging the status quo. ; Comparing the magnitude, probability and timeframe of competing outcomes.
 Why: Popularity is not evidence. Consensus among experts is different.
 
 Type: explain

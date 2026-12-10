@@ -59,43 +59,43 @@ Fishing industry subsidies: Small fishers also rely on aid.
 Type: recall
 Q: Does lower food miles always mean lower emissions?
 A: No, production methods often matter more than transport.
-Choices: Farmers sell directly and keep a bigger margin. ; Growing crops in stacked indoor layers under artificial light.
+Choices: They control climate, boosting yields per hectare. ; It is high-yield but linked to deforestation.
 Why: Transport is a small share for many foods. Local can still mean heated greenhouses.
 
 Type: recall
 Q: Why does farming depend on seasonal workers?
 A: Harvests need many hands for short periods.
-Choices: They control climate, boosting yields per hectare. ; No, production methods often matter more than transport.
+Choices: Meat grown from animal cells without raising animals. ; It is a staple for billions, especially in Asia.
 Why: Migrant labour fills gaps. Pay and conditions raise concerns.
 
 Type: recall
 Q: Why are greenhouses efficient?
 A: They control climate, boosting yields per hectare.
-Choices: Harvests need many hands for short periods. ; It is a staple for billions, especially in Asia.
+Choices: It is high-yield but linked to deforestation. ; Soy is a major feed and oil source, led by Brazil, the US and China.
 Why: Hydroponics can cut water use. Energy costs are high.
 
 Type: recall
 Q: What is vertical farming?
 A: Growing crops in stacked indoor layers under artificial light.
-Choices: No, production methods often matter more than transport. ; Soy is a major feed and oil source, led by Brazil, the US and China.
+Choices: They control climate, boosting yields per hectare. ; It is high-yield but linked to deforestation.
 Why: It uses little land and water. Energy costs make it expensive.
 
 Type: recall
 Q: Why is the soybean trade important?
 A: Soy is a major feed and oil source, led by Brazil, the US and China.
-Choices: Meat grown from animal cells without raising animals. ; West Africa, notably Côte d'Ivoire and Ghana.
+Choices: It is a staple for billions, especially in Asia. ; Harvests need many hands for short periods.
 Why: China is the biggest buyer. Trade disputes shift flows quickly.
 
 Type: recall
 Q: Why does rice matter for food security?
 A: It is a staple for billions, especially in Asia.
-Choices: The price farmers receive before processing and transport. ; Harvests need many hands for short periods.
+Choices: Companies own breeding, feed, processing and contract growers. ; Harvests need many hands for short periods.
 Why: Export bans can spike prices. Paddy farming emits methane.
 
 Type: short
 Q: Why are fishing subsidies controversial?
 A: They encourage overcapacity and overfishing.
-Choices: Survivors of spraying breed resistant offspring. ; Roasters and retailers, not growers.
+Choices: Survivors of spraying breed resistant offspring. ; They indicate quality, not safety.
 Why: WTO talks sought limits. Small fishers also rely on aid.
 
 Type: explain

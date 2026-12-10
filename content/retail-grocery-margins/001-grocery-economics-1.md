@@ -56,31 +56,31 @@ Shrink: Anti-theft measures like locked cases cut sales and annoy shoppers.
 Type: recall
 Q: Why can grocers survive on net margins around 1-3%?
 A: They sell inventory so quickly that capital is reused many times a year.
-Choices: Cheap staples pull shoppers in who then buy higher-margin items. ; Customers pay at checkout immediately while suppliers are paid in 30-60 days.
+Choices: Shrink is inventory lost to theft, damage or error, often 1-2% of sales. ; Store brands carry higher margins and build loyalty while shifting bargaining power over suppliers.
 Why: Return on capital = margin times inventory turns, high turns multiply a small margin. Any spoilage, theft or price war quickly erases profit.
 
 Type: recall
 Q: How can a grocer fund growth with its suppliers' money?
 A: Customers pay at checkout immediately while suppliers are paid in 30-60 days.
-Choices: Shrink is inventory lost to theft, damage or error, often 1-2% of sales. ; Cheap staples pull shoppers in who then buy higher-margin items.
+Choices: Shelf space is scarce and valuable, so retailers charge for placement. ; Shrink is inventory lost to theft, damage or error, often 1-2% of sales.
 Why: Cash arrives before the payables are due, so float funds inventory and expansion. It depends on supplier credit, if suppliers tighten terms, the model strains.
 
 Type: recall
 Q: Why do brands pay supermarkets to be on the shelf?
 A: Shelf space is scarce and valuable, so retailers charge for placement.
-Choices: Shrink is inventory lost to theft, damage or error, often 1-2% of sales. ; They sell inventory so quickly that capital is reused many times a year.
+Choices: Customers pay at checkout immediately while suppliers are paid in 30-60 days. ; Cheap staples pull shoppers in who then buy higher-margin items.
 Why: Retailers hold bargaining power because they control access to shoppers. Fees favour big brands and squeeze small producers, which can reduce variety.
 
 Type: recall
 Q: Why do stores push their own brands?
 A: Store brands carry higher margins and build loyalty while shifting bargaining power over suppliers.
-Choices: Customers pay at checkout immediately while suppliers are paid in 30-60 days. ; Shrink is inventory lost to theft, damage or error, often 1-2% of sales.
+Choices: Customers pay at checkout immediately while suppliers are paid in 30-60 days. ; They sell inventory so quickly that capital is reused many times a year.
 Why: Retailers skip brand marketing costs and use contract manufacturers. Quality perception and supplier dependence limit how far private label can go.
 
 Type: recall
 Q: Why sell milk or eggs at or below cost?
 A: Cheap staples pull shoppers in who then buy higher-margin items.
-Choices: Shelf space is scarce and valuable, so retailers charge for placement. ; Shrink is inventory lost to theft, damage or error, often 1-2% of sales.
+Choices: Shelf space is scarce and valuable, so retailers charge for placement. ; Customers pay at checkout immediately while suppliers are paid in 30-60 days.
 Why: Consumers judge store price on a few known items, so low prices there shape price perception. Deal-hunters may cherry-pick only the discounted items.
 
 Type: recall

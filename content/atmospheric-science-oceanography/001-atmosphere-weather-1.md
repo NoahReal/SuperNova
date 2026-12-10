@@ -61,31 +61,31 @@ Why: Temperature reverses at each boundary. Boundaries move with latitude and se
 Type: recall
 Q: How does the greenhouse effect warm Earth?
 A: Gases absorb outgoing infrared and re-radiate some downward.
-Choices: Earth's rotation deflects moving air and water right in the Northern Hemisphere, left in the Southern. ; The band near the equator where trade winds converge and heavy rain forms.
+Choices: Earth's rotation deflects moving air and water right in the Northern Hemisphere, left in the Southern. ; Strong temperature contrasts between air masses combine with Earth's rotation to make fast upper-level winds.
 Why: Without it Earth would average about -18 C. More greenhouse gases strengthen it.
 
 Type: recall
 Q: What does the Coriolis effect do?
 A: Earth's rotation deflects moving air and water right in the Northern Hemisphere, left in the Southern.
-Choices: It absorbs most harmful UV-B and UV-C radiation. ; Warm ocean water above about 26.5 C, moist air, low wind shear and distance from the equator.
+Choices: It expands in lower pressure and does work, losing internal energy. ; Air rises at the equator, flows poleward aloft, sinks near 30 degrees and returns as trade winds.
 Why: Surface speed differs by latitude. It is negligible at the equator and on small scales.
 
 Type: recall
 Q: What is the Hadley cell?
 A: Air rises at the equator, flows poleward aloft, sinks near 30 degrees and returns as trade winds.
-Choices: It expands in lower pressure and does work, losing internal energy. ; Strong temperature contrasts between air masses combine with Earth's rotation to make fast upper-level winds.
+Choices: Gases absorb outgoing infrared and re-radiate some downward. ; Strong temperature contrasts between air masses combine with Earth's rotation to make fast upper-level winds.
 Why: Heating at the equator drives convection. It shifts seasonally with the ITCZ.
 
 Type: recall
 Q: What is the ITCZ?
 A: The band near the equator where trade winds converge and heavy rain forms.
-Choices: It absorbs most harmful UV-B and UV-C radiation. ; Dense cold air wedges under warm air, forcing it up and often causing storms.
+Choices: Gases absorb outgoing infrared and re-radiate some downward. ; Strong temperature contrasts between air masses combine with Earth's rotation to make fast upper-level winds.
 Why: Rising moist air forms towering storms. It migrates with the sun, driving monsoons.
 
 Type: recall
 Q: What causes the jet stream?
 A: Strong temperature contrasts between air masses combine with Earth's rotation to make fast upper-level winds.
-Choices: It expands in lower pressure and does work, losing internal energy. ; Warm ocean water above about 26.5 C, moist air, low wind shear and distance from the equator.
+Choices: A warm phase of ENSO when trade winds weaken and warm water spreads east across the tropical Pacific. ; Gases absorb outgoing infrared and re-radiate some downward.
 Why: Greater contrast means faster winds. Arctic warming may weaken and kink it, though effects are debated.
 
 Type: explain

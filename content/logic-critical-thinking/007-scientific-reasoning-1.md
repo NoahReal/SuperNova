@@ -32,42 +32,42 @@ p-value: The probability of results at least this extreme if the null hypothesis
 Type: short
 Q: Which scientific reasoning fits this description: Two variables moving together does not prove one causes the other
 A: Correlation versus causation
-Choices: Randomized controlled trial ; Control group
+Choices: Confidence interval ; Hawthorne effect
 
 Type: short
 Q: Which scientific reasoning fits this description: A hidden factor that influences both variables
 A: Confounding variable
-Choices: Null hypothesis ; Survivorship bias in data
+Choices: Double-blind study ; Statistical significance
 
 Type: short
 Q: Which scientific reasoning fits this description: Participants are randomly assigned to treatment or control
 A: Randomized controlled trial
-Choices: Regression to the mean ; Publication bias
+Choices: Law of large numbers ; Operational definition
 
 Type: short
 Q: Which scientific reasoning fits this description: Neither participants nor researchers know who gets the treatment
 A: Double-blind study
-Choices: Systematic review ; Meta-analysis
+Choices: Operational definition ; Regression to the mean
 
 Type: short
 Q: Which scientific reasoning fits this description: Improvement from believing one has been treated
 A: Placebo effect
-Choices: Base rate ; Sampling error
+Choices: Peer review ; Randomized controlled trial
 
 Type: short
 Q: Which scientific reasoning fits this description: A comparison group that does not receive the treatment
 A: Control group
-Choices: Sample size ; Type II error
+Choices: Type II error ; p-value
 
 Type: short
 Q: Which scientific reasoning fits this description: A result unlikely to be explained by chance alone
 A: Statistical significance
-Choices: Survivorship bias in data ; Blinding
+Choices: Publication bias ; Base rate
 
 Type: short
 Q: Which scientific reasoning fits this description: The probability of results at least this extreme if the null hypothesis were true
 A: p-value
-Choices: Statistical significance ; Confidence interval
+Choices: Double-blind study ; Type I error
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation versus causation, Confounding variable, Randomized controlled trial, Double-blind study).

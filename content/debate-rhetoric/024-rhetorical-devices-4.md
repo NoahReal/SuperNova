@@ -29,37 +29,37 @@ Metonymy: Substituting a related word for the thing meant.
 Type: short
 Q: Which rhetorical device fits this description: Meaning the opposite of what is said, or a gap between expectation and reality
 A: Irony
-Choices: Synecdoche ; Simile
+Choices: Tricolon ; Aposiopesis
 
 Type: short
 Q: Which rhetorical device fits this description: Making something seem less important than it is
 A: Understatement (meiosis)
-Choices: Chiasmus ; Euphemism
+Choices: Alliteration ; Synecdoche
 
 Type: short
 Q: Which rhetorical device fits this description: A statement that seems contradictory but reveals a truth
 A: Paradox
-Choices: Metonymy ; Kairos
+Choices: Asyndeton ; Parallelism
 
 Type: short
 Q: Which rhetorical device fits this description: Combining two contradictory terms
 A: Oxymoron
-Choices: Aposiopesis ; Kairos
+Choices: Hypophora ; Analogy
 
 Type: short
 Q: Which rhetorical device fits this description: A short personal story used to illustrate a point
 A: Anecdote
-Choices: Paradox ; Logos
+Choices: Tricolon ; Rule of three
 
 Type: short
 Q: Which rhetorical device fits this description: "I used to be a banker but I lost interest."
 A: Pun (paronomasia)
-Choices: Ethos ; Hypophora
+Choices: Polysyndeton ; Pleonasm
 
 Type: short
 Q: Which rhetorical device fits this description: Substituting a related word for the thing meant
 A: Metonymy
-Choices: Parallelism ; Alliteration
+Choices: Alliteration ; Asyndeton
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Irony, Understatement (meiosis), Paradox, Oxymoron).

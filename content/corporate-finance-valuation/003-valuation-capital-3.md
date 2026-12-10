@@ -65,49 +65,49 @@ Agency problems: Monitoring is costly.
 Type: recall
 Q: What is a call option?
 A: The right to buy an asset at a set price before expiry.
-Choices: The value of cash flows beyond the forecast period, often over half of DCF value. ; The value of flexibility to expand, delay or abandon a project.
+Choices: Price to earnings and enterprise value to EBITDA, quick comparisons across firms. ; Faster collection and slower payment free cash.
 Why: Limited loss, large upside. Time decay erodes value.
 
 Type: recall
 Q: What does Black-Scholes price?
 A: European option values from price, strike, time, volatility and rates.
-Choices: Testing how value changes when key assumptions change. ; The value of flexibility to expand, delay or abandon a project.
+Choices: The cost of equity: risk-free rate plus beta times the market premium. ; Faster collection and slower payment free cash.
 Why: Assumes continuous trading and constant volatility. Fails in crashes.
 
 Type: recall
 Q: What is bond duration?
 A: Sensitivity of a bond's price to interest rate changes.
-Choices: Simulating many random scenarios to see a range of outcomes. ; The time needed to recover the initial investment.
+Choices: The weighted average of debt and equity costs, the firm's hurdle rate. ; Portfolios with the highest return for each level of risk.
 Why: Longer duration, more risk. Convexity adds a correction.
 
 Type: recall
 Q: What does an inverted yield curve signal?
 A: Short rates above long rates, often preceding recessions.
-Choices: The weighted average of debt and equity costs, the firm's hurdle rate. ; The cost of equity: risk-free rate plus beta times the market premium.
+Choices: Conflicts between managers and shareholders, such as empire building. ; Price to earnings and enterprise value to EBITDA, quick comparisons across firms.
 Why: Market expects lower future rates. Not a perfect predictor.
 
 Type: recall
 Q: What are P/E and EV/EBITDA?
 A: Price to earnings and enterprise value to EBITDA, quick comparisons across firms.
-Choices: The cost of equity: risk-free rate plus beta times the market premium. ; The right to buy an asset at a set price before expiry.
+Choices: The value of flexibility to expand, delay or abandon a project. ; To return cash when there are no better investments.
 Why: Higher means expensive or high growth. Accounting differences distort.
 
 Type: recall
 Q: How do you value synergies?
 A: Estimate extra cash flows from the combination and discount them.
-Choices: The value of cash flows beyond the forecast period, often over half of DCF value. ; Portfolios with the highest return for each level of risk.
+Choices: When net present value is positive, since it adds value above the cost of capital. ; Operating cash flow minus capital expenditure, cash available to investors.
 Why: Cost savings are more reliable than revenue gains. Acquirers often overpay.
 
 Type: recall
 Q: Why manage working capital?
 A: Faster collection and slower payment free cash.
-Choices: Operating cash flow minus capital expenditure, cash available to investors. ; Simulating many random scenarios to see a range of outcomes.
+Choices: Simulating many random scenarios to see a range of outcomes. ; The value of cash flows beyond the forecast period, often over half of DCF value.
 Why: Cash conversion cycle measures it. Squeezing suppliers harms relationships.
 
 Type: recall
 Q: What are agency costs?
 A: Conflicts between managers and shareholders, such as empire building.
-Choices: Short rates above long rates, often preceding recessions. ; Estimate extra cash flows from the combination and discount them.
+Choices: When net present value is positive, since it adds value above the cost of capital. ; With non-conventional cash flows or when ranking mutually exclusive projects of different scale.
 Why: Incentive pay aligns interests. Monitoring is costly.
 
 Type: explain

@@ -65,49 +65,49 @@ Wilfrid Laurier: Naval Service Act: Many policies span governments; this is the 
 Type: short
 Q: Which prime minister is linked to Manitoba Schools Question (struggled over Catholic school rights in Manitoba)?
 A: Mackenzie Bowell.
-Choices: Alexander Mackenzie. ; Steadying the party, Senate PM
+Choices: Maple Leaf flag, Medicare ; Confederation, Canadian Pacific Railway
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Cabinet revolt (seven ministers resigned in 1896 and forced him out)?
 A: Mackenzie Bowell.
-Choices: Residential schools apology, GST cut ; Shortest term, Nova Scotia premier
+Choices: First woman PM, Gun control ; Confederation, Canadian Pacific Railway
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Mackenzie Bowell is remembered for.
 A: Manitoba Schools Question, Cabinet revolt
-Choices: Charles Tupper. ; First woman PM, Gun control
+Choices: Supreme Court of Canada, Secret ballot ; Arthur Meighen.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Shortest term (68 days in office, the shortest of any PM)?
 A: Charles Tupper.
-Choices: John Thompson. ; Arthur Meighen.
+Choices: Alberta and Saskatchewan, Naval Service Act ; John Diefenbaker.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Nova Scotia premier (earlier a Father of Confederation and premier of Nova Scotia)?
 A: Charles Tupper.
-Choices: Mackenzie Bowell. ; Manitoba Schools Question, Cabinet revolt
+Choices: Mackenzie Bowell. ; Stephen Harper.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Charles Tupper is remembered for.
 A: Shortest term, Nova Scotia premier
-Choices: Winnipeg General Strike, King-Byng affair ; Alexander Mackenzie.
+Choices: Alexander Mackenzie. ; Lester B. Pearson.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Alberta and Saskatchewan (created as provinces in 1905)?
 A: Wilfrid Laurier.
-Choices: Canada-US Free Trade Agreement, GST ; Pierre Trudeau.
+Choices: Clarity Act, Kyoto Protocol ; Bank of Canada, CBC precursor
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Naval Service Act (created the Royal Canadian Navy in 1910)?
 A: Wilfrid Laurier.
-Choices: Official Languages Act, Constitution Act 1982 ; R. B. Bennett.
+Choices: Old age pensions, Unemployment insurance ; John Abbott.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

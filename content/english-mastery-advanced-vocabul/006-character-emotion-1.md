@@ -68,49 +68,49 @@ Obstinate: Negative; tenacious is more positive.
 Type: recall
 Q: What does “magnanimous” (mag-NAN-ih-mus) mean?
 A: Generous and forgiving, especially towards a rival.
-Choices: Showing a willingness to take bold risks. ; Modest or shy because of a lack of confidence.
+Choices: A person who flatters important people to gain advantage. ; Very attentive to accuracy and cleanliness, hard to please.
 Why: Example: He was magnanimous in victory. Strongly positive.
 
 Type: short
 Q: What does “taciturn” (TAS-ih-turn) mean?
 A: Reserved and saying little.
-Choices: Feeling or expressing great joy. ; Calm and unemotional.
+Choices: Bad-tempered and argumentative. ; Optimistic, especially in a difficult situation.
 Why: Example: A taciturn farmer who rarely spoke. Describes habit, not mood.
 
 Type: short
 Q: What does “loquacious” (loh-KWAY-shus) mean?
 A: Talking a lot.
-Choices: Reserved and saying little. ; Optimistic, especially in a difficult situation.
+Choices: Cheerful and full of energy. ; Feeling or expressing great joy.
 Why: Example: The loquacious host kept everyone entertained. Polite word for talkative.
 
 Type: short
 Q: What does “gregarious” (grih-GAIR-ee-us) mean?
 A: Fond of company and sociable.
-Choices: Enduring pain or hardship without complaint. ; Reserved and saying little.
+Choices: Talking a lot. ; Persistent and determined.
 Why: Example: A gregarious person who loves parties. Positive, opposite is reclusive.
 
 Type: short
 Q: What does “sanguine” (SANG-gwin) mean?
 A: Optimistic, especially in a difficult situation.
-Choices: Appearing calm and unconcerned. ; Having a strong desire for revenge.
+Choices: Stubbornly refusing to change one's mind. ; Reserved and saying little.
 Why: Example: She remained sanguine about the outcome. Often followed by about.
 
 Type: short
 Q: What does “phlegmatic” (fleg-MAT-ik) mean?
 A: Calm and unemotional.
-Choices: Sluggish and lacking energy. ; Having a strong desire for revenge.
+Choices: Appearing calm and unconcerned. ; Fond of company and sociable.
 Why: Example: A phlegmatic response to the crisis. Can imply lack of passion.
 
 Type: short
 Q: What does “irascible” (ih-RAS-ih-bul) mean?
 A: Easily angered.
-Choices: Calm and unemotional. ; Cheerful and full of energy.
+Choices: Engaged in deep, serious thought. ; Having a strong desire for revenge.
 Why: Example: An irascible old man. Describes temperament.
 
 Type: short
 Q: What does “obstinate” (OB-stih-nit) mean?
 A: Stubbornly refusing to change one's mind.
-Choices: Persistent and determined. ; Cheerful and full of energy.
+Choices: Enduring pain or hardship without complaint. ; Easily angered.
 Why: Example: He remained obstinate despite the evidence. Negative, tenacious is more positive.
 
 Type: explain

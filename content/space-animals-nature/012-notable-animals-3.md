@@ -31,42 +31,42 @@ Monarch butterfly: Migrates thousands of km to Mexico.
 Type: short
 Q: Which notable animal fits this description: Breeds in the Antarctic winter.
 A: Emperor penguin
-Choices: Saltwater crocodile ; Dinosaurs
+Choices: Atlantic cod ; Atlantic salmon
 
 Type: short
 Q: Which notable animal fits this description: Largest lizard.
 A: Komodo dragon
-Choices: Platypus ; Monarch butterfly
+Choices: Dolphin ; Polar bear
 
 Type: short
 Q: Which notable animal fits this description: Largest reptile.
 A: Saltwater crocodile
-Choices: Polar bear ; Arctic tern
+Choices: Bat ; Great white shark
 
 Type: short
 Q: Which notable animal fits this description: Top ocean predator.
 A: Great white shark
-Choices: Beaver ; Arctic tern
+Choices: Dinosaurs ; Polar bear
 
 Type: short
 Q: Which notable animal fits this description: Overfishing led to the 1992 Newfoundland moratorium.
 A: Atlantic cod
-Choices: Blue whale ; Passenger pigeon
+Choices: Red fox ; Bald eagle
 
 Type: short
 Q: Which notable animal fits this description: Migrates from ocean to rivers to spawn.
 A: Atlantic salmon
-Choices: Platypus ; Monarch butterfly
+Choices: Great white shark ; Atlantic cod
 
 Type: short
 Q: Which notable animal fits this description: Pollinates about a third of our food crops.
 A: Honeybee
-Choices: Bald eagle ; Cheetah
+Choices: Atlantic salmon ; Saltwater crocodile
 
 Type: short
 Q: Which notable animal fits this description: Migrates thousands of km to Mexico.
 A: Monarch butterfly
-Choices: Komodo dragon ; Caribou
+Choices: Honeybee ; Passenger pigeon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Emperor penguin, Komodo dragon, Saltwater crocodile, Great white shark).

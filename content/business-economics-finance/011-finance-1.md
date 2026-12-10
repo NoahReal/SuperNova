@@ -32,42 +32,42 @@ Stocks (equities): Ownership shares in a company; returns from dividends and pri
 Type: short
 Q: Which finance fits this description: A dollar today is worth more than a dollar later because it can earn interest.
 A: Time value of money
-Choices: IPO ; Leveraged buyout
+Choices: Capital structure ; Investment banking
 
 Type: short
 Q: Which finance fits this description: Earning interest on interest, Rule of 72: years to double ≈ 72 ÷ rate.
 A: Compound interest
-Choices: Wealth management ; Discounted cash flow (DCF)
+Choices: Efficient market hypothesis ; Diversification
 
 Type: short
 Q: Which finance fits this description: Discounting future cash to today's value, or growing today's cash forward.
 A: Present / future value
-Choices: Market capitalisation ; WACC
+Choices: Wealth management ; NPV and IRR
 
 Type: short
 Q: Which finance fits this description: Net present value of a project's cash flows, internal rate of return makes NPV zero.
 A: NPV and IRR
-Choices: Discounted cash flow (DCF) ; Leveraged buyout
+Choices: Risk and return ; Wealth management
 
 Type: short
 Q: Which finance fits this description: Valuing a company by its discounted future cash flows.
 A: Discounted cash flow (DCF)
-Choices: Stocks (equities) ; Mergers and acquisitions
+Choices: P/E ratio ; Mergers and acquisitions
 
 Type: short
 Q: Which finance fits this description: Higher expected return usually means higher risk.
 A: Risk and return
-Choices: Venture capital ; Capital structure
+Choices: Derivatives ; Wealth management
 
 Type: short
 Q: Which finance fits this description: Spreading investments to cut risk: "don't put all your eggs in one basket."
 A: Diversification
-Choices: Wealth management ; Stocks (equities)
+Choices: CAPM and beta ; Credit rating
 
 Type: short
 Q: Which finance fits this description: Ownership shares in a company, returns from dividends and price growth.
 A: Stocks (equities)
-Choices: IPO ; Index funds
+Choices: Diversification ; Present / future value
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Time value of money, Compound interest, Present / future value, NPV and IRR).

@@ -47,31 +47,31 @@ CAD: Models must be validated.
 Type: short
 Q: What did the Tacoma Narrows collapse teach?
 A: Wind-induced resonance can destroy bridges.
-Choices: Series adds, parallel lowers the total. ; Power equals torque times rotational speed.
+Choices: Creating and simulating designs digitally. ; Concrete resists compression, steel resists tension.
 Why: Designers must test aerodynamics. Overlooked dynamic loads.
 
 Type: recall
 Q: How do hydraulic systems multiply force?
 A: Pressure is transmitted equally in a fluid, so a larger piston gives more force.
-Choices: Backup components keep systems working when one fails. ; The second law means some heat must be rejected.
+Choices: Stress is force per area, strain is relative deformation. ; Integrating parts into a whole that meets requirements.
 Why: Pascal's law. Leaks reduce performance.
 
 Type: short
 Q: What is lean manufacturing?
 A: Eliminating waste to deliver value efficiently.
-Choices: Power equals torque times rotational speed. ; Strength versus weight versus cost.
+Choices: Strength versus weight versus cost. ; Wind-induced resonance can destroy bridges.
 Why: Toyota popularised it. Little slack means fragility.
 
 Type: recall
 Q: What does Six Sigma aim for?
 A: Reducing defects to about 3.4 per million.
-Choices: Stress is force per area, strain is relative deformation. ; Sample at more than twice the highest frequency to capture a signal.
+Choices: The second law means some heat must be rejected. ; It changes AC voltage using coupled coils.
 Why: Uses statistical process control. Can stifle innovation.
 
 Type: short
 Q: What is CAD used for?
 A: Creating and simulating designs digitally.
-Choices: Eliminating waste to deliver value efficiently. ; Wind-induced resonance can destroy bridges.
+Choices: Power equals torque times rotational speed. ; Strength versus weight versus cost.
 Why: Speeds iteration. Models must be validated.
 
 Type: explain

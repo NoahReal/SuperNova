@@ -68,49 +68,49 @@ Effect size: Practical relevance.
 Type: recall
 Q: What is sampling bias?
 A: A sample that doesn't represent the population.
-Choices: The average squared deviation from the mean. ; For counts of rare events in fixed time.
+Choices: The average squared deviation from the mean. ; Believing past random outcomes affect future independent ones.
 Why: 1936 Literary Digest poll failed. Random sampling helps.
 
 Type: short
 Q: Why can a positive test be mostly false positives?
 A: Low prevalence swamps true cases.
-Choices: Many tests make false positives likely. ; Natural experiments, instruments and careful controls.
+Choices: Natural experiments, instruments and careful controls. ; Many tests make false positives likely.
 Why: Use base rates. Intuition fails.
 
 Type: recall
 Q: How do outliers affect the mean and median?
 A: They pull the mean but barely move the median.
-Choices: Evidence is insufficient, not that the null is true. ; Significance doesn't show how big an effect is.
+Choices: Events given 70 percent happen about 70 percent of the time. ; Evidence is insufficient, not that the null is true.
 Why: Report both. Don't drop without cause.
 
 Type: recall
 Q: What is variance?
 A: The average squared deviation from the mean.
-Choices: Events given 70 percent happen about 70 percent of the time. ; Switching wins two thirds of the time.
+Choices: Believing past random outcomes affect future independent ones. ; They pull the mean but barely move the median.
 Why: Standard deviation is its square root. Units are squared.
 
 Type: short
 Q: Why does larger sample size help?
 A: It reduces random error.
-Choices: Low prevalence swamps true cases. ; About 23 for even odds.
+Choices: No linear relationship. ; Natural experiments, instruments and careful controls.
 Why: Doesn't fix bias. Diminishing returns.
 
 Type: recall
 Q: What does failing to reject the null mean?
 A: Evidence is insufficient, not that the null is true.
-Choices: They pull the mean but barely move the median. ; Significance doesn't show how big an effect is.
+Choices: Switching wins two thirds of the time. ; A sample that doesn't represent the population.
 Why: Absence of evidence isn't evidence of absence. Low power misleads.
 
 Type: short
 Q: What is the multiple comparisons problem?
 A: Many tests make false positives likely.
-Choices: No linear relationship. ; About 23 for even odds.
+Choices: Natural experiments, instruments and careful controls. ; No linear relationship.
 Why: Adjust thresholds. P-hacking.
 
 Type: recall
 Q: Why report effect size?
 A: Significance doesn't show how big an effect is.
-Choices: They pull the mean but barely move the median. ; A sample that doesn't represent the population.
+Choices: Evidence is insufficient, not that the null is true. ; Believing past random outcomes affect future independent ones.
 Why: Large samples make tiny effects significant. Practical relevance.
 
 Type: explain

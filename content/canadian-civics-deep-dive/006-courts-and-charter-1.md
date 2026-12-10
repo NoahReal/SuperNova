@@ -68,49 +68,49 @@ Section 7: It is not a general right to property.
 Type: short
 Q: How many judges sit on the Supreme Court of Canada?
 A: Nine.
-Choices: 75. ; English and French.
+Choices: English and French. ; 1982.
 Why: Three must come from Quebec. Regional seats are Ontario three, West two, Atlantic one.
 
 Type: recall
 Q: Who appoints Supreme Court justices?
 A: The Governor General on the PM's advice.
-Choices: Equality before and under the law without discrimination. ; Seven provinces with 50 percent of the population plus Parliament.
+Choices: Defence, criminal law, currency, trade and commerce, foreign affairs, immigration. ; Equality before and under the law without discrimination.
 Why: Advisory board shortlists since 2016. Parliament does not confirm nominees.
 
 Type: short
 Q: At what age must Supreme Court justices retire?
 A: 75.
-Choices: English and French. ; 1982.
+Choices: 1982. ; English and French.
 Why: Same age as senators. Judges serve until mandatory retirement.
 
 Type: short
 Q: When was the Charter added to the Constitution?
 A: 1982.
-Choices: 75. ; English and French.
+Choices: 75. ; Nine.
 Why: Part of the Constitution Act, 1982. It does not cover private conflicts.
 
 Type: recall
 Q: What does section 1 of the Charter allow?
 A: Reasonable limits that can be demonstrably justified in a free society.
-Choices: The government asks a court for an advisory opinion on a legal question. ; Equality before and under the law without discrimination.
+Choices: When federal and provincial laws conflict, the federal one prevails. ; Health care, education, property and civil rights, municipalities.
 Why: The Oakes test applies. Rights are not absolute.
 
 Type: recall
 Q: What is the notwithstanding clause?
 A: Section 33 lets Parliament or legislatures override certain Charter rights for five years.
-Choices: Reasonable limits that can be demonstrably justified in a free society. ; The government asks a court for an advisory opinion on a legal question.
+Choices: Sections 91 and 92 split federal and provincial powers. ; Conscience and religion, thought and expression, peaceful assembly and association.
 Why: Renewable every five years. Cannot override democratic rights or mobility rights.
 
 Type: recall
 Q: What are the Charter's fundamental freedoms?
 A: Conscience and religion, thought and expression, peaceful assembly and association.
-Choices: Created the Dominion and set up its federal structure. ; When federal and provincial laws conflict, the federal one prevails.
+Choices: Section 33 lets Parliament or legislatures override certain Charter rights for five years. ; The Governor General on the PM's advice.
 Why: Section 2. Not the same as legal rights in sections 7 to 14.
 
 Type: recall
 Q: What does section 7 protect?
 A: Life, liberty and security of the person.
-Choices: Conscience and religion, thought and expression, peaceful assembly and association. ; A clear question and a clear majority before Ottawa negotiates secession.
+Choices: A clear question and a clear majority before Ottawa negotiates secession. ; Seven provinces with 50 percent of the population plus Parliament.
 Why: Limits are allowed only by fundamental justice. It is not a general right to property.
 
 Type: explain

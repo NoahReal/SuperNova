@@ -9,6 +9,11 @@
  "imported": true,
  "units": [
   {
+   "id": "moral-vocabulary",
+   "title": "Moral Vocabulary",
+   "question": "What should you know about moral vocabulary?"
+  },
+  {
    "id": "ethical-theories",
    "title": "Ethical Theories",
    "question": "What should you know about ethical theories?"
@@ -22,11 +27,6 @@
    "id": "applied-ethics",
    "title": "Applied Ethics",
    "question": "What should you know about applied ethics?"
-  },
-  {
-   "id": "moral-vocabulary",
-   "title": "Moral Vocabulary",
-   "question": "What should you know about moral vocabulary?"
   },
   {
    "id": "frameworks-dilemmas",

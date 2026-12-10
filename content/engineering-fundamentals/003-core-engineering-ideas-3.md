@@ -71,43 +71,43 @@ Why: Insulation targets each. Real systems mix all three.
 Type: recall
 Q: What is the difference between power and energy?
 A: Power is the rate of energy use, energy is power times time.
-Choices: They reveal problems cheaper than failing in production. ; Bolts allow inspection and disassembly, welds are stiffer and lighter.
+Choices: The ratio of a structure's strength to the expected load. ; Stress is force per area, strain is relative deformation.
 Why: Kilowatts versus kilowatt-hours. Bills charge by energy.
 
 Type: recall
 Q: Why do complex systems fail unexpectedly?
 A: Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
-Choices: Backup paths keep systems working when one part fails. ; Cement hydration needs moisture and time to gain strength.
+Choices: A system driven near its natural frequency oscillates with growing amplitude. ; The route forces take through a structure to the ground.
 Why: Hidden dependencies. Adding safety devices can add complexity.
 
 Type: recall
 Q: Why build prototypes?
 A: They reveal problems cheaper than failing in production.
-Choices: Allowed variation in dimensions for parts to fit and function. ; By strength, weight, cost, durability and manufacturability.
+Choices: A method listing how components can fail and ranking effects and likelihood. ; Steel resists tension well, concrete resists compression but cracks in tension.
 Why: Iteration refines designs. A prototype may hide scaling issues.
 
 Type: recall
 Q: What is the bathtub curve?
 A: Failure rate is high early, low in mid-life and high again at wear-out.
-Choices: A method listing how components can fail and ranking effects and likelihood. ; A system driven near its natural frequency oscillates with growing amplitude.
+Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Evaluating a product's environmental impact from materials to disposal.
 Why: Burn-in screens early failures. Real products vary.
 
 Type: recall
 Q: What are engineering tolerances?
 A: Allowed variation in dimensions for parts to fit and function.
-Choices: By strength, weight, cost, durability and manufacturability. ; Backup paths keep systems working when one part fails.
+Choices: Power is the rate of energy use, energy is power times time. ; Failure rate is high early, low in mid-life and high again at wear-out.
 Why: Tighter means costlier machining. Stack-up of small errors can break assemblies.
 
 Type: recall
 Q: What is lifecycle assessment?
 A: Evaluating a product's environmental impact from materials to disposal.
-Choices: Allowed variation in dimensions for parts to fit and function. ; Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
+Choices: Steel resists tension well, concrete resists compression but cracks in tension. ; Stress is force per area, strain is relative deformation.
 Why: Includes manufacturing and use. Boundary choices change results.
 
 Type: recall
 Q: How do the main engineering fields differ?
 A: Civil builds infrastructure, mechanical handles machines and heat, electrical handles power and signals.
-Choices: Failure rate is high early, low in mid-life and high again at wear-out. ; The route forces take through a structure to the ground.
+Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Cement hydration needs moisture and time to gain strength.
 Why: Fields overlap in mechatronics. Real projects need all.
 
 Type: explain

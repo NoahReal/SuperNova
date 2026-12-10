@@ -30,37 +30,37 @@ Christian Dior: "New Look" (1947): cinched waists and full skirts.
 Type: short
 Q: Which fashion fits this description: Father of haute couture.
 A: Charles Frederick Worth
-Choices: Lululemon ; Miuccia Prada
+Choices: Roots ; Gianni Versace
 
 Type: short
 Q: Which fashion fits this description: Trunks and monogram bags, flagship of LVMH.
 A: Louis Vuitton
-Choices: Calvin Klein ; Canada Goose
+Choices: Alexander McQueen ; Aritzia
 
 Type: short
 Q: Which fashion fits this description: Saddlery turned luxury, Birkin and Kelly bags.
 A: Hermès
-Choices: Gianni Versace ; Coco Chanel
+Choices: Yves Saint Laurent ; Gucci
 
 Type: short
 Q: Which fashion fits this description: Freed women from corsets, little black dress, Chanel No. 5, tweed suit.
 A: Coco Chanel
-Choices: Met Gala ; Karl Lagerfeld
+Choices: Calvin Klein ; Gucci
 
 Type: short
 Q: Which fashion fits this description: Florence leather goods, double-G logo.
 A: Gucci
-Choices: Alexander McQueen ; Roots
+Choices: Alexander McQueen ; Yves Saint Laurent
 
 Type: short
 Q: Which fashion fits this description: Minimalist luxury, nylon bags.
 A: Prada
-Choices: Zara (Inditex) ; Giorgio Armani
+Choices: Aritzia ; Alexander McQueen
 
 Type: short
 Q: Which fashion fits this description: "New Look" (1947): cinched waists and full skirts.
 A: Christian Dior
-Choices: Ralph Lauren ; Louis Vuitton
+Choices: Coco Chanel ; Karl Lagerfeld
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Charles Frederick Worth, Louis Vuitton, Hermès, Coco Chanel).

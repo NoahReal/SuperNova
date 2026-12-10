@@ -65,7 +65,7 @@ Secondary sanctions: Direct.
 Type: short
 Q: What are economic sanctions?
 A: Restrictions imposed to pressure a state.
-Choices: Temporarily protect new industries. ; Blocking access to funds.
+Choices: Criteria determining a product's nationality. ; Tariffs offsetting foreign subsidies.
 Why: Tool. Reward.
 
 Type: recall
@@ -77,37 +77,37 @@ Why: Strict. Tariff.
 Type: short
 Q: What are smart sanctions?
 A: Measures aimed at individuals or sectors.
-Choices: Collect duties and enforce import rules. ; The US agency administering sanctions.
+Choices: Limits on exporting sensitive technology. ; Evasion and workarounds.
 Why: Assets freeze. Broad.
 
 Type: recall
 Q: Why is SWIFT cut-off powerful?
 A: It limits access to global payments messaging.
-Choices: The 2020 trade deal between Canada, the US and Mexico. ; Raised US tariffs in 1930 and worsened trade collapse.
+Choices: A trade pact among Pacific Rim countries. ; Banks, energy and elites after the invasion.
 Why: Russia 2022. Cable.
 
 Type: short
 Q: What is OFAC?
 A: The US agency administering sanctions.
-Choices: Bringing production back home. ; Rules and standards restricting trade.
+Choices: Shielding domestic industry from imports. ; Giving all members equal tariff treatment.
 Why: Treasury. Defence.
 
 Type: short
 Q: What is a Magnitsky law?
 A: Allows sanctions on human rights abusers.
-Choices: Evasion and workarounds. ; Trade, income and transfers.
+Choices: Tariffs offsetting foreign subsidies. ; A limit on quantity imported.
 Why: Targeted. Trade.
 
 Type: short
 Q: What is an asset freeze?
 A: Blocking access to funds.
-Choices: Rules and standards restricting trade. ; Allows sanctions on human rights abusers.
+Choices: Dairy quotas limit imports. ; Sets trade rules and settles disputes.
 Why: Sanctions. Seizure.
 
 Type: recall
 Q: What are secondary sanctions?
 A: Penalties on third parties dealing with a target.
-Choices: A long-running trade embargo since the 1960s. ; Banks, energy and elites after the invasion.
+Choices: The 2020 trade deal between Canada, the US and Mexico. ; Banks, energy and elites after the invasion.
 Why: Extraterritorial. Direct.
 
 Type: explain

@@ -47,31 +47,31 @@ OPEC: High prices spurred non-OPEC production and efficiency that weakened its p
 Type: recall
 Q: What was the Ottoman millet system?
 A: Religious communities such as Orthodox Christians and Jews governed their own personal law under the sultan.
-Choices: When Britain, France and Israel invaded Egypt after nationalization of the canal, US and Soviet pressure forced withdrawal, exposing the end of their great-power status. ; Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
+Choices: Ottoman levy of Christian boys raised as Muslim soldiers and officials, including the Janissary corps. ; A 1916 secret British-French plan to divide Ottoman Arab lands into spheres of influence.
 Why: Autonomy bought loyalty and tax revenue with little administration. Communal separation hardened identities, complicating later nationalism.
 
 Type: recall
 Q: What were the Tanzimat reforms?
 A: Ottoman modernization from 1839 aiming for legal equality, modern army and bureaucracy.
-Choices: Mehmed II besieged it in 1453 using giant cannons and a fleet dragged overland. ; Religious communities such as Orthodox Christians and Jews governed their own personal law under the sultan.
+Choices: Ottoman levy of Christian boys raised as Muslim soldiers and officials, including the Janissary corps. ; Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut.
 Why: Reformers hoped European-style institutions would stop territorial loss. Heavy foreign borrowing led to bankruptcy and European financial control in 1875-81.
 
 Type: recall
 Q: What was the Sykes-Picot Agreement?
 A: A 1916 secret British-French plan to divide Ottoman Arab lands into spheres of influence.
-Choices: Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut. ; Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
+Choices: When Britain, France and Israel invaded Egypt after nationalization of the canal, US and Soviet pressure forced withdrawal, exposing the end of their great-power status. ; Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut.
 Why: It guided postwar League of Nations mandates in Syria, Lebanon, Iraq and Palestine. Borders cut across ethnic and religious lines, fueling later conflict.
 
 Type: recall
 Q: What did the Suez Crisis show?
 A: When Britain, France and Israel invaded Egypt after nationalization of the canal, US and Soviet pressure forced withdrawal, exposing the end of their great-power status.
-Choices: Ottoman levy of Christian boys raised as Muslim soldiers and officials, including the Janissary corps. ; Religious communities such as Orthodox Christians and Jews governed their own personal law under the sultan.
+Choices: A 1916 secret British-French plan to divide Ottoman Arab lands into spheres of influence. ; The Mongols under Hulagu sacked Baghdad and ended the Abbasid Caliphate.
 Why: American financial pressure on sterling forced a halt. Nasser's prestige soared across the Arab world.
 
 Type: recall
 Q: What is OPEC and why did the 1973 embargo matter?
 A: An oil producers' group, the 1973 embargo quadrupled prices and showed oil as a political weapon.
-Choices: Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics. ; Religious communities such as Orthodox Christians and Jews governed their own personal law under the sultan.
+Choices: The Mongols under Hulagu sacked Baghdad and ended the Abbasid Caliphate. ; Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
 Why: Cutting supply in a market with few substitutes raises price sharply. High prices spurred non-OPEC production and efficiency that weakened its power.
 
 Type: explain

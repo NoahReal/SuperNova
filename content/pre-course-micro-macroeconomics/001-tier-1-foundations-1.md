@@ -67,13 +67,13 @@ Why: Source of every trade-off. Thinking scarcity only matters for poor countrie
 Type: recall
 Q: What is opportunity cost?
 A: The value of the next best alternative you give up.
-Choices: The price where quantity supplied equals quantity demanded. ; A sustained rise in the general price level.
+Choices: The total market value of final goods and services produced in a country. ; A sustained rise in the general price level.
 Why: Used in every decision problem. Counting only the money spent.
 
 Type: recall
 Q: What does the law of demand say?
 A: As price rises, quantity demanded falls, other things equal.
-Choices: The value of the next best alternative you give up. ; The price where quantity supplied equals quantity demanded.
+Choices: The value of the next best alternative you give up. ; The total market value of final goods and services produced in a country.
 Why: Foundation of price theory. Confusing a change in demand with a change in quantity demanded.
 
 Type: short
@@ -84,19 +84,19 @@ Why: Pairs with demand. Mixing up shifts and movements along the curve.
 Type: recall
 Q: What is market equilibrium?
 A: The price where quantity supplied equals quantity demanded.
-Choices: As price rises, quantity demanded falls, other things equal. ; The total market value of final goods and services produced in a country.
+Choices: As price rises, quantity demanded falls, other things equal. ; A sustained rise in the general price level.
 Why: Basis of price analysis. Thinking it is always fair.
 
 Type: recall
 Q: What does GDP measure?
 A: The total market value of final goods and services produced in a country.
-Choices: The price where quantity supplied equals quantity demanded. ; The value of the next best alternative you give up.
+Choices: As price rises, quantity demanded falls, other things equal. ; A sustained rise in the general price level.
 Why: Core macro measure. Counting intermediate goods.
 
 Type: recall
 Q: What is inflation?
 A: A sustained rise in the general price level.
-Choices: The total market value of final goods and services produced in a country. ; As price rises, quantity demanded falls, other things equal.
+Choices: The total market value of final goods and services produced in a country. ; The price where quantity supplied equals quantity demanded.
 Why: Central to monetary policy. Confusing it with a one-time price rise.
 
 Type: explain

@@ -31,42 +31,42 @@ Robin Williams: Mork & Mindy, Mrs. Doubtfire, Genie in Aladdin.
 Type: short
 Q: Which comedian fits this description: "Can we talk?", red-carpet fashion roasts.
 A: Joan Rivers
-Choices: Charlie Chaplin ; Eddie Murphy
+Choices: Hannah Gadsby ; Dan Aykroyd
 
 Type: short
 Q: Which comedian fits this description: "Seven Words You Can Never Say on Television."
 A: George Carlin
-Choices: Charlie Chaplin ; Buster Keaton
+Choices: The Marx Brothers ; Louis C.K.
 
 Type: short
 Q: Which comedian fits this description: Often named the greatest stand-up ever.
 A: Richard Pryor
-Choices: Martin Short ; Seth Rogen
+Choices: Jerry Seinfeld ; Charlie Chaplin
 
 Type: short
 Q: Which comedian fits this description: Flying Circus, Holy Grail, Life of Brian.
 A: Monty Python
-Choices: Stephen Colbert ; Johnny Carson
+Choices: Johnny Carson ; Rick Mercer
 
 Type: short
 Q: Which comedian fits this description: Blazing Saddles, Young Frankenstein, The Producers.
 A: Mel Brooks
-Choices: Dan Aykroyd ; Kevin Hart
+Choices: Conan O'Brien ; Shane Gillis
 
 Type: short
 Q: Which comedian fits this description: Annie Hall, career shadowed by abuse allegations he denies.
 A: Woody Allen
-Choices: Hannah Gadsby ; Dan Aykroyd
+Choices: Jon Stewart ; Chris Rock
 
 Type: short
 Q: Which comedian fits this description: Arrow-through-the-head bit, The Jerk, Only Murders in the Building.
 A: Steve Martin
-Choices: The Marx Brothers ; Louis C.K.
+Choices: Louis C.K. ; Conan O'Brien
 
 Type: short
 Q: Which comedian fits this description: Mork & Mindy, Mrs. Doubtfire, Genie in Aladdin.
 A: Robin Williams
-Choices: Jerry Seinfeld ; Charlie Chaplin
+Choices: Bill Burr ; John Candy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Joan Rivers, George Carlin, Richard Pryor, Monty Python).

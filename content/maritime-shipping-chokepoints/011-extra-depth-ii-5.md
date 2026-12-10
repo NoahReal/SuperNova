@@ -53,37 +53,37 @@ Supply chain: Stable.
 Type: short
 Q: What is war risk insurance?
 A: Extra cover for conflict zones.
-Choices: About a fifth of global oil. ; LNG, methanol and ammonia.
+Choices: Roll-on roll-off for vehicles. ; Crude oil.
 Why: Premium. Normal.
 
 Type: recall
 Q: Where is piracy a risk?
 A: Gulf of Aden and Gulf of Guinea.
-Choices: It links Asia and Europe, saving a trip around Africa. ; A strait through Istanbul linking the Black Sea and Mediterranean.
+Choices: Demand surges and labour or equipment shortages. ; It links Asia and Europe, saving a trip around Africa.
 Why: Somalia. Baltic.
 
 Type: recall
 Q: What is IMO 2020?
 A: A cap on sulphur in marine fuel.
-Choices: It links Asia and Europe, saving a trip around Africa. ; They link the Baltic to the North Sea.
+Choices: A major route between the Indian and Pacific Oceans. ; Gulf of Aden and Gulf of Guinea.
 Why: 0.5 percent. Carbon.
 
 Type: short
 Q: What are alternative marine fuels?
 A: LNG, methanol and ammonia.
-Choices: Red Sea attacks. ; Shanghai.
+Choices: Pandemic border restrictions. ; Red Sea attacks.
 Why: Decarbonization. Coal.
 
 Type: recall
 Q: What is dwell time?
 A: Time a container stays in a terminal.
-Choices: A cap on sulphur in marine fuel. ; A strait through Istanbul linking the Black Sea and Mediterranean.
+Choices: The Ever Given blocked the Suez Canal for six days. ; They link the Baltic to the North Sea.
 Why: Efficiency. Voyage.
 
 Type: short
 Q: What is the bullwhip effect?
 A: Small demand changes amplify upstream.
-Choices: Roll-on roll-off for vehicles. ; Water levels and lock size.
+Choices: Red Sea attacks. ; LNG, methanol and ammonia.
 Why: Inventory. Stable.
 
 Type: explain

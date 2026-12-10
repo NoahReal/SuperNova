@@ -71,55 +71,55 @@ Mockingbird: Crediting Capote.
 Type: short
 Q: What is the Ramayana about?
 A: Prince Rama's rescue of Sita.
-Choices: Old English. ; Herman Melville.
+Choices: Mary Shelley. ; A thirteenth-century Persian poet and mystic.
 Why: It is a pillar of Indian culture. Confusing with the Mahabharata.
 
 Type: short
 Q: Who wrote A Tale of Two Cities?
 A: Charles Dickens.
-Choices: A thirteenth-century Persian poet and mystic. ; Lewis Carroll.
+Choices: Justice and the ideal state. ; Odysseus's ten-year journey home after Troy.
 Why: It is set during the French Revolution. Crediting Hugo.
 
 Type: short
 Q: Who wrote Frankenstein?
 A: Mary Shelley.
-Choices: Old English. ; French comedies such as Tartuffe.
+Choices: Lewis Carroll. ; Psychologically complex plays like Medea.
 Why: It explores creation and responsibility. Calling the monster Frankenstein.
 
 Type: short
 Q: Who wrote Dracula?
 A: Bram Stoker.
-Choices: Psychologically complex plays like Medea. ; Charles Dickens.
+Choices: Mrs Dalloway and To the Lighthouse. ; A satire of optimism by Voltaire.
 Why: It is a Gothic classic. Crediting Shelley.
 
 Type: short
 Q: Who wrote Moby-Dick?
 A: Herman Melville.
-Choices: A thirteenth-century Persian poet and mystic. ; Metamorphoses.
+Choices: Metamorphoses. ; Sophocles.
 Why: It follows Captain Ahab's obsession. Crediting Hawthorne.
 
 Type: short
 Q: Who wrote Adventures of Huckleberry Finn?
 A: Mark Twain.
-Choices: The Aeneid, Rome's epic about Aeneas. ; Mrs Dalloway and To the Lighthouse.
+Choices: Animal Farm and Nineteen Eighty-Four. ; Hamlet, Othello, King Lear and Macbeth.
 Why: It tackles race and conscience. Crediting Dickens.
 
 Type: short
 Q: Who wrote Alice's Adventures in Wonderland?
 A: Lewis Carroll.
-Choices: Short stories like Labyrinths. ; The Aeneid, Rome's epic about Aeneas.
+Choices: Spare, direct prose. ; Short stories like Labyrinths.
 Why: It uses logic and nonsense. Crediting Barrie.
 
 Type: short
 Q: Who wrote Don Juan?
 A: Lord Byron.
-Choices: Bram Stoker. ; Old English.
+Choices: A satire of optimism by Voltaire. ; Sartre's novel about existential disgust.
 Why: It is a satirical epic. Crediting Shelley.
 
 Type: short
 Q: Who wrote To Kill a Mockingbird?
 A: Harper Lee.
-Choices: Herman Melville. ; Lewis Carroll.
+Choices: Spare, direct prose. ; Prince Rama's rescue of Sita.
 Why: It treats racial injustice. Crediting Capote.
 
 Type: explain

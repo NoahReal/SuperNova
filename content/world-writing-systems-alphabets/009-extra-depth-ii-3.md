@@ -65,49 +65,49 @@ Braille: Print.
 Type: short
 Q: What is pinyin?
 A: A romanization system for Mandarin.
-Choices: Ancient Egyptian pictorial writing. ; Mesrop Mashtots around 405.
+Choices: Japanese syllabaries. ; Right to left.
 Why: Learning aid. Script.
 
 Type: short
 Q: Who created Hangul?
 A: King Sejong in 1443.
-Choices: Early Germanic alphabet characters. ; Reduced-stroke forms used in mainland China.
+Choices: Latin. ; Right to left.
 Why: Korean alphabet. Chinese.
 
 Type: recall
 Q: What is cuneiform?
 A: One of the earliest writing systems, from Mesopotamia.
-Choices: A script where consonants carry an inherent vowel. ; A standard assigning code points to characters of most scripts.
+Choices: A standard assigning code points to characters of most scripts. ; It was an ancestor of Greek and Latin letters.
 Why: Wedge-shaped. Latin.
 
 Type: short
 Q: What are hieroglyphs?
 A: Ancient Egyptian pictorial writing.
-Choices: The conventions for spelling a language. ; Morphemes or words, not sounds alone.
+Choices: A script used for Berber languages. ; Alternating direction by line.
 Why: Rosetta Stone. Alphabet.
 
 Type: short
 Q: Why is the Rosetta Stone important?
 A: It allowed decipherment of hieroglyphs.
-Choices: An early Irish alphabet of notches. ; Japanese syllabaries.
+Choices: Right to left. ; It standardized spelling and spread literacy.
 Why: Champollion. Treaty.
 
 Type: short
 Q: What is Linear B?
 A: An early script for Mycenaean Greek.
-Choices: Latin. ; Reduced-stroke forms used in mainland China.
+Choices: Mesrop Mashtots around 405. ; It has no spaces between words.
 Why: Deciphered 1952. Latin.
 
 Type: short
 Q: What are runes?
 A: Early Germanic alphabet characters.
-Choices: Chinese characters used in Japanese. ; Dots and dashes encoding letters.
+Choices: Dots and dashes encoding letters. ; Ancient Egyptian pictorial writing.
 Why: Futhark. Greek.
 
 Type: recall
 Q: What is Braille?
 A: A tactile writing system using raised dots.
-Choices: A writing system with letters for consonants and vowels. ; A script where consonants carry an inherent vowel.
+Choices: A script where consonants carry an inherent vowel. ; A writing system with letters for consonants and vowels.
 Why: Louis Braille. Print.
 
 Type: explain

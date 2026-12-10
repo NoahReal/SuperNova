@@ -62,43 +62,43 @@ Subtle: Silent b appears in debt and doubt.
 Type: short
 Q: How does stress change in record as noun and verb?
 A: Noun: REcord, verb: reCORD.
-Choices: FEB-roo-air-ee, or FEB-yoo-air-ee. ; ih-PIT-uh-mee.
+Choices: HY-er-ar-kee. ; KUMF-ter-bul, often with three syllables.
 Why: Example: Set a record, record the call. Applies to present, object, permit.
 
 Type: recall
 Q: What is the schwa sound?
 A: The weak vowel /ə/ found in unstressed syllables, like the a in about.
-Choices: Content words such as nouns and main verbs. ; Joining sounds across words, such as pick it up pronounced pi-ki-tup.
+Choices: Content words such as nouns and main verbs. ; Words that differ by one sound, such as ship and sheep.
 Why: Example: Banana: buh-NAH-nuh. The most common English vowel.
 
 Type: short
 Q: How is “comfortable” usually pronounced?
 A: KUMF-ter-bul, often with three syllables.
-Choices: awl-BEE-it. ; SUT-ul, the b is silent.
+Choices: SEG-way. ; NITE, the k is silent.
 Why: Example: A comfortable chair. Many speakers drop the middle syllable.
 
 Type: short
 Q: How is “Wednesday” pronounced?
 A: WENZ-day.
-Choices: Rising intonation at the end. ; SUT-ul, the b is silent.
+Choices: LY-brer-ee, not LY-berry. ; RITH-um.
 Why: Example: See you on Wednesday. The d is silent.
 
 Type: short
 Q: How is “February” pronounced?
 A: FEB-roo-air-ee, or FEB-yoo-air-ee.
-Choices: uh-RYE. ; awl-BEE-it.
+Choices: ZHON-ruh. ; RITH-um.
 Why: Example: In February. The first r is often dropped informally.
 
 Type: short
 Q: How is “colonel” pronounced?
 A: KUR-nul.
-Choices: KEEN-wah. ; EYE-lund, the s is silent.
+Choices: ih-PIT-uh-mee. ; RITH-um.
 Why: Example: The colonel gave orders. Spelling reflects an older form.
 
 Type: short
 Q: How is “subtle” pronounced?
 A: SUT-ul, the b is silent.
-Choices: SEG-way. ; Rising intonation at the end.
+Choices: WENZ-day. ; MIS-chih-vus, three syllables.
 Why: Example: A subtle hint. Silent b appears in debt and doubt.
 
 Type: explain

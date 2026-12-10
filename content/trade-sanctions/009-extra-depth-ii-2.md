@@ -65,49 +65,49 @@ Non-tariff barriers: Tariffs.
 Type: short
 Q: What is MFN?
 A: Giving all members equal tariff treatment.
-Choices: Low-value imports are exempt from duties. ; Panels and an appellate process.
+Choices: Dairy quotas limit imports. ; Restrictions imposed to pressure a state.
 Why: Non-discrimination. Special.
 
 Type: short
 Q: What is a customs union?
 A: Members share a common external tariff.
-Choices: The US agency administering sanctions. ; Allows sanctions on human rights abusers.
+Choices: Escalating tariffs between countries. ; Allows sanctions on human rights abusers.
 Why: EU. FTA.
 
 Type: recall
 Q: What is a single market?
 A: Free movement of goods, services, capital and people.
-Choices: Banks, energy and elites after the invasion. ; Raised US tariffs in 1930 and worsened trade collapse.
+Choices: Penalties on third parties dealing with a target. ; A US law allowing tariffs on national security grounds.
 Why: EU. FTA.
 
 Type: short
 Q: What is dumping?
 A: Selling below cost abroad.
-Choices: Rules and standards restricting trade. ; Limits on exporting sensitive technology.
+Choices: Bringing production back home. ; Shielding domestic industry from imports.
 Why: Anti-dumping duties. Fair.
 
 Type: short
 Q: What are countervailing duties?
 A: Tariffs offsetting foreign subsidies.
-Choices: Escalating tariffs between countries. ; Selling below cost abroad.
+Choices: 1994. ; Selling below cost abroad.
 Why: Trade remedy. Tax.
 
 Type: short
 Q: What is the softwood lumber dispute?
 A: A long Canada-US dispute over duties.
-Choices: Low-value imports are exempt from duties. ; Members share a common external tariff.
+Choices: Imports exceed exports. ; A deal reducing barriers among members.
 Why: Trade. Oil.
 
 Type: short
 Q: Why is supply management in trade talks?
 A: Dairy quotas limit imports.
-Choices: Low-value imports are exempt from duties. ; Rules and standards restricting trade.
+Choices: The Canada-EU trade agreement. ; A tax on imported goods.
 Why: Sensitive. Free.
 
 Type: short
 Q: What are non-tariff barriers?
 A: Rules and standards restricting trade.
-Choices: Relocating supply chains to allies. ; Shielding domestic industry from imports.
+Choices: Collect duties and enforce import rules. ; A deal reducing barriers among members.
 Why: Regulations. Tariffs.
 
 Type: explain

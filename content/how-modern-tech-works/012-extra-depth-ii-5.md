@@ -59,43 +59,43 @@ OLED: Backlit.
 Type: recall
 Q: What is inference?
 A: Using a trained model to make predictions.
-Choices: A small unit of data sent across a network. ; A numeric label identifying a device on a network.
+Choices: A material that conducts under certain conditions. ; A step-by-step procedure to solve a problem.
 Why: Deployment. Training.
 
 Type: recall
 Q: What is a blockchain?
 A: A shared ledger of linked, tamper-resistant records.
-Choices: A material that conducts under certain conditions. ; The web is services like pages running over the internet.
+Choices: It fabricates many of the world's advanced chips. ; The smallest unit of a digital image.
 Why: Decentralized. Database.
 
 Type: recall
 Q: What are cookies?
 A: Small files that sites store to remember you.
-Choices: A sensor converts light into electrical signals. ; Many parallel calculations, like graphics and AI.
+Choices: The web is services like pages running over the internet. ; They encode data in a 2D pattern read by cameras.
 Why: Tracking. Viruses.
 
 Type: short
 Q: What is data compression?
 A: Reducing file size by removing redundancy.
-Choices: Faster speeds and lower latency. ; By timing signals from several satellites.
+Choices: Fast temporary memory for active tasks. ; Executes program instructions.
 Why: JPEG. Encryption.
 
 Type: recall
 Q: What is a pixel?
 A: The smallest unit of a digital image.
-Choices: Adjusting model parameters using data to reduce error. ; They encode data in a 2D pattern read by cameras.
+Choices: A material that conducts under certain conditions. ; A model of connected layers that learns weights.
 Why: Resolution. Colour.
 
 Type: recall
 Q: What is refresh rate?
 A: How often a display updates per second.
-Choices: A sensor converts light into electrical signals. ; A shared ledger of linked, tamper-resistant records.
+Choices: A model trained on text to predict and generate language. ; A small unit of data sent across a network.
 Why: Hertz. Brightness.
 
 Type: recall
 Q: What is OLED?
 A: A display where each pixel emits its own light.
-Choices: It produces opposite sound waves to cancel noise. ; A shared ledger of linked, tamper-resistant records.
+Choices: How often a display updates per second. ; Many parallel calculations, like graphics and AI.
 Why: True black. Backlit.
 
 Type: explain

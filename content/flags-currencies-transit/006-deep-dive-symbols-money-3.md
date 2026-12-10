@@ -53,25 +53,25 @@ Why: China has built huge metros. Operating costs are high.
 Type: recall
 Q: Why do some cities use cable cars?
 A: They cross steep terrain over traffic and are cheap to build.
-Choices: The crosses of England, Scotland and Ireland. ; Three-letter codes like YYZ for Toronto Pearson.
+Choices: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes. ; It is square with a white cross on red.
 Why: La Paz has a large network. Capacity is limited.
 
 Type: recall
 Q: How do bike-share systems work?
 A: Users rent bikes from docks or by app.
-Choices: Prices rising over 50 percent a month. ; It is the only non-rectangular national flag, made of two stacked pennants.
+Choices: A government fixes its currency to another. ; A currency held by central banks for international trade and reserves.
 Why: They cover short trips. Vandalism and rebalancing add costs.
 
 Type: recall
 Q: What are IATA airport codes?
 A: Three-letter codes like YYZ for Toronto Pearson.
-Choices: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes. ; It is square with a white cross on red.
+Choices: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes. ; It is the only non-rectangular national flag, made of two stacked pennants.
 Why: Canadian codes often start with Y. Some codes are historical.
 
 Type: recall
 Q: What made Japan's Shinkansen notable?
 A: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes.
-Choices: Fifty stars for states and thirteen stripes for the original colonies. ; A currency held by central banks for international trade and reserves.
+Choices: A digital form of a country's currency issued by the central bank. ; The loonie, from the loon on the one-dollar coin.
 Why: It runs with extreme punctuality. Costs are high.
 
 Type: explain

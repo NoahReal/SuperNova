@@ -37,52 +37,52 @@ Who was the winner of World Series (MLB) 1990? Cincinnati Reds.
 Type: short
 Q: Who was the winner of World Series (MLB) 1980?
 A: Philadelphia Phillies
-Choices: Cuba ; World Series (MLB) 1960
+Choices: World Series (MLB) 2026 ; World Series (MLB) 1903
 
 Type: short
 Q: Which championship fits this description: Ron Cey / Pedro Guerrero / Steve Yeager
 A: World Series (MLB) 1981
-Choices: World Series (MLB) 2026 ; World Series (MLB) 1903
+Choices: Chicago White Sox ; Cleveland Indians
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1982?
 A: St. Louis Cardinals
-Choices: Chicago White Sox ; Cleveland Indians
+Choices: Olympic baseball 2020 ; Cincinnati Reds
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1983?
 A: Baltimore Orioles
-Choices: Olympic baseball 2020 ; Detroit Tigers
+Choices: Chicago White Sox ; MLB MVP 2017
 
 Type: short
 Q: Which championship fits this description: San Diego Padres
 A: World Series (MLB) 1984
-Choices: Chicago White Sox ; MLB MVP 2017
+Choices: World Series (MLB) 1903 ; College World Series 2023
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1985?
 A: Kansas City Royals
-Choices: World Series (MLB) 1903 ; College World Series 2023
+Choices: Chicago Cubs ; Minnesota Twins
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1986?
 A: New York Mets
-Choices: Chicago Cubs ; Minnesota Twins
+Choices: World Series (MLB) 2024 ; MLB MVP 2018
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1987?
 A: Minnesota Twins
-Choices: World Series (MLB) 2024 ; MLB MVP 2018
+Choices: Philadelphia Athletics ; MLB MVP 2020
 
 Type: short
 Q: Which championship fits this description: Kirk Gibson's limping pinch-hit homer
 A: World Series (MLB) 1988
-Choices: Philadelphia Athletics ; MLB MVP 2020
+Choices: World Series (MLB) 2004 ; St. Louis Cardinals
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1989?
 A: Oakland Athletics
-Choices: World Series (MLB) 2004 ; St. Louis Cardinals
+Choices: World Baseball Classic 2013 ; AL: Aaron Judge, NL: Shohei Ohtani
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1980, World Series (MLB) 1981, World Series (MLB) 1982, World Series (MLB) 1983).

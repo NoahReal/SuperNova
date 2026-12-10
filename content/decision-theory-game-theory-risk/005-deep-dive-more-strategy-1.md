@@ -68,37 +68,37 @@ Why: Tit-for-tat did well. Needs uncertainty about the endpoint.
 Type: short
 Q: Why randomize in rock-paper-scissors?
 A: Any pattern can be exploited.
-Choices: It makes threats credible. ; Future punishment makes defection costly.
+Choices: Future punishment makes defection costly. ; It makes threats credible.
 Why: Mixing at one-third each is the equilibrium. Hard for humans to randomize.
 
 Type: short
 Q: How can limiting your options help in a game?
 A: It makes threats credible.
-Choices: Any pattern can be exploited. ; Updates a probability given new evidence.
+Choices: Future punishment makes defection costly. ; Any pattern can be exploited.
 Why: Burning bridges signals resolve. Loses flexibility.
 
 Type: recall
 Q: Why does a second-price auction encourage truthful bidding?
 A: You pay the second highest bid, so bidding your value is optimal.
-Choices: Judging likelihood by how easily examples come to mind. ; Using many random trials to estimate outcomes.
+Choices: Judging likelihood by how easily examples come to mind. ; Winning an auction often means you overpaid.
 Why: Used by online ads. Collusion can break it.
 
 Type: recall
 Q: What is the winner's curse?
 A: Winning an auction often means you overpaid.
-Choices: People take more risk when protected from consequences. ; They accept a small certain cost to avoid a large uncertain loss.
+Choices: Judging likelihood by how easily examples come to mind. ; Those with the highest risk are most likely to seek coverage.
 Why: Winner is the one who most overestimated. Shade your bid.
 
 Type: recall
 Q: How does expected utility differ from expected value?
 A: It weighs outcomes by their value to you, capturing risk aversion.
-Choices: Choose the option whose worst regret is smallest. ; You pay the second highest bid, so bidding your value is optimal.
+Choices: Winning an auction often means you overpaid. ; Choose the option whose worst regret is smallest.
 Why: Diminishing marginal utility. Utility is hard to measure.
 
 Type: recall
 Q: What is the difference between risk and uncertainty?
 A: Risk has known probabilities, uncertainty does not.
-Choices: Choose the option whose worst regret is smallest. ; Winning an auction often means you overpaid.
+Choices: Using many random trials to estimate outcomes. ; Choose the option whose worst regret is smallest.
 Why: Knightian distinction. Many real decisions are uncertain.
 
 Type: explain

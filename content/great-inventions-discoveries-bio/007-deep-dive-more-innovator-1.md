@@ -56,37 +56,37 @@ Penicillin: Resistance followed.
 Type: recall
 Q: Why was the printing press revolutionary?
 A: Movable type made books cheap and spread ideas fast.
-Choices: Her X-ray image revealed the helix structure. ; Alexander Fleming noticed mold killing bacteria in 1928.
+Choices: Alexander Fleming noticed mold killing bacteria in 1928. ; She wrote what is considered the first algorithm for Babbage's machine.
 Why: Gutenberg around 1450. Fuelled the Reformation.
 
 Type: short
 Q: What did the steam engine enable?
 A: Mechanised factories, railways and ships.
-Choices: It gave reliable direction at sea. ; Microbes cause disease.
+Choices: Faraday and Maxwell. ; Alexander Graham Bell in 1876.
 Why: Watt improved efficiency. Pollution.
 
 Type: short
 Q: Who showed the link between electricity and magnetism?
 A: Faraday and Maxwell.
-Choices: Marie Curie. ; Wilhelm Roentgen in 1895.
+Choices: Edison and Swan. ; Wilhelm Roentgen in 1895.
 Why: Induction led to generators. Practical grids later.
 
 Type: short
 Q: Who patented the telephone?
 A: Alexander Graham Bell in 1876.
-Choices: Edison and Swan. ; Foundations of computing and wartime codebreaking.
+Choices: Wilhelm Roentgen in 1895. ; Mechanised factories, railways and ships.
 Why: Contested priority. Transformed communication.
 
 Type: short
 Q: Who made the incandescent bulb practical?
 A: Edison and Swan.
-Choices: Marie Curie. ; Faraday and Maxwell.
+Choices: Wilhelm Roentgen in 1895. ; Microbes cause disease.
 Why: Needed long-lasting filament. Built the electric system.
 
 Type: recall
 Q: How was penicillin discovered?
 A: Alexander Fleming noticed mold killing bacteria in 1928.
-Choices: She wrote what is considered the first algorithm for Babbage's machine. ; Shift from hunting to farming about 10,000 years ago.
+Choices: She wrote what is considered the first algorithm for Babbage's machine. ; Our view of space, time and gravity.
 Why: Florey and Chain made it usable. Resistance followed.
 
 Type: explain

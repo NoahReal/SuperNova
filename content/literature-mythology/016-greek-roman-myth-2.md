@@ -31,42 +31,42 @@ Theseus: Killed the Minotaur in the Labyrinth.
 Type: short
 Q: Which greek & roman myth fits this description: Goddess of love and beauty
 A: Aphrodite
-Choices: Ares ; Midas
+Choices: Artemis ; Dionysus
 
 Type: short
 Q: Which greek & roman myth fits this description: Winged sandals, god of travellers and thieves.
 A: Hermes
-Choices: Heracles ; Perseus
+Choices: Athena ; Orpheus
 
 Type: short
 Q: Which greek & roman myth fits this description: Festivals gave birth to Greek drama.
 A: Dionysus
-Choices: Ares ; Oedipus
+Choices: Oedipus ; Zeus
 
 Type: short
 Q: Which greek & roman myth fits this description: Stole fire for humans, punished by an eagle eating his liver daily.
 A: Prometheus
-Choices: Oedipus ; Poseidon
+Choices: Zeus ; Sisyphus
 
 Type: short
 Q: Which greek & roman myth fits this description: Opened a jar releasing evils into the world, hope remained.
 A: Pandora
-Choices: Hera ; Hades
+Choices: Artemis ; Icarus
 
 Type: short
 Q: Which greek & roman myth fits this description: Twelve Labours, including the Nemean lion and the Hydra.
 A: Heracles
-Choices: Perseus ; Theseus
+Choices: Aphrodite ; Hades
 
 Type: short
 Q: Which greek & roman myth fits this description: Beheaded Medusa, whose gaze turned people to stone.
 A: Perseus
-Choices: Theseus ; Aphrodite
+Choices: Theseus ; Oedipus
 
 Type: short
 Q: Which greek & roman myth fits this description: Killed the Minotaur in the Labyrinth.
 A: Theseus
-Choices: Artemis ; Hermes
+Choices: Sisyphus ; Poseidon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aphrodite, Hermes, Dionysus, Prometheus).

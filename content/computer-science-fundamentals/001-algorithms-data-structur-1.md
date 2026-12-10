@@ -68,49 +68,49 @@ Graph traversal: DFS uses less memory on wide graphs.
 Type: recall
 Q: What does O(n log n) describe?
 A: Running time that grows slightly faster than linear as input grows.
-Choices: It picks a pivot, partitions elements around it and recurses on each side, average time is O(n log n). ; When you need fast random access by index, since an array reads element i in constant time.
+Choices: They keep height near log n so search, insert and delete stay O(log n). ; Occasional expensive resizes average out so each append costs constant time over many operations.
 Why: Typical for good sorting algorithms. Constant factors matter in practice.
 
 Type: recall
 Q: Why is binary search fast?
 A: It halves the search space each step, taking about log n steps.
-Choices: Caching a function's results so repeated calls with the same input return instantly. ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
+Choices: Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored. ; Find the middle, compare, discard half, repeat.
 Why: Needs sorted data. Sorting first costs time.
 
 Type: recall
 Q: What is the trade-off between quicksort and mergesort?
 A: Quicksort is usually faster in practice but has a bad worst case, mergesort is steady but needs extra memory.
-Choices: For every node, left descendants are smaller and right descendants are larger. ; It is in NP and every NP problem reduces to it, so a fast solution to one would solve all.
+Choices: Breadth-first explores level by level, depth-first goes deep before backtracking. ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
 Why: Both average n log n. Stability differs.
 
 Type: recall
 Q: Why are hash tables fast on average?
 A: A hash function maps keys to slots, giving near constant-time lookup.
-Choices: Find the middle, compare, discard half, repeat. ; They keep height near log n so search, insert and delete stay O(log n).
+Choices: Occasional expensive resizes average out so each append costs constant time over many operations. ; It halves the search space each step, taking about log n steps.
 Why: Collisions are handled by chaining or probing. Worst case is slow and order is lost.
 
 Type: recall
 Q: When is a linked list better than an array?
 A: When inserting or deleting in the middle often.
-Choices: Quicksort is usually faster in practice but has a bad worst case, mergesort is steady but needs extra memory. ; A sorted collection, it runs in O(log n) by halving the search range each step.
+Choices: They give average constant lookup, use hash functions and must handle collisions. ; They hide detail behind simple interfaces so complexity can be managed.
 Why: Arrays give fast random access. Linked lists have poor cache behaviour.
 
 Type: recall
 Q: What is the difference between a stack and a queue?
 A: A stack is last in, first out, a queue is first in, first out.
-Choices: For every node, left descendants are smaller and right descendants are larger. ; It is in NP and every NP problem reduces to it, so a fast solution to one would solve all.
+Choices: They give average constant lookup, use hash functions and must handle collisions. ; A hash set, because lookups and inserts are about constant time.
 Why: Stacks track function calls. Choice follows access pattern.
 
 Type: recall
 Q: Why use a balanced binary search tree?
 A: It keeps search, insert and delete near log n.
-Choices: A sorted collection, it runs in O(log n) by halving the search range each step. ; It halves the search space each step, taking about log n steps.
+Choices: A hash set, because lookups and inserts are about constant time. ; Whether every problem whose solution can be quickly verified can also be quickly solved.
 Why: Unbalanced trees degrade to lists. Balancing adds complexity.
 
 Type: recall
 Q: How do BFS and DFS differ?
 A: Breadth-first explores level by level, depth-first goes deep before backtracking.
-Choices: Whether every problem whose solution is easy to check is also easy to solve. ; It halves the search space each step, taking about log n steps.
+Choices: Occasional expensive resizes average out so each append costs constant time over many operations. ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
 Why: BFS finds shortest paths in unweighted graphs. DFS uses less memory on wide graphs.
 
 Type: explain

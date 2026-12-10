@@ -1,0 +1,1172 @@
+{
+ "law-contracts": {
+  "kind": "photo",
+  "src": "img/covers/law-contracts.webp",
+  "alt": "Gavel",
+  "credit": "Jonathunder · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG",
+  "w": 500,
+  "h": 500
+ },
+ "etymology-latin-greek-roots": {
+  "kind": "photo",
+  "src": "img/covers/etymology-latin-greek-roots.webp",
+  "alt": "Latin",
+  "credit": "Wknight94 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_inscription_2.jpg",
+  "w": 330,
+  "h": 440
+ },
+ "literature-mythology": {
+  "kind": "photo",
+  "src": "img/covers/literature-mythology.webp",
+  "alt": "Parthenon",
+  "credit": "Steve Swayne · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+  "w": 500,
+  "h": 351
+ },
+ "aviation-airline-economics": {
+  "kind": "photo",
+  "src": "img/covers/aviation-airline-economics.webp",
+  "alt": "Airliner",
+  "credit": "G B_NZ · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_%2833787222465%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "medicine-clinical-reasoning": {
+  "kind": "photo",
+  "src": "img/covers/medicine-clinical-reasoning.webp",
+  "alt": "Stethoscope",
+  "credit": "this version: Sonarpulse. origenal:Huji · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Stethoscope-2.png",
+  "w": 500,
+  "h": 432
+ },
+ "nutrition-fitness-sleep-science": {
+  "kind": "photo",
+  "src": "img/covers/nutrition-fitness-sleep-science.webp",
+  "alt": "Vegetable",
+  "credit": "Jasper Greek Golangco · Copyrighted free use",
+  "link": "https://commons.wikimedia.org/wiki/File:Marketvegetables.jpg",
+  "w": 330,
+  "h": 495
+ },
+ "canadian-prime-ministers": {
+  "kind": "photo",
+  "src": "img/covers/canadian-prime-ministers.webp",
+  "alt": "Centre Block",
+  "credit": "Saffron Blaze · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
+  "w": 500,
+  "h": 376
+ },
+ "core-general-knowledge-250": {
+  "kind": "photo",
+  "src": "img/covers/core-general-knowledge-250.webp",
+  "alt": "Library",
+  "credit": "Joe Crawford from Moorpark, California, USA · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "pre-course-philosophy-ethics": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-philosophy-ethics.webp",
+  "alt": "Philosophy",
+  "credit": "Kaisching · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG",
+  "w": 330,
+  "h": 440
+ },
+ "poker-card-games": {
+  "kind": "photo",
+  "src": "img/covers/poker-card-games.webp",
+  "alt": "Playing card",
+  "credit": "Ron Maijen · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:AcetoFive.JPG",
+  "w": 330,
+  "h": 247
+ },
+ "home-auto-maintenance": {
+  "kind": "photo",
+  "src": "img/covers/home-auto-maintenance.webp",
+  "alt": "Toolbox",
+  "credit": "5Diraptor · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%22site_toolbox_Armorgard_TuffBank_London_construction_site_20_November_2019.jpg%22.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "food-agricultural-supply-chains": {
+  "kind": "photo",
+  "src": "img/covers/food-agricultural-supply-chains.webp",
+  "alt": "Combine harvester",
+  "credit": "Wikideas1 · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Corn_combine_harvest_with_grain_cart-4.jpg",
+  "w": 640,
+  "h": 480
+ },
+ "morality-ethics": {
+  "kind": "photo",
+  "src": "img/covers/morality-ethics.webp",
+  "alt": "Morality",
+  "credit": "Liam Quinn from Canada · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:M_S_Expedition_and_the_Ad%C3%A9lie_Penguin_cr%C3%A8che_of_Shingle_Cove_%285917160673%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "english-mastery-advanced-vocabul": {
+  "kind": "photo",
+  "src": "img/covers/english-mastery-advanced-vocabul.webp",
+  "alt": "Dictionary",
+  "credit": "Langenscheidt · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Woerterbuchstapel_Langenscheidt.jpg",
+  "w": 500,
+  "h": 503
+ },
+ "sports-entertainment-business": {
+  "kind": "photo",
+  "src": "img/covers/sports-entertainment-business.webp",
+  "alt": "Stadium",
+  "credit": "A Cricket Premi · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg",
+  "w": 330,
+  "h": 184
+ },
+ "retail-grocery-margins": {
+  "kind": "photo",
+  "src": "img/covers/retail-grocery-margins.webp",
+  "alt": "Supermarket",
+  "credit": "NYC Guru · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "english-mastery-phrasal-verbs-id": {
+  "kind": "photo",
+  "src": "img/covers/english-mastery-phrasal-verbs-id.webp",
+  "alt": "Oxford English Dictionary",
+  "credit": "Dan (mrpolyonymous on Flickr) · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg",
+  "w": 640,
+  "h": 473
+ },
+ "english-mastery-usage-collocatio": {
+  "kind": "photo",
+  "src": "img/covers/english-mastery-usage-collocatio.webp",
+  "alt": "Typewriter",
+  "credit": "GodeNehler · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:MEK_II-371.jpg",
+  "w": 330,
+  "h": 315
+ },
+ "chess-rules-pieces-openings": {
+  "kind": "photo",
+  "src": "img/covers/chess-rules-pieces-openings.webp",
+  "alt": "Chess",
+  "credit": "Alan Light · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg",
+  "w": 330,
+  "h": 304
+ },
+ "pre-course-logic-decision-theory": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-logic-decision-theory.webp",
+  "alt": "Logic",
+  "credit": "Sophivorus · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Modus_ponendo_ponens.png",
+  "w": 500,
+  "h": 412
+ },
+ "how-modern-tech-works": {
+  "kind": "photo",
+  "src": "img/covers/how-modern-tech-works.webp",
+  "alt": "Data center",
+  "credit": "Swilsonmc · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_%28cropped%29.jpg",
+  "w": 640,
+  "h": 281
+ },
+ "church-history-ecumenical-counci": {
+  "kind": "photo",
+  "src": "img/covers/church-history-ecumenical-counci.webp",
+  "alt": "First Council of Nicaea",
+  "credit": "C messier · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B9%CF%87%CE%B1%CE%AE%CE%BB_%CE%94%CE%B1%CE%BC%CE%B1%CF%83%CE%BA%CE%B7%CE%BD%CF%8C%CF%82_-_%CE%91%CE%84_%CE%9F%CE%B9%CE%BA%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%8D%CE%BD%CE%BF%CE%B4%CE%BF%CF%82_7741.jpg",
+  "w": 480,
+  "h": 640
+ },
+ "fighting-martial-arts": {
+  "kind": "photo",
+  "src": "img/covers/fighting-martial-arts.webp",
+  "alt": "Combat",
+  "credit": "Thure de Thulstrup / Adam Cuerden · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden.jpg",
+  "w": 500,
+  "h": 362
+ },
+ "history-essentials-ii": {
+  "kind": "photo",
+  "src": "img/covers/history-essentials-ii.webp",
+  "alt": "Archaeology",
+  "credit": "Mario Modesto Mata · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Dolina-Pano-3_%28cropped%29.jpg",
+  "w": 330,
+  "h": 267
+ },
+ "math-science": {
+  "kind": "photo",
+  "src": "img/covers/math-science.webp",
+  "alt": "Mathematics",
+  "credit": "Attributed to Meliacin Master · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg",
+  "w": 500,
+  "h": 552
+ },
+ "history-of-economic-technologica": {
+  "kind": "photo",
+  "src": "img/covers/history-of-economic-technologica.webp",
+  "alt": "Industrial Revolution",
+  "credit": "Illustrator T. Allom, Engraver J. Tingle · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg",
+  "w": 500,
+  "h": 323
+ },
+ "architecture-fashion-design": {
+  "kind": "photo",
+  "src": "img/covers/architecture-fashion-design.webp",
+  "alt": "Architecture",
+  "credit": "Bruce Stokes on Flickr · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:View_of_Santa_Maria_del_Fiore_in_Florence.jpg",
+  "w": 500,
+  "h": 332
+ },
+ "non-western-history-power": {
+  "kind": "photo",
+  "src": "img/covers/non-western-history-power.webp",
+  "alt": "Forbidden City",
+  "credit": "Pixelflake · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+  "w": 500,
+  "h": 250
+ },
+ "negotiation-body-language": {
+  "kind": "photo",
+  "src": "img/covers/negotiation-body-language.webp",
+  "alt": "Handshake",
+  "credit": "Rufino · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg",
+  "w": 330,
+  "h": 239
+ },
+ "pre-course-earth-space-science": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-earth-space-science.webp",
+  "alt": "Earth",
+  "credit": "EUMETSAT · Attribution",
+  "link": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg",
+  "w": 500,
+  "h": 500
+ },
+ "agriculture-forestry-fisheries": {
+  "kind": "photo",
+  "src": "img/covers/agriculture-forestry-fisheries.webp",
+  "alt": "Agriculture",
+  "credit": "Laura Wilson farm , USDA Natural Resources Conservation Service · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:PivotWithDrops.JPG",
+  "w": 640,
+  "h": 457
+ },
+ "organic-polymer-industrial-chemi": {
+  "kind": "photo",
+  "src": "img/covers/organic-polymer-industrial-chemi.webp",
+  "alt": "Polymer",
+  "credit": "Yurko · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Single_Polymer_Chains_AFM.jpg",
+  "w": 640,
+  "h": 640
+ },
+ "atmospheric-science-oceanography": {
+  "kind": "photo",
+  "src": "img/covers/atmospheric-science-oceanography.webp",
+  "alt": "Cumulus cloud",
+  "credit": "PiccoloNamek · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:GoldenMedows.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "maritime-international-law": {
+  "kind": "photo",
+  "src": "img/covers/maritime-international-law.webp",
+  "alt": "Law of the sea",
+  "credit": "Hugo Grotius. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:HugoGrotius-MareLiberum-1609.jpg",
+  "w": 405,
+  "h": 640
+ },
+ "stratigraphy-paleontology-evolut": {
+  "kind": "photo",
+  "src": "img/covers/stratigraphy-paleontology-evolut.webp",
+  "alt": "Stratigraphy",
+  "credit": "Matt Affolter (QFL247) (talk) (Transferred by Citypeek/Original uploaded by Matt · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:SEUtahStrat.JPG",
+  "w": 500,
+  "h": 284
+ },
+ "north-america": {
+  "kind": "photo",
+  "src": "img/covers/north-america.webp",
+  "alt": "Rocky Mountains",
+  "credit": "Rhododendrites · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Maroon_Bells_%2811553%29a.jpg",
+  "w": 330,
+  "h": 191
+ },
+ "politics-law-world-affairs": {
+  "kind": "photo",
+  "src": "img/covers/politics-law-world-affairs.webp",
+  "alt": "Parliament",
+  "credit": "UK government · OGL 3",
+  "link": "https://commons.wikimedia.org/wiki/File:House_of_Commons_2010.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "military-history-strategy": {
+  "kind": "photo",
+  "src": "img/covers/military-history-strategy.webp",
+  "alt": "Castle",
+  "credit": "Ángel Sanz de Andrés · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "audit-investment-banking": {
+  "kind": "photo",
+  "src": "img/covers/audit-investment-banking.webp",
+  "alt": "Wall Street",
+  "credit": "Ajay Suresh · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "hospitality-real-estate": {
+  "kind": "photo",
+  "src": "img/covers/hospitality-real-estate.webp",
+  "alt": "Hotel",
+  "credit": "Terragio67 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg",
+  "w": 500,
+  "h": 379
+ },
+ "world-literature-classics": {
+  "kind": "photo",
+  "src": "img/covers/world-literature-classics.webp",
+  "alt": "Book",
+  "credit": "NYC Wanderer (Kevin Eng) · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg",
+  "w": 500,
+  "h": 312
+ },
+ "us-history-civics": {
+  "kind": "photo",
+  "src": "img/covers/us-history-civics.webp",
+  "alt": "United States Capitol",
+  "credit": "Martin Falbisoner · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+  "w": 500,
+  "h": 265
+ },
+ "general-knowledge": {
+  "kind": "photo",
+  "src": "img/covers/general-knowledge.webp",
+  "alt": "Encyclopedia",
+  "credit": "Howardcorn33 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wikipedia_and_Encyclop%C3%A6dia_Britannica.jpg",
+  "w": 330,
+  "h": 221
+ },
+ "pharma-healthcare-systems": {
+  "kind": "photo",
+  "src": "img/covers/pharma-healthcare-systems.webp",
+  "alt": "Hospital",
+  "credit": "H501zalc · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hospital-de-Bellvitge.jpg",
+  "w": 640,
+  "h": 446
+ },
+ "probability-statistics-decision": {
+  "kind": "photo",
+  "src": "img/covers/probability-statistics-decision.webp",
+  "alt": "Dice",
+  "credit": "Diacritica · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:6sided_dice_%28cropped%29.jpg",
+  "w": 330,
+  "h": 287
+ },
+ "neural-networks-deep-learning": {
+  "kind": "photo",
+  "src": "img/covers/neural-networks-deep-learning.webp",
+  "alt": "Deep learning",
+  "credit": "Sven Behnke · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg",
+  "w": 330,
+  "h": 270
+ },
+ "urban-planning-construction": {
+  "kind": "photo",
+  "src": "img/covers/urban-planning-construction.webp",
+  "alt": "Urban planning",
+  "credit": "The original uploader was MarianZubak at English Wikipedia. · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Partizanske4.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "body-medicine-psychology": {
+  "kind": "photo",
+  "src": "img/covers/body-medicine-psychology.webp",
+  "alt": "Human body",
+  "credit": "Leonardo da Vinci · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Anatomical_Male_Figure_Showing_Heart%2C_Lungs%2C_and_Main_Arteries.jpg",
+  "w": 456,
+  "h": 640
+ },
+ "world-countries-capitals": {
+  "kind": "photo",
+  "src": "img/covers/world-countries-capitals.webp",
+  "alt": "World map",
+  "credit": "Tom Patterson · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Equal-Earth-Physical-No-Type_%28cropped%29.jpg",
+  "w": 330,
+  "h": 161
+ },
+ "astronomy-astrophysics-cosmology": {
+  "kind": "photo",
+  "src": "img/covers/astronomy-astrophysics-cosmology.webp",
+  "alt": "Milky Way",
+  "credit": "ESO/Y. Beletsky · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
+  "w": 500,
+  "h": 332
+ },
+ "maritime-shipping-chokepoints": {
+  "kind": "photo",
+  "src": "img/covers/maritime-shipping-chokepoints.webp",
+  "alt": "Container ship",
+  "credit": "kees torn · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_%2848694054418%29.jpg",
+  "w": 500,
+  "h": 253
+ },
+ "olympics-tennis-golf": {
+  "kind": "photo",
+  "src": "img/covers/olympics-tennis-golf.webp",
+  "alt": "Olympic Stadium (Athens)",
+  "credit": "Sportingn · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Panathinaikos_Inter_CL2008_09_b.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "ecology-environmental-science": {
+  "kind": "photo",
+  "src": "img/covers/ecology-environmental-science.webp",
+  "alt": "Ecosystem",
+  "credit": "Richard Ling · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG",
+  "w": 480,
+  "h": 640
+ },
+ "philosophy-great-thinkers": {
+  "kind": "photo",
+  "src": "img/covers/philosophy-great-thinkers.webp",
+  "alt": "Plato's Academy mosaic",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:MANNapoli_124545_plato%27s_academy_mosaic.jpg",
+  "w": 330,
+  "h": 337
+ },
+ "human-anatomy-physiology": {
+  "kind": "photo",
+  "src": "img/covers/human-anatomy-physiology.webp",
+  "alt": "Human skeleton",
+  "credit": "Sklmsta · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Human-Skeleton.jpg",
+  "w": 381,
+  "h": 640
+ },
+ "political-ideologies-systems-of": {
+  "kind": "photo",
+  "src": "img/covers/political-ideologies-systems-of.webp",
+  "alt": "Ballot box",
+  "credit": "Tohaomg · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B1%D0%BE%D1%80%D1%87%D1%96_%D1%83%D1%80%D0%BD%D0%B8_%D0%B2_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%96.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "logic-critical-thinking": {
+  "kind": "photo",
+  "src": "img/covers/logic-critical-thinking.webp",
+  "alt": "Logic",
+  "credit": "Sophivorus · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Modus_ponendo_ponens.png",
+  "w": 500,
+  "h": 412
+ },
+ "military-logistics-basing": {
+  "kind": "photo",
+  "src": "img/covers/military-logistics-basing.webp",
+  "alt": "Military logistics",
+  "credit": "Sgt. Anthony Ortiz · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:U.S._Marines_from_Combat_Logistics_Battalion_8%2C_Transportation_Support_Company%2C_work_together_with_Navy_personnel_from_Beach_Master_Unit_2_off-loading_ISO_containers_off_a_Landing_Craft_Utility_during_120615-M-KS710-039.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "adult-essentials-economy-news-li": {
+  "kind": "photo",
+  "src": "img/covers/adult-essentials-economy-news-li.webp",
+  "alt": "Newspaper",
+  "credit": "Charles Ransom Miller · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg",
+  "w": 500,
+  "h": 634
+ },
+ "journalism-diplomacy-intelligenc": {
+  "kind": "photo",
+  "src": "img/covers/journalism-diplomacy-intelligenc.webp",
+  "alt": "Printing press",
+  "credit": "International Printing Museum · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Gutenberg_press.png",
+  "w": 480,
+  "h": 640
+ },
+ "energy-commodities": {
+  "kind": "photo",
+  "src": "img/covers/energy-commodities.webp",
+  "alt": "Energy",
+  "credit": "Colin · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Plasma_globe_60th.jpg",
+  "w": 640,
+  "h": 640
+ },
+ "everyday-chemistry-physics": {
+  "kind": "photo",
+  "src": "img/covers/everyday-chemistry-physics.webp",
+  "alt": "Laboratory glassware",
+  "credit": "Tweenk · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lab_glassware.jpg",
+  "w": 330,
+  "h": 258
+ },
+ "number-theory-algebra-geometry-c": {
+  "kind": "photo",
+  "src": "img/covers/number-theory-algebra-geometry-c.webp",
+  "alt": "Euclidean geometry",
+  "credit": "Raphael · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Sanzio_01_Euclid.jpg",
+  "w": 500,
+  "h": 588
+ },
+ "motorsport-racing": {
+  "kind": "photo",
+  "src": "img/covers/motorsport-racing.webp",
+  "alt": "Motorsport",
+  "credit": "Steffen Prößdorf · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3780_by_Stepro.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "trade-sanctions": {
+  "kind": "photo",
+  "src": "img/covers/trade-sanctions.webp",
+  "alt": "Trade",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Kaufmann-1568.png",
+  "w": 487,
+  "h": 640
+ },
+ "history-essentials": {
+  "kind": "photo",
+  "src": "img/covers/history-essentials.webp",
+  "alt": "History",
+  "credit": "Carstian Luyckx · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Carstian_Luyckx_-_Still_life_with_a_globe%2C_books%2C_shells_and_corals_resting_on_a_stone_ledge.jpg",
+  "w": 499,
+  "h": 640
+ },
+ "great-inventions-discoveries-bio": {
+  "kind": "photo",
+  "src": "img/covers/great-inventions-discoveries-bio.webp",
+  "alt": "Steam engine",
+  "credit": "Petar Milošević · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_gear_%28J%C5%BD_06-018%3B_Slovenia%29.jpg",
+  "w": 500,
+  "h": 342
+ },
+ "canadian-history-government-geog": {
+  "kind": "photo",
+  "src": "img/covers/canadian-history-government-geog.webp",
+  "alt": "Parliament Hill",
+  "credit": "Wladyslaw · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Stadtansicht.jpg",
+  "w": 500,
+  "h": 240
+ },
+ "molecular-biology-genetics-immun": {
+  "kind": "photo",
+  "src": "img/covers/molecular-biology-genetics-immun.webp",
+  "alt": "DNA",
+  "credit": "Zephyris · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png",
+  "w": 330,
+  "h": 327
+ },
+ "baseball": {
+  "kind": "photo",
+  "src": "img/covers/baseball.webp",
+  "alt": "Baseball field",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Baseball_diamond_marines.jpg",
+  "w": 500,
+  "h": 328
+ },
+ "europe": {
+  "kind": "photo",
+  "src": "img/covers/europe.webp",
+  "alt": "Alps",
+  "credit": "Terra (EOS AM-1) satellite · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Alps_2007-03-13_10.10UTC_1px-250m.jpg",
+  "w": 500,
+  "h": 389
+ },
+ "canadian-civics-deep-dive": {
+  "kind": "photo",
+  "src": "img/covers/canadian-civics-deep-dive.webp",
+  "alt": "Supreme Court of Canada",
+  "credit": "Moxy · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Transparentlawcanada.png",
+  "w": 500,
+  "h": 500
+ },
+ "space-animals-nature": {
+  "kind": "photo",
+  "src": "img/covers/space-animals-nature.webp",
+  "alt": "Nature",
+  "credit": "Thomas Fuhrmann · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Startrails_above_Gunung_Bromo_-_Indonesia.jpg",
+  "w": 500,
+  "h": 410
+ },
+ "world-writing-systems-alphabets": {
+  "kind": "photo",
+  "src": "img/covers/world-writing-systems-alphabets.webp",
+  "alt": "Rosetta Stone",
+  "credit": "Hans Hillewaert · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+  "w": 500,
+  "h": 585
+ },
+ "philosophy-religion": {
+  "kind": "photo",
+  "src": "img/covers/philosophy-religion.webp",
+  "alt": "Philosophy",
+  "credit": "Kaisching · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG",
+  "w": 480,
+  "h": 640
+ },
+ "culinary-food-science": {
+  "kind": "photo",
+  "src": "img/covers/culinary-food-science.webp",
+  "alt": "Cooking",
+  "credit": "Rosino · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Agdz-rosino-05.jpg",
+  "w": 330,
+  "h": 496
+ },
+ "pre-course-history-civics": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-history-civics.webp",
+  "alt": "History",
+  "credit": "Carstian Luyckx · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Carstian_Luyckx_-_Still_life_with_a_globe%2C_books%2C_shells_and_corals_resting_on_a_stone_ledge.jpg",
+  "w": 499,
+  "h": 640
+ },
+ "business-economics-finance": {
+  "kind": "photo",
+  "src": "img/covers/business-economics-finance.webp",
+  "alt": "Stock exchange",
+  "credit": "TomasEE · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_%282%29.jpg",
+  "w": 330,
+  "h": 219
+ },
+ "decision-theory-game-theory-risk": {
+  "kind": "photo",
+  "src": "img/covers/decision-theory-game-theory-risk.webp",
+  "alt": "Decision theory",
+  "credit": "Jacques Clement Wagrez · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Jacques-Cl%C3%A9ment_Wagrez_-_The_Judgement_of_Paris%2C_1886.jpg",
+  "w": 330,
+  "h": 229
+ },
+ "basketball": {
+  "kind": "photo",
+  "src": "img/covers/basketball.webp",
+  "alt": "Basketball court",
+  "credit": "Chris Green (Chrisg21090 at en.wikipedia) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Game_3_of_the_2006_NBA_Finals.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "debate-rhetoric": {
+  "kind": "photo",
+  "src": "img/covers/debate-rhetoric.webp",
+  "alt": "Rhetoric",
+  "credit": "Cesare Maccari · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+  "w": 640,
+  "h": 417
+ },
+ "psychology-cognitive-science": {
+  "kind": "photo",
+  "src": "img/covers/psychology-cognitive-science.webp",
+  "alt": "Human brain",
+  "credit": "Jensflorian · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "corporate-finance-valuation": {
+  "kind": "photo",
+  "src": "img/covers/corporate-finance-valuation.webp",
+  "alt": "Corporate finance",
+  "credit": "CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Photos_NewYork1_032.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "international-cities": {
+  "kind": "photo",
+  "src": "img/covers/international-cities.webp",
+  "alt": "Skyline",
+  "credit": "Rhododendrites · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Governors_Island_with_a_fishing_boat_%2846294p%29.jpg",
+  "w": 330,
+  "h": 151
+ },
+ "pre-course-geography-maps": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-geography-maps.webp",
+  "alt": "Geography",
+  "credit": "Tom Patterson · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Equal-Earth-Map-0-EN_B.jpg",
+  "w": 500,
+  "h": 247
+ },
+ "rail-trucking": {
+  "kind": "photo",
+  "src": "img/covers/rail-trucking.webp",
+  "alt": "Freight train",
+  "credit": "Kabelleger / David Gubler · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:CN_8015%2C_5690_and_5517_Hinton_-_Jasper.jpg",
+  "w": 330,
+  "h": 204
+ },
+ "personal-finance-taxes": {
+  "kind": "photo",
+  "src": "img/covers/personal-finance-taxes.webp",
+  "alt": "Coin",
+  "credit": "Michael Sander · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kiloware.JPG",
+  "w": 500,
+  "h": 493
+ },
+ "computer-science-fundamentals": {
+  "kind": "photo",
+  "src": "img/covers/computer-science-fundamentals.webp",
+  "alt": "Integrated circuit",
+  "credit": "Zephyris · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:EPROM_Microchip_SuperMacro.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "geographic-constraints-resource": {
+  "kind": "photo",
+  "src": "img/covers/geographic-constraints-resource.webp",
+  "alt": "Strait of Hormuz",
+  "credit": "MODIS Land Rapid Response Team, NASA GSFC · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+  "w": 500,
+  "h": 401
+ },
+ "first-aid-wilderness-survival": {
+  "kind": "photo",
+  "src": "img/covers/first-aid-wilderness-survival.webp",
+  "alt": "First aid kit",
+  "credit": "Owain Davies · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:British_Red_Cross_First_Aid_Kits.jpg",
+  "w": 500,
+  "h": 347
+ },
+ "french-vocabulary-idioms": {
+  "kind": "photo",
+  "src": "img/covers/french-vocabulary-idioms.webp",
+  "alt": "Paris",
+  "credit": "Yann Caradec from Paris, France · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
+  "w": 500,
+  "h": 312
+ },
+ "art-history-music": {
+  "kind": "photo",
+  "src": "img/covers/art-history-music.webp",
+  "alt": "Louvre",
+  "credit": "Benh LIEU SONG (Flickr) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg",
+  "w": 500,
+  "h": 210
+ },
+ "pre-course-writing-rhetoric": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-writing-rhetoric.webp",
+  "alt": "Writing",
+  "credit": "Hans Hillewaert · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+  "w": 330,
+  "h": 386
+ },
+ "logic-iq-training": {
+  "kind": "photo",
+  "src": "img/covers/logic-iq-training.webp",
+  "alt": "Puzzle",
+  "credit": "Lpele · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Set_of_various_puzzles.jpg",
+  "w": 500,
+  "h": 300
+ },
+ "spanish-italian-german-essential": {
+  "kind": "photo",
+  "src": "img/covers/spanish-italian-german-essential.webp",
+  "alt": "Madrid",
+  "credit": "Zarateman · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg",
+  "w": 330,
+  "h": 174
+ },
+ "software-cloud-cybersecurity": {
+  "kind": "photo",
+  "src": "img/covers/software-cloud-cybersecurity.webp",
+  "alt": "Software",
+  "credit": "Lionel Rowe · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:JavaScript_code.png",
+  "w": 330,
+  "h": 220
+ },
+ "africa-south-america": {
+  "kind": "photo",
+  "src": "img/covers/africa-south-america.webp",
+  "alt": "Victoria Falls",
+  "credit": "Diego Delso · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg",
+  "w": 412,
+  "h": 640
+ },
+ "flags-currencies-transit": {
+  "kind": "photo",
+  "src": "img/covers/flags-currencies-transit.webp",
+  "alt": "Banknote",
+  "credit": "Jacob Cornelisz. van Neck (Necq) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg",
+  "w": 500,
+  "h": 412
+ },
+ "language-starter-mandarin-japane": {
+  "kind": "photo",
+  "src": "img/covers/language-starter-mandarin-japane.webp",
+  "alt": "Calligraphy",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Letter_by_Ouyang_Xiu.jpg",
+  "w": 500,
+  "h": 550
+ },
+ "pre-course-biology": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-biology.webp",
+  "alt": "Microscope",
+  "credit": "Ann 2000 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ukrainian_microscope_%28cropped%29.jpg",
+  "w": 330,
+  "h": 331
+ },
+ "pre-course-finance": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-finance.webp",
+  "alt": "New York Stock Exchange",
+  "credit": "Jeffrey Zeldman from Manhattan, USA · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg",
+  "w": 330,
+  "h": 495
+ },
+ "pre-course-statistics-probabilit": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-statistics-probabilit.webp",
+  "alt": "Galton board",
+  "credit": "Exhibit made by Estes Objethos Atelier, photo by Rodrigo.Argenton · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Galton_box.jpg",
+  "w": 330,
+  "h": 495
+ },
+ "pre-course-psychology": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-psychology.webp",
+  "alt": "Brain",
+  "credit": "Gaetan Lee . Tilt corrected by Kaldari. · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Chimp_Brain_in_a_jar.jpg",
+  "w": 500,
+  "h": 630
+ },
+ "pre-course-economics": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-economics.webp",
+  "alt": "Marketplace",
+  "credit": "Rudolf Ernst · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Moorish_Bazaar.jpg",
+  "w": 468,
+  "h": 640
+ },
+ "pre-course-organizational-behavi": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-organizational-behavi.webp",
+  "alt": "Office",
+  "credit": "Rhododendrites · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:West_side_of_Manhattan_from_Hudson_Commons_%2895103p%29.jpg",
+  "w": 500,
+  "h": 268
+ },
+ "calculus-linear-algebra-concepts": {
+  "kind": "photo",
+  "src": "img/covers/calculus-linear-algebra-concepts.webp",
+  "alt": "Slide rule",
+  "credit": "ArnoldReinhold · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Sliderule.PickettN902T.agr.jpg",
+  "w": 640,
+  "h": 359
+ },
+ "power-grids-mega-projects": {
+  "kind": "photo",
+  "src": "img/covers/power-grids-mega-projects.webp",
+  "alt": "Hoover Dam",
+  "credit": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2017_Aerial_view_Hoover_Dam_4774.jpg",
+  "w": 330,
+  "h": 264
+ },
+ "micro-macroeconomics": {
+  "kind": "photo",
+  "src": "img/covers/micro-macroeconomics.webp",
+  "alt": "Bazaar",
+  "credit": "Antonio Cristofaro · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Turkey_%2868742801%29.jpeg",
+  "w": 330,
+  "h": 221
+ },
+ "discrete-math-combinatorics-grap": {
+  "kind": "photo",
+  "src": "img/covers/discrete-math-combinatorics-grap.webp",
+  "alt": "Seven Bridges of Königsberg",
+  "credit": "Twotwos · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bridges_of_Konigsberg.png",
+  "w": 330,
+  "h": 230
+ },
+ "pre-course-health-basics": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-health-basics.webp",
+  "alt": "Fruit",
+  "credit": "روتانا · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg",
+  "w": 640,
+  "h": 610
+ },
+ "pre-course-accounting": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-accounting.webp",
+  "alt": "Abacus",
+  "credit": "Pearson Scott Foresman · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Abacus_%28PSF%29.png",
+  "w": 500,
+  "h": 353
+ },
+ "pre-course-chemistry": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-chemistry.webp",
+  "alt": "Test tube",
+  "credit": "Amitchell125 at English Wikipedia · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Two_small_test_tubes_held_in_spring_clamps.jpg",
+  "w": 500,
+  "h": 425
+ },
+ "film-tv-video-games": {
+  "kind": "photo",
+  "src": "img/covers/film-tv-video-games.webp",
+  "alt": "Movie projector",
+  "credit": "This photo was taken by Roman Bonnefoy (  Romanceor [parlons-en]). Feel free to  · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Projecteur_cin%C3%A9matographique_35mm.jpg",
+  "w": 500,
+  "h": 337
+ },
+ "asia-middle-east-oceania": {
+  "kind": "photo",
+  "src": "img/covers/asia-middle-east-oceania.webp",
+  "alt": "Mount Fuji",
+  "credit": "Suicasmo · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+  "w": 500,
+  "h": 244
+ },
+ "pre-course-business-law": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-business-law.webp",
+  "alt": "Courthouse",
+  "credit": "Joe Ravi · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+  "w": 500,
+  "h": 258
+ },
+ "financial-accounting": {
+  "kind": "photo",
+  "src": "img/covers/financial-accounting.webp",
+  "alt": "Calculator",
+  "credit": "Mc681 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Casio_calculator_JS-20WK_in_201901_002.jpg",
+  "w": 330,
+  "h": 357
+ },
+ "world-civics-snapshots": {
+  "kind": "photo",
+  "src": "img/covers/world-civics-snapshots.webp",
+  "alt": "Palace of Westminster",
+  "credit": "ThatsTheBoss · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "pre-course-physics": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-physics.webp",
+  "alt": "Newton's cradle",
+  "credit": "DemonDeLuxe (Dominique Toussaint) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Newtons_cradle_animation_book_2.gif",
+  "w": 500,
+  "h": 375
+ },
+ "pre-course-micro-macroeconomics": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-micro-macroeconomics.webp",
+  "alt": "Market stall",
+  "credit": "The original uploader was KF at English Wikipedia. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Greek_sponges.JPG",
+  "w": 330,
+  "h": 200
+ },
+ "arts-music-theatre": {
+  "kind": "photo",
+  "src": "img/covers/arts-music-theatre.webp",
+  "alt": "Palais Garnier",
+  "credit": "Peter Rivera · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Paris_Opera_full_frontal_architecture%2C_May_2009.jpg",
+  "w": 500,
+  "h": 336
+ },
+ "technology-ai": {
+  "kind": "photo",
+  "src": "img/covers/technology-ai.webp",
+  "alt": "Data center",
+  "credit": "Swilsonmc · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_%28cropped%29.jpg",
+  "w": 640,
+  "h": 281
+ },
+ "hockey": {
+  "kind": "photo",
+  "src": "img/covers/hockey.webp",
+  "alt": "Hockey puck",
+  "credit": "Matt Boulton\n\nderivative work: MrPanyGoff · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ice_hockey_puck_-_2.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "american-football": {
+  "kind": "photo",
+  "src": "img/covers/american-football.webp",
+  "alt": "Lambeau Field",
+  "credit": "Tony Webster · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lambeau_Field_-_Green_Bay_Packers_Football_Stadium_-_Wisconsin.jpg",
+  "w": 500,
+  "h": 336
+ },
+ "football-soccer": {
+  "kind": "photo",
+  "src": "img/covers/football-soccer.webp",
+  "alt": "Wembley Stadium",
+  "credit": "Arne Müseler · CC BY-SA 3.0 de",
+  "link": "https://commons.wikimedia.org/wiki/File:London_Wembley.jpg",
+  "w": 640,
+  "h": 479
+ },
+ "english-mastery-speaking-registe": {
+  "kind": "photo",
+  "src": "img/covers/english-mastery-speaking-registe.webp",
+  "alt": "Microphone",
+  "credit": "Holger.Ellgaard · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg",
+  "w": 330,
+  "h": 402
+ },
+ "pre-course-computer-science": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-computer-science.webp",
+  "alt": "Motherboard",
+  "credit": "jnftech · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Xbox_360E_Winchester_Top_View.png",
+  "w": 500,
+  "h": 407
+ },
+ "pre-course-calculus-linear-algeb": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-calculus-linear-algeb.webp",
+  "alt": "Slide rule",
+  "credit": "ArnoldReinhold · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Sliderule.PickettN902T.agr.jpg",
+  "w": 330,
+  "h": 185
+ },
+ "pre-course-marketing-operations": {
+  "kind": "photo",
+  "src": "img/covers/pre-course-marketing-operations.webp",
+  "alt": "Billboard",
+  "credit": "Magpieturtle · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pelican_hot_tubs_sale_billboard_reading_%E2%80%9CPelican_beat_the_tariffs%21%E2%80%9D.jpg",
+  "w": 330,
+  "h": 248
+ },
+ "comedy": {
+  "kind": "photo",
+  "src": "img/covers/comedy.webp",
+  "alt": "Theatre of Dionysus",
+  "credit": "dronepicr · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Athen_Akropolis_%2818512008726%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "engineering-fundamentals": {
+  "kind": "photo",
+  "src": "img/covers/engineering-fundamentals.webp",
+  "alt": "Golden Gate Bridge",
+  "credit": "Frank Schulenburg · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+  "w": 500,
+  "h": 313
+ }
+}

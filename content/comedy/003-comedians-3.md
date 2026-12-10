@@ -31,42 +31,42 @@ Dan Aykroyd: Original SNL cast; Ghostbusters; The Blues Brothers.
 Type: short
 Q: Which comedian fits this description: SNL star at 19, Delirious, Coming to America.
 A: Eddie Murphy
-Choices: Johnny Carson ; Rick Mercer
+Choices: John Mulaney ; Richard Pryor
 
 Type: short
 Q: Which comedian fits this description: Observational ("What's the deal with...")
 A: Jerry Seinfeld
-Choices: Conan O'Brien ; Shane Gillis
+Choices: Seth Rogen ; Richard Pryor
 
 Type: short
 Q: Which comedian fits this description: Physical and character comedy
 A: Rowan Atkinson
-Choices: Jon Stewart ; Chris Rock
+Choices: Laurel and Hardy ; Catherine O'Hara and Eugene Levy
 
 Type: short
 Q: Which comedian fits this description: SCTV, Planes, Trains and Automobiles, Uncle Buck.
 A: John Candy
-Choices: Louis C.K. ; Conan O'Brien
+Choices: Ali Wong ; Laurel and Hardy
 
 Type: short
 Q: Which comedian fits this description: In Living Color, Ace Ventura, The Mask, The Truman Show.
 A: Jim Carrey
-Choices: Bill Burr ; Rowan Atkinson
+Choices: George Carlin ; Catherine O'Hara and Eugene Levy
 
 Type: short
 Q: Which comedian fits this description: Wayne's World, Austin Powers, Shrek.
 A: Mike Myers
-Choices: John Mulaney ; Richard Pryor
+Choices: John Candy ; Bob Hope
 
 Type: short
 Q: Which comedian fits this description: SCTV's Ed Grimley, Only Murders in the Building.
 A: Martin Short
-Choices: Seth Rogen ; Richard Pryor
+Choices: Jim Carrey ; Buster Keaton
 
 Type: short
 Q: Which comedian fits this description: Original SNL cast, Ghostbusters, The Blues Brothers.
 A: Dan Aykroyd
-Choices: Laurel and Hardy ; Catherine O'Hara and Eugene Levy
+Choices: Joan Rivers ; Martin Short
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eddie Murphy, Jerry Seinfeld, Rowan Atkinson, John Candy).

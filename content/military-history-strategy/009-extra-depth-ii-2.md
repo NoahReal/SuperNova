@@ -65,49 +65,49 @@ Gunpowder: Saying it ended knights at once.
 Type: recall
 Q: What happened at Thermopylae?
 A: A small Greek force held a pass against Persia in 480 BC.
-Choices: The many small difficulties that make simple things hard in war. ; Armies cannot fight without supplies and transport.
+Choices: It ended Lee's invasion of the North in July 1863. ; Integrating infantry, armour, artillery and air for mutual support.
 Why: It delayed the invasion. Calling it a Greek victory.
 
 Type: recall
 Q: Why is Cannae famous?
 A: Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
-Choices: Conflict between very unequal forces using unconventional methods. ; Costly attrition in 1916 with huge casualties.
+Choices: Fast combined arms offensives using armour and air power. ; A small Greek force held a pass against Persia in 480 BC.
 Why: It is a model of encirclement. Saying Rome won.
 
 Type: recall
 Q: What made Alexander's army effective?
 A: Combined arms of phalanx and cavalry with tactical flexibility.
-Choices: Irregular tactics by small mobile forces against a stronger enemy. ; The German Sixth Army was lost in 1943.
+Choices: It destroyed four Japanese carriers in 1942. ; Speed, concentration of force and corps system.
 Why: He rarely lost. Saying numbers only.
 
 Type: short
 Q: Why did Roman legions succeed?
 A: Discipline, training, engineering and logistics.
-Choices: Hiroshima and Nagasaki. ; Preventing attack by threatening unacceptable retaliation.
+Choices: Uncertainty in military operations. ; Securing and winning over the population.
 Why: They built roads and camps. Saying size only.
 
 Type: short
 Q: What gave the Mongols an edge?
 A: Mobility, horse archers and discipline.
-Choices: William of Normandy defeated Harold. ; Hiroshima and Nagasaki.
+Choices: Sea power determines national greatness. ; Win without fighting where possible.
 Why: They used intelligence and terror. Saying technology only.
 
 Type: short
 Q: What happened at Hastings in 1066?
 A: William of Normandy defeated Harold.
-Choices: Defensive firepower beat offensive mobility. ; Mobility, horse archers and discipline.
+Choices: Bleed France white through attrition. ; Hiroshima and Nagasaki.
 Why: It began Norman rule. Dating it 1215.
 
 Type: recall
 Q: What won Agincourt in 1415?
 A: English longbows in mud against French knights.
-Choices: Integrating infantry, armour, artillery and air for mutual support. ; The many small difficulties that make simple things hard in war.
+Choices: Costly attrition in 1916 with huge casualties. ; It made castles vulnerable and favoured centralised states.
 Why: Terrain mattered. Saying cannon.
 
 Type: recall
 Q: How did gunpowder change war?
 A: It made castles vulnerable and favoured centralised states.
-Choices: The many small difficulties that make simple things hard in war. ; Defeat at Waterloo by Wellington and Blucher.
+Choices: Speed, concentration of force and corps system. ; Conflict between very unequal forces using unconventional methods.
 Why: Cannon breached walls. Saying it ended knights at once.
 
 Type: explain

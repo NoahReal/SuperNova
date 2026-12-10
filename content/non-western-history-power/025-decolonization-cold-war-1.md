@@ -50,31 +50,31 @@ Mau Mau: It sped Kenyan independence in 1963 and later brought compensation clai
 Type: recall
 Q: What was the 1955 Bandung Conference?
 A: A meeting of 29 Asian and African states opposing colonialism and rejecting bloc politics.
-Choices: Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle. ; A 1950s Kenyan revolt against British settlers, met with detention camps and abuse.
+Choices: A group formed in 1961 of states refusing to join either Cold War bloc. ; The US backed coups against leftist governments, such as Guatemala in 1954 and Chile in 1973.
 Why: It built solidarity among newly independent states. The Non-Aligned Movement followed but lacked unity.
 
 Type: recall
 Q: How did India win independence?
 A: Through mass nonviolent campaigns led by Gandhi and the Congress, plus postwar British exhaustion, in 1947.
-Choices: Viet Minh forces under Giap defeated France at Dien Bien Phu in 1954 and the Geneva Accords split Vietnam. ; After 1960 independence, Katanga seceded, Patrice Lumumba was removed and killed, and the Cold War powers intervened.
+Choices: Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle. ; Fidel Castro's government allied with the USSR, leading to the Bay of Pigs and the 1962 missile crisis.
 Why: Salt March and boycotts raised the cost of rule. Partition came with independence.
 
 Type: recall
 Q: How did Indonesia gain independence?
 A: Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle.
-Choices: Fidel Castro's government allied with the USSR, leading to the Bay of Pigs and the 1962 missile crisis. ; The US backed coups against leftist governments, such as Guatemala in 1954 and Chile in 1973.
+Choices: A 1950s Kenyan revolt against British settlers, met with detention camps and abuse. ; Conflicts where superpowers back local sides rather than fighting directly, as in Angola and Afghanistan.
 Why: US pressure over Marshall Plan aid pushed the Dutch to concede. Archipelago unity relied on a single national language.
 
 Type: recall
 Q: How did the French lose Indochina?
 A: Viet Minh forces under Giap defeated France at Dien Bien Phu in 1954 and the Geneva Accords split Vietnam.
-Choices: Fidel Castro's government allied with the USSR, leading to the Bay of Pigs and the 1962 missile crisis. ; Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle.
+Choices: The US backed coups against leftist governments, such as Guatemala in 1954 and Chile in 1973. ; Through mass nonviolent campaigns led by Gandhi and the Congress, plus postwar British exhaustion, in 1947.
 Why: Artillery hauled up mountains surprised the garrison. The temporary split at the 17th parallel led to US involvement.
 
 Type: recall
 Q: What was the Mau Mau uprising?
 A: A 1950s Kenyan revolt against British settlers, met with detention camps and abuse.
-Choices: Conflicts where superpowers back local sides rather than fighting directly, as in Angola and Afghanistan. ; A group formed in 1961 of states refusing to join either Cold War bloc.
+Choices: The US backed coups against leftist governments, such as Guatemala in 1954 and Chile in 1973. ; Fidel Castro's government allied with the USSR, leading to the Bay of Pigs and the 1962 missile crisis.
 Why: Land seizure for white settlers fed grievances. It sped Kenyan independence in 1963 and later brought compensation claims.
 
 Type: explain

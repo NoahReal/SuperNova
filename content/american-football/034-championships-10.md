@@ -31,42 +31,42 @@ Grey Cup (CFL) 2013: Saskatchewan Roughriders.
 Type: short
 Q: Who was the winner of NFL MVP (AP) 2022 season?
 A: Patrick Mahomes
-Choices: Super Bowl XIV (1980) ; Super Bowl VI (1972)
+Choices: Super Bowl LII (2018) ; Super Bowl XXXV (2001)
 
 Type: short
 Q: Who was the winner of NFL MVP (AP) 2023 season?
 A: Lamar Jackson
-Choices: Super Bowl LII (2018) ; Super Bowl XXXV (2001)
+Choices: Super Bowl XXII (1988) ; NFL MVP (AP) 2012 season
 
 Type: short
 Q: Which championship fits this description: Josh Allen
 A: NFL MVP (AP) 2024 season
-Choices: Super Bowl XXII (1988) ; NFL MVP (AP) 2012 season
+Choices: Super Bowl LVI (2022) ; Super Bowl XLIV (2010)
 
 Type: short
 Q: Which championship fits this description: Edged Drake Maye 366-361, closest vote since 2003
 A: NFL MVP (AP) 2025 season
-Choices: Super Bowl LVI (2022) ; Super Bowl XLIV (2010)
+Choices: Lamar Jackson ; Super Bowl XXX (1996)
 
 Type: short
 Q: Who was the winner of Grey Cup (CFL) 2010?
 A: Montreal Alouettes
-Choices: Lamar Jackson ; Super Bowl XXX (1996)
+Choices: Georgia ; Grey Cup (CFL) 2019
 
 Type: short
 Q: Which championship fits this description: BC Lions
 A: Grey Cup (CFL) 2011
-Choices: Georgia ; Grey Cup (CFL) 2019
+Choices: Super Bowl XVI (1982) ; Grey Cup (CFL) 2025
 
 Type: short
 Q: Who was the winner of Grey Cup (CFL) 2012?
 A: Toronto Argonauts
-Choices: Super Bowl XVI (1982) ; Grey Cup (CFL) 2025
+Choices: Super Bowl 50 (2016) ; Super Bowl XIX (1985)
 
 Type: short
 Q: Which championship fits this description: Saskatchewan Roughriders
 A: Grey Cup (CFL) 2013
-Choices: Super Bowl 50 (2016) ; Super Bowl XIX (1985)
+Choices: Super Bowl XXXIX (2005) ; Grey Cup (CFL) 2025
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NFL MVP (AP) 2022 season, NFL MVP (AP) 2023 season, NFL MVP (AP) 2024 season, NFL MVP (AP) 2025 season).

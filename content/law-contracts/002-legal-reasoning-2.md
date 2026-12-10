@@ -65,13 +65,13 @@ Arbitration: Costs and one-sided clauses draw criticism.
 Type: recall
 Q: What are civil and criminal standards of proof?
 A: Balance of probabilities in civil cases, beyond a reasonable doubt in criminal.
-Choices: Issue, Rule, Application, Conclusion: a structure for legal analysis. ; A private neutral decides a dispute under agreed rules, with limited appeal.
+Choices: Prosecutors and defendants trade certainty for lighter charges, clearing dockets. ; A deadline after which a claim can't be brought.
 Why: Higher stakes need higher certainty. OJ Simpson showed outcomes can differ.
 
 Type: recall
 Q: What is piercing the corporate veil?
 A: Courts hold owners personally liable when the corporation is a sham or fraud.
-Choices: A deadline after which a claim can't be brought. ; Courts follow earlier decisions on similar facts for consistency.
+Choices: They let many small claims be pursued together. ; Intestacy rules distribute assets to relatives in set order.
 Why: Limited liability isn't absolute. Rarely granted.
 
 Type: short
@@ -82,31 +82,31 @@ Why: Each protects different creations. Registration needs and durations vary.
 Type: recall
 Q: How long does copyright last?
 A: Typically the author's life plus 50 to 70 years, depending on the country.
-Choices: A private neutral decides a dispute under agreed rules, with limited appeal. ; When it happens in the course of employment.
+Choices: Rent, deposits, repairs and notice for termination, governed by statute. ; Courts hold owners personally liable when the corporation is a sham or fraud.
 Why: Terms extend with lobbying. Orphan works are hard to license.
 
 Type: recall
 Q: What does a trademark protect?
 A: Names and logos that identify the source of goods, preventing confusion.
-Choices: Damages that put the innocent party where performance would have left them. ; It excuses performance when extraordinary events outside control occur.
+Choices: Rent, deposits, repairs and notice for termination, governed by statute. ; Balance of probabilities in civil cases, beyond a reasonable doubt in criminal.
 Why: Use builds rights. Generic terms lose protection.
 
 Type: recall
 Q: When are non-competes enforceable?
 A: When reasonable in time, area and scope, varying by jurisdiction.
-Choices: Rent, deposits, repairs and notice for termination, governed by statute. ; Typically the author's life plus 50 to 70 years, depending on the country.
+Choices: A deadline after which a claim can't be brought. ; Generally to search private places, based on reasonable grounds and judicial approval.
 Why: Courts balance business interest and worker mobility. Some places ban them.
 
 Type: recall
 Q: What is a fiduciary duty?
 A: An obligation to act in another's best interest, such as directors to a company.
-Choices: It excuses performance when extraordinary events outside control occur. ; Names and logos that identify the source of goods, preventing confusion.
+Choices: Prosecutors and defendants trade certainty for lighter charges, clearing dockets. ; Courts follow earlier decisions on similar facts for consistency.
 Why: Loyalty and care. Conflicts of interest breach it.
 
 Type: recall
 Q: How does arbitration differ from court?
 A: A private neutral decides a dispute under agreed rules, with limited appeal.
-Choices: They let many small claims be pursued together. ; Typically the author's life plus 50 to 70 years, depending on the country.
+Choices: When it happens in the course of employment. ; Damages that put the innocent party where performance would have left them.
 Why: Faster, confidential. Costs and one-sided clauses draw criticism.
 
 Type: explain

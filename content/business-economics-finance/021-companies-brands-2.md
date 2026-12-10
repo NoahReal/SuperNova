@@ -31,42 +31,42 @@ Berkshire Hathaway: Buffett's holding company: GEICO, BNSF railway, stakes in Ap
 Type: short
 Q: Which companies & brand fits this description: Flagship of the largest luxury group.
 A: Louis Vuitton (LVMH)
-Choices: Sobeys (Empire) ; Scotiabank
+Choices: Scotiabank ; Cavendish Farms
 
 Type: short
 Q: Which companies & brand fits this description: Birkin bags.
 A: Hermès
-Choices: Hudson's Bay Company ; IKEA
+Choices: Samsung ; IKEA
 
 Type: short
 Q: Which companies & brand fits this description: World's largest automaker by sales, lean manufacturing.
 A: Toyota
-Choices: General Motors ; IKEA
+Choices: Enbridge ; Visa and Mastercard
 
 Type: short
 Q: Which companies & brand fits this description: Owns Audi, Porsche, Lamborghini, Dieselgate scandal (2015).
 A: Volkswagen
-Choices: Scotiabank ; Cavendish Farms
+Choices: Louis Vuitton (LVMH) ; Shell and BP
 
 Type: short
 Q: Which companies & brand fits this description: Model T, F-150 is a best-selling vehicle.
 A: Ford
-Choices: Samsung ; IKEA
+Choices: Starbucks ; Sobeys (Empire)
 
 Type: short
 Q: Which companies & brand fits this description: Chevrolet, Cadillac, GMC, big Ontario plants.
 A: General Motors
-Choices: Enbridge ; Visa and Mastercard
+Choices: Unilever ; Canada Goose
 
 Type: short
 Q: Which companies & brand fits this description: Duopoly in large passenger jets.
 A: Boeing and Airbus
-Choices: Louis Vuitton (LVMH) ; Shell and BP
+Choices: Bombardier ; IKEA
 
 Type: short
 Q: Which companies & brand fits this description: Buffett's holding company: GEICO, BNSF railway, stakes in Apple and Coca-Cola.
 A: Berkshire Hathaway
-Choices: Starbucks ; Sobeys (Empire)
+Choices: PepsiCo ; Canadian National Railway (CN)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Louis Vuitton (LVMH), Hermès, Toyota, Volkswagen).

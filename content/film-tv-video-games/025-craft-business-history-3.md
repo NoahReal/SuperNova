@@ -53,37 +53,37 @@ Auteur theory: Collaborators are underplayed.
 Type: recall
 Q: What shaped the console business?
 A: Razor and blades: hardware sold cheaply, games make profit.
-Choices: Digital storefronts like Steam let small teams reach players without publishers. ; Wide shots establish setting, close-ups show emotion.
+Choices: Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form. ; Jaws in 1975 and Star Wars in 1977.
 Why: Platform holders collect royalties. Exclusive titles drive hardware sales.
 
 Type: recall
 Q: What caused the 1983 video game crash?
 A: Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand.
-Choices: Jaws in 1975 and Star Wars in 1977. ; Major studios owned production, distribution and theaters until the 1948 Paramount decision.
+Choices: Wide shots establish setting, close-ups show emotion. ; It ignores inflation, marketing costs and theaters' share of revenue.
 Why: Too many releases flooded retailers. Nintendo's NES revived the industry with quality control.
 
 Type: recall
 Q: What defines open world games?
 A: Large explorable maps with freedom to choose tasks.
-Choices: The 1927 film popularized synchronized sound, ending the silent era. ; Major studios owned production, distribution and theaters until the 1948 Paramount decision.
+Choices: It ignores inflation, marketing costs and theaters' share of revenue. ; Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
 Why: Player agency is the main appeal. Content can feel repetitive across vast spaces.
 
 Type: recall
 Q: How do free-to-play games earn money?
 A: Microtransactions, mostly from a small share of heavy spenders (whales).
-Choices: Razor and blades: hardware sold cheaply, games make profit. ; Digital storefronts like Steam let small teams reach players without publishers.
+Choices: Digital storefronts like Steam let small teams reach players without publishers. ; Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
 Why: Low entry removes barriers. Design can exploit players, drawing regulation.
 
 Type: recall
 Q: How did indie games rise?
 A: Digital storefronts like Steam let small teams reach players without publishers.
-Choices: Microtransactions, mostly from a small share of heavy spenders (whales). ; Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand.
+Choices: Microtransactions, mostly from a small share of heavy spenders (whales). ; It ignores inflation, marketing costs and theaters' share of revenue.
 Why: Low distribution cost opens niches. Discoverability is hard.
 
 Type: recall
 Q: What is auteur theory?
 A: The idea that a director is the primary author of a film, as with Hitchcock.
-Choices: Microtransactions, mostly from a small share of heavy spenders (whales). ; Netflix and others offered on-demand content, shifting from channels to subscriptions.
+Choices: It ignores inflation, marketing costs and theaters' share of revenue. ; Large explorable maps with freedom to choose tasks.
 Why: A recognizable personal style across works. Collaborators are underplayed.
 
 Type: explain

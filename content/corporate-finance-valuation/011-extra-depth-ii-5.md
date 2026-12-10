@@ -59,43 +59,43 @@ Hedging: Speculate.
 Type: short
 Q: What is a real option?
 A: Flexibility to expand, delay or abandon.
-Choices: The discount rate making NPV zero. ; Amplifies gains and losses.
+Choices: Amplifies gains and losses. ; A defence making hostile takeovers costly.
 Why: It adds value. Ignored.
 
 Type: short
 Q: What is sensitivity analysis?
 A: Testing how outputs change with inputs.
-Choices: Prices and sells new securities. ; Extra paid for controlling stake.
+Choices: Sensitivity to market movements. ; Prices and sells new securities.
 Why: It shows risk. Certain.
 
 Type: recall
 Q: What is a hurdle rate?
 A: The minimum required return on a project.
-Choices: Firms prefer internal funds, then debt, then equity. ; Present value of cash inflows minus outflows.
+Choices: Capital structure does not affect firm value. ; First sale of shares to the public.
 Why: Often WACC. Maximum.
 
 Type: short
 Q: What is the agency problem?
 A: Managers' interests diverge from owners'.
-Choices: The discount rate making NPV zero. ; Price relative to earnings per share.
+Choices: Prices and sells new securities. ; Tax savings from deductible interest.
 Why: Governance addresses it. Taxes.
 
 Type: short
 Q: What is a poison pill?
 A: A defence making hostile takeovers costly.
-Choices: Time to recover the initial investment. ; It is capital-structure neutral.
+Choices: Extra paid for controlling stake. ; Sensitivity to market movements.
 Why: It dilutes the bidder. Merger.
 
 Type: recall
 Q: What is a leveraged buyout?
 A: Acquiring a firm using mostly debt secured by its assets.
-Choices: New shares issued by a listed company. ; First sale of shares to the public.
+Choices: First sale of shares to the public. ; Lenders have priority and interest is tax deductible.
 Why: Private equity uses it. Equity only.
 
 Type: recall
 Q: Why hedge currency risk?
 A: To reduce the effect of exchange rate swings.
-Choices: Next cash flow divided by discount rate minus growth. ; Lenders have priority and interest is tax deductible.
+Choices: Days to turn inventory into cash received. ; Value created beyond the sum of merged firms.
 Why: It stabilizes cash flows. Speculate.
 
 Type: explain

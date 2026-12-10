@@ -56,37 +56,37 @@ Song paper money: Over-issue to fund wars caused inflation, a lesson repeated un
 Type: recall
 Q: What did Qin Shi Huang standardize after unifying China in 221 BCE?
 A: Writing, weights and measures, currency and axle widths, under a centralized bureaucracy.
-Choices: It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies. ; Britain won, forcing treaty ports, Hong Kong and extraterritorial rights through the 1842 Treaty of Nanjing.
+Choices: A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy. ; A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions.
 Why: Standardization let one administration tax and move armies across former rival states. The harsh Legalist rule and forced labor sparked revolt, so the dynasty fell within about 15 years.
 
 Type: recall
 Q: How did the Han dynasty recruit officials?
 A: Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class.
-Choices: Britain won, forcing treaty ports, Hong Kong and extraterritorial rights through the 1842 Treaty of Nanjing. ; Writing, weights and measures, currency and axle widths, under a centralized bureaucracy.
+Choices: From 1757 Qing rules limited European maritime trade to Canton through licensed merchants. ; The idea that rulers hold power only while they govern justly, disasters and revolt signal its loss.
 Why: Loyalty to the state and shared classical education replaced hereditary regional power. Recommendations favored well-connected families, so the system never became fully merit-based.
 
 Type: recall
 Q: Why was the Grand Canal strategically central to China?
 A: It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies.
-Choices: A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy. ; A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions.
+Choices: Copper coin was heavy and scarce, so merchants and then the state issued paper notes redeemable for coin. ; The Xinhai Revolution, which overthrew the Qing and founded the Republic of China under Sun Yat-sen.
 Why: Water transport carried bulk grain far cheaper than carts over land. Maintenance and silting demanded huge labor and state spending, and breakdowns caused famine risk.
 
 Type: recall
 Q: What was the imperial examination system?
 A: A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy.
-Choices: Copper coin was heavy and scarce, so merchants and then the state issued paper notes redeemable for coin. ; A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions.
+Choices: Britain won, forcing treaty ports, Hong Kong and extraterritorial rights through the 1842 Treaty of Nanjing. ; Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class.
 Why: It tied ambition to state ideology and drew talent from across the empire into government. Heavy memorization of classics narrowed education and discouraged technical or scientific skills.
 
 Type: recall
 Q: What is the Mandate of Heaven?
 A: The idea that rulers hold power only while they govern justly, disasters and revolt signal its loss.
-Choices: A Ming admiral who led huge fleets to Southeast Asia, India, Arabia and East Africa between 1405 and 1433. ; Copper coin was heavy and scarce, so merchants and then the state issued paper notes redeemable for coin.
+Choices: A Ming admiral who led huge fleets to Southeast Asia, India, Arabia and East Africa between 1405 and 1433. ; A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions.
 Why: It justified overthrowing a dynasty after the fact while legitimizing the new one. Because success proved the mandate, it could be used to excuse any winner.
 
 Type: recall
 Q: Why did Song China pioneer paper money?
 A: Copper coin was heavy and scarce, so merchants and then the state issued paper notes redeemable for coin.
-Choices: A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions. ; Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class.
+Choices: A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy. ; The Xinhai Revolution, which overthrew the Qing and founded the Republic of China under Sun Yat-sen.
 Why: Notes made large trade easier to carry and settle. Over-issue to fund wars caused inflation, a lesson repeated under the Yuan.
 
 Type: explain

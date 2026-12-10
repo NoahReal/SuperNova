@@ -65,49 +65,49 @@ Punnett: Certainty.
 Type: short
 Q: What is DNA replication?
 A: Copying DNA before cell division.
-Choices: Builds new DNA strands. ; Control which genes are turned on.
+Choices: Building protein from mRNA at ribosomes. ; A change in DNA sequence.
 Why: Semi-conservative. Random.
 
 Type: short
 Q: What does DNA polymerase do?
 A: Builds new DNA strands.
-Choices: About 3 billion. ; Probabilities of offspring genotypes.
+Choices: Lab-made identical antibodies targeting one antigen. ; Genetic makeup versus observable traits.
 Why: Proofreads. Cuts.
 
 Type: short
 Q: What is a mutation?
 A: A change in DNA sequence.
-Choices: Amplifies DNA. ; X and Y.
+Choices: Genetic instructions. ; Kill infected cells and coordinate responses.
 Why: Source of variation. Always harmful.
 
 Type: short
 Q: What is a point mutation?
 A: A change of a single base.
-Choices: Probabilities of offspring genotypes. ; Genetic makeup versus observable traits.
+Choices: A version of a gene. ; Genetic instructions.
 Why: Silent possible. Large deletion.
 
 Type: short
 Q: What is an allele?
 A: A version of a gene.
-Choices: Lab-made identical antibodies targeting one antigen. ; X and Y.
+Choices: Probabilities of offspring genotypes. ; An overreaction to a harmless antigen.
 Why: Variation. Chromosome.
 
 Type: recall
 Q: What is a dominant allele?
 A: One that shows in the phenotype with one copy.
-Choices: Genes close on a chromosome inherited together. ; The immune system attacks the body's own tissue.
+Choices: A gene-editing tool using guided Cas9 cuts. ; Heritable changes in gene expression without altering DNA.
 Why: Expressed. Hidden.
 
 Type: short
 Q: What is genotype vs phenotype?
 A: Genetic makeup versus observable traits.
-Choices: An overreaction to a harmless antigen. ; Separates DNA fragments by size.
+Choices: A version of a gene. ; Making RNA from a DNA template.
 Why: Environment too. Same.
 
 Type: short
 Q: What does a Punnett square predict?
 A: Probabilities of offspring genotypes.
-Choices: Control which genes are turned on. ; Rapid non-specific defence.
+Choices: Separates DNA fragments by size. ; Genetic instructions.
 Why: Mendel. Certainty.
 
 Type: explain

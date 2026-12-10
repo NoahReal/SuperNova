@@ -59,43 +59,43 @@ Lightning in the open: Wait 30 minutes after thunder.
 Type: recall
 Q: How do you treat a nosebleed?
 A: Lean forward and pinch the soft part of the nose for ten minutes.
-Choices: Pull steadily with tweezers close to the skin. ; Gasping and rapid breathing in the first minutes in cold water.
+Choices: For severe allergic reactions with trouble breathing or swelling. ; Face drooping, arm weakness, speech difficulty, time to call.
 Why: Don't tilt the head back. Seek help if it lasts too long.
 
 Type: short
 Q: What is the RICE method?
 A: Rest, ice, compression, elevation.
-Choices: Headache, dizziness, nausea and confusion. ; Airway, breathing and circulation.
+Choices: Movement could worsen damage. ; It reverses opioid overdose effects temporarily.
 Why: It helps mild sprains. Severe pain needs medical care.
 
 Type: recall
 Q: When is a tourniquet used?
 A: For life-threatening limb bleeding that direct pressure can't stop.
-Choices: Lean forward and pinch the soft part of the nose for ten minutes. ; Gasping and rapid breathing in the first minutes in cold water.
+Choices: Protect the head, time it and don't restrain or put anything in the mouth. ; Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating.
 Why: Place it above the wound and note the time. It can cause tissue damage.
 
 Type: recall
 Q: What are signs of dehydration?
 A: Thirst, dark urine, dizziness and dry mouth.
-Choices: Seek a building or hard-topped vehicle and avoid open areas. ; Face drooping, arm weakness, speech difficulty, time to call.
+Choices: Remove the stinger, wash and apply cold. ; Pull steadily with tweezers close to the skin.
 Why: Drink fluids slowly. Severe cases need medical help.
 
 Type: recall
 Q: What are the survival priorities?
 A: Shelter, water, fire, food in that order.
-Choices: Face drooping, arm weakness, speech difficulty, time to call. ; Gasping and rapid breathing in the first minutes in cold water.
+Choices: Seek a building or hard-topped vehicle and avoid open areas. ; For severe allergic reactions with trouble breathing or swelling.
 Why: Rule of threes sets timings. Panic wastes energy.
 
 Type: short
 Q: How do you prevent hypothermia?
 A: Stay dry, insulate and eat.
-Choices: It reverses opioid overdose effects temporarily. ; Airway, breathing and circulation.
+Choices: Movement could worsen damage. ; Headache, dizziness, nausea and confusion.
 Why: Wet clothing loses heat fast. Cotton is poor when wet.
 
 Type: recall
 Q: What should you do in a thunderstorm outdoors?
 A: Seek a building or hard-topped vehicle and avoid open areas.
-Choices: Leave early and have a go-bag ready. ; Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating.
+Choices: Calm, listening and connecting people to support after a crisis. ; For life-threatening limb bleeding that direct pressure can't stop.
 Why: Crouching doesn't make you safe. Wait 30 minutes after thunder.
 
 Type: explain

@@ -59,43 +59,43 @@ Age ratio: Forgetting to subtract from both.
 Type: short
 Q: What is the probability of at least one head in two fair flips?
 A: 3/4
-Choices: 1/4 ; Down 2.25 percent
+Choices: 1/6 ; 80
 Why: Use the complement: 1 minus the probability of two tails, 1/4. Adding 1/2 + 1/2.
 
 Type: short
 Q: What is the probability that two dice sum to 7?
 A: 1/6
-Choices: 25 percent ; 10
+Choices: 1/4 ; 20 percent
 Why: Six of the 36 outcomes sum to 7. Thinking 7 is as likely as any other sum.
 
 Type: short
 Q: What percent increase takes 80 to 100?
 A: 25 percent
-Choices: 10 litres ; 10
+Choices: 20 percent ; 48 km/h
 Why: The change of 20 divided by the original 80 is 0.25. Dividing by 100.
 
 Type: short
 Q: What percent decrease takes 100 to 80?
 A: 20 percent
-Choices: 25 percent ; 1/4
+Choices: 2 hours ; 30
 Why: The change of 20 divided by the original 100 is 0.2. Assuming it equals the 25 percent rise.
 
 Type: short
 Q: If 6 apples cost 4 dollars, what do 15 apples cost?
 A: 10 dollars
-Choices: 20 percent ; Down 2.25 percent
+Choices: 48 km/h ; 10
 Why: One apple costs 4/6, so 15 apples cost 10. Scaling the wrong quantity.
 
 Type: short
 Q: How much pure water must be added to 10 litres of 20 percent juice to make a 10 percent mix?
 A: 10 litres
-Choices: Down 2.25 percent ; 1/6
+Choices: 25 percent ; 1/6
 Why: Juice stays 2 litres, and 2 / 20 litres = 10 percent. Adding 2 litres.
 
 Type: short
 Q: Ann is twice as old as Ben. Five years ago she was three times as old. How old is Ben now?
 A: 10
-Choices: Down 2.25 percent ; 48 km/h
+Choices: 80 ; 121
 Why: Ben b, Ann 2b: 2b - 5 = 3(b - 5), so b = 10. Forgetting to subtract from both.
 
 Type: explain

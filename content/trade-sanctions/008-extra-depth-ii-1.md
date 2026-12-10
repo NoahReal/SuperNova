@@ -68,49 +68,49 @@ WTO: Lends.
 Type: short
 Q: What is a tariff?
 A: A tax on imported goods.
-Choices: Rules and standards restricting trade. ; Imports exceed exports.
+Choices: Restrictions imposed to pressure a state. ; Limits on exporting sensitive technology.
 Why: Protects. Subsidy.
 
 Type: short
 Q: What is an import quota?
 A: A limit on quantity imported.
-Choices: Limits on exporting sensitive technology. ; Panels and an appellate process.
+Choices: Evasion and workarounds. ; Members share a common external tariff.
 Why: Restriction. Tax.
 
 Type: short
 Q: What is a free trade agreement?
 A: A deal reducing barriers among members.
-Choices: Panels and an appellate process. ; Trade, income and transfers.
+Choices: Restrictions imposed to pressure a state. ; Blocking access to funds.
 Why: CUSMA. Customs union.
 
 Type: recall
 Q: What is CUSMA?
 A: The 2020 trade deal between Canada, the US and Mexico.
-Choices: Penalties on third parties dealing with a target. ; Banks, energy and elites after the invasion.
+Choices: Banks, energy and elites after the invasion. ; Raised US tariffs in 1930 and worsened trade collapse.
 Why: USMCA. NAFTA.
 
 Type: short
 Q: When did NAFTA take effect?
 A: 1994.
-Choices: A long Canada-US dispute over duties. ; Panels and an appellate process.
+Choices: Rules and standards restricting trade. ; Limits on exporting sensitive technology.
 Why: Replaced 2020. 1980.
 
 Type: short
 Q: What is CETA?
 A: The Canada-EU trade agreement.
-Choices: Limits on exporting sensitive technology. ; Trade, income and transfers.
+Choices: Escalating tariffs between countries. ; Tariffs offsetting foreign subsidies.
 Why: 2017. Asia.
 
 Type: recall
 Q: What is CPTPP?
 A: A trade pact among Pacific Rim countries.
-Choices: A ban on trade with a country. ; Penalties on third parties dealing with a target.
+Choices: A long-running trade embargo since the 1960s. ; Free movement of goods, services, capital and people.
 Why: Canada. EU.
 
 Type: short
 Q: What does the WTO do?
 A: Sets trade rules and settles disputes.
-Choices: A long Canada-US dispute over duties. ; Bringing production back home.
+Choices: A tax on imported goods. ; Collect duties and enforce import rules.
 Why: Geneva. Lends.
 
 Type: explain

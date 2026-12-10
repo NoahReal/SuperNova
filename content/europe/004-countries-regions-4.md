@@ -31,42 +31,42 @@ Hungary: Landlocked country with a unique, non-Indo-European language. Capital i
 Type: short
 Q: Which countries & region fits this description: Volcanic North Atlantic island with geysers and glaciers. Capital is Reykjavík.
 A: Iceland
-Choices: Hungary ; France
+Choices: Catalonia ; Scandinavia
 
 Type: short
 Q: Which countries & region fits this description: Digital-savvy Baltic state. Capital is Tallinn.
 A: Estonia
-Choices: Czechia ; Bulgaria
+Choices: Serbia ; Croatia
 
 Type: short
 Q: Which countries & region fits this description: Middle Baltic state. Capital is Riga.
 A: Latvia
-Choices: Catalonia ; Scandinavia
+Choices: Montenegro ; Belarus
 
 Type: short
 Q: Which countries & region fits this description: Southernmost Baltic state, obsessed with basketball. Capital is Vilnius.
 A: Lithuania
-Choices: Serbia ; Croatia
+Choices: Serbia ; Moldova
 
 Type: short
 Q: Which countries & region fits this description: Large, fast-growing Central European economy. Capital is Warsaw.
 A: Poland
-Choices: Montenegro ; Belarus
+Choices: Tuscany ; Kosovo
 
 Type: short
 Q: Which countries & region fits this description: Central European country famous for beer and castles. Capital is Prague.
 A: Czechia
-Choices: Serbia ; Moldova
+Choices: Balkans ; Serbia
 
 Type: short
 Q: Which countries & region fits this description: Split peacefully from Czechoslovakia in 1993. Capital is Bratislava.
 A: Slovakia
-Choices: Tuscany ; Kosovo
+Choices: England ; Armenia
 
 Type: short
 Q: Which countries & region fits this description: Landlocked country with a unique, non-Indo-European language. Capital is Budapest.
 A: Hungary
-Choices: Balkans ; Serbia
+Choices: Italy ; Estonia
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Iceland, Estonia, Latvia, Lithuania).

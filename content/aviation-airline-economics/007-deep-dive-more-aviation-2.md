@@ -59,43 +59,43 @@ Wide-body vs narrow-body: Route demand decides.
 Type: recall
 Q: How do low-cost carriers cut costs?
 A: One aircraft type, quick turnarounds and extra fees.
-Choices: Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up. ; The share of seats filled with paying passengers.
+Choices: Adjusting prices by demand to maximise revenue per seat. ; Ended government control of fares and routes.
 Why: Secondary airports. Less flexibility for disruption.
 
 Type: short
 Q: What do airline alliances offer?
 A: Shared networks, codeshares and loyalty programs.
-Choices: Fatigue reduces performance. ; Cockpit audio and flight data.
+Choices: Cockpit audio and flight data. ; It moves high-value, time-sensitive goods fast.
 Why: Star Alliance, oneworld, SkyTeam. Limits competition on overlap routes.
 
 Type: recall
 Q: What is a slot at an airport?
 A: Permission to land or take off at a set time.
-Choices: Boeing and Airbus dominate large aircraft production. ; One aircraft type, quick turnarounds and extra fees.
+Choices: Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up. ; Boeing and Airbus dominate large aircraft production.
 Why: Valuable at congested airports. Use-it-or-lose-it rules.
 
 Type: recall
 Q: What does an airworthiness certificate show?
 A: An aircraft meets safety standards and is fit to fly.
-Choices: Ended government control of fares and routes. ; Airflow separates from the wing at a high angle of attack, and lift drops.
+Choices: Boeing and Airbus dominate large aircraft production. ; One aircraft type, quick turnarounds and extra fees.
 Why: Maintenance is mandatory. Lapses ground planes.
 
 Type: short
 Q: What do flight recorders capture?
 A: Cockpit audio and flight data.
-Choices: No-shows would otherwise leave seats empty. ; It moves high-value, time-sensitive goods fast.
+Choices: Fatigue reduces performance. ; It moves high-value, time-sensitive goods fast.
 Why: Help determine causes. Hard to retrieve from deep water.
 
 Type: short
 Q: Why are there limits on pilot hours?
 A: Fatigue reduces performance.
-Choices: Keeps aircraft safely separated and sequenced. ; No-shows would otherwise leave seats empty.
+Choices: Keeps aircraft safely separated and sequenced. ; Shared networks, codeshares and loyalty programs.
 Why: Regulated duty times. Schedules strain.
 
 Type: recall
 Q: How do wide-body and narrow-body aircraft differ?
 A: Wide-bodies have two aisles and fly long routes.
-Choices: Fuel made from waste or biomass to cut lifecycle emissions. ; The share of seats filled with paying passengers.
+Choices: An aircraft meets safety standards and is fit to fly. ; Boeing and Airbus dominate large aircraft production.
 Why: Narrow-bodies are cheaper per trip. Route demand decides.
 
 Type: explain

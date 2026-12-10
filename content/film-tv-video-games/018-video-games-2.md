@@ -29,37 +29,37 @@ Halo: Launched Xbox.
 Type: short
 Q: Which video game fits this description: Popularised first-person shooters.
 A: Doom
-Choices: Pong ; Wii Sports
+Choices: The Elder Scrolls V: Skyrim ; World of Warcraft
 
 Type: short
 Q: Which video game fits this description: Highest-grossing media franchise ever.
 A: Pokémon Red/Green
-Choices: Astro Bot ; Doom
+Choices: Grand Theft Auto VI ; Elden Ring
 
 Type: short
 Q: Which video game fits this description: Defined 3D platforming.
 A: Super Mario 64
-Choices: World of Warcraft ; Tetris
+Choices: Half-Life ; Elden Ring
 
 Type: short
 Q: Which video game fits this description: Story-driven shooter.
 A: Half-Life
-Choices: World of Warcraft ; The Elder Scrolls V: Skyrim
+Choices: Super Mario 64 ; Tetris
 
 Type: short
 Q: Which video game fits this description: Best-selling PC franchise for years.
 A: The Sims
-Choices: Baldur's Gate 3 ; Red Dead Redemption 2
+Choices: Grand Theft Auto VI ; Pong
 
 Type: short
 Q: Which video game fits this description: Open-world crime, GTA V among the best-selling games ever.
 A: Grand Theft Auto III / V
-Choices: Baldur's Gate 3 ; Astro Bot
+Choices: Red Dead Redemption 2 ; Clair Obscur: Expedition 33
 
 Type: short
 Q: Which video game fits this description: Launched Xbox.
 A: Halo
-Choices: League of Legends ; Fortnite
+Choices: Minecraft ; Grand Theft Auto III / V
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Doom, Pokémon Red/Green, Super Mario 64, Half-Life).

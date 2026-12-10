@@ -55,7 +55,7 @@ Why: Periodic table logic. Confusing mass number with atomic number.
 Type: recall
 Q: How does atomic radius change across a period and down a group?
 A: It decreases across a period and increases down a group.
-Choices: Fixed in place, close but moving, and far apart and fast. ; 6.022 x 10^23 particles, a bridge between mass and counting.
+Choices: 6.022 x 10^23 particles, a bridge between mass and counting. ; Fixed in place, close but moving, and far apart and fast.
 Why: Predicting reactivity. Reversing the trends.
 
 Type: short
@@ -66,13 +66,13 @@ Why: Bonding and properties. Calling every compound ionic.
 Type: recall
 Q: What is a mole?
 A: 6.022 x 10^23 particles, a bridge between mass and counting.
-Choices: Fixed in place, close but moving, and far apart and fast. ; It decreases across a period and increases down a group.
+Choices: It decreases across a period and increases down a group. ; Fixed in place, close but moving, and far apart and fast.
 Why: Stoichiometry. Mixing up grams and moles.
 
 Type: recall
 Q: How do particles behave in solids, liquids and gases?
 A: Fixed in place, close but moving, and far apart and fast.
-Choices: It decreases across a period and increases down a group. ; 6.022 x 10^23 particles, a bridge between mass and counting.
+Choices: 6.022 x 10^23 particles, a bridge between mass and counting. ; It decreases across a period and increases down a group.
 Why: Gas laws and phase changes. Forgetting particles still move in solids.
 
 Type: explain

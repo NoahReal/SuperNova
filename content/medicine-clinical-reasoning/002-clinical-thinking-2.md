@@ -59,43 +59,43 @@ Informed consent: Rushed or unclear explanations void its value.
 Type: recall
 Q: Why trust a randomized trial over a case report?
 A: Random assignment balances hidden factors so differences reflect the treatment.
-Choices: Timing matches when immunity is needed and responds best. ; Weigh each intervention's risks against benefits, avoiding unnecessary treatment.
+Choices: How many patients must be treated for one to benefit. ; A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests.
 Why: Controls reduce bias. Trials may not match real-world patients.
 
 Type: recall
 Q: What is number needed to treat?
 A: How many patients must be treated for one to benefit.
-Choices: Random assignment balances hidden factors so differences reflect the treatment. ; PPV falls when prevalence is low, so most positives are false.
+Choices: It may signal heart attack, clot or aortic tear, which are time-critical. ; System failures like handoffs, fatigue and unclear labels, not just individual blame.
 Why: One divided by absolute risk reduction. Relative risk figures sound bigger than absolute benefit.
 
 Type: recall
 Q: Why avoid antibiotics for viral infections?
 A: They don't work and push bacteria toward resistance.
-Choices: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency. ; PPV falls when prevalence is low, so most positives are false.
+Choices: A patient agrees to treatment after understanding risks, benefits and alternatives. ; How many patients must be treated for one to benefit.
 Why: Selection favors resistant strains. Patients expect a prescription.
 
 Type: recall
 Q: When is MRI better than CT?
 A: For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies.
-Choices: Early detection improves treatment for some cancers, like colon and cervical. ; Airway, breathing and circulation, checked in that order.
+Choices: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation. ; Random assignment balances hidden factors so differences reflect the treatment.
 Why: Different physics suit different tissues. MRI is slow, costly and unsuitable with some implants.
 
 Type: recall
 Q: What does a reading of 120/80 mean?
 A: Systolic pressure during the heartbeat over diastolic pressure between beats.
-Choices: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation. ; One drug can raise or lower another's effect, as grapefruit does with some statins.
+Choices: It yields the diagnosis in most cases before any test is ordered. ; Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
 Why: Pressure is measured in mmHg. Single readings vary, diagnose on repeat measures.
 
 Type: recall
 Q: How is pain assessed?
 A: By location, quality, severity and what worsens or relieves it, often on a 0-10 scale.
-Choices: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency. ; Sorting patients by urgency so the sickest are treated first.
+Choices: Airway, breathing and circulation, checked in that order. ; It yields the diagnosis in most cases before any test is ordered.
 Why: Self-report is the main data. Scores are subjective and vary between people.
 
 Type: recall
 Q: What is informed consent?
 A: A patient agrees to treatment after understanding risks, benefits and alternatives.
-Choices: A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. ; By location, quality, severity and what worsens or relieves it, often on a 0-10 scale.
+Choices: A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. ; Early detection improves treatment for some cancers, like colon and cervical.
 Why: Respects autonomy. Rushed or unclear explanations void its value.
 
 Type: explain

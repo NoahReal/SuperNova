@@ -65,49 +65,49 @@ Mediterranean: Fast food.
 Type: short
 Q: What is REM sleep for?
 A: Memory consolidation and emotional processing.
-Choices: The maximum oxygen use during exercise. ; About 7 to 9 hours.
+Choices: Energy in versus energy out. ; It raises blood pressure.
 Why: Dreams occur. Deep sleep.
 
 Type: short
 Q: What is the circadian rhythm?
 A: The roughly 24-hour body clock.
-Choices: Carbohydrates, protein and fat. ; Energy in versus energy out.
+Choices: The maximum oxygen use during exercise. ; Linked to better heart health.
 Why: Light sets it. Weekly.
 
 Type: short
 Q: What does melatonin do?
 A: Signals night to the body.
-Choices: Gradually increasing training stress. ; Energy in versus energy out.
+Choices: Menstruating women and vegetarians. ; One with all essential amino acids.
 Why: Light suppresses it. Wakes.
 
 Type: recall
 Q: What helps sleep hygiene?
 A: Consistent times, dark cool room, limited screens.
-Choices: About 300 to 500 calories a day. ; How quickly a food raises blood sugar.
+Choices: About 2 to 3 litres of fluids daily. ; About 0.8 grams per kilogram for adults.
 Why: Routine. Caffeine late.
 
 Type: short
 Q: How long does caffeine last?
 A: Half-life around five hours.
-Choices: It raises blood pressure. ; 4, 4 and 9.
+Choices: Total daily energy expenditure. ; Under 10 percent of calories.
 Why: Avoid late. Minutes.
 
 Type: short
 Q: Can you fully repay sleep debt on weekends?
 A: Only partly.
-Choices: About 7. ; After exercise to maintain flexibility.
+Choices: Gradually increasing training stress. ; Memory consolidation and emotional processing.
 Why: Consistency matters. Fully.
 
 Type: short
 Q: How does alcohol affect sleep?
 A: It fragments sleep and reduces REM.
-Choices: It raises blood pressure. ; Linked to better heart health.
+Choices: Menstruating women and vegetarians. ; Linked to better heart health.
 Why: Falling asleep is easy. Improves.
 
 Type: short
 Q: Why is the Mediterranean diet recommended?
 A: Linked to better heart health.
-Choices: Lower reps with heavy loads. ; Carbohydrates, protein and fat.
+Choices: One with all essential amino acids. ; The roughly 24-hour body clock.
 Why: Plants and olive oil. Fast food.
 
 Type: explain

@@ -68,49 +68,49 @@ Jazz origins: Racial segregation limited early opportunities.
 Type: recall
 Q: What did the Impressionists paint?
 A: Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise.
-Choices: Bach, Handel and Vivaldi, known for counterpoint and ornament. ; Per-stream payments are tiny, so artists rely more on touring.
+Choices: Mid-1800s art depicting ordinary life without idealization, as with Courbet. ; Over 600 works including operas, symphonies and concertos by age 35.
 Why: Painting outdoors captured changing light. The Salon rejected them at first.
 
 Type: recall
 Q: What is Cubism?
 A: Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
-Choices: Public art outside galleries, such as graffiti and murals, like Banksy's. ; Mid-1800s art depicting ordinary life without idealization, as with Courbet.
+Choices: A formal dance form from Renaissance courts, codified in France, with positions and pointe work. ; To express the unconscious through dreamlike imagery, as with Dali and Magritte.
 Why: Fractured forms replaced single-point perspective. Hard for viewers to read at first.
 
 Type: recall
 Q: What did Surrealists seek?
 A: To express the unconscious through dreamlike imagery, as with Dali and Magritte.
-Choices: Bach, Handel and Vivaldi, known for counterpoint and ornament. ; New Orleans in the early 1900s, blending blues, ragtime and brass bands.
+Choices: Traditional songs passed down orally, often telling community stories. ; Bach, Handel and Vivaldi, known for counterpoint and ornament.
 Why: Freud's ideas inspired automatic techniques. Critics said it was gimmicky.
 
 Type: recall
 Q: How did Renaissance painters create depth?
 A: Linear perspective with a vanishing point, as formalized by Brunelleschi and Alberti.
-Choices: New Orleans in the early 1900s, blending blues, ragtime and brass bands. ; A Detroit label founded by Berry Gordy in 1959 that sold polished soul music to wide audiences.
+Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
 Why: Mathematical rules mapped 3D space on a flat surface. Rigid perspective limited expressive distortion.
 
 Type: recall
 Q: What are Michelangelo's greatest works?
 A: David, the Pieta and the Sistine Chapel ceiling.
-Choices: Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once. ; Moog and others made new sounds, leading to electronic and dance genres.
+Choices: Per-stream payments are tiny, so artists rely more on touring. ; Tragedy and comedy performed in open amphitheaters with a chorus and masks.
 Why: He combined anatomical study and drama. He saw himself as a sculptor first.
 
 Type: recall
 Q: Who were key Baroque composers?
 A: Bach, Handel and Vivaldi, known for counterpoint and ornament.
-Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; An 1800-1850 movement valuing emotion, nature and the individual over reason.
+Choices: The New York theatre district known for large commercial musicals. ; Per-stream payments are tiny, so artists rely more on touring.
 Why: Basso continuo anchored harmony. Their music was nearly forgotten until the 19th century revival.
 
 Type: recall
 Q: What is a symphony?
 A: A large orchestral work usually in four movements, developed by Haydn and Mozart.
-Choices: The New York theatre district known for large commercial musicals. ; Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
+Choices: Moog and others made new sounds, leading to electronic and dance genres. ; It took over realism, pushing painters toward impression and abstraction.
 Why: Sonata form structures movements. Beethoven expanded it with voices in the Ninth.
 
 Type: recall
 Q: Where did jazz come from?
 A: New Orleans in the early 1900s, blending blues, ragtime and brass bands.
-Choices: Over 600 works including operas, symphonies and concertos by age 35. ; To express the unconscious through dreamlike imagery, as with Dali and Magritte.
+Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; Public art outside galleries, such as graffiti and murals, like Banksy's.
 Why: Improvisation and syncopation defined it. Racial segregation limited early opportunities.
 
 Type: explain

@@ -59,25 +59,25 @@ Free trade agreement: It is subject to periodic review.
 Type: recall
 Q: What is a capital gain?
 A: Profit from selling an asset for more than you paid.
-Choices: A registered retirement account where contributions are tax deductible and growth is tax deferred. ; Government support that lowers a producer's or consumer's costs.
+Choices: A registered account where growth and withdrawals are tax free. ; A registered retirement account where contributions are tax deductible and growth is tax deferred.
 Why: Only part of the gain is taxable in Canada. Principal residence gains are generally exempt.
 
 Type: recall
 Q: What is an RRSP?
 A: A registered retirement account where contributions are tax deductible and growth is tax deferred.
-Choices: Government support that lowers a producer's or consumer's costs. ; One that takes a larger share of income from lower earners.
+Choices: A federal 5 percent sales tax, and harmonized taxes combine it with provincial sales taxes. ; A credit reduces tax owed dollar for dollar, a deduction reduces taxable income.
 Why: Withdrawals are taxed. Contribution room is limited.
 
 Type: recall
 Q: What is a TFSA?
 A: A registered account where growth and withdrawals are tax free.
-Choices: A registered retirement account where contributions are tax deductible and growth is tax deferred. ; A federal 5 percent sales tax, and harmonized taxes combine it with provincial sales taxes.
+Choices: It compares debt to the size of the economy. ; A credit reduces tax owed dollar for dollar, a deduction reduces taxable income.
 Why: Contributions are not deductible. Room accumulates from age 18.
 
 Type: recall
 Q: What is the difference between a credit and a deduction?
 A: A credit reduces tax owed dollar for dollar, a deduction reduces taxable income.
-Choices: It compares debt to the size of the economy. ; Higher income is taxed at higher rates.
+Choices: Deficit is the yearly gap between spending and revenue, debt is the accumulated total. ; It compares debt to the size of the economy.
 Why: Credits are usually more valuable. Value of a deduction depends on your bracket.
 
 Type: short
@@ -88,13 +88,13 @@ Why: Raises prices for buyers. Retaliation can hurt exporters.
 Type: recall
 Q: What is a subsidy?
 A: Government support that lowers a producer's or consumer's costs.
-Choices: A federal 5 percent sales tax, and harmonized taxes combine it with provincial sales taxes. ; Higher income is taxed at higher rates.
+Choices: The trade agreement between Canada, the US and Mexico that replaced NAFTA. ; Deficit is the yearly gap between spending and revenue, debt is the accumulated total.
 Why: Examples include farm and energy support. Subsidies can distort markets.
 
 Type: recall
 Q: What is CUSMA?
 A: The trade agreement between Canada, the US and Mexico that replaced NAFTA.
-Choices: A registered account where growth and withdrawals are tax free. ; Deficit is the yearly gap between spending and revenue, debt is the accumulated total.
+Choices: Profit from selling an asset for more than you paid. ; A credit reduces tax owed dollar for dollar, a deduction reduces taxable income.
 Why: Took effect in 2020. It is subject to periodic review.
 
 Type: explain

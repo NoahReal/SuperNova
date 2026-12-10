@@ -59,43 +59,43 @@ Regret minimization: Can be overly cautious.
 Type: recall
 Q: What is Monte Carlo simulation?
 A: Using many random trials to estimate outcomes.
-Choices: It weighs outcomes by their value to you, capturing risk aversion. ; Those with the highest risk are most likely to seek coverage.
+Choices: They accept a small certain cost to avoid a large uncertain loss. ; Winning an auction often means you overpaid.
 Why: Handles complex uncertainty. Garbage in, garbage out.
 
 Type: recall
 Q: Why do risk-averse people buy insurance?
 A: They accept a small certain cost to avoid a large uncertain loss.
-Choices: Those with the highest risk are most likely to seek coverage. ; Choose the option whose worst regret is smallest.
+Choices: Winning an auction often means you overpaid. ; People take more risk when protected from consequences.
 Why: Pooling makes losses predictable for insurers. Moral hazard and adverse selection.
 
 Type: recall
 Q: What is moral hazard?
 A: People take more risk when protected from consequences.
-Choices: Winning an auction often means you overpaid. ; Judging likelihood by how easily examples come to mind.
+Choices: Judging likelihood by how easily examples come to mind. ; Choose the option whose worst regret is smallest.
 Why: Insured drivers may be careless. Deductibles reduce it.
 
 Type: recall
 Q: What is adverse selection?
 A: Those with the highest risk are most likely to seek coverage.
-Choices: People take more risk when protected from consequences. ; You pay the second highest bid, so bidding your value is optimal.
+Choices: It weighs outcomes by their value to you, capturing risk aversion. ; They accept a small certain cost to avoid a large uncertain loss.
 Why: Akerlof's lemons. Can collapse markets.
 
 Type: short
 Q: What does Bayes' rule do?
 A: Updates a probability given new evidence.
-Choices: It makes threats credible. ; Future punishment makes defection costly.
+Choices: Future punishment makes defection costly. ; It makes threats credible.
 Why: Combines prior with likelihood. Ignoring base rates misleads.
 
 Type: recall
 Q: What is the availability heuristic?
 A: Judging likelihood by how easily examples come to mind.
-Choices: Those with the highest risk are most likely to seek coverage. ; People take more risk when protected from consequences.
+Choices: They accept a small certain cost to avoid a large uncertain loss. ; Winning an auction often means you overpaid.
 Why: Media coverage skews it. Fast but biased.
 
 Type: recall
 Q: What does minimax regret do?
 A: Choose the option whose worst regret is smallest.
-Choices: It weighs outcomes by their value to you, capturing risk aversion. ; Those with the highest risk are most likely to seek coverage.
+Choices: It weighs outcomes by their value to you, capturing risk aversion. ; Judging likelihood by how easily examples come to mind.
 Why: Useful with unknown odds. Can be overly cautious.
 
 Type: explain

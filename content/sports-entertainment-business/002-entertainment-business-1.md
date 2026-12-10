@@ -50,25 +50,25 @@ Franchise IP: Franchise fatigue and creative stagnation can erode returns.
 Type: recall
 Q: Why do movies appear in cinemas before streaming?
 A: Release windows sequence formats to maximise revenue from each audience tier.
-Choices: Each stream pays tiny fractions of a cent, split among labels, publishers and artists. ; Subscriber growth bought scale but content costs and churn pressure margins.
+Choices: Subscriber growth bought scale but content costs and churn pressure margins. ; Each stream pays tiny fractions of a cent, split among labels, publishers and artists.
 Why: Cinema captures high-intent viewers before cheaper home viewing. Shorter windows hurt cinemas, while long ones push piracy.
 
 Type: recall
 Q: Why do studios need films to earn about 2.5 times budget?
 A: Marketing and the theatre's share consume large parts of box office revenue.
-Choices: Release windows sequence formats to maximise revenue from each audience tier. ; Each stream pays tiny fractions of a cent, split among labels, publishers and artists.
+Choices: Release windows sequence formats to maximise revenue from each audience tier. ; Subscriber growth bought scale but content costs and churn pressure margins.
 Why: Theatres keep roughly half of box office and marketing costs match production. Most films lose money, so hits subsidise misses.
 
 Type: recall
 Q: Why are streamers pursuing profit after years of losses?
 A: Subscriber growth bought scale but content costs and churn pressure margins.
-Choices: Each stream pays tiny fractions of a cent, split among labels, publishers and artists. ; Release windows sequence formats to maximise revenue from each audience tier.
+Choices: Release windows sequence formats to maximise revenue from each audience tier. ; Each stream pays tiny fractions of a cent, split among labels, publishers and artists.
 Why: Fixed content spend spreads across subscribers, so growth was prioritised. Price hikes and ad tiers raise revenue but trigger churn.
 
 Type: recall
 Q: How do artists earn from streaming?
 A: Each stream pays tiny fractions of a cent, split among labels, publishers and artists.
-Choices: Release windows sequence formats to maximise revenue from each audience tier. ; Subscriber growth bought scale but content costs and churn pressure margins.
+Choices: Subscriber growth bought scale but content costs and churn pressure margins. ; Release windows sequence formats to maximise revenue from each audience tier.
 Why: Streaming pools revenue and pays by market share. Most artists earn little, and touring and merch matter more.
 
 Type: short

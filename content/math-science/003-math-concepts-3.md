@@ -31,42 +31,42 @@ Correlation vs causation: Two things moving together doesn't mean one causes the
 Type: short
 Q: Which math concept fits this description: Maths of change: derivatives (rates) and integrals (areas), invented by Newton and Leibniz.
 A: Calculus
-Choices: Fermat's Last Theorem ; Trigonometry
+Choices: Irrational numbers ; Infinity
 
 Type: short
 Q: Which math concept fits this description: The value a function approaches, foundation of calculus.
 A: Limits
-Choices: Pi (π) ; Trigonometry
+Choices: Set theory ; Calculus
 
 Type: short
 Q: Which math concept fits this description: Some infinities are bigger than others (Cantor): there are more real numbers than integers.
 A: Infinity
-Choices: Imaginary and complex numbers ; Trigonometry
+Choices: Pythagorean theorem ; Fermat's Last Theorem
 
 Type: short
 Q: Which math concept fits this description: Mathematics of collections, foundation of modern maths.
 A: Set theory
-Choices: Euclidean geometry ; Trigonometry
+Choices: Limits ; Functions
 
 Type: short
 Q: Which math concept fits this description: Measuring how likely events are, from 0 to 1.
 A: Probability
-Choices: Irrational numbers ; Limits
+Choices: Logarithms ; Statistics
 
 Type: short
 Q: Which math concept fits this description: Collecting and interpreting data: mean, median, mode, standard deviation.
 A: Statistics
-Choices: Infinity ; Calculus
+Choices: Pi (π) ; Non-Euclidean geometry
 
 Type: short
 Q: Which math concept fits this description: The bell curve, many natural measurements follow it.
 A: Normal distribution
-Choices: Pythagorean theorem ; Fermat's Last Theorem
+Choices: Pi (π) ; Set theory
 
 Type: short
 Q: Which math concept fits this description: Two things moving together doesn't mean one causes the other.
 A: Correlation vs causation
-Choices: Limits ; Functions
+Choices: Non-Euclidean geometry ; Binary
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Calculus, Limits, Infinity, Set theory).

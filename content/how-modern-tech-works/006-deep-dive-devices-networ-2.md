@@ -59,43 +59,43 @@ Recommendation algorithms: They can trap users in filter bubbles.
 Type: recall
 Q: How does an OLED differ from an LCD?
 A: OLED pixels emit their own light, LCDs use a backlight.
-Choices: A quantum bit that can be in a mix of 0 and 1 until measured. ; They use flash chips with no moving parts.
+Choices: Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas. ; A small file a site stores in your browser to remember you.
 Why: OLED gives deeper blacks. OLED can suffer burn-in.
 
 Type: recall
 Q: Why do bigger camera sensors give better photos?
 A: They gather more light per pixel, lowering noise.
-Choices: It shrinks files so they send faster. ; A small file a site stores in your browser to remember you.
+Choices: It's free, inspectable and improved by many contributors. ; A shared ledger of records linked in tamper-evident blocks.
 Why: Phones use computational photography to compensate. Bigger sensors mean bigger devices.
 
 Type: recall
 Q: What is the difference between digital and analogue signals?
 A: Analogue varies continuously, digital uses discrete values.
-Choices: OLED pixels emit their own light, LCDs use a backlight. ; It shrinks files so they send faster.
+Choices: Small fast memory near the core avoids slow trips to RAM. ; It's free, inspectable and improved by many contributors.
 Why: Digital resists noise. Sampling loses some detail.
 
 Type: recall
 Q: Why does compression matter for streaming?
 A: It shrinks files so they send faster.
-Choices: A quantum bit that can be in a mix of 0 and 1 until measured. ; It manages hardware and provides services so programs can run.
+Choices: They gather more light per pixel, lowering noise. ; RAM is fast temporary working memory, storage keeps data when powered off.
 Why: Lossy formats discard detail humans barely notice. Heavy compression causes artefacts.
 
 Type: recall
 Q: What is a web cookie?
 A: A small file a site stores in your browser to remember you.
-Choices: It's free, inspectable and improved by many contributors. ; OLED pixels emit their own light, LCDs use a backlight.
+Choices: Several tasks run in parallel on separate cores. ; They use flash chips with no moving parts.
 Why: Cookies keep logins and carts. Third-party cookies track across sites.
 
 Type: recall
 Q: How does a search engine find pages?
 A: It crawls the web, indexes content and ranks results.
-Choices: A stolen password alone is not enough to log in. ; Analogue varies continuously, digital uses discrete values.
+Choices: It shrinks files so they send faster. ; Analogue varies continuously, digital uses discrete values.
 Why: Ranking uses hundreds of signals. Gaming rankings is common.
 
 Type: recall
 Q: How do recommendation systems work?
 A: They predict what you'll like from your behaviour and similar users.
-Choices: Several tasks run in parallel on separate cores. ; They gather more light per pixel, lowering noise.
+Choices: RAM is fast temporary working memory, storage keeps data when powered off. ; Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas.
 Why: More data improves predictions. They can trap users in filter bubbles.
 
 Type: explain

@@ -9,6 +9,16 @@
  "imported": true,
  "units": [
   {
+   "id": "math-numbers-everyday-lo",
+   "title": "Math, Numbers & Everyday Logic",
+   "question": "What should you know about math, numbers & everyday logic?"
+  },
+  {
+   "id": "health-body-everyday-saf",
+   "title": "Health, Body & Everyday Safety",
+   "question": "What should you know about health, body & everyday safety?"
+  },
+  {
    "id": "geography-earth-science",
    "title": "Geography & Earth Science",
    "question": "What should you know about geography & earth science?"
@@ -19,21 +29,6 @@
    "question": "What should you know about science, physics & chemistry?"
   },
   {
-   "id": "math-numbers-everyday-lo",
-   "title": "Math, Numbers & Everyday Logic",
-   "question": "What should you know about math, numbers & everyday logic?"
-  },
-  {
-   "id": "history-civics-economics",
-   "title": "History, Civics & Economics",
-   "question": "What should you know about history, civics & economics?"
-  },
-  {
-   "id": "health-body-everyday-saf",
-   "title": "Health, Body & Everyday Safety",
-   "question": "What should you know about health, body & everyday safety?"
-  },
-  {
    "id": "language-communication-m",
    "title": "Language, Communication & Media Literacy",
    "question": "What should you know about language, communication & media literacy?"
@@ -42,6 +37,11 @@
    "id": "arts-literature-culture",
    "title": "Arts, Literature, Culture & Practical Life",
    "question": "What should you know about arts, literature, culture & practical life?"
+  },
+  {
+   "id": "history-civics-economics",
+   "title": "History, Civics & Economics",
+   "question": "What should you know about history, civics & economics?"
   }
  ]
 }

@@ -62,43 +62,43 @@ Guerrilla warfare (deep dive): It rarely wins without political support.
 Type: recall
 Q: What is The Art of War?
 A: An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting.
-Choices: Small mobile forces use ambushes and local support to wear down a stronger enemy. ; The doctrine that both sides can destroy each other, deterring a first strike.
+Choices: The doctrine that both sides can destroy each other, deterring a first strike. ; Winning by wearing down the enemy's resources and people.
 Why: Know yourself and the enemy. Its advice is general and context-dependent.
 
 Type: recall
 Q: What did Clausewitz say about war?
 A: That war is the continuation of politics by other means.
-Choices: Winning by wearing down the enemy's resources and people. ; The doctrine that both sides can destroy each other, deterring a first strike.
+Choices: They give cheap reconnaissance and strike power without risking pilots. ; Armies cannot fight without food, ammunition and fuel supplied over distance.
 Why: He stressed friction and the fog of war. His work On War is unfinished.
 
 Type: recall
 Q: What is combined arms warfare?
 A: Using infantry, armour, artillery and air power together so each covers the others' weaknesses.
-Choices: They give cheap reconnaissance and strike power without risking pilots. ; Armies cannot fight without food, ammunition and fuel supplied over distance.
+Choices: The doctrine that both sides can destroy each other, deterring a first strike. ; Winning by wearing down the enemy's resources and people.
 Why: It multiplies effectiveness. It needs coordination and training.
 
 Type: recall
 Q: What was blitzkrieg?
 A: Fast, concentrated armoured and air attack to break through and disorganize the enemy.
-Choices: They give cheap reconnaissance and strike power without risking pilots. ; The doctrine that both sides can destroy each other, deterring a first strike.
+Choices: Winning by wearing down the enemy's resources and people. ; Conflict between sides of very different strength, where the weaker uses unconventional tactics.
 Why: Germany used it in 1939 and 1940. It depended on speed and fuel, which ran short later.
 
 Type: recall
 Q: What is attrition warfare?
 A: Winning by wearing down the enemy's resources and people.
-Choices: Conflict between sides of very different strength, where the weaker uses unconventional tactics. ; An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting.
+Choices: Small mobile forces use ambushes and local support to wear down a stronger enemy. ; Launched in 1906, it made earlier battleships obsolete with its uniform big-gun design and turbines.
 Why: It favours the side with greater industrial capacity. It causes huge casualties.
 
 Type: recall
 Q: Why is logistics so important in war?
 A: Armies cannot fight without food, ammunition and fuel supplied over distance.
-Choices: Surrounding a fortified place to starve or break in. ; They let fleets strike from beyond gun range, replacing the battleship as the capital ship.
+Choices: Launched in 1906, it made earlier battleships obsolete with its uniform big-gun design and turbines. ; Conflict between sides of very different strength, where the weaker uses unconventional tactics.
 Why: Supply lines limit operations. Long lines are vulnerable.
 
 Type: recall
 Q: How does guerrilla warfare work?
 A: Small mobile forces use ambushes and local support to wear down a stronger enemy.
-Choices: Using infantry, armour, artillery and air power together so each covers the others' weaknesses. ; Armies cannot fight without food, ammunition and fuel supplied over distance.
+Choices: Conflict between sides of very different strength, where the weaker uses unconventional tactics. ; Fast, concentrated armoured and air attack to break through and disorganize the enemy.
 Why: Mao stressed fish swimming in the sea of the people. It rarely wins without political support.
 
 Type: explain

@@ -65,49 +65,49 @@ Move on: Often emotional.
 Type: short
 Q: What does the phrasal verb “give in” mean?
 A: To surrender or yield.
-Choices: To accept responsibility, or to hire. ; To compensate for something.
+Choices: To resolve small problems or differences. ; To make something seem less important.
 Why: Example: The child finally gave in and apologised. Neutral.
 
 Type: short
 Q: What does the phrasal verb “go over” mean?
 A: To review or examine something carefully.
-Choices: To resign from a position. ; To die, said gently.
+Choices: To stop using something gradually. ; To succeed in doing something difficult.
 Why: Example: Let's go over the figures. Common in meetings.
 
 Type: short
 Q: What does the phrasal verb “hold back” mean?
 A: To restrain yourself or prevent progress.
-Choices: To resign from a position. ; To stop using something gradually.
+Choices: To compensate for something. ; To resolve small problems or differences.
 Why: Example: Fear held her back. Also to hold back tears.
 
 Type: short
 Q: What does the phrasal verb “iron out” mean?
 A: To resolve small problems or differences.
-Choices: To meet expectations. ; To gradually disappear.
+Choices: To consider the pros and cons. ; To establish or arrange something.
 Why: Example: We still need to iron out a few details. Informal-professional.
 
 Type: short
 Q: What does the phrasal verb “kick off” mean?
 A: To begin an event or activity.
-Choices: To make something seem less important. ; To compensate for something.
+Choices: To fail to happen. ; To reduce the amount of something.
 Why: Example: The festival kicks off on Friday. Informal, football origin.
 
 Type: recall
 Q: What does the phrasal verb “lay off” mean?
 A: To dismiss workers because there is no work.
-Choices: To improve a skill you've partly forgotten. ; To perform or complete a task, plan or investigation.
+Choices: To withdraw from a position in an argument. ; To perform or complete a task, plan or investigation.
 Why: Example: The firm laid off 200 staff. Different from fire, which implies fault.
 
 Type: short
 Q: What does the phrasal verb “live up to” mean?
 A: To meet expectations.
-Choices: To restrain yourself or prevent progress. ; To cancel something that was planned.
+Choices: To die, said gently. ; To surrender or yield.
 Why: Example: The film didn't live up to the hype. Often with expectations or reputation.
 
 Type: recall
 Q: What does the phrasal verb “move on” mean?
 A: To stop dealing with something and proceed.
-Choices: To understand or solve something after thinking. ; To think or talk too long about something unpleasant.
+Choices: To perform or complete a task, plan or investigation. ; To resolve a problem or organise something.
 Why: Example: It's time to move on. Often emotional.
 
 Type: explain

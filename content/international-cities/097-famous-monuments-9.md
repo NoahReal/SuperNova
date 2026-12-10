@@ -245,61 +245,61 @@ Cape of Good Hope: what it is: Link Cape of Good Hope to Cape Town and to what i
 Type: short
 Q: In which city would you find Sheikh Zayed Grand Mosque?
 A: Abu Dhabi, United Arab Emirates.
-Choices: Vienna, Austria. ; Livingstone, Zambia.
+Choices: Athens, Greece. ; Pisa, Italy.
 Why: A white mosque with 82 domes. It stands in Abu Dhabi, United Arab Emirates (24.45°N, 54.4°E). Link Sheikh Zayed Grand Mosque to Abu Dhabi and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Museum of Islamic Art, and why is it famous?
 A: A museum designed by I. M. Pei on the waterfront. It is in Doha.
-Choices: A Gothic cathedral on the Île de la Cité. It is in Paris. ; The tallest freestanding observation tower in the US. It is in Las Vegas.
+Choices: An imperial garden on Kunming Lake. It is in Beijing. ; A granite peak reached by cable car. It is in Rio de Janeiro.
 Why: Picture it in Doha, Qatar. Link Museum of Islamic Art to Doha and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Kaaba, and why is it famous?
 A: The cube at the centre of the Grand Mosque, the focus of Muslim prayer. It is in Mecca.
-Choices: A hilltop fortress of sandstone and marble. It is in Jaipur. ; A Russian Orthodox cathedral on Toompea hill. It is in Tallinn.
+Choices: A surviving wall section covered in murals. It is in Berlin. ; A surviving Portuguese fortress gate from 1511. It is in Malacca.
 Why: Picture it in Mecca, Saudi Arabia. Link Kaaba to Mecca and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Prophet's Mosque, and why is it famous?
 A: A mosque with a green dome over the Prophet's tomb. It is in Medina.
-Choices: The central clock tower of Canada's Parliament. It is in Ottawa. ; A museum designed by I. M. Pei on the waterfront. It is in Doha.
+Choices: A 17th-century Mughal mosque. It is in Lahore. ; A 98-foot statue atop Corcovado. It is in Rio de Janeiro.
 Why: Picture it in Medina, Saudi Arabia. Link Prophet's Mosque to Medina and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Western Wall, and why is it famous?
 A: A remnant of the Second Temple's retaining wall. It is in Jerusalem.
-Choices: A palace complex above Lake Pichola. It is in Udaipur. ; The largest mosque in the world. It is in Mecca.
+Choices: A Russian Orthodox cathedral on Toompea hill. It is in Tallinn. ; A tent-shaped mosque with four tall minarets. It is in Islamabad.
 Why: Picture it in Jerusalem, Israel. Link Western Wall to Jerusalem and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Roman Theatre, and why is it famous?
 A: A 6,000-seat theatre built in the 2nd century. It is in Amman.
-Choices: A shipping canal linking the Atlantic and Pacific. It is in Panama City. ; A massive Spanish fortress. It is in Cartagena.
+Choices: A granite peak reached by cable car. It is in Rio de Janeiro. ; The former winter palace of the Dalai Lama. It is in Lhasa.
 Why: Picture it in Amman, Jordan. Link Roman Theatre to Amman and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Naqsh-e Jahan Square?
 A: Isfahan, Iran.
-Choices: San Francisco, United States. ; Budapest, Hungary.
+Choices: Bandar Seri Begawan, Brunei. ; Chicago, United States.
 Why: One of the world's largest city squares. It stands in Isfahan, Iran (32.65°N, 51.7°E). Link Naqsh-e Jahan Square to Isfahan and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Raouche Rocks?
 A: Beirut, Lebanon.
-Choices: Milan, Italy. ; Lisbon, Portugal.
+Choices: Washington, D.C., United States. ; Damascus, Syria.
 Why: Sea stacks off the Beirut coast. It stands in Beirut, Lebanon (33.9°N, 35.5°E). Link Raouche Rocks to Beirut and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Maiden Tower?
 A: Baku, Azerbaijan.
-Choices: Washington, D.C., United States. ; Damascus, Syria.
+Choices: Las Vegas, United States. ; Mumbai, India.
 Why: A 12th-century tower in the walled city. It stands in Baku, Azerbaijan (40.4°N, 49.85°E). Link Maiden Tower to Baku and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Robben Island?
 A: Cape Town, South Africa.
-Choices: Las Vegas, United States. ; Mumbai, India.
+Choices: Accra, Ghana. ; Beijing, China.
 Why: The island prison where Nelson Mandela was held. It stands in Cape Town, South Africa (33.9°S, 18.4°E). Link Robben Island to Cape Town and to what it looks like, not just its name.
 
 Type: explain

@@ -65,19 +65,19 @@ Counting principle: Forgetting restrictions.
 Type: recall
 Q: What is the four colour theorem?
 A: Any planar map can be colored with four colors so neighbors differ.
-Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; A rule defining each term from earlier ones.
+Choices: Union has elements in either set, intersection has those in both. ; A set of vertices joined by edges.
 Why: First proved with computer assistance in 1976. Proof was controversial.
 
 Type: recall
 Q: What does Boolean algebra describe?
 A: Logic operations on true and false values.
-Choices: A set of vertices joined by edges. ; Union has elements in either set, intersection has those in both.
+Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; A rule defining each term from earlier ones.
 Why: AND, OR and NOT. Foundation of digital circuits.
 
 Type: recall
 Q: What is the difference between union and intersection?
 A: Union has elements in either set, intersection has those in both.
-Choices: Adding sets double counts overlaps, so you subtract them. ; Prove a base case, then show that if it holds for n it holds for n plus 1.
+Choices: Adding sets double counts overlaps, so you subtract them. ; A rule defining each term from earlier ones.
 Why: Venn diagrams show it. Confusing the symbols.
 
 Type: short
@@ -89,25 +89,25 @@ Why: Partitions a set into classes. Missing one property breaks it.
 Type: recall
 Q: What is a recurrence relation?
 A: A rule defining each term from earlier ones.
-Choices: Union has elements in either set, intersection has those in both. ; A set of vertices joined by edges.
+Choices: Logic operations on true and false values. ; If more items than boxes, some box holds at least two.
 Why: Fibonacci is the classic example. Closed forms may be hard to find.
 
 Type: short
 Q: If a fair die is rolled twice, what is the chance of two sixes?
 A: One in 36.
-Choices: It visits each vertex exactly once. ; 10.
+Choices: 12. ; 10.
 Why: Independent events multiply. Gambler's fallacy.
 
 Type: recall
 Q: What property makes a hash function useful?
 A: Small changes give very different outputs and it is hard to reverse.
-Choices: A rule defining each term from earlier ones. ; Prove a base case, then show that if it holds for n it holds for n plus 1.
+Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; Adding sets double counts overlaps, so you subtract them.
 Why: Fixed-size output. Collisions exist but are hard to find.
 
 Type: short
 Q: If you have 3 shirts and 4 pants, how many outfits?
 A: 12.
-Choices: When every vertex has even degree. ; It visits each vertex exactly once.
+Choices: 10. ; 24, which is 4 factorial.
 Why: Multiply independent choices. Forgetting restrictions.
 
 Type: explain

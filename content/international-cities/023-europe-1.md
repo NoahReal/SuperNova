@@ -68,65 +68,65 @@ Cardiff: Anchor Cardiff to United Kingdom first, then to what it is known for.
 Type: recall
 Q: Where is London, and what is it best known for?
 A: United Kingdom. Big Ben, the Thames, the Tower and a global financial centre.
-Choices: United Kingdom. Titanic Quarter and the capital of Northern Ireland. ; France. The Eiffel Tower, the Louvre and the Seine.
+Choices: Estonia. A medieval walled old town and a digital society. ; Germany. Oktoberfest, beer halls and the Bavarian Alps.
 Why: London sits on a river, with a big skyline, with a historic old town and as a national capital, at about 51.5°N, 0.1°W. Place it on the map before you recall the country. Anchor London to United Kingdom first, then to Big Ben.
 
 Type: recall
 Q: Where is Edinburgh, and what is it best known for?
 A: United Kingdom. A castle on an extinct volcano and the Scottish capital.
-Choices: France. The pink city and centre of European aerospace. ; Belgium. A medieval canal town of lace and chocolate.
+Choices: Austria. Alpine city that hosted two Winter Olympics. ; France. France's oldest city and a major Mediterranean port.
 Why: Edinburgh sits with a historic old town, near mountains and as a national capital, at about 55.9°N, 3.2°W. Place it on the map before you recall the country. Anchor Edinburgh to United Kingdom first, then to Edinburgh Castle.
 
 Type: recall
 Q: Where is Manchester, and what is it best known for?
 A: United Kingdom. Industrial Revolution cotton city and football giants.
-Choices: Russia. The Kremlin, Red Square and St. Basil's. ; Croatia. A palace-city built within Roman Diocletian's walls.
+Choices: Germany. Brandenburg Gate, the Wall's history and creative energy. ; France. A city of creative public art and the mechanical elephant.
 Why: Manchester sits on open plains, at about 53.5°N, 2.2°W. Place it on the map before you recall the country. Anchor Manchester to United Kingdom first, then to what it is known for.
 
 Type: recall
 Q: Where is Liverpool, and what is it best known for?
 A: United Kingdom. The Beatles and a famous waterfront.
-Choices: Norway. Colourful Bryggen wharf and fjord gateway. ; Germany. A medieval city and a Christmas market tradition.
+Choices: Denmark. Cycling culture, Nyhavn and the Little Mermaid. ; Belgium. The EU's main hub, chocolate and the Grand Place.
 Why: Liverpool sits on a coast and as a major port, at about 53.4°N, 3°W. Place it on the map before you recall the country. Anchor Liverpool to United Kingdom first, then to what it is known for.
 
 Type: recall
 Q: Where is Belfast, and what is it best known for?
 A: United Kingdom. Titanic Quarter and the capital of Northern Ireland.
-Choices: Germany. A huge river port with canals and warehouses. ; Germany. Brandenburg Gate, the Wall's history and creative energy.
+Choices: Denmark. Cycling culture, Nyhavn and the Little Mermaid. ; Serbia. Where the Sava meets the Danube.
 Why: Belfast sits on a coast and as a major port, at about 54.6°N, 5.9°W. Place it on the map before you recall the country. Anchor Belfast to United Kingdom first, then to what it is known for.
 
 Type: recall
 Q: Where is Cardiff, and what is it best known for?
 A: United Kingdom. Wales's capital with a castle in the city centre.
-Choices: Germany. A giant Gothic cathedral on the Rhine. ; Germany. Oktoberfest, beer halls and the Bavarian Alps.
+Choices: Italy. An old maritime republic and the birthplace of Columbus. ; Germany. A giant Gothic cathedral on the Rhine.
 Why: Cardiff sits on a coast and as a national capital, at about 51.5°N, 3.2°W. Place it on the map before you recall the country. Anchor Cardiff to United Kingdom first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a castle on an extinct volcano and the Scottish capital?
 A: Edinburgh, United Kingdom.
 Also: Edinburgh
-Choices: Cardiff, United Kingdom. ; Berlin, Germany.
+Choices: Palermo, Italy. ; Istanbul, Turkey.
 Why: Edinburgh sits with a historic old town, near mountains and as a national capital, at about 55.9°N, 3.2°W. Place it on the map before you recall the country. Anchor Edinburgh to United Kingdom first, then to Edinburgh Castle.
 
 Type: short
 Q: Which city is known for this: scotland's largest city, Victorian architecture and music?
 A: Glasgow, United Kingdom.
 Also: Glasgow
-Choices: Zagreb, Croatia. ; Sofia, Bulgaria.
+Choices: Edinburgh, United Kingdom. ; Sarajevo, Bosnia and Herzegovina.
 Why: Glasgow sits on a river, at about 55.9°N, 4.3°W. Place it on the map before you recall the country. Not Scotland's capital, which is Edinburgh.
 
 Type: short
 Q: Which city is known for this: the Beatles and a famous waterfront?
 A: Liverpool, United Kingdom.
 Also: Liverpool
-Choices: Monaco, Monaco. ; Vilnius, Lithuania.
+Choices: Naples, Italy. ; Salzburg, Austria.
 Why: Liverpool sits on a coast and as a major port, at about 53.4°N, 3°W. Place it on the map before you recall the country. Anchor Liverpool to United Kingdom first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: england's second city and canal network?
 A: Birmingham, United Kingdom.
 Also: Birmingham
-Choices: Zurich, Switzerland. ; Turin, Italy.
+Choices: Bucharest, Romania. ; Sarajevo, Bosnia and Herzegovina.
 Why: Birmingham sits on open plains, at about 52.5°N, 1.9°W. Place it on the map before you recall the country. Anchor Birmingham to United Kingdom first, then to what it is known for.
 
 Type: explain

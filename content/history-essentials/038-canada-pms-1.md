@@ -32,42 +32,42 @@ Sir Robert Borden: Led Canada through WWI; Conscription Crisis of 1917; won Cana
 Type: short
 Q: Which canada pm fits this description: Father of Confederation, built the CPR, Pacific Scandal forced him out in 1873, his treatment of Indigenous peoples is now widely criticised.
 A: Sir John A. Macdonald
-Choices: John Turner ; Joe Clark
+Choices: John Turner ; Sir John Abbott
 
 Type: short
 Q: Which canada pm fits this description: Stonemason turned PM, created the Supreme Court of Canada and the secret ballot.
 A: Alexander Mackenzie
-Choices: William Lyon Mackenzie King ; Stephen Harper
+Choices: Brian Mulroney ; Kim Campbell
 
 Type: short
 Q: Which canada pm fits this description: First PM born in Canada, a reluctant caretaker after Macdonald died.
 A: Sir John Abbott
-Choices: Kim Campbell ; William Lyon Mackenzie King
+Choices: Mark Carney ; Jean Chrétien
 
 Type: short
 Q: Which canada pm fits this description: Halifax lawyer who created the Criminal Code, died suddenly at Windsor Castle.
 A: Sir John Thompson
-Choices: Alexander Mackenzie ; Lester B. Pearson
+Choices: Sir Wilfrid Laurier ; Mark Carney
 
 Type: short
 Q: Which canada pm fits this description: Ousted by his own cabinet over the Manitoba Schools Question.
 A: Sir Mackenzie Bowell
-Choices: William Lyon Mackenzie King ; Brian Mulroney
+Choices: Lester B. Pearson ; Sir John A. Macdonald
 
 Type: short
 Q: Which canada pm fits this description: Shortest-serving PM (69 days), a Father of Confederation who brought Nova Scotia in.
 A: Sir Charles Tupper
-Choices: William Lyon Mackenzie King ; John Turner
+Choices: John Diefenbaker ; Justin Trudeau
 
 Type: short
 Q: Which canada pm fits this description: First francophone PM, "the 20th century belongs to Canada", Alberta and Saskatchewan created, prairie immigration boom.
 A: Sir Wilfrid Laurier
-Choices: Sir Charles Tupper ; Sir Mackenzie Bowell
+Choices: William Lyon Mackenzie King ; Justin Trudeau
 
 Type: short
 Q: Which canada pm fits this description: Led Canada through WWI, Conscription Crisis of 1917, won Canada a separate seat at the Paris Peace Conference, on the $100 bill.
 A: Sir Robert Borden
-Choices: Paul Martin ; Arthur Meighen
+Choices: Pierre Elliott Trudeau ; Jean Chrétien
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sir John A. Macdonald, Alexander Mackenzie, Sir John Abbott, Sir John Thompson).

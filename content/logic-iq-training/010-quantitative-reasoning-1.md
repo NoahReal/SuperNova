@@ -68,49 +68,49 @@ Coin flips: Saying 1/2.
 Type: short
 Q: What is 20 percent of 150?
 A: 30
-Choices: 2 hours ; 10
+Choices: 10 dollars ; 80
 Why: Ten percent is 15, and doubling gives 30. Mixing percent with fraction.
 
 Type: short
 Q: Split 40 in the ratio 3:5. What are the two parts?
 A: 15 and 25
-Choices: 30 ; 80
+Choices: 121 ; 48 km/h
 Why: There are 8 parts, so each part is 5: 3 x 5 = 15 and 5 x 5 = 25. Dividing by 3 and 5 separately.
 
 Type: short
 Q: A car travels 60 km in 45 minutes. What is its speed in km/h?
 A: 80
-Choices: Down 2.25 percent ; 121
+Choices: 1/6 ; 25 percent
 Why: 45 minutes is 0.75 hours, and 60 / 0.75 = 80. Using 45 as hours.
 
 Type: short
 Q: A price rises 15 percent then falls 15 percent. What is the net change?
 A: Down 2.25 percent
-Choices: 48 km/h ; 30
+Choices: 30 ; 20 percent
 Why: 1.15 x 0.85 = 0.9775, which is a 2.25 percent fall. Assuming the changes cancel.
 
 Type: short
 Q: Ann does a job in 6 hours and Ben in 3 hours. How long working together?
 A: 2 hours
-Choices: 10 litres ; 10
+Choices: 3/4 ; 10 dollars
 Why: Rates add: 1/6 + 1/3 = 1/2 job per hour. Averaging the times.
 
 Type: short
 Q: You drive somewhere at 60 km/h and back at 40 km/h. What is your average speed?
 A: 48 km/h
-Choices: 1/6 ; 3/4
+Choices: 3/4 ; 20 percent
 Why: Total distance over total time: 2d / (d/60 + d/40) = 48. Averaging to 50.
 
 Type: short
 Q: What is 100 invested at 10 percent compound interest worth after two years?
 A: 121
-Choices: 3/4 ; 1/4
+Choices: 80 ; 10
 Why: 100 x 1.1 x 1.1 = 121. Adding 10 twice to get 120.
 
 Type: short
 Q: What is the probability of two heads in two fair coin flips?
 A: 1/4
-Choices: 15 and 25 ; 30
+Choices: 10 dollars ; 3/4
 Why: Each flip is 1/2 and the flips are independent: 1/2 x 1/2. Saying 1/2.
 
 Type: explain

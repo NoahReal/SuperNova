@@ -65,49 +65,49 @@ Anaphylaxis: Antihistamine only.
 Type: recall
 Q: What does an AED do?
 A: It delivers a shock to restore a heart rhythm.
-Choices: Dressings, tape, gloves, antiseptic and a CPR mask. ; Face upstream, unbuckle pack and use poles.
+Choices: Stay calm, back away slowly and make yourself large. ; Freezing of body tissue, often fingers and toes.
 Why: Follow voice prompts. Measures sugar.
 
 Type: short
 Q: When is the recovery position used?
 A: For unconscious breathing casualties.
-Choices: At least one minute. ; Apply firm direct pressure.
+Choices: Apply firm direct pressure. ; Dangerously low body temperature.
 Why: It keeps the airway clear. Not breathing.
 
 Type: short
 Q: How do you treat a suspected fracture?
 A: Immobilize the limb and seek care.
-Choices: Epinephrine and emergency care. ; For unconscious breathing casualties.
+Choices: Searchers find stationary people more easily. ; Beacon, probe and shovel.
 Why: Do not straighten. Walk on.
 
 Type: short
 Q: What does RICE stand for?
 A: Rest, ice, compression and elevation.
-Choices: For unconscious breathing casualties. ; Searchers find stationary people more easily.
+Choices: Immobilize the limb and seek care. ; Apply firm direct pressure.
 Why: It treats sprains. Run.
 
 Type: recall
 Q: What are signs of shock?
 A: Pale clammy skin, fast pulse and weakness.
-Choices: Face upstream, unbuckle pack and use poles. ; Cool under running water for 20 minutes.
+Choices: Chest pressure, arm or jaw pain and sweating. ; Dressings, tape, gloves, antiseptic and a CPR mask.
 Why: Lay flat and keep warm. Sit up.
 
 Type: short
 Q: What does FAST stand for?
 A: Face, arms, speech, time.
-Choices: Back blows then abdominal thrusts. ; Thirst, dark urine, dizziness and headache.
+Choices: Apply firm direct pressure. ; Rest, ice, compression and elevation.
 Why: Signs of stroke. Fast food.
 
 Type: recall
 Q: What are heart attack signs?
 A: Chest pressure, arm or jaw pain and sweating.
-Choices: Others can start a search if you are overdue. ; Boiling for one minute, filtering or chemical treatment.
+Choices: Face upstream, unbuckle pack and use poles. ; Stay calm, back away slowly and make yourself large.
 Why: Call emergency services. Wait.
 
 Type: short
 Q: What treats severe allergic reaction?
 A: Epinephrine and emergency care.
-Choices: Many look like poisonous species. ; Searchers find stationary people more easily.
+Choices: Apply firm direct pressure. ; At least one minute.
 Why: Act quickly. Antihistamine only.
 
 Type: explain

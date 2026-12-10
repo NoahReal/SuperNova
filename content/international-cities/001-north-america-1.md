@@ -50,66 +50,66 @@ Washington, D.C.: It is a federal district, not part of any state.
 Type: recall
 Q: Where is New York City, and what is it best known for?
 A: United States. Wall Street, the Statue of Liberty, five boroughs and Broadway.
-Choices: Canada. Newfoundland's colourful harbour city and one of North America's oldest. ; Canada. Mountains meeting the Pacific, a major port and film hub.
+Choices: United States. Mild coast, naval base and the Mexican border next door. ; United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu.
 Why: New York City sits on a coast, with a big skyline and as a major port, at about 40.7°N, 74°W. Place it on the map before you recall the country. Not the US capital, which is Washington, D.C.
 
 Type: recall
 Q: Where is Los Angeles, and what is it best known for?
 A: United States. Hollywood and the film industry, with a sprawling freeway grid.
-Choices: United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley. ; Panama. Skyscrapers at the Pacific entrance to the Panama Canal.
+Choices: Guatemala. Largest city in Central America, near Maya heritage and volcanoes. ; United States. Antebellum houses and harbour forts.
 Why: Los Angeles sits on a coast and with a big skyline, at about 34.1°N, 118.2°W. Place it on the map before you recall the country. Not California's capital, which is Sacramento.
 
 Type: recall
 Q: Where is Chicago, and what is it best known for?
 A: United States. Birthplace of the skyscraper, on Lake Michigan.
-Choices: Mexico. One of the world's busiest border crossings, beside San Diego. ; Mexico. Birthplace of tequila and mariachi music.
+Choices: United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley. ; United States. Revolutionary War history, plus Harvard and MIT across the river.
 Why: Chicago sits on a river and with a big skyline, at about 41.9°N, 87.6°W. Place it on the map before you recall the country. Anchor Chicago to United States first, then to Willis Tower.
 
 Type: recall
 Q: Where is San Francisco, and what is it best known for?
 A: United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley.
-Choices: Puerto Rico. Old San Juan fortresses and Caribbean colour. ; United States. Rock and Roll Hall of Fame on Lake Erie.
+Choices: Guatemala. Largest city in Central America, near Maya heritage and volcanoes. ; Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal.
 Why: San Francisco sits on a coast and near mountains, at about 37.8°N, 122.4°W. Place it on the map before you recall the country. Anchor San Francisco to United States first, then to Golden Gate Bridge.
 
 Type: recall
 Q: Where is Washington, D.C., and what is it best known for?
 A: United States. US capital with the White House, Capitol and Smithsonian museums.
-Choices: United States. Art deco South Beach and the gateway to Latin America. ; Canada. Cold prairie crossroads at the Forks where two rivers meet.
+Choices: Canada. Mountains meeting the Pacific, a major port and film hub. ; Bahamas. Pastel colonial streets and cruise-ship harbour.
 Why: Washington, D.C. sits on a river and as a national capital, at about 38.9°N, 77°W. Place it on the map before you recall the country. It is a federal district, not part of any state.
 
 Type: short
 Q: Which city is known for this: wall Street, the Statue of Liberty, five boroughs and Broadway?
 A: New York City, United States.
 Also: New York City
-Choices: Mexico City, Mexico. ; Panama City, Panama.
+Choices: Calgary, Canada. ; Charleston, United States.
 Why: New York City sits on a coast, with a big skyline and as a major port, at about 40.7°N, 74°W. Place it on the map before you recall the country. Not the US capital, which is Washington, D.C.
 
 Type: short
 Q: Which city is known for this: hollywood and the film industry, with a sprawling freeway grid?
 A: Los Angeles, United States.
 Also: Los Angeles
-Choices: Savannah, United States. ; Guadalajara, Mexico.
+Choices: Puebla, Mexico. ; Salt Lake City, United States.
 Why: Los Angeles sits on a coast and with a big skyline, at about 34.1°N, 118.2°W. Place it on the map before you recall the country. Not California's capital, which is Sacramento.
 
 Type: short
 Q: Which city is known for this: birthplace of the skyscraper, on Lake Michigan?
 A: Chicago, United States.
 Also: Chicago
-Choices: Los Angeles, United States. ; Tijuana, Mexico.
+Choices: Kingston, Jamaica. ; Atlanta, United States.
 Why: Chicago sits on a river and with a big skyline, at about 41.9°N, 87.6°W. Place it on the map before you recall the country. Anchor Chicago to United States first, then to Willis Tower.
 
 Type: short
 Q: Which city is known for this: the Golden Gate Bridge and the tech world of nearby Silicon Valley?
 A: San Francisco, United States.
 Also: San Francisco
-Choices: Nashville, United States. ; Kelowna, Canada.
+Choices: Oaxaca, Mexico. ; Puebla, Mexico.
 Why: San Francisco sits on a coast and near mountains, at about 37.8°N, 122.4°W. Place it on the map before you recall the country. Anchor San Francisco to United States first, then to Golden Gate Bridge.
 
 Type: short
 Q: Which city is known for this: uS capital with the White House, Capitol and Smithsonian museums?
 A: Washington, D.C., United States.
 Also: Washington, D.C.
-Choices: Guatemala City, Guatemala. ; Antigua Guatemala, Guatemala.
+Choices: Las Vegas, United States. ; San José, Costa Rica.
 Why: Washington, D.C. sits on a river and as a national capital, at about 38.9°N, 77°W. Place it on the map before you recall the country. It is a federal district, not part of any state.
 
 Type: explain

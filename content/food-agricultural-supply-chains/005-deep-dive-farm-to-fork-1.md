@@ -62,25 +62,25 @@ Cocoa and chocolate: Child labour is a concern.
 Type: recall
 Q: What is the farm gate price?
 A: The price farmers receive before processing and transport.
-Choices: Harvests need many hands for short periods. ; Companies own breeding, feed, processing and contract growers.
+Choices: West Africa, notably Côte d'Ivoire and Ghana. ; Weather, energy, fertiliser costs and supply shocks.
 Why: It is a small share of the retail price. Farmers have little pricing power.
 
 Type: recall
 Q: What is supply management in Canadian dairy?
 A: Production quotas and set prices keep farm incomes stable.
-Choices: Growing crops in stacked indoor layers under artificial light. ; The price farmers receive before processing and transport.
+Choices: Farmers sell directly and keep a bigger margin. ; Weather, energy, fertiliser costs and supply shocks.
 Why: Imports are limited by tariffs. Critics say consumers pay more.
 
 Type: recall
 Q: Why is poultry production vertically integrated?
 A: Companies own breeding, feed, processing and contract growers.
-Choices: Weather, energy, fertiliser costs and supply shocks. ; Production quotas and set prices keep farm incomes stable.
+Choices: Growing crops in stacked indoor layers under artificial light. ; Production quotas and set prices keep farm incomes stable.
 Why: It cuts costs and unifies quality. Growers bear risks with little power.
 
 Type: recall
 Q: Why is palm oil controversial?
 A: It is high-yield but linked to deforestation.
-Choices: Weather, energy, fertiliser costs and supply shocks. ; No, production methods often matter more than transport.
+Choices: Production quotas and set prices keep farm incomes stable. ; Companies own breeding, feed, processing and contract growers.
 Why: It's in many foods. Replacing it could need more land.
 
 Type: short
@@ -92,13 +92,13 @@ Why: It aims to improve incomes. Benefits to farmers are debated.
 Type: short
 Q: Who captures most of the value in coffee?
 A: Roasters and retailers, not growers.
-Choices: They indicate quality, not safety. ; Minimum prices and premiums for producers.
+Choices: They encourage overcapacity and overfishing. ; Survivors of spraying breed resistant offspring.
 Why: Beans pass through traders. Climate change threatens growing areas.
 
 Type: recall
 Q: Where is most cocoa grown?
 A: West Africa, notably Côte d'Ivoire and Ghana.
-Choices: Meat grown from animal cells without raising animals. ; They control climate, boosting yields per hectare.
+Choices: The price farmers receive before processing and transport. ; Harvests need many hands for short periods.
 Why: Smallholders earn little. Child labour is a concern.
 
 Type: explain

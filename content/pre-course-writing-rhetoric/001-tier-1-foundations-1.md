@@ -62,13 +62,13 @@ Plagiarism: Thinking paraphrasing needs no citation.
 Type: recall
 Q: What is a thesis statement?
 A: A clear, arguable claim the whole piece supports.
-Choices: Short sentences, concrete words and logical order. ; Revising changes ideas and structure, proofreading fixes surface errors.
+Choices: Revising changes ideas and structure, proofreading fixes surface errors. ; Short sentences, concrete words and logical order.
 Why: Everything else in an essay depends on it. Stating a topic instead of a claim.
 
 Type: short
 Q: Why consider your audience?
 A: It shapes tone, evidence and structure.
-Choices: A main point, evidence and explanation. ; To inform, persuade, entertain or explain.
+Choices: To inform, persuade, entertain or explain. ; A main point, evidence and explanation.
 Why: Basis of rhetoric. Writing for yourself.
 
 Type: short
@@ -80,7 +80,7 @@ Why: Guides choices. Mixing without direction.
 Type: short
 Q: What does a strong paragraph contain?
 A: A main point, evidence and explanation.
-Choices: To inform, persuade, entertain or explain. ; It shapes tone, evidence and structure.
+Choices: It shapes tone, evidence and structure. ; To inform, persuade, entertain or explain.
 Why: Basic building block. Quotes without comment.
 
 Type: recall
@@ -92,13 +92,13 @@ Why: Core skill. Using long words to sound smart.
 Type: recall
 Q: How does revising differ from proofreading?
 A: Revising changes ideas and structure, proofreading fixes surface errors.
-Choices: Using others' words or ideas without credit. ; Short sentences, concrete words and logical order.
+Choices: Short sentences, concrete words and logical order. ; A clear, arguable claim the whole piece supports.
 Why: Draft improvement. Only proofreading.
 
 Type: recall
 Q: What counts as plagiarism?
 A: Using others' words or ideas without credit.
-Choices: Short sentences, concrete words and logical order. ; A clear, arguable claim the whole piece supports.
+Choices: Revising changes ideas and structure, proofreading fixes surface errors. ; A clear, arguable claim the whole piece supports.
 Why: Academic integrity. Thinking paraphrasing needs no citation.
 
 Type: explain

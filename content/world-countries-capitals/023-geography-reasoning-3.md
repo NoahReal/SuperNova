@@ -59,43 +59,43 @@ Time zones: China uses a single time zone.
 Type: short
 Q: What are the capitals of Chile, Peru and Colombia?
 A: Santiago, Lima and Bogota.
-Choices: Vatican City, Monaco and Nauru. ; Myanmar, Thailand, Laos, Cambodia and Vietnam.
+Choices: China and Russia border 14 each. ; Abuja, Nairobi and Addis Ababa.
 Why: Many capitals are far above sea level. Bogota sits at about 2,600 m.
 
 Type: recall
 Q: Which are Africa's largest countries by area?
 A: Algeria, DR Congo and Sudan, while Nigeria is most populous.
-Choices: Russia, Canada, China, the United States and Brazil. ; An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico.
+Choices: A semi-arid belt south of the Sahara stretching across Africa from Senegal to Sudan. ; India and China, each over 1.4 billion, then the US and Indonesia.
 Why: Area and population differ. South Sudan became independent in 2011.
 
 Type: recall
 Q: Which country has the most islands?
 A: Sweden has the most, about 267,000, though Indonesia is the largest island nation.
-Choices: Australia (Canberra), Canada (Ottawa), Brazil (Brasilia), Turkey (Ankara) or the US (Washington). ; An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico.
+Choices: Fifteen, including Russia, Ukraine, Kazakhstan and the Baltic states. ; Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters.
 Why: Counting methods differ. Many Swedish islands are tiny.
 
 Type: short
 Q: Which river forms much of the US-Mexico border?
 A: The Rio Grande.
-Choices: Canberra, not Sydney. ; Vatican City, Monaco and Nauru.
+Choices: China and Russia border 14 each. ; Myanmar, Thailand, Laos, Cambodia and Vietnam.
 Why: Rivers often form natural borders. Shifting channels cause disputes.
 
 Type: recall
 Q: What is a dependent territory?
 A: An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico.
-Choices: France has 12 including overseas territories, Russia has 11 on the mainland. ; Russia, Canada, China, the United States and Brazil.
+Choices: Russia, Canada, China, the United States and Brazil. ; South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial).
 Why: Home rule varies. Independence debates continue.
 
 Type: recall
 Q: How many countries emerged from the USSR?
 A: Fifteen, including Russia, Ukraine, Kazakhstan and the Baltic states.
-Choices: Australia (Canberra), Canada (Ottawa), Brazil (Brasilia), Turkey (Ankara) or the US (Washington). ; Nepal, Bhutan, India, Pakistan and China, with Nepal holding Everest.
+Choices: Russia, Canada, China, the United States and Brazil. ; An area under another country's sovereignty without full statehood, such as Greenland or Puerto Rico.
 Why: Union republics became states in 1991. Russia remains the largest by far.
 
 Type: recall
 Q: Which country spans the most time zones?
 A: France has 12 including overseas territories, Russia has 11 on the mainland.
-Choices: South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial). ; India and China, each over 1.4 billion, then the US and Indonesia.
+Choices: Everest at about 8,849 m and the shores of the Dead Sea at about 430 m below sea level. ; Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
 Why: Overseas territories add zones. China uses a single time zone.
 
 Type: explain

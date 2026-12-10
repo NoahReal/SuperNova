@@ -68,49 +68,49 @@ Raise awareness: Also increase awareness.
 Type: short
 Q: Which verb collocates with “a decision”: make or do?
 A: Make.
-Choices: Meet. ; Harbour.
+Choices: Fierce. ; Run.
 Why: Example: We need to make a decision today. Not do a decision.
 
 Type: short
 Q: Which verb collocates with “homework”: do or make?
 A: Do.
-Choices: Strike. ; Bitter.
+Choices: Reach. ; Foster.
 Why: Example: She does her homework after school. Not make homework.
 
 Type: short
 Q: Which adjective collocates with “rain”: heavy or strong?
 A: Heavy.
-Choices: Do. ; Catch.
+Choices: Vested. ; Fierce.
 Why: Example: Heavy rain flooded the road. Strong rain sounds wrong.
 
 Type: short
 Q: Which verb collocates with “a risk”: take or do?
 A: Take.
-Choices: Bear. ; Pose.
+Choices: Pose. ; Do.
 Why: Example: Entrepreneurs must take risks. You can also run a risk.
 
 Type: short
 Q: Which verb collocates with “attention”: pay or give?
 A: Pay.
-Choices: Foster. ; Give.
+Choices: Hold. ; Vested.
 Why: Example: Pay attention to the details. Give attention is possible but less common.
 
 Type: short
 Q: Which verb collocates with “a consensus”: reach or arrive?
 A: Reach.
-Choices: Meet. ; With.
+Choices: Launch. ; Strike.
 Why: Example: The committee reached a consensus. You can also reach agreement.
 
 Type: short
 Q: Which verb collocates with “a conclusion”: draw or take?
 A: Draw.
-Choices: Spark. ; Make.
+Choices: Fierce. ; Gain.
 Why: Example: Don't draw hasty conclusions. You can also come to a conclusion.
 
 Type: short
 Q: Which verb collocates with “awareness”: raise or lift?
 A: Raise.
-Choices: Take. ; Do.
+Choices: Strike. ; Fierce.
 Why: Example: The campaign raised awareness of diabetes. Also increase awareness.
 
 Type: explain

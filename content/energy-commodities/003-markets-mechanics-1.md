@@ -50,31 +50,31 @@ Strategic Petroleum Reserve: Using it for price control can leave less for real 
 Type: recall
 Q: What are Brent and WTI?
 A: Benchmark crude oil prices: Brent from the North Sea, WTI from the US inland.
-Choices: Cheap shale gas undercut coal power, plus environmental rules. ; Members agree production quotas, and cuts tighten supply.
+Choices: Cooling gas to liquid allows shipping across oceans, linking regional gas markets. ; Cheap shale gas undercut coal power, plus environmental rules.
 Why: Most global crude is priced off Brent. WTI trades at a spread to Brent depending on pipelines and exports.
 
 Type: recall
 Q: Why is LNG important?
 A: Cooling gas to liquid allows shipping across oceans, linking regional gas markets.
-Choices: Resource-rich countries often grow slowly due to dependence, corruption and currency effects. ; Benchmark crude oil prices: Brent from the North Sea, WTI from the US inland.
+Choices: Resource-rich countries often grow slowly due to dependence, corruption and currency effects. ; Supply responds slowly to price, so high prices trigger overinvestment and later gluts.
 Why: Liquefaction cuts volume by 600 times. Export terminals cost billions and need long-term contracts.
 
 Type: recall
 Q: How does OPEC+ influence oil prices?
 A: Members agree production quotas, and cuts tighten supply.
-Choices: They are essential to batteries, and supply is concentrated in a few countries. ; Resource-rich countries often grow slowly due to dependence, corruption and currency effects.
+Choices: They are essential to batteries, and supply is concentrated in a few countries. ; Cooling gas to liquid allows shipping across oceans, linking regional gas markets.
 Why: Spare capacity in Saudi Arabia acts as a swing supply. Cheating and shale response limit effectiveness.
 
 Type: recall
 Q: What is the resource curse?
 A: Resource-rich countries often grow slowly due to dependence, corruption and currency effects.
-Choices: Cooling gas to liquid allows shipping across oceans, linking regional gas markets. ; Benchmark crude oil prices: Brent from the North Sea, WTI from the US inland.
+Choices: Emergency crude stockpile held in salt caverns on the Gulf Coast. ; Cooling gas to liquid allows shipping across oceans, linking regional gas markets.
 Why: Commodity booms strengthen the currency and hurt other exports. Institutions and sovereign funds, like Norway's, can avoid it.
 
 Type: recall
 Q: What is the US Strategic Petroleum Reserve?
 A: Emergency crude stockpile held in salt caverns on the Gulf Coast.
-Choices: Cheap shale gas undercut coal power, plus environmental rules. ; Resource-rich countries often grow slowly due to dependence, corruption and currency effects.
+Choices: Members agree production quotas, and cuts tighten supply. ; Supply responds slowly to price, so high prices trigger overinvestment and later gluts.
 Why: Releases ease supply shocks. Using it for price control can leave less for real emergencies.
 
 Type: explain

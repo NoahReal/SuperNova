@@ -1,0 +1,60 @@
+---
+id: sacred-texts-1
+title: Torah, Tanakh (Hebrew Bible) and 4 more
+unit: sacred-texts
+visuals: cmap:Torah ; Tanakh (Hebrew Bible) ; Talmud ; Bible (Old and New Testaments) ; Quran ; Hadith | links
+---
+
+## Why it matters
+
+Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
+
+## The basic idea
+
+Torah: Five Books of Moses; core of Jewish law.
+
+Tanakh (Hebrew Bible): Torah, Prophets (Nevi'im) and Writings (Ketuvim); the Christian Old Testament.
+
+Talmud: Rabbinic debate and law (Mishnah and Gemara).
+
+Bible (Old and New Testaments): Gospels of Matthew, Mark, Luke and John, Acts, Paul's letters, Revelation.
+
+Quran: Revealed to Muhammad; 114 surahs; in Arabic.
+
+Hadith: Sayings and actions of Muhammad.
+
+## Questions
+
+Type: short
+Q: Which sacred text fits this description: Five Books of Moses, core of Jewish law.
+A: Torah
+Choices: Talmud ; Upanishads
+
+Type: short
+Q: Which sacred text fits this description: Torah, Prophets (Nevi'im) and Writings (Ketuvim), the Christian Old Testament.
+A: Tanakh (Hebrew Bible)
+Choices: Kojiki ; Torah
+
+Type: short
+Q: Which sacred text fits this description: Rabbinic debate and law (Mishnah and Gemara).
+A: Talmud
+Choices: Torah ; Avesta
+
+Type: short
+Q: Which sacred text fits this description: Gospels of Matthew, Mark, Luke and John, Acts, Paul's letters, Revelation.
+A: Bible (Old and New Testaments)
+Choices: Quran ; Vedas
+
+Type: short
+Q: Which sacred text fits this description: Revealed to Muhammad, 114 surahs, in Arabic.
+A: Quran
+Choices: Tanakh (Hebrew Bible) ; Lotus Sutra / Heart Sutra
+
+Type: short
+Q: Which sacred text fits this description: Sayings and actions of Muhammad.
+A: Hadith
+Choices: Quran ; Book of Mormon
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Torah, Tanakh (Hebrew Bible), Talmud, Bible (Old and New Testaments)).
+Model: Torah: Five Books of Moses, core of Jewish law. Tanakh (Hebrew Bible): Torah, Prophets (Nevi'im) and Writings (Ketuvim), the Christian Old Testament. Talmud: Rabbinic debate and law (Mishnah and Gemara).

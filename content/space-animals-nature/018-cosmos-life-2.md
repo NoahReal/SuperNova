@@ -65,49 +65,49 @@ Biodiversity hotspots: Small areas hold large losses.
 Type: recall
 Q: What causes the seasons?
 A: Earth's 23.5-degree axial tilt, not its distance from the Sun.
-Choices: Using the Sun, stars, magnetic fields and smell. ; By watching stars dim as planets pass in front (transit) or wobble from gravitational pull.
+Choices: A region with many endemic species under threat, such as Madagascar. ; A region where gravity is so strong that not even light escapes.
 Why: Tilt changes sunlight angle. Many people think distance matters.
 
 Type: recall
 Q: What is adaptation?
 A: A trait that improves survival and reproduction in an environment.
-Choices: Using the Sun, stars, magnetic fields and smell. ; They host about a quarter of marine species and protect coasts.
+Choices: The universe expanded from a hot dense state about 13.8 billion years ago. ; One with outsized influence on its ecosystem, like sea otters controlling urchins.
 Why: Natural selection shapes it. Traits can mismatch when environments change.
 
 Type: recall
 Q: What is a trophic level?
 A: A position in a food chain from producers to top predators.
-Choices: Likely from debris after a Mars-sized body hit early Earth. ; The Moon's gravity pulls ocean water, with the Sun adding effect.
+Choices: A region with many endemic species under threat, such as Madagascar. ; An asteroid impact about 66 million years ago, plus volcanic activity.
 Why: Energy declines up levels. Disrupting top predators cascades, as with wolves in Yellowstone.
 
 Type: recall
 Q: What is a keystone species?
 A: One with outsized influence on its ecosystem, like sea otters controlling urchins.
-Choices: A position in a food chain from producers to top predators. ; A trait that improves survival and reproduction in an environment.
+Choices: A region with many endemic species under threat, such as Madagascar. ; A trait that improves survival and reproduction in an environment.
 Why: Removal changes the whole system. Hard to identify beforehand.
 
 Type: recall
 Q: What caused the dinosaur extinction?
 A: An asteroid impact about 66 million years ago, plus volcanic activity.
-Choices: Using the Sun, stars, magnetic fields and smell. ; The orbit range where liquid water could exist on a planet's surface.
+Choices: They host about a quarter of marine species and protect coasts. ; Likely from debris after a Mars-sized body hit early Earth.
 Why: Dust blocked sunlight. Birds survived as living dinosaurs.
 
 Type: recall
 Q: Why are coral reefs important?
 A: They host about a quarter of marine species and protect coasts.
-Choices: Likely from debris after a Mars-sized body hit early Earth. ; The Moon's gravity pulls ocean water, with the Sun adding effect.
+Choices: The orbit range where liquid water could exist on a planet's surface. ; A region with many endemic species under threat, such as Madagascar.
 Why: Algae partners feed corals. Heat causes bleaching.
 
 Type: recall
 Q: How do animals navigate migrations?
 A: Using the Sun, stars, magnetic fields and smell.
-Choices: A trait that improves survival and reproduction in an environment. ; One with outsized influence on its ecosystem, like sea otters controlling urchins.
+Choices: They host about a quarter of marine species and protect coasts. ; Earth's 23.5-degree axial tilt, not its distance from the Sun.
 Why: Instinct plus learning. Habitat loss disrupts routes.
 
 Type: recall
 Q: What is a biodiversity hotspot?
 A: A region with many endemic species under threat, such as Madagascar.
-Choices: The universe expanded from a hot dense state about 13.8 billion years ago. ; A position in a food chain from producers to top predators.
+Choices: The orbit range where liquid water could exist on a planet's surface. ; An asteroid impact about 66 million years ago, plus volcanic activity.
 Why: Isolation breeds unique species. Small areas hold large losses.
 
 Type: explain

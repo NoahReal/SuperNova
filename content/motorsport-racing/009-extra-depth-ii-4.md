@@ -65,49 +65,49 @@ Safety: Seat.
 Type: short
 Q: What is the 24 Hours of Le Mans?
 A: An endurance race in France.
-Choices: Faster but wearing quicker. ; The premier motorcycle road racing class.
+Choices: Silverstone. ; The premier motorcycle road racing class.
 Why: Teams of drivers. Sprint.
 
 Type: recall
 Q: What is the Triple Crown of Motorsport?
 A: Winning Monaco, Indy 500 and Le Mans.
-Choices: A limit on team spending introduced in 2021. ; A 500-mile race held each May in Indiana.
+Choices: A long off-road endurance event now held in Saudi Arabia. ; Top ten finishers score, with 25 for the winner.
 Why: Graham Hill only. Easy.
 
 Type: recall
 Q: What is rallying?
 A: Racing on closed public roads against the clock.
-Choices: Winning Monaco, Indy 500 and Le Mans. ; A drag reduction system letting a following car open its rear wing.
+Choices: Pitting earlier to gain track position on fresh tyres. ; Winning Monaco, Indy 500 and Le Mans.
 Why: WRC. Circuit.
 
 Type: recall
 Q: What is the Dakar Rally?
 A: A long off-road endurance event now held in Saudi Arabia.
-Choices: A 500-mile race held each May in Indiana. ; A protective structure over the F1 cockpit.
+Choices: A Brazilian three-time champion killed in 1994. ; A famed Canadian F1 driver of the 1970s and early 1980s.
 Why: Cross-country. Circuit.
 
 Type: short
 Q: What is MotoGP?
 A: The premier motorcycle road racing class.
-Choices: Circuit Gilles Villeneuve in Montreal. ; Cheap training for many top drivers.
+Choices: Using underbody airflow to create downforce. ; Disqualification of a driver.
 Why: Prototype bikes. Superbike.
 
 Type: short
 Q: What is Formula E?
 A: An electric single-seater championship.
-Choices: A US stock car racing series. ; Using underbody airflow to create downforce.
+Choices: The race is stopped. ; An endurance race in France.
 Why: City circuits. Petrol.
 
 Type: short
 Q: Why is karting a starting point?
 A: Cheap training for many top drivers.
-Choices: The premier motorcycle road racing class. ; High-speed racing and the Italian GP.
+Choices: A US stock car racing series. ; An endurance race in France.
 Why: Skills. Rare.
 
 Type: recall
 Q: What is the halo?
 A: A protective structure over the F1 cockpit.
-Choices: A Brazilian three-time champion killed in 1994. ; The oldest and most successful F1 team.
+Choices: Racing on closed public roads against the clock. ; Awards for teams based on combined driver points.
 Why: Since 2018. Seat.
 
 Type: explain

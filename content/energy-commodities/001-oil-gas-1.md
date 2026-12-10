@@ -50,31 +50,31 @@ Refining crack spread: Margins swing with demand and refinery outages.
 Type: recall
 Q: Why do small supply shifts cause large oil price swings?
 A: Short-run demand and supply are both inelastic, so price must jump to balance.
-Choices: It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer. ; It is the margin between crude oil cost and refined product prices.
+Choices: It is the margin between crude oil cost and refined product prices. ; Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
 Why: People cannot quickly change driving habits and producers cannot quickly raise output. High prices eventually stimulate new supply and conservation, causing busts.
 
 Type: recall
 Q: How does OPEC influence prices?
 A: It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
-Choices: Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply. ; It is the margin between crude oil cost and refined product prices.
+Choices: Short-run demand and supply are both inelastic, so price must jump to balance. ; It is the margin between crude oil cost and refined product prices.
 Why: Restricting supply raises prices while spare capacity caps spikes. Members cheat on quotas, and high prices invite rival supply like US shale.
 
 Type: recall
 Q: Why did US shale change oil markets?
 A: Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
-Choices: Short-run demand and supply are both inelastic, so price must jump to balance. ; Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.
+Choices: Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals. ; It is the margin between crude oil cost and refined product prices.
 Why: Short investment cycles let output respond to price within months. Steep well decline rates require constant drilling.
 
 Type: recall
 Q: Why is natural gas harder to trade globally than oil?
 A: Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.
-Choices: Short-run demand and supply are both inelastic, so price must jump to balance. ; Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
+Choices: It is the margin between crude oil cost and refined product prices. ; It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
 Why: Gas is bulky, so pipelines tie buyers to sellers regionally. LNG projects need long contracts and billions in capital.
 
 Type: recall
 Q: What is the crack spread?
 A: It is the margin between crude oil cost and refined product prices.
-Choices: Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals. ; Short-run demand and supply are both inelastic, so price must jump to balance.
+Choices: It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer. ; Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.
 Why: Refiners earn from the price gap between inputs and outputs. Margins swing with demand and refinery outages.
 
 Type: explain

@@ -53,37 +53,37 @@ Public transit: Calling it ordinary buses.
 Type: short
 Q: What are phases of a construction project?
 A: Design, procurement, construction and handover.
-Choices: Low-density development spreading outward. ; It has high strength and ductility.
+Choices: It has high strength and ductility. ; It resists bending between supports.
 Why: Planning reduces cost. Starting building first.
 
 Type: recall
 Q: What is the critical path?
 A: The longest sequence of tasks determining project duration.
-Choices: The route forces take from a structure to the ground. ; By channelling forces into compression to its supports.
+Choices: Land prices, construction costs and limited supply. ; It improves health, cooling and stormwater control.
 Why: Delays there delay everything. Using the shortest path.
 
 Type: short
 Q: Why do megaprojects exceed budgets?
 A: Optimism bias, scope changes and complexity.
-Choices: Low-density development spreading outward. ; Set minimum safety and performance standards.
+Choices: Set minimum safety and performance standards. ; Rising neighbourhood costs displacing lower-income residents.
 Why: Reference classes help. Blaming only contractors.
 
 Type: recall
 Q: What is BIM?
 A: Building information modelling, a shared digital model of a building.
-Choices: More riders per stop make service viable. ; They let rain soak in, reducing flooding.
+Choices: Requiring some affordable units in new developments. ; It improves health, cooling and stormwater control.
 Why: It improves coordination. Calling it a drawing.
 
 Type: short
 Q: What is LEED?
 A: A green building certification.
-Choices: Dense development around transit stations. ; Rising neighbourhood costs displacing lower-income residents.
+Choices: Optimism bias, scope changes and complexity. ; Rising neighbourhood costs displacing lower-income residents.
 Why: It rates energy and materials. Equating it with zero energy.
 
 Type: recall
 Q: What is bus rapid transit?
 A: Bus service with dedicated lanes and stations for speed.
-Choices: Streets designed for all users, including walking, cycling and transit. ; Not in my backyard, opposition to local development.
+Choices: Not in my backyard, opposition to local development. ; The longest sequence of tasks determining project duration.
 Why: It is cheaper than rail. Calling it ordinary buses.
 
 Type: explain

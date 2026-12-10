@@ -31,42 +31,42 @@ Plate tectonics: Their movement causes earthquakes, volcanoes and mountain build
 Type: short
 Q: Which world geography fact fits this description: About 8,890 km.
 A: Longest international border
-Choices: Least populous country ; Largest river by volume
+Choices: Prime Meridian ; Polar circles
 
 Type: short
 Q: Which world geography fact fits this description: 12 time zones counting its overseas territories (Russia has 11 in one landmass).
 A: Country in the most time zones
-Choices: Equator ; Hemispheres
+Choices: Largest continent ; Equator
 
 Type: short
 Q: Which world geography fact fits this description: Passes through 13 countries including Ecuador, Brazil, Kenya and Indonesia.
 A: Equator
-Choices: Largest desert ; Second-largest country
+Choices: Prime Meridian ; Largest freshwater lake by area
 
 Type: short
 Q: Which world geography fact fits this description: Runs through Greenwich, London.
 A: Prime Meridian
-Choices: Driest place ; Hemispheres
+Choices: Largest river by volume ; Longest international border
 
 Type: short
 Q: Which world geography fact fits this description: Zigzags through the Pacific, crossing it changes the date.
 A: International Date Line
-Choices: Number of oceans ; Longest mountain range
+Choices: World population ; Equator
 
 Type: short
 Q: Which world geography fact fits this description: The sun is directly overhead somewhere between them during the year.
 A: Tropics
-Choices: Number of oceans ; Second-largest country
+Choices: Longest international border ; Smallest country
 
 Type: short
 Q: Which world geography fact fits this description: Above them there is at least one day of 24-hour sun and one of 24-hour night.
 A: Polar circles
-Choices: Lowest point on land ; Tropics
+Choices: Deepest point in the ocean ; Largest river by volume
 
 Type: short
 Q: Which world geography fact fits this description: Their movement causes earthquakes, volcanoes and mountain building, such as the Himalayas.
 A: Plate tectonics
-Choices: Equator ; Largest freshwater lake by area
+Choices: Driest place ; International Date Line
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Longest international border, Country in the most time zones, Equator, Prime Meridian).

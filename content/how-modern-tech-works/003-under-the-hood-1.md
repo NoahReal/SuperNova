@@ -50,31 +50,31 @@ Semiconductors: Shrinking them is hitting physical limits and rising costs.
 Type: recall
 Q: How does data travel on the internet?
 A: It is split into packets that take independent routes and are reassembled.
-Choices: It makes most of the world's most advanced chips for other companies. ; Higher frequencies and more cells allow higher speed and lower latency.
+Choices: A finger changes the electric field at a point on the grid, which sensors detect. ; A public key encrypts messages that only the matching private key can decrypt.
 Why: Routers forward packets by destination address. Congestion can cause delays and lost packets.
 
 Type: recall
 Q: How does GPS find your position?
 A: A receiver measures signal travel time from at least four satellites to calculate location.
-Choices: A tiny switch that controls current and forms the basis of chips. ; A finger changes the electric field at a point on the grid, which sensors detect.
+Choices: It makes most of the world's most advanced chips for other companies. ; Lithium ions move between anode and cathode through electrolyte during charge and discharge.
 Why: Atomic clocks on satellites allow precise timing. Buildings and jamming degrade signals.
 
 Type: recall
 Q: How does a lithium-ion battery work?
 A: Lithium ions move between anode and cathode through electrolyte during charge and discharge.
-Choices: A tiny switch that controls current and forms the basis of chips. ; A receiver measures signal travel time from at least four satellites to calculate location.
+Choices: It makes most of the world's most advanced chips for other companies. ; A receiver measures signal travel time from at least four satellites to calculate location.
 Why: Energy is stored in the chemical difference between electrodes. Heat, age and damage can cause thermal runaway.
 
 Type: recall
 Q: How does a capacitive touchscreen work?
 A: A finger changes the electric field at a point on the grid, which sensors detect.
-Choices: It learns patterns from data rather than following hand-written rules. ; Higher frequencies and more cells allow higher speed and lower latency.
+Choices: A receiver measures signal travel time from at least four satellites to calculate location. ; Light pulses reflect inside glass strands, carrying huge bandwidth over long distances.
 Why: Conductive touch alters capacitance. Gloves and water interfere.
 
 Type: recall
 Q: What is a transistor?
 A: A tiny switch that controls current and forms the basis of chips.
-Choices: A receiver measures signal travel time from at least four satellites to calculate location. ; Higher frequencies and more cells allow higher speed and lower latency.
+Choices: It is split into packets that take independent routes and are reassembled. ; Light pulses reflect inside glass strands, carrying huge bandwidth over long distances.
 Why: Billions of transistors make logic and memory. Shrinking them is hitting physical limits and rising costs.
 
 Type: explain

@@ -65,49 +65,49 @@ Reproductive hormones: Disruptions affect fertility.
 Type: recall
 Q: What are the functions of skin?
 A: Barrier, temperature regulation, sensation and vitamin D production.
-Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
+Choices: Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. ; In alveoli, where oxygen enters blood and carbon dioxide leaves.
 Why: Largest organ. Sun damage causes cancer.
 
 Type: recall
 Q: What does the endocrine system do?
 A: Glands release hormones that regulate growth, metabolism and mood.
-Choices: Platelets plug the wound and fibrin forms a mesh. ; Drains excess fluid and houses immune cells in nodes.
+Choices: Platelets plug the wound and fibrin forms a mesh. ; Supports the body, protects organs, enables movement and makes blood cells in marrow.
 Why: Chemical messengers travel in blood. Imbalances cause diabetes or thyroid disease.
 
 Type: short
 Q: What does the thyroid control?
 A: Metabolic rate through thyroxine.
-Choices: Skeletal, smooth and cardiac. ; Starch, protein and fat respectively.
+Choices: Starch, protein and fat respectively. ; Skeletal, smooth and cardiac.
 Why: Pituitary controls it via TSH. Too little causes fatigue, too much, anxiety and weight loss.
 
 Type: recall
 Q: What are the CNS and PNS?
 A: Central: brain and spinal cord, peripheral: nerves to the body.
-Choices: Blood clot, soft callus, hard callus then remodeling over weeks to months. ; Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
+Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Drains excess fluid and houses immune cells in nodes.
 Why: Signals travel between them. Spinal injury severs communication.
 
 Type: recall
 Q: What do the cerebrum and cerebellum do?
 A: Cerebrum handles thought and senses, cerebellum coordinates movement and balance.
-Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Fight infection: neutrophils eat bacteria, lymphocytes make antibodies and kill infected cells.
+Choices: Mouth, esophagus, stomach, small intestine, large intestine. ; Detoxifies blood, makes bile and proteins, stores glycogen.
 Why: Brainstem manages breathing. Stroke damages specific areas.
 
 Type: recall
 Q: What do white blood cells do?
 A: Fight infection: neutrophils eat bacteria, lymphocytes make antibodies and kill infected cells.
-Choices: Light enters the cornea and lens, focusing on the retina, where cells signal the brain. ; Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
+Choices: Platelets plug the wound and fibrin forms a mesh. ; Mouth, esophagus, stomach, small intestine, large intestine.
 Why: Specialized roles. HIV destroys T helper cells.
 
 Type: recall
 Q: What is the lymphatic system for?
 A: Drains excess fluid and houses immune cells in nodes.
-Choices: Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. ; Ball-and-socket (hip, shoulder), hinge (knee, elbow) and pivot (neck).
+Choices: Barrier, temperature regulation, sensation and vitamin D production. ; Fight infection: neutrophils eat bacteria, lymphocytes make antibodies and kill infected cells.
 Why: Returns fluid to blood. Swollen nodes signal infection.
 
 Type: recall
 Q: What regulates the menstrual cycle?
 A: Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
-Choices: Drains excess fluid and houses immune cells in nodes. ; Blood clot, soft callus, hard callus then remodeling over weeks to months.
+Choices: Blood clot, soft callus, hard callus then remodeling over weeks to months. ; Glands release hormones that regulate growth, metabolism and mood.
 Why: Hormone levels rise and fall. Disruptions affect fertility.
 
 Type: explain

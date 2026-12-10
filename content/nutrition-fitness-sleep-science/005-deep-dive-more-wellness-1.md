@@ -68,43 +68,43 @@ Aerobic vs anaerobic: Mix for balance.
 Type: short
 Q: What are the three macronutrients?
 A: Carbohydrates, protein and fat.
-Choices: Flexibility and range of motion. ; High intake raises blood pressure.
+Choices: Limited winter sun reduces production. ; It contains all essential amino acids.
 Why: Each gives energy. Needs vary by person.
 
 Type: short
 Q: What makes a complete protein?
 A: It contains all essential amino acids.
-Choices: High intake raises blood pressure. ; Cues, small steps and consistent repetition.
+Choices: Flexibility and range of motion. ; Carbohydrates, protein and fat.
 Why: Animal sources are complete. Combine plant sources.
 
 Type: recall
 Q: Why is fibre beneficial?
 A: It aids digestion and gut health and lowers cholesterol.
-Choices: They are energy-dense and easy to overeat. ; Calories in versus energy expended over time.
+Choices: Calories in versus energy expended over time. ; How quickly a food raises blood sugar.
 Why: Soluble and insoluble types. Add gradually.
 
 Type: recall
 Q: What does glycemic index measure?
 A: How quickly a food raises blood sugar.
-Choices: Even mild dehydration lowers focus and endurance. ; Plants, olive oil, fish and moderate wine.
+Choices: The maximum rate of oxygen use during exercise. ; Aerobic uses oxygen for sustained effort, anaerobic is short, intense.
 Why: Fibre and fat slow it. Portion size also matters.
 
 Type: short
 Q: Why do Canadians often need vitamin D?
 A: Limited winter sun reduces production.
-Choices: Cues, small steps and consistent repetition. ; Flexibility and range of motion.
+Choices: It contains all essential amino acids. ; It impairs memory, mood and health.
 Why: Supports bone health. Excess is harmful.
 
 Type: recall
 Q: How much does hydration affect performance?
 A: Even mild dehydration lowers focus and endurance.
-Choices: Aerobic uses oxygen for sustained effort, anaerobic is short, intense. ; It aids digestion and gut health and lowers cholesterol.
+Choices: The maximum rate of oxygen use during exercise. ; Calories in versus energy expended over time.
 Why: Thirst is a late signal. Overdrinking can cause hyponatremia.
 
 Type: recall
 Q: What drives weight change?
 A: Calories in versus energy expended over time.
-Choices: Even mild dehydration lowers focus and endurance. ; The maximum rate of oxygen use during exercise.
+Choices: How quickly a food raises blood sugar. ; Even mild dehydration lowers focus and endurance.
 Why: Quality affects satiety. Metabolism adapts.
 
 Type: recall

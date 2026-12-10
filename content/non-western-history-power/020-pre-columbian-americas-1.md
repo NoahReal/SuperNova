@@ -56,37 +56,37 @@ Inca Empire: Civil war after Huayna Capac's death left it weak when Pizarro arri
 Type: recall
 Q: Who were the Olmec?
 A: An early Mesoamerican culture (about 1200-400 BCE) known for colossal stone heads, often called the mother culture.
-Choices: A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people. ; Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar.
+Choices: Quipu knotted cords recorded data, with a road network and mita labor tax. ; A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids.
 Why: Control of trade and rubber created elites who commissioned monuments. What was Olmec and what spread by trade is debated.
 
 Type: recall
 Q: What was the Maya political system?
 A: Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar.
-Choices: A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people. ; A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids.
+Choices: An early Mesoamerican culture (about 1200-400 BCE) known for colossal stone heads, often called the mother culture. ; It was the only successful large slave uprising that created a state, in 1804, led by Toussaint Louverture and Dessalines.
 Why: Alliances and warfare among kings drove politics. The Classic collapse around 800-900 CE involved drought, war and overfarming.
 
 Type: recall
 Q: What was Teotihuacan?
 A: A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids.
-Choices: Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar. ; An alliance of Iroquois nations governed by a council with consensus decision-making.
+Choices: He allied with Tlaxcala and other enemies, and smallpox devastated Tenochtitlan. ; Tenochtitlan, Texcoco and Tlacopan formed an alliance extracting tribute from conquered towns.
 Why: Obsidian trade and religious pull made it a hub. It collapsed around 550 CE, causes still debated.
 
 Type: recall
 Q: How did the Aztec Empire rule?
 A: Tenochtitlan, Texcoco and Tlacopan formed an alliance extracting tribute from conquered towns.
-Choices: He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war. ; An alliance of Iroquois nations governed by a council with consensus decision-making.
+Choices: Quipu knotted cords recorded data, with a road network and mita labor tax. ; Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year.
 Why: Tribute rather than direct rule kept costs low. Subject peoples resented tribute, so they joined Cortes.
 
 Type: recall
 Q: Why did Cortes defeat the Aztecs?
 A: He allied with Tlaxcala and other enemies, and smallpox devastated Tenochtitlan.
-Choices: Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar. ; Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year.
+Choices: Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar. ; Quipu knotted cords recorded data, with a road network and mita labor tax.
 Why: Local allies supplied tens of thousands of warriors and epidemic disease killed many defenders. Steel and horses mattered but were not decisive alone.
 
 Type: recall
 Q: How did the Inca govern without writing?
 A: Quipu knotted cords recorded data, with a road network and mita labor tax.
-Choices: A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids. ; Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year.
+Choices: He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war. ; A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids.
 Why: Reciprocal labor duty replaced money. Civil war after Huayna Capac's death left it weak when Pizarro arrived.
 
 Type: explain

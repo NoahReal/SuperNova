@@ -29,37 +29,37 @@ Which work is this: Natural rights to life, liberty, property. Two Treatises of 
 Type: short
 Q: Which work is this: An island society without private property.
 A: Utopia
-Choices: Two Treatises of Government ; Ethics
+Choices: The Social Contract ; Meditations on First Philosophy
 
 Type: short
 Q: Which work is this: On cannibals, friendship, experience.
 A: Essays
-Choices: Apology ; Two Treatises of Government
+Choices: Pensées ; Phenomenology of Spirit
 
 Type: short
 Q: Which work is this: "I think, therefore I am", mind-body dualism.
 A: Meditations on First Philosophy
-Choices: Utopia ; Ethics
+Choices: An Essay Concerning Human Understanding ; Leviathan
 
 Type: short
 Q: Which work is this: Life in the state of nature is "nasty, brutish and short".
 A: Leviathan
-Choices: Consolation of Philosophy ; Utopia
+Choices: The Wealth of Nations ; Essays
 
 Type: short
 Q: Which work is this: The wager.
 A: Pensées
-Choices: Nicomachean Ethics ; Leviathan
+Choices: Apology ; The Wealth of Nations
 
 Type: short
 Q: Which work is this: Freedom through understanding.
 A: Ethics
-Choices: The Wealth of Nations ; Essays
+Choices: Apology ; Leviathan
 
 Type: short
 Q: Which work is this: Natural rights to life, liberty, property.
 A: Two Treatises of Government
-Choices: The Social Contract ; Essays
+Choices: The Republic ; Groundwork of the Metaphysics of Morals
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Utopia, Essays, Meditations on First Philosophy, Leviathan).

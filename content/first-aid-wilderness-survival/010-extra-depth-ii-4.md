@@ -65,49 +65,49 @@ Lightning: Under trees.
 Type: recall
 Q: How should you manage a snake bite?
 A: Keep calm and still, immobilize and seek help.
-Choices: Stay calm, back away slowly and make yourself large. ; Pale clammy skin, fast pulse and weakness.
+Choices: Three of anything, like whistle blasts or fires. ; Others can start a search if you are overdue.
 Why: Do not cut or suck. Cut and suck.
 
 Type: recall
 Q: How do you remove a tick?
 A: Pull steadily with fine tweezers near the skin.
-Choices: Dressings, tape, gloves, antiseptic and a CPR mask. ; Cool under running water for 20 minutes.
+Choices: Stay calm, back away slowly and make yourself large. ; Freezing of body tissue, often fingers and toes.
 Why: Clean the site. Burn it.
 
 Type: recall
 Q: What should you do with a bear encounter?
 A: Stay calm, back away slowly and make yourself large.
-Choices: It delivers a shock to restore a heart rhythm. ; Freezing of body tissue, often fingers and toes.
+Choices: Keep calm and still, immobilize and seek help. ; The angle between true and magnetic north.
 Why: Do not run. Run.
 
 Type: short
 Q: What is a map and compass for?
 A: Navigating without electronics.
-Choices: Face, arms, speech, time. ; Heat, fuel and oxygen.
+Choices: Thirst, dark urine, dizziness and headache. ; Rest, ice, compression and elevation.
 Why: It never needs batteries. Phone only.
 
 Type: recall
 Q: What is magnetic declination?
 A: The angle between true and magnetic north.
-Choices: Three minutes without air, three days without water, three weeks without food. ; Pale clammy skin, fast pulse and weakness.
+Choices: Under isolated trees or in open ground. ; Stay calm, back away slowly and make yourself large.
 Why: Adjust compass use. Altitude.
 
 Type: recall
 Q: How do you signal for rescue?
 A: Three of anything, like whistle blasts or fires.
-Choices: Cool under running water for 20 minutes. ; Chest pressure, arm or jaw pain and sweating.
+Choices: A life-threatening high body temperature with confusion. ; Others can start a search if you are overdue.
 Why: Three is distress. One.
 
 Type: short
 Q: Why stay put when lost?
 A: Searchers find stationary people more easily.
-Choices: For unconscious breathing casualties. ; Apply firm direct pressure.
+Choices: It holds water and loses insulation. ; Rest, ice, compression and elevation.
 Why: Conserve energy. Wander.
 
 Type: recall
 Q: Where should you not shelter in a storm?
 A: Under isolated trees or in open ground.
-Choices: Boiling for one minute, filtering or chemical treatment. ; Pull steadily with fine tweezers near the skin.
+Choices: For life-threatening limb bleeding not controlled by pressure. ; Heavy sweating, weakness, nausea and a fast pulse.
 Why: Seek low safe shelter. Under trees.
 
 Type: explain

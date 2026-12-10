@@ -59,43 +59,43 @@ Ethics: Profit.
 Type: short
 Q: What is tolerance?
 A: Allowable variation in a dimension.
-Choices: Public safety, health and welfare. ; Energy is conserved.
+Choices: Compression but weak in tension. ; Limits current flow.
 Why: Manufacturing. Exact.
 
 Type: short
 Q: What is CAD?
 A: Computer-aided design.
-Choices: Energy is conserved. ; Allows current in one direction.
+Choices: Mainly through compression. ; Stress at which permanent deformation begins.
 Why: Drafting. Machine.
 
 Type: recall
 Q: Why prototype?
 A: To test and learn before full production.
-Choices: Entropy of an isolated system tends to increase. ; Failure rate high early, low in service life, rising at wear-out.
+Choices: By deflecting air and creating pressure differences. ; Entropy of an isolated system tends to increase.
 Why: Iterate. Skip.
 
 Type: short
 Q: What is systems engineering?
 A: Designing whole systems and interfaces.
-Choices: Voltage equals current times resistance. ; Energy is conserved.
+Choices: Force per unit area. ; Compression but weak in tension.
 Why: Integration. Parts only.
 
 Type: recall
 Q: What is the bathtub curve?
 A: Failure rate high early, low in service life, rising at wear-out.
-Choices: Failure from repeated cyclic loading below ultimate strength. ; By deflecting air and creating pressure differences.
+Choices: Reversible change that recovers when load is removed. ; Entropy of an isolated system tends to increase.
 Why: Reliability. Flat.
 
 Type: short
 Q: What is the hierarchy of controls?
 A: Eliminate, substitute, engineer, administrate, protect.
-Choices: Limits current flow. ; Switches or amplifies signals.
+Choices: Cables in tension hold the deck. ; A pushing force shortening a member.
 Why: Safety design. PPE first.
 
 Type: short
 Q: What is engineers' paramount duty?
 A: Public safety, health and welfare.
-Choices: Energy is conserved. ; Switches or amplifies signals.
+Choices: Transfers heat between fluids. ; Limits current flow.
 Why: Codes. Profit.
 
 Type: explain

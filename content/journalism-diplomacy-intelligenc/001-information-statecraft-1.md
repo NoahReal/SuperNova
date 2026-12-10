@@ -68,49 +68,49 @@ Diplomatic immunity: Host countries can expel offenders.
 Type: recall
 Q: What is the inverted pyramid in news writing?
 A: Put the most important facts first and details after.
-Choices: Emotional, repeated messages shape beliefs and loyalty. ; Signed by negotiators then ratified by domestic procedures.
+Choices: Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. ; Intelligence from human sources versus intercepted signals.
 Why: Readers may stop anytime. Narrative nuance gets lost.
 
 Type: short
 Q: How do journalists verify claims?
 A: Cross-check with independent sources and documents.
-Choices: Direct meetings between heads of state. ; It checks power and informs citizens.
+Choices: It checks power and informs citizens. ; Planning, collection, processing, analysis and dissemination.
 Why: Two sources reduce error. Time pressure leads to mistakes.
 
 Type: recall
 Q: When are anonymous sources justified?
 A: When information is important and sources face real risk.
-Choices: Through story selection, framing, sourcing and ownership. ; Efforts to detect and stop foreign spying.
+Choices: Efforts to detect and stop foreign spying. ; To control the message and avoid errors.
 Why: Watergate used Deep Throat. Readers can't judge credibility.
 
 Type: recall
 Q: How does bias enter news?
 A: Through story selection, framing, sourcing and ownership.
-Choices: Emotional, repeated messages shape beliefs and loyalty. ; A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
+Choices: Culture, education and aid make a country attractive. ; Check authorship, evidence, other coverage and incentives.
 Why: Choices shape agenda. Perfect neutrality is impossible.
 
 Type: short
 Q: Why is press freedom important?
 A: It checks power and informs citizens.
-Choices: Cross-check with independent sources and documents. ; Direct meetings between heads of state.
+Choices: Cross-check with independent sources and documents. ; Deliberately false information spread to deceive.
 Why: Independent reporting exposes abuse. Journalists face violence and legal threats.
 
 Type: short
 Q: What is disinformation?
 A: Deliberately false information spread to deceive.
-Choices: Cross-check with independent sources and documents. ; It checks power and informs citizens.
+Choices: It checks power and informs citizens. ; Cross-check with independent sources and documents.
 Why: Social media amplifies it. Corrections spread slower than lies.
 
 Type: recall
 Q: How do you evaluate a news source?
 A: Check authorship, evidence, other coverage and incentives.
-Choices: Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere. ; Unofficial contact between non-government figures to ease official talks.
+Choices: Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere. ; To control the message and avoid errors.
 Why: Lateral reading verifies claims. Confirmation bias lowers scrutiny.
 
 Type: recall
 Q: What is diplomatic immunity?
 A: Diplomats are protected from local prosecution under the Vienna Convention.
-Choices: Efforts to detect and stop foreign spying. ; Through story selection, framing, sourcing and ownership.
+Choices: Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. ; Intelligence from human sources versus intercepted signals.
 Why: Enables safe communication. Host countries can expel offenders.
 
 Type: explain

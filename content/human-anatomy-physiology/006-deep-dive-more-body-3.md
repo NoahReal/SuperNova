@@ -53,37 +53,37 @@ Eye and vision: Aging stiffens the lens.
 Type: recall
 Q: How do bones renew themselves?
 A: Osteoclasts break down bone and osteoblasts build it.
-Choices: Returns fluid to the blood and supports immune defence. ; Filter blood, remove waste and balance fluids and salts.
+Choices: Actin and myosin filaments slide past each other using ATP. ; Filter blood, remove waste and balance fluids and salts.
 Why: Weight bearing strengthens bone. Imbalance causes osteoporosis.
 
 Type: short
 Q: What are the three layers of skin?
 A: Epidermis, dermis and hypodermis.
-Choices: In the alveoli. ; Mismatched antigens trigger immune attack.
+Choices: Sweating and widening skin blood vessels. ; In the alveoli.
 Why: Barrier against pathogens. Burns damage depth.
 
 Type: recall
 Q: What does the lymphatic system do?
 A: Returns fluid to the blood and supports immune defence.
-Choices: Osteoclasts break down bone and osteoblasts build it. ; In the stomach, with pepsin and acid.
+Choices: In the stomach, with pepsin and acid. ; Actin and myosin filaments slide past each other using ATP.
 Why: Lymph nodes filter pathogens. Swollen nodes signal infection.
 
 Type: short
 Q: How does the body cool itself?
 A: Sweating and widening skin blood vessels.
-Choices: To maximise surface area for absorption. ; In the alveoli.
+Choices: Mismatched antigens trigger immune attack. ; Epidermis, dermis and hypodermis.
 Why: Hypothalamus controls it. Heat stroke if overwhelmed.
 
 Type: short
 Q: Why does blood type matter for transfusions?
 A: Mismatched antigens trigger immune attack.
-Choices: Sweating and widening skin blood vessels. ; To maximise surface area for absorption.
+Choices: Sweating and widening skin blood vessels. ; Epidermis, dermis and hypodermis.
 Why: O negative is a universal donor. Rh factor also matters.
 
 Type: recall
 Q: How does the eye focus?
 A: The lens changes shape to focus light on the retina.
-Choices: Systolic pressure during contraction over diastolic during relaxation. ; In the stomach, with pepsin and acid.
+Choices: Osteoclasts break down bone and osteoblasts build it. ; A fast pathway that acts without waiting for the brain.
 Why: Rods see in dim light, cones see color. Aging stiffens the lens.
 
 Type: explain

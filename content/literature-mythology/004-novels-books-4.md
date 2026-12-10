@@ -31,42 +31,42 @@ Nineteen Eighty-Four: Winston Smith rebels against Big Brother's totalitarian su
 Type: short
 Q: Which novels & book fits this description: Gregor Samsa wakes up as a giant insect.
 A: The Metamorphosis
-Choices: Les Misérables ; Dracula
+Choices: The Grapes of Wrath ; To Kill a Mockingbird
 
 Type: short
 Q: Which novels & book fits this description: One day in Dublin told in experimental stream of consciousness.
 A: Ulysses
-Choices: To Kill a Mockingbird ; Nineteen Eighty-Four
+Choices: Pride and Prejudice ; Mrs Dalloway
 
 Type: short
 Q: Which novels & book fits this description: Mysterious millionaire Jay Gatsby chases his lost love Daisy in the Jazz Age.
 A: The Great Gatsby
-Choices: Life of Pi ; Wuthering Heights
+Choices: The Odyssey ; Wuthering Heights
 
 Type: short
 Q: Which novels & book fits this description: One day in a London woman's life, told through inner thoughts.
 A: Mrs Dalloway
-Choices: The Lord of the Rings ; Anna Karenina
+Choices: Les Misérables ; The Tale of Genji
 
 Type: short
 Q: Which novels & book fits this description: A dystopia controlled through pleasure and engineering.
 A: Brave New World
-Choices: The Grapes of Wrath ; To Kill a Mockingbird
+Choices: The Aeneid ; Animal Farm
 
 Type: short
 Q: Which novels & book fits this description: A family flees the Dust Bowl for California.
 A: The Grapes of Wrath
-Choices: Pride and Prejudice ; The Great Gatsby
+Choices: Don Quixote ; Animal Farm
 
 Type: short
 Q: Which novels & book fits this description: Emotionally detached man commits a murder, absurdism.
 A: The Stranger
-Choices: The Odyssey ; Wuthering Heights
+Choices: Frankenstein ; Harry Potter series
 
 Type: short
 Q: Which novels & book fits this description: Winston Smith rebels against Big Brother's totalitarian surveillance state.
 A: Nineteen Eighty-Four
-Choices: Les Misérables ; The Tale of Genji
+Choices: The Canterbury Tales ; Anna Karenina
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Metamorphosis, Ulysses, The Great Gatsby, Mrs Dalloway).

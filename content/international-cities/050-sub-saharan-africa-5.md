@@ -41,53 +41,53 @@ Lalibela: Anchor Lalibela to Ethiopia first, then to Church of St. George.
 Type: recall
 Q: Where is Nairobi, and what is it best known for?
 A: Kenya. A capital beside a national park with wild giraffes.
-Choices: Uganda. An airport city on Lake Victoria. ; Tanzania. Stone Town's spice trade and Swahili heritage.
+Choices: Ethiopia. Rock-hewn churches carved from the ground. ; Gabon. A rainforest-edged capital on the Gulf of Guinea.
 Why: Nairobi sits on open plains and as a national capital, at about 1.3°S, 36.8°E. Place it on the map before you recall the country. Anchor Nairobi to Kenya first, then to what it is known for.
 
 Type: recall
 Q: Where is Mombasa, and what is it best known for?
 A: Kenya. A historic Indian Ocean port with Fort Jesus.
-Choices: South Africa. The Gold Rush city and the biggest economic hub. ; Nigeria. Nigeria's biggest city and a huge commercial and cultural engine.
+Choices: Eritrea. An Art Deco and modernist highland capital. ; Cameroon. Cameroon's main port and commercial hub.
 Why: Mombasa sits on a coast, as a major port, with a historic old town and in a tropical climate, at about 4.05°S, 39.65°E. Place it on the map before you recall the country. Anchor Mombasa to Kenya first, then to Fort Jesus.
 
 Type: recall
 Q: Where is Addis Ababa, and what is it best known for?
 A: Ethiopia. The African Union capital and coffee culture at high altitude.
-Choices: Cameroon. Cameroon's main port and commercial hub. ; Uganda. A hill city near Lake Victoria.
+Choices: Kenya. A capital beside a national park with wild giraffes. ; Zimbabwe. A tree-lined capital in the highlands.
 Why: Addis Ababa sits near mountains and as a national capital, at about 9°N, 38.75°E. Place it on the map before you recall the country. Anchor Addis Ababa to Ethiopia first, then to what it is known for.
 
 Type: recall
 Q: Where is Lalibela, and what is it best known for?
 A: Ethiopia. Rock-hewn churches carved from the ground.
-Choices: South Africa. The administrative capital with blooming jacarandas. ; Mali. A Niger River capital and music hub.
+Choices: Benin. Benin's largest city and a busy port. ; South Africa. Indian Ocean beaches and the largest African port.
 Why: Lalibela sits near mountains and with a historic old town, at about 12°N, 39.05°E. Place it on the map before you recall the country. Anchor Lalibela to Ethiopia first, then to Church of St. George.
 
 Type: short
 Q: Which city is known for this: a capital beside a national park with wild giraffes?
 A: Nairobi, Kenya.
 Also: Nairobi
-Choices: Bamako, Mali. ; Dakar, Senegal.
+Choices: Timbuktu, Mali. ; Mogadishu, Somalia.
 Why: Nairobi sits on open plains and as a national capital, at about 1.3°S, 36.8°E. Place it on the map before you recall the country. Anchor Nairobi to Kenya first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a historic Indian Ocean port with Fort Jesus?
 A: Mombasa, Kenya.
 Also: Mombasa
-Choices: Lalibela, Ethiopia. ; Antananarivo, Madagascar.
+Choices: Dakar, Senegal. ; Arusha, Tanzania.
 Why: Mombasa sits on a coast, as a major port, with a historic old town and in a tropical climate, at about 4.05°S, 39.65°E. Place it on the map before you recall the country. Anchor Mombasa to Kenya first, then to Fort Jesus.
 
 Type: short
 Q: Which city is known for this: the African Union capital and coffee culture at high altitude?
 A: Addis Ababa, Ethiopia.
 Also: Addis Ababa
-Choices: Tanzania. Tanzania's largest city and port. ; Swakopmund, Namibia.
+Choices: Libreville, Gabon. ; Timbuktu, Mali.
 Why: Addis Ababa sits near mountains and as a national capital, at about 9°N, 38.75°E. Place it on the map before you recall the country. Anchor Addis Ababa to Ethiopia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: rock-hewn churches carved from the ground?
 A: Lalibela, Ethiopia.
 Also: Lalibela
-Choices: Timbuktu, Mali. ; Kigali, Rwanda.
+Choices: Kampala, Uganda. ; Arusha, Tanzania.
 Why: Lalibela sits near mountains and with a historic old town, at about 12°N, 39.05°E. Place it on the map before you recall the country. Anchor Lalibela to Ethiopia first, then to Church of St. George.
 
 Type: explain

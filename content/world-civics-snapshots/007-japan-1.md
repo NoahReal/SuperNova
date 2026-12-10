@@ -38,19 +38,19 @@ Article 9: Self-defence forces exist under it.
 Type: recall
 Q: How is Japan governed?
 A: A parliamentary system with an emperor as symbolic head of state.
-Choices: Japan's two-house parliament of House of Representatives and House of Councillors. ; A clause renouncing war and limiting military forces.
+Choices: A clause renouncing war and limiting military forces. ; Japan's two-house parliament of House of Representatives and House of Councillors.
 Why: Diet is bicameral. The emperor has no political power.
 
 Type: recall
 Q: What is the Diet?
 A: Japan's two-house parliament of House of Representatives and House of Councillors.
-Choices: A clause renouncing war and limiting military forces. ; A parliamentary system with an emperor as symbolic head of state.
+Choices: A parliamentary system with an emperor as symbolic head of state. ; A clause renouncing war and limiting military forces.
 Why: Lower house is more powerful. It chooses the PM.
 
 Type: recall
 Q: What is Article 9 of Japan's constitution?
 A: A clause renouncing war and limiting military forces.
-Choices: A parliamentary system with an emperor as symbolic head of state. ; Japan's two-house parliament of House of Representatives and House of Councillors.
+Choices: Japan's two-house parliament of House of Representatives and House of Councillors. ; A parliamentary system with an emperor as symbolic head of state.
 Why: Adopted in 1947. Self-defence forces exist under it.
 
 Type: explain

@@ -56,7 +56,7 @@ Monsoon Asia: Floods and drought.
 Type: short
 Q: What formed the Himalayas?
 A: India colliding with Eurasia.
-Choices: Landlocked former Soviet republics. ; Arid climate and growing demand.
+Choices: Oil and gas revenue. ; Off Queensland, Australia.
 Why: Still rising. Water source.
 
 Type: recall
@@ -68,25 +68,25 @@ Why: Narrow chokepoint. Tensions.
 Type: short
 Q: What do Gulf economies depend on?
 A: Oil and gas revenue.
-Choices: Off Queensland, Australia. ; Indigenous Polynesian people of New Zealand.
+Choices: It feeds agriculture for billions. ; Sea level rise.
 Why: Diversifying. Migrant labour.
 
 Type: recall
 Q: What is notable about Indonesia?
 A: The largest archipelago with the biggest Muslim population.
-Choices: It shrank after irrigation diverted its rivers. ; A fifth of oil passes through it.
+Choices: It shrank after irrigation diverted its rivers. ; Trade routes linking China and the Mediterranean.
 Why: 17,000 islands. Volcanoes.
 
 Type: short
 Q: Where is the Great Barrier Reef?
 A: Off Queensland, Australia.
-Choices: Over 50,000 years. ; It feeds agriculture for billions.
+Choices: India colliding with Eurasia. ; Indigenous Polynesian people of New Zealand.
 Why: Largest coral system. Bleaching.
 
 Type: short
 Q: Why is monsoon rain vital?
 A: It feeds agriculture for billions.
-Choices: Indigenous Polynesian people of New Zealand. ; Landlocked former Soviet republics.
+Choices: Off Queensland, Australia. ; The Mediterranean and Red Sea.
 Why: Variable. Floods and drought.
 
 Type: explain

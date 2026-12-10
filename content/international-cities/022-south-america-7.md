@@ -29,27 +29,27 @@ Paramaribo: Anchor Paramaribo to Suriname first, then to what it is known for.
 Type: recall
 Q: Where is Georgetown, and what is it best known for?
 A: Guyana. Wooden colonial buildings on the Atlantic coast.
-Choices: Argentina. The southernmost city, the gateway to Antarctica. ; Peru. Peru's capital on the Pacific, famed for ceviche.
+Choices: Uruguay. A relaxed rambla coastline on the Río de la Plata. ; Peru. Former Inca capital and the gateway to Machu Picchu.
 Why: Georgetown sits on a coast, in a tropical climate and as a national capital, at about 6.8°N, 58.2°W. Place it on the map before you recall the country. Not Georgetown in Washington, D.C.
 
 Type: recall
 Q: Where is Paramaribo, and what is it best known for?
 A: Suriname. Dutch colonial wooden architecture on the Suriname River.
-Choices: Argentina. Jesuit blocks and a major university city. ; Chile. Hillside port with painted houses and street art.
+Choices: Bolivia. One of the highest capitals, with cable-car transit. ; Peru. Former Inca capital and the gateway to Machu Picchu.
 Why: Paramaribo sits on a river, in a tropical climate and as a national capital, at about 5.9°N, 55.2°W. Place it on the map before you recall the country. Anchor Paramaribo to Suriname first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: wooden colonial buildings on the Atlantic coast?
 A: Georgetown, Guyana.
 Also: Georgetown
-Choices: Buenos Aires, Argentina. ; Córdoba, Argentina.
+Choices: Ushuaia, Argentina. ; Valparaíso, Chile.
 Why: Georgetown sits on a coast, in a tropical climate and as a national capital, at about 6.8°N, 58.2°W. Place it on the map before you recall the country. Not Georgetown in Washington, D.C.
 
 Type: short
 Q: Which city is known for this: dutch colonial wooden architecture on the Suriname River?
 A: Paramaribo, Suriname.
 Also: Paramaribo
-Choices: Cusco, Peru. ; Asunción, Paraguay.
+Choices: Argentina. Tango, European-style boulevards and steak. ; Arequipa, Peru.
 Why: Paramaribo sits on a river, in a tropical climate and as a national capital, at about 5.9°N, 55.2°W. Place it on the map before you recall the country. Anchor Paramaribo to Suriname first, then to what it is known for.
 
 Type: explain

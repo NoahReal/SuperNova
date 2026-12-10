@@ -59,43 +59,43 @@ Rewilding: Conflicts with local land use.
 Type: short
 Q: Why are forests and peatlands important?
 A: They store large amounts of carbon.
-Choices: Larger, closer islands hold more species. ; Many crops depend on pollination.
+Choices: Many crops depend on pollination. ; Larger, closer islands hold more species.
 Why: Peat stores more per area. Fires can release it.
 
 Type: recall
 Q: What do wetlands do?
 A: Filter water, absorb floods and shelter wildlife.
-Choices: Human demand on nature in land area needed. ; Restoring ecosystems by reintroducing species and processes.
+Choices: A proposed ongoing loss of species due to human activity. ; Human demand on nature in land area needed.
 Why: Often drained for agriculture. Restoration is slow.
 
 Type: recall
 Q: What is maximum sustainable yield?
 A: The largest harvest that can be taken without depleting the stock.
-Choices: Human demand on nature in land area needed. ; Larger areas support more species and resist disturbance.
+Choices: It converts atmospheric nitrogen into forms plants can use. ; Filter water, absorb floods and shelter wildlife.
 Why: Used in fisheries. Overshooting collapses populations.
 
 Type: recall
 Q: What does the ecological footprint measure?
 A: Human demand on nature in land area needed.
-Choices: Larger areas support more species and resist disturbance. ; Effects of predators ripple down through lower levels.
+Choices: Restoring ecosystems by reintroducing species and processes. ; A proposed ongoing loss of species due to human activity.
 Why: Compared with biocapacity. Methods debated.
 
 Type: short
 Q: Why is pollinator decline worrying?
 A: Many crops depend on pollination.
-Choices: They store large amounts of carbon. ; Larger, closer islands hold more species.
+Choices: Larger, closer islands hold more species. ; They store large amounts of carbon.
 Why: Pesticides and habitat loss. Managed bees cannot replace wild ones fully.
 
 Type: recall
 Q: Why is topsoil important?
 A: It holds nutrients and water that crops need.
-Choices: Restoring ecosystems by reintroducing species and processes. ; It isolates small populations and reduces gene flow.
+Choices: It converts atmospheric nitrogen into forms plants can use. ; Restoring ecosystems by reintroducing species and processes.
 Why: Erosion removes it faster than it forms. Cover crops protect it.
 
 Type: recall
 Q: What is rewilding?
 A: Restoring ecosystems by reintroducing species and processes.
-Choices: Larger areas support more species and resist disturbance. ; The largest harvest that can be taken without depleting the stock.
+Choices: It isolates small populations and reduces gene flow. ; It holds nutrients and water that crops need.
 Why: Reintroduce keystone species. Conflicts with local land use.
 
 Type: explain

@@ -56,37 +56,37 @@ Devshirme and Janissaries: Janissaries later became a political force that depos
 Type: recall
 Q: Why was Abbasid Baghdad a center of learning?
 A: Caliphs funded translation of Greek, Persian and Indian works and paper made books cheap.
-Choices: When Britain, France and Israel invaded Egypt after nationalization of the canal, US and Soviet pressure forced withdrawal, exposing the end of their great-power status. ; A 1916 secret British-French plan to divide Ottoman Arab lands into spheres of influence.
+Choices: Ottoman levy of Christian boys raised as Muslim soldiers and officials, including the Janissary corps. ; An oil producers' group, the 1973 embargo quadrupled prices and showed oil as a political weapon.
 Why: Paper mills spread from Samarkand after 751. Political fragmentation weakened the caliphate even as science flourished.
 
 Type: recall
 Q: Name contributions of Al-Khwarizmi and Ibn al-Haytham.
 A: Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
-Choices: The Mongols under Hulagu sacked Baghdad and ended the Abbasid Caliphate. ; Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut.
+Choices: An oil producers' group, the 1973 embargo quadrupled prices and showed oil as a political weapon. ; Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut.
 Why: Their methods moved science toward systematic testing and calculation. Many works reached Europe by Latin translation in Toledo and Sicily.
 
 Type: recall
 Q: What happened in 1258?
 A: The Mongols under Hulagu sacked Baghdad and ended the Abbasid Caliphate.
-Choices: Ottoman modernization from 1839 aiming for legal equality, modern army and bureaucracy. ; Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
+Choices: A 1916 secret British-French plan to divide Ottoman Arab lands into spheres of influence. ; Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
 Why: The city's defenses failed against siege machines and negotiation was refused. Libraries and irrigation were destroyed, and the Islamic center shifted to Cairo.
 
 Type: recall
 Q: Who were the Mamluks?
 A: Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut.
-Choices: The Mongols under Hulagu sacked Baghdad and ended the Abbasid Caliphate. ; Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
+Choices: Mehmed II besieged it in 1453 using giant cannons and a fleet dragged overland. ; An oil producers' group, the 1973 embargo quadrupled prices and showed oil as a political weapon.
 Why: A professional slave army had loyalty to commanders, not to the land. Succession disputes were frequent because no hereditary line ruled.
 
 Type: recall
 Q: How did the Ottomans capture Constantinople?
 A: Mehmed II besieged it in 1453 using giant cannons and a fleet dragged overland.
-Choices: Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics. ; Ottoman levy of Christian boys raised as Muslim soldiers and officials, including the Janissary corps.
+Choices: Ottoman modernization from 1839 aiming for legal equality, modern army and bureaucracy. ; An oil producers' group, the 1973 embargo quadrupled prices and showed oil as a political weapon.
 Why: Gunpowder artillery broke walls that had held for a thousand years. Control of the city ended the Byzantine Empire and gave a capital astride Europe and Asia.
 
 Type: recall
 Q: What was the devshirme?
 A: Ottoman levy of Christian boys raised as Muslim soldiers and officials, including the Janissary corps.
-Choices: Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut. ; Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
+Choices: Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics. ; Ottoman modernization from 1839 aiming for legal equality, modern army and bureaucracy.
 Why: A slave elite had no local family ties and depended on the sultan. Janissaries later became a political force that deposed sultans before being destroyed in 1826.
 
 Type: explain

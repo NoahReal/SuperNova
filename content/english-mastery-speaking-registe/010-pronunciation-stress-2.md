@@ -59,43 +59,43 @@ Quinoa: Spanish loan.
 Type: short
 Q: How is “genre” pronounced?
 A: ZHON-ruh.
-Choices: awl-BEE-it. ; uh-RYE.
+Choices: KEEN-wah. ; LY-brer-ee, not LY-berry.
 Why: Example: Fantasy genre. French loan.
 
 Type: short
 Q: How is “hierarchy” pronounced?
 A: HY-er-ar-kee.
-Choices: Rising intonation at the end. ; rih-SEET, the p is silent.
+Choices: awl-BEE-it. ; SUT-ul, the b is silent.
 Why: Example: The company's hierarchy. Stress is on the first syllable.
 
 Type: short
 Q: How is “epitome” pronounced?
 A: ih-PIT-uh-mee.
-Choices: EYE-lund, the s is silent. ; SEG-way.
+Choices: NITE, the k is silent. ; KUMF-ter-bul, often with three syllables.
 Why: Example: She is the epitome of grace. Not epi-tome.
 
 Type: short
 Q: How is “mischievous” pronounced?
 A: MIS-chih-vus, three syllables.
-Choices: ih-PIT-uh-mee. ; LY-brer-ee, not LY-berry.
+Choices: WENZ-day. ; Noun: REcord, verb: reCORD.
 Why: Example: A mischievous grin. Not mis-CHEE-vee-us.
 
 Type: short
 Q: How is “nuclear” pronounced in standard English?
 A: NOO-klee-er.
-Choices: EYE-lund, the s is silent. ; rih-SEET, the p is silent.
+Choices: FEB-roo-air-ee, or FEB-yoo-air-ee. ; ZHON-ruh.
 Why: Example: Nuclear power. Nucular is considered non-standard.
 
 Type: short
 Q: How is “segue” pronounced?
 A: SEG-way.
-Choices: EYE-lund, the s is silent. ; HY-er-ar-kee.
+Choices: ZHON-ruh. ; KUMF-ter-bul, often with three syllables.
 Why: Example: A smooth segue into the next topic. Italian origin.
 
 Type: short
 Q: How is “quinoa” pronounced?
 A: KEEN-wah.
-Choices: KUMF-ter-bul, often with three syllables. ; NOO-klee-er.
+Choices: MIS-chih-vus, three syllables. ; SUT-ul, the b is silent.
 Why: Example: Quinoa salad. Spanish loan.
 
 Type: explain

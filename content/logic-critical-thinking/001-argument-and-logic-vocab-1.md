@@ -32,42 +32,42 @@ Sound argument: A valid argument with true premises.
 Type: short
 Q: Which item fits this description: All humans are mortal, Socrates is human, so Socrates is mortal
 A: Argument
-Choices: Sound argument ; Conditional
+Choices: Sufficient condition ; Occam's razor
 
 Type: short
 Q: Which item fits this description: A statement offered as a reason for accepting a conclusion
 A: Premise
-Choices: Soundness versus validity ; Sound argument
+Choices: Modus tollens ; Burden of proof
 
 Type: short
 Q: Which item fits this description: The statement an argument is trying to establish
 A: Conclusion
-Choices: Argument ; Inductive generalization
+Choices: Law of non-contradiction ; Argument from analogy
 
 Type: short
 Q: Which item fits this description: An argument whose conclusion follows with necessity if the premises are true
 A: Deductive argument
-Choices: Valid argument ; Occam's razor
+Choices: Dilemma ; Sufficient condition
 
 Type: short
 Q: Which item fits this description: An argument whose premises make the conclusion probable, not certain
 A: Inductive argument
-Choices: Universal quantifier ; Sound argument
+Choices: Inductive generalization ; Hanlon's razor
 
 Type: short
 Q: Which item fits this description: Inferring the best explanation for the evidence
 A: Abductive reasoning
-Choices: Modus tollens ; Inference to the best explanation
+Choices: Law of identity ; Denying the antecedent
 
 Type: short
 Q: Which item fits this description: An argument whose conclusion must be true if the premises are
 A: Valid argument
-Choices: Modus tollens ; Sufficient condition
+Choices: Abductive reasoning ; Law of identity
 
 Type: short
 Q: Which item fits this description: A valid argument with true premises
 A: Sound argument
-Choices: Reductio ad absurdum ; Conclusion
+Choices: Inductive generalization ; Conclusion
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Argument, Premise, Conclusion, Deductive argument).

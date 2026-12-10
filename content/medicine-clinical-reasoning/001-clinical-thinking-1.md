@@ -62,43 +62,43 @@ Vital signs: One value in isolation misleads; trends matter.
 Type: recall
 Q: What is a differential diagnosis?
 A: A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests.
-Choices: Airway, breathing and circulation, checked in that order. ; Weigh each intervention's risks against benefits, avoiding unnecessary treatment.
+Choices: Resistant bacteria survive treatment and share genes. ; It yields the diagnosis in most cases before any test is ordered.
 Why: Clinicians weigh likelihood and danger together. Anchoring on the first idea causes missed diagnoses.
 
 Type: recall
 Q: Why is the patient history so important?
 A: It yields the diagnosis in most cases before any test is ordered.
-Choices: A life-threatening organ dysfunction caused by the body's response to infection. ; Early detection improves treatment for some cancers, like colon and cervical.
+Choices: They don't work and push bacteria toward resistance. ; One drug can raise or lower another's effect, as grapefruit does with some statins.
 Why: Pattern of onset, duration and triggers points to causes. Rushed histories miss key clues.
 
 Type: recall
 Q: What do sensitivity and specificity measure?
 A: Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears.
-Choices: One drug can raise or lower another's effect, as grapefruit does with some statins. ; It may signal heart attack, clot or aortic tear, which are time-critical.
+Choices: How many patients must be treated for one to benefit. ; PPV falls when prevalence is low, so most positives are false.
 Why: They describe the test, independent of prevalence. Screening rare diseases with imperfect tests yields many false positives.
 
 Type: recall
 Q: Why does a positive test often mean little for a rare disease?
 A: PPV falls when prevalence is low, so most positives are false.
-Choices: A life-threatening organ dysfunction caused by the body's response to infection. ; Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation.
+Choices: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation. ; A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests.
 Why: Bayes' rule links prevalence and test accuracy. Ignoring base rates drives overtreatment.
 
 Type: recall
 Q: What is triage?
 A: Sorting patients by urgency so the sickest are treated first.
-Choices: Timing matches when immunity is needed and responds best. ; PPV falls when prevalence is low, so most positives are false.
+Choices: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency. ; A patient agrees to treatment after understanding risks, benefits and alternatives.
 Why: Limited staff and beds require priority rules. Under-triage risks deaths, over-triage clogs care.
 
 Type: recall
 Q: What are the ABCs of emergency care?
 A: Airway, breathing and circulation, checked in that order.
-Choices: A life-threatening organ dysfunction caused by the body's response to infection. ; Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency.
+Choices: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency. ; Sorting patients by urgency so the sickest are treated first.
 Why: Each failure kills faster than the next. Skipping to the obvious injury misses airway threats.
 
 Type: recall
 Q: What are the main vital signs?
 A: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation.
-Choices: A life-threatening organ dysfunction caused by the body's response to infection. ; It yields the diagnosis in most cases before any test is ordered.
+Choices: A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. ; A patient agrees to treatment after understanding risks, benefits and alternatives.
 Why: Changes warn of deterioration early. One value in isolation misleads, trends matter.
 
 Type: explain

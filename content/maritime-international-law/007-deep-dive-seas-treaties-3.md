@@ -59,43 +59,43 @@ Environmental treaties: Violations often go unpunished.
 Type: short
 Q: What do the Hague Conventions regulate?
 A: Rules of war and dispute settlement.
-Choices: Ships must help people in distress. ; Navigation, overflight, laying cables and fishing.
+Choices: Illegal, unreported and unregulated fishing. ; Ships must help people in distress.
 Why: They date from 1899 and 1907. Enforcement is weak.
 
 Type: recall
 Q: What is the law of armed conflict?
 A: Rules protecting civilians and limiting weapons and methods.
-Choices: Ship pollution from oil, sewage and garbage. ; Inspecting foreign ships in a country's ports for safety.
+Choices: States can't be sued in another country's courts without consent. ; Handing a suspect to another state for trial.
 Why: Combatants must distinguish targets. Violations are hard to punish.
 
 Type: recall
 Q: What is sovereign immunity?
 A: States can't be sued in another country's courts without consent.
-Choices: The International Tribunal for the Law of the Sea settles disputes under UNCLOS. ; Under UNCLOS, states file continental shelf claims.
+Choices: A ship's right to cross another state's territorial sea if not harmful. ; Waters enclosed by an island chain, under the state's sovereignty.
 Why: There are commercial exceptions. It can block remedies.
 
 Type: recall
 Q: What is extradition?
 A: Handing a suspect to another state for trial.
-Choices: Waters enclosed by an island chain, under the state's sovereignty. ; The International Tribunal for the Law of the Sea settles disputes under UNCLOS.
+Choices: Inspecting foreign ships in a country's ports for safety. ; It must regulate safety, labour and pollution on its ships.
 Why: It needs a treaty. Political offences are excluded.
 
 Type: recall
 Q: What are jus cogens norms?
 A: Fundamental rules like the ban on genocide that no treaty can override.
-Choices: Rules protecting civilians and limiting weapons and methods. ; Under UNCLOS, states file continental shelf claims.
+Choices: By agreement or equidistance, adjusted for fairness. ; It must regulate safety, labour and pollution on its ships.
 Why: They bind all states. The list is debated.
 
 Type: recall
 Q: What is the SUA Convention?
 A: A treaty criminalising acts against ship safety.
-Choices: The International Tribunal for the Law of the Sea settles disputes under UNCLOS. ; A ship's right to cross another state's territorial sea if not harmful.
+Choices: Japan, China and Taiwan claim islands in the East China Sea. ; Under UNCLOS, states file continental shelf claims.
 Why: It covers hijacking. Enforcement relies on states.
 
 Type: recall
 Q: What does MARPOL regulate?
 A: Ship pollution from oil, sewage and garbage.
-Choices: They set catch limits for shared fish stocks. ; An area up to 24 nautical miles where a state can enforce customs and immigration laws.
+Choices: Japan, China and Taiwan claim islands in the East China Sea. ; Handing a suspect to another state for trial.
 Why: It sets discharge limits. Violations often go unpunished.
 
 Type: explain

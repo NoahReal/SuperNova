@@ -50,7 +50,7 @@ Tort: Confusing torts with breach of contract.
 Type: recall
 Q: What are the main sources of law in Canada?
 A: Statutes, regulations and judicial decisions (common law), with Quebec civil law in private matters.
-Choices: Civil resolves private disputes on a balance of probabilities, criminal punishes wrongs against society beyond a reasonable doubt. ; A civil wrong causing harm, remedied by damages.
+Choices: A civil wrong causing harm, remedied by damages. ; Civil resolves private disputes on a balance of probabilities, criminal punishes wrongs against society beyond a reasonable doubt.
 Why: Cases are applied as precedent. Ignoring precedent or provincial differences.
 
 Type: short
@@ -61,13 +61,13 @@ Why: Every contract problem starts here. Missing consideration or intent.
 Type: recall
 Q: Is a shop price tag an offer?
 A: Usually an invitation to treat, the customer makes the offer.
-Choices: Civil resolves private disputes on a balance of probabilities, criminal punishes wrongs against society beyond a reasonable doubt. ; A civil wrong causing harm, remedied by damages.
+Choices: Statutes, regulations and judicial decisions (common law), with Quebec civil law in private matters. ; Civil resolves private disputes on a balance of probabilities, criminal punishes wrongs against society beyond a reasonable doubt.
 Why: Formation questions turn on this. Treating advertisements as binding offers.
 
 Type: recall
 Q: How do civil and criminal law differ?
 A: Civil resolves private disputes on a balance of probabilities, criminal punishes wrongs against society beyond a reasonable doubt.
-Choices: A civil wrong causing harm, remedied by damages. ; Statutes, regulations and judicial decisions (common law), with Quebec civil law in private matters.
+Choices: A civil wrong causing harm, remedied by damages. ; Usually an invitation to treat, the customer makes the offer.
 Why: Course units are built on this split. Mixing standards of proof.
 
 Type: recall

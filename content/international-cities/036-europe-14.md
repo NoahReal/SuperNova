@@ -72,65 +72,65 @@ Type: short
 Q: Which city is known for this: atatürk's mausoleum and the republic's capital?
 A: Ankara, Turkey.
 Also: Ankara
-Choices: Düsseldorf, Germany. ; Milan, Italy.
+Choices: Vienna, Austria. ; Brno, Czechia.
 Why: Ankara sits on open plains and as a national capital, at about 39.9°N, 32.85°E. Place it on the map before you recall the country. Anchor Ankara to Turkey first, then to what it is known for.
 
 Type: recall
 Q: Where is Moscow, and what is it best known for?
 A: Russia. The Kremlin, Red Square and St. Basil's.
-Choices: France. The world's wine capital on the Garonne. ; United Kingdom. Scotland's largest city, Victorian architecture and music.
+Choices: Italy. An old maritime republic and the birthplace of Columbus. ; Moldova. The Moldovan capital in wine country.
 Why: Moscow sits on a river, with a big skyline, with a historic old town and as a national capital, at about 55.75°N, 37.6°E. Place it on the map before you recall the country. Anchor Moscow to Russia first, then to Saint Basil's Cathedral.
 
 Type: short
 Q: Where is Kyiv, and what is it best known for?
 A: Ukraine. Golden-domed monasteries on the Dnieper.
-Choices: Glasgow, United Kingdom. ; Stuttgart, Germany.
+Choices: Innsbruck, Austria. ; Split, Croatia.
 Why: Kyiv sits on a river, with a historic old town and as a national capital, at about 50.45°N, 30.5°E. Place it on the map before you recall the country. Anchor Kyiv to Ukraine first, then to Saint Sophia Cathedral.
 
 Type: short
 Q: Where is Minsk, and what is it best known for?
 A: Belarus. A broad Soviet-planned capital.
-Choices: Seville, Spain. ; Sarajevo, Bosnia and Herzegovina.
+Choices: Santiago de Compostela, Spain. ; Valencia, Spain.
 Why: Minsk sits on open plains and as a national capital, at about 53.9°N, 27.55°E. Place it on the map before you recall the country. Anchor Minsk to Belarus first, then to what it is known for.
 
 Type: recall
 Q: Where is Chișinău, and what is it best known for?
 A: Moldova. The Moldovan capital in wine country.
-Choices: Spain. Flamenco, orange trees and the Alcázar. ; Luxembourg. A fortress-capital and a banking centre.
+Choices: France. The gastronomic capital at the Rhône and Saône. ; Spain. Paella's birthplace and the City of Arts and Sciences.
 Why: Chișinău sits on open plains and as a national capital, at about 47°N, 28.85°E. Place it on the map before you recall the country. Anchor Chișinău to Moldova first, then to what it is known for.
 
 Type: recall
 Q: Where is Pisa, and what is it best known for?
 A: Italy. The Leaning Tower in the Piazza dei Miracoli.
-Choices: Albania. Colourfully painted buildings, the capital of Albania. ; Greece. The Acropolis, the Parthenon and democracy's birthplace.
+Choices: Norway. Fjord capital with the Nobel Peace Prize ceremony. ; Finland. Design, saunas and the Baltic harbour.
 Why: Pisa sits with a historic old town and on a river, at about 43.7°N, 10.4°E. Place it on the map before you recall the country. Anchor Pisa to Italy first, then to Leaning Tower of Pisa.
 
 Type: short
 Q: Which city is known for this: peter the Great's canal-laced capital and the Hermitage?
 A: Saint Petersburg, Russia.
 Also: Saint Petersburg
-Choices: Budapest, Hungary. ; Ankara, Turkey.
+Choices: Zurich, Switzerland. ; Madrid, Spain.
 Why: Saint Petersburg sits on a river, on a coast and with a historic old town, at about 59.9°N, 30.3°E. Place it on the map before you recall the country. Anchor Saint Petersburg to Russia first, then to Hermitage Museum.
 
 Type: short
 Q: Which city is known for this: golden-domed monasteries on the Dnieper?
 A: Kyiv, Ukraine.
 Also: Kyiv
-Choices: Geneva, Switzerland. ; Tirana, Albania.
+Choices: Cologne, Germany. ; Cork, Ireland.
 Why: Kyiv sits on a river, with a historic old town and as a national capital, at about 50.45°N, 30.5°E. Place it on the map before you recall the country. Anchor Kyiv to Ukraine first, then to Saint Sophia Cathedral.
 
 Type: short
 Q: Which city is known for this: a broad Soviet-planned capital?
 A: Minsk, Belarus.
 Also: Minsk
-Choices: Venice, Italy. ; Pisa, Italy.
+Choices: Austria. Mozart's birthplace under a fortress. ; Austria. Old-town Renaissance courtyards and design.
 Why: Minsk sits on open plains and as a national capital, at about 53.9°N, 27.55°E. Place it on the map before you recall the country. Anchor Minsk to Belarus first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a tiny city-state famous for a Grand Prix and a casino?
 A: Monaco, Monaco.
 Also: Monaco
-Choices: Manchester, United Kingdom. ; Italy. Fashion, finance and the Duomo.
+Choices: Cologne, Germany. ; Istanbul, Turkey.
 Why: Monaco sits on a coast, with a big skyline and as a national capital, at about 43.7°N, 7.4°E. Place it on the map before you recall the country. Anchor Monaco to Monaco first, then to what it is known for.
 
 Type: explain

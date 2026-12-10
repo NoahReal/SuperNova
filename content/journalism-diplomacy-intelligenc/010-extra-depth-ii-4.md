@@ -65,49 +65,49 @@ OSINT: Secret.
 Type: short
 Q: What is track two diplomacy?
 A: Unofficial dialogue between non-government actors.
-Choices: It holds power to account. ; Intelligence from intercepted signals.
+Choices: Influence through force or economic pressure. ; A binding agreement between states.
 Why: Back channel. Official.
 
 Type: short
 Q: What is a summit?
 A: A meeting of heads of state.
-Choices: To prevent abuse and ensure accountability. ; Helps parties reach agreement.
+Choices: Verifies claims before or after publication. ; Who, what, when, where and why.
 Why: High level. Embassy.
 
 Type: short
 Q: What are sanctions?
 A: Penalties imposed to change behaviour.
-Choices: It holds power to account. ; Intelligence from human sources.
+Choices: Disinformation is spread deliberately. ; Diplomatic immunity and embassy inviolability.
 Why: Economic. Treaties.
 
 Type: short
 Q: What does a mediator do in diplomacy?
 A: Helps parties reach agreement.
-Choices: It corroborates facts. ; Intelligence from open sources.
+Choices: Penalties imposed to change behaviour. ; Compare sources and check evidence.
 Why: Neutral. Judge.
 
 Type: short
 Q: What is the intelligence cycle?
 A: Planning, collection, processing, analysis and dissemination.
-Choices: A meeting of heads of state. ; Favouring evidence that fits prior beliefs.
+Choices: Compare sources and check evidence. ; Penalties imposed to change behaviour.
 Why: Process. Random.
 
 Type: short
 Q: What is HUMINT?
 A: Intelligence from human sources.
-Choices: Favouring evidence that fits prior beliefs. ; Diplomatic immunity and embassy inviolability.
+Choices: Information not to be published. ; Influence through attraction rather than coercion.
 Why: Spies. Satellites.
 
 Type: short
 Q: What is SIGINT?
 A: Intelligence from intercepted signals.
-Choices: Compare sources and check evidence. ; A diplomat declared unwelcome and expelled.
+Choices: To avoid ambiguity in judgments. ; Who, what, when, where and why.
 Why: NSA. Human.
 
 Type: short
 Q: What is OSINT?
 A: Intelligence from open sources.
-Choices: A meeting of heads of state. ; A binding agreement between states.
+Choices: Statements can be quoted and attributed. ; Disinformation is spread deliberately.
 Why: Public. Secret.
 
 Type: explain

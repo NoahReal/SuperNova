@@ -71,52 +71,52 @@ Who was the winner of UEFA Women's Champions League 2019? Lyon.
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 2000?
 A: Real Madrid
-Choices: Ballon d'Or (men) 1958 ; UEFA Women's Euro 2022
+Choices: Flamengo ; FIFA Women's World Cup 1991
 
 Type: recall
 Q: Which championship fits this description: Bayer Leverkusen
 A: European Cup / UEFA Champions League 2002
-Choices: European Cup / UEFA Champions League 1967 ; European Cup / UEFA Champions League 2003
+Choices: European Cup / UEFA Champions League 2001 ; European Cup / UEFA Champions League 2003
 
 Type: recall
 Q: Which championship fits this description: 'Miracle of Istanbul' comeback from 3-0 down
 A: European Cup / UEFA Champions League 2005
-Choices: European Cup / UEFA Champions League 1992 ; European Cup / UEFA Champions League 1988
+Choices: European Cup / UEFA Champions League 2001 ; European Cup / UEFA Champions League 2016
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 2008?
 A: Manchester United
-Choices: Eintracht Frankfurt ; Ballon d'Or Féminin (women) 2018
+Choices: Aston Villa ; Africa Cup of Nations (AFCON) 2004
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 2011?
 A: Barcelona
-Choices: Ballon d'Or (men) 1961 ; Premier League (England) 2015-16
+Choices: Serie A (Italy) 2019-20 ; Seattle Sounders
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 2014?
 A: Real Madrid
-Choices: Juventus ; Copa América 2001
+Choices: Lionel Messi (Argentina) ; Alfredo Di Stéfano (Spain)
 
 Type: recall
 Q: Which championship fits this description: Start of three in a row
 A: European Cup / UEFA Champions League 2016
-Choices: European Cup / UEFA Champions League 2005 ; European Cup / UEFA Champions League 1970
+Choices: European Cup / UEFA Champions League 2012 ; European Cup / UEFA Champions League 2002
 
 Type: recall
 Q: Which championship fits this description: Tottenham Hotspur
 A: European Cup / UEFA Champions League 2019
-Choices: European Cup / UEFA Champions League 1999 ; European Cup / UEFA Champions League 2023
+Choices: European Cup / UEFA Champions League 2012 ; European Cup / UEFA Champions League 2001
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 2022?
 A: Real Madrid
-Choices: Ballon d'Or (men) 2026 ; Ballon d'Or Féminin (women) 2019
+Choices: Africa Cup of Nations (AFCON) 2023 ; Ballon d'Or (men) 1995
 
 Type: recall
 Q: Which championship fits this description: Beat Inter 5-0 in the final
 A: European Cup / UEFA Champions League 2025
-Choices: European Cup / UEFA Champions League 1992 ; European Cup / UEFA Champions League 1970
+Choices: European Cup / UEFA Champions League 1992 ; European Cup / UEFA Champions League 1958
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200).

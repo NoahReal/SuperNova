@@ -65,49 +65,49 @@ Salt: Adds sweetness.
 Type: short
 Q: What makes sourdough sour?
 A: Lactic acid bacteria in the starter.
-Choices: Sharp knives are safer and cleaner. ; Baking soda plus acid and starch.
+Choices: Brightens and balances flavour. ; No, it creates flavour through browning.
 Why: Wild yeast. Vinegar.
 
 Type: short
 Q: Why brine meat?
 A: Salt helps retain moisture and season.
-Choices: Collagen converts to gelatin. ; Onion, carrot and celery base.
+Choices: Briefly boiling then chilling vegetables. ; No, it creates flavour through browning.
 Why: Juicier. Dries.
 
 Type: short
 Q: Why rest cooked meat?
 A: Juices redistribute.
-Choices: Slow cooking in liquid after searing. ; Gives astringency and structure.
+Choices: Salt helps retain moisture and season. ; It suppresses bitterness and boosts taste.
 Why: Less loss. Cool.
 
 Type: short
 Q: Does searing seal in juices?
 A: No, it creates flavour through browning.
-Choices: 4 to 60 degrees Celsius. ; Milk is curdled, drained and aged.
+Choices: Lactic acid bacteria in the starter. ; Juices redistribute.
 Why: Myth. Yes.
 
 Type: short
 Q: What temperature is safe for chicken?
 A: 74 degrees Celsius.
-Choices: Lactic acid bacteria in the starter. ; Brightens and balances flavour.
+Choices: Microbial growth and shelf life. ; Simmering bones and aromatics slowly.
 Why: Use a thermometer. 60.
 
 Type: short
 Q: What is the food danger zone?
 A: 4 to 60 degrees Celsius.
-Choices: Five. ; Sweet, sour, salty, bitter and umami.
+Choices: Gives astringency and structure. ; Salt helps retain moisture and season.
 Why: Bacteria grow fast. Freezer.
 
 Type: recall
 Q: How prevent cross-contamination?
 A: Separate raw and cooked foods and clean tools.
-Choices: A protein network formed from wheat flour and water. ; Spices come from seeds, bark or roots, herbs from leaves.
+Choices: Microbes converting sugars into acids, gas or alcohol. ; Spices come from seeds, bark or roots, herbs from leaves.
 Why: Safety. Rinse meat.
 
 Type: short
 Q: Why does salt enhance flavour?
 A: It suppresses bitterness and boosts taste.
-Choices: Five. ; Briefly boiling then chilling vegetables.
+Choices: Sweet, sour, salty, bitter and umami. ; Browning of sugar from heat.
 Why: Season. Adds sweetness.
 
 Type: explain
