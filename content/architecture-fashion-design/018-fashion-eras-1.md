@@ -1,0 +1,60 @@
+---
+id: fashion-eras-1
+title: Victorian, Edwardian and 4 more
+unit: fashion-eras
+visuals: cmap:Victorian ; Edwardian ; Roaring Twenties ; 1930s–40s ; New Look ; Swinging Sixties | links
+---
+
+## Why it matters
+
+Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
+
+## The basic idea
+
+Victorian: Corsets, crinolines, bustles.
+
+Edwardian: S-bend corset, large hats.
+
+Roaring Twenties: Flapper dresses, bobbed hair, dropped waists.
+
+1930s–40s: Bias-cut gowns; wartime rationing and utility clothing.
+
+New Look: Dior's full skirts; poodle skirts and greasers.
+
+Swinging Sixties: Miniskirts (Mary Quant), mod style, Twiggy.
+
+## Questions
+
+Type: short
+Q: Which fashion era fits this description: Corsets, crinolines, bustles.
+A: Victorian
+Choices: Edwardian ; Athleisure and streetwear
+
+Type: short
+Q: Which fashion era fits this description: S-bend corset, large hats.
+A: Edwardian
+Choices: Hippie and disco ; Quiet luxury and resale
+
+Type: short
+Q: Which fashion era fits this description: Flapper dresses, bobbed hair, dropped waists.
+A: Roaring Twenties
+Choices: Victorian ; Y2K
+
+Type: short
+Q: Which fashion era fits this description: Bias-cut gowns, wartime rationing and utility clothing.
+A: 1930s–40s
+Choices: New Look ; Y2K
+
+Type: short
+Q: Which fashion era fits this description: Dior's full skirts, poodle skirts and greasers.
+A: New Look
+Choices: Swinging Sixties ; Athleisure and streetwear
+
+Type: short
+Q: Which fashion era fits this description: Miniskirts (Mary Quant), mod style, Twiggy.
+A: Swinging Sixties
+Choices: 1930s–40s ; Victorian
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Victorian, Edwardian, Roaring Twenties, 1930s–40s).
+Model: Victorian: Corsets, crinolines, bustles. Edwardian: S-bend corset, large hats. Roaring Twenties: Flapper dresses, bobbed hair, dropped waists.

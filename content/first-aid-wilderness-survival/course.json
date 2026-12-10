@@ -1,0 +1,27 @@
+{
+ "id": "first-aid-wilderness-survival",
+ "title": "First Aid & Wilderness Survival",
+ "promise": "The first-minute decisions that save lives indoors and outdoors.",
+ "accent": "#7a5a2f",
+ "group": "Life Skills",
+ "order": 10173,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "emergencies-survival",
+   "title": "Emergencies & Survival",
+   "question": "What should you know about emergencies & survival?"
+  },
+  {
+   "id": "deep-dive-emergencies",
+   "title": "Deep Dive: Emergencies",
+   "question": "What should you know about deep dive: emergencies?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

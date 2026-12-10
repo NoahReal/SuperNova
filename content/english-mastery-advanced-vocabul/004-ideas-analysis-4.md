@@ -1,0 +1,103 @@
+---
+id: ideas-analysis-4
+title: Substantiate, Corroborate and 5 more
+unit: ideas-analysis
+visuals: cmap:Substantiate ; Corroborate ; Juxtapose ; Conflate ; Delineate ; Extrapolate ; Circumvent | links
+builds_on: ideas-analysis-3
+---
+
+## The basic idea
+
+What does “substantiate” (sub-STAN-shee-ayt) mean? To provide evidence supporting a claim.
+
+What does “corroborate” (kuh-ROB-uh-rayt) mean? To confirm or support a statement with additional evidence.
+
+What does “juxtapose” (JUK-stuh-pohz) mean? To place two things side by side to highlight a contrast.
+
+What does “conflate” (kun-FLAYT) mean? To combine two separate things into one, wrongly.
+
+What does “delineate” (dih-LIN-ee-ayt) mean? To describe or outline something precisely.
+
+What does “extrapolate” (ik-STRAP-uh-layt) mean? To estimate or conclude something by extending known facts.
+
+What does “circumvent” (SUR-kum-vent) mean? To find a way around a rule or obstacle.
+
+## How it works
+
+Substantiate: Example: Can you substantiate that figure?
+
+Corroborate: Example: Two witnesses corroborated her account.
+
+Juxtapose: Example: The film juxtaposes wealth and poverty.
+
+Conflate: Example: Don't conflate correlation with causation.
+
+Delineate: Example: The contract delineates each party's duties.
+
+Extrapolate: Example: We extrapolated next year's sales from trends.
+
+Circumvent: Example: They circumvented the ban by using a loophole.
+
+## Watch out for
+
+Substantiate: Formal; common in law and research.
+
+Corroborate: Adds support; it does not prove alone.
+
+Juxtapose: Common in arts and analysis.
+
+Conflate: Implies a mistake.
+
+Delineate: Formal; used for boundaries and roles.
+
+Extrapolate: Risky when conditions change.
+
+Circumvent: Often slightly negative when applied to rules.
+
+## Questions
+
+Type: short
+Q: What does “substantiate” (sub-STAN-shee-ayt) mean?
+A: To provide evidence supporting a claim.
+Choices: Very weak or slight. ; Showing great attention to detail.
+Why: Example: Can you substantiate that figure? Formal, common in law and research.
+
+Type: recall
+Q: What does “corroborate” (kuh-ROB-uh-rayt) mean?
+A: To confirm or support a statement with additional evidence.
+Choices: Making a certain outcome likely or possible. ; To make something less severe or harmful.
+Why: Example: Two witnesses corroborated her account. Adds support, it does not prove alone.
+
+Type: recall
+Q: What does “juxtapose” (JUK-stuh-pohz) mean?
+A: To place two things side by side to highlight a contrast.
+Choices: Understood by only a small, specialized group. ; Having mixed or conflicting feelings about something.
+Why: Example: The film juxtaposes wealth and poverty. Common in arts and analysis.
+
+Type: recall
+Q: What does “conflate” (kun-FLAYT) mean?
+A: To combine two separate things into one, wrongly.
+Choices: To confirm or support a statement with additional evidence. ; To make something deliberately unclear or confusing.
+Why: Example: Don't conflate correlation with causation. Implies a mistake.
+
+Type: short
+Q: What does “delineate” (dih-LIN-ee-ayt) mean?
+A: To describe or outline something precisely.
+Choices: Showing great attention to detail. ; Lasting a very short time.
+Why: Example: The contract delineates each party's duties. Formal, used for boundaries and roles.
+
+Type: recall
+Q: What does “extrapolate” (ik-STRAP-uh-layt) mean?
+A: To estimate or conclude something by extending known facts.
+Choices: To make something less severe or harmful. ; Making a certain outcome likely or possible.
+Why: Example: We extrapolated next year's sales from trends. Risky when conditions change.
+
+Type: recall
+Q: What does “circumvent” (SUR-kum-vent) mean?
+A: To find a way around a rule or obstacle.
+Choices: Stated or appearing to be true, but not necessarily so. ; To place two things side by side to highlight a contrast.
+Why: Example: They circumvented the ban by using a loophole. Often slightly negative when applied to rules.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Substantiate, Corroborate, Juxtapose, Conflate).
+Model: What does “substantiate” (sub-STAN-shee-ayt) mean? To provide evidence supporting a claim. What does “corroborate” (kuh-ROB-uh-rayt) mean? To confirm or support a statement with additional evidence. What does “juxtapose” (JUK-stuh-pohz) mean? To place two things side by side to highlight a contrast.

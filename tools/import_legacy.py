@@ -1,0 +1,196 @@
+"""Turn every subject of the old Supernova (legacy/data.json) into a course in the new format.
+
+Run:  python3 tools/import_legacy.py   then   python3 tools/build.py
+
+Each old subject becomes a course, each of its decks a unit, and its cards are grouped into
+lessons of a few cards each. A lesson's text is written from its cards (answer, how it works,
+what to watch out for), and the cards become its questions. Every lesson gets a concept map of
+what it covers, and lessons that name countries also get a map.
+
+Hand-written courses (religions, history, philosophy) are never touched: only folders this
+script made (they hold a .imported marker) are rewritten.
+"""
+import json, math, os, re, shutil, sys, unicodedata, random
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONTENT = os.path.join(ROOT, 'content')
+LEG = json.load(open(os.path.join(ROOT, 'legacy', 'data.json'), encoding='utf-8'))
+WORLD = json.load(open(os.path.join(ROOT, 'legacy', 'map.json'), encoding='utf-8'))
+COUNTRIES = sorted(WORLD, key=len, reverse=True)
+
+SKIP = {'Religious Studies'}           # already the World Religions course and its reference
+RENAME = {'History': 'History Essentials', 'History II': 'History Essentials II'}
+GROUP_ORDER = ['Sports', 'Geography', 'History', 'Humanities', 'Languages & Linguistics', 'English Mastery', 'Science',
+               'Society', 'Culture', 'Strategy & Games', 'Life Skills', 'Professions & Trade Craft', 'Pre-Course Foundations',
+               'Logistics & Infrastructure', 'Hidden Industry Economics', 'Geopolitics, Geography & Law', 'Everyday Systems']
+ACCENTS = {'Sports': '#2f6f4f', 'Geography': '#2f5d7c', 'History': '#7a4f2a', 'Humanities': '#5b4a7a', 'Science': '#2a6b73',
+           'Society': '#6b5a2a', 'Culture': '#8a3f5a', 'Languages & Linguistics': '#4a6a2f', 'English Mastery': '#4a6a2f',
+           'Strategy & Games': '#3f4a5a', 'Life Skills': '#7a5a2f', 'Professions & Trade Craft': '#4f5f6f',
+           'Pre-Course Foundations': '#5a5f2a', 'Logistics & Infrastructure': '#2f4f6f', 'Hidden Industry Economics': '#6f4f2f',
+           'Geopolitics, Geography & Law': '#2f5f5f', 'Everyday Systems': '#5f4f6f'}
+MAX_LESSONS_PER_UNIT, MAX_Q = 15, 10
+EMOJI = re.compile('[\U0001F000-\U0001FAFF☀-➿️‍]')
+
+def clean(s):
+    s = EMOJI.sub('', str(s or '')).replace('\n', ' ').strip()
+    return re.sub(r'\s+', ' ', s)
+
+def slug(s, n=40):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:n].strip('-') or 'x'
+
+def sentence(s):
+    s = clean(s)
+    if s and s[-1] not in '.?!': s += '.'
+    return s[:1].upper() + s[1:] if s else s
+
+def field(s):  # one line, no characters that break the question format
+    return clean(s).replace(';', ',')
+
+PREFIX = re.compile(r'^(Which|What|Who|Name the)\s+[\w\s,&/()-]{0,40}?\s+(fits|matches|is described by|is known for)\s+(this|the following)\s*(description|clue)?\s*:\s*', re.I)
+
+def untrunc(q):
+    """The old questions were cut at 200 characters: drop a half sentence left at the end."""
+    q = clean(q)
+    if len(q) >= 190 and q[-1] not in '.?!)"':
+        cut = q.rfind('. ')
+        if cut > len(q) // 3: q = q[:cut + 1]
+    return q
+
+def fact(card):
+    """One plain statement of what the card teaches."""
+    t, q, a = clean(card.get('t')), untrunc(card.get('question')), clean(card.get('answer'))
+    if len(a.split()) <= 6 and PREFIX.match(q):  # 'Which club fits this description: ...' -> the description is the content
+        return f'{a}: {sentence(PREFIX.sub("", q).rstrip("?"))}'
+    return f'{sentence(q)} {sentence(a)}' 
+
+def base(t):
+    return re.split(r':\s*(clue|who and when|where|when)\b', clean(t), flags=re.I)[0].strip()
+
+def countries_in(text):
+    found, low = [], ' ' + text.lower() + ' '
+    for c in COUNTRIES:
+        if len(c) > 3 and re.search(r'[^a-z]' + re.escape(c.lower()) + r'[^a-z]', low) and not any(c in f for f in found):
+            found.append(c)
+    return found[:12]
+
+def chunk(cards):
+    n = len(cards)
+    k = min(MAX_LESSONS_PER_UNIT, max(1, math.ceil(n / 8)))
+    size = math.ceil(n / k)
+    parts = [cards[i:i + size] for i in range(0, n, size)]
+    if len(parts) > 1 and len(parts[-1]) < 3: parts[-2] += parts.pop()
+    return parts
+
+def title_for(cards):
+    ts = []
+    for c in cards:
+        b = base(c.get('t') or c.get('answer'))
+        if b and b not in ts: ts.append(b)
+    ts = [t if len(t) <= 34 else t[:32].rsplit(' ', 1)[0] + '…' for t in ts]
+    if len(ts) == 1: return ts[0]
+    if len(ts) <= 3: return ', '.join(ts[:-1]) + ' and ' + ts[-1]
+    return f'{ts[0]}, {ts[1]} and {len(ts) - 2} more'
+
+def question(card, pool, rng):
+    a = field(card.get('answer'))
+    if not a or not card.get('question'): return None
+    short = len(a.split()) <= 6
+    others = [x for x in pool if x != a and (len(x.split()) <= 6) == short]
+    rng.shuffle(others)
+    why = ' '.join(sentence(x) for x in (card.get('mechanism'), card.get('commonTrap') or card.get('tradeoff')) if clean(x))
+    lines = [f'Type: {"short" if short else "recall"}', f'Q: {field(untrunc(card["question"]))}', f'A: {a}']
+    t = base(card.get('t') or '')
+    if short and t and t.lower() != a.lower() and len(t.split()) <= 6 and t.lower() in a.lower(): lines.append(f'Also: {field(t)}')
+    if len(others) >= 2: lines.append(f'Choices: {field(others[0])} ; {field(others[1])}')
+    if why: lines.append(f'Why: {field(why)}')
+    return '\n'.join(lines)
+
+def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, pool, first):
+    seen, uniq = set(), []
+    for c in cards:
+        b = base(c.get('t') or c.get('answer')).lower()
+        if b not in seen: seen.add(b); uniq.append(c)
+    topics = [field(base(c.get('t') or c.get('answer')))[:40] for c in uniq][:8]
+    why = [sentence(c['whyItMattersInCourse']) for c in uniq if clean(c.get('whyItMattersInCourse'))][:2]
+    why_txt = ' '.join(why) if why else (sentence(primer) if first else '')
+    basic = [fact(c) for c in uniq]
+    how = [f'{base(c.get("t") or "")}: {sentence(c["mechanism"])}' if base(c.get('t') or '') else sentence(c['mechanism'])
+           for c in uniq if clean(c.get('mechanism'))]
+    watch = [f'{base(c.get("t") or "")}: {sentence(c.get("commonTrap") or c.get("tradeoff"))}' for c in uniq
+             if clean(c.get('commonTrap') or c.get('tradeoff'))]
+    visuals = ['cmap:' + ' ; '.join(t.replace('|', '/') for t in topics)]
+    places = countries_in(' '.join(basic + how))
+    if places: visuals.append('map:' + ' ; '.join(places))
+    visuals.append('links')
+    out = ['---', f'id: {lid}', f'title: {field(title)}', f'unit: {unit}', f'visuals: {" | ".join(visuals)}']
+    if pre: out.append(f'builds_on: {pre}')
+    out += ['---', '']
+    if why_txt: out += ['## Why it matters', '', why_txt, '']
+    if not (how or watch or why_txt) and len(basic) > 1:  # facts only: split them so the lesson reads in two parts
+        h = math.ceil(len(basic) / 2)
+        out += ['## The basic idea', '', *[p + '\n' for p in basic[:h]], '## More to know', '', *[p + '\n' for p in basic[h:]]]
+    else:
+        out += ['## The basic idea', '', *[p + '\n' for p in basic]]
+    if how: out += ['## How it works', '', *[p + '\n' for p in how]]
+    if watch: out += ['## Watch out for', '', *[p + '\n' for p in watch]]
+    # questions: spread across the lesson, one per topic first
+    qcards = uniq + [c for c in cards if c not in uniq]
+    if len(qcards) > MAX_Q:
+        step = len(qcards) / MAX_Q
+        qcards = [qcards[int(i * step)] for i in range(MAX_Q)]
+    qs = [x for x in (question(c, pool, rng) for c in qcards) if x]
+    names = ', '.join(topics[:4])
+    qs.append(f'Type: explain\nQ: In two to four sentences of your own, explain the main ideas of this lesson ({field(names)}).\n'
+              f'Model: {field(" ".join(basic[:3]))[:600]}')
+    out += ['## Questions', '', '\n\n'.join(qs), '']
+    return '\n'.join(out)
+
+def main():
+    rng = random.Random(7)
+    taken = {d for d in os.listdir(CONTENT) if not os.path.exists(os.path.join(CONTENT, d, '.imported'))}
+    for d in os.listdir(CONTENT):  # clear earlier imports
+        if os.path.exists(os.path.join(CONTENT, d, '.imported')): shutil.rmtree(os.path.join(CONTENT, d))
+    made, lessons_total = 0, 0
+    for order, subj in enumerate(LEG):
+        name = subj['name']
+        if name in SKIP: continue
+        title = RENAME.get(name, clean(name))
+        cid = slug(title, 32)
+        if cid in taken: cid = 'more-' + cid
+        taken.add(cid)
+        group = subj.get('group', 'Other')
+        decks = []
+        for d in subj['decks']:  # a deck with fewer than three cards joins the one before it
+            cs = [c for c in d['cards'] if not c.get('hide') and c.get('question') and c.get('answer')]
+            if not cs: continue
+            if len(cs) < 3 and decks: decks[-1]['cards'] = decks[-1]['cards'] + cs
+            else: decks.append({'name': d['name'], 'cards': cs})
+        if not decks: continue
+        cdir = os.path.join(CONTENT, cid); os.makedirs(cdir)
+        open(os.path.join(cdir, '.imported'), 'w').write('made by tools/import_legacy.py\n')
+        units, n = [], 0
+        for di, deck in enumerate(decks):
+            uid = slug(deck['name'], 24) or f'u{di}'
+            while uid in [u['id'] for u in units]: uid += 'x'
+            cards = [c for c in deck['cards'] if not c.get('hide') and c.get('question') and c.get('answer')]
+            if not cards: continue
+            units.append({'id': uid, 'title': clean(deck['name']), 'question': f'What should you know about {clean(deck["name"]).lower()}?'})
+            pool = list(dict.fromkeys(field(c['answer']) for c in cards))
+            prev = None
+            for k, group_cards in enumerate(chunk(cards)):
+                n += 1
+                lid = f'{uid}-{k + 1}'
+                md = lesson_md(lid, title_for(group_cards), uid, prev, group_cards, subj.get('primer', ''), clean(deck['name']), title, rng, pool, k == 0)
+                open(os.path.join(cdir, f'{n:03d}-{lid}.md'), 'w', encoding='utf-8').write(md)
+                prev = lid
+        gi = GROUP_ORDER.index(group) if group in GROUP_ORDER else len(GROUP_ORDER)
+        json.dump({'id': cid, 'title': title, 'promise': sentence(subj.get('primer') or f'The essentials of {title}.'),
+                   'accent': ACCENTS.get(group, '#4f5f6f'), 'group': group, 'order': 100 + gi * 1000 + order,
+                   'timeline': False, 'imported': True, 'units': units},
+                  open(os.path.join(cdir, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        made += 1; lessons_total += n
+    print(f'made {made} courses, {lessons_total} lessons')
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,27 @@
+{
+ "id": "human-anatomy-physiology",
+ "title": "Human Anatomy & Physiology",
+ "promise": "Body systems, how they work and what goes wrong.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6180,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "body-systems",
+   "title": "Body Systems",
+   "question": "What should you know about body systems?"
+  },
+  {
+   "id": "deep-dive-more-body",
+   "title": "Deep Dive: More Body",
+   "question": "What should you know about deep dive: more body?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

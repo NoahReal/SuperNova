@@ -1,0 +1,47 @@
+{
+ "id": "technology-ai",
+ "title": "Technology & AI",
+ "promise": "How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6116,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "how-tech-works",
+   "title": "How Tech Works",
+   "question": "What should you know about how tech works?"
+  },
+  {
+   "id": "ai-basics",
+   "title": "AI Basics",
+   "question": "What should you know about ai basics?"
+  },
+  {
+   "id": "tech-companies",
+   "title": "Tech Companies",
+   "question": "What should you know about tech companies?"
+  },
+  {
+   "id": "tech-people",
+   "title": "Tech People",
+   "question": "What should you know about tech people?"
+  },
+  {
+   "id": "tech-timeline",
+   "title": "Tech Timeline",
+   "question": "What should you know about tech timeline?"
+  },
+  {
+   "id": "tech-terms",
+   "title": "Tech Terms",
+   "question": "What should you know about tech terms?"
+  },
+  {
+   "id": "concepts-consequences",
+   "title": "Concepts & Consequences",
+   "question": "What should you know about concepts & consequences?"
+  }
+ ]
+}

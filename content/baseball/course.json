@@ -1,0 +1,37 @@
+{
+ "id": "baseball",
+ "title": "Baseball",
+ "promise": "America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 103,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "teams",
+   "title": "Teams",
+   "question": "What should you know about teams?"
+  },
+  {
+   "id": "people",
+   "title": "People",
+   "question": "What should you know about people?"
+  },
+  {
+   "id": "positions",
+   "title": "Positions",
+   "question": "What should you know about positions?"
+  },
+  {
+   "id": "rules",
+   "title": "Rules",
+   "question": "What should you know about rules?"
+  },
+  {
+   "id": "championships",
+   "title": "Championships",
+   "question": "What should you know about championships?"
+  }
+ ]
+}

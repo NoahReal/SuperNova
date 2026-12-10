@@ -1,0 +1,89 @@
+---
+id: championships-11
+title: World Series (MLB) 2013, World Series (MLB) 2014 and 9 more
+unit: championships
+visuals: cmap:World Series (MLB) 2013 ; World Series (MLB) 2014 ; World Series (MLB) 2015 ; World Series (MLB) 2016 ; World Series (MLB) 2017 ; World Series (MLB) 2018 ; World Series (MLB) 2019 ; World Series (MLB) 2020 | links
+builds_on: championships-10
+---
+
+## The basic idea
+
+Who was the winner of World Series (MLB) 2013? Boston Red Sox.
+
+Who was the winner of World Series (MLB) 2014? San Francisco Giants.
+
+World Series (MLB) 2015: Kansas City Royals.
+
+World Series (MLB) 2016: Cubs ended a 108-year drought.
+
+World Series (MLB) 2017: Later tainted by the sign-stealing scandal.
+
+Who was the winner of World Series (MLB) 2018? Boston Red Sox.
+
+## More to know
+
+World Series (MLB) 2019: Washington Nationals.
+
+World Series (MLB) 2020: Shortened 60-game season.
+
+World Series (MLB) 2021: Atlanta Braves.
+
+Who was the winner of World Series (MLB) 2022? Houston Astros.
+
+World Series (MLB) 2023: Arizona Diamondbacks.
+
+## Questions
+
+Type: short
+Q: Who was the winner of World Series (MLB) 2013?
+A: Boston Red Sox
+Choices: MLB MVP 2018 ; Cuba
+
+Type: short
+Q: Who was the winner of World Series (MLB) 2014?
+A: San Francisco Giants
+Choices: Oakland Athletics ; World Series (MLB) 2007
+
+Type: short
+Q: Which championship fits this description: Kansas City Royals
+A: World Series (MLB) 2015
+Choices: Oakland Athletics ; MLB MVP 2017
+
+Type: short
+Q: Which championship fits this description: Cubs ended a 108-year drought
+A: World Series (MLB) 2016
+Choices: Philadelphia Phillies ; MLB MVP 2015
+
+Type: short
+Q: Which championship fits this description: Later tainted by the sign-stealing scandal
+A: World Series (MLB) 2017
+Choices: World Series (MLB) 2001 ; MLB MVP 2016
+
+Type: short
+Q: Who was the winner of World Series (MLB) 2018?
+A: Boston Red Sox
+Choices: MLB MVP 2018 ; Atlanta Braves
+
+Type: short
+Q: Which championship fits this description: Washington Nationals
+A: World Series (MLB) 2019
+Choices: MLB MVP 2019 ; World Series (MLB) 1904
+
+Type: short
+Q: Which championship fits this description: Shortened 60-game season
+A: World Series (MLB) 2020
+Choices: Boston Red Sox ; World Series (MLB) 2025
+
+Type: short
+Q: Which championship fits this description: Atlanta Braves
+A: World Series (MLB) 2021
+Choices: Chicago Cubs ; World Series (MLB) 1957
+
+Type: short
+Q: Who was the winner of World Series (MLB) 2022?
+A: Houston Astros
+Choices: Oakland Athletics ; World Series (MLB) 1984
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 2013, World Series (MLB) 2014, World Series (MLB) 2015, World Series (MLB) 2016).
+Model: Who was the winner of World Series (MLB) 2013? Boston Red Sox. Who was the winner of World Series (MLB) 2014? San Francisco Giants. World Series (MLB) 2015: Kansas City Royals.

@@ -1,0 +1,37 @@
+{
+ "id": "nutrition-fitness-sleep-science",
+ "title": "Nutrition, Fitness & Sleep Science",
+ "promise": "What science says about food, training and sleep for a healthy body.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6198,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "nutrition",
+   "title": "Nutrition",
+   "question": "What should you know about nutrition?"
+  },
+  {
+   "id": "fitness",
+   "title": "Fitness",
+   "question": "What should you know about fitness?"
+  },
+  {
+   "id": "sleep",
+   "title": "Sleep",
+   "question": "What should you know about sleep?"
+  },
+  {
+   "id": "deep-dive-more-wellness",
+   "title": "Deep Dive: More Wellness",
+   "question": "What should you know about deep dive: more wellness?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

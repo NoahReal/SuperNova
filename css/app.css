@@ -135,3 +135,26 @@ ol.tl li.lessonrow{background:var(--card);border:1px solid var(--line);border-ra
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--mute);text-decoration:underline;cursor:pointer}
 h2.sub .more{font-family:var(--sans);font-size:.9rem;font-weight:400;margin-left:10px}
 @media (max-width:520px){.mcard img{width:72px;height:72px}}
+
+/* concept map and world map */
+.cmap .lk rect{fill:var(--card)}
+.wmap svg{background:var(--soft);border-radius:10px}
+.wmap .land path{fill:var(--card);stroke:var(--line)}
+.wmap .land path.on{fill:var(--accent);fill-opacity:.55;stroke:var(--accent)}
+.wmap .lab text{fill:var(--ink);stroke:var(--card);paint-order:stroke;font-family:var(--sans);font-weight:600}
+
+/* finding a course among many */
+.finder input{width:100%;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin:4px 0 10px}
+details.grp{border-top:1px solid var(--line)}details.grp:last-of-type{border-bottom:1px solid var(--line)}
+details.grp summary{display:flex;justify-content:space-between;align-items:center;padding:12px 4px;cursor:pointer;list-style:none}
+details.grp summary::-webkit-details-marker{display:none}
+details.grp summary b::before{content:'+';display:inline-block;width:1.1em;color:var(--mute);font-weight:400}
+details.grp[open] summary b::before{content:'\2212'}
+details.grp .picker{margin:2px 0 14px}
+.pick.slim{padding:10px 16px}
+.startbar{position:sticky;bottom:0;display:flex;justify-content:flex-end;align-items:center;gap:14px;padding:12px 0;background:var(--bg);margin-top:8px}
+.crows{display:flex;flex-direction:column;gap:6px;margin:2px 0 14px}
+.crow{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:8px 10px 8px 14px}
+.crow a{display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0}
+.crow a:hover b{text-decoration:underline}
+.cmap .lk.me rect{fill:var(--card);fill-opacity:1}

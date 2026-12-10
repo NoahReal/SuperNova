@@ -1,0 +1,27 @@
+{
+ "id": "world-countries-capitals",
+ "title": "World Countries & Capitals",
+ "promise": "All 197 countries with capitals, flags, size and population, plus world geography records. Learn by continent, then drill capitals and flags until automatic.",
+ "accent": "#2f5d7c",
+ "group": "Geography",
+ "order": 1108,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "countries",
+   "title": "Countries",
+   "question": "What should you know about countries?"
+  },
+  {
+   "id": "world-geography-facts",
+   "title": "World Geography Facts",
+   "question": "What should you know about world geography facts?"
+  },
+  {
+   "id": "geography-reasoning",
+   "title": "Geography Reasoning",
+   "question": "What should you know about geography reasoning?"
+  }
+ ]
+}

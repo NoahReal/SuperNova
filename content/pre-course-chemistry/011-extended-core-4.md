@@ -1,0 +1,119 @@
+---
+id: extended-core-4
+title: Kelvin, Stoichiometry and 6 more
+unit: extended-core
+visuals: cmap:Kelvin ; Stoichiometry ; Percent yield ; Reaction types ; Redox ; Electrochemistry ; Acid ; Base | links
+builds_on: extended-core-3
+---
+
+## Why it matters
+
+Temperatures must be absolute. It converts between substances.
+
+## The basic idea
+
+Why use Kelvin in gas laws? It starts at absolute zero, so ratios work.
+
+What is a mole ratio? The ratio of coefficients in a balanced equation.
+
+How is percent yield calculated? Actual yield divided by theoretical yield times 100.
+
+What is a combustion reaction? A substance reacts with oxygen releasing heat and light.
+
+What is oxidation? Loss of electrons.
+
+What happens at the anode? Oxidation.
+
+What is an acid by Arrhenius definition? A substance that releases hydrogen ions in water.
+
+What is a base? A substance that accepts protons or releases hydroxide ions.
+
+## How it works
+
+Kelvin: Temperatures must be absolute.
+
+Stoichiometry: It converts between substances.
+
+Percent yield: It shows efficiency.
+
+Reaction types: Fuels burn this way.
+
+Redox: It pairs with reduction.
+
+Electrochemistry: Electrons flow away from it.
+
+Acid: It lowers pH.
+
+Base: It raises pH.
+
+## Watch out for
+
+Kelvin: Using degrees Celsius.
+
+Stoichiometry: Using mass ratios directly.
+
+Percent yield: Using the reverse.
+
+Reaction types: Calling it decomposition.
+
+Redox: Mixing the two.
+
+Electrochemistry: Placing reduction there.
+
+Acid: Using pH above seven.
+
+Base: Calling all bases harmless.
+
+## Questions
+
+Type: recall
+Q: Why use Kelvin in gas laws?
+A: It starts at absolute zero, so ratios work.
+Choices: A substance that releases hydrogen ions in water. ; An acid and base reacting to form salt and water.
+Why: Temperatures must be absolute. Using degrees Celsius.
+
+Type: recall
+Q: What is a mole ratio?
+A: The ratio of coefficients in a balanced equation.
+Choices: Polar substances dissolve polar ones, nonpolar dissolve nonpolar. ; A pure substance of one type of atom.
+Why: It converts between substances. Using mass ratios directly.
+
+Type: recall
+Q: How is percent yield calculated?
+A: Actual yield divided by theoretical yield times 100.
+Choices: High melting points and conduct when dissolved or molten. ; Components are not chemically bonded and can be separated physically.
+Why: It shows efficiency. Using the reverse.
+
+Type: recall
+Q: What is a combustion reaction?
+A: A substance reacts with oxygen releasing heat and light.
+Choices: Similar chemical properties from the same valence count. ; Formation of new substances, such as gas, colour change or precipitate.
+Why: Fuels burn this way. Calling it decomposition.
+
+Type: short
+Q: What is oxidation?
+A: Loss of electrons.
+Choices: Protons plus neutrons. ; Conductive, malleable and shiny.
+Why: It pairs with reduction. Mixing the two.
+
+Type: short
+Q: What happens at the anode?
+A: Oxidation.
+Choices: Hydrocarbons with single bonds only. ; The study of carbon compounds.
+Why: Electrons flow away from it. Placing reduction there.
+
+Type: recall
+Q: What is an acid by Arrhenius definition?
+A: A substance that releases hydrogen ions in water.
+Choices: The ratio of coefficients in a balanced equation. ; A substance of two or more elements chemically bonded.
+Why: It lowers pH. Using pH above seven.
+
+Type: recall
+Q: What is a base?
+A: A substance that accepts protons or releases hydroxide ions.
+Choices: It starts at absolute zero, so ratios work. ; Polar substances dissolve polar ones, nonpolar dissolve nonpolar.
+Why: It raises pH. Calling all bases harmless.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Kelvin, Stoichiometry, Percent yield, Reaction types).
+Model: Why use Kelvin in gas laws? It starts at absolute zero, so ratios work. What is a mole ratio? The ratio of coefficients in a balanced equation. How is percent yield calculated? Actual yield divided by theoretical yield times 100.

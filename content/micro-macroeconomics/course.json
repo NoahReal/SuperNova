@@ -1,0 +1,27 @@
+{
+ "id": "micro-macroeconomics",
+ "title": "Micro & Macroeconomics",
+ "promise": "The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7207,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "microeconomics",
+   "title": "Microeconomics",
+   "question": "What should you know about microeconomics?"
+  },
+  {
+   "id": "macroeconomics",
+   "title": "Macroeconomics",
+   "question": "What should you know about macroeconomics?"
+  },
+  {
+   "id": "apply-it",
+   "title": "Apply it",
+   "question": "What should you know about apply it?"
+  }
+ ]
+}

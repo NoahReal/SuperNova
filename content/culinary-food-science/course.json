@@ -1,0 +1,27 @@
+{
+ "id": "culinary-food-science",
+ "title": "Culinary & Food Science",
+ "promise": "Why cooking works: heat, chemistry, safety and technique.",
+ "accent": "#7a5a2f",
+ "group": "Life Skills",
+ "order": 10172,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "kitchen-science",
+   "title": "Kitchen Science",
+   "question": "What should you know about kitchen science?"
+  },
+  {
+   "id": "deep-dive-kitchen-scienc",
+   "title": "Deep Dive: Kitchen Science",
+   "question": "What should you know about deep dive: kitchen science?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

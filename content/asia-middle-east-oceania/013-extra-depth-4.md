@@ -1,0 +1,79 @@
+---
+id: extra-depth-4
+title: Ring of Fire, Mount Fuji and 3 more
+unit: extra-depth
+visuals: cmap:Ring of Fire ; Mount Fuji ; Hong Kong ; Taiwan ; Singapore | map:United Kingdom ; Singapore ; Indonesia ; Taiwan ; Japan ; China | links
+builds_on: extra-depth-3
+---
+
+## The basic idea
+
+What is the Ring of Fire? A Pacific zone of intense volcanic and earthquake activity.
+
+Where is Mount Fuji? On Honshu, Japan.
+
+Who governed Hong Kong before 1997? The United Kingdom.
+
+What is Taiwan's capital? Taipei.
+
+What is Singapore? A city-state and major trade hub at the tip of the Malay Peninsula.
+
+## How it works
+
+Ring of Fire: Japan and Indonesia sit on it.
+
+Mount Fuji: It is Japan's highest peak.
+
+Hong Kong: It became a special administrative region of China.
+
+Taiwan: Its status is politically contested.
+
+Singapore: It has a high income.
+
+## Watch out for
+
+Ring of Fire: Calling it a fault.
+
+Mount Fuji: Placing it in Korea.
+
+Hong Kong: Saying Portugal.
+
+Taiwan: Naming Kaohsiung.
+
+Singapore: Calling it part of Malaysia.
+
+## Questions
+
+Type: recall
+Q: What is the Ring of Fire?
+A: A Pacific zone of intense volcanic and earthquake activity.
+Choices: Jerusalem, though its status is disputed internationally. ; It is a key shipping lane between the Indian and Pacific oceans.
+Why: Japan and Indonesia sit on it. Calling it a fault.
+
+Type: short
+Q: Where is Mount Fuji?
+A: On Honshu, Japan.
+Choices: Bangkok. ; Tokyo.
+Why: It is Japan's highest peak. Placing it in Korea.
+
+Type: short
+Q: Who governed Hong Kong before 1997?
+A: The United Kingdom.
+Choices: Manila. ; Riyadh.
+Why: It became a special administrative region of China. Saying Portugal.
+
+Type: short
+Q: What is Taiwan's capital?
+A: Taipei.
+Choices: Manila. ; Hanoi.
+Why: Its status is politically contested. Naming Kaohsiung.
+
+Type: recall
+Q: What is Singapore?
+A: A city-state and major trade hub at the tip of the Malay Peninsula.
+Choices: A major river flowing through Southeast Asia to the South China Sea. ; A giant sandstone monolith in central Australia, sacred to Anangu people.
+Why: It has a high income. Calling it part of Malaysia.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Ring of Fire, Mount Fuji, Hong Kong, Taiwan).
+Model: What is the Ring of Fire? A Pacific zone of intense volcanic and earthquake activity. Where is Mount Fuji? On Honshu, Japan. Who governed Hong Kong before 1997? The United Kingdom.

@@ -1,0 +1,103 @@
+---
+id: extra-depth-ii-3
+title: 5G, GPS and 5 more
+unit: extra-depth-ii
+visuals: cmap:5G ; GPS ; Bluetooth ; Touchscreen ; Battery ; Cloud ; Encryption | links
+builds_on: extra-depth-ii-2
+---
+
+## The basic idea
+
+What does 5G offer? Faster speeds and lower latency.
+
+How does GPS find your position? By timing signals from several satellites.
+
+What is Bluetooth for? Short-range wireless connections.
+
+How do capacitive touchscreens work? They sense the finger's electrical charge.
+
+Why do lithium-ion batteries lose capacity? Chemical degradation over charge cycles.
+
+What is cloud computing? Using remote servers over the internet.
+
+Why does end-to-end encryption protect messages? Only endpoints hold the keys.
+
+## How it works
+
+5G: Cellular.
+
+GPS: Trilateration.
+
+Bluetooth: Headphones.
+
+Touchscreen: Smartphones.
+
+Battery: Heat.
+
+Cloud: On demand.
+
+Encryption: Privacy.
+
+## Watch out for
+
+5G: Satellite.
+
+GPS: Towers.
+
+Bluetooth: Long.
+
+Touchscreen: Pressure.
+
+Battery: Memory.
+
+Cloud: Local.
+
+Encryption: Provider reads.
+
+## Questions
+
+Type: short
+Q: What does 5G offer?
+A: Faster speeds and lower latency.
+Choices: They sense the finger's electrical charge. ; Directs packets between networks.
+Why: Cellular. Satellite.
+
+Type: short
+Q: How does GPS find your position?
+A: By timing signals from several satellites.
+Choices: Using remote servers over the internet. ; Eight.
+Why: Trilateration. Towers.
+
+Type: short
+Q: What is Bluetooth for?
+A: Short-range wireless connections.
+Choices: Directs packets between networks. ; Flash storage with no moving parts.
+Why: Headphones. Long.
+
+Type: short
+Q: How do capacitive touchscreens work?
+A: They sense the finger's electrical charge.
+Choices: Executes program instructions. ; Fast temporary memory for active tasks.
+Why: Smartphones. Pressure.
+
+Type: short
+Q: Why do lithium-ion batteries lose capacity?
+A: Chemical degradation over charge cycles.
+Choices: A global network of networks. ; By timing signals from several satellites.
+Why: Heat. Memory.
+
+Type: short
+Q: What is cloud computing?
+A: Using remote servers over the internet.
+Choices: Manages hardware and runs applications. ; Chemical degradation over charge cycles.
+Why: On demand. Local.
+
+Type: short
+Q: Why does end-to-end encryption protect messages?
+A: Only endpoints hold the keys.
+Choices: By timing signals from several satellites. ; Using remote servers over the internet.
+Why: Privacy. Provider reads.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (5G, GPS, Bluetooth, Touchscreen).
+Model: What does 5G offer? Faster speeds and lower latency. How does GPS find your position? By timing signals from several satellites. What is Bluetooth for? Short-range wireless connections.

@@ -1,0 +1,27 @@
+{
+ "id": "medicine-clinical-reasoning",
+ "title": "Medicine & Clinical Reasoning",
+ "promise": "How clinicians think: history, differentials, tests and treatment trade-offs.",
+ "accent": "#4f5f6f",
+ "group": "Professions & Trade Craft",
+ "order": 11165,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "clinical-thinking",
+   "title": "Clinical Thinking",
+   "question": "What should you know about clinical thinking?"
+  },
+  {
+   "id": "deep-dive-more-clinical",
+   "title": "Deep Dive: More Clinical",
+   "question": "What should you know about deep dive: more clinical?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

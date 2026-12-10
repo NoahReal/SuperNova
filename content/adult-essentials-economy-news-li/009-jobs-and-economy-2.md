@@ -1,0 +1,103 @@
+---
+id: jobs-and-economy-2
+title: Business cycle, Stagflation and 5 more
+unit: jobs-and-economy
+visuals: cmap:Business cycle ; Stagflation ; Gig economy ; Labour market tightness ; Underemployment ; Trade deficit ; Supply and demand | links
+builds_on: jobs-and-economy-1
+---
+
+## The basic idea
+
+What are the stages of the business cycle? Expansion, peak, contraction and trough.
+
+What is stagflation? High inflation combined with weak growth and high unemployment.
+
+What is the gig economy? Short-term or freelance work arranged through platforms.
+
+What does a tight labour market mean? Many job openings relative to job seekers.
+
+What is underemployment? Working fewer hours or in jobs below your skill level.
+
+What is a trade deficit? Imports exceed exports.
+
+What happens to prices when demand rises and supply stays fixed? Prices rise.
+
+## How it works
+
+Business cycle: Economies fluctuate over time.
+
+Stagflation: Seen in the 1970s.
+
+Gig economy: Includes ride share and delivery.
+
+Labour market tightness: Wages tend to rise.
+
+Underemployment: Hidden in headline unemployment.
+
+Trade deficit: Common for many countries.
+
+Supply and demand: Shortages push prices up.
+
+## Watch out for
+
+Business cycle: Cycles are not regular in length.
+
+Stagflation: Hard for central banks since fixing one worsens the other.
+
+Gig economy: Gig workers often lack benefits.
+
+Labour market tightness: Not all sectors are equally tight.
+
+Underemployment: People can be both employed and underemployed.
+
+Trade deficit: Not automatically bad.
+
+Supply and demand: Supply can rise in response over time.
+
+## Questions
+
+Type: short
+Q: What are the stages of the business cycle?
+A: Expansion, peak, contraction and trough.
+Choices: Output per hour worked. ; Imports exceed exports.
+Why: Economies fluctuate over time. Cycles are not regular in length.
+
+Type: recall
+Q: What is stagflation?
+A: High inflation combined with weak growth and high unemployment.
+Choices: Provinces and territories, plus the federal government for federally regulated work. ; A program that gives temporary income to eligible unemployed workers.
+Why: Seen in the 1970s. Hard for central banks since fixing one worsens the other.
+
+Type: recall
+Q: What is the gig economy?
+A: Short-term or freelance work arranged through platforms.
+Choices: A program that gives temporary income to eligible unemployed workers. ; The total value of goods and services produced in a country in a period.
+Why: Includes ride share and delivery. Gig workers often lack benefits.
+
+Type: recall
+Q: What does a tight labour market mean?
+A: Many job openings relative to job seekers.
+Choices: The total value of goods and services produced in a country in a period. ; Provinces and territories, plus the federal government for federally regulated work.
+Why: Wages tend to rise. Not all sectors are equally tight.
+
+Type: recall
+Q: What is underemployment?
+A: Working fewer hours or in jobs below your skill level.
+Choices: Share of working-age people who are working or looking. ; Short-term or freelance work arranged through platforms.
+Why: Hidden in headline unemployment. People can be both employed and underemployed.
+
+Type: short
+Q: What is a trade deficit?
+A: Imports exceed exports.
+Choices: Output per hour worked. ; Expansion, peak, contraction and trough.
+Why: Common for many countries. Not automatically bad.
+
+Type: short
+Q: What happens to prices when demand rises and supply stays fixed?
+A: Prices rise.
+Choices: Imports exceed exports. ; Output per hour worked.
+Why: Shortages push prices up. Supply can rise in response over time.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Business cycle, Stagflation, Gig economy, Labour market tightness).
+Model: What are the stages of the business cycle? Expansion, peak, contraction and trough. What is stagflation? High inflation combined with weak growth and high unemployment. What is the gig economy? Short-term or freelance work arranged through platforms.

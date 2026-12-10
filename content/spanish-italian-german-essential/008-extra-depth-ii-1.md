@@ -1,0 +1,118 @@
+---
+id: extra-depth-ii-1
+title: Hola, Gracias and 6 more
+unit: extra-depth-ii
+visuals: cmap:Hola ; Gracias ; Por favor ; Adios ; Buenos dias ; Donde esta ; Cuanto cuesta ; Agua | links
+---
+
+## Why it matters
+
+Core conversational phrases, grammar patterns and travel tools for three major European languages.
+
+## The basic idea
+
+What does hola mean? Hello in Spanish.
+
+What does gracias mean? Thank you in Spanish.
+
+What does por favor mean? Please.
+
+What does adios mean? Goodbye.
+
+What does buenos dias mean? Good morning.
+
+What does donde esta mean? Where is.
+
+What does cuanto cuesta mean? How much does it cost.
+
+What does agua mean? Water.
+
+## How it works
+
+Hola: It is the common greeting.
+
+Gracias: Muchas gracias is thanks a lot.
+
+Por favor: It softens requests.
+
+Adios: Used at leaving.
+
+Buenos dias: It is used until midday.
+
+Donde esta: Used for directions.
+
+Cuanto cuesta: Useful when shopping.
+
+Agua: El agua is feminine but takes el.
+
+## Watch out for
+
+Hola: Saying goodbye.
+
+Gracias: Saying please.
+
+Por favor: Saying sorry.
+
+Adios: Saying hello.
+
+Buenos dias: Saying good night.
+
+Donde esta: Saying who is.
+
+Cuanto cuesta: Saying what time.
+
+Agua: Saying food.
+
+## Questions
+
+Type: short
+Q: What does hola mean?
+A: Hello in Spanish.
+Choices: Uno, due, tre. ; Uno, dos, tres.
+Why: It is the common greeting. Saying goodbye.
+
+Type: short
+Q: What does gracias mean?
+A: Thank you in Spanish.
+Choices: Good morning or good day. ; Water.
+Why: Muchas gracias is thanks a lot. Saying please.
+
+Type: short
+Q: What does por favor mean?
+A: Please.
+Choices: Romance, from Latin. ; Hello in Spanish.
+Why: It softens requests. Saying sorry.
+
+Type: short
+Q: What does adios mean?
+A: Goodbye.
+Choices: For states, location and temporary conditions. ; Hello in Spanish.
+Why: Used at leaving. Saying hello.
+
+Type: short
+Q: What does buenos dias mean?
+A: Good morning.
+Choices: Please. ; Thank you.
+Why: It is used until midday. Saying good night.
+
+Type: short
+Q: What does donde esta mean?
+A: Where is.
+Choices: At the end. ; For states, location and temporary conditions.
+Why: Used for directions. Saying who is.
+
+Type: short
+Q: What does cuanto cuesta mean?
+A: How much does it cost.
+Choices: At the end. ; Like ts.
+Why: Useful when shopping. Saying what time.
+
+Type: short
+Q: What does agua mean?
+A: Water.
+Choices: Like k. ; Like English f.
+Why: El agua is feminine but takes el. Saying food.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Hola, Gracias, Por favor, Adios).
+Model: What does hola mean? Hello in Spanish. What does gracias mean? Thank you in Spanish. What does por favor mean? Please.

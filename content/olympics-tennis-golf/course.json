@@ -1,0 +1,27 @@
+{
+ "id": "olympics-tennis-golf",
+ "title": "Olympics, Tennis & Golf",
+ "promise": "The Games, the Grand Slams and the majors.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 184,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "games-slams-majors",
+   "title": "Games, Slams & Majors",
+   "question": "What should you know about games, slams & majors?"
+  },
+  {
+   "id": "deep-dive-more-sport",
+   "title": "Deep Dive: More Sport",
+   "question": "What should you know about deep dive: more sport?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

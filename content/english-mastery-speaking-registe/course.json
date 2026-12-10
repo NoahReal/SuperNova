@@ -1,0 +1,32 @@
+{
+ "id": "english-mastery-speaking-registe",
+ "title": "English Mastery: Speaking, Register & Rhetoric",
+ "promise": "The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.",
+ "accent": "#4a6a2f",
+ "group": "English Mastery",
+ "order": 5204,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "discourse-hedging-diplom",
+   "title": "Discourse, Hedging & Diplomacy",
+   "question": "What should you know about discourse, hedging & diplomacy?"
+  },
+  {
+   "id": "formal-vs-informal-regis",
+   "title": "Formal vs Informal Register",
+   "question": "What should you know about formal vs informal register?"
+  },
+  {
+   "id": "rhetorical-devices",
+   "title": "Rhetorical Devices",
+   "question": "What should you know about rhetorical devices?"
+  },
+  {
+   "id": "pronunciation-stress",
+   "title": "Pronunciation & Stress",
+   "question": "What should you know about pronunciation & stress?"
+  }
+ ]
+}

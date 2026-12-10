@@ -1,0 +1,42 @@
+{
+ "id": "history-of-economic-technologica",
+ "title": "History of Economic & Technological Shifts",
+ "promise": "How a few inventions and institutions rewired the economy, and what each cost.",
+ "accent": "#5f4f6f",
+ "group": "Everyday Systems",
+ "order": 16143,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "turning-points",
+   "title": "Turning Points",
+   "question": "What should you know about turning points?"
+  },
+  {
+   "id": "money-institutions",
+   "title": "Money & Institutions",
+   "question": "What should you know about money & institutions?"
+  },
+  {
+   "id": "revolutions-crashes",
+   "title": "Revolutions & Crashes",
+   "question": "What should you know about revolutions & crashes?"
+  },
+  {
+   "id": "deep-dive-turning-points",
+   "title": "Deep Dive: Turning Points",
+   "question": "What should you know about deep dive: turning points?"
+  },
+  {
+   "id": "deep-dive-more-shifts",
+   "title": "Deep Dive: More Shifts",
+   "question": "What should you know about deep dive: more shifts?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

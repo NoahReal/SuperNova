@@ -1,0 +1,95 @@
+---
+id: countries-10
+title: North Macedonia, Norway and 12 more
+unit: countries
+visuals: cmap:North Macedonia ; Norway ; Oman ; Pakistan ; Palau ; Palestine ; Panama ; Papua New Guinea | map:Papua New Guinea ; North Macedonia ; Philippines ; Palestine ; Portugal ; Paraguay ; Pakistan ; Poland ; Panama ; Norway ; Qatar ; Palau | links
+builds_on: countries-9
+---
+
+## The basic idea
+
+North Macedonia: Landlocked Balkan country renamed in 2019; home of Lake Ohrid.
+
+Norway: Famous for fjords, oil wealth and its huge sovereign wealth fund.
+
+Oman: White, red and green stripes with a red vertical band and emblem.
+
+Pakistan: Fifth most populous country; home of K2, the second-highest mountain.
+
+Palau: Pacific island country known for Jellyfish Lake.
+
+Palestine: Made up of the West Bank and Gaza; recognized as a state by most UN members.
+
+Panama: Home of the Panama Canal joining two oceans.
+
+## More to know
+
+Papua New Guinea: Red and black halves with a bird of paradise and Southern Cross.
+
+Paraguay: Landlocked; one of the few flags with a different design on each side.
+
+Peru: Home of Machu Picchu and the source of the Amazon.
+
+Philippines: Over 7,600 islands; one of Asia's two mostly Catholic countries.
+
+Poland: Central European country with one of the fastest-growing EU economies.
+
+Portugal: Westernmost country in mainland Europe; once ruled a global empire.
+
+Qatar: Peninsula with very high income per person; hosted the 2022 World Cup.
+
+## Questions
+
+Type: short
+Q: Which countrie fits this description: Landlocked Balkan country renamed in 2019, home of Lake Ohrid.
+A: North Macedonia
+Choices: Algeria ; United Kingdom
+
+Type: short
+Q: Which countrie fits this description: Famous for fjords, oil wealth and its huge sovereign wealth fund.
+A: Norway
+Choices: Czechia ; Cameroon
+
+Type: short
+Q: Which countrie fits this description: White, red and green stripes with a red vertical band and emblem
+A: Oman
+Choices: Antigua and Barbuda ; Uruguay
+
+Type: short
+Q: Which countrie fits this description: Pacific island country known for Jellyfish Lake.
+A: Palau
+Choices: Qatar ; Namibia
+
+Type: short
+Q: Which countrie fits this description: Made up of the West Bank and Gaza, recognized as a state by most UN members.
+A: Palestine
+Choices: Norway ; Cabo Verde
+
+Type: short
+Q: Which countrie fits this description: Red and black halves with a bird of paradise and Southern Cross
+A: Papua New Guinea
+Choices: Togo ; Netherlands
+
+Type: short
+Q: Which countrie fits this description: Landlocked, one of the few flags with a different design on each side.
+A: Paraguay
+Choices: Ecuador ; Israel
+
+Type: short
+Q: Which countrie fits this description: Home of Machu Picchu and the source of the Amazon.
+A: Peru
+Choices: Kiribati ; Tajikistan
+
+Type: short
+Q: Which countrie fits this description: Central European country with one of the fastest-growing EU economies.
+A: Poland
+Choices: Republic of the Congo ; Fiji
+
+Type: short
+Q: Which countrie fits this description: Westernmost country in mainland Europe, once ruled a global empire.
+A: Portugal
+Choices: Japan ; Belgium
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (North Macedonia, Norway, Oman, Pakistan).
+Model: North Macedonia: Landlocked Balkan country renamed in 2019, home of Lake Ohrid. Norway: Famous for fjords, oil wealth and its huge sovereign wealth fund. Oman: White, red and green stripes with a red vertical band and emblem.

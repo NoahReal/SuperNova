@@ -1,0 +1,94 @@
+---
+id: africa-the-americas-1
+title: Mali Empire and Mansa Musa, Great Zimbabwe and 4 more
+unit: africa-the-americas
+visuals: cmap:Mali Empire and Mansa Musa ; Great Zimbabwe ; Atlantic slave trade ; Inca road system ; Aztec Tenochtitlan ; Columbian Exchange | map:Zimbabwe ; Mali | links
+---
+
+## Why it matters
+
+The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
+
+## The basic idea
+
+Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth.
+
+What was Great Zimbabwe? A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
+
+Why did the Atlantic slave trade grow so large? European plantation economies needed cheap labour and African polities sold captives within existing networks.
+
+How did the Inca govern without writing or wheels? Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
+
+Why was Tenochtitlan so remarkable? An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
+
+What was the Columbian Exchange? The transfer of crops, animals and diseases between the Old and New Worlds after 1492.
+
+## How it works
+
+Mali Empire and Mansa Musa: Controlling trans-Saharan trade and gold mines funded the empire.
+
+Great Zimbabwe: It linked interior gold fields to Swahili ports and Arab traders.
+
+Atlantic slave trade: Profit across the triangular trade drove supply and demand.
+
+Inca road system: Mit'a labour tax built infrastructure and fed the state.
+
+Aztec Tenochtitlan: Chinampas gave intensive year-round yields of food.
+
+Columbian Exchange: Potatoes and maize fed Europe and Asia while Old World diseases killed many Indigenous Americans.
+
+## Watch out for
+
+Mali Empire and Mansa Musa: His spending reportedly depressed gold prices in Cairo for years.
+
+Great Zimbabwe: Environmental stress and shifting trade routes contributed to its decline.
+
+Atlantic slave trade: It caused enormous human suffering and depopulated regions and distorted African development.
+
+Inca road system: The Inca fell quickly when civil war and smallpox weakened them before Pizarro.
+
+Aztec Tenochtitlan: Tribute resentment let Cortés ally with subject peoples against it.
+
+Columbian Exchange: Gains in calories came with catastrophic population loss.
+
+## Questions
+
+Type: recall
+Q: Why was Mansa Musa so famous?
+A: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth.
+Choices: A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
+Why: Controlling trans-Saharan trade and gold mines funded the empire. His spending reportedly depressed gold prices in Cairo for years.
+
+Type: recall
+Q: What was Great Zimbabwe?
+A: A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
+Choices: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
+Why: It linked interior gold fields to Swahili ports and Arab traders. Environmental stress and shifting trade routes contributed to its decline.
+
+Type: recall
+Q: Why did the Atlantic slave trade grow so large?
+A: European plantation economies needed cheap labour and African polities sold captives within existing networks.
+Choices: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. ; The transfer of crops, animals and diseases between the Old and New Worlds after 1492.
+Why: Profit across the triangular trade drove supply and demand. It caused enormous human suffering and depopulated regions and distorted African development.
+
+Type: recall
+Q: How did the Inca govern without writing or wheels?
+A: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
+Choices: The transfer of crops, animals and diseases between the Old and New Worlds after 1492. ; European plantation economies needed cheap labour and African polities sold captives within existing networks.
+Why: Mit'a labour tax built infrastructure and fed the state. The Inca fell quickly when civil war and smallpox weakened them before Pizarro.
+
+Type: recall
+Q: Why was Tenochtitlan so remarkable?
+A: An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
+Choices: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together. ; European plantation economies needed cheap labour and African polities sold captives within existing networks.
+Why: Chinampas gave intensive year-round yields of food. Tribute resentment let Cortés ally with subject peoples against it.
+
+Type: recall
+Q: What was the Columbian Exchange?
+A: The transfer of crops, animals and diseases between the Old and New Worlds after 1492.
+Choices: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. ; European plantation economies needed cheap labour and African polities sold captives within existing networks.
+Why: Potatoes and maize fed Europe and Asia while Old World diseases killed many Indigenous Americans. Gains in calories came with catastrophic population loss.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Mali Empire and Mansa Musa, Great Zimbabwe, Atlantic slave trade, Inca road system).
+Model: Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. What was Great Zimbabwe? A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast. Why did the Atlantic slave trade grow so large? European plantation economies needed cheap labour and African polities sold captives within existing networks.

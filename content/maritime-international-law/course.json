@@ -1,0 +1,37 @@
+{
+ "id": "maritime-international-law",
+ "title": "Maritime & International Law",
+ "promise": "Who owns the sea, how borders and treaties work, and what happens when states disagree.",
+ "accent": "#2f5f5f",
+ "group": "Geopolitics, Geography & Law",
+ "order": 15138,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "law-of-the-sea",
+   "title": "Law of the Sea",
+   "question": "What should you know about law of the sea?"
+  },
+  {
+   "id": "treaties-courts",
+   "title": "Treaties & Courts",
+   "question": "What should you know about treaties & courts?"
+  },
+  {
+   "id": "seas-treaties",
+   "title": "Seas & Treaties",
+   "question": "What should you know about seas & treaties?"
+  },
+  {
+   "id": "deep-dive-seas-treaties",
+   "title": "Deep Dive: Seas, Treaties & Courts",
+   "question": "What should you know about deep dive: seas, treaties & courts?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

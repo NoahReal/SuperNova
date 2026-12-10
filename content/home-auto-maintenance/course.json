@@ -1,0 +1,27 @@
+{
+ "id": "home-auto-maintenance",
+ "title": "Home & Auto Maintenance",
+ "promise": "The basic fixes and checks that save money and prevent breakdowns.",
+ "accent": "#7a5a2f",
+ "group": "Life Skills",
+ "order": 10174,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "fixes-checks",
+   "title": "Fixes & Checks",
+   "question": "What should you know about fixes & checks?"
+  },
+  {
+   "id": "deep-dive-maintenance",
+   "title": "Deep Dive: Maintenance",
+   "question": "What should you know about deep dive: maintenance?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

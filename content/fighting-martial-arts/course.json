@@ -1,0 +1,37 @@
+{
+ "id": "fighting-martial-arts",
+ "title": "Fighting & Martial Arts",
+ "promise": "Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 105,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "fighters",
+   "title": "Fighters",
+   "question": "What should you know about fighters?"
+  },
+  {
+   "id": "organizations",
+   "title": "Organizations",
+   "question": "What should you know about organizations?"
+  },
+  {
+   "id": "disciplines",
+   "title": "Disciplines",
+   "question": "What should you know about disciplines?"
+  },
+  {
+   "id": "rules-terms",
+   "title": "Rules & Terms",
+   "question": "What should you know about rules & terms?"
+  },
+  {
+   "id": "weight-classes",
+   "title": "Weight Classes",
+   "question": "What should you know about weight classes?"
+  }
+ ]
+}

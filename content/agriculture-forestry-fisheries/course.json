@@ -1,0 +1,27 @@
+{
+ "id": "agriculture-forestry-fisheries",
+ "title": "Agriculture, Forestry & Fisheries",
+ "promise": "How food, fiber and fish are produced and sustained.",
+ "accent": "#4f5f6f",
+ "group": "Professions & Trade Craft",
+ "order": 11170,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "land-sea-resources",
+   "title": "Land & Sea Resources",
+   "question": "What should you know about land & sea resources?"
+  },
+  {
+   "id": "deep-dive-more-primary-i",
+   "title": "Deep Dive: More Primary Industries",
+   "question": "What should you know about deep dive: more primary industries?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

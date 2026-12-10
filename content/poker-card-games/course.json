@@ -1,0 +1,42 @@
+{
+ "id": "poker-card-games",
+ "title": "Poker & Card Games",
+ "promise": "Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.",
+ "accent": "#3f4a5a",
+ "group": "Strategy & Games",
+ "order": 9145,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "poker-hands-rules",
+   "title": "Poker: Hands & Rules",
+   "question": "What should you know about poker: hands & rules?"
+  },
+  {
+   "id": "poker-math-strategy",
+   "title": "Poker: Math & Strategy",
+   "question": "What should you know about poker: math & strategy?"
+  },
+  {
+   "id": "blackjack",
+   "title": "Blackjack",
+   "question": "What should you know about blackjack?"
+  },
+  {
+   "id": "bridge-cribbage-others",
+   "title": "Bridge, Cribbage & Others",
+   "question": "What should you know about bridge, cribbage & others?"
+  },
+  {
+   "id": "strategy-odds",
+   "title": "Strategy & Odds",
+   "question": "What should you know about strategy & odds?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

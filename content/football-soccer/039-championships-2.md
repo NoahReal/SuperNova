@@ -1,0 +1,123 @@
+---
+id: championships-2
+title: FIFA Women's World Cup 2011, FIFA Women's World Cup 2015 and 26 more
+unit: championships
+visuals: cmap:FIFA Women's World Cup 2011 ; FIFA Women's World Cup 2015 ; FIFA Women's World Cup 2019 ; FIFA Women's World Cup 2023 ; UEFA European Championship (Euros) 1960 ; UEFA European Championship (Euros) 1964 ; UEFA European Championship (Euros) 1968 ; UEFA European Championship (Euros) 1972 | map:Netherlands ; Argentina ; Portugal ; Uruguay ; Germany ; France ; Canada ; Brazil ; Spain ; Japan ; Italy | links
+builds_on: championships-1
+---
+
+## The basic idea
+
+FIFA Women's World Cup 2011: Beat USA on penalties.
+
+FIFA Women's World Cup 2015: Beat Japan 5-2; held in Canada.
+
+Who was the winner of FIFA Women's World Cup 2019? USA.
+
+FIFA Women's World Cup 2023: Beat England 1-0.
+
+Who was the winner of UEFA European Championship (Euros) 1960? Soviet Union.
+
+Who was the winner of UEFA European Championship (Euros) 1964? Spain.
+
+UEFA European Championship (Euros) 1968: 2-0 (replay).
+
+Who was the winner of UEFA European Championship (Euros) 1972? West Germany.
+
+UEFA European Championship (Euros) 1976: Panenka's famous chipped penalty.
+
+Who was the winner of UEFA European Championship (Euros) 1980? West Germany.
+
+UEFA European Championship (Euros) 1984: Platini scored 9 goals.
+
+UEFA European Championship (Euros) 1988: Van Basten's famous volley in the final.
+
+UEFA European Championship (Euros) 1992: Late entrants who shocked Europe.
+
+UEFA European Championship (Euros) 1996: Golden goal winner vs Czech Republic.
+
+## More to know
+
+UEFA European Championship (Euros) 2000: Golden goal winner vs Italy.
+
+UEFA European Championship (Euros) 2004: Huge upset; beat hosts Portugal.
+
+UEFA European Championship (Euros) 2008: Start of Spain's golden era.
+
+UEFA European Championship (Euros) 2012: Andrés Iniesta.
+
+UEFA European Championship (Euros) 2016: Beat hosts France 1-0 in extra time.
+
+UEFA European Championship (Euros) 2020: Played in 2021; beat England on penalties.
+
+UEFA European Championship (Euros) 2024: Beat England 2-1; record fourth title.
+
+UEFA Women's Euro 2017: Netherlands.
+
+UEFA Women's Euro 2022: Beat Germany at Wembley.
+
+UEFA Women's Euro 2025: Beat Spain on penalties.
+
+Who was the winner of Copa América 1991? Argentina.
+
+Who was the winner of Copa América 1993? Argentina.
+
+Copa América 1995: Uruguay.
+
+Who was the winner of Copa América 1997? Brazil.
+
+## Questions
+
+Type: short
+Q: Which championship fits this description: Beat USA on penalties
+A: FIFA Women's World Cup 2011
+Choices: FIFA World Cup 1986 ; Bundesliga (Germany) 2022-23
+
+Type: short
+Q: Who was the winner of FIFA Women's World Cup 2019?
+A: USA
+Choices: Ballon d'Or (men) 1969 ; Bayern Munich
+
+Type: short
+Q: Who was the winner of UEFA European Championship (Euros) 1964?
+A: Spain
+Choices: Monaco ; FIFA World Cup 1994
+
+Type: short
+Q: Which championship fits this description: Panenka's famous chipped penalty
+A: UEFA European Championship (Euros) 1976
+Choices: Ballon d'Or (men) 1966 ; Nottingham Forest
+
+Type: short
+Q: Which championship fits this description: Van Basten's famous volley in the final
+A: UEFA European Championship (Euros) 1988
+Choices: Ballon d'Or (men) 1994 ; FIFA Women's World Cup 2011
+
+Type: short
+Q: Which championship fits this description: Golden goal winner vs Italy
+A: UEFA European Championship (Euros) 2000
+Choices: UEFA Women's Euro 2025 ; Aston Villa
+
+Type: short
+Q: Which championship fits this description: Start of Spain's golden era
+A: UEFA European Championship (Euros) 2008
+Choices: UEFA European Championship (Euros) 1996 ; UEFA Women's Champions League 2025
+
+Type: short
+Q: Which championship fits this description: Played in 2021, beat England on penalties
+A: UEFA European Championship (Euros) 2020
+Choices: FIFA World Cup 1990 ; UEFA European Championship (Euros) 2008
+
+Type: short
+Q: Which championship fits this description: Beat Germany at Wembley
+A: UEFA Women's Euro 2022
+Choices: Africa Cup of Nations (AFCON) 2013 ; Barcelona
+
+Type: short
+Q: Who was the winner of Copa América 1993?
+A: Argentina
+Choices: Copa Libertadores 2016 ; Mexico
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (FIFA Women's World Cup 2011, FIFA Women's World Cup 2015, FIFA Women's World Cup 2019, FIFA Women's World Cup 2023).
+Model: FIFA Women's World Cup 2011: Beat USA on penalties. FIFA Women's World Cup 2015: Beat Japan 5-2, held in Canada. Who was the winner of FIFA Women's World Cup 2019? USA.

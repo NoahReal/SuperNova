@@ -1,0 +1,37 @@
+{
+ "id": "world-writing-systems-alphabets",
+ "title": "World Writing Systems & Alphabets",
+ "promise": "Recognise the world's major scripts and understand how each encodes sound or meaning.",
+ "accent": "#4a6a2f",
+ "group": "Languages & Linguistics",
+ "order": 4149,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "alphabets",
+   "title": "Alphabets",
+   "question": "What should you know about alphabets?"
+  },
+  {
+   "id": "characters-syllabaries",
+   "title": "Characters & Syllabaries",
+   "question": "What should you know about characters & syllabaries?"
+  },
+  {
+   "id": "scripts-of-the-world",
+   "title": "Scripts of the World",
+   "question": "What should you know about scripts of the world?"
+  },
+  {
+   "id": "deep-dive-scripts-of-the",
+   "title": "Deep Dive: Scripts of the World",
+   "question": "What should you know about deep dive: scripts of the world?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

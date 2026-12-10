@@ -1,0 +1,22 @@
+{
+ "id": "english-mastery-phrasal-verbs-id",
+ "title": "English Mastery: Phrasal Verbs & Idioms",
+ "promise": "The informal and semi-formal backbone of fluent speech: phrasal verbs and idioms that native speakers use all day, with example sentences and register notes.",
+ "accent": "#4a6a2f",
+ "group": "English Mastery",
+ "order": 5202,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "phrasal-verbs",
+   "title": "Phrasal Verbs",
+   "question": "What should you know about phrasal verbs?"
+  },
+  {
+   "id": "idioms-fixed-expressions",
+   "title": "Idioms & Fixed Expressions",
+   "question": "What should you know about idioms & fixed expressions?"
+  }
+ ]
+}

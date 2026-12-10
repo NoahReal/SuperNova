@@ -1,0 +1,67 @@
+{
+ "id": "world-civics-snapshots",
+ "title": "World Civics Snapshots",
+ "promise": "Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7215,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "united-kingdom",
+   "title": "United Kingdom",
+   "question": "What should you know about united kingdom?"
+  },
+  {
+   "id": "united-states",
+   "title": "United States",
+   "question": "What should you know about united states?"
+  },
+  {
+   "id": "france",
+   "title": "France",
+   "question": "What should you know about france?"
+  },
+  {
+   "id": "germany",
+   "title": "Germany",
+   "question": "What should you know about germany?"
+  },
+  {
+   "id": "australia",
+   "title": "Australia",
+   "question": "What should you know about australia?"
+  },
+  {
+   "id": "japan",
+   "title": "Japan",
+   "question": "What should you know about japan?"
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "question": "What should you know about india?"
+  },
+  {
+   "id": "mexico",
+   "title": "Mexico",
+   "question": "What should you know about mexico?"
+  },
+  {
+   "id": "brazil",
+   "title": "Brazil",
+   "question": "What should you know about brazil?"
+  },
+  {
+   "id": "compare-and-contrast",
+   "title": "Compare and Contrast",
+   "question": "What should you know about compare and contrast?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

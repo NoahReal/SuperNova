@@ -1,0 +1,91 @@
+---
+id: extra-depth-ii-5
+title: Speculators, Negative oil price and 4 more
+unit: extra-depth-ii
+visuals: cmap:Speculators ; Negative oil price ; Renewable ; EV demand ; Energy transition ; Carbon price | links
+builds_on: extra-depth-ii-4
+---
+
+## The basic idea
+
+What role do speculators play? Provide liquidity but can add volatility.
+
+What happened to WTI in April 2020? It briefly went negative due to storage limits.
+
+What is the cost trend of solar? Falling sharply over a decade.
+
+How do EVs change commodity demand? Raise demand for lithium, cobalt and copper.
+
+What is the energy transition? Shift from fossil fuels to low-carbon sources.
+
+What is a carbon price? A charge on greenhouse emissions.
+
+## How it works
+
+Speculators: Market.
+
+Negative oil price: Pandemic.
+
+Renewable: Learning curve.
+
+EV demand: Transition.
+
+Energy transition: Decades.
+
+Carbon price: Tax or cap.
+
+## Watch out for
+
+Speculators: None.
+
+Negative oil price: Never.
+
+Renewable: Rising.
+
+EV demand: Lower.
+
+Energy transition: Done.
+
+Carbon price: Subsidy.
+
+## Questions
+
+Type: short
+Q: What role do speculators play?
+A: Provide liquidity but can add volatility.
+Choices: Uranium. ; Weather and export policy.
+Why: Market. None.
+
+Type: recall
+Q: What happened to WTI in April 2020?
+A: It briefly went negative due to storage limits.
+Choices: Raise demand for lithium, cobalt and copper. ; A heavy crude benchmark trading at a discount.
+Why: Pandemic. Never.
+
+Type: short
+Q: What is the cost trend of solar?
+A: Falling sharply over a decade.
+Choices: Brazil leads. ; Futures prices above spot prices.
+Why: Learning curve. Rising.
+
+Type: recall
+Q: How do EVs change commodity demand?
+A: Raise demand for lithium, cobalt and copper.
+Choices: A heavy crude benchmark trading at a discount. ; Shift from fossil fuels to low-carbon sources.
+Why: Transition. Lower.
+
+Type: recall
+Q: What is the energy transition?
+A: Shift from fossil fuels to low-carbon sources.
+Choices: An agreement to buy or sell at a set price on a future date. ; Raise demand for lithium, cobalt and copper.
+Why: Decades. Done.
+
+Type: short
+Q: What is a carbon price?
+A: A charge on greenhouse emissions.
+Choices: Steelmaking. ; Uranium.
+Why: Tax or cap. Subsidy.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Speculators, Negative oil price, Renewable, EV demand).
+Model: What role do speculators play? Provide liquidity but can add volatility. What happened to WTI in April 2020? It briefly went negative due to storage limits. What is the cost trend of solar? Falling sharply over a decade.

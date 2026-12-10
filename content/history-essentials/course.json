@@ -1,0 +1,82 @@
+{
+ "id": "history-essentials",
+ "title": "History Essentials",
+ "promise": "From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2109,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "eras",
+   "title": "Eras",
+   "question": "What should you know about eras?"
+  },
+  {
+   "id": "civilizations",
+   "title": "Civilizations",
+   "question": "What should you know about civilizations?"
+  },
+  {
+   "id": "events",
+   "title": "Events",
+   "question": "What should you know about events?"
+  },
+  {
+   "id": "historical-figures",
+   "title": "Historical Figures",
+   "question": "What should you know about historical figures?"
+  },
+  {
+   "id": "wars",
+   "title": "Wars",
+   "question": "What should you know about wars?"
+  },
+  {
+   "id": "terms",
+   "title": "Terms",
+   "question": "What should you know about terms?"
+  },
+  {
+   "id": "canada-pms",
+   "title": "Canada PMs",
+   "question": "What should you know about canada pms?"
+  },
+  {
+   "id": "canada-history",
+   "title": "Canada History",
+   "question": "What should you know about canada history?"
+  },
+  {
+   "id": "us-presidents",
+   "title": "US Presidents",
+   "question": "What should you know about us presidents?"
+  },
+  {
+   "id": "us-history",
+   "title": "US History",
+   "question": "What should you know about us history?"
+  },
+  {
+   "id": "europe-history",
+   "title": "Europe History",
+   "question": "What should you know about europe history?"
+  },
+  {
+   "id": "africa-history",
+   "title": "Africa History",
+   "question": "What should you know about africa history?"
+  },
+  {
+   "id": "latin-america-history",
+   "title": "Latin America History",
+   "question": "What should you know about latin america history?"
+  },
+  {
+   "id": "causes-turning-points",
+   "title": "Causes & Turning Points",
+   "question": "What should you know about causes & turning points?"
+  }
+ ]
+}

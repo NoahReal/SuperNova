@@ -1,0 +1,47 @@
+{
+ "id": "comedy",
+ "title": "Comedy",
+ "promise": "The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.",
+ "accent": "#8a3f5a",
+ "group": "Culture",
+ "order": 8122,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "comedians",
+   "title": "Comedians",
+   "question": "What should you know about comedians?"
+  },
+  {
+   "id": "comedy-shows",
+   "title": "Comedy Shows",
+   "question": "What should you know about comedy shows?"
+  },
+  {
+   "id": "comedy-films",
+   "title": "Comedy Films",
+   "question": "What should you know about comedy films?"
+  },
+  {
+   "id": "comedy-history",
+   "title": "Comedy History",
+   "question": "What should you know about comedy history?"
+  },
+  {
+   "id": "why-things-are-funny",
+   "title": "Why Things Are Funny",
+   "question": "What should you know about why things are funny?"
+  },
+  {
+   "id": "famous-bits",
+   "title": "Famous Bits",
+   "question": "What should you know about famous bits?"
+  },
+  {
+   "id": "craft-history",
+   "title": "Craft & History",
+   "question": "What should you know about craft & history?"
+  }
+ ]
+}

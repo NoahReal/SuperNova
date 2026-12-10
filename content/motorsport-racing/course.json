@@ -1,0 +1,27 @@
+{
+ "id": "motorsport-racing",
+ "title": "Motorsport & Racing",
+ "promise": "Formula 1, endurance, NASCAR, MotoGP and the engineering behind speed.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 183,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "racing-technology",
+   "title": "Racing & Technology",
+   "question": "What should you know about racing & technology?"
+  },
+  {
+   "id": "deep-dive-more-racing",
+   "title": "Deep Dive: More Racing",
+   "question": "What should you know about deep dive: more racing?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

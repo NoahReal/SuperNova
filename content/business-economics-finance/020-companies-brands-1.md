@@ -1,0 +1,74 @@
+---
+id: companies-brands-1
+title: Coca-Cola, PepsiCo and 6 more
+unit: companies-brands
+visuals: cmap:Coca-Cola ; PepsiCo ; McDonald's ; Starbucks ; Walmart ; Costco ; Nike ; Adidas | links
+---
+
+## Why it matters
+
+Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
+
+## The basic idea
+
+Coca-Cola: Invented by pharmacist John Pemberton; one of the world's most recognised brands.
+
+PepsiCo: Pepsi, Lay's, Gatorade, Quaker.
+
+McDonald's: World's largest restaurant chain by revenue; really a real-estate business.
+
+Starbucks: Seattle coffee chain with about 40,000 stores.
+
+Walmart: World's largest company by revenue.
+
+Costco: Membership warehouse; famous $1.50 hot dog.
+
+Nike: "Just Do It"; swoosh designed for $35.
+
+Adidas: Founded by Adi Dassler; brother Rudolf founded Puma.
+
+## Questions
+
+Type: short
+Q: Which companies & brand fits this description: Invented by pharmacist John Pemberton, one of the world's most recognised brands.
+A: Coca-Cola
+Choices: ExxonMobil ; Sobeys (Empire)
+
+Type: short
+Q: Which companies & brand fits this description: Pepsi, Lay's, Gatorade, Quaker.
+A: PepsiCo
+Choices: Volkswagen ; Brookfield
+
+Type: short
+Q: Which companies & brand fits this description: World's largest restaurant chain by revenue, really a real-estate business.
+A: McDonald's
+Choices: Lululemon ; Walmart
+
+Type: short
+Q: Which companies & brand fits this description: Seattle coffee chain with about 40,000 stores.
+A: Starbucks
+Choices: Canada Goose ; Saudi Aramco
+
+Type: short
+Q: Which companies & brand fits this description: World's largest company by revenue.
+A: Walmart
+Choices: Ford ; Coca-Cola
+
+Type: short
+Q: Which companies & brand fits this description: Membership warehouse, famous $1.50 hot dog.
+A: Costco
+Choices: Sobeys (Empire) ; Scotiabank
+
+Type: short
+Q: Which companies & brand fits this description: "Just Do It", swoosh designed for $35.
+A: Nike
+Choices: Hudson's Bay Company ; Lego
+
+Type: short
+Q: Which companies & brand fits this description: Founded by Adi Dassler, brother Rudolf founded Puma.
+A: Adidas
+Choices: Couche-Tard ; McDonald's
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Coca-Cola, PepsiCo, McDonald's, Starbucks).
+Model: Coca-Cola: Invented by pharmacist John Pemberton, one of the world's most recognised brands. PepsiCo: Pepsi, Lay's, Gatorade, Quaker. McDonald's: World's largest restaurant chain by revenue, really a real-estate business.

@@ -1,0 +1,57 @@
+{
+ "id": "business-economics-finance",
+ "title": "Business, Economics & Finance",
+ "promise": "Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7117,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "accounting",
+   "title": "Accounting",
+   "question": "What should you know about accounting?"
+  },
+  {
+   "id": "economics",
+   "title": "Economics",
+   "question": "What should you know about economics?"
+  },
+  {
+   "id": "finance",
+   "title": "Finance",
+   "question": "What should you know about finance?"
+  },
+  {
+   "id": "business-leaders",
+   "title": "Business Leaders",
+   "question": "What should you know about business leaders?"
+  },
+  {
+   "id": "companies-brands",
+   "title": "Companies & Brands",
+   "question": "What should you know about companies & brands?"
+  },
+  {
+   "id": "personal-finance",
+   "title": "Personal Finance",
+   "question": "What should you know about personal finance?"
+  },
+  {
+   "id": "investors",
+   "title": "Investors",
+   "question": "What should you know about investors?"
+  },
+  {
+   "id": "market-crashes",
+   "title": "Market Crashes",
+   "question": "What should you know about market crashes?"
+  },
+  {
+   "id": "frameworks-that-run-busi",
+   "title": "Frameworks That Run Business",
+   "question": "What should you know about frameworks that run business?"
+  }
+ ]
+}

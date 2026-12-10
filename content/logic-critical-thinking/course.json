@@ -1,0 +1,27 @@
+{
+ "id": "logic-critical-thinking",
+ "title": "Logic & Critical Thinking",
+ "promise": "The toolkit for thinking clearly: argument structure, formal logic, the razors that cut away weak explanations, and how to judge scientific evidence.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3126,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "argument-and-logic-vocab",
+   "title": "Argument and Logic Vocabulary",
+   "question": "What should you know about argument and logic vocabulary?"
+  },
+  {
+   "id": "scientific-reasoning",
+   "title": "Scientific Reasoning",
+   "question": "What should you know about scientific reasoning?"
+  },
+  {
+   "id": "reasoning-toolkit",
+   "title": "Reasoning Toolkit",
+   "question": "What should you know about reasoning toolkit?"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+---
+id: extra-depth-ii-3
+title: Antibiotics, Resistance and 5 more
+unit: extra-depth-ii
+visuals: cmap:Antibiotics ; Resistance ; Vaccines ; Herd immunity ; RCT ; Placebo ; Blinding | links
+builds_on: extra-depth-ii-2
+---
+
+## The basic idea
+
+What do antibiotics treat? Bacterial infections, not viruses.
+
+Why does antibiotic resistance rise? Overuse selects for resistant bacteria.
+
+How do vaccines work? They train the immune system to recognize a pathogen.
+
+What is herd immunity? Indirect protection when enough people are immune.
+
+What is a randomized controlled trial? A study randomly assigning participants to treatment or control.
+
+What is the placebo effect? Improvement from belief in treatment rather than active ingredient.
+
+What is double blinding? Neither participants nor researchers know who gets treatment.
+
+## How it works
+
+Antibiotics: Misuse drives resistance.
+
+Resistance: Finish courses as directed.
+
+Vaccines: They prevent illness.
+
+Herd immunity: It protects vulnerable people.
+
+RCT: It reduces bias.
+
+Placebo: Controls account for it.
+
+Blinding: It prevents bias.
+
+## Watch out for
+
+Antibiotics: Using for colds.
+
+Resistance: Blaming people's bodies.
+
+Vaccines: Saying they cure.
+
+Herd immunity: Calling it individual.
+
+RCT: Using observation only.
+
+Placebo: Calling it fake.
+
+Blinding: Single blind.
+
+## Questions
+
+Type: short
+Q: What do antibiotics treat?
+A: Bacterial infections, not viruses.
+Choices: Prioritizing patients by urgency. ; About 38 degrees Celsius or above.
+Why: Misuse drives resistance. Using for colds.
+
+Type: short
+Q: Why does antibiotic resistance rise?
+A: Overuse selects for resistant bacteria.
+Choices: Prioritizing patients by urgency. ; Airway, breathing, circulation, disability and exposure.
+Why: Finish courses as directed. Blaming people's bodies.
+
+Type: recall
+Q: How do vaccines work?
+A: They train the immune system to recognize a pathogen.
+Choices: The proportional drop in risk with treatment. ; The proportion of healthy people correctly identified as negative.
+Why: They prevent illness. Saying they cure.
+
+Type: recall
+Q: What is herd immunity?
+A: Indirect protection when enough people are immune.
+Choices: A patient can have several diseases at once. ; The proportional drop in risk with treatment.
+Why: It protects vulnerable people. Calling it individual.
+
+Type: recall
+Q: What is a randomized controlled trial?
+A: A study randomly assigning participants to treatment or control.
+Choices: The proportion of healthy people correctly identified as negative. ; Sticking to an early impression despite new data.
+Why: It reduces bias. Using observation only.
+
+Type: recall
+Q: What is the placebo effect?
+A: Improvement from belief in treatment rather than active ingredient.
+Choices: It sets the prior probability of disease. ; The proportion of sick people a test correctly identifies.
+Why: Controls account for it. Calling it fake.
+
+Type: recall
+Q: What is double blinding?
+A: Neither participants nor researchers know who gets treatment.
+Choices: Signs suggesting serious conditions needing urgent attention. ; The proportion of healthy people correctly identified as negative.
+Why: It prevents bias. Single blind.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Antibiotics, Resistance, Vaccines, Herd immunity).
+Model: What do antibiotics treat? Bacterial infections, not viruses. Why does antibiotic resistance rise? Overuse selects for resistant bacteria. How do vaccines work? They train the immune system to recognize a pathogen.

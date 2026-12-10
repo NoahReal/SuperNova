@@ -1,0 +1,32 @@
+{
+ "id": "english-mastery-advanced-vocabul",
+ "title": "English Mastery: Advanced Vocabulary (C1-C2)",
+ "promise": "Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.",
+ "accent": "#4a6a2f",
+ "group": "English Mastery",
+ "order": 5201,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "ideas-analysis",
+   "title": "Ideas & Analysis",
+   "question": "What should you know about ideas & analysis?"
+  },
+  {
+   "id": "character-emotion",
+   "title": "Character & Emotion",
+   "question": "What should you know about character & emotion?"
+  },
+  {
+   "id": "argument-persuasion",
+   "title": "Argument & Persuasion",
+   "question": "What should you know about argument & persuasion?"
+  },
+  {
+   "id": "society-law-business",
+   "title": "Society, Law & Business",
+   "question": "What should you know about society, law & business?"
+  }
+ ]
+}

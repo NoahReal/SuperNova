@@ -1,0 +1,38 @@
+---
+id: championships-15
+title: Heisman Trophy 2022, Heisman Trophy 2023 and Heisman Trophy 2024
+unit: championships
+visuals: cmap:Heisman Trophy 2022 ; Heisman Trophy 2023 ; Heisman Trophy 2024 | links
+builds_on: championships-14
+---
+
+## The basic idea
+
+Heisman Trophy 2022: Caleb Williams.
+
+Heisman Trophy 2023: Jayden Daniels.
+
+## More to know
+
+Heisman Trophy 2024: Travis Hunter.
+
+## Questions
+
+Type: short
+Q: Which championship fits this description: Caleb Williams
+A: Heisman Trophy 2022
+Choices: Super Bowl LIII (2019) ; Lamar Jackson
+
+Type: short
+Q: Which championship fits this description: Jayden Daniels
+A: Heisman Trophy 2023
+Choices: Super Bowl XLIII (2009) ; Super Bowl XIX (1985)
+
+Type: short
+Q: Which championship fits this description: Travis Hunter
+A: Heisman Trophy 2024
+Choices: Super Bowl XV (1981) ; Grey Cup (CFL) 2024
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Heisman Trophy 2022, Heisman Trophy 2023, Heisman Trophy 2024).
+Model: Heisman Trophy 2022: Caleb Williams. Heisman Trophy 2023: Jayden Daniels. Heisman Trophy 2024: Travis Hunter.

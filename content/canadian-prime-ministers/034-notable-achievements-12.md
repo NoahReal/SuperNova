@@ -1,0 +1,115 @@
+---
+id: notable-achievements-12
+title: Paul Martin: signature legacy, Stephen Harper: Residential… and 6 more
+unit: notable-achievements
+visuals: cmap:Paul Martin: signature legacy ; Stephen Harper: Residential schools apol ; Stephen Harper: GST cut ; Stephen Harper: Tax-Free Savings Account ; Stephen Harper: Federal Accountability A ; Stephen Harper: signature legacy ; Justin Trudeau: Canada Child Benefit ; Justin Trudeau: Cannabis legalisation | map:Canada | links
+builds_on: notable-achievements-11
+---
+
+## The basic idea
+
+Name two things Paul Martin is remembered for. Civil Marriage Act; Kelowna Accord.
+
+Which prime minister is linked to Residential schools apology (delivered in 2008)? Stephen Harper.
+
+Which prime minister is linked to GST cut (lowered from 7 to 5 percent)? Stephen Harper.
+
+Which prime minister is linked to Tax-Free Savings Account (launched in 2009)? Stephen Harper.
+
+Which prime minister is linked to Federal Accountability Act (passed in 2006)? Stephen Harper.
+
+Name two things Stephen Harper is remembered for. Residential schools apology; GST cut.
+
+Which prime minister is linked to Canada Child Benefit (introduced in 2016)? Justin Trudeau.
+
+Which prime minister is linked to Cannabis legalisation (Cannabis Act in 2018)? Justin Trudeau.
+
+## How it works
+
+Paul Martin: signature legacy: Pick the two that fit best and repeat them.
+
+Stephen Harper: Residential schools apology: Tie each achievement to one name and a decade.
+
+Stephen Harper: GST cut: Tie each achievement to one name and a decade.
+
+Stephen Harper: Tax-Free Savings Account: Tie each achievement to one name and a decade.
+
+Stephen Harper: Federal Accountability Act: Tie each achievement to one name and a decade.
+
+Stephen Harper: signature legacy: Pick the two that fit best and repeat them.
+
+Justin Trudeau: Canada Child Benefit: Tie each achievement to one name and a decade.
+
+Justin Trudeau: Cannabis legalisation: Tie each achievement to one name and a decade.
+
+## Watch out for
+
+Paul Martin: signature legacy: Remember the context as well as the headline.
+
+Stephen Harper: Residential schools apology: Many policies span governments; this is the leader most associated.
+
+Stephen Harper: GST cut: Many policies span governments; this is the leader most associated.
+
+Stephen Harper: Tax-Free Savings Account: Many policies span governments; this is the leader most associated.
+
+Stephen Harper: Federal Accountability Act: Many policies span governments; this is the leader most associated.
+
+Stephen Harper: signature legacy: Remember the context as well as the headline.
+
+Justin Trudeau: Canada Child Benefit: Many policies span governments; this is the leader most associated.
+
+Justin Trudeau: Cannabis legalisation: Many policies span governments; this is the leader most associated.
+
+## Questions
+
+Type: short
+Q: Name two things Paul Martin is remembered for.
+A: Civil Marriage Act, Kelowna Accord
+Choices: Newfoundland joins, NATO ; Shortest term, Nova Scotia premier
+Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
+
+Type: short
+Q: Which prime minister is linked to Residential schools apology (delivered in 2008)?
+A: Stephen Harper.
+Choices: Paul Martin. ; Maple Leaf flag, Medicare
+Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
+
+Type: short
+Q: Which prime minister is linked to GST cut (lowered from 7 to 5 percent)?
+A: Stephen Harper.
+Choices: First woman PM, Gun control ; Mackenzie Bowell.
+Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
+
+Type: short
+Q: Which prime minister is linked to Tax-Free Savings Account (launched in 2009)?
+A: Stephen Harper.
+Choices: Joe Clark. ; Lester B. Pearson.
+Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
+
+Type: short
+Q: Which prime minister is linked to Federal Accountability Act (passed in 2006)?
+A: Stephen Harper.
+Choices: Justin Trudeau. ; Confederation, Canadian Pacific Railway
+Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
+
+Type: short
+Q: Name two things Stephen Harper is remembered for.
+A: Residential schools apology, GST cut
+Choices: Louis St. Laurent. ; William Lyon Mackenzie King.
+Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
+
+Type: short
+Q: Which prime minister is linked to Canada Child Benefit (introduced in 2016)?
+A: Justin Trudeau.
+Choices: Louis St. Laurent. ; R. B. Bennett.
+Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
+
+Type: short
+Q: Which prime minister is linked to Cannabis legalisation (Cannabis Act in 2018)?
+A: Justin Trudeau.
+Choices: John Turner. ; John Abbott.
+Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Paul Martin: signature legacy, Stephen Harper: Residential schools apol, Stephen Harper: GST cut, Stephen Harper: Tax-Free Savings Account).
+Model: Name two things Paul Martin is remembered for. Civil Marriage Act, Kelowna Accord. Which prime minister is linked to Residential schools apology (delivered in 2008)? Stephen Harper. Which prime minister is linked to GST cut (lowered from 7 to 5 percent)? Stephen Harper.

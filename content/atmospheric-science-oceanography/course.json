@@ -1,0 +1,32 @@
+{
+ "id": "atmospheric-science-oceanography",
+ "title": "Atmospheric Science, Oceanography & Climate Dynamics",
+ "promise": "How air and water move energy around the planet and what drives weather, ocean currents and climate change.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6186,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "atmosphere-weather",
+   "title": "Atmosphere & Weather",
+   "question": "What should you know about atmosphere & weather?"
+  },
+  {
+   "id": "oceans-climate",
+   "title": "Oceans & Climate",
+   "question": "What should you know about oceans & climate?"
+  },
+  {
+   "id": "deep-dive-more-climate",
+   "title": "Deep Dive: More Climate",
+   "question": "What should you know about deep dive: more climate?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

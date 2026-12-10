@@ -1,0 +1,90 @@
+---
+id: craft-business-history-2
+title: Franchises, Streaming wars and 4 more
+unit: craft-business-history
+visuals: cmap:Franchises ; Streaming wars ; Golden age of TV ; Box office metrics ; Foley and sound design ; Visual effects | links
+builds_on: craft-business-history-1
+---
+
+## The basic idea
+
+Why do studios favor franchises? Built-in audiences lower marketing risk.
+
+How did streaming change TV? Netflix and others offered on-demand content, shifting from channels to subscriptions.
+
+What is the new golden age of television? Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
+
+Why is box office gross misleading? It ignores inflation, marketing costs and theaters' share of revenue.
+
+What is Foley? Recreating everyday sounds in a studio for film.
+
+What did CGI change? It allowed realistic impossible scenes, from Jurassic Park in 1993.
+
+## How it works
+
+Franchises: Familiar brands travel globally.
+
+Streaming wars: Algorithms and binge releases changed storytelling.
+
+Golden age of TV: Cable freedom allowed complex stories.
+
+Box office metrics: Studios receive only a part of ticket sales.
+
+Foley and sound design: Practical sounds sell realism.
+
+Visual effects: Digital creatures replaced puppets.
+
+## Watch out for
+
+Franchises: Fatigue and sameness can follow.
+
+Streaming wars: Content costs and churn pressure profits.
+
+Golden age of TV: Long runs can outstay their ideas.
+
+Box office metrics: Break-even is often about double the production budget.
+
+Foley and sound design: Overdone effects pull attention.
+
+Visual effects: Overreliance can look artificial.
+
+## Questions
+
+Type: short
+Q: Why do studios favor franchises?
+A: Built-in audiences lower marketing risk.
+Why: Familiar brands travel globally. Fatigue and sameness can follow.
+
+Type: recall
+Q: How did streaming change TV?
+A: Netflix and others offered on-demand content, shifting from channels to subscriptions.
+Choices: Microtransactions, mostly from a small share of heavy spenders (whales). ; The 1927 film popularized synchronized sound, ending the silent era.
+Why: Algorithms and binge releases changed storytelling. Content costs and churn pressure profits.
+
+Type: recall
+Q: What is the new golden age of television?
+A: Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
+Choices: It allowed realistic impossible scenes, from Jurassic Park in 1993. ; Wide shots establish setting, close-ups show emotion.
+Why: Cable freedom allowed complex stories. Long runs can outstay their ideas.
+
+Type: recall
+Q: Why is box office gross misleading?
+A: It ignores inflation, marketing costs and theaters' share of revenue.
+Choices: The 1927 film popularized synchronized sound, ending the silent era. ; Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
+Why: Studios receive only a part of ticket sales. Break-even is often about double the production budget.
+
+Type: recall
+Q: What is Foley?
+A: Recreating everyday sounds in a studio for film.
+Choices: Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form. ; It allowed realistic impossible scenes, from Jurassic Park in 1993.
+Why: Practical sounds sell realism. Overdone effects pull attention.
+
+Type: recall
+Q: What did CGI change?
+A: It allowed realistic impossible scenes, from Jurassic Park in 1993.
+Choices: Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand. ; Major studios owned production, distribution and theaters until the 1948 Paramount decision.
+Why: Digital creatures replaced puppets. Overreliance can look artificial.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchises, Streaming wars, Golden age of TV, Box office metrics).
+Model: Why do studios favor franchises? Built-in audiences lower marketing risk. How did streaming change TV? Netflix and others offered on-demand content, shifting from channels to subscriptions. What is the new golden age of television? Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.

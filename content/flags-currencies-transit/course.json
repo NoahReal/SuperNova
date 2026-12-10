@@ -1,0 +1,27 @@
+{
+ "id": "flags-currencies-transit",
+ "title": "Flags, Currencies & Transit",
+ "promise": "Symbols, money and how people move around the world.",
+ "accent": "#2f5d7c",
+ "group": "Geography",
+ "order": 1179,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "symbols-money-movement",
+   "title": "Symbols, Money & Movement",
+   "question": "What should you know about symbols, money & movement?"
+  },
+  {
+   "id": "deep-dive-symbols-money",
+   "title": "Deep Dive: Symbols, Money & Mobility",
+   "question": "What should you know about deep dive: symbols, money & mobility?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

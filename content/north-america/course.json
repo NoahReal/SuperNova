@@ -1,0 +1,32 @@
+{
+ "id": "north-america",
+ "title": "North America",
+ "promise": "Canada, the United States, Mexico, Central America and the Caribbean. Learn the countries, provinces and states, major cities, then the physical geography: the Rockies, Canadian Shield, Great Lakes, Mississippi and coastlines.",
+ "accent": "#2f5d7c",
+ "group": "Geography",
+ "order": 1106,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "countries-regions",
+   "title": "Countries & Regions",
+   "question": "What should you know about countries & regions?"
+  },
+  {
+   "id": "cities",
+   "title": "Cities",
+   "question": "What should you know about cities?"
+  },
+  {
+   "id": "nature-landmarks",
+   "title": "Nature & Landmarks",
+   "question": "What should you know about nature & landmarks?"
+  },
+  {
+   "id": "systems-regions",
+   "title": "Systems & Regions",
+   "question": "What should you know about systems & regions?"
+  }
+ ]
+}

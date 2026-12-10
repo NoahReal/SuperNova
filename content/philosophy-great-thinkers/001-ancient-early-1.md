@@ -1,0 +1,118 @@
+---
+id: ancient-early-1
+title: Socratic method, Plato's cave and 6 more
+unit: ancient-early
+visuals: cmap:Socratic method ; Plato's cave ; Forms ; Aristotle's virtue ethics ; Eudaimonia ; Stoicism ; Epicureanism ; Skepticism | links
+---
+
+## Why it matters
+
+The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
+
+## The basic idea
+
+What is the Socratic method? Probing a claim through questions to expose assumptions and contradictions.
+
+What does Plato's allegory of the cave suggest? Ordinary perception shows only shadows of reality; philosophers can turn toward truth.
+
+What are Plato's Forms? Perfect, unchanging ideals that physical things imitate.
+
+How does Aristotle define virtue? A habit of choosing the mean between extremes.
+
+What is eudaimonia? Flourishing, the highest good, achieved by living virtuously.
+
+What is the Stoic view of control? Focus on what is in your power, your judgments and actions, and accept the rest.
+
+What did Epicurus believe about pleasure? The good life is freedom from pain and anxiety through simple pleasures and friendship.
+
+What do philosophical skeptics claim? That certain knowledge is impossible, so we should suspend judgment.
+
+## How it works
+
+Socratic method: Aims at clearer understanding, not winning.
+
+Plato's cave: Education is a turning of the soul.
+
+Forms: Knowledge is of Forms, not particulars.
+
+Aristotle's virtue ethics: Courage lies between cowardice and recklessness.
+
+Eudaimonia: More than momentary pleasure.
+
+Stoicism: Epictetus and Marcus Aurelius.
+
+Epicureanism: Not hedonistic indulgence.
+
+Skepticism: Pyrrho started the tradition.
+
+## Watch out for
+
+Socratic method: Can feel like relentless interrogation.
+
+Plato's cave: Raises the question of who decides what is real.
+
+Forms: Aristotle objected that Forms need not exist apart.
+
+Aristotle's virtue ethics: The mean depends on context and judgement.
+
+Eudaimonia: Translation as happiness misleads.
+
+Stoicism: Can drift into passivity.
+
+Epicureanism: Often caricatured.
+
+Skepticism: Hard to live by consistently.
+
+## Questions
+
+Type: recall
+Q: What is the Socratic method?
+A: Probing a claim through questions to expose assumptions and contradictions.
+Choices: Perfect, unchanging ideals that physical things imitate. ; Focus on what is within your control and accept the rest calmly.
+Why: Aims at clearer understanding, not winning. Can feel like relentless interrogation.
+
+Type: recall
+Q: What does Plato's allegory of the cave suggest?
+A: Ordinary perception shows only shadows of reality, philosophers can turn toward truth.
+Choices: Doubting whether knowledge is possible and suspending judgement. ; Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles.
+Why: Education is a turning of the soul. Raises the question of who decides what is real.
+
+Type: recall
+Q: What are Plato's Forms?
+A: Perfect, unchanging ideals that physical things imitate.
+Choices: Ethics through family, ritual and benevolence, with the ruler leading by example. ; Flourishing, the highest good, achieved by living virtuously.
+Why: Knowledge is of Forms, not particulars. Aristotle objected that Forms need not exist apart.
+
+Type: recall
+Q: How does Aristotle define virtue?
+A: A habit of choosing the mean between extremes.
+Choices: People mistake shadows for reality until education turns them toward truth. ; Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
+Why: Courage lies between cowardice and recklessness. The mean depends on context and judgement.
+
+Type: recall
+Q: What is eudaimonia?
+A: Flourishing, the highest good, achieved by living virtuously.
+Choices: Living in harmony with the Dao, the natural way, through simplicity and non-forcing action. ; Focus on what is in your power, your judgments and actions, and accept the rest.
+Why: More than momentary pleasure. Translation as happiness misleads.
+
+Type: recall
+Q: What is the Stoic view of control?
+A: Focus on what is in your power, your judgments and actions, and accept the rest.
+Choices: Perfect, unchanging ideals that physical things imitate. ; The underlying natural way of things, followed by acting without forcing.
+Why: Epictetus and Marcus Aurelius. Can drift into passivity.
+
+Type: recall
+Q: What did Epicurus believe about pleasure?
+A: The good life is freedom from pain and anxiety through simple pleasures and friendship.
+Choices: Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. ; Ethics through family, ritual and benevolence, with the ruler leading by example.
+Why: Not hedonistic indulgence. Often caricatured.
+
+Type: recall
+Q: What do philosophical skeptics claim?
+A: That certain knowledge is impossible, so we should suspend judgment.
+Choices: Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. ; People mistake shadows for reality until education turns them toward truth.
+Why: Pyrrho started the tradition. Hard to live by consistently.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Socratic method, Plato's cave, Forms, Aristotle's virtue ethics).
+Model: What is the Socratic method? Probing a claim through questions to expose assumptions and contradictions. What does Plato's allegory of the cave suggest? Ordinary perception shows only shadows of reality, philosophers can turn toward truth. What are Plato's Forms? Perfect, unchanging ideals that physical things imitate.

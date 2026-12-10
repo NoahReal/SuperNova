@@ -1,0 +1,37 @@
+{
+ "id": "morality-ethics",
+ "title": "Morality & Ethics",
+ "promise": "How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3125,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "ethical-theories",
+   "title": "Ethical Theories",
+   "question": "What should you know about ethical theories?"
+  },
+  {
+   "id": "thought-experiments",
+   "title": "Thought Experiments",
+   "question": "What should you know about thought experiments?"
+  },
+  {
+   "id": "applied-ethics",
+   "title": "Applied Ethics",
+   "question": "What should you know about applied ethics?"
+  },
+  {
+   "id": "moral-vocabulary",
+   "title": "Moral Vocabulary",
+   "question": "What should you know about moral vocabulary?"
+  },
+  {
+   "id": "frameworks-dilemmas",
+   "title": "Frameworks & Dilemmas",
+   "question": "What should you know about frameworks & dilemmas?"
+  }
+ ]
+}

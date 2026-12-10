@@ -1,0 +1,91 @@
+---
+id: founding-confederation-2
+title: Confederation (deep dive), John A. Macdonald (deep dive) and 4 more
+unit: founding-confederation
+visuals: cmap:Confederation (deep dive) ; John A. Macdonald (deep dive) ; Provincial entry ; Canadian Pacific Railway (deep dive) ; Statute of Westminster (deep dive) ; Patriation | map:Canada | links
+builds_on: founding-confederation-1
+---
+
+## The basic idea
+
+When did Canada become a country, and with which provinces? July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick.
+
+Who was Canada's first prime minister? Sir John A. Macdonald.
+
+Which was the last province to join Canada, and when? Newfoundland, in 1949.
+
+Why was the Canadian Pacific Railway important? It linked British Columbia to the east, completed in 1885, and made the country physically connected.
+
+What did the Statute of Westminster 1931 do? It made Canada and other dominions legislatively equal to Britain.
+
+What happened in 1982 with the Constitution? Canada patriated its constitution and added the Charter of Rights and Freedoms.
+
+## How it works
+
+Confederation (deep dive): The British North America Act created it.
+
+John A. Macdonald (deep dive): He led the drive to Confederation and the railway.
+
+Provincial entry: A narrow referendum chose union.
+
+Canadian Pacific Railway (deep dive): It was a condition of BC joining.
+
+Statute of Westminster (deep dive): Britain could no longer legislate for them without consent.
+
+Patriation: It ended British involvement in amendments.
+
+## Watch out for
+
+Confederation (deep dive): Full independence from British legal control came later.
+
+John A. Macdonald (deep dive): His legacy includes the Indian Act and residential school policy.
+
+Provincial entry: It had been a separate dominion before then.
+
+Canadian Pacific Railway (deep dive): Construction relied on exploited Chinese labourers.
+
+Statute of Westminster (deep dive): Canada still needed Britain to amend its constitution until 1982.
+
+Patriation: Quebec's government never signed it.
+
+## Questions
+
+Type: recall
+Q: When did Canada become a country, and with which provinces?
+A: July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick.
+Choices: Canada patriated its constitution and added the Charter of Rights and Freedoms. ; It set rules for British North America, recognizing Indigenous land rights and requiring the Crown to buy land by treaty.
+Why: The British North America Act created it. Full independence from British legal control came later.
+
+Type: short
+Q: Who was Canada's first prime minister?
+A: Sir John A. Macdonald.
+Choices: Samuel de Champlain in 1608. ; Newfoundland, in 1949.
+Why: He led the drive to Confederation and the railway. His legacy includes the Indian Act and residential school policy.
+
+Type: short
+Q: Which was the last province to join Canada, and when?
+A: Newfoundland, in 1949.
+Choices: Sir John A. Macdonald. ; Samuel de Champlain in 1608.
+Why: A narrow referendum chose union. It had been a separate dominion before then.
+
+Type: recall
+Q: Why was the Canadian Pacific Railway important?
+A: It linked British Columbia to the east, completed in 1885, and made the country physically connected.
+Choices: It let Quebec keep French civil law and Catholic religious freedom. ; July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick.
+Why: It was a condition of BC joining. Construction relied on exploited Chinese labourers.
+
+Type: recall
+Q: What did the Statute of Westminster 1931 do?
+A: It made Canada and other dominions legislatively equal to Britain.
+Choices: July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick. ; It let Quebec keep French civil law and Catholic religious freedom.
+Why: Britain could no longer legislate for them without consent. Canada still needed Britain to amend its constitution until 1982.
+
+Type: recall
+Q: What happened in 1982 with the Constitution?
+A: Canada patriated its constitution and added the Charter of Rights and Freedoms.
+Choices: The 1864 Charlottetown Conference began the talks that led to Canada. ; The British deported thousands of Acadians from the Maritimes.
+Why: It ended British involvement in amendments. Quebec's government never signed it.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Confederation (deep dive), John A. Macdonald (deep dive), Provincial entry, Canadian Pacific Railway (deep dive)).
+Model: When did Canada become a country, and with which provinces? July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick. Who was Canada's first prime minister? Sir John A. Macdonald. Which was the last province to join Canada, and when? Newfoundland, in 1949.

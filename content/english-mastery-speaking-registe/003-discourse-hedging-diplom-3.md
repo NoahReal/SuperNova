@@ -1,0 +1,91 @@
+---
+id: discourse-hedging-diplom-3
+title: I take your point, With respect and 4 more
+unit: discourse-hedging-diplom
+visuals: cmap:I take your point ; With respect ; Pushing back politely ; In a nutshell ; Admittedly ; Granted | links
+builds_on: discourse-hedging-diplom-2
+---
+
+## The basic idea
+
+What does I take your point signal? You acknowledge their argument before disagreeing.
+
+What does with respect often introduce? A polite disagreement.
+
+Which phrase politely challenges an idea: I'd push back on that or That's wrong? I'd push back on that.
+
+What does in a nutshell mean? Briefly.
+
+What does admittedly signal? A concession.
+
+What does granted signal? You accept a point.
+
+## How it works
+
+I take your point: Example: I take your point, but consider the cost.
+
+With respect: Example: With respect, I think that's unrealistic.
+
+Pushing back politely: Example: I'd push back on that assumption.
+
+In a nutshell: Example: In a nutshell, we're over budget.
+
+Admittedly: Example: Admittedly, it's expensive.
+
+Granted: Example: Granted, it's cheaper, but it's slower.
+
+## Watch out for
+
+I take your point: Polite disagreement.
+
+With respect: Can sound sharp if overused.
+
+Pushing back politely: Collegial rather than blunt.
+
+In a nutshell: Informal-neutral summary.
+
+Admittedly: Common in balanced arguments.
+
+Granted: Debate language.
+
+## Questions
+
+Type: short
+Q: What does I take your point signal?
+A: You acknowledge their argument before disagreeing.
+Choices: A contrast between two facts. ; Introduces a result by that means.
+Why: Example: I take your point, but consider the cost. Polite disagreement.
+
+Type: short
+Q: What does with respect often introduce?
+A: A polite disagreement.
+Choices: A concession before a contrast. ; You accept a point.
+Why: Example: With respect, I think that's unrealistic. Can sound sharp if overused.
+
+Type: short
+Q: Which phrase politely challenges an idea: I'd push back on that or That's wrong?
+A: I'd push back on that.
+Choices: In spite of. ; A contrast between two facts.
+Why: Example: I'd push back on that assumption. Collegial rather than blunt.
+
+Type: short
+Q: What does in a nutshell mean?
+A: Briefly.
+Choices: A result or consequence. ; Although.
+Why: Example: In a nutshell, we're over budget. Informal-neutral summary.
+
+Type: short
+Q: What does admittedly signal?
+A: A concession.
+Choices: Although. ; Distances you from a claim.
+Why: Example: Admittedly, it's expensive. Common in balanced arguments.
+
+Type: short
+Q: What does granted signal?
+A: You accept a point.
+Choices: A softening concession before criticism. ; It introduces a topic.
+Why: Example: Granted, it's cheaper, but it's slower. Debate language.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (I take your point, With respect, Pushing back politely, In a nutshell).
+Model: What does I take your point signal? You acknowledge their argument before disagreeing. What does with respect often introduce? A polite disagreement. Which phrase politely challenges an idea: I'd push back on that or That's wrong? I'd push back on that.

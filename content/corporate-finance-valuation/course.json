@@ -1,0 +1,27 @@
+{
+ "id": "corporate-finance-valuation",
+ "title": "Corporate Finance & Valuation",
+ "promise": "How firms decide what to invest in and what companies are worth.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7181,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "valuation-capital",
+   "title": "Valuation & Capital",
+   "question": "What should you know about valuation & capital?"
+  },
+  {
+   "id": "deep-dive-more-valuation",
+   "title": "Deep Dive: More Valuation",
+   "question": "What should you know about deep dive: more valuation?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

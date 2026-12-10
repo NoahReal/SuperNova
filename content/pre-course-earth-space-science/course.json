@@ -1,0 +1,32 @@
+{
+ "id": "pre-course-earth-space-science",
+ "title": "Pre-Course: Earth & Space Science",
+ "promise": "Quiz yourself on the concepts, vocabulary and traps of earth and space science before the course starts. Short, not a course.",
+ "accent": "#5a5f2a",
+ "group": "Pre-Course Foundations",
+ "order": 12225,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  }
+ ]
+}

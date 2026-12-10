@@ -1,0 +1,116 @@
+---
+id: extra-depth-ii-4
+title: Capitation, Value-based and 6 more
+unit: extra-depth-ii
+visuals: cmap:Capitation ; Value-based ; PBM ; Formulary ; Insurance ; Moral hazard ; Public health ; Epidemiology | links
+builds_on: extra-depth-ii-3
+---
+
+## The basic idea
+
+What is capitation? Paying a fixed amount per patient.
+
+What is value-based care? Paying for outcomes not volume.
+
+What do pharmacy benefit managers do? Negotiate drug prices for insurers.
+
+What is a formulary? A list of covered drugs.
+
+What is adverse selection? Sicker people more likely buy insurance.
+
+What is moral hazard in health insurance? Insured people may overuse care.
+
+What does public health focus on? Population-level prevention.
+
+What is epidemiology? The study of disease patterns in populations.
+
+## How it works
+
+Capitation: Prevention.
+
+Value-based: Quality.
+
+PBM: Rebates.
+
+Formulary: Insurance.
+
+Insurance: Pool.
+
+Moral hazard: Behaviour.
+
+Public health: Vaccines.
+
+Epidemiology: Outbreaks.
+
+## Watch out for
+
+Capitation: Per test.
+
+Value-based: Volume.
+
+PBM: Make drugs.
+
+Formulary: Recipe.
+
+Insurance: Healthy.
+
+Moral hazard: None.
+
+Public health: Individual.
+
+Epidemiology: Cure.
+
+## Questions
+
+Type: short
+Q: What is capitation?
+A: Paying a fixed amount per patient.
+Choices: Paying per procedure. ; Sicker people more likely buy insurance.
+Why: Prevention. Per test.
+
+Type: short
+Q: What is value-based care?
+A: Paying for outcomes not volume.
+Choices: Insurance funded by employers and employees. ; Bias and errors in models.
+Why: Quality. Volume.
+
+Type: short
+Q: What do pharmacy benefit managers do?
+A: Negotiate drug prices for insurers.
+Choices: Sicker people more likely buy insurance. ; Disability-adjusted life year measuring disease burden.
+Why: Rebates. Make drugs.
+
+Type: short
+Q: What is a formulary?
+A: A list of covered drugs.
+Choices: Remote care via technology. ; Government funds and provides care.
+Why: Insurance. Recipe.
+
+Type: short
+Q: What is adverse selection?
+A: Sicker people more likely buy insurance.
+Also: Insurance
+Choices: Paying for outcomes not volume. ; Paying per procedure.
+Why: Pool. Healthy.
+
+Type: short
+Q: What is moral hazard in health insurance?
+A: Insured people may overuse care.
+Choices: Paying a fixed amount per patient. ; Evaluating the value of treatments.
+Why: Behaviour. None.
+
+Type: short
+Q: What does public health focus on?
+A: Population-level prevention.
+Choices: Evaluating the value of treatments. ; About 10 to 15 years.
+Why: Vaccines. Individual.
+
+Type: recall
+Q: What is epidemiology?
+A: The study of disease patterns in populations.
+Choices: Phase I safety, II efficacy, III large confirmation. ; R and D risk, failures and monopoly periods.
+Why: Outbreaks. Cure.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Capitation, Value-based, PBM, Formulary).
+Model: What is capitation? Paying a fixed amount per patient. What is value-based care? Paying for outcomes not volume. What do pharmacy benefit managers do? Negotiate drug prices for insurers.

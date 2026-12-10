@@ -1,0 +1,42 @@
+{
+ "id": "probability-statistics-decision",
+ "title": "Probability, Statistics & Decision Science",
+ "promise": "Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6150,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "base-rates-bayes",
+   "title": "Base Rates & Bayes",
+   "question": "What should you know about base rates & bayes?"
+  },
+  {
+   "id": "sampling-correlation-cau",
+   "title": "Sampling, Correlation & Causation",
+   "question": "What should you know about sampling, correlation & causation?"
+  },
+  {
+   "id": "estimation-expected-valu",
+   "title": "Estimation & Expected Value",
+   "question": "What should you know about estimation & expected value?"
+  },
+  {
+   "id": "biases-persuasion",
+   "title": "Biases & Persuasion",
+   "question": "What should you know about biases & persuasion?"
+  },
+  {
+   "id": "reasoning-under-uncertai",
+   "title": "Reasoning Under Uncertainty",
+   "question": "What should you know about reasoning under uncertainty?"
+  },
+  {
+   "id": "deep-dive-more-stats",
+   "title": "Deep Dive: More Stats",
+   "question": "What should you know about deep dive: more stats?"
+  }
+ ]
+}

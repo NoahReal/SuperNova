@@ -1,0 +1,115 @@
+---
+id: systems-regions-4
+title: Alaska (deep dive), Hawaii (deep dive) and 6 more
+unit: systems-regions
+visuals: cmap:Alaska (deep dive) ; Hawaii (deep dive) ; Nunavut (deep dive) ; Border crossing ; NAFTA to USMCA ; Native nations ; Supreme Court of Canada ; US Senate vs House | map:Russia ; Canada | links
+builds_on: systems-regions-3
+---
+
+## The basic idea
+
+What is notable about Alaska? The largest US state, bought from Russia in 1867, rich in oil and fisheries.
+
+Why is Hawaii unique? A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
+
+What is Nunavut? A Canadian territory created in 1999 with an Inuit majority.
+
+What is the Canada-US border known for? The world's longest international border, about 8,900 km, with large trade flows.
+
+What replaced NAFTA? The USMCA, in force in 2020, with tighter auto rules of origin.
+
+What are tribal nations in the US? Governments with inherent sovereignty recognized by treaties and federal law.
+
+How are Canadian Supreme Court judges chosen? The prime minister appoints nine judges, with regional representation required by law.
+
+How do the US Senate and House differ? The Senate has two members per state; the House is apportioned by population.
+
+## How it works
+
+Alaska (deep dive): Resource wealth funds a dividend.
+
+Hawaii (deep dive): Isolation shapes costs and ecology.
+
+Nunavut (deep dive): It reflects land claim agreements.
+
+Border crossing: Trade flows over a few bridges, like Ambassador.
+
+NAFTA to USMCA: Rules push more regional content.
+
+Native nations: Treaties created a nation-to-nation relationship.
+
+Supreme Court of Canada: Regional seats reflect federal balance.
+
+US Senate vs House: The Great Compromise balanced large and small states.
+
+## Watch out for
+
+Alaska (deep dive): Remote and harsh climate raises costs.
+
+Hawaii (deep dive): Housing costs and land use are tense.
+
+Nunavut (deep dive): Remote, with high costs of living.
+
+Border crossing: Disruptions at crossings cost billions.
+
+NAFTA to USMCA: Compliance costs vary by sector.
+
+Native nations: Federal control and land loss still shape life.
+
+Supreme Court of Canada: Appointments are less public than in the US.
+
+US Senate vs House: Small states gain disproportionate power.
+
+## Questions
+
+Type: recall
+Q: What is notable about Alaska?
+A: The largest US state, bought from Russia in 1867, rich in oil and fisheries.
+Choices: The world's longest international border, about 8,900 km, with large trade flows. ; It drains much of the continent, carrying grain and goods to New Orleans.
+Why: Resource wealth funds a dividend. Remote and harsh climate raises costs.
+
+Type: recall
+Q: Why is Hawaii unique?
+A: A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
+Choices: The largest US state, bought from Russia in 1867, rich in oil and fisheries. ; Coal mining, mountain communities and economic hardship.
+Why: Isolation shapes costs and ecology. Housing costs and land use are tense.
+
+Type: recall
+Q: What is Nunavut?
+A: A Canadian territory created in 1999 with an Inuit majority.
+Choices: Energy, tech, agriculture and a business-friendly climate. ; A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
+Why: It reflects land claim agreements. Remote, with high costs of living.
+
+Type: recall
+Q: What is the Canada-US border known for?
+A: The world's longest international border, about 8,900 km, with large trade flows.
+Choices: A planned economy and US embargo limit trade and investment. ; A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
+Why: Trade flows over a few bridges, like Ambassador. Disruptions at crossings cost billions.
+
+Type: recall
+Q: What replaced NAFTA?
+A: The USMCA, in force in 2020, with tighter auto rules of origin.
+Choices: A 1910-20 civil war that overthrew Diaz and produced the 1917 constitution with land reform. ; The Senate has two members per state, the House is apportioned by population.
+Why: Rules push more regional content. Compliance costs vary by sector.
+
+Type: recall
+Q: What are tribal nations in the US?
+A: Governments with inherent sovereignty recognized by treaties and federal law.
+Choices: The prime minister appoints nine judges, with regional representation required by law. ; The world's longest international border, about 8,900 km, with large trade flows.
+Why: Treaties created a nation-to-nation relationship. Federal control and land loss still shape life.
+
+Type: recall
+Q: How are Canadian Supreme Court judges chosen?
+A: The prime minister appoints nine judges, with regional representation required by law.
+Choices: A volcanic island chain and the only US state in Oceania, with tourism central to its economy. ; Stanford, venture capital, talent mobility and a culture of startups.
+Why: Regional seats reflect federal balance. Appointments are less public than in the US.
+
+Type: recall
+Q: How do the US Senate and House differ?
+A: The Senate has two members per state, the House is apportioned by population.
+Choices: The prime minister appoints nine judges, with regional representation required by law. ; Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
+Why: The Great Compromise balanced large and small states. Small states gain disproportionate power.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Alaska (deep dive), Hawaii (deep dive), Nunavut (deep dive), Border crossing).
+Model: What is notable about Alaska? The largest US state, bought from Russia in 1867, rich in oil and fisheries. Why is Hawaii unique? A volcanic island chain and the only US state in Oceania, with tourism central to its economy. What is Nunavut? A Canadian territory created in 1999 with an Inuit majority.

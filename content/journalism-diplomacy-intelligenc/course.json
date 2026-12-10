@@ -1,0 +1,27 @@
+{
+ "id": "journalism-diplomacy-intelligenc",
+ "title": "Journalism, Diplomacy & Intelligence",
+ "promise": "How information is gathered, verified, negotiated and weaponized.",
+ "accent": "#4f5f6f",
+ "group": "Professions & Trade Craft",
+ "order": 11171,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "information-statecraft",
+   "title": "Information & Statecraft",
+   "question": "What should you know about information & statecraft?"
+  },
+  {
+   "id": "deep-dive-more-craft",
+   "title": "Deep Dive: More Craft",
+   "question": "What should you know about deep dive: more craft?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

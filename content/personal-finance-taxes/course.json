@@ -1,0 +1,47 @@
+{
+ "id": "personal-finance-taxes",
+ "title": "Personal Finance & Taxes",
+ "promise": "The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.",
+ "accent": "#7a5a2f",
+ "group": "Life Skills",
+ "order": 10153,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "growing-money",
+   "title": "Growing Money",
+   "question": "What should you know about growing money?"
+  },
+  {
+   "id": "registered-accounts",
+   "title": "Registered Accounts",
+   "question": "What should you know about registered accounts?"
+  },
+  {
+   "id": "credit-debt-insurance",
+   "title": "Credit, Debt & Insurance",
+   "question": "What should you know about credit, debt & insurance?"
+  },
+  {
+   "id": "everyday-money",
+   "title": "Everyday Money",
+   "question": "What should you know about everyday money?"
+  },
+  {
+   "id": "deep-dive-money-skills",
+   "title": "Deep Dive: Money Skills",
+   "question": "What should you know about deep dive: money skills?"
+  },
+  {
+   "id": "deep-dive-decisions",
+   "title": "Deep Dive: Decisions",
+   "question": "What should you know about deep dive: decisions?"
+  },
+  {
+   "id": "deep-dive-more",
+   "title": "Deep Dive: More",
+   "question": "What should you know about deep dive: more?"
+  }
+ ]
+}

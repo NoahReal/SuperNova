@@ -1,0 +1,37 @@
+{
+ "id": "how-modern-tech-works",
+ "title": "How Modern Tech Works",
+ "promise": "What actually happens when you tap a screen, send a message or ask an AI.",
+ "accent": "#5f4f6f",
+ "group": "Everyday Systems",
+ "order": 16140,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "internet-phones",
+   "title": "Internet & Phones",
+   "question": "What should you know about internet & phones?"
+  },
+  {
+   "id": "computing-ai",
+   "title": "Computing & AI",
+   "question": "What should you know about computing & ai?"
+  },
+  {
+   "id": "under-the-hood",
+   "title": "Under the Hood",
+   "question": "What should you know about under the hood?"
+  },
+  {
+   "id": "deep-dive-devices-networ",
+   "title": "Deep Dive: Devices & Networks",
+   "question": "What should you know about deep dive: devices & networks?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

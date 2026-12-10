@@ -1,0 +1,103 @@
+---
+id: extra-depth-3
+title: Nixon shock, Container shipping and 5 more
+unit: extra-depth
+visuals: cmap:Nixon shock ; Container shipping ; Computers ; Internet ; Globalization ; Financial crisis ; Smartphones | links
+builds_on: extra-depth-2
+---
+
+## The basic idea
+
+What happened in 1971? The US ended dollar convertibility to gold.
+
+Why did containers transform trade? Standard boxes cut loading costs and time.
+
+How did computing change business? Automated calculation and data handling, raising productivity.
+
+What did the commercial internet enable? Instant communication and e-commerce.
+
+What drove late twentieth-century globalization? Trade liberalization, cheaper transport and communication.
+
+What triggered the 2008 financial crisis? A housing bust and failures in mortgage-linked securities.
+
+How did smartphones change the economy? They created app economies and mobile services.
+
+## How it works
+
+Nixon shock: Floating exchange rates followed.
+
+Container shipping: They enabled global supply chains.
+
+Computers: It created new industries.
+
+Internet: It reshaped industries.
+
+Globalization: It increased interdependence.
+
+Financial crisis: It spread through banks worldwide.
+
+Smartphones: They shifted work and commerce.
+
+## Watch out for
+
+Nixon shock: Placing it in 1944.
+
+Container shipping: Crediting aircraft.
+
+Computers: Assuming instant gains.
+
+Internet: Dating it to the 1960s.
+
+Globalization: Crediting one cause.
+
+Financial crisis: Blaming a single bank.
+
+Smartphones: Treating them as only phones.
+
+## Questions
+
+Type: recall
+Q: What happened in 1971?
+A: The US ended dollar convertibility to gold.
+Choices: Standard boxes cut loading costs and time. ; It sent messages across distances in minutes.
+Why: Floating exchange rates followed. Placing it in 1944.
+
+Type: recall
+Q: Why did containers transform trade?
+A: Standard boxes cut loading costs and time.
+Choices: Associations of craftsmen or merchants regulating trade. ; A housing bust and failures in mortgage-linked securities.
+Why: They enabled global supply chains. Crediting aircraft.
+
+Type: recall
+Q: How did computing change business?
+A: Automated calculation and data handling, raising productivity.
+Choices: Standard boxes cut loading costs and time. ; They cut transport costs and integrated markets.
+Why: It created new industries. Assuming instant gains.
+
+Type: short
+Q: What did the commercial internet enable?
+A: Instant communication and e-commerce.
+Choices: Factory redesign, lighting and new appliances. ; Trade liberalization, cheaper transport and communication.
+Why: It reshaped industries. Dating it to the 1960s.
+
+Type: short
+Q: What drove late twentieth-century globalization?
+A: Trade liberalization, cheaper transport and communication.
+Choices: Instant communication and e-commerce. ; Factory redesign, lighting and new appliances.
+Why: It increased interdependence. Crediting one cause.
+
+Type: recall
+Q: What triggered the 2008 financial crisis?
+A: A housing bust and failures in mortgage-linked securities.
+Choices: They cut transport costs and integrated markets. ; Standard boxes cut loading costs and time.
+Why: It spread through banks worldwide. Blaming a single bank.
+
+Type: recall
+Q: How did smartphones change the economy?
+A: They created app economies and mobile services.
+Choices: A firm financed by selling shares to many investors. ; Using bronze, an alloy of copper and tin, for tools and weapons.
+Why: They shifted work and commerce. Treating them as only phones.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Nixon shock, Container shipping, Computers, Internet).
+Model: What happened in 1971? The US ended dollar convertibility to gold. Why did containers transform trade? Standard boxes cut loading costs and time. How did computing change business? Automated calculation and data handling, raising productivity.

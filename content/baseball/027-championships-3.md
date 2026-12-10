@@ -1,0 +1,89 @@
+---
+id: championships-3
+title: World Series (MLB) 1925, World Series (MLB) 1926 and 9 more
+unit: championships
+visuals: cmap:World Series (MLB) 1925 ; World Series (MLB) 1926 ; World Series (MLB) 1927 ; World Series (MLB) 1928 ; World Series (MLB) 1929 ; World Series (MLB) 1930 ; World Series (MLB) 1931 ; World Series (MLB) 1932 | links
+builds_on: championships-2
+---
+
+## The basic idea
+
+Who was the winner of World Series (MLB) 1925? Pittsburgh Pirates.
+
+Who was the winner of World Series (MLB) 1926? St. Louis Cardinals.
+
+Who was the winner of World Series (MLB) 1927? New York Yankees.
+
+Who was the winner of World Series (MLB) 1928? New York Yankees.
+
+Who was the winner of World Series (MLB) 1929? Philadelphia Athletics.
+
+Who was the winner of World Series (MLB) 1930? Philadelphia Athletics.
+
+## More to know
+
+Who was the winner of World Series (MLB) 1931? St. Louis Cardinals.
+
+Who was the winner of World Series (MLB) 1932? New York Yankees.
+
+Who was the winner of World Series (MLB) 1933? New York Giants.
+
+Who was the winner of World Series (MLB) 1934? St. Louis Cardinals.
+
+Who was the winner of World Series (MLB) 1935? Detroit Tigers.
+
+## Questions
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1925?
+A: Pittsburgh Pirates
+Choices: San Francisco Giants ; Anaheim Angels
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1926?
+A: St. Louis Cardinals
+Choices: World Series (MLB) 1984 ; MLB MVP 2018
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1927?
+A: New York Yankees
+Choices: Florida Marlins ; World Series (MLB) 2017
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1928?
+A: New York Yankees
+Choices: World Series (MLB) 1981 ; Philadelphia Phillies
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1929?
+A: Philadelphia Athletics
+Choices: Cuba ; Minnesota Twins
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1930?
+A: Philadelphia Athletics
+Choices: College World Series 2024 ; Florida Marlins
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1931?
+A: St. Louis Cardinals
+Choices: World Series (MLB) 1912 ; New York Giants
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1932?
+A: New York Yankees
+Choices: MLB MVP 2022 ; Baltimore Orioles
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1933?
+A: New York Giants
+Choices: Kansas City Royals ; Anaheim Angels
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1934?
+A: St. Louis Cardinals
+Choices: Kansas City Royals ; World Baseball Classic 2023
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1925, World Series (MLB) 1926, World Series (MLB) 1927, World Series (MLB) 1928).
+Model: Who was the winner of World Series (MLB) 1925? Pittsburgh Pirates. Who was the winner of World Series (MLB) 1926? St. Louis Cardinals. Who was the winner of World Series (MLB) 1927? New York Yankees.

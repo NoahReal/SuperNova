@@ -1,0 +1,115 @@
+---
+id: extra-depth-ii-3
+title: dict, scrib and 6 more
+unit: extra-depth-ii
+visuals: cmap:dict ; scrib ; port ; rupt ; struct ; duc ; ject ; mit | links
+builds_on: extra-depth-ii-2
+---
+
+## The basic idea
+
+What does dict mean? To say.
+
+What does scrib mean? To write.
+
+What does port mean? To carry.
+
+What does rupt mean? To break.
+
+What does struct mean? To build.
+
+What does duc mean? To lead.
+
+What does ject mean? To throw.
+
+What does mit or miss mean? To send.
+
+## How it works
+
+dict: Predict means say before.
+
+scrib: Describe means write down.
+
+port: Transport carries across.
+
+rupt: Interrupt breaks between.
+
+struct: Construct builds together.
+
+duc: Introduce leads in.
+
+ject: Eject throws out.
+
+mit: Transmit sends across.
+
+## Watch out for
+
+dict: Using write.
+
+scrib: Using see.
+
+port: Using door.
+
+rupt: Using flow.
+
+struct: Using destroy.
+
+duc: Using hold.
+
+ject: Using join.
+
+mit: Using stop.
+
+## Questions
+
+Type: short
+Q: What does dict mean?
+A: To say.
+Choices: Over or excessive. ; To lead.
+Why: Predict means say before. Using write.
+
+Type: short
+Q: What does scrib mean?
+A: To write.
+Choices: To hear. ; Two.
+Why: Describe means write down. Using see.
+
+Type: short
+Q: What does port mean?
+A: To carry.
+Choices: To look. ; To pull.
+Why: Transport carries across. Using door.
+
+Type: short
+Q: What does rupt mean?
+A: To break.
+Choices: To see. ; Under.
+Why: Interrupt breaks between. Using flow.
+
+Type: short
+Q: What does struct mean?
+A: To build.
+Choices: Time. ; To pull.
+Why: Construct builds together. Using destroy.
+
+Type: short
+Q: What does duc mean?
+A: To lead.
+Choices: To send. ; Two.
+Why: Introduce leads in. Using hold.
+
+Type: short
+Q: What does ject mean?
+A: To throw.
+Choices: Light. ; To believe.
+Why: Eject throws out. Using join.
+
+Type: short
+Q: What does mit or miss mean?
+A: To send.
+Choices: Many. ; To build.
+Why: Transmit sends across. Using stop.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (dict, scrib, port, rupt).
+Model: What does dict mean? To say. What does scrib mean? To write. What does port mean? To carry.

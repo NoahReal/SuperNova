@@ -1,0 +1,82 @@
+---
+id: arabic-1
+title: Arabic script, Root system and 3 more
+unit: arabic
+visuals: cmap:Arabic script ; Root system ; Modern Standard Arabic ; Sounds ; Greetings | links
+---
+
+## Why it matters
+
+How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
+
+## The basic idea
+
+How is Arabic written? From right to left in a cursive script where letters connect.
+
+What is the Arabic root system? Most words come from a three-consonant root with patterns.
+
+What is the difference between Modern Standard Arabic and dialects? MSA is the formal written standard; spoken dialects differ widely by region.
+
+What sounds are hard for English speakers in Arabic? Throat sounds like ayn and ha, and emphatic consonants.
+
+How do you say hello in Arabic? As-salamu alaykum, answered by wa alaykum as-salam.
+
+## How it works
+
+Arabic script: Letters change shape by position.
+
+Root system: K-T-B relates to writing: kitab, katib, maktab.
+
+Modern Standard Arabic: Speakers use both.
+
+Sounds: Practice listening.
+
+Greetings: Marhaba is informal.
+
+## Watch out for
+
+Arabic script: Short vowels are usually omitted.
+
+Root system: Spotting roots helps vocabulary.
+
+Modern Standard Arabic: Learners must choose a focus.
+
+Sounds: Meaning changes with them.
+
+Greetings: Culture values greetings.
+
+## Questions
+
+Type: recall
+Q: How is Arabic written?
+A: From right to left in a cursive script where letters connect.
+Choices: Eastern Arabic numerals in some places and Western digits in others. ; As-salamu alaykum, answered by wa alaykum as-salam.
+Why: Letters change shape by position. Short vowels are usually omitted.
+
+Type: recall
+Q: What is the Arabic root system?
+A: Most words come from a three-consonant root with patterns.
+Choices: Throat sounds like ayn and ha, and emphatic consonants. ; Eastern Arabic numerals in some places and Western digits in others.
+Why: K-T-B relates to writing: kitab, katib, maktab. Spotting roots helps vocabulary.
+
+Type: recall
+Q: What is the difference between Modern Standard Arabic and dialects?
+A: MSA is the formal written standard, spoken dialects differ widely by region.
+Choices: As-salamu alaykum, answered by wa alaykum as-salam. ; Eastern Arabic numerals in some places and Western digits in others.
+Why: Speakers use both. Learners must choose a focus.
+
+Type: recall
+Q: What sounds are hard for English speakers in Arabic?
+A: Throat sounds like ayn and ha, and emphatic consonants.
+Choices: Eastern Arabic numerals in some places and Western digits in others. ; Most words come from a three-consonant root with patterns.
+Why: Practice listening. Meaning changes with them.
+
+Type: recall
+Q: How do you say hello in Arabic?
+A: As-salamu alaykum, answered by wa alaykum as-salam.
+Choices: Sentences without a verb, such as the house big. ; From right to left in a cursive script where letters connect.
+Why: Marhaba is informal. Culture values greetings.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Arabic script, Root system, Modern Standard Arabic, Sounds).
+Model: How is Arabic written? From right to left in a cursive script where letters connect. What is the Arabic root system? Most words come from a three-consonant root with patterns. What is the difference between Modern Standard Arabic and dialects? MSA is the formal written standard, spoken dialects differ widely by region.

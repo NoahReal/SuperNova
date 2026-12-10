@@ -1,0 +1,32 @@
+{
+ "id": "world-literature-classics",
+ "title": "World Literature & Classics",
+ "promise": "The great works and traditions that shaped storytelling, from epics and tragedy to the modern novel across cultures.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3210,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "ancient-medieval",
+   "title": "Ancient & Medieval",
+   "question": "What should you know about ancient & medieval?"
+  },
+  {
+   "id": "early-modern-19th-centur",
+   "title": "Early Modern & 19th Century",
+   "question": "What should you know about early modern & 19th century?"
+  },
+  {
+   "id": "modern-global",
+   "title": "Modern & Global",
+   "question": "What should you know about modern & global?"
+  },
+  {
+   "id": "more-works-authors",
+   "title": "More Works & Authors",
+   "question": "What should you know about more works & authors?"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+---
+id: extended-core-1
+title: Health definition, Balanced diet and 6 more
+unit: extended-core
+visuals: cmap:Health definition ; Balanced diet ; Macronutrients ; Micronutrients ; Calories ; Fibre ; Hydration ; Sugar | links
+---
+
+## Why it matters
+
+It frames health broadly. It supports energy and prevents disease.
+
+## The basic idea
+
+How does the WHO define health? A state of complete physical, mental and social wellbeing, not merely absence of disease.
+
+What makes a balanced diet? A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
+
+What are the three macronutrients? Carbohydrates, proteins and fats.
+
+What are micronutrients? Vitamins and minerals needed in small amounts.
+
+What is a calorie? A unit of energy in food.
+
+Why is fibre important? It aids digestion, lowers cholesterol and supports gut health.
+
+How does water support the body? It regulates temperature, carries nutrients and removes waste.
+
+Why limit added sugars? They add energy without nutrients and raise risk of obesity and diabetes.
+
+## How it works
+
+Health definition: It frames health broadly.
+
+Balanced diet: It supports energy and prevents disease.
+
+Macronutrients: They supply energy and building blocks.
+
+Micronutrients: Deficiencies cause specific problems.
+
+Calories: Weight depends on intake versus use.
+
+Fibre: Most people eat too little.
+
+Hydration: Dehydration harms performance.
+
+Sugar: Public guidelines suggest limits.
+
+## Watch out for
+
+Health definition: Defining it as lack of illness.
+
+Balanced diet: Cutting entire food groups without reason.
+
+Macronutrients: Counting vitamins as macros.
+
+Micronutrients: Thinking supplements replace food.
+
+Calories: Treating all calories as nutritionally equal.
+
+Fibre: Believing it is digested for energy.
+
+Hydration: Waiting for thirst in extreme heat.
+
+Sugar: Thinking natural fruit sugar is the same.
+
+## Questions
+
+Type: recall
+Q: How does the WHO define health?
+A: A state of complete physical, mental and social wellbeing, not merely absence of disease.
+Choices: Circulates blood by chest compressions when the heart has stopped. ; It maintains muscle and bone and improves metabolism.
+Why: It frames health broadly. Defining it as lack of illness.
+
+Type: recall
+Q: What makes a balanced diet?
+A: A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
+Choices: Through contact, droplets, contaminated food or water, or vectors. ; Weight divided by height squared, a rough screening measure.
+Why: It supports energy and prevents disease. Cutting entire food groups without reason.
+
+Type: short
+Q: What are the three macronutrients?
+A: Carbohydrates, proteins and fats.
+Choices: It helps blood carry oxygen. ; A unit of energy in food.
+Why: They supply energy and building blocks. Counting vitamins as macros.
+
+Type: recall
+Q: What are micronutrients?
+A: Vitamins and minerals needed in small amounts.
+Choices: A state of complete physical, mental and social wellbeing, not merely absence of disease. ; Encourage coughing, then give back blows and abdominal thrusts.
+Why: Deficiencies cause specific problems. Thinking supplements replace food.
+
+Type: short
+Q: What is a calorie?
+A: A unit of energy in food.
+Choices: Dose, interactions and warnings prevent harm. ; Stop activity and seek medical assessment.
+Why: Weight depends on intake versus use. Treating all calories as nutritionally equal.
+
+Type: recall
+Q: Why is fibre important?
+A: It aids digestion, lowers cholesterol and supports gut health.
+Choices: It raises blood flow and reduces injury risk. ; Through contact, droplets, contaminated food or water, or vectors.
+Why: Most people eat too little. Believing it is digested for energy.
+
+Type: recall
+Q: How does water support the body?
+A: It regulates temperature, carries nutrients and removes waste.
+Choices: Comparison to edited images can harm self-esteem. ; It detects problems early and tracks risk factors.
+Why: Dehydration harms performance. Waiting for thirst in extreme heat.
+
+Type: recall
+Q: Why limit added sugars?
+A: They add energy without nutrients and raise risk of obesity and diabetes.
+Choices: Lower risk means limiting weekly and daily drinks. ; Encourage coughing, then give back blows and abdominal thrusts.
+Why: Public guidelines suggest limits. Thinking natural fruit sugar is the same.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Health definition, Balanced diet, Macronutrients, Micronutrients).
+Model: How does the WHO define health? A state of complete physical, mental and social wellbeing, not merely absence of disease. What makes a balanced diet? A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts. What are the three macronutrients? Carbohydrates, proteins and fats.

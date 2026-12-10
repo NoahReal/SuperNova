@@ -1,0 +1,102 @@
+---
+id: deep-dive-more-climate-2
+title: Hurricanes, Monsoon and 5 more
+unit: deep-dive-more-climate
+visuals: cmap:Hurricanes ; Monsoon ; Ozone layer ; Climate vs weather ; Aerosols ; Tides ; Cloud feedback | links
+builds_on: deep-dive-more-climate-1
+---
+
+## The basic idea
+
+What conditions let hurricanes form? Warm ocean water, moist air and low wind shear.
+
+What causes a monsoon? Seasonal temperature differences between land and sea reverse wind direction.
+
+Why does the ozone layer matter? It absorbs most harmful ultraviolet radiation.
+
+What is the difference between climate and weather? Weather is short-term conditions; climate is the long-term average.
+
+How do aerosols affect climate? They reflect sunlight and seed clouds, usually cooling.
+
+What causes ocean tides? The gravity of the Moon and Sun pulling on the oceans.
+
+Why are clouds hard to model? They can both cool by reflecting sunlight and warm by trapping heat.
+
+## How it works
+
+Hurricanes: Heat is the fuel.
+
+Monsoon: Summer land heats and draws moist air in.
+
+Ozone layer: CFCs destroyed it, prompting the Montreal Protocol.
+
+Climate vs weather: One cold day does not disprove warming.
+
+Aerosols: Volcanic eruptions can cool the planet temporarily.
+
+Tides: Spring tides occur when they align.
+
+Cloud feedback: The effect depends on type and height.
+
+## Watch out for
+
+Hurricanes: Warming may increase intensity more than frequency.
+
+Monsoon: Timing varies year to year.
+
+Ozone layer: Ozone near the ground is a pollutant.
+
+Climate vs weather: Predicting weather is harder beyond days than climate trends.
+
+Aerosols: Soot can absorb and warm.
+
+Tides: Local geography changes the range.
+
+Cloud feedback: Largest uncertainty in sensitivity.
+
+## Questions
+
+Type: recall
+Q: What conditions let hurricanes form?
+A: Warm ocean water, moist air and low wind shear.
+Choices: Seasonal temperature differences between land and sea reverse wind direction. ; A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
+Why: Heat is the fuel. Warming may increase intensity more than frequency.
+
+Type: recall
+Q: What causes a monsoon?
+A: Seasonal temperature differences between land and sea reverse wind direction.
+Choices: It dissolves to form carbonic acid, lowering pH. ; A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
+Why: Summer land heats and draws moist air in. Timing varies year to year.
+
+Type: short
+Q: Why does the ozone layer matter?
+A: It absorbs most harmful ultraviolet radiation.
+Why: CFCs destroyed it, prompting the Montreal Protocol. Ozone near the ground is a pollutant.
+
+Type: recall
+Q: What is the difference between climate and weather?
+A: Weather is short-term conditions, climate is the long-term average.
+Choices: Warm ocean water, moist air and low wind shear. ; The gravity of the Moon and Sun pulling on the oceans.
+Why: One cold day does not disprove warming. Predicting weather is harder beyond days than climate trends.
+
+Type: recall
+Q: How do aerosols affect climate?
+A: They reflect sunlight and seed clouds, usually cooling.
+Choices: Weather is short-term conditions, climate is the long-term average. ; Seasonal temperature differences between land and sea reverse wind direction.
+Why: Volcanic eruptions can cool the planet temporarily. Soot can absorb and warm.
+
+Type: recall
+Q: What causes ocean tides?
+A: The gravity of the Moon and Sun pulling on the oceans.
+Choices: Warm ocean water, moist air and low wind shear. ; They can both cool by reflecting sunlight and warm by trapping heat.
+Why: Spring tides occur when they align. Local geography changes the range.
+
+Type: recall
+Q: Why are clouds hard to model?
+A: They can both cool by reflecting sunlight and warm by trapping heat.
+Choices: Warm ocean water, moist air and low wind shear. ; The fraction of sunlight reflected, ice reflects a lot.
+Why: The effect depends on type and height. Largest uncertainty in sensitivity.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Hurricanes, Monsoon, Ozone layer, Climate vs weather).
+Model: What conditions let hurricanes form? Warm ocean water, moist air and low wind shear. What causes a monsoon? Seasonal temperature differences between land and sea reverse wind direction. Why does the ozone layer matter? It absorbs most harmful ultraviolet radiation.

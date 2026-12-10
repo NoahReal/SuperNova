@@ -1,0 +1,32 @@
+{
+ "id": "stratigraphy-paleontology-evolut",
+ "title": "Stratigraphy, Paleontology & Evolutionary Milestones",
+ "promise": "How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6185,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "reading-the-rocks",
+   "title": "Reading the Rocks",
+   "question": "What should you know about reading the rocks?"
+  },
+  {
+   "id": "evolutionary-milestones",
+   "title": "Evolutionary Milestones",
+   "question": "What should you know about evolutionary milestones?"
+  },
+  {
+   "id": "deep-dive-more-deep-time",
+   "title": "Deep Dive: More Deep Time",
+   "question": "What should you know about deep dive: more deep time?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

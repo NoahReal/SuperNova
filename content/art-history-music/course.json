@@ -1,0 +1,32 @@
+{
+ "id": "art-history-music",
+ "title": "Art History & Music",
+ "promise": "The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3195,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "art-history",
+   "title": "Art History",
+   "question": "What should you know about art history?"
+  },
+  {
+   "id": "music",
+   "title": "Music",
+   "question": "What should you know about music?"
+  },
+  {
+   "id": "deep-dive-more-arts",
+   "title": "Deep Dive: More Arts",
+   "question": "What should you know about deep dive: more arts?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "urban-planning-construction",
+ "title": "Urban Planning & Construction",
+ "promise": "Why cities are shaped as they are, and why building anything is so expensive.",
+ "accent": "#5f4f6f",
+ "group": "Everyday Systems",
+ "order": 16142,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "cities",
+   "title": "Cities",
+   "question": "What should you know about cities?"
+  },
+  {
+   "id": "construction",
+   "title": "Construction",
+   "question": "What should you know about construction?"
+  },
+  {
+   "id": "cities-building",
+   "title": "Cities & Building",
+   "question": "What should you know about cities & building?"
+  },
+  {
+   "id": "deep-dive-cities-buildin",
+   "title": "Deep Dive: Cities & Buildings",
+   "question": "What should you know about deep dive: cities & buildings?"
+  },
+  {
+   "id": "deep-dive-more-cities",
+   "title": "Deep Dive: More Cities",
+   "question": "What should you know about deep dive: more cities?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

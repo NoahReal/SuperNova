@@ -1,0 +1,42 @@
+{
+ "id": "neural-networks-deep-learning",
+ "title": "Neural Networks & Deep Learning",
+ "promise": "How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6229,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "foundations-neurons-laye",
+   "title": "Foundations: Neurons & Layers",
+   "question": "What should you know about foundations: neurons & layers?"
+  },
+  {
+   "id": "training-how-networks-le",
+   "title": "Training: How Networks Learn",
+   "question": "What should you know about training: how networks learn?"
+  },
+  {
+   "id": "architectures",
+   "title": "Architectures",
+   "question": "What should you know about architectures?"
+  },
+  {
+   "id": "language-models-modern-a",
+   "title": "Language Models & Modern AI",
+   "question": "What should you know about language models & modern ai?"
+  },
+  {
+   "id": "evaluation-practice",
+   "title": "Evaluation & Practice",
+   "question": "What should you know about evaluation & practice?"
+  },
+  {
+   "id": "milestones-timeline",
+   "title": "Milestones & Timeline",
+   "question": "What should you know about milestones & timeline?"
+  }
+ ]
+}

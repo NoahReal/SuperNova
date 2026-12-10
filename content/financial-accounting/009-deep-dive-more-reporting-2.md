@@ -1,0 +1,91 @@
+---
+id: deep-dive-more-reporting-2
+title: Debt-to-equity, Return on equity and 4 more
+unit: deep-dive-more-reporting
+visuals: cmap:Debt-to-equity ; Return on equity ; Statement of cash flows ; Contingent liability ; Earnings quality ; Consolidation | links
+builds_on: deep-dive-more-reporting-1
+---
+
+## The basic idea
+
+What does debt-to-equity measure? Financial leverage.
+
+What is ROE? Net income divided by shareholders' equity.
+
+What are the three cash flow categories? Operating, investing and financing.
+
+When is a contingent liability recorded? When loss is probable and can be estimated.
+
+What is low-quality earnings? Profits boosted by accounting choices or one-offs.
+
+What is consolidated reporting? Combining a parent and its subsidiaries as one entity.
+
+## How it works
+
+Debt-to-equity: High ratios mean more risk.
+
+Return on equity: DuPont breaks it into margin, turnover and leverage.
+
+Statement of cash flows: Reconciles net income to cash.
+
+Contingent liability: Otherwise disclosed in notes.
+
+Earnings quality: Compare to cash flow.
+
+Consolidation: Eliminates intercompany items.
+
+## Watch out for
+
+Debt-to-equity: Industry norms vary.
+
+Return on equity: Leverage can inflate it.
+
+Statement of cash flows: Profit does not equal cash.
+
+Contingent liability: Judgement involved.
+
+Earnings quality: Hard to spot.
+
+Consolidation: Hides segment detail.
+
+## Questions
+
+Type: short
+Q: What does debt-to-equity measure?
+A: Financial leverage.
+Choices: Operating, investing and financing. ; Whether statements are fairly presented.
+Why: High ratios mean more risk. Industry norms vary.
+
+Type: short
+Q: What is ROE?
+A: Net income divided by shareholders' equity.
+Choices: Whether statements are fairly presented. ; Financial leverage.
+Why: DuPont breaks it into margin, turnover and leverage. Leverage can inflate it.
+
+Type: short
+Q: What are the three cash flow categories?
+A: Operating, investing and financing.
+Choices: Net income divided by shareholders' equity. ; Financial leverage.
+Why: Reconciles net income to cash. Profit does not equal cash.
+
+Type: recall
+Q: When is a contingent liability recorded?
+A: When loss is probable and can be estimated.
+Choices: Cost minus residual value divided by useful life. ; FIFO gives higher profit, LIFO gives lower profit and tax.
+Why: Otherwise disclosed in notes. Judgement involved.
+
+Type: recall
+Q: What is low-quality earnings?
+A: Profits boosted by accounting choices or one-offs.
+Choices: FIFO gives higher profit, LIFO gives lower profit and tax. ; When loss is probable and can be estimated.
+Why: Compare to cash flow. Hard to spot.
+
+Type: recall
+Q: What is consolidated reporting?
+A: Combining a parent and its subsidiaries as one entity.
+Choices: How often inventory is sold and replaced. ; Profits boosted by accounting choices or one-offs.
+Why: Eliminates intercompany items. Hides segment detail.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Debt-to-equity, Return on equity, Statement of cash flows, Contingent liability).
+Model: What does debt-to-equity measure? Financial leverage. What is ROE? Net income divided by shareholders' equity. What are the three cash flow categories? Operating, investing and financing.

@@ -1,0 +1,57 @@
+{
+ "id": "general-knowledge",
+ "title": "General Knowledge",
+ "promise": "World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7119,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "world-records",
+   "title": "World Records",
+   "question": "What should you know about world records?"
+  },
+  {
+   "id": "languages",
+   "title": "Languages",
+   "question": "What should you know about languages?"
+  },
+  {
+   "id": "food-cuisine",
+   "title": "Food & Cuisine",
+   "question": "What should you know about food & cuisine?"
+  },
+  {
+   "id": "wine-drinks",
+   "title": "Wine & Drinks",
+   "question": "What should you know about wine & drinks?"
+  },
+  {
+   "id": "awards-prizes",
+   "title": "Awards & Prizes",
+   "question": "What should you know about awards & prizes?"
+  },
+  {
+   "id": "cars-transport",
+   "title": "Cars & Transport",
+   "question": "What should you know about cars & transport?"
+  },
+  {
+   "id": "units-measures",
+   "title": "Units & Measures",
+   "question": "What should you know about units & measures?"
+  },
+  {
+   "id": "symbols-flags",
+   "title": "Symbols & Flags",
+   "question": "What should you know about symbols & flags?"
+  },
+  {
+   "id": "everyday-facts-worth-kno",
+   "title": "Everyday Facts Worth Knowing",
+   "question": "What should you know about everyday facts worth knowing?"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+---
+id: inventions-discoveries-3
+title: Transistor (deep dive), DNA structure (deep dive) and 3 more
+unit: inventions-discoveries
+visuals: cmap:Transistor (deep dive) ; DNA structure (deep dive) ; Turing and computing ; World Wide Web (deep dive) ; GPS (deep dive) | links
+builds_on: inventions-discoveries-2
+---
+
+## The basic idea
+
+Why was the transistor important? Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
+
+Who discovered the structure of DNA? Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins.
+
+Why was Alan Turing important? He formalized computation in 1936 and helped break Enigma in WWII.
+
+Who invented the World Wide Web? Tim Berners-Lee at CERN in 1989.
+
+How does GPS work? Receivers use signals from several satellites to calculate position by timing.
+
+## How it works
+
+Transistor (deep dive): It switches and amplifies signals.
+
+DNA structure (deep dive): X-ray diffraction images revealed the helix.
+
+Turing and computing: The Turing machine defines what is computable.
+
+World Wide Web (deep dive): He combined hypertext with the internet.
+
+GPS (deep dive): Atomic clocks keep time precise.
+
+## Watch out for
+
+Transistor (deep dive): Shrinking limits are being reached.
+
+DNA structure (deep dive): Franklin's credit was long overlooked.
+
+Turing and computing: He was persecuted for being gay.
+
+World Wide Web (deep dive): The internet and the web are not the same thing.
+
+GPS (deep dive): Relativity corrections are needed for accuracy.
+
+## Questions
+
+Type: recall
+Q: Why was the transistor important?
+A: Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
+Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; The laws of motion and universal gravitation.
+Why: It switches and amplifies signals. Shrinking limits are being reached.
+
+Type: recall
+Q: Who discovered the structure of DNA?
+A: Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins.
+Choices: The Earth and planets orbit the Sun, in a book of 1543. ; Special (1905) tied space and time to light speed, general (1915) described gravity as curved spacetime.
+Why: X-ray diffraction images revealed the helix. Franklin's credit was long overlooked.
+
+Type: recall
+Q: Why was Alan Turing important?
+A: He formalized computation in 1936 and helped break Enigma in WWII.
+Choices: Alexander Fleming noticed it in 1928, Florey and Chain later developed it as a drug. ; Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
+Why: The Turing machine defines what is computable. He was persecuted for being gay.
+
+Type: short
+Q: Who invented the World Wide Web?
+A: Tim Berners-Lee at CERN in 1989.
+Choices: Alexander Graham Bell, patented in 1876. ; That specific microbes cause specific diseases.
+Why: He combined hypertext with the internet. The internet and the web are not the same thing.
+
+Type: recall
+Q: How does GPS work?
+A: Receivers use signals from several satellites to calculate position by timing.
+Choices: The laws of motion and universal gravitation. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
+Why: Atomic clocks keep time precise. Relativity corrections are needed for accuracy.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Transistor (deep dive), DNA structure (deep dive), Turing and computing, World Wide Web (deep dive)).
+Model: Why was the transistor important? Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics. Who discovered the structure of DNA? Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins. Why was Alan Turing important? He formalized computation in 1936 and helped break Enigma in WWII.

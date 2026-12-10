@@ -1,0 +1,133 @@
+---
+id: players-legends-11
+title: Diego Maradona, Johan Cruyff and 31 more
+unit: players-legends
+visuals: cmap:Diego Maradona ; Johan Cruyff ; Franz Beckenbauer ; Alfredo Di Stéfano ; Ferenc Puskás ; Eusébio ; George Best ; Bobby Charlton | map:Mozambique ; France ; Spain | links
+builds_on: players-legends-10
+---
+
+## The basic idea
+
+Diego Maradona: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol.
+
+Johan Cruyff: Dutch master of "Total Football" and three-time Ballon d'Or winner. As Barcelona coach he created the philosophy behind La Masia and the modern Barça.
+
+Franz Beckenbauer: German "Kaiser" who reinvented the sweeper role and won the World Cup as both captain (1974) and coach (1990).
+
+Alfredo Di Stéfano: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever.
+
+Ferenc Puskás: Hungarian forward of the 1950s "Magical Magyars" and Real Madrid great; FIFA's goal of the year award is named after him.
+
+Eusébio: Mozambique-born Portuguese striker known as the "Black Panther," Benfica's 1962 European Cup winner and 1966 World Cup top scorer.
+
+George Best: Northern Irish winger and Man United's 1968 European Cup winner, football's first celebrity rock star.
+
+Bobby Charlton: English midfielder who survived the 1958 Munich air disaster, won the 1966 World Cup and 1968 European Cup.
+
+Gerd Müller: German striker nicknamed "Der Bomber," held the record of 40 Bundesliga goals in a season until 2021.
+
+Lev Yashin: Soviet goalkeeper and the only goalkeeper to win the Ballon d'Or (1963). The best goalkeeper award is named after him.
+
+Marco van Basten: Dutch striker with three Ballon d'Ors, famous for his volley in the Euro 1988 final. Career cut short by ankle injury.
+
+Franco Baresi: Italian sweeper and AC Milan captain, a model of defensive intelligence.
+
+Paolo Maldini: Italian defender who played 25 seasons for AC Milan, winning five European Cups. The model of elegant defending.
+
+Zinedine Zidane: French playmaker who won the 1998 World Cup with two headers in the final. Later coached Real Madrid to three straight Champions Leagues.
+
+Ronaldo Nazário: Brazilian striker known as "O Fenômeno," two-time World Cup winner and three-time FIFA World Player of the Year.
+
+Ronaldinho: Brazilian magician with joyful skills who won the 2005 Ballon d'Or at Barcelona and the 2002 World Cup.
+
+Kaká: Brazilian attacking midfielder and the 2007 Ballon d'Or winner, the last before the Messi-Ronaldo era.
+
+## More to know
+
+Thierry Henry: French forward and Arsenal's all-time top scorer, a leader of the 2003-04 Invincibles and a World Cup winner.
+
+Andrés Iniesta: Spanish midfielder who scored the winning goal in the 2010 World Cup final; the heart of Barcelona's golden era.
+
+Xavi: Spanish playmaker who defined Barcelona and Spain's tiki-taka era, later Barcelona's coach.
+
+Andrea Pirlo: Italian deep-lying playmaker famous for elegance and free kicks, a 2006 World Cup winner.
+
+Gianluigi Buffon: Italian goalkeeper with a career lasting nearly 30 years, 2006 World Cup winner and Juventus legend.
+
+Iker Casillas: Spanish goalkeeper who captained Spain to the 2010 World Cup and two Euros.
+
+Steven Gerrard: Liverpool captain and hero of the 2005 "Miracle of Istanbul" Champions League final comeback.
+
+Frank Lampard: English midfielder and Chelsea's all-time top scorer, extraordinary for a midfielder.
+
+Wayne Rooney: Man United's all-time top scorer and a former England record scorer.
+
+David Beckham: English midfielder famous for crossing and free kicks, a global icon who later co-founded Inter Miami.
+
+Zlatan Ibrahimović: Swedish striker with outrageous acrobatic goals and ego, who won titles in four countries.
+
+Garrincha: Brazilian winger with bent legs and devastating dribbling, star of the 1962 World Cup.
+
+Zico: Brazilian playmaker known as the "White Pelé," star of the 1982 World Cup team.
+
+Romário: Brazilian striker who won the 1994 World Cup Golden Ball, a prolific box finisher.
+
+Rivaldo: Brazilian playmaker and the 1999 Ballon d'Or winner, a 2002 World Cup winner.
+
+Roberto Carlos: Brazilian left-back famous for his "impossible" banana free kick against France in 1997.
+
+## Questions
+
+Type: short
+Q: Which players & legend fits this description: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol.
+A: Diego Maradona
+Choices: Khvicha Kvaratskhelia ; Omar Marmoush
+
+Type: short
+Q: Which players & legend fits this description: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever.
+A: Alfredo Di Stéfano
+Choices: Sam Kerr ; Lucas Paquetá
+
+Type: short
+Q: Which players & legend fits this description: Northern Irish winger and Man United's 1968 European Cup winner, football's first celebrity rock star.
+A: George Best
+Choices: Jesse Marsch ; Mary Earps
+
+Type: short
+Q: Which players & legend fits this description: Soviet goalkeeper and the only goalkeeper to win the Ballon d'Or (1963). The best goalkeeper award is named after him.
+A: Lev Yashin
+Choices: Gordon Banks ; Patrick Vieira
+
+Type: short
+Q: Which players & legend fits this description: French playmaker who won the 1998 World Cup with two headers in the final. Later coached Real Madrid to three straight Champions Leagues.
+A: Zinedine Zidane
+Choices: Salma Paralluelo ; Patri Guijarro
+
+Type: short
+Q: Which players & legend fits this description: Brazilian attacking midfielder and the 2007 Ballon d'Or winner, the last before the Messi-Ronaldo era.
+A: Kaká
+Choices: Franck Ribéry ; Wesley Sneijder
+
+Type: short
+Q: Which players & legend fits this description: Spanish playmaker who defined Barcelona and Spain's tiki-taka era, later Barcelona's coach.
+A: Xavi
+Choices: David Beckham ; Aurélien Tchouaméni
+
+Type: short
+Q: Which players & legend fits this description: Liverpool captain and hero of the 2005 "Miracle of Istanbul" Champions League final comeback.
+A: Steven Gerrard
+Choices: Kobbie Mainoo ; Lautaro Martínez
+
+Type: short
+Q: Which players & legend fits this description: English midfielder famous for crossing and free kicks, a global icon who later co-founded Inter Miami.
+A: David Beckham
+Choices: Pep Guardiola ; Defender
+
+Type: short
+Q: Which players & legend fits this description: Brazilian playmaker known as the "White Pelé," star of the 1982 World Cup team.
+A: Zico
+Choices: Oliver Kahn ; Fridolina Rolfö
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Diego Maradona, Johan Cruyff, Franz Beckenbauer, Alfredo Di Stéfano).
+Model: Diego Maradona: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol. Johan Cruyff: Dutch master of "Total Football" and three-time Ballon d'Or winner. As Barcelona coach he created the philosophy behind La Masia and the modern Barça. Franz Beckenbauer: German "Kaiser" who reinvented the sweeper role and won the World Cup as both captain (1974) and coach (1990).

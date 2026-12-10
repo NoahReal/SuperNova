@@ -1,0 +1,37 @@
+{
+ "id": "retail-grocery-margins",
+ "title": "Retail & Grocery Margins",
+ "promise": "Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.",
+ "accent": "#6f4f2f",
+ "group": "Hidden Industry Economics",
+ "order": 14131,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "grocery-economics",
+   "title": "Grocery Economics",
+   "question": "What should you know about grocery economics?"
+  },
+  {
+   "id": "store-design-pricing",
+   "title": "Store Design & Pricing",
+   "question": "What should you know about store design & pricing?"
+  },
+  {
+   "id": "stores-supply-margins",
+   "title": "Stores, Supply & Margins",
+   "question": "What should you know about stores, supply & margins?"
+  },
+  {
+   "id": "deep-dive-retail-economi",
+   "title": "Deep Dive: Retail Economics",
+   "question": "What should you know about deep dive: retail economics?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

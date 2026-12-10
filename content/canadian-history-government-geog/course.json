@@ -1,0 +1,42 @@
+{
+ "id": "canadian-history-government-geog",
+ "title": "Canadian History, Government & Geography",
+ "promise": "How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2194,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "founding-confederation",
+   "title": "Founding & Confederation",
+   "question": "What should you know about founding & confederation?"
+  },
+  {
+   "id": "government-law",
+   "title": "Government & Law",
+   "question": "What should you know about government & law?"
+  },
+  {
+   "id": "indigenous-peoples",
+   "title": "Indigenous Peoples",
+   "question": "What should you know about indigenous peoples?"
+  },
+  {
+   "id": "land-provinces-modern-ca",
+   "title": "Land, Provinces & Modern Canada",
+   "question": "What should you know about land, provinces & modern canada?"
+  },
+  {
+   "id": "deep-dive-governance-law",
+   "title": "Deep Dive: Governance & Law",
+   "question": "What should you know about deep dive: governance & law?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

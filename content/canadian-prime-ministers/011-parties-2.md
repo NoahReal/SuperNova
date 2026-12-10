@@ -1,0 +1,103 @@
+---
+id: parties-2
+title: Robert Borden: party, Arthur Meighen: party and 5 more
+unit: parties
+visuals: cmap:Robert Borden: party ; Arthur Meighen: party ; William Lyon Mackenzie King: party ; R. B. Bennett: party ; Louis St. Laurent: party ; John Diefenbaker: party ; Lester B. Pearson: party | links
+builds_on: parties-1
+---
+
+## The basic idea
+
+Which party did Robert Borden lead as prime minister? Conservative, later Unionist.
+
+Which party did Arthur Meighen lead as prime minister? Conservative.
+
+Which party did William Lyon Mackenzie King lead as prime minister? Liberal.
+
+Which party did R. B. Bennett lead as prime minister? Conservative.
+
+Which party did Louis St. Laurent lead as prime minister? Liberal.
+
+Which party did John Diefenbaker lead as prime minister? Progressive Conservative.
+
+Which party did Lester B. Pearson lead as prime minister? Liberal.
+
+## How it works
+
+Robert Borden: party: Liberal, Conservative and Progressive Conservative are the three big labels.
+
+Arthur Meighen: party: Liberal, Conservative and Progressive Conservative are the three big labels.
+
+William Lyon Mackenzie King: party: Liberal, Conservative and Progressive Conservative are the three big labels.
+
+R. B. Bennett: party: Liberal, Conservative and Progressive Conservative are the three big labels.
+
+Louis St. Laurent: party: Liberal, Conservative and Progressive Conservative are the three big labels.
+
+John Diefenbaker: party: Liberal, Conservative and Progressive Conservative are the three big labels.
+
+Lester B. Pearson: party: Liberal, Conservative and Progressive Conservative are the three big labels.
+
+## Watch out for
+
+Robert Borden: party: Parties changed names; Borden's 1917 coalition was Unionist.
+
+Arthur Meighen: party: Parties changed names; Borden's 1917 coalition was Unionist.
+
+William Lyon Mackenzie King: party: Parties changed names; Borden's 1917 coalition was Unionist.
+
+R. B. Bennett: party: Parties changed names; Borden's 1917 coalition was Unionist.
+
+Louis St. Laurent: party: Parties changed names; Borden's 1917 coalition was Unionist.
+
+John Diefenbaker: party: Parties changed names; Borden's 1917 coalition was Unionist.
+
+Lester B. Pearson: party: Parties changed names; Borden's 1917 coalition was Unionist.
+
+## Questions
+
+Type: short
+Q: Which party did Robert Borden lead as prime minister?
+A: Conservative, later Unionist.
+Choices: Liberal-Conservative. ; Liberal.
+Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
+
+Type: short
+Q: Which party did Arthur Meighen lead as prime minister?
+A: Conservative.
+Choices: The Liberal-Conservative Party. ; Conservative, later Unionist.
+Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
+
+Type: short
+Q: Which party did William Lyon Mackenzie King lead as prime minister?
+A: Liberal.
+Choices: Liberal-Conservative. ; Conservative.
+Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
+
+Type: short
+Q: Which party did R. B. Bennett lead as prime minister?
+A: Conservative.
+Choices: The Liberal-Conservative Party. ; Progressive Conservative.
+Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
+
+Type: short
+Q: Which party did Louis St. Laurent lead as prime minister?
+A: Liberal.
+Choices: Conservative, later Unionist. ; Liberal-Conservative.
+Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
+
+Type: short
+Q: Which party did John Diefenbaker lead as prime minister?
+A: Progressive Conservative.
+Choices: The Liberal-Conservative Party. ; Conservative.
+Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
+
+Type: short
+Q: Which party did Lester B. Pearson lead as prime minister?
+A: Liberal.
+Choices: Conservative, later Unionist. ; Progressive Conservative.
+Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Robert Borden: party, Arthur Meighen: party, William Lyon Mackenzie King: party, R. B. Bennett: party).
+Model: Which party did Robert Borden lead as prime minister? Conservative, later Unionist. Which party did Arthur Meighen lead as prime minister? Conservative. Which party did William Lyon Mackenzie King lead as prime minister? Liberal.

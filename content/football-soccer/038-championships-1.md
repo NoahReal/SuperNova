@@ -1,0 +1,124 @@
+---
+id: championships-1
+title: FIFA World Cup 1930, FIFA World Cup 1934 and 26 more
+unit: championships
+visuals: cmap:FIFA World Cup 1930 ; FIFA World Cup 1934 ; FIFA World Cup 1938 ; FIFA World Cup 1950 ; FIFA World Cup 1954 ; FIFA World Cup 1958 ; FIFA World Cup 1962 ; FIFA World Cup 1966 | map:Netherlands ; Argentina ; Uruguay ; Hungary ; Germany ; Croatia ; Sweden ; Norway ; Mexico ; France ; Canada ; Brazil | links
+---
+
+## Why it matters
+
+The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
+
+## The basic idea
+
+FIFA World Cup 1930: Beat Argentina; first World Cup, hosted by Uruguay.
+
+Who was the winner of FIFA World Cup 1934? Italy.
+
+FIFA World Cup 1938: Beat Hungary.
+
+FIFA World Cup 1950: Beat Brazil in the 'Maracanazo'.
+
+FIFA World Cup 1954: Beat Hungary, the 'Miracle of Bern'.
+
+FIFA World Cup 1958: Beat Sweden; 17-year-old Pelé starred.
+
+Who was the winner of FIFA World Cup 1962? Brazil.
+
+FIFA World Cup 1966: Beat West Germany 4-2 at Wembley; Geoff Hurst hat-trick.
+
+FIFA World Cup 1970: Beat Italy 4-1; Pelé's third title.
+
+Who was the winner of FIFA World Cup 1974? West Germany.
+
+Who was the winner of FIFA World Cup 1978? Argentina.
+
+FIFA World Cup 1982: Beat West Germany; Paolo Rossi top scorer.
+
+FIFA World Cup 1986: Beat West Germany; Maradona's tournament.
+
+FIFA World Cup 1990: Salvatore Schillaci.
+
+FIFA World Cup 1994: Beat Italy on penalties.
+
+FIFA World Cup 1998: Beat Brazil 3-0; Zidane scored twice.
+
+FIFA World Cup 2002: Beat Germany; Ronaldo scored twice.
+
+FIFA World Cup 2006: Beat France on penalties; Zidane headbutt.
+
+FIFA World Cup 2010: Beat the Netherlands 1-0 in extra time; Iniesta goal.
+
+FIFA World Cup 2014: Beat Argentina 1-0 in extra time; Götze goal.
+
+FIFA World Cup 2018: Beat Croatia 4-2.
+
+FIFA World Cup 2022: Beat France on penalties after 3-3; Messi's first World Cup.
+
+FIFA World Cup 2026: Beat Argentina 1-0 after extra time in New Jersey; Ferran Torres goal. First 48-team World Cup, hosted by Canada, USA and Mexico.
+
+FIFA Women's World Cup 1991: Beat Norway.
+
+FIFA Women's World Cup 1995: Beat Germany.
+
+FIFA Women's World Cup 1999: Beat China on penalties at the Rose Bowl.
+
+FIFA Women's World Cup 2003: Beat Sweden.
+
+FIFA Women's World Cup 2007: Beat Brazil.
+
+## Questions
+
+Type: short
+Q: Which championship fits this description: Beat Argentina, first World Cup, hosted by Uruguay
+A: FIFA World Cup 1930
+Choices: Copa América 2011 ; MLS Cup 2018
+
+Type: short
+Q: Which championship fits this description: Beat Hungary
+A: FIFA World Cup 1938
+Choices: FIFA World Cup 2026 ; Bundesliga (Germany) 2008-09
+
+Type: short
+Q: Which championship fits this description: Beat Sweden, 17-year-old Pelé starred
+A: FIFA World Cup 1958
+Choices: Spain ; FIFA World Cup 2026
+
+Type: short
+Q: Which championship fits this description: Beat Italy 4-1, Pelé's third title
+A: FIFA World Cup 1970
+Choices: FIFA World Cup 1938 ; MLS Cup 2025
+
+Type: short
+Q: Which championship fits this description: Beat West Germany, Paolo Rossi top scorer
+A: FIFA World Cup 1982
+Choices: Premier League (England) 2003-04 ; Ballon d'Or (men) 2025
+
+Type: short
+Q: Which championship fits this description: Beat Italy on penalties
+A: FIFA World Cup 1994
+Choices: Manchester City ; UEFA Women's Champions League 2022
+
+Type: short
+Q: Which championship fits this description: Beat Germany, Ronaldo scored twice
+A: FIFA World Cup 2002
+Choices: Premier League (England) 2003-04 ; Premier League (England) 2019-20
+
+Type: short
+Q: Which championship fits this description: Beat Argentina 1-0 in extra time, Götze goal
+A: FIFA World Cup 2014
+Choices: Copa América 2016 ; Copa América 2011
+
+Type: short
+Q: Which championship fits this description: Beat Argentina 1-0 after extra time in New Jersey, Ferran Torres goal. First 48-team World Cup, hosted by Canada, USA and Mexico
+A: FIFA World Cup 2026
+Choices: Ballon d'Or Féminin (women) 2018 ; AC Milan
+
+Type: short
+Q: Which championship fits this description: Beat China on penalties at the Rose Bowl
+A: FIFA Women's World Cup 1999
+Choices: Bundesliga (Germany) 2023-24 ; Manchester City
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (FIFA World Cup 1930, FIFA World Cup 1934, FIFA World Cup 1938, FIFA World Cup 1950).
+Model: FIFA World Cup 1930: Beat Argentina, first World Cup, hosted by Uruguay. Who was the winner of FIFA World Cup 1934? Italy. FIFA World Cup 1938: Beat Hungary.

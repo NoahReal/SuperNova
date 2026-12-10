@@ -1,0 +1,32 @@
+{
+ "id": "great-inventions-discoveries-bio",
+ "title": "Great Inventions, Discoveries & Biographies",
+ "promise": "The breakthroughs and the people behind them, from the printing press to the internet.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2196,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "inventions-discoveries",
+   "title": "Inventions & Discoveries",
+   "question": "What should you know about inventions & discoveries?"
+  },
+  {
+   "id": "biographies",
+   "title": "Biographies",
+   "question": "What should you know about biographies?"
+  },
+  {
+   "id": "deep-dive-more-innovator",
+   "title": "Deep Dive: More Innovators",
+   "question": "What should you know about deep dive: more innovators?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "africa-south-america",
+ "title": "Africa & South America",
+ "promise": "Regions, resources, rivers and economies of Africa and South America.",
+ "accent": "#2f5d7c",
+ "group": "Geography",
+ "order": 1178,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "africa-latin-america",
+   "title": "Africa & Latin America",
+   "question": "What should you know about africa & latin america?"
+  },
+  {
+   "id": "deep-dive-peoples-places",
+   "title": "Deep Dive: Peoples, Places & Economies",
+   "question": "What should you know about deep dive: peoples, places & economies?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "canadian-civics-deep-dive",
+ "title": "Canadian Civics Deep Dive",
+ "promise": "How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7214,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "the-crown-and-parliament",
+   "title": "The Crown and Parliament",
+   "question": "What should you know about the crown and parliament?"
+  },
+  {
+   "id": "elections",
+   "title": "Elections",
+   "question": "What should you know about elections?"
+  },
+  {
+   "id": "courts-and-charter",
+   "title": "Courts and Charter",
+   "question": "What should you know about courts and charter?"
+  },
+  {
+   "id": "federalism-and-provinces",
+   "title": "Federalism and Provinces",
+   "question": "What should you know about federalism and provinces?"
+  },
+  {
+   "id": "federal-money-and-govern",
+   "title": "Federal Money and Government",
+   "question": "What should you know about federal money and government?"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+---
+id: early-modern-19th-centur-2
+title: Dickens, Dostoevsky and 3 more
+unit: early-modern-19th-centur
+visuals: cmap:Dickens ; Dostoevsky ; Tolstoy ; Flaubert ; Moby-Dick | links
+builds_on: early-modern-19th-centur-1
+---
+
+## The basic idea
+
+What was Dickens's concern? Poverty and social injustice in Victorian England.
+
+What does Crime and Punishment explore? Guilt, conscience and redemption after a murder.
+
+What does War and Peace combine? A panorama of Russian society during the Napoleonic wars with reflections on history.
+
+What was Madame Bovary's innovation? Realist style with precise, impersonal prose.
+
+What does Moby-Dick explore? Obsession and humanity's struggle with nature.
+
+## How it works
+
+Dickens: Serial publication.
+
+Dostoevsky: Psychological realism.
+
+Tolstoy: Hundreds of characters.
+
+Flaubert: Trial for obscenity.
+
+Moby-Dick: Digressions on whaling.
+
+## Watch out for
+
+Dickens: Sentimentality.
+
+Dostoevsky: Philosophy in fiction.
+
+Tolstoy: Length.
+
+Flaubert: Emma's romantic illusions.
+
+Moby-Dick: Underappreciated at the time.
+
+## Questions
+
+Type: recall
+Q: What was Dickens's concern?
+A: Poverty and social injustice in Victorian England.
+Choices: A panorama of Russian society during the Napoleonic wars with reflections on history. ; Its exploration of doubt, revenge and mortality.
+Why: Serial publication. Sentimentality.
+
+Type: recall
+Q: What does Crime and Punishment explore?
+A: Guilt, conscience and redemption after a murder.
+Choices: Marriage, class and manners in Regency England. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
+Why: Psychological realism. Philosophy in fiction.
+
+Type: recall
+Q: What does War and Peace combine?
+A: A panorama of Russian society during the Napoleonic wars with reflections on history.
+Choices: Poverty and social injustice in Victorian England. ; The responsibility of creators for their creations.
+Why: Hundreds of characters. Length.
+
+Type: short
+Q: What was Madame Bovary's innovation?
+A: Realist style with precise, impersonal prose.
+Choices: Hypocrisy and social pretension. ; Obsession and humanity's struggle with nature.
+Why: Trial for obscenity. Emma's romantic illusions.
+
+Type: short
+Q: What does Moby-Dick explore?
+A: Obsession and humanity's struggle with nature.
+Choices: Hypocrisy and social pretension. ; Realist style with precise, impersonal prose.
+Why: Digressions on whaling. Underappreciated at the time.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Dickens, Dostoevsky, Tolstoy, Flaubert).
+Model: What was Dickens's concern? Poverty and social injustice in Victorian England. What does Crime and Punishment explore? Guilt, conscience and redemption after a murder. What does War and Peace combine? A panorama of Russian society during the Napoleonic wars with reflections on history.

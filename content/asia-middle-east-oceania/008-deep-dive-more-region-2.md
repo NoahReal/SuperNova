@@ -1,0 +1,91 @@
+---
+id: deep-dive-more-region-2
+title: Silk Road, Japan geography and 4 more
+unit: deep-dive-more-region
+visuals: cmap:Silk Road ; Japan geography ; Singapore ; Suez Canal ; Aral Sea ; Maori | map:New Zealand ; Singapore ; Japan ; China | links
+builds_on: deep-dive-more-region-1
+---
+
+## The basic idea
+
+What was the Silk Road? Trade routes linking China and the Mediterranean.
+
+Why is Japan prone to disasters? It sits on several plate boundaries.
+
+How did Singapore become rich? Port location, trade and policy.
+
+What does the Suez Canal link? The Mediterranean and Red Sea.
+
+What happened to the Aral Sea? It shrank after irrigation diverted its rivers.
+
+Who are the Maori? Indigenous Polynesian people of New Zealand.
+
+## How it works
+
+Silk Road: Ideas spread.
+
+Japan geography: Earthquakes and tsunamis.
+
+Singapore: Small area.
+
+Suez Canal: Shortens Europe-Asia trips.
+
+Aral Sea: Ecological disaster.
+
+Maori: Treaty of Waitangi.
+
+## Watch out for
+
+Silk Road: Revived by Belt and Road.
+
+Japan geography: Preparedness.
+
+Singapore: Dependence.
+
+Suez Canal: Blockages cost billions.
+
+Aral Sea: Partial recovery.
+
+Maori: Language revival.
+
+## Questions
+
+Type: recall
+Q: What was the Silk Road?
+A: Trade routes linking China and the Mediterranean.
+Choices: It shrank after irrigation diverted its rivers. ; It is now the world's most populous country.
+Why: Ideas spread. Revived by Belt and Road.
+
+Type: short
+Q: Why is Japan prone to disasters?
+A: It sits on several plate boundaries.
+Choices: Indigenous Polynesian people of New Zealand. ; The Mediterranean and Red Sea.
+Why: Earthquakes and tsunamis. Preparedness.
+
+Type: short
+Q: How did Singapore become rich?
+A: Port location, trade and policy.
+Choices: Off Queensland, Australia. ; India colliding with Eurasia.
+Why: Small area. Dependence.
+
+Type: short
+Q: What does the Suez Canal link?
+A: The Mediterranean and Red Sea.
+Choices: Over 50,000 years. ; India colliding with Eurasia.
+Why: Shortens Europe-Asia trips. Blockages cost billions.
+
+Type: recall
+Q: What happened to the Aral Sea?
+A: It shrank after irrigation diverted its rivers.
+Choices: The largest archipelago with the biggest Muslim population. ; A fifth of oil passes through it.
+Why: Ecological disaster. Partial recovery.
+
+Type: short
+Q: Who are the Maori?
+A: Indigenous Polynesian people of New Zealand.
+Choices: India colliding with Eurasia. ; Arid climate and growing demand.
+Why: Treaty of Waitangi. Language revival.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Silk Road, Japan geography, Singapore, Suez Canal).
+Model: What was the Silk Road? Trade routes linking China and the Mediterranean. Why is Japan prone to disasters? It sits on several plate boundaries. How did Singapore become rich? Port location, trade and policy.

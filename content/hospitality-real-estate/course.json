@@ -1,0 +1,42 @@
+{
+ "id": "hospitality-real-estate",
+ "title": "Hospitality & Real Estate",
+ "promise": "Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.",
+ "accent": "#6f4f2f",
+ "group": "Hidden Industry Economics",
+ "order": 14132,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "hotels",
+   "title": "Hotels",
+   "question": "What should you know about hotels?"
+  },
+  {
+   "id": "real-estate",
+   "title": "Real Estate",
+   "question": "What should you know about real estate?"
+  },
+  {
+   "id": "hotels-housing-property",
+   "title": "Hotels, Housing & Property",
+   "question": "What should you know about hotels, housing & property?"
+  },
+  {
+   "id": "deep-dive-hotels-propert",
+   "title": "Deep Dive: Hotels & Property",
+   "question": "What should you know about deep dive: hotels & property?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "extra-depth-iii",
+   "title": "Extra Depth III",
+   "question": "What should you know about extra depth iii?"
+  }
+ ]
+}

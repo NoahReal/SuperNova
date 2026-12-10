@@ -1,0 +1,42 @@
+{
+ "id": "aviation-airline-economics",
+ "title": "Aviation & Airline Economics",
+ "promise": "How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.",
+ "accent": "#2f4f6f",
+ "group": "Logistics & Infrastructure",
+ "order": 13127,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "airline-economics",
+   "title": "Airline Economics",
+   "question": "What should you know about airline economics?"
+  },
+  {
+   "id": "how-flight-works",
+   "title": "How Flight Works",
+   "question": "What should you know about how flight works?"
+  },
+  {
+   "id": "air-traffic-safety",
+   "title": "Air Traffic & Safety",
+   "question": "What should you know about air traffic & safety?"
+  },
+  {
+   "id": "operations-deep-dive",
+   "title": "Operations Deep Dive",
+   "question": "What should you know about operations deep dive?"
+  },
+  {
+   "id": "deep-dive-more-aviation",
+   "title": "Deep Dive: More Aviation",
+   "question": "What should you know about deep dive: more aviation?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

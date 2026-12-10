@@ -1,0 +1,62 @@
+{
+ "id": "arts-music-theatre",
+ "title": "Arts, Music & Theatre",
+ "promise": "Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.",
+ "accent": "#8a3f5a",
+ "group": "Culture",
+ "order": 8120,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "art-movements",
+   "title": "Art Movements",
+   "question": "What should you know about art movements?"
+  },
+  {
+   "id": "artists",
+   "title": "Artists",
+   "question": "What should you know about artists?"
+  },
+  {
+   "id": "famous-works",
+   "title": "Famous Works",
+   "question": "What should you know about famous works?"
+  },
+  {
+   "id": "theatre-musicals",
+   "title": "Theatre & Musicals",
+   "question": "What should you know about theatre & musicals?"
+  },
+  {
+   "id": "opera-ballet",
+   "title": "Opera & Ballet",
+   "question": "What should you know about opera & ballet?"
+  },
+  {
+   "id": "characters",
+   "title": "Characters",
+   "question": "What should you know about characters?"
+  },
+  {
+   "id": "composers",
+   "title": "Composers",
+   "question": "What should you know about composers?"
+  },
+  {
+   "id": "music-artists",
+   "title": "Music Artists",
+   "question": "What should you know about music artists?"
+  },
+  {
+   "id": "music-genres",
+   "title": "Music Genres",
+   "question": "What should you know about music genres?"
+  },
+  {
+   "id": "movements-craft",
+   "title": "Movements & Craft",
+   "question": "What should you know about movements & craft?"
+  }
+ ]
+}

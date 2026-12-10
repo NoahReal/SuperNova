@@ -1,0 +1,37 @@
+{
+ "id": "pre-course-logic-decision-theory",
+ "title": "Pre-Course: Logic & Decision Theory",
+ "promise": "Clear thinking tools: arguments, probabilities and choices.",
+ "accent": "#5a5f2a",
+ "group": "Pre-Course Foundations",
+ "order": 12164,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
+  },
+  {
+   "id": "extra-practice",
+   "title": "Extra Practice",
+   "question": "What should you know about extra practice?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  }
+ ]
+}

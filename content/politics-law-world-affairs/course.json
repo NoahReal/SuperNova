@@ -1,0 +1,67 @@
+{
+ "id": "politics-law-world-affairs",
+ "title": "Politics, Law & World Affairs",
+ "promise": "How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7118,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "political-systems",
+   "title": "Political Systems",
+   "question": "What should you know about political systems?"
+  },
+  {
+   "id": "ideologies",
+   "title": "Ideologies",
+   "question": "What should you know about ideologies?"
+  },
+  {
+   "id": "canadian-government",
+   "title": "Canadian Government",
+   "question": "What should you know about canadian government?"
+  },
+  {
+   "id": "us-government",
+   "title": "US Government",
+   "question": "What should you know about us government?"
+  },
+  {
+   "id": "legal-concepts",
+   "title": "Legal Concepts",
+   "question": "What should you know about legal concepts?"
+  },
+  {
+   "id": "landmark-cases",
+   "title": "Landmark Cases",
+   "question": "What should you know about landmark cases?"
+  },
+  {
+   "id": "world-leaders",
+   "title": "World Leaders",
+   "question": "What should you know about world leaders?"
+  },
+  {
+   "id": "intl-organizations",
+   "title": "Intl Organizations",
+   "question": "What should you know about intl organizations?"
+  },
+  {
+   "id": "global-conflicts",
+   "title": "Global Conflicts",
+   "question": "What should you know about global conflicts?"
+  },
+  {
+   "id": "political-terms",
+   "title": "Political Terms",
+   "question": "What should you know about political terms?"
+  },
+  {
+   "id": "how-power-works",
+   "title": "How Power Works",
+   "question": "What should you know about how power works?"
+  }
+ ]
+}

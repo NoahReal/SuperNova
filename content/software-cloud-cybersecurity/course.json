@@ -1,0 +1,27 @@
+{
+ "id": "software-cloud-cybersecurity",
+ "title": "Software, Cloud & Cybersecurity",
+ "promise": "How software is built, deployed and attacked.",
+ "accent": "#4f5f6f",
+ "group": "Professions & Trade Craft",
+ "order": 11168,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "build-run-defend",
+   "title": "Build, Run, Defend",
+   "question": "What should you know about build, run, defend?"
+  },
+  {
+   "id": "deep-dive-more-tech",
+   "title": "Deep Dive: More Tech",
+   "question": "What should you know about deep dive: more tech?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

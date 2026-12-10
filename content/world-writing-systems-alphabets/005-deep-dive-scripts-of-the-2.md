@@ -1,0 +1,103 @@
+---
+id: deep-dive-scripts-of-the-2
+title: Tamil script, Cherokee syllabary and 5 more
+unit: deep-dive-scripts-of-the
+visuals: cmap:Tamil script ; Cherokee syllabary ; Canadian Aboriginal syllabics ; Mayan glyphs ; Linear B ; Rosetta Stone decipherment ; Cuneiform | map:Sri Lanka ; India | links
+builds_on: deep-dive-scripts-of-the-1
+---
+
+## The basic idea
+
+What is special about Tamil? One of the oldest living scripts, with 12 vowels and 18 consonants.
+
+Who created the Cherokee syllabary? Sequoyah in the 1820s.
+
+What are Canadian Aboriginal syllabics? A writing system for Cree, Inuktitut and other languages.
+
+How did Maya writing work? It combined logograms and syllable signs.
+
+What is Linear B? An early Greek script found on Crete and mainland tablets.
+
+Who deciphered hieroglyphs? Jean-François Champollion, in the 1820s.
+
+What is cuneiform? Wedge-shaped writing on clay used in Mesopotamia.
+
+## How it works
+
+Tamil script: Used in southern India and Sri Lanka.
+
+Cherokee syllabary: It has 85 characters.
+
+Canadian Aboriginal syllabics: Developed in the 1800s.
+
+Mayan glyphs: Deciphered in the 20th century.
+
+Linear B: Deciphered by Michael Ventris in 1952.
+
+Rosetta Stone decipherment: The Rosetta Stone had three scripts.
+
+Cuneiform: One of the earliest writing systems.
+
+## Watch out for
+
+Tamil script: Over 2,000 years old.
+
+Cherokee syllabary: Literacy spread within years.
+
+Canadian Aboriginal syllabics: Used in Nunavut.
+
+Mayan glyphs: Records history and astronomy.
+
+Linear B: Tablets were mostly inventories.
+
+Rosetta Stone decipherment: It unlocked Egyptian history.
+
+Cuneiform: Used for accounts and law.
+
+## Questions
+
+Type: recall
+Q: What is special about Tamil?
+A: One of the oldest living scripts, with 12 vowels and 18 consonants.
+Choices: It has a unique script with 33 letters. ; Saint Cyril, who with Methodius created a script for the Slavs.
+Why: Used in southern India and Sri Lanka. Over 2,000 years old.
+
+Type: short
+Q: Who created the Cherokee syllabary?
+A: Sequoyah in the 1820s.
+Choices: Mesrop Mashtots around 405 CE. ; Arabic, Hebrew and Persian.
+Why: It has 85 characters. Literacy spread within years.
+
+Type: recall
+Q: What are Canadian Aboriginal syllabics?
+A: A writing system for Cree, Inuktitut and other languages.
+Choices: One of the oldest living scripts, with 12 vowels and 18 consonants. ; Wedge-shaped writing on clay used in Mesopotamia.
+Why: Developed in the 1800s. Used in Nunavut.
+
+Type: short
+Q: How did Maya writing work?
+A: It combined logograms and syllable signs.
+Choices: Sequoyah in the 1820s. ; Vowel letters.
+Why: Deciphered in the 20th century. Records history and astronomy.
+
+Type: recall
+Q: What is Linear B?
+A: An early Greek script found on Crete and mainland tablets.
+Choices: One of the oldest living scripts, with 12 vowels and 18 consonants. ; It has a unique script with 33 letters.
+Why: Deciphered by Michael Ventris in 1952. Tablets were mostly inventories.
+
+Type: short
+Q: Who deciphered hieroglyphs?
+A: Jean-François Champollion, in the 1820s.
+Choices: Sequoyah in the 1820s. ; Mesrop Mashtots around 405 CE.
+Why: The Rosetta Stone had three scripts. It unlocked Egyptian history.
+
+Type: recall
+Q: What is cuneiform?
+A: Wedge-shaped writing on clay used in Mesopotamia.
+Choices: An early Irish script made of lines on a stem. ; A writing system for Cree, Inuktitut and other languages.
+Why: One of the earliest writing systems. Used for accounts and law.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Tamil script, Cherokee syllabary, Canadian Aboriginal syllabics, Mayan glyphs).
+Model: What is special about Tamil? One of the oldest living scripts, with 12 vowels and 18 consonants. Who created the Cherokee syllabary? Sequoyah in the 1820s. What are Canadian Aboriginal syllabics? A writing system for Cree, Inuktitut and other languages.

@@ -1,0 +1,37 @@
+{
+ "id": "pharma-healthcare-systems",
+ "title": "Pharma & Healthcare Systems",
+ "promise": "Why drugs cost so much, who pays for care, and how healthcare systems differ.",
+ "accent": "#6f4f2f",
+ "group": "Hidden Industry Economics",
+ "order": 14133,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "pharma-economics",
+   "title": "Pharma Economics",
+   "question": "What should you know about pharma economics?"
+  },
+  {
+   "id": "health-systems",
+   "title": "Health Systems",
+   "question": "What should you know about health systems?"
+  },
+  {
+   "id": "drugs-payers-hospitals",
+   "title": "Drugs, Payers & Hospitals",
+   "question": "What should you know about drugs, payers & hospitals?"
+  },
+  {
+   "id": "deep-dive-drugs-health-p",
+   "title": "Deep Dive: Drugs & Health Policy",
+   "question": "What should you know about deep dive: drugs & health policy?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

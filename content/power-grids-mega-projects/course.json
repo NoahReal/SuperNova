@@ -1,0 +1,37 @@
+{
+ "id": "power-grids-mega-projects",
+ "title": "Power Grids & Mega-Projects",
+ "promise": "How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.",
+ "accent": "#2f4f6f",
+ "group": "Logistics & Infrastructure",
+ "order": 13130,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "the-grid",
+   "title": "The Grid",
+   "question": "What should you know about the grid?"
+  },
+  {
+   "id": "mega-projects",
+   "title": "Mega-Projects",
+   "question": "What should you know about mega-projects?"
+  },
+  {
+   "id": "grid-mechanics",
+   "title": "Grid Mechanics",
+   "question": "What should you know about grid mechanics?"
+  },
+  {
+   "id": "deep-dive-grids-dams-big",
+   "title": "Deep Dive: Grids, Dams & Big Builds",
+   "question": "What should you know about deep dive: grids, dams & big builds?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

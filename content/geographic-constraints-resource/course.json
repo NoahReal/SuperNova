@@ -1,0 +1,42 @@
+{
+ "id": "geographic-constraints-resource",
+ "title": "Geographic Constraints & Resource Economics",
+ "promise": "Why geography decides which countries get rich, which fight, and which stay poor.",
+ "accent": "#2f5f5f",
+ "group": "Geopolitics, Geography & Law",
+ "order": 15136,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "geography-shapes-power",
+   "title": "Geography Shapes Power",
+   "question": "What should you know about geography shapes power?"
+  },
+  {
+   "id": "water-food-climate",
+   "title": "Water, Food & Climate",
+   "question": "What should you know about water, food & climate?"
+  },
+  {
+   "id": "terrain-resources",
+   "title": "Terrain & Resources",
+   "question": "What should you know about terrain & resources?"
+  },
+  {
+   "id": "deep-dive-geography-as-d",
+   "title": "Deep Dive: Geography as Destiny",
+   "question": "What should you know about deep dive: geography as destiny?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "extra-depth-iii",
+   "title": "Extra Depth III",
+   "question": "What should you know about extra depth iii?"
+  }
+ ]
+}

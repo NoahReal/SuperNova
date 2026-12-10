@@ -1,0 +1,115 @@
+---
+id: extra-depth-ii-5
+title: Cognates, False friends and 6 more
+unit: extra-depth-ii
+visuals: cmap:Cognates ; False friends ; Rolled R ; Spanish J ; German W ; German V ; German Z ; Italian ch | links
+builds_on: extra-depth-ii-4
+---
+
+## The basic idea
+
+What are cognates? Words in different languages with a shared origin and similar form.
+
+What is a false friend? A word that looks similar but means something different.
+
+What is the rolled r in Spanish and Italian? A trilled consonant.
+
+How is j pronounced in Spanish? Like a throaty h.
+
+How is German w pronounced? Like English v.
+
+How is German v often pronounced? Like English f.
+
+How is German z pronounced? Like ts.
+
+How is ch pronounced in Italian? Like k.
+
+## How it works
+
+Cognates: They speed learning.
+
+False friends: Embarazada means pregnant.
+
+Rolled R: It is a sound feature.
+
+Spanish J: Jamon sounds like hamon.
+
+German W: Wasser starts with v.
+
+German V: Vater starts with f.
+
+German Z: Zeit starts with ts.
+
+Italian ch: Chi sounds like key.
+
+## Watch out for
+
+Cognates: False friends.
+
+False friends: Embarrassed.
+
+Rolled R: Silent.
+
+Spanish J: Like English j.
+
+German W: Like w.
+
+German V: Like v.
+
+German Z: Like z.
+
+Italian ch: Like ch.
+
+## Questions
+
+Type: recall
+Q: What are cognates?
+A: Words in different languages with a shared origin and similar form.
+Choices: A word that looks similar but means something different. ; A verb whose action returns to the subject.
+Why: They speed learning. False friends.
+
+Type: recall
+Q: What is a false friend?
+A: A word that looks similar but means something different.
+Choices: Words in different languages with a shared origin and similar form. ; The conjugated verb is the second element in a main clause.
+Why: Embarazada means pregnant. Embarrassed.
+
+Type: short
+Q: What is the rolled r in Spanish and Italian?
+A: A trilled consonant.
+Choices: Where is. ; Germanic.
+Why: It is a sound feature. Silent.
+
+Type: short
+Q: How is j pronounced in Spanish?
+A: Like a throaty h.
+Choices: Usted. ; Water.
+Why: Jamon sounds like hamon. Like English j.
+
+Type: short
+Q: How is German w pronounced?
+A: Like English v.
+Choices: Four: nominative, accusative, dative and genitive. ; Where is.
+Why: Wasser starts with v. Like w.
+
+Type: short
+Q: How is German v often pronounced?
+A: Like English f.
+Choices: Yes, masculine or feminine. ; Please or you are welcome.
+Why: Vater starts with f. Like v.
+
+Type: short
+Q: How is German z pronounced?
+A: Like ts.
+Choices: Thank you in Spanish. ; Like English v.
+Why: Zeit starts with ts. Like z.
+
+Type: short
+Q: How is ch pronounced in Italian?
+A: Like k.
+Choices: Thank you. ; Like ts.
+Why: Chi sounds like key. Like ch.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Cognates, False friends, Rolled R, Spanish J).
+Model: What are cognates? Words in different languages with a shared origin and similar form. What is a false friend? A word that looks similar but means something different. What is the rolled r in Spanish and Italian? A trilled consonant.

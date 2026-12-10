@@ -1,0 +1,42 @@
+{
+ "id": "maritime-shipping-chokepoints",
+ "title": "Maritime Shipping & Chokepoints",
+ "promise": "About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.",
+ "accent": "#2f4f6f",
+ "group": "Logistics & Infrastructure",
+ "order": 13128,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "containers-ports",
+   "title": "Containers & Ports",
+   "question": "What should you know about containers & ports?"
+  },
+  {
+   "id": "chokepoints",
+   "title": "Chokepoints",
+   "question": "What should you know about chokepoints?"
+  },
+  {
+   "id": "ports-fleets",
+   "title": "Ports & Fleets",
+   "question": "What should you know about ports & fleets?"
+  },
+  {
+   "id": "deep-dive-ships-ports-ro",
+   "title": "Deep Dive: Ships, Ports & Routes",
+   "question": "What should you know about deep dive: ships, ports & routes?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "extra-depth-iii",
+   "title": "Extra Depth III",
+   "question": "What should you know about extra depth iii?"
+  }
+ ]
+}

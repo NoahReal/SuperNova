@@ -1,0 +1,42 @@
+{
+ "id": "etymology-latin-greek-roots",
+ "title": "Etymology, Latin & Greek Roots",
+ "promise": "Decode thousands of English words by learning the Latin and Greek pieces they are built from.",
+ "accent": "#4a6a2f",
+ "group": "Languages & Linguistics",
+ "order": 4148,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "prefixes",
+   "title": "Prefixes",
+   "question": "What should you know about prefixes?"
+  },
+  {
+   "id": "roots",
+   "title": "Roots",
+   "question": "What should you know about roots?"
+  },
+  {
+   "id": "etymology-stories",
+   "title": "Etymology Stories",
+   "question": "What should you know about etymology stories?"
+  },
+  {
+   "id": "vocabulary-builders",
+   "title": "Vocabulary Builders",
+   "question": "What should you know about vocabulary builders?"
+  },
+  {
+   "id": "deep-dive-word-origins",
+   "title": "Deep Dive: Word Origins",
+   "question": "What should you know about deep dive: word origins?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

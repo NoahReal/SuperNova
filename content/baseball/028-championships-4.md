@@ -1,0 +1,89 @@
+---
+id: championships-4
+title: World Series (MLB) 1936, World Series (MLB) 1937 and 9 more
+unit: championships
+visuals: cmap:World Series (MLB) 1936 ; World Series (MLB) 1937 ; World Series (MLB) 1938 ; World Series (MLB) 1939 ; World Series (MLB) 1940 ; World Series (MLB) 1941 ; World Series (MLB) 1942 ; World Series (MLB) 1943 | links
+builds_on: championships-3
+---
+
+## The basic idea
+
+Who was the winner of World Series (MLB) 1936? New York Yankees.
+
+Who was the winner of World Series (MLB) 1937? New York Yankees.
+
+Who was the winner of World Series (MLB) 1938? New York Yankees.
+
+Who was the winner of World Series (MLB) 1939? New York Yankees.
+
+Who was the winner of World Series (MLB) 1940? Cincinnati Reds.
+
+Who was the winner of World Series (MLB) 1941? New York Yankees.
+
+## More to know
+
+Who was the winner of World Series (MLB) 1942? St. Louis Cardinals.
+
+Who was the winner of World Series (MLB) 1943? New York Yankees.
+
+Who was the winner of World Series (MLB) 1944? St. Louis Cardinals.
+
+Who was the winner of World Series (MLB) 1945? Detroit Tigers.
+
+Who was the winner of World Series (MLB) 1946? St. Louis Cardinals.
+
+## Questions
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1936?
+A: New York Yankees
+Choices: World Series (MLB) 2025 ; MLB MVP 2016
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1937?
+A: New York Yankees
+Choices: World Series (MLB) 2024 ; MLB MVP 2018
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1938?
+A: New York Yankees
+Choices: World Series (MLB) 2026 ; World Series (MLB) 2016
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1939?
+A: New York Yankees
+Choices: Japan ; USA
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1940?
+A: Cincinnati Reds
+Choices: Boston Braves ; World Series (MLB) 2007
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1941?
+A: New York Yankees
+Choices: USA ; World Series (MLB) 1957
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1942?
+A: St. Louis Cardinals
+Choices: Houston Astros ; Olympic baseball 2020
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1943?
+A: New York Yankees
+Choices: Washington Senators ; College World Series 2022
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1944?
+A: St. Louis Cardinals
+Choices: College World Series 2022 ; World Series (MLB) 2007
+
+Type: short
+Q: Who was the winner of World Series (MLB) 1945?
+A: Detroit Tigers
+Choices: Cuba ; College World Series 2023
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1936, World Series (MLB) 1937, World Series (MLB) 1938, World Series (MLB) 1939).
+Model: Who was the winner of World Series (MLB) 1936? New York Yankees. Who was the winner of World Series (MLB) 1937? New York Yankees. Who was the winner of World Series (MLB) 1938? New York Yankees.

@@ -1,0 +1,119 @@
+---
+id: extended-core-6
+title: Iron, Eating disorders and 6 more
+unit: extended-core
+visuals: cmap:Iron ; Eating disorders ; Body image ; Healthy relationships ; Consent ; Safe sex ; Screen time ; Posture and ergonomics | links
+builds_on: extended-core-5
+---
+
+## Why it matters
+
+Low iron causes fatigue. Early treatment improves recovery.
+
+## The basic idea
+
+What does iron do? It helps blood carry oxygen.
+
+Are eating disorders only about food? No, they are serious mental health conditions needing professional care.
+
+How can social media affect body image? Comparison to edited images can harm self-esteem.
+
+What marks a healthy relationship? Respect, honesty, consent and communication.
+
+What is consent? A clear, voluntary agreement that can be withdrawn at any time.
+
+How do condoms help? They reduce the risk of sexually transmitted infections and pregnancy.
+
+Why limit screen time before bed? Light and stimulation can delay sleep.
+
+Why does ergonomics matter? Good setup reduces strain and injury.
+
+## How it works
+
+Iron: Low iron causes fatigue.
+
+Eating disorders: Early treatment improves recovery.
+
+Body image: Awareness helps healthy use.
+
+Healthy relationships: It supports wellbeing.
+
+Consent: It is essential in every relationship.
+
+Safe sex: Protection requires consistent use.
+
+Screen time: Sleep quality affects health.
+
+Posture and ergonomics: Desk workers risk back and neck pain.
+
+## Watch out for
+
+Iron: Taking large supplements without need.
+
+Eating disorders: Seeing them as a choice.
+
+Body image: Assuming it has no effect.
+
+Healthy relationships: Accepting control as caring.
+
+Consent: Treating silence as yes.
+
+Safe sex: Believing other methods prevent infection.
+
+Screen time: Using devices as a sleep aid.
+
+Posture and ergonomics: Ignoring it until pain appears.
+
+## Questions
+
+Type: short
+Q: What does iron do?
+A: It helps blood carry oxygen.
+Choices: About 7 to 9 hours. ; Mind and body affect each other.
+Why: Low iron causes fatigue. Taking large supplements without need.
+
+Type: recall
+Q: Are eating disorders only about food?
+A: No, they are serious mental health conditions needing professional care.
+Choices: It builds and repairs tissue and makes enzymes. ; It removes and kills germs, reducing infection spread.
+Why: Early treatment improves recovery. Seeing them as a choice.
+
+Type: recall
+Q: How can social media affect body image?
+A: Comparison to edited images can harm self-esteem.
+Choices: It supports bone health and immune function. ; Limit sun exposure, wear sunscreen and protective clothing.
+Why: Awareness helps healthy use. Assuming it has no effect.
+
+Type: short
+Q: What marks a healthy relationship?
+A: Respect, honesty, consent and communication.
+Choices: Rest, ice, compression and elevation. ; Carbohydrates, proteins and fats.
+Why: It supports wellbeing. Accepting control as caring.
+
+Type: recall
+Q: What is consent?
+A: A clear, voluntary agreement that can be withdrawn at any time.
+Choices: Immunity can wane or pathogens can change. ; Through contact, droplets, contaminated food or water, or vectors.
+Why: It is essential in every relationship. Treating silence as yes.
+
+Type: recall
+Q: How do condoms help?
+A: They reduce the risk of sexually transmitted infections and pregnancy.
+Choices: Through contact, droplets, contaminated food or water, or vectors. ; Vitamins and minerals needed in small amounts.
+Why: Protection requires consistent use. Believing other methods prevent infection.
+
+Type: short
+Q: Why limit screen time before bed?
+A: Light and stimulation can delay sleep.
+Choices: Thirst, dark urine, dizziness and fatigue. ; Rest, ice, compression and elevation.
+Why: Sleep quality affects health. Using devices as a sleep aid.
+
+Type: short
+Q: Why does ergonomics matter?
+A: Good setup reduces strain and injury.
+Choices: High blood pressure. ; A unit of energy in food.
+Why: Desk workers risk back and neck pain. Ignoring it until pain appears.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Iron, Eating disorders, Body image, Healthy relationships).
+Model: What does iron do? It helps blood carry oxygen. Are eating disorders only about food? No, they are serious mental health conditions needing professional care. How can social media affect body image? Comparison to edited images can harm self-esteem.

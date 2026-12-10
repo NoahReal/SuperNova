@@ -1,0 +1,103 @@
+---
+id: deep-dive-oil-gas-power-2
+title: Intermittency, Energy storage and 5 more
+unit: deep-dive-oil-gas-power
+visuals: cmap:Intermittency ; Energy storage ; Nuclear economics ; Coal decline ; Gold as store of value ; Silver dual role ; Rare earths | map:China | links
+builds_on: deep-dive-oil-gas-power-1
+---
+
+## The basic idea
+
+Why is solar and wind output a challenge for grids? Output varies with weather, so other supply or storage is needed.
+
+Why is grid storage important? It stores surplus power for when generation is low.
+
+Why is nuclear power expensive to build? High upfront capital, long construction and regulation.
+
+Why has coal declined in many markets? Cheaper gas and renewables plus carbon policy.
+
+Why do investors buy gold in a crisis? It has no counterparty risk and has held value for millennia.
+
+Why is silver both a precious and industrial metal? It is used in jewellery and also in solar panels and electronics.
+
+Why are rare earth elements strategically important? They are used in magnets for motors, electronics and defence.
+
+## How it works
+
+Intermittency: Grids must balance in real time.
+
+Energy storage: Batteries respond in milliseconds.
+
+Nuclear economics: Running costs are low.
+
+Coal decline: Coal is still large in Asia.
+
+Gold as store of value: It rises with fear and falling real rates.
+
+Silver dual role: Industrial demand adds volatility.
+
+Rare earths: China dominates processing.
+
+## Watch out for
+
+Intermittency: Storage costs add to the total.
+
+Energy storage: Duration of storage is limited and costly.
+
+Nuclear economics: Overruns have scared investors.
+
+Coal decline: Retirement displaces workers.
+
+Gold as store of value: It yields no income.
+
+Silver dual role: Prices swing more than gold.
+
+Rare earths: Substitutes are limited.
+
+## Questions
+
+Type: recall
+Q: Why is solar and wind output a challenge for grids?
+A: Output varies with weather, so other supply or storage is needed.
+Choices: Production drops steeply in the first year, requiring constant drilling. ; WTI is US crude priced at Cushing, Oklahoma, Brent is a North Sea benchmark used globally.
+Why: Grids must balance in real time. Storage costs add to the total.
+
+Type: recall
+Q: Why is grid storage important?
+A: It stores surplus power for when generation is low.
+Choices: Batteries, wind turbines and grids need large amounts of metals. ; Cheaper gas and renewables plus carbon policy.
+Why: Batteries respond in milliseconds. Duration of storage is limited and costly.
+
+Type: recall
+Q: Why is nuclear power expensive to build?
+A: High upfront capital, long construction and regulation.
+Choices: Gas is costly to move, so regional markets price separately. ; A tradable certificate for reducing or removing one tonne of CO2.
+Why: Running costs are low. Overruns have scared investors.
+
+Type: recall
+Q: Why has coal declined in many markets?
+A: Cheaper gas and renewables plus carbon policy.
+Choices: A long-term contract to buy electricity at a fixed price. ; It is used in jewellery and also in solar panels and electronics.
+Why: Coal is still large in Asia. Retirement displaces workers.
+
+Type: recall
+Q: Why do investors buy gold in a crisis?
+A: It has no counterparty risk and has held value for millennia.
+Choices: WTI is US crude priced at Cushing, Oklahoma, Brent is a North Sea benchmark used globally. ; It stores surplus power for when generation is low.
+Why: It rises with fear and falling real rates. It yields no income.
+
+Type: recall
+Q: Why is silver both a precious and industrial metal?
+A: It is used in jewellery and also in solar panels and electronics.
+Choices: It stores surplus power for when generation is low. ; Electrolysis needs cheap power and the gas is costly to store and move.
+Why: Industrial demand adds volatility. Prices swing more than gold.
+
+Type: recall
+Q: Why are rare earth elements strategically important?
+A: They are used in magnets for motors, electronics and defence.
+Choices: A tradable certificate for reducing or removing one tonne of CO2. ; It stores surplus power for when generation is low.
+Why: China dominates processing. Substitutes are limited.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Intermittency, Energy storage, Nuclear economics, Coal decline).
+Model: Why is solar and wind output a challenge for grids? Output varies with weather, so other supply or storage is needed. Why is grid storage important? It stores surplus power for when generation is low. Why is nuclear power expensive to build? High upfront capital, long construction and regulation.

@@ -1,0 +1,107 @@
+---
+id: core-ideas-iii-3
+title: Job costing, Process costing and 5 more
+unit: core-ideas-iii
+visuals: cmap:Job costing ; Process costing ; CVP ; Budgets ; Variances ; Responsibility accounting ; Relevant costs | links
+builds_on: core-ideas-iii-2
+---
+
+## Why it matters
+
+It suits custom work. It suits mass production.
+
+## The basic idea
+
+What is job order costing? Accumulating costs for each distinct job.
+
+What is process costing? Averaging cost across many identical units.
+
+What is the margin of safety? Sales above break-even.
+
+What is a master budget? The overall plan combining operating and financial budgets.
+
+What is a favourable variance? Actual results better than budget, like lower cost.
+
+What is a cost centre? A unit held responsible for costs only.
+
+What is a relevant cost? A future cost that differs between alternatives.
+
+## How it works
+
+Job costing: It suits custom work.
+
+Process costing: It suits mass production.
+
+CVP: It shows risk.
+
+Budgets: It guides performance.
+
+Variances: It needs investigation too.
+
+Responsibility accounting: It controls spending.
+
+Relevant costs: It guides decisions.
+
+## Watch out for
+
+Job costing: Using for continuous production.
+
+Process costing: Tracking jobs.
+
+CVP: Using profit.
+
+Budgets: Treating it as a forecast only.
+
+Variances: Always good.
+
+Responsibility accounting: Giving it profit targets.
+
+Relevant costs: Including sunk costs.
+
+## Questions
+
+Type: short
+Q: What is job order costing?
+A: Accumulating costs for each distinct job.
+Choices: Current are due within a year. ; Revenue minus cost of goods sold.
+Why: It suits custom work. Using for continuous production.
+
+Type: short
+Q: What is process costing?
+A: Averaging cost across many identical units.
+Choices: Revenue minus cost of goods sold. ; Accumulating costs for each distinct job.
+Why: It suits mass production. Tracking jobs.
+
+Type: short
+Q: What is the margin of safety?
+A: Sales above break-even.
+Choices: Revenue minus cost of goods sold. ; Accumulating costs for each distinct job.
+Why: It shows risk. Using profit.
+
+Type: recall
+Q: What is a master budget?
+A: The overall plan combining operating and financial budgets.
+Choices: Beginning inventory plus purchases minus ending inventory. ; Cash received before the service is performed.
+Why: It guides performance. Treating it as a forecast only.
+
+Type: recall
+Q: What is a favourable variance?
+A: Actual results better than budget, like lower cost.
+Choices: A record of a transaction with equal debits and credits. ; An expense incurred but not yet paid.
+Why: It needs investigation too. Always good.
+
+Type: recall
+Q: What is a cost centre?
+A: A unit held responsible for costs only.
+Choices: A record of a transaction with equal debits and credits. ; Actual results better than budget, like lower cost.
+Why: It controls spending. Giving it profit targets.
+
+Type: recall
+Q: What is a relevant cost?
+A: A future cost that differs between alternatives.
+Choices: An expense incurred but not yet paid. ; The overall plan combining operating and financial budgets.
+Why: It guides decisions. Including sunk costs.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Job costing, Process costing, CVP, Budgets).
+Model: What is job order costing? Accumulating costs for each distinct job. What is process costing? Averaging cost across many identical units. What is the margin of safety? Sales above break-even.

@@ -1,0 +1,106 @@
+---
+id: deep-dive-more-audit-ib-1
+title: Audit opinion, Materiality and 5 more
+unit: deep-dive-more-audit-ib
+visuals: cmap:Audit opinion ; Materiality ; Audit risk ; Internal controls ; Fraud triangle ; Enron ; Sarbanes-Oxley | links
+---
+
+## Why it matters
+
+How auditors test numbers and bankers value and finance deals.
+
+## The basic idea
+
+What does an unqualified audit opinion mean? Statements fairly present the company's position in all material respects.
+
+What is materiality in an audit? The size of an error that could influence users' decisions.
+
+What are the components of audit risk? Inherent, control and detection risk.
+
+Why do internal controls matter? They prevent and detect errors and fraud.
+
+What are the three parts of the fraud triangle? Pressure, opportunity and rationalisation.
+
+What did Enron's collapse expose? Off-balance-sheet entities and weak auditor independence.
+
+What did Sarbanes-Oxley require? Executives certify financial statements and companies assess internal controls.
+
+## How it works
+
+Audit opinion: Not a guarantee against fraud.
+
+Materiality: Sets scope of testing.
+
+Audit risk: Auditors adjust testing to risk.
+
+Internal controls: Segregation of duties is key.
+
+Fraud triangle: Explains why people commit fraud.
+
+Enron: Led to Sarbanes-Oxley.
+
+Sarbanes-Oxley: Passed in 2002.
+
+## Watch out for
+
+Audit opinion: Qualified or adverse opinions signal problems.
+
+Materiality: Judgement, not a fixed number.
+
+Audit risk: Cannot be zero.
+
+Internal controls: Collusion defeats them.
+
+Fraud triangle: Controls target opportunity.
+
+Enron: Arthur Andersen collapsed.
+
+Sarbanes-Oxley: Compliance is costly.
+
+## Questions
+
+Type: recall
+Q: What does an unqualified audit opinion mean?
+A: Statements fairly present the company's position in all material respects.
+Choices: Underwrites, prices and sells new shares to investors. ; Enterprise value divided by earnings before interest, tax, depreciation and amortisation.
+Why: Not a guarantee against fraud. Qualified or adverse opinions signal problems.
+
+Type: recall
+Q: What is materiality in an audit?
+A: The size of an error that could influence users' decisions.
+Choices: Connect those who have funds with those who need them. ; The firm will continue operating for the foreseeable future.
+Why: Sets scope of testing. Judgement, not a fixed number.
+
+Type: short
+Q: What are the components of audit risk?
+A: Inherent, control and detection risk.
+Choices: So their opinion is trusted. ; Off-balance-sheet entities and weak auditor independence.
+Why: Auditors adjust testing to risk. Cannot be zero.
+
+Type: recall
+Q: Why do internal controls matter?
+A: They prevent and detect errors and fraud.
+Choices: Statements fairly present the company's position in all material respects. ; The size of an error that could influence users' decisions.
+Why: Segregation of duties is key. Collusion defeats them.
+
+Type: short
+Q: What are the three parts of the fraud triangle?
+A: Pressure, opportunity and rationalisation.
+Choices: Off-balance-sheet entities and weak auditor independence. ; Inherent, control and detection risk.
+Why: Explains why people commit fraud. Controls target opportunity.
+
+Type: short
+Q: What did Enron's collapse expose?
+A: Off-balance-sheet entities and weak auditor independence.
+Choices: Pressure, opportunity and rationalisation. ; So their opinion is trusted.
+Why: Led to Sarbanes-Oxley. Arthur Andersen collapsed.
+
+Type: recall
+Q: What did Sarbanes-Oxley require?
+A: Executives certify financial statements and companies assess internal controls.
+Choices: Connect those who have funds with those who need them. ; The firm will continue operating for the foreseeable future.
+Why: Passed in 2002. Compliance is costly.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Audit opinion, Materiality, Audit risk, Internal controls).
+Model: What does an unqualified audit opinion mean? Statements fairly present the company's position in all material respects. What is materiality in an audit? The size of an error that could influence users' decisions. What are the components of audit risk? Inherent, control and detection risk.

@@ -1,0 +1,52 @@
+{
+ "id": "french-vocabulary-idioms",
+ "title": "French Vocabulary & Idioms",
+ "promise": "Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.",
+ "accent": "#4a6a2f",
+ "group": "Languages & Linguistics",
+ "order": 4146,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "everyday-expressions",
+   "title": "Everyday Expressions",
+   "question": "What should you know about everyday expressions?"
+  },
+  {
+   "id": "false-friends",
+   "title": "False Friends",
+   "question": "What should you know about false friends?"
+  },
+  {
+   "id": "verbs-grammar",
+   "title": "Verbs & Grammar",
+   "question": "What should you know about verbs & grammar?"
+  },
+  {
+   "id": "idioms-slang",
+   "title": "Idioms & Slang",
+   "question": "What should you know about idioms & slang?"
+  },
+  {
+   "id": "everyday-french",
+   "title": "Everyday French",
+   "question": "What should you know about everyday french?"
+  },
+  {
+   "id": "deep-dive-french-in-use",
+   "title": "Deep Dive: French in Use",
+   "question": "What should you know about deep dive: french in use?"
+  },
+  {
+   "id": "more-essentials",
+   "title": "More Essentials",
+   "question": "What should you know about more essentials?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

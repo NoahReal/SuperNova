@@ -1,0 +1,37 @@
+{
+ "id": "basketball",
+ "title": "Basketball",
+ "promise": "Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 101,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "teams",
+   "title": "Teams",
+   "question": "What should you know about teams?"
+  },
+  {
+   "id": "players-legends",
+   "title": "Players & Legends",
+   "question": "What should you know about players & legends?"
+  },
+  {
+   "id": "positions",
+   "title": "Positions",
+   "question": "What should you know about positions?"
+  },
+  {
+   "id": "rules",
+   "title": "Rules",
+   "question": "What should you know about rules?"
+  },
+  {
+   "id": "championships",
+   "title": "Championships",
+   "question": "What should you know about championships?"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+---
+id: extra-depth-3
+title: Periodic table, Radioactivity and 5 more
+unit: extra-depth
+visuals: cmap:Periodic table ; Radioactivity ; Computer ; Turing ; Internet ; Transistor ; Steam | links
+builds_on: extra-depth-2
+---
+
+## The basic idea
+
+Who published the first widely accepted periodic table? Dmitri Mendeleev.
+
+Who studied radioactivity and won two Nobel Prizes in science? Marie Curie.
+
+Who is considered an early pioneer of programmable computing? Charles Babbage, with Ada Lovelace's programs.
+
+What did Alan Turing contribute? The theory of computation and codebreaking in WWII.
+
+Who invented the World Wide Web? Tim Berners-Lee.
+
+Where was the transistor invented? Bell Labs, in 1947.
+
+Who improved the steam engine's efficiency? James Watt.
+
+## How it works
+
+Periodic table: He predicted undiscovered elements.
+
+Radioactivity: She discovered polonium and radium.
+
+Computer: Lovelace wrote the first algorithm.
+
+Turing: He shaped computer science.
+
+Internet: It runs on the internet.
+
+Transistor: It powers modern electronics.
+
+Steam: It powered industry.
+
+## Watch out for
+
+Periodic table: Crediting Lavoisier.
+
+Radioactivity: Crediting Becquerel.
+
+Computer: Crediting Turing for the first.
+
+Turing: Calling him an inventor of the PC.
+
+Internet: Calling the web the internet.
+
+Transistor: Placing it at IBM.
+
+Steam: Saying he invented it.
+
+## Questions
+
+Type: short
+Q: Who published the first widely accepted periodic table?
+A: Dmitri Mendeleev.
+Choices: Marie Curie. ; James Watt.
+Why: He predicted undiscovered elements. Crediting Lavoisier.
+
+Type: short
+Q: Who studied radioactivity and won two Nobel Prizes in science?
+A: Marie Curie.
+Choices: Albert Einstein. ; Charles Babbage, with Ada Lovelace's programs.
+Why: She discovered polonium and radium. Crediting Becquerel.
+
+Type: short
+Q: Who is considered an early pioneer of programmable computing?
+A: Charles Babbage, with Ada Lovelace's programs.
+Choices: The Wright brothers, in 1903. ; Newton and Leibniz.
+Why: Lovelace wrote the first algorithm. Crediting Turing for the first.
+
+Type: recall
+Q: What did Alan Turing contribute?
+A: The theory of computation and codebreaking in WWII.
+Choices: John Hopps developed an early one in 1950. ; Banting and Best at the University of Toronto in 1921.
+Why: He shaped computer science. Calling him an inventor of the PC.
+
+Type: short
+Q: Who invented the World Wide Web?
+A: Tim Berners-Lee.
+Choices: Thomas Edison and his team. ; Marie Curie.
+Why: It runs on the internet. Calling the web the internet.
+
+Type: short
+Q: Where was the transistor invented?
+A: Bell Labs, in 1947.
+Choices: Guglielmo Marconi. ; Marie Curie.
+Why: It powers modern electronics. Placing it at IBM.
+
+Type: short
+Q: Who improved the steam engine's efficiency?
+A: James Watt.
+Choices: Alexander Fleming, in 1928. ; Michael Faraday.
+Why: It powered industry. Saying he invented it.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Periodic table, Radioactivity, Computer, Turing).
+Model: Who published the first widely accepted periodic table? Dmitri Mendeleev. Who studied radioactivity and won two Nobel Prizes in science? Marie Curie. Who is considered an early pioneer of programmable computing? Charles Babbage, with Ada Lovelace's programs.

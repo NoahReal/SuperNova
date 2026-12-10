@@ -1,0 +1,66 @@
+---
+id: math-concepts-5
+title: Boolean logic, Gödel's incompleteness theorems and 5 more
+unit: math-concepts
+visuals: cmap:Boolean logic ; Gödel's incompleteness theorems ; Euler's identity ; P vs NP ; Riemann Hypothesis ; Fermat's Last Theorem ; Poincaré conjecture | links
+builds_on: math-concepts-4
+---
+
+## The basic idea
+
+Boolean logic: True/false algebra (AND, OR, NOT) behind computer circuits.
+
+Gödel's incompleteness theorems: Any consistent system rich enough for arithmetic has true statements it can't prove.
+
+Euler's identity: E^(iπ) + 1 = 0: often called the most beautiful equation.
+
+P vs NP: Unsolved: can every problem whose answer is quick to check also be solved quickly? $1M prize.
+
+## More to know
+
+Riemann Hypothesis: Unsolved conjecture about the distribution of primes; $1M Millennium Prize.
+
+Fermat's Last Theorem: No whole numbers solve aⁿ + bⁿ = cⁿ for n > 2; proved by Andrew Wiles in 1994 after 358 years.
+
+Poincaré conjecture: Proved by Grigori Perelman (2003), who refused the Fields Medal and $1M prize.
+
+## Questions
+
+Type: short
+Q: Which math concept fits this description: True/false algebra (AND, OR, NOT) behind computer circuits.
+A: Boolean logic
+Choices: Game theory ; Calculus
+
+Type: short
+Q: Which math concept fits this description: Any consistent system rich enough for arithmetic has true statements it can't prove.
+A: Gödel's incompleteness theorems
+Choices: Algebra ; Probability
+
+Type: short
+Q: Which math concept fits this description: e^(iπ) + 1 = 0: often called the most beautiful equation.
+A: Euler's identity
+Choices: Limits ; Linear algebra
+
+Type: short
+Q: Which math concept fits this description: Unsolved: can every problem whose answer is quick to check also be solved quickly? $1M prize.
+A: P vs NP
+Choices: Zero ; Chaos theory
+
+Type: short
+Q: Which math concept fits this description: Unsolved conjecture about the distribution of primes, $1M Millennium Prize.
+A: Riemann Hypothesis
+Choices: Probability ; Natural, integer, rational, real numbers
+
+Type: short
+Q: Which math concept fits this description: No whole numbers solve aⁿ + bⁿ = cⁿ for n > 2, proved by Andrew Wiles in 1994 after 358 years.
+A: Fermat's Last Theorem
+Choices: Euler's identity ; Statistics
+
+Type: short
+Q: Which math concept fits this description: Proved by Grigori Perelman (2003), who refused the Fields Medal and $1M prize.
+A: Poincaré conjecture
+Choices: Bayes' theorem ; Calculus
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Boolean logic, Gödel's incompleteness theorems, Euler's identity, P vs NP).
+Model: Boolean logic: True/false algebra (AND, OR, NOT) behind computer circuits. Gödel's incompleteness theorems: Any consistent system rich enough for arithmetic has true statements it can't prove. Euler's identity: E^(iπ) + 1 = 0: often called the most beautiful equation.

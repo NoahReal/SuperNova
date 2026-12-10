@@ -1,0 +1,79 @@
+---
+id: japan-korea-2
+title: Meiji modernization, Russo-Japanese War and 3 more
+unit: japan-korea
+visuals: cmap:Meiji modernization ; Russo-Japanese War ; Joseon dynasty ; Hangul ; Korean War | map:Japan | links
+builds_on: japan-korea-1
+---
+
+## The basic idea
+
+How did Meiji Japan modernize so quickly? It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
+
+Why did the 1904-05 Russo-Japanese War matter? Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope.
+
+What defined Korea's Joseon dynasty (1392-1897)? Neo-Confucian rule with a scholar-official class and a strict social order.
+
+Who created Hangul and why? King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
+
+What was the outcome of the Korean War (1950-53)? An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
+
+## How it works
+
+Meiji modernization: The state imported Western technology and sold factories to well-connected firms that became zaibatsu.
+
+Russo-Japanese War: Modern naval strength sank the Russian fleet at Tsushima.
+
+Joseon dynasty: The state promoted Confucian ethics and exams for officials.
+
+Hangul: A phonetic alphabet is learned far faster than thousands of Chinese characters.
+
+Korean War: Chinese entry pushed UN forces back, producing a stalemate.
+
+## Watch out for
+
+Meiji modernization: Concentrated industrial power and a strong army fueled imperial expansion in Asia.
+
+Russo-Japanese War: It encouraged Japanese imperial ambition, leading to the annexation of Korea in 1910.
+
+Joseon dynasty: Rigid hierarchy and isolation left Korea poorly prepared for 19th-century pressure.
+
+Hangul: Elites resisted it for centuries and kept Classical Chinese as the official script.
+
+Korean War: The war remains technically unended, so the DMZ is one of the most militarized borders.
+
+## Questions
+
+Type: recall
+Q: How did Meiji Japan modernize so quickly?
+A: It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
+Choices: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. ; Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages.
+Why: The state imported Western technology and sold factories to well-connected firms that became zaibatsu. Concentrated industrial power and a strong army fueled imperial expansion in Asia.
+
+Type: recall
+Q: Why did the 1904-05 Russo-Japanese War matter?
+A: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope.
+Choices: Edo-era restriction of foreign contact, leaving only limited Dutch and Chinese trade at Nagasaki. ; An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
+Why: Modern naval strength sank the Russian fleet at Tsushima. It encouraged Japanese imperial ambition, leading to the annexation of Korea in 1910.
+
+Type: recall
+Q: What defined Korea's Joseon dynasty (1392-1897)?
+A: Neo-Confucian rule with a scholar-official class and a strict social order.
+Choices: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. ; Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185.
+Why: The state promoted Confucian ethics and exams for officials. Rigid hierarchy and isolation left Korea poorly prepared for 19th-century pressure.
+
+Type: recall
+Q: Who created Hangul and why?
+A: King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
+Choices: US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868. ; Neo-Confucian rule with a scholar-official class and a strict social order.
+Why: A phonetic alphabet is learned far faster than thousands of Chinese characters. Elites resisted it for centuries and kept Classical Chinese as the official script.
+
+Type: recall
+Q: What was the outcome of the Korean War (1950-53)?
+A: An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
+Choices: Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages. ; King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
+Why: Chinese entry pushed UN forces back, producing a stalemate. The war remains technically unended, so the DMZ is one of the most militarized borders.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Meiji modernization, Russo-Japanese War, Joseon dynasty, Hangul).
+Model: How did Meiji Japan modernize so quickly? It abolished feudal domains, built a conscript army, railways, a national school system and state industry. Why did the 1904-05 Russo-Japanese War matter? Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. What defined Korea's Joseon dynasty (1392-1897)? Neo-Confucian rule with a scholar-official class and a strict social order.

@@ -52,6 +52,7 @@ os.makedirs(OUT, exist_ok=True)
 index = []
 for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
     cid = os.path.basename(cdir.rstrip('/'))
+    if not os.path.exists(os.path.join(cdir, 'course.json')): continue
     course = json.load(open(os.path.join(cdir, 'course.json'), encoding='utf-8'))
     unit_ids = [u['id'] for u in course['units']]
     lessons, seen = [], set()
@@ -103,7 +104,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
         if len(out_q) < 3: errors.append(f'{name}: needs at least 3 questions')
         when = meta.get('when', '')
         wy, _, wl = when.partition('|')
-        if not when: errors.append(f'{name}: missing when (year | label) for the timeline')
+        if not when and course.get('timeline', True): errors.append(f'{name}: missing when (year | label) for the timeline')
         lessons.append({'id': lid, 'when': {'y': int(wy.strip() or 0), 'label': wl.strip()}, 'title': meta.get('title'), 'unit': meta.get('unit'), 'pre': pre, 'sections': sections, 'questions': out_q,
                         'visuals': visuals, 'reference': meta.get('reference', ''), 'drills': [x.strip() for x in meta.get('drills', '').split(',') if x.strip()],
                         'bridge': meta.get('bridge', '')})
@@ -130,6 +131,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
     course['people'] = people
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
+                  'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True),
                   'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit']} for l in lessons],
                   'cover': next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))

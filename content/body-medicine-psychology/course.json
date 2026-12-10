@@ -1,0 +1,47 @@
+{
+ "id": "body-medicine-psychology",
+ "title": "Body, Medicine & Psychology",
+ "promise": "How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6114,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "body-systems",
+   "title": "Body Systems",
+   "question": "What should you know about body systems?"
+  },
+  {
+   "id": "body-facts",
+   "title": "Body Facts",
+   "question": "What should you know about body facts?"
+  },
+  {
+   "id": "medicine-history",
+   "title": "Medicine History",
+   "question": "What should you know about medicine history?"
+  },
+  {
+   "id": "diseases",
+   "title": "Diseases",
+   "question": "What should you know about diseases?"
+  },
+  {
+   "id": "psychology",
+   "title": "Psychology",
+   "question": "What should you know about psychology?"
+  },
+  {
+   "id": "psychologists",
+   "title": "Psychologists",
+   "question": "What should you know about psychologists?"
+  },
+  {
+   "id": "how-the-body-mind-work",
+   "title": "How the Body & Mind Work",
+   "question": "What should you know about how the body & mind work?"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "adult-essentials-economy-news-li",
+ "title": "Adult Essentials: Economy & News Literacy",
+ "promise": "What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.",
+ "accent": "#7a5a2f",
+ "group": "Life Skills",
+ "order": 10216,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "currency-and-exchange-ra",
+   "title": "Currency and Exchange Rates",
+   "question": "What should you know about currency and exchange rates?"
+  },
+  {
+   "id": "inflation-and-prices",
+   "title": "Inflation and Prices",
+   "question": "What should you know about inflation and prices?"
+  },
+  {
+   "id": "interest-rates-and-centr",
+   "title": "Interest Rates and Central Banks",
+   "question": "What should you know about interest rates and central banks?"
+  },
+  {
+   "id": "jobs-and-economy",
+   "title": "Jobs and Economy",
+   "question": "What should you know about jobs and economy?"
+  },
+  {
+   "id": "housing-and-mortgages",
+   "title": "Housing and Mortgages",
+   "question": "What should you know about housing and mortgages?"
+  },
+  {
+   "id": "taxes-budgets-and-debt",
+   "title": "Taxes, Budgets and Debt",
+   "question": "What should you know about taxes, budgets and debt?"
+  },
+  {
+   "id": "money-credit-and-retirem",
+   "title": "Money, Credit and Retirement",
+   "question": "What should you know about money, credit and retirement?"
+  },
+  {
+   "id": "reading-news-and-numbers",
+   "title": "Reading News and Numbers",
+   "question": "What should you know about reading news and numbers?"
+  }
+ ]
+}

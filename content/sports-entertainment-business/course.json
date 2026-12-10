@@ -1,0 +1,42 @@
+{
+ "id": "sports-entertainment-business",
+ "title": "Sports & Entertainment Business",
+ "promise": "How leagues, broadcasters, studios and streamers actually make and move money.",
+ "accent": "#6f4f2f",
+ "group": "Hidden Industry Economics",
+ "order": 14134,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "sports-business",
+   "title": "Sports Business",
+   "question": "What should you know about sports business?"
+  },
+  {
+   "id": "entertainment-business",
+   "title": "Entertainment Business",
+   "question": "What should you know about entertainment business?"
+  },
+  {
+   "id": "leagues-media-revenue",
+   "title": "Leagues, Media & Revenue",
+   "question": "What should you know about leagues, media & revenue?"
+  },
+  {
+   "id": "deep-dive-leagues-stars",
+   "title": "Deep Dive: Leagues, Stars & Studios",
+   "question": "What should you know about deep dive: leagues, stars & studios?"
+  },
+  {
+   "id": "deep-dive-more-business",
+   "title": "Deep Dive: More Business",
+   "question": "What should you know about deep dive: more business?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ecology-environmental-science",
+ "title": "Ecology & Environmental Science",
+ "promise": "How living things interact with each other and their environment, and how humans change the balance.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6197,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "ecosystems-populations",
+   "title": "Ecosystems & Populations",
+   "question": "What should you know about ecosystems & populations?"
+  },
+  {
+   "id": "human-impacts-conservati",
+   "title": "Human Impacts & Conservation",
+   "question": "What should you know about human impacts & conservation?"
+  },
+  {
+   "id": "deep-dive-more-ecology",
+   "title": "Deep Dive: More Ecology",
+   "question": "What should you know about deep dive: more ecology?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "philosophy-great-thinkers",
+ "title": "Philosophy & Great Thinkers",
+ "promise": "The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3206,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "ancient-early",
+   "title": "Ancient & Early",
+   "question": "What should you know about ancient & early?"
+  },
+  {
+   "id": "early-modern-enlightenme",
+   "title": "Early Modern & Enlightenment",
+   "question": "What should you know about early modern & enlightenment?"
+  },
+  {
+   "id": "modern-contemporary",
+   "title": "Modern & Contemporary",
+   "question": "What should you know about modern & contemporary?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

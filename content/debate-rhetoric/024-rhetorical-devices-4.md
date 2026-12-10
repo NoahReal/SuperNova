@@ -1,0 +1,66 @@
+---
+id: rhetorical-devices-4
+title: Irony, Understatement (meiosis) and 5 more
+unit: rhetorical-devices
+visuals: cmap:Irony ; Understatement (meiosis) ; Paradox ; Oxymoron ; Anecdote ; Pun (paronomasia) ; Metonymy | links
+builds_on: rhetorical-devices-3
+---
+
+## The basic idea
+
+Irony: Meaning the opposite of what is said, or a gap between expectation and reality.
+
+Understatement (meiosis): Making something seem less important than it is.
+
+Paradox: A statement that seems contradictory but reveals a truth.
+
+Oxymoron: Combining two contradictory terms.
+
+## More to know
+
+Anecdote: A short personal story used to illustrate a point.
+
+Pun (paronomasia): "I used to be a banker but I lost interest.".
+
+Metonymy: Substituting a related word for the thing meant.
+
+## Questions
+
+Type: short
+Q: Which rhetorical device fits this description: Meaning the opposite of what is said, or a gap between expectation and reality
+A: Irony
+Choices: Synecdoche ; Simile
+
+Type: short
+Q: Which rhetorical device fits this description: Making something seem less important than it is
+A: Understatement (meiosis)
+Choices: Chiasmus ; Euphemism
+
+Type: short
+Q: Which rhetorical device fits this description: A statement that seems contradictory but reveals a truth
+A: Paradox
+Choices: Metonymy ; Kairos
+
+Type: short
+Q: Which rhetorical device fits this description: Combining two contradictory terms
+A: Oxymoron
+Choices: Aposiopesis ; Kairos
+
+Type: short
+Q: Which rhetorical device fits this description: A short personal story used to illustrate a point
+A: Anecdote
+Choices: Paradox ; Logos
+
+Type: short
+Q: Which rhetorical device fits this description: "I used to be a banker but I lost interest."
+A: Pun (paronomasia)
+Choices: Ethos ; Hypophora
+
+Type: short
+Q: Which rhetorical device fits this description: Substituting a related word for the thing meant
+A: Metonymy
+Choices: Parallelism ; Alliteration
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Irony, Understatement (meiosis), Paradox, Oxymoron).
+Model: Irony: Meaning the opposite of what is said, or a gap between expectation and reality. Understatement (meiosis): Making something seem less important than it is. Paradox: A statement that seems contradictory but reveals a truth.

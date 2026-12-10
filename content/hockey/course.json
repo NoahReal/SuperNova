@@ -1,0 +1,37 @@
+{
+ "id": "hockey",
+ "title": "Hockey",
+ "promise": "Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 102,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "teams",
+   "title": "Teams",
+   "question": "What should you know about teams?"
+  },
+  {
+   "id": "players-legends",
+   "title": "Players & Legends",
+   "question": "What should you know about players & legends?"
+  },
+  {
+   "id": "positions",
+   "title": "Positions",
+   "question": "What should you know about positions?"
+  },
+  {
+   "id": "rules",
+   "title": "Rules",
+   "question": "What should you know about rules?"
+  },
+  {
+   "id": "championships",
+   "title": "Championships",
+   "question": "What should you know about championships?"
+  }
+ ]
+}

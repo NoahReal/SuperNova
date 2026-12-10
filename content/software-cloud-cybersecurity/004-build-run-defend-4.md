@@ -1,0 +1,67 @@
+---
+id: build-run-defend-4
+title: Encryption at rest and transit, Incident response and 2 more
+unit: build-run-defend
+visuals: cmap:Encryption at rest and transit ; Incident response ; Rate limiting ; Observability | links
+builds_on: build-run-defend-3
+---
+
+## The basic idea
+
+What is the difference between at rest and in transit encryption? At rest protects stored data; in transit protects data moving over networks.
+
+What are incident response steps? Prepare, detect, contain, eradicate, recover and review.
+
+What is rate limiting? Capping requests per client to prevent abuse.
+
+What is observability? Understanding system state from logs, metrics and traces.
+
+## How it works
+
+Encryption at rest and transit: TLS covers transit.
+
+Incident response: Speed limits damage.
+
+Rate limiting: Protects availability.
+
+Observability: Rich telemetry helps debugging.
+
+## Watch out for
+
+Encryption at rest and transit: Keys must be managed well.
+
+Incident response: Skipping lessons-learned repeats failures.
+
+Rate limiting: Legitimate bursts can be blocked.
+
+Observability: Data volume is costly.
+
+## Questions
+
+Type: recall
+Q: What is the difference between at rest and in transit encryption?
+A: At rest protects stored data, in transit protects data moving over networks.
+Choices: Capping requests per client to prevent abuse. ; Slow algorithms break at scale even if fine on small data.
+Why: TLS covers transit. Keys must be managed well.
+
+Type: recall
+Q: What are incident response steps?
+A: Prepare, detect, contain, eradicate, recover and review.
+Choices: Automated build, test and deployment on each change. ; Capping requests per client to prevent abuse.
+Why: Speed limits damage. Skipping lessons-learned repeats failures.
+
+Type: recall
+Q: What is rate limiting?
+A: Capping requests per client to prevent abuse.
+Choices: Never trust by network location, verify every request. ; Atomicity, consistency, isolation and durability for transactions.
+Why: Protects availability. Legitimate bursts can be blocked.
+
+Type: recall
+Q: What is observability?
+A: Understanding system state from logs, metrics and traces.
+Choices: Shortcuts that speed delivery now but add future cost. ; Atomicity, consistency, isolation and durability for transactions.
+Why: Rich telemetry helps debugging. Data volume is costly.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Encryption at rest and transit, Incident response, Rate limiting, Observability).
+Model: What is the difference between at rest and in transit encryption? At rest protects stored data, in transit protects data moving over networks. What are incident response steps? Prepare, detect, contain, eradicate, recover and review. What is rate limiting? Capping requests per client to prevent abuse.

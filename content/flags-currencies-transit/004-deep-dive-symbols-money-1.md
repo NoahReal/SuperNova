@@ -1,0 +1,106 @@
+---
+id: deep-dive-symbols-money-1
+title: Flag of Switzerland, Flag of Nepal and 5 more
+unit: deep-dive-symbols-money
+visuals: cmap:Flag of Switzerland ; Flag of Nepal ; Union Jack ; Stars and Stripes ; Pan-Arab colours ; Vexillology ; Flag of Canada | map:United Kingdom ; Vatican City ; Switzerland ; Ireland ; Canada ; Nepal | links
+---
+
+## Why it matters
+
+Symbols, money and how people move around the world.
+
+## The basic idea
+
+What is distinctive about Switzerland's flag? It is square with a white cross on red.
+
+What makes Nepal's flag unique? It is the only non-rectangular national flag, made of two stacked pennants.
+
+What does the Union Jack combine? The crosses of England, Scotland and Ireland.
+
+What do the US flag's stars and stripes represent? Fifty stars for states and thirteen stripes for the original colonies.
+
+What are the Pan-Arab colours? Black, white, green and red.
+
+What is vexillology? The study of flags.
+
+What does Canada's flag feature? A red maple leaf on a white square between red bars, adopted in 1965.
+
+## How it works
+
+Flag of Switzerland: Only Switzerland and Vatican City have square flags.
+
+Flag of Nepal: It has a moon and sun.
+
+Union Jack: It represents the United Kingdom.
+
+Stars and Stripes: It has changed 27 times.
+
+Pan-Arab colours: Used in many Arab flags.
+
+Vexillology: Flag design principles include simplicity.
+
+Flag of Canada: It replaced the Red Ensign.
+
+## Watch out for
+
+Flag of Switzerland: It resembles the Red Cross emblem, which reverses its colours.
+
+Flag of Nepal: Proportions are defined mathematically.
+
+Union Jack: Wales isn't separately represented.
+
+Stars and Stripes: Star layout changes with new states.
+
+Pan-Arab colours: They originate in the Arab Revolt.
+
+Vexillology: Complex flags are hard to recognise.
+
+Flag of Canada: The maple leaf is a national symbol.
+
+## Questions
+
+Type: recall
+Q: What is distinctive about Switzerland's flag?
+A: It is square with a white cross on red.
+Choices: They cross steep terrain over traffic and are cheap to build. ; A government fixes its currency to another.
+Why: Only Switzerland and Vatican City have square flags. It resembles the Red Cross emblem, which reverses its colours.
+
+Type: recall
+Q: What makes Nepal's flag unique?
+A: It is the only non-rectangular national flag, made of two stacked pennants.
+Choices: The currency's value is set by market supply and demand. ; Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes.
+Why: It has a moon and sun. Proportions are defined mathematically.
+
+Type: recall
+Q: What does the Union Jack combine?
+A: The crosses of England, Scotland and Ireland.
+Choices: Three-letter codes like YYZ for Toronto Pearson. ; The loonie, from the loon on the one-dollar coin.
+Why: It represents the United Kingdom. Wales isn't separately represented.
+
+Type: recall
+Q: What do the US flag's stars and stripes represent?
+A: Fifty stars for states and thirteen stripes for the original colonies.
+Choices: The loonie, from the loon on the one-dollar coin. ; Prices rising over 50 percent a month.
+Why: It has changed 27 times. Star layout changes with new states.
+
+Type: short
+Q: What are the Pan-Arab colours?
+A: Black, white, green and red.
+Choices: Shanghai. ; The countries that use the euro.
+Why: Used in many Arab flags. They originate in the Arab Revolt.
+
+Type: short
+Q: What is vexillology?
+A: The study of flags.
+Choices: Shanghai. ; Black, white, green and red.
+Why: Flag design principles include simplicity. Complex flags are hard to recognise.
+
+Type: recall
+Q: What does Canada's flag feature?
+A: A red maple leaf on a white square between red bars, adopted in 1965.
+Choices: A currency held by central banks for international trade and reserves. ; A government fixes its currency to another.
+Why: It replaced the Red Ensign. The maple leaf is a national symbol.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Flag of Switzerland, Flag of Nepal, Union Jack, Stars and Stripes).
+Model: What is distinctive about Switzerland's flag? It is square with a white cross on red. What makes Nepal's flag unique? It is the only non-rectangular national flag, made of two stacked pennants. What does the Union Jack combine? The crosses of England, Scotland and Ireland.

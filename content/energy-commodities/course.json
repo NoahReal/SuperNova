@@ -1,0 +1,42 @@
+{
+ "id": "energy-commodities",
+ "title": "Energy & Commodities",
+ "promise": "How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.",
+ "accent": "#6f4f2f",
+ "group": "Hidden Industry Economics",
+ "order": 14135,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "oil-gas",
+   "title": "Oil & Gas",
+   "question": "What should you know about oil & gas?"
+  },
+  {
+   "id": "metals-crops-markets",
+   "title": "Metals, Crops & Markets",
+   "question": "What should you know about metals, crops & markets?"
+  },
+  {
+   "id": "markets-mechanics",
+   "title": "Markets & Mechanics",
+   "question": "What should you know about markets & mechanics?"
+  },
+  {
+   "id": "deep-dive-oil-gas-power",
+   "title": "Deep Dive: Oil, Gas, Power & Metals",
+   "question": "What should you know about deep dive: oil, gas, power & metals?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "extra-depth-iii",
+   "title": "Extra Depth III",
+   "question": "What should you know about extra depth iii?"
+  }
+ ]
+}

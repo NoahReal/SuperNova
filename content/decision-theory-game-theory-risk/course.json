@@ -1,0 +1,37 @@
+{
+ "id": "decision-theory-game-theory-risk",
+ "title": "Decision Theory, Game Theory & Risk",
+ "promise": "How to choose well under uncertainty and how rational players behave in strategic situations.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6192,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "decisions-under-uncertai",
+   "title": "Decisions Under Uncertainty",
+   "question": "What should you know about decisions under uncertainty?"
+  },
+  {
+   "id": "game-theory",
+   "title": "Game Theory",
+   "question": "What should you know about game theory?"
+  },
+  {
+   "id": "deep-dive-more-strategy",
+   "title": "Deep Dive: More Strategy",
+   "question": "What should you know about deep dive: more strategy?"
+  },
+  {
+   "id": "deep-dive-applied-strate",
+   "title": "Deep Dive: Applied Strategy",
+   "question": "What should you know about deep dive: applied strategy?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

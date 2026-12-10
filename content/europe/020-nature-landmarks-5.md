@@ -1,0 +1,95 @@
+---
+id: nature-landmarks-5
+title: Alhambra, Channel Tunnel and 12 more
+unit: nature-landmarks
+visuals: cmap:Alhambra ; Channel Tunnel ; Auschwitz-Birkenau ; European Union ; Schengen Area ; NATO ; Dinaric Alps ; Balkan Mountains | map:Slovenia ; Bulgaria ; Albania ; Greece ; France ; Canada ; Spain | links
+builds_on: nature-landmarks-4
+---
+
+## The basic idea
+
+Alhambra: Moorish palace in Granada.
+
+Channel Tunnel: Rail tunnel under the English Channel, opened in 1994.
+
+Auschwitz-Birkenau: Former Nazi death camp, now a memorial and museum.
+
+European Union: Political and economic union of 27 countries; most use the euro.
+
+Schengen Area: Group of European countries without internal border checks.
+
+NATO: Military alliance founded in 1949, including Canada and the US.
+
+Dinaric Alps: Rugged limestone range along the Adriatic from Slovenia to Albania.
+
+## More to know
+
+Balkan Mountains: Range across Bulgaria that gave the Balkan Peninsula its name.
+
+Rhodope Mountains: Southern Balkan range with deep gorges.
+
+Pindus Mountains: Backbone mountain range of mainland Greece.
+
+Sierra Nevada (Spain): Andalusian range with Spain's highest mainland peak, Mulhacén.
+
+Cantabrian Mountains: Range along Spain's northern coast.
+
+Massif Central: Old volcanic highlands in south-central France.
+
+Jura Mountains: Range that gave its name to the Jurassic period.
+
+## Questions
+
+Type: short
+Q: Which nature & landmark fits this description: Moorish palace in Granada.
+A: Alhambra
+Choices: Mount Etna ; Mont-Saint-Michel
+
+Type: short
+Q: Which nature & landmark fits this description: Rail tunnel under the English Channel, opened in 1994.
+A: Channel Tunnel
+Choices: Faroe Islands ; Iron Curtain
+
+Type: short
+Q: Which nature & landmark fits this description: Former Nazi death camp, now a memorial and museum.
+A: Auschwitz-Birkenau
+Choices: East European Plain ; Prime Meridian
+
+Type: short
+Q: Which nature & landmark fits this description: Group of European countries without internal border checks.
+A: Schengen Area
+Choices: Low Countries ; Tyrrhenian Sea
+
+Type: short
+Q: Which nature & landmark fits this description: Military alliance founded in 1949, including Canada and the US.
+A: NATO
+Choices: Loire ; Steppe
+
+Type: short
+Q: Which nature & landmark fits this description: Range across Bulgaria that gave the Balkan Peninsula its name.
+A: Balkan Mountains
+Choices: Eyjafjallajökull ; Strait of Gibraltar
+
+Type: short
+Q: Which nature & landmark fits this description: Southern Balkan range with deep gorges.
+A: Rhodope Mountains
+Choices: Channel Tunnel ; Seine
+
+Type: short
+Q: Which nature & landmark fits this description: Backbone mountain range of mainland Greece.
+A: Pindus Mountains
+Choices: Tundra (Europe) ; Vosges
+
+Type: short
+Q: Which nature & landmark fits this description: Range along Spain's northern coast.
+A: Cantabrian Mountains
+Choices: Continental climate ; Celtic Sea
+
+Type: short
+Q: Which nature & landmark fits this description: Old volcanic highlands in south-central France.
+A: Massif Central
+Choices: Baltic states ; Dinaric Alps
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Alhambra, Channel Tunnel, Auschwitz-Birkenau, European Union).
+Model: Alhambra: Moorish palace in Granada. Channel Tunnel: Rail tunnel under the English Channel, opened in 1994. Auschwitz-Birkenau: Former Nazi death camp, now a memorial and museum.

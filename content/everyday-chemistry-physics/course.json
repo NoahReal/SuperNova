@@ -1,0 +1,42 @@
+{
+ "id": "everyday-chemistry-physics",
+ "title": "Everyday Chemistry & Physics",
+ "promise": "How batteries, plastics, rust, refrigerators, lenses and speakers actually work.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6152,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "chemistry-of-materials",
+   "title": "Chemistry of Materials",
+   "question": "What should you know about chemistry of materials?"
+  },
+  {
+   "id": "physics-in-everyday-tech",
+   "title": "Physics in Everyday Tech",
+   "question": "What should you know about physics in everyday tech?"
+  },
+  {
+   "id": "human-physiology",
+   "title": "Human Physiology",
+   "question": "What should you know about human physiology?"
+  },
+  {
+   "id": "kitchen-home-nature",
+   "title": "Kitchen, Home & Nature",
+   "question": "What should you know about kitchen, home & nature?"
+  },
+  {
+   "id": "deep-dive-more-everyday",
+   "title": "Deep Dive: More Everyday Science",
+   "question": "What should you know about deep dive: more everyday science?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

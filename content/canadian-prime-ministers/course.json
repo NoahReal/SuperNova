@@ -1,0 +1,37 @@
+{
+ "id": "canadian-prime-ministers",
+ "title": "Canadian Prime Ministers",
+ "promise": "All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2213,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "order-and-years",
+   "title": "Order and Years",
+   "question": "What should you know about order and years?"
+  },
+  {
+   "id": "parties",
+   "title": "Parties",
+   "question": "What should you know about parties?"
+  },
+  {
+   "id": "elections",
+   "title": "Elections",
+   "question": "What should you know about elections?"
+  },
+  {
+   "id": "notable-achievements",
+   "title": "Notable Achievements",
+   "question": "What should you know about notable achievements?"
+  },
+  {
+   "id": "eras-and-patterns",
+   "title": "Eras and Patterns",
+   "question": "What should you know about eras and patterns?"
+  }
+ ]
+}

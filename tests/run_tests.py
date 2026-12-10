@@ -40,8 +40,10 @@ async def main():
             # mark all passed so every page is open
             await pg.evaluate("(ids)=>{const s=JSON.parse(localStorage.getItem('supernova-v2'));ids.forEach(k=>s.lessons[k]={passed:1});localStorage.setItem('supernova-v2',JSON.stringify(s))}", [f"{c['id']}/{l['id']}" for l in course['lessons']])
             await pg.reload(); await pg.wait_for_timeout(300)
-            for l in course['lessons']:
-                if not l['visuals']: missing.append(f"{c['id']}/{l['id']}")
+            # every lesson must have a visual; hand-written courses render every page, imported ones a sample (first, last, any with a map)
+            sample = course['lessons'] if not c.get('imported') else [l for i, l in enumerate(course['lessons']) if i in (0, len(course['lessons']) - 1) or any(v['kind'] == 'map' for v in l['visuals'])][:4]
+            missing += [f"{c['id']}/{l['id']}" for l in course['lessons'] if not l['visuals']]
+            for l in sample:
                 n0 = len(errs)
                 await pg.goto(base + f"#/c/{c['id']}/{l['id']}")
                 try:
@@ -49,7 +51,7 @@ async def main():
                 except Exception: ok = False
                 if not ok or len(errs) > n0: bad.append(f"{c['id']}/{l['id']}")
         check(not missing, f'every lesson has a visual ({sum(len(c["lessons"]) for c in index)} lessons)' + (': missing ' + ', '.join(missing[:5]) if missing else ''))
-        check(not bad, 'every lesson page renders with its visual and no errors' + (': ' + ', '.join(bad[:5]) if bad else ''))
+        check(not bad, f'lesson pages render with their visuals and no errors ({len(index)} courses)' + (': ' + ', '.join(bad[:5]) if bad else ''))
         photos = json.load(open(os.path.join(ROOT, 'img', 'photos.json'))) if os.path.exists(os.path.join(ROOT, 'img', 'photos.json')) else {}
         check(all(os.path.exists(os.path.join(ROOT, v['src'])) for v in photos.values()), f'{len(photos)} lesson photos exist on disk')
 

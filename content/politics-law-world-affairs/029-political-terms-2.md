@@ -1,0 +1,73 @@
+---
+id: political-terms-2
+title: Soft vs hard power, Geopolitics and 6 more
+unit: political-terms
+visuals: cmap:Soft vs hard power ; Geopolitics ; Sanctions ; Diplomatic immunity ; Separation of powers ; Civil liberties ; Propaganda ; Authoritarianism | links
+builds_on: political-terms-1
+---
+
+## The basic idea
+
+Soft vs hard power: Influence through culture and diplomacy vs military and economic force.
+
+Geopolitics: How geography shapes international politics.
+
+Sanctions: Penalties like trade bans to pressure a country.
+
+Diplomatic immunity: Diplomats are protected from local prosecution.
+
+## More to know
+
+Separation of powers: Dividing government into branches to prevent abuse.
+
+Civil liberties: Freedoms protected from government interference.
+
+Propaganda: Biased information to influence opinion.
+
+Authoritarianism: Concentrated power with limited political freedoms.
+
+## Questions
+
+Type: short
+Q: Which political term fits this description: Influence through culture and diplomacy vs military and economic force.
+A: Soft vs hard power
+Choices: Referendum ; Sovereignty
+
+Type: short
+Q: Which political term fits this description: How geography shapes international politics.
+A: Geopolitics
+Choices: Gerrymandering ; Bipartisan
+
+Type: short
+Q: Which political term fits this description: Penalties like trade bans to pressure a country.
+A: Sanctions
+Choices: Geopolitics ; Bipartisan
+
+Type: short
+Q: Which political term fits this description: Diplomats are protected from local prosecution.
+A: Diplomatic immunity
+Choices: Sovereignty ; Separation of powers
+
+Type: short
+Q: Which political term fits this description: Dividing government into branches to prevent abuse.
+A: Separation of powers
+Choices: Referendum ; Confidence vote
+
+Type: short
+Q: Which political term fits this description: Freedoms protected from government interference.
+A: Civil liberties
+Choices: Sovereignty ; Propaganda
+
+Type: short
+Q: Which political term fits this description: Biased information to influence opinion.
+A: Propaganda
+Choices: Referendum ; Left vs right
+
+Type: short
+Q: Which political term fits this description: Concentrated power with limited political freedoms.
+A: Authoritarianism
+Choices: Confidence vote ; Coalition government
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Soft vs hard power, Geopolitics, Sanctions, Diplomatic immunity).
+Model: Soft vs hard power: Influence through culture and diplomacy vs military and economic force. Geopolitics: How geography shapes international politics. Sanctions: Penalties like trade bans to pressure a country.

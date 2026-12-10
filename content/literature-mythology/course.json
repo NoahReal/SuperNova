@@ -1,0 +1,62 @@
+{
+ "id": "literature-mythology",
+ "title": "Literature & Mythology",
+ "promise": "The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3112,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "novels-books",
+   "title": "Novels & Books",
+   "question": "What should you know about novels & books?"
+  },
+  {
+   "id": "authors",
+   "title": "Authors",
+   "question": "What should you know about authors?"
+  },
+  {
+   "id": "poetry-forms",
+   "title": "Poetry & Forms",
+   "question": "What should you know about poetry & forms?"
+  },
+  {
+   "id": "greek-roman-myth",
+   "title": "Greek & Roman Myth",
+   "question": "What should you know about greek & roman myth?"
+  },
+  {
+   "id": "norse-myth",
+   "title": "Norse Myth",
+   "question": "What should you know about norse myth?"
+  },
+  {
+   "id": "egyptian-myth",
+   "title": "Egyptian Myth",
+   "question": "What should you know about egyptian myth?"
+  },
+  {
+   "id": "world-myths-folklore",
+   "title": "World Myths & Folklore",
+   "question": "What should you know about world myths & folklore?"
+  },
+  {
+   "id": "canons-archetypes",
+   "title": "Canons & Archetypes",
+   "question": "What should you know about canons & archetypes?"
+  },
+  {
+   "id": "great-stories-to-know",
+   "title": "Great Stories to Know",
+   "question": "What should you know about great stories to know?"
+  },
+  {
+   "id": "myths-sacred-stories",
+   "title": "Myths & Sacred Stories",
+   "question": "What should you know about myths & sacred stories?"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+---
+id: environment-4
+title: Sustainability, Carbon footprint and 3 more
+unit: environment
+visuals: cmap:Sustainability ; Carbon footprint ; Circular economy ; Wildfires ; Post-tropical storms (Fiona 2022) | map:Canada | links
+builds_on: environment-3
+---
+
+## The basic idea
+
+Sustainability: Meeting present needs without harming future generations.
+
+Carbon footprint: Total greenhouse gases caused by a person or product.
+
+Circular economy: Reusing and recycling materials instead of throwing them away.
+
+## More to know
+
+Wildfires: Canada's 2023 season was its worst on record (about 15 million hectares burned).
+
+Post-tropical storms (Fiona 2022): Fiona was the costliest storm in Atlantic Canada, severely hitting PEI.
+
+## Questions
+
+Type: short
+Q: Which environment fits this description: Meeting present needs without harming future generations.
+A: Sustainability
+Choices: Climate change ; Extinction and the sixth mass extinction
+
+Type: short
+Q: Which environment fits this description: Total greenhouse gases caused by a person or product.
+A: Carbon footprint
+Choices: Fossil fuels ; Deforestation
+
+Type: short
+Q: Which environment fits this description: Reusing and recycling materials instead of throwing them away.
+A: Circular economy
+Choices: Climate change ; Nuclear power
+
+Type: short
+Q: Which environment fits this description: Canada's 2023 season was its worst on record (about 15 million hectares burned).
+A: Wildfires
+Choices: Nuclear power ; Kyoto Protocol (1997)
+
+Type: short
+Q: Which environment fits this description: Fiona was the costliest storm in Atlantic Canada, severely hitting PEI.
+A: Post-tropical storms (Fiona 2022)
+Choices: Deforestation ; Carbon pricing
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Sustainability, Carbon footprint, Circular economy, Wildfires).
+Model: Sustainability: Meeting present needs without harming future generations. Carbon footprint: Total greenhouse gases caused by a person or product. Circular economy: Reusing and recycling materials instead of throwing them away.

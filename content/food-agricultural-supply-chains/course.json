@@ -1,0 +1,42 @@
+{
+ "id": "food-agricultural-supply-chains",
+ "title": "Food & Agricultural Supply Chains",
+ "promise": "From seed to shelf: why food is cheap, fragile and surprisingly concentrated.",
+ "accent": "#5f4f6f",
+ "group": "Everyday Systems",
+ "order": 16141,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "farm-to-fork",
+   "title": "Farm to Fork",
+   "question": "What should you know about farm to fork?"
+  },
+  {
+   "id": "systems-risks",
+   "title": "Systems Risks",
+   "question": "What should you know about systems risks?"
+  },
+  {
+   "id": "farm-to-table",
+   "title": "Farm to Table",
+   "question": "What should you know about farm to table?"
+  },
+  {
+   "id": "deep-dive-farm-to-fork",
+   "title": "Deep Dive: Farm to Fork",
+   "question": "What should you know about deep dive: farm to fork?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "extra-depth-iii",
+   "title": "Extra Depth III",
+   "question": "What should you know about extra depth iii?"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "audit-investment-banking",
+ "title": "Audit & Investment Banking",
+ "promise": "How auditors test numbers and bankers value and finance deals.",
+ "accent": "#4f5f6f",
+ "group": "Professions & Trade Craft",
+ "order": 11169,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "audit-deals",
+   "title": "Audit & Deals",
+   "question": "What should you know about audit & deals?"
+  },
+  {
+   "id": "deep-dive-more-audit-ib",
+   "title": "Deep Dive: More Audit & IB",
+   "question": "What should you know about deep dive: more audit & ib?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

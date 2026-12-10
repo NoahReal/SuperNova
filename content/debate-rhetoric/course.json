@@ -1,0 +1,42 @@
+{
+ "id": "debate-rhetoric",
+ "title": "Debate & Rhetoric",
+ "promise": "How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3124,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "logical-fallacies",
+   "title": "Logical Fallacies",
+   "question": "What should you know about logical fallacies?"
+  },
+  {
+   "id": "cognitive-biases",
+   "title": "Cognitive Biases",
+   "question": "What should you know about cognitive biases?"
+  },
+  {
+   "id": "debate-formats-and-terms",
+   "title": "Debate Formats and Terms",
+   "question": "What should you know about debate formats and terms?"
+  },
+  {
+   "id": "rhetorical-devices",
+   "title": "Rhetorical Devices",
+   "question": "What should you know about rhetorical devices?"
+  },
+  {
+   "id": "famous-speeches",
+   "title": "Famous Speeches",
+   "question": "What should you know about famous speeches?"
+  },
+  {
+   "id": "argument-craft",
+   "title": "Argument Craft",
+   "question": "What should you know about argument craft?"
+  }
+ ]
+}

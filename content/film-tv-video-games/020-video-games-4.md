@@ -1,0 +1,65 @@
+---
+id: video-games-4
+title: The Legend of Zelda: Breath of…, Red Dead Redemption 2 and 5 more
+unit: video-games
+visuals: cmap:The Legend of Zelda: Breath of the Wild ; Red Dead Redemption 2 ; Elden Ring ; Baldur's Gate 3 ; Astro Bot ; Clair Obscur: Expedition 33 ; Grand Theft Auto VI | links
+builds_on: video-games-3
+---
+
+## The basic idea
+
+Which video game fits this description: Redefined open worlds. The Legend of Zelda: Breath of the Wild.
+
+Red Dead Redemption 2: Western epic.
+
+Elden Ring: Game of the Year 2022.
+
+Baldur's Gate 3: Game of the Year 2023.
+
+## More to know
+
+Astro Bot: Game of the Year 2024.
+
+Clair Obscur: Expedition 33: French RPG that swept The Game Awards 2025.
+
+Grand Theft Auto VI: Most anticipated game ever.
+
+## Questions
+
+Type: recall
+Q: Which video game fits this description: Redefined open worlds.
+A: The Legend of Zelda: Breath of the Wild
+
+Type: short
+Q: Which video game fits this description: Western epic.
+A: Red Dead Redemption 2
+Choices: Fortnite ; Clair Obscur: Expedition 33
+
+Type: short
+Q: Which video game fits this description: Game of the Year 2022.
+A: Elden Ring
+Choices: Wii Sports ; Grand Theft Auto III / V
+
+Type: short
+Q: Which video game fits this description: Game of the Year 2023.
+A: Baldur's Gate 3
+Choices: Pong ; Tetris
+
+Type: short
+Q: Which video game fits this description: Game of the Year 2024.
+A: Astro Bot
+Choices: Baldur's Gate 3 ; Wii Sports
+
+Type: short
+Q: Which video game fits this description: French RPG that swept The Game Awards 2025.
+A: Clair Obscur: Expedition 33
+Choices: Grand Theft Auto VI ; Elden Ring
+
+Type: short
+Q: Which video game fits this description: Most anticipated game ever.
+A: Grand Theft Auto VI
+Choices: Clair Obscur: Expedition 33 ; The Sims
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (The Legend of Zelda: Breath of the Wild, Red Dead Redemption 2, Elden Ring, Baldur's Gate 3).
+Model: Which video game fits this description: Redefined open worlds. The Legend of Zelda: Breath of the Wild. Red Dead Redemption 2: Western epic. Elden Ring: Game of the Year 2022.

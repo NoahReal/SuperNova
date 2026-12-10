@@ -1,0 +1,42 @@
+{
+ "id": "spanish-italian-german-essential",
+ "title": "Spanish, Italian & German Essentials",
+ "promise": "Core conversational phrases, grammar patterns and travel tools for three major European languages.",
+ "accent": "#4a6a2f",
+ "group": "Languages & Linguistics",
+ "order": 4147,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "spanish",
+   "title": "Spanish",
+   "question": "What should you know about spanish?"
+  },
+  {
+   "id": "italian",
+   "title": "Italian",
+   "question": "What should you know about italian?"
+  },
+  {
+   "id": "german",
+   "title": "German",
+   "question": "What should you know about german?"
+  },
+  {
+   "id": "romance-and-german-basic",
+   "title": "Romance and German Basics",
+   "question": "What should you know about romance and german basics?"
+  },
+  {
+   "id": "deep-dive-three-language",
+   "title": "Deep Dive: Three Languages",
+   "question": "What should you know about deep dive: three languages?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

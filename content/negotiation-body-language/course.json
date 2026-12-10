@@ -1,0 +1,27 @@
+{
+ "id": "negotiation-body-language",
+ "title": "Negotiation & Body Language",
+ "promise": "How to get better deals and read people honestly.",
+ "accent": "#7a5a2f",
+ "group": "Life Skills",
+ "order": 10175,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "persuasion-signals",
+   "title": "Persuasion & Signals",
+   "question": "What should you know about persuasion & signals?"
+  },
+  {
+   "id": "deep-dive-persuasion-pre",
+   "title": "Deep Dive: Persuasion & Presence",
+   "question": "What should you know about deep dive: persuasion & presence?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

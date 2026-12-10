@@ -1,0 +1,67 @@
+---
+id: markets-mechanics-2
+title: Coal to gas switching, Commodity cycles and 2 more
+unit: markets-mechanics
+visuals: cmap:Coal to gas switching ; Commodity cycles ; Lithium and critical minerals ; Carbon pricing | map:Indonesia ; Australia ; Chile | links
+builds_on: markets-mechanics-1
+---
+
+## The basic idea
+
+Why did US coal decline? Cheap shale gas undercut coal power, plus environmental rules.
+
+Why do commodity prices boom and bust? Supply responds slowly to price, so high prices trigger overinvestment and later gluts.
+
+Why are lithium, cobalt and nickel strategic? They are essential to batteries, and supply is concentrated in a few countries.
+
+How does a carbon price work? It charges emitters per ton of CO2, via a tax or cap-and-trade, to reflect damage.
+
+## How it works
+
+Coal to gas switching: Gas plants are cheaper and cleaner to run.
+
+Commodity cycles: Mines and wells take years to build.
+
+Lithium and critical minerals: Chile, Australia, DRC and Indonesia dominate key minerals.
+
+Carbon pricing: Higher costs shift choices toward cleaner options.
+
+## Watch out for
+
+Coal to gas switching: Gas price spikes can bring coal back briefly.
+
+Commodity cycles: Producers keep pumping in a glut to cover fixed costs.
+
+Lithium and critical minerals: China's refining dominance leaves buyers exposed.
+
+Carbon pricing: Carbon leakage moves production to places without a price.
+
+## Questions
+
+Type: recall
+Q: Why did US coal decline?
+A: Cheap shale gas undercut coal power, plus environmental rules.
+Choices: Supply responds slowly to price, so high prices trigger overinvestment and later gluts. ; They are essential to batteries, and supply is concentrated in a few countries.
+Why: Gas plants are cheaper and cleaner to run. Gas price spikes can bring coal back briefly.
+
+Type: recall
+Q: Why do commodity prices boom and bust?
+A: Supply responds slowly to price, so high prices trigger overinvestment and later gluts.
+Choices: Members agree production quotas, and cuts tighten supply. ; They are essential to batteries, and supply is concentrated in a few countries.
+Why: Mines and wells take years to build. Producers keep pumping in a glut to cover fixed costs.
+
+Type: recall
+Q: Why are lithium, cobalt and nickel strategic?
+A: They are essential to batteries, and supply is concentrated in a few countries.
+Choices: Cooling gas to liquid allows shipping across oceans, linking regional gas markets. ; Resource-rich countries often grow slowly due to dependence, corruption and currency effects.
+Why: Chile, Australia, DRC and Indonesia dominate key minerals. China's refining dominance leaves buyers exposed.
+
+Type: recall
+Q: How does a carbon price work?
+A: It charges emitters per ton of CO2, via a tax or cap-and-trade, to reflect damage.
+Choices: They are essential to batteries, and supply is concentrated in a few countries. ; Cheap shale gas undercut coal power, plus environmental rules.
+Why: Higher costs shift choices toward cleaner options. Carbon leakage moves production to places without a price.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Coal to gas switching, Commodity cycles, Lithium and critical minerals, Carbon pricing).
+Model: Why did US coal decline? Cheap shale gas undercut coal power, plus environmental rules. Why do commodity prices boom and bust? Supply responds slowly to price, so high prices trigger overinvestment and later gluts. Why are lithium, cobalt and nickel strategic? They are essential to batteries, and supply is concentrated in a few countries.

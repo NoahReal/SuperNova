@@ -1,0 +1,37 @@
+{
+ "id": "football-soccer",
+ "title": "Football (Soccer)",
+ "promise": "The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 100,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "clubs",
+   "title": "Clubs",
+   "question": "What should you know about clubs?"
+  },
+  {
+   "id": "players-legends",
+   "title": "Players & Legends",
+   "question": "What should you know about players & legends?"
+  },
+  {
+   "id": "positions",
+   "title": "Positions",
+   "question": "What should you know about positions?"
+  },
+  {
+   "id": "rules",
+   "title": "Rules",
+   "question": "What should you know about rules?"
+  },
+  {
+   "id": "championships",
+   "title": "Championships",
+   "question": "What should you know about championships?"
+  }
+ ]
+}

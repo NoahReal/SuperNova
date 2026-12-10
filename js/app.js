@@ -1,6 +1,6 @@
 // Supernova: screens and flow. Six screens: Welcome, Today, Lesson, Review, Course, Settings (+ Religious Studies reference pages).
 import { S, save, today, logToday, schedule, match, getIndex, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState } from './core.js';
-import { esc, photo, links, tree, treeDetail, courseMap } from './visuals.js';
+import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld } from './visuals.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
 
@@ -56,14 +56,30 @@ addEventListener('hashchange', route);
 
 // ---------- Welcome: pick 1 to 3 courses ----------
 let PICK = new Set();
+// All courses, grouped by subject. Deep courses (hand-written, with photos and reference pages) come first.
+function groups(list) {
+  const out = new Map();
+  list.forEach(c => { const g = c.imported ? c.group : 'Deep courses'; if (!out.has(g)) out.set(g, []); out.get(g).push(c); });
+  return [...out.entries()];
+}
+const finder = () => `<div class="finder"><input type="search" id="find" placeholder="Search ${INDEX.length} courses" oninput="SN.find(this.value)" aria-label="Search courses"></div>`;
+SN.find = v => {
+  const q = v.trim().toLowerCase();
+  document.querySelectorAll('[data-title]').forEach(el => { el.hidden = !!q && !el.dataset.title.includes(q); });
+  document.querySelectorAll('details.grp').forEach(d => { const any = [...d.querySelectorAll('[data-title]')].some(el => !el.hidden); d.hidden = !any; if (q) d.open = any; });
+};
+const pickRow = c => `<button class="pick ${PICK.has(c.id) ? 'sel' : ''} ${c.cover ? '' : 'slim'}" data-title="${esc((c.title + ' ' + (c.group || '')).toLowerCase())}" style="--accent:${c.accent}" aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">
+    ${c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : ''}<span class="pbody"><b>${esc(c.title)}</b>${c.cover ? `<span class="pp">${esc(c.promise)}</span>` : ''}<span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span></span><span class="box" aria-hidden="true"></span></button>`;
 function welcome() {
   PICK = new Set(S.enrolled);
+  const gs = groups(INDEX);
   page('', `<section class="hero"><h1>What do you want to understand?</h1><p class="lead">Pick up to three. Each day: one new lesson, explained in your own words, plus a short review. About 15 minutes.</p></section>
-  <div class="picker">${INDEX.map(c => `<button class="pick ${PICK.has(c.id) ? 'sel' : ''}" style="--accent:${c.accent}" aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">
-    ${c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : '<span class="ph"></span>'}<span class="pbody"><b>${esc(c.title)}</b><span class="pp">${esc(c.promise)}</span><span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span></span><span class="box" aria-hidden="true"></span></button>`).join('')}</div>
-  <p><button class="btn big" onclick="SN.enroll()">Start learning</button></p>`);
+  ${finder()}
+  ${gs.map(([g, cs], i) => i === 0 ? `<div class="picker">${cs.map(pickRow).join('')}</div>`
+    : `<details class="grp"><summary><b>${esc(g)}</b><span class="muted">${cs.length} course${cs.length > 1 ? 's' : ''}</span></summary><div class="picker">${cs.map(pickRow).join('')}</div></details>`).join('')}
+  <div class="startbar"><span class="muted" id="pickn">${PICK.size} of 3 picked</span><button class="btn big" onclick="SN.enroll()">Start learning</button></div>`);
 }
-SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return alert('Three at most. Depth beats breadth.'); PICK.add(id); } el.classList.toggle('sel', PICK.has(id)); el.setAttribute('aria-pressed', PICK.has(id)); };
+SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return alert('Three at most. Depth beats breadth.'); PICK.add(id); } el.classList.toggle('sel', PICK.has(id)); el.setAttribute('aria-pressed', PICK.has(id)); const n = document.getElementById('pickn'); if (n) n.textContent = PICK.size + ' of 3 picked'; };
 SN.enroll = () => { if (!PICK.size) return alert('Pick at least one course.'); S.enrolled = [...PICK]; if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0]; save(); location.hash = '#/'; };
 
 // ---------- Today ----------
@@ -114,9 +130,12 @@ function courseCard(c, mine) {
 }
 function coursesView() {
   const mine = INDEX.filter(c => S.enrolled.includes(c.id)), rest = INDEX.filter(c => !S.enrolled.includes(c.id));
+  const row = c => `<div class="crow" data-title="${esc((c.title + ' ' + (c.group || '')).toLowerCase())}" style="--accent:${c.accent}"><a href="#/c/${c.id}"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span></a><button class="btn ghost" onclick="SN.toggle('${c.id}')">Take</button></div>`;
   page('courses', `<h1>My courses</h1>
   ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : '<p class="lead">You are not taking any courses yet. Pick one below.</p>'}
-  ${rest.length ? `<h2 class="sub">${mine.length ? 'Other courses' : 'All courses'}</h2><p class="muted">You can take up to three at a time.</p><div class="mcards">${rest.map(c => courseCard(c, false)).join('')}</div>` : ''}`);
+  <h2 class="sub">All courses</h2><p class="muted">Open any course to look inside. You can take up to three at a time.</p>
+  ${finder()}
+  ${groups(rest).map(([g, cs]) => `<details class="grp" ${g === 'Deep courses' ? 'open' : ''}><summary><b>${esc(g)}</b><span class="muted">${cs.length} course${cs.length > 1 ? 's' : ''}</span></summary><div class="crows">${cs.map(row).join('')}</div></details>`).join('')}`);
 }
 SN.toggle = id => { const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
 
@@ -133,7 +152,7 @@ async function courseView(cid) {
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
     <a href="#/ref/religions">Religions in depth</a><a href="#/ref/scripture">Scriptures in order: drills</a><a href="#/ref/trees">Denomination trees</a><a href="#/ref/timeline">Timeline</a><a href="#/ref/figures">407 figures</a><a href="#/ref/texts">Texts in context</a></div></section>` : ''}
-  <nav class="tabs"><a href="#/timeline/${cid}">Course timeline</a><a href="#/people/${cid}">People (${(c.people || []).length})</a>${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
+  <nav class="tabs">${c.timeline !== false ? `<a href="#/timeline/${cid}">Course timeline</a>` : ''}${(c.people || []).length ? `<a href="#/people/${cid}">People (${c.people.length})</a>` : ''}${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
   <h2 class="sub">Course map</h2>${courseMap(c)}${unitHTML}`);
 }
 
@@ -144,14 +163,15 @@ async function lessonView(cid, lid) {
   if (!l) { location.hash = `#/c/${cid}`; return; }
   if (!isOpen(c, idx) && !passed(cid, lid)) { page('courses', `<p class="eyebrow">${esc(c.title)}</p><h1>${esc(l.title)}</h1><p>This lesson opens after you pass the one before it.</p><a class="btn" href="#/c/${cid}/${courseStats(c).next.id}">Go to your next lesson</a>`); return; }
   const unit = c.units.find(u => u.id === l.unit), ref = l.visuals.some(v => v.kind === 'tree') ? await getRef() : null;
+  const world = l.visuals.some(v => v.kind === 'map') ? await getWorld().catch(() => null) : null;
   const vis = k => l.visuals.filter(v => v.kind === k);
   const sec = (s, i) => `<section class="lsec"><h2>${esc(s.h)}</h2>${s.p.map(p => `<p>${esc(p)}</p>`).join('')}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
-  <h1>${esc(l.title)}</h1><p class="muted when">${esc(l.when.label)} · <a href="#/timeline/${cid}">see it on the course timeline</a></p>${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
+  <h1>${esc(l.title)}</h1>${l.when.label ? `<p class="muted when">${esc(l.when.label)} · <a href="#/timeline/${cid}">see it on the course timeline</a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${sections.join('')}
   ${vis('links').length ? links(c, l) : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}

@@ -1,0 +1,82 @@
+---
+id: supply-reach-1
+title: Aerial refueling, Diego Garcia and 3 more
+unit: supply-reach
+visuals: cmap:Aerial refueling ; Diego Garcia ; Sealift and airlift ; Prepositioning ; Fuel logistics | links
+---
+
+## Why it matters
+
+Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
+
+## The basic idea
+
+Why does aerial refueling matter? It extends range, letting aircraft reach distant targets without nearby bases.
+
+Why is Diego Garcia important? A remote Indian Ocean island base used by the US and UK for bombers and ships.
+
+How are heavy forces moved overseas? By sealift for tanks and supplies and by airlift for urgent troops and light gear.
+
+What is prepositioning? Storing equipment near likely conflict zones to shorten deployment.
+
+Why is fuel the biggest logistical burden? Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+
+## How it works
+
+Aerial refueling: Tankers transfer fuel in flight.
+
+Diego Garcia: Distance from populated areas gives secure access.
+
+Sealift and airlift: Ships carry far more tonnage than planes.
+
+Prepositioning: Troops fly in and use stored gear.
+
+Fuel logistics: Mechanized units need constant refueling.
+
+## Watch out for
+
+Aerial refueling: Tankers are vulnerable and few in number.
+
+Diego Garcia: Chagossians were removed, and sovereignty remains disputed.
+
+Sealift and airlift: Sealift is slow, so prepositioned stocks bridge the gap.
+
+Prepositioning: Stocks need upkeep and risk attack.
+
+Fuel logistics: Fuel convoys are prime targets.
+
+## Questions
+
+Type: recall
+Q: Why does aerial refueling matter?
+A: It extends range, letting aircraft reach distant targets without nearby bases.
+Choices: Storing equipment near likely conflict zones to shorten deployment. ; Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+Why: Tankers transfer fuel in flight. Tankers are vulnerable and few in number.
+
+Type: recall
+Q: Why is Diego Garcia important?
+A: A remote Indian Ocean island base used by the US and UK for bombers and ships.
+Choices: By sealift for tanks and supplies and by airlift for urgent troops and light gear. ; Supply lines stretched across vast distance, and scorched earth and winter destroyed his army.
+Why: Distance from populated areas gives secure access. Chagossians were removed, and sovereignty remains disputed.
+
+Type: recall
+Q: How are heavy forces moved overseas?
+A: By sealift for tanks and supplies and by airlift for urgent troops and light gear.
+Choices: Cheap drones strike supply depots, forcing dispersal of stocks. ; Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+Why: Ships carry far more tonnage than planes. Sealift is slow, so prepositioned stocks bridge the gap.
+
+Type: recall
+Q: What is prepositioning?
+A: Storing equipment near likely conflict zones to shorten deployment.
+Choices: Cheap drones strike supply depots, forcing dispersal of stocks. ; Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+Why: Troops fly in and use stored gear. Stocks need upkeep and risk attack.
+
+Type: recall
+Q: Why is fuel the biggest logistical burden?
+A: Modern armies consume huge amounts of fuel, often the largest tonnage moved.
+Choices: A remote Indian Ocean island base used by the US and UK for bombers and ships. ; Missiles and sensors that make approaching a region costly for outside forces.
+Why: Mechanized units need constant refueling. Fuel convoys are prime targets.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Aerial refueling, Diego Garcia, Sealift and airlift, Prepositioning).
+Model: Why does aerial refueling matter? It extends range, letting aircraft reach distant targets without nearby bases. Why is Diego Garcia important? A remote Indian Ocean island base used by the US and UK for bombers and ships. How are heavy forces moved overseas? By sealift for tanks and supplies and by airlift for urgent troops and light gear.

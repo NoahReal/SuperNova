@@ -1,0 +1,47 @@
+{
+ "id": "core-general-knowledge-250",
+ "title": "Core General Knowledge (250)",
+ "promise": "A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.",
+ "accent": "#8a3f5a",
+ "group": "Culture",
+ "order": 8193,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "geography-earth-science",
+   "title": "Geography & Earth Science",
+   "question": "What should you know about geography & earth science?"
+  },
+  {
+   "id": "science-physics-chemistr",
+   "title": "Science, Physics & Chemistry",
+   "question": "What should you know about science, physics & chemistry?"
+  },
+  {
+   "id": "math-numbers-everyday-lo",
+   "title": "Math, Numbers & Everyday Logic",
+   "question": "What should you know about math, numbers & everyday logic?"
+  },
+  {
+   "id": "history-civics-economics",
+   "title": "History, Civics & Economics",
+   "question": "What should you know about history, civics & economics?"
+  },
+  {
+   "id": "health-body-everyday-saf",
+   "title": "Health, Body & Everyday Safety",
+   "question": "What should you know about health, body & everyday safety?"
+  },
+  {
+   "id": "language-communication-m",
+   "title": "Language, Communication & Media Literacy",
+   "question": "What should you know about language, communication & media literacy?"
+  },
+  {
+   "id": "arts-literature-culture",
+   "title": "Arts, Literature, Culture & Practical Life",
+   "question": "What should you know about arts, literature, culture & practical life?"
+  }
+ ]
+}

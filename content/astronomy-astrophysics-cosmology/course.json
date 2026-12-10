@@ -1,0 +1,37 @@
+{
+ "id": "astronomy-astrophysics-cosmology",
+ "title": "Astronomy, Astrophysics & Cosmology",
+ "promise": "From the Sun and stars to black holes and the fate of the universe.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6189,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "stars-galaxies",
+   "title": "Stars & Galaxies",
+   "question": "What should you know about stars & galaxies?"
+  },
+  {
+   "id": "cosmology",
+   "title": "Cosmology",
+   "question": "What should you know about cosmology?"
+  },
+  {
+   "id": "deep-dive-more-cosmos",
+   "title": "Deep Dive: More Cosmos",
+   "question": "What should you know about deep dive: more cosmos?"
+  },
+  {
+   "id": "deep-dive-key-ideas",
+   "title": "Deep Dive: Key Ideas",
+   "question": "What should you know about deep dive: key ideas?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

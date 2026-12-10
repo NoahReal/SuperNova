@@ -1,0 +1,115 @@
+---
+id: extra-depth-ii-2
+title: Dark energy, Main sequence and 6 more
+unit: extra-depth-ii
+visuals: cmap:Dark energy ; Main sequence ; Stellar lifespan ; Red giant ; White dwarf ; Supernova ; Neutron star ; Black hole | links
+builds_on: extra-depth-ii-1
+---
+
+## The basic idea
+
+What is dark energy? A mysterious component driving accelerating expansion.
+
+What is the main sequence? The stage when stars fuse hydrogen into helium.
+
+Which stars live longer, massive or small? Small stars, because massive ones burn fuel fast.
+
+What is a red giant? An expanded cooler star after core hydrogen runs out.
+
+What is a white dwarf? The dense remnant core of a low-mass star.
+
+What is a supernova? The explosive death of a massive star or a white dwarf accretion.
+
+What is a neutron star? An extremely dense remnant left by a supernova.
+
+What defines a black hole? A region where gravity prevents light from escaping.
+
+## How it works
+
+Dark energy: It makes up about 68 percent of the universe.
+
+Main sequence: The Sun is on it.
+
+Stellar lifespan: Mass sets lifetime.
+
+Red giant: The Sun will become one.
+
+White dwarf: It cools over time.
+
+Supernova: It seeds heavy elements.
+
+Neutron star: Pulsars are spinning ones.
+
+Black hole: The event horizon marks the boundary.
+
+## Watch out for
+
+Dark energy: Confusing it with dark matter.
+
+Main sequence: Calling it a final phase.
+
+Stellar lifespan: Assuming big lasts longer.
+
+Red giant: Calling it a young star.
+
+White dwarf: Calling it a supernova.
+
+Supernova: Calling it a nova.
+
+Neutron star: Calling it a black hole.
+
+Black hole: Calling it a hole in space.
+
+## Questions
+
+Type: short
+Q: What is dark energy?
+A: A mysterious component driving accelerating expansion.
+Choices: Unseen matter detected by gravitational effects. ; Stellar luminosity against temperature.
+Why: It makes up about 68 percent of the universe. Confusing it with dark matter.
+
+Type: recall
+Q: What is the main sequence?
+A: The stage when stars fuse hydrogen into helium.
+Choices: Small stars, because massive ones burn fuel fast. ; By the transit method, detecting dips in starlight.
+Why: The Sun is on it. Calling it a final phase.
+
+Type: recall
+Q: Which stars live longer, massive or small?
+A: Small stars, because massive ones burn fuel fast.
+Choices: Jupiter and Saturn, with Uranus and Neptune as ice giants. ; The stage when stars fuse hydrogen into helium.
+Why: Mass sets lifetime. Assuming big lasts longer.
+
+Type: recall
+Q: What is a red giant?
+A: An expanded cooler star after core hydrogen runs out.
+Choices: Small stars, because massive ones burn fuel fast. ; The galaxy cluster including the Milky Way and Andromeda.
+Why: The Sun will become one. Calling it a young star.
+
+Type: recall
+Q: What is a white dwarf?
+A: The dense remnant core of a low-mass star.
+Choices: Relic radiation from about 380,000 years after the Big Bang. ; Small stars, because massive ones burn fuel fast.
+Why: It cools over time. Calling it a supernova.
+
+Type: recall
+Q: What is a supernova?
+A: The explosive death of a massive star or a white dwarf accretion.
+Choices: The nearest large spiral galaxy, about 2.5 million light-years away. ; A region of icy bodies beyond Neptune including Pluto.
+Why: It seeds heavy elements. Calling it a nova.
+
+Type: recall
+Q: What is a neutron star?
+A: An extremely dense remnant left by a supernova.
+Choices: The speed needed to break free of gravity without further thrust. ; The region from which light has had time to reach us.
+Why: Pulsars are spinning ones. Calling it a black hole.
+
+Type: recall
+Q: What defines a black hole?
+A: A region where gravity prevents light from escaping.
+Choices: Small stars, because massive ones burn fuel fast. ; The orbit range where liquid water could exist.
+Why: The event horizon marks the boundary. Calling it a hole in space.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Dark energy, Main sequence, Stellar lifespan, Red giant).
+Model: What is dark energy? A mysterious component driving accelerating expansion. What is the main sequence? The stage when stars fuse hydrogen into helium. Which stars live longer, massive or small? Small stars, because massive ones burn fuel fast.

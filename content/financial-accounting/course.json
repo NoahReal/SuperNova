@@ -1,0 +1,27 @@
+{
+ "id": "financial-accounting",
+ "title": "Financial Accounting",
+ "promise": "How the statements are built and read.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7182,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "statements-standards",
+   "title": "Statements & Standards",
+   "question": "What should you know about statements & standards?"
+  },
+  {
+   "id": "deep-dive-more-reporting",
+   "title": "Deep Dive: More Reporting",
+   "question": "What should you know about deep dive: more reporting?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

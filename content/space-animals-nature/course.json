@@ -1,0 +1,47 @@
+{
+ "id": "space-animals-nature",
+ "title": "Space, Animals & Nature",
+ "promise": "The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6115,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "solar-system",
+   "title": "Solar System",
+   "question": "What should you know about solar system?"
+  },
+  {
+   "id": "cosmos",
+   "title": "Cosmos",
+   "question": "What should you know about cosmos?"
+  },
+  {
+   "id": "space-exploration",
+   "title": "Space Exploration",
+   "question": "What should you know about space exploration?"
+  },
+  {
+   "id": "animal-kingdom",
+   "title": "Animal Kingdom",
+   "question": "What should you know about animal kingdom?"
+  },
+  {
+   "id": "notable-animals",
+   "title": "Notable Animals",
+   "question": "What should you know about notable animals?"
+  },
+  {
+   "id": "plants-ecosystems",
+   "title": "Plants & Ecosystems",
+   "question": "What should you know about plants & ecosystems?"
+  },
+  {
+   "id": "cosmos-life",
+   "title": "Cosmos & Life",
+   "question": "What should you know about cosmos & life?"
+  }
+ ]
+}

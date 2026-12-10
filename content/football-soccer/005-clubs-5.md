@@ -1,0 +1,105 @@
+---
+id: clubs-5
+title: Palermo, Lecce and 17 more
+unit: clubs
+visuals: cmap:Palermo ; Lecce ; Bayern Munich ; Borussia Dortmund ; Bayer Leverkusen ; RB Leipzig ; Borussia Mönchengladbach ; Schalke 04 | map:Germany | links
+builds_on: clubs-4
+---
+
+## The basic idea
+
+Palermo: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs.
+
+Lecce: Southern Italian club from Puglia known for surviving in Serie A on a small budget.
+
+Bayern Munich: Germany's dominant club with a record number of Bundesliga titles and six European Cups. Won the treble in 2013 and 2020.
+
+Borussia Dortmund: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent.
+
+Bayer Leverkusen: Long nicknamed "Neverkusen" for near misses, they won an unbeaten Bundesliga and German Cup double in 2024 under Xabi Alonso.
+
+RB Leipzig: Red Bull-backed club founded in 2009 that rose rapidly to the Bundesliga's top end. Controversial with traditional German fans.
+
+Borussia Mönchengladbach: Dominated the 1970s alongside Bayern with five Bundesliga titles and two UEFA Cups.
+
+Schalke 04: Massively supported Ruhr club with seven German titles, mostly pre-war. Fell into the second tier in the 2020s.
+
+Eintracht Frankfurt: Won the 2022 Europa League with famous mass away followings. Reached the 1960 European Cup final against Real Madrid.
+
+VfB Stuttgart: Five-time German champions who finished second in 2024 and won the 2025 German Cup.
+
+## More to know
+
+Werder Bremen: Four-time German champions including a 2004 double. Northern Germany's traditional power.
+
+Hamburger SV: Won the 1983 European Cup and was the only original club never relegated from the Bundesliga until 2018. Returned to the top flight in 2025.
+
+Union Berlin: East Berlin cult club whose fans helped rebuild their own stadium. Rose from the second tier to the Champions League in 2023.
+
+VfL Wolfsburg: Volkswagen-backed club that won a surprise Bundesliga title in 2009. Also one of Europe's best women's teams.
+
+SC Freiburg: Black Forest club known for stability, smart coaching and staying with managers for years.
+
+Hoffenheim: Village club funded by SAP co-founder Dietmar Hopp that climbed from the amateur leagues to the Champions League.
+
+Mainz 05: Club where Jürgen Klopp started as a player and manager. Later gave Thomas Tuchel his break.
+
+1. FC Köln: Cologne club with a goat mascot and three German titles, including the first Bundesliga title in 1964.
+
+Hertha BSC: Berlin's biggest traditional club, playing at the Olympiastadion. Has spent recent years in the second tier.
+
+## Questions
+
+Type: short
+Q: Which club fits this description: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs.
+A: Palermo
+Choices: Toronto FC ; Guangzhou FC
+
+Type: short
+Q: Which club fits this description: Southern Italian club from Puglia known for surviving in Serie A on a small budget.
+A: Lecce
+Choices: Sevilla ; Nantes
+
+Type: short
+Q: Which club fits this description: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent.
+A: Borussia Dortmund
+Choices: FC Zürich ; Molde
+
+Type: short
+Q: Which club fits this description: Red Bull-backed club founded in 2009 that rose rapidly to the Bundesliga's top end. Controversial with traditional German fans.
+A: RB Leipzig
+Choices: Bayern Munich ; São Paulo
+
+Type: short
+Q: Which club fits this description: Massively supported Ruhr club with seven German titles, mostly pre-war. Fell into the second tier in the 2020s.
+A: Schalke 04
+Choices: 1. FC Kaiserslautern ; Molde
+
+Type: short
+Q: Which club fits this description: Five-time German champions who finished second in 2024 and won the 2025 German Cup.
+A: VfB Stuttgart
+Choices: Norwich City ; Sassuolo
+
+Type: short
+Q: Which club fits this description: Won the 1983 European Cup and was the only original club never relegated from the Bundesliga until 2018. Returned to the top flight in 2025.
+A: Hamburger SV
+Choices: Estudiantes ; Rapid Vienna
+
+Type: short
+Q: Which club fits this description: Volkswagen-backed club that won a surprise Bundesliga title in 2009. Also one of Europe's best women's teams.
+A: VfL Wolfsburg
+Choices: Manchester United ; Porto
+
+Type: short
+Q: Which club fits this description: Village club funded by SAP co-founder Dietmar Hopp that climbed from the amateur leagues to the Champions League.
+A: Hoffenheim
+Choices: Sassuolo ; Barcelona SC
+
+Type: short
+Q: Which club fits this description: Cologne club with a goat mascot and three German titles, including the first Bundesliga title in 1964.
+A: 1. FC Köln
+Choices: Shamrock Rovers ; Lecce
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Palermo, Lecce, Bayern Munich, Borussia Dortmund).
+Model: Palermo: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs. Lecce: Southern Italian club from Puglia known for surviving in Serie A on a small budget. Bayern Munich: Germany's dominant club with a record number of Bundesliga titles and six European Cups. Won the treble in 2013 and 2020.

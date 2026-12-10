@@ -61,3 +61,39 @@ export function courseMap(course) {
   const dots = course.lessons.map(l => { const p = pos[l.id], d = passed(course.id, l.id); return `<a href="#/c/${course.id}/${l.id}"><circle class="${d ? 'done' : ''}" cx="${p.x}" cy="${p.y}" r="9"><title>${esc(l.title)}${d ? ' (understood)' : ''}</title></circle></a>`; }).join('');
   return `<figure class="diagram"><div class="scrollx"><svg viewBox="0 0 ${W} ${H}" width="${W}" role="img" aria-label="Course map">${heads}<g class="mapl">${edges}</g>${dots}</svg></div><figcaption>Each dot is a lesson; filled dots are lessons you have passed. Lines show which lessons build on which.</figcaption></figure>`;
 }
+
+// Concept map: the lesson in the middle, the ideas it covers around it
+export function cmap(arg, title) {
+  const ts = String(arg || '').split(';').map(s => s.trim()).filter(Boolean).slice(0, 8);
+  if (!ts.length) return '';
+  const W = 680, H = ts.length > 4 ? 340 : 260, cx = W / 2, cy = H / 2, rx = 250, ry = H / 2 - 44;
+  const node = (x, y, t, cls, w = 150) => {
+    const lines = wrap(t, Math.floor((w - 16) / 7.2)), h = 14 + lines.length * 17;
+    return `<g class="${cls}"><rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="8"/>${lines.map((ln, i) => `<text x="${x}" y="${y - h / 2 + 19 + i * 17}" text-anchor="middle">${esc(ln)}</text>`).join('')}</g>`;
+  };
+  const pts = ts.map((t, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / ts.length; return { t, x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) }; });
+  return `<figure class="diagram cmap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="What this lesson covers: ${esc(ts.join(', '))}">
+  <g class="lkl">${pts.map(p => `<path d="M${cx} ${cy} L${p.x} ${p.y}"/>`).join('')}</g>
+  ${pts.map(p => node(p.x, p.y, p.t, 'lk')).join('')}${node(cx, cy, title, 'lk me', 180)}
+  </svg><figcaption>What this lesson covers. Each idea around the edge has its own paragraph below and its own question in the check.</figcaption></figure>`;
+}
+
+// World map: the countries a lesson names, shaded, framed to fit them
+let WORLD = null;
+export async function getWorld() { if (!WORLD) WORLD = await fetch('data/world.json').then(r => r.json()); return WORLD; }
+export function worldMap(world, arg) {
+  const names = String(arg || '').split(';').map(s => s.trim()).filter(n => world[n]);
+  if (!names.length) return '';
+  let [x0, y0, x1, y1] = [180, 90, -180, -90];
+  const box = v => v.m; // the country's main landmass, in map units (x = longitude, y = -latitude)
+  names.forEach(n => { const b = box(world[n]); x0 = Math.min(x0, b[0]); y0 = Math.min(y0, b[1]); x1 = Math.max(x1, b[2]); y1 = Math.max(y1, b[3]); });
+  let w = Math.max(x1 - x0, 24), h = Math.max(y1 - y0, 14);
+  const pad = Math.max(w, h) * 0.25; x0 -= pad; y0 -= pad; w += pad * 2; h += pad * 2;
+  if (w / h < 1.6) { const nw = h * 1.6; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / 1.6; y0 -= (nh - h) / 2; h = nh; }
+  const on = new Set(names), sw = w / 600;
+  const shapes = Object.entries(world).filter(([, v]) => { const b = box(v); return b[2] >= x0 && b[0] <= x0 + w && b[3] >= y0 && b[1] <= y0 + h; })
+    .map(([k, v]) => `<path class="${on.has(k) ? 'on' : ''}" d="${v.p}"><title>${esc(k)}</title></path>`).join('');
+  const labels = (names.length > 5 ? [] : names).map(n => { const c = world[n].k; return `<text x="${c[0]}" y="${c[1]}" font-size="${sw * 12}" text-anchor="middle" stroke-width="${sw * 3}">${esc(n)}</text>`; }).join('');
+  return `<figure class="diagram wmap"><svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Map showing ${esc(names.join(', '))}">
+  <g class="land" stroke-width="${sw * 0.8}">${shapes}</g><g class="lab">${labels}</g></svg><figcaption>Where this lesson takes place: ${esc(names.join(', '))}.</figcaption></figure>`;
+}

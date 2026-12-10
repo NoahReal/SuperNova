@@ -1,0 +1,37 @@
+{
+ "id": "trade-sanctions",
+ "title": "Trade & Sanctions",
+ "promise": "Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.",
+ "accent": "#2f5f5f",
+ "group": "Geopolitics, Geography & Law",
+ "order": 15139,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "trade-policy",
+   "title": "Trade Policy",
+   "question": "What should you know about trade policy?"
+  },
+  {
+   "id": "sanctions-leverage",
+   "title": "Sanctions & Leverage",
+   "question": "What should you know about sanctions & leverage?"
+  },
+  {
+   "id": "tariffs-embargoes",
+   "title": "Tariffs & Embargoes",
+   "question": "What should you know about tariffs & embargoes?"
+  },
+  {
+   "id": "deep-dive-tariffs-deals",
+   "title": "Deep Dive: Tariffs, Deals & Leverage",
+   "question": "What should you know about deep dive: tariffs, deals & leverage?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

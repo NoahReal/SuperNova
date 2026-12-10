@@ -1,0 +1,32 @@
+{
+ "id": "church-history-ecumenical-counci",
+ "title": "Church History & Ecumenical Councils",
+ "promise": "Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3176,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "early-church-the-first-s",
+   "title": "Early Church & the First Seven Councils",
+   "question": "What should you know about early church & the first seven councils?"
+  },
+  {
+   "id": "medieval-church-the-west",
+   "title": "Medieval Church & the Western Councils",
+   "question": "What should you know about medieval church & the western councils?"
+  },
+  {
+   "id": "reformation-modern-counc",
+   "title": "Reformation & Modern Councils",
+   "question": "What should you know about reformation & modern councils?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

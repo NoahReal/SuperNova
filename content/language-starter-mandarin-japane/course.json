@@ -1,0 +1,32 @@
+{
+ "id": "language-starter-mandarin-japane",
+ "title": "Language Starter: Mandarin, Japanese & Arabic",
+ "promise": "How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.",
+ "accent": "#4a6a2f",
+ "group": "Languages & Linguistics",
+ "order": 4212,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "mandarin-chinese",
+   "title": "Mandarin Chinese",
+   "question": "What should you know about mandarin chinese?"
+  },
+  {
+   "id": "japanese",
+   "title": "Japanese",
+   "question": "What should you know about japanese?"
+  },
+  {
+   "id": "arabic",
+   "title": "Arabic",
+   "question": "What should you know about arabic?"
+  },
+  {
+   "id": "everyday-phrases-ii",
+   "title": "Everyday Phrases II",
+   "question": "What should you know about everyday phrases ii?"
+  }
+ ]
+}

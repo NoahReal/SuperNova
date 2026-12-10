@@ -1,0 +1,115 @@
+---
+id: extra-depth-ii-3
+title: Prost, Verstappen and 6 more
+unit: extra-depth-ii
+visuals: cmap:Prost ; Verstappen ; Constructors ; Ferrari ; Budget cap ; Indy 500 ; NASCAR ; Daytona 500 | links
+builds_on: extra-depth-ii-2
+---
+
+## The basic idea
+
+Who was Alain Prost? A French four-time champion.
+
+Who is Max Verstappen? A Dutch multiple-time champion with Red Bull.
+
+What is the constructors' championship? Awards for teams based on combined driver points.
+
+What is notable about Ferrari? The oldest and most successful F1 team.
+
+What is the F1 budget cap? A limit on team spending introduced in 2021.
+
+What is the Indianapolis 500? A 500-mile race held each May in Indiana.
+
+What is NASCAR? A US stock car racing series.
+
+What is the Daytona 500? NASCAR's season-opening premier race.
+
+## How it works
+
+Prost: Rival to Senna.
+
+Verstappen: Youngest winner.
+
+Constructors: Team title.
+
+Ferrari: Since 1950.
+
+Budget cap: Cost control.
+
+Indy 500: Open-wheel.
+
+NASCAR: Ovals.
+
+Daytona 500: Florida.
+
+## Watch out for
+
+Prost: Italian.
+
+Verstappen: British.
+
+Constructors: Driver.
+
+Ferrari: New.
+
+Budget cap: Salary.
+
+Indy 500: Stock car.
+
+NASCAR: Open-wheel.
+
+Daytona 500: Indy.
+
+## Questions
+
+Type: short
+Q: Who was Alain Prost?
+A: A French four-time champion.
+Choices: Cheap training for many top drivers. ; To change tyres and sometimes repair.
+Why: Rival to Senna. Italian.
+
+Type: recall
+Q: Who is Max Verstappen?
+A: A Dutch multiple-time champion with Red Bull.
+Choices: A limit on team spending introduced in 2021. ; Awards for teams based on combined driver points.
+Why: Youngest winner. British.
+
+Type: recall
+Q: What is the constructors' championship?
+A: Awards for teams based on combined driver points.
+Choices: A limit on team spending introduced in 2021. ; The oldest and most successful F1 team.
+Why: Team title. Driver.
+
+Type: recall
+Q: What is notable about Ferrari?
+A: The oldest and most successful F1 team.
+Choices: A Brazilian three-time champion killed in 1994. ; Winning Monaco, Indy 500 and Le Mans.
+Why: Since 1950. New.
+
+Type: recall
+Q: What is the F1 budget cap?
+A: A limit on team spending introduced in 2021.
+Choices: Winning Monaco, Indy 500 and Le Mans. ; Racing on closed public roads against the clock.
+Why: Cost control. Salary.
+
+Type: recall
+Q: What is the Indianapolis 500?
+A: A 500-mile race held each May in Indiana.
+Choices: A limit on team spending introduced in 2021. ; A protective structure over the F1 cockpit.
+Why: Open-wheel. Stock car.
+
+Type: short
+Q: What is NASCAR?
+A: A US stock car racing series.
+Choices: Silverstone. ; High-tech engineering and logistics.
+Why: Ovals. Open-wheel.
+
+Type: short
+Q: What is the Daytona 500?
+A: NASCAR's season-opening premier race.
+Choices: Let a faster car pass. ; To change tyres and sometimes repair.
+Why: Florida. Indy.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Prost, Verstappen, Constructors, Ferrari).
+Model: Who was Alain Prost? A French four-time champion. Who is Max Verstappen? A Dutch multiple-time champion with Red Bull. What is the constructors' championship? Awards for teams based on combined driver points.

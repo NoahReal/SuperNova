@@ -1,0 +1,47 @@
+{
+ "id": "history-essentials-ii",
+ "title": "History Essentials II",
+ "promise": "The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2110,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "famous-speeches",
+   "title": "Famous Speeches",
+   "question": "What should you know about famous speeches?"
+  },
+  {
+   "id": "famous-quotes",
+   "title": "Famous Quotes",
+   "question": "What should you know about famous quotes?"
+  },
+  {
+   "id": "inventions-discoveries",
+   "title": "Inventions & Discoveries",
+   "question": "What should you know about inventions & discoveries?"
+  },
+  {
+   "id": "military-history",
+   "title": "Military History",
+   "question": "What should you know about military history?"
+  },
+  {
+   "id": "disasters-pandemics",
+   "title": "Disasters & Pandemics",
+   "question": "What should you know about disasters & pandemics?"
+  },
+  {
+   "id": "explorers",
+   "title": "Explorers",
+   "question": "What should you know about explorers?"
+  },
+  {
+   "id": "themes-systems",
+   "title": "Themes & Systems",
+   "question": "What should you know about themes & systems?"
+  }
+ ]
+}

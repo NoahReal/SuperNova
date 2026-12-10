@@ -1,0 +1,115 @@
+---
+id: extra-depth-ii-5
+title: REM, Circadian and 6 more
+unit: extra-depth-ii
+visuals: cmap:REM ; Circadian ; Melatonin ; Sleep hygiene ; Caffeine ; Sleep debt ; Alcohol sleep ; Mediterranean | links
+builds_on: extra-depth-ii-4
+---
+
+## The basic idea
+
+What is REM sleep for? Memory consolidation and emotional processing.
+
+What is the circadian rhythm? The roughly 24-hour body clock.
+
+What does melatonin do? Signals night to the body.
+
+What helps sleep hygiene? Consistent times, dark cool room, limited screens.
+
+How long does caffeine last? Half-life around five hours.
+
+Can you fully repay sleep debt on weekends? Only partly.
+
+How does alcohol affect sleep? It fragments sleep and reduces REM.
+
+Why is the Mediterranean diet recommended? Linked to better heart health.
+
+## How it works
+
+REM: Dreams occur.
+
+Circadian: Light sets it.
+
+Melatonin: Light suppresses it.
+
+Sleep hygiene: Routine.
+
+Caffeine: Avoid late.
+
+Sleep debt: Consistency matters.
+
+Alcohol sleep: Falling asleep is easy.
+
+Mediterranean: Plants and olive oil.
+
+## Watch out for
+
+REM: Deep sleep.
+
+Circadian: Weekly.
+
+Melatonin: Wakes.
+
+Sleep hygiene: Caffeine late.
+
+Caffeine: Minutes.
+
+Sleep debt: Fully.
+
+Alcohol sleep: Improves.
+
+Mediterranean: Fast food.
+
+## Questions
+
+Type: short
+Q: What is REM sleep for?
+A: Memory consolidation and emotional processing.
+Choices: The maximum oxygen use during exercise. ; About 7 to 9 hours.
+Why: Dreams occur. Deep sleep.
+
+Type: short
+Q: What is the circadian rhythm?
+A: The roughly 24-hour body clock.
+Choices: Carbohydrates, protein and fat. ; Energy in versus energy out.
+Why: Light sets it. Weekly.
+
+Type: short
+Q: What does melatonin do?
+A: Signals night to the body.
+Choices: Gradually increasing training stress. ; Energy in versus energy out.
+Why: Light suppresses it. Wakes.
+
+Type: recall
+Q: What helps sleep hygiene?
+A: Consistent times, dark cool room, limited screens.
+Choices: About 300 to 500 calories a day. ; How quickly a food raises blood sugar.
+Why: Routine. Caffeine late.
+
+Type: short
+Q: How long does caffeine last?
+A: Half-life around five hours.
+Choices: It raises blood pressure. ; 4, 4 and 9.
+Why: Avoid late. Minutes.
+
+Type: short
+Q: Can you fully repay sleep debt on weekends?
+A: Only partly.
+Choices: About 7. ; After exercise to maintain flexibility.
+Why: Consistency matters. Fully.
+
+Type: short
+Q: How does alcohol affect sleep?
+A: It fragments sleep and reduces REM.
+Choices: It raises blood pressure. ; Linked to better heart health.
+Why: Falling asleep is easy. Improves.
+
+Type: short
+Q: Why is the Mediterranean diet recommended?
+A: Linked to better heart health.
+Choices: Lower reps with heavy loads. ; Carbohydrates, protein and fat.
+Why: Plants and olive oil. Fast food.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (REM, Circadian, Melatonin, Sleep hygiene).
+Model: What is REM sleep for? Memory consolidation and emotional processing. What is the circadian rhythm? The roughly 24-hour body clock. What does melatonin do? Signals night to the body.

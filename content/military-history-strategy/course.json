@@ -1,0 +1,32 @@
+{
+ "id": "military-history-strategy",
+ "title": "Military History & Strategy",
+ "promise": "Famous battles, the ideas behind warfare, and how armies and navies have changed.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2200,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "battles-campaigns",
+   "title": "Battles & Campaigns",
+   "question": "What should you know about battles & campaigns?"
+  },
+  {
+   "id": "strategy-concepts",
+   "title": "Strategy & Concepts",
+   "question": "What should you know about strategy & concepts?"
+  },
+  {
+   "id": "deep-dive-more-war",
+   "title": "Deep Dive: More War",
+   "question": "What should you know about deep dive: more war?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

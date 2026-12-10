@@ -1,0 +1,92 @@
+{
+ "id": "non-western-history-power",
+ "title": "Non-Western History & Power",
+ "promise": "The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2151,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "east-south-asia",
+   "title": "East & South Asia",
+   "question": "What should you know about east & south asia?"
+  },
+  {
+   "id": "middle-east-islamic-worl",
+   "title": "Middle East & Islamic World",
+   "question": "What should you know about middle east & islamic world?"
+  },
+  {
+   "id": "africa-the-americas",
+   "title": "Africa & the Americas",
+   "question": "What should you know about africa & the americas?"
+  },
+  {
+   "id": "imperial-china",
+   "title": "Imperial China",
+   "question": "What should you know about imperial china?"
+  },
+  {
+   "id": "japan-korea",
+   "title": "Japan & Korea",
+   "question": "What should you know about japan & korea?"
+  },
+  {
+   "id": "south-asia",
+   "title": "South Asia",
+   "question": "What should you know about south asia?"
+  },
+  {
+   "id": "southeast-asia",
+   "title": "Southeast Asia",
+   "question": "What should you know about southeast asia?"
+  },
+  {
+   "id": "persia-central-asia",
+   "title": "Persia & Central Asia",
+   "question": "What should you know about persia & central asia?"
+  },
+  {
+   "id": "islamic-world-ottomans",
+   "title": "Islamic World & Ottomans",
+   "question": "What should you know about islamic world & ottomans?"
+  },
+  {
+   "id": "sub-saharan-africa",
+   "title": "Sub-Saharan Africa",
+   "question": "What should you know about sub-saharan africa?"
+  },
+  {
+   "id": "north-east-africa",
+   "title": "North & East Africa",
+   "question": "What should you know about north & east africa?"
+  },
+  {
+   "id": "pre-columbian-americas",
+   "title": "Pre-Columbian Americas",
+   "question": "What should you know about pre-columbian americas?"
+  },
+  {
+   "id": "oceania-pacific",
+   "title": "Oceania & Pacific",
+   "question": "What should you know about oceania & pacific?"
+  },
+  {
+   "id": "colonial-economics",
+   "title": "Colonial Economics",
+   "question": "What should you know about colonial economics?"
+  },
+  {
+   "id": "decolonization-cold-war",
+   "title": "Decolonization & Cold War",
+   "question": "What should you know about decolonization & cold war?"
+  },
+  {
+   "id": "rising-powers-today",
+   "title": "Rising Powers Today",
+   "question": "What should you know about rising powers today?"
+  }
+ ]
+}

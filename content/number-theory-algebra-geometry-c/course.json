@@ -1,0 +1,37 @@
+{
+ "id": "number-theory-algebra-geometry-c",
+ "title": "Number Theory, Algebra & Geometry Concepts",
+ "promise": "The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6191,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "number-theory",
+   "title": "Number Theory",
+   "question": "What should you know about number theory?"
+  },
+  {
+   "id": "algebra-geometry",
+   "title": "Algebra & Geometry",
+   "question": "What should you know about algebra & geometry?"
+  },
+  {
+   "id": "deep-dive-more-foundatio",
+   "title": "Deep Dive: More Foundations",
+   "question": "What should you know about deep dive: more foundations?"
+  },
+  {
+   "id": "deep-dive-reasoning",
+   "title": "Deep Dive: Reasoning",
+   "question": "What should you know about deep dive: reasoning?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

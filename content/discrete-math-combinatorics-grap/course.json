@@ -1,0 +1,37 @@
+{
+ "id": "discrete-math-combinatorics-grap",
+ "title": "Discrete Math, Combinatorics & Graph Theory",
+ "promise": "Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6190,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "counting-logic",
+   "title": "Counting & Logic",
+   "question": "What should you know about counting & logic?"
+  },
+  {
+   "id": "graph-theory",
+   "title": "Graph Theory",
+   "question": "What should you know about graph theory?"
+  },
+  {
+   "id": "deep-dive-more-discrete",
+   "title": "Deep Dive: More Discrete",
+   "question": "What should you know about deep dive: more discrete?"
+  },
+  {
+   "id": "deep-dive-techniques",
+   "title": "Deep Dive: Techniques",
+   "question": "What should you know about deep dive: techniques?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

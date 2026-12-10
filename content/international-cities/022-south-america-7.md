@@ -1,0 +1,57 @@
+---
+id: south-america-7
+title: Georgetown and Paramaribo
+unit: south-america
+visuals: cmap:Georgetown ; Paramaribo | map:Suriname ; Guyana | links
+builds_on: south-america-6
+---
+
+## The basic idea
+
+Where is Georgetown, and what is it best known for? Guyana. Wooden colonial buildings on the Atlantic coast.
+
+Where is Paramaribo, and what is it best known for? Suriname. Dutch colonial wooden architecture on the Suriname River.
+
+## How it works
+
+Georgetown: Georgetown sits on a coast, in a tropical climate and as a national capital, at about 6.8°N, 58.2°W. Place it on the map before you recall the country.
+
+Paramaribo: Paramaribo sits on a river, in a tropical climate and as a national capital, at about 5.9°N, 55.2°W. Place it on the map before you recall the country.
+
+## Watch out for
+
+Georgetown: Not Georgetown in Washington, D.C.
+
+Paramaribo: Anchor Paramaribo to Suriname first, then to what it is known for.
+
+## Questions
+
+Type: recall
+Q: Where is Georgetown, and what is it best known for?
+A: Guyana. Wooden colonial buildings on the Atlantic coast.
+Choices: Argentina. The southernmost city, the gateway to Antarctica. ; Peru. Peru's capital on the Pacific, famed for ceviche.
+Why: Georgetown sits on a coast, in a tropical climate and as a national capital, at about 6.8°N, 58.2°W. Place it on the map before you recall the country. Not Georgetown in Washington, D.C.
+
+Type: recall
+Q: Where is Paramaribo, and what is it best known for?
+A: Suriname. Dutch colonial wooden architecture on the Suriname River.
+Choices: Argentina. Jesuit blocks and a major university city. ; Chile. Hillside port with painted houses and street art.
+Why: Paramaribo sits on a river, in a tropical climate and as a national capital, at about 5.9°N, 55.2°W. Place it on the map before you recall the country. Anchor Paramaribo to Suriname first, then to what it is known for.
+
+Type: short
+Q: Which city is known for this: wooden colonial buildings on the Atlantic coast?
+A: Georgetown, Guyana.
+Also: Georgetown
+Choices: Buenos Aires, Argentina. ; Córdoba, Argentina.
+Why: Georgetown sits on a coast, in a tropical climate and as a national capital, at about 6.8°N, 58.2°W. Place it on the map before you recall the country. Not Georgetown in Washington, D.C.
+
+Type: short
+Q: Which city is known for this: dutch colonial wooden architecture on the Suriname River?
+A: Paramaribo, Suriname.
+Also: Paramaribo
+Choices: Cusco, Peru. ; Asunción, Paraguay.
+Why: Paramaribo sits on a river, in a tropical climate and as a national capital, at about 5.9°N, 55.2°W. Place it on the map before you recall the country. Anchor Paramaribo to Suriname first, then to what it is known for.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Georgetown, Paramaribo).
+Model: Where is Georgetown, and what is it best known for? Guyana. Wooden colonial buildings on the Atlantic coast. Where is Paramaribo, and what is it best known for? Suriname. Dutch colonial wooden architecture on the Suriname River.

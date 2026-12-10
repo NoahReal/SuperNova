@@ -1,0 +1,74 @@
+---
+id: finance-1
+title: Time value of money, Compound interest and 6 more
+unit: finance
+visuals: cmap:Time value of money ; Compound interest ; Present / future value ; NPV and IRR ; Discounted cash flow (DCF) ; Risk and return ; Diversification ; Stocks (equities) | links
+---
+
+## Why it matters
+
+Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
+
+## The basic idea
+
+Time value of money: A dollar today is worth more than a dollar later because it can earn interest.
+
+Compound interest: Earning interest on interest; Rule of 72: years to double ≈ 72 ÷ rate.
+
+Present / future value: Discounting future cash to today's value, or growing today's cash forward.
+
+NPV and IRR: Net present value of a project's cash flows; internal rate of return makes NPV zero.
+
+Discounted cash flow (DCF): Valuing a company by its discounted future cash flows.
+
+Risk and return: Higher expected return usually means higher risk.
+
+Diversification: Spreading investments to cut risk: "don't put all your eggs in one basket.".
+
+Stocks (equities): Ownership shares in a company; returns from dividends and price growth.
+
+## Questions
+
+Type: short
+Q: Which finance fits this description: A dollar today is worth more than a dollar later because it can earn interest.
+A: Time value of money
+Choices: IPO ; Leveraged buyout
+
+Type: short
+Q: Which finance fits this description: Earning interest on interest, Rule of 72: years to double ≈ 72 ÷ rate.
+A: Compound interest
+Choices: Wealth management ; Discounted cash flow (DCF)
+
+Type: short
+Q: Which finance fits this description: Discounting future cash to today's value, or growing today's cash forward.
+A: Present / future value
+Choices: Market capitalisation ; WACC
+
+Type: short
+Q: Which finance fits this description: Net present value of a project's cash flows, internal rate of return makes NPV zero.
+A: NPV and IRR
+Choices: Discounted cash flow (DCF) ; Leveraged buyout
+
+Type: short
+Q: Which finance fits this description: Valuing a company by its discounted future cash flows.
+A: Discounted cash flow (DCF)
+Choices: Stocks (equities) ; Mergers and acquisitions
+
+Type: short
+Q: Which finance fits this description: Higher expected return usually means higher risk.
+A: Risk and return
+Choices: Venture capital ; Capital structure
+
+Type: short
+Q: Which finance fits this description: Spreading investments to cut risk: "don't put all your eggs in one basket."
+A: Diversification
+Choices: Wealth management ; Stocks (equities)
+
+Type: short
+Q: Which finance fits this description: Ownership shares in a company, returns from dividends and price growth.
+A: Stocks (equities)
+Choices: IPO ; Index funds
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Time value of money, Compound interest, Present / future value, NPV and IRR).
+Model: Time value of money: A dollar today is worth more than a dollar later because it can earn interest. Compound interest: Earning interest on interest, Rule of 72: years to double ≈ 72 ÷ rate. Present / future value: Discounting future cash to today's value, or growing today's cash forward.

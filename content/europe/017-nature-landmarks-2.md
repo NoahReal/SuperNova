@@ -1,0 +1,95 @@
+---
+id: nature-landmarks-2
+title: Volga, Thames and 12 more
+unit: nature-landmarks
+visuals: cmap:Volga ; Thames ; Seine ; Elbe ; Dnipro ; Po ; Mediterranean Sea ; North Sea | map:Bulgaria ; Ukraine ; Romania ; Germany ; Georgia ; Czechia ; Russia ; France ; Italy | links
+builds_on: nature-landmarks-1
+---
+
+## The basic idea
+
+Volga: Europe's longest river.
+
+Thames: River flowing through London.
+
+Seine: River flowing through Paris.
+
+Elbe: River through Czechia and Germany to Hamburg.
+
+Dnipro: Major river through Kyiv to the Black Sea.
+
+Po: Italy's longest river, across the northern plains.
+
+Mediterranean Sea: Sea between Europe, Africa and Asia, the cradle of Western civilization.
+
+## More to know
+
+North Sea: Sea between Britain and Scandinavia, rich in oil and gas.
+
+Baltic Sea: Brackish sea surrounded by Nordic, Baltic, German, Polish and Russian coasts.
+
+Black Sea: Inland sea bordered by Ukraine, Russia, Turkey, Romania, Bulgaria and Georgia.
+
+Adriatic Sea: Arm of the Mediterranean between Italy and the Balkans.
+
+Aegean Sea: Sea dotted with Greek islands.
+
+Caspian Sea: World's largest inland body of water.
+
+English Channel: Strait between England and France, crossed by the Channel Tunnel.
+
+## Questions
+
+Type: short
+Q: Which nature & landmark fits this description: Europe's longest river.
+A: Volga
+Choices: Canary Islands ; North European Plain
+
+Type: short
+Q: Which nature & landmark fits this description: River flowing through London.
+A: Thames
+Choices: Elbe ; Severn
+
+Type: short
+Q: Which nature & landmark fits this description: River flowing through Paris.
+A: Seine
+Choices: Lake Balaton ; Cliffs of Moher
+
+Type: short
+Q: Which nature & landmark fits this description: Major river through Kyiv to the Black Sea.
+A: Dnipro
+Choices: Rhodope Mountains ; Neva
+
+Type: short
+Q: Which nature & landmark fits this description: Italy's longest river, across the northern plains.
+A: Po
+Choices: Eurozone ; Pontic-Caspian Steppe
+
+Type: short
+Q: Which nature & landmark fits this description: Sea between Britain and Scandinavia, rich in oil and gas.
+A: North Sea
+Choices: Lake Garda ; Lake Lucerne
+
+Type: short
+Q: Which nature & landmark fits this description: Brackish sea surrounded by Nordic, Baltic, German, Polish and Russian coasts.
+A: Baltic Sea
+Choices: Council of Europe ; Irish Sea
+
+Type: short
+Q: Which nature & landmark fits this description: Inland sea bordered by Ukraine, Russia, Turkey, Romania, Bulgaria and Georgia.
+A: Black Sea
+Choices: Dinaric Alps ; Carpathian Mountains
+
+Type: short
+Q: Which nature & landmark fits this description: Sea dotted with Greek islands.
+A: Aegean Sea
+Choices: Gulf of Bothnia ; East European Plain
+
+Type: short
+Q: Which nature & landmark fits this description: World's largest inland body of water.
+A: Caspian Sea
+Choices: Thames ; Norwegian Sea
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Volga, Thames, Seine, Elbe).
+Model: Volga: Europe's longest river. Thames: River flowing through London. Seine: River flowing through Paris.

@@ -1,0 +1,27 @@
+{
+ "id": "computer-science-fundamentals",
+ "title": "Computer Science Fundamentals",
+ "promise": "Core ideas behind all software: algorithms, data structures, complexity, databases, networks and how a computer actually runs code.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6208,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "algorithms-data-structur",
+   "title": "Algorithms & Data Structures",
+   "question": "What should you know about algorithms & data structures?"
+  },
+  {
+   "id": "systems-databases-networ",
+   "title": "Systems, Databases & Networks",
+   "question": "What should you know about systems, databases & networks?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

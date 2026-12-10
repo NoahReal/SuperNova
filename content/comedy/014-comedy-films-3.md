@@ -1,0 +1,52 @@
+---
+id: comedy-films-3
+title: Borat, Superbad and 3 more
+unit: comedy-films
+visuals: cmap:Borat ; Superbad ; The Hangover ; Bridesmaids ; Barbie | links
+builds_on: comedy-films-2
+---
+
+## The basic idea
+
+Borat: Prank mockumentary with real people.
+
+Superbad: Greg Mottola; written by Seth Rogen and Evan Goldberg (Vancouver).
+
+The Hangover: Bachelor party gone wrong; highest-grossing R-rated comedy for years.
+
+## More to know
+
+Bridesmaids: Proved female-led raunchy comedy could be a hit.
+
+Barbie: Satirical blockbuster; 2023's top-grossing film.
+
+## Questions
+
+Type: short
+Q: Which comedy film fits this description: Prank mockumentary with real people.
+A: Borat
+Choices: Some Like It Hot ; The Big Lebowski
+
+Type: short
+Q: Which comedy film fits this description: Greg Mottola, written by Seth Rogen and Evan Goldberg (Vancouver)
+A: Superbad
+Choices: Some Like It Hot ; Dumb and Dumber
+
+Type: short
+Q: Which comedy film fits this description: Bachelor party gone wrong, highest-grossing R-rated comedy for years.
+A: The Hangover
+Choices: Ghostbusters ; Bridesmaids
+
+Type: short
+Q: Which comedy film fits this description: Proved female-led raunchy comedy could be a hit.
+A: Bridesmaids
+Choices: Some Like It Hot ; Superbad
+
+Type: short
+Q: Which comedy film fits this description: Satirical blockbuster, 2023's top-grossing film.
+A: Barbie
+Choices: Anchorman ; Annie Hall
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Borat, Superbad, The Hangover, Bridesmaids).
+Model: Borat: Prank mockumentary with real people. Superbad: Greg Mottola, written by Seth Rogen and Evan Goldberg (Vancouver). The Hangover: Bachelor party gone wrong, highest-grossing R-rated comedy for years.

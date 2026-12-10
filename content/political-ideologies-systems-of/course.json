@@ -1,0 +1,32 @@
+{
+ "id": "political-ideologies-systems-of",
+ "title": "Political Ideologies & Systems of Government",
+ "promise": "The ideas that organize politics and the structures that distribute power, side by side.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7199,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "ideologies",
+   "title": "Ideologies",
+   "question": "What should you know about ideologies?"
+  },
+  {
+   "id": "systems-institutions",
+   "title": "Systems & Institutions",
+   "question": "What should you know about systems & institutions?"
+  },
+  {
+   "id": "deep-dive-more-politics",
+   "title": "Deep Dive: More Politics",
+   "question": "What should you know about deep dive: more politics?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

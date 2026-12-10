@@ -1,0 +1,72 @@
+{
+ "id": "philosophy-religion",
+ "title": "Philosophy & Religion",
+ "promise": "Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3111,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "philosophers",
+   "title": "Philosophers",
+   "question": "What should you know about philosophers?"
+  },
+  {
+   "id": "branches-concepts",
+   "title": "Branches & Concepts",
+   "question": "What should you know about branches & concepts?"
+  },
+  {
+   "id": "religions-overview",
+   "title": "Religions Overview",
+   "question": "What should you know about religions overview?"
+  },
+  {
+   "id": "abrahamic-branches",
+   "title": "Abrahamic Branches",
+   "question": "What should you know about abrahamic branches?"
+  },
+  {
+   "id": "dharmic-eastern",
+   "title": "Dharmic & Eastern",
+   "question": "What should you know about dharmic & eastern?"
+  },
+  {
+   "id": "sacred-texts",
+   "title": "Sacred Texts",
+   "question": "What should you know about sacred texts?"
+  },
+  {
+   "id": "religious-figures",
+   "title": "Religious Figures",
+   "question": "What should you know about religious figures?"
+  },
+  {
+   "id": "theology-terms",
+   "title": "Theology Terms",
+   "question": "What should you know about theology terms?"
+  },
+  {
+   "id": "holy-sites-holidays",
+   "title": "Holy Sites & Holidays",
+   "question": "What should you know about holy sites & holidays?"
+  },
+  {
+   "id": "ideas-traditions",
+   "title": "Ideas & Traditions",
+   "question": "What should you know about ideas & traditions?"
+  },
+  {
+   "id": "great-works-of-philosoph",
+   "title": "Great Works of Philosophy",
+   "question": "What should you know about great works of philosophy?"
+  },
+  {
+   "id": "great-works-of-theology",
+   "title": "Great Works of Theology",
+   "question": "What should you know about great works of theology?"
+  }
+ ]
+}

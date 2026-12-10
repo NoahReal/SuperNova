@@ -1,0 +1,89 @@
+---
+id: championships-12
+title: World Series (MLB) 2024, World Series (MLB) 2025 and 9 more
+unit: championships
+visuals: cmap:World Series (MLB) 2024 ; World Series (MLB) 2025 ; World Series (MLB) 2026 ; World Baseball Classic 2006 ; World Baseball Classic 2009 ; World Baseball Classic 2013 ; World Baseball Classic 2017 ; World Baseball Classic 2023 | map:Dominican Republic ; Japan ; Cuba | links
+builds_on: championships-11
+---
+
+## The basic idea
+
+World Series (MLB) 2024: Freeman's walk-off grand slam in Game 1; MVP Freddie Freeman.
+
+World Series (MLB) 2025: Beat Toronto in 7; Will Smith's 11th-inning homer; MVP Yoshinobu Yamamoto.
+
+World Series (MLB) 2026: Beat Tampa Bay 4-1; franchise's first title; MVP William Contreras.
+
+Who was the winner of World Baseball Classic 2006? Japan.
+
+Who was the winner of World Baseball Classic 2009? Japan.
+
+World Baseball Classic 2013: Dominican Republic.
+
+## More to know
+
+Who was the winner of World Baseball Classic 2017? USA.
+
+World Baseball Classic 2023: Ohtani struck out Trout for the final out.
+
+World Baseball Classic 2026: Beat USA 3-2 in Miami; MVP Maikel Garcia.
+
+Who was the winner of Olympic baseball 1992? Cuba.
+
+Who was the winner of Olympic baseball 1996? Cuba.
+
+## Questions
+
+Type: short
+Q: Which championship fits this description: Freeman's walk-off grand slam in Game 1, MVP Freddie Freeman
+A: World Series (MLB) 2024
+Choices: Los Angeles Dodgers ; World Series (MLB) 1988
+
+Type: short
+Q: Which championship fits this description: Beat Toronto in 7, Will Smith's 11th-inning homer, MVP Yoshinobu Yamamoto
+A: World Series (MLB) 2025
+Choices: Minnesota Twins ; MLB MVP 2022
+
+Type: short
+Q: Which championship fits this description: Beat Tampa Bay 4-1, franchise's first title, MVP William Contreras
+A: World Series (MLB) 2026
+Choices: College World Series 2023 ; World Baseball Classic 2023
+
+Type: short
+Q: Who was the winner of World Baseball Classic 2006?
+A: Japan
+Choices: Cuba ; World Series (MLB) 1957
+
+Type: short
+Q: Who was the winner of World Baseball Classic 2009?
+A: Japan
+Choices: Boston Braves ; Cleveland Indians
+
+Type: short
+Q: Which championship fits this description: Dominican Republic
+A: World Baseball Classic 2013
+Choices: Los Angeles Dodgers ; AL: Aaron Judge, NL: Shohei Ohtani
+
+Type: short
+Q: Who was the winner of World Baseball Classic 2017?
+A: USA
+Choices: World Series (MLB) 2026 ; Olympic baseball 2008
+
+Type: short
+Q: Which championship fits this description: Ohtani struck out Trout for the final out
+A: World Baseball Classic 2023
+Choices: World Series (MLB) 1904 ; Cuba
+
+Type: short
+Q: Which championship fits this description: Beat USA 3-2 in Miami, MVP Maikel Garcia
+A: World Baseball Classic 2026
+Choices: Minnesota Twins ; Washington Senators
+
+Type: short
+Q: Who was the winner of Olympic baseball 1992?
+A: Cuba
+Choices: Boston Red Sox ; World Series (MLB) 1994
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 2024, World Series (MLB) 2025, World Series (MLB) 2026, World Baseball Classic 2006).
+Model: World Series (MLB) 2024: Freeman's walk-off grand slam in Game 1, MVP Freddie Freeman. World Series (MLB) 2025: Beat Toronto in 7, Will Smith's 11th-inning homer, MVP Yoshinobu Yamamoto. World Series (MLB) 2026: Beat Tampa Bay 4-1, franchise's first title, MVP William Contreras.

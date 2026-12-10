@@ -1,0 +1,57 @@
+{
+ "id": "math-science",
+ "title": "Math & Science",
+ "promise": "Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6113,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "math-concepts",
+   "title": "Math Concepts",
+   "question": "What should you know about math concepts?"
+  },
+  {
+   "id": "mathematicians",
+   "title": "Mathematicians",
+   "question": "What should you know about mathematicians?"
+  },
+  {
+   "id": "physics",
+   "title": "Physics",
+   "question": "What should you know about physics?"
+  },
+  {
+   "id": "chemistry",
+   "title": "Chemistry",
+   "question": "What should you know about chemistry?"
+  },
+  {
+   "id": "key-elements",
+   "title": "Key Elements",
+   "question": "What should you know about key elements?"
+  },
+  {
+   "id": "biology",
+   "title": "Biology",
+   "question": "What should you know about biology?"
+  },
+  {
+   "id": "environment",
+   "title": "Environment",
+   "question": "What should you know about environment?"
+  },
+  {
+   "id": "scientists",
+   "title": "Scientists",
+   "question": "What should you know about scientists?"
+  },
+  {
+   "id": "concepts-that-unlock-eve",
+   "title": "Concepts That Unlock Everything",
+   "question": "What should you know about concepts that unlock everything?"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+---
+id: championships-9
+title: WNBA Finals 2019, WNBA Finals 2020 and 14 more
+unit: championships
+visuals: cmap:WNBA Finals 2019 ; WNBA Finals 2020 ; WNBA Finals 2021 ; WNBA Finals 2022 ; WNBA Finals 2023 ; WNBA Finals 2024 ; WNBA Finals 2025 ; WNBA Finals 2026 | map:Jordan | links
+builds_on: championships-8
+---
+
+## The basic idea
+
+WNBA Finals 2019: Washington Mystics.
+
+Who was the winner of WNBA Finals 2020? Seattle Storm.
+
+WNBA Finals 2021: Chicago Sky.
+
+Who was the winner of WNBA Finals 2022? Las Vegas Aces.
+
+Who was the winner of WNBA Finals 2023? Las Vegas Aces.
+
+WNBA Finals 2024: New York Liberty.
+
+WNBA Finals 2025: Swept Phoenix; A'ja Wilson Finals MVP.
+
+WNBA Finals 2026: Beat Atlanta in Game 7 in only their second season; Gabby Williams Finals MVP.
+
+## More to know
+
+Olympic basketball (men) 1992: The 'Dream Team' with Jordan, Magic and Bird.
+
+Who was the winner of Olympic basketball (men) 1996? USA.
+
+Who was the winner of Olympic basketball (men) 2000? USA.
+
+Olympic basketball (men) 2004: Beat USA in semis; Ginóbili's golden generation.
+
+Olympic basketball (men) 2008: 'Redeem Team'.
+
+Who was the winner of Olympic basketball (men) 2012? USA.
+
+Who was the winner of Olympic basketball (men) 2016? USA.
+
+Olympic basketball (men) 2020: Held in 2021.
+
+## Questions
+
+Type: short
+Q: Which championship fits this description: Washington Mystics
+A: WNBA Finals 2019
+Choices: NBA Finals 1976 ; NBA Finals 2020
+
+Type: short
+Q: Who was the winner of WNBA Finals 2020?
+A: Seattle Storm
+Choices: NBA Finals 2011 ; Phoenix Mercury
+
+Type: short
+Q: Who was the winner of WNBA Finals 2022?
+A: Las Vegas Aces
+Choices: NCAA men's basketball (March Madness) 2012 ; New York Knicks
+
+Type: short
+Q: Who was the winner of WNBA Finals 2023?
+A: Las Vegas Aces
+Choices: NCAA men's basketball (March Madness) 2003 ; NBA Finals 1977
+
+Type: short
+Q: Which championship fits this description: Swept Phoenix, A'ja Wilson Finals MVP
+A: WNBA Finals 2025
+Choices: WNBA Finals 2021 ; NBA Finals 2011
+
+Type: short
+Q: Which championship fits this description: The 'Dream Team' with Jordan, Magic and Bird
+A: Olympic basketball (men) 1992
+Choices: Los Angeles Lakers ; Las Vegas Aces
+
+Type: short
+Q: Who was the winner of Olympic basketball (men) 1996?
+A: USA
+Choices: Los Angeles Lakers ; NBA Finals 2004
+
+Type: short
+Q: Which championship fits this description: Beat USA in semis, Ginóbili's golden generation
+A: Olympic basketball (men) 2004
+Choices: Milwaukee Bucks ; NBA Finals 1966
+
+Type: short
+Q: Which championship fits this description: 'Redeem Team'
+A: Olympic basketball (men) 2008
+Choices: NBA Finals 2007 ; NBA Finals 1996
+
+Type: short
+Q: Who was the winner of Olympic basketball (men) 2016?
+A: USA
+Choices: South Carolina ; NCAA men's basketball (March Madness) 2018
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (WNBA Finals 2019, WNBA Finals 2020, WNBA Finals 2021, WNBA Finals 2022).
+Model: WNBA Finals 2019: Washington Mystics. Who was the winner of WNBA Finals 2020? Seattle Storm. WNBA Finals 2021: Chicago Sky.

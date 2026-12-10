@@ -1,0 +1,62 @@
+{
+ "id": "international-cities",
+ "title": "International Cities",
+ "promise": "More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.",
+ "accent": "#2f5d7c",
+ "group": "Geography",
+ "order": 1228,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "north-america",
+   "title": "North America",
+   "question": "What should you know about north america?"
+  },
+  {
+   "id": "south-america",
+   "title": "South America",
+   "question": "What should you know about south america?"
+  },
+  {
+   "id": "europe",
+   "title": "Europe",
+   "question": "What should you know about europe?"
+  },
+  {
+   "id": "middle-east-north-africa",
+   "title": "Middle East & North Africa",
+   "question": "What should you know about middle east & north africa?"
+  },
+  {
+   "id": "sub-saharan-africa",
+   "title": "Sub-Saharan Africa",
+   "question": "What should you know about sub-saharan africa?"
+  },
+  {
+   "id": "south-asia",
+   "title": "South Asia",
+   "question": "What should you know about south asia?"
+  },
+  {
+   "id": "east-asia",
+   "title": "East Asia",
+   "question": "What should you know about east asia?"
+  },
+  {
+   "id": "southeast-asia",
+   "title": "Southeast Asia",
+   "question": "What should you know about southeast asia?"
+  },
+  {
+   "id": "oceania-central-asia-the",
+   "title": "Oceania, Central Asia & the Caucasus",
+   "question": "What should you know about oceania, central asia & the caucasus?"
+  },
+  {
+   "id": "famous-monuments",
+   "title": "Famous monuments",
+   "question": "What should you know about famous monuments?"
+  }
+ ]
+}

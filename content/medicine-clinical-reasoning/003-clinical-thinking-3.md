@@ -1,0 +1,102 @@
+---
+id: clinical-thinking-3
+title: Chest pain, Sepsis and 5 more
+unit: clinical-thinking
+visuals: cmap:Chest pain ; Sepsis ; Anaphylaxis ; Stroke FAST ; Diabetes types ; Hippocratic principles ; Medication interactions | links
+builds_on: clinical-thinking-2
+---
+
+## The basic idea
+
+Why is chest pain taken seriously? It may signal heart attack, clot or aortic tear, which are time-critical.
+
+What is sepsis? A life-threatening organ dysfunction caused by the body's response to infection.
+
+How is anaphylaxis treated? Intramuscular epinephrine immediately.
+
+What does FAST stand for? Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
+
+How do type 1 and type 2 diabetes differ? Type 1 is autoimmune loss of insulin; type 2 is insulin resistance with relative deficiency.
+
+What does do no harm mean in practice? Weigh each intervention's risks against benefits, avoiding unnecessary treatment.
+
+Why do drug interactions matter? One drug can raise or lower another's effect, as grapefruit does with some statins.
+
+## How it works
+
+Chest pain: ECG and troponin test quickly.
+
+Sepsis: Early antibiotics and fluids cut mortality.
+
+Anaphylaxis: It reverses airway swelling and low pressure.
+
+Stroke FAST: Clot-busting treatment works only within hours.
+
+Diabetes types: Different causes need different treatment.
+
+Hippocratic principles: Non-maleficence guides decisions.
+
+Medication interactions: Shared liver enzymes alter levels.
+
+## Watch out for
+
+Chest pain: Many causes are benign, tempting complacency.
+
+Sepsis: Vague early signs delay recognition.
+
+Anaphylaxis: Delay or antihistamines alone can be fatal.
+
+Stroke FAST: Waiting to see if it passes costs brain tissue.
+
+Diabetes types: Late type 2 may need insulin too.
+
+Hippocratic principles: Doing nothing can also cause harm.
+
+Medication interactions: Polypharmacy in older adults multiplies risk.
+
+## Questions
+
+Type: recall
+Q: Why is chest pain taken seriously?
+A: It may signal heart attack, clot or aortic tear, which are time-critical.
+Choices: Random assignment balances hidden factors so differences reflect the treatment. ; A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests.
+Why: ECG and troponin test quickly. Many causes are benign, tempting complacency.
+
+Type: recall
+Q: What is sepsis?
+A: A life-threatening organ dysfunction caused by the body's response to infection.
+Choices: A patient agrees to treatment after understanding risks, benefits and alternatives. ; System failures like handoffs, fatigue and unclear labels, not just individual blame.
+Why: Early antibiotics and fluids cut mortality. Vague early signs delay recognition.
+
+Type: short
+Q: How is anaphylaxis treated?
+A: Intramuscular epinephrine immediately.
+Why: It reverses airway swelling and low pressure. Delay or antihistamines alone can be fatal.
+
+Type: recall
+Q: What does FAST stand for?
+A: Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
+Choices: By location, quality, severity and what worsens or relieves it, often on a 0-10 scale. ; How many patients must be treated for one to benefit.
+Why: Clot-busting treatment works only within hours. Waiting to see if it passes costs brain tissue.
+
+Type: recall
+Q: How do type 1 and type 2 diabetes differ?
+A: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency.
+Choices: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation. ; Random assignment balances hidden factors so differences reflect the treatment.
+Why: Different causes need different treatment. Late type 2 may need insulin too.
+
+Type: recall
+Q: What does do no harm mean in practice?
+A: Weigh each intervention's risks against benefits, avoiding unnecessary treatment.
+Choices: It yields the diagnosis in most cases before any test is ordered. ; A life-threatening organ dysfunction caused by the body's response to infection.
+Why: Non-maleficence guides decisions. Doing nothing can also cause harm.
+
+Type: recall
+Q: Why do drug interactions matter?
+A: One drug can raise or lower another's effect, as grapefruit does with some statins.
+Choices: Airway, breathing and circulation, checked in that order. ; It yields the diagnosis in most cases before any test is ordered.
+Why: Shared liver enzymes alter levels. Polypharmacy in older adults multiplies risk.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Chest pain, Sepsis, Anaphylaxis, Stroke FAST).
+Model: Why is chest pain taken seriously? It may signal heart attack, clot or aortic tear, which are time-critical. What is sepsis? A life-threatening organ dysfunction caused by the body's response to infection. How is anaphylaxis treated? Intramuscular epinephrine immediately.

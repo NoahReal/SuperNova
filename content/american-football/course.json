@@ -1,0 +1,37 @@
+{
+ "id": "american-football",
+ "title": "American Football",
+ "promise": "Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 104,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "teams",
+   "title": "Teams",
+   "question": "What should you know about teams?"
+  },
+  {
+   "id": "people",
+   "title": "People",
+   "question": "What should you know about people?"
+  },
+  {
+   "id": "positions",
+   "title": "Positions",
+   "question": "What should you know about positions?"
+  },
+  {
+   "id": "rules",
+   "title": "Rules",
+   "question": "What should you know about rules?"
+  },
+  {
+   "id": "championships",
+   "title": "Championships",
+   "question": "What should you know about championships?"
+  }
+ ]
+}

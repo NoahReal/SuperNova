@@ -1,0 +1,60 @@
+---
+id: norse-myth-1
+title: Odin, Thor and 4 more
+unit: norse-myth
+visuals: cmap:Odin ; Thor ; Loki ; Freya ; Frigg ; Baldr | links
+---
+
+## Why it matters
+
+The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
+
+## The basic idea
+
+Odin: Gave an eye for wisdom; rides the eight-legged horse Sleipnir.
+
+Thor: Wields the hammer Mjölnir; protector of humans.
+
+Loki: Shape-shifter who causes chaos and Baldr's death.
+
+Freya: Chooses half the slain for her hall.
+
+Frigg: Goddess of marriage and foresight.
+
+Baldr: Killed by mistletoe through Loki's trick.
+
+## Questions
+
+Type: short
+Q: Which norse myth fits this description: Gave an eye for wisdom, rides the eight-legged horse Sleipnir.
+A: Odin
+Choices: Thor ; Frigg
+
+Type: short
+Q: Which norse myth fits this description: Wields the hammer Mjölnir, protector of humans.
+A: Thor
+Choices: Ragnarök ; Fenrir
+
+Type: short
+Q: Which norse myth fits this description: Shape-shifter who causes chaos and Baldr's death.
+A: Loki
+Choices: Ragnarök ; Frigg
+
+Type: short
+Q: Which norse myth fits this description: Chooses half the slain for her hall.
+A: Freya
+Choices: Asgard and Valhalla ; Baldr
+
+Type: short
+Q: Which norse myth fits this description: Goddess of marriage and foresight.
+A: Frigg
+Choices: Loki ; Thor
+
+Type: short
+Q: Which norse myth fits this description: Killed by mistletoe through Loki's trick.
+A: Baldr
+Choices: Frigg ; Fenrir
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Odin, Thor, Loki, Freya).
+Model: Odin: Gave an eye for wisdom, rides the eight-legged horse Sleipnir. Thor: Wields the hammer Mjölnir, protector of humans. Loki: Shape-shifter who causes chaos and Baldr's death.

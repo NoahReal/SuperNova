@@ -1,0 +1,42 @@
+{
+ "id": "us-history-civics",
+ "title": "US History & Civics",
+ "promise": "How the United States was founded, expanded, divided and reshaped, plus how its government actually works.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2211,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "founding-early-republic",
+   "title": "Founding & Early Republic",
+   "question": "What should you know about founding & early republic?"
+  },
+  {
+   "id": "civil-war-reconstruction",
+   "title": "Civil War & Reconstruction",
+   "question": "What should you know about civil war & reconstruction?"
+  },
+  {
+   "id": "industrial-age-to-modern",
+   "title": "Industrial Age to Modern",
+   "question": "What should you know about industrial age to modern?"
+  },
+  {
+   "id": "how-government-works",
+   "title": "How Government Works",
+   "question": "What should you know about how government works?"
+  },
+  {
+   "id": "deep-dive-institutions",
+   "title": "Deep Dive: Institutions",
+   "question": "What should you know about deep dive: institutions?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

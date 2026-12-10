@@ -1,0 +1,27 @@
+{
+ "id": "engineering-fundamentals",
+ "title": "Engineering Fundamentals",
+ "promise": "How engineers reason about loads, safety, trade-offs and failure.",
+ "accent": "#4f5f6f",
+ "group": "Professions & Trade Craft",
+ "order": 11167,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "core-engineering-ideas",
+   "title": "Core Engineering Ideas",
+   "question": "What should you know about core engineering ideas?"
+  },
+  {
+   "id": "deep-dive-more-engineeri",
+   "title": "Deep Dive: More Engineering",
+   "question": "What should you know about deep dive: more engineering?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

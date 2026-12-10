@@ -1,0 +1,73 @@
+---
+id: myths-sacred-stories-3
+title: Rama and Sita, Krishna and Arjuna at Kurukshetra and 6 more
+unit: myths-sacred-stories
+visuals: cmap:Rama and Sita ; Krishna and Arjuna at Kurukshetra ; Prometheus ; Pandora's box ; The Trojan Horse ; Orpheus and Eurydice ; Persephone and Hades ; Icarus | links
+builds_on: myths-sacred-stories-2
+---
+
+## The basic idea
+
+Which story is this: Rama rescues Sita from Ravana with Hanuman's help. Rama and Sita.
+
+Which story is this: Krishna teaches Arjuna on the battlefield (the Gita). Krishna and Arjuna at Kurukshetra.
+
+Which story is this: The Titan steals fire for humans and is chained to a rock. Prometheus.
+
+Which story is this: Pandora opens a jar releasing evils; hope remains. Pandora's box.
+
+## More to know
+
+Which story is this: The Greeks hide soldiers in a wooden horse to take Troy. The Trojan Horse.
+
+Which story is this: Orpheus nearly rescues his wife from the underworld but looks back. Orpheus and Eurydice.
+
+Which story is this: Persephone's abduction explains the seasons. Persephone and Hades.
+
+Which story is this: Flying too close to the sun on wax wings. Icarus.
+
+## Questions
+
+Type: short
+Q: Which story is this: Rama rescues Sita from Ravana with Hanuman's help.
+A: Rama and Sita
+Choices: Jonah and the whale ; Narcissus
+
+Type: short
+Q: Which story is this: Krishna teaches Arjuna on the battlefield (the Gita).
+A: Krishna and Arjuna at Kurukshetra
+Choices: Romulus and Remus ; The Passion and Resurrection
+
+Type: short
+Q: Which story is this: The Titan steals fire for humans and is chained to a rock.
+A: Prometheus
+Choices: The Exodus ; Osiris and Isis
+
+Type: short
+Q: Which story is this: Pandora opens a jar releasing evils, hope remains.
+A: Pandora's box
+Choices: The Good Samaritan ; Icarus
+
+Type: short
+Q: Which story is this: The Greeks hide soldiers in a wooden horse to take Troy.
+A: The Trojan Horse
+Choices: The Good Samaritan ; Noah's Ark
+
+Type: short
+Q: Which story is this: Orpheus nearly rescues his wife from the underworld but looks back.
+A: Orpheus and Eurydice
+Choices: Noah's Ark ; The Twelve Labours of Heracles
+
+Type: short
+Q: Which story is this: Persephone's abduction explains the seasons.
+A: Persephone and Hades
+Choices: Romulus and Remus ; The Prodigal Son
+
+Type: short
+Q: Which story is this: Flying too close to the sun on wax wings.
+A: Icarus
+Choices: Prometheus ; The Fall
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Rama and Sita, Krishna and Arjuna at Kurukshetra, Prometheus, Pandora's box).
+Model: Which story is this: Rama rescues Sita from Ravana with Hanuman's help. Rama and Sita. Which story is this: Krishna teaches Arjuna on the battlefield (the Gita). Krishna and Arjuna at Kurukshetra. Which story is this: The Titan steals fire for humans and is chained to a rock. Prometheus.

@@ -1,0 +1,79 @@
+---
+id: game-theory-2
+title: Mixed strategy, Tragedy of the commons and 3 more
+unit: game-theory
+visuals: cmap:Mixed strategy ; Tragedy of the commons ; Auction types ; Backward induction ; Signaling | links
+builds_on: game-theory-1
+---
+
+## The basic idea
+
+Why use a mixed strategy? Randomizing makes you unpredictable when no pure equilibrium exists.
+
+What is the tragedy of the commons? Individuals overuse a shared resource, harming everyone.
+
+Why does a second-price auction encourage honest bids? Bidding your true value is a dominant strategy since you pay the second-highest bid.
+
+What is backward induction? Solve sequential games by reasoning from the last move back to the first.
+
+What is signaling in economics? Costly actions that credibly reveal private information, like education.
+
+## How it works
+
+Mixed strategy: Penalty kicks are an example.
+
+Tragedy of the commons: Private incentives diverge from group welfare.
+
+Auction types: Winning price does not depend on your bid.
+
+Backward induction: Each player's best response is found at each node.
+
+Signaling: Costs must differ between types.
+
+## Watch out for
+
+Mixed strategy: Requires correct probabilities.
+
+Tragedy of the commons: Rules, property rights or norms can solve it.
+
+Auction types: Collusion and common values complicate it.
+
+Backward induction: Real players often deviate.
+
+Signaling: Pure credentialism can waste resources.
+
+## Questions
+
+Type: recall
+Q: Why use a mixed strategy?
+A: Randomizing makes you unpredictable when no pure equilibrium exists.
+Choices: One where gains for one player equal losses for others. ; Each player's best choice is to defect, though mutual cooperation gives a better outcome.
+Why: Penalty kicks are an example. Requires correct probabilities.
+
+Type: recall
+Q: What is the tragedy of the commons?
+A: Individuals overuse a shared resource, harming everyone.
+Choices: One where gains for one player equal losses for others. ; Two players each prefer the other to swerve, but mutual non-swerving is worst.
+Why: Private incentives diverge from group welfare. Rules, property rights or norms can solve it.
+
+Type: recall
+Q: Why does a second-price auction encourage honest bids?
+A: Bidding your true value is a dominant strategy since you pay the second-highest bid.
+Choices: Randomizing makes you unpredictable when no pure equilibrium exists. ; Individuals overuse a shared resource, harming everyone.
+Why: Winning price does not depend on your bid. Collusion and common values complicate it.
+
+Type: recall
+Q: What is backward induction?
+A: Solve sequential games by reasoning from the last move back to the first.
+Choices: Cooperate first, then copy the opponent's previous move. ; Randomizing makes you unpredictable when no pure equilibrium exists.
+Why: Each player's best response is found at each node. Real players often deviate.
+
+Type: recall
+Q: What is signaling in economics?
+A: Costly actions that credibly reveal private information, like education.
+Choices: Bidding your true value is a dominant strategy since you pay the second-highest bid. ; Individuals overuse a shared resource, harming everyone.
+Why: Costs must differ between types. Pure credentialism can waste resources.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Mixed strategy, Tragedy of the commons, Auction types, Backward induction).
+Model: Why use a mixed strategy? Randomizing makes you unpredictable when no pure equilibrium exists. What is the tragedy of the commons? Individuals overuse a shared resource, harming everyone. Why does a second-price auction encourage honest bids? Bidding your true value is a dominant strategy since you pay the second-highest bid.

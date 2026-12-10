@@ -1,0 +1,27 @@
+{
+ "id": "english-mastery-usage-collocatio",
+ "title": "English Mastery: Usage, Collocations & Grammar Precision",
+ "promise": "The small choices that mark a C2 speaker: the right word partner, the right near-synonym, and grammar that is precise rather than merely correct.",
+ "accent": "#4a6a2f",
+ "group": "English Mastery",
+ "order": 5203,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "commonly-confused-words",
+   "title": "Commonly Confused Words",
+   "question": "What should you know about commonly confused words?"
+  },
+  {
+   "id": "collocations-word-partne",
+   "title": "Collocations & Word Partnerships",
+   "question": "What should you know about collocations & word partnerships?"
+  },
+  {
+   "id": "grammar-for-c2-precision",
+   "title": "Grammar for C2 Precision",
+   "question": "What should you know about grammar for c2 precision?"
+  }
+ ]
+}

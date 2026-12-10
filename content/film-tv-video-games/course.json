@@ -1,0 +1,47 @@
+{
+ "id": "film-tv-video-games",
+ "title": "Film, TV & Video Games",
+ "promise": "The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.",
+ "accent": "#8a3f5a",
+ "group": "Culture",
+ "order": 8121,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "landmark-films",
+   "title": "Landmark Films",
+   "question": "What should you know about landmark films?"
+  },
+  {
+   "id": "best-picture-winners",
+   "title": "Best Picture Winners",
+   "question": "What should you know about best picture winners?"
+  },
+  {
+   "id": "directors-stars",
+   "title": "Directors & Stars",
+   "question": "What should you know about directors & stars?"
+  },
+  {
+   "id": "iconic-tv",
+   "title": "Iconic TV",
+   "question": "What should you know about iconic tv?"
+  },
+  {
+   "id": "video-games",
+   "title": "Video Games",
+   "question": "What should you know about video games?"
+  },
+  {
+   "id": "gaming-industry",
+   "title": "Gaming Industry",
+   "question": "What should you know about gaming industry?"
+  },
+  {
+   "id": "craft-business-history",
+   "title": "Craft, Business & History",
+   "question": "What should you know about craft, business & history?"
+  }
+ ]
+}

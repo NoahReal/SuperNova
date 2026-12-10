@@ -1,0 +1,93 @@
+---
+id: craft-business-history-1
+title: Three-act structure, Montage and 4 more
+unit: craft-business-history
+visuals: cmap:Three-act structure ; Montage ; Cinematography basics ; Golden age of Hollywood ; Silent to sound ; Blockbuster era | links
+---
+
+## Why it matters
+
+The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
+
+## The basic idea
+
+What is three-act structure? Setup, confrontation and resolution.
+
+What is montage? Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
+
+What does a wide shot versus close-up do? Wide shots establish setting; close-ups show emotion.
+
+What was the studio system? Major studios owned production, distribution and theaters until the 1948 Paramount decision.
+
+What changed with The Jazz Singer? The 1927 film popularized synchronized sound, ending the silent era.
+
+What started the summer blockbuster? Jaws in 1975 and Star Wars in 1977.
+
+## How it works
+
+Three-act structure: Turning points push each act.
+
+Montage: Juxtaposition makes new meaning.
+
+Cinematography basics: Shot size controls intimacy.
+
+Golden age of Hollywood: Vertical integration controlled the market.
+
+Silent to sound: Studios converted theaters quickly.
+
+Blockbuster era: Wide release and marketing created events.
+
+## Watch out for
+
+Three-act structure: Many films break the model.
+
+Montage: Overuse can feel manipulative.
+
+Cinematography basics: Constant close-ups feel claustrophobic.
+
+Golden age of Hollywood: Antitrust forced separation.
+
+Silent to sound: Many silent stars faded.
+
+Blockbuster era: Studios became reliant on big franchises.
+
+## Questions
+
+Type: short
+Q: What is three-act structure?
+A: Setup, confrontation and resolution.
+Why: Turning points push each act. Many films break the model.
+
+Type: recall
+Q: What is montage?
+A: Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
+Choices: Wide shots establish setting, close-ups show emotion. ; It ignores inflation, marketing costs and theaters' share of revenue.
+Why: Juxtaposition makes new meaning. Overuse can feel manipulative.
+
+Type: recall
+Q: What does a wide shot versus close-up do?
+A: Wide shots establish setting, close-ups show emotion.
+Choices: Recreating everyday sounds in a studio for film. ; Large explorable maps with freedom to choose tasks.
+Why: Shot size controls intimacy. Constant close-ups feel claustrophobic.
+
+Type: recall
+Q: What was the studio system?
+A: Major studios owned production, distribution and theaters until the 1948 Paramount decision.
+Choices: It ignores inflation, marketing costs and theaters' share of revenue. ; Recreating everyday sounds in a studio for film.
+Why: Vertical integration controlled the market. Antitrust forced separation.
+
+Type: recall
+Q: What changed with The Jazz Singer?
+A: The 1927 film popularized synchronized sound, ending the silent era.
+Choices: It ignores inflation, marketing costs and theaters' share of revenue. ; Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand.
+Why: Studios converted theaters quickly. Many silent stars faded.
+
+Type: recall
+Q: What started the summer blockbuster?
+A: Jaws in 1975 and Star Wars in 1977.
+Choices: Digital storefronts like Steam let small teams reach players without publishers. ; Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
+Why: Wide release and marketing created events. Studios became reliant on big franchises.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Three-act structure, Montage, Cinematography basics, Golden age of Hollywood).
+Model: What is three-act structure? Setup, confrontation and resolution. What is montage? Editing technique combining shots to compress time or create meaning, developed by Eisenstein. What does a wide shot versus close-up do? Wide shots establish setting, close-ups show emotion.

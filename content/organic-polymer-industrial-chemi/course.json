@@ -1,0 +1,32 @@
+{
+ "id": "organic-polymer-industrial-chemi",
+ "title": "Organic, Polymer & Industrial Chemistry",
+ "promise": "The carbon chemistry behind plastics, fuels, drugs and the industrial processes that feed and power the world.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6187,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "organic-foundations",
+   "title": "Organic Foundations",
+   "question": "What should you know about organic foundations?"
+  },
+  {
+   "id": "polymers-industry",
+   "title": "Polymers & Industry",
+   "question": "What should you know about polymers & industry?"
+  },
+  {
+   "id": "deep-dive-more-chemistry",
+   "title": "Deep Dive: More Chemistry",
+   "question": "What should you know about deep dive: more chemistry?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

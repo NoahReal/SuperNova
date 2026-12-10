@@ -1,0 +1,123 @@
+---
+id: championships-7
+title: UEFA Women's Champions League 2020, UEFA Women's Champions League 2021 and 26 more
+unit: championships
+visuals: cmap:UEFA Women's Champions League 2020 ; UEFA Women's Champions League 2021 ; UEFA Women's Champions League 2022 ; UEFA Women's Champions League 2023 ; UEFA Women's Champions League 2024 ; UEFA Women's Champions League 2025 ; UEFA Europa League 2016 ; UEFA Europa League 2017 | links
+builds_on: championships-6
+---
+
+## The basic idea
+
+Who was the winner of UEFA Women's Champions League 2020? Lyon.
+
+Who was the winner of UEFA Women's Champions League 2021? Barcelona.
+
+UEFA Women's Champions League 2022: Lyon's record eighth title.
+
+Who was the winner of UEFA Women's Champions League 2023? Barcelona.
+
+Who was the winner of UEFA Women's Champions League 2024? Barcelona.
+
+UEFA Women's Champions League 2025: Beat Barcelona 1-0.
+
+Who was the winner of UEFA Europa League 2016? Sevilla.
+
+Who was the winner of UEFA Europa League 2017? Manchester United.
+
+Who was the winner of UEFA Europa League 2018? Atlético Madrid.
+
+Who was the winner of UEFA Europa League 2019? Chelsea.
+
+Who was the winner of UEFA Europa League 2020? Sevilla.
+
+UEFA Europa League 2021: Villarreal.
+
+Who was the winner of UEFA Europa League 2022? Eintracht Frankfurt.
+
+UEFA Europa League 2023: Sevilla's record seventh title.
+
+## More to know
+
+UEFA Europa League 2024: Ended Leverkusen's unbeaten season.
+
+UEFA Europa League 2025: Beat Man United 1-0.
+
+FIFA Club World Cup 2025: First 32-team edition in the USA; beat PSG 3-0.
+
+Copa Libertadores 2015: River Plate.
+
+Copa Libertadores 2016: Atlético Nacional.
+
+Copa Libertadores 2017: Grêmio.
+
+Copa Libertadores 2018: Beat Boca in a final moved to Madrid.
+
+Who was the winner of Copa Libertadores 2019? Flamengo.
+
+Who was the winner of Copa Libertadores 2020? Palmeiras.
+
+Who was the winner of Copa Libertadores 2021? Palmeiras.
+
+Who was the winner of Copa Libertadores 2022? Flamengo.
+
+Copa Libertadores 2023: Fluminense.
+
+Copa Libertadores 2024: Botafogo.
+
+Who was the winner of Copa Libertadores 2025? Flamengo.
+
+## Questions
+
+Type: short
+Q: Who was the winner of UEFA Women's Champions League 2020?
+A: Lyon
+Choices: Copa Libertadores 2023 ; Steaua Bucharest
+
+Type: short
+Q: Which championship fits this description: Lyon's record eighth title
+A: UEFA Women's Champions League 2022
+Choices: Lille ; Ballon d'Or (men) 1968
+
+Type: short
+Q: Which championship fits this description: Beat Barcelona 1-0
+A: UEFA Women's Champions League 2025
+Choices: FIFA World Cup 2002 ; UEFA European Championship (Euros) 2024
+
+Type: short
+Q: Who was the winner of UEFA Europa League 2018?
+A: Atlético Madrid
+Choices: Premier League (England) 2003-04 ; Serie A (Italy) 2019-20
+
+Type: short
+Q: Which championship fits this description: Villarreal
+A: UEFA Europa League 2021
+Choices: Flamengo ; FIFA World Cup 2002
+
+Type: short
+Q: Which championship fits this description: Ended Leverkusen's unbeaten season
+A: UEFA Europa League 2024
+Choices: Alexia Putellas (Spain) ; FIFA Women's World Cup 2015
+
+Type: short
+Q: Which championship fits this description: First 32-team edition in the USA, beat PSG 3-0
+A: FIFA Club World Cup 2025
+Choices: Copa Libertadores 2015 ; Africa Cup of Nations (AFCON) 2012
+
+Type: short
+Q: Which championship fits this description: Grêmio
+A: Copa Libertadores 2017
+Choices: FIFA World Cup 2006 ; Porto
+
+Type: short
+Q: Who was the winner of Copa Libertadores 2020?
+A: Palmeiras
+Choices: Bundesliga (Germany) 2006-07 ; FIFA Women's World Cup 2007
+
+Type: short
+Q: Which championship fits this description: Fluminense
+A: Copa Libertadores 2023
+Choices: Benfica ; Ballon d'Or (men) 1960
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (UEFA Women's Champions League 2020, UEFA Women's Champions League 2021, UEFA Women's Champions League 2022, UEFA Women's Champions League 2023).
+Model: Who was the winner of UEFA Women's Champions League 2020? Lyon. Who was the winner of UEFA Women's Champions League 2021? Barcelona. UEFA Women's Champions League 2022: Lyon's record eighth title.

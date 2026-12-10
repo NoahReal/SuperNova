@@ -1,0 +1,115 @@
+---
+id: body-systems-2
+title: Skin, Endocrine system and 6 more
+unit: body-systems
+visuals: cmap:Skin ; Endocrine system ; Thyroid ; Nervous system ; Brain regions ; Immune cells ; Lymphatic system ; Reproductive hormones | links
+builds_on: body-systems-1
+---
+
+## The basic idea
+
+What are the functions of skin? Barrier, temperature regulation, sensation and vitamin D production.
+
+What does the endocrine system do? Glands release hormones that regulate growth, metabolism and mood.
+
+What does the thyroid control? Metabolic rate through thyroxine.
+
+What are the CNS and PNS? Central: brain and spinal cord; peripheral: nerves to the body.
+
+What do the cerebrum and cerebellum do? Cerebrum handles thought and senses; cerebellum coordinates movement and balance.
+
+What do white blood cells do? Fight infection: neutrophils eat bacteria, lymphocytes make antibodies and kill infected cells.
+
+What is the lymphatic system for? Drains excess fluid and houses immune cells in nodes.
+
+What regulates the menstrual cycle? Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
+
+## How it works
+
+Skin: Largest organ.
+
+Endocrine system: Chemical messengers travel in blood.
+
+Thyroid: Pituitary controls it via TSH.
+
+Nervous system: Signals travel between them.
+
+Brain regions: Brainstem manages breathing.
+
+Immune cells: Specialized roles.
+
+Lymphatic system: Returns fluid to blood.
+
+Reproductive hormones: Hormone levels rise and fall.
+
+## Watch out for
+
+Skin: Sun damage causes cancer.
+
+Endocrine system: Imbalances cause diabetes or thyroid disease.
+
+Thyroid: Too little causes fatigue; too much, anxiety and weight loss.
+
+Nervous system: Spinal injury severs communication.
+
+Brain regions: Stroke damages specific areas.
+
+Immune cells: HIV destroys T helper cells.
+
+Lymphatic system: Swollen nodes signal infection.
+
+Reproductive hormones: Disruptions affect fertility.
+
+## Questions
+
+Type: recall
+Q: What are the functions of skin?
+A: Barrier, temperature regulation, sensation and vitamin D production.
+Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
+Why: Largest organ. Sun damage causes cancer.
+
+Type: recall
+Q: What does the endocrine system do?
+A: Glands release hormones that regulate growth, metabolism and mood.
+Choices: Platelets plug the wound and fibrin forms a mesh. ; Drains excess fluid and houses immune cells in nodes.
+Why: Chemical messengers travel in blood. Imbalances cause diabetes or thyroid disease.
+
+Type: short
+Q: What does the thyroid control?
+A: Metabolic rate through thyroxine.
+Choices: Skeletal, smooth and cardiac. ; Starch, protein and fat respectively.
+Why: Pituitary controls it via TSH. Too little causes fatigue, too much, anxiety and weight loss.
+
+Type: recall
+Q: What are the CNS and PNS?
+A: Central: brain and spinal cord, peripheral: nerves to the body.
+Choices: Blood clot, soft callus, hard callus then remodeling over weeks to months. ; Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
+Why: Signals travel between them. Spinal injury severs communication.
+
+Type: recall
+Q: What do the cerebrum and cerebellum do?
+A: Cerebrum handles thought and senses, cerebellum coordinates movement and balance.
+Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Fight infection: neutrophils eat bacteria, lymphocytes make antibodies and kill infected cells.
+Why: Brainstem manages breathing. Stroke damages specific areas.
+
+Type: recall
+Q: What do white blood cells do?
+A: Fight infection: neutrophils eat bacteria, lymphocytes make antibodies and kill infected cells.
+Choices: Light enters the cornea and lens, focusing on the retina, where cells signal the brain. ; Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
+Why: Specialized roles. HIV destroys T helper cells.
+
+Type: recall
+Q: What is the lymphatic system for?
+A: Drains excess fluid and houses immune cells in nodes.
+Choices: Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. ; Ball-and-socket (hip, shoulder), hinge (knee, elbow) and pivot (neck).
+Why: Returns fluid to blood. Swollen nodes signal infection.
+
+Type: recall
+Q: What regulates the menstrual cycle?
+A: Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
+Choices: Drains excess fluid and houses immune cells in nodes. ; Blood clot, soft callus, hard callus then remodeling over weeks to months.
+Why: Hormone levels rise and fall. Disruptions affect fertility.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Skin, Endocrine system, Thyroid, Nervous system).
+Model: What are the functions of skin? Barrier, temperature regulation, sensation and vitamin D production. What does the endocrine system do? Glands release hormones that regulate growth, metabolism and mood. What does the thyroid control? Metabolic rate through thyroxine.

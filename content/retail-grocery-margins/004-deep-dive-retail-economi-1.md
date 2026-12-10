@@ -1,0 +1,118 @@
+---
+id: deep-dive-retail-economi-1
+title: Gross margin vs net margin, Markup vs margin and 6 more
+unit: deep-dive-retail-economi
+visuals: cmap:Gross margin vs net margin ; Markup vs margin ; Cost of goods sold ; Inventory shrink causes ; Planogram ; Category management ; Halo effect of loss leaders ; Basket size | links
+---
+
+## Why it matters
+
+Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
+
+## The basic idea
+
+What is the difference between gross margin and net margin in retail? Gross margin is sales minus cost of goods; net margin also subtracts rent, labour and other costs.
+
+Why is a 50 percent markup not a 50 percent margin? Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin.
+
+What is cost of goods sold (COGS) in retail? The direct cost of the products a store actually sold in a period.
+
+What are the main causes of retail shrink? Employee theft, shoplifting, administrative error and supplier fraud.
+
+What is a planogram? A diagram that specifies where each product sits on a shelf.
+
+What is category management? Treating each product category as a business unit managed for profit by role and space.
+
+Why do stores sell milk and eggs cheaply? They attract traffic, and customers buy higher-margin items too.
+
+Why do retailers track average basket size? Higher spend per visit raises sales without needing more visits.
+
+## How it works
+
+Gross margin vs net margin: Grocers earn roughly 25 to 30 percent gross but only 1 to 3 percent net.
+
+Markup vs margin: Cost 100, price 150: profit 50 is half of cost but a third of price.
+
+Cost of goods sold: Beginning inventory plus purchases minus ending inventory.
+
+Inventory shrink causes: Shrink typically runs 1 to 2 percent of sales.
+
+Planogram: Eye-level shelves sell most, so placement is sold or negotiated.
+
+Category management: A lead supplier (category captain) often advises the retailer.
+
+Halo effect of loss leaders: Basket profit matters more than item profit.
+
+Basket size: Upselling and bundles raise it.
+
+## Watch out for
+
+Gross margin vs net margin: High gross margin can still mean thin profit if operating costs are heavy.
+
+Markup vs margin: Confusing them leads to underpricing.
+
+Cost of goods sold: It excludes rent and wages.
+
+Inventory shrink causes: Lock-ups reduce theft but also reduce sales.
+
+Planogram: Rigid plans may ignore local tastes.
+
+Category management: Captains may favour their own brands.
+
+Halo effect of loss leaders: Cherry-pickers buy only the deals.
+
+Basket size: Larger baskets can mean longer queues.
+
+## Questions
+
+Type: recall
+Q: What is the difference between gross margin and net margin in retail?
+A: Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs.
+Choices: Real-time sales data allowed tighter inventory and pricing decisions. ; Picking, packing and the last mile add cost on thin margins.
+Why: Grocers earn roughly 25 to 30 percent gross but only 1 to 3 percent net. High gross margin can still mean thin profit if operating costs are heavy.
+
+Type: recall
+Q: Why is a 50 percent markup not a 50 percent margin?
+A: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin.
+Choices: People need them, so price rises cut demand less than proportionally. ; Employee theft, shoplifting, administrative error and supplier fraud.
+Why: Cost 100, price 150: profit 50 is half of cost but a third of price. Confusing them leads to underpricing.
+
+Type: recall
+Q: What is cost of goods sold (COGS) in retail?
+A: The direct cost of the products a store actually sold in a period.
+Choices: Lost sale, lost trust and possibly a lost customer. ; Revenue growth from stores open at least a year, excluding new openings.
+Why: Beginning inventory plus purchases minus ending inventory. It excludes rent and wages.
+
+Type: recall
+Q: What are the main causes of retail shrink?
+A: Employee theft, shoplifting, administrative error and supplier fraud.
+Choices: It saves labour but raises theft risk and some customers dislike it. ; Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs.
+Why: Shrink typically runs 1 to 2 percent of sales. Lock-ups reduce theft but also reduce sales.
+
+Type: recall
+Q: What is a planogram?
+A: A diagram that specifies where each product sits on a shelf.
+Choices: Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs. ; Revenue growth from stores open at least a year, excluding new openings.
+Why: Eye-level shelves sell most, so placement is sold or negotiated. Rigid plans may ignore local tastes.
+
+Type: recall
+Q: What is category management?
+A: Treating each product category as a business unit managed for profit by role and space.
+Choices: Revenue growth from stores open at least a year, excluding new openings. ; The direct cost of the products a store actually sold in a period.
+Why: A lead supplier (category captain) often advises the retailer. Captains may favour their own brands.
+
+Type: recall
+Q: Why do stores sell milk and eggs cheaply?
+A: They attract traffic, and customers buy higher-margin items too.
+Choices: Hub distribution, data sharing and bargaining power gave consistently lower costs. ; It saves labour but raises theft risk and some customers dislike it.
+Why: Basket profit matters more than item profit. Cherry-pickers buy only the deals.
+
+Type: recall
+Q: Why do retailers track average basket size?
+A: Higher spend per visit raises sales without needing more visits.
+Choices: The direct cost of the products a store actually sold in a period. ; Lost sale, lost trust and possibly a lost customer.
+Why: Upselling and bundles raise it. Larger baskets can mean longer queues.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Gross margin vs net margin, Markup vs margin, Cost of goods sold, Inventory shrink causes).
+Model: What is the difference between gross margin and net margin in retail? Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs. Why is a 50 percent markup not a 50 percent margin? Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. What is cost of goods sold (COGS) in retail? The direct cost of the products a store actually sold in a period.

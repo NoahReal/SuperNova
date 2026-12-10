@@ -1,0 +1,32 @@
+{
+ "id": "law-contracts",
+ "title": "Law & Contracts",
+ "promise": "How lawyers analyze disputes, contracts and liability.",
+ "accent": "#4f5f6f",
+ "group": "Professions & Trade Craft",
+ "order": 11166,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "legal-reasoning",
+   "title": "Legal Reasoning",
+   "question": "What should you know about legal reasoning?"
+  },
+  {
+   "id": "deep-dive-more-law",
+   "title": "Deep Dive: More Law",
+   "question": "What should you know about deep dive: more law?"
+  },
+  {
+   "id": "deep-dive-reasoning",
+   "title": "Deep Dive: Reasoning",
+   "question": "What should you know about deep dive: reasoning?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

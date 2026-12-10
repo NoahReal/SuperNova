@@ -1,0 +1,32 @@
+{
+ "id": "molecular-biology-genetics-immun",
+ "title": "Molecular Biology, Genetics & Immunology",
+ "promise": "From DNA to proteins to heredity to how your body recognizes and fights invaders.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6188,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "molecular-biology-geneti",
+   "title": "Molecular Biology & Genetics",
+   "question": "What should you know about molecular biology & genetics?"
+  },
+  {
+   "id": "immunology",
+   "title": "Immunology",
+   "question": "What should you know about immunology?"
+  },
+  {
+   "id": "deep-dive-more-molecular",
+   "title": "Deep Dive: More Molecular",
+   "question": "What should you know about deep dive: more molecular?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

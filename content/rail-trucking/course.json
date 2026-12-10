@@ -1,0 +1,37 @@
+{
+ "id": "rail-trucking",
+ "title": "Rail & Trucking",
+ "promise": "Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.",
+ "accent": "#2f4f6f",
+ "group": "Logistics & Infrastructure",
+ "order": 13129,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "railways",
+   "title": "Railways",
+   "question": "What should you know about railways?"
+  },
+  {
+   "id": "trucking",
+   "title": "Trucking",
+   "question": "What should you know about trucking?"
+  },
+  {
+   "id": "rail-freight-road-freigh",
+   "title": "Rail Freight & Road Freight",
+   "question": "What should you know about rail freight & road freight?"
+  },
+  {
+   "id": "deep-dive-freight-networ",
+   "title": "Deep Dive: Freight Networks",
+   "question": "What should you know about deep dive: freight networks?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  }
+ ]
+}

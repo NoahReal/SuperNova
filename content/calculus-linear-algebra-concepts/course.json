@@ -1,0 +1,22 @@
+{
+ "id": "calculus-linear-algebra-concepts",
+ "title": "Calculus & Linear Algebra Concepts",
+ "promise": "The ideas behind change and structure: limits, derivatives, integrals, vectors and matrices, explained for understanding rather than calculation.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6209,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "calculus",
+   "title": "Calculus",
+   "question": "What should you know about calculus?"
+  },
+  {
+   "id": "linear-algebra",
+   "title": "Linear Algebra",
+   "question": "What should you know about linear algebra?"
+  }
+ ]
+}

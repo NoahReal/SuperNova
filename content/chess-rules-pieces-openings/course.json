@@ -1,0 +1,52 @@
+{
+ "id": "chess-rules-pieces-openings",
+ "title": "Chess: Rules, Pieces & Openings",
+ "promise": "Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.",
+ "accent": "#3f4a5a",
+ "group": "Strategy & Games",
+ "order": 9144,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "the-board-pieces",
+   "title": "The Board & Pieces",
+   "question": "What should you know about the board & pieces?"
+  },
+  {
+   "id": "special-rules-ways-to-en",
+   "title": "Special Rules & Ways to End",
+   "question": "What should you know about special rules & ways to end?"
+  },
+  {
+   "id": "openings-first-five-move",
+   "title": "Openings: First Five Moves",
+   "question": "What should you know about openings: first five moves?"
+  },
+  {
+   "id": "best-second-third-fourth",
+   "title": "Best Second, Third, Fourth & Fifth Moves",
+   "question": "What should you know about best second, third, fourth & fifth moves?"
+  },
+  {
+   "id": "tactics-pins-forks-skewe",
+   "title": "Tactics: Pins, Forks & Skewers",
+   "question": "What should you know about tactics: pins, forks & skewers?"
+  },
+  {
+   "id": "checkmate-patterns",
+   "title": "Checkmate Patterns",
+   "question": "What should you know about checkmate patterns?"
+  },
+  {
+   "id": "endgames",
+   "title": "Endgames",
+   "question": "What should you know about endgames?"
+  },
+  {
+   "id": "strategy-endgame-princip",
+   "title": "Strategy & Endgame Principles",
+   "question": "What should you know about strategy & endgame principles?"
+  }
+ ]
+}

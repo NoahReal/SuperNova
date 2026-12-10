@@ -1,0 +1,115 @@
+---
+id: extra-depth-ii-3
+title: Mandela, Colonial borders and 6 more
+unit: extra-depth-ii
+visuals: cmap:Mandela ; Colonial borders ; Berlin Conference ; Ethiopia ; Cocoa ; Resources ; Oil Nigeria ; African Union | map:Ethiopia ; Nigeria ; Italy ; Ghana | links
+builds_on: extra-depth-ii-2
+---
+
+## The basic idea
+
+When did Nelson Mandela become president? 1994.
+
+How were many African borders drawn? By European powers at the Berlin Conference.
+
+When was the Berlin Conference? 1884 to 1885.
+
+What is special about Ethiopia's history? It resisted colonization, defeating Italy at Adwa in 1896.
+
+Which country is the top cocoa producer? Cote d'Ivoire.
+
+What is the DRC rich in? Cobalt, copper and coltan.
+
+What does Nigeria export most? Crude oil.
+
+Where is the African Union headquartered? Addis Ababa, Ethiopia.
+
+## How it works
+
+Mandela: After 27 years of imprisonment.
+
+Colonial borders: Ignored ethnic lines.
+
+Berlin Conference: Scramble for Africa.
+
+Ethiopia: Independent.
+
+Cocoa: Ghana second.
+
+Resources: Battery metals.
+
+Oil Nigeria: Niger Delta.
+
+African Union: 55 members.
+
+## Watch out for
+
+Mandela: 1980.
+
+Colonial borders: By locals.
+
+Berlin Conference: 1914.
+
+Ethiopia: Colonized.
+
+Cocoa: Brazil.
+
+Resources: Oil only.
+
+Oil Nigeria: Cocoa.
+
+African Union: Nairobi.
+
+## Questions
+
+Type: short
+Q: When did Nelson Mandela become president?
+A: 1994.
+Choices: Nigeria. ; Copper.
+Why: After 27 years of imprisonment. 1980.
+
+Type: recall
+Q: How were many African borders drawn?
+A: By European powers at the Berlin Conference.
+Choices: The world's largest hot desert, across North Africa. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
+Why: Ignored ethnic lines. By locals.
+
+Type: short
+Q: When was the Berlin Conference?
+A: 1884 to 1885.
+Choices: Addis Ababa, Ethiopia. ; Nigeria.
+Why: Scramble for Africa. 1914.
+
+Type: recall
+Q: What is special about Ethiopia's history?
+A: It resisted colonization, defeating Italy at Adwa in 1896.
+Choices: The southern tip of Argentina and Chile. ; A tectonic zone where Africa is splitting.
+Why: Independent. Colonized.
+
+Type: short
+Q: Which country is the top cocoa producer?
+A: Cote d'Ivoire.
+Choices: A leader of independence from Spain. ; Algeria.
+Why: Ghana second. Brazil.
+
+Type: short
+Q: What is the DRC rich in?
+A: Cobalt, copper and coltan.
+Choices: Brazil's largest city and economic hub. ; Fertile grasslands of Argentina.
+Why: Battery metals. Oil only.
+
+Type: short
+Q: What does Nigeria export most?
+A: Crude oil.
+Choices: Argentina's capital and largest city. ; The wealthy 14th-century ruler of Mali.
+Why: Niger Delta. Cocoa.
+
+Type: short
+Q: Where is the African Union headquartered?
+A: Addis Ababa, Ethiopia.
+Choices: The wealthy 14th-century ruler of Mali. ; Portuguese.
+Why: 55 members. Nairobi.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandela, Colonial borders, Berlin Conference, Ethiopia).
+Model: When did Nelson Mandela become president? 1994. How were many African borders drawn? By European powers at the Berlin Conference. When was the Berlin Conference? 1884 to 1885.

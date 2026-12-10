@@ -1,0 +1,91 @@
+---
+id: poker-hands-rules-2
+title: Three of a kind, Two pair and one pair and 4 more
+unit: poker-hands-rules
+visuals: cmap:Three of a kind ; Two pair and one pair ; High card ; Texas Hold'em basics ; Betting rounds ; Blinds and button | links
+builds_on: poker-hands-rules-1
+---
+
+## The basic idea
+
+What is a set versus trips? A set uses a pocket pair plus one on board (hidden); trips use one in hand plus a pair on board (visible).
+
+How do two pair hands compare? Compare the highest pair, then the second pair, then the kicker.
+
+What wins when no one has a pair or better? The highest card, then the next highest until a difference is found.
+
+How is a hand of Texas Hold'em played? Each player gets two private cards, and five community cards are dealt (flop of three, turn, river); best five-card hand wins.
+
+What are the four betting rounds in Hold'em? Pre-flop, flop, turn and river, with blinds posted before cards are dealt.
+
+What are blinds and why does the button rotate? Two forced bets (small and big blind) seed the pot and the dealer button moves one seat each hand.
+
+## How it works
+
+Three of a kind: A set is disguised, so it wins bigger pots than trips.
+
+Two pair and one pair: Hands are ranked by the highest relevant card first.
+
+High card: Five-card hands are compared card by card from the top.
+
+Texas Hold'em basics: Shared cards mean you build the best hand from seven available cards.
+
+Betting rounds: Each street reveals more information and gives a chance to bet, check, call, raise or fold.
+
+Blinds and button: Forced bets give players something to fight for; rotating position keeps it fair.
+
+## Watch out for
+
+Three of a kind: Both lose to straights, flushes and full houses.
+
+Two pair and one pair: Pairs are vulnerable to better pairs, sets and draws.
+
+High card: High-card hands rarely win showdowns in multiway pots.
+
+Texas Hold'em basics: Information about hand strength is hidden, so betting is a bluff-and-read battle.
+
+Betting rounds: Late streets have bigger pots so mistakes cost more.
+
+Blinds and button: Early players act first with the least information.
+
+## Questions
+
+Type: recall
+Q: What is a set versus trips?
+A: A set uses a pocket pair plus one on board (hidden), trips use one in hand plus a pair on board (visible).
+Choices: Four cards of the same rank, about 1 in 4,165 five-card hands. ; A straight flush: five consecutive cards of the same suit.
+Why: A set is disguised, so it wins bigger pots than trips. Both lose to straights, flushes and full houses.
+
+Type: recall
+Q: How do two pair hands compare?
+A: Compare the highest pair, then the second pair, then the kicker.
+Choices: Two forced bets (small and big blind) seed the pot and the dealer button moves one seat each hand. ; Pre-flop, flop, turn and river, with blinds posted before cards are dealt.
+Why: Hands are ranked by the highest relevant card first. Pairs are vulnerable to better pairs, sets and draws.
+
+Type: recall
+Q: What wins when no one has a pair or better?
+A: The highest card, then the next highest until a difference is found.
+Choices: Four cards of the same rank, about 1 in 4,165 five-card hands. ; A flush (five cards of one suit) beats a straight (five in sequence).
+Why: Five-card hands are compared card by card from the top. High-card hands rarely win showdowns in multiway pots.
+
+Type: recall
+Q: How is a hand of Texas Hold'em played?
+A: Each player gets two private cards, and five community cards are dealt (flop of three, turn, river), best five-card hand wins.
+Choices: A flush (five cards of one suit) beats a straight (five in sequence). ; The highest card, then the next highest until a difference is found.
+Why: Shared cards mean you build the best hand from seven available cards. Information about hand strength is hidden, so betting is a bluff-and-read battle.
+
+Type: recall
+Q: What are the four betting rounds in Hold'em?
+A: Pre-flop, flop, turn and river, with blinds posted before cards are dealt.
+Choices: The highest card, then the next highest until a difference is found. ; Two forced bets (small and big blind) seed the pot and the dealer button moves one seat each hand.
+Why: Each street reveals more information and gives a chance to bet, check, call, raise or fold. Late streets have bigger pots so mistakes cost more.
+
+Type: recall
+Q: What are blinds and why does the button rotate?
+A: Two forced bets (small and big blind) seed the pot and the dealer button moves one seat each hand.
+Choices: Pre-flop, flop, turn and river, with blinds posted before cards are dealt. ; Compare the highest pair, then the second pair, then the kicker.
+Why: Forced bets give players something to fight for, rotating position keeps it fair. Early players act first with the least information.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Three of a kind, Two pair and one pair, High card, Texas Hold'em basics).
+Model: What is a set versus trips? A set uses a pocket pair plus one on board (hidden), trips use one in hand plus a pair on board (visible). How do two pair hands compare? Compare the highest pair, then the second pair, then the kicker. What wins when no one has a pair or better? The highest card, then the next highest until a difference is found.

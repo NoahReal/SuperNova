@@ -1,0 +1,47 @@
+{
+ "id": "logic-iq-training",
+ "title": "Logic & IQ Training",
+ "promise": "Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3227,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "number-sequences",
+   "title": "Number Sequences",
+   "question": "What should you know about number sequences?"
+  },
+  {
+   "id": "verbal-analogies",
+   "title": "Verbal Analogies",
+   "question": "What should you know about verbal analogies?"
+  },
+  {
+   "id": "syllogisms-deduction",
+   "title": "Syllogisms & Deduction",
+   "question": "What should you know about syllogisms & deduction?"
+  },
+  {
+   "id": "reasoning-puzzles",
+   "title": "Reasoning Puzzles",
+   "question": "What should you know about reasoning puzzles?"
+  },
+  {
+   "id": "quantitative-reasoning",
+   "title": "Quantitative Reasoning",
+   "question": "What should you know about quantitative reasoning?"
+  },
+  {
+   "id": "spatial-pattern-reasonin",
+   "title": "Spatial & Pattern Reasoning",
+   "question": "What should you know about spatial & pattern reasoning?"
+  },
+  {
+   "id": "iq-test-strategy",
+   "title": "IQ Test Strategy",
+   "question": "What should you know about iq test strategy?"
+  }
+ ]
+}

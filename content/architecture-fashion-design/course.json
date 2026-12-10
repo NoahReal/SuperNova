@@ -1,0 +1,52 @@
+{
+ "id": "architecture-fashion-design",
+ "title": "Architecture, Fashion & Design",
+ "promise": "Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.",
+ "accent": "#8a3f5a",
+ "group": "Culture",
+ "order": 8123,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "architecture-styles",
+   "title": "Architecture Styles",
+   "question": "What should you know about architecture styles?"
+  },
+  {
+   "id": "architects",
+   "title": "Architects",
+   "question": "What should you know about architects?"
+  },
+  {
+   "id": "world-landmarks",
+   "title": "World Landmarks",
+   "question": "What should you know about world landmarks?"
+  },
+  {
+   "id": "seven-wonders",
+   "title": "Seven Wonders",
+   "question": "What should you know about seven wonders?"
+  },
+  {
+   "id": "fashion",
+   "title": "Fashion",
+   "question": "What should you know about fashion?"
+  },
+  {
+   "id": "fashion-eras",
+   "title": "Fashion Eras",
+   "question": "What should you know about fashion eras?"
+  },
+  {
+   "id": "design",
+   "title": "Design",
+   "question": "What should you know about design?"
+  },
+  {
+   "id": "styles-why-they-happened",
+   "title": "Styles & Why They Happened",
+   "question": "What should you know about styles & why they happened?"
+  }
+ ]
+}

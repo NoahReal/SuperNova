@@ -1,0 +1,133 @@
+---
+id: players-legends-10
+title: Rose Lavelle, Naomi Girma and 31 more
+unit: players-legends
+visuals: cmap:Rose Lavelle ; Naomi Girma ; Alex Morgan ; Megan Rapinoe ; Salma Paralluelo ; Patri Guijarro ; Irene Paredes ; Caroline Graham Hansen | map:Netherlands ; Canada | links
+builds_on: players-legends-9
+---
+
+## The basic idea
+
+Rose Lavelle: Creative US midfielder who scored in the 2019 World Cup final.
+
+Naomi Girma: US centre-back who became the first $1M transfer in women's football when joining Chelsea in 2025.
+
+Alex Morgan: US striker, two-time World Cup winner and global icon of the women's game, retired in 2024.
+
+Megan Rapinoe: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist.
+
+Salma Paralluelo: Spanish forward and former track athlete who won the 2023 World Cup Young Player award.
+
+Patri Guijarro: Spanish holding midfielder at Barcelona.
+
+Irene Paredes: Spanish centre-back and World Cup winner.
+
+Caroline Graham Hansen: Norwegian winger at Barcelona and one of the best dribblers in the women's game.
+
+Ada Hegerberg: Norwegian striker and the first women's Ballon d'Or winner (2018), Lyon's record scorer.
+
+Kadidiatou Diani: French winger known for speed and goals.
+
+Wendie Renard: French centre-back and long-time Lyon captain with eight Champions League titles.
+
+Marie-Antoinette Katoto: French striker and one of PSG's all-time top scorers.
+
+Grace Geyoro: French midfielder who became the world's most expensive women's player when joining London City Lionesses in 2025.
+
+Lea Schüller: German striker at Bayern Munich.
+
+Giulia Gwinn: German right-back and captain.
+
+Lena Oberdorf: German defensive midfielder, the 2019 World Cup's best young player.
+
+Melchie Dumornay: Haitian attacking midfielder at Lyon, one of the game's brightest young talents.
+
+## More to know
+
+Tabitha Chawinga: Malawian striker who won the 2024 NWSL MVP and Golden Boot.
+
+Khadija Shaw: Jamaican striker known as "Bunny," Man City's prolific scorer and multiple WSL Golden Boot winner.
+
+Marta: Brazilian forward, six-time FIFA World Player of the Year, and the top scorer in World Cup history.
+
+Vivianne Miedema: Dutch striker, the Netherlands' all-time top scorer.
+
+Lieke Martens: Dutch winger who was Player of the Tournament at the Netherlands' 2017 Euro win.
+
+Fridolina Rolfö: Swedish forward who scored the winning goal in Barcelona's 2023 Champions League final comeback.
+
+Stina Blackstenius: Swedish striker who scored the winner in Arsenal's 2025 Champions League final.
+
+Yui Hasegawa: Japanese midfielder known for intelligence and passing.
+
+Jessie Fleming: Canadian midfielder who scored key penalties in Canada's Olympic gold run at Tokyo 2020.
+
+Kadeisha Buchanan: Canadian centre-back with multiple Champions League titles at Lyon.
+
+Vanessa Gilles: Canadian centre-back who has played for Lyon.
+
+Ashley Lawrence: Canadian full-back and Olympic champion.
+
+Kailen Sheridan: Canadian goalkeeper and NWSL Goalkeeper of the Year.
+
+Adriana Leon: Canadian forward and Olympic champion.
+
+Christine Sinclair: Canadian icon and the all-time leading international goalscorer in men's or women's football (190 goals). Olympic gold medalist in 2021.
+
+Pelé: Brazilian forward and the only player to win three World Cups (1958, 1962, 1970). Santos legend and football's first global superstar.
+
+## Questions
+
+Type: short
+Q: Which players & legend fits this description: Creative US midfielder who scored in the 2019 World Cup final.
+A: Rose Lavelle
+Choices: Ronaldinho ; Phil Foden
+
+Type: short
+Q: Which players & legend fits this description: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist.
+A: Megan Rapinoe
+Choices: Rafael Márquez ; Evan Ferguson
+
+Type: short
+Q: Which players & legend fits this description: Spanish centre-back and World Cup winner.
+A: Irene Paredes
+Choices: Jordan Pickford ; Sergio Busquets
+
+Type: short
+Q: Which players & legend fits this description: French winger known for speed and goals.
+A: Kadidiatou Diani
+Choices: Luís Figo ; Nicolás Otamendi
+
+Type: short
+Q: Which players & legend fits this description: German striker at Bayern Munich.
+A: Lea Schüller
+Choices: Lothar Matthäus ; Robin van Persie
+
+Type: short
+Q: Which players & legend fits this description: Haitian attacking midfielder at Lyon, one of the game's brightest young talents.
+A: Melchie Dumornay
+Choices: Lionel Scaloni ; Bryan Mbeumo
+
+Type: short
+Q: Which players & legend fits this description: Brazilian forward, six-time FIFA World Player of the Year, and the top scorer in World Cup history.
+A: Marta
+Choices: Leah Williamson ; Ibrahima Konaté
+
+Type: short
+Q: Which players & legend fits this description: Swedish striker who scored the winner in Arsenal's 2025 Champions League final.
+A: Stina Blackstenius
+Choices: Vivianne Miedema ; Jürgen Klopp
+
+Type: short
+Q: Which players & legend fits this description: Canadian centre-back with multiple Champions League titles at Lyon.
+A: Kadeisha Buchanan
+Choices: Leandro Trossard ; Ederson
+
+Type: short
+Q: Which players & legend fits this description: Canadian goalkeeper and NWSL Goalkeeper of the Year.
+A: Kailen Sheridan
+Choices: Wendie Renard ; Rasmus Højlund
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (Rose Lavelle, Naomi Girma, Alex Morgan, Megan Rapinoe).
+Model: Rose Lavelle: Creative US midfielder who scored in the 2019 World Cup final. Naomi Girma: US centre-back who became the first $1M transfer in women's football when joining Chelsea in 2025. Alex Morgan: US striker, two-time World Cup winner and global icon of the women's game, retired in 2024.

@@ -1,0 +1,37 @@
+{
+ "id": "psychology-cognitive-science",
+ "title": "Psychology & Cognitive Science",
+ "promise": "How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.",
+ "accent": "#5b4a7a",
+ "group": "Humanities",
+ "order": 3205,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "memory-learning",
+   "title": "Memory & Learning",
+   "question": "What should you know about memory & learning?"
+  },
+  {
+   "id": "thinking-bias",
+   "title": "Thinking & Bias",
+   "question": "What should you know about thinking & bias?"
+  },
+  {
+   "id": "motivation-emotion-devel",
+   "title": "Motivation, Emotion & Development",
+   "question": "What should you know about motivation, emotion & development?"
+  },
+  {
+   "id": "research-methods-social",
+   "title": "Research Methods & Social Psychology",
+   "question": "What should you know about research methods & social psychology?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

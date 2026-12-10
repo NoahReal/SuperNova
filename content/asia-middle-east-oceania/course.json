@@ -1,0 +1,32 @@
+{
+ "id": "asia-middle-east-oceania",
+ "title": "Asia, Middle East & Oceania",
+ "promise": "Regions, economies, chokepoints and cultures of Asia and the Pacific.",
+ "accent": "#2f5d7c",
+ "group": "Geography",
+ "order": 1177,
+ "timeline": false,
+ "imported": true,
+ "units": [
+  {
+   "id": "asia-the-pacific",
+   "title": "Asia & the Pacific",
+   "question": "What should you know about asia & the pacific?"
+  },
+  {
+   "id": "deep-dive-regions-featur",
+   "title": "Deep Dive: Regions & Features",
+   "question": "What should you know about deep dive: regions & features?"
+  },
+  {
+   "id": "deep-dive-more-region",
+   "title": "Deep Dive: More Region",
+   "question": "What should you know about deep dive: more region?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  }
+ ]
+}

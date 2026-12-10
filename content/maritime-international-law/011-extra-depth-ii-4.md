@@ -1,0 +1,103 @@
+---
+id: extra-depth-ii-4
+title: CIF, P and I and 5 more
+unit: extra-depth-ii
+visuals: cmap:CIF ; P and I ; Limitation ; Collision regs ; Right of visit ; Blockade ; Freedom of navigation | map:China | links
+builds_on: extra-depth-ii-3
+---
+
+## The basic idea
+
+What does CIF include? Cost, insurance and freight to destination port.
+
+What are P and I clubs? Mutual insurers covering shipowners' liabilities.
+
+What is limitation of liability? Shipowners can cap claims by tonnage.
+
+What are COLREGS? Rules to prevent collisions at sea.
+
+What is right of visit? Warships may board suspect vessels on the high seas.
+
+What is a naval blockade? Preventing ships from entering or leaving ports.
+
+What is FONOP? Operations asserting navigation rights.
+
+## How it works
+
+CIF: Seller pays.
+
+P and I: Insurance.
+
+Limitation: Convention.
+
+Collision regs: Navigation.
+
+Right of visit: Pirates.
+
+Blockade: War.
+
+Freedom of navigation: South China Sea.
+
+## Watch out for
+
+CIF: Buyer.
+
+P and I: Banks.
+
+Limitation: Unlimited.
+
+Collision regs: Trade.
+
+Right of visit: Always.
+
+Blockade: Peace.
+
+Freedom of navigation: Trade.
+
+## Questions
+
+Type: recall
+Q: What does CIF include?
+A: Cost, insurance and freight to destination port.
+Choices: Free on board, risk passes when goods are loaded. ; The right of ships to pass through territorial seas peacefully.
+Why: Seller pays. Buyer.
+
+Type: short
+Q: What are P and I clubs?
+A: Mutual insurers covering shipowners' liabilities.
+Choices: Practice accepted as law by states. ; Illegal, unreported and unregulated fishing.
+Why: Insurance. Banks.
+
+Type: short
+Q: What is limitation of liability?
+A: Shipowners can cap claims by tonnage.
+Choices: Illegal, unreported and unregulated fishing. ; A convention preventing pollution from ships.
+Why: Convention. Unlimited.
+
+Type: short
+Q: What are COLREGS?
+A: Rules to prevent collisions at sea.
+Choices: A convention preventing pollution from ships. ; Waters beyond national jurisdiction.
+Why: Navigation. Trade.
+
+Type: recall
+Q: What is right of visit?
+A: Warships may board suspect vessels on the high seas.
+Choices: A document acknowledging cargo receipt and its terms. ; Preventing ships from entering or leaving ports.
+Why: Pirates. Always.
+
+Type: recall
+Q: What is a naval blockade?
+A: Preventing ships from entering or leaving ports.
+Choices: Cost, insurance and freight to destination port. ; The International Tribunal for the Law of the Sea.
+Why: War. Peace.
+
+Type: short
+Q: What is FONOP?
+A: Operations asserting navigation rights.
+Choices: Regional bodies manage shared fish stocks. ; Shipowners can cap claims by tonnage.
+Why: South China Sea. Trade.
+
+Type: explain
+Q: In two to four sentences of your own, explain the main ideas of this lesson (CIF, P and I, Limitation, Collision regs).
+Model: What does CIF include? Cost, insurance and freight to destination port. What are P and I clubs? Mutual insurers covering shipowners' liabilities. What is limitation of liability? Shipowners can cap claims by tonnage.
