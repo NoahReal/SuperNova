@@ -1,6 +1,7 @@
 ---
 id: arg
 title: Arguments: premises & conclusions
+when: -350 | Aristotle onward
 unit: clear
 builds_on: q
 visuals: photo:Organon | links
@@ -32,16 +33,22 @@ Type: short
 Q: "Since the roads are wet, it must have rained." What is the conclusion?
 A: It must have rained
 Choices: The roads are wet ; Roads get wet
+Also: it rained
+Why: "Must" and the structure show the conclusion; the wet roads are the reason given for it.
 
 Type: short
 Q: "Taxes should be cut because they slow growth." What hidden premise is needed?
 A: We should do what speeds growth
 Choices: Taxes exist ; Growth is measurable
+Also: growth is good ; we should speed up growth
+Why: To get from "taxes slow growth" to "cut taxes" you need the unstated premise that growth is what we should aim for.
 
 Type: short
 Q: Which word usually signals a premise?
 A: because
 Choices: therefore ; so
+Also: since ; given that
+Why: "Because", "since" and "given that" introduce reasons; "so" and "therefore" introduce conclusions.
 
 Type: explain
 Q: In two to four sentences of your own: arguments: premises & conclusions. What is it, and why does it matter?

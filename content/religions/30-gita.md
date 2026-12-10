@@ -1,6 +1,7 @@
 ---
 id: gita
 title: The epics and the Bhagavad Gita
+when: -300 | c. 400 BCE-400 CE
 unit: india
 builds_on: karma, reading
 visuals: photo:Bhagavad Gita | links
@@ -30,16 +31,20 @@ Type: short
 Q: In the Gita, who teaches Arjuna?
 A: Krishna
 Choices: Rama ; Vyasa ; Shiva
+Why: Krishna, serving as Arjuna's charioteer, reveals himself as God and teaches him on the battlefield of Kurukshetra.
 
 Type: short
 Q: Karma yoga means…
 A: acting without attachment to the results
 Choices: devotion through song ; temple ritual ; renouncing all action
+Also: acting without attachment ; selfless action
+Why: Karma yoga: do your duty fully, but give up attachment to its results.
 
 Type: short
 Q: Who abducts Sita in the Ramayana?
 A: Ravana
 Choices: Hanuman ; Arjuna ; Krishna
+Why: The demon king Ravana carries Sita to Lanka; Rama rescues her with Hanuman's help.
 
 Type: explain
 Q: In two to four sentences of your own: the epics and the Bhagavad Gita. What is it, and why does it matter?

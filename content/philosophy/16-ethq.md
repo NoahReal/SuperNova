@@ -1,6 +1,7 @@
 ---
 id: ethq
 title: Ethics: how should we live?
+when: -400 | Ancient to today
 unit: ethics
 builds_on: socr
 visuals: photo:Golden Rule | links
@@ -32,16 +33,21 @@ Type: short
 Q: Judging an act only by its outcomes is…
 A: consequentialism
 Choices: deontology ; virtue ethics
+Also: utilitarianism
+Why: Consequentialism judges acts by their results; utilitarianism is its best-known form.
 
 Type: short
 Q: "What would a wise and caring person do?" is the question of…
 A: virtue ethics
 Choices: utilitarianism ; social contract theory
+Why: Virtue ethics asks what a person of good character would do, rather than which rule or outcome applies.
 
 Type: recall
 Q: Metaethics asks…
 A: whether moral claims can be true and what they mean
 Choices: which charity to give to ; how laws are passed
+Also: whether moral claims can be true ; the nature of morality
+Why: Metaethics asks what moral claims mean and whether they can be true at all.
 
 Type: explain
 Q: In two to four sentences of your own: ethics: how should we live?. What is it, and why does it matter?

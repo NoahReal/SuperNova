@@ -1,6 +1,7 @@
 ---
 id: epis
 title: Knowledge: what can we know?
+when: -369 | Plato to Gettier (1963)
 unit: knowledge
 builds_on: arg
 visuals: photo:Plato's Academy mosaic | links
@@ -32,16 +33,22 @@ Type: short
 Q: The classic analysis of knowledge is…
 A: justified true belief
 Choices: strong feeling of certainty ; what experts agree on
+Also: justified true belief ; JTB
+Why: From Plato's Theaetetus: you know something if you believe it, it is true, and you are justified in believing it.
 
 Type: recall
 Q: You read a stopped clock that happens to show the right time. This is a…
 A: Gettier case: true justified belief that is still luck
 Choices: case of perfect knowledge ; false belief
+Also: Gettier case ; Gettier problem
+Why: Your belief is true and justified, yet it is only luck that it is true: Gettier's challenge to the classic definition.
 
 Type: short
 Q: Empiricists hold that knowledge comes mainly from…
 A: experience and the senses
 Choices: pure reason ; divine revelation
+Also: experience ; the senses
+Why: Empiricists like Locke and Hume hold that ideas and knowledge come from sense experience.
 
 Type: explain
 Q: In two to four sentences of your own: knowledge: what can we know?. What is it, and why does it matter?

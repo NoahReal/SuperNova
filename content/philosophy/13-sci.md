@@ -1,6 +1,7 @@
 ---
 id: sci
 title: Philosophy of science: Popper & Kuhn
+when: 1934 | 1934-1962
 unit: knowledge
 builds_on: induct, emp
 visuals: photo:Copernican heliocentrism | links
@@ -32,16 +33,22 @@ Type: recall
 Q: According to Popper, a theory is scientific if…
 A: it could in principle be proven false
 Choices: many experts believe it ; it has been proven true
+Also: falsifiable ; it could be falsified
+Why: For Popper a scientific theory makes risky predictions that observation could show to be false.
 
 Type: short
 Q: Kuhn called a shift like Newton to Einstein a…
 A: paradigm shift
 Choices: falsification ; category error
+Also: paradigm shift ; scientific revolution
+Why: Kuhn called such a change a paradigm shift: the whole framework of a science changes.
 
 Type: short
 Q: "Everything happens for a reason, whatever happens" fails Popper's test because…
 A: no possible observation could refute it
 Choices: it is false ; it is too complicated
+Also: unfalsifiable ; it cannot be falsified
+Why: A claim compatible with every possible outcome predicts nothing, so it is unfalsifiable.
 
 Type: explain
 Q: In two to four sentences of your own: philosophy of science: Popper & Kuhn. What is it, and why does it matter?

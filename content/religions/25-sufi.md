@@ -1,6 +1,7 @@
 ---
 id: sufi
 title: Sufism: Islamic mysticism
+when: 1270 | 8th-13th centuries
 unit: islam
 builds_on: law
 visuals: photo:Mevlevi Order | links
@@ -29,16 +30,22 @@ Type: recall
 Q: Dhikr is…
 A: remembrance of God through repeated phrases
 Choices: a pilgrimage ; a tax ; Islamic law
+Also: remembrance of God ; remembrance
+Why: Dhikr means remembrance: repeating God's names or phrases, alone or together, to keep God in mind.
 
 Type: short
 Q: Which order is linked to Rumi?
 A: Mevlevi (whirling dervishes)
 Choices: Naqshbandi ; Qadiri ; Chishti
+Also: Mevlevi ; whirling dervishes
+Why: Rumi's followers founded the Mevlevi order in Konya, known for the whirling prayer called the sema.
 
 Type: short
 Q: Who said "I am the Truth" and was executed in 922?
 A: Al-Hallaj
 Choices: Rabia ; Rumi ; Ibn Arabi
+Also: Hallaj
+Why: Al-Hallaj's ecstatic claim was taken as blasphemy and he was executed in Baghdad in 922.
 
 Type: explain
 Q: In two to four sentences of your own: sufism: Islamic mysticism. What is it, and why does it matter?

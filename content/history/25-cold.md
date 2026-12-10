@@ -1,6 +1,7 @@
 ---
 id: cold
 title: The Cold War & decolonisation
+when: 1947 | 1947-1991
 unit: modern
 builds_on: ww2
 visuals: photo:Berlin Wall | links
@@ -32,15 +33,20 @@ Type: recall
 Q: What stopped the superpowers fighting each other directly?
 A: Nuclear deterrence (mutually assured destruction)
 Choices: The UN banned war ; They were allies
+Also: nuclear weapons ; MAD ; mutually assured destruction ; nuclear deterrence
+Why: Both sides could destroy each other with nuclear weapons, so direct war meant mutual destruction.
 
 Type: order
 Q: Put these in order (earliest first).
 Items: NATO founded ; Cuban Missile Crisis ; Fall of the Berlin Wall ; USSR dissolves
+Why: NATO 1949, the Cuban Missile Crisis 1962, the Berlin Wall fell 1989, and the USSR dissolved in 1991.
 
 Type: recall
 Q: Why did decolonisation speed up after WWII?
 A: European powers were weakened and independence movements stronger
 Choices: Colonies were sold ; The Cold War ended
+Also: European powers were weakened
+Why: The war weakened Britain and France, and independence movements in India, Africa and Asia grew stronger.
 
 Type: explain
 Q: In two to four sentences of your own: the Cold War & decolonisation. What is it, and why does it matter?

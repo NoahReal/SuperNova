@@ -1,6 +1,7 @@
 ---
 id: arist
 title: Aristotle: logic, causes & virtue
+when: -340 | 384-322 BC
 unit: greeks
 builds_on: plato, valid
 visuals: photo:Nicomachean Ethics | links
@@ -32,16 +33,22 @@ Type: short
 Q: For a statue, the sculptor is which of Aristotle's causes?
 A: efficient cause
 Choices: material cause ; final cause
+Also: efficient
+Why: The efficient cause is what brings a thing about; the sculptor shapes the marble (material) into a form (formal) for a purpose (final).
 
 Type: short
 Q: In Aristotle's ethics, courage is the mean between…
 A: cowardice and recklessness
 Choices: fear and hope ; pride and shame
+Also: cowardice and rashness
+Why: Each virtue is a mean between two vices: too little courage is cowardice, too much is recklessness.
 
 Type: short
 Q: Aristotle's word for the goal of a good life is…
 A: eudaimonia (flourishing)
 Choices: ataraxia (calm) ; nirvana
+Also: eudaimonia ; flourishing
+Why: Eudaimonia means flourishing, living and doing well, not just feeling happy.
 
 Type: explain
 Q: In two to four sentences of your own: aristotle: logic, causes & virtue. What is it, and why does it matter?

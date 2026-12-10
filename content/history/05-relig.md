@@ -1,6 +1,7 @@
 ---
 id: relig
 title: World religions spread
+when: 380 | 500 BC-700 AD
 unit: faith
 builds_on: rome
 visuals: photo:Silk Road | links
@@ -33,15 +34,20 @@ Type: short
 Q: When did Christianity become the Roman state religion?
 A: 380
 Choices: 33 ; 800
+Also: 380 AD ; 380 CE
+Why: Theodosius I's Edict of Thessalonica (380) made Nicene Christianity the official religion of the empire.
 
 Type: short
 Q: How did Buddhism mainly reach China?
 A: Along the Silk Road trade routes
 Choices: Through Roman conquest ; By sea from Europe
+Also: the Silk Road ; trade routes
+Why: Monks and merchants carried Buddhism from India through Central Asia along the Silk Road from the 1st century AD.
 
 Type: order
 Q: Put these founders in order (earliest first).
 Items: The Buddha ; Jesus ; Muhammad
+Why: The Buddha lived around the 5th century BC, Jesus in the 1st century AD, and Muhammad from 570 to 632 AD.
 
 Type: explain
 Q: In two to four sentences of your own: world religions spread. What is it, and why does it matter?

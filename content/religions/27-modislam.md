@@ -1,6 +1,7 @@
 ---
 id: modislam
 title: Modern Islam
+when: 1924 | 1798-today
 unit: islam
 builds_on: empires, law
 visuals: photo:Sultan Ahmed Mosque | links
@@ -29,16 +30,20 @@ Type: short
 Q: When was the Ottoman caliphate abolished?
 A: 1924
 Choices: 1453 ; 1798 ; 1979
+Why: The Turkish Republic under Atatürk abolished the caliphate in 1924.
 
 Type: short
 Q: Which country has the largest Muslim population?
 A: Indonesia
 Choices: Egypt ; Saudi Arabia ; Iran
+Why: Indonesia has about 240 million Muslims; only about a fifth of the world's Muslims are Arab.
 
 Type: short
 Q: The Muslim Brotherhood was founded in…
 A: 1928, Egypt
 Choices: 1258, Baghdad ; 1744, Arabia ; 1979, Iran
+Also: 1928 ; Egypt
+Why: Hassan al-Banna founded the Muslim Brotherhood in Egypt in 1928.
 
 Type: explain
 Q: In two to four sentences of your own: modern Islam. What is it, and why does it matter?

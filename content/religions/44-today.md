@@ -1,6 +1,7 @@
 ---
 id: today
 title: Religion in the modern world
+when: 2026 | Today
 unit: today
 builds_on: modchr, modislam, jewmod, hindutrad
 visuals: photo:Religion by country | links
@@ -28,16 +29,21 @@ Type: short
 Q: Which religion has the youngest population and is projected to grow fastest?
 A: Islam
 Choices: Judaism ; Buddhism ; Shinto
+Why: Muslims have the youngest median age and highest fertility of the major religious groups, so Islam is projected to grow fastest.
 
 Type: short
 Q: Where is Christianity growing fastest?
 A: Sub-Saharan Africa
 Choices: Scandinavia ; Japan ; Western Europe
+Also: Africa
+Why: Sub-Saharan Africa is now home to more Christians than any other region, while Europe secularises.
 
 Type: recall
 Q: Which document made religious freedom a human right in 1948?
 A: The Universal Declaration of Human Rights
 Choices: Nostra Aetate ; The Peace of Westphalia ; The Edict of Milan
+Also: Universal Declaration of Human Rights ; UDHR
+Why: Article 18 of the UN's Universal Declaration of Human Rights (1948) protects freedom of thought, conscience and religion.
 
 Type: explain
 Q: In two to four sentences of your own: religion in the modern world. What is it, and why does it matter?

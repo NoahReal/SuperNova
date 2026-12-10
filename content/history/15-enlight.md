@@ -1,6 +1,7 @@
 ---
 id: enlight
 title: The Enlightenment
+when: 1750 | c. 1680-1800
 unit: rebirth
 builds_on: sciRev, reform
 visuals: photo:Encyclopédie | links
@@ -33,16 +34,21 @@ Type: short
 Q: Who proposed separation of powers?
 A: Montesquieu
 Choices: Voltaire ; Hobbes
+Why: Montesquieu's Spirit of the Laws (1748) argued that dividing legislative, executive and judicial power protects liberty.
 
 Type: recall
 Q: What linked the Scientific Revolution to the Enlightenment?
 A: Confidence that reason could improve society as it had explained nature
 Choices: Both were led by the Church ; Nothing
+Also: reason ; confidence in reason
+Why: If reason could explain the heavens, thinkers asked, why not use it to reform government, law and religion?
 
 Type: short
 Q: Adam Smith's Wealth of Nations is mainly about…
 A: markets and the division of labour
 Choices: religious tolerance ; the rights of kings
+Also: markets ; division of labour ; free trade
+Why: Smith argued that specialisation and free exchange make nations rich, guided as if by an "invisible hand".
 
 Type: explain
 Q: In two to four sentences of your own: the Enlightenment. What is it, and why does it matter?

@@ -1,6 +1,7 @@
 ---
 id: contract
 title: Social contract: Hobbes, Locke, Rousseau
+when: 1651 | 1651-1762
 unit: society
 builds_on: ethq, plato
 visuals: photo:Leviathan (Hobbes book) | links
@@ -33,15 +34,20 @@ Type: short
 Q: Who described life without government as "nasty, brutish, and short"?
 A: Hobbes
 Choices: Locke ; Rousseau
+Also: Thomas Hobbes
+Why: Hobbes's Leviathan (1651) said that without government life is solitary, poor, nasty, brutish and short.
 
 Type: recall
 Q: Locke's idea most visible in the US Declaration of Independence is…
 A: natural rights and the right to replace a government that violates them
 Choices: absolute monarchy ; the general will
+Also: natural rights ; right to revolution
+Why: The Declaration's "life, liberty and the pursuit of happiness" and right to alter government come from Locke.
 
 Type: order
 Q: Put these works in order (earliest first).
 Items: Hobbes, Leviathan (1651) ; Locke, Two Treatises (1689) ; Rousseau, The Social Contract (1762)
+Why: Leviathan 1651, Two Treatises 1689, The Social Contract 1762.
 
 Type: explain
 Q: In two to four sentences of your own: social contract: Hobbes, Locke, Rousseau. What is it, and why does it matter?

@@ -1,6 +1,7 @@
 ---
 id: emp
 title: Empiricism: Locke, Berkeley, Hume
+when: 1689 | 1689-1739
 unit: knowledge
 builds_on: skep
 visuals: photo:An Essay Concerning Human Understanding | links
@@ -32,15 +33,20 @@ Type: short
 Q: Locke said the mind at birth is…
 A: a blank slate
 Choices: full of innate ideas ; identical to the brain
+Also: blank slate ; tabula rasa
+Why: Locke's tabula rasa: we are born with no innate ideas; experience writes on the mind.
 
 Type: recall
 Q: What did Hume say we never directly observe?
 A: Causation itself, only one thing following another
 Choices: Colours ; Our own feelings
+Also: causation ; cause and effect
+Why: We see one billiard ball hit another and the second move, but never the causal connection itself.
 
 Type: order
 Q: Put these thinkers in chronological order (earliest first).
 Items: Descartes ; Locke ; Hume ; Kant
+Why: Descartes (born 1596), Locke (1632), Hume (1711), Kant (1724).
 
 Type: explain
 Q: In two to four sentences of your own: empiricism: Locke, Berkeley, Hume. What is it, and why does it matter?

@@ -1,6 +1,7 @@
 ---
 id: print
 title: The printing press
+when: 1450 | c. 1450
 unit: rebirth
 builds_on: renaiss
 visuals: photo:Gutenberg Bible | links
@@ -32,16 +33,22 @@ Type: recall
 Q: Why did printing matter for the Reformation?
 A: Luther's ideas spread faster than the Church could suppress them
 Choices: It printed Bibles in Latin only ; It was banned
+Also: ideas spread fast ; spread ideas quickly
+Why: Printed pamphlets carried Luther's ideas across Germany within weeks, too fast to burn them all.
 
 Type: short
 Q: Gutenberg's press appeared around…
 A: 1440
 Choices: 1215 ; 1610
+Also: 1450 ; 1440s ; around 1450
+Why: Gutenberg was printing in Mainz by about 1440-1450; his Bible was finished by 1455.
 
 Type: recall
 Q: Why did printing help science?
 A: Identical copies let others check and build on exact results
 Choices: It made experiments cheaper ; It replaced universities
+Also: identical copies ; accurate copies
+Why: Exact identical copies of tables and diagrams let scientists check and build on each other's results.
 
 Type: explain
 Q: In two to four sentences of your own: the printing press. What is it, and why does it matter?

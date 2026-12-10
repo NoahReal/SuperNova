@@ -1,6 +1,7 @@
 ---
 id: skep
 title: Descartes & radical doubt
+when: 1641 | 1641
 unit: knowledge
 builds_on: epis, induct
 visuals: photo:Meditations on First Philosophy | links
@@ -32,16 +33,21 @@ Type: short
 Q: What did Descartes think could not be doubted?
 A: That he himself exists while thinking
 Choices: That the physical world exists ; That maths is true
+Also: that he exists ; cogito ; I think therefore I am
+Why: Even if he is deceived about everything else, he must exist to be deceived: I think, therefore I am.
 
 Type: short
 Q: The evil demon thought experiment is used to…
 A: doubt even the most basic beliefs
 Choices: prove God exists ; explain dreams
+Also: doubt everything ; radical doubt
+Why: Imagining a powerful deceiver lets Descartes doubt even mathematics, to find what survives all doubt.
 
 Type: short
 Q: Descartes is usually classed as a…
 A: rationalist
 Choices: empiricist ; utilitarian
+Why: Descartes trusted reason over the senses as the source of certain knowledge, which makes him a rationalist.
 
 Type: explain
 Q: In two to four sentences of your own: descartes & radical doubt. What is it, and why does it matter?

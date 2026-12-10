@@ -758,5 +758,109 @@
   "link": "https://commons.wikimedia.org/wiki/File:Varanasiganga.jpg",
   "w": 330,
   "h": 217
+ },
+ "history/civilrights": {
+  "src": "img/history/civilrights.webp",
+  "alt": "Lincoln Memorial",
+  "credit": "Martin Falbisoner · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG",
+  "w": 960,
+  "h": 415
+ },
+ "history/africa": {
+  "src": "img/history/africa.webp",
+  "alt": "Great Mosque of Djenné",
+  "credit": "Ruud Zwart · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+  "w": 960,
+  "h": 638
+ },
+ "history/ottoman": {
+  "src": "img/history/ottoman.webp",
+  "alt": "Topkapı Palace",
+  "credit": "Carlos Delgado · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg",
+  "w": 500,
+  "h": 250
+ },
+ "history/asia": {
+  "src": "img/history/asia.webp",
+  "alt": "Terracotta Army",
+  "credit": "xiquinhosilva · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
+  "w": 960,
+  "h": 636
+ },
+ "history/americas": {
+  "src": "img/history/americas.webp",
+  "alt": "Machu Picchu",
+  "credit": "Draceane · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "history/slavery": {
+  "src": "img/history/slavery.webp",
+  "alt": "Wedgwood anti-slavery medallion",
+  "credit": "Josiah Wedgwood · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Antislavery_medallion_-_MET_08.242.jpg",
+  "w": 720,
+  "h": 960
+ },
+ "history/russrev": {
+  "src": "img/history/russrev.webp",
+  "alt": "Winter Palace",
+  "credit": "Godot13 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Winter_Palace_%28crop%29.jpg",
+  "w": 960,
+  "h": 570
+ },
+ "history/byzantium": {
+  "src": "img/history/byzantium.webp",
+  "alt": "Hagia Sophia",
+  "credit": "Adli Wahid · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
+  "w": 960,
+  "h": 580
+ },
+ "philosophy/language": {
+  "src": "img/philosophy/language.webp",
+  "alt": "Vienna Circle",
+  "credit": "Institute Vienna Circle · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Eingang_Mathematisches_Kolloquium.TIF",
+  "w": 676,
+  "h": 960
+ },
+ "philosophy/god": {
+  "src": "img/philosophy/god.webp",
+  "alt": "The Creation of Adam",
+  "credit": "Michelangelo · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+  "w": 960,
+  "h": 436
+ },
+ "philosophy/medieval": {
+  "src": "img/philosophy/medieval.webp",
+  "alt": "Summa Theologica",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:SummaTheologiae.jpg",
+  "w": 500,
+  "h": 640
+ },
+ "philosophy/nietzsche": {
+  "src": "img/philosophy/nietzsche.webp",
+  "alt": "Thus Spoke Zarathustra",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Also_sprach_Zarathustra._Ein_Buch_f%C3%BCr_Alle_und_Keinen._In_drei_Theilen.jpg",
+  "w": 330,
+  "h": 508
+ },
+ "philosophy/east": {
+  "src": "img/philosophy/east.webp",
+  "alt": "Temple of Confucius, Qufu",
+  "credit": "kanegen · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%E6%9B%B2%E9%98%9C%E5%AD%94%E5%BB%9F%E5%A4%A7%E6%88%90%E6%AE%BF.jpg",
+  "w": 500,
+  "h": 332
  }
 }

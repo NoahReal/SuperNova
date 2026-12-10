@@ -101,14 +101,33 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
             item['why'] = why
             out_q.append(item)
         if len(out_q) < 3: errors.append(f'{name}: needs at least 3 questions')
-        lessons.append({'id': lid, 'title': meta.get('title'), 'unit': meta.get('unit'), 'pre': pre, 'sections': sections, 'questions': out_q,
+        when = meta.get('when', '')
+        wy, _, wl = when.partition('|')
+        if not when: errors.append(f'{name}: missing when (year | label) for the timeline')
+        lessons.append({'id': lid, 'when': {'y': int(wy.strip() or 0), 'label': wl.strip()}, 'title': meta.get('title'), 'unit': meta.get('unit'), 'pre': pre, 'sections': sections, 'questions': out_q,
                         'visuals': visuals, 'reference': meta.get('reference', ''), 'drills': [x.strip() for x in meta.get('drills', '').split(',') if x.strip()],
                         'bridge': meta.get('bridge', '')})
         seen.add(lid)
     ids = [l['id'] for l in lessons]
+    order = []
+    for l in lessons:
+        if not order or order[-1] != l['unit']:
+            if l['unit'] in order: errors.append(f'{cid}: lesson {l["id"]} returns to unit {l["unit"]} after another unit; keep each unit together')
+            order.append(l['unit'])
     for l in lessons:
         l['leads'] = [m['id'] for m in lessons if l['id'] in m['pre']]
     course['lessons'] = lessons
+    # people: link each person to the lessons whose text mentions them
+    pfile = os.path.join(cdir, 'people.json')
+    people = []
+    if os.path.exists(pfile):
+        texts = {l['id']: ' '.join(p for sct in l['sections'] for p in sct['p']) for l in lessons}
+        for pr in json.load(open(pfile, encoding='utf-8')):
+            pat = re.compile(r'\b' + re.escape(pr['find']) + r'\b')
+            hits = [lid2 for lid2, tx in texts.items() if pat.search(tx)]
+            if hits or cid != 'religions':
+                people.append({k: v for k, v in pr.items() if k != 'find'} | {'lessons': hits})
+    course['people'] = people
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
                   'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit']} for l in lessons],

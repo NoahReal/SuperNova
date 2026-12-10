@@ -1,6 +1,7 @@
 ---
 id: quran
 title: The Quran: structure, style and reading
+when: 650 | 610-650
 unit: islam
 builds_on: muhammad, reading
 visuals: photo:Birmingham Quran manuscript | links
@@ -30,16 +31,21 @@ Type: short
 Q: Roughly how are the surahs ordered after al-Fatiha?
 A: From longest to shortest
 Choices: By the prophet discussed ; Alphabetically ; In the order revealed
+Also: longest to shortest ; by length
+Why: After the short opening prayer, the long surahs come first and the short ones last, so the order is not the order of revelation.
 
 Type: short
 Q: Medinan surahs, compared with Meccan ones, more often contain…
 A: laws and rules for the community
 Choices: short poems on judgement only ; nothing about prophets ; no verses
+Also: laws ; rules for the community
+Why: In Medina Muhammad led a community and state, so Medinan surahs add laws on family, war and society.
 
 Type: short
 Q: Which caliph standardised the text of the Quran?
 A: Uthman
 Choices: Ali ; Abu Bakr ; Muawiya
+Why: Uthman (644-656) had a standard text copied and sent to the main cities, around 650.
 
 Type: explain
 Q: In two to four sentences of your own: the Quran: structure, style and reading. What is it, and why does it matter?

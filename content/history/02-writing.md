@@ -1,6 +1,7 @@
 ---
 id: writing
 title: Writing, law & the first states
+when: -3200 | c. 3200-1754 BC
 unit: first
 builds_on: agri
 visuals: photo:Code of Hammurabi | links
@@ -32,15 +33,20 @@ Type: short
 Q: What was early writing in Sumer mostly used for?
 A: Accounting: tracking goods and taxes
 Choices: Poetry ; Religious scripture
+Also: accounting ; record keeping ; tracking goods and taxes
+Why: The earliest Sumerian tablets list grain, livestock and debts; literature and law came later.
 
 Type: recall
 Q: Why did written law matter?
 A: Rules became fixed and public rather than up to a ruler's whim
 Choices: It ended punishment ; It made everyone equal
+Also: rules became fixed and public ; fixed public rules
+Why: Hammurabi's laws were carved in stone for anyone to see, so a judge or king could be held to them.
 
 Type: order
 Q: Put these in order (earliest first).
 Items: Farming begins ; Cuneiform writing ; Hammurabi's Code
+Why: Farming began about 10,000 BC, cuneiform about 3200 BC, and Hammurabi's Code about 1754 BC.
 
 Type: explain
 Q: In two to four sentences of your own: writing, law & the first states. What is it, and why does it matter?

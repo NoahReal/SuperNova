@@ -1,6 +1,7 @@
 ---
 id: what
 title: What religion is, and how to study it
+when: 1893 | Modern study, from 1800s
 unit: foundations
 visuals: photo:Religious studies | links
 ---
@@ -27,16 +28,20 @@ Type: short
 Q: Which of Ninian Smart's dimensions does a pilgrimage belong to most directly?
 A: Ritual
 Choices: Material culture only ; Doctrine ; Law
+Why: A pilgrimage is a set, repeated religious action, so it is ritual; it may also involve experience and community, but ritual is its main dimension.
 
 Type: recall
 Q: What is the difference between religious studies and theology?
 A: Religious studies describes religions without deciding which is true; theology reasons from within a faith
 Choices: They are the same ; Religious studies tries to disprove religion ; Theology studies only ancient religions
+Why: Religious studies stays neutral and compares traditions from outside; theology argues from inside a faith about what is true.
 
 Type: recall
 Q: An "emic" account is…
 A: how a tradition is understood by its own believers
 Choices: an account written by an outsider ; a legal ruling ; a scientific explanation
+Also: insider view ; the believer's view ; insider
+Why: Emic means the insider's view, in the believer's own terms; etic means the outsider's analytical view.
 
 Type: explain
 Q: In two to four sentences of your own: what religion is, and how to study it. What is it, and why does it matter?

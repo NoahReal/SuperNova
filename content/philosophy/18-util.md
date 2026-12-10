@@ -1,6 +1,7 @@
 ---
 id: util
 title: Utilitarianism
+when: 1789 | 1789-1863
 unit: ethics
 builds_on: ethq
 visuals: photo:Panopticon | links
@@ -32,16 +33,22 @@ Type: short
 Q: Utilitarianism judges acts by…
 A: their total effect on wellbeing
 Choices: whether they follow duty ; the actor's character
+Also: consequences ; happiness ; total wellbeing
+Why: Utilitarians add up the effects on everyone's wellbeing; the best act produces the most total good.
 
 Type: recall
 Q: A strong objection to act utilitarianism is that it could…
 A: justify harming an innocent person if it maximised wellbeing
 Choices: ignore consequences ; favour the rich
+Also: harming an innocent ; sacrificing the innocent
+Why: If killing one healthy patient to save five maximised wellbeing, act utilitarianism seems to require it.
 
 Type: short
 Q: Who founded classical utilitarianism?
 A: Jeremy Bentham and John Stuart Mill
 Choices: Kant and Hegel ; Plato and Aristotle
+Also: Bentham ; Mill ; Bentham and Mill
+Why: Jeremy Bentham founded it; John Stuart Mill refined it in Utilitarianism (1863).
 
 Type: explain
 Q: In two to four sentences of your own: utilitarianism. What is it, and why does it matter?

@@ -102,3 +102,23 @@ ol.biglist{padding-left:28px}ol.biglist li{padding:5px 0;border-bottom:1px solid
 .set{border-bottom:1px solid var(--line);padding:6px 0 18px}.set select{width:auto;margin-top:8px}.set input{margin:6px 0}
 .eyebrow,.check p.muted,.lesson .muted{font-family:var(--sans)}
 .lsec .linkbtn{font-size:13px;text-decoration:none;opacity:.75}.lsec .linkbtn:hover{opacity:1;text-decoration:underline}
+.when{margin-top:-6px}
+.secbar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:-4px}
+.fbk{font-size:13px;color:var(--mute)}.fbk button{background:none;border:none;color:var(--mute);font:13px var(--sans);cursor:pointer;text-decoration:underline;padding:0 2px}
+.people{margin:24px 0}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips a{border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;color:var(--ink);font-size:14px;background:var(--card)}
+ol.tl li.lessonrow{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:4px 0 4px 8px}ol.tl li.lessonrow.ok{border-left:4px solid var(--accent)}ol.tl li.ev{font-size:15px}
+.tabs span.muted{padding:6px 4px;font-size:14px}
+
+/* course picker: compact rows so every course and the start button fit on one screen */
+.picker{display:flex;flex-direction:column;gap:8px;margin:14px 0 18px}
+.hero:has(+.picker){margin-top:14px}.hero:has(+.picker) h1{margin-bottom:6px}.hero:has(+.picker) .lead{margin:0}
+.pick{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent,var(--line));border-radius:12px;padding:8px 16px 8px 8px;cursor:pointer;font:inherit;color:inherit}
+.pick:hover{border-color:var(--accent)}
+.pick img,.pick .ph{width:72px;height:72px;flex:none;border-radius:8px;object-fit:cover;background:var(--line)}
+.pick .pbody{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.pick .pbody b{font-family:var(--serif);font-size:1.15rem}
+.pick .pp{line-height:1.4}
+.pick .box{width:22px;height:22px;flex:none;border:2px solid var(--line);border-radius:6px}
+.pick.sel{outline:2px solid var(--accent);outline-offset:-1px}
+.pick.sel .box{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 3px var(--card)}
+@media (max-width:520px){.pick img,.pick .ph{width:64px;height:64px}.pick .pp{display:none}}

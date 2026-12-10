@@ -1,6 +1,7 @@
 ---
 id: protfam
 title: The Protestant family tree
+when: 1609 | 1517-1906
 unit: christianity
 builds_on: reform
 visuals: photo:Wittenberg | tree:Christianity | links
@@ -29,16 +30,21 @@ Type: short
 Q: Methodism grew out of which church?
 A: The Church of England
 Choices: Catholicism ; Anabaptism ; Lutheranism
+Also: Anglican ; Church of England ; Anglicanism
+Why: John Wesley was an Anglican priest; his followers became a separate church after his death, in America from 1784.
 
 Type: short
 Q: The Amish split from the Mennonites in…
 A: 1693
 Choices: 1830 ; 1906 ; 1517
+Why: Jakob Ammann wanted stricter shunning and separation; his followers became the Amish in 1693.
 
 Type: short
 Q: Which group emphasises speaking in tongues and began c. 1906?
 A: Pentecostals
 Choices: Quakers ; Presbyterians ; Lutherans
+Also: Pentecostalism
+Why: Pentecostalism grew from the Azusa Street Revival in Los Angeles (1906) and stresses baptism in the Spirit with tongues.
 
 Type: explain
 Q: In two to four sentences of your own: the Protestant family tree. What is it, and why does it matter?

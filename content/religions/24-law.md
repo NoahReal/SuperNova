@@ -1,6 +1,7 @@
 ---
 id: law
 title: Sharia, the law schools and theology
+when: 800 | 8th-11th centuries
 unit: islam
 builds_on: pillars, split
 visuals: photo:Al-Azhar Mosque | links
@@ -29,16 +30,22 @@ Type: short
 Q: Which Sunni law school is the most widespread?
 A: Hanafi
 Choices: Hanbali ; Shafi'i ; Maliki
+Also: Hanafi school
+Why: The Hanafi school, founded on Abu Hanifa's teaching, is followed in Turkey, Central and South Asia.
 
 Type: short
 Q: Qiyas means…
 A: reasoning by analogy
 Choices: pilgrimage ; consensus ; a chain of narrators
+Also: analogy
+Why: Qiyas extends a ruling to a new case that shares the same reason, for example from wine to other intoxicants.
 
 Type: short
 Q: Who wrote The Incoherence of the Philosophers?
 A: Al-Ghazali
 Choices: Ibn Sina ; Ibn Rushd ; Ibn Taymiyya
+Also: Ghazali
+Why: Al-Ghazali argued the philosophers' claims were incoherent; Ibn Rushd answered with The Incoherence of the Incoherence.
 
 Type: explain
 Q: In two to four sentences of your own: sharia, the law schools and theology. What is it, and why does it matter?

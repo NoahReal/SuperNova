@@ -1,6 +1,7 @@
 ---
 id: buddha
 title: The life of the Buddha
+when: -528 | c. 5th century BCE
 unit: buddhism
 builds_on: karma
 visuals: photo:Mahabodhi Temple | links
@@ -29,15 +30,19 @@ Type: short
 Q: Where did the Buddha attain enlightenment?
 A: Bodh Gaya
 Choices: Kushinagar ; Sarnath ; Lumbini
+Why: Siddhartha sat under the Bodhi tree at Bodh Gaya, in Bihar, India, until he woke to the truth.
 
 Type: short
 Q: The Middle Way lies between…
 A: luxury and extreme asceticism
 Choices: monks and laypeople ; life and death ; Hinduism and Islam
+Also: luxury and asceticism ; indulgence and asceticism
+Why: After trying both a prince's luxury and near-starvation, he taught the Middle Way between them.
 
 Type: order
 Q: Put the four sacred places in order of the Buddha's life
 Items: Lumbini (birth) ; Bodh Gaya (enlightenment) ; Sarnath (first sermon) ; Kushinagar (death)
+Why: Born in Lumbini, awakened at Bodh Gaya, first sermon at Sarnath, died at Kushinagar.
 
 Type: explain
 Q: In two to four sentences of your own: the life of the Buddha. What is it, and why does it matter?

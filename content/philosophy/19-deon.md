@@ -1,6 +1,7 @@
 ---
 id: deon
 title: Duty ethics (Kant)
+when: 1785 | 1785
 unit: ethics
 builds_on: ethq, kant
 visuals: photo:Königsberg Cathedral | links
@@ -32,16 +33,22 @@ Type: recall
 Q: Kant's categorical imperative asks whether…
 A: you could will your rule to be followed by everyone
 Choices: the act maximises happiness ; a virtuous person would do it
+Also: universalisability ; could it be a universal law
+Why: The first formula: act only on a rule you could will to become a universal law for everyone.
 
 Type: recall
 Q: Treating someone "merely as a means" means…
 A: using them for your goals without regard to their own consent and ends
 Choices: paying them a wage ; asking for help
+Also: using them as a tool ; using them without consent
+Why: Using someone merely as a means treats them as a tool, ignoring their own goals and consent.
 
 Type: short
 Q: Which modern idea draws most on Kant?
 A: Human dignity and universal rights
 Choices: Cost-benefit analysis ; Free-market pricing
+Also: human dignity ; human rights
+Why: Kant's idea that every person has dignity and must be treated as an end underlies modern human rights.
 
 Type: explain
 Q: In two to four sentences of your own: duty ethics (Kant). What is it, and why does it matter?

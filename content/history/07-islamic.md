@@ -1,6 +1,7 @@
 ---
 id: islamic
 title: Islamic golden age & trade routes
+when: 800 | 750-1258
 unit: faith
 builds_on: relig
 visuals: photo:House of Wisdom | links
@@ -33,16 +34,22 @@ Type: short
 Q: Where did "algebra" come from?
 A: The work of al-Khwarizmi in Baghdad
 Choices: Ancient Rome ; Renaissance Italy
+Also: al-Khwarizmi ; Baghdad
+Why: Al-Khwarizmi's book al-Jabr (about 820) gave algebra its name; his own name gave us "algorithm".
 
 Type: recall
 Q: How did Greek learning partly survive to reach Renaissance Europe?
 A: Through Arabic translations and commentaries
 Choices: Through Viking sagas ; It never left Greece
+Also: Arabic translations ; translations
+Why: Scholars in Baghdad and al-Andalus translated and commented on Aristotle and others; Latin translations from Arabic reached Europe in the 12th century.
 
 Type: short
 Q: What ended Baghdad's golden age in 1258?
 A: The Mongol sack of the city
 Choices: The Black Death ; The Crusades
+Also: the Mongols ; Mongol invasion
+Why: Hulagu's Mongol army sacked Baghdad in 1258, killing the caliph and destroying libraries.
 
 Type: explain
 Q: In two to four sentences of your own: islamic golden age & trade routes. What is it, and why does it matter?

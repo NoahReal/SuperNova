@@ -1,6 +1,7 @@
 ---
 id: plague
 title: The Black Death
+when: 1347 | 1347-1351
 unit: faith
 builds_on: mongol, fall
 visuals: photo:Black Death | links
@@ -32,16 +33,22 @@ Type: recall
 Q: Why did wages rise after the Black Death?
 A: So many died that workers became scarce
 Choices: Kings raised them by law ; Trade collapsed
+Also: labour shortage ; workers were scarce
+Why: With so many dead, labour became scarce, and surviving workers could demand higher pay.
 
 Type: short
 Q: Roughly what share of Europe died?
 A: A third to a half
 Choices: About 5% ; Nearly everyone
+Also: a third ; half ; 30 to 50 percent ; one third to one half
+Why: Estimates range from 30 to 50 percent of Europe's population between 1347 and 1351.
 
 Type: recall
 Q: How did the plague weaken feudalism?
 A: Peasants gained bargaining power because labour was scarce
 Choices: Lords freed everyone ; It did not affect it
+Also: peasants gained bargaining power ; labour was scarce
+Why: Scarce labour let peasants bargain or leave, and serfdom faded in Western Europe.
 
 Type: explain
 Q: In two to four sentences of your own: the Black Death. What is it, and why does it matter?

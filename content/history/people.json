@@ -1,0 +1,302 @@
+[
+ {
+  "name": "Hammurabi",
+  "dates": "ruled c. 1792-1750 BC",
+  "line": "Babylonian king whose law code was carved in stone",
+  "find": "Hammurabi"
+ },
+ {
+  "name": "Cleisthenes",
+  "dates": "c. 570-508 BC",
+  "line": "Founded Athenian democracy in 508 BC",
+  "find": "Cleisthenes"
+ },
+ {
+  "name": "Alexander the Great",
+  "dates": "356-323 BC",
+  "line": "Macedonian king who spread Greek culture to India",
+  "find": "Alexander"
+ },
+ {
+  "name": "Qin Shi Huang",
+  "dates": "259-210 BC",
+  "line": "First emperor of a unified China",
+  "find": "Qin Shi Huang"
+ },
+ {
+  "name": "Ashoka",
+  "dates": "c. 304-232 BC",
+  "line": "Mauryan emperor who turned to Buddhism",
+  "find": "Ashoka"
+ },
+ {
+  "name": "Julius Caesar",
+  "dates": "100-44 BC",
+  "line": "Roman general whose rise ended the Republic",
+  "find": "Caesar"
+ },
+ {
+  "name": "Augustus",
+  "dates": "63 BC-14 AD",
+  "line": "First Roman emperor",
+  "find": "Augustus"
+ },
+ {
+  "name": "Constantine",
+  "dates": "c. 272-337",
+  "line": "Emperor who legalised Christianity and founded Constantinople",
+  "find": "Constantine"
+ },
+ {
+  "name": "Theodosius I",
+  "dates": "347-395",
+  "line": "Made Christianity the Roman state religion",
+  "find": "Theodosius"
+ },
+ {
+  "name": "Justinian I",
+  "dates": "482-565",
+  "line": "Byzantine emperor; law code and Hagia Sophia",
+  "find": "Justinian"
+ },
+ {
+  "name": "Charlemagne",
+  "dates": "748-814",
+  "line": "Frankish king crowned emperor in 800",
+  "find": "Charlemagne"
+ },
+ {
+  "name": "Al-Khwarizmi",
+  "dates": "c. 780-850",
+  "line": "Baghdad mathematician; gave us algebra",
+  "find": "al-Khwarizmi"
+ },
+ {
+  "name": "Genghis Khan",
+  "dates": "c. 1162-1227",
+  "line": "United the Mongols in 1206",
+  "find": "Genghis"
+ },
+ {
+  "name": "Mansa Musa",
+  "dates": "ruled c. 1312-1337",
+  "line": "Mali emperor famed for his pilgrimage to Mecca",
+  "find": "Mansa Musa"
+ },
+ {
+  "name": "Marco Polo",
+  "dates": "1254-1324",
+  "line": "Venetian merchant who travelled to Kublai Khan",
+  "find": "Marco Polo"
+ },
+ {
+  "name": "Mehmed II",
+  "dates": "1432-1481",
+  "line": "Ottoman sultan who took Constantinople",
+  "find": "Mehmed"
+ },
+ {
+  "name": "Suleiman the Magnificent",
+  "dates": "1494-1566",
+  "line": "Ottoman sultan at the empire's height",
+  "find": "Suleiman"
+ },
+ {
+  "name": "Johannes Gutenberg",
+  "dates": "c. 1400-1468",
+  "line": "Invented movable-type printing in Europe",
+  "find": "Gutenberg"
+ },
+ {
+  "name": "Leonardo da Vinci",
+  "dates": "1452-1519",
+  "line": "Renaissance artist, engineer and scientist",
+  "find": "Leonardo"
+ },
+ {
+  "name": "Michelangelo",
+  "dates": "1475-1564",
+  "line": "Renaissance sculptor and painter",
+  "find": "Michelangelo"
+ },
+ {
+  "name": "Martin Luther",
+  "dates": "1483-1546",
+  "line": "Began the Reformation in 1517",
+  "find": "Luther"
+ },
+ {
+  "name": "Christopher Columbus",
+  "dates": "1451-1506",
+  "line": "Reached the Caribbean in 1492",
+  "find": "Columbus"
+ },
+ {
+  "name": "Vasco da Gama",
+  "dates": "c. 1460-1524",
+  "line": "Reached India by sea in 1498",
+  "find": "da Gama"
+ },
+ {
+  "name": "Hernán Cortés",
+  "dates": "1485-1547",
+  "line": "Conquered the Aztec Empire",
+  "find": "Cortés"
+ },
+ {
+  "name": "Francisco Pizarro",
+  "dates": "c. 1478-1541",
+  "line": "Conquered the Inca Empire",
+  "find": "Pizarro"
+ },
+ {
+  "name": "Nicolaus Copernicus",
+  "dates": "1473-1543",
+  "line": "Put the Sun at the centre of the universe",
+  "find": "Copernicus"
+ },
+ {
+  "name": "Galileo Galilei",
+  "dates": "1564-1642",
+  "line": "Telescope observations; tried by the Inquisition",
+  "find": "Galileo"
+ },
+ {
+  "name": "Isaac Newton",
+  "dates": "1643-1727",
+  "line": "Laws of motion and gravity",
+  "find": "Newton"
+ },
+ {
+  "name": "John Locke",
+  "dates": "1632-1704",
+  "line": "Natural rights and government by consent",
+  "find": "Locke"
+ },
+ {
+  "name": "Montesquieu",
+  "dates": "1689-1755",
+  "line": "Separation of powers",
+  "find": "Montesquieu"
+ },
+ {
+  "name": "Adam Smith",
+  "dates": "1723-1790",
+  "line": "Founded economics with The Wealth of Nations",
+  "find": "Adam Smith"
+ },
+ {
+  "name": "Thomas Jefferson",
+  "dates": "1743-1826",
+  "line": "Main author of the Declaration of Independence",
+  "find": "Jefferson"
+ },
+ {
+  "name": "Napoleon Bonaparte",
+  "dates": "1769-1821",
+  "line": "French emperor; Napoleonic Code",
+  "find": "Napoleon"
+ },
+ {
+  "name": "Toussaint Louverture",
+  "dates": "1743-1803",
+  "line": "Led the Haitian Revolution",
+  "find": "Toussaint"
+ },
+ {
+  "name": "William Wilberforce",
+  "dates": "1759-1833",
+  "line": "British campaigner against the slave trade",
+  "find": "Wilberforce"
+ },
+ {
+  "name": "Olaudah Equiano",
+  "dates": "c. 1745-1797",
+  "line": "Formerly enslaved writer and abolitionist",
+  "find": "Equiano"
+ },
+ {
+  "name": "James Watt",
+  "dates": "1736-1819",
+  "line": "Improved the steam engine",
+  "find": "Watt"
+ },
+ {
+  "name": "Abraham Lincoln",
+  "dates": "1809-1865",
+  "line": "US president during the Civil War",
+  "find": "Lincoln"
+ },
+ {
+  "name": "John A. Macdonald",
+  "dates": "1815-1891",
+  "line": "First prime minister of Canada",
+  "find": "Macdonald"
+ },
+ {
+  "name": "Karl Marx",
+  "dates": "1818-1883",
+  "line": "Critic of capitalism; The Communist Manifesto",
+  "find": "Marx"
+ },
+ {
+  "name": "Vladimir Lenin",
+  "dates": "1870-1924",
+  "line": "Led the Bolshevik Revolution",
+  "find": "Lenin"
+ },
+ {
+  "name": "Joseph Stalin",
+  "dates": "1878-1953",
+  "line": "Soviet dictator; collectivisation and terror",
+  "find": "Stalin"
+ },
+ {
+  "name": "John Maynard Keynes",
+  "dates": "1883-1946",
+  "line": "Argued governments should spend in slumps",
+  "find": "Keynes"
+ },
+ {
+  "name": "Adolf Hitler",
+  "dates": "1889-1945",
+  "line": "Nazi dictator; started WWII in Europe",
+  "find": "Hitler"
+ },
+ {
+  "name": "Franklin D. Roosevelt",
+  "dates": "1882-1945",
+  "line": "US president; New Deal",
+  "find": "Roosevelt"
+ },
+ {
+  "name": "Mahatma Gandhi",
+  "dates": "1869-1948",
+  "line": "Led India's non-violent independence movement",
+  "find": "Gandhi"
+ },
+ {
+  "name": "Rosa Parks",
+  "dates": "1913-2005",
+  "line": "Sparked the Montgomery bus boycott",
+  "find": "Rosa Parks"
+ },
+ {
+  "name": "Martin Luther King Jr.",
+  "dates": "1929-1968",
+  "line": "Led the US civil rights movement",
+  "find": "King Jr"
+ },
+ {
+  "name": "Nelson Mandela",
+  "dates": "1918-2013",
+  "line": "Ended apartheid; South Africa's first democratic president",
+  "find": "Mandela"
+ },
+ {
+  "name": "Kemal Atatürk",
+  "dates": "1881-1938",
+  "line": "Founded the Republic of Turkey",
+  "find": "Atatürk"
+ }
+]

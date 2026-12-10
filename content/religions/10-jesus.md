@@ -1,6 +1,7 @@
 ---
 id: jesus
 title: Jesus and the Gospels
+when: 30 | c. 4 BCE-30 CE
 unit: christianity
 builds_on: second, reading
 visuals: photo:Sea of Galilee | links
@@ -30,16 +31,22 @@ Type: short
 Q: Which Gospel is generally thought to be the earliest?
 A: Mark
 Choices: John ; Matthew ; Luke
+Also: Gospel of Mark
+Why: Mark (about 66-70 CE) is shortest and earliest; Matthew and Luke both reuse much of it.
 
 Type: recall
 Q: "Q" is…
 A: a hypothetical sayings source shared by Matthew and Luke
 Choices: Peter's letter ; a Gnostic gospel ; the oldest manuscript of John
+Also: a sayings source ; source shared by Matthew and Luke
+Why: Q (from German Quelle, "source") is the hypothetical collection of sayings that Matthew and Luke share but Mark lacks.
 
 Type: short
 Q: Who ordered the crucifixion?
 A: Pontius Pilate
 Choices: Nero ; Caiaphas ; Herod the Great
+Also: Pilate
+Why: Pontius Pilate, the Roman prefect of Judea (26-36 CE), ordered the crucifixion; only Rome could carry out an execution.
 
 Type: explain
 Q: In two to four sentences of your own: jesus and the Gospels. What is it, and why does it matter?

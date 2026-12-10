@@ -1,6 +1,7 @@
 ---
 id: applied
 title: Applied ethics: trolley problems to AI
+when: 1967 | 1967 to today
 unit: ethics
 builds_on: util, deon, virtue
 visuals: photo:Trolley problem | links
@@ -32,16 +33,21 @@ Type: short
 Q: A hospital must allocate one organ. "Save the most life-years" uses which lens?
 A: consequentialist
 Choices: virtue ; divine command
+Also: consequentialism ; utilitarian
+Why: Counting life-years saved judges the choice by its outcome, which is consequentialist.
 
 Type: recall
-Q: An AI hiring tool rejects candidates by postcode, a proxy for race. Which objection is deontological?
+Q: An AI hiring tool rejects candidates by postcode, a proxy for race. State a deontological objection.
 A: It treats applicants unfairly regardless of its accuracy
 Choices: It lowers profits ; It is slow
+Why: A deontologist objects that the tool treats people unfairly as members of a group, whatever its accuracy or results.
 
 Type: recall
 Q: Most real policies combine theories by…
 A: weighing outcomes within limits set by rights
 Choices: choosing one theory and ignoring the rest ; voting on each case
+Also: outcomes limited by rights ; combining outcomes and rights
+Why: Most real policy pursues good outcomes but refuses to cross certain rights, such as consent or equal treatment.
 
 Type: explain
 Q: In two to four sentences of your own: applied ethics: trolley problems to AI. What is it, and why does it matter?

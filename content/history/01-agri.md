@@ -1,6 +1,7 @@
 ---
 id: agri
 title: Farming & the first cities
+when: -10000 | c. 10,000 BC
 unit: first
 visuals: photo:Çatalhöyük | links
 ---
@@ -31,16 +32,22 @@ Type: recall
 Q: What did farming make possible that foraging mostly did not?
 A: A food surplus supporting specialists and cities
 Choices: Use of fire ; Language
+Also: a surplus ; food surplus ; cities
+Why: A surplus meant not everyone had to find food, so some people could become priests, craftsmen, soldiers and rulers, and settlements could grow into cities.
 
 Type: short
 Q: Where did farming first develop in western Asia?
 A: The Fertile Crescent
 Choices: The Sahara ; Scandinavia
+Also: Fertile Crescent ; Mesopotamia
+Why: The arc from Mesopotamia through the Levant had wild wheat, barley, sheep and goats that could be domesticated, around 10,000 BC.
 
 Type: recall
 Q: A surprising cost of early farming was…
 A: worse health and more inequality than foraging
 Choices: the end of trade ; fewer people overall
+Also: worse health ; inequality
+Why: Skeletons show early farmers were often shorter and sicker than foragers, and stored wealth let a few control the many.
 
 Type: explain
 Q: In two to four sentences of your own: farming & the first cities. What is it, and why does it matter?

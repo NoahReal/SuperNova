@@ -1,0 +1,260 @@
+[
+ {
+  "name": "Thales",
+  "dates": "c. 624-546 BC",
+  "line": "First Greek philosopher, sought natural explanations",
+  "find": "Thales"
+ },
+ {
+  "name": "Confucius",
+  "dates": "551-479 BC",
+  "line": "Ethics of humaneness, ritual and filial piety",
+  "find": "Confucius"
+ },
+ {
+  "name": "Laozi",
+  "dates": "traditionally 6th century BC",
+  "line": "Daodejing; harmony with the Dao",
+  "find": "Laozi"
+ },
+ {
+  "name": "The Buddha",
+  "dates": "c. 5th century BC",
+  "line": "Suffering, craving and non-self",
+  "find": "Buddha"
+ },
+ {
+  "name": "Socrates",
+  "dates": "469-399 BC",
+  "line": "Questioning method; executed by Athens",
+  "find": "Socrates"
+ },
+ {
+  "name": "Plato",
+  "dates": "c. 428-348 BC",
+  "line": "Forms, the cave and the Republic",
+  "find": "Plato"
+ },
+ {
+  "name": "Aristotle",
+  "dates": "384-322 BC",
+  "line": "Logic, four causes, virtue ethics",
+  "find": "Aristotle"
+ },
+ {
+  "name": "Mencius",
+  "dates": "c. 372-289 BC",
+  "line": "Human nature is good",
+  "find": "Mencius"
+ },
+ {
+  "name": "Xunzi",
+  "dates": "c. 310-235 BC",
+  "line": "Human nature must be shaped",
+  "find": "Xunzi"
+ },
+ {
+  "name": "Marcus Aurelius",
+  "dates": "121-180",
+  "line": "Stoic emperor; Meditations",
+  "find": "Marcus"
+ },
+ {
+  "name": "Augustine",
+  "dates": "354-430",
+  "line": "Faith and reason; evil as absence of good",
+  "find": "Augustine"
+ },
+ {
+  "name": "Anselm",
+  "dates": "1033-1109",
+  "line": "Ontological argument",
+  "find": "Anselm"
+ },
+ {
+  "name": "Avicenna",
+  "dates": "980-1037",
+  "line": "Islamic philosopher; necessary being",
+  "find": "Avicenna"
+ },
+ {
+  "name": "Averroes",
+  "dates": "1126-1198",
+  "line": "Defended philosophy; Aristotle commentaries",
+  "find": "Averroes"
+ },
+ {
+  "name": "Maimonides",
+  "dates": "1138-1204",
+  "line": "Jewish philosopher; Guide for the Perplexed",
+  "find": "Maimonides"
+ },
+ {
+  "name": "Thomas Aquinas",
+  "dates": "1225-1274",
+  "line": "Five Ways; natural law",
+  "find": "Aquinas"
+ },
+ {
+  "name": "William of Ockham",
+  "dates": "c. 1287-1347",
+  "line": "Ockham's razor",
+  "find": "Ockham"
+ },
+ {
+  "name": "René Descartes",
+  "dates": "1596-1650",
+  "line": "I think, therefore I am; dualism",
+  "find": "Descartes"
+ },
+ {
+  "name": "Thomas Hobbes",
+  "dates": "1588-1679",
+  "line": "Leviathan; social contract",
+  "find": "Hobbes"
+ },
+ {
+  "name": "Blaise Pascal",
+  "dates": "1623-1662",
+  "line": "Pascal's wager",
+  "find": "Pascal"
+ },
+ {
+  "name": "John Locke",
+  "dates": "1632-1704",
+  "line": "Blank slate; natural rights",
+  "find": "Locke"
+ },
+ {
+  "name": "George Berkeley",
+  "dates": "1685-1753",
+  "line": "To be is to be perceived",
+  "find": "Berkeley"
+ },
+ {
+  "name": "David Hume",
+  "dates": "1711-1776",
+  "line": "Problem of induction; causation as habit",
+  "find": "Hume"
+ },
+ {
+  "name": "Jean-Jacques Rousseau",
+  "dates": "1712-1778",
+  "line": "General will; The Social Contract",
+  "find": "Rousseau"
+ },
+ {
+  "name": "Immanuel Kant",
+  "dates": "1724-1804",
+  "line": "Categorical imperative; Copernican revolution",
+  "find": "Kant"
+ },
+ {
+  "name": "Jeremy Bentham",
+  "dates": "1748-1832",
+  "line": "Founded utilitarianism",
+  "find": "Bentham"
+ },
+ {
+  "name": "Mary Wollstonecraft",
+  "dates": "1759-1797",
+  "line": "A Vindication of the Rights of Woman",
+  "find": "Wollstonecraft"
+ },
+ {
+  "name": "John Stuart Mill",
+  "dates": "1806-1873",
+  "line": "Harm principle; utilitarianism",
+  "find": "Mill"
+ },
+ {
+  "name": "Søren Kierkegaard",
+  "dates": "1813-1855",
+  "line": "Leap of faith",
+  "find": "Kierkegaard"
+ },
+ {
+  "name": "Karl Marx",
+  "dates": "1818-1883",
+  "line": "Class struggle; alienation",
+  "find": "Marx"
+ },
+ {
+  "name": "Charles Darwin",
+  "dates": "1809-1882",
+  "line": "Natural selection",
+  "find": "Darwin"
+ },
+ {
+  "name": "Friedrich Nietzsche",
+  "dates": "1844-1900",
+  "line": "God is dead; Übermensch",
+  "find": "Nietzsche"
+ },
+ {
+  "name": "Ludwig Wittgenstein",
+  "dates": "1889-1951",
+  "line": "Meaning is use",
+  "find": "Wittgenstein"
+ },
+ {
+  "name": "Karl Popper",
+  "dates": "1902-1994",
+  "line": "Falsifiability",
+  "find": "Popper"
+ },
+ {
+  "name": "Jean-Paul Sartre",
+  "dates": "1905-1980",
+  "line": "Existence precedes essence",
+  "find": "Sartre"
+ },
+ {
+  "name": "Simone de Beauvoir",
+  "dates": "1908-1986",
+  "line": "The Second Sex",
+  "find": "Beauvoir"
+ },
+ {
+  "name": "Albert Camus",
+  "dates": "1913-1960",
+  "line": "The absurd; Sisyphus",
+  "find": "Camus"
+ },
+ {
+  "name": "Thomas Kuhn",
+  "dates": "1922-1996",
+  "line": "Paradigm shifts",
+  "find": "Kuhn"
+ },
+ {
+  "name": "John Rawls",
+  "dates": "1921-2002",
+  "line": "Veil of ignorance",
+  "find": "Rawls"
+ },
+ {
+  "name": "Robert Nozick",
+  "dates": "1938-2002",
+  "line": "Entitlement theory of justice",
+  "find": "Nozick"
+ },
+ {
+  "name": "Philippa Foot",
+  "dates": "1920-2010",
+  "line": "Trolley problem; virtue ethics",
+  "find": "Foot"
+ },
+ {
+  "name": "Peter Singer",
+  "dates": "born 1946",
+  "line": "Applied utilitarian ethics",
+  "find": "Singer"
+ },
+ {
+  "name": "Kimberlé Crenshaw",
+  "dates": "born 1959",
+  "line": "Intersectionality",
+  "find": "Crenshaw"
+ }
+]

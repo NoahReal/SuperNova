@@ -1,6 +1,7 @@
 ---
 id: paul
 title: Paul and the early Church
+when: 50 | c. 34-64 CE
 unit: christianity
 builds_on: jesus
 visuals: photo:Conversion of Paul the Apostle | links
@@ -29,16 +30,22 @@ Type: short
 Q: What did the Council of Jerusalem decide?
 A: Gentile converts need not be circumcised
 Choices: Sunday is holy ; The canon of the NT ; Jesus is divine
+Also: Gentiles need not be circumcised
+Why: Around 49 CE the apostles agreed Gentiles could join without circumcision or the whole Mosaic law, opening the movement to the Roman world.
 
 Type: short
 Q: Which is probably the oldest surviving Christian text?
 A: 1 Thessalonians
 Choices: The Didache ; The Gospel of John ; Revelation
+Also: First Thessalonians
+Why: 1 Thessalonians was written around 50 CE, before any Gospel.
 
 Type: recall
 Q: Paul's letters are best read as…
 A: real letters to particular churches with particular problems
 Choices: poems ; legal codes ; general essays for all time
+Also: real letters ; letters to specific churches
+Why: Each letter answers a specific church's crisis, so reading it means reconstructing the problem it addresses.
 
 Type: explain
 Q: In two to four sentences of your own: paul and the early Church. What is it, and why does it matter?

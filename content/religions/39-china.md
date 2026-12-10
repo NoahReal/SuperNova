@@ -1,6 +1,7 @@
 ---
 id: china
 title: Confucianism and Daoism
+when: -500 | 551 BCE-1905
 unit: eastpersia
 builds_on: families
 visuals: photo:Temple of Confucius, Qufu | links
@@ -30,16 +31,21 @@ Type: short
 Q: Xiao means…
 A: filial piety
 Choices: the way ; ritual ; humaneness
+Also: filial piety
+Why: Xiao is respect and care for parents and ancestors, central to Confucian ethics.
 
 Type: short
 Q: Wu wei is…
 A: effortless, non-forcing action
 Choices: ancestor worship ; a sacred mountain ; the imperial exam
+Also: effortless action ; non-action
+Why: Wu wei, a Daoist ideal, is acting in harmony with the Dao without forcing, like water flowing around rocks.
 
 Type: short
 Q: Imperial exams on the Confucian classics ended in…
 A: 1905
 Choices: 1949 ; 1644 ; 136 BCE
+Why: China's imperial examinations tested the classics for about 1,300 years before ending in 1905.
 
 Type: explain
 Q: In two to four sentences of your own: confucianism and Daoism. What is it, and why does it matter?

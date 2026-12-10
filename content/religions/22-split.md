@@ -1,6 +1,7 @@
 ---
 id: split
 title: Caliphs and the Sunni-Shia split
+when: 680 | 632-680
 unit: islam
 builds_on: muhammad
 visuals: photo:Imam Husayn Shrine | tree:Islam | links
@@ -30,16 +31,21 @@ Type: short
 Q: Who was the first caliph?
 A: Abu Bakr
 Choices: Muawiya ; Ali ; Umar
+Why: Most companions chose Abu Bakr in 632; Shia Muslims believe Ali had been appointed instead.
 
 Type: recall
 Q: What happened at Karbala in 680?
 A: Husayn, the Prophet's grandson, was killed
 Choices: The Quran was standardised ; Mecca was conquered ; Ali became caliph
+Also: Husayn was killed ; death of Husayn
+Why: Umayyad forces killed Husayn and his family at Karbala; Shia mourn him every year on Ashura.
 
 Type: short
 Q: Roughly what share of Muslims are Sunni?
 A: About 85-90%
 Choices: About 99% ; About 50% ; About 10%
+Also: 85-90% ; 85 to 90 percent ; about 85% ; about 90%
+Why: Sunnis are about 85-90% of Muslims; Shia about 10-15%, mostly in Iran, Iraq, Bahrain and Azerbaijan.
 
 Type: explain
 Q: In two to four sentences of your own: caliphs and the Sunni-Shia split. What is it, and why does it matter?

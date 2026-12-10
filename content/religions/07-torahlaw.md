@@ -1,6 +1,7 @@
 ---
 id: torahlaw
 title: Torah, Talmud and Jewish law
+when: 200 | 70-600 CE
 unit: judaism
 builds_on: second
 visuals: photo:Talmud | links
@@ -30,16 +31,21 @@ Type: recall
 Q: What is the Mishnah?
 A: The written record of the Oral Torah, edited c. 200 CE
 Choices: The prayer book ; A mystical commentary ; The Hebrew Bible
+Also: oral Torah written down ; the oral law
+Why: Judah ha-Nasi edited the Mishnah around 200 CE so the oral law would survive after the Temple's destruction; it has six orders.
 
 Type: short
 Q: Talmud =
 A: Mishnah + Gemara
 Choices: Psalms + Proverbs ; Zohar + Mishnah ; Torah + Prophets
+Also: Mishnah and Gemara
+Why: The Talmud prints the Mishnah with the Gemara, the later rabbis' long discussion of it.
 
 Type: short
 Q: How many commandments does tradition count in the Torah?
 A: 613
 Choices: 114 ; 40 ; 10
+Why: Rabbinic tradition counts 613 commandments (mitzvot) in the Torah: 248 positive and 365 negative.
 
 Type: explain
 Q: In two to four sentences of your own: torah, Talmud and Jewish law. What is it, and why does it matter?

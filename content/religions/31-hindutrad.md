@@ -1,6 +1,7 @@
 ---
 id: hindutrad
 title: Hindu traditions and reformers
+when: 800 | c. 500-1966
 unit: india
 builds_on: gita
 visuals: photo:Meenakshi Temple | tree:Hinduism | links
@@ -29,16 +30,22 @@ Type: short
 Q: Shankara taught…
 A: Advaita: non-dualism
 Choices: Theravada ; dualism ; Sikhism
+Also: Advaita ; non-dualism ; Advaita Vedanta
+Why: Shankara's Advaita Vedanta teaches that the self and Brahman are not two; the world of many things is appearance.
 
 Type: short
 Q: Who spoke at the 1893 Parliament of the World's Religions?
 A: Vivekananda
 Choices: Gandhi ; Tulsidas ; Ram Mohan Roy
+Also: Swami Vivekananda
+Why: Swami Vivekananda's 1893 Chicago speeches introduced Hinduism and yoga to Western audiences.
 
 Type: short
 Q: Which stream centres on the Goddess?
 A: Shaktism
 Choices: Shaivism ; Smartism ; Vaishnavism
+Also: Shakta ; Shaktas
+Why: Shaktism worships Devi, the Goddess, as supreme power (shakti), in forms like Durga and Kali.
 
 Type: explain
 Q: In two to four sentences of your own: hindu traditions and reformers. What is it, and why does it matter?

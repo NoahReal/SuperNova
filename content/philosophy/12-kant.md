@@ -1,6 +1,7 @@
 ---
 id: kant
 title: Kant: how the mind shapes experience
+when: 1781 | 1781
 unit: knowledge
 builds_on: emp
 visuals: photo:Critique of Pure Reason | links
@@ -32,16 +33,22 @@ Type: recall
 Q: Kant's "Copernican revolution" claims…
 A: the mind shapes how objects appear to us
 Choices: the Earth orbits the Sun ; all knowledge is from the senses
+Also: the mind shapes experience
+Why: Like Copernicus moving the Sun to the centre, Kant made the mind central: experience must fit the mind's forms.
 
 Type: short
 Q: Things as they are in themselves, beyond experience, Kant called…
 A: noumena
 Choices: phenomena ; forms
+Also: things in themselves ; noumenon
+Why: Kant distinguished phenomena (things as they appear) from noumena (things in themselves), which we cannot know.
 
 Type: short
 Q: Kant tried to reconcile which two schools?
 A: rationalism and empiricism
 Choices: stoicism and epicureanism ; utilitarianism and virtue ethics
+Also: rationalism and empiricism
+Why: Kant agreed with empiricists that knowledge starts with experience, and with rationalists that the mind supplies structure.
 
 Type: explain
 Q: In two to four sentences of your own: kant: how the mind shapes experience. What is it, and why does it matter?

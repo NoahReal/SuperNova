@@ -1,6 +1,7 @@
 ---
 id: rome
 title: Rome: republic to empire
+when: -27 | 509 BC-476 AD
 unit: first
 builds_on: classical
 visuals: photo:Roman Forum | links
@@ -33,16 +34,22 @@ Type: recall
 Q: Why did the Roman Republic fall?
 A: Powerful generals with loyal armies and civil wars overwhelmed its institutions
 Choices: Barbarian invasion ; A plague
+Also: civil wars ; powerful generals
+Why: Generals like Marius, Sulla and Caesar had armies loyal to them rather than the state, and civil wars ended in one-man rule.
 
 Type: short
 Q: Who became the first Roman emperor?
 A: Augustus
 Choices: Julius Caesar ; Nero
+Also: Octavian ; Augustus Caesar
+Why: Octavian defeated Antony and Cleopatra, took the name Augustus in 27 BC, and kept the forms of the Republic while holding real power.
 
 Type: short
 Q: Which modern institution is named after Rome's?
 A: The Senate
 Choices: Parliament ; The Supreme Court
+Also: Senate
+Why: The US Senate and Canada's Senate are named after Rome's assembly of elders, from Latin senex, "old man".
 
 Type: explain
 Q: In two to four sentences of your own: rome: republic to empire. What is it, and why does it matter?

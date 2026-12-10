@@ -1,6 +1,7 @@
 ---
 id: confed
 title: Canadian Confederation (1867)
+when: 1867 | 1864-1873
 unit: revolutions
 builds_on: civilwar
 visuals: photo:Province House (Prince Edward Island) | links
@@ -32,16 +33,21 @@ Type: short
 Q: Which conference in 1864 started talks on Confederation?
 A: Charlottetown
 Choices: Halifax ; Ottawa
+Also: Charlottetown Conference
+Why: Maritime leaders met in Charlottetown in September 1864; delegates from the Province of Canada joined them and the idea of a wider union took shape.
 
 Type: recall
 Q: Which outside pressure pushed the colonies to unite?
 A: Fear of American expansion after the US Civil War
 Choices: A French invasion ; Spanish claims
+Also: American expansion ; fear of the United States
+Why: A huge, battle-hardened US army and talk of annexation made the British colonies want to unite for defence.
 
 Type: recall
 Q: Which four provinces formed Canada in 1867?
 A: Ontario, Quebec, Nova Scotia, New Brunswick
 Choices: Ontario, Quebec, PEI, Manitoba ; Ontario, Quebec, BC, Nova Scotia
+Why: On 1 July 1867 Ontario, Quebec, Nova Scotia and New Brunswick formed the Dominion of Canada.
 
 Type: explain
 Q: In two to four sentences of your own: canadian Confederation (1867). What is it, and why does it matter?

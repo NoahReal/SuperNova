@@ -1,6 +1,7 @@
 ---
 id: pillars
 title: Islamic belief and practice
+when: 632 | 7th century onward
 unit: islam
 builds_on: quran
 visuals: photo:Kaaba | links
@@ -30,16 +31,21 @@ Type: short
 Q: Which pillar is the pilgrimage to Mecca?
 A: Hajj
 Choices: Zakat ; Sawm ; Salat
+Why: Hajj, in the month of Dhu al-Hijjah, is required once in a lifetime of every Muslim who is able.
 
 Type: short
 Q: Shirk means…
 A: associating partners with God
 Choices: fasting ; a legal school ; charity
+Also: associating partners with God ; idolatry
+Why: Shirk, treating anything as God's equal, is the gravest sin because it denies tawhid, God's oneness.
 
 Type: recall
 Q: Eid al-Adha remembers…
 A: Abraham's willingness to sacrifice his son
 Choices: the first revelation ; the Hijra ; the birth of Muhammad
+Also: Abraham's sacrifice ; Ibrahim's sacrifice
+Why: Eid al-Adha, the Feast of Sacrifice, falls during Hajj and recalls Abraham's obedience; families share meat with the poor.
 
 Type: explain
 Q: In two to four sentences of your own: islamic belief and practice. What is it, and why does it matter?

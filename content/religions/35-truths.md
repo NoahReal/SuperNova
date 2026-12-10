@@ -1,6 +1,7 @@
 ---
 id: truths
 title: The Four Noble Truths and the Eightfold Path
+when: -500 | c. 5th century BCE
 unit: buddhism
 builds_on: buddha
 visuals: photo:Dharmachakra | links
@@ -30,16 +31,22 @@ Type: short
 Q: According to the Second Noble Truth, suffering is caused by…
 A: craving
 Choices: karma alone ; ignorance of the Vedas ; the gods
+Also: tanha ; desire ; craving and attachment
+Why: The second truth names craving (tanha) for pleasure, existence and non-existence as the cause of suffering.
 
 Type: short
-Q: Which is part of the Eightfold Path?
+Q: Name one of the eight parts of the Noble Eightfold Path.
 A: Right livelihood
 Choices: Right sacrifice ; Right wealth ; Right caste
+Also: right view ; right intention ; right speech ; right action ; right effort ; right mindfulness ; right concentration
+Why: Right livelihood means earning a living without harming others; it is one of the eight factors.
 
 Type: short
 Q: The Three Jewels are…
 A: Buddha, Dharma, Sangha
 Choices: Torah, Prophets, Writings ; Brahma, Vishnu, Shiva ; Faith, hope, love
+Also: Buddha Dharma Sangha
+Why: Buddhists take refuge in the Buddha (teacher), the Dharma (teaching) and the Sangha (community).
 
 Type: explain
 Q: In two to four sentences of your own: the Four Noble Truths and the Eightfold Path. What is it, and why does it matter?

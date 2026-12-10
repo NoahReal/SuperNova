@@ -1,6 +1,7 @@
 ---
 id: valid
 title: Validity & soundness
+when: -350 | c. 350 BC
 unit: clear
 builds_on: arg
 visuals: photo:Syllogism | links
@@ -32,6 +33,8 @@ Type: short
 Q: "All fish can sing. Nemo is a fish. So Nemo can sing." This argument is…
 A: valid but unsound
 Choices: sound ; invalid
+Also: valid ; valid not sound
+Why: The form is valid (if the premises were true, the conclusion would be), but a premise is false, so it is unsound.
 
 Type: short
 Q: If it rains, the match is cancelled. The match was not cancelled. So…

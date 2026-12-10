@@ -1,6 +1,7 @@
 ---
 id: councils
 title: The councils: Trinity and Christ
+when: 325 | 325-451
 unit: christianity
 builds_on: milan
 visuals: photo:First Council of Nicaea | links
@@ -30,16 +31,22 @@ Type: recall
 Q: Arius taught that…
 A: the Son was created and not eternal
 Choices: Mary was God-bearer ; Christ had one nature ; icons were idols
+Also: the Son was created
+Why: Arius said "there was when he was not"; the Council of Nicaea (325) answered that the Son is of one substance with the Father.
 
 Type: short
 Q: Which council caused the Oriental Orthodox churches to separate?
 A: Chalcedon (451)
 Choices: Trent (1545) ; Nicaea (325) ; Ephesus (431)
+Also: Chalcedon ; Council of Chalcedon ; 451
+Why: Chalcedon defined Christ as one person in two natures; the Coptic, Ethiopian, Armenian and Syriac churches held to one united nature.
 
 Type: short
 Q: Theotokos means…
 A: God-bearer (Mother of God)
 Choices: two natures ; holy icon ; one substance
+Also: God-bearer ; Mother of God
+Why: The Council of Ephesus (431) called Mary Theotokos, God-bearer, to insist that Jesus was God from birth.
 
 Type: explain
 Q: In two to four sentences of your own: the councils: Trinity and Christ. What is it, and why does it matter?

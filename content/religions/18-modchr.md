@@ -1,6 +1,7 @@
 ---
 id: modchr
 title: Modern and global Christianity
+when: 1962 | 1800s-today
 unit: christianity
 builds_on: protfam, counter
 visuals: photo:St. Peter's Basilica | links
@@ -30,16 +31,22 @@ Type: recall
 Q: What did Vatican II change about the Mass?
 A: It allowed local languages instead of only Latin
 Choices: It ended the Eucharist ; It banned music ; It made it only in Greek
+Also: local languages ; vernacular
+Why: Vatican II (1962-65) allowed the Mass in local languages, opened dialogue with other churches and religions, and modernised worship.
 
 Type: recall
 Q: Where do most Christians live today?
 A: The global South (Africa, Latin America, Asia)
 Choices: Western Europe ; the Middle East ; North America only
+Also: Africa ; the global South
+Why: Christianity's centre has moved south; Africa now has more Christians than any other continent.
 
 Type: short
 Q: Who was elected Pope in 2025?
 A: Leo XIV
 Choices: Benedict XVI ; Francis ; John XXIII
+Also: Pope Leo XIV ; Leo 14
+Why: Robert Prevost was elected in May 2025 as Leo XIV, the first Pope from the United States.
 
 Type: explain
 Q: In two to four sentences of your own: modern and global Christianity. What is it, and why does it matter?

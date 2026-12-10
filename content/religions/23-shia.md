@@ -1,6 +1,7 @@
 ---
 id: shia
 title: The Shia branches
+when: 874 | 740-1094
 unit: islam
 builds_on: split
 visuals: photo:Imam Reza shrine | tree:Islam | links
@@ -29,16 +30,21 @@ Type: short
 Q: Who is the "hidden Imam" for Twelvers?
 A: Muhammad al-Mahdi, the twelfth Imam
 Choices: Ali ; Husayn ; The Aga Khan
+Also: Muhammad al-Mahdi ; the Mahdi ; the twelfth Imam
+Why: Twelvers believe the twelfth Imam went into hiding (occultation) in 874 and will return as the Mahdi.
 
 Type: short
 Q: Which group is led by the Aga Khan?
 A: Nizari Ismailis
 Choices: Twelvers ; Zaydis ; Druze
+Also: Nizaris ; Ismailis
+Why: The Aga Khan is the hereditary Imam of the Nizari Ismailis, who split from other Ismailis in 1094.
 
 Type: short
 Q: Zaydis are mainly found in…
 A: Yemen
 Choices: Indonesia ; Morocco ; Iran
+Why: Zaydis, closest to Sunni practice among Shia, are concentrated in northern Yemen.
 
 Type: explain
 Q: In two to four sentences of your own: the Shia branches. What is it, and why does it matter?

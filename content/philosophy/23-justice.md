@@ -1,6 +1,7 @@
 ---
 id: justice
 title: Justice: Rawls & Nozick
+when: 1971 | 1971-1974
 unit: society
 builds_on: rights, deon
 visuals: photo:Lady Justice | links
@@ -32,16 +33,22 @@ Type: recall
 Q: Rawls's veil of ignorance asks you to choose rules…
 A: without knowing your own position in society
 Choices: based on your talents ; by majority vote
+Also: without knowing your position
+Why: Behind the veil you do not know your class, talents, race or sex, so you choose rules fair to everyone.
 
 Type: recall
 Q: Nozick judges a distribution just if…
 A: it arose from just acquisitions and voluntary transfers
 Choices: everyone has equal wealth ; it maximises total happiness
+Also: just acquisition and transfer ; voluntary transfers
+Why: Nozick's entitlement theory: a distribution is just if it came from fair acquisition and voluntary exchanges.
 
 Type: short
 Q: The difference principle allows inequality only if it…
 A: benefits the worst-off
 Choices: rewards effort ; is voted for
+Also: helps the worst off ; benefits the least advantaged
+Why: Rawls's difference principle allows inequalities only if they make the worst-off better off than otherwise.
 
 Type: explain
 Q: In two to four sentences of your own: justice: Rawls & Nozick. What is it, and why does it matter?

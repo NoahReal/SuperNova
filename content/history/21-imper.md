@@ -1,6 +1,7 @@
 ---
 id: imper
 title: Nationalism & imperialism
+when: 1884 | 1850-1914
 unit: revolutions
 builds_on: frrev, indus
 visuals: photo:Scramble for Africa | links
@@ -32,16 +33,22 @@ Type: recall
 Q: What happened at the Berlin Conference (1884 to 1885)?
 A: European powers divided Africa among themselves
 Choices: Germany unified ; WWI ended
+Also: divided Africa ; Scramble for Africa
+Why: At Berlin, European powers set rules for claiming African territory, without any Africans present.
 
 Type: recall
 Q: How did industrialisation enable imperialism?
 A: It created demand for raw materials and gave Europeans decisive weapons
 Choices: It ended trade ; It made colonies unnecessary
+Also: raw materials and weapons
+Why: Factories needed rubber, cotton and metals, and steamships, railways and machine guns made conquest possible.
 
 Type: short
 Q: Which two countries unified in this era?
 A: Germany and Italy
 Choices: Spain and Portugal ; Austria and Hungary
+Also: Italy and Germany
+Why: Italy unified in 1861 and Germany in 1871, both driven by nationalism.
 
 Type: explain
 Q: In two to four sentences of your own: nationalism & imperialism. What is it, and why does it matter?

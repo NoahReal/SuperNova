@@ -2,7 +2,7 @@
 
 // ---------- saved progress (one object in localStorage) ----------
 const KEY = 'supernova-v2';
-const blank = () => ({ v: 2, enrolled: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, settings: { theme: 'auto' } });
+const blank = () => ({ v: 2, enrolled: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, units: {}, feedback: [], pilot: null, settings: { theme: 'auto' } });
 export let S = load();
 function load() {
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2) return { ...blank(), ...s }; } catch (e) {}
@@ -81,8 +81,20 @@ export function courseStats(course) {
   return { done, total: ls.length, next };
 }
 export function isOpen(course, idx) { return idx === 0 || passed(course.id, course.lessons[idx - 1].id); }
+// Connection questions: once you have passed a lesson and one it builds on (at least a day ago), you are asked how they connect.
+export function connections(course) {
+  const by = id => course.lessons.find(l => l.id === id), out = [];
+  course.lessons.forEach(l => {
+    if (!passed(course.id, l.id)) return;
+    l.pre.forEach(pid => { const p = by(pid); if (!p || !passed(course.id, pid)) return;
+      out.push({ lesson: l, from: p, key: `${course.id}/conn/${pid}>${l.id}`, q: { type: 'explain', q: `How does "${p.title}" connect to "${l.title}"? Explain the link in two or three sentences.`, model: `${l.title} builds on ${p.title}. ${l.sections[0].p[0]} ${(p.sections[1] || p.sections[0]).p[0]}`, why: '' } }); });
+  });
+  return out;
+}
 export function dueQuestions(course, now = Date.now()) {
   const out = [];
+  connections(course).forEach(c => { const st = S.q[c.key], lp = (S.lessons[lessonKey(course.id, c.lesson.id)] || {}).passed || 0;
+    if (st ? st.due <= now : lp && now - lp > 20 * 36e5) out.push({ lesson: c.lesson, q: c.q, i: -1, key: c.key, due: st ? st.due : lp, conn: true }); });
   course.lessons.forEach(l => {
     if (!passed(course.id, l.id)) return;
     l.questions.forEach((q, i) => { const st = S.q[`${course.id}/${l.id}/${i}`]; if (st && st.due <= now) out.push({ lesson: l, q, i, key: `${course.id}/${l.id}/${i}`, due: st.due }); });

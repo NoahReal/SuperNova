@@ -1,6 +1,7 @@
 ---
 id: exist
 title: Existentialism
+when: 1943 | 1843-1960
 unit: society
 builds_on: free, ethq
 visuals: photo:Sisyphus | links
@@ -32,15 +33,20 @@ Type: recall
 Q: "Existence precedes essence" means…
 A: we exist first and define ourselves through choices
 Choices: our nature is fixed at birth ; only essences are real
+Also: we define ourselves through choices
+Why: Sartre: there is no fixed human nature first; we exist, then make ourselves through our choices.
 
 Type: short
 Q: Sartre's "bad faith" is…
 A: denying your own freedom to choose
 Choices: lying to others ; religious doubt
+Also: denying your freedom ; self-deception
+Why: Bad faith is pretending you have no choice, blaming your role or nature, to escape the burden of freedom.
 
 Type: order
 Q: Put these existentialists in birth order (earliest first).
 Items: Kierkegaard ; Nietzsche ; Sartre
+Why: Kierkegaard (born 1813), Nietzsche (1844), Sartre (1905).
 
 Type: explain
 Q: In two to four sentences of your own: existentialism. What is it, and why does it matter?

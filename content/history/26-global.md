@@ -1,6 +1,7 @@
 ---
 id: global
 title: Globalisation & the digital age
+when: 1991 | 1980s-today
 unit: modern
 builds_on: cold
 visuals: photo:Globalization | links
@@ -32,15 +33,20 @@ Type: short
 Q: Which event made China central to global manufacturing?
 A: Joining the WTO in 2001
 Choices: The fall of the Berlin Wall ; NAFTA
+Also: WTO ; joining the WTO
+Why: China joined the World Trade Organization in 2001, opening export markets and drawing in factories.
 
 Type: recall
 Q: What did 2008 and COVID-19 both show?
 A: Connected systems spread shocks quickly worldwide
 Choices: Globalisation had ended ; Trade was irrelevant
+Also: shocks spread quickly ; interconnection
+Why: In a connected world a crisis in one place spreads fast: US mortgages in 2008, a virus in 2020.
 
 Type: order
 Q: Put these in order (earliest first).
 Items: World Wide Web ; NAFTA ; China joins WTO ; iPhone launched
+Why: The Web 1991, NAFTA 1994, China joins the WTO 2001, iPhone 2007.
 
 Type: explain
 Q: In two to four sentences of your own: globalisation & the digital age. What is it, and why does it matter?

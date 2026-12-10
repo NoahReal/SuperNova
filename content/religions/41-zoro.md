@@ -1,6 +1,7 @@
 ---
 id: zoro
 title: Zoroastrianism
+when: -1000 | c. 1500-600 BCE
 unit: eastpersia
 builds_on: families
 visuals: photo:Faravahar | links
@@ -30,16 +31,20 @@ Type: short
 Q: The Zoroastrian creed is…
 A: good thoughts, good words, good deeds
 Choices: there is no god but God ; the Shema ; the Four Noble Truths
+Why: Humata, hukhta, hvarshta: humans choose the side of truth through good thoughts, good words and good deeds.
 
 Type: short
 Q: Parsis live mainly in…
 A: India
 Choices: Japan ; Egypt ; Ethiopia
+Why: Zoroastrians who fled Persia after the Arab conquest settled in Gujarat and later Mumbai as the Parsis.
 
 Type: short
 Q: Which Persian king freed the Jewish exiles?
 A: Cyrus the Great
 Choices: Shapur ; Darius III ; Xerxes
+Also: Cyrus
+Why: Cyrus the Great, a Persian king, let the Jews return in 538 BCE; Isaiah calls him God's "anointed".
 
 Type: explain
 Q: In two to four sentences of your own: zoroastrianism. What is it, and why does it matter?

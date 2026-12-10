@@ -1,6 +1,7 @@
 ---
 id: fall
 title: Fall of Rome & the Middle Ages
+when: 476 | 410-800
 unit: faith
 builds_on: rome, relig
 visuals: photo:Fallacy | links
@@ -32,16 +33,22 @@ Type: short
 Q: When did the Western Roman Empire fall?
 A: 476
 Choices: 1453 ; 27 BC
+Also: 476 AD ; 476 CE
+Why: In 476 the Germanic leader Odoacer deposed Romulus Augustulus, the last Western emperor.
 
 Type: short
 Q: Under feudalism, vassals received land in exchange for…
 A: military service and loyalty
 Choices: taxes in gold ; votes
+Also: military service ; loyalty
+Why: A lord granted land (a fief) to a vassal, who owed military service and loyalty in return.
 
 Type: short
 Q: Which part of the Roman Empire survived until 1453?
 A: The Eastern (Byzantine) Empire
 Choices: Britain ; The Western Empire
+Also: Byzantine Empire ; Eastern Roman Empire ; Byzantium
+Why: The Eastern empire, ruled from Constantinople, survived until the Ottomans took the city in 1453.
 
 Type: explain
 Q: In two to four sentences of your own: fall of Rome & the Middle Ages. What is it, and why does it matter?

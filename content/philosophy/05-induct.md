@@ -1,6 +1,7 @@
 ---
 id: induct
 title: Deduction, induction & abduction
+when: 1739 | Hume, 1739
 unit: clear
 builds_on: valid
 visuals: photo:Black swan | links
@@ -32,16 +33,20 @@ Type: short
 Q: "The sun has risen every day on record, so it will rise tomorrow." This is…
 A: induction
 Choices: deduction ; abduction
+Why: It generalises from past cases to a new one, so it is probable but not certain; that is induction.
 
 Type: short
 Q: A doctor sees fever, rash and a recent tick bite and concludes Lyme disease. This is…
 A: abduction (best explanation)
 Choices: deduction ; a fallacy
+Also: abduction ; inference to the best explanation
+Why: The doctor infers the hypothesis that best explains all the evidence: inference to the best explanation.
 
 Type: short
 Q: Which reasoning can be fully certain if its premises are true?
 A: deduction
 Choices: induction ; abduction
+Why: Only a valid deduction guarantees its conclusion when the premises are true; induction and abduction stay probable.
 
 Type: explain
 Q: In two to four sentences of your own: deduction, induction & abduction. What is it, and why does it matter?

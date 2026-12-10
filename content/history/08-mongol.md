@@ -1,6 +1,7 @@
 ---
 id: mongol
 title: Mongol Empire & connected Eurasia
+when: 1206 | 1206-1368
 unit: faith
 builds_on: islamic
 visuals: photo:Mongol Empire | links
@@ -32,16 +33,22 @@ Type: recall
 Q: What was a major effect of the Mongol Empire on trade?
 A: It secured Silk Road routes, boosting Eurasian trade
 Choices: It closed all trade ; It moved trade to the Atlantic
+Also: boosted Silk Road trade ; secured trade routes
+Why: The Pax Mongolica made travel across Eurasia safer, so goods, people and ideas moved further than ever.
 
 Type: short
 Q: Who united the Mongols in 1206?
 A: Genghis Khan
 Choices: Kublai Khan ; Tamerlane
+Also: Genghis ; Temujin ; Chinggis Khan
+Why: Temujin was proclaimed Genghis Khan, "universal ruler", in 1206.
 
 Type: recall
 Q: How are the Mongol Empire and the Black Death connected?
 A: Connected trade routes helped plague spread west
 Choices: Mongols cured it ; There is no connection
+Also: trade routes spread plague ; trade routes
+Why: The same routes that carried silk and spices carried plague from Central Asia to the Black Sea and then Europe.
 
 Type: explain
 Q: In two to four sentences of your own: mongol Empire & connected Eurasia. What is it, and why does it matter?

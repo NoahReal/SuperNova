@@ -1,6 +1,7 @@
 ---
 id: mind
 title: Mind & body
+when: 1641 | 1641 to today
 unit: knowledge
 builds_on: skep
 visuals: photo:Mind–body problem | links
@@ -32,16 +33,22 @@ Type: short
 Q: Descartes held that mind and body are…
 A: two different kinds of substance
 Choices: the same thing ; both illusions
+Also: two substances ; separate substances ; dualism
+Why: Descartes' dualism: the thinking mind and the extended body are two different substances.
 
 Type: recall
 Q: "Qualia" refers to…
 A: the felt quality of experiences, like the redness of red
 Choices: brain chemicals ; logical rules
+Also: subjective experience ; what experience feels like
+Why: Qualia are what an experience feels like from the inside, which seems hard to explain physically.
 
 Type: short
 Q: Functionalism implies a machine could have a mind if…
 A: it performed the right functional roles
 Choices: it was made of neurons ; it was conscious first
+Also: it did the right functions ; right functional organisation
+Why: Functionalism defines minds by what they do, so anything that plays the right roles, silicon or not, would have a mind.
 
 Type: explain
 Q: In two to four sentences of your own: mind & body. What is it, and why does it matter?

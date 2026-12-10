@@ -1,0 +1,2851 @@
+[
+ {
+  "name": "Abraham",
+  "dates": "c. 2000-1700 BCE (tradition)",
+  "line": "Called by God to Canaan; covenant ancestor of Jews, Christians and Muslims",
+  "find": "Abraham",
+  "group": "Judaism"
+ },
+ {
+  "name": "Sarah",
+  "dates": "tradition",
+  "line": "Wife of Abraham; mother of Isaac in old age",
+  "find": "Sarah",
+  "group": "Judaism"
+ },
+ {
+  "name": "Isaac",
+  "dates": "tradition",
+  "line": "Son of Abraham; nearly sacrificed (the Akedah)",
+  "find": "Isaac",
+  "group": "Judaism"
+ },
+ {
+  "name": "Jacob (Israel)",
+  "dates": "tradition",
+  "line": "Wrestled with God; his twelve sons became the tribes of Israel",
+  "find": "Jacob",
+  "group": "Judaism"
+ },
+ {
+  "name": "Rachel",
+  "dates": "tradition",
+  "line": "Jacob's beloved wife; mother of Joseph and Benjamin",
+  "find": "Rachel",
+  "group": "Judaism"
+ },
+ {
+  "name": "Joseph",
+  "dates": "tradition",
+  "line": "Sold into Egypt, became vizier; brings Israel to Egypt",
+  "find": "Joseph",
+  "group": "Judaism"
+ },
+ {
+  "name": "Moses",
+  "dates": "c. 13th century BCE (tradition)",
+  "line": "Led the Exodus; received the Torah at Sinai",
+  "find": "Moses",
+  "group": "Judaism"
+ },
+ {
+  "name": "Aaron",
+  "dates": "tradition",
+  "line": "Moses' brother; ancestor of the priesthood (kohanim)",
+  "find": "Aaron",
+  "group": "Judaism"
+ },
+ {
+  "name": "Miriam",
+  "dates": "tradition",
+  "line": "Moses' sister; led the song at the sea",
+  "find": "Miriam",
+  "group": "Judaism"
+ },
+ {
+  "name": "Joshua",
+  "dates": "tradition",
+  "line": "Led Israel into Canaan after Moses",
+  "find": "Joshua",
+  "group": "Judaism"
+ },
+ {
+  "name": "Deborah",
+  "dates": "c. 12th century BCE",
+  "line": "Led Israel to victory over Sisera",
+  "find": "Deborah",
+  "group": "Judaism"
+ },
+ {
+  "name": "Samson",
+  "dates": "tradition",
+  "line": "Nazirite strongman betrayed by Delilah",
+  "find": "Samson",
+  "group": "Judaism"
+ },
+ {
+  "name": "Samuel",
+  "dates": "c. 11th century BCE",
+  "line": "Anointed Saul and David",
+  "find": "Samuel",
+  "group": "Judaism"
+ },
+ {
+  "name": "Saul",
+  "dates": "c. 1020 BCE",
+  "line": "Rejected by God; died at Mount Gilboa",
+  "find": "Saul",
+  "group": "Judaism"
+ },
+ {
+  "name": "David",
+  "dates": "c. 1000 BCE",
+  "line": "Took Jerusalem; psalmist; ancestor of the Messiah",
+  "find": "David",
+  "group": "Judaism"
+ },
+ {
+  "name": "Solomon",
+  "dates": "c. 970-931 BCE",
+  "line": "Built the First Temple; famed for wisdom",
+  "find": "Solomon",
+  "group": "Judaism"
+ },
+ {
+  "name": "Elijah",
+  "dates": "9th century BCE",
+  "line": "Challenged the prophets of Baal; taken up in a whirlwind; awaited at Passover",
+  "find": "Elijah",
+  "group": "Judaism"
+ },
+ {
+  "name": "Elisha",
+  "dates": "9th century BCE",
+  "line": "Elijah's successor; miracles",
+  "find": "Elisha",
+  "group": "Judaism"
+ },
+ {
+  "name": "Isaiah",
+  "dates": "8th century BCE",
+  "line": "Visions of holiness and the coming king",
+  "find": "Isaiah",
+  "group": "Judaism"
+ },
+ {
+  "name": "Jeremiah",
+  "dates": "c. 650-570 BCE",
+  "line": "Warned of Babylon; promised a new covenant",
+  "find": "Jeremiah",
+  "group": "Judaism"
+ },
+ {
+  "name": "Ezekiel",
+  "dates": "6th century BCE",
+  "line": "Priest in exile; dry bones vision",
+  "find": "Ezekiel",
+  "group": "Judaism"
+ },
+ {
+  "name": "Daniel",
+  "dates": "6th century BCE setting",
+  "line": "Lions' den; apocalyptic visions",
+  "find": "Daniel",
+  "group": "Judaism"
+ },
+ {
+  "name": "Ezra",
+  "dates": "5th century BCE",
+  "line": "Restored Torah as the community's law after exile",
+  "find": "Ezra",
+  "group": "Judaism"
+ },
+ {
+  "name": "Nehemiah",
+  "dates": "5th century BCE",
+  "line": "Rebuilt Jerusalem's walls",
+  "find": "Nehemiah",
+  "group": "Judaism"
+ },
+ {
+  "name": "Esther",
+  "dates": "5th century BCE setting",
+  "line": "Saved the Jews from Haman; Purim",
+  "find": "Esther",
+  "group": "Judaism"
+ },
+ {
+  "name": "Ruth",
+  "dates": "tradition",
+  "line": "Loyalty to Naomi; great-grandmother of David",
+  "find": "Ruth",
+  "group": "Judaism"
+ },
+ {
+  "name": "Job",
+  "dates": "tradition",
+  "line": "Central figure of the book of Job",
+  "find": "Job",
+  "group": "Judaism"
+ },
+ {
+  "name": "Jonah",
+  "dates": "8th century BCE",
+  "line": "Swallowed by a great fish; preached to Nineveh",
+  "find": "Jonah",
+  "group": "Judaism"
+ },
+ {
+  "name": "Judas Maccabeus",
+  "dates": "d. 160 BCE",
+  "line": "Led the revolt against Antiochus IV; Hanukkah",
+  "find": "Judas Maccabeus",
+  "group": "Judaism"
+ },
+ {
+  "name": "Hillel the Elder",
+  "dates": "c. 110 BCE-10 CE",
+  "line": "\"What is hateful to you, do not do to your neighbour\"; lenient school",
+  "find": "Hillel the Elder",
+  "group": "Judaism"
+ },
+ {
+  "name": "Shammai",
+  "dates": "c. 50 BCE-30 CE",
+  "line": "Hillel's stricter rival",
+  "find": "Shammai",
+  "group": "Judaism"
+ },
+ {
+  "name": "Philo of Alexandria",
+  "dates": "c. 20 BCE-50 CE",
+  "line": "Merged Jewish scripture with Greek philosophy",
+  "find": "Philo of Alexandria",
+  "group": "Judaism"
+ },
+ {
+  "name": "Josephus",
+  "dates": "37-c. 100 CE",
+  "line": "Jewish War and Antiquities; key source on 1st-century Judea",
+  "find": "Josephus",
+  "group": "Judaism"
+ },
+ {
+  "name": "Yohanan ben Zakkai",
+  "dates": "1st century CE",
+  "line": "Founded Yavneh after 70 CE; saved rabbinic Judaism",
+  "find": "Yohanan ben Zakkai",
+  "group": "Judaism"
+ },
+ {
+  "name": "Rabbi Akiva",
+  "dates": "c. 50-135 CE",
+  "line": "Great legal mind; supported Bar Kokhba; martyred by Rome",
+  "find": "Rabbi Akiva",
+  "group": "Judaism"
+ },
+ {
+  "name": "Simon bar Kokhba",
+  "dates": "d. 135 CE",
+  "line": "Led the last great revolt against Rome",
+  "find": "Simon bar Kokhba",
+  "group": "Judaism"
+ },
+ {
+  "name": "Judah ha-Nasi",
+  "dates": "c. 135-217 CE",
+  "line": "Edited the Mishnah",
+  "find": "Judah ha-Nasi",
+  "group": "Judaism"
+ },
+ {
+  "name": "Rashi",
+  "dates": "1040-1105",
+  "line": "Standard commentary on the Bible and Talmud",
+  "find": "Rashi",
+  "group": "Judaism"
+ },
+ {
+  "name": "Maimonides (Rambam)",
+  "dates": "1138-1204",
+  "line": "Mishneh Torah, Guide for the Perplexed, 13 Principles",
+  "find": "Maimonides",
+  "group": "Judaism"
+ },
+ {
+  "name": "Judah Halevi",
+  "dates": "c. 1075-1141",
+  "line": "Kuzari; poems of longing for Zion",
+  "find": "Judah Halevi",
+  "group": "Judaism"
+ },
+ {
+  "name": "Nachmanides (Ramban)",
+  "dates": "1194-1270",
+  "line": "Barcelona Disputation (1263)",
+  "find": "Nachmanides",
+  "group": "Judaism"
+ },
+ {
+  "name": "Moses de Leon",
+  "dates": "c. 1240-1305",
+  "line": "Wrote or edited the Zohar",
+  "find": "Moses de Leon",
+  "group": "Judaism"
+ },
+ {
+  "name": "Isaac Luria (the Ari)",
+  "dates": "1534-1572",
+  "line": "Safed; tzimtzum, shattering of vessels, tikkun",
+  "find": "Isaac Luria",
+  "group": "Judaism"
+ },
+ {
+  "name": "Joseph Karo",
+  "dates": "1488-1575",
+  "line": "Shulchan Aruch, the standard code of Jewish law",
+  "find": "Joseph Karo",
+  "group": "Judaism"
+ },
+ {
+  "name": "Sabbatai Zevi",
+  "dates": "1626-1676",
+  "line": "Mass movement; converted to Islam (1666)",
+  "find": "Sabbatai Zevi",
+  "group": "Judaism"
+ },
+ {
+  "name": "Baruch Spinoza",
+  "dates": "1632-1677",
+  "line": "Excommunicated; God or Nature; biblical criticism",
+  "find": "Baruch Spinoza",
+  "group": "Judaism"
+ },
+ {
+  "name": "Baal Shem Tov",
+  "dates": "c. 1698-1760",
+  "line": "Joyful mystical devotion",
+  "find": "Baal Shem Tov",
+  "group": "Judaism"
+ },
+ {
+  "name": "Vilna Gaon",
+  "dates": "1720-1797",
+  "line": "Leader of the Mitnagdim who opposed Hasidism",
+  "find": "Vilna Gaon",
+  "group": "Judaism"
+ },
+ {
+  "name": "Moses Mendelssohn",
+  "dates": "1729-1786",
+  "line": "Father of the Haskalah (Jewish Enlightenment)",
+  "find": "Moses Mendelssohn",
+  "group": "Judaism"
+ },
+ {
+  "name": "Abraham Geiger",
+  "dates": "1810-1874",
+  "line": "Founder of Reform Judaism",
+  "find": "Abraham Geiger",
+  "group": "Judaism"
+ },
+ {
+  "name": "Samson Raphael Hirsch",
+  "dates": "1808-1888",
+  "line": "Founder of modern (neo-)Orthodoxy: Torah with secular learning",
+  "find": "Samson Raphael Hirsch",
+  "group": "Judaism"
+ },
+ {
+  "name": "Solomon Schechter",
+  "dates": "1847-1915",
+  "line": "Shaped Conservative Judaism; Cairo Geniza",
+  "find": "Solomon Schechter",
+  "group": "Judaism"
+ },
+ {
+  "name": "Theodor Herzl",
+  "dates": "1860-1904",
+  "line": "Founder of political Zionism; The Jewish State (1896)",
+  "find": "Theodor Herzl",
+  "group": "Judaism"
+ },
+ {
+  "name": "Mordecai Kaplan",
+  "dates": "1881-1983",
+  "line": "Founder of Reconstructionist Judaism",
+  "find": "Mordecai Kaplan",
+  "group": "Judaism"
+ },
+ {
+  "name": "Abraham Isaac Kook",
+  "dates": "1865-1935",
+  "line": "First Ashkenazi chief rabbi of Mandate Palestine; religious Zionism",
+  "find": "Abraham Isaac Kook",
+  "group": "Judaism"
+ },
+ {
+  "name": "Martin Buber",
+  "dates": "1878-1965",
+  "line": "I and Thou",
+  "find": "Martin Buber",
+  "group": "Judaism"
+ },
+ {
+  "name": "Abraham Joshua Heschel",
+  "dates": "1907-1972",
+  "line": "The Sabbath; marched with Martin Luther King Jr.",
+  "find": "Abraham Joshua Heschel",
+  "group": "Judaism"
+ },
+ {
+  "name": "Menachem Mendel Schneerson",
+  "dates": "1902-1994",
+  "line": "Built the global Chabad movement",
+  "find": "Menachem Mendel Schneerson",
+  "group": "Judaism"
+ },
+ {
+  "name": "Elie Wiesel",
+  "dates": "1928-2016",
+  "line": "Holocaust survivor; Night; Nobel Peace Prize",
+  "find": "Elie Wiesel",
+  "group": "Judaism"
+ },
+ {
+  "name": "Emmanuel Levinas",
+  "dates": "1906-1995",
+  "line": "Ethics of the face of the other",
+  "find": "Emmanuel Levinas",
+  "group": "Judaism"
+ },
+ {
+  "name": "Jonathan Sacks",
+  "dates": "1948-2020",
+  "line": "Public moral voice",
+  "find": "Jonathan Sacks",
+  "group": "Judaism"
+ },
+ {
+  "name": "Jesus of Nazareth",
+  "dates": "c. 4 BCE-c. 30/33 CE",
+  "line": "Christians believe him to be the Messiah and Son of God",
+  "find": "Jesus of Nazareth",
+  "group": "Christianity"
+ },
+ {
+  "name": "Mary, mother of Jesus",
+  "dates": "1st century",
+  "line": "Venerated as Mother of God; virgin birth",
+  "find": "Mary",
+  "group": "Christianity"
+ },
+ {
+  "name": "Joseph of Nazareth",
+  "dates": "1st century",
+  "line": "Carpenter; patron saint of workers",
+  "find": "Joseph of Nazareth",
+  "group": "Christianity"
+ },
+ {
+  "name": "John the Baptist",
+  "dates": "d. c. 30 CE",
+  "line": "Baptised Jesus; beheaded by Herod Antipas",
+  "find": "John the Baptist",
+  "group": "Christianity"
+ },
+ {
+  "name": "Peter",
+  "dates": "d. c. 64-68 CE",
+  "line": "Leader of the Twelve; Catholics see him as the first Pope; martyred in Rome",
+  "find": "Peter",
+  "group": "Christianity"
+ },
+ {
+  "name": "Andrew",
+  "dates": "1st century",
+  "line": "Peter's brother; patron of Scotland and Russia",
+  "find": "Andrew",
+  "group": "Christianity"
+ },
+ {
+  "name": "James son of Zebedee",
+  "dates": "d. 44 CE",
+  "line": "First apostle martyred; Santiago de Compostela",
+  "find": "James son of Zebedee",
+  "group": "Christianity"
+ },
+ {
+  "name": "John the Apostle",
+  "dates": "1st century",
+  "line": "Beloved disciple by tradition",
+  "find": "John the Apostle",
+  "group": "Christianity"
+ },
+ {
+  "name": "Thomas",
+  "dates": "1st century",
+  "line": "\"Doubting Thomas\"; tradition: mission to India",
+  "find": "Thomas",
+  "group": "Christianity"
+ },
+ {
+  "name": "Matthew",
+  "dates": "1st century",
+  "line": "Tax collector; gospel attributed to him",
+  "find": "Matthew",
+  "group": "Christianity"
+ },
+ {
+  "name": "Judas Iscariot",
+  "dates": "d. c. 30 CE",
+  "line": "Betrayed Jesus",
+  "find": "Judas Iscariot",
+  "group": "Christianity"
+ },
+ {
+  "name": "Mary Magdalene",
+  "dates": "1st century",
+  "line": "First witness of the Resurrection; \"apostle to the apostles\"",
+  "find": "Mary Magdalene",
+  "group": "Christianity"
+ },
+ {
+  "name": "Paul of Tarsus",
+  "dates": "c. 5-c. 64 CE",
+  "line": "Missionary; 13 letters attributed to him",
+  "find": "Paul of Tarsus",
+  "group": "Christianity"
+ },
+ {
+  "name": "James the Just",
+  "dates": "d. 62 CE",
+  "line": "Brother of Jesus",
+  "find": "James the Just",
+  "group": "Christianity"
+ },
+ {
+  "name": "Stephen",
+  "dates": "d. c. 34 CE",
+  "line": "First Christian martyr",
+  "find": "Stephen",
+  "group": "Christianity"
+ },
+ {
+  "name": "Pontius Pilate",
+  "dates": "prefect 26-36 CE",
+  "line": "Ordered the crucifixion",
+  "find": "Pontius Pilate",
+  "group": "Christianity"
+ },
+ {
+  "name": "Herod the Great",
+  "dates": "73-4 BCE",
+  "line": "Rebuilt the Temple; Massacre of the Innocents story",
+  "find": "Herod the Great",
+  "group": "Christianity"
+ },
+ {
+  "name": "Caiaphas",
+  "dates": "high priest 18-36 CE",
+  "line": "Presided over the hearing against Jesus",
+  "find": "Caiaphas",
+  "group": "Christianity"
+ },
+ {
+  "name": "Luke",
+  "dates": "1st century",
+  "line": "Physician; Gospel and Acts",
+  "find": "Luke",
+  "group": "Christianity"
+ },
+ {
+  "name": "Barnabas",
+  "dates": "1st century",
+  "line": "Paul's companion",
+  "find": "Barnabas",
+  "group": "Christianity"
+ },
+ {
+  "name": "Timothy",
+  "dates": "1st century",
+  "line": "Paul's disciple",
+  "find": "Timothy",
+  "group": "Christianity"
+ },
+ {
+  "name": "Ignatius of Antioch",
+  "dates": "d. c. 110",
+  "line": "Letters on bishops and the Eucharist; \"catholic church\"",
+  "find": "Ignatius of Antioch",
+  "group": "Christianity"
+ },
+ {
+  "name": "Polycarp",
+  "dates": "c. 69-155",
+  "line": "Martyr; link to the apostles",
+  "find": "Polycarp",
+  "group": "Christianity"
+ },
+ {
+  "name": "Justin Martyr",
+  "dates": "c. 100-165",
+  "line": "Defended Christianity to the emperor",
+  "find": "Justin Martyr",
+  "group": "Christianity"
+ },
+ {
+  "name": "Irenaeus",
+  "dates": "c. 130-202",
+  "line": "Against Heresies; against gnostics; four-gospel canon",
+  "find": "Irenaeus",
+  "group": "Christianity"
+ },
+ {
+  "name": "Tertullian",
+  "dates": "c. 155-220",
+  "line": "First to use \"Trinity\" in Latin",
+  "find": "Tertullian",
+  "group": "Christianity"
+ },
+ {
+  "name": "Origen",
+  "dates": "c. 185-253",
+  "line": "Allegorical exegesis; Hexapla",
+  "find": "Origen",
+  "group": "Christianity"
+ },
+ {
+  "name": "Perpetua and Felicity",
+  "dates": "d. 203",
+  "line": "Prison diary of a young mother",
+  "find": "Perpetua and Felicity",
+  "group": "Christianity"
+ },
+ {
+  "name": "Cyprian",
+  "dates": "d. 258",
+  "line": "\"No salvation outside the Church\"",
+  "find": "Cyprian",
+  "group": "Christianity"
+ },
+ {
+  "name": "Anthony the Great",
+  "dates": "c. 251-356",
+  "line": "Father of monasticism",
+  "find": "Anthony the Great",
+  "group": "Christianity"
+ },
+ {
+  "name": "Constantine the Great",
+  "dates": "c. 272-337",
+  "line": "Edict of Milan (313); called Nicaea (325); founded Constantinople",
+  "find": "Constantine the Great",
+  "group": "Christianity"
+ },
+ {
+  "name": "Helena",
+  "dates": "c. 248-330",
+  "line": "Constantine's mother; pilgrimage to the Holy Land",
+  "find": "Helena",
+  "group": "Christianity"
+ },
+ {
+  "name": "Licinius",
+  "dates": "c. 265-325",
+  "line": "Co-issued the Edict of Milan with Constantine",
+  "find": "Licinius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Diocletian",
+  "dates": "244-311",
+  "line": "Great Persecution (303-311)",
+  "find": "Diocletian",
+  "group": "Christianity"
+ },
+ {
+  "name": "Galerius",
+  "dates": "c. 258-311",
+  "line": "Edict of toleration (311) before dying",
+  "find": "Galerius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Eusebius of Caesarea",
+  "dates": "c. 260-339",
+  "line": "Ecclesiastical History; Constantine's biographer",
+  "find": "Eusebius of Caesarea",
+  "group": "Christianity"
+ },
+ {
+  "name": "Arius",
+  "dates": "c. 256-336",
+  "line": "Taught the Son was created; condemned at Nicaea",
+  "find": "Arius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Athanasius",
+  "dates": "c. 296-373",
+  "line": "Defended Nicene faith; listed the 27-book NT (367)",
+  "find": "Athanasius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Basil the Great",
+  "dates": "330-379",
+  "line": "Monastic rule; the Trinity",
+  "find": "Basil the Great",
+  "group": "Christianity"
+ },
+ {
+  "name": "Gregory of Nazianzus",
+  "dates": "329-390",
+  "line": "\"The Theologian\"",
+  "find": "Gregory of Nazianzus",
+  "group": "Christianity"
+ },
+ {
+  "name": "Gregory of Nyssa",
+  "dates": "c. 335-395",
+  "line": "Mystical theology",
+  "find": "Gregory of Nyssa",
+  "group": "Christianity"
+ },
+ {
+  "name": "Pachomius",
+  "dates": "c. 292-348",
+  "line": "Founded communal monasticism",
+  "find": "Pachomius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Ambrose",
+  "dates": "c. 340-397",
+  "line": "Baptised Augustine; faced down Theodosius",
+  "find": "Ambrose",
+  "group": "Christianity"
+ },
+ {
+  "name": "Theodosius I",
+  "dates": "347-395",
+  "line": "Made Nicene Christianity the state religion (380)",
+  "find": "Theodosius I",
+  "group": "Christianity"
+ },
+ {
+  "name": "Jerome",
+  "dates": "c. 347-420",
+  "line": "Translated the Vulgate",
+  "find": "Jerome",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Chrysostom",
+  "dates": "c. 347-407",
+  "line": "\"Golden-mouthed\" preacher; liturgy",
+  "find": "John Chrysostom",
+  "group": "Christianity"
+ },
+ {
+  "name": "Augustine of Hippo",
+  "dates": "354-430",
+  "line": "Confessions, City of God; grace, original sin; shaped the West",
+  "find": "Augustine of Hippo",
+  "group": "Christianity"
+ },
+ {
+  "name": "Pelagius",
+  "dates": "c. 354-418",
+  "line": "Denied original sin; condemned",
+  "find": "Pelagius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Nestorius",
+  "dates": "c. 386-450",
+  "line": "Condemned at Ephesus (431); Church of the East associated with him",
+  "find": "Nestorius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Cyril of Alexandria",
+  "dates": "c. 376-444",
+  "line": "Opposed Nestorius; Theotokos",
+  "find": "Cyril of Alexandria",
+  "group": "Christianity"
+ },
+ {
+  "name": "Leo the Great",
+  "dates": "c. 400-461",
+  "line": "Tome of Leo at Chalcedon; met Attila",
+  "find": "Leo the Great",
+  "group": "Christianity"
+ },
+ {
+  "name": "Patrick",
+  "dates": "5th century",
+  "line": "Apostle of Ireland",
+  "find": "Patrick",
+  "group": "Christianity"
+ },
+ {
+  "name": "Benedict of Nursia",
+  "dates": "c. 480-547",
+  "line": "Rule of St Benedict; Western monasticism",
+  "find": "Benedict of Nursia",
+  "group": "Christianity"
+ },
+ {
+  "name": "Justinian I",
+  "dates": "482-565",
+  "line": "Hagia Sophia; legal code",
+  "find": "Justinian I",
+  "group": "Christianity"
+ },
+ {
+  "name": "Gregory the Great",
+  "dates": "c. 540-604",
+  "line": "Mission to England; Gregorian chant tradition",
+  "find": "Gregory the Great",
+  "group": "Christianity"
+ },
+ {
+  "name": "Augustine of Canterbury",
+  "dates": "d. 604",
+  "line": "First Archbishop of Canterbury (597)",
+  "find": "Augustine of Canterbury",
+  "group": "Christianity"
+ },
+ {
+  "name": "Bede",
+  "dates": "673-735",
+  "line": "Ecclesiastical History of the English People; AD dating",
+  "find": "Bede",
+  "group": "Christianity"
+ },
+ {
+  "name": "Boniface",
+  "dates": "c. 675-754",
+  "line": "Apostle of the Germans",
+  "find": "Boniface",
+  "group": "Christianity"
+ },
+ {
+  "name": "Charlemagne",
+  "dates": "748-814",
+  "line": "Crowned by Pope Leo III in 800; Carolingian renewal",
+  "find": "Charlemagne",
+  "group": "Christianity"
+ },
+ {
+  "name": "Cyril and Methodius",
+  "dates": "9th century",
+  "line": "Apostles to the Slavs; Glagolitic script",
+  "find": "Cyril and Methodius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Photius",
+  "dates": "c. 810-893",
+  "line": "Opposed the filioque; Photian schism",
+  "find": "Photius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Vladimir the Great",
+  "dates": "c. 958-1015",
+  "line": "Baptism of Rus' (988)",
+  "find": "Vladimir the Great",
+  "group": "Christianity"
+ },
+ {
+  "name": "Michael Cerularius",
+  "dates": "c. 1000-1059",
+  "line": "Excommunicated in 1054 (Great Schism)",
+  "find": "Michael Cerularius",
+  "group": "Christianity"
+ },
+ {
+  "name": "Leo IX",
+  "dates": "1002-1054",
+  "line": "His legates excommunicated Cerularius (1054)",
+  "find": "Leo IX",
+  "group": "Christianity"
+ },
+ {
+  "name": "Gregory VII",
+  "dates": "c. 1015-1085",
+  "line": "Investiture Controversy; Canossa (1077)",
+  "find": "Gregory VII",
+  "group": "Christianity"
+ },
+ {
+  "name": "Anselm of Canterbury",
+  "dates": "1033-1109",
+  "line": "Ontological argument; Cur Deus Homo",
+  "find": "Anselm of Canterbury",
+  "group": "Christianity"
+ },
+ {
+  "name": "Urban II",
+  "dates": "c. 1035-1099",
+  "line": "Called the First Crusade at Clermont (1095)",
+  "find": "Urban II",
+  "group": "Christianity"
+ },
+ {
+  "name": "Bernard of Clairvaux",
+  "dates": "1090-1153",
+  "line": "Preached the Second Crusade",
+  "find": "Bernard of Clairvaux",
+  "group": "Christianity"
+ },
+ {
+  "name": "Hildegard of Bingen",
+  "dates": "1098-1179",
+  "line": "Visionary, composer, scientist; Doctor of the Church",
+  "find": "Hildegard of Bingen",
+  "group": "Christianity"
+ },
+ {
+  "name": "Peter Abelard",
+  "dates": "1079-1142",
+  "line": "Sic et Non; Heloise",
+  "find": "Peter Abelard",
+  "group": "Christianity"
+ },
+ {
+  "name": "Thomas Becket",
+  "dates": "1119-1170",
+  "line": "Murdered in Canterbury Cathedral",
+  "find": "Thomas Becket",
+  "group": "Christianity"
+ },
+ {
+  "name": "Innocent III",
+  "dates": "1161-1216",
+  "line": "Height of papal power; Fourth Lateran Council (1215)",
+  "find": "Innocent III",
+  "group": "Christianity"
+ },
+ {
+  "name": "Francis of Assisi",
+  "dates": "1181-1226",
+  "line": "Poverty, nature, Canticle of the Sun",
+  "find": "Francis of Assisi",
+  "group": "Christianity"
+ },
+ {
+  "name": "Clare of Assisi",
+  "dates": "1194-1253",
+  "line": "Francis' follower",
+  "find": "Clare of Assisi",
+  "group": "Christianity"
+ },
+ {
+  "name": "Dominic",
+  "dates": "1170-1221",
+  "line": "Order of Preachers",
+  "find": "Dominic",
+  "group": "Christianity"
+ },
+ {
+  "name": "Thomas Aquinas",
+  "dates": "1225-1274",
+  "line": "Summa Theologica; Five Ways",
+  "find": "Thomas Aquinas",
+  "group": "Christianity"
+ },
+ {
+  "name": "Bonaventure",
+  "dates": "1221-1274",
+  "line": "Mystical theology",
+  "find": "Bonaventure",
+  "group": "Christianity"
+ },
+ {
+  "name": "Meister Eckhart",
+  "dates": "c. 1260-1328",
+  "line": "German mysticism",
+  "find": "Meister Eckhart",
+  "group": "Christianity"
+ },
+ {
+  "name": "Dante Alighieri",
+  "dates": "1265-1321",
+  "line": "Divine Comedy",
+  "find": "Dante Alighieri",
+  "group": "Christianity"
+ },
+ {
+  "name": "William of Ockham",
+  "dates": "c. 1287-1347",
+  "line": "Ockham's razor",
+  "find": "William of Ockham",
+  "group": "Christianity"
+ },
+ {
+  "name": "Catherine of Siena",
+  "dates": "1347-1380",
+  "line": "Urged the Pope back from Avignon",
+  "find": "Catherine of Siena",
+  "group": "Christianity"
+ },
+ {
+  "name": "Julian of Norwich",
+  "dates": "c. 1343-1416",
+  "line": "\"All shall be well\"; first book in English by a woman",
+  "find": "Julian of Norwich",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Wycliffe",
+  "dates": "c. 1328-1384",
+  "line": "English Bible translation; \"morning star of the Reformation\"",
+  "find": "John Wycliffe",
+  "group": "Christianity"
+ },
+ {
+  "name": "Jan Hus",
+  "dates": "c. 1370-1415",
+  "line": "Burned at Constance; Hussites",
+  "find": "Jan Hus",
+  "group": "Christianity"
+ },
+ {
+  "name": "Joan of Arc",
+  "dates": "c. 1412-1431",
+  "line": "Visionary soldier; burned, later canonised",
+  "find": "Joan of Arc",
+  "group": "Christianity"
+ },
+ {
+  "name": "Thomas a Kempis",
+  "dates": "c. 1380-1471",
+  "line": "The Imitation of Christ",
+  "find": "Thomas a Kempis",
+  "group": "Christianity"
+ },
+ {
+  "name": "Girolamo Savonarola",
+  "dates": "1452-1498",
+  "line": "Bonfire of the vanities in Florence",
+  "find": "Girolamo Savonarola",
+  "group": "Christianity"
+ },
+ {
+  "name": "Gregory Palamas",
+  "dates": "1296-1359",
+  "line": "Hesychasm; uncreated energies of God",
+  "find": "Gregory Palamas",
+  "group": "Christianity"
+ },
+ {
+  "name": "Andrei Rublev",
+  "dates": "c. 1360-1430",
+  "line": "The Trinity icon",
+  "find": "Andrei Rublev",
+  "group": "Christianity"
+ },
+ {
+  "name": "Erasmus",
+  "dates": "1466-1536",
+  "line": "Greek New Testament (1516); critic of Church abuses",
+  "find": "Erasmus",
+  "group": "Christianity"
+ },
+ {
+  "name": "Martin Luther",
+  "dates": "1483-1546",
+  "line": "95 Theses (1517); faith alone; German Bible",
+  "find": "Martin Luther",
+  "group": "Christianity"
+ },
+ {
+  "name": "Leo X",
+  "dates": "1475-1521",
+  "line": "Excommunicated Luther (1521)",
+  "find": "Leo X",
+  "group": "Christianity"
+ },
+ {
+  "name": "Charles V",
+  "dates": "1500-1558",
+  "line": "Diet of Worms (1521)",
+  "find": "Charles V",
+  "group": "Christianity"
+ },
+ {
+  "name": "Philip Melanchthon",
+  "dates": "1497-1560",
+  "line": "Augsburg Confession (1530)",
+  "find": "Philip Melanchthon",
+  "group": "Christianity"
+ },
+ {
+  "name": "Huldrych Zwingli",
+  "dates": "1484-1531",
+  "line": "Zurich; symbolic Lord's Supper",
+  "find": "Huldrych Zwingli",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Calvin",
+  "dates": "1509-1564",
+  "line": "Geneva; Institutes; predestination",
+  "find": "John Calvin",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Knox",
+  "dates": "c. 1514-1572",
+  "line": "Founded Scottish Presbyterianism",
+  "find": "John Knox",
+  "group": "Christianity"
+ },
+ {
+  "name": "Conrad Grebel",
+  "dates": "c. 1498-1526",
+  "line": "First adult rebaptism (1525)",
+  "find": "Conrad Grebel",
+  "group": "Christianity"
+ },
+ {
+  "name": "Menno Simons",
+  "dates": "1496-1561",
+  "line": "Mennonites",
+  "find": "Menno Simons",
+  "group": "Christianity"
+ },
+ {
+  "name": "Jakob Ammann",
+  "dates": "1644-c. 1730",
+  "line": "Amish split (1693)",
+  "find": "Jakob Ammann",
+  "group": "Christianity"
+ },
+ {
+  "name": "William Tyndale",
+  "dates": "c. 1494-1536",
+  "line": "English New Testament; executed",
+  "find": "William Tyndale",
+  "group": "Christianity"
+ },
+ {
+  "name": "Henry VIII",
+  "dates": "1491-1547",
+  "line": "Act of Supremacy (1534)",
+  "find": "Henry VIII",
+  "group": "Christianity"
+ },
+ {
+  "name": "Thomas Cranmer",
+  "dates": "1489-1556",
+  "line": "Book of Common Prayer; burned under Mary",
+  "find": "Thomas Cranmer",
+  "group": "Christianity"
+ },
+ {
+  "name": "Thomas More",
+  "dates": "1478-1535",
+  "line": "Executed for refusing the supremacy; Utopia",
+  "find": "Thomas More",
+  "group": "Christianity"
+ },
+ {
+  "name": "Elizabeth I",
+  "dates": "1533-1603",
+  "line": "Elizabethan Religious Settlement",
+  "find": "Elizabeth I",
+  "group": "Christianity"
+ },
+ {
+  "name": "Ignatius of Loyola",
+  "dates": "1491-1556",
+  "line": "Spiritual Exercises",
+  "find": "Ignatius of Loyola",
+  "group": "Christianity"
+ },
+ {
+  "name": "Francis Xavier",
+  "dates": "1506-1552",
+  "line": "India and Japan",
+  "find": "Francis Xavier",
+  "group": "Christianity"
+ },
+ {
+  "name": "Teresa of Avila",
+  "dates": "1515-1582",
+  "line": "Interior Castle",
+  "find": "Teresa of Avila",
+  "group": "Christianity"
+ },
+ {
+  "name": "John of the Cross",
+  "dates": "1542-1591",
+  "line": "Dark Night of the Soul",
+  "find": "John of the Cross",
+  "group": "Christianity"
+ },
+ {
+  "name": "Paul III",
+  "dates": "1468-1549",
+  "line": "Called the Council of Trent",
+  "find": "Paul III",
+  "group": "Christianity"
+ },
+ {
+  "name": "Matteo Ricci",
+  "dates": "1552-1610",
+  "line": "Mission to Ming China",
+  "find": "Matteo Ricci",
+  "group": "Christianity"
+ },
+ {
+  "name": "Blaise Pascal",
+  "dates": "1623-1662",
+  "line": "Pensées; Pascal's wager",
+  "find": "Blaise Pascal",
+  "group": "Christianity"
+ },
+ {
+  "name": "George Fox",
+  "dates": "1624-1691",
+  "line": "Inner light",
+  "find": "George Fox",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Bunyan",
+  "dates": "1628-1688",
+  "line": "The Pilgrim's Progress",
+  "find": "John Bunyan",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Milton",
+  "dates": "1608-1674",
+  "line": "Paradise Lost",
+  "find": "John Milton",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Smyth",
+  "dates": "c. 1570-1612",
+  "line": "First Baptist church (1609)",
+  "find": "John Smyth",
+  "group": "Christianity"
+ },
+ {
+  "name": "Roger Williams",
+  "dates": "1603-1683",
+  "line": "Religious liberty; first Baptist church in America",
+  "find": "Roger Williams",
+  "group": "Christianity"
+ },
+ {
+  "name": "Jonathan Edwards",
+  "dates": "1703-1758",
+  "line": "First Great Awakening",
+  "find": "Jonathan Edwards",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Wesley",
+  "dates": "1703-1791",
+  "line": "Heart \"strangely warmed\" (1738)",
+  "find": "John Wesley",
+  "group": "Christianity"
+ },
+ {
+  "name": "Charles Wesley",
+  "dates": "1707-1788",
+  "line": "Methodist hymns",
+  "find": "Charles Wesley",
+  "group": "Christianity"
+ },
+ {
+  "name": "George Whitefield",
+  "dates": "1714-1770",
+  "line": "Great Awakening preacher",
+  "find": "George Whitefield",
+  "group": "Christianity"
+ },
+ {
+  "name": "Nikolaus von Zinzendorf",
+  "dates": "1700-1760",
+  "line": "Pietism and missions",
+  "find": "Nikolaus von Zinzendorf",
+  "group": "Christianity"
+ },
+ {
+  "name": "William Wilberforce",
+  "dates": "1759-1833",
+  "line": "Abolition of the slave trade",
+  "find": "William Wilberforce",
+  "group": "Christianity"
+ },
+ {
+  "name": "Friedrich Schleiermacher",
+  "dates": "1768-1834",
+  "line": "Father of liberal theology",
+  "find": "Friedrich Schleiermacher",
+  "group": "Christianity"
+ },
+ {
+  "name": "Søren Kierkegaard",
+  "dates": "1813-1855",
+  "line": "Leap of faith; Christian existentialism",
+  "find": "Søren Kierkegaard",
+  "group": "Christianity"
+ },
+ {
+  "name": "Joseph Smith",
+  "dates": "1805-1844",
+  "line": "Book of Mormon (1830)",
+  "find": "Joseph Smith",
+  "group": "Christianity"
+ },
+ {
+  "name": "Brigham Young",
+  "dates": "1801-1877",
+  "line": "Led the trek to Utah",
+  "find": "Brigham Young",
+  "group": "Christianity"
+ },
+ {
+  "name": "Ellen G. White",
+  "dates": "1827-1915",
+  "line": "Prophetic writings",
+  "find": "Ellen G. White",
+  "group": "Christianity"
+ },
+ {
+  "name": "Charles Taze Russell",
+  "dates": "1852-1916",
+  "line": "Origin of Jehovah's Witnesses",
+  "find": "Charles Taze Russell",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Henry Newman",
+  "dates": "1801-1890",
+  "line": "Oxford Movement; converted to Catholicism",
+  "find": "John Henry Newman",
+  "group": "Christianity"
+ },
+ {
+  "name": "Pius IX",
+  "dates": "1792-1878",
+  "line": "Papal infallibility (Vatican I, 1870); longest reign",
+  "find": "Pius IX",
+  "group": "Christianity"
+ },
+ {
+  "name": "Leo XIII",
+  "dates": "1810-1903",
+  "line": "Rerum Novarum (1891): Catholic social teaching",
+  "find": "Leo XIII",
+  "group": "Christianity"
+ },
+ {
+  "name": "Charles Spurgeon",
+  "dates": "1834-1892",
+  "line": "\"Prince of Preachers\"",
+  "find": "Charles Spurgeon",
+  "group": "Christianity"
+ },
+ {
+  "name": "William J. Seymour",
+  "dates": "1870-1922",
+  "line": "Azusa Street Revival (1906)",
+  "find": "William J. Seymour",
+  "group": "Christianity"
+ },
+ {
+  "name": "Karl Barth",
+  "dates": "1886-1968",
+  "line": "Neo-orthodoxy; Barmen Declaration (1934)",
+  "find": "Karl Barth",
+  "group": "Christianity"
+ },
+ {
+  "name": "Dietrich Bonhoeffer",
+  "dates": "1906-1945",
+  "line": "Confessing Church; executed by the Nazis",
+  "find": "Dietrich Bonhoeffer",
+  "group": "Christianity"
+ },
+ {
+  "name": "Paul Tillich",
+  "dates": "1886-1965",
+  "line": "Ultimate concern",
+  "find": "Paul Tillich",
+  "group": "Christianity"
+ },
+ {
+  "name": "Reinhold Niebuhr",
+  "dates": "1892-1971",
+  "line": "Christian realism; Serenity Prayer",
+  "find": "Reinhold Niebuhr",
+  "group": "Christianity"
+ },
+ {
+  "name": "C. S. Lewis",
+  "dates": "1898-1963",
+  "line": "Mere Christianity; Narnia",
+  "find": "C. S. Lewis",
+  "group": "Christianity"
+ },
+ {
+  "name": "G. K. Chesterton",
+  "dates": "1874-1936",
+  "line": "Orthodoxy",
+  "find": "G. K. Chesterton",
+  "group": "Christianity"
+ },
+ {
+  "name": "Thomas Merton",
+  "dates": "1915-1968",
+  "line": "The Seven Storey Mountain",
+  "find": "Thomas Merton",
+  "group": "Christianity"
+ },
+ {
+  "name": "John XXIII",
+  "dates": "1881-1963",
+  "line": "Called Vatican II",
+  "find": "John XXIII",
+  "group": "Christianity"
+ },
+ {
+  "name": "Paul VI",
+  "dates": "1897-1978",
+  "line": "Concluded Vatican II; Humanae Vitae",
+  "find": "Paul VI",
+  "group": "Christianity"
+ },
+ {
+  "name": "John Paul II",
+  "dates": "1920-2005",
+  "line": "Polish Pope (1978-2005); role in ending communism",
+  "find": "John Paul II",
+  "group": "Christianity"
+ },
+ {
+  "name": "Benedict XVI",
+  "dates": "1927-2022",
+  "line": "Resigned in 2013",
+  "find": "Benedict XVI",
+  "group": "Christianity"
+ },
+ {
+  "name": "Francis",
+  "dates": "1936-2025",
+  "line": "First Latin American and Jesuit Pope",
+  "find": "Francis",
+  "group": "Christianity"
+ },
+ {
+  "name": "Leo XIV",
+  "dates": "born 1955",
+  "line": "Robert Prevost; first Pope from the United States",
+  "find": "Leo XIV",
+  "group": "Christianity"
+ },
+ {
+  "name": "Martin Luther King Jr.",
+  "dates": "1929-1968",
+  "line": "Civil rights leader",
+  "find": "Martin Luther King Jr.",
+  "group": "Christianity"
+ },
+ {
+  "name": "Desmond Tutu",
+  "dates": "1931-2021",
+  "line": "Anti-apartheid; Truth and Reconciliation",
+  "find": "Desmond Tutu",
+  "group": "Christianity"
+ },
+ {
+  "name": "Mother Teresa",
+  "dates": "1910-1997",
+  "line": "Missionaries of Charity in Kolkata",
+  "find": "Mother Teresa",
+  "group": "Christianity"
+ },
+ {
+  "name": "Billy Graham",
+  "dates": "1918-2018",
+  "line": "Global crusades",
+  "find": "Billy Graham",
+  "group": "Christianity"
+ },
+ {
+  "name": "Oscar Romero",
+  "dates": "1917-1980",
+  "line": "Murdered at Mass; saint",
+  "find": "Oscar Romero",
+  "group": "Christianity"
+ },
+ {
+  "name": "Gustavo Gutierrez",
+  "dates": "1928-2024",
+  "line": "Liberation theology",
+  "find": "Gustavo Gutierrez",
+  "group": "Christianity"
+ },
+ {
+  "name": "Athenagoras I",
+  "dates": "1886-1972",
+  "line": "Lifted the 1054 excommunications with Paul VI (1965)",
+  "find": "Athenagoras I",
+  "group": "Christianity"
+ },
+ {
+  "name": "Bartholomew I",
+  "dates": "born 1940",
+  "line": "\"Green Patriarch\"",
+  "find": "Bartholomew I",
+  "group": "Christianity"
+ },
+ {
+  "name": "Kirill",
+  "dates": "born 1946",
+  "line": "Leader of the Russian Orthodox Church",
+  "find": "Kirill",
+  "group": "Christianity"
+ },
+ {
+  "name": "Sarah Mullally",
+  "dates": "born 1962",
+  "line": "First woman to lead the Church of England",
+  "find": "Sarah Mullally",
+  "group": "Christianity"
+ },
+ {
+  "name": "Muhammad",
+  "dates": "c. 570-632",
+  "line": "Final prophet in Islam; received the Quran",
+  "find": "Muhammad",
+  "group": "Islam"
+ },
+ {
+  "name": "Khadija",
+  "dates": "c. 555-619",
+  "line": "First believer; merchant",
+  "find": "Khadija",
+  "group": "Islam"
+ },
+ {
+  "name": "Abu Bakr",
+  "dates": "c. 573-634",
+  "line": "Muhammad's companion and father-in-law",
+  "find": "Abu Bakr",
+  "group": "Islam"
+ },
+ {
+  "name": "Umar ibn al-Khattab",
+  "dates": "c. 584-644",
+  "line": "Expansion; Islamic calendar",
+  "find": "Umar ibn al-Khattab",
+  "group": "Islam"
+ },
+ {
+  "name": "Uthman ibn Affan",
+  "dates": "c. 576-656",
+  "line": "Standardised the Quran",
+  "find": "Uthman ibn Affan",
+  "group": "Islam"
+ },
+ {
+  "name": "Ali ibn Abi Talib",
+  "dates": "c. 600-661",
+  "line": "Cousin and son-in-law of Muhammad",
+  "find": "Ali ibn Abi Talib",
+  "group": "Islam"
+ },
+ {
+  "name": "Fatima",
+  "dates": "c. 605-632",
+  "line": "Wife of Ali; mother of Hasan and Husayn",
+  "find": "Fatima",
+  "group": "Islam"
+ },
+ {
+  "name": "Aisha",
+  "dates": "c. 613-678",
+  "line": "Major hadith narrator; Battle of the Camel",
+  "find": "Aisha",
+  "group": "Islam"
+ },
+ {
+  "name": "Hasan ibn Ali",
+  "dates": "625-670",
+  "line": "Ceded the caliphate to Muawiya",
+  "find": "Hasan ibn Ali",
+  "group": "Islam"
+ },
+ {
+  "name": "Husayn ibn Ali",
+  "dates": "626-680",
+  "line": "Killed at Karbala; mourned on Ashura",
+  "find": "Husayn ibn Ali",
+  "group": "Islam"
+ },
+ {
+  "name": "Bilal ibn Rabah",
+  "dates": "c. 580-640",
+  "line": "Former slave; first muezzin",
+  "find": "Bilal ibn Rabah",
+  "group": "Islam"
+ },
+ {
+  "name": "Abu Talib",
+  "dates": "d. 619",
+  "line": "Protected him in Mecca",
+  "find": "Abu Talib",
+  "group": "Islam"
+ },
+ {
+  "name": "Abu Sufyan",
+  "dates": "c. 560-650",
+  "line": "Opposed then joined Muhammad",
+  "find": "Abu Sufyan",
+  "group": "Islam"
+ },
+ {
+  "name": "Hamza",
+  "dates": "d. 625",
+  "line": "Killed at Uhud",
+  "find": "Hamza",
+  "group": "Islam"
+ },
+ {
+  "name": "Salman the Persian",
+  "dates": "d. 656",
+  "line": "Suggested the trench (627)",
+  "find": "Salman the Persian",
+  "group": "Islam"
+ },
+ {
+  "name": "Zayd ibn Thabit",
+  "dates": "d. c. 660",
+  "line": "Compiled the Quran",
+  "find": "Zayd ibn Thabit",
+  "group": "Islam"
+ },
+ {
+  "name": "Muawiya I",
+  "dates": "c. 602-680",
+  "line": "Rival of Ali",
+  "find": "Muawiya I",
+  "group": "Islam"
+ },
+ {
+  "name": "Yazid I",
+  "dates": "647-683",
+  "line": "Reign of Karbala",
+  "find": "Yazid I",
+  "group": "Islam"
+ },
+ {
+  "name": "Abu Hanifa",
+  "dates": "699-767",
+  "line": "Founder of the Hanafi school",
+  "find": "Abu Hanifa",
+  "group": "Islam"
+ },
+ {
+  "name": "Malik ibn Anas",
+  "dates": "711-795",
+  "line": "Maliki school; al-Muwatta",
+  "find": "Malik ibn Anas",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Shafi'i",
+  "dates": "767-820",
+  "line": "Shafi'i school; usul al-fiqh",
+  "find": "Al-Shafi'i",
+  "group": "Islam"
+ },
+ {
+  "name": "Ahmad ibn Hanbal",
+  "dates": "780-855",
+  "line": "Hanbali school; resisted the Mihna",
+  "find": "Ahmad ibn Hanbal",
+  "group": "Islam"
+ },
+ {
+  "name": "Ja'far al-Sadiq",
+  "dates": "702-765",
+  "line": "Ja'fari jurisprudence",
+  "find": "Ja'far al-Sadiq",
+  "group": "Islam"
+ },
+ {
+  "name": "Rabia al-Adawiyya",
+  "dates": "c. 714-801",
+  "line": "Pure love of God",
+  "find": "Rabia al-Adawiyya",
+  "group": "Islam"
+ },
+ {
+  "name": "Harun al-Rashid",
+  "dates": "c. 763-809",
+  "line": "Golden age; Baghdad",
+  "find": "Harun al-Rashid",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Ma'mun",
+  "dates": "786-833",
+  "line": "House of Wisdom; the Mihna",
+  "find": "Al-Ma'mun",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Bukhari",
+  "dates": "810-870",
+  "line": "Sahih al-Bukhari",
+  "find": "Al-Bukhari",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Tabari",
+  "dates": "839-923",
+  "line": "Tafsir and History of Prophets and Kings",
+  "find": "Al-Tabari",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Kindi",
+  "dates": "c. 801-873",
+  "line": "\"Philosopher of the Arabs\"",
+  "find": "Al-Kindi",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Farabi",
+  "dates": "c. 870-950",
+  "line": "\"Second Teacher\" after Aristotle",
+  "find": "Al-Farabi",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Ash'ari",
+  "dates": "874-936",
+  "line": "Ash'ari school of Sunni theology",
+  "find": "Al-Ash'ari",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Hallaj",
+  "dates": "858-922",
+  "line": "\"I am the Truth\"; executed",
+  "find": "Al-Hallaj",
+  "group": "Islam"
+ },
+ {
+  "name": "Avicenna (Ibn Sina)",
+  "dates": "980-1037",
+  "line": "Canon of Medicine",
+  "find": "Avicenna",
+  "group": "Islam"
+ },
+ {
+  "name": "Al-Ghazali",
+  "dates": "1058-1111",
+  "line": "Incoherence of the Philosophers; Revival of the Religious Sciences",
+  "find": "Al-Ghazali",
+  "group": "Islam"
+ },
+ {
+  "name": "Averroes (Ibn Rushd)",
+  "dates": "1126-1198",
+  "line": "Commentaries on Aristotle",
+  "find": "Averroes",
+  "group": "Islam"
+ },
+ {
+  "name": "Saladin",
+  "dates": "1137-1193",
+  "line": "Retook Jerusalem (1187)",
+  "find": "Saladin",
+  "group": "Islam"
+ },
+ {
+  "name": "Ibn Arabi",
+  "dates": "1165-1240",
+  "line": "Unity of being (wahdat al-wujud)",
+  "find": "Ibn Arabi",
+  "group": "Islam"
+ },
+ {
+  "name": "Rumi",
+  "dates": "1207-1273",
+  "line": "Masnavi; Mevlevi whirling dervishes",
+  "find": "Rumi",
+  "group": "Islam"
+ },
+ {
+  "name": "Ibn Taymiyya",
+  "dates": "1263-1328",
+  "line": "Influenced later Salafism",
+  "find": "Ibn Taymiyya",
+  "group": "Islam"
+ },
+ {
+  "name": "Ibn Battuta",
+  "dates": "1304-c. 1369",
+  "line": "Travelled the Muslim world",
+  "find": "Ibn Battuta",
+  "group": "Islam"
+ },
+ {
+  "name": "Ibn Khaldun",
+  "dates": "1332-1406",
+  "line": "Muqaddimah; asabiyya",
+  "find": "Ibn Khaldun",
+  "group": "Islam"
+ },
+ {
+  "name": "Mehmed II",
+  "dates": "1432-1481",
+  "line": "Conquered Constantinople (1453)",
+  "find": "Mehmed II",
+  "group": "Islam"
+ },
+ {
+  "name": "Suleiman the Magnificent",
+  "dates": "1494-1566",
+  "line": "Height of Ottoman power",
+  "find": "Suleiman the Magnificent",
+  "group": "Islam"
+ },
+ {
+  "name": "Ismail I",
+  "dates": "1487-1524",
+  "line": "Made Iran Twelver Shia (1501)",
+  "find": "Ismail I",
+  "group": "Islam"
+ },
+ {
+  "name": "Akbar",
+  "dates": "1542-1605",
+  "line": "Religious tolerance; Din-i Ilahi",
+  "find": "Akbar",
+  "group": "Islam"
+ },
+ {
+  "name": "Aurangzeb",
+  "dates": "1618-1707",
+  "line": "Strict rule; executed Guru Tegh Bahadur",
+  "find": "Aurangzeb",
+  "group": "Islam"
+ },
+ {
+  "name": "Ahmad Sirhindi",
+  "dates": "1564-1624",
+  "line": "\"Renewer of the second millennium\"",
+  "find": "Ahmad Sirhindi",
+  "group": "Islam"
+ },
+ {
+  "name": "Muhammad ibn Abd al-Wahhab",
+  "dates": "1703-1792",
+  "line": "Wahhabism; alliance with the Saud family (1744)",
+  "find": "Muhammad ibn Abd al-Wahhab",
+  "group": "Islam"
+ },
+ {
+  "name": "Shah Waliullah",
+  "dates": "1703-1762",
+  "line": "Reform in India",
+  "find": "Shah Waliullah",
+  "group": "Islam"
+ },
+ {
+  "name": "Jamal al-Din al-Afghani",
+  "dates": "1838-1897",
+  "line": "Pan-Islamism",
+  "find": "Jamal al-Din al-Afghani",
+  "group": "Islam"
+ },
+ {
+  "name": "Muhammad Abduh",
+  "dates": "1849-1905",
+  "line": "Islamic modernism; Grand Mufti of Egypt",
+  "find": "Muhammad Abduh",
+  "group": "Islam"
+ },
+ {
+  "name": "Mirza Ghulam Ahmad",
+  "dates": "1835-1908",
+  "line": "Claimed to be the Promised Messiah",
+  "find": "Mirza Ghulam Ahmad",
+  "group": "Islam"
+ },
+ {
+  "name": "Muhammad Iqbal",
+  "dates": "1877-1938",
+  "line": "Reconstruction of Religious Thought in Islam",
+  "find": "Muhammad Iqbal",
+  "group": "Islam"
+ },
+ {
+  "name": "Hassan al-Banna",
+  "dates": "1906-1949",
+  "line": "Islamist movement",
+  "find": "Hassan al-Banna",
+  "group": "Islam"
+ },
+ {
+  "name": "Sayyid Qutb",
+  "dates": "1906-1966",
+  "line": "Milestones; executed in Egypt",
+  "find": "Sayyid Qutb",
+  "group": "Islam"
+ },
+ {
+  "name": "Abul A'la Maududi",
+  "dates": "1903-1979",
+  "line": "Islamic state theory",
+  "find": "Abul A'la Maududi",
+  "group": "Islam"
+ },
+ {
+  "name": "Ruhollah Khomeini",
+  "dates": "1902-1989",
+  "line": "Velayat-e faqih; Supreme Leader 1979-1989",
+  "find": "Ruhollah Khomeini",
+  "group": "Islam"
+ },
+ {
+  "name": "Ali Khamenei",
+  "dates": "1939-2026",
+  "line": "Killed in US-Israeli strikes, February 2026",
+  "find": "Ali Khamenei",
+  "group": "Islam"
+ },
+ {
+  "name": "Mojtaba Khamenei",
+  "dates": "born 1969",
+  "line": "Son of Ali Khamenei",
+  "find": "Mojtaba Khamenei",
+  "group": "Islam"
+ },
+ {
+  "name": "Ali al-Sistani",
+  "dates": "born 1930",
+  "line": "Leading Shia authority in Najaf",
+  "find": "Ali al-Sistani",
+  "group": "Islam"
+ },
+ {
+  "name": "Aga Khan IV",
+  "dates": "1936-2025",
+  "line": "Development network; succeeded by Aga Khan V",
+  "find": "Aga Khan IV",
+  "group": "Islam"
+ },
+ {
+  "name": "Malcolm X",
+  "dates": "1925-1965",
+  "line": "Nation of Islam, then Sunni Islam after Hajj",
+  "find": "Malcolm X",
+  "group": "Islam"
+ },
+ {
+  "name": "Elijah Muhammad",
+  "dates": "1897-1975",
+  "line": "Leader of the Nation of Islam",
+  "find": "Elijah Muhammad",
+  "group": "Islam"
+ },
+ {
+  "name": "Muhammad Ali",
+  "dates": "1942-2016",
+  "line": "Converted to Islam; conscientious objector",
+  "find": "Muhammad Ali",
+  "group": "Islam"
+ },
+ {
+  "name": "Seyyed Hossein Nasr",
+  "dates": "born 1933",
+  "line": "Islamic tradition and science",
+  "find": "Seyyed Hossein Nasr",
+  "group": "Islam"
+ },
+ {
+  "name": "Fazlur Rahman",
+  "dates": "1919-1988",
+  "line": "Modern Quranic interpretation",
+  "find": "Fazlur Rahman",
+  "group": "Islam"
+ },
+ {
+  "name": "Malala Yousafzai",
+  "dates": "born 1997",
+  "line": "Girls' education; Nobel Peace Prize",
+  "find": "Malala Yousafzai",
+  "group": "Islam"
+ },
+ {
+  "name": "Rama",
+  "dates": "epic",
+  "line": "Hero of the Ramayana; ideal king",
+  "find": "Rama",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Sita",
+  "dates": "epic",
+  "line": "Model of devotion",
+  "find": "Sita",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Krishna",
+  "dates": "epic",
+  "line": "Teacher in the Bhagavad Gita",
+  "find": "Krishna",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Arjuna",
+  "dates": "epic",
+  "line": "Receives the Gita",
+  "find": "Arjuna",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Hanuman",
+  "dates": "epic",
+  "line": "Devotion and strength",
+  "find": "Hanuman",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Ravana",
+  "dates": "epic",
+  "line": "Abducted Sita",
+  "find": "Ravana",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Vyasa",
+  "dates": "tradition",
+  "line": "Compiler of the Vedas; author of the Mahabharata",
+  "find": "Vyasa",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Valmiki",
+  "dates": "tradition",
+  "line": "Author of the Ramayana; \"first poet\"",
+  "find": "Valmiki",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Yajnavalkya",
+  "dates": "c. 8th century BCE",
+  "line": "Teacher in the Brihadaranyaka Upanishad",
+  "find": "Yajnavalkya",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Manu",
+  "dates": "tradition",
+  "line": "Progenitor of humanity; Manusmriti",
+  "find": "Manu",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Patanjali",
+  "dates": "c. 2nd century BCE-4th CE",
+  "line": "Yoga Sutras",
+  "find": "Patanjali",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Panini",
+  "dates": "c. 4th century BCE",
+  "line": "Sanskrit grammar",
+  "find": "Panini",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Kalidasa",
+  "dates": "c. 5th century CE",
+  "line": "Shakuntala",
+  "find": "Kalidasa",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Vishnu",
+  "dates": "deity",
+  "line": "Ten avatars, including Rama and Krishna",
+  "find": "Vishnu",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Shiva",
+  "dates": "deity",
+  "line": "Lord of yogis; Nataraja",
+  "find": "Shiva",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Brahma",
+  "dates": "deity",
+  "line": "Member of the Trimurti",
+  "find": "Brahma",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Devi / Durga",
+  "dates": "deity",
+  "line": "Slays the buffalo demon",
+  "find": "Devi / Durga",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Ganesha",
+  "dates": "deity",
+  "line": "Elephant-headed son of Shiva and Parvati",
+  "find": "Ganesha",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Lakshmi",
+  "dates": "deity",
+  "line": "Consort of Vishnu",
+  "find": "Lakshmi",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Adi Shankara",
+  "dates": "c. 700-750",
+  "line": "Advaita Vedanta; founded four monasteries (mathas)",
+  "find": "Adi Shankara",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Ramanuja",
+  "dates": "c. 1017-1137",
+  "line": "Vishishtadvaita; devotion to Vishnu",
+  "find": "Ramanuja",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Madhva",
+  "dates": "1238-1317",
+  "line": "Dvaita (dualism)",
+  "find": "Madhva",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Basava",
+  "dates": "12th century",
+  "line": "Lingayat movement",
+  "find": "Basava",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Andal",
+  "dates": "8th century",
+  "line": "Tamil devotion to Vishnu",
+  "find": "Andal",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Jnaneshwar",
+  "dates": "1275-1296",
+  "line": "Marathi Gita commentary",
+  "find": "Jnaneshwar",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Kabir",
+  "dates": "c. 1440-1518",
+  "line": "Beyond Hindu and Muslim labels",
+  "find": "Kabir",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Mirabai",
+  "dates": "c. 1498-1547",
+  "line": "Devotion to Krishna",
+  "find": "Mirabai",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Tulsidas",
+  "dates": "1532-1623",
+  "line": "Ramcharitmanas",
+  "find": "Tulsidas",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Chaitanya Mahaprabhu",
+  "dates": "1486-1534",
+  "line": "Ecstatic Krishna devotion; Gaudiya Vaishnavism",
+  "find": "Chaitanya Mahaprabhu",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Surdas",
+  "dates": "c. 1478-1583",
+  "line": "Krishna poems",
+  "find": "Surdas",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Ram Mohan Roy",
+  "dates": "1772-1833",
+  "line": "Brahmo Samaj (1828); against sati",
+  "find": "Ram Mohan Roy",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Dayananda Saraswati",
+  "dates": "1824-1883",
+  "line": "Arya Samaj (1875); \"back to the Vedas\"",
+  "find": "Dayananda Saraswati",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Ramakrishna",
+  "dates": "1836-1886",
+  "line": "All religions lead to God",
+  "find": "Ramakrishna",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Swami Vivekananda",
+  "dates": "1863-1902",
+  "line": "1893 Parliament of the World's Religions; Ramakrishna Mission",
+  "find": "Swami Vivekananda",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Sri Aurobindo",
+  "dates": "1872-1950",
+  "line": "Integral yoga",
+  "find": "Sri Aurobindo",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Ramana Maharshi",
+  "dates": "1879-1950",
+  "line": "Self-enquiry (\"Who am I?\")",
+  "find": "Ramana Maharshi",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Mahatma Gandhi",
+  "dates": "1869-1948",
+  "line": "Satyagraha; inspired by the Gita",
+  "find": "Mahatma Gandhi",
+  "group": "Hinduism"
+ },
+ {
+  "name": "A. C. Bhaktivedanta Swami Prabhupada",
+  "dates": "1896-1977",
+  "line": "Hare Krishna movement",
+  "find": "A. C. Bhaktivedanta Swami Prabhupada",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Paramahansa Yogananda",
+  "dates": "1893-1952",
+  "line": "Autobiography of a Yogi",
+  "find": "Paramahansa Yogananda",
+  "group": "Hinduism"
+ },
+ {
+  "name": "B. R. Ambedkar",
+  "dates": "1891-1956",
+  "line": "Critic of caste; led Dalit conversion to Buddhism",
+  "find": "B. R. Ambedkar",
+  "group": "Hinduism"
+ },
+ {
+  "name": "V. D. Savarkar",
+  "dates": "1883-1966",
+  "line": "Coined Hindutva",
+  "find": "V. D. Savarkar",
+  "group": "Hinduism"
+ },
+ {
+  "name": "Siddhartha Gautama (the Buddha)",
+  "dates": "c. 563-483 or c. 480-400 BCE",
+  "line": "Awakened at Bodh Gaya",
+  "find": "Siddhartha Gautama",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Maya",
+  "dates": "6th century BCE",
+  "line": "Died soon after his birth",
+  "find": "Maya",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Yasodhara",
+  "dates": "6th century BCE",
+  "line": "Later became a nun",
+  "find": "Yasodhara",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Rahula",
+  "dates": "6th century BCE",
+  "line": "Became a monk",
+  "find": "Rahula",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Ananda",
+  "dates": "5th century BCE",
+  "line": "Buddha's attendant; recited the suttas at the First Council",
+  "find": "Ananda",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Sariputta",
+  "dates": "5th century BCE",
+  "line": "Foremost in wisdom",
+  "find": "Sariputta",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Moggallana",
+  "dates": "5th century BCE",
+  "line": "Foremost in psychic power",
+  "find": "Moggallana",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Mahakassapa",
+  "dates": "5th century BCE",
+  "line": "Led the First Council",
+  "find": "Mahakassapa",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Mahapajapati Gotami",
+  "dates": "5th century BCE",
+  "line": "Founded the order of nuns",
+  "find": "Mahapajapati Gotami",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Ashoka",
+  "dates": "c. 304-232 BCE",
+  "line": "Converted after Kalinga; spread Buddhism",
+  "find": "Ashoka",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Mahinda",
+  "dates": "3rd century BCE",
+  "line": "Ashoka's son; took Buddhism to Sri Lanka",
+  "find": "Mahinda",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Milinda (Menander I)",
+  "dates": "2nd century BCE",
+  "line": "Questions of King Milinda",
+  "find": "Milinda",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Nagarjuna",
+  "dates": "c. 150-250 CE",
+  "line": "Madhyamaka; emptiness",
+  "find": "Nagarjuna",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Asanga and Vasubandhu",
+  "dates": "4th century CE",
+  "line": "Yogacara (\"mind only\")",
+  "find": "Asanga and Vasubandhu",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Buddhaghosa",
+  "dates": "5th century CE",
+  "line": "Visuddhimagga (Path of Purification)",
+  "find": "Buddhaghosa",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Shantideva",
+  "dates": "8th century",
+  "line": "Bodhicharyavatara",
+  "find": "Shantideva",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Kanishka",
+  "dates": "2nd century CE",
+  "line": "Patron of Mahayana; Fourth Council",
+  "find": "Kanishka",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Bodhidharma",
+  "dates": "5th-6th century",
+  "line": "Brought Chan (Zen) to China",
+  "find": "Bodhidharma",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Huineng",
+  "dates": "638-713",
+  "line": "Platform Sutra; sudden enlightenment",
+  "find": "Huineng",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Xuanzang",
+  "dates": "602-664",
+  "line": "Journey to India; inspired Journey to the West",
+  "find": "Xuanzang",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Kumarajiva",
+  "dates": "344-413",
+  "line": "Translated sutras into Chinese",
+  "find": "Kumarajiva",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Zhiyi",
+  "dates": "538-597",
+  "line": "Lotus Sutra classification",
+  "find": "Zhiyi",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Kukai",
+  "dates": "774-835",
+  "line": "Esoteric Buddhism in Japan",
+  "find": "Kukai",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Saicho",
+  "dates": "767-822",
+  "line": "Mount Hiei",
+  "find": "Saicho",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Honen",
+  "dates": "1133-1212",
+  "line": "Pure Land: chanting Amida's name",
+  "find": "Honen",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Shinran",
+  "dates": "1173-1263",
+  "line": "Faith alone in Amida",
+  "find": "Shinran",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Dogen",
+  "dates": "1200-1253",
+  "line": "Just sitting (shikantaza)",
+  "find": "Dogen",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Eisai",
+  "dates": "1141-1215",
+  "line": "Brought tea seeds from China",
+  "find": "Eisai",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Nichiren",
+  "dates": "1222-1282",
+  "line": "Chanting the Lotus Sutra",
+  "find": "Nichiren",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Padmasambhava",
+  "dates": "8th century",
+  "line": "Guru Rinpoche; brought Buddhism to Tibet",
+  "find": "Padmasambhava",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Atisha",
+  "dates": "982-1054",
+  "line": "Revived Buddhism in Tibet",
+  "find": "Atisha",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Milarepa",
+  "dates": "c. 1052-1135",
+  "line": "Kagyu school",
+  "find": "Milarepa",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Tsongkhapa",
+  "dates": "1357-1419",
+  "line": "Ganden monastery",
+  "find": "Tsongkhapa",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Tenzin Gyatso, 14th Dalai Lama",
+  "dates": "born 1935",
+  "line": "Exile since 1959; Nobel Peace Prize 1989",
+  "find": "Tenzin Gyatso",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Thich Nhat Hanh",
+  "dates": "1926-2022",
+  "line": "Engaged Buddhism; mindfulness",
+  "find": "Thich Nhat Hanh",
+  "group": "Buddhism"
+ },
+ {
+  "name": "D. T. Suzuki",
+  "dates": "1870-1966",
+  "line": "Brought Zen to the West",
+  "find": "D. T. Suzuki",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Anagarika Dharmapala",
+  "dates": "1864-1933",
+  "line": "Buddhist revival in Sri Lanka",
+  "find": "Anagarika Dharmapala",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Ajahn Chah",
+  "dates": "1918-1992",
+  "line": "Theravada forest tradition",
+  "find": "Ajahn Chah",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Daisaku Ikeda",
+  "dates": "1928-2023",
+  "line": "Lay Nichiren movement",
+  "find": "Daisaku Ikeda",
+  "group": "Buddhism"
+ },
+ {
+  "name": "Guru Nanak",
+  "dates": "1469-1539",
+  "line": "Founder of Sikhism",
+  "find": "Guru Nanak",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Bhai Mardana",
+  "dates": "1459-1534",
+  "line": "Muslim musician who travelled with Nanak",
+  "find": "Bhai Mardana",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Guru Angad",
+  "dates": "1504-1552",
+  "line": "Gurmukhi script",
+  "find": "Guru Angad",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Guru Amar Das",
+  "dates": "1479-1574",
+  "line": "Langar for all",
+  "find": "Guru Amar Das",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Guru Ram Das",
+  "dates": "1534-1581",
+  "line": "Founded Amritsar",
+  "find": "Guru Ram Das",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Guru Arjan",
+  "dates": "1563-1606",
+  "line": "Compiled the Adi Granth; first Sikh martyr",
+  "find": "Guru Arjan",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Guru Hargobind",
+  "dates": "1595-1644",
+  "line": "Miri-piri; Akal Takht",
+  "find": "Guru Hargobind",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Guru Tegh Bahadur",
+  "dates": "1621-1675",
+  "line": "Executed in Delhi",
+  "find": "Guru Tegh Bahadur",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Guru Gobind Singh",
+  "dates": "1666-1708",
+  "line": "Founded the Khalsa (1699)",
+  "find": "Guru Gobind Singh",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Mata Sahib Kaur",
+  "dates": "1681-1747",
+  "line": "Added sugar to the amrit",
+  "find": "Mata Sahib Kaur",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Banda Singh Bahadur",
+  "dates": "1670-1716",
+  "line": "Fought the Mughals",
+  "find": "Banda Singh Bahadur",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Ranjit Singh",
+  "dates": "1780-1839",
+  "line": "Sikh Empire",
+  "find": "Ranjit Singh",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Bhai Gurdas",
+  "dates": "1551-1636",
+  "line": "Wrote the Adi Granth's first copy",
+  "find": "Bhai Gurdas",
+  "group": "Sikhism"
+ },
+ {
+  "name": "Rishabhanatha",
+  "dates": "tradition",
+  "line": "Taught civilisation and the path",
+  "find": "Rishabhanatha",
+  "group": "Jainism"
+ },
+ {
+  "name": "Parshvanatha",
+  "dates": "c. 9th-8th century BCE",
+  "line": "Probably historical",
+  "find": "Parshvanatha",
+  "group": "Jainism"
+ },
+ {
+  "name": "Mahavira",
+  "dates": "c. 599-527 BCE (trad.)",
+  "line": "Reformed and taught Jainism",
+  "find": "Mahavira",
+  "group": "Jainism"
+ },
+ {
+  "name": "Gautama Indrabhuti",
+  "dates": "6th century BCE",
+  "line": "Leader of Mahavira's community",
+  "find": "Gautama Indrabhuti",
+  "group": "Jainism"
+ },
+ {
+  "name": "Bhadrabahu",
+  "dates": "c. 4th century BCE",
+  "line": "Linked to the Digambara tradition; Chandragupta Maurya",
+  "find": "Bhadrabahu",
+  "group": "Jainism"
+ },
+ {
+  "name": "Chandragupta Maurya",
+  "dates": "c. 340-297 BCE",
+  "line": "Became a Jain monk (tradition)",
+  "find": "Chandragupta Maurya",
+  "group": "Jainism"
+ },
+ {
+  "name": "Umaswati",
+  "dates": "c. 2nd-5th century CE",
+  "line": "Tattvartha Sutra",
+  "find": "Umaswati",
+  "group": "Jainism"
+ },
+ {
+  "name": "Kundakunda",
+  "dates": "c. 2nd-3rd century",
+  "line": "Samayasara",
+  "find": "Kundakunda",
+  "group": "Jainism"
+ },
+ {
+  "name": "Hemachandra",
+  "dates": "1088-1173",
+  "line": "Advised King Kumarapala",
+  "find": "Hemachandra",
+  "group": "Jainism"
+ },
+ {
+  "name": "Virchand Gandhi",
+  "dates": "1864-1901",
+  "line": "Represented Jainism at the 1893 Parliament",
+  "find": "Virchand Gandhi",
+  "group": "Jainism"
+ },
+ {
+  "name": "Zarathustra",
+  "dates": "c. 1500-1000 BCE (disputed)",
+  "line": "Founder of Zoroastrianism; Gathas",
+  "find": "Zarathustra",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Cyrus the Great",
+  "dates": "c. 600-530 BCE",
+  "line": "Freed the Jewish exiles (538 BCE)",
+  "find": "Cyrus the Great",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Darius I",
+  "dates": "c. 550-486 BCE",
+  "line": "Behistun inscription names Ahura Mazda",
+  "find": "Darius I",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Mani",
+  "dates": "216-274",
+  "line": "Founder of Manichaeism",
+  "find": "Mani",
+  "group": "Other traditions"
+ },
+ {
+  "name": "The Báb",
+  "dates": "1819-1850",
+  "line": "Founder of the Bábí faith; executed in Tabriz",
+  "find": "The Báb",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Bahá'u'lláh",
+  "dates": "1817-1892",
+  "line": "Kitab-i-Aqdas",
+  "find": "Bahá'u'lláh",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Abdu'l-Bahá",
+  "dates": "1844-1921",
+  "line": "Spread the faith to the West",
+  "find": "Abdu'l-Bahá",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Confucius",
+  "dates": "551-479 BCE",
+  "line": "Founder of Confucianism",
+  "find": "Confucius",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Mencius",
+  "dates": "c. 372-289 BCE",
+  "line": "Human nature is good",
+  "find": "Mencius",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Xunzi",
+  "dates": "c. 310-235 BCE",
+  "line": "Human nature must be shaped",
+  "find": "Xunzi",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Zhu Xi",
+  "dates": "1130-1200",
+  "line": "Four Books canon",
+  "find": "Zhu Xi",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Wang Yangming",
+  "dates": "1472-1529",
+  "line": "Unity of knowledge and action",
+  "find": "Wang Yangming",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Laozi",
+  "dates": "traditionally 6th century BCE",
+  "line": "Daodejing",
+  "find": "Laozi",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Zhuangzi",
+  "dates": "c. 369-286 BCE",
+  "line": "Butterfly dream",
+  "find": "Zhuangzi",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Zhang Daoling",
+  "dates": "34-156 CE",
+  "line": "First Daoist church (142)",
+  "find": "Zhang Daoling",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Amaterasu",
+  "dates": "myth",
+  "line": "Ancestor of the Japanese emperors",
+  "find": "Amaterasu",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Izanagi and Izanami",
+  "dates": "myth",
+  "line": "Created the Japanese islands",
+  "find": "Izanagi and Izanami",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Motoori Norinaga",
+  "dates": "1730-1801",
+  "line": "Revived Shinto studies (Kokugaku)",
+  "find": "Motoori Norinaga",
+  "group": "Other traditions"
+ },
+ {
+  "name": "Emperor Meiji",
+  "dates": "1852-1912",
+  "line": "State Shinto",
+  "find": "Emperor Meiji",
+  "group": "Other traditions"
+ }
+]

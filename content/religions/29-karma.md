@@ -1,6 +1,7 @@
 ---
 id: karma
 title: Karma, samsara and moksha
+when: -600 | c. 800-200 BCE
 unit: india
 builds_on: vedas
 visuals: photo:Bhavacakra | links
@@ -29,16 +30,20 @@ Type: recall
 Q: Samsara is…
 A: the cycle of birth, death and rebirth
 Choices: liberation ; duty ; a ritual
+Also: cycle of rebirth ; rebirth cycle
+Why: Samsara is the round of rebirth that karma drives; moksha is release from it.
 
 Type: short
 Q: Which tradition treats karma as a fine physical matter clinging to the soul?
 A: Jainism
 Choices: Shinto ; Buddhism ; Sikhism
+Why: Jains see karma as fine particles that stick to the soul; ascetic practice removes them.
 
 Type: short
-Q: Which of these is NOT one of the four Hindu goals of life?
+Q: The four Hindu goals of life are dharma, artha, kama and which fourth? (Name it, not nirvana.)
 A: Nirvana
 Choices: Dharma ; Artha ; Kama
+Why: The four goals are dharma, artha, kama and moksha; nirvana is a Buddhist term.
 
 Type: explain
 Q: In two to four sentences of your own: karma, samsara and moksha. What is it, and why does it matter?

@@ -1,6 +1,7 @@
 ---
 id: jain
 title: Jainism
+when: -500 | c. 6th century BCE
 unit: india
 builds_on: karma
 visuals: photo:Palitana temples | links
@@ -30,16 +31,21 @@ Type: short
 Q: Who was the 24th Tirthankara?
 A: Mahavira
 Choices: Rishabhanatha ; Parshvanatha ; the Buddha
+Why: Mahavira, a contemporary of the Buddha, is the 24th and last Tirthankara of this age.
 
 Type: short
 Q: Anekantavada means…
 A: truth is many-sided
 Choices: liberation ; non-violence ; non-possession
+Also: many-sidedness ; truth has many sides
+Why: Anekantavada says truth has many sides, like blind men each touching one part of an elephant.
 
 Type: short
 Q: Digambara monks…
 A: go "sky-clad" (unclothed)
 Choices: wear white ; eat meat ; marry
+Also: go naked ; unclothed ; sky-clad
+Why: Digambara ("sky-clad") monks renounce even clothing; Shvetambara monks wear white.
 
 Type: explain
 Q: In two to four sentences of your own: jainism. What is it, and why does it matter?

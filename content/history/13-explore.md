@@ -1,6 +1,7 @@
 ---
 id: explore
 title: Exploration & the Columbian exchange
+when: 1492 | 1492-1600
 unit: rebirth
 builds_on: renaiss, mongol
 visuals: photo:Columbian exchange | links
@@ -32,15 +33,20 @@ Type: short
 Q: What killed most Indigenous Americans after contact?
 A: European diseases such as smallpox
 Choices: Famine from the potato ; Volcanic eruptions
+Also: disease ; smallpox
+Why: Smallpox, measles and influenza, to which Americans had no immunity, killed most of the Indigenous population.
 
 Type: short
-Q: Which crop went from the Americas to Europe?
+Q: Name a crop that travelled from the Americas to Europe in the Columbian exchange.
 A: Potato
 Choices: Wheat ; Sugar cane
+Also: maize ; corn ; tomato ; tomatoes ; cacao ; chocolate ; tobacco ; potatoes
+Why: Potatoes, maize, tomatoes and cacao travelled from the Americas; potatoes especially fed Europe's growing population.
 
 Type: order
 Q: Put these voyages in order (earliest first).
 Items: Columbus reaches the Americas ; Da Gama reaches India ; Cartier sails up the St. Lawrence
+Why: Columbus 1492, da Gama 1498, Cartier up the St. Lawrence in 1535.
 
 Type: explain
 Q: In two to four sentences of your own: exploration & the Columbian exchange. What is it, and why does it matter?

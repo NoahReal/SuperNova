@@ -1,6 +1,7 @@
 ---
 id: marx
 title: Marx & critiques of capitalism
+when: 1848 | 1848-1867
 unit: society
 builds_on: contract
 visuals: photo:The Communist Manifesto | links
@@ -33,16 +34,21 @@ Type: short
 Q: Marx said history is driven mainly by…
 A: class struggle over economic production
 Choices: great individuals ; religious ideas
+Also: class struggle ; economics
+Why: Marx said history moves through conflicts between classes over who controls production.
 
 Type: recall
 Q: "Alienation" in Marx means…
 A: workers feeling estranged from their work and its products
 Choices: moving abroad ; losing religion
+Also: estrangement ; estranged from their work
+Why: Workers who do not own what they make or control their work become estranged from it, from others and from themselves.
 
 Type: recall
-Q: Which outcome did NOT match Marx's prediction?
+Q: Name one way history did not match Marx's prediction about capitalism.
 A: Capitalist democracies reformed with welfare states rather than collapsing
 Choices: Industrial workers organised unions ; Capital became concentrated in large firms
+Why: Marx expected capitalism to collapse in revolution; instead many democracies reformed with unions and welfare states.
 
 Type: explain
 Q: In two to four sentences of your own: marx & critiques of capitalism. What is it, and why does it matter?

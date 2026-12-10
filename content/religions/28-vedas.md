@@ -1,6 +1,7 @@
 ---
 id: vedas
 title: The Vedas and Upanishads
+when: -1500 | c. 1500-200 BCE
 unit: india
 builds_on: families
 visuals: photo:Rigveda | links
@@ -30,16 +31,22 @@ Type: short
 Q: Which is the oldest Veda?
 A: Rigveda
 Choices: Samaveda ; Yajurveda ; Atharvaveda
+Also: Rig Veda
+Why: The Rigveda (about 1500-1200 BCE) is the oldest of the four Vedas and one of the oldest texts still used in worship.
 
 Type: recall
 Q: "Tat tvam asi" means…
 A: You are that (the self is Brahman)
 Choices: God is one ; All is suffering ; Do your duty
+Also: you are that
+Why: In the Chandogya Upanishad, a father teaches his son that his true self (atman) is the ultimate reality (Brahman).
 
 Type: recall
 Q: Shruti texts are…
 A: "heard": revealed scripture such as the Vedas
 Choices: epics ; commentaries ; law books
+Also: heard ; revealed scripture
+Why: Shruti, "what is heard", is revealed scripture like the Vedas; smriti, "what is remembered", includes the epics and law books.
 
 Type: explain
 Q: In two to four sentences of your own: the Vedas and Upanishads. What is it, and why does it matter?

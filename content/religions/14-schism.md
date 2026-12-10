@@ -1,6 +1,7 @@
 ---
 id: schism
 title: East and West: the Great Schism of 1054
+when: 1054 | 1054
 unit: christianity
 builds_on: councils
 visuals: photo:Hagia Sophia | tree:Christianity | links
@@ -29,16 +30,21 @@ Type: recall
 Q: What is the filioque?
 A: "And the Son": a Western addition to the Creed
 Choices: A council ; A Byzantine emperor ; An Orthodox prayer
+Also: and the Son
+Why: The Latin West added "and the Son" to the Creed's line on the Spirit's procession; the Greek East rejected it as an unauthorised change.
 
 Type: recall
 Q: Which event in 1204 deepened the schism?
 A: The Fourth Crusade's sack of Constantinople
 Choices: The Edict of Milan ; Luther's theses ; The fall of Jerusalem
+Also: sack of Constantinople ; the Fourth Crusade
+Why: Western crusaders looted Constantinople in 1204 and set up a Latin empire, poisoning Eastern attitudes to Rome for centuries.
 
 Type: short
 Q: When were the 1054 excommunications lifted?
 A: 1965
 Choices: 2013 ; 1870 ; 1453
+Why: Pope Paul VI and Patriarch Athenagoras I lifted the mutual excommunications in 1965, though the churches remain separate.
 
 Type: explain
 Q: In two to four sentences of your own: east and West: the Great Schism of 1054. What is it, and why does it matter?

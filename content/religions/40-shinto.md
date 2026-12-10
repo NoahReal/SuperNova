@@ -1,6 +1,7 @@
 ---
 id: shinto
 title: Shinto
+when: 712 | 712-1945
 unit: eastpersia
 builds_on: china
 visuals: photo:Itsukushima Shrine | links
@@ -29,16 +30,21 @@ Type: short
 Q: Kami are…
 A: sacred powers or spirits
 Choices: Buddhist monks ; sacred texts ; Shinto priests only
+Also: spirits ; gods ; sacred spirits
+Why: Kami are sacred powers in nature, places, ancestors and great people, worshipped at shrines.
 
 Type: short
 Q: Which goddess is ancestor of the imperial line?
 A: Amaterasu
 Choices: Inari ; Kannon ; Izanami
+Why: In the Kojiki the sun goddess Amaterasu is the ancestor of Japan's emperors.
 
 Type: short
 Q: State Shinto was abolished after…
 A: 1945
 Choices: 712 ; 1868 ; 1603
+Also: 1945 ; World War II
+Why: After Japan's defeat in 1945 the occupation ended State Shinto and the emperor renounced divine status.
 
 Type: explain
 Q: In two to four sentences of your own: shinto. What is it, and why does it matter?

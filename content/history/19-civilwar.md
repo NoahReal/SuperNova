@@ -1,6 +1,7 @@
 ---
 id: civilwar
 title: The US Civil War
+when: 1861 | 1861-1865
 unit: revolutions
 builds_on: amrev, indus
 visuals: photo:American Civil War | links
@@ -32,15 +33,20 @@ Type: short
 Q: What was the central cause of Southern secession?
 A: Protecting slavery
 Choices: Tariffs on Canada ; Religious differences
+Also: slavery
+Why: Southern states' declarations of secession said plainly that they were protecting slavery.
 
 Type: recall
 Q: Why did the North have an advantage?
 A: Far greater industry, railways and population
 Choices: Better generals throughout ; British support
+Also: industry ; more people and factories
+Why: The North had about two thirds of the population, most of the factories and most of the railways.
 
 Type: order
 Q: Put these in order (earliest first).
 Items: Lincoln elected ; Civil War begins ; 13th Amendment ratified
+Why: Lincoln was elected in 1860, war began in 1861, and the 13th Amendment was ratified in 1865.
 
 Type: explain
 Q: In two to four sentences of your own: the US Civil War. What is it, and why does it matter?

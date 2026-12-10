@@ -1,6 +1,7 @@
 ---
 id: zen
 title: Zen, Pure Land and Nichiren
+when: 1200 | 6th-13th centuries
 unit: buddhism
 builds_on: schools
 visuals: photo:Ryōan-ji | tree:Buddhism | links
@@ -29,16 +30,21 @@ Type: short
 Q: Who founded Soto Zen in Japan?
 A: Dogen
 Choices: Kukai ; Shinran ; Nichiren
+Why: Dogen brought Soto Zen from China to Japan in 1227 and taught shikantaza, "just sitting".
 
 Type: short
 Q: Pure Land Buddhists chant to…
 A: Amitabha (Amida) Buddha
 Choices: Amaterasu ; the Lotus Sutra ; Shiva
+Also: Amida ; Amitabha
+Why: Pure Land Buddhists chant Amida's name, trusting his vow to bring them to rebirth in his Pure Land.
 
 Type: short
 Q: Koans are typical of…
 A: Rinzai Zen
 Choices: Pure Land ; Nichiren ; Theravada
+Also: Rinzai
+Why: Rinzai Zen uses koans, puzzling questions like "the sound of one hand", to break ordinary thinking.
 
 Type: explain
 Q: In two to four sentences of your own: zen, Pure Land and Nichiren. What is it, and why does it matter?

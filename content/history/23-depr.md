@@ -1,6 +1,7 @@
 ---
 id: depr
 title: The Great Depression
+when: 1929 | 1929-1939
 unit: modern
 builds_on: ww1
 visuals: photo:Dust Bowl | links
@@ -32,16 +33,22 @@ Type: recall
 Q: What made the Depression worse worldwide?
 A: Tariffs that collapsed trade and tight money under the gold standard
 Choices: Too much government spending ; Low interest rates
+Also: tariffs ; the gold standard
+Why: Countries raised tariffs (like the US Smoot-Hawley Act, 1930), so trade collapsed, and the gold standard stopped them easing money.
 
 Type: short
 Q: Keynes argued that in a slump governments should…
 A: spend to boost demand
 Choices: cut spending to balance budgets ; raise tariffs
+Also: spend more ; increase spending ; spend
+Why: Keynes argued that when private spending collapses, government spending can restore demand and jobs.
 
 Type: short
 Q: Peak unemployment in Canada in the 1930s was roughly…
 A: about 30%
 Choices: about 5% ; about 60%
+Also: 30% ; 30 percent ; thirty percent
+Why: Canadian unemployment peaked near 30 percent in 1933, and the Prairies were hit by drought as well.
 
 Type: explain
 Q: In two to four sentences of your own: the Great Depression. What is it, and why does it matter?

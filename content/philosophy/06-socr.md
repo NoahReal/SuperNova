@@ -1,6 +1,7 @@
 ---
 id: socr
 title: Socrates & questioning
+when: -399 | 469-399 BC
 unit: greeks
 builds_on: q
 visuals: photo:The Death of Socrates | links
@@ -32,16 +33,22 @@ Type: recall
 Q: How do we mainly know what Socrates thought?
 A: Through the dialogues written by his student Plato
 Choices: From his own books ; From Roman histories
+Also: Plato ; Plato's dialogues
+Why: Socrates wrote nothing; Plato's dialogues are our main source, with some help from Xenophon and Aristophanes.
 
 Type: recall
 Q: What is the core move of the Socratic method?
 A: Testing a definition with counterexamples through questions
 Choices: Memorising key texts ; Voting on the best answer
+Also: counterexamples ; questioning
+Why: Socrates asked for a definition, found a counterexample, and pushed for a better definition.
 
 Type: short
 Q: Socrates said true wisdom begins with…
 A: knowing that you do not know
 Choices: reading widely ; obeying the gods
+Also: knowing you know nothing ; knowing that you know nothing
+Why: The oracle called Socrates wisest; he concluded it was because he alone knew how little he knew.
 
 Type: explain
 Q: In two to four sentences of your own: socrates & questioning. What is it, and why does it matter?

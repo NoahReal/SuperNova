@@ -1,6 +1,7 @@
 ---
 id: schools
 title: Theravada, Mahayana and Vajrayana
+when: -250 | 3rd century BCE-15th CE
 unit: buddhism
 builds_on: anatta
 visuals: photo:Borobudur | tree:Buddhism | links
@@ -30,16 +31,21 @@ Type: short
 Q: Which school's ideal is the bodhisattva?
 A: Mahayana
 Choices: Jainism ; Theravada only ; Shinto
+Why: Mahayana praises the bodhisattva, who delays final nirvana out of compassion to free all beings.
 
 Type: short
 Q: Theravada is dominant in…
 A: Sri Lanka, Thailand and Myanmar
 Choices: Tibet ; Japan and Korea ; China
+Also: Sri Lanka ; Thailand ; Myanmar ; Southeast Asia
+Why: Theravada spread from Sri Lanka to mainland South-East Asia: Thailand, Myanmar, Cambodia and Laos.
 
 Type: short
 Q: The Dalai Lama belongs to which school?
 A: Gelug
 Choices: Theravada ; Zen ; Nyingma
+Also: Gelugpa ; Gelug school
+Why: The Dalai Lamas lead the Gelug school, founded by Tsongkhapa in the 15th century.
 
 Type: explain
 Q: In two to four sentences of your own: theravada, Mahayana and Vajrayana. What is it, and why does it matter?

@@ -1,6 +1,7 @@
 ---
 id: frrev
 title: The French Revolution & Napoleon
+when: 1789 | 1789-1815
 unit: revolutions
 builds_on: enlight, amrev
 visuals: photo:Storming of the Bastille | links
@@ -32,15 +33,20 @@ Type: short
 Q: What triggered the calling of the Estates-General in 1789?
 A: The monarchy was bankrupt
 Choices: A foreign invasion ; Napoleon's coup
+Also: bankruptcy ; debt ; the crown was broke
+Why: Wars, including help for the American Revolution, left France bankrupt, so Louis XVI called the Estates-General to raise taxes.
 
 Type: short
 Q: Napoleon's most lasting legacy inside France was…
 A: the Napoleonic Code of law
 Choices: restoring absolute monarchy ; ending nationalism
+Also: Napoleonic Code ; the Civil Code
+Why: The Napoleonic Code (1804) set out equality before the law and property rights, and spread across Europe.
 
 Type: order
 Q: Put these in order (earliest first).
 Items: Fall of the Bastille ; Reign of Terror ; Napoleon seizes power ; Waterloo
+Why: The Bastille fell in 1789, the Terror ran 1793-94, Napoleon took power in 1799, and he lost at Waterloo in 1815.
 
 Type: explain
 Q: In two to four sentences of your own: the French Revolution & Napoleon. What is it, and why does it matter?

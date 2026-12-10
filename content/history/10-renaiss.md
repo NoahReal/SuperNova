@@ -1,6 +1,7 @@
 ---
 id: renaiss
 title: Renaissance
+when: 1450 | c. 1350-1550
 unit: rebirth
 builds_on: plague, islamic
 visuals: photo:Florence Cathedral | links
@@ -32,16 +33,22 @@ Type: short
 Q: Where did the Renaissance begin?
 A: Italy
 Choices: England ; Spain
+Also: Florence ; Italian city-states
+Why: Rich Italian city-states, especially Florence, had money, classical ruins and scholars to start the revival.
 
 Type: short
 Q: Humanism emphasised…
 A: human potential and classical learning
 Choices: strict obedience to the Church ; rejecting ancient texts
+Also: classical learning ; human potential
+Why: Humanists studied Greek and Roman texts and stressed what people can achieve in this life.
 
 Type: recall
 Q: What helped fund Renaissance art?
 A: Wealthy merchant families like the Medici
 Choices: Peasant taxes ; Viking raids
+Also: the Medici ; patrons ; wealthy merchants
+Why: Banking families like the Medici paid artists and architects to display wealth, piety and civic pride.
 
 Type: explain
 Q: In two to four sentences of your own: renaissance. What is it, and why does it matter?

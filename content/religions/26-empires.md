@@ -1,6 +1,7 @@
 ---
 id: empires
 title: Islamic empires and the Crusades
+when: 1258 | 661-1924
 unit: islam
 builds_on: split
 visuals: photo:Siege of Jerusalem (1099) | links
@@ -30,15 +31,19 @@ Type: short
 Q: Who retook Jerusalem in 1187?
 A: Saladin
 Choices: Mehmed II ; Suleiman ; Harun al-Rashid
+Why: Saladin defeated the crusaders at Hattin and retook Jerusalem in 1187.
 
 Type: short
 Q: Which dynasty made Iran Shia in 1501?
 A: Safavids
 Choices: Mughals ; Ottomans ; Abbasids
+Also: Safavid ; the Safavid dynasty
+Why: Shah Ismail I founded the Safavid dynasty in 1501 and made Twelver Shia Islam the state religion of Iran.
 
 Type: order
 Q: Put in order
 Items: Umayyad caliphate ; Abbasid caliphate ; First Crusade takes Jerusalem ; Mongols sack Baghdad ; Ottomans take Constantinople
+Why: Umayyads 661-750, Abbasids from 750, crusaders take Jerusalem 1099, Mongols sack Baghdad 1258, Ottomans take Constantinople 1453.
 
 Type: explain
 Q: In two to four sentences of your own: islamic empires and the Crusades. What is it, and why does it matter?

@@ -1,6 +1,7 @@
 ---
 id: reading
 title: How to read a sacred text
+when: -200 | Texts across the ages
 unit: foundations
 builds_on: what
 visuals: photo:Codex Sinaiticus | links
@@ -35,11 +36,15 @@ Type: recall
 Q: In apocalyptic literature, numbers and beasts are mostly…
 A: symbols with coded meanings for the first readers
 Choices: later additions ; accounting records ; literal zoology
+Also: symbols ; coded symbols
+Why: Apocalyptic writing used code its first readers understood: Babylon meant Rome, beasts meant empires, numbers carried symbolic meaning.
 
 Type: recall
 Q: What are asbab al-nuzul?
 A: The occasions or circumstances in which Quranic verses were revealed
 Choices: The chains of hadith narrators ; Quran recitation styles ; The Sunni law schools
+Also: occasions of revelation
+Why: Knowing when and why a verse was revealed helps readers apply it correctly; commentators use these reports alongside the text.
 
 Type: explain
 Q: In two to four sentences of your own: how to read a sacred text. What is it, and why does it matter?

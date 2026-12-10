@@ -1,6 +1,7 @@
 ---
 id: reform
 title: The Protestant Reformation
+when: 1517 | 1517-1534
 unit: christianity
 builds_on: schism
 visuals: photo:Ninety-five Theses | links
@@ -30,16 +31,22 @@ Type: short
 Q: What did Luther's 95 Theses (1517) attack?
 A: The sale of indulgences
 Choices: Infant baptism ; The Trinity ; The Quran
+Also: indulgences
+Why: Indulgences were sold to reduce punishment for sins; Luther argued that forgiveness comes from God's grace, not payment.
 
 Type: short
 Q: Sola fide means…
 A: salvation by faith alone
 Choices: grace alone ; scripture alone ; Christ alone
+Also: faith alone
+Why: Sola fide: people are made right with God through faith alone, not through good works or church rituals.
 
 Type: recall
 Q: What did the Act of Supremacy (1534) do?
 A: Made the English king head of the Church of England
 Choices: Called the Council of Trent ; Banned Catholicism in Germany ; Ended the Thirty Years' War
+Also: made the king head of the church
+Why: The 1534 Act made Henry VIII Supreme Head of the Church of England, breaking with the Pope.
 
 Type: explain
 Q: In two to four sentences of your own: the Protestant Reformation. What is it, and why does it matter?

@@ -1,6 +1,7 @@
 ---
 id: classical
 title: Greece & the idea of citizenship
+when: -480 | 508-323 BC
 unit: first
 builds_on: writing
 visuals: photo:Parthenon | links
@@ -32,15 +33,20 @@ Type: short
 Q: Who could vote in Athenian democracy?
 A: Adult male citizens only
 Choices: All residents ; Only aristocrats
+Also: adult male citizens ; male citizens ; free men
+Why: Only free adult men born to Athenian citizens could vote; women, slaves and foreign residents could not.
 
 Type: recall
 Q: Alexander the Great's main legacy was…
 A: spreading Greek culture across a vast region
 Choices: founding Rome ; inventing democracy
+Also: spreading Greek culture ; Hellenism
+Why: Alexander's conquests from Egypt to India started the Hellenistic age, spreading Greek language, cities and ideas.
 
 Type: order
 Q: Put these in order (earliest first).
 Items: Athenian democracy founded ; Battle of Marathon ; Death of Alexander
+Why: Athenian democracy began with Cleisthenes in 508 BC, Marathon was 490 BC, and Alexander died in 323 BC.
 
 Type: explain
 Q: In two to four sentences of your own: greece & the idea of citizenship. What is it, and why does it matter?

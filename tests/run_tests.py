@@ -56,7 +56,7 @@ async def main():
         # 3. a fresh learner: pick a course, take the first lesson, miss one question, retry, pass
         await pg.evaluate('localStorage.clear()'); await pg.goto(base); await pg.wait_for_timeout(400)
         check(await pg.evaluate("location.hash") == '#/welcome', 'a new visitor lands on the course picker')
-        await pg.click('.ccard >> nth=0'); await pg.click('text=Start learning'); await pg.wait_for_timeout(300)
+        await pg.click('.pick >> nth=0'); await pg.click('text=Start learning'); await pg.wait_for_timeout(300)
         await pg.click('.session .btn'); await pg.wait_for_timeout(400)
         cid, lid = (await pg.evaluate("location.hash")).split('/')[2:4]
         course = json.loads(await pg.evaluate(f"fetch('data/{cid}.json').then(r=>r.text())"))
@@ -123,6 +123,38 @@ async def main():
             else: await pg.click(f".opts button:text-is({json.dumps(ans)})")
             await pg.wait_for_timeout(30)
         check(await pg.locator('text=List complete').count() == 1 and len(errs) == n0, 'reference pages render and a scripture list can be drilled to completion')
+
+
+        # 8. unit review, connection questions, timeline, people, feedback, pilot
+        n0 = len(errs)
+        await pg.set_viewport_size({'width': 1280, 'height': 900})
+        rel = json.loads(await pg.evaluate("fetch('data/religions.json').then(r=>r.text())"))
+        u1 = [l['id'] for l in rel['lessons'] if l['unit'] == rel['units'][0]['id']]
+        await pg.evaluate("(ids)=>{const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['religions'];s.active='religions';ids.forEach(k=>s.lessons['religions/'+k]={passed:Date.now()-2*864e5});s.units={};localStorage.setItem('supernova-v2',JSON.stringify(s))}", u1)
+        await pg.reload(); await pg.wait_for_timeout(200); await pg.goto(base + f"#/unit/religions/{rel['units'][0]['id']}"); await pg.wait_for_timeout(300)
+        for _ in range(15):
+            if not await pg.locator('#ts .qbox').count(): break
+            if await pg.locator('.order').count():
+                while await pg.locator('.order button:not([disabled])').count(): await pg.click('.order button:not([disabled]) >> nth=0')
+            else: await pg.click("text=I don't know")
+            await pg.wait_for_timeout(40); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(40)
+        await pg.wait_for_timeout(200)
+        st = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
+        check(f"religions/{rel['units'][0]['id']}" in st['units'], 'a unit review can be taken once its lessons are passed, and its score is saved')
+        conn = await pg.evaluate("import('./js/core.js').then(async c=>{const d=await c.getCourse('religions');return c.dueQuestions(d).filter(x=>x.conn).length})")
+        check(conn > 0, f'connection questions come due between lessons you passed ({conn})')
+        for h in ['#/timeline/religions', '#/timeline/history', '#/people/philosophy', '#/people/religions/Paul']:
+            await pg.goto(base + h); await pg.wait_for_timeout(150)
+        ok = await pg.evaluate("document.querySelectorAll('.figs div').length > 0")
+        await pg.goto(base + f"#/c/religions/{u1[0]}"); await pg.wait_for_timeout(300)
+        await pg.click('.fbk button >> nth=0'); await pg.wait_for_timeout(80)
+        fb = await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2')).feedback.length")
+        await pg.goto(base + '#/settings'); await pg.wait_for_timeout(200)
+        await pg.fill('#pc', 'TEST-01'); await pg.click('text=Join'); await pg.wait_for_timeout(100)
+        async with pg.expect_download() as dl:
+            await pg.click('text=Download results file')
+        d = await dl.value
+        check(ok and fb == 1 and d.suggested_filename.startswith('supernova-pilot-TEST-01') and len(errs) == n0, 'timeline, people, feedback and pilot export all work')
 
         # 7. phone width: no sideways scrolling on the main screens
         await pg.set_viewport_size({'width': 390, 'height': 844}); over = []
