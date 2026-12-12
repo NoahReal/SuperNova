@@ -1,10 +1,14 @@
 ---
 id: poker-math-strategy-2
-title: Expected value, Fold equity and 4 more
+title: Expected value, Fold equity and Bluffing frequency
 unit: poker-math-strategy
 visuals: cmap:Expected value ; Fold equity ; Bluffing frequency ; GTO vs exploitative ; Bankroll management ; Tilt | links
 builds_on: poker-math-strategy-1
 ---
+
+## Why it matters
+
+In this lesson: Expected value, Fold equity, Bluffing frequency, GTO vs exploitative, Bankroll management and Tilt.
 
 ## The basic idea
 

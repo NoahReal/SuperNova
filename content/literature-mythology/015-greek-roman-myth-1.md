@@ -1,11 +1,13 @@
 ---
 id: greek-roman-myth-1
-title: Zeus, Hera and 6 more
+title: Zeus, Hera and Poseidon
 unit: greek-roman-myth
 visuals: cmap:Zeus ; Hera ; Poseidon ; Hades ; Athena ; Apollo ; Artemis ; Ares | links
 ---
 
 ## Why it matters
+
+In this lesson: Zeus, Hera, Poseidon, Hades, Athena, Apollo, Artemis and Ares.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

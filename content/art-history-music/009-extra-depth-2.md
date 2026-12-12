@@ -1,10 +1,14 @@
 ---
 id: extra-depth-2
-title: Baroque, Rembrandt and 5 more
+title: Baroque, Rembrandt and Impressionism
 unit: extra-depth
 visuals: cmap:Baroque ; Rembrandt ; Impressionism ; Monet ; Van Gogh ; Picasso ; Surrealism | links
 builds_on: extra-depth-1
 ---
+
+## Why it matters
+
+In this lesson: Baroque, Rembrandt, Impressionism, Monet, Van Gogh, Picasso and Surrealism.
 
 ## The basic idea
 

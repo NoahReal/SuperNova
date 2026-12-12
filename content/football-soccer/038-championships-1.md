@@ -1,11 +1,13 @@
 ---
 id: championships-1
-title: FIFA World Cup 1930, FIFA World Cup 1934 and 26 more
+title: FIFA World Cup 1930, FIFA World Cup 1934 and FIFA World Cup 1938
 unit: championships
 visuals: cmap:FIFA World Cup 1930 ; FIFA World Cup 1934 ; FIFA World Cup 1938 ; FIFA World Cup 1950 ; FIFA World Cup 1954 ; FIFA World Cup 1958 ; FIFA World Cup 1962 ; FIFA World Cup 1966 | map:Netherlands ; Argentina ; Uruguay ; Hungary ; Germany ; Croatia ; Sweden ; Norway ; Mexico ; France ; Canada ; Brazil | links
 ---
 
 ## Why it matters
+
+In this lesson: FIFA World Cup 1930, FIFA World Cup 1934, FIFA World Cup 1938, FIFA World Cup 1950, FIFA World Cup 1954, FIFA World Cup 1958, FIFA World Cup 1962, FIFA World Cup 1966, FIFA World Cup 1970, FIFA World Cup 1974, FIFA World Cup 1978, FIFA World Cup 1982, FIFA World Cup 1986, FIFA World Cup 1990, FIFA World Cup 1994, FIFA World Cup 1998, FIFA World Cup 2002, FIFA World Cup 2006, FIFA World Cup 2010, FIFA World Cup 2014, FIFA World Cup 2018, FIFA World Cup 2022, FIFA World Cup 2026, FIFA Women's World Cup 1991, FIFA Women's World Cup 1995, FIFA Women's World Cup 1999, FIFA Women's World Cup 2003 and FIFA Women's World Cup 2007.
 
 The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
 

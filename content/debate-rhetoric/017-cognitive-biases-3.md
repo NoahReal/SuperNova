@@ -1,10 +1,14 @@
 ---
 id: cognitive-biases-3
-title: Endowment effect, Overconfidence effect and 6 more
+title: Endowment effect, Overconfidence effect and Planning fallacy
 unit: cognitive-biases
 visuals: cmap:Endowment effect ; Overconfidence effect ; Planning fallacy ; Recency bias ; Primacy effect ; Representativeness heuristic ; Base rate neglect ; Illusory correlation | links
 builds_on: cognitive-biases-2
 ---
+
+## Why it matters
+
+In this lesson: Endowment effect, Overconfidence effect, Planning fallacy, Recency bias, Primacy effect, Representativeness heuristic, Base rate neglect and Illusory correlation.
 
 ## The basic idea
 

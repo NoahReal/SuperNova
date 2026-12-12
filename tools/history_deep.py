@@ -2,7 +2,7 @@
 import os, sys, glob
 sys.path.insert(0, os.path.dirname(__file__))
 from history_lib import H, OUT
-for f in glob.glob(os.path.join(OUT, '[34]??-*.md')): os.remove(f)
+for f in glob.glob(os.path.join(OUT, '[34]??-*.md')) + glob.glob(os.path.join(OUT, '*-b.md')): os.remove(f)
 
 # ---------------- Moderate: the ancient and medieval world in depth ----------------
 H('greece', 'Athens, Sparta and the Persian Wars', '-490 | 490-404 BC', 'olddepth', 'Parthenon',
@@ -383,7 +383,7 @@ H('debates', 'The great debates: Rome, 1914 and the bomb', '476 | 476, 1914 and 
    dict(q='What is the main argument for the atomic bombings?', a='They ended the war quickly and avoided a costly invasion', t='recall', also=['ended the war', 'avoided invasion'], ch=['They were a test only', 'Japan had already surrendered'], why='Defenders cite projected invasion casualties on both sides.'),
    dict(q='Name one major explanation historians give for the fall of the western Roman Empire.', a='Barbarian invasions', t='recall', also=['invasions', 'political instability', 'economic decline', 'plague', 'civil wars'], ch=['The invention of gunpowder', 'A single earthquake'], why='Most historians combine external pressure with internal weaknesses.')],
   mp=['Italy', 'Germany', 'Japan'], pre='causes', read='Bryan Ward-Perkins, The Fall of Rome; Christopher Clark, The Sleepwalkers')
-for extra in ('history_deep2.py', 'history_deep3.py', 'history_deep4.py'):
+for extra in ('history_deep2.py', 'history_deep3.py', 'history_deep4.py', 'history_deep5.py'):
     f = os.path.join(os.path.dirname(__file__), extra)
     if os.path.exists(f): exec(open(f).read())
 print('history lessons written')

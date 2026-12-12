@@ -1,11 +1,13 @@
 ---
 id: canons-archetypes-1
-title: Hero's journey, Homer's epics and 4 more
+title: Hero's journey, Homer's epics and Greek gods
 unit: canons-archetypes
 visuals: cmap:Hero's journey ; Homer's epics ; Greek gods ; Norse mythology ; Don Quixote (deep dive) ; Dante's Inferno | links
 ---
 
 ## Why it matters
+
+In this lesson: Hero's journey, Homer's epics, Greek gods, Norse mythology, Don Quixote (deep dive) and Dante's Inferno.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

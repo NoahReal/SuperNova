@@ -1,11 +1,13 @@
 ---
 id: characters-syllabaries-1
-title: Kanji, Hiragana and katakana and 4 more
+title: Kanji, Hiragana and katakana and Chinese characters
 unit: characters-syllabaries
 visuals: cmap:Kanji ; Hiragana and katakana ; Chinese characters ; Simplified vs traditional ; Abjad, abugida, alphabet ; Braille | map:Singapore ; Taiwan ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Kanji, Hiragana and katakana, Chinese characters, Simplified vs traditional, Abjad, abugida, alphabet and Braille.
 
 Recognise the world's major scripts and understand how each encodes sound or meaning.
 

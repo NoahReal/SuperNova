@@ -1,10 +1,14 @@
 ---
 id: body-facts-2
-title: Water, Heart and 5 more
+title: Water, Heart and Liver
 unit: body-facts
 visuals: cmap:Water ; Heart ; Liver ; Stomach acid ; Vitamins ; Macronutrients ; Sleep | links
 builds_on: body-facts-1
 ---
+
+## Why it matters
+
+In this lesson: Water, Heart, Liver, Stomach acid, Vitamins, Macronutrients and Sleep.
 
 ## The basic idea
 

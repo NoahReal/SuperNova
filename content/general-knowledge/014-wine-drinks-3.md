@@ -1,10 +1,14 @@
 ---
 id: wine-drinks-3
-title: Whisky, Beer styles and 4 more
+title: Whisky, Beer styles and Sake
 unit: wine-drinks
 visuals: cmap:Whisky ; Beer styles ; Sake ; Tequila and mezcal ; Rum ; Gin | links
 builds_on: wine-drinks-2
 ---
+
+## Why it matters
+
+In this lesson: Whisky, Beer styles, Sake, Tequila and mezcal, Rum and Gin.
 
 ## The basic idea
 

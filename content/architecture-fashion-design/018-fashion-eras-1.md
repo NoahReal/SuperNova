@@ -1,11 +1,13 @@
 ---
 id: fashion-eras-1
-title: Victorian, Edwardian and 4 more
+title: Victorian, Edwardian and Roaring Twenties
 unit: fashion-eras
 visuals: cmap:Victorian ; Edwardian ; Roaring Twenties ; 1930s–40s ; New Look ; Swinging Sixties | links
 ---
 
 ## Why it matters
+
+In this lesson: Victorian, Edwardian, Roaring Twenties, 1930s–40s, New Look and Swinging Sixties.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

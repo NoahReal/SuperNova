@@ -1,11 +1,13 @@
 ---
 id: positions-1
-title: Pitcher (P / 1), Catcher (C / 2) and 4 more
+title: Pitcher (P / 1), Catcher (C / 2) and First base (1B / 3)
 unit: positions
 visuals: cmap:Pitcher (P / 1) ; Catcher (C / 2) ; First base (1B / 3) ; Second base (2B / 4) ; Third base (3B / 5) ; Shortstop (SS / 6) | links
 ---
 
 ## Why it matters
+
+In this lesson: Pitcher (P / 1), Catcher (C / 2), First base (1B / 3), Second base (2B / 4), Third base (3B / 5) and Shortstop (SS / 6).
 
 America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
 

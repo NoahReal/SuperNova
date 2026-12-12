@@ -1,11 +1,13 @@
 ---
 id: causes-turning-points-1
-title: Fall of Rome, Black Death (deep dive) and 6 more
+title: Fall of Rome, Black Death (deep dive) and Magna Carta (deep dive)
 unit: causes-turning-points
 visuals: cmap:Fall of Rome ; Black Death (deep dive) ; Magna Carta (deep dive) ; Reformation (deep dive) ; Peace of Westphalia (deep dive) ; Scientific Revolution (deep dive) ; Enlightenment ; French Revolution (deep dive) | links
 ---
 
 ## Why it matters
+
+In this lesson: Fall of Rome, Black Death (deep dive), Magna Carta (deep dive), Reformation (deep dive), Peace of Westphalia (deep dive), Scientific Revolution (deep dive), Enlightenment and French Revolution (deep dive).
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

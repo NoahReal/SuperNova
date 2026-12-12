@@ -1,10 +1,14 @@
 ---
 id: southeast-asia-2
-title: VOC Dutch East India Company, Vietnamese resistance and 3 more
+title: VOC Dutch East India Company, Vietnamese resistance and Thailand independence
 unit: southeast-asia
 visuals: cmap:VOC Dutch East India Company ; Vietnamese resistance ; Thailand independence ; Vietnam War ; Asian Tigers | map:United States ; South Korea ; Singapore ; Thailand ; Cambodia ; Vietnam ; Taiwan ; India ; Laos | links
 builds_on: southeast-asia-1
 ---
+
+## Why it matters
+
+In this lesson: VOC Dutch East India Company, Vietnamese resistance, Thailand independence, Vietnam War and Asian Tigers.
 
 ## The basic idea
 

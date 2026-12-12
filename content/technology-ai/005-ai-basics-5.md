@@ -1,10 +1,14 @@
 ---
 id: ai-basics-5
-title: Alignment and AI safety, Turing test and 5 more
+title: Alignment and AI safety, Turing test and AI winters
 unit: ai-basics
 visuals: cmap:Alignment and AI safety ; Turing test ; AI winters ; ImageNet moment (2012) ; AlphaGo (2016) ; ChatGPT launch (2022) ; Canada's AI role | map:Canada | links
 builds_on: ai-basics-4
 ---
+
+## Why it matters
+
+In this lesson: Alignment and AI safety, Turing test, AI winters, ImageNet moment (2012), AlphaGo (2016), ChatGPT launch (2022) and Canada's AI role.
 
 ## The basic idea
 

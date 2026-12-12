@@ -1,11 +1,13 @@
 ---
 id: art-history-1
-title: Renaissance (deep dive), Leonardo da Vinci (deep dive) and 4 more
+title: Renaissance (deep dive), Leonardo da Vinci (deep dive) and Michelangelo (deep dive)
 unit: art-history
 visuals: cmap:Renaissance (deep dive) ; Leonardo da Vinci (deep dive) ; Michelangelo (deep dive) ; Chiaroscuro ; Baroque (deep dive) ; Rembrandt | links
 ---
 
 ## Why it matters
+
+In this lesson: Renaissance (deep dive), Leonardo da Vinci (deep dive), Michelangelo (deep dive), Chiaroscuro, Baroque (deep dive) and Rembrandt.
 
 The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
 

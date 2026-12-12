@@ -1,10 +1,14 @@
 ---
 id: macroeconomics-5
-title: Crowding out, Economic growth sources and 6 more
+title: Crowding out, Economic growth sources and Real vs nominal rates
 unit: macroeconomics
 visuals: cmap:Crowding out ; Economic growth sources ; Real vs nominal rates ; Automatic stabilizers ; Liquidity trap ; Business cycle phases ; Fiscal tools ; Central bank tools | links
 builds_on: macroeconomics-4
 ---
+
+## Why it matters
+
+In this lesson: Crowding out, Economic growth sources, Real vs nominal rates, Automatic stabilizers, Liquidity trap, Business cycle phases, Fiscal tools and Central bank tools.
 
 ## The basic idea
 

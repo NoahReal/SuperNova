@@ -1,11 +1,13 @@
 ---
 id: latin-america-history-1
-title: Olmec, Teotihuacan and 5 more
+title: Olmec, Teotihuacan and Classic Maya
 unit: latin-america-history
 visuals: cmap:Olmec ; Teotihuacan ; Classic Maya ; Moche and Nazca ; Aztec Empire ; Inca Empire ; Columbus arrives | map:Mexico ; Peru | links
 ---
 
 ## Why it matters
+
+In this lesson: Olmec, Teotihuacan, Classic Maya, Moche and Nazca, Aztec Empire, Inca Empire and Columbus arrives.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

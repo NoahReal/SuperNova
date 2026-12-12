@@ -1,11 +1,13 @@
 ---
 id: religious-figures-1
-title: Abraham, Moses and 6 more
+title: Abraham, Moses and David and Solomon
 unit: religious-figures
 visuals: cmap:Abraham ; Moses ; David and Solomon ; Isaiah, Jeremiah, Ezekiel ; Jesus of Nazareth ; Mary ; Paul the Apostle ; Peter | map:Israel | links
 ---
 
 ## Why it matters
+
+In this lesson: Abraham, Moses, David and Solomon, Isaiah, Jeremiah, Ezekiel, Jesus of Nazareth, Mary, Paul the Apostle and Peter.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

@@ -1,10 +1,14 @@
 ---
 id: order-and-years-8
-title: After Meighen, After King and 6 more
+title: After Meighen, After King and After Bennett
 unit: order-and-years
 visuals: cmap:After Meighen ; After King ; After Bennett ; After Laurent ; After Diefenbaker ; After Pearson ; After Trudeau ; After Clark | links
 builds_on: order-and-years-7
 ---
+
+## Why it matters
+
+In this lesson: After Meighen, After King, After Bennett, After Laurent, After Diefenbaker, After Pearson, After Trudeau and After Clark.
 
 ## The basic idea
 

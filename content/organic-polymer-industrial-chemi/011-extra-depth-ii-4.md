@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Rubber, Biodegradable and 5 more
+title: Rubber, Biodegradable and Microplastics
 unit: extra-depth-ii
 visuals: cmap:Rubber ; Biodegradable ; Microplastics ; Cracking ; Distillation ; Haber ; Contact process | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Rubber, Biodegradable, Microplastics, Cracking, Distillation, Haber and Contact process.
 
 ## The basic idea
 

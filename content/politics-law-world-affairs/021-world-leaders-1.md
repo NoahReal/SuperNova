@@ -1,11 +1,13 @@
 ---
 id: world-leaders-1
-title: Canada, United States and 6 more
+title: Canada, United States and United Kingdom
 unit: world-leaders
 visuals: cmap:Canada ; United States ; United Kingdom ; France ; Germany ; Italy ; Spain ; Hungary | map:United Kingdom ; United States ; Hungary ; Germany ; France ; Canada ; Spain ; Italy | links
 ---
 
 ## Why it matters
+
+In this lesson: Canada, United States, United Kingdom, France, Germany, Italy, Spain and Hungary.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

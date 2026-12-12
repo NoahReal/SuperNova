@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-region-2
-title: Silk Road, Japan geography and 4 more
+title: Silk Road, Japan geography and Singapore
 unit: deep-dive-more-region
 visuals: cmap:Silk Road ; Japan geography ; Singapore ; Suez Canal ; Aral Sea ; Maori | map:New Zealand ; Singapore ; Japan ; China | links
 builds_on: deep-dive-more-region-1
 ---
+
+## Why it matters
+
+In this lesson: Silk Road, Japan geography, Singapore, Suez Canal, Aral Sea and Maori.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: strategy-endgame-princip-1
-title: Opening principles, Fork and 5 more
+title: Opening principles, Fork and Zugzwang
 unit: strategy-endgame-princip
 visuals: cmap:Opening principles ; Fork ; Zugzwang ; Passed pawn ; Rook endgames ; Castling rules ; Pawn structure | links
 ---
 
 ## Why it matters
+
+In this lesson: Opening principles, Fork, Zugzwang, Passed pawn, Rook endgames, Castling rules and Pawn structure.
 
 Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
 

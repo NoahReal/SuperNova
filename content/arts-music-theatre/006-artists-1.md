@@ -1,11 +1,13 @@
 ---
 id: artists-1
-title: Giotto, Jan van Eyck and 6 more
+title: Giotto, Jan van Eyck and Donatello
 unit: artists
 visuals: cmap:Giotto ; Jan van Eyck ; Donatello ; Sandro Botticelli ; Leonardo da Vinci ; Michelangelo ; Raphael ; Titian | links
 ---
 
 ## Why it matters
+
+In this lesson: Giotto, Jan van Eyck, Donatello, Sandro Botticelli, Leonardo da Vinci, Michelangelo, Raphael and Titian.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

@@ -1,10 +1,14 @@
 ---
 id: iconic-tv-3
-title: The Crown, Squid Game and 4 more
+title: The Crown, Squid Game and Succession
 unit: iconic-tv
 visuals: cmap:The Crown ; Squid Game ; Succession ; The Last of Us ; Schitt's Creek ; Anne with an E | links
 builds_on: iconic-tv-2
 ---
+
+## Why it matters
+
+In this lesson: The Crown, Squid Game, Succession, The Last of Us, Schitt's Creek and Anne with an E.
 
 ## The basic idea
 

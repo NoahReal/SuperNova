@@ -1,10 +1,14 @@
 ---
 id: philosophers-9
-title: Karl Popper, Thomas Kuhn and 7 more
+title: Karl Popper, Thomas Kuhn and John Rawls
 unit: philosophers
 visuals: cmap:Karl Popper ; Thomas Kuhn ; John Rawls ; Robert Nozick ; Michel Foucault ; Jacques Derrida ; Peter Singer ; Charles Taylor | links
 builds_on: philosophers-8
 ---
+
+## Why it matters
+
+In this lesson: Karl Popper, Thomas Kuhn, John Rawls, Robert Nozick, Michel Foucault, Jacques Derrida, Peter Singer, Charles Taylor and Marshall McLuhan.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: teams-8
-title: Red Bull Munich, Charlottetown Islanders and 6 more
+title: Red Bull Munich, Charlottetown Islanders and London Knights
 unit: teams
 visuals: cmap:Red Bull Munich ; Charlottetown Islanders ; London Knights ; Oshawa Generals ; Kitchener Rangers ; Erie Otters ; Sudbury Wolves ; Saginaw Spirit | links
 builds_on: teams-7
 ---
+
+## Why it matters
+
+In this lesson: Red Bull Munich, Charlottetown Islanders, London Knights, Oshawa Generals, Kitchener Rangers, Erie Otters, Sudbury Wolves and Saginaw Spirit.
 
 ## The basic idea
 

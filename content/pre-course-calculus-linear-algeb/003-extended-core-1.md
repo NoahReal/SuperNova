@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Function, Domain and range and 6 more
+title: Function, Domain and range and Slope
 unit: extended-core
 visuals: cmap:Function ; Domain and range ; Slope ; Linear function ; Quadratic ; Composition ; Inverse function ; Exponential | links
 ---
 
 ## Why it matters
+
+In this lesson: Function, Domain and range, Slope, Linear function, Quadratic, Composition, Inverse function and Exponential.
 
 Calculus studies how outputs change with inputs. Limits and derivatives only make sense on the domain.
 

@@ -1,11 +1,13 @@
 ---
 id: clinical-thinking-1
-title: Differential diagnosis, History taking and 5 more
+title: Differential diagnosis, History taking and Sensitivity and specificity
 unit: clinical-thinking
 visuals: cmap:Differential diagnosis ; History taking ; Sensitivity and specificity ; Positive predictive value ; Triage ; ABCs ; Vital signs | links
 ---
 
 ## Why it matters
+
+In this lesson: Differential diagnosis, History taking, Sensitivity and specificity, Positive predictive value, Triage, ABCs and Vital signs.
 
 How clinicians think: history, differentials, tests and treatment trade-offs.
 

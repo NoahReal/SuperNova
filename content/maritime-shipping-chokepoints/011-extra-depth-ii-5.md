@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Insurance, Piracy and 4 more
+title: Insurance, Piracy and Emissions
 unit: extra-depth-ii
 visuals: cmap:Insurance ; Piracy ; Emissions ; Green shipping ; Dwell time ; Supply chain | map:Somalia ; Guinea | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Insurance, Piracy, Emissions, Green shipping, Dwell time and Supply chain.
 
 ## The basic idea
 

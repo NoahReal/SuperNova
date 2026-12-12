@@ -1,10 +1,14 @@
 ---
 id: companies-brands-4
-title: Unilever, Procter & Gamble and 6 more
+title: Unilever, Procter & Gamble and Nestlé
 unit: companies-brands
 visuals: cmap:Unilever ; Procter & Gamble ; Nestlé ; Disney ; IKEA ; Lego ; Samsung ; Royal Bank of Canada (RBC) | map:Canada | links
 builds_on: companies-brands-3
 ---
+
+## Why it matters
+
+In this lesson: Unilever, Procter & Gamble, Nestlé, Disney, IKEA, Lego, Samsung and Royal Bank of Canada (RBC).
 
 ## The basic idea
 

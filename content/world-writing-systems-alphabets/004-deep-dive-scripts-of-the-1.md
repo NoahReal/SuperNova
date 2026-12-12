@@ -1,11 +1,13 @@
 ---
 id: deep-dive-scripts-of-the-1
-title: Phoenician alphabet, Greek vowels and 5 more
+title: Phoenician alphabet, Greek vowels and Runes
 unit: deep-dive-scripts-of-the
 visuals: cmap:Phoenician alphabet ; Greek vowels ; Runes ; Ogham ; Georgian script ; Armenian alphabet ; Thai script | links
 ---
 
 ## Why it matters
+
+In this lesson: Phoenician alphabet, Greek vowels, Runes, Ogham, Georgian script, Armenian alphabet and Thai script.
 
 Recognise the world's major scripts and understand how each encodes sound or meaning.
 

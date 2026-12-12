@@ -1,11 +1,13 @@
 ---
 id: scripts-of-the-world-1
-title: Alphabets vs abjads, Abugida and 6 more
+title: Alphabets vs abjads, Abugida and Japanese scripts
 unit: scripts-of-the-world
 visuals: cmap:Alphabets vs abjads ; Abugida ; Japanese scripts ; Latin alphabet spread ; Cuneiform ; Hieroglyphs and Rosetta Stone ; Korean Hangul design ; Right-to-left scripts | links
 ---
 
 ## Why it matters
+
+In this lesson: Alphabets vs abjads, Abugida, Japanese scripts, Latin alphabet spread, Cuneiform, Hieroglyphs and Rosetta Stone, Korean Hangul design and Right-to-left scripts.
 
 Recognise the world's major scripts and understand how each encodes sound or meaning.
 

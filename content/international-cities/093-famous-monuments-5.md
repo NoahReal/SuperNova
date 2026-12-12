@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-5
-title: St Mark's Basilica, St Mark's Basilica: what it is and 36 more
+title: St Mark's Basilica, St Mark's Basilica: what it is and Rialto Bridge
 unit: famous-monuments
 visuals: cmap:St Mark's Basilica ; St Mark's Basilica: what it is ; Rialto Bridge ; Rialto Bridge: what it is ; Doge's Palace ; Doge's Palace: what it is ; Florence Cathedral ; Florence Cathedral: what it is | map:Greece ; Spain ; Italy | links
 builds_on: famous-monuments-4
 ---
+
+## Why it matters
+
+In this lesson: St Mark's Basilica, St Mark's Basilica: what it is, Rialto Bridge, Rialto Bridge: what it is, Doge's Palace, Doge's Palace: what it is, Florence Cathedral, Florence Cathedral: what it is, Ponte Vecchio, Ponte Vecchio: what it is, Uffizi Gallery, Uffizi Gallery: what it is, Leaning Tower of Pisa, Leaning Tower of Pisa: what it is, Milan Cathedral, Milan Cathedral: what it is, Mount Vesuvius, Mount Vesuvius: what it is, Parthenon, Parthenon: what it is, Acropolis, Acropolis: what it is, Temple of Olympian Zeus, Temple of Olympian Zeus: what it is, Royal Palace of Madrid, Royal Palace of Madrid: what it is, Prado Museum, Prado Museum: what it is, Sagrada Família, Sagrada Família: what it is, Park Güell, Park Güell: what it is, Giralda, Giralda: what it is, Real Alcázar, Real Alcázar: what it is, Alhambra and Alhambra: what it is.
 
 ## The basic idea
 

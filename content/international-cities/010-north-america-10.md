@@ -1,10 +1,14 @@
 ---
 id: north-america-10
-title: Guanajuato, Havana and 4 more
+title: Guanajuato, Havana and San Juan
 unit: north-america
 visuals: cmap:Guanajuato ; Havana ; San Juan ; Kingston ; Nassau ; Santo Domingo | map:Dominican Republic ; Jamaica ; Bahamas ; Mexico ; Cuba | links
 builds_on: north-america-9
 ---
+
+## Why it matters
+
+In this lesson: Guanajuato, Havana, San Juan, Kingston, Nassau and Santo Domingo.
 
 ## The basic idea
 

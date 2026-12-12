@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-sport-1
-title: Modern Olympics, Olympic motto and 6 more
+title: Modern Olympics, Olympic motto and Winter Olympics
 unit: deep-dive-more-sport
 visuals: cmap:Modern Olympics ; Olympic motto ; Winter Olympics ; Boycotts ; Grand Slams ; Clay court ; Tiebreak ; Serena Williams | links
 ---
 
 ## Why it matters
+
+In this lesson: Modern Olympics, Olympic motto, Winter Olympics, Boycotts, Grand Slams, Clay court, Tiebreak and Serena Williams.
 
 The Games, the Grand Slams and the majors.
 

@@ -1,11 +1,13 @@
 ---
 id: systems-risks-1
-title: Monoculture risk, Fertiliser geopolitics and 3 more
+title: Monoculture risk, Fertiliser geopolitics and Aquifer depletion
 unit: systems-risks
 visuals: cmap:Monoculture risk ; Fertiliser geopolitics ; Aquifer depletion ; Meat's land and feed cost ; Supermarket just-in-time | links
 ---
 
 ## Why it matters
+
+In this lesson: Monoculture risk, Fertiliser geopolitics, Aquifer depletion, Meat's land and feed cost and Supermarket just-in-time.
 
 From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
 

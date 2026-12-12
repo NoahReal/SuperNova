@@ -1,10 +1,14 @@
 ---
 id: us-presidents-5
-title: Harry S. Truman, Dwight D. Eisenhower and 6 more
+title: Harry S. Truman, Dwight D. Eisenhower and John F. Kennedy
 unit: us-presidents
 visuals: cmap:Harry S. Truman ; Dwight D. Eisenhower ; John F. Kennedy ; Lyndon B. Johnson ; Richard Nixon ; Gerald Ford ; Jimmy Carter ; Ronald Reagan | map:Vietnam ; China ; Iran | links
 builds_on: us-presidents-4
 ---
+
+## Why it matters
+
+In this lesson: Harry S. Truman, Dwight D. Eisenhower, John F. Kennedy, Lyndon B. Johnson, Richard Nixon, Gerald Ford, Jimmy Carter and Ronald Reagan.
 
 ## The basic idea
 

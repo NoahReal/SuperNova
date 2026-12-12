@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Coffee, Wine and 4 more
+title: Coffee, Wine and Spice
 unit: extra-depth-ii
 visuals: cmap:Coffee ; Wine ; Spice ; Food preservation ; Shelf life ; Sugar | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Coffee, Wine, Spice, Food preservation, Shelf life and Sugar.
 
 ## The basic idea
 

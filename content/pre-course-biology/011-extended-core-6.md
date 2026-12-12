@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Circulatory, Respiration organs and 5 more
+title: Circulatory, Respiration organs and Digestion
 unit: extended-core
 visuals: cmap:Circulatory ; Respiration organs ; Digestion ; Ecology ; Population ; Symbiosis ; Biodiversity | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Circulatory, Respiration organs, Digestion, Ecology, Population, Symbiosis and Biodiversity.
 
 It delivers oxygen. They have thin walls.
 

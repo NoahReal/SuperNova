@@ -1,10 +1,14 @@
 ---
 id: teams-4
-title: New Orleans Pelicans, Atlanta Hawks and 6 more
+title: New Orleans Pelicans, Atlanta Hawks and Brooklyn Nets
 unit: teams
 visuals: cmap:New Orleans Pelicans ; Atlanta Hawks ; Brooklyn Nets ; Orlando Magic ; Charlotte Hornets ; Washington Wizards ; Las Vegas Aces ; New York Liberty | map:Jordan | links
 builds_on: teams-3
 ---
+
+## Why it matters
+
+In this lesson: New Orleans Pelicans, Atlanta Hawks, Brooklyn Nets, Orlando Magic, Charlotte Hornets, Washington Wizards, Las Vegas Aces and New York Liberty.
 
 ## The basic idea
 

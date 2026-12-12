@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Sanctions, Embargo and 6 more
+title: Sanctions, Embargo and Targeted sanctions
 unit: extra-depth-ii
 visuals: cmap:Sanctions ; Embargo ; Targeted sanctions ; SWIFT ; OFAC ; Magnitsky ; Asset freeze ; Secondary sanctions | map:Russia | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Sanctions, Embargo, Targeted sanctions, SWIFT, OFAC, Magnitsky, Asset freeze and Secondary sanctions.
 
 ## The basic idea
 

@@ -7,47 +7,23 @@ visuals: flags:cm=Cameroon;cg=Republic of the Congo;ga=Gabon;gq=Equatorial Guine
 
 ## Why it matters
 
-Middle Africa has 10 countries. This lesson covers the next 5: Cameroon, Republic of the Congo, Gabon, Equatorial Guinea and São Tomé and Príncipe. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Middle Africa: 10 countries, the next 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Cameroon. Capital: Yaoundé. Called "Africa in miniature" for its range of landscapes; Mount Cameroon is an active volcano.
+Cameroon: Capital Yaoundé · 53rd largest country · English and French · Central African CFA franc · borders the Central African Republic, Chad, the Republic of the Congo and Equatorial Guinea and more. Called "Africa in miniature" for its range of landscapes; Mount Cameroon is an active volcano.
 
-Republic of the Congo. Capital: Brazzaville. Its capital faces Kinshasa across the Congo River, the world's closest pair of capitals.
+Republic of the Congo: Capital Brazzaville · 64th largest country · French and Kikongo · Central African CFA franc · borders Angola, Cameroon, the Central African Republic and the Democratic Republic of the Congo and more. Its capital faces Kinshasa across the Congo River, the world's closest pair of capitals.
 
-Gabon. Capital: Libreville. Nearly 90% covered by rainforest.
+Gabon: Capital Libreville · 76th largest country · French · Central African CFA franc · borders Cameroon, the Republic of the Congo and Equatorial Guinea. Nearly 90% covered by rainforest.
 
-Equatorial Guinea. Capital: Ciudad de la Paz. Only Spanish-speaking country in Africa; the capital is on Bioko Island.
+Equatorial Guinea: Capital Ciudad de la Paz · 142nd largest country · French and Portuguese · Central African CFA franc · borders Cameroon and Gabon. Only Spanish-speaking country in Africa; the capital is on Bioko Island.
 
-São Tomé and Príncipe. Capital: São Tomé.
-
-## How it works
-
-Cameroon borders the Central African Republic, Chad, the Republic of the Congo, Equatorial Guinea, Gabon and Nigeria.
-
-Republic of the Congo borders Angola, Cameroon, the Central African Republic, the Democratic Republic of the Congo and Gabon.
-
-Gabon borders Cameroon, the Republic of the Congo and Equatorial Guinea.
-
-Equatorial Guinea borders Cameroon and Gabon.
-
-São Tomé and Príncipe shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Cameroon: 475,442 km², the 53rd largest of the world's 197 countries. Main languages: English and French. Currency: Central African CFA franc.
-
-Republic of the Congo: 342,000 km², the 64th largest of the world's 197 countries. Main languages: French, Kikongo and Lingala. Currency: Central African CFA franc.
-
-Gabon: 267,668 km², the 76th largest of the world's 197 countries. Main language: French. Currency: Central African CFA franc.
-
-Equatorial Guinea: 28,051 km², the 142nd largest of the world's 197 countries. Main languages: French, Portuguese and Spanish. Currency: Central African CFA franc.
-
-São Tomé and Príncipe: 964 km², the 173rd largest of the world's 197 countries. Main language: Portuguese. Currency: São Tomé and Príncipe dobra.
+São Tomé and Príncipe: Capital São Tomé · 173rd largest country · Portuguese · São Tomé and Príncipe dobra · island nation.
 
 ## In context
 
-Biggest to smallest: Cameroon, Republic of the Congo, Gabon, Equatorial Guinea and São Tomé and Príncipe. Middle Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Cameroon, Republic of the Congo, Gabon, Equatorial Guinea and São Tomé and Príncipe.
 
 ## Questions
 

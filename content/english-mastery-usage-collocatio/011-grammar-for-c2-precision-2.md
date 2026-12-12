@@ -1,10 +1,14 @@
 ---
 id: grammar-for-c2-precision-2
-title: Dangling modifier, Parallelism and 5 more
+title: Dangling modifier, Parallelism and Comma splice
 unit: grammar-for-c2-precision
 visuals: cmap:Dangling modifier ; Parallelism ; Comma splice ; Semicolon ; Colon ; Subject-verb agreement ; Between vs among | links
 builds_on: grammar-for-c2-precision-1
 ---
+
+## Why it matters
+
+In this lesson: Dangling modifier, Parallelism, Comma splice, Semicolon, Colon, Subject-verb agreement and Between vs among.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Gas giants, Sun and 6 more
+title: Gas giants, Sun and Moon phases
 unit: extended-core
 visuals: cmap:Gas giants ; Sun ; Moon phases ; Eclipses ; Orbits ; Gravity ; Light-year ; Stars | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Gas giants, Sun, Moon phases, Eclipses, Orbits, Gravity, Light-year and Stars.
 
 Composition varies with distance. It releases enormous energy.
 

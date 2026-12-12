@@ -1,11 +1,13 @@
 ---
 id: thinking-bias-1
-title: Confirmation bias, Anchoring and 4 more
+title: Confirmation bias, Anchoring and Availability heuristic
 unit: thinking-bias
 visuals: cmap:Confirmation bias ; Anchoring ; Availability heuristic ; Dunning-Kruger effect ; Sunk cost fallacy ; Loss aversion | links
 ---
 
 ## Why it matters
+
+In this lesson: Confirmation bias, Anchoring, Availability heuristic, Dunning-Kruger effect, Sunk cost fallacy and Loss aversion.
 
 How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
 

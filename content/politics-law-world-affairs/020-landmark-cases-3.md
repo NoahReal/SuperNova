@@ -1,10 +1,14 @@
 ---
 id: landmark-cases-3
-title: Tsilhqot'in Nation v. BC, Carter v. Canada and 3 more
+title: Tsilhqot'in Nation v. BC, Carter v. Canada and Obergefell v. Hodges
 unit: landmark-cases
 visuals: cmap:Tsilhqot'in Nation v. BC ; Carter v. Canada ; Obergefell v. Hodges ; Dobbs v. Jackson ; Trump v. United States | map:United States ; Canada | links
 builds_on: landmark-cases-2
 ---
+
+## Why it matters
+
+In this lesson: Tsilhqot'in Nation v. BC, Carter v. Canada, Obergefell v. Hodges, Dobbs v. Jackson and Trump v. United States.
 
 ## The basic idea
 

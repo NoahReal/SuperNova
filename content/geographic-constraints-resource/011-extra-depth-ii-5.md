@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Peak oil, Sustainable yield and 4 more
+title: Peak oil, Sustainable yield and Externality
 unit: extra-depth-ii
 visuals: cmap:Peak oil ; Sustainable yield ; Externality ; Property rights ; Subsidies ; Geopolitics | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Peak oil, Sustainable yield, Externality, Property rights, Subsidies and Geopolitics.
 
 ## The basic idea
 

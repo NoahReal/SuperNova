@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Crop rotation, Nitrogen fixation and 5 more
+title: Crop rotation, Nitrogen fixation and NPK
 unit: extra-depth-ii
 visuals: cmap:Crop rotation ; Nitrogen fixation ; NPK ; Topsoil ; Erosion ; No-till ; Cover crops | links
 ---
 
 ## Why it matters
+
+In this lesson: Crop rotation, Nitrogen fixation, NPK, Topsoil, Erosion, No-till and Cover crops.
 
 How food, fiber and fish are produced and sustained.
 

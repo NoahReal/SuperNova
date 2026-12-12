@@ -1,10 +1,14 @@
 ---
 id: greek-roman-myth-2
-title: Aphrodite, Hermes and 6 more
+title: Aphrodite, Hermes and Dionysus
 unit: greek-roman-myth
 visuals: cmap:Aphrodite ; Hermes ; Dionysus ; Prometheus ; Pandora ; Heracles ; Perseus ; Theseus | links
 builds_on: greek-roman-myth-1
 ---
+
+## Why it matters
+
+In this lesson: Aphrodite, Hermes, Dionysus, Prometheus, Pandora, Heracles, Perseus and Theseus.
 
 ## The basic idea
 

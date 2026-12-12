@@ -1,10 +1,14 @@
 ---
 id: asia-the-pacific-4
-title: Great Barrier Reef, New Zealand and 5 more
+title: Great Barrier Reef, New Zealand and Papua New Guinea
 unit: asia-the-pacific
 visuals: cmap:Great Barrier Reef ; New Zealand ; Papua New Guinea ; Ring of Fire ; Central Asia deserts ; Siberia ; Strait chokepoints in Asia | map:Papua New Guinea ; New Zealand ; Taiwan | links
 builds_on: asia-the-pacific-3
 ---
+
+## Why it matters
+
+In this lesson: Great Barrier Reef, New Zealand, Papua New Guinea, Ring of Fire, Central Asia deserts, Siberia and Strait chokepoints in Asia.
 
 ## The basic idea
 

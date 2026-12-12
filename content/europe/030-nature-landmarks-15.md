@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-15
-title: Lake District, Danube Delta and 9 more
+title: Lake District, Danube Delta and Camargue
 unit: nature-landmarks
 visuals: cmap:Lake District ; Danube Delta ; Camargue ; Alpine passes ; Mid-Atlantic Ridge ; Prime Meridian ; Central European Time ; Europe-Asia boundary | map:Iceland | links
 builds_on: nature-landmarks-14
 ---
+
+## Why it matters
+
+In this lesson: Lake District, Danube Delta, Camargue, Alpine passes, Mid-Atlantic Ridge, Prime Meridian, Central European Time, Europe-Asia boundary, Iron Curtain, Eurozone and Council of Europe.
 
 ## The basic idea
 

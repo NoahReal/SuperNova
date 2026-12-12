@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-7
-title: Eyjafjallajökull, Stromboli and 12 more
+title: Eyjafjallajökull, Stromboli and Galdhøpiggen
 unit: nature-landmarks
 visuals: cmap:Eyjafjallajökull ; Stromboli ; Galdhøpiggen ; Triglav ; North European Plain ; East European Plain ; Great Hungarian Plain ; Po Valley | map:Slovenia ; Ukraine ; Hungary ; Germany ; Belarus ; Russia ; Poland ; France ; Spain | links
 builds_on: nature-landmarks-6
 ---
+
+## Why it matters
+
+In this lesson: Eyjafjallajökull, Stromboli, Galdhøpiggen, Triglav, North European Plain, East European Plain, Great Hungarian Plain, Po Valley, Paris Basin, Wallachian Plain, Meseta Central, Pontic-Caspian Steppe, Rhône and Loire.
 
 ## The basic idea
 

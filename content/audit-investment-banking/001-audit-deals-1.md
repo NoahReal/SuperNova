@@ -1,11 +1,13 @@
 ---
 id: audit-deals-1
-title: Audit purpose, Materiality and 6 more
+title: Audit purpose, Materiality and Audit evidence
 unit: audit-deals
 visuals: cmap:Audit purpose ; Materiality ; Audit evidence ; Internal controls ; Fraud triangle ; Enron lesson ; Going concern ; Investment bank roles | links
 ---
 
 ## Why it matters
+
+In this lesson: Audit purpose, Materiality, Audit evidence, Internal controls, Fraud triangle, Enron lesson, Going concern and Investment bank roles.
 
 How auditors test numbers and bankers value and finance deals.
 

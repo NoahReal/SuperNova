@@ -1,10 +1,14 @@
 ---
 id: famous-speeches-3
-title: The Ballot or the Bullet, I Am Prepared to Die and 6 more
+title: The Ballot or the Bullet, I Am Prepared to Die and Tear Down This Wall
 unit: famous-speeches
 visuals: cmap:The Ballot or the Bullet ; I Am Prepared to Die ; Tear Down This Wall ; Lou Gehrig's Farewell ; Keynote Address to the Democratic Conven ; Sorry Speech (Apology to Indigenous Aust ; Truth and Reconciliation Apology (reside ; Just Watch Me | map:South Africa ; Canada | links
 builds_on: famous-speeches-2
 ---
+
+## Why it matters
+
+In this lesson: The Ballot or the Bullet, I Am Prepared to Die, Tear Down This Wall, Lou Gehrig's Farewell, Keynote Address to the Democratic Conven, Sorry Speech (Apology to Indigenous Aust, Truth and Reconciliation Apology (reside and Just Watch Me.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: players-legends-14
-title: Javier Zanetti, Javier Mascherano and 31 more
+title: Javier Zanetti, Javier Mascherano and Enzo Francescoli
 unit: players-legends
 visuals: cmap:Javier Zanetti ; Javier Mascherano ; Enzo Francescoli ; Diego Forlán ; Carlos Valderrama ; Hugo Sánchez ; Rafael Márquez ; Landon Donovan | map:Germany ; Mexico ; France ; Canada ; Brazil | links
 builds_on: players-legends-13
 ---
+
+## Why it matters
+
+In this lesson: Javier Zanetti, Javier Mascherano, Enzo Francescoli, Diego Forlán, Carlos Valderrama, Hugo Sánchez, Rafael Márquez, Landon Donovan, Clint Dempsey, Dwayne De Rosario, Atiba Hutchinson, Park Ji-sung, Hidetoshi Nakata, Pep Guardiola, Carlo Ancelotti, Mikel Arteta, Luis Enrique, Xabi Alonso, Diego Simeone, José Mourinho, Hansi Flick, Arne Slot, Jürgen Klopp, Enzo Maresca, Ruben Amorim, Thomas Frank, Unai Emery, Antonio Conte, Simone Inzaghi, Massimiliano Allegri, Vincent Kompany, Julian Nagelsmann and Didier Deschamps.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Atomic number, Ionic bond and 3 more
+title: Atomic number, Ionic bond and Covalent bond
 unit: extra-practice
 visuals: cmap:Atomic number ; Ionic bond ; Covalent bond ; pH scale ; Le Chatelier | links
 ---
 
 ## Why it matters
+
+In this lesson: Atomic number, Ionic bond, Covalent bond, pH scale and Le Chatelier.
 
 Basis of the periodic table. Explains salts.
 

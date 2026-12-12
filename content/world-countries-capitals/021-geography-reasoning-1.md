@@ -1,11 +1,13 @@
 ---
 id: geography-reasoning-1
-title: Largest countries, Smallest countries and 5 more
+title: Largest countries, Smallest countries and Landlocked count
 unit: geography-reasoning
 visuals: cmap:Largest countries ; Smallest countries ; Landlocked count ; Equator countries ; Capitals confusion ; Capitals confusion Brazil ; Turkey's capital | map:United States ; Vatican City ; Indonesia ; Australia ; Maldives ; Colombia ; Somalia ; Ecuador ; Uganda ; Russia ; Monaco ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Largest countries, Smallest countries, Landlocked count, Equator countries, Capitals confusion, Capitals confusion Brazil and Turkey's capital.
 
 All 197 countries with capitals, flags, size and population, plus world geography records. Learn by continent, then drill capitals and flags until automatic.
 

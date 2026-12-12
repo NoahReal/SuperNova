@@ -1,10 +1,14 @@
 ---
 id: craft-history-3
-title: Callbacks, Deadpan (deep dive) and 4 more
+title: Callbacks, Deadpan (deep dive) and Parody vs satire
 unit: craft-history
 visuals: cmap:Callbacks ; Deadpan (deep dive) ; Parody vs satire ; British vs American comedy ; Roast comedy ; Observational comedy (deep dive) | links
 builds_on: craft-history-2
 ---
+
+## Why it matters
+
+In this lesson: Callbacks, Deadpan (deep dive), Parody vs satire, British vs American comedy, Roast comedy and Observational comedy (deep dive).
 
 ## The basic idea
 

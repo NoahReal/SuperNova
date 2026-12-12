@@ -1,11 +1,13 @@
 ---
 id: europe-history-1
-title: Minoan and Mycenaean Greece, Ancient Greece and 6 more
+title: Minoan and Mycenaean Greece, Ancient Greece and Rome (Republic and Empire)
 unit: europe-history
 visuals: cmap:Minoan and Mycenaean Greece ; Ancient Greece ; Rome (Republic and Empire) ; Byzantine Empire ; Migration Period ; Frankish Empire ; Viking Age ; Holy Roman Empire | map:Germany ; Russia ; Greece ; France | links
 ---
 
 ## Why it matters
+
+In this lesson: Minoan and Mycenaean Greece, Ancient Greece, Rome (Republic and Empire), Byzantine Empire, Migration Period, Frankish Empire, Viking Age and Holy Roman Empire.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

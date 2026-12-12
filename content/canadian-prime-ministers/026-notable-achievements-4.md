@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-4
-title: Wilfrid Laurier: Sunny ways, Wilfrid Laurier: Reciprocity and 6 more
+title: Wilfrid Laurier: Sunny ways, Wilfrid Laurier: Reciprocity and Wilfrid Laurier: signature legacy
 unit: notable-achievements
 visuals: cmap:Wilfrid Laurier: Sunny ways ; Wilfrid Laurier: Reciprocity ; Wilfrid Laurier: signature legacy ; Robert Borden: First World War leadershi ; Robert Borden: Conscription ; Robert Borden: Income tax ; Robert Borden: Separate signature at Ver ; Robert Borden: signature legacy | map:Canada | links
 builds_on: notable-achievements-3
 ---
+
+## Why it matters
+
+In this lesson: Wilfrid Laurier: Sunny ways, Wilfrid Laurier: Reciprocity, Wilfrid Laurier: signature legacy, Robert Borden: First World War leadershi, Robert Borden: Conscription, Robert Borden: Income tax, Robert Borden: Separate signature at Ver and Robert Borden: signature legacy.
 
 ## The basic idea
 

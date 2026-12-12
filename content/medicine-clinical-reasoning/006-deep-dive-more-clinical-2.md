@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-clinical-2
-title: Evidence hierarchy, Diagnostic error and 5 more
+title: Evidence hierarchy, Diagnostic error and Screening harms
 unit: deep-dive-more-clinical
 visuals: cmap:Evidence hierarchy ; Diagnostic error ; Screening harms ; Chronic vs acute ; Palliative care ; Medical ethics ; Confounding | links
 builds_on: deep-dive-more-clinical-1
 ---
+
+## Why it matters
+
+In this lesson: Evidence hierarchy, Diagnostic error, Screening harms, Chronic vs acute, Palliative care, Medical ethics and Confounding.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: norse-myth-2
-title: Yggdrasil, Asgard and Valhalla and 3 more
+title: Yggdrasil, Asgard and Valhalla and Valkyries
 unit: norse-myth
 visuals: cmap:Yggdrasil ; Asgard and Valhalla ; Valkyries ; Ragnarök ; Fenrir | links
 builds_on: norse-myth-1
 ---
+
+## Why it matters
+
+In this lesson: Yggdrasil, Asgard and Valhalla, Valkyries, Ragnarök and Fenrir.
 
 ## The basic idea
 

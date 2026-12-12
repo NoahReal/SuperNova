@@ -1,10 +1,14 @@
 ---
 id: people-7
-title: Emmitt Smith, Barry Sanders and 6 more
+title: Emmitt Smith, Barry Sanders and Lawrence Taylor
 unit: people
 visuals: cmap:Emmitt Smith ; Barry Sanders ; Lawrence Taylor ; Reggie White ; Ray Lewis ; Deion Sanders ; John Elway ; Dan Marino | links
 builds_on: people-6
 ---
+
+## Why it matters
+
+In this lesson: Emmitt Smith, Barry Sanders, Lawrence Taylor, Reggie White, Ray Lewis, Deion Sanders, John Elway and Dan Marino.
 
 ## The basic idea
 

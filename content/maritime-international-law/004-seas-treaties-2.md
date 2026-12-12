@@ -1,10 +1,14 @@
 ---
 id: seas-treaties-2
-title: Flag state jurisdiction, Antarctic Treaty and 2 more
+title: Flag state jurisdiction, Antarctic Treaty and Continental shelf
 unit: seas-treaties
 visuals: cmap:Flag state jurisdiction ; Antarctic Treaty ; Continental shelf ; Deep seabed mining | links
 builds_on: seas-treaties-1
 ---
+
+## Why it matters
+
+In this lesson: Flag state jurisdiction, Antarctic Treaty, Continental shelf and Deep seabed mining.
 
 ## The basic idea
 

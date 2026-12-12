@@ -1,10 +1,14 @@
 ---
 id: philosophers-5
-title: Anselm of Canterbury, Thomas Aquinas and 6 more
+title: Anselm of Canterbury, Thomas Aquinas and William of Ockham
 unit: philosophers
 visuals: cmap:Anselm of Canterbury ; Thomas Aquinas ; William of Ockham ; Niccolò Machiavelli ; Thomas More ; Erasmus ; Michel de Montaigne ; Francis Bacon | links
 builds_on: philosophers-4
 ---
+
+## Why it matters
+
+In this lesson: Anselm of Canterbury, Thomas Aquinas, William of Ockham, Niccolò Machiavelli, Thomas More, Erasmus, Michel de Montaigne and Francis Bacon.
 
 ## The basic idea
 

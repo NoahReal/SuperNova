@@ -1,11 +1,13 @@
 ---
 id: players-legends-1
-title: Kylian Mbappé, Erling Haaland and 31 more
+title: Kylian Mbappé, Erling Haaland and Lamine Yamal
 unit: players-legends
 visuals: cmap:Kylian Mbappé ; Erling Haaland ; Lamine Yamal ; Harry Kane ; Vinícius Júnior ; Mohamed Salah ; Ousmane Dembélé ; Raphinha | map:Argentina ; Canada ; Spain | links
 ---
 
 ## Why it matters
+
+In this lesson: Kylian Mbappé, Erling Haaland, Lamine Yamal, Harry Kane, Vinícius Júnior, Mohamed Salah, Ousmane Dembélé, Raphinha, Robert Lewandowski, Lautaro Martínez, Julián Álvarez, Bukayo Saka, Luis Díaz, Michael Olise, Khvicha Kvaratskhelia, Victor Osimhen, Alexander Isak, Viktor Gyökeres, Rafael Leão, Son Heung-min, Désiré Doué, Nico Williams, Bradley Barcola, Rodrygo, Marcus Thuram, Hugo Ekitiké, Ademola Lookman, Cody Gakpo, Kenan Yıldız, Jonathan David, Ferran Torres, Antoine Griezmann and Dušan Vlahović.
 
 The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
 

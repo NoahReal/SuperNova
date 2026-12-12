@@ -1,10 +1,14 @@
 ---
 id: game-theory-2
-title: Mixed strategy, Tragedy of the commons and 3 more
+title: Mixed strategy, Tragedy of the commons and Auction types
 unit: game-theory
 visuals: cmap:Mixed strategy ; Tragedy of the commons ; Auction types ; Backward induction ; Signaling | links
 builds_on: game-theory-1
 ---
+
+## Why it matters
+
+In this lesson: Mixed strategy, Tragedy of the commons, Auction types, Backward induction and Signaling.
 
 ## The basic idea
 

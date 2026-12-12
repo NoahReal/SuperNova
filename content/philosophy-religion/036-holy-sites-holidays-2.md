@@ -1,10 +1,14 @@
 ---
 id: holy-sites-holidays-2
-title: Christmas, Easter and 6 more
+title: Christmas, Easter and Ramadan
 unit: holy-sites-holidays
 visuals: cmap:Christmas ; Easter ; Ramadan ; Eid al-Adha ; Passover (Pesach) ; Yom Kippur ; Rosh Hashanah ; Hanukkah | map:Egypt | links
 builds_on: holy-sites-holidays-1
 ---
+
+## Why it matters
+
+In this lesson: Christmas, Easter, Ramadan, Eid al-Adha, Passover (Pesach), Yom Kippur, Rosh Hashanah and Hanukkah.
 
 ## The basic idea
 

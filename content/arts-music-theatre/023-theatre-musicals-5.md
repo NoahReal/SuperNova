@@ -1,10 +1,14 @@
 ---
 id: theatre-musicals-5
-title: Cats, Les Misérables and 6 more
+title: Cats, Les Misérables and The Phantom of the Opera
 unit: theatre-musicals
 visuals: cmap:Cats ; Les Misérables ; The Phantom of the Opera ; Miss Saigon ; Rent ; The Lion King ; Mamma Mia! ; The Producers | map:Vietnam | links
 builds_on: theatre-musicals-4
 ---
+
+## Why it matters
+
+In this lesson: Cats, Les Misérables, The Phantom of the Opera, Miss Saigon, Rent, The Lion King, Mamma Mia! and The Producers.
 
 ## The basic idea
 

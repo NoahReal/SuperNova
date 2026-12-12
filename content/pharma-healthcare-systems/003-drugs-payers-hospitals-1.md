@@ -1,11 +1,13 @@
 ---
 id: drugs-payers-hospitals-1
-title: Generic drugs, PBM and 3 more
+title: Generic drugs, PBM and Single-payer vs multi-payer
 unit: drugs-payers-hospitals
 visuals: cmap:Generic drugs ; PBM ; Single-payer vs multi-payer ; Fee-for-service ; DRG payment | links
 ---
 
 ## Why it matters
+
+In this lesson: Generic drugs, PBM, Single-payer vs multi-payer, Fee-for-service and DRG payment.
 
 Why drugs cost so much, who pays for care, and how healthcare systems differ.
 

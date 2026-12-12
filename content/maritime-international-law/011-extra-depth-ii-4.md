@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: CIF, P and I and 5 more
+title: CIF, P and I and Limitation
 unit: extra-depth-ii
 visuals: cmap:CIF ; P and I ; Limitation ; Collision regs ; Right of visit ; Blockade ; Freedom of navigation | map:China | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: CIF, P and I, Limitation, Collision regs, Right of visit, Blockade and Freedom of navigation.
 
 ## The basic idea
 

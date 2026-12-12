@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Solar system, Asteroid belt and 2 more
+title: Solar system, Asteroid belt and Kuiper belt
 unit: extra-depth-ii
 visuals: cmap:Solar system ; Asteroid belt ; Kuiper belt ; Oort cloud | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Solar system, Asteroid belt, Kuiper belt and Oort cloud.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: motivation-emotion-devel-1
-title: Hierarchy of needs, Self-determination theory and 4 more
+title: Hierarchy of needs, Self-determination theory and Overjustification effect
 unit: motivation-emotion-devel
 visuals: cmap:Hierarchy of needs ; Self-determination theory ; Overjustification effect ; Growth mindset ; Attachment theory ; Piaget stages | links
 ---
 
 ## Why it matters
+
+In this lesson: Hierarchy of needs, Self-determination theory, Overjustification effect, Growth mindset, Attachment theory and Piaget stages.
 
 How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
 

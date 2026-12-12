@@ -1,10 +1,14 @@
 ---
 id: key-elements-2
-title: Sodium, Aluminum and 5 more
+title: Sodium, Aluminum and Silicon
 unit: key-elements
 visuals: cmap:Sodium ; Aluminum ; Silicon ; Phosphorus ; Sulfur ; Chlorine ; Potassium | links
 builds_on: key-elements-1
 ---
+
+## Why it matters
+
+In this lesson: Sodium, Aluminum, Silicon, Phosphorus, Sulfur, Chlorine and Potassium.
 
 ## The basic idea
 

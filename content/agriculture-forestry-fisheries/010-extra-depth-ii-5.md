@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: FSC, Deforestation and 5 more
+title: FSC, Deforestation and Wildfire
 unit: extra-depth-ii
 visuals: cmap:FSC ; Deforestation ; Wildfire ; Aquaculture ; Overfishing ; Fish quota ; Bycatch | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: FSC, Deforestation, Wildfire, Aquaculture, Overfishing, Fish quota and Bycatch.
 
 ## The basic idea
 

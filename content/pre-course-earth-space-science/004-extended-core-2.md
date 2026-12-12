@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Sedimentary rock, Metamorphic rock and 6 more
+title: Sedimentary rock, Metamorphic rock and Weathering
 unit: extended-core
 visuals: cmap:Sedimentary rock ; Metamorphic rock ; Weathering ; Water cycle ; Atmosphere ; Greenhouse effect ; Climate vs weather ; Seasons | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Sedimentary rock, Metamorphic rock, Weathering, Water cycle, Atmosphere, Greenhouse effect, Climate vs weather and Seasons.
 
 They hold fossils. Marble and slate show it.
 

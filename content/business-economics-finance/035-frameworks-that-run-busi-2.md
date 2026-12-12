@@ -1,10 +1,14 @@
 ---
 id: frameworks-that-run-busi-2
-title: Venture capital (deep dive), Startup unit economics and 6 more
+title: Venture capital (deep dive), Startup unit economics and Inflation and interest rates
 unit: frameworks-that-run-busi
 visuals: cmap:Venture capital (deep dive) ; Startup unit economics ; Inflation and interest rates ; Stock vs bond valuation ; Price elasticity strategy ; Monopoly ; Lean startup ; Marketing 4Ps | links
 builds_on: frameworks-that-run-busi-1
 ---
+
+## Why it matters
+
+In this lesson: Venture capital (deep dive), Startup unit economics, Inflation and interest rates, Stock vs bond valuation, Price elasticity strategy, Monopoly, Lean startup and Marketing 4Ps.
 
 ## The basic idea
 

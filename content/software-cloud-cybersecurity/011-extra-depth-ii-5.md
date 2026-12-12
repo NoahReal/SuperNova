@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: VPN, Zero trust and 4 more
+title: VPN, Zero trust and Patching
 unit: extra-depth-ii
 visuals: cmap:VPN ; Zero trust ; Patching ; Backups ; Social engineering ; Incident response | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: VPN, Zero trust, Patching, Backups, Social engineering and Incident response.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-3
-title: Exclusion clauses, Remedies and 5 more
+title: Exclusion clauses, Remedies and Mitigation
 unit: core-ideas-ii
 visuals: cmap:Exclusion clauses ; Remedies ; Mitigation ; Agency ; Partnership ; Corporation ; Directors' duties | links
 builds_on: core-ideas-ii-2
 ---
 
 ## Why it matters
+
+In this lesson: Exclusion clauses, Remedies, Mitigation, Agency, Partnership, Corporation and Directors' duties.
 
 Courts read such clauses narrowly. It protects expectations.
 

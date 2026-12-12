@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Maillard, Caramelization and 6 more
+title: Maillard, Caramelization and Emulsion
 unit: extra-depth-ii
 visuals: cmap:Maillard ; Caramelization ; Emulsion ; Lecithin ; Gluten ; Leavening ; Baking powder ; Fermentation | links
 ---
 
 ## Why it matters
+
+In this lesson: Maillard, Caramelization, Emulsion, Lecithin, Gluten, Leavening, Baking powder and Fermentation.
 
 Why cooking works: heat, chemistry, safety and technique.
 

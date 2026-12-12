@@ -1,11 +1,13 @@
 ---
 id: more-works-authors-1
-title: Homer, The Iliad and 6 more
+title: Homer, The Iliad and The Odyssey
 unit: more-works-authors
 visuals: cmap:Homer ; The Iliad ; The Odyssey ; Virgil ; Ovid ; Greek tragedy ; Aeschylus ; Euripides | links
 ---
 
 ## Why it matters
+
+In this lesson: Homer, The Iliad, The Odyssey, Virgil, Ovid, Greek tragedy, Aeschylus and Euripides.
 
 The great works and traditions that shaped storytelling, from epics and tragedy to the modern novel across cultures.
 

@@ -1,11 +1,13 @@
 ---
 id: asia-the-pacific-1
-title: Mekong River, Ganges plain and 5 more
+title: Mekong River, Ganges plain and Monsoon
 unit: asia-the-pacific
 visuals: cmap:Mekong River ; Ganges plain ; Monsoon ; Himalaya-Tibet water ; Japan's geography ; Korean peninsula ; China regions | map:South Korea ; Japan ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Mekong River, Ganges plain, Monsoon, Himalaya-Tibet water, Japan's geography, Korean peninsula and China regions.
 
 Regions, economies, chokepoints and cultures of Asia and the Pacific.
 

@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Opportunity cost, Supply and demand and 3 more
+title: Opportunity cost, Supply and demand and Marginal thinking
 unit: tier-1-foundations
 visuals: cmap:Opportunity cost ; Supply and demand ; Marginal thinking ; Scarcity ; Incentives | links
 ---
 
 ## Why it matters
+
+In this lesson: Opportunity cost, Supply and demand, Marginal thinking, Scarcity and Incentives.
 
 Every economic decision question uses it. Graph questions test shifts.
 

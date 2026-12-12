@@ -7,41 +7,21 @@ visuals: flags:ad=Andorra;mt=Malta;sm=San Marino;va=Vatican City | map:Andorra ;
 
 ## Why it matters
 
-Southern Europe has 9 countries. This lesson covers the next 4: Andorra, Malta, San Marino and Vatican City. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Southern Europe: 9 countries, the next 4 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Andorra. Capital: Andorra la Vella. Tiny Pyrenees principality with two co-princes: the French president and a Spanish bishop.
+Andorra: Capital Andorra la Vella · 181st largest country · Catalan · Euro · landlocked. Tiny Pyrenees principality with two co-princes: the French president and a Spanish bishop.
 
-Malta. Capital: Valletta. EU's smallest country, packed with ancient temples older than the pyramids.
+Malta: Capital Valletta · 188th largest country · English and Maltese · Euro · island nation. EU's smallest country, packed with ancient temples older than the pyramids.
 
-San Marino. Capital: City of San Marino. Claims to be the world's oldest republic (founded 301 AD), surrounded by Italy.
+San Marino: Capital City of San Marino · 193rd largest country · Italian · Euro · landlocked. Claims to be the world's oldest republic (founded 301 AD), surrounded by Italy.
 
-Vatican City. Capital: Vatican City. World's smallest country, run by the Pope, inside Rome; one of two square flags.
-
-## How it works
-
-Andorra is landlocked, with no coastline, and borders France and Spain.
-
-Malta shares no land border with any country; it is surrounded by sea.
-
-San Marino is landlocked, with no coastline, and borders Italy.
-
-Vatican City is landlocked, with no coastline, and borders Italy.
-
-## Going deeper
-
-Andorra: 468 km², the 181st largest of the world's 197 countries. Main language: Catalan. Currency: Euro.
-
-Malta: 316 km², the 188th largest of the world's 197 countries. Main languages: English and Maltese. Currency: Euro.
-
-San Marino: 61 km², the 193rd largest of the world's 197 countries. Main language: Italian. Currency: Euro.
-
-Vatican City: 0 km², the 197th largest of the world's 197 countries. Main languages: Italian and Latin. Currency: Euro.
+Vatican City: Capital Vatican City · 197th largest country · Italian and Latin · Euro · landlocked. World's smallest country, run by the Pope, inside Rome; one of two square flags.
 
 ## In context
 
-Biggest to smallest: Andorra, Malta, San Marino and Vatican City. Southern Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Andorra, Malta, San Marino and Vatican City.
 
 ## Questions
 

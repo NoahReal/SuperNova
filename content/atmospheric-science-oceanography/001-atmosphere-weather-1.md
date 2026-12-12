@@ -1,11 +1,13 @@
 ---
 id: atmosphere-weather-1
-title: Atmospheric layers, Greenhouse effect and 4 more
+title: Atmospheric layers, Greenhouse effect and Coriolis effect
 unit: atmosphere-weather
 visuals: cmap:Atmospheric layers ; Greenhouse effect ; Coriolis effect ; Hadley cell ; ITCZ ; Jet stream | links
 ---
 
 ## Why it matters
+
+In this lesson: Atmospheric layers, Greenhouse effect, Coriolis effect, Hadley cell, ITCZ and Jet stream.
 
 How air and water move energy around the planet and what drives weather, ocean currents and climate change.
 

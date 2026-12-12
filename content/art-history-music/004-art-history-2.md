@@ -1,10 +1,14 @@
 ---
 id: art-history-2
-title: Vermeer, Romanticism (deep dive) and 4 more
+title: Vermeer, Romanticism (deep dive) and Impressionism (deep dive)
 unit: art-history
 visuals: cmap:Vermeer ; Romanticism (deep dive) ; Impressionism (deep dive) ; Post-Impressionism (deep dive) ; Cubism (deep dive) ; Guernica (deep dive) | links
 builds_on: art-history-1
 ---
+
+## Why it matters
+
+In this lesson: Vermeer, Romanticism (deep dive), Impressionism (deep dive), Post-Impressionism (deep dive), Cubism (deep dive) and Guernica (deep dive).
 
 ## The basic idea
 

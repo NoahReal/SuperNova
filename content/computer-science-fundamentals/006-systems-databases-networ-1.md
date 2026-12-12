@@ -1,11 +1,13 @@
 ---
 id: systems-databases-networ-1
-title: CPU cycle, Memory hierarchy and 6 more
+title: CPU cycle, Memory hierarchy and Operating system
 unit: systems-databases-networ
 visuals: cmap:CPU cycle ; Memory hierarchy ; Operating system ; Process vs thread ; Compiler vs interpreter ; Relational database ; ACID ; CAP theorem | links
 ---
 
 ## Why it matters
+
+In this lesson: CPU cycle, Memory hierarchy, Operating system, Process vs thread, Compiler vs interpreter, Relational database, ACID and CAP theorem.
 
 Core ideas behind all software: algorithms, data structures, complexity, databases, networks and how a computer actually runs code.
 

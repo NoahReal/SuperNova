@@ -1,10 +1,14 @@
 ---
 id: phrasal-verbs-6
-title: Take on, Wear off and 2 more
+title: Take on, Wear off and Weigh up
 unit: phrasal-verbs
 visuals: cmap:Take on ; Wear off ; Weigh up ; Zero in on | links
 builds_on: phrasal-verbs-5
 ---
+
+## Why it matters
+
+In this lesson: Take on, Wear off, Weigh up and Zero in on.
 
 ## The basic idea
 

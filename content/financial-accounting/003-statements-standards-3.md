@@ -1,10 +1,14 @@
 ---
 id: statements-standards-3
-title: Notes to statements, Segment reporting and 6 more
+title: Notes to statements, Segment reporting and Contingent liabilities
 unit: statements-standards
 visuals: cmap:Notes to statements ; Segment reporting ; Contingent liabilities ; Off-balance-sheet ; Auditor opinions ; Adjusting entries ; Trial balance ; Bank reconciliation | links
 builds_on: statements-standards-2
 ---
+
+## Why it matters
+
+In this lesson: Notes to statements, Segment reporting, Contingent liabilities, Off-balance-sheet, Auditor opinions, Adjusting entries, Trial balance and Bank reconciliation.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Logarithm, Log rules and 6 more
+title: Logarithm, Log rules and Trig basics
 unit: extended-core
 visuals: cmap:Logarithm ; Log rules ; Trig basics ; Radians ; Pythagorean identity ; Limit idea ; One-sided limits ; Continuity | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Logarithm, Log rules, Trig basics, Radians, Pythagorean identity, Limit idea, One-sided limits and Continuity.
 
 It undoes exponentials. It turns multiplication into addition.
 

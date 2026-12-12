@@ -1,10 +1,14 @@
 ---
 id: deep-dive-applied-strate-2
-title: Sunk cost, Base rate and 2 more
+title: Sunk cost, Base rate and Minimax
 unit: deep-dive-applied-strate
 visuals: cmap:Sunk cost ; Base rate ; Minimax ; Decision tree | links
 builds_on: deep-dive-applied-strate-1
 ---
+
+## Why it matters
+
+In this lesson: Sunk cost, Base rate, Minimax and Decision tree.
 
 ## The basic idea
 

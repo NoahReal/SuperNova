@@ -1,10 +1,14 @@
 ---
 id: body-systems-3
-title: Senses, Hearing and 6 more
+title: Senses, Hearing and Respiration control
 unit: body-systems
 visuals: cmap:Senses ; Hearing ; Respiration control ; Blood clotting ; Digestive enzymes ; Homeostasis in body ; Bone healing ; Joints | links
 builds_on: body-systems-2
 ---
+
+## Why it matters
+
+In this lesson: Senses, Hearing, Respiration control, Blood clotting, Digestive enzymes, Homeostasis in body, Bone healing and Joints.
 
 ## The basic idea
 

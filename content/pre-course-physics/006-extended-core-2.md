@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Mass and weight, Friction and 6 more
+title: Mass and weight, Friction and Normal force
 unit: extended-core
 visuals: cmap:Mass and weight ; Friction ; Normal force ; Tension ; Net force ; Circular motion ; Gravitation ; Torque | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Mass and weight, Friction, Normal force, Tension, Net force, Circular motion, Gravitation and Torque.
 
 Weight changes by location. It enables walking.
 

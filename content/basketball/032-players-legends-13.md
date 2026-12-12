@@ -1,10 +1,14 @@
 ---
 id: players-legends-13
-title: Russell Westbrook, Blake Griffin and 10 more
+title: Russell Westbrook, Blake Griffin and Kevin McHale
 unit: players-legends
 visuals: cmap:Russell Westbrook ; Blake Griffin ; Kevin McHale ; Bill Walton ; Rasheed Wallace ; Chauncey Billups ; Reggie Miller ; Ann Meyers | links
 builds_on: players-legends-12
 ---
+
+## Why it matters
+
+In this lesson: Russell Westbrook, Blake Griffin, Kevin McHale, Bill Walton, Rasheed Wallace, Chauncey Billups, Reggie Miller, Ann Meyers, Rick Fox, Tristan Thompson, James Naismith and Theodoros Papaloukas.
 
 ## The basic idea
 

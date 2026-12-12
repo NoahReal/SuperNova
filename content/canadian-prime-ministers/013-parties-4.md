@@ -1,10 +1,14 @@
 ---
 id: parties-4
-title: Stephen Harper: party, Justin Trudeau: party and 4 more
+title: Stephen Harper: party, Justin Trudeau: party and Mark Carney: party
 unit: parties
 visuals: cmap:Stephen Harper: party ; Justin Trudeau: party ; Mark Carney: party ; Liberal-Conservative ; Unionist government ; Progressive Conservative merger | map:Canada | links
 builds_on: parties-3
 ---
+
+## Why it matters
+
+In this lesson: Stephen Harper: party, Justin Trudeau: party, Mark Carney: party, Liberal-Conservative, Unionist government and Progressive Conservative merger.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Absolute monarchy, Theocracy and 6 more
+title: Absolute monarchy, Theocracy and Oligarchy
 unit: extra-depth-ii
 visuals: cmap:Absolute monarchy ; Theocracy ; Oligarchy ; Authoritarian ; Totalitarian ; Federalism ; Unitary state ; Separation powers | map:Saudi Arabia ; France ; Iran | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Absolute monarchy, Theocracy, Oligarchy, Authoritarian, Totalitarian, Federalism, Unitary state and Separation powers.
 
 ## The basic idea
 

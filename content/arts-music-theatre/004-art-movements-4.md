@@ -1,10 +1,14 @@
 ---
 id: art-movements-4
-title: Cubism, Futurism and 6 more
+title: Cubism, Futurism and Group of Seven
 unit: art-movements
 visuals: cmap:Cubism ; Futurism ; Group of Seven ; Dada ; Surrealism ; De Stijl / Bauhaus ; Art Deco ; Mexican Muralism | links
 builds_on: art-movements-3
 ---
+
+## Why it matters
+
+In this lesson: Cubism, Futurism, Group of Seven, Dada, Surrealism, De Stijl / Bauhaus, Art Deco and Mexican Muralism.
 
 ## The basic idea
 

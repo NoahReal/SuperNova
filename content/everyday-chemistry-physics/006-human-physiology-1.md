@@ -1,11 +1,13 @@
 ---
 id: human-physiology-1
-title: Heart pumping, Insulin and blood sugar and 3 more
+title: Heart pumping, Insulin and blood sugar and Immune memory
 unit: human-physiology
 visuals: cmap:Heart pumping ; Insulin and blood sugar ; Immune memory ; Sleep and memory ; Antibiotic resistance | links
 ---
 
 ## Why it matters
+
+In this lesson: Heart pumping, Insulin and blood sugar, Immune memory, Sleep and memory and Antibiotic resistance.
 
 How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
 

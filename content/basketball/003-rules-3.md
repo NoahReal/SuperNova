@@ -1,10 +1,14 @@
 ---
 id: rules-3
-title: Technical foul, Flagrant foul and 6 more
+title: Technical foul, Flagrant foul and Charge vs block
 unit: rules
 visuals: cmap:Technical foul ; Flagrant foul ; Charge vs block ; Jump ball ; Timeouts ; NBA season ; NBA Draft ; Salary cap | links
 builds_on: rules-2
 ---
+
+## Why it matters
+
+In this lesson: Technical foul, Flagrant foul, Charge vs block, Jump ball, Timeouts, NBA season, NBA Draft and Salary cap.
 
 ## The basic idea
 

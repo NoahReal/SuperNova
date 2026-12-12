@@ -1,10 +1,14 @@
 ---
 id: players-legends-5
-title: Stanislav Lobotka, Teun Koopmeiners and 31 more
+title: Stanislav Lobotka, Teun Koopmeiners and Manuel Locatelli
 unit: players-legends
 visuals: cmap:Stanislav Lobotka ; Teun Koopmeiners ; Manuel Locatelli ; Khéphren Thuram ; Leon Goretzka ; Aleksandar Pavlović ; Granit Xhaka ; Xavi Simons | map:Germany ; Canada | links
 builds_on: players-legends-4
 ---
+
+## Why it matters
+
+In this lesson: Stanislav Lobotka, Teun Koopmeiners, Manuel Locatelli, Khéphren Thuram, Leon Goretzka, Aleksandar Pavlović, Granit Xhaka, Xavi Simons, Morgan Gibbs-White, Eberechi Eze, James Maddison, Youri Tielemans, Warren Zaïre-Emery, Adrien Rabiot, N'Golo Kanté, İlkay Gündoğan, Mateo Kovačić, Tijjani Reijnders, Elliot Anderson, Joelinton, Amadou Onana, Lucas Paquetá, Christian Eriksen, Weston McKennie, Tyler Adams, Stephen Eustáquio, Ismaël Koné, Virgil van Dijk, Rúben Dias, William Saliba, Gabriel Magalhães, Marquinhos and Achraf Hakimi.
 
 ## The basic idea
 

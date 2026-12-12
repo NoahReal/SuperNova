@@ -1,10 +1,14 @@
 ---
 id: landmark-films-5
-title: Spirited Away, The Dark Knight and 5 more
+title: Spirited Away, The Dark Knight and Avatar
 unit: landmark-films
 visuals: cmap:Spirited Away ; The Dark Knight ; Avatar ; Inception ; Avengers: Endgame ; Parasite ; Oppenheimer | links
 builds_on: landmark-films-4
 ---
+
+## Why it matters
+
+In this lesson: Spirited Away, The Dark Knight, Avatar, Inception, Avengers: Endgame, Parasite and Oppenheimer.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: argument-craft-3
-title: Circular reasoning, Cherry picking (deep dive) and 6 more
+title: Circular reasoning, Cherry picking (deep dive) and Equivocation (deep dive)
 unit: argument-craft
 visuals: cmap:Circular reasoning ; Cherry picking (deep dive) ; Equivocation (deep dive) ; Whataboutism (deep dive) ; Impact calculus ; Judge adaptation ; Evidence quality ; Lincoln-Douglas format | links
 builds_on: argument-craft-2
 ---
+
+## Why it matters
+
+In this lesson: Circular reasoning, Cherry picking (deep dive), Equivocation (deep dive), Whataboutism (deep dive), Impact calculus, Judge adaptation, Evidence quality and Lincoln-Douglas format.
 
 ## The basic idea
 

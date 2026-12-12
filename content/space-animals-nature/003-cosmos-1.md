@@ -1,11 +1,13 @@
 ---
 id: cosmos-1
-title: Light-year, Galaxy and 6 more
+title: Light-year, Galaxy and Andromeda
 unit: cosmos
 visuals: cmap:Light-year ; Galaxy ; Andromeda ; Observable universe ; Star life cycle ; Supernova ; Neutron star ; Black hole | links
 ---
 
 ## Why it matters
+
+In this lesson: Light-year, Galaxy, Andromeda, Observable universe, Star life cycle, Supernova, Neutron star and Black hole.
 
 The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
 

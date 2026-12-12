@@ -1,10 +1,14 @@
 ---
 id: countries-regions-7
-title: Kansas, Kentucky and 6 more
+title: Kansas, Kentucky and Louisiana
 unit: countries-regions
 visuals: cmap:Kansas ; Kentucky ; Louisiana ; Maine ; Maryland ; Massachusetts ; Michigan ; Minnesota | links
 builds_on: countries-regions-6
 ---
+
+## Why it matters
+
+In this lesson: Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan and Minnesota.
 
 ## The basic idea
 

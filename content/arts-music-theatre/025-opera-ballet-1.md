@@ -1,11 +1,13 @@
 ---
 id: opera-ballet-1
-title: The Marriage of Figaro, Don Giovanni and 6 more
+title: The Marriage of Figaro, Don Giovanni and The Magic Flute
 unit: opera-ballet
 visuals: cmap:The Marriage of Figaro ; Don Giovanni ; The Magic Flute ; The Barber of Seville ; La Traviata ; Aida ; The Ring Cycle ; Carmen | links
 ---
 
 ## Why it matters
+
+In this lesson: The Marriage of Figaro, Don Giovanni, The Magic Flute, The Barber of Seville, La Traviata, Aida, The Ring Cycle and Carmen.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

@@ -1,10 +1,14 @@
 ---
 id: players-legends-8
-title: Marc-André ter Stegen, Mike Maignan and 31 more
+title: Marc-André ter Stegen, Mike Maignan and David Raya
 unit: players-legends
 visuals: cmap:Marc-André ter Stegen ; Mike Maignan ; David Raya ; Diogo Costa ; Unai Simón ; André Onana ; Yann Sommer ; Gregor Kobel | map:Netherlands ; Uruguay ; Morocco ; Jordan ; Brazil ; Spain | links
 builds_on: players-legends-7
 ---
+
+## Why it matters
+
+In this lesson: Marc-André ter Stegen, Mike Maignan, David Raya, Diogo Costa, Unai Simón, André Onana, Yann Sommer, Gregor Kobel, Manuel Neuer, Bart Verbruggen, Jordan Pickford, Guglielmo Vicario, Robert Sánchez, Joan García, Lucas Chevalier, Yassine Bounou, Giorgi Mamardashvili, Dean Henderson, Nick Pope, Álex Remiro, Dayne St. Clair, Maxime Crépeau, Lionel Messi, Cristiano Ronaldo, Neymar, Luka Modrić, Karim Benzema, Sadio Mané, Luis Suárez, Ángel Di María, Thomas Müller, Riyad Mahrez and Sergio Busquets.
 
 ## The basic idea
 

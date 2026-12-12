@@ -1,11 +1,13 @@
 ---
 id: authors-1
-title: William Shakespeare, Jane Austen and 5 more
+title: William Shakespeare, Jane Austen and Charles Dickens
 unit: authors
 visuals: cmap:William Shakespeare ; Jane Austen ; Charles Dickens ; Leo Tolstoy ; Fyodor Dostoevsky ; Mark Twain ; Emily Dickinson | links
 ---
 
 ## Why it matters
+
+In this lesson: William Shakespeare, Jane Austen, Charles Dickens, Leo Tolstoy, Fyodor Dostoevsky, Mark Twain and Emily Dickinson.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

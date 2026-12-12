@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Antitrust, Regulation and 6 more
+title: Antitrust, Regulation and Externalities
 unit: extended-core
 visuals: cmap:Antitrust ; Regulation ; Externalities ; Property rights ; Labour supply ; Unemployment ; GDP components ; GDP limits | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Antitrust, Regulation, Externalities, Property rights, Labour supply, Unemployment, GDP components and GDP limits.
 
 They protect consumers. Utilities are examples.
 

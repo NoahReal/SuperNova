@@ -35,6 +35,11 @@ const course = id => INDEX.find(c => c.id === id);
 // and if they had passed at least half of the old course, place them past the new course's Basic level.
 function mergeOld() {
   S.mergedDone = S.mergedDone || {};
+  INDEX.filter(c => c.merged && S.enrolled.includes(c.id)).forEach(c => {          // take the old course's place in your list
+    const i = S.enrolled.indexOf(c.id);
+    if (S.enrolled.includes(c.merged)) S.enrolled.splice(i, 1); else S.enrolled[i] = c.merged;
+    if (S.active === c.id) S.active = c.merged; save();
+  });
   INDEX.filter(c => c.merged && !S.mergedDone[c.id]).forEach(c => {
     const had = S.enrolled.includes(c.id) || S.paused.includes(c.id), done = c.lessons.filter(l => passed(c.id, l.id)).length;
     if (had && !S.enrolled.includes(c.merged) && !S.paused.includes(c.merged)) S.enrolled.push(c.merged);
@@ -412,7 +417,7 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead" style="--accent:${c.accent}">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your reviews here keep going; new lessons come from the new course.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
+  page('courses', `<div class="chead" style="--accent:${c.accent}">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
@@ -430,13 +435,20 @@ async function lessonView(cid, lid) {
   const unit = c.units.find(u => u.id === l.unit), ref = l.visuals.some(v => v.kind === 'tree') ? await getRef() : null;
   const world = l.visuals.some(v => v.kind === 'map') ? await getWorld().catch(() => null) : null;
   const vis = k => l.visuals.filter(v => v.kind === k);
-  const sec = (s, i) => `<section class="lsec"><h2>${esc(s.h)}</h2>${s.p.map(p => `<p>${esc(p)}</p>`).join('')}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
+  // A run of "Name: fact" lines reads as a compact list, with the flag beside each country when the lesson has flags.
+  const flagOf = {}; vis('flags').forEach(v => String(v.arg).split(';').forEach(x => { const [cc, n] = x.split('='); if (n) flagOf[n.trim()] = cc.trim(); }));
+  const FACT = /^([^:]{2,60}): (.+)$/;
+  const body = s => (s.p.length >= 3 && s.p.filter(p => FACT.test(p)).length >= s.p.length * 0.6) || s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; })
+    ? `<dl class="flist">${s.p.map(p => { const m = p.match(FACT); return m ? `<div class="fact">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
+    : s.p.map(p => `<p>${esc(p)}</p>`).join('');
+  const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
+  const sec = (s, i) => `<section class="lsec"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + vis('flags').map(v => flagsGrid(v.arg)).join('') + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
-  <h1>${esc(l.title)}</h1>${audioBar()}${l.when.label ? `<p class="muted when">${esc(l.when.label)} · <a href="#/timeline/${cid}">see it on the course timeline</a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
+  <h1>${esc(l.title)}</h1>${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when">${esc(l.when.label)} · <a href="#/timeline/${cid}">see it on the course timeline</a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${sections.join('')}
   ${vis('links').length ? links(c, l) : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}

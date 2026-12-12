@@ -1,10 +1,14 @@
 ---
 id: characters-2
-title: Nora Helmer, Willy Loman and 6 more
+title: Nora Helmer, Willy Loman and Blanche DuBois
 unit: characters
 visuals: cmap:Nora Helmer ; Willy Loman ; Blanche DuBois ; Jean Valjean ; Javert ; The Phantom ; Elphaba and Glinda ; Alexander Hamilton | links
 builds_on: characters-1
 ---
+
+## Why it matters
+
+In this lesson: Nora Helmer, Willy Loman, Blanche DuBois, Jean Valjean, Javert, The Phantom, Elphaba and Glinda and Alexander Hamilton.
 
 ## The basic idea
 

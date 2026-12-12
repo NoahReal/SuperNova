@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Furnace filter, Water heater and 6 more
+title: Furnace filter, Water heater and Shutoff valve
 unit: extra-depth-ii
 visuals: cmap:Furnace filter ; Water heater ; Shutoff valve ; Clogged drain ; Leaky faucet ; Toilet running ; Caulking ; Mould | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Furnace filter, Water heater, Shutoff valve, Clogged drain, Leaky faucet, Toilet running, Caulking and Mould.
 
 ## The basic idea
 

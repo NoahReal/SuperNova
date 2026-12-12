@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-foundatio-1
-title: Euclidean algorithm, Fundamental theorem of arithmetic and 4 more
+title: Euclidean algorithm, Fundamental theorem of arithmetic and Modular arithmetic
 unit: deep-dive-more-foundatio
 visuals: cmap:Euclidean algorithm ; Fundamental theorem of arithmetic ; Modular arithmetic ; Fermat's little theorem ; RSA idea ; Group | links
 ---
 
 ## Why it matters
+
+In this lesson: Euclidean algorithm, Fundamental theorem of arithmetic, Modular arithmetic, Fermat's little theorem, RSA idea and Group.
 
 The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
 

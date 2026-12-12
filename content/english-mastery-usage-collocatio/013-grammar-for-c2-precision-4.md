@@ -1,10 +1,14 @@
 ---
 id: grammar-for-c2-precision-4
-title: Fronting, Articles and 2 more
+title: Fronting, Articles and Ellipsis
 unit: grammar-for-c2-precision
 visuals: cmap:Fronting ; Articles ; Ellipsis ; Non-defining clause | links
 builds_on: grammar-for-c2-precision-3
 ---
+
+## Why it matters
+
+In this lesson: Fronting, Articles, Ellipsis and Non-defining clause.
 
 ## The basic idea
 

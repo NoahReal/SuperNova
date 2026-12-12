@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: Ring of Fire, Mount Fuji and 3 more
+title: Ring of Fire, Mount Fuji and Hong Kong
 unit: extra-depth
 visuals: cmap:Ring of Fire ; Mount Fuji ; Hong Kong ; Taiwan ; Singapore | map:United Kingdom ; Singapore ; Indonesia ; Taiwan ; Japan ; China | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: Ring of Fire, Mount Fuji, Hong Kong, Taiwan and Singapore.
 
 ## The basic idea
 

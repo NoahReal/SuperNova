@@ -7,47 +7,23 @@ visuals: flags:fr=France;de=Germany;nl=Netherlands;ch=Switzerland;be=Belgium | m
 
 ## Why it matters
 
-Western Europe has 8 countries. This lesson covers the largest 5: France, Germany, Netherlands, Switzerland and Belgium. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Western Europe: 8 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-France. Capital: Paris. Most visited country in the world; its overseas territories make it span 12 time zones.
+France: Capital Paris · 48th largest country · French · Euro · borders Andorra, Belgium, Germany and Italy and more. Most visited country in the world; its overseas territories make it span 12 time zones.
 
-Germany. Capital: Berlin. Most populous country entirely in Europe and its biggest economy.
+Germany: Capital Berlin · 62nd largest country · German · Euro · borders Austria, Belgium, Czechia and Denmark and more. Most populous country entirely in Europe and its biggest economy.
 
-Netherlands. Capital: Amsterdam. About a quarter lies below sea level, protected by dikes.
+Netherlands: Capital Amsterdam · 131st largest country · Dutch · Euro · borders Belgium and Germany. About a quarter lies below sea level, protected by dikes.
 
-Switzerland. Capital: Bern. Neutral, with four national languages; one of only two square national flags.
+Switzerland: Capital Bern · 132nd largest country · French and Swiss German · Swiss franc · landlocked. Neutral, with four national languages; one of only two square national flags.
 
-Belgium. Capital: Brussels. Home of the EU and NATO headquarters; famous for chocolate, waffles and fries.
-
-## How it works
-
-France borders Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain and Switzerland.
-
-Germany borders Austria, Belgium, Czechia, Denmark, France, Luxembourg, the Netherlands, Poland and Switzerland.
-
-Netherlands borders Belgium and Germany.
-
-Switzerland is landlocked, with no coastline, and borders Austria, France, Italy, Liechtenstein and Germany.
-
-Belgium borders France, Germany, Luxembourg and the Netherlands.
-
-## Going deeper
-
-France: 551,695 km², the 48th largest of the world's 197 countries. Main language: French. Currency: Euro.
-
-Germany: 357,114 km², the 62nd largest of the world's 197 countries. Main language: German. Currency: Euro.
-
-Netherlands: 41,850 km², the 131st largest of the world's 197 countries. Main language: Dutch. Currency: Euro.
-
-Switzerland: 41,284 km², the 132nd largest of the world's 197 countries. Main languages: French, Swiss German, Italian and Romansh. Currency: Swiss franc.
-
-Belgium: 30,528 km², the 137th largest of the world's 197 countries. Main languages: German, French and Dutch. Currency: Euro.
+Belgium: Capital Brussels · 137th largest country · German and French · Euro · borders France, Germany, Luxembourg and the Netherlands. Home of the EU and NATO headquarters; famous for chocolate, waffles and fries.
 
 ## In context
 
-Biggest to smallest: France, Germany, Netherlands, Switzerland and Belgium. Western Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: France, Germany, Netherlands, Switzerland and Belgium.
 
 ## Questions
 

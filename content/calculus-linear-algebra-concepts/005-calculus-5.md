@@ -1,10 +1,14 @@
 ---
 id: calculus-5
-title: Integration by parts, Improper integral and 6 more
+title: Integration by parts, Improper integral and L'Hopital's rule
 unit: calculus
 visuals: cmap:Integration by parts ; Improper integral ; L'Hopital's rule ; Taylor series idea ; Continuity ; Gradient ; Gradient descent ; Exponential growth | links
 builds_on: calculus-4
 ---
+
+## Why it matters
+
+In this lesson: Integration by parts, Improper integral, L'Hopital's rule, Taylor series idea, Continuity, Gradient, Gradient descent and Exponential growth.
 
 ## The basic idea
 

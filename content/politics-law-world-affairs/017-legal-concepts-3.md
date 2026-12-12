@@ -1,10 +1,14 @@
 ---
 id: legal-concepts-3
-title: Intellectual property, Jurisdiction and 4 more
+title: Intellectual property, Jurisdiction and Appeal
 unit: legal-concepts
 visuals: cmap:Intellectual property ; Jurisdiction ; Appeal ; Plea bargain ; Statute vs regulation ; International law | links
 builds_on: legal-concepts-2
 ---
+
+## Why it matters
+
+In this lesson: Intellectual property, Jurisdiction, Appeal, Plea bargain, Statute vs regulation and International law.
 
 ## The basic idea
 

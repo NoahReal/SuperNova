@@ -1,11 +1,13 @@
 ---
 id: algorithms-data-structur-1
-title: Big O, Binary search and 6 more
+title: Big O, Binary search and Sorting
 unit: algorithms-data-structur
 visuals: cmap:Big O ; Binary search ; Sorting ; Hash table ; Linked list vs array ; Stack and queue ; Tree ; Graph traversal | links
 ---
 
 ## Why it matters
+
+In this lesson: Big O, Binary search, Sorting, Hash table, Linked list vs array, Stack and queue, Tree and Graph traversal.
 
 Core ideas behind all software: algorithms, data structures, complexity, databases, networks and how a computer actually runs code.
 

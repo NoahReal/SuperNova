@@ -1,11 +1,13 @@
 ---
 id: comedians-1
-title: Charlie Chaplin, Buster Keaton and 6 more
+title: Charlie Chaplin, Buster Keaton and Laurel and Hardy
 unit: comedians
 visuals: cmap:Charlie Chaplin ; Buster Keaton ; Laurel and Hardy ; The Marx Brothers ; Lucille Ball ; Bob Hope ; Lenny Bruce ; Johnny Carson | links
 ---
 
 ## Why it matters
+
+In this lesson: Charlie Chaplin, Buster Keaton, Laurel and Hardy, The Marx Brothers, Lucille Ball, Bob Hope, Lenny Bruce and Johnny Carson.
 
 The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
 

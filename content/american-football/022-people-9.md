@@ -1,10 +1,14 @@
 ---
 id: people-9
-title: Rob Gronkowski, Tony Gonzalez and 6 more
+title: Rob Gronkowski, Tony Gonzalez and J.J. Watt
 unit: people
 visuals: cmap:Rob Gronkowski ; Tony Gonzalez ; J.J. Watt ; Troy Polamalu ; Ed Reed ; Adam Vinatieri ; Luke Kuechly ; Michael Strahan | links
 builds_on: people-8
 ---
+
+## Why it matters
+
+In this lesson: Rob Gronkowski, Tony Gonzalez, J.J. Watt, Troy Polamalu, Ed Reed, Adam Vinatieri, Luke Kuechly and Michael Strahan.
 
 ## The basic idea
 

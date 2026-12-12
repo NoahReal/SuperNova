@@ -1,10 +1,14 @@
 ---
 id: finance-3
-title: Bull and bear markets, Efficient market hypothesis and 6 more
+title: Bull and bear markets, Efficient market hypothesis and CAPM and beta
 unit: finance
 visuals: cmap:Bull and bear markets ; Efficient market hypothesis ; CAPM and beta ; Capital structure ; WACC ; Dividends and buybacks ; Mergers and acquisitions ; Leveraged buyout | links
 builds_on: finance-2
 ---
+
+## Why it matters
+
+In this lesson: Bull and bear markets, Efficient market hypothesis, CAPM and beta, Capital structure, WACC, Dividends and buybacks, Mergers and acquisitions and Leveraged buyout.
 
 ## The basic idea
 

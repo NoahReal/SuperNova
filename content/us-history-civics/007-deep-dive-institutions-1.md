@@ -1,11 +1,13 @@
 ---
 id: deep-dive-institutions-1
-title: Separation of powers, Checks and balances and 4 more
+title: Separation of powers, Checks and balances and Bill of Rights
 unit: deep-dive-institutions
 visuals: cmap:Separation of powers ; Checks and balances ; Bill of Rights ; Federalism ; Judicial review ; Electoral College | links
 ---
 
 ## Why it matters
+
+In this lesson: Separation of powers, Checks and balances, Bill of Rights, Federalism, Judicial review and Electoral College.
 
 How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
 

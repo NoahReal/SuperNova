@@ -1,11 +1,13 @@
 ---
 id: key-elements-1
-title: Hydrogen, Helium and 5 more
+title: Hydrogen, Helium and Lithium
 unit: key-elements
 visuals: cmap:Hydrogen ; Helium ; Lithium ; Carbon ; Nitrogen ; Oxygen ; Neon | links
 ---
 
 ## Why it matters
+
+In this lesson: Hydrogen, Helium, Lithium, Carbon, Nitrogen, Oxygen and Neon.
 
 Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
 

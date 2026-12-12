@@ -1,10 +1,14 @@
 ---
 id: north-america-6
-title: Toronto, Montreal and 5 more
+title: Toronto, Montreal and Vancouver
 unit: north-america
 visuals: cmap:Toronto ; Montreal ; Vancouver ; Ottawa ; Calgary ; Edmonton ; Winnipeg | map:Canada | links
 builds_on: north-america-5
 ---
+
+## Why it matters
+
+In this lesson: Toronto, Montreal, Vancouver, Ottawa, Calgary, Edmonton and Winnipeg.
 
 ## The basic idea
 

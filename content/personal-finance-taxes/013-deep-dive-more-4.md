@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-4
-title: Insurance, Disability insurance and 4 more
+title: Insurance, Disability insurance and Identity theft
 unit: deep-dive-more
 visuals: cmap:Insurance ; Disability insurance ; Identity theft ; Scams ; Compound growth ; Fees | links
 builds_on: deep-dive-more-3
 ---
+
+## Why it matters
+
+In this lesson: Insurance, Disability insurance, Identity theft, Scams, Compound growth and Fees.
 
 ## The basic idea
 

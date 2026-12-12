@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Historiography, Presentism and 4 more
+title: Historiography, Presentism and Counterfactual
 unit: tier-3-pre-exam-readines
 visuals: cmap:Historiography ; Presentism ; Counterfactual ; Evidence use ; Nationalism ; Imperialism | links
 ---
 
 ## Why it matters
+
+In this lesson: Historiography, Presentism, Counterfactual, Evidence use, Nationalism and Imperialism.
 
 Useful for essay depth. Careful analysis.
 

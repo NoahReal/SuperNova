@@ -1,11 +1,13 @@
 ---
 id: deep-dive-leagues-stars-1
-title: Luxury tax, Draft system and 5 more
+title: Luxury tax, Draft system and Free agency
 unit: deep-dive-leagues-stars
 visuals: cmap:Luxury tax ; Draft system ; Free agency ; Collective bargaining ; Franchise relocation ; Naming rights ; Ticket pricing | links
 ---
 
 ## Why it matters
+
+In this lesson: Luxury tax, Draft system, Free agency, Collective bargaining, Franchise relocation, Naming rights and Ticket pricing.
 
 How leagues, broadcasters, studios and streamers actually make and move money.
 

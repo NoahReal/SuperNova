@@ -1,11 +1,13 @@
 ---
 id: air-traffic-safety-1
-title: Transponder and TCAS, Separation standards and 3 more
+title: Transponder and TCAS, Separation standards and Wake turbulence
 unit: air-traffic-safety
 visuals: cmap:Transponder and TCAS ; Separation standards ; Wake turbulence ; Black box ; Crew resource management | links
 ---
 
 ## Why it matters
+
+In this lesson: Transponder and TCAS, Separation standards, Wake turbulence, Black box and Crew resource management.
 
 How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
 

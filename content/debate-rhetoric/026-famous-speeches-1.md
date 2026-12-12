@@ -1,11 +1,13 @@
 ---
 id: famous-speeches-1
-title: Pericles' Funeral Oration, Cicero's Catilinarian Orations and 6 more
+title: Pericles' Funeral Oration, Cicero's Catilinarian Orations and Demosthenes' Philippics
 unit: famous-speeches
 visuals: cmap:Pericles' Funeral Oration ; Cicero's Catilinarian Orations ; Demosthenes' Philippics ; Elizabeth I at Tilbury ; Give Me Liberty or Give Me Death ; Gettysburg Address ; Ain't I a Woman? ; What to the Slave Is the Fourth of July? | links
 ---
 
 ## Why it matters
+
+In this lesson: Pericles' Funeral Oration, Cicero's Catilinarian Orations, Demosthenes' Philippics, Elizabeth I at Tilbury, Give Me Liberty or Give Me Death, Gettysburg Address, Ain't I a Woman? and What to the Slave Is the Fourth of July?.
 
 How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
 

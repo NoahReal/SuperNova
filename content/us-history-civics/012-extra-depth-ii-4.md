@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Progressive era, Great Depression and 6 more
+title: Progressive era, Great Depression and New Deal
 unit: extra-depth-ii
 visuals: cmap:Progressive era ; Great Depression ; New Deal ; Pearl Harbor ; Cold War ; Civil Rights Act ; Voting Rights Act ; Vietnam | map:Vietnam | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Progressive era, Great Depression, New Deal, Pearl Harbor, Cold War, Civil Rights Act, Voting Rights Act and Vietnam.
 
 ## The basic idea
 

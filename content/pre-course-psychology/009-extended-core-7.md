@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Bystander effect, Attribution and 6 more
+title: Bystander effect, Attribution and Prejudice
 unit: extended-core
 visuals: cmap:Bystander effect ; Attribution ; Prejudice ; Cognitive dissonance ; Psychological disorders ; Therapy ; Resilience ; Growth mindset | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Bystander effect, Attribution, Prejudice, Cognitive dissonance, Psychological disorders, Therapy, Resilience and Growth mindset.
 
 Responsibility diffuses. It shapes judgements.
 

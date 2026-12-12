@@ -1,10 +1,14 @@
 ---
 id: how-power-works-2
-title: Common law vs civil law (deep…, Constitutional monarchy (deep… and 6 more
+title: Common law vs civil law (deep…, Constitutional monarchy (deep… and Federalism Canada
 unit: how-power-works
 visuals: cmap:Common law vs civil law (deep dive) ; Constitutional monarchy (deep dive) ; Federalism Canada ; Charter of Rights ; Lobbying (deep dive) ; Gerrymandering (deep dive) ; Soft power ; Balance of power | map:Canada | links
 builds_on: how-power-works-1
 ---
+
+## Why it matters
+
+In this lesson: Common law vs civil law (deep dive), Constitutional monarchy (deep dive), Federalism Canada, Charter of Rights, Lobbying (deep dive), Gerrymandering (deep dive), Soft power and Balance of power.
 
 ## The basic idea
 

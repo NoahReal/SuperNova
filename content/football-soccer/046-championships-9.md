@@ -1,10 +1,14 @@
 ---
 id: championships-9
-title: Premier League (England) 2010-11, Premier League (England) 2011-12 and 26 more
+title: Premier League (England) 2010-11, Premier League (England) 2011-12 and Premier League (England) 2012-13
 unit: championships
 visuals: cmap:Premier League (England) 2010-11 ; Premier League (England) 2011-12 ; Premier League (England) 2012-13 ; Premier League (England) 2013-14 ; Premier League (England) 2014-15 ; Premier League (England) 2015-16 ; Premier League (England) 2016-17 ; Premier League (England) 2017-18 | map:Spain | links
 builds_on: championships-8
 ---
+
+## Why it matters
+
+In this lesson: Premier League (England) 2010-11, Premier League (England) 2011-12, Premier League (England) 2012-13, Premier League (England) 2013-14, Premier League (England) 2014-15, Premier League (England) 2015-16, Premier League (England) 2016-17, Premier League (England) 2017-18, Premier League (England) 2018-19, Premier League (England) 2019-20, Premier League (England) 2020-21, Premier League (England) 2021-22, Premier League (England) 2022-23, Premier League (England) 2023-24, Premier League (England) 2024-25, Premier League (England) 2025-26, La Liga (Spain) 2004-05, La Liga (Spain) 2005-06, La Liga (Spain) 2006-07, La Liga (Spain) 2007-08, La Liga (Spain) 2008-09, La Liga (Spain) 2009-10, La Liga (Spain) 2010-11, La Liga (Spain) 2011-12, La Liga (Spain) 2012-13, La Liga (Spain) 2013-14, La Liga (Spain) 2014-15 and La Liga (Spain) 2015-16.
 
 ## The basic idea
 

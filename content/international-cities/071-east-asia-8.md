@@ -1,10 +1,14 @@
 ---
 id: east-asia-8
-title: Harbin, Suzhou and 2 more
+title: Harbin, Suzhou and Nanjing
 unit: east-asia
 visuals: cmap:Harbin ; Suzhou ; Nanjing ; Wuhan | map:China | links
 builds_on: east-asia-7
 ---
+
+## Why it matters
+
+In this lesson: Harbin, Suzhou, Nanjing and Wuhan.
 
 ## The basic idea
 

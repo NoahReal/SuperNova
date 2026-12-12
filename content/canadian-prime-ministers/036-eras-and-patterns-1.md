@@ -1,11 +1,13 @@
 ---
 id: eras-and-patterns-1
-title: Founding era leaders, Laurier to King leaders and 3 more
+title: Founding era leaders, Laurier to King leaders and Postwar governments leaders
 unit: eras-and-patterns
 visuals: cmap:Founding era leaders ; Laurier to King leaders ; Postwar governments leaders ; Modern era leaders ; Father and son | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Founding era leaders, Laurier to King leaders, Postwar governments leaders, Modern era leaders and Father and son.
 
 All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.
 

@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Population vs sample, Parameter vs statistic and 6 more
+title: Population vs sample, Parameter vs statistic and Mean vs median
 unit: core-ideas-ii
 visuals: cmap:Population vs sample ; Parameter vs statistic ; Mean vs median ; Standard deviation ; Variance ; Z-score ; Empirical rule ; Correlation | links
 ---
 
 ## Why it matters
+
+In this lesson: Population vs sample, Parameter vs statistic, Mean vs median, Standard deviation, Variance, Z-score, Empirical rule and Correlation.
 
 Nearly all statistics is about using a sample to say something about a population. Inference moves from statistics you can compute to parameters you cannot see.
 

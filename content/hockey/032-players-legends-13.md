@@ -1,10 +1,14 @@
 ---
 id: players-legends-13
-title: Marcel Dionne, Eric Lindros and 7 more
+title: Marcel Dionne, Eric Lindros and Jarome Iginla
 unit: players-legends
 visuals: cmap:Marcel Dionne ; Eric Lindros ; Jarome Iginla ; Joe Thornton ; Jonathan Toews ; Patrick Kane ; Henrik Lundqvist ; Carey Price | links
 builds_on: players-legends-12
 ---
+
+## Why it matters
+
+In this lesson: Marcel Dionne, Eric Lindros, Jarome Iginla, Joe Thornton, Jonathan Toews, Patrick Kane, Henrik Lundqvist, Carey Price and Roberto Luongo.
 
 ## The basic idea
 

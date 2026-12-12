@@ -1,11 +1,13 @@
 ---
 id: ports-fleets-1
-title: Containerization, Ultra-large container ships and 6 more
+title: Containerization, Ultra-large container ships and Flag of convenience
 unit: ports-fleets
 visuals: cmap:Containerization ; Ultra-large container ships ; Flag of convenience ; Alliances in liner shipping ; Panama Canal ; Bab el-Mandeb ; Bunker fuel ; Dry bulk shipping | map:Liberia ; Panama | links
 ---
 
 ## Why it matters
+
+In this lesson: Containerization, Ultra-large container ships, Flag of convenience, Alliances in liner shipping, Panama Canal, Bab el-Mandeb, Bunker fuel and Dry bulk shipping.
 
 About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
 

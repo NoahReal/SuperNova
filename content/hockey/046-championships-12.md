@@ -1,10 +1,14 @@
 ---
 id: championships-12
-title: Olympic hockey (women) 2022, Olympic hockey (women) 2026 and 9 more
+title: Olympic hockey (women) 2022, Olympic hockey (women) 2026 and 4 Nations Face-Off 2025
 unit: championships
 visuals: cmap:Olympic hockey (women) 2022 ; Olympic hockey (women) 2026 ; 4 Nations Face-Off 2025 ; IIHF World Championship (men) 2015 ; IIHF World Championship (men) 2016 ; IIHF World Championship (men) 2017 ; IIHF World Championship (men) 2018 ; IIHF World Championship (men) 2019 | map:Finland ; Sweden ; Canada | links
 builds_on: championships-11
 ---
+
+## Why it matters
+
+In this lesson: Olympic hockey (women) 2022, Olympic hockey (women) 2026, 4 Nations Face-Off 2025, IIHF World Championship (men) 2015, IIHF World Championship (men) 2016, IIHF World Championship (men) 2017, IIHF World Championship (men) 2018, IIHF World Championship (men) 2019, IIHF World Championship (men) 2021, IIHF World Championship (men) 2022 and IIHF World Championship (men) 2023.
 
 ## The basic idea
 

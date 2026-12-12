@@ -1,10 +1,14 @@
 ---
 id: modern-contemporary-4
-title: Trolley problem, Veganism ethics debate and 2 more
+title: Trolley problem, Veganism ethics debate and Feminist philosophy
 unit: modern-contemporary
 visuals: cmap:Trolley problem ; Veganism ethics debate ; Feminist philosophy ; Ethics of care | links
 builds_on: modern-contemporary-3
 ---
+
+## Why it matters
+
+In this lesson: Trolley problem, Veganism ethics debate, Feminist philosophy and Ethics of care.
 
 ## The basic idea
 

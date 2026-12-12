@@ -1,11 +1,13 @@
 ---
 id: body-facts-1
-title: Blood types, Blood volume and 6 more
+title: Blood types, Blood volume and DNA length
 unit: body-facts
 visuals: cmap:Blood types ; Blood volume ; DNA length ; Cells ; Brain energy ; Bones at birth ; Strongest muscle ; Body temperature | links
 ---
 
 ## Why it matters
+
+In this lesson: Blood types, Blood volume, DNA length, Cells, Brain energy, Bones at birth, Strongest muscle and Body temperature.
 
 How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
 

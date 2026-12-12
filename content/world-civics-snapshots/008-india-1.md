@@ -1,11 +1,13 @@
 ---
 id: india-1
-title: India system, Lok Sabha and 2 more
+title: India system, Lok Sabha and Indian elections
 unit: india
 visuals: cmap:India system ; Lok Sabha ; Indian elections ; Indian federalism | map:India | links
 ---
 
 ## Why it matters
+
+In this lesson: India system, Lok Sabha, Indian elections and Indian federalism.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

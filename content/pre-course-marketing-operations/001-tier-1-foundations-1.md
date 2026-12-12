@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Marketing mix, Segmentation and 5 more
+title: Marketing mix, Segmentation and Targeting
 unit: tier-1-foundations
 visuals: cmap:Marketing mix ; Segmentation ; Targeting ; Positioning ; Value proposition ; Process ; Quality | links
 ---
 
 ## Why it matters
+
+In this lesson: Marketing mix, Segmentation, Targeting, Positioning, Value proposition, Process and Quality.
 
 Frame for most strategy questions. Foundation for positioning.
 

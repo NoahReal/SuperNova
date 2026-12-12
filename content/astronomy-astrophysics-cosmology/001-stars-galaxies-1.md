@@ -1,11 +1,13 @@
 ---
 id: stars-galaxies-1
-title: Stellar fusion, Main sequence and 4 more
+title: Stellar fusion, Main sequence and HR diagram
 unit: stars-galaxies
 visuals: cmap:Stellar fusion ; Main sequence ; HR diagram ; Stellar death ; Neutron star ; Black hole | links
 ---
 
 ## Why it matters
+
+In this lesson: Stellar fusion, Main sequence, HR diagram, Stellar death, Neutron star and Black hole.
 
 From the Sun and stars to black holes and the fate of the universe.
 

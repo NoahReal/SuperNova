@@ -1,10 +1,14 @@
 ---
 id: us-presidents-6
-title: George H. W. Bush, Bill Clinton and 4 more
+title: George H. W. Bush, Bill Clinton and George W. Bush
 unit: us-presidents
 visuals: cmap:George H. W. Bush ; Bill Clinton ; George W. Bush ; Barack Obama ; Donald Trump ; Joe Biden | map:Afghanistan ; Iraq | links
 builds_on: us-presidents-5
 ---
+
+## Why it matters
+
+In this lesson: George H. W. Bush, Bill Clinton, George W. Bush, Barack Obama, Donald Trump and Joe Biden.
 
 ## The basic idea
 

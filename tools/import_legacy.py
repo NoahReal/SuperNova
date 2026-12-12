@@ -29,6 +29,11 @@ ACCENTS = {'Sports': '#2f6f4f', 'Geography': '#2f5d7c', 'History': '#7a4f2a', 'H
            'Pre-Course Foundations': '#5a5f2a', 'Logistics & Infrastructure': '#2f4f6f', 'Hidden Industry Economics': '#6f4f2f',
            'Geopolitics, Geography & Law': '#2f5f5f', 'Everyday Systems': '#5f4f6f'}
 MAX_LESSONS_PER_UNIT, MAX_Q = 15, 10
+MERGED = {'history-essentials': 'history', 'history-essentials-ii': 'history', 'world-countries-capitals': 'world-geography'}
+# a real photo for each lesson, chosen by tools/imported_photos.py (Wikipedia article whose free lead image fits the lesson)
+PICK = json.load(open(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json'))) if os.path.exists(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json')) else {}
+# the old cards sometimes made bad singulars ("Which countrie fits...")
+BADSING = re.compile(r'\b(countr|cit|compan|part|theor|strateg|philosoph|dynast|centur|industr|econom|entit|polic|societ|technolog|universit|categor|territor|galax|famil|librar|agenc|deit|ministr|bod)ie\b', re.I)
 EMOJI = re.compile('[\U0001F000-\U0001FAFF☀-➿️‍]')
 
 def clean(s):
@@ -45,7 +50,7 @@ def sentence(s):
     return s[:1].upper() + s[1:] if s else s
 
 def field(s):  # one line, no characters that break the question format
-    return clean(s).replace(';', ',')
+    return BADSING.sub(lambda m: m.group(1) + 'y', clean(s).replace(';', ','))
 
 PREFIX = re.compile(r'^(Which|What|Who|Name the)\s+[\w\s,&/()-]{0,40}?\s+(fits|matches|is described by|is known for)\s+(this|the following)\s*(description|clue)?\s*:\s*', re.I)
 
@@ -95,8 +100,8 @@ def title_for(cards):
         if b and b not in ts: ts.append(b)
     ts = [t if len(t) <= 34 else t[:32].rsplit(' ', 1)[0] + '…' for t in ts]
     if len(ts) == 1: return ts[0]
-    if len(ts) <= 3: return ', '.join(ts[:-1]) + ' and ' + ts[-1]
-    return f'{ts[0]}, {ts[1]} and {len(ts) - 2} more'
+    ts = ts[:3]
+    return ', '.join(ts[:-1]) + ' and ' + ts[-1]
 
 def question(card, pool, rng):
     a = field(card.get('answer'))
@@ -114,7 +119,7 @@ def question(card, pool, rng):
     if why: lines.append(f'Why: {field(why)}')
     return '\n'.join(lines)
 
-def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, pool, first):
+def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, pool, first, course_id=''):
     seen, uniq = set(), []
     for c in cards:
         b = base(c.get('t') or c.get('answer')).lower()
@@ -127,14 +132,17 @@ def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, poo
            for c in uniq if clean(c.get('mechanism'))]
     watch = [f'{base(c.get("t") or "")}: {sentence(c.get("commonTrap") or c.get("tradeoff"))}' for c in uniq
              if clean(c.get('commonTrap') or c.get('tradeoff'))]
-    visuals = ['cmap:' + ' ; '.join(t.replace('|', '/') for t in topics)]
+    pick = PICK.get(f'{course_id}/{lid}')
+    visuals = ['photo:' + pick] if pick else ['cmap:' + ' ; '.join(t.replace('|', '/') for t in topics)]
     places = countries_in(' '.join(basic + how))
     if places: visuals.append('map:' + ' ; '.join(places))
     visuals.append('links')
     out = ['---', f'id: {lid}', f'title: {field(title)}', f'unit: {unit}', f'visuals: {" | ".join(visuals)}']
     if pre: out.append(f'builds_on: {pre}')
     out += ['---', '']
-    if why_txt: out += ['## Why it matters', '', why_txt, '']
+    allt = [field(base(c.get('t') or c.get('answer')))[:40] for c in uniq]
+    summary = f'In this lesson: {", ".join(allt[:-1]) + " and " + allt[-1] if len(allt) > 1 else allt[0]}.' if allt else ''
+    out += ['## Why it matters', '', summary, ''] + ([why_txt, ''] if why_txt else [])
     if not (how or watch or why_txt) and len(basic) > 1:  # facts only: split them so the lesson reads in two parts
         h = math.ceil(len(basic) / 2)
         out += ['## The basic idea', '', *[p + '\n' for p in basic[:h]], '## More to know', '', *[p + '\n' for p in basic[h:]]]
@@ -192,13 +200,13 @@ def main():
             for k, group_cards in enumerate(chunk(cards)):
                 n += 1
                 lid = f'{uid}-{k + 1}'
-                md = lesson_md(lid, title_for(group_cards), uid, prev, group_cards, subj.get('primer', ''), clean(deck['name']), title, rng, pool, k == 0)
+                md = lesson_md(lid, title_for(group_cards), uid, prev, group_cards, subj.get('primer', ''), clean(deck['name']), title, rng, pool, k == 0, cid)
                 open(os.path.join(cdir, f'{n:03d}-{lid}.md'), 'w', encoding='utf-8').write(md)
                 prev = lid
         gi = GROUP_ORDER.index(group) if group in GROUP_ORDER else len(GROUP_ORDER)
         json.dump({'id': cid, 'title': title, 'promise': sentence(subj.get('primer') or f'The essentials of {title}.'),
                    'accent': ACCENTS.get(group, '#4f5f6f'), 'group': group, 'order': 100 + gi * 1000 + order,
-                   'timeline': False, 'imported': True, 'units': units},
+                   'timeline': False, 'imported': True, 'units': units, **({'merged': MERGED[cid]} if cid in MERGED else {})},
                   open(os.path.join(cdir, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         made += 1; lessons_total += n
     print(f'made {made} courses, {lessons_total} lessons')

@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Sources of law, Contract formation and 3 more
+title: Sources of law, Contract formation and Offer vs invitation
 unit: tier-1-foundations
 visuals: cmap:Sources of law ; Contract formation ; Offer vs invitation ; Civil vs criminal ; Tort | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Sources of law, Contract formation, Offer vs invitation, Civil vs criminal and Tort.
 
 Cases are applied as precedent. Every contract problem starts here.
 

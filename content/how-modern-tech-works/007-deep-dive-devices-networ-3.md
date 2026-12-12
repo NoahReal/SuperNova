@@ -1,10 +1,14 @@
 ---
 id: deep-dive-devices-networ-3
-title: Blockchain, Two-factor authentication and 3 more
+title: Blockchain, Two-factor authentication and Quantum computing
 unit: deep-dive-devices-networ
 visuals: cmap:Blockchain ; Two-factor authentication ; Quantum computing ; Open-source software ; Data centres | links
 builds_on: deep-dive-devices-networ-2
 ---
+
+## Why it matters
+
+In this lesson: Blockchain, Two-factor authentication, Quantum computing, Open-source software and Data centres.
 
 ## The basic idea
 

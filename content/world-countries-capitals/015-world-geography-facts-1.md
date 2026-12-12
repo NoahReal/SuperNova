@@ -1,11 +1,13 @@
 ---
 id: world-geography-facts-1
-title: Largest country, Second-largest country and 6 more
+title: Largest country, Second-largest country and Smallest country
 unit: world-geography-facts
 visuals: cmap:Largest country ; Second-largest country ; Smallest country ; Most populous country ; Least populous country ; Most densely populated country ; Largest continent ; Smallest continent | map:Singapore ; Australia ; Canada ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Largest country, Second-largest country, Smallest country, Most populous country, Least populous country, Most densely populated country, Largest continent and Smallest continent.
 
 All 197 countries with capitals, flags, size and population, plus world geography records. Learn by continent, then drill capitals and flags until automatic.
 

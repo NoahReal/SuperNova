@@ -1,11 +1,13 @@
 ---
 id: training-how-networks-le-1
-title: Loss function, Gradient descent and 5 more
+title: Loss function, Gradient descent and Backpropagation
 unit: training-how-networks-le
 visuals: cmap:Loss function ; Gradient descent ; Backpropagation ; Learning rate ; Stochastic gradient descent (SGD) ; Adam optimizer ; Epoch, batch and iteration | links
 ---
 
 ## Why it matters
+
+In this lesson: Loss function, Gradient descent, Backpropagation, Learning rate, Stochastic gradient descent (SGD), Adam optimizer and Epoch, batch and iteration.
 
 How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
 

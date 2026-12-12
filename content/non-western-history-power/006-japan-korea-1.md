@@ -1,11 +1,13 @@
 ---
 id: japan-korea-1
-title: Heian court culture, Shogunate system and 4 more
+title: Heian court culture, Shogunate system and Sengoku unification
 unit: japan-korea
 visuals: cmap:Heian court culture ; Shogunate system ; Sengoku unification ; Sankin-kotai ; Sakoku ; Perry and Meiji Restoration | map:Japan | links
 ---
 
 ## Why it matters
+
+In this lesson: Heian court culture, Shogunate system, Sengoku unification, Sankin-kotai, Sakoku and Perry and Meiji Restoration.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

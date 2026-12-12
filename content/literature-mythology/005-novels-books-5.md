@@ -1,10 +1,14 @@
 ---
 id: novels-books-5
-title: Animal Farm, The Catcher in the Rye and 6 more
+title: Animal Farm, The Catcher in the Rye and The Lord of the Rings
 unit: novels-books
 visuals: cmap:Animal Farm ; The Catcher in the Rye ; The Lord of the Rings ; Lord of the Flies ; Things Fall Apart ; To Kill a Mockingbird ; One Hundred Years of Solitude ; Beloved | links
 builds_on: novels-books-4
 ---
+
+## Why it matters
+
+In this lesson: Animal Farm, The Catcher in the Rye, The Lord of the Rings, Lord of the Flies, Things Fall Apart, To Kill a Mockingbird, One Hundred Years of Solitude and Beloved.
 
 ## The basic idea
 

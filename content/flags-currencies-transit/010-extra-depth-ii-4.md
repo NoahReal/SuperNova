@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Exchange rate, Floating rate and 5 more
+title: Exchange rate, Floating rate and Peg
 unit: extra-depth-ii
 visuals: cmap:Exchange rate ; Floating rate ; Peg ; Inflation ; Petrodollar ; Bitcoin ; Metro oldest | map:Canada | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Exchange rate, Floating rate, Peg, Inflation, Petrodollar, Bitcoin and Metro oldest.
 
 ## The basic idea
 

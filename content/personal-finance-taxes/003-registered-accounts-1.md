@@ -1,11 +1,13 @@
 ---
 id: registered-accounts-1
-title: TFSA, RRSP and 2 more
+title: TFSA, RRSP and 401(k) and Roth
 unit: registered-accounts
 visuals: cmap:TFSA ; RRSP ; 401(k) and Roth ; Marginal tax rate | links
 ---
 
 ## Why it matters
+
+In this lesson: TFSA, RRSP, 401(k) and Roth and Marginal tax rate.
 
 The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
 

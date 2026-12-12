@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Elasticity, Price ceiling and 4 more
+title: Elasticity, Price ceiling and Comparative advantage
 unit: tier-2-core-mechanics
 visuals: cmap:Elasticity ; Price ceiling ; Comparative advantage ; Externalities ; GDP ; Inflation | links
 ---
 
 ## Why it matters
+
+In this lesson: Elasticity, Price ceiling, Comparative advantage, Externalities, GDP and Inflation.
 
 Pricing and tax incidence rely on it. Rent control examples recur.
 

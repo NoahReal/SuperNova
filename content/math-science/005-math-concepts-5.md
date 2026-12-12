@@ -1,10 +1,14 @@
 ---
 id: math-concepts-5
-title: Boolean logic, Gödel's incompleteness theorems and 5 more
+title: Boolean logic, Gödel's incompleteness theorems and Euler's identity
 unit: math-concepts
 visuals: cmap:Boolean logic ; Gödel's incompleteness theorems ; Euler's identity ; P vs NP ; Riemann Hypothesis ; Fermat's Last Theorem ; Poincaré conjecture | links
 builds_on: math-concepts-4
 ---
+
+## Why it matters
+
+In this lesson: Boolean logic, Gödel's incompleteness theorems, Euler's identity, P vs NP, Riemann Hypothesis, Fermat's Last Theorem and Poincaré conjecture.
 
 ## The basic idea
 

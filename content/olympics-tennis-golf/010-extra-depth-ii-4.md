@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Ace, Davis Cup and 6 more
+title: Ace, Davis Cup and Golf majors
 unit: extra-depth-ii
 visuals: cmap:Ace ; Davis Cup ; Golf majors ; Masters ; St Andrews ; Par ; Birdie ; Bogey | map:Georgia | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Ace, Davis Cup, Golf majors, Masters, St Andrews, Par, Birdie and Bogey.
 
 ## The basic idea
 

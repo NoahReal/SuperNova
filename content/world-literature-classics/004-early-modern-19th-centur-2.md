@@ -1,10 +1,14 @@
 ---
 id: early-modern-19th-centur-2
-title: Dickens, Dostoevsky and 3 more
+title: Dickens, Dostoevsky and Tolstoy
 unit: early-modern-19th-centur
 visuals: cmap:Dickens ; Dostoevsky ; Tolstoy ; Flaubert ; Moby-Dick | links
 builds_on: early-modern-19th-centur-1
 ---
+
+## Why it matters
+
+In this lesson: Dickens, Dostoevsky, Tolstoy, Flaubert and Moby-Dick.
 
 ## The basic idea
 

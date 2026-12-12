@@ -1,10 +1,14 @@
 ---
 id: championships-2
-title: Super Bowl IX (1975), Super Bowl X (1976) and 6 more
+title: Super Bowl IX (1975), Super Bowl X (1976) and Super Bowl XI (1977)
 unit: championships
 visuals: cmap:Super Bowl IX (1975) ; Super Bowl X (1976) ; Super Bowl XI (1977) ; Super Bowl XII (1978) ; Super Bowl XIII (1979) ; Super Bowl XIV (1980) ; Super Bowl XV (1981) ; Super Bowl XVI (1982) | links
 builds_on: championships-1
 ---
+
+## Why it matters
+
+In this lesson: Super Bowl IX (1975), Super Bowl X (1976), Super Bowl XI (1977), Super Bowl XII (1978), Super Bowl XIII (1979), Super Bowl XIV (1980), Super Bowl XV (1981) and Super Bowl XVI (1982).
 
 ## The basic idea
 

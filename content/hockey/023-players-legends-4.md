@@ -1,10 +1,14 @@
 ---
 id: players-legends-4
-title: Sergei Bobrovsky, Juuse Saros and 7 more
+title: Sergei Bobrovsky, Juuse Saros and Jordan Binnington
 unit: players-legends
 visuals: cmap:Sergei Bobrovsky ; Juuse Saros ; Jordan Binnington ; Adam Fox ; Victor Hedman ; Roman Josi ; Miro Heiskanen ; Rasmus Dahlin | map:Jordan ; Canada | links
 builds_on: players-legends-3
 ---
+
+## Why it matters
+
+In this lesson: Sergei Bobrovsky, Juuse Saros, Jordan Binnington, Adam Fox, Victor Hedman, Roman Josi, Miro Heiskanen, Rasmus Dahlin and Zach Werenski.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: wine-drinks-1
-title: Cabernet Sauvignon, Pinot Noir and 5 more
+title: Cabernet Sauvignon, Pinot Noir and Merlot
 unit: wine-drinks
 visuals: cmap:Cabernet Sauvignon ; Pinot Noir ; Merlot ; Syrah / Shiraz ; Malbec ; Chardonnay ; Sauvignon Blanc | links
 ---
 
 ## Why it matters
+
+In this lesson: Cabernet Sauvignon, Pinot Noir, Merlot, Syrah / Shiraz, Malbec, Chardonnay and Sauvignon Blanc.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

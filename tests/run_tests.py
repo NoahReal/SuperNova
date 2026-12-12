@@ -217,7 +217,7 @@ async def main():
         # 6f. geography: real flags and highlighted maps in the questions
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['world-geography'];localStorage.setItem('supernova-v2',JSON.stringify(s))")
         await pg.goto(base + '#/c/world-geography/north-america'); await pg.reload(); await pg.wait_for_timeout(600)
-        check(await pg.locator('.flags img').count() == 3 and await pg.locator('.wmap').count() == 1, 'geography lessons show real flags and a map')
+        check(await pg.locator('.flist img[data-flag]').count() == 3 and await pg.locator('.wmap').count() == 1, 'geography lessons show real flags and a map')
         await pg.click('text=Start the check'); await pg.wait_for_timeout(400); seen = 0
         for _ in range(6):
             seen += await pg.locator('.qflag, .wmap.quiz').count()

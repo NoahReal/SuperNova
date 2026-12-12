@@ -1,11 +1,13 @@
 ---
 id: everyday-expressions-1
-title: Bonjour vs Salut, S'il vous plaît and 3 more
+title: Bonjour vs Salut, S'il vous plaît and Je voudrais
 unit: everyday-expressions
 visuals: cmap:Bonjour vs Salut ; S'il vous plaît ; Je voudrais ; Avoir faim and froid ; Il y a | links
 ---
 
 ## Why it matters
+
+In this lesson: Bonjour vs Salut, S'il vous plaît, Je voudrais, Avoir faim and froid and Il y a.
 
 Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
 

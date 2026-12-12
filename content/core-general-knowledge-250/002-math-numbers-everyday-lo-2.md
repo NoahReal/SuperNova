@@ -1,10 +1,14 @@
 ---
 id: math-numbers-everyday-lo-2
-title: Expected value (core), Compound vs. simple interest and 6 more
+title: Expected value (core), Compound vs. simple interest and Opportunity cost (core)
 unit: math-numbers-everyday-lo
 visuals: cmap:Expected value (core) ; Compound vs. simple interest ; Opportunity cost (core) ; Sunk cost fallacy (core) ; Confirmation bias (core) ; Anchoring effect ; Regression to the mean (core) ; Pythagorean theorem (core) | links
 builds_on: math-numbers-everyday-lo-1
 ---
+
+## Why it matters
+
+In this lesson: Expected value (core), Compound vs. simple interest, Opportunity cost (core), Sunk cost fallacy (core), Confirmation bias (core), Anchoring effect, Regression to the mean (core) and Pythagorean theorem (core).
 
 ## The basic idea
 

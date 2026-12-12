@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: 13th, 14th and 6 more
+title: 13th, 14th and 15th
 unit: extra-depth-ii
 visuals: cmap:13th ; 14th ; 15th ; Reconstruction ; Jim Crow ; Plessy ; Brown ; Women's suffrage | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: 13th, 14th, 15th, Reconstruction, Jim Crow, Plessy, Brown and Women's suffrage.
 
 ## The basic idea
 

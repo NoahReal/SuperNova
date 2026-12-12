@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Grid, Baseload and 6 more
+title: Grid, Baseload and Peaker
 unit: extra-depth-ii
 visuals: cmap:Grid ; Baseload ; Peaker ; Frequency ; Transmission ; Interconnector ; Load balancing ; Blackout 2003 | links
 ---
 
 ## Why it matters
+
+In this lesson: Grid, Baseload, Peaker, Frequency, Transmission, Interconnector, Load balancing and Blackout 2003.
 
 How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
 

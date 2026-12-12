@@ -1,10 +1,14 @@
 ---
 id: championships-7
-title: NBA MVP (regular season) 2015-16, NBA MVP (regular season) 2016-17 and 14 more
+title: NBA MVP (regular season) 2015-16, NBA MVP (regular season) 2016-17 and NBA MVP (regular season) 2017-18
 unit: championships
 visuals: cmap:NBA MVP (regular season) 2015-16 ; NBA MVP (regular season) 2016-17 ; NBA MVP (regular season) 2017-18 ; NBA MVP (regular season) 2018-19 ; NBA MVP (regular season) 2019-20 ; NBA MVP (regular season) 2020-21 ; NBA MVP (regular season) 2021-22 ; NBA MVP (regular season) 2022-23 | map:Canada | links
 builds_on: championships-6
 ---
+
+## Why it matters
+
+In this lesson: NBA MVP (regular season) 2015-16, NBA MVP (regular season) 2016-17, NBA MVP (regular season) 2017-18, NBA MVP (regular season) 2018-19, NBA MVP (regular season) 2019-20, NBA MVP (regular season) 2020-21, NBA MVP (regular season) 2021-22, NBA MVP (regular season) 2022-23, NBA MVP (regular season) 2023-24, NBA MVP (regular season) 2024-25, WNBA Finals 1997, WNBA Finals 1998, WNBA Finals 1999, WNBA Finals 2000, WNBA Finals 2001 and WNBA Finals 2002.
 
 ## The basic idea
 

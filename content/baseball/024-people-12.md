@@ -1,10 +1,14 @@
 ---
 id: people-12
-title: Dave Stieb, Buster Posey and 7 more
+title: Dave Stieb, Buster Posey and Madison Bumgarner
 unit: people
 visuals: cmap:Dave Stieb ; Buster Posey ; Madison Bumgarner ; Dave Roberts ; John Schneider ; Pat Murphy ; Joe Torre ; Tony La Russa | links
 builds_on: people-11
 ---
+
+## Why it matters
+
+In this lesson: Dave Stieb, Buster Posey, Madison Bumgarner, Dave Roberts, John Schneider, Pat Murphy, Joe Torre, Tony La Russa and Cito Gaston.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: south-asia-6
-title: Chittagong, Kathmandu and 2 more
+title: Chittagong, Kathmandu and Colombo
 unit: south-asia
 visuals: cmap:Chittagong ; Kathmandu ; Colombo ; Kandy | map:Bangladesh ; Sri Lanka ; Nepal | links
 builds_on: south-asia-5
 ---
+
+## Why it matters
+
+In this lesson: Chittagong, Kathmandu, Colombo and Kandy.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-9
-title: Sheikh Zayed Grand Mosque, Sheikh Zayed Grand Mosque: what… and 36 more
+title: Sheikh Zayed Grand Mosque, Sheikh Zayed Grand Mosque: what… and Museum of Islamic Art
 unit: famous-monuments
 visuals: cmap:Sheikh Zayed Grand Mosque ; Sheikh Zayed Grand Mosque: what it is ; Museum of Islamic Art ; Museum of Islamic Art: what it is ; Kingdom Centre ; Kingdom Centre: what it is ; Kaaba ; Kaaba: what it is | map:United Arab Emirates ; South Africa ; Saudi Arabia ; Azerbaijan ; Lebanon ; Jordan ; Israel ; Syria ; Qatar ; Iran | links
 builds_on: famous-monuments-8
 ---
+
+## Why it matters
+
+In this lesson: Sheikh Zayed Grand Mosque, Sheikh Zayed Grand Mosque: what it is, Museum of Islamic Art, Museum of Islamic Art: what it is, Kingdom Centre, Kingdom Centre: what it is, Kaaba, Kaaba: what it is, Masjid al-Haram, Masjid al-Haram: what it is, Prophet's Mosque, Prophet's Mosque: what it is, Dome of the Rock, Dome of the Rock: what it is, Western Wall, Western Wall: what it is, Church of the Holy Sepulchre, Church of the Holy Sepulchre: what it is, Roman Theatre, Roman Theatre: what it is, Azadi Tower, Azadi Tower: what it is, Naqsh-e Jahan Square, Naqsh-e Jahan Square: what it is, Umayyad Mosque, Umayyad Mosque: what it is, Raouche Rocks, Raouche Rocks: what it is, Flame Towers, Flame Towers: what it is, Maiden Tower, Maiden Tower: what it is, Table Mountain, Table Mountain: what it is, Robben Island, Robben Island: what it is, Cape of Good Hope and Cape of Good Hope: what it is.
 
 ## The basic idea
 

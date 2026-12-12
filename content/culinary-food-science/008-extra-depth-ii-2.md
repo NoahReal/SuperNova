@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Sourdough, Brining and 6 more
+title: Sourdough, Brining and Resting meat
 unit: extra-depth-ii
 visuals: cmap:Sourdough ; Brining ; Resting meat ; Searing ; Doneness ; Danger zone ; Cross-contamination ; Salt | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Sourdough, Brining, Resting meat, Searing, Doneness, Danger zone, Cross-contamination and Salt.
 
 ## The basic idea
 

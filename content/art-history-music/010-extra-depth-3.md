@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Abstract, Pop art and 5 more
+title: Abstract, Pop art and Music eras
 unit: extra-depth
 visuals: cmap:Abstract ; Pop art ; Music eras ; Bach ; Mozart ; Beethoven ; Romantic | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Abstract, Pop art, Music eras, Bach, Mozart, Beethoven and Romantic.
 
 ## The basic idea
 

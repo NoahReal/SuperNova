@@ -1,10 +1,14 @@
 ---
 id: deep-dive-persuasion-pre-2
-title: Anchoring first, Concession size and 5 more
+title: Anchoring first, Concession size and Escalation of commitment
 unit: deep-dive-persuasion-pre
 visuals: cmap:Anchoring first ; Concession size ; Escalation of commitment ; Posture and power ; Eye contact norms ; Gestures across cultures ; Active listening cues | links
 builds_on: deep-dive-persuasion-pre-1
 ---
+
+## Why it matters
+
+In this lesson: Anchoring first, Concession size, Escalation of commitment, Posture and power, Eye contact norms, Gestures across cultures and Active listening cues.
 
 ## The basic idea
 

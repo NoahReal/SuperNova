@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: G7, G20 and 6 more
+title: G7, G20 and UN Security Council
 unit: extra-depth
 visuals: cmap:G7 ; G20 ; UN Security Council ; ICJ ; ICC ; WHO ; IMF ; World Bank | map:Russia ; France ; China | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: G7, G20, UN Security Council, ICJ, ICC, WHO, IMF and World Bank.
 
 ## The basic idea
 

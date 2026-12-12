@@ -1,10 +1,14 @@
 ---
 id: landmark-films-4
-title: Schindler's List, Pulp Fiction and 5 more
+title: Schindler's List, Pulp Fiction and The Shawshank Redemption
 unit: landmark-films
 visuals: cmap:Schindler's List ; Pulp Fiction ; The Shawshank Redemption ; Toy Story ; Titanic ; The Matrix ; The Lord of the Rings trilogy | links
 builds_on: landmark-films-3
 ---
+
+## Why it matters
+
+In this lesson: Schindler's List, Pulp Fiction, The Shawshank Redemption, Toy Story, Titanic, The Matrix and The Lord of the Rings trilogy.
 
 ## The basic idea
 

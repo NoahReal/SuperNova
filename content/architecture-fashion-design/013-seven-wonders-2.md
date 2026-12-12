@@ -1,10 +1,14 @@
 ---
 id: seven-wonders-2
-title: Great Wall of China, Petra and 5 more
+title: Great Wall of China, Petra and Colosseum
 unit: seven-wonders
 visuals: cmap:Great Wall of China ; Petra ; Colosseum ; Chichén Itzá ; Machu Picchu ; Taj Mahal ; Christ the Redeemer | map:China | links
 builds_on: seven-wonders-1
 ---
+
+## Why it matters
+
+In this lesson: Great Wall of China, Petra, Colosseum, Chichén Itzá, Machu Picchu, Taj Mahal and Christ the Redeemer.
 
 ## The basic idea
 

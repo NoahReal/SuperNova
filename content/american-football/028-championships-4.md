@@ -1,10 +1,14 @@
 ---
 id: championships-4
-title: Super Bowl XXV (1991), Super Bowl XXVI (1992) and 6 more
+title: Super Bowl XXV (1991), Super Bowl XXVI (1992) and Super Bowl XXVII (1993)
 unit: championships
 visuals: cmap:Super Bowl XXV (1991) ; Super Bowl XXVI (1992) ; Super Bowl XXVII (1993) ; Super Bowl XXVIII (1994) ; Super Bowl XXIX (1995) ; Super Bowl XXX (1996) ; Super Bowl XXXI (1997) ; Super Bowl XXXII (1998) | links
 builds_on: championships-3
 ---
+
+## Why it matters
+
+In this lesson: Super Bowl XXV (1991), Super Bowl XXVI (1992), Super Bowl XXVII (1993), Super Bowl XXVIII (1994), Super Bowl XXIX (1995), Super Bowl XXX (1996), Super Bowl XXXI (1997) and Super Bowl XXXII (1998).
 
 ## The basic idea
 

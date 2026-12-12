@@ -1,10 +1,14 @@
 ---
 id: countries-regions-9
-title: New York, North Carolina and 6 more
+title: New York, North Carolina and North Dakota
 unit: countries-regions
 visuals: cmap:New York ; North Carolina ; North Dakota ; Ohio ; Oklahoma ; Oregon ; Pennsylvania ; Rhode Island | links
 builds_on: countries-regions-8
 ---
+
+## Why it matters
+
+In this lesson: New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania and Rhode Island.
 
 ## The basic idea
 

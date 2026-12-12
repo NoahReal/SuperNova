@@ -1,10 +1,14 @@
 ---
 id: europe-2
-title: Cardiff, Oxford and 7 more
+title: Cardiff, Oxford and York
 unit: europe
 visuals: cmap:Cardiff ; Oxford ; York ; Bath ; Dublin ; Cork ; Paris ; Lyon | map:United Kingdom ; Ireland ; France | links
 builds_on: europe-1
 ---
+
+## Why it matters
+
+In this lesson: Cardiff, Oxford, York, Bath, Dublin, Cork, Paris, Lyon and Marseille.
 
 ## The basic idea
 

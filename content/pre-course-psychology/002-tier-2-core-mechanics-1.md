@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Operant conditioning, Confirmation bias and 5 more
+title: Operant conditioning, Confirmation bias and Working memory limits
 unit: tier-2-core-mechanics
 visuals: cmap:Operant conditioning ; Confirmation bias ; Working memory limits ; Spacing effect ; Attribution ; Obedience and conformity ; Heuristics | links
 ---
 
 ## Why it matters
+
+In this lesson: Operant conditioning, Confirmation bias, Working memory limits, Spacing effect, Attribution, Obedience and conformity and Heuristics.
 
 Used in learning, parenting and behaviour therapy. Explains belief persistence and bad research design.
 

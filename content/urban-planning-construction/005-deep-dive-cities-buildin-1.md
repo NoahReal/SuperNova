@@ -1,11 +1,13 @@
 ---
 id: deep-dive-cities-buildin-1
-title: Floor area ratio, Single-family zoning and 5 more
+title: Floor area ratio, Single-family zoning and Gentle density
 unit: deep-dive-cities-buildin
 visuals: cmap:Floor area ratio ; Single-family zoning ; Gentle density ; Inclusionary zoning ; Urban growth boundary ; Complete streets ; Road diet | links
 ---
 
 ## Why it matters
+
+In this lesson: Floor area ratio, Single-family zoning, Gentle density, Inclusionary zoning, Urban growth boundary, Complete streets and Road diet.
 
 Why cities are shaped as they are, and why building anything is so expensive.
 

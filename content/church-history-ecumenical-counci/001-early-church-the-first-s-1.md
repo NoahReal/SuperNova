@@ -1,11 +1,13 @@
 ---
 id: early-church-the-first-s-1
-title: Council of Jerusalem, Edict of Milan and 5 more
+title: Council of Jerusalem, Edict of Milan and Diocletian persecution
 unit: early-church-the-first-s
 visuals: cmap:Council of Jerusalem ; Edict of Milan ; Diocletian persecution ; Council of Nicaea I (325) ; Arianism ; Athanasius ; Council of Constantinople I (381) | links
 ---
 
 ## Why it matters
+
+In this lesson: Council of Jerusalem, Edict of Milan, Diocletian persecution, Council of Nicaea I (325), Arianism, Athanasius and Council of Constantinople I (381).
 
 Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
 

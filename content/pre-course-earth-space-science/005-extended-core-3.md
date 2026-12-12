@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Ocean currents, Tides and 6 more
+title: Ocean currents, Tides and El Nino
 unit: extended-core
 visuals: cmap:Ocean currents ; Tides ; El Nino ; Fossils ; Geologic time ; Radiometric dating ; Half-life ; Solar system | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Ocean currents, Tides, El Nino, Fossils, Geologic time, Radiometric dating, Half-life and Solar system.
 
 They distribute heat around the planet. Tides follow the Moon's cycle.
 

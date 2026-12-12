@@ -1,10 +1,14 @@
 ---
 id: commonly-confused-words-4
-title: Literally, Bring vs take and 5 more
+title: Literally, Bring vs take and Borrow vs lend
 unit: commonly-confused-words
 visuals: cmap:Literally ; Bring vs take ; Borrow vs lend ; Sceptical vs cynical ; Ironic ; Compliment vs flatter ; Anxious vs eager | links
 builds_on: commonly-confused-words-3
 ---
+
+## Why it matters
+
+In this lesson: Literally, Bring vs take, Borrow vs lend, Sceptical vs cynical, Ironic, Compliment vs flatter and Anxious vs eager.
 
 ## The basic idea
 

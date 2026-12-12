@@ -1,10 +1,14 @@
 ---
 id: deep-dive-cities-buildin-2
-title: Jane Jacobs, Superblocks and 5 more
+title: Jane Jacobs, Superblocks and Brutalist concrete
 unit: deep-dive-cities-buildin
 visuals: cmap:Jane Jacobs ; Superblocks ; Brutalist concrete ; Steel frames ; Prefabrication ; Modular housing ; Mass timber | links
 builds_on: deep-dive-cities-buildin-1
 ---
+
+## Why it matters
+
+In this lesson: Jane Jacobs, Superblocks, Brutalist concrete, Steel frames, Prefabrication, Modular housing and Mass timber.
 
 ## The basic idea
 

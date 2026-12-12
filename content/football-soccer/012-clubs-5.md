@@ -1,10 +1,14 @@
 ---
 id: clubs-5
-title: Palermo, Lecce and 17 more
+title: Palermo, Lecce and Bayern Munich
 unit: clubs
 visuals: cmap:Palermo ; Lecce ; Bayern Munich ; Borussia Dortmund ; Bayer Leverkusen ; RB Leipzig ; Borussia Mönchengladbach ; Schalke 04 | map:Germany | links
 builds_on: clubs-4
 ---
+
+## Why it matters
+
+In this lesson: Palermo, Lecce, Bayern Munich, Borussia Dortmund, Bayer Leverkusen, RB Leipzig, Borussia Mönchengladbach, Schalke 04, Eintracht Frankfurt, VfB Stuttgart, Werder Bremen, Hamburger SV, Union Berlin, VfL Wolfsburg, SC Freiburg, Hoffenheim, Mainz 05, 1. FC Köln and Hertha BSC.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: united-states-2
-title: Supreme Court US, Bill of Rights and 2 more
+title: Supreme Court US, Bill of Rights and Midterms
 unit: united-states
 visuals: cmap:Supreme Court US ; Bill of Rights ; Midterms ; Veto | links
 builds_on: united-states-1
 ---
+
+## Why it matters
+
+In this lesson: Supreme Court US, Bill of Rights, Midterms and Veto.
 
 ## The basic idea
 

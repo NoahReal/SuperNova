@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-10
-title: Brian Mulroney: GST, Brian Mulroney: Acid Rain Treaty and 6 more
+title: Brian Mulroney: GST, Brian Mulroney: Acid Rain Treaty and Brian Mulroney: NAFTA
 unit: notable-achievements
 visuals: cmap:Brian Mulroney: GST ; Brian Mulroney: Acid Rain Treaty ; Brian Mulroney: NAFTA ; Brian Mulroney: signature legacy ; Kim Campbell: First woman PM ; Kim Campbell: Gun control ; Kim Campbell: signature legacy ; Jean Chrétien: Clarity Act | map:Canada | links
 builds_on: notable-achievements-9
 ---
+
+## Why it matters
+
+In this lesson: Brian Mulroney: GST, Brian Mulroney: Acid Rain Treaty, Brian Mulroney: NAFTA, Brian Mulroney: signature legacy, Kim Campbell: First woman PM, Kim Campbell: Gun control, Kim Campbell: signature legacy and Jean Chrétien: Clarity Act.
 
 ## The basic idea
 

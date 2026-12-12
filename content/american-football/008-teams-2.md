@@ -1,10 +1,14 @@
 ---
 id: teams-2
-title: Seattle Seahawks, Denver Broncos and 6 more
+title: Seattle Seahawks, Denver Broncos and Baltimore Ravens
 unit: teams
 visuals: cmap:Seattle Seahawks ; Denver Broncos ; Baltimore Ravens ; Las Vegas Raiders ; Los Angeles Rams ; Tampa Bay Buccaneers ; Washington Commanders ; Miami Dolphins | links
 builds_on: teams-1
 ---
+
+## Why it matters
+
+In this lesson: Seattle Seahawks, Denver Broncos, Baltimore Ravens, Las Vegas Raiders, Los Angeles Rams, Tampa Bay Buccaneers, Washington Commanders and Miami Dolphins.
 
 ## The basic idea
 

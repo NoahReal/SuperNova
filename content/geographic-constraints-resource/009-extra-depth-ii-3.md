@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Arable land, Population density and 6 more
+title: Arable land, Population density and Urbanization
 unit: extra-depth-ii
 visuals: cmap:Arable land ; Population density ; Urbanization ; Agglomeration ; Core periphery ; Gravity model ; Distance ; Natural harbour | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Arable land, Population density, Urbanization, Agglomeration, Core periphery, Gravity model, Distance and Natural harbour.
 
 ## The basic idea
 

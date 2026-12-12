@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Suez, Ever Given and 6 more
+title: Suez, Ever Given and Panama
 unit: extra-depth-ii
 visuals: cmap:Suez ; Ever Given ; Panama ; Neopanamax ; Malacca ; Hormuz ; Bab-el-Mandeb ; Bosphorus | map:Panama ; China ; Iran | links
 ---
 
 ## Why it matters
+
+In this lesson: Suez, Ever Given, Panama, Neopanamax, Malacca, Hormuz, Bab-el-Mandeb and Bosphorus.
 
 About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: CRISPR, Genome sequencing and 6 more
+title: CRISPR, Genome sequencing and Human genome
 unit: extra-depth-ii
 visuals: cmap:CRISPR ; Genome sequencing ; Human genome ; Cloning ; Stem cells ; Innate immunity ; Adaptive immunity ; T cells | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: CRISPR, Genome sequencing, Human genome, Cloning, Stem cells, Innate immunity, Adaptive immunity and T cells.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: tech-companies-3
-title: ASML, IBM and 6 more
+title: ASML, IBM and Oracle
 unit: tech-companies
 visuals: cmap:ASML ; IBM ; Oracle ; Salesforce ; Adobe ; Netflix ; Uber ; Airbnb | links
 builds_on: tech-companies-2
 ---
+
+## Why it matters
+
+In this lesson: ASML, IBM, Oracle, Salesforce, Adobe, Netflix, Uber and Airbnb.
 
 ## The basic idea
 
@@ -29,42 +33,42 @@ Airbnb: Brian Chesky, Joe Gebbia, Nathan Blecharczyk.
 ## Questions
 
 Type: short
-Q: Which tech companie fits this description: Only maker of extreme ultraviolet (EUV) chipmaking machines.
+Q: Which tech company fits this description: Only maker of extreme ultraviolet (EUV) chipmaking machines.
 A: ASML
 Choices: Nintendo ; Sony
 
 Type: short
-Q: Which tech companie fits this description: Mainframes, early PCs, now cloud, consulting and quantum.
+Q: Which tech company fits this description: Mainframes, early PCs, now cloud, consulting and quantum.
 A: IBM
 Choices: Google DeepMind ; Spotify
 
 Type: short
-Q: Which tech companie fits this description: Databases and cloud, big AI data centre builder.
+Q: Which tech company fits this description: Databases and cloud, big AI data centre builder.
 A: Oracle
 Choices: ByteDance (TikTok) ; Sony
 
 Type: short
-Q: Which tech companie fits this description: Cloud customer-management software.
+Q: Which tech company fits this description: Cloud customer-management software.
 A: Salesforce
 Choices: Palantir ; Amazon
 
 Type: short
-Q: Which tech companie fits this description: John Warnock, Charles Geschke
+Q: Which tech company fits this description: John Warnock, Charles Geschke
 A: Adobe
 Choices: Tencent ; Anthropic
 
 Type: short
-Q: Which tech companie fits this description: Streaming pioneer that started with DVDs by mail.
+Q: Which tech company fits this description: Streaming pioneer that started with DVDs by mail.
 A: Netflix
 Choices: Microsoft ; Tencent
 
 Type: short
-Q: Which tech companie fits this description: Ride-hailing and food delivery.
+Q: Which tech company fits this description: Ride-hailing and food delivery.
 A: Uber
 Choices: SpaceX ; Nintendo
 
 Type: short
-Q: Which tech companie fits this description: Brian Chesky, Joe Gebbia, Nathan Blecharczyk
+Q: Which tech company fits this description: Brian Chesky, Joe Gebbia, Nathan Blecharczyk
 A: Airbnb
 Choices: Oracle ; BlackBerry (RIM)
 

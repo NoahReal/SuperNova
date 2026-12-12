@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Hippocampus, Autonomic and 6 more
+title: Hippocampus, Autonomic and Reflex
 unit: extra-depth-ii
 visuals: cmap:Hippocampus ; Autonomic ; Reflex ; Skeleton ; Bone ; Joints ; Muscle types ; Muscle contraction | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Hippocampus, Autonomic, Reflex, Skeleton, Bone, Joints, Muscle types and Muscle contraction.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Sets, Intersection and 6 more
+title: Sets, Intersection and Complement
 unit: extra-depth-ii
 visuals: cmap:Sets ; Intersection ; Complement ; Cardinality ; Power set ; Inclusion-exclusion ; Rule of product ; Rule of sum | links
 ---
 
 ## Why it matters
+
+In this lesson: Sets, Intersection, Complement, Cardinality, Power set, Inclusion-exclusion, Rule of product and Rule of sum.
 
 Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
 

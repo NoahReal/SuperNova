@@ -1,11 +1,13 @@
 ---
 id: deep-dive-applied-strate-1
-title: Expected value, Risk aversion and 3 more
+title: Expected value, Risk aversion and Nash equilibrium
 unit: deep-dive-applied-strate
 visuals: cmap:Expected value ; Risk aversion ; Nash equilibrium ; Prisoner's dilemma ; Repeated games | links
 ---
 
 ## Why it matters
+
+In this lesson: Expected value, Risk aversion, Nash equilibrium, Prisoner's dilemma and Repeated games.
 
 How to choose well under uncertainty and how rational players behave in strategic situations.
 

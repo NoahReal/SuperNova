@@ -1,10 +1,14 @@
 ---
 id: south-asia-3
-title: Varanasi, Amritsar and 2 more
+title: Varanasi, Amritsar and Udaipur
 unit: south-asia
 visuals: cmap:Varanasi ; Amritsar ; Udaipur ; Jodhpur | map:India | links
 builds_on: south-asia-2
 ---
+
+## Why it matters
+
+In this lesson: Varanasi, Amritsar, Udaipur and Jodhpur.
 
 ## The basic idea
 

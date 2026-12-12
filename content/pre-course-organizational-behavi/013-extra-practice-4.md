@@ -1,12 +1,14 @@
 ---
 id: extra-practice-4
-title: Transformational leadership, Situational leadership and 3 more
+title: Transformational leadership, Situational leadership and Organizational culture
 unit: extra-practice
 visuals: cmap:Transformational leadership ; Situational leadership ; Organizational culture ; Organizational structure ; Job design | links
 builds_on: extra-practice-3
 ---
 
 ## Why it matters
+
+In this lesson: Transformational leadership, Situational leadership, Organizational culture, Organizational structure and Job design.
 
 It is linked to higher engagement. One style does not fit all.
 

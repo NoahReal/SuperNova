@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Oil change, Tire pressure and 6 more
+title: Oil change, Tire pressure and Tread
 unit: extra-depth-ii
 visuals: cmap:Oil change ; Tire pressure ; Tread ; Rotation ; Brake pads ; Battery ; Coolant ; Air filter | links
 ---
 
 ## Why it matters
+
+In this lesson: Oil change, Tire pressure, Tread, Rotation, Brake pads, Battery, Coolant and Air filter.
 
 The basic fixes and checks that save money and prevent breakdowns.
 

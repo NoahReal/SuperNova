@@ -1,11 +1,13 @@
 ---
 id: seas-treaties-1
-title: UNCLOS, Exclusive economic zone and 3 more
+title: UNCLOS, Exclusive economic zone and South China Sea ruling
 unit: seas-treaties
 visuals: cmap:UNCLOS ; Exclusive economic zone ; South China Sea ruling ; Piracy law ; Salvage and general average | map:China | links
 ---
 
 ## Why it matters
+
+In this lesson: UNCLOS, Exclusive economic zone, South China Sea ruling, Piracy law and Salvage and general average.
 
 Who owns the sea, how borders and treaties work, and what happens when states disagree.
 

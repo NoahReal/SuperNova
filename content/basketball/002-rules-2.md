@@ -1,10 +1,14 @@
 ---
 id: rules-2
-title: Double dribble, Backcourt violation and 6 more
+title: Double dribble, Backcourt violation and Three-second rule
 unit: rules
 visuals: cmap:Double dribble ; Backcourt violation ; Three-second rule ; Goaltending ; Out of bounds ; Personal foul ; Foul out ; Team fouls / bonus | links
 builds_on: rules-1
 ---
+
+## Why it matters
+
+In this lesson: Double dribble, Backcourt violation, Three-second rule, Goaltending, Out of bounds, Personal foul, Foul out and Team fouls / bonus.
 
 ## The basic idea
 

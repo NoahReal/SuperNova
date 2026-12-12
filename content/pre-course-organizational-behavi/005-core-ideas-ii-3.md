@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-3
-title: Social loafing, Groupthink and 4 more
+title: Social loafing, Groupthink and Conflict
 unit: core-ideas-ii
 visuals: cmap:Social loafing ; Groupthink ; Conflict ; Leadership ; Power ; Organizational culture | links
 builds_on: core-ideas-ii-2
 ---
 
 ## Why it matters
+
+In this lesson: Social loafing, Groupthink, Conflict, Leadership, Power and Organizational culture.
 
 Clear individual accountability reduces it. Devil's advocates and outside opinions reduce it.
 

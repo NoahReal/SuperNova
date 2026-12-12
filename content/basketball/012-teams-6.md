@@ -1,10 +1,14 @@
 ---
 id: teams-6
-title: Los Angeles Sparks, Washington Mystics and 6 more
+title: Los Angeles Sparks, Washington Mystics and Golden State Valkyries
 unit: teams
 visuals: cmap:Los Angeles Sparks ; Washington Mystics ; Golden State Valkyries ; Toronto Tempo ; Portland Fire ; Real Madrid Baloncesto ; FC Barcelona Bàsquet ; Panathinaikos | map:Canada | links
 builds_on: teams-5
 ---
+
+## Why it matters
+
+In this lesson: Los Angeles Sparks, Washington Mystics, Golden State Valkyries, Toronto Tempo, Portland Fire, Real Madrid Baloncesto, FC Barcelona Bàsquet and Panathinaikos.
 
 ## The basic idea
 

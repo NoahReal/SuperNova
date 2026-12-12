@@ -1,10 +1,14 @@
 ---
 id: famous-works-5
-title: The Jack Pine, Campbell's Soup Cans and 4 more
+title: The Jack Pine, Campbell's Soup Cans and Christ the Redeemer
 unit: famous-works
 visuals: cmap:The Jack Pine ; Campbell's Soup Cans ; Christ the Redeemer ; Statue of Liberty ; The Thinker ; Salvator Mundi | map:France | links
 builds_on: famous-works-4
 ---
+
+## Why it matters
+
+In this lesson: The Jack Pine, Campbell's Soup Cans, Christ the Redeemer, Statue of Liberty, The Thinker and Salvator Mundi.
 
 ## The basic idea
 

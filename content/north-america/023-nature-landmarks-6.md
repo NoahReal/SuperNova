@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-6
-title: Sierra Madre Oriental, Trans-Mexican Volcanic Belt and 12 more
+title: Sierra Madre Oriental, Trans-Mexican Volcanic Belt and Mount Whitney
 unit: nature-landmarks
 visuals: cmap:Sierra Madre Oriental ; Trans-Mexican Volcanic Belt ; Mount Whitney ; Mount Rainier ; Mount St. Helens ; Mount Robson ; Mount Washington ; Pico de Orizaba | map:Mexico ; Canada | links
 builds_on: nature-landmarks-5
 ---
+
+## Why it matters
+
+In this lesson: Sierra Madre Oriental, Trans-Mexican Volcanic Belt, Mount Whitney, Mount Rainier, Mount St. Helens, Mount Robson, Mount Washington, Pico de Orizaba, Popocatépetl, Kīlauea, Mauna Kea, Interior Plains, Canadian Prairies and Atlantic Coastal Plain.
 
 ## The basic idea
 

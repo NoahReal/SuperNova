@@ -1,11 +1,13 @@
 ---
 id: landmark-cases-1
-title: Marbury v. Madison, Dred Scott v. Sandford and 5 more
+title: Marbury v. Madison, Dred Scott v. Sandford and Plessy v. Ferguson
 unit: landmark-cases
 visuals: cmap:Marbury v. Madison ; Dred Scott v. Sandford ; Plessy v. Ferguson ; Edwards v. Canada (Persons Case) ; Donoghue v. Stevenson ; Brown v. Board of Education ; Miranda v. Arizona | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Marbury v. Madison, Dred Scott v. Sandford, Plessy v. Ferguson, Edwards v. Canada (Persons Case), Donoghue v. Stevenson, Brown v. Board of Education and Miranda v. Arizona.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

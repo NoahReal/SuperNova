@@ -1,10 +1,14 @@
 ---
 id: thought-experiments-4
-title: Dirty hands, Pascal's wager and 5 more
+title: Dirty hands, Pascal's wager and Plank of Carneades
 unit: thought-experiments
 visuals: cmap:Dirty hands ; Pascal's wager ; Plank of Carneades ; Kantian murderer at the door ; Ship of Theseus ; Gyges versus the just man ; The nonidentity problem | links
 builds_on: thought-experiments-3
 ---
+
+## Why it matters
+
+In this lesson: Dirty hands, Pascal's wager, Plank of Carneades, Kantian murderer at the door, Ship of Theseus, Gyges versus the just man and The nonidentity problem.
 
 ## The basic idea
 

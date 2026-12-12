@@ -1,11 +1,13 @@
 ---
 id: theology-terms-1
-title: Monotheism, Polytheism and 5 more
+title: Monotheism, Polytheism and Pantheism
 unit: theology-terms
 visuals: cmap:Monotheism ; Polytheism ; Pantheism ; Agnosticism ; Atheism ; Trinity ; Incarnation | links
 ---
 
 ## Why it matters
+
+In this lesson: Monotheism, Polytheism, Pantheism, Agnosticism, Atheism, Trinity and Incarnation.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

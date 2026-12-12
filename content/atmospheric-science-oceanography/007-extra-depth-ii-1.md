@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Troposphere, Stratosphere and 6 more
+title: Troposphere, Stratosphere and Coriolis
 unit: extra-depth-ii
 visuals: cmap:Troposphere ; Stratosphere ; Coriolis ; Hadley cell ; Trade winds ; Jet stream ; Front ; Humidity | links
 ---
 
 ## Why it matters
+
+In this lesson: Troposphere, Stratosphere, Coriolis, Hadley cell, Trade winds, Jet stream, Front and Humidity.
 
 How air and water move energy around the planet and what drives weather, ocean currents and climate change.
 

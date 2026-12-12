@@ -1,10 +1,14 @@
 ---
 id: teams-3
-title: Indianapolis Colts, Chicago Bears and 6 more
+title: Indianapolis Colts, Chicago Bears and Minnesota Vikings
 unit: teams
 visuals: cmap:Indianapolis Colts ; Chicago Bears ; Minnesota Vikings ; Buffalo Bills ; Cincinnati Bengals ; Cleveland Browns ; Detroit Lions ; New Orleans Saints | links
 builds_on: teams-2
 ---
+
+## Why it matters
+
+In this lesson: Indianapolis Colts, Chicago Bears, Minnesota Vikings, Buffalo Bills, Cincinnati Bengals, Cleveland Browns, Detroit Lions and New Orleans Saints.
 
 ## The basic idea
 

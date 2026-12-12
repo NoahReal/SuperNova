@@ -1,11 +1,13 @@
 ---
 id: psychology-1
-title: Psychology, Psychoanalysis and 6 more
+title: Psychology, Psychoanalysis and Behaviourism
 unit: psychology
 visuals: cmap:Psychology ; Psychoanalysis ; Behaviourism ; Classical conditioning ; Operant conditioning ; Cognitive psychology ; Humanistic psychology ; Maslow's hierarchy of needs | links
 ---
 
 ## Why it matters
+
+In this lesson: Psychology, Psychoanalysis, Behaviourism, Classical conditioning, Operant conditioning, Cognitive psychology, Humanistic psychology and Maslow's hierarchy of needs.
 
 How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
 

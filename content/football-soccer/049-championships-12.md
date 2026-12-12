@@ -1,10 +1,14 @@
 ---
 id: championships-12
-title: Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09 and 26 more
+title: Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09 and Ligue 1 (France) 2009-10
 unit: championships
 visuals: cmap:Ligue 1 (France) 2007-08 ; Ligue 1 (France) 2008-09 ; Ligue 1 (France) 2009-10 ; Ligue 1 (France) 2010-11 ; Ligue 1 (France) 2011-12 ; Ligue 1 (France) 2012-13 ; Ligue 1 (France) 2013-14 ; Ligue 1 (France) 2014-15 | map:Monaco ; France ; Spain ; Italy | links
 builds_on: championships-11
 ---
+
+## Why it matters
+
+In this lesson: Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09, Ligue 1 (France) 2009-10, Ligue 1 (France) 2010-11, Ligue 1 (France) 2011-12, Ligue 1 (France) 2012-13, Ligue 1 (France) 2013-14, Ligue 1 (France) 2014-15, Ligue 1 (France) 2015-16, Ligue 1 (France) 2016-17, Ligue 1 (France) 2017-18, Ligue 1 (France) 2018-19, Ligue 1 (France) 2019-20, Ligue 1 (France) 2020-21, Ligue 1 (France) 2021-22, Ligue 1 (France) 2022-23, Ligue 1 (France) 2023-24, Ligue 1 (France) 2024-25, Ligue 1 (France) 2025-26, Ballon d'Or (men) 1956, Ballon d'Or (men) 1957, Ballon d'Or (men) 1958, Ballon d'Or (men) 1959, Ballon d'Or (men) 1960, Ballon d'Or (men) 1961, Ballon d'Or (men) 1962, Ballon d'Or (men) 1963 and Ballon d'Or (men) 1964.
 
 ## The basic idea
 

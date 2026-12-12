@@ -1,10 +1,14 @@
 ---
 id: middle-east-north-africa-4
-title: Khartoum, Dubai and 2 more
+title: Khartoum, Dubai and Abu Dhabi
 unit: middle-east-north-africa
 visuals: cmap:Khartoum ; Dubai ; Abu Dhabi ; Doha | map:United Arab Emirates ; Sudan ; Qatar | links
 builds_on: middle-east-north-africa-3
 ---
+
+## Why it matters
+
+In this lesson: Khartoum, Dubai, Abu Dhabi and Doha.
 
 ## The basic idea
 

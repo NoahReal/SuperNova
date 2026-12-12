@@ -1,10 +1,14 @@
 ---
 id: legal-reasoning-3
-title: Class actions, Statute of limitations and 5 more
+title: Class actions, Statute of limitations and Defamation
 unit: legal-reasoning
 visuals: cmap:Class actions ; Statute of limitations ; Defamation ; Landlord-tenant ; Wills and estates ; Plea bargaining ; Search warrants | links
 builds_on: legal-reasoning-2
 ---
+
+## Why it matters
+
+In this lesson: Class actions, Statute of limitations, Defamation, Landlord-tenant, Wills and estates, Plea bargaining and Search warrants.
 
 ## The basic idea
 

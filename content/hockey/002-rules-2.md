@@ -1,10 +1,14 @@
 ---
 id: rules-2
-title: Icing, Faceoff and 5 more
+title: Icing, Faceoff and Minor penalty
 unit: rules
 visuals: cmap:Icing ; Faceoff ; Minor penalty ; Double minor ; Major penalty ; Misconduct and game misconduct ; Penalty shot | links
 builds_on: rules-1
 ---
+
+## Why it matters
+
+In this lesson: Icing, Faceoff, Minor penalty, Double minor, Major penalty, Misconduct and game misconduct and Penalty shot.
 
 ## The basic idea
 

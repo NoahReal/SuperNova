@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Trig ratios, Unit circle and 3 more
+title: Trig ratios, Unit circle and Triangle inequality
 unit: extra-depth-ii
 visuals: cmap:Trig ratios ; Unit circle ; Triangle inequality ; Congruence ; Euler | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Trig ratios, Unit circle, Triangle inequality, Congruence and Euler.
 
 ## The basic idea
 

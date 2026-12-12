@@ -1,11 +1,13 @@
 ---
 id: core-ideas-iii-1
-title: Debits and credits, Journal and 5 more
+title: Debits and credits, Journal and Ledger
 unit: core-ideas-iii
 visuals: cmap:Debits and credits ; Journal ; Ledger ; Adjusting entries ; Accrued expense ; Prepaid expense ; Unearned revenue | links
 ---
 
 ## Why it matters
+
+In this lesson: Debits and credits, Journal, Ledger, Adjusting entries, Accrued expense, Prepaid expense and Unearned revenue.
 
 Credits increase liabilities, equity and revenue. It starts the cycle.
 

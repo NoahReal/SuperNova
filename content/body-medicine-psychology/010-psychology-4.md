@@ -1,10 +1,14 @@
 ---
 id: psychology-4
-title: Sunk cost fallacy, Placebo effect and 6 more
+title: Sunk cost fallacy, Placebo effect and System 1 vs System 2
 unit: psychology
 visuals: cmap:Sunk cost fallacy ; Placebo effect ; System 1 vs System 2 ; Memory types ; Emotional intelligence ; Growth mindset ; Flow ; Organisational behaviour | links
 builds_on: psychology-3
 ---
+
+## Why it matters
+
+In this lesson: Sunk cost fallacy, Placebo effect, System 1 vs System 2, Memory types, Emotional intelligence, Growth mindset, Flow and Organisational behaviour.
 
 ## The basic idea
 

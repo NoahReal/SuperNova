@@ -1,10 +1,14 @@
 ---
 id: moral-vocabulary-3
-title: Moral agent, Moral patient and 5 more
+title: Moral agent, Moral patient and Altruism
 unit: moral-vocabulary
 visuals: cmap:Moral agent ; Moral patient ; Altruism ; Moral hazard ; Conflict of interest ; Fiduciary duty ; Conscience | links
 builds_on: moral-vocabulary-2
 ---
+
+## Why it matters
+
+In this lesson: Moral agent, Moral patient, Altruism, Moral hazard, Conflict of interest, Fiduciary duty and Conscience.
 
 ## The basic idea
 

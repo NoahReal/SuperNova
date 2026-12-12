@@ -1,11 +1,13 @@
 ---
 id: deep-dive-symbols-money-1
-title: Flag of Switzerland, Flag of Nepal and 5 more
+title: Flag of Switzerland, Flag of Nepal and Union Jack
 unit: deep-dive-symbols-money
 visuals: cmap:Flag of Switzerland ; Flag of Nepal ; Union Jack ; Stars and Stripes ; Pan-Arab colours ; Vexillology ; Flag of Canada | map:United Kingdom ; Vatican City ; Switzerland ; Ireland ; Canada ; Nepal | links
 ---
 
 ## Why it matters
+
+In this lesson: Flag of Switzerland, Flag of Nepal, Union Jack, Stars and Stripes, Pan-Arab colours, Vexillology and Flag of Canada.
 
 Symbols, money and how people move around the world.
 

@@ -1,11 +1,13 @@
 ---
 id: finance-1
-title: Time value of money, Compound interest and 6 more
+title: Time value of money, Compound interest and Present / future value
 unit: finance
 visuals: cmap:Time value of money ; Compound interest ; Present / future value ; NPV and IRR ; Discounted cash flow (DCF) ; Risk and return ; Diversification ; Stocks (equities) | links
 ---
 
 ## Why it matters
+
+In this lesson: Time value of money, Compound interest, Present / future value, NPV and IRR, Discounted cash flow (DCF), Risk and return, Diversification and Stocks (equities).
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

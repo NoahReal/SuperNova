@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Completing square, Exponent rules and 6 more
+title: Completing square, Exponent rules and Negative exponent
 unit: extra-depth-ii
 visuals: cmap:Completing square ; Exponent rules ; Negative exponent ; Log rules ; Slope ; Line forms ; Parallel lines ; Distance formula | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Completing square, Exponent rules, Negative exponent, Log rules, Slope, Line forms, Parallel lines and Distance formula.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Latitude and longitude, Map scale and 5 more
+title: Latitude and longitude, Map scale and Hemispheres
 unit: tier-1-foundations
 visuals: cmap:Latitude and longitude ; Map scale ; Hemispheres ; Continents ; Climate vs weather ; Physical vs human geography ; Time zones | links
 ---
 
 ## Why it matters
+
+In this lesson: Latitude and longitude, Map scale, Hemispheres, Continents, Climate vs weather, Physical vs human geography and Time zones.
 
 Basis of locating anything. Needed for every map question.
 

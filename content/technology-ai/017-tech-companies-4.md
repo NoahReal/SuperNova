@@ -1,10 +1,14 @@
 ---
 id: tech-companies-4
-title: X (Twitter), ByteDance (TikTok) and 6 more
+title: X (Twitter), ByteDance (TikTok) and Tencent
 unit: tech-companies
 visuals: cmap:X (Twitter) ; ByteDance (TikTok) ; Tencent ; Alibaba ; Sony ; Nintendo ; Spotify ; Shopify | map:Canada ; China | links
 builds_on: tech-companies-3
 ---
+
+## Why it matters
+
+In this lesson: X (Twitter), ByteDance (TikTok), Tencent, Alibaba, Sony, Nintendo, Spotify and Shopify.
 
 ## The basic idea
 
@@ -29,42 +33,42 @@ Shopify: Canadian e-commerce platform; one of Canada's most valuable companies.
 ## Questions
 
 Type: short
-Q: Which tech companie fits this description: Jack Dorsey, Biz Stone, Evan Williams, Noah Glass
+Q: Which tech company fits this description: Jack Dorsey, Biz Stone, Evan Williams, Noah Glass
 A: X (Twitter)
 Choices: TSMC ; Nvidia
 
 Type: short
-Q: Which tech companie fits this description: TikTok and Douyin, short-video algorithm leader.
+Q: Which tech company fits this description: TikTok and Douyin, short-video algorithm leader.
 A: ByteDance (TikTok)
 Choices: Samsung ; TSMC
 
 Type: short
-Q: Which tech companie fits this description: WeChat, world's largest video game company.
+Q: Which tech company fits this description: WeChat, world's largest video game company.
 A: Tencent
 Choices: Palantir ; BlackBerry (RIM)
 
 Type: short
-Q: Which tech companie fits this description: E-commerce and cloud in China.
+Q: Which tech company fits this description: E-commerce and cloud in China.
 A: Alibaba
 Choices: Tencent ; Google DeepMind
 
 Type: short
-Q: Which tech companie fits this description: PlayStation, cameras, image sensors, music and films.
+Q: Which tech company fits this description: PlayStation, cameras, image sensors, music and films.
 A: Sony
 Choices: Broadcom ; Google DeepMind
 
 Type: short
-Q: Which tech companie fits this description: Started making playing cards, Mario, Zelda, Switch.
+Q: Which tech company fits this description: Started making playing cards, Mario, Zelda, Switch.
 A: Nintendo
 Choices: SpaceX ; Cohere
 
 Type: short
-Q: Which tech companie fits this description: Music and podcast streaming.
+Q: Which tech company fits this description: Music and podcast streaming.
 A: Spotify
 Choices: Google DeepMind ; Oracle
 
 Type: short
-Q: Which tech companie fits this description: Canadian e-commerce platform, one of Canada's most valuable companies.
+Q: Which tech company fits this description: Canadian e-commerce platform, one of Canada's most valuable companies.
 A: Shopify
 Choices: Amazon ; X (Twitter)
 

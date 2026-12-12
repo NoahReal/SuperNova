@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Contract formation, Offer vs invitation and 5 more
+title: Contract formation, Offer vs invitation and Acceptance
 unit: core-ideas-ii
 visuals: cmap:Contract formation ; Offer vs invitation ; Acceptance ; Consideration ; Capacity ; Misrepresentation ; Terms | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Contract formation, Offer vs invitation, Acceptance, Consideration, Capacity, Misrepresentation and Terms.
 
 Missing any element can defeat the contract. The customer makes the offer at checkout.
 

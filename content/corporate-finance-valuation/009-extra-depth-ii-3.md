@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Gordon growth, P/E and 6 more
+title: Gordon growth, P/E and EV
 unit: extra-depth-ii
 visuals: cmap:Gordon growth ; P/E ; EV ; EV/EBITDA ; Comps ; Precedent ; Control premium ; Synergies | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Gordon growth, P/E, EV, EV/EBITDA, Comps, Precedent, Control premium and Synergies.
 
 ## The basic idea
 

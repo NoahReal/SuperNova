@@ -1,10 +1,14 @@
 ---
 id: algorithms-data-structur-2
-title: Dynamic programming, Recursion and 6 more
+title: Dynamic programming, Recursion and P vs NP
 unit: algorithms-data-structur
 visuals: cmap:Dynamic programming ; Recursion ; P vs NP ; Array vs linked list ; Hash table ; Binary search ; Big O meaning ; Time vs space | links
 builds_on: algorithms-data-structur-1
 ---
+
+## Why it matters
+
+In this lesson: Dynamic programming, Recursion, P vs NP, Array vs linked list, Hash table, Binary search, Big O meaning and Time vs space.
 
 ## The basic idea
 

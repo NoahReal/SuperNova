@@ -1,10 +1,14 @@
 ---
 id: artists-6
-title: Piet Mondrian, Marcel Duchamp and 6 more
+title: Piet Mondrian, Marcel Duchamp and Salvador Dalí
 unit: artists
 visuals: cmap:Piet Mondrian ; Marcel Duchamp ; Salvador Dalí ; René Magritte ; Frida Kahlo ; Diego Rivera ; Georgia O'Keeffe ; Edward Hopper | map:Georgia | links
 builds_on: artists-5
 ---
+
+## Why it matters
+
+In this lesson: Piet Mondrian, Marcel Duchamp, Salvador Dalí, René Magritte, Frida Kahlo, Diego Rivera, Georgia O'Keeffe and Edward Hopper.
 
 ## The basic idea
 

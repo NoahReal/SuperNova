@@ -1,10 +1,14 @@
 ---
 id: historical-figures-2
-title: Pericles, Alexander the Great and 6 more
+title: Pericles, Alexander the Great and Ashoka
 unit: historical-figures
 visuals: cmap:Pericles ; Alexander the Great ; Ashoka ; Qin Shi Huang ; Hannibal ; Julius Caesar ; Augustus ; Jesus of Nazareth | map:Greece ; India ; China | links
 builds_on: historical-figures-1
 ---
+
+## Why it matters
+
+In this lesson: Pericles, Alexander the Great, Ashoka, Qin Shi Huang, Hannibal, Julius Caesar, Augustus and Jesus of Nazareth.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: space-exploration-2
-title: Voyager 1 and 2, Space Shuttle and 5 more
+title: Voyager 1 and 2, Space Shuttle and Canadarm
 unit: space-exploration
 visuals: cmap:Voyager 1 and 2 ; Space Shuttle ; Canadarm ; Marc Garneau ; Hubble Space Telescope ; International Space Station ; Mars rovers | links
 builds_on: space-exploration-1
 ---
+
+## Why it matters
+
+In this lesson: Voyager 1 and 2, Space Shuttle, Canadarm, Marc Garneau, Hubble Space Telescope, International Space Station and Mars rovers.
 
 ## The basic idea
 

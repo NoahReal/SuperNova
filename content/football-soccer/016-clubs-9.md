@@ -1,10 +1,14 @@
 ---
 id: clubs-9
-title: FC Copenhagen, Midtjylland and 17 more
+title: FC Copenhagen, Midtjylland and Brøndby
 unit: clubs
 visuals: cmap:FC Copenhagen ; Midtjylland ; Brøndby ; Young Boys ; Basel ; FC Zürich ; Sparta Prague ; Slavia Prague | map:Switzerland ; Denmark ; Czechia ; Sweden ; Russia ; Norway | links
 builds_on: clubs-8
 ---
+
+## Why it matters
+
+In this lesson: FC Copenhagen, Midtjylland, Brøndby, Young Boys, Basel, FC Zürich, Sparta Prague, Slavia Prague, Viktoria Plzeň, Zenit Saint Petersburg, Spartak Moscow, CSKA Moscow, Lokomotiv Moscow, FCSB (Steaua Bucharest), Dinamo Bucharest, Malmö FF, Djurgården, IFK Göteborg and Rosenborg.
 
 ## The basic idea
 

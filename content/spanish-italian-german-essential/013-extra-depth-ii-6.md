@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: Numbers Spanish, Numbers Italian and 4 more
+title: Numbers Spanish, Numbers Italian and Numbers German
 unit: extra-depth-ii
 visuals: cmap:Numbers Spanish ; Numbers Italian ; Numbers German ; Reflexive ; Romance ; Germanic | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Numbers Spanish, Numbers Italian, Numbers German, Reflexive, Romance and Germanic.
 
 ## The basic idea
 

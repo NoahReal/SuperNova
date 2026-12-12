@@ -1,10 +1,14 @@
 ---
 id: authors-2
-title: Walt Whitman, Edgar Allan Poe and 5 more
+title: Walt Whitman, Edgar Allan Poe and Oscar Wilde
 unit: authors
 visuals: cmap:Walt Whitman ; Edgar Allan Poe ; Oscar Wilde ; Arthur Conan Doyle ; Agatha Christie ; James Joyce ; Virginia Woolf | links
 builds_on: authors-1
 ---
+
+## Why it matters
+
+In this lesson: Walt Whitman, Edgar Allan Poe, Oscar Wilde, Arthur Conan Doyle, Agatha Christie, James Joyce and Virginia Woolf.
 
 ## The basic idea
 

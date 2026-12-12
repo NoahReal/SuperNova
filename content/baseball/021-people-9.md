@@ -1,10 +1,14 @@
 ---
 id: people-9
-title: Ichiro Suzuki, Sadaharu Oh and 6 more
+title: Ichiro Suzuki, Sadaharu Oh and Alex Rodriguez
 unit: people
 visuals: cmap:Ichiro Suzuki ; Sadaharu Oh ; Alex Rodriguez ; Miguel Cabrera ; Tony Gwynn ; Rickey Henderson ; Larry Walker ; Fergie Jenkins | map:Canada ; Japan | links
 builds_on: people-8
 ---
+
+## Why it matters
+
+In this lesson: Ichiro Suzuki, Sadaharu Oh, Alex Rodriguez, Miguel Cabrera, Tony Gwynn, Rickey Henderson, Larry Walker and Fergie Jenkins.
 
 ## The basic idea
 

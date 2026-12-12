@@ -1,10 +1,14 @@
 ---
 id: companies-brands-5
-title: Hudson's Bay Company, Loblaw and 8 more
+title: Hudson's Bay Company, Loblaw and Sobeys (Empire)
 unit: companies-brands
 visuals: cmap:Hudson's Bay Company ; Loblaw ; Sobeys (Empire) ; Tim Hortons ; Lululemon ; Canada Goose ; Couche-Tard ; Bombardier | map:Canada | links
 builds_on: companies-brands-4
 ---
+
+## Why it matters
+
+In this lesson: Hudson's Bay Company, Loblaw, Sobeys (Empire), Tim Hortons, Lululemon, Canada Goose, Couche-Tard, Bombardier, Irving Oil and Cavendish Farms.
 
 ## The basic idea
 

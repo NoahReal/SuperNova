@@ -1,11 +1,13 @@
 ---
 id: moral-vocabulary-1
-title: Autonomy, Beneficence and 5 more
+title: Autonomy, Beneficence and Non-maleficence
 unit: moral-vocabulary
 visuals: cmap:Autonomy ; Beneficence ; Non-maleficence ; Justice (biomedical) ; Virtue ; Vice ; Cardinal virtues | links
 ---
 
 ## Why it matters
+
+In this lesson: Autonomy, Beneficence, Non-maleficence, Justice (biomedical), Virtue, Vice and Cardinal virtues.
 
 How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
 

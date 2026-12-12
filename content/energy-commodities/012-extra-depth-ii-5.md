@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Speculators, Negative oil price and 4 more
+title: Speculators, Negative oil price and Renewable
 unit: extra-depth-ii
 visuals: cmap:Speculators ; Negative oil price ; Renewable ; EV demand ; Energy transition ; Carbon price | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Speculators, Negative oil price, Renewable, EV demand, Energy transition and Carbon price.
 
 ## The basic idea
 

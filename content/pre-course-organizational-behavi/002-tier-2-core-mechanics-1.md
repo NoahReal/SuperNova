@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Maslow vs Herzberg, Expectancy theory and 4 more
+title: Maslow vs Herzberg, Expectancy theory and Equity theory
 unit: tier-2-core-mechanics
 visuals: cmap:Maslow vs Herzberg ; Expectancy theory ; Equity theory ; Tuckman stages ; Groupthink ; Leadership styles | links
 ---
 
 ## Why it matters
+
+In this lesson: Maslow vs Herzberg, Expectancy theory, Equity theory, Tuckman stages, Groupthink and Leadership styles.
 
 Motivation theory comparison. Applied motivation questions.
 

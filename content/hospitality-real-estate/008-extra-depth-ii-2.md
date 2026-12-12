@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: OTA, Airbnb and 6 more
+title: OTA, Airbnb and Food cost
 unit: extra-depth-ii
 visuals: cmap:OTA ; Airbnb ; Food cost ; Prime cost ; Restaurant margin ; Table turn ; Menu engineering ; Tips | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: OTA, Airbnb, Food cost, Prime cost, Restaurant margin, Table turn, Menu engineering and Tips.
 
 ## The basic idea
 

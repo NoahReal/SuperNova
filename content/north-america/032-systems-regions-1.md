@@ -1,11 +1,13 @@
 ---
 id: systems-regions-1
-title: US federalism, Electoral College and 6 more
+title: US federalism, Electoral College and Great Lakes (deep dive)
 unit: systems-regions
 visuals: cmap:US federalism ; Electoral College ; Great Lakes (deep dive) ; Mississippi basin ; Rocky Mountains (deep dive) ; Silicon Valley (deep dive) ; Canadian provinces ; Quebec (deep dive) | map:Mexico ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: US federalism, Electoral College, Great Lakes (deep dive), Mississippi basin, Rocky Mountains (deep dive), Silicon Valley (deep dive), Canadian provinces and Quebec (deep dive).
 
 Canada, the United States, Mexico, Central America and the Caribbean. Learn the countries, provinces and states, major cities, then the physical geography: the Rockies, Canadian Shield, Great Lakes, Mississippi and coastlines.
 

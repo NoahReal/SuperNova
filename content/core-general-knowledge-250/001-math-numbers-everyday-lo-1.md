@@ -1,11 +1,13 @@
 ---
 id: math-numbers-everyday-lo-1
-title: Order of operations (PEMDAS /…, Percentages are reversible and 6 more
+title: Order of operations (PEMDAS /…, Percentages are reversible and Percentage change asymmetry
 unit: math-numbers-everyday-lo
 visuals: cmap:Order of operations (PEMDAS / BODMAS) ; Percentages are reversible ; Percentage change asymmetry ; Rule of 72 (core) ; Fractions, decimals, and percentages ; Mean vs. median ; Correlation ≠ causation ; Base rate fallacy (core) | links
 ---
 
 ## Why it matters
+
+In this lesson: Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Rule of 72 (core), Fractions, decimals, and percentages, Mean vs. median, Correlation ≠ causation and Base rate fallacy (core).
 
 A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
 

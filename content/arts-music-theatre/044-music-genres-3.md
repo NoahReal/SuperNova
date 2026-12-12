@@ -1,10 +1,14 @@
 ---
 id: music-genres-3
-title: Disco, Hip hop and 4 more
+title: Disco, Hip hop and Electronic / EDM
 unit: music-genres
 visuals: cmap:Disco ; Hip hop ; Electronic / EDM ; Grunge ; K-pop ; Reggaeton | links
 builds_on: music-genres-2
 ---
+
+## Why it matters
+
+In this lesson: Disco, Hip hop, Electronic / EDM, Grunge, K-pop and Reggaeton.
 
 ## The basic idea
 

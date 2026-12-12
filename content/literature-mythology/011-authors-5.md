@@ -1,10 +1,14 @@
 ---
 id: authors-5
-title: Leonard Cohen, Michael Ondaatje and 5 more
+title: Leonard Cohen, Michael Ondaatje and Robertson Davies
 unit: authors
 visuals: cmap:Leonard Cohen ; Michael Ondaatje ; Robertson Davies ; Mordecai Richler ; Farley Mowat ; Alistair MacLeod ; Ernest Buckler and Hugh MacLennan | map:Canada | links
 builds_on: authors-4
 ---
+
+## Why it matters
+
+In this lesson: Leonard Cohen, Michael Ondaatje, Robertson Davies, Mordecai Richler, Farley Mowat, Alistair MacLeod and Ernest Buckler and Hugh MacLennan.
 
 ## The basic idea
 

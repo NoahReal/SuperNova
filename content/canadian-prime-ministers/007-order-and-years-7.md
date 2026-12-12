@@ -1,10 +1,14 @@
 ---
 id: order-and-years-7
-title: After Macdonald, After Mackenzie and 6 more
+title: After Macdonald, After Mackenzie and After Abbott
 unit: order-and-years
 visuals: cmap:After Macdonald ; After Mackenzie ; After Abbott ; After Thompson ; After Bowell ; After Tupper ; After Laurier ; After Borden | links
 builds_on: order-and-years-6
 ---
+
+## Why it matters
+
+In this lesson: After Macdonald, After Mackenzie, After Abbott, After Thompson, After Bowell, After Tupper, After Laurier and After Borden.
 
 ## The basic idea
 

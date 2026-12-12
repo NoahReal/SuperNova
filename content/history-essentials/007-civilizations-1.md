@@ -1,11 +1,13 @@
 ---
 id: civilizations-1
-title: Sumer, Ancient Egypt and 5 more
+title: Sumer, Ancient Egypt and Indus Valley Civilization
 unit: civilizations
 visuals: cmap:Sumer ; Ancient Egypt ; Indus Valley Civilization ; Akkadian Empire ; Babylon ; Minoans ; Mycenaean Greece | map:Greece ; Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Sumer, Ancient Egypt, Indus Valley Civilization, Akkadian Empire, Babylon, Minoans and Mycenaean Greece.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

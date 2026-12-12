@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-14
-title: Gibraltar, Kaliningrad and 12 more
+title: Gibraltar, Kaliningrad and Zuiderzee and Dutch polders
 unit: nature-landmarks
 visuals: cmap:Gibraltar ; Kaliningrad ; Zuiderzee and Dutch polders ; Wadden Sea ; Cliffs of Moher ; Giant's Causeway ; White Cliffs of Dover ; Plitvice Lakes | map:Lithuania ; Ireland ; Poland ; France ; Spain | links
 builds_on: nature-landmarks-13
 ---
+
+## Why it matters
+
+In this lesson: Gibraltar, Kaliningrad, Zuiderzee and Dutch polders, Wadden Sea, Cliffs of Moher, Giant's Causeway, White Cliffs of Dover, Plitvice Lakes, Jungfrau-Aletsch, Vatnajökull, Geirangerfjord, Rock of Gibraltar, Mont-Saint-Michel and Pompeii.
 
 ## The basic idea
 

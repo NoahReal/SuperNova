@@ -1,10 +1,14 @@
 ---
 id: military-history-2
-title: Blitzkrieg, Battle of Britain and 6 more
+title: Blitzkrieg, Battle of Britain and Battle of Stalingrad
 unit: military-history
 visuals: cmap:Blitzkrieg ; Battle of Britain ; Battle of Stalingrad ; Battle of Midway ; D-Day (Operation Overlord) ; Battle of the Atlantic ; Vimy Ridge ; Battle of the Somme | map:Canada | links
 builds_on: military-history-1
 ---
+
+## Why it matters
+
+In this lesson: Blitzkrieg, Battle of Britain, Battle of Stalingrad, Battle of Midway, D-Day (Operation Overlord), Battle of the Atlantic, Vimy Ridge and Battle of the Somme.
 
 ## The basic idea
 

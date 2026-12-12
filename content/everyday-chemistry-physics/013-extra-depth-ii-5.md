@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Friction, Inertia and 4 more
+title: Friction, Inertia and Momentum
 unit: extra-depth-ii
 visuals: cmap:Friction ; Inertia ; Momentum ; Seatbelt ; Levers ; Pulley | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Friction, Inertia, Momentum, Seatbelt, Levers and Pulley.
 
 ## The basic idea
 

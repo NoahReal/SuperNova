@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Real options, Sensitivity and 5 more
+title: Real options, Sensitivity and Hurdle rate
 unit: extra-depth-ii
 visuals: cmap:Real options ; Sensitivity ; Hurdle rate ; Agency problem ; Poison pill ; LBO ; Hedging | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Real options, Sensitivity, Hurdle rate, Agency problem, Poison pill, LBO and Hedging.
 
 ## The basic idea
 

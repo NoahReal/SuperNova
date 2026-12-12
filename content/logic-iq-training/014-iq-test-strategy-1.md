@@ -1,11 +1,13 @@
 ---
 id: iq-test-strategy-1
-title: First check, Second check and 5 more
+title: First check, Second check and Interleaving
 unit: iq-test-strategy
 visuals: cmap:First check ; Second check ; Interleaving ; Time management ; Elimination ; Working memory ; Check answers | links
 ---
 
 ## Why it matters
+
+In this lesson: First check, Second check, Interleaving, Time management, Elimination, Working memory and Check answers.
 
 Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
 

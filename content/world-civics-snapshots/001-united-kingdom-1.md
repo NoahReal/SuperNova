@@ -1,11 +1,13 @@
 ---
 id: united-kingdom-1
-title: UK head of state, UK Parliament and 6 more
+title: UK head of state, UK Parliament and UK voting system
 unit: united-kingdom
 visuals: cmap:UK head of state ; UK Parliament ; UK voting system ; UK PM selection ; Devolution ; Unwritten constitution ; Parliamentary sovereignty ; UK Supreme Court | map:Ireland ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: UK head of state, UK Parliament, UK voting system, UK PM selection, Devolution, Unwritten constitution, Parliamentary sovereignty and UK Supreme Court.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

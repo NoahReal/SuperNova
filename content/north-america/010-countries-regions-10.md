@@ -1,10 +1,14 @@
 ---
 id: countries-regions-10
-title: South Carolina, South Dakota and 6 more
+title: South Carolina, South Dakota and Tennessee
 unit: countries-regions
 visuals: cmap:South Carolina ; South Dakota ; Tennessee ; Texas ; Utah ; Vermont ; Virginia ; Washington | links
 builds_on: countries-regions-9
 ---
+
+## Why it matters
+
+In this lesson: South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia and Washington.
 
 ## The basic idea
 

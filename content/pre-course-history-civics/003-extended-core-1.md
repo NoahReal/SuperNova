@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Primary source, Secondary source and 6 more
+title: Primary source, Secondary source and Causation
 unit: extended-core
 visuals: cmap:Primary source ; Secondary source ; Causation ; Bias ; Chronology ; Ancient Egypt ; Mesopotamia ; Greece | map:Greece ; Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Primary source, Secondary source, Causation, Bias, Chronology, Ancient Egypt, Mesopotamia and Greece.
 
 Historians build arguments from them. It gives analysis and context.
 

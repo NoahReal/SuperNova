@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-racing-2
-title: Rally racing, Karting and 5 more
+title: Rally racing, Karting and Safety innovations
 unit: deep-dive-more-racing
 visuals: cmap:Rally racing ; Karting ; Safety innovations ; Budget cap ; Constructors' championship ; Ayrton Senna ; Lewis Hamilton | links
 builds_on: deep-dive-more-racing-1
 ---
+
+## Why it matters
+
+In this lesson: Rally racing, Karting, Safety innovations, Budget cap, Constructors' championship, Ayrton Senna and Lewis Hamilton.
 
 ## The basic idea
 

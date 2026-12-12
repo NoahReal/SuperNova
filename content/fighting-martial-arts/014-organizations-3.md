@@ -1,10 +1,14 @@
 ---
 id: organizations-3
-title: K-1, ADCC and 4 more
+title: K-1, ADCC and IBJJF
 unit: organizations
 visuals: cmap:K-1 ; ADCC ; IBJJF ; International Judo Federation ; World Taekwondo ; WWE | links
 builds_on: organizations-2
 ---
+
+## Why it matters
+
+In this lesson: K-1, ADCC, IBJJF, International Judo Federation, World Taekwondo and WWE.
 
 ## The basic idea
 

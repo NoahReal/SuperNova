@@ -1,10 +1,14 @@
 ---
 id: world-landmarks-5
-title: Château Frontenac, Province House and 5 more
+title: Château Frontenac, Province House and Confederation Bridge
 unit: world-landmarks
 visuals: cmap:Château Frontenac ; Province House ; Confederation Bridge ; Peggy's Cove Lighthouse ; Halifax Citadel ; L'Anse aux Meadows ; Fortress of Louisbourg | map:Canada | links
 builds_on: world-landmarks-4
 ---
+
+## Why it matters
+
+In this lesson: Château Frontenac, Province House, Confederation Bridge, Peggy's Cove Lighthouse, Halifax Citadel, L'Anse aux Meadows and Fortress of Louisbourg.
 
 ## The basic idea
 

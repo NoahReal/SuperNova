@@ -1,10 +1,14 @@
 ---
 id: pronunciation-stress-2
-title: Genre, Hierarchy and 5 more
+title: Genre, Hierarchy and Epitome
 unit: pronunciation-stress
 visuals: cmap:Genre ; Hierarchy ; Epitome ; Mischievous ; Nuclear ; Segue ; Quinoa | links
 builds_on: pronunciation-stress-1
 ---
+
+## Why it matters
+
+In this lesson: Genre, Hierarchy, Epitome, Mischievous, Nuclear, Segue and Quinoa.
 
 ## The basic idea
 

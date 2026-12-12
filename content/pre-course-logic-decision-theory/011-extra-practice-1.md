@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Valid vs sound, Modus ponens and 3 more
+title: Valid vs sound, Modus ponens and Ad hominem
 unit: extra-practice
 visuals: cmap:Valid vs sound ; Modus ponens ; Ad hominem ; Expected value ; Decision tree | links
 ---
 
 ## Why it matters
+
+In this lesson: Valid vs sound, Modus ponens, Ad hominem, Expected value and Decision tree.
 
 Argument evaluation. Basic inference.
 

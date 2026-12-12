@@ -1,10 +1,14 @@
 ---
 id: cognitive-biases-5
-title: Curse of knowledge, Choice-supportive bias and 6 more
+title: Curse of knowledge, Choice-supportive bias and Zero-risk bias
 unit: cognitive-biases
 visuals: cmap:Curse of knowledge ; Choice-supportive bias ; Zero-risk bias ; Peak-end rule ; Mere-exposure effect ; Conjunction fallacy ; Affect heuristic ; IKEA effect | links
 builds_on: cognitive-biases-4
 ---
+
+## Why it matters
+
+In this lesson: Curse of knowledge, Choice-supportive bias, Zero-risk bias, Peak-end rule, Mere-exposure effect, Conjunction fallacy, Affect heuristic and IKEA effect.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: debate-formats-and-terms-3
-title: Flow, Contention and 6 more
+title: Flow, Contention and Warrant
 unit: debate-formats-and-terms
 visuals: cmap:Flow ; Contention ; Warrant ; Impact ; Link ; Weighing ; Clash ; Framework | links
 builds_on: debate-formats-and-terms-2
 ---
+
+## Why it matters
+
+In this lesson: Flow, Contention, Warrant, Impact, Link, Weighing, Clash and Framework.
 
 ## The basic idea
 

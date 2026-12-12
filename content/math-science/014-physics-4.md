@@ -1,10 +1,14 @@
 ---
 id: physics-4
-title: Atom structure, Nuclear fission and 6 more
+title: Atom structure, Nuclear fission and Nuclear fusion
 unit: physics
 visuals: cmap:Atom structure ; Nuclear fission ; Nuclear fusion ; Radioactivity ; Big Bang ; Black holes ; Dark matter and dark energy ; Absolute zero | links
 builds_on: physics-3
 ---
+
+## Why it matters
+
+In this lesson: Atom structure, Nuclear fission, Nuclear fusion, Radioactivity, Big Bang, Black holes, Dark matter and dark energy and Absolute zero.
 
 ## The basic idea
 

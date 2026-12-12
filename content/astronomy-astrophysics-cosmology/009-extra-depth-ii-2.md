@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Dark energy, Main sequence and 6 more
+title: Dark energy, Main sequence and Stellar lifespan
 unit: extra-depth-ii
 visuals: cmap:Dark energy ; Main sequence ; Stellar lifespan ; Red giant ; White dwarf ; Supernova ; Neutron star ; Black hole | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Dark energy, Main sequence, Stellar lifespan, Red giant, White dwarf, Supernova, Neutron star and Black hole.
 
 ## The basic idea
 

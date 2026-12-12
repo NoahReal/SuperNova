@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Capital structure, Modigliani Miller and 6 more
+title: Capital structure, Modigliani Miller and Leverage
 unit: extra-depth-ii
 visuals: cmap:Capital structure ; Modigliani Miller ; Leverage ; Trade-off theory ; Pecking order ; Free cash flow ; DCF ; Terminal value | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Capital structure, Modigliani Miller, Leverage, Trade-off theory, Pecking order, Free cash flow, DCF and Terminal value.
 
 ## The basic idea
 

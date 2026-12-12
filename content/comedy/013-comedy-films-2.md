@@ -1,10 +1,14 @@
 ---
 id: comedy-films-2
-title: Ghostbusters, Ferris Bueller's Day Off and 4 more
+title: Ghostbusters, Ferris Bueller's Day Off and Groundhog Day
 unit: comedy-films
 visuals: cmap:Ghostbusters ; Ferris Bueller's Day Off ; Groundhog Day ; Dumb and Dumber ; The Big Lebowski ; Anchorman | links
 builds_on: comedy-films-1
 ---
+
+## Why it matters
+
+In this lesson: Ghostbusters, Ferris Bueller's Day Off, Groundhog Day, Dumb and Dumber, The Big Lebowski and Anchorman.
 
 ## The basic idea
 

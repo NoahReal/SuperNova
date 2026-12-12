@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Tsunami, Mid-ocean ridge and 7 more
+title: Tsunami, Mid-ocean ridge and Subduction
 unit: extended-core
 visuals: cmap:Tsunami ; Mid-ocean ridge ; Subduction ; Mass extinction ; Evolution timeline ; Dinosaurs ; Solar wind ; Aurora | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Tsunami, Mid-ocean ridge, Subduction, Mass extinction, Evolution timeline, Dinosaurs, Solar wind, Aurora and Magnetic field.
 
 Waves grow as they approach shore. It drives seafloor spreading.
 

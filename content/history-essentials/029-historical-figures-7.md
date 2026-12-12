@@ -1,10 +1,14 @@
 ---
 id: historical-figures-7
-title: Abraham Lincoln, Harriet Tubman and 6 more
+title: Abraham Lincoln, Harriet Tubman and Frederick Douglass
 unit: historical-figures
 visuals: cmap:Abraham Lincoln ; Harriet Tubman ; Frederick Douglass ; Karl Marx ; Otto von Bismarck ; John A. Macdonald ; George-Étienne Cartier ; Louis Riel | map:Germany ; Canada | links
 builds_on: historical-figures-6
 ---
+
+## Why it matters
+
+In this lesson: Abraham Lincoln, Harriet Tubman, Frederick Douglass, Karl Marx, Otto von Bismarck, John A. Macdonald, George-Étienne Cartier and Louis Riel.
 
 ## The basic idea
 

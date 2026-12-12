@@ -1,11 +1,13 @@
 ---
 id: collocations-word-partne-1
-title: Make a decision, Do homework and 6 more
+title: Make a decision, Do homework and Heavy rain
 unit: collocations-word-partne
 visuals: cmap:Make a decision ; Do homework ; Heavy rain ; Take a risk ; Pay attention ; Reach a consensus ; Draw a conclusion ; Raise awareness | links
 ---
 
 ## Why it matters
+
+In this lesson: Make a decision, Do homework, Heavy rain, Take a risk, Pay attention, Reach a consensus, Draw a conclusion and Raise awareness.
 
 The small choices that mark a C2 speaker: the right word partner, the right near-synonym, and grammar that is precise rather than merely correct.
 

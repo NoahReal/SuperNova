@@ -1,10 +1,14 @@
 ---
 id: applied-ethics-3
-title: Torture, Free speech limits and 5 more
+title: Torture, Free speech limits and Climate justice
 unit: applied-ethics
 visuals: cmap:Torture ; Free speech limits ; Climate justice ; Organ markets ; Surrogacy ; Drug decriminalization ; Affirmative action | links
 builds_on: applied-ethics-2
 ---
+
+## Why it matters
+
+In this lesson: Torture, Free speech limits, Climate justice, Organ markets, Surrogacy, Drug decriminalization and Affirmative action.
 
 ## The basic idea
 

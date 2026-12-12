@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Great Barrier Reef, Uluru and 6 more
+title: Great Barrier Reef, Uluru and Mekong
 unit: extra-depth
 visuals: cmap:Great Barrier Reef ; Uluru ; Mekong ; Ganges ; Yangtze ; Gobi ; Strait of Malacca ; Strait of Hormuz | map:Bangladesh ; Australia ; Mongolia ; India ; China | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Great Barrier Reef, Uluru, Mekong, Ganges, Yangtze, Gobi, Strait of Malacca and Strait of Hormuz.
 
 ## The basic idea
 

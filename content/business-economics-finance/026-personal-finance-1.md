@@ -1,11 +1,13 @@
 ---
 id: personal-finance-1
-title: Budgeting, Emergency fund and 5 more
+title: Budgeting, Emergency fund and Pay yourself first
 unit: personal-finance
 visuals: cmap:Budgeting ; Emergency fund ; Pay yourself first ; Compound growth ; Inflation ; TFSA ; RRSP | links
 ---
 
 ## Why it matters
+
+In this lesson: Budgeting, Emergency fund, Pay yourself first, Compound growth, Inflation, TFSA and RRSP.
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

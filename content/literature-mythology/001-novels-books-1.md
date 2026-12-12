@@ -1,11 +1,13 @@
 ---
 id: novels-books-1
-title: The Epic of Gilgamesh, The Iliad and 6 more
+title: The Epic of Gilgamesh, The Iliad and The Odyssey
 unit: novels-books
 visuals: cmap:The Epic of Gilgamesh ; The Iliad ; The Odyssey ; The Aeneid ; The Tale of Genji ; The Divine Comedy ; The Canterbury Tales ; Don Quixote | links
 ---
 
 ## Why it matters
+
+In this lesson: The Epic of Gilgamesh, The Iliad, The Odyssey, The Aeneid, The Tale of Genji, The Divine Comedy, The Canterbury Tales and Don Quixote.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

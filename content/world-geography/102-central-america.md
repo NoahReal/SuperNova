@@ -7,59 +7,27 @@ visuals: flags:ni=Nicaragua;hn=Honduras;gt=Guatemala;pa=Panama;cr=Costa Rica;bz=
 
 ## Why it matters
 
-Central America has 7 countries. This lesson covers all 7: Nicaragua, Honduras, Guatemala, Panama, Costa Rica, Belize and El Salvador. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Central America: 7 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Nicaragua. Capital: Managua. Largest Central American country, with Lake Nicaragua.
+Nicaragua: Capital Managua · 96th largest country · Spanish · Nicaraguan córdoba · borders Costa Rica and Honduras. Largest Central American country, with Lake Nicaragua.
 
-Honduras. Capital: Tegucigalpa. Blue, white and blue stripes with five blue stars.
+Honduras: Capital Tegucigalpa · 101st largest country · Spanish · Honduran lempira · borders Guatemala, El Salvador and Nicaragua.
 
-Guatemala. Capital: Guatemala City. Light blue, white and light blue stripes with a quetzal bird.
+Guatemala: Capital Guatemala City · 105th largest country · Spanish · Guatemalan quetzal · borders Belize, El Salvador, Honduras and Mexico.
 
-Panama. Capital: Panama City. Home of the Panama Canal joining two oceans.
+Panama: Capital Panama City · 116th largest country · Spanish · Panamanian balboa · borders Colombia and Costa Rica. Home of the Panama Canal joining two oceans.
 
-Costa Rica. Capital: San José. Abolished its army in 1948; famous for biodiversity.
+Costa Rica: Capital San José · 126th largest country · Spanish · Costa Rican colón · borders Nicaragua and Panama. Abolished its army in 1948; famous for biodiversity.
 
-Belize. Capital: Belmopan. Only English-official country in Central America, with the Great Blue Hole.
+Belize: Capital Belmopan · 148th largest country · Belizean Creole and English · Belize dollar · borders Guatemala and Mexico. Only English-official country in Central America, with the Great Blue Hole.
 
-El Salvador. Capital: San Salvador. Smallest Central American country; first to make Bitcoin legal tender (2021).
-
-## How it works
-
-Nicaragua borders Costa Rica and Honduras.
-
-Honduras borders Guatemala, El Salvador and Nicaragua.
-
-Guatemala borders Belize, El Salvador, Honduras and Mexico.
-
-Panama borders Colombia and Costa Rica.
-
-Costa Rica borders Nicaragua and Panama.
-
-Belize borders Guatemala and Mexico.
-
-El Salvador borders Guatemala and Honduras.
-
-## Going deeper
-
-Nicaragua: 130,373 km², the 96th largest of the world's 197 countries. Main language: Spanish. Currency: Nicaraguan córdoba.
-
-Honduras: 112,492 km², the 101st largest of the world's 197 countries. Main language: Spanish. Currency: Honduran lempira.
-
-Guatemala: 108,889 km², the 105th largest of the world's 197 countries. Main language: Spanish. Currency: Guatemalan quetzal.
-
-Panama: 75,417 km², the 116th largest of the world's 197 countries. Main language: Spanish. Currency: Panamanian balboa and United States dollar.
-
-Costa Rica: 51,100 km², the 126th largest of the world's 197 countries. Main language: Spanish. Currency: Costa Rican colón.
-
-Belize: 22,966 km², the 148th largest of the world's 197 countries. Main languages: Belizean Creole, English and Spanish. Currency: Belize dollar.
-
-El Salvador: 21,041 km², the 149th largest of the world's 197 countries. Main language: Spanish. Currency: United States dollar.
+El Salvador: Capital San Salvador · 149th largest country · Spanish · United States dollar · borders Guatemala and Honduras. Smallest Central American country; first to make Bitcoin legal tender (2021).
 
 ## In context
 
-Biggest to smallest: Nicaragua, Honduras, Guatemala, Panama, Costa Rica, Belize and El Salvador. Central America is part of the Americas; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Nicaragua, Honduras, Guatemala, Panama, Costa Rica, Belize and El Salvador.
 
 ## Questions
 

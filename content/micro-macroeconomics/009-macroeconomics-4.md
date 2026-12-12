@@ -1,10 +1,14 @@
 ---
 id: macroeconomics-4
-title: Central bank tools, Money creation and 6 more
+title: Central bank tools, Money creation and Interest rates and bonds
 unit: macroeconomics
 visuals: cmap:Central bank tools ; Money creation ; Interest rates and bonds ; Phillips curve ; Stagflation ; Exchange rates ; Balance of payments ; Budget deficit vs debt | links
 builds_on: macroeconomics-3
 ---
+
+## Why it matters
+
+In this lesson: Central bank tools, Money creation, Interest rates and bonds, Phillips curve, Stagflation, Exchange rates, Balance of payments and Budget deficit vs debt.
 
 ## The basic idea
 

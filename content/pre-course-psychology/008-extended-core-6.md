@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Coping, Development and 6 more
+title: Coping, Development and Attachment
 unit: extended-core
 visuals: cmap:Coping ; Development ; Attachment ; Adolescence ; Personality ; Nature and nurture ; Social influence ; Obedience | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Coping, Development, Attachment, Adolescence, Personality, Nature and nurture, Social influence and Obedience.
 
 It suits controllable situations. It shaped education.
 

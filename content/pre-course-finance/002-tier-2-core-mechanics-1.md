@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: NPV rule, IRR and 4 more
+title: NPV rule, IRR and WACC
 unit: tier-2-core-mechanics
 visuals: cmap:NPV rule ; IRR ; WACC ; Diversification ; CAPM ; Perpetuity | links
 ---
 
 ## Why it matters
+
+In this lesson: NPV rule, IRR, WACC, Diversification, CAPM and Perpetuity.
 
 NPV is the central capital budgeting decision rule. IRR versus NPV conflicts are standard exam points.
 

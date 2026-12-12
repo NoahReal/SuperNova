@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: DNA, Base pairing and 6 more
+title: DNA, Base pairing and RNA
 unit: extra-depth-ii
 visuals: cmap:DNA ; Base pairing ; RNA ; Central dogma ; Transcription ; Translation ; Codon ; Start codon | links
 ---
 
 ## Why it matters
+
+In this lesson: DNA, Base pairing, RNA, Central dogma, Transcription, Translation, Codon and Start codon.
 
 From DNA to proteins to heredity to how your body recognizes and fights invaders.
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-wellness-1
-title: Macronutrients, Protein quality and 6 more
+title: Macronutrients, Protein quality and Fibre
 unit: deep-dive-more-wellness
 visuals: cmap:Macronutrients ; Protein quality ; Fibre ; Glycemic index ; Vitamin D ; Hydration ; Caloric balance ; Aerobic vs anaerobic | links
 ---
 
 ## Why it matters
+
+In this lesson: Macronutrients, Protein quality, Fibre, Glycemic index, Vitamin D, Hydration, Caloric balance and Aerobic vs anaerobic.
 
 What science says about food, training and sleep for a healthy body.
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-cities-2
-title: Heat island, Stormwater and 4 more
+title: Heat island, Stormwater and Mixed-use
 unit: deep-dive-more-cities
 visuals: cmap:Heat island ; Stormwater ; Mixed-use ; 15-minute city ; Affordable housing ; Rent control | links
 builds_on: deep-dive-more-cities-1
 ---
+
+## Why it matters
+
+In this lesson: Heat island, Stormwater, Mixed-use, 15-minute city, Affordable housing and Rent control.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Watergate, Electoral College and 5 more
+title: Watergate, Electoral College and Checks and balances
 unit: extra-depth-ii
 visuals: cmap:Watergate ; Electoral College ; Checks and balances ; Veto ; Senate ; House ; Supreme Court | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Watergate, Electoral College, Checks and balances, Veto, Senate, House and Supreme Court.
 
 ## The basic idea
 

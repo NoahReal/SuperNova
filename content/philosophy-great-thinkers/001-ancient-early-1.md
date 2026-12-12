@@ -1,11 +1,13 @@
 ---
 id: ancient-early-1
-title: Socratic method, Plato's cave and 6 more
+title: Socratic method, Plato's cave and Forms
 unit: ancient-early
 visuals: cmap:Socratic method ; Plato's cave ; Forms ; Aristotle's virtue ethics ; Eudaimonia ; Stoicism ; Epicureanism ; Skepticism | links
 ---
 
 ## Why it matters
+
+In this lesson: Socratic method, Plato's cave, Forms, Aristotle's virtue ethics, Eudaimonia, Stoicism, Epicureanism and Skepticism.
 
 The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
 

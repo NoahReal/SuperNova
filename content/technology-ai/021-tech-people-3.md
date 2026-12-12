@@ -1,10 +1,14 @@
 ---
 id: tech-people-3
-title: Mark Zuckerberg, Elon Musk and 6 more
+title: Mark Zuckerberg, Elon Musk and Jensen Huang
 unit: tech-people
 visuals: cmap:Mark Zuckerberg ; Elon Musk ; Jensen Huang ; Sam Altman ; Dario Amodei ; Demis Hassabis ; Geoffrey Hinton ; Yoshua Bengio | links
 builds_on: tech-people-2
 ---
+
+## Why it matters
+
+In this lesson: Mark Zuckerberg, Elon Musk, Jensen Huang, Sam Altman, Dario Amodei, Demis Hassabis, Geoffrey Hinton and Yoshua Bengio.
 
 ## The basic idea
 

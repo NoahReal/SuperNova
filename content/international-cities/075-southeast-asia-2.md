@@ -1,10 +1,14 @@
 ---
 id: southeast-asia-2
-title: Hanoi, Ho Chi Minh City and 2 more
+title: Hanoi, Ho Chi Minh City and Hoi An
 unit: southeast-asia
 visuals: cmap:Hanoi ; Ho Chi Minh City ; Hoi An ; Hue | map:Vietnam | links
 builds_on: southeast-asia-1
 ---
+
+## Why it matters
+
+In this lesson: Hanoi, Ho Chi Minh City, Hoi An and Hue.
 
 ## The basic idea
 

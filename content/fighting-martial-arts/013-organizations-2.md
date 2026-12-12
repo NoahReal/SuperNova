@@ -1,10 +1,14 @@
 ---
 id: organizations-2
-title: WBA (World Boxing Association), IBF (International Boxing… and 4 more
+title: WBA (World Boxing Association), IBF (International Boxing… and WBO (World Boxing Organization)
 unit: organizations
 visuals: cmap:WBA (World Boxing Association) ; IBF (International Boxing Federation) ; WBO (World Boxing Organization) ; The Ring magazine ; World Boxing ; Glory | links
 builds_on: organizations-1
 ---
+
+## Why it matters
+
+In this lesson: WBA (World Boxing Association), IBF (International Boxing Federation), WBO (World Boxing Organization), The Ring magazine, World Boxing and Glory.
 
 ## The basic idea
 

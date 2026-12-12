@@ -1,11 +1,13 @@
 ---
 id: solar-system-1
-title: Sun, Mercury and 5 more
+title: Sun, Mercury and Venus
 unit: solar-system
 visuals: cmap:Sun ; Mercury ; Venus ; Earth ; Moon ; Mars ; Asteroid belt | links
 ---
 
 ## Why it matters
+
+In this lesson: Sun, Mercury, Venus, Earth, Moon, Mars and Asteroid belt.
 
 The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
 

@@ -1,11 +1,13 @@
 ---
 id: entertainment-business-1
-title: Windowing, Blockbuster math and 3 more
+title: Windowing, Blockbuster math and Streaming economics
 unit: entertainment-business
 visuals: cmap:Windowing ; Blockbuster math ; Streaming economics ; Music royalties ; Franchise IP | links
 ---
 
 ## Why it matters
+
+In this lesson: Windowing, Blockbuster math, Streaming economics, Music royalties and Franchise IP.
 
 How leagues, broadcasters, studios and streamers actually make and move money.
 

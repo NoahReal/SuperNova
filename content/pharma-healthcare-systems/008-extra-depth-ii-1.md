@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Drug development, Phases and 6 more
+title: Drug development, Phases and FDA
 unit: extra-depth-ii
 visuals: cmap:Drug development ; Phases ; FDA ; Health Canada ; Generic ; Patent cliff ; Biologics ; Biosimilar | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Drug development, Phases, FDA, Health Canada, Generic, Patent cliff, Biologics and Biosimilar.
 
 Why drugs cost so much, who pays for care, and how healthcare systems differ.
 

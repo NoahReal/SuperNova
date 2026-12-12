@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: Commonwealth, ASEAN and 5 more
+title: Commonwealth, ASEAN and African Union
 unit: extra-depth
 visuals: cmap:Commonwealth ; ASEAN ; African Union ; OPEC ; Federal vs unitary ; Electoral systems ; Corruption | map:New Zealand ; Germany | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: Commonwealth, ASEAN, African Union, OPEC, Federal vs unitary, Electoral systems and Corruption.
 
 ## The basic idea
 

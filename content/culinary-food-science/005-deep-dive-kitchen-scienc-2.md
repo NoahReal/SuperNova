@@ -1,10 +1,14 @@
 ---
 id: deep-dive-kitchen-scienc-2
-title: Gluten development, Baking powder vs soda and 5 more
+title: Gluten development, Baking powder vs soda and Cooking oils smoke points
 unit: deep-dive-kitchen-scienc
 visuals: cmap:Gluten development ; Baking powder vs soda ; Cooking oils smoke points ; Dry vs moist heat ; Carryover cooking ; Brining ; Knife care | links
 builds_on: deep-dive-kitchen-scienc-1
 ---
+
+## Why it matters
+
+In this lesson: Gluten development, Baking powder vs soda, Cooking oils smoke points, Dry vs moist heat, Carryover cooking, Brining and Knife care.
 
 ## The basic idea
 

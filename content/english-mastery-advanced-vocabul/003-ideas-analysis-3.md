@@ -1,10 +1,14 @@
 ---
 id: ideas-analysis-3
-title: Ostensible, Innocuous and 5 more
+title: Ostensible, Innocuous and Conducive
 unit: ideas-analysis
 visuals: cmap:Ostensible ; Innocuous ; Conducive ; Exacerbate ; Mitigate ; Ameliorate ; Obfuscate | links
 builds_on: ideas-analysis-2
 ---
+
+## Why it matters
+
+In this lesson: Ostensible, Innocuous, Conducive, Exacerbate, Mitigate, Ameliorate and Obfuscate.
 
 ## The basic idea
 

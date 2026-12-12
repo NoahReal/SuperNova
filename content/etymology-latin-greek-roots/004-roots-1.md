@@ -1,11 +1,13 @@
 ---
 id: roots-1
-title: Root spec/spect, Root dict and 6 more
+title: Root spec/spect, Root dict and Root scrib/script
 unit: roots
 visuals: cmap:Root spec/spect ; Root dict ; Root scrib/script ; Root port ; Root tele and graph ; Root bio and logy ; Root anthrop and phil ; Root chrono | links
 ---
 
 ## Why it matters
+
+In this lesson: Root spec/spect, Root dict, Root scrib/script, Root port, Root tele and graph, Root bio and logy, Root anthrop and phil and Root chrono.
 
 Decode thousands of English words by learning the Latin and Greek pieces they are built from.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: tele, micro and 6 more
+title: tele, micro and macro
 unit: extra-depth-ii
 visuals: cmap:tele ; micro ; macro ; anthrop ; chron ; ped ; ped Greek ; spect | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: tele, micro, macro, anthrop, chron, ped, ped Greek and spect.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: best-picture-winners-2
-title: The Silence of the Lambs, Schindler's List and 6 more
+title: The Silence of the Lambs, Schindler's List and Forrest Gump
 unit: best-picture-winners
 visuals: cmap:The Silence of the Lambs ; Schindler's List ; Forrest Gump ; Titanic ; American Beauty ; Gladiator ; A Beautiful Mind ; Chicago | links
 builds_on: best-picture-winners-1
 ---
+
+## Why it matters
+
+In this lesson: The Silence of the Lambs, Schindler's List, Forrest Gump, Titanic, American Beauty, Gladiator, A Beautiful Mind and Chicago.
 
 ## The basic idea
 

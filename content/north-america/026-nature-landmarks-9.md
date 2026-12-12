@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-9
-title: Athabasca River, Peace River and 12 more
+title: Athabasca River, Peace River and Niagara River
 unit: nature-landmarks
 visuals: cmap:Athabasca River ; Peace River ; Niagara River ; Lake Michigan ; Lake Huron ; Lake Erie ; Lake Ontario ; Great Slave Lake | map:Nicaragua | links
 builds_on: nature-landmarks-8
 ---
+
+## Why it matters
+
+In this lesson: Athabasca River, Peace River, Niagara River, Lake Michigan, Lake Huron, Lake Erie, Lake Ontario, Great Slave Lake, Lake Athabasca, Lake Champlain, Lake Tahoe, Great Salt Lake, Lake Nicaragua and Crater Lake.
 
 ## The basic idea
 

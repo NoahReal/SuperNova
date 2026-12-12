@@ -1,10 +1,14 @@
 ---
 id: great-works-of-philosoph-3
-title: An Essay Concerning Human…, A Treatise of Human Nature and 5 more
+title: An Essay Concerning Human…, A Treatise of Human Nature and The Social Contract
 unit: great-works-of-philosoph
 visuals: cmap:An Essay Concerning Human Understanding ; A Treatise of Human Nature ; The Social Contract ; Candide ; Critique of Pure Reason ; Groundwork of the Metaphysics of Morals ; The Wealth of Nations | links
 builds_on: great-works-of-philosoph-2
 ---
+
+## Why it matters
+
+In this lesson: An Essay Concerning Human Understanding, A Treatise of Human Nature, The Social Contract, Candide, Critique of Pure Reason, Groundwork of the Metaphysics of Morals and The Wealth of Nations.
 
 ## The basic idea
 

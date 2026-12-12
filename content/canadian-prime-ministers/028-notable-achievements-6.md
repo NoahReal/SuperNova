@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-6
-title: R. B. Bennett: Bank of Canada, R. B. Bennett: CBC precursor and 6 more
+title: R. B. Bennett: Bank of Canada, R. B. Bennett: CBC precursor and R. B. Bennett: Canadian Wheat…
 unit: notable-achievements
 visuals: cmap:R. B. Bennett: Bank of Canada ; R. B. Bennett: CBC precursor ; R. B. Bennett: Canadian Wheat Board ; R. B. Bennett: Bennett New Deal ; R. B. Bennett: signature legacy ; Louis St. Laurent: Newfoundland joins ; Louis St. Laurent: NATO ; Louis St. Laurent: Trans-Canada Highway | map:Canada | links
 builds_on: notable-achievements-5
 ---
+
+## Why it matters
+
+In this lesson: R. B. Bennett: Bank of Canada, R. B. Bennett: CBC precursor, R. B. Bennett: Canadian Wheat Board, R. B. Bennett: Bennett New Deal, R. B. Bennett: signature legacy, Louis St. Laurent: Newfoundland joins, Louis St. Laurent: NATO and Louis St. Laurent: Trans-Canada Highway.
 
 ## The basic idea
 

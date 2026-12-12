@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Compass rose, Legend and 6 more
+title: Compass rose, Legend and Contour lines
 unit: extended-core
 visuals: cmap:Compass rose ; Legend ; Contour lines ; Thematic map ; Choropleth ; GIS ; GPS ; Time zones | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Compass rose, Legend, Contour lines, Thematic map, Choropleth, GIS, GPS and Time zones.
 
 It orients the reader. It lets you read the map.
 

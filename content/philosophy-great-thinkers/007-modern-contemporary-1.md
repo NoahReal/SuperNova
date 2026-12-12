@@ -1,11 +1,13 @@
 ---
 id: modern-contemporary-1
-title: Existentialism, Absurdism and 5 more
+title: Existentialism, Absurdism and Nietzsche
 unit: modern-contemporary
 visuals: cmap:Existentialism ; Absurdism ; Nietzsche ; Pragmatism ; Veil of ignorance ; Trolley problem ; Turing test | links
 ---
 
 ## Why it matters
+
+In this lesson: Existentialism, Absurdism, Nietzsche, Pragmatism, Veil of ignorance, Trolley problem and Turing test.
 
 The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
 

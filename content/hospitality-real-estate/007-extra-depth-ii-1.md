@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: RevPAR, ADR and 6 more
+title: RevPAR, ADR and Occupancy
 unit: extra-depth-ii
 visuals: cmap:RevPAR ; ADR ; Occupancy ; Brand vs owner ; Franchise ; Management contract ; Seasonality ; Yield management | links
 ---
 
 ## Why it matters
+
+In this lesson: RevPAR, ADR, Occupancy, Brand vs owner, Franchise, Management contract, Seasonality and Yield management.
 
 Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
 

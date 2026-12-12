@@ -1,10 +1,14 @@
 ---
 id: emergencies-survival-2
-title: Hypothermia, Heat stroke and 6 more
+title: Hypothermia, Heat stroke and Frostbite
 unit: emergencies-survival
 visuals: cmap:Hypothermia ; Heat stroke ; Frostbite ; Water purification ; Navigation with a compass ; Lost protocol ; Shelter building ; Fire starting | links
 builds_on: emergencies-survival-1
 ---
+
+## Why it matters
+
+In this lesson: Hypothermia, Heat stroke, Frostbite, Water purification, Navigation with a compass, Lost protocol, Shelter building and Fire starting.
 
 ## The basic idea
 

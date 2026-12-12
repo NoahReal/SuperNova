@@ -1,10 +1,14 @@
 ---
 id: players-legends-11
-title: Chris Chelios, Scott Niedermayer and 7 more
+title: Chris Chelios, Scott Niedermayer and Chris Pronger
 unit: players-legends
 visuals: cmap:Chris Chelios ; Scott Niedermayer ; Chris Pronger ; Jaromír Jágr ; Teemu Selänne ; Peter Forsberg ; Mats Sundin ; Pavel Bure | map:Czechia | links
 builds_on: players-legends-10
 ---
+
+## Why it matters
+
+In this lesson: Chris Chelios, Scott Niedermayer, Chris Pronger, Jaromír Jágr, Teemu Selänne, Peter Forsberg, Mats Sundin, Pavel Bure and Sergei Fedorov.
 
 ## The basic idea
 

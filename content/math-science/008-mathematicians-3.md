@@ -1,10 +1,14 @@
 ---
 id: mathematicians-3
-title: Gottfried Leibniz, Leonhard Euler and 5 more
+title: Gottfried Leibniz, Leonhard Euler and Carl Friedrich Gauss
 unit: mathematicians
 visuals: cmap:Gottfried Leibniz ; Leonhard Euler ; Carl Friedrich Gauss ; Évariste Galois ; Ada Lovelace ; George Boole ; Bernhard Riemann | links
 builds_on: mathematicians-2
 ---
+
+## Why it matters
+
+In this lesson: Gottfried Leibniz, Leonhard Euler, Carl Friedrich Gauss, Évariste Galois, Ada Lovelace, George Boole and Bernhard Riemann.
 
 ## The basic idea
 

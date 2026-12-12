@@ -1,10 +1,14 @@
 ---
 id: special-rules-ways-to-en-2
-title: Stalemate, Draw rules and 2 more
+title: Stalemate, Draw rules and Touch-move rule
 unit: special-rules-ways-to-en
 visuals: cmap:Stalemate ; Draw rules ; Touch-move rule ; Chess clock | links
 builds_on: special-rules-ways-to-en-1
 ---
+
+## Why it matters
+
+In this lesson: Stalemate, Draw rules, Touch-move rule and Chess clock.
 
 ## The basic idea
 

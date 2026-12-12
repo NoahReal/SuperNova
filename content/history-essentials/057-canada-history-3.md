@@ -1,10 +1,14 @@
 ---
 id: canada-history-3
-title: Quebec Act, American invasion of Quebec and 6 more
+title: Quebec Act, American invasion of Quebec and Loyalist migration
 unit: canada-history
 visuals: cmap:Quebec Act ; American invasion of Quebec ; Loyalist migration ; Constitutional Act ; Alexander Mackenzie reaches the Pacific ; Island renamed Prince Edward Island ; War of 1812 ; Rebellions in Upper and Lower Canada | map:Mexico ; Canada | links
 builds_on: canada-history-2
 ---
+
+## Why it matters
+
+In this lesson: Quebec Act, American invasion of Quebec, Loyalist migration, Constitutional Act, Alexander Mackenzie reaches the Pacific, Island renamed Prince Edward Island, War of 1812 and Rebellions in Upper and Lower Canada.
 
 ## The basic idea
 

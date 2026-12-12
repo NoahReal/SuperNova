@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-audit-ib-3
-title: Fairness opinion, Going concern and 3 more
+title: Fairness opinion, Going concern and Forensic accounting
 unit: deep-dive-more-audit-ib
 visuals: cmap:Fairness opinion ; Going concern ; Forensic accounting ; Auditor independence ; Capital markets | links
 builds_on: deep-dive-more-audit-ib-2
 ---
+
+## Why it matters
+
+In this lesson: Fairness opinion, Going concern, Forensic accounting, Auditor independence and Capital markets.
 
 ## The basic idea
 

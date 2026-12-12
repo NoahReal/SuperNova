@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Rent control, Vacancy and 5 more
+title: Rent control, Vacancy and Gentrification
 unit: extra-depth-ii
 visuals: cmap:Rent control ; Vacancy ; Gentrification ; Land transfer tax ; Property tax ; Commercial ; Development | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Rent control, Vacancy, Gentrification, Land transfer tax, Property tax, Commercial and Development.
 
 ## The basic idea
 

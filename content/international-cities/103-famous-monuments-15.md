@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-15
-title: Parliament House, Parliament House: what it is and 22 more
+title: Parliament House, Parliament House: what it is and Uluru
 unit: famous-monuments
 visuals: cmap:Parliament House ; Parliament House: what it is ; Uluru ; Uluru: what it is ; Sky Tower ; Sky Tower: what it is ; Te Papa ; Te Papa: what it is | map:New Zealand ; Uzbekistan ; Kazakhstan ; Australia ; Georgia ; Armenia ; Russia | links
 builds_on: famous-monuments-14
 ---
+
+## Why it matters
+
+In this lesson: Parliament House, Parliament House: what it is, Uluru, Uluru: what it is, Sky Tower, Sky Tower: what it is, Te Papa, Te Papa: what it is, Registan, Registan: what it is, Kalyan Minaret, Kalyan Minaret: what it is, Hast Imam Complex, Hast Imam Complex: what it is, Bayterek Tower, Bayterek Tower: what it is, Narikala Fortress, Narikala Fortress: what it is, Cascade Complex, Cascade Complex: what it is, Russky Island Bridge, Russky Island Bridge: what it is, Novosibirsk Opera and Ballet Theatre and Novosibirsk Opera and Ballet Theatre: wh.
 
 ## The basic idea
 

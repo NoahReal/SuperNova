@@ -1,11 +1,13 @@
 ---
 id: military-history-1
-title: Phalanx, Roman legion and 6 more
+title: Phalanx, Roman legion and Sun Tzu's Art of War
 unit: military-history
 visuals: cmap:Phalanx ; Roman legion ; Sun Tzu's Art of War ; Mongol cavalry ; Longbow at Agincourt ; Gunpowder revolution ; Napoleonic warfare ; Trench warfare | links
 ---
 
 ## Why it matters
+
+In this lesson: Phalanx, Roman legion, Sun Tzu's Art of War, Mongol cavalry, Longbow at Agincourt, Gunpowder revolution, Napoleonic warfare and Trench warfare.
 
 The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
 

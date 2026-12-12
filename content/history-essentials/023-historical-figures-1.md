@@ -1,11 +1,13 @@
 ---
 id: historical-figures-1
-title: Hammurabi, Ramesses II and 6 more
+title: Hammurabi, Ramesses II and Tutankhamun
 unit: historical-figures
 visuals: cmap:Hammurabi ; Ramesses II ; Tutankhamun ; Cleopatra VII ; Moses ; Cyrus the Great ; Confucius ; Siddhartha Gautama (the Buddha) | map:Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Hammurabi, Ramesses II, Tutankhamun, Cleopatra VII, Moses, Cyrus the Great, Confucius and Siddhartha Gautama (the Buddha).
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

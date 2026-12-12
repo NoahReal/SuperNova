@@ -7,47 +7,23 @@ visuals: flags:mg=Madagascar;ke=Kenya;zw=Zimbabwe;ug=Uganda;mw=Malawi | map:Mada
 
 ## Why it matters
 
-Eastern Africa has 17 countries. This lesson covers the next 5: Madagascar, Kenya, Zimbabwe, Uganda and Malawi. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Eastern Africa: 17 countries, the next 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Madagascar. Capital: Antananarivo. World's fourth-largest island; about 90% of its wildlife, like lemurs, is found nowhere else.
+Madagascar: Capital Antananarivo · 45th largest country · French and Malagasy · Malagasy ariary · island nation. World's fourth-largest island; about 90% of its wildlife, like lemurs, is found nowhere else.
 
-Kenya. Capital: Nairobi. Known for safaris, the Great Rift Valley and elite distance runners.
+Kenya: Capital Nairobi · 47th largest country · English and Swahili · Kenyan shilling · borders Ethiopia, Somalia, South Sudan and Tanzania and more. Known for safaris, the Great Rift Valley and elite distance runners.
 
-Zimbabwe. Capital: Harare. Green, gold, red and black stripes with a white triangle and Zimbabwe Bird.
+Zimbabwe: Capital Harare · 60th largest country · Chibarwe and English · Botswana pula · landlocked.
 
-Uganda. Capital: Kampala. Black, yellow and red stripes with a grey crowned crane.
+Uganda: Capital Kampala · 79th largest country · English and Swahili · Ugandan shilling · landlocked.
 
-Malawi. Capital: Lilongwe. Black, red and green stripes with a red rising sun.
-
-## How it works
-
-Madagascar shares no land border with any country; it is surrounded by sea.
-
-Kenya borders Ethiopia, Somalia, South Sudan, Tanzania and Uganda.
-
-Zimbabwe is landlocked, with no coastline, and borders Botswana, Mozambique, South Africa and Zambia.
-
-Uganda is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Kenya, Rwanda, South Sudan and Tanzania.
-
-Malawi is landlocked, with no coastline, and borders Mozambique, Tanzania and Zambia.
-
-## Going deeper
-
-Madagascar: 587,041 km², the 45th largest of the world's 197 countries. Main languages: French and Malagasy. Currency: Malagasy ariary.
-
-Kenya: 580,367 km², the 47th largest of the world's 197 countries. Main languages: English and Swahili. Currency: Kenyan shilling.
-
-Zimbabwe: 390,757 km², the 60th largest of the world's 197 countries. Main languages: Chibarwe, English, Kalanga and Khoisan. Currency: Botswana pula and Chinese yuan.
-
-Uganda: 241,550 km², the 79th largest of the world's 197 countries. Main languages: English and Swahili. Currency: Ugandan shilling.
-
-Malawi: 118,484 km², the 98th largest of the world's 197 countries. Main languages: English and Chewa. Currency: Malawian kwacha.
+Malawi: Capital Lilongwe · 98th largest country · English and Chewa · Malawian kwacha · landlocked.
 
 ## In context
 
-Biggest to smallest: Madagascar, Kenya, Zimbabwe, Uganda and Malawi. Eastern Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Madagascar, Kenya, Zimbabwe, Uganda and Malawi.
 
 ## Questions
 

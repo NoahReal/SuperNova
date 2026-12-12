@@ -1,10 +1,14 @@
 ---
 id: deep-dive-ships-ports-ro-3
-title: Cape of Good Hope detour, Great Lakes shipping and 4 more
+title: Cape of Good Hope detour, Great Lakes shipping and Arctic routes
 unit: deep-dive-ships-ports-ro
 visuals: cmap:Cape of Good Hope detour ; Great Lakes shipping ; Arctic routes ; Port automation ; Shipping emissions ; Reefer containers | map:Russia | links
 builds_on: deep-dive-ships-ports-ro-2
 ---
+
+## Why it matters
+
+In this lesson: Cape of Good Hope detour, Great Lakes shipping, Arctic routes, Port automation, Shipping emissions and Reefer containers.
 
 ## The basic idea
 

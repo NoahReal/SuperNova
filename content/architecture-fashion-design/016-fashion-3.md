@@ -1,10 +1,14 @@
 ---
 id: fashion-3
-title: Miuccia Prada, Karl Lagerfeld and 5 more
+title: Miuccia Prada, Karl Lagerfeld and Virgil Abloh
 unit: fashion
 visuals: cmap:Miuccia Prada ; Karl Lagerfeld ; Virgil Abloh ; Supreme ; Zara (Inditex) ; H&M, Shein, Uniqlo ; Lululemon | links
 builds_on: fashion-2
 ---
+
+## Why it matters
+
+In this lesson: Miuccia Prada, Karl Lagerfeld, Virgil Abloh, Supreme, Zara (Inditex), H&M, Shein, Uniqlo and Lululemon.
 
 ## The basic idea
 

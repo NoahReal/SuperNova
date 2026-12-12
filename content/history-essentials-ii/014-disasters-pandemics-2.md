@@ -1,10 +1,14 @@
 ---
 id: disasters-pandemics-2
-title: Titanic, Halifax Explosion and 5 more
+title: Titanic, Halifax Explosion and Spanish flu
 unit: disasters-pandemics
 visuals: cmap:Titanic ; Halifax Explosion ; Spanish flu ; Great Chinese famine ; Great Chilean earthquake ; Bhopal gas leak ; Chernobyl | links
 builds_on: disasters-pandemics-1
 ---
+
+## Why it matters
+
+In this lesson: Titanic, Halifax Explosion, Spanish flu, Great Chinese famine, Great Chilean earthquake, Bhopal gas leak and Chernobyl.
 
 ## The basic idea
 

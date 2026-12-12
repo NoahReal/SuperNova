@@ -1,11 +1,13 @@
 ---
 id: extra-depth-iii-1
-title: Opportunity cost, Non-renewable and 3 more
+title: Opportunity cost, Non-renewable and Hotelling
 unit: extra-depth-iii
 visuals: cmap:Opportunity cost ; Non-renewable ; Hotelling ; Remoteness ; Terms of trade | links
 ---
 
 ## Why it matters
+
+In this lesson: Opportunity cost, Non-renewable, Hotelling, Remoteness and Terms of trade.
 
 Why geography decides which countries get rich, which fight, and which stay poor.
 

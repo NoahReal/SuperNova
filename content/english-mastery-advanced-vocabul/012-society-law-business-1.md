@@ -1,11 +1,13 @@
 ---
 id: society-law-business-1
-title: Paramount, Scrutiny and 5 more
+title: Paramount, Scrutiny and Autonomy
 unit: society-law-business
 visuals: cmap:Paramount ; Scrutiny ; Autonomy ; Legitimate ; Ostracize ; Egalitarian ; Hegemony | links
 ---
 
 ## Why it matters
+
+In this lesson: Paramount, Scrutiny, Autonomy, Legitimate, Ostracize, Egalitarian and Hegemony.
 
 Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
 

@@ -1,10 +1,14 @@
 ---
 id: memory-learning-3
-title: Retrieval practice, Interleaving and 5 more
+title: Retrieval practice, Interleaving and Desirable difficulties
 unit: memory-learning
 visuals: cmap:Retrieval practice ; Interleaving ; Desirable difficulties ; Chunking ; Levels of processing ; Elaboration ; Memory consolidation | links
 builds_on: memory-learning-2
 ---
+
+## Why it matters
+
+In this lesson: Retrieval practice, Interleaving, Desirable difficulties, Chunking, Levels of processing, Elaboration and Memory consolidation.
 
 ## The basic idea
 

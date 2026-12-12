@@ -1,11 +1,13 @@
 ---
 id: chemistry-of-materials-1
-title: Corrosion and rust, Polymers and 4 more
+title: Corrosion and rust, Polymers and Combustion
 unit: chemistry-of-materials
 visuals: cmap:Corrosion and rust ; Polymers ; Combustion ; Acids and bases ; Soap ; Catalysts | links
 ---
 
 ## Why it matters
+
+In this lesson: Corrosion and rust, Polymers, Combustion, Acids and bases, Soap and Catalysts.
 
 How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
 

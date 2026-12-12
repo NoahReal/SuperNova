@@ -7,53 +7,25 @@ visuals: flags:my=Malaysia;la=Laos;kh=Cambodia;tl=Timor-Leste;bn=Brunei;sg=Singa
 
 ## Why it matters
 
-South-Eastern Asia has 11 countries. This lesson covers the next 6: Malaysia, Laos, Cambodia, Timor-Leste, Brunei and Singapore. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+South-Eastern Asia: 11 countries, the next 6 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Malaysia. Capital: Kuala Lumpur. Split between the Malay Peninsula and Borneo; home of the Petronas Towers.
+Malaysia: Capital Kuala Lumpur · 67th largest country · English and Malay · Malaysian ringgit · borders Brunei, Indonesia and Thailand. Split between the Malay Peninsula and Borneo; home of the Petronas Towers.
 
-Laos. Capital: Vientiane. Southeast Asia's only landlocked country, along the Mekong.
+Laos: Capital Vientiane · 82nd largest country · Lao · Lao kip · landlocked. Southeast Asia's only landlocked country, along the Mekong.
 
-Cambodia. Capital: Phnom Penh. Home of Angkor Wat, the world's largest religious monument.
+Cambodia: Capital Phnom Penh · 88th largest country · Khmer · Cambodian riel · borders Laos, Thailand and Vietnam. Home of Angkor Wat, the world's largest religious monument.
 
-Timor-Leste. Capital: Dili.
+Timor-Leste: Capital Dili · 155th largest country · Portuguese and Tetum · United States dollar · borders Indonesia.
 
-Brunei. Capital: Bandar Seri Begawan. Yellow with white and black diagonal stripes and a red crest.
+Brunei: Capital Bandar Seri Begawan · 166th largest country · Malay · Brunei dollar · borders Malaysia.
 
-Singapore. Capital: Singapore. City-state and one of the world's busiest ports and richest countries.
-
-## How it works
-
-Malaysia borders Brunei, Indonesia and Thailand.
-
-Laos is landlocked, with no coastline, and borders Myanmar, Cambodia, China, Thailand and Vietnam.
-
-Cambodia borders Laos, Thailand and Vietnam.
-
-Timor-Leste borders Indonesia.
-
-Brunei borders Malaysia.
-
-Singapore shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Malaysia: 330,803 km², the 67th largest of the world's 197 countries. Main languages: English and Malay. Currency: Malaysian ringgit.
-
-Laos: 236,800 km², the 82nd largest of the world's 197 countries. Main language: Lao. Currency: Lao kip.
-
-Cambodia: 181,035 km², the 88th largest of the world's 197 countries. Main language: Khmer. Currency: Cambodian riel and United States dollar.
-
-Timor-Leste: 14,874 km², the 155th largest of the world's 197 countries. Main languages: Portuguese and Tetum. Currency: United States dollar.
-
-Brunei: 5,765 km², the 166th largest of the world's 197 countries. Main language: Malay. Currency: Brunei dollar and Singapore dollar.
-
-Singapore: 710 km², the 178th largest of the world's 197 countries. Main languages: English, Malay, Tamil and Chinese. Currency: Singapore dollar.
+Singapore: Capital Singapore · 178th largest country · English and Malay · Singapore dollar · island nation. City-state and one of the world's busiest ports and richest countries.
 
 ## In context
 
-Biggest to smallest: Malaysia, Laos, Cambodia, Timor-Leste, Brunei and Singapore. South-Eastern Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Malaysia, Laos, Cambodia, Timor-Leste, Brunei and Singapore.
 
 ## Questions
 

@@ -1,10 +1,14 @@
 ---
 id: countries-regions-4
-title: Manitoba, Saskatchewan and 6 more
+title: Manitoba, Saskatchewan and Nova Scotia
 unit: countries-regions
 visuals: cmap:Manitoba ; Saskatchewan ; Nova Scotia ; New Brunswick ; Prince Edward Island ; Newfoundland and Labrador ; Yukon ; Northwest Territories | map:Canada | links
 builds_on: countries-regions-3
 ---
+
+## Why it matters
+
+In this lesson: Manitoba, Saskatchewan, Nova Scotia, New Brunswick, Prince Edward Island, Newfoundland and Labrador, Yukon and Northwest Territories.
 
 ## The basic idea
 

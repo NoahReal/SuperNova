@@ -1,10 +1,14 @@
 ---
 id: cosmos-life-2
-title: Seasons, Animal adaptation and 6 more
+title: Seasons, Animal adaptation and Food chains
 unit: cosmos-life
 visuals: cmap:Seasons ; Animal adaptation ; Food chains ; Keystone species (deep dive) ; Extinction events ; Coral reefs ; Migration ; Biodiversity hotspots | map:Madagascar | links
 builds_on: cosmos-life-1
 ---
+
+## Why it matters
+
+In this lesson: Seasons, Animal adaptation, Food chains, Keystone species (deep dive), Extinction events, Coral reefs, Migration and Biodiversity hotspots.
 
 ## The basic idea
 

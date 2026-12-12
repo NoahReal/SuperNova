@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Madagascar, Most populous and 6 more
+title: Madagascar, Most populous and Largest by area
 unit: extra-depth-ii
 visuals: cmap:Madagascar ; Most populous ; Largest by area ; Lagos ; Nairobi ; Cairo ; South Africa ; Apartheid | map:South Africa ; South Sudan ; Madagascar ; Nigeria ; Algeria ; Kenya ; Egypt | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Madagascar, Most populous, Largest by area, Lagos, Nairobi, Cairo, South Africa and Apartheid.
 
 ## The basic idea
 

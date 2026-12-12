@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-12
-title: Paul Martin: signature legacy, Stephen Harper: Residential… and 6 more
+title: Paul Martin: signature legacy, Stephen Harper: Residential… and Stephen Harper: GST cut
 unit: notable-achievements
 visuals: cmap:Paul Martin: signature legacy ; Stephen Harper: Residential schools apol ; Stephen Harper: GST cut ; Stephen Harper: Tax-Free Savings Account ; Stephen Harper: Federal Accountability A ; Stephen Harper: signature legacy ; Justin Trudeau: Canada Child Benefit ; Justin Trudeau: Cannabis legalisation | map:Canada | links
 builds_on: notable-achievements-11
 ---
+
+## Why it matters
+
+In this lesson: Paul Martin: signature legacy, Stephen Harper: Residential schools apol, Stephen Harper: GST cut, Stephen Harper: Tax-Free Savings Account, Stephen Harper: Federal Accountability A, Stephen Harper: signature legacy, Justin Trudeau: Canada Child Benefit and Justin Trudeau: Cannabis legalisation.
 
 ## The basic idea
 

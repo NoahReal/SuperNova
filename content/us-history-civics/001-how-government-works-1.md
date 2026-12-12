@@ -1,11 +1,13 @@
 ---
 id: how-government-works-1
-title: Separation of powers, Checks and balances and 3 more
+title: Separation of powers, Checks and balances and Bicameral Congress
 unit: how-government-works
 visuals: cmap:Separation of powers ; Checks and balances ; Bicameral Congress ; Electoral College ; Federalism US | links
 ---
 
 ## Why it matters
+
+In this lesson: Separation of powers, Checks and balances, Bicameral Congress, Electoral College and Federalism US.
 
 How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: Bolivar, Chile copper and 3 more
+title: Bolivar, Chile copper and Lithium
 unit: extra-depth-ii
 visuals: cmap:Bolivar ; Chile copper ; Lithium ; Venezuela oil ; Falklands | map:Venezuela ; Argentina ; Bolivia ; Spain ; Chile | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Bolivar, Chile copper, Lithium, Venezuela oil and Falklands.
 
 ## The basic idea
 

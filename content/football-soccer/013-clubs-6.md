@@ -1,10 +1,14 @@
 ---
 id: clubs-6
-title: St. Pauli, FC Augsburg and 17 more
+title: St. Pauli, FC Augsburg and 1. FC Kaiserslautern
 unit: clubs
 visuals: cmap:St. Pauli ; FC Augsburg ; 1. FC Kaiserslautern ; Hannover 96 ; Paris Saint-Germain ; Marseille ; Lyon ; Monaco | map:Monaco ; France ; Qatar | links
 builds_on: clubs-5
 ---
+
+## Why it matters
+
+In this lesson: St. Pauli, FC Augsburg, 1. FC Kaiserslautern, Hannover 96, Paris Saint-Germain, Marseille, Lyon, Monaco, Lille, Nice, Lens, Saint-Étienne, Rennes, Toulouse, Nantes, Strasbourg, Bordeaux, Montpellier and Auxerre.
 
 ## The basic idea
 

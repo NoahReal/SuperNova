@@ -1,10 +1,14 @@
 ---
 id: land-provinces-modern-ca-2
-title: Vimy Ridge (deep dive), October Crisis (deep dive) and 4 more
+title: Vimy Ridge (deep dive), October Crisis (deep dive) and Multiculturalism
 unit: land-provinces-modern-ca
 visuals: cmap:Vimy Ridge (deep dive) ; October Crisis (deep dive) ; Multiculturalism ; Immigration history ; Terry Fox (deep dive) ; CUSMA | map:United States ; Mexico ; Canada | links
 builds_on: land-provinces-modern-ca-1
 ---
+
+## Why it matters
+
+In this lesson: Vimy Ridge (deep dive), October Crisis (deep dive), Multiculturalism, Immigration history, Terry Fox (deep dive) and CUSMA.
 
 ## The basic idea
 

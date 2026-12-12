@@ -7,47 +7,23 @@ visuals: flags:cu=Cuba;do=Dominican Republic;ht=Haiti;bs=Bahamas;jm=Jamaica | ma
 
 ## Why it matters
 
-Caribbean has 13 countries. This lesson covers the largest 5: Cuba, Dominican Republic, Haiti, Bahamas and Jamaica. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Caribbean: 13 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Cuba. Capital: Havana. Blue and white stripes with a red triangle and white star.
+Cuba: Capital Havana · 104th largest country · Spanish · Cuban peso · island nation.
 
-Dominican Republic. Capital: Santo Domingo. White cross dividing blue and red squares with a coat of arms.
+Dominican Republic: Capital Santo Domingo · 128th largest country · Spanish · Dominican peso · borders Haiti.
 
-Haiti. Capital: Port-au-Prince. First Black republic, independent from France in 1804.
+Haiti: Capital Port-au-Prince · 144th largest country · French and Haitian Creole · Haitian gourde · borders the Dominican Republic. First Black republic, independent from France in 1804.
 
-Bahamas. Capital: Nassau. Aquamarine, gold and aquamarine stripes with a black triangle.
+Bahamas: Capital Nassau · 156th largest country · English · Bahamian dollar · island nation.
 
-Jamaica. Capital: Kingston. Gold diagonal cross with green and black triangles.
-
-## How it works
-
-Cuba shares no land border with any country; it is surrounded by sea.
-
-Dominican Republic borders Haiti.
-
-Haiti borders the Dominican Republic.
-
-Bahamas shares no land border with any country; it is surrounded by sea.
-
-Jamaica shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Cuba: 109,884 km², the 104th largest of the world's 197 countries. Main language: Spanish. Currency: Cuban peso.
-
-Dominican Republic: 48,671 km², the 128th largest of the world's 197 countries. Main language: Spanish. Currency: Dominican peso.
-
-Haiti: 27,750 km², the 144th largest of the world's 197 countries. Main languages: French and Haitian Creole. Currency: Haitian gourde.
-
-Bahamas: 13,943 km², the 156th largest of the world's 197 countries. Main language: English. Currency: Bahamian dollar and United States dollar.
-
-Jamaica: 10,991 km², the 160th largest of the world's 197 countries. Main languages: English and Jamaican Patois. Currency: Jamaican dollar.
+Jamaica: Capital Kingston · 160th largest country · English and Jamaican Patois · Jamaican dollar · island nation.
 
 ## In context
 
-Biggest to smallest: Cuba, Dominican Republic, Haiti, Bahamas and Jamaica. Caribbean is part of the Americas; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Cuba, Dominican Republic, Haiti, Bahamas and Jamaica.
 
 ## Questions
 

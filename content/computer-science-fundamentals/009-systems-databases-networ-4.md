@@ -1,10 +1,14 @@
 ---
 id: systems-databases-networ-4
-title: IP address, DNS and 6 more
+title: IP address, DNS and TCP vs UDP
 unit: systems-databases-networ
 visuals: cmap:IP address ; DNS ; TCP vs UDP ; HTTP ; Public-key cryptography ; Hashing vs encryption ; Password storage ; API | links
 builds_on: systems-databases-networ-3
 ---
+
+## Why it matters
+
+In this lesson: IP address, DNS, TCP vs UDP, HTTP, Public-key cryptography, Hashing vs encryption, Password storage and API.
 
 ## The basic idea
 

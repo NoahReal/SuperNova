@@ -1,10 +1,14 @@
 ---
 id: rules-2
-title: Hit by pitch, Hits and 5 more
+title: Hit by pitch, Hits and Ways to get out
 unit: rules
 visuals: cmap:Hit by pitch ; Hits ; Ways to get out ; Force play ; Double play ; Infield fly rule ; Tagging up | links
 builds_on: rules-1
 ---
+
+## Why it matters
+
+In this lesson: Hit by pitch, Hits, Ways to get out, Force play, Double play, Infield fly rule and Tagging up.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-craft-3
-title: Five Eyes, Cognitive bias in analysis and 4 more
+title: Five Eyes, Cognitive bias in analysis and Disinformation
 unit: deep-dive-more-craft
 visuals: cmap:Five Eyes ; Cognitive bias in analysis ; Disinformation ; Public interest ; Whistleblower ; Editorial independence | map:New Zealand ; Australia ; Canada ; Iraq | links
 builds_on: deep-dive-more-craft-2
 ---
+
+## Why it matters
+
+In this lesson: Five Eyes, Cognitive bias in analysis, Disinformation, Public interest, Whistleblower and Editorial independence.
 
 ## The basic idea
 

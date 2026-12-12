@@ -1,10 +1,14 @@
 ---
 id: players-legends-6
-title: Nuno Mendes, Trent Alexander-Arnold and 31 more
+title: Nuno Mendes, Trent Alexander-Arnold and Pau Cubarsí
 unit: players-legends
 visuals: cmap:Nuno Mendes ; Trent Alexander-Arnold ; Pau Cubarsí ; Marc Cucurella ; Alessandro Bastoni ; Antonio Rüdiger ; Joško Gvardiol ; Dayot Upamecano | map:Saudi Arabia ; Canada | links
 builds_on: players-legends-5
 ---
+
+## Why it matters
+
+In this lesson: Nuno Mendes, Trent Alexander-Arnold, Pau Cubarsí, Marc Cucurella, Alessandro Bastoni, Antonio Rüdiger, Joško Gvardiol, Dayot Upamecano, Willian Pacho, Jules Koundé, Federico Dimarco, Micky van de Ven, Dean Huijsen, Alphonso Davies, Éder Militão, Ronald Araújo, Alejandro Balde, Ferland Mendy, Dani Carvajal, Theo Hernández, Riccardo Calafiori, Ben White, Jurriën Timber, Myles Lewis-Skelly, Ibrahima Konaté, Andy Robertson, Jeremie Frimpong, Milos Kerkez, Kyle Walker, John Stones, Nathan Aké, Rico Lewis and Abdukodir Khusanov.
 
 ## The basic idea
 

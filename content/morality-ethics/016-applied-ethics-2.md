@@ -1,10 +1,14 @@
 ---
 id: applied-ethics-2
-title: Autonomous vehicles, Privacy versus security and 5 more
+title: Autonomous vehicles, Privacy versus security and Whistleblowing
 unit: applied-ethics
 visuals: cmap:Autonomous vehicles ; Privacy versus security ; Whistleblowing ; White lies ; Global poverty and aid ; Immigration and borders ; Just war | links
 builds_on: applied-ethics-1
 ---
+
+## Why it matters
+
+In this lesson: Autonomous vehicles, Privacy versus security, Whistleblowing, White lies, Global poverty and aid, Immigration and borders and Just war.
 
 ## The basic idea
 

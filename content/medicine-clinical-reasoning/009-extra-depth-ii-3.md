@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Antibiotics, Resistance and 5 more
+title: Antibiotics, Resistance and Vaccines
 unit: extra-depth-ii
 visuals: cmap:Antibiotics ; Resistance ; Vaccines ; Herd immunity ; RCT ; Placebo ; Blinding | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Antibiotics, Resistance, Vaccines, Herd immunity, RCT, Placebo and Blinding.
 
 ## The basic idea
 

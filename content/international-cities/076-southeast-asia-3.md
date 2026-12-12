@@ -1,10 +1,14 @@
 ---
 id: southeast-asia-3
-title: Da Nang, Siem Reap and 2 more
+title: Da Nang, Siem Reap and Phnom Penh
 unit: southeast-asia
 visuals: cmap:Da Nang ; Siem Reap ; Phnom Penh ; Vientiane | map:Cambodia ; Vietnam ; Laos | links
 builds_on: southeast-asia-2
 ---
+
+## Why it matters
+
+In this lesson: Da Nang, Siem Reap, Phnom Penh and Vientiane.
 
 ## The basic idea
 

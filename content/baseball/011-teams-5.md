@@ -1,10 +1,14 @@
 ---
 id: teams-5
-title: Hokkaido Nippon-Ham Fighters, Orix Buffaloes and 6 more
+title: Hokkaido Nippon-Ham Fighters, Orix Buffaloes and Hanshin Tigers
 unit: teams
 visuals: cmap:Hokkaido Nippon-Ham Fighters ; Orix Buffaloes ; Hanshin Tigers ; Fukuoka SoftBank Hawks ; Doosan Bears ; Team Japan (Samurai Japan) ; Team USA ; Dominican Republic | map:Dominican Republic ; Japan | links
 builds_on: teams-4
 ---
+
+## Why it matters
+
+In this lesson: Hokkaido Nippon-Ham Fighters, Orix Buffaloes, Hanshin Tigers, Fukuoka SoftBank Hawks, Doosan Bears, Team Japan (Samurai Japan), Team USA and Dominican Republic.
 
 ## The basic idea
 

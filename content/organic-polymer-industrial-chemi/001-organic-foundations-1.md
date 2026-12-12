@@ -1,11 +1,13 @@
 ---
 id: organic-foundations-1
-title: Functional groups, Alkane naming and 3 more
+title: Functional groups, Alkane naming and Isomers
 unit: organic-foundations
 visuals: cmap:Functional groups ; Alkane naming ; Isomers ; Chirality ; SN2 reaction | links
 ---
 
 ## Why it matters
+
+In this lesson: Functional groups, Alkane naming, Isomers, Chirality and SN2 reaction.
 
 The carbon chemistry behind plastics, fuels, drugs and the industrial processes that feed and power the world.
 

@@ -1,10 +1,14 @@
 ---
 id: science-physics-chemistr-2
-title: pH scale, Chemical vs. physical change and 5 more
+title: pH scale, Chemical vs. physical change and Conservation of mass and energy
 unit: science-physics-chemistr
 visuals: cmap:pH scale ; Chemical vs. physical change ; Conservation of mass and energy ; Newton's First Law (Inertia) ; Newton's Second Law (core) ; Newton's Third Law (core) ; Gravity on Earth | links
 builds_on: science-physics-chemistr-1
 ---
+
+## Why it matters
+
+In this lesson: pH scale, Chemical vs. physical change, Conservation of mass and energy, Newton's First Law (Inertia), Newton's Second Law (core), Newton's Third Law (core) and Gravity on Earth.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: interest-rates-and-centr-2
-title: Variable vs fixed mortgage, Quantitative easing and 4 more
+title: Variable vs fixed mortgage, Quantitative easing and Quantitative tightening
 unit: interest-rates-and-centr
 visuals: cmap:Variable vs fixed mortgage ; Quantitative easing ; Quantitative tightening ; Yield curve ; Government bonds ; Bond price and yield | links
 builds_on: interest-rates-and-centr-1
 ---
+
+## Why it matters
+
+In this lesson: Variable vs fixed mortgage, Quantitative easing, Quantitative tightening, Yield curve, Government bonds and Bond price and yield.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: early-modern-enlightenme-1
-title: Cogito, Mind-body dualism and 5 more
+title: Cogito, Mind-body dualism and Empiricism
 unit: early-modern-enlightenme
 visuals: cmap:Cogito ; Mind-body dualism ; Empiricism ; Rationalism ; Hume's problem of induction ; Kant ; Categorical imperative | links
 ---
 
 ## Why it matters
+
+In this lesson: Cogito, Mind-body dualism, Empiricism, Rationalism, Hume's problem of induction, Kant and Categorical imperative.
 
 The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
 

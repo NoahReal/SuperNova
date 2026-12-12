@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Internet, Web and 5 more
+title: Internet, Web and IP address
 unit: extra-depth-ii
 visuals: cmap:Internet ; Web ; IP address ; DNS ; Packet ; Router ; Wi-Fi | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Internet, Web, IP address, DNS, Packet, Router and Wi-Fi.
 
 ## The basic idea
 

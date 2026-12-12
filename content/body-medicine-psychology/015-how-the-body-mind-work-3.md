@@ -1,10 +1,14 @@
 ---
 id: how-the-body-mind-work-3
-title: DNA and genes, Gut microbiome and 3 more
+title: DNA and genes, Gut microbiome and Stress response
 unit: how-the-body-mind-work
 visuals: cmap:DNA and genes ; Gut microbiome ; Stress response ; Classical conditioning (deep dive) ; Operant conditioning (deep dive) | links
 builds_on: how-the-body-mind-work-2
 ---
+
+## Why it matters
+
+In this lesson: DNA and genes, Gut microbiome, Stress response, Classical conditioning (deep dive) and Operant conditioning (deep dive).
 
 ## The basic idea
 

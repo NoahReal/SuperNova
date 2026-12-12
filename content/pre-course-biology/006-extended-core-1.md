@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Biology, Characteristics of life and 6 more
+title: Biology, Characteristics of life and Cell membrane
 unit: extended-core
 visuals: cmap:Biology ; Characteristics of life ; Cell membrane ; Cell wall ; Nucleus ; Ribosome ; ER ; Golgi | links
 ---
 
 ## Why it matters
+
+In this lesson: Biology, Characteristics of life, Cell membrane, Cell wall, Nucleus, Ribosome, ER and Golgi.
 
 It spans molecules to ecosystems. They define life.
 

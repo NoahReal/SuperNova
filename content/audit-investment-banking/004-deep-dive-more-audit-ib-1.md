@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-audit-ib-1
-title: Audit opinion, Materiality and 5 more
+title: Audit opinion, Materiality and Audit risk
 unit: deep-dive-more-audit-ib
 visuals: cmap:Audit opinion ; Materiality ; Audit risk ; Internal controls ; Fraud triangle ; Enron ; Sarbanes-Oxley | links
 ---
 
 ## Why it matters
+
+In this lesson: Audit opinion, Materiality, Audit risk, Internal controls, Fraud triangle, Enron and Sarbanes-Oxley.
 
 How auditors test numbers and bankers value and finance deals.
 

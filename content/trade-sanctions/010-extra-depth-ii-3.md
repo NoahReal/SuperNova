@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Rules of origin, Trade balance and 6 more
+title: Rules of origin, Trade balance and Current account
 unit: extra-depth-ii
 visuals: cmap:Rules of origin ; Trade balance ; Current account ; Protectionism ; Infant industry ; Smoot-Hawley ; Trade war ; Section 232 | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Rules of origin, Trade balance, Current account, Protectionism, Infant industry, Smoot-Hawley, Trade war and Section 232.
 
 ## The basic idea
 

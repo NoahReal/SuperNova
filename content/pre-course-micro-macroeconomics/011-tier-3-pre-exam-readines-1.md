@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Comparative advantage, Real vs nominal and 4 more
+title: Comparative advantage, Real vs nominal and Multiplier
 unit: tier-3-pre-exam-readines
 visuals: cmap:Comparative advantage ; Real vs nominal ; Multiplier ; Unemployment types ; Business cycle ; Deadweight loss | links
 ---
 
 ## Why it matters
+
+In this lesson: Comparative advantage, Real vs nominal, Multiplier, Unemployment types, Business cycle and Deadweight loss.
 
 Explains gains from trade. Required in macro interpretation.
 

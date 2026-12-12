@@ -1,11 +1,13 @@
 ---
 id: space-exploration-1
-title: Sputnik 1, Laika and 5 more
+title: Sputnik 1, Laika and Yuri Gagarin (Vostok 1)
 unit: space-exploration
 visuals: cmap:Sputnik 1 ; Laika ; Yuri Gagarin (Vostok 1) ; Alouette 1 ; Valentina Tereshkova ; Apollo 11 ; Apollo 13 | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Sputnik 1, Laika, Yuri Gagarin (Vostok 1), Alouette 1, Valentina Tereshkova, Apollo 11 and Apollo 13.
 
 The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
 

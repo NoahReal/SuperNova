@@ -1,10 +1,14 @@
 ---
 id: ancient-early-3
-title: Confucius, Laozi and 4 more
+title: Confucius, Laozi and Presocratics
 unit: ancient-early
 visuals: cmap:Confucius ; Laozi ; Presocratics ; Sophists ; Ancient Greek philosophers ; Philosophy eras | links
 builds_on: ancient-early-2
 ---
+
+## Why it matters
+
+In this lesson: Confucius, Laozi, Presocratics, Sophists, Ancient Greek philosophers and Philosophy eras.
 
 ## The basic idea
 

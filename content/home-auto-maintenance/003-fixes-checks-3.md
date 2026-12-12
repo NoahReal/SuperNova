@@ -1,10 +1,14 @@
 ---
 id: fixes-checks-3
-title: Stud finder, Basic tools and 6 more
+title: Stud finder, Basic tools and Furnace filters
 unit: fixes-checks
 visuals: cmap:Stud finder ; Basic tools ; Furnace filters ; Fuel economy habits ; Flat tire change ; Coolant and overheating ; Appliance energy use ; Home inspection | links
 builds_on: fixes-checks-2
 ---
+
+## Why it matters
+
+In this lesson: Stud finder, Basic tools, Furnace filters, Fuel economy habits, Flat tire change, Coolant and overheating, Appliance energy use and Home inspection.
 
 ## The basic idea
 

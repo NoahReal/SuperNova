@@ -1,11 +1,13 @@
 ---
 id: german-1
-title: Three genders and cases, Verb second rule and 3 more
+title: Three genders and cases, Verb second rule and Compound nouns
 unit: german
 visuals: cmap:Three genders and cases ; Verb second rule ; Compound nouns ; Du vs Sie ; Separable verbs | links
 ---
 
 ## Why it matters
+
+In this lesson: Three genders and cases, Verb second rule, Compound nouns, Du vs Sie and Separable verbs.
 
 Core conversational phrases, grammar patterns and travel tools for three major European languages.
 

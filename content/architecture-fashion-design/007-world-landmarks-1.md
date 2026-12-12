@@ -1,11 +1,13 @@
 ---
 id: world-landmarks-1
-title: Great Pyramid of Giza, Stonehenge and 5 more
+title: Great Pyramid of Giza, Stonehenge and Great Wall of China
 unit: world-landmarks
 visuals: cmap:Great Pyramid of Giza ; Stonehenge ; Great Wall of China ; Parthenon ; Petra ; Colosseum ; Pantheon | map:Greece ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Great Pyramid of Giza, Stonehenge, Great Wall of China, Parthenon, Petra, Colosseum and Pantheon.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

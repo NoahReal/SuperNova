@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Levels of OB, Attitudes and 5 more
+title: Levels of OB, Attitudes and Job satisfaction
 unit: core-ideas-ii
 visuals: cmap:Levels of OB ; Attitudes ; Job satisfaction ; Personality ; Perception ; Self-serving bias ; Halo effect | links
 ---
 
 ## Why it matters
+
+In this lesson: Levels of OB, Attitudes, Job satisfaction, Personality, Perception, Self-serving bias and Halo effect.
 
 Problems at one level often have causes at another. It helps explain why attitudes do not always predict behaviour.
 

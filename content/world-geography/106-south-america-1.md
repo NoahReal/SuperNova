@@ -7,47 +7,23 @@ visuals: flags:br=Brazil;ar=Argentina;pe=Peru;co=Colombia;bo=Bolivia | map:Brazi
 
 ## Why it matters
 
-South America has 12 countries. This lesson covers the largest 5: Brazil, Argentina, Peru, Colombia and Bolivia. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+South America: 12 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Brazil. Capital: Brasília. Fifth-largest country, with most of the Amazon rainforest; five-time World Cup winners.
+Brazil: Capital Brasília · 5th largest country · Portuguese · Brazilian real · borders Argentina, Bolivia, Colombia and Guyana and more. Fifth-largest country, with most of the Amazon rainforest; five-time World Cup winners.
 
-Argentina. Capital: Buenos Aires. Eighth-largest country; home of Aconcagua (6,961 m), the highest peak outside Asia.
+Argentina: Capital Buenos Aires · 8th largest country · Guaraní and Spanish · Argentine peso · borders Bolivia, Brazil, Chile and Paraguay and more. Eighth-largest country; home of Aconcagua (6,961 m), the highest peak outside Asia.
 
-Peru. Capital: Lima. Home of Machu Picchu and the source of the Amazon.
+Peru: Capital Lima · 19th largest country · Aymara and Quechua · Peruvian sol · borders Bolivia, Brazil, Chile and Colombia and more. Home of Machu Picchu and the source of the Amazon.
 
-Colombia. Capital: Bogotá. Only South American country with Pacific and Caribbean coasts; famous for coffee.
+Colombia: Capital Bogotá · 25th largest country · Spanish · Colombian peso · borders Brazil, Ecuador, Panama and Peru and more. Only South American country with Pacific and Caribbean coasts; famous for coffee.
 
-Bolivia. Capital: Sucre. La Paz is the world's highest seat of government; home of the Salar de Uyuni salt flat.
-
-## How it works
-
-Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
-
-Argentina borders Bolivia, Brazil, Chile, Paraguay and Uruguay.
-
-Peru borders Bolivia, Brazil, Chile, Colombia and Ecuador.
-
-Colombia borders Brazil, Ecuador, Panama, Peru and Venezuela.
-
-Bolivia is landlocked, with no coastline, and borders Argentina, Brazil, Chile, Paraguay and Peru.
-
-## Going deeper
-
-Brazil: 8,515,767 km², the 5th largest of the world's 197 countries. Main language: Portuguese. Currency: Brazilian real.
-
-Argentina: 2,780,400 km², the 8th largest of the world's 197 countries. Main languages: Guaraní and Spanish. Currency: Argentine peso.
-
-Peru: 1,285,216 km², the 19th largest of the world's 197 countries. Main languages: Aymara, Quechua and Spanish. Currency: Peruvian sol.
-
-Colombia: 1,141,748 km², the 25th largest of the world's 197 countries. Main language: Spanish. Currency: Colombian peso.
-
-Bolivia: 1,098,581 km², the 27th largest of the world's 197 countries. Main languages: Aymara, Guaraní, Quechua and Spanish. Currency: Bolivian boliviano.
+Bolivia: Capital Sucre · 27th largest country · Aymara and Guaraní · Bolivian boliviano · landlocked. La Paz is the world's highest seat of government; home of the Salar de Uyuni salt flat.
 
 ## In context
 
-Biggest to smallest: Brazil, Argentina, Peru, Colombia and Bolivia. South America is part of the Americas; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Brazil, Argentina, Peru, Colombia and Bolivia.
 
 ## Questions
 

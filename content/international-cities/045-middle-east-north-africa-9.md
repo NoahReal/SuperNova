@@ -6,6 +6,10 @@ visuals: cmap:Aleppo ; Sana'a ; Baku | map:Azerbaijan ; Yemen ; Syria | links
 builds_on: middle-east-north-africa-8
 ---
 
+## Why it matters
+
+In this lesson: Aleppo, Sana'a and Baku.
+
 ## The basic idea
 
 Where is Aleppo, and what is it best known for? Syria. A citadel city and an ancient trading hub.

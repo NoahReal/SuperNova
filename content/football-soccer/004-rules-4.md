@@ -1,10 +1,14 @@
 ---
 id: rules-4
-title: VAR, Substitutions and 5 more
+title: VAR, Substitutions and League points
 unit: rules
 visuals: cmap:VAR ; Substitutions ; League points ; Promotion and relegation ; Away goals ; Transfer windows ; Clean sheet | links
 builds_on: rules-3
 ---
+
+## Why it matters
+
+In this lesson: VAR, Substitutions, League points, Promotion and relegation, Away goals, Transfer windows and Clean sheet.
 
 ## The basic idea
 

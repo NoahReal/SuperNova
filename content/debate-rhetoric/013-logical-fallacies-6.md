@@ -1,10 +1,14 @@
 ---
 id: logical-fallacies-6
-title: Single cause fallacy, Bulverism and 6 more
+title: Single cause fallacy, Bulverism and Nirvana fallacy
 unit: logical-fallacies
 visuals: cmap:Single cause fallacy ; Bulverism ; Nirvana fallacy ; Appeal to consequences ; Appeal to the stone ; False cause ; Fallacy of accident ; Slothful induction | links
 builds_on: logical-fallacies-5
 ---
+
+## Why it matters
+
+In this lesson: Single cause fallacy, Bulverism, Nirvana fallacy, Appeal to consequences, Appeal to the stone, False cause, Fallacy of accident and Slothful induction.
 
 ## The basic idea
 

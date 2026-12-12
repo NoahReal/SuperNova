@@ -1,11 +1,13 @@
 ---
 id: sub-saharan-africa-1
-title: Lagos, Abuja and 2 more
+title: Lagos, Abuja and Accra
 unit: sub-saharan-africa
 visuals: cmap:Lagos ; Abuja ; Accra ; Dakar | map:Senegal ; Nigeria ; Ghana | links
 ---
 
 ## Why it matters
+
+In this lesson: Lagos, Abuja, Accra and Dakar.
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

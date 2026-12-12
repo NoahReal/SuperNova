@@ -1,10 +1,14 @@
 ---
 id: rising-powers-today-2
-title: Belt and Road, Africa's growth and 3 more
+title: Belt and Road, Africa's growth and ASEAN
 unit: rising-powers-today
 visuals: cmap:Belt and Road ; Africa's growth ; ASEAN ; Gulf economies ; Demographic dividend | map:Saudi Arabia ; Qatar ; China | links
 builds_on: rising-powers-today-1
 ---
+
+## Why it matters
+
+In this lesson: Belt and Road, Africa's growth, ASEAN, Gulf economies and Demographic dividend.
 
 ## The basic idea
 

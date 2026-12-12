@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-5
-title: Coast Mountains, Cascade Range and 12 more
+title: Coast Mountains, Cascade Range and Alaska Range
 unit: nature-landmarks
 visuals: cmap:Coast Mountains ; Cascade Range ; Alaska Range ; Saint Elias Mountains ; Mackenzie Mountains ; Laurentian Mountains ; Torngat Mountains ; Adirondack Mountains | map:Mexico ; Canada | links
 builds_on: nature-landmarks-4
 ---
+
+## Why it matters
+
+In this lesson: Coast Mountains, Cascade Range, Alaska Range, Saint Elias Mountains, Mackenzie Mountains, Laurentian Mountains, Torngat Mountains, Adirondack Mountains, Blue Ridge Mountains, Great Smoky Mountains, White Mountains, Ozark Mountains, Brooks Range and Sierra Madre Occidental.
 
 ## The basic idea
 

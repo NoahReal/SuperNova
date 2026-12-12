@@ -1,11 +1,13 @@
 ---
 id: biographies-1
-title: Alexander the Great (deep dive), Julius Caesar (deep dive) and 4 more
+title: Alexander the Great (deep dive), Julius Caesar (deep dive) and Genghis Khan (deep dive)
 unit: biographies
 visuals: cmap:Alexander the Great (deep dive) ; Julius Caesar (deep dive) ; Genghis Khan (deep dive) ; Joan of Arc (deep dive) ; Elizabeth I (deep dive) ; Napoleon (deep dive) | map:India | links
 ---
 
 ## Why it matters
+
+In this lesson: Alexander the Great (deep dive), Julius Caesar (deep dive), Genghis Khan (deep dive), Joan of Arc (deep dive), Elizabeth I (deep dive) and Napoleon (deep dive).
 
 The breakthroughs and the people behind them, from the printing press to the internet.
 

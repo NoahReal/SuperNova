@@ -1,10 +1,14 @@
 ---
 id: philosophers-7
-title: Voltaire, Jean-Jacques Rousseau and 6 more
+title: Voltaire, Jean-Jacques Rousseau and Montesquieu
 unit: philosophers
 visuals: cmap:Voltaire ; Jean-Jacques Rousseau ; Montesquieu ; Adam Smith ; Immanuel Kant ; Mary Wollstonecraft ; Edmund Burke ; Jeremy Bentham | map:France | links
 builds_on: philosophers-6
 ---
+
+## Why it matters
+
+In this lesson: Voltaire, Jean-Jacques Rousseau, Montesquieu, Adam Smith, Immanuel Kant, Mary Wollstonecraft, Edmund Burke and Jeremy Bentham.
 
 ## The basic idea
 

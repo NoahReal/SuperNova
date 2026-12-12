@@ -1,12 +1,14 @@
 ---
 id: extra-practice-4
-title: Negligence elements, Standard of care and 6 more
+title: Negligence elements, Standard of care and Vicarious liability
 unit: extra-practice
 visuals: cmap:Negligence elements ; Standard of care ; Vicarious liability ; Agency ; Sole proprietorship vs corporation ; Partnership liability ; Directors' duties ; Intellectual property | links
 builds_on: extra-practice-3
 ---
 
 ## Why it matters
+
+In this lesson: Negligence elements, Standard of care, Vicarious liability, Agency, Sole proprietorship vs corporation, Partnership liability, Directors' duties and Intellectual property.
 
 All four must be proven. Professionals are held to the standard of their profession.
 

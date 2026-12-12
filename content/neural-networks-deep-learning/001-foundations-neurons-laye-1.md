@@ -1,11 +1,13 @@
 ---
 id: foundations-neurons-laye-1
-title: Artificial neuron, Weights and biases and 4 more
+title: Artificial neuron, Weights and biases and Activation function
 unit: foundations-neurons-laye
 visuals: cmap:Artificial neuron ; Weights and biases ; Activation function ; ReLU ; Sigmoid and softmax ; Perceptron | links
 ---
 
 ## Why it matters
+
+In this lesson: Artificial neuron, Weights and biases, Activation function, ReLU, Sigmoid and softmax and Perceptron.
 
 How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
 

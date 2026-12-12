@@ -1,11 +1,13 @@
 ---
 id: apply-it-1
-title: Coffee price spike, Rent control and 3 more
+title: Coffee price spike, Rent control and Tax on cigarettes
 unit: apply-it
 visuals: cmap:Coffee price spike ; Rent control ; Tax on cigarettes ; Fixed cost decision ; Interest rate hike | links
 ---
 
 ## Why it matters
+
+In this lesson: Coffee price spike, Rent control, Tax on cigarettes, Fixed cost decision and Interest rate hike.
 
 The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.
 

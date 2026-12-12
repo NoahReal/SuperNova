@@ -1,10 +1,14 @@
 ---
 id: rhetorical-devices-4
-title: Irony, Understatement (meiosis) and 5 more
+title: Irony, Understatement (meiosis) and Paradox
 unit: rhetorical-devices
 visuals: cmap:Irony ; Understatement (meiosis) ; Paradox ; Oxymoron ; Anecdote ; Pun (paronomasia) ; Metonymy | links
 builds_on: rhetorical-devices-3
 ---
+
+## Why it matters
+
+In this lesson: Irony, Understatement (meiosis), Paradox, Oxymoron, Anecdote, Pun (paronomasia) and Metonymy.
 
 ## The basic idea
 

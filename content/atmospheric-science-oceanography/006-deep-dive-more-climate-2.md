@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-climate-2
-title: Hurricanes, Monsoon and 5 more
+title: Hurricanes, Monsoon and Ozone layer
 unit: deep-dive-more-climate
 visuals: cmap:Hurricanes ; Monsoon ; Ozone layer ; Climate vs weather ; Aerosols ; Tides ; Cloud feedback | links
 builds_on: deep-dive-more-climate-1
 ---
+
+## Why it matters
+
+In this lesson: Hurricanes, Monsoon, Ozone layer, Climate vs weather, Aerosols, Tides and Cloud feedback.
 
 ## The basic idea
 

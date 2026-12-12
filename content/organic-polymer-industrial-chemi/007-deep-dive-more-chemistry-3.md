@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-chemistry-3
-title: Aspirin, Green chemistry and 3 more
+title: Aspirin, Green chemistry and Plastic recycling
 unit: deep-dive-more-chemistry
 visuals: cmap:Aspirin ; Green chemistry ; Plastic recycling ; Biofuels ; Lithium-ion battery | links
 builds_on: deep-dive-more-chemistry-2
 ---
+
+## Why it matters
+
+In this lesson: Aspirin, Green chemistry, Plastic recycling, Biofuels and Lithium-ion battery.
 
 ## The basic idea
 

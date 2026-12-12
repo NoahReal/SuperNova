@@ -1,10 +1,14 @@
 ---
 id: politics-economies-lands-4
-title: Luxembourg (deep dive), Medieval city layouts and 6 more
+title: Luxembourg (deep dive), Medieval city layouts and European Parliament
 unit: politics-economies-lands
 visuals: cmap:Luxembourg (deep dive) ; Medieval city layouts ; European Parliament ; Common Agricultural Policy ; Dutch gas and energy ; Germany's car industry ; French nuclear power ; Scandinavia welfare funding | map:Luxembourg ; Germany ; France | links
 builds_on: politics-economies-lands-3
 ---
+
+## Why it matters
+
+In this lesson: Luxembourg (deep dive), Medieval city layouts, European Parliament, Common Agricultural Policy, Dutch gas and energy, Germany's car industry, French nuclear power and Scandinavia welfare funding.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: architects-2
-title: Frank Lloyd Wright, Le Corbusier and 5 more
+title: Frank Lloyd Wright, Le Corbusier and Ludwig Mies van der Rohe
 unit: architects
 visuals: cmap:Frank Lloyd Wright ; Le Corbusier ; Ludwig Mies van der Rohe ; Walter Gropius ; I. M. Pei ; Arthur Erickson ; Moshe Safdie | map:Canada | links
 builds_on: architects-1
 ---
+
+## Why it matters
+
+In this lesson: Frank Lloyd Wright, Le Corbusier, Ludwig Mies van der Rohe, Walter Gropius, I. M. Pei, Arthur Erickson and Moshe Safdie.
 
 ## The basic idea
 

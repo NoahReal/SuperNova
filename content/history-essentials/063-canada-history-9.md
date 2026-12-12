@@ -1,10 +1,14 @@
 ---
 id: canada-history-9
-title: Nunavut created, Afghanistan mission and 5 more
+title: Nunavut created, Afghanistan mission and Same-sex marriage legalised
 unit: canada-history
 visuals: cmap:Nunavut created ; Afghanistan mission ; Same-sex marriage legalised ; Residential schools apology ; Cannabis legalised ; Nova Scotia mass shooting ; US tariffs and "51st state" tensions | map:Afghanistan ; Uruguay ; Canada | links
 builds_on: canada-history-8
 ---
+
+## Why it matters
+
+In this lesson: Nunavut created, Afghanistan mission, Same-sex marriage legalised, Residential schools apology, Cannabis legalised, Nova Scotia mass shooting and US tariffs and "51st state" tensions.
 
 ## The basic idea
 

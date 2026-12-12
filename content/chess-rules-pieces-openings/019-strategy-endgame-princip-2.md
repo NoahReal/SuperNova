@@ -1,10 +1,14 @@
 ---
 id: strategy-endgame-princip-2
-title: Knight outposts, Bishop pair and 4 more
+title: Knight outposts, Bishop pair and Open files
 unit: strategy-endgame-princip
 visuals: cmap:Knight outposts ; Bishop pair ; Open files ; Tempo ; Prophylaxis ; Fianchetto | links
 builds_on: strategy-endgame-princip-1
 ---
+
+## Why it matters
+
+In this lesson: Knight outposts, Bishop pair, Open files, Tempo, Prophylaxis and Fianchetto.
 
 ## The basic idea
 

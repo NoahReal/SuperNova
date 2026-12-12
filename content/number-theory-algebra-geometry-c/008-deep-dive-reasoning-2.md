@@ -1,10 +1,14 @@
 ---
 id: deep-dive-reasoning-2
-title: Pythagorean theorem, Exponents and 2 more
+title: Pythagorean theorem, Exponents and Logarithms
 unit: deep-dive-reasoning
 visuals: cmap:Pythagorean theorem ; Exponents ; Logarithms ; Area and perimeter | links
 builds_on: deep-dive-reasoning-1
 ---
+
+## Why it matters
+
+In this lesson: Pythagorean theorem, Exponents, Logarithms and Area and perimeter.
 
 ## The basic idea
 

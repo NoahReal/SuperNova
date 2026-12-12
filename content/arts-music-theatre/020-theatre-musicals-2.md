@@ -1,10 +1,14 @@
 ---
 id: theatre-musicals-2
-title: King Lear, Macbeth and 6 more
+title: King Lear, Macbeth and The Tempest
 unit: theatre-musicals
 visuals: cmap:King Lear ; Macbeth ; The Tempest ; Tartuffe ; A Doll's House ; The Importance of Being Earnest ; The Seagull / The Cherry Orchard ; Pygmalion | links
 builds_on: theatre-musicals-1
 ---
+
+## Why it matters
+
+In this lesson: King Lear, Macbeth, The Tempest, Tartuffe, A Doll's House, The Importance of Being Earnest, The Seagull / The Cherry Orchard and Pygmalion.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: europe-12
-title: Budapest, Bucharest and 6 more
+title: Budapest, Bucharest and Sofia
 unit: europe
 visuals: cmap:Budapest ; Bucharest ; Sofia ; Belgrade ; Zagreb ; Split ; Dubrovnik ; Ljubljana | map:Slovenia ; Bulgaria ; Romania ; Hungary ; Croatia ; Serbia | links
 builds_on: europe-11
 ---
+
+## Why it matters
+
+In this lesson: Budapest, Bucharest, Sofia, Belgrade, Zagreb, Split, Dubrovnik and Ljubljana.
 
 ## The basic idea
 

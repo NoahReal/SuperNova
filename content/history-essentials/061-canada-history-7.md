@@ -1,10 +1,14 @@
 ---
 id: canada-history-7
-title: Newfoundland joins, Korean War and 6 more
+title: Newfoundland joins, Korean War and St. Lawrence Seaway opens
 unit: canada-history
 visuals: cmap:Newfoundland joins ; Korean War ; St. Lawrence Seaway opens ; Quiet Revolution ; Maple Leaf flag ; Universal medicare legislation ; Centennial and Expo 67 ; Official Languages Act | links
 builds_on: canada-history-6
 ---
+
+## Why it matters
+
+In this lesson: Newfoundland joins, Korean War, St. Lawrence Seaway opens, Quiet Revolution, Maple Leaf flag, Universal medicare legislation, Centennial and Expo 67 and Official Languages Act.
 
 ## The basic idea
 

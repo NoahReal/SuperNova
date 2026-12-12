@@ -1,10 +1,14 @@
 ---
 id: asia-the-pacific-2
-title: Three Gorges and Yangtze, Indonesia archipelago and 5 more
+title: Three Gorges and Yangtze, Indonesia archipelago and Philippines
 unit: asia-the-pacific
 visuals: cmap:Three Gorges and Yangtze ; Indonesia archipelago ; Philippines ; Singapore ; India's states ; Pakistan and the Indus ; Bangladesh delta | map:Philippines ; Bangladesh ; Singapore ; Indonesia ; Pakistan ; India ; China | links
 builds_on: asia-the-pacific-1
 ---
+
+## Why it matters
+
+In this lesson: Three Gorges and Yangtze, Indonesia archipelago, Philippines, Singapore, India's states, Pakistan and the Indus and Bangladesh delta.
 
 ## The basic idea
 

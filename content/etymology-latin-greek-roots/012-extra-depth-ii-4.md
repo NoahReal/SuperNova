@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: vert, tract and 6 more
+title: vert, tract and cred
 unit: extra-depth-ii
 visuals: cmap:vert ; tract ; cred ; vid ; aud ; ante ; post ; inter | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: vert, tract, cred, vid, aud, ante, post and inter.
 
 ## The basic idea
 

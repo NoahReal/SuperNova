@@ -1,11 +1,13 @@
 ---
 id: everyday-facts-worth-kno-1
-title: Days in year, Time zones origin and 6 more
+title: Days in year, Time zones origin and Metric vs imperial
 unit: everyday-facts-worth-kno
 visuals: cmap:Days in year ; Time zones origin ; Metric vs imperial ; Nobel Prizes (deep dive) ; UN structure ; Oceans ; Seven wonders ; Human body facts | map:Liberia ; Myanmar | links
 ---
 
 ## Why it matters
+
+In this lesson: Days in year, Time zones origin, Metric vs imperial, Nobel Prizes (deep dive), UN structure, Oceans, Seven wonders and Human body facts.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

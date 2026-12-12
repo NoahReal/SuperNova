@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Steel, Foundations and 5 more
+title: Steel, Foundations and Load paths
 unit: extra-depth
 visuals: cmap:Steel ; Foundations ; Load paths ; Beams ; Arches ; Skyscrapers ; Building codes | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Steel, Foundations, Load paths, Beams, Arches, Skyscrapers and Building codes.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: founding-confederation-1
-title: Champlain, Plains of Abraham (deep dive) and 5 more
+title: Champlain, Plains of Abraham (deep dive) and Royal Proclamation 1763
 unit: founding-confederation
 visuals: cmap:Champlain ; Plains of Abraham (deep dive) ; Royal Proclamation 1763 ; Quebec Act 1774 ; Acadian expulsion ; Responsible government (deep dive) ; Charlottetown Conference (deep dive) | map:France ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Champlain, Plains of Abraham (deep dive), Royal Proclamation 1763, Quebec Act 1774, Acadian expulsion, Responsible government (deep dive) and Charlottetown Conference (deep dive).
 
 How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
 

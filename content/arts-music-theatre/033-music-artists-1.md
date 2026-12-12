@@ -1,11 +1,13 @@
 ---
 id: music-artists-1
-title: Louis Armstrong, Duke Ellington and 6 more
+title: Louis Armstrong, Duke Ellington and Billie Holiday
 unit: music-artists
 visuals: cmap:Louis Armstrong ; Duke Ellington ; Billie Holiday ; Frank Sinatra ; Miles Davis ; Oscar Peterson ; Elvis Presley ; Chuck Berry | links
 ---
 
 ## Why it matters
+
+In this lesson: Louis Armstrong, Duke Ellington, Billie Holiday, Frank Sinatra, Miles Davis, Oscar Peterson, Elvis Presley and Chuck Berry.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

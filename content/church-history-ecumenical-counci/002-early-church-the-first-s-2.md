@@ -1,10 +1,14 @@
 ---
 id: early-church-the-first-s-2
-title: Theodosius and state religion, Council of Ephesus (431) and 5 more
+title: Theodosius and state religion, Council of Ephesus (431) and Nestorianism
 unit: early-church-the-first-s
 visuals: cmap:Theodosius and state religion ; Council of Ephesus (431) ; Nestorianism ; Council of Chalcedon (451) ; Oriental Orthodox split ; Council of Constantinople II (553) ; Council of Constantinople III (680-81) | links
 builds_on: early-church-the-first-s-1
 ---
+
+## Why it matters
+
+In this lesson: Theodosius and state religion, Council of Ephesus (431), Nestorianism, Council of Chalcedon (451), Oriental Orthodox split, Council of Constantinople II (553) and Council of Constantinople III (680-81).
 
 ## The basic idea
 

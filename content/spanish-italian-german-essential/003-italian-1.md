@@ -1,11 +1,13 @@
 ---
 id: italian-1
-title: Double consonants, Essere and avere and 3 more
+title: Double consonants, Essere and avere and Formal Lei
 unit: italian
 visuals: cmap:Double consonants ; Essere and avere ; Formal Lei ; Coffee etiquette ; Stress and accents | links
 ---
 
 ## Why it matters
+
+In this lesson: Double consonants, Essere and avere, Formal Lei, Coffee etiquette and Stress and accents.
 
 Core conversational phrases, grammar patterns and travel tools for three major European languages.
 

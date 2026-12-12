@@ -1,11 +1,13 @@
 ---
 id: spanish-1
-title: Ser vs estar, Gendered nouns and articles and 3 more
+title: Ser vs estar, Gendered nouns and articles and Por vs para
 unit: spanish
 visuals: cmap:Ser vs estar ; Gendered nouns and articles ; Por vs para ; Subjunctive triggers ; Travel basics | links
 ---
 
 ## Why it matters
+
+In this lesson: Ser vs estar, Gendered nouns and articles, Por vs para, Subjunctive triggers and Travel basics.
 
 Core conversational phrases, grammar patterns and travel tools for three major European languages.
 

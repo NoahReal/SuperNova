@@ -1,11 +1,13 @@
 ---
 id: medicine-history-1
-title: Hippocratic Oath, Galen and 5 more
+title: Hippocratic Oath, Galen and Canon of Medicine
 unit: medicine-history
 visuals: cmap:Hippocratic Oath ; Galen ; Canon of Medicine ; Human anatomy ; Blood circulation ; Smallpox vaccine ; Stethoscope | links
 ---
 
 ## Why it matters
+
+In this lesson: Hippocratic Oath, Galen, Canon of Medicine, Human anatomy, Blood circulation, Smallpox vaccine and Stethoscope.
 
 How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
 

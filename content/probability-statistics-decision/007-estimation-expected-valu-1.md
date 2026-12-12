@@ -1,11 +1,13 @@
 ---
 id: estimation-expected-valu-1
-title: Expected value, Fermi estimation and 4 more
+title: Expected value, Fermi estimation and Law of large numbers
 unit: estimation-expected-valu
 visuals: cmap:Expected value ; Fermi estimation ; Law of large numbers ; Kelly criterion ; Birthday paradox ; Mean, median, mode | links
 ---
 
 ## Why it matters
+
+In this lesson: Expected value, Fermi estimation, Law of large numbers, Kelly criterion, Birthday paradox and Mean, median, mode.
 
 Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
 

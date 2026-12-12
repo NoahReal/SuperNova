@@ -1,10 +1,14 @@
 ---
 id: rhetorical-devices-3
-title: Rhetorical question, Parallelism and 5 more
+title: Rhetorical question, Parallelism and Alliteration
 unit: rhetorical-devices
 visuals: cmap:Rhetorical question ; Parallelism ; Alliteration ; Asyndeton ; Polysyndeton ; Apostrophe ; Euphemism | links
 builds_on: rhetorical-devices-2
 ---
+
+## Why it matters
+
+In this lesson: Rhetorical question, Parallelism, Alliteration, Asyndeton, Polysyndeton, Apostrophe and Euphemism.
 
 ## The basic idea
 

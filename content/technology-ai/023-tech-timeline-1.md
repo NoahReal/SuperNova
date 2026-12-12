@@ -1,11 +1,13 @@
 ---
 id: tech-timeline-1
-title: Analytical Engine designed, Telephone and 6 more
+title: Analytical Engine designed, Telephone and Radio
 unit: tech-timeline
 visuals: cmap:Analytical Engine designed ; Telephone ; Radio ; Television ; ENIAC ; Transistor ; Integrated circuit ; ARPANET and Moon landing | links
 ---
 
 ## Why it matters
+
+In this lesson: Analytical Engine designed, Telephone, Radio, Television, ENIAC, Transistor, Integrated circuit and ARPANET and Moon landing.
 
 How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
 

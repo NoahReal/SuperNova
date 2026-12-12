@@ -1,11 +1,13 @@
 ---
 id: decisions-under-uncertai-1
-title: Expected value, Risk aversion and 4 more
+title: Expected value, Risk aversion and Prospect theory
 unit: decisions-under-uncertai
 visuals: cmap:Expected value ; Risk aversion ; Prospect theory ; Sunk cost ; Bayes' rule ; Base rate neglect | links
 ---
 
 ## Why it matters
+
+In this lesson: Expected value, Risk aversion, Prospect theory, Sunk cost, Bayes' rule and Base rate neglect.
 
 How to choose well under uncertainty and how rational players behave in strategic situations.
 

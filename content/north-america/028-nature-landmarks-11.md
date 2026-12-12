@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-11
-title: Great Basin Desert, Chihuahuan Desert and 12 more
+title: Great Basin Desert, Chihuahuan Desert and Arctic tundra
 unit: nature-landmarks
 visuals: cmap:Great Basin Desert ; Chihuahuan Desert ; Arctic tundra ; Boreal forest (Taiga) ; Temperate rainforest ; Tallgrass prairie ; Permafrost ; Hurricane Alley | map:Mexico ; Canada | links
 builds_on: nature-landmarks-10
 ---
+
+## Why it matters
+
+In this lesson: Great Basin Desert, Chihuahuan Desert, Arctic tundra, Boreal forest (Taiga), Temperate rainforest, Tallgrass prairie, Permafrost, Hurricane Alley, Gulf Stream, Labrador Current, Continental Divide, Cordillera, Rocky Mountain Trench and Columbia Icefield.
 
 ## The basic idea
 

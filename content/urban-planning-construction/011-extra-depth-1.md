@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Zoning, Density and 5 more
+title: Zoning, Density and Mixed use
 unit: extra-depth
 visuals: cmap:Zoning ; Density ; Mixed use ; Sprawl ; Transit-oriented ; Complete streets ; Affordable housing | links
 ---
 
 ## Why it matters
+
+In this lesson: Zoning, Density, Mixed use, Sprawl, Transit-oriented, Complete streets and Affordable housing.
 
 Why cities are shaped as they are, and why building anything is so expensive.
 

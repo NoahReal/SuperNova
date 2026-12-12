@@ -7,53 +7,25 @@ visuals: flags:dz=Algeria;sd=Sudan;ly=Libya;eg=Egypt;ma=Morocco;tn=Tunisia | map
 
 ## Why it matters
 
-Northern Africa has 6 countries. This lesson covers all 6: Algeria, Sudan, Libya, Egypt, Morocco and Tunisia. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Northern Africa: 6 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Algeria. Capital: Algiers. Africa's largest country by area; over 80% is Sahara Desert.
+Algeria: Capital Algiers · 10th largest country · Arabic · Algerian dinar · borders Tunisia, Libya, Niger and Mauritania and more. Africa's largest country by area; over 80% is Sahara Desert.
 
-Sudan. Capital: Khartoum. Where the Blue and White Nile meet; has more pyramids than Egypt.
+Sudan: Capital Khartoum · 15th largest country · Arabic and English · Sudanese pound · borders the Central African Republic, Chad, Egypt and Eritrea and more.
 
-Libya. Capital: Tripoli. Red, black and green stripes with a white crescent and star.
+Libya: Capital Tripoli · 16th largest country · Arabic · Libyan dinar · borders Algeria, Chad, Egypt and Niger and more.
 
-Egypt. Capital: Cairo. Red, white and black stripes with the golden Eagle of Saladin.
+Egypt: Capital Cairo · 29th largest country · Arabic · Egyptian pound · borders Israel, Libya, Palestine and Sudan.
 
-Morocco. Capital: Rabat. Has Atlantic and Mediterranean coasts and the Atlas Mountains; reached the 2022 World Cup semi-finals.
+Morocco: Capital Rabat · 57th largest country · Arabic and Berber · Moroccan dirham · borders Algeria and Spain. Has Atlantic and Mediterranean coasts and the Atlas Mountains; reached the 2022 World Cup semi-finals.
 
-Tunisia. Capital: Tunis.
-
-## How it works
-
-Algeria borders Tunisia, Libya, Niger, Mauritania, Mali and Morocco.
-
-Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
-
-Libya borders Algeria, Chad, Egypt, Niger, Sudan and Tunisia.
-
-Egypt borders Israel, Libya, Palestine and Sudan.
-
-Morocco borders Algeria and Spain.
-
-Tunisia borders Algeria and Libya.
-
-## Going deeper
-
-Algeria: 2,381,741 km², the 10th largest of the world's 197 countries. Main language: Arabic. Currency: Algerian dinar.
-
-Sudan: 1,886,068 km², the 15th largest of the world's 197 countries. Main languages: Arabic and English. Currency: Sudanese pound.
-
-Libya: 1,759,540 km², the 16th largest of the world's 197 countries. Main language: Arabic. Currency: Libyan dinar.
-
-Egypt: 1,002,450 km², the 29th largest of the world's 197 countries. Main language: Arabic. Currency: Egyptian pound.
-
-Morocco: 446,550 km², the 57th largest of the world's 197 countries. Main languages: Arabic and Berber. Currency: Moroccan dirham.
-
-Tunisia: 163,610 km², the 91st largest of the world's 197 countries. Main language: Arabic. Currency: Tunisian dinar.
+Tunisia: Capital Tunis · 91st largest country · Arabic · Tunisian dinar · borders Algeria and Libya.
 
 ## In context
 
-Biggest to smallest: Algeria, Sudan, Libya, Egypt, Morocco and Tunisia. Northern Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Algeria, Sudan, Libya, Egypt, Morocco and Tunisia.
 
 ## Questions
 

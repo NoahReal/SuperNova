@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Scientific method in psychology, Operational definition and 5 more
+title: Scientific method in psychology, Operational definition and Sampling
 unit: tier-1-foundations
 visuals: cmap:Scientific method in psychology ; Operational definition ; Sampling ; Nature and nurture ; Conditioning ; Memory stages ; Cognitive bias | links
 ---
 
 ## Why it matters
+
+In this lesson: Scientific method in psychology, Operational definition, Sampling, Nature and nurture, Conditioning, Memory stages and Cognitive bias.
 
 Every research-method question in the course turns on this logic. Findings only compare if variables are measured the same way.
 

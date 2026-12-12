@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-aviation-2
-title: Low-cost carriers, Airline alliances and 5 more
+title: Low-cost carriers, Airline alliances and Slot allocation
 unit: deep-dive-more-aviation
 visuals: cmap:Low-cost carriers ; Airline alliances ; Slot allocation ; Airworthiness ; Black box ; Crew rest rules ; Wide-body vs narrow-body | links
 builds_on: deep-dive-more-aviation-1
 ---
+
+## Why it matters
+
+In this lesson: Low-cost carriers, Airline alliances, Slot allocation, Airworthiness, Black box, Crew rest rules and Wide-body vs narrow-body.
 
 ## The basic idea
 

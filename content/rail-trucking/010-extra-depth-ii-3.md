@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Cost per mile, Deadhead and 6 more
+title: Cost per mile, Deadhead and FTL LTL
 unit: extra-depth-ii
 visuals: cmap:Cost per mile ; Deadhead ; FTL LTL ; FTL ; Freight broker ; Spot rates ; Contract rates ; Last mile | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Cost per mile, Deadhead, FTL LTL, FTL, Freight broker, Spot rates, Contract rates and Last mile.
 
 ## The basic idea
 

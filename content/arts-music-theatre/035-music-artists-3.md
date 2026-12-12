@@ -1,10 +1,14 @@
 ---
 id: music-artists-3
-title: Led Zeppelin, Pink Floyd and 6 more
+title: Led Zeppelin, Pink Floyd and Queen
 unit: music-artists
 visuals: cmap:Led Zeppelin ; Pink Floyd ; Queen ; David Bowie ; Elton John ; ABBA ; Fleetwood Mac ; Bob Marley | links
 builds_on: music-artists-2
 ---
+
+## Why it matters
+
+In this lesson: Led Zeppelin, Pink Floyd, Queen, David Bowie, Elton John, ABBA, Fleetwood Mac and Bob Marley.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: teams-1
-title: Montreal Canadiens, Toronto Maple Leafs and 6 more
+title: Montreal Canadiens, Toronto Maple Leafs and Detroit Red Wings
 unit: teams
 visuals: cmap:Montreal Canadiens ; Toronto Maple Leafs ; Detroit Red Wings ; Boston Bruins ; Chicago Blackhawks ; New York Rangers ; Edmonton Oilers ; Pittsburgh Penguins | links
 ---
 
 ## Why it matters
+
+In this lesson: Montreal Canadiens, Toronto Maple Leafs, Detroit Red Wings, Boston Bruins, Chicago Blackhawks, New York Rangers, Edmonton Oilers and Pittsburgh Penguins.
 
 Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
 

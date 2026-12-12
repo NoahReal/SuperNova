@@ -1,11 +1,13 @@
 ---
 id: inventions-discoveries-1
-title: Fire control, Wheel and 5 more
+title: Fire control, Wheel and Writing
 unit: inventions-discoveries
 visuals: cmap:Fire control ; Wheel ; Writing ; Paper ; Compass ; Gunpowder ; Printing press | links
 ---
 
 ## Why it matters
+
+In this lesson: Fire control, Wheel, Writing, Paper, Compass, Gunpowder and Printing press.
 
 The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
 

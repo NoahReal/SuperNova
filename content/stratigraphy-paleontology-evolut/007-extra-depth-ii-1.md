@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Superposition, Original horizontality and 5 more
+title: Superposition, Original horizontality and Cross-cutting
 unit: extra-depth-ii
 visuals: cmap:Superposition ; Original horizontality ; Cross-cutting ; Unconformity ; Index fossil ; Radiometric ; Carbon dating | links
 ---
 
 ## Why it matters
+
+In this lesson: Superposition, Original horizontality, Cross-cutting, Unconformity, Index fossil, Radiometric and Carbon dating.
 
 How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
 

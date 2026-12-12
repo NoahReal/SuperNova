@@ -1,10 +1,14 @@
 ---
 id: deep-dive-oil-gas-power-2
-title: Intermittency, Energy storage and 5 more
+title: Intermittency, Energy storage and Nuclear economics
 unit: deep-dive-oil-gas-power
 visuals: cmap:Intermittency ; Energy storage ; Nuclear economics ; Coal decline ; Gold as store of value ; Silver dual role ; Rare earths | map:China | links
 builds_on: deep-dive-oil-gas-power-1
 ---
+
+## Why it matters
+
+In this lesson: Intermittency, Energy storage, Nuclear economics, Coal decline, Gold as store of value, Silver dual role and Rare earths.
 
 ## The basic idea
 

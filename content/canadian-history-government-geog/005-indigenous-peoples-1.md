@@ -1,11 +1,13 @@
 ---
 id: indigenous-peoples-1
-title: Treaties, Indian Act (deep dive) and 6 more
+title: Treaties, Indian Act (deep dive) and Residential schools (deep dive)
 unit: indigenous-peoples
 visuals: cmap:Treaties ; Indian Act (deep dive) ; Residential schools (deep dive) ; Truth and Reconciliation ; Louis Riel (deep dive) ; Section 35 ; Haudenosaunee ; Oka Crisis (deep dive) | links
 ---
 
 ## Why it matters
+
+In this lesson: Treaties, Indian Act (deep dive), Residential schools (deep dive), Truth and Reconciliation, Louis Riel (deep dive), Section 35, Haudenosaunee and Oka Crisis (deep dive).
 
 How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
 

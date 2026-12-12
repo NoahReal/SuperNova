@@ -1,10 +1,14 @@
 ---
 id: environment-2
-title: Montreal Protocol (1987), Ozone layer and 5 more
+title: Montreal Protocol (1987), Ozone layer and Renewable energy
 unit: environment
 visuals: cmap:Montreal Protocol (1987) ; Ozone layer ; Renewable energy ; Fossil fuels ; Nuclear power ; Carbon pricing ; Deforestation | map:Canada | links
 builds_on: environment-1
 ---
+
+## Why it matters
+
+In this lesson: Montreal Protocol (1987), Ozone layer, Renewable energy, Fossil fuels, Nuclear power, Carbon pricing and Deforestation.
 
 ## The basic idea
 

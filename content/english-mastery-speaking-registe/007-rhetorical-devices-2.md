@@ -1,10 +1,14 @@
 ---
 id: rhetorical-devices-2
-title: Anaphora, Antithesis and 6 more
+title: Anaphora, Antithesis and Chiasmus
 unit: rhetorical-devices
 visuals: cmap:Anaphora ; Antithesis ; Chiasmus ; Tricolon ; Rhetorical question ; Euphemism ; Metonymy ; Synecdoche | links
 builds_on: rhetorical-devices-1
 ---
+
+## Why it matters
+
+In this lesson: Anaphora, Antithesis, Chiasmus, Tricolon, Rhetorical question, Euphemism, Metonymy and Synecdoche.
 
 ## The basic idea
 

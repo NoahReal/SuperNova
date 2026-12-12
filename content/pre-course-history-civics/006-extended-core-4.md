@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Imperialism, Slavery and 6 more
+title: Imperialism, Slavery and Abolition
 unit: extended-core
 visuals: cmap:Imperialism ; Slavery ; Abolition ; Confederation Canada ; World War I ; Treaty of Versailles ; Great Depression ; Rise of fascism | map:Germany ; Canada | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Imperialism, Slavery, Abolition, Confederation Canada, World War I, Treaty of Versailles, Great Depression and Rise of fascism.
 
 It reshaped Africa and Asia. It built colonial economies.
 

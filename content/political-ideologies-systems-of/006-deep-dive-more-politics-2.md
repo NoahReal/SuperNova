@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-politics-2
-title: Separation of powers, Social democracy and 4 more
+title: Separation of powers, Social democracy and Neoliberalism
 unit: deep-dive-more-politics
 visuals: cmap:Separation of powers ; Social democracy ; Neoliberalism ; Communism ; Anarchism ; Conservatism | links
 builds_on: deep-dive-more-politics-1
 ---
+
+## Why it matters
+
+In this lesson: Separation of powers, Social democracy, Neoliberalism, Communism, Anarchism and Conservatism.
 
 ## The basic idea
 

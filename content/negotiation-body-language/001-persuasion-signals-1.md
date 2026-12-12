@@ -1,11 +1,13 @@
 ---
 id: persuasion-signals-1
-title: BATNA, ZOPA and 6 more
+title: BATNA, ZOPA and Anchoring in negotiation
 unit: persuasion-signals
 visuals: cmap:BATNA ; ZOPA ; Anchoring in negotiation ; Interests vs positions ; Principled negotiation ; Win-win trades ; Silence ; Active listening | links
 ---
 
 ## Why it matters
+
+In this lesson: BATNA, ZOPA, Anchoring in negotiation, Interests vs positions, Principled negotiation, Win-win trades, Silence and Active listening.
 
 How to get better deals and read people honestly.
 

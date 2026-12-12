@@ -1,10 +1,14 @@
 ---
 id: business-leaders-4
-title: Amancio Ortega, Richard Branson and 6 more
+title: Amancio Ortega, Richard Branson and Mukesh Ambani
 unit: business-leaders
 visuals: cmap:Amancio Ortega ; Richard Branson ; Mukesh Ambani ; Ratan Tata ; Masayoshi Son ; Lord Thomson of Fleet ; K. C. Irving ; Ted Rogers | links
 builds_on: business-leaders-3
 ---
+
+## Why it matters
+
+In this lesson: Amancio Ortega, Richard Branson, Mukesh Ambani, Ratan Tata, Masayoshi Son, Lord Thomson of Fleet, K. C. Irving and Ted Rogers.
 
 ## The basic idea
 

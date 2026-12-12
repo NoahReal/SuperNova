@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-3
-title: Chichén Itzá, Chichén Itzá: what it is and 36 more
+title: Chichén Itzá, Chichén Itzá: what it is and El Capitolio
 unit: famous-monuments
 visuals: cmap:Chichén Itzá ; Chichén Itzá: what it is ; El Capitolio ; El Capitolio: what it is ; Morro Castle ; Morro Castle: what it is ; Panama Canal ; Panama Canal: what it is | map:Argentina ; Colombia ; Ecuador ; Bolivia ; Panama ; Mexico ; Brazil ; Chile ; Peru ; Cuba | links
 builds_on: famous-monuments-2
 ---
+
+## Why it matters
+
+In this lesson: Chichén Itzá, Chichén Itzá: what it is, El Capitolio, El Capitolio: what it is, Morro Castle, Morro Castle: what it is, Panama Canal, Panama Canal: what it is, Machu Picchu, Machu Picchu: what it is, Sacsayhuamán, Sacsayhuamán: what it is, Christ the Redeemer, Christ the Redeemer: what it is, Sugarloaf Mountain, Sugarloaf Mountain: what it is, Copacabana Beach, Copacabana Beach: what it is, Cathedral of Brasília, Cathedral of Brasília: what it is, Obelisco, Obelisco: what it is, Casa Rosada, Casa Rosada: what it is, Paulista Avenue, Paulista Avenue: what it is, Monserrate, Monserrate: what it is, Castillo San Felipe de Barajas, Castillo San Felipe de Barajas: what it , Basílica del Voto Nacional, Basílica del Voto Nacional: what it is, Plaza Mayor, Plaza Mayor: what it is, Costanera Center, Costanera Center: what it is, Valle de la Luna and Valle de la Luna: what it is.
 
 ## The basic idea
 

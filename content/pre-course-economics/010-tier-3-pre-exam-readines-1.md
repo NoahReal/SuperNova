@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Real vs nominal, Deadweight loss and 2 more
+title: Real vs nominal, Deadweight loss and Monetary policy
 unit: tier-3-pre-exam-readines
 visuals: cmap:Real vs nominal ; Deadweight loss ; Monetary policy ; Multiplier effect | links
 ---
 
 ## Why it matters
+
+In this lesson: Real vs nominal, Deadweight loss, Monetary policy and Multiplier effect.
 
 Macro exam answers need real variables. Welfare analysis uses it.
 

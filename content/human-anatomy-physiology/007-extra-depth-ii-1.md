@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Homeostasis, Negative feedback and 6 more
+title: Homeostasis, Negative feedback and Heart chambers
 unit: extra-depth-ii
 visuals: cmap:Homeostasis ; Negative feedback ; Heart chambers ; Heart valves ; Systemic ; Pulmonary ; Arteries veins ; Capillaries | links
 ---
 
 ## Why it matters
+
+In this lesson: Homeostasis, Negative feedback, Heart chambers, Heart valves, Systemic, Pulmonary, Arteries veins and Capillaries.
 
 Body systems, how they work and what goes wrong.
 

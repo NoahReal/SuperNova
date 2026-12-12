@@ -1,11 +1,13 @@
 ---
 id: character-emotion-1
-title: Magnanimous, Taciturn and 6 more
+title: Magnanimous, Taciturn and Loquacious
 unit: character-emotion
 visuals: cmap:Magnanimous ; Taciturn ; Loquacious ; Gregarious ; Sanguine ; Phlegmatic ; Irascible ; Obstinate | links
 ---
 
 ## Why it matters
+
+In this lesson: Magnanimous, Taciturn, Loquacious, Gregarious, Sanguine, Phlegmatic, Irascible and Obstinate.
 
 Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
 

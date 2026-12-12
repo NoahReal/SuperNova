@@ -1,11 +1,13 @@
 ---
 id: great-works-of-theology-1
-title: Masnavi, Ihya Ulum al-Din and 6 more
+title: Masnavi, Ihya Ulum al-Din and Zohar
 unit: great-works-of-theology
 visuals: cmap:Masnavi ; Ihya Ulum al-Din ; Zohar ; Guide for the Perplexed ; Confessions ; City of God ; Summa Theologica ; Institutes of the Christian Religion | links
 ---
 
 ## Why it matters
+
+In this lesson: Masnavi, Ihya Ulum al-Din, Zohar, Guide for the Perplexed, Confessions, City of God, Summa Theologica and Institutes of the Christian Religion.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

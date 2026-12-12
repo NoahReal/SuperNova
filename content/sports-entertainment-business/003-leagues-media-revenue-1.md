@@ -1,11 +1,13 @@
 ---
 id: leagues-media-revenue-1
-title: Franchise valuations, Relegation vs closed leagues and 6 more
+title: Franchise valuations, Relegation vs closed leagues and Gate vs broadcast revenue
 unit: leagues-media-revenue
 visuals: cmap:Franchise valuations ; Relegation vs closed leagues ; Gate vs broadcast revenue ; Film box office split ; Touring revenue ; Sponsorships and naming rights ; Esports ; Athlete endorsements | links
 ---
 
 ## Why it matters
+
+In this lesson: Franchise valuations, Relegation vs closed leagues, Gate vs broadcast revenue, Film box office split, Touring revenue, Sponsorships and naming rights, Esports and Athlete endorsements.
 
 How leagues, broadcasters, studios and streamers actually make and move money.
 

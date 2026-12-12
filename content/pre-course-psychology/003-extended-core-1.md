@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Psychology, Scientific method and 6 more
+title: Psychology, Scientific method and Hypothesis
 unit: extended-core
 visuals: cmap:Psychology ; Scientific method ; Hypothesis ; Independent variable ; Dependent variable ; Control group ; Placebo ; Double blind | links
 ---
 
 ## Why it matters
+
+In this lesson: Psychology, Scientific method, Hypothesis, Independent variable, Dependent variable, Control group, Placebo and Double blind.
 
 It uses evidence, not just intuition. It separates knowledge from opinion.
 

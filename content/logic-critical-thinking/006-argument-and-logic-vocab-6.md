@@ -1,10 +1,14 @@
 ---
 id: argument-and-logic-vocab-6
-title: Soundness versus validity, Burden of proof and 2 more
+title: Soundness versus validity, Burden of proof and Dilemma
 unit: argument-and-logic-vocab
 visuals: cmap:Soundness versus validity ; Burden of proof ; Dilemma ; Inductive generalization | links
 builds_on: argument-and-logic-vocab-5
 ---
+
+## Why it matters
+
+In this lesson: Soundness versus validity, Burden of proof, Dilemma and Inductive generalization.
 
 ## The basic idea
 

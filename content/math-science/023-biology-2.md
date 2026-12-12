@@ -1,10 +1,14 @@
 ---
 id: biology-2
-title: CRISPR, Evolution by natural selection and 6 more
+title: CRISPR, Evolution by natural selection and Common ancestry
 unit: biology
 visuals: cmap:CRISPR ; Evolution by natural selection ; Common ancestry ; Photosynthesis ; Cellular respiration ; Mitosis vs meiosis ; Classification ; Three domains | links
 builds_on: biology-1
 ---
+
+## Why it matters
+
+In this lesson: CRISPR, Evolution by natural selection, Common ancestry, Photosynthesis, Cellular respiration, Mitosis vs meiosis, Classification and Three domains.
 
 ## The basic idea
 

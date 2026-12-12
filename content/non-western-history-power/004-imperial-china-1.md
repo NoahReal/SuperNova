@@ -1,11 +1,13 @@
 ---
 id: imperial-china-1
-title: Qin unification, Han dynasty civil service and 4 more
+title: Qin unification, Han dynasty civil service and Grand Canal
 unit: imperial-china
 visuals: cmap:Qin unification ; Han dynasty civil service ; Grand Canal ; Imperial examinations ; Mandate of Heaven ; Song paper money | map:China | links
 ---
 
 ## Why it matters
+
+In this lesson: Qin unification, Han dynasty civil service, Grand Canal, Imperial examinations, Mandate of Heaven and Song paper money.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

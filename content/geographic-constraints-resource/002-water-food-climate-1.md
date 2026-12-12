@@ -1,11 +1,13 @@
 ---
 id: water-food-climate-1
-title: Water scarcity and rivers, Monsoons and 3 more
+title: Water scarcity and rivers, Monsoons and Breadbaskets
 unit: water-food-climate
 visuals: cmap:Water scarcity and rivers ; Monsoons ; Breadbaskets ; Demographics and geography ; Arctic opening | links
 ---
 
 ## Why it matters
+
+In this lesson: Water scarcity and rivers, Monsoons, Breadbaskets, Demographics and geography and Arctic opening.
 
 Why geography decides which countries get rich, which fight, and which stay poor.
 

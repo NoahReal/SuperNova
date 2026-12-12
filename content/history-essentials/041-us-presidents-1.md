@@ -1,11 +1,13 @@
 ---
 id: us-presidents-1
-title: George Washington, John Adams and 6 more
+title: George Washington, John Adams and Thomas Jefferson
 unit: us-presidents
 visuals: cmap:George Washington ; John Adams ; Thomas Jefferson ; James Madison ; James Monroe ; John Quincy Adams ; Andrew Jackson ; Martin Van Buren | links
 ---
 
 ## Why it matters
+
+In this lesson: George Washington, John Adams, Thomas Jefferson, James Madison, James Monroe, John Quincy Adams, Andrew Jackson and Martin Van Buren.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

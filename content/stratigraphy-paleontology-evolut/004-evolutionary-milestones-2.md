@@ -1,10 +1,14 @@
 ---
 id: evolutionary-milestones-2
-title: Amniotic egg, Avian origins and 4 more
+title: Amniotic egg, Avian origins and Mammal radiation
 unit: evolutionary-milestones
 visuals: cmap:Amniotic egg ; Avian origins ; Mammal radiation ; Hominin timeline ; Natural selection ; Punctuated equilibrium | links
 builds_on: evolutionary-milestones-1
 ---
+
+## Why it matters
+
+In this lesson: Amniotic egg, Avian origins, Mammal radiation, Hominin timeline, Natural selection and Punctuated equilibrium.
 
 ## The basic idea
 

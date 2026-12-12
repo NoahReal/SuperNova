@@ -1,10 +1,14 @@
 ---
 id: macroeconomics-2
-title: Monetarism, Phillips curve and 6 more
+title: Monetarism, Phillips curve and Exchange rates
 unit: macroeconomics
 visuals: cmap:Monetarism ; Phillips curve ; Exchange rates ; Trade deficit ; Economic growth ; Quantitative easing ; Public debt ; GDP formula | links
 builds_on: macroeconomics-1
 ---
+
+## Why it matters
+
+In this lesson: Monetarism, Phillips curve, Exchange rates, Trade deficit, Economic growth, Quantitative easing, Public debt and GDP formula.
 
 ## The basic idea
 

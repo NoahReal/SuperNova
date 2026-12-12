@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Federalist, Marbury and 6 more
+title: Federalist, Marbury and Louisiana Purchase
 unit: extra-depth-ii
 visuals: cmap:Federalist ; Marbury ; Louisiana Purchase ; Monroe Doctrine ; Manifest destiny ; Missouri Compromise ; Civil War ; Emancipation | map:France | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Federalist, Marbury, Louisiana Purchase, Monroe Doctrine, Manifest destiny, Missouri Compromise, Civil War and Emancipation.
 
 ## The basic idea
 

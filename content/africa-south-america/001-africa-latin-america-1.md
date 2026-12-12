@@ -1,11 +1,13 @@
 ---
 id: africa-latin-america-1
-title: Sahara, Congo Basin and 5 more
+title: Sahara, Congo Basin and Nile basin states
 unit: africa-latin-america
 visuals: cmap:Sahara ; Congo Basin ; Nile basin states ; Great Rift Valley ; Serengeti migration ; Kilimanjaro ; South Africa economy | map:United States ; South Africa ; Mozambique ; Tanzania ; Ethiopia ; Uganda ; Sudan ; Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Sahara, Congo Basin, Nile basin states, Great Rift Valley, Serengeti migration, Kilimanjaro and South Africa economy.
 
 Regions, resources, rivers and economies of Africa and South America.
 

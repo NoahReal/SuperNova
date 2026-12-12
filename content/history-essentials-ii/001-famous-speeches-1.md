@@ -1,11 +1,13 @@
 ---
 id: famous-speeches-1
-title: Funeral Oration, Sermon on the Mount and 6 more
+title: Funeral Oration, Sermon on the Mount and Speech to the troops at Tilbury
 unit: famous-speeches
 visuals: cmap:Funeral Oration ; Sermon on the Mount ; Speech to the troops at Tilbury ; Give Me Liberty or Give Me Death ; Gettysburg Address ; Ain't I a Woman? ; Blood, Toil, Tears and Sweat / We Shall  ; Day of Infamy | links
 ---
 
 ## Why it matters
+
+In this lesson: Funeral Oration, Sermon on the Mount, Speech to the troops at Tilbury, Give Me Liberty or Give Me Death, Gettysburg Address, Ain't I a Woman?, Blood, Toil, Tears and Sweat / We Shall  and Day of Infamy.
 
 The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
 

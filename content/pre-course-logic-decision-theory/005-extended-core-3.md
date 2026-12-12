@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Modus tollens, Affirming consequent and 6 more
+title: Modus tollens, Affirming consequent and Quantifiers
 unit: extended-core
 visuals: cmap:Modus tollens ; Affirming consequent ; Quantifiers ; Counterexample ; Necessary condition ; Sufficient condition ; Base rates ; Bayes | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Modus tollens, Affirming consequent, Quantifiers, Counterexample, Necessary condition, Sufficient condition, Base rates and Bayes.
 
 It is valid. It is a common fallacy.
 

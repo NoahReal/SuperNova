@@ -1,10 +1,14 @@
 ---
 id: east-asia-6
-title: Guangzhou, Shenzhen and 2 more
+title: Guangzhou, Shenzhen and Hong Kong
 unit: east-asia
 visuals: cmap:Guangzhou ; Shenzhen ; Hong Kong ; Macau | map:China | links
 builds_on: east-asia-5
 ---
+
+## Why it matters
+
+In this lesson: Guangzhou, Shenzhen, Hong Kong and Macau.
 
 ## The basic idea
 

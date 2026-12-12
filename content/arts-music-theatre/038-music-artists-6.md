@@ -1,10 +1,14 @@
 ---
 id: music-artists-6
-title: Nirvana, Bryan Adams and 6 more
+title: Nirvana, Bryan Adams and Celine Dion
 unit: music-artists
 visuals: cmap:Nirvana ; Bryan Adams ; Celine Dion ; Shania Twain ; Alanis Morissette ; Tupac Shakur ; The Notorious B.I.G. ; Jay-Z | links
 builds_on: music-artists-5
 ---
+
+## Why it matters
+
+In this lesson: Nirvana, Bryan Adams, Celine Dion, Shania Twain, Alanis Morissette, Tupac Shakur, The Notorious B.I.G. and Jay-Z.
 
 ## The basic idea
 

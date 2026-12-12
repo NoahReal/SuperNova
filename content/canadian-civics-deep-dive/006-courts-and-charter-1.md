@@ -1,11 +1,13 @@
 ---
 id: courts-and-charter-1
-title: Supreme Court size, Judicial appointment and 6 more
+title: Supreme Court size, Judicial appointment and Retirement age
 unit: courts-and-charter
 visuals: cmap:Supreme Court size ; Judicial appointment ; Retirement age ; Charter of Rights and Freedoms ; Section 1 ; Notwithstanding clause ; Fundamental freedoms ; Section 7 | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Supreme Court size, Judicial appointment, Retirement age, Charter of Rights and Freedoms, Section 1, Notwithstanding clause, Fundamental freedoms and Section 7.
 
 How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
 

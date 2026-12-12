@@ -1,11 +1,13 @@
 ---
 id: championships-1
-title: Super Bowl I (1967), Super Bowl II (1968) and 6 more
+title: Super Bowl I (1967), Super Bowl II (1968) and Super Bowl III (1969)
 unit: championships
 visuals: cmap:Super Bowl I (1967) ; Super Bowl II (1968) ; Super Bowl III (1969) ; Super Bowl IV (1970) ; Super Bowl V (1971) ; Super Bowl VI (1972) ; Super Bowl VII (1973) ; Super Bowl VIII (1974) | links
 ---
 
 ## Why it matters
+
+In this lesson: Super Bowl I (1967), Super Bowl II (1968), Super Bowl III (1969), Super Bowl IV (1970), Super Bowl V (1971), Super Bowl VI (1972), Super Bowl VII (1973) and Super Bowl VIII (1974).
 
 Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
 

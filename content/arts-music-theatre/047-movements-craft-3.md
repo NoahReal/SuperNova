@@ -1,10 +1,14 @@
 ---
 id: movements-craft-3
-title: Music theory, Harmony and rhythm and 6 more
+title: Music theory, Harmony and rhythm and Pop art
 unit: movements-craft
 visuals: cmap:Music theory ; Harmony and rhythm ; Pop art ; Photography impact ; Street art (deep dive) ; Romanticism (deep dive) ; Realism in art ; Expressionism (deep dive) | links
 builds_on: movements-craft-2
 ---
+
+## Why it matters
+
+In this lesson: Music theory, Harmony and rhythm, Pop art, Photography impact, Street art (deep dive), Romanticism (deep dive), Realism in art and Expressionism (deep dive).
 
 ## The basic idea
 

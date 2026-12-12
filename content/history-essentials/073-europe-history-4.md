@@ -1,10 +1,14 @@
 ---
 id: europe-history-4
-title: Congress of Vienna, Revolutions of 1848 and 6 more
+title: Congress of Vienna, Revolutions of 1848 and Italian and German unification
 unit: europe-history
 visuals: cmap:Congress of Vienna ; Revolutions of 1848 ; Italian and German unification ; German Empire ; World War I ; Russian Revolution ; Treaty of Versailles ; Fascist Italy | map:Germany ; Italy | links
 builds_on: europe-history-3
 ---
+
+## Why it matters
+
+In this lesson: Congress of Vienna, Revolutions of 1848, Italian and German unification, German Empire, World War I, Russian Revolution, Treaty of Versailles and Fascist Italy.
 
 ## The basic idea
 

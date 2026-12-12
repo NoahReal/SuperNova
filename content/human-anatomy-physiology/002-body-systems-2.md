@@ -1,10 +1,14 @@
 ---
 id: body-systems-2
-title: Skin, Endocrine system and 6 more
+title: Skin, Endocrine system and Thyroid
 unit: body-systems
 visuals: cmap:Skin ; Endocrine system ; Thyroid ; Nervous system ; Brain regions ; Immune cells ; Lymphatic system ; Reproductive hormones | links
 builds_on: body-systems-1
 ---
+
+## Why it matters
+
+In this lesson: Skin, Endocrine system, Thyroid, Nervous system, Brain regions, Immune cells, Lymphatic system and Reproductive hormones.
 
 ## The basic idea
 

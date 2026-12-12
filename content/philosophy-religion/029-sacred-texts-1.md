@@ -1,11 +1,13 @@
 ---
 id: sacred-texts-1
-title: Torah, Tanakh (Hebrew Bible) and 4 more
+title: Torah, Tanakh (Hebrew Bible) and Talmud
 unit: sacred-texts
 visuals: cmap:Torah ; Tanakh (Hebrew Bible) ; Talmud ; Bible (Old and New Testaments) ; Quran ; Hadith | links
 ---
 
 ## Why it matters
+
+In this lesson: Torah, Tanakh (Hebrew Bible), Talmud, Bible (Old and New Testaments), Quran and Hadith.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

@@ -1,10 +1,14 @@
 ---
 id: counting-logic-2
-title: Mathematical induction, Proof by contradiction and 3 more
+title: Mathematical induction, Proof by contradiction and Set operations
 unit: counting-logic
 visuals: cmap:Mathematical induction ; Proof by contradiction ; Set operations ; Boolean logic ; Recurrence relations | links
 builds_on: counting-logic-1
 ---
+
+## Why it matters
+
+In this lesson: Mathematical induction, Proof by contradiction, Set operations, Boolean logic and Recurrence relations.
 
 ## The basic idea
 

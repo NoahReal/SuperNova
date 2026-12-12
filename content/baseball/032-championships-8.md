@@ -1,10 +1,14 @@
 ---
 id: championships-8
-title: World Series (MLB) 1980, World Series (MLB) 1981 and 9 more
+title: World Series (MLB) 1980, World Series (MLB) 1981 and World Series (MLB) 1982
 unit: championships
 visuals: cmap:World Series (MLB) 1980 ; World Series (MLB) 1981 ; World Series (MLB) 1982 ; World Series (MLB) 1983 ; World Series (MLB) 1984 ; World Series (MLB) 1985 ; World Series (MLB) 1986 ; World Series (MLB) 1987 | links
 builds_on: championships-7
 ---
+
+## Why it matters
+
+In this lesson: World Series (MLB) 1980, World Series (MLB) 1981, World Series (MLB) 1982, World Series (MLB) 1983, World Series (MLB) 1984, World Series (MLB) 1985, World Series (MLB) 1986, World Series (MLB) 1987, World Series (MLB) 1988, World Series (MLB) 1989 and World Series (MLB) 1990.
 
 ## The basic idea
 

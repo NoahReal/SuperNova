@@ -1,11 +1,13 @@
 ---
 id: discourse-hedging-diplom-1
-title: However vs nevertheless, Moreover and 5 more
+title: However vs nevertheless, Moreover and Consequently
 unit: discourse-hedging-diplom
 visuals: cmap:However vs nevertheless ; Moreover ; Consequently ; Whereas ; Notwithstanding ; Albeit ; Thereby | links
 ---
 
 ## Why it matters
+
+In this lesson: However vs nevertheless, Moreover, Consequently, Whereas, Notwithstanding, Albeit and Thereby.
 
 The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.
 

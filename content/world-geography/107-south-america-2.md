@@ -7,59 +7,27 @@ visuals: flags:ve=Venezuela;cl=Chile;py=Paraguay;ec=Ecuador;gy=Guyana;uy=Uruguay
 
 ## Why it matters
 
-South America has 12 countries. This lesson covers the next 7: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay and Suriname. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+South America: 12 countries, the next 7 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Venezuela. Capital: Caracas. Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
+Venezuela: Capital Caracas · 32nd largest country · Spanish · Venezuelan bolívar soberano · borders Brazil, Colombia and Guyana. Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
 
-Chile. Capital: Santiago. About 4,300 km long but averaging 175 km wide; has the Atacama, the driest desert.
+Chile: Capital Santiago · 37th largest country · Spanish · Chilean peso · borders Argentina, Bolivia and Peru. About 4,300 km long but averaging 175 km wide; has the Atacama, the driest desert.
 
-Paraguay. Capital: Asunción. Landlocked; one of the few flags with a different design on each side.
+Paraguay: Capital Asunción · 59th largest country · Guaraní and Spanish · Paraguayan guaraní · landlocked. Landlocked; one of the few flags with a different design on each side.
 
-Ecuador. Capital: Quito. Named after the equator; owns the Galápagos Islands.
+Ecuador: Capital Quito · 73rd largest country · Spanish · United States dollar · borders Colombia and Peru. Named after the equator; owns the Galápagos Islands.
 
-Guyana. Capital: Georgetown. Only English-speaking country in South America, with a new oil boom.
+Guyana: Capital Georgetown · 83rd largest country · English · Guyanese dollar · borders Brazil, Suriname and Venezuela. Only English-speaking country in South America, with a new oil boom.
 
-Uruguay. Capital: Montevideo. Won the first World Cup (1930); one of the most stable democracies in Latin America.
+Uruguay: Capital Montevideo · 89th largest country · Spanish · Uruguayan peso · borders Argentina and Brazil. Won the first World Cup (1930); one of the most stable democracies in Latin America.
 
-Suriname. Capital: Paramaribo. Smallest South American country, Dutch-speaking and mostly rainforest.
-
-## How it works
-
-Venezuela borders Brazil, Colombia and Guyana.
-
-Chile borders Argentina, Bolivia and Peru.
-
-Paraguay is landlocked, with no coastline, and borders Argentina, Bolivia and Brazil.
-
-Ecuador borders Colombia and Peru.
-
-Guyana borders Brazil, Suriname and Venezuela.
-
-Uruguay borders Argentina and Brazil.
-
-Suriname borders Brazil and Guyana.
-
-## Going deeper
-
-Venezuela: 916,445 km², the 32nd largest of the world's 197 countries. Main language: Spanish. Currency: Venezuelan bolívar soberano.
-
-Chile: 756,102 km², the 37th largest of the world's 197 countries. Main language: Spanish. Currency: Chilean peso.
-
-Paraguay: 406,752 km², the 59th largest of the world's 197 countries. Main languages: Guaraní and Spanish. Currency: Paraguayan guaraní.
-
-Ecuador: 276,841 km², the 73rd largest of the world's 197 countries. Main language: Spanish. Currency: United States dollar.
-
-Guyana: 214,969 km², the 83rd largest of the world's 197 countries. Main language: English. Currency: Guyanese dollar.
-
-Uruguay: 181,034 km², the 89th largest of the world's 197 countries. Main language: Spanish. Currency: Uruguayan peso.
-
-Suriname: 163,820 km², the 90th largest of the world's 197 countries. Main language: Dutch. Currency: Surinamese dollar.
+Suriname: Capital Paramaribo · 90th largest country · Dutch · Surinamese dollar · borders Brazil and Guyana. Smallest South American country, Dutch-speaking and mostly rainforest.
 
 ## In context
 
-Biggest to smallest: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay and Suriname. South America is part of the Americas; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay and Suriname.
 
 ## Questions
 

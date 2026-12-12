@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Cash flows not earnings, Sunk costs and 2 more
+title: Cash flows not earnings, Sunk costs and Leverage effect
 unit: tier-3-pre-exam-readines
 visuals: cmap:Cash flows not earnings ; Sunk costs ; Leverage effect ; Efficient markets | links
 ---
 
 ## Why it matters
+
+In this lesson: Cash flows not earnings, Sunk costs, Leverage effect and Efficient markets.
 
 Capital budgeting exam questions hinge on correct cash flows. Appears in capital budgeting and behavioural questions.
 

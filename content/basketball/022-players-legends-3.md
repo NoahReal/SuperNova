@@ -1,10 +1,14 @@
 ---
 id: players-legends-3
-title: Jamal Murray, Trae Young and 10 more
+title: Jamal Murray, Trae Young and Zion Williamson
 unit: players-legends
 visuals: cmap:Jamal Murray ; Trae Young ; Zion Williamson ; De'Aaron Fox ; Domantas Sabonis ; Bam Adebayo ; Karl-Anthony Towns ; Mikal Bridges | links
 builds_on: players-legends-2
 ---
+
+## Why it matters
+
+In this lesson: Jamal Murray, Trae Young, Zion Williamson, De'Aaron Fox, Domantas Sabonis, Bam Adebayo, Karl-Anthony Towns, Mikal Bridges, Josh Hart, OG Anunoby, Jalen Williams and Chet Holmgren.
 
 ## The basic idea
 

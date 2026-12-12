@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Economies of scale, Profit and 6 more
+title: Economies of scale, Profit and Labour market
 unit: extended-core
 visuals: cmap:Economies of scale ; Profit ; Labour market ; Minimum wage ; GDP ; Nominal vs real ; Inflation ; CPI | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Economies of scale, Profit, Labour market, Minimum wage, GDP, Nominal vs real, Inflation and CPI.
 
 They favour large firms. It signals real gains.
 

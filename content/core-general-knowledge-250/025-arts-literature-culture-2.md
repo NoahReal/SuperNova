@@ -1,10 +1,14 @@
 ---
 id: arts-literature-culture-2
-title: Architectural basics, World religions overview and 6 more
+title: Architectural basics, World religions overview and Calendar systems (core)
 unit: arts-literature-culture
 visuals: cmap:Architectural basics ; World religions overview ; Calendar systems (core) ; Time management (Eisenhower matrix) ; Deep work vs. shallow work ; Pareto principle (80/20 rule) ; Habit loop ; Meeting hygiene | links
 builds_on: arts-literature-culture-1
 ---
+
+## Why it matters
+
+In this lesson: Architectural basics, World religions overview, Calendar systems (core), Time management (Eisenhower matrix), Deep work vs. shallow work, Pareto principle (80/20 rule), Habit loop and Meeting hygiene.
 
 ## The basic idea
 

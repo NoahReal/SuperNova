@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Declaration, Articles and 6 more
+title: Declaration, Articles and Constitution
 unit: extra-depth-ii
 visuals: cmap:Declaration ; Articles ; Constitution ; Bill of Rights ; First Amendment ; Second Amendment ; Fourth Amendment ; Fifth Amendment | links
 ---
 
 ## Why it matters
+
+In this lesson: Declaration, Articles, Constitution, Bill of Rights, First Amendment, Second Amendment, Fourth Amendment and Fifth Amendment.
 
 How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
 

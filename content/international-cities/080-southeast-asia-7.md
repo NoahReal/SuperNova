@@ -1,10 +1,14 @@
 ---
 id: southeast-asia-7
-title: Makassar, Manila and 3 more
+title: Makassar, Manila and Cebu City
 unit: southeast-asia
 visuals: cmap:Makassar ; Manila ; Cebu City ; Bandar Seri Begawan ; Dili | map:Timor-Leste ; Philippines ; Indonesia ; Brunei | links
 builds_on: southeast-asia-6
 ---
+
+## Why it matters
+
+In this lesson: Makassar, Manila, Cebu City, Bandar Seri Begawan and Dili.
 
 ## The basic idea
 

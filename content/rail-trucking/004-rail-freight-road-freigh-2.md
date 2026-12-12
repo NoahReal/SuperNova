@@ -1,10 +1,14 @@
 ---
 id: rail-freight-road-freigh-2
-title: Driver turnover, Last-mile delivery and 3 more
+title: Driver turnover, Last-mile delivery and Cabotage
 unit: rail-freight-road-freigh
 visuals: cmap:Driver turnover ; Last-mile delivery ; Cabotage ; High-speed rail economics ; Gauge differences | map:France ; Spain | links
 builds_on: rail-freight-road-freigh-1
 ---
+
+## Why it matters
+
+In this lesson: Driver turnover, Last-mile delivery, Cabotage, High-speed rail economics and Gauge differences.
 
 ## The basic idea
 

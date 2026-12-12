@@ -1,11 +1,13 @@
 ---
 id: how-power-works-1
-title: Separation of powers (deep dive), Parliamentary vs presidential and 6 more
+title: Separation of powers (deep dive), Parliamentary vs presidential and Judicial review
 unit: how-power-works
 visuals: cmap:Separation of powers (deep dive) ; Parliamentary vs presidential ; Judicial review ; First-past-the-post (deep dive) ; Proportional representation (deep dive) ; NATO (deep dive) ; UN Security Council (deep dive) ; International Criminal Court (deep dive) | map:Russia ; France ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Separation of powers (deep dive), Parliamentary vs presidential, Judicial review, First-past-the-post (deep dive), Proportional representation (deep dive), NATO (deep dive), UN Security Council (deep dive) and International Criminal Court (deep dive).
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

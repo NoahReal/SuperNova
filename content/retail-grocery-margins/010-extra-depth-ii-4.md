@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: E-commerce, Amazon and 6 more
+title: E-commerce, Amazon and Pricing
 unit: extra-depth-ii
 visuals: cmap:E-commerce ; Amazon ; Pricing ; Promotions ; Loyalty ; Supply chain ; Just in time ; Working capital | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: E-commerce, Amazon, Pricing, Promotions, Loyalty, Supply chain, Just in time and Working capital.
 
 ## The basic idea
 

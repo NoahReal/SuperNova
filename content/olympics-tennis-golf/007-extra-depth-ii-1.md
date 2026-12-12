@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Modern Olympics, Olympic rings and 6 more
+title: Modern Olympics, Olympic rings and Olympic cycle
 unit: extra-depth-ii
 visuals: cmap:Modern Olympics ; Olympic rings ; Olympic cycle ; Motto ; Paralympics ; Toronto ; Calgary ; Vancouver | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Modern Olympics, Olympic rings, Olympic cycle, Motto, Paralympics, Toronto, Calgary and Vancouver.
 
 The Games, the Grand Slams and the majors.
 

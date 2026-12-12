@@ -1,11 +1,13 @@
 ---
 id: markets-mechanics-1
-title: Brent vs WTI, Natural gas LNG and 3 more
+title: Brent vs WTI, Natural gas LNG and OPEC+ quotas
 unit: markets-mechanics
 visuals: cmap:Brent vs WTI ; Natural gas LNG ; OPEC+ quotas ; Resource curse ; Strategic Petroleum Reserve | map:Saudi Arabia | links
 ---
 
 ## Why it matters
+
+In this lesson: Brent vs WTI, Natural gas LNG, OPEC+ quotas, Resource curse and Strategic Petroleum Reserve.
 
 How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
 

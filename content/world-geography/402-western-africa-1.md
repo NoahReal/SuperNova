@@ -7,47 +7,23 @@ visuals: flags:ne=Niger;ml=Mali;mr=Mauritania;ng=Nigeria;ci=Côte d'Ivoire (Ivor
 
 ## Why it matters
 
-Western Africa has 16 countries. This lesson covers the largest 5: Niger, Mali, Mauritania, Nigeria and Côte d'Ivoire (Ivory Coast). For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Western Africa: 16 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Niger. Capital: Niamey. Mostly Sahara, with one of the world's fastest-growing populations.
+Niger: Capital Niamey · 21st largest country · French · West African CFA franc · landlocked. Mostly Sahara, with one of the world's fastest-growing populations.
 
-Mali. Capital: Bamako. Home of historic Timbuktu and the Great Mosque of Djenné.
+Mali: Capital Bamako · 23rd largest country · French · West African CFA franc · landlocked. Home of historic Timbuktu and the Great Mosque of Djenné.
 
-Mauritania. Capital: Nouakchott. Mostly Sahara; home of the giant "Eye of the Sahara" rock formation.
+Mauritania: Capital Nouakchott · 28th largest country · Arabic · Mauritanian ouguiya · borders Algeria, Mali and Senegal. Mostly Sahara; home of the giant "Eye of the Sahara" rock formation.
 
-Nigeria. Capital: Abuja. Africa's most populous country and a top oil producer; Lagos is one of Africa's biggest cities.
+Nigeria: Capital Abuja · 31st largest country · English · Nigerian naira · borders Benin, Cameroon, Chad and Niger. Africa's most populous country and a top oil producer; Lagos is one of Africa's biggest cities.
 
-Côte d'Ivoire (Ivory Coast). Capital: Yamoussoukro. World's largest cocoa producer; Abidjan is the economic capital.
-
-## How it works
-
-Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
-
-Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
-
-Mauritania borders Algeria, Mali and Senegal.
-
-Nigeria borders Benin, Cameroon, Chad and Niger.
-
-Côte d'Ivoire (Ivory Coast) borders Burkina Faso, Ghana, Guinea, Liberia and Mali.
-
-## Going deeper
-
-Niger: 1,267,000 km², the 21st largest of the world's 197 countries. Main language: French. Currency: West African CFA franc.
-
-Mali: 1,240,192 km², the 23rd largest of the world's 197 countries. Main language: French. Currency: West African CFA franc.
-
-Mauritania: 1,030,700 km², the 28th largest of the world's 197 countries. Main language: Arabic. Currency: Mauritanian ouguiya.
-
-Nigeria: 923,768 km², the 31st largest of the world's 197 countries. Main language: English. Currency: Nigerian naira.
-
-Côte d'Ivoire (Ivory Coast): 322,463 km², the 69th largest of the world's 197 countries. Main language: French. Currency: West African CFA franc.
+Côte d'Ivoire (Ivory Coast): Capital Yamoussoukro · 69th largest country · French · West African CFA franc · borders Burkina Faso, Ghana, Guinea and Liberia and more. World's largest cocoa producer; Abidjan is the economic capital.
 
 ## In context
 
-Biggest to smallest: Niger, Mali, Mauritania, Nigeria and Côte d'Ivoire (Ivory Coast). Western Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Niger, Mali, Mauritania, Nigeria and Côte d'Ivoire (Ivory Coast).
 
 ## Questions
 

@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-5
-title: Nairobi, Mombasa and 2 more
+title: Nairobi, Mombasa and Addis Ababa
 unit: sub-saharan-africa
 visuals: cmap:Nairobi ; Mombasa ; Addis Ababa ; Lalibela | map:Ethiopia ; Kenya | links
 builds_on: sub-saharan-africa-4
 ---
+
+## Why it matters
+
+In this lesson: Nairobi, Mombasa, Addis Ababa and Lalibela.
 
 ## The basic idea
 

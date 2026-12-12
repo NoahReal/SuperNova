@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-3
-title: Brand equity, Throughput and 5 more
+title: Brand equity, Throughput and Little's Law
 unit: core-ideas-ii
 visuals: cmap:Brand equity ; Throughput ; Little's Law ; Capacity utilization ; Quality ; Inventory trade-off ; Bullwhip effect | links
 builds_on: core-ideas-ii-2
 ---
 
 ## Why it matters
+
+In this lesson: Brand equity, Throughput, Little's Law, Capacity utilization, Quality, Inventory trade-off and Bullwhip effect.
 
 It lets firms charge more and weather crises. Improving non-bottleneck steps does not raise output.
 

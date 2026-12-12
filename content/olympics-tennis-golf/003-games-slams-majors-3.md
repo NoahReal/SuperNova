@@ -1,10 +1,14 @@
 ---
 id: games-slams-majors-3
-title: Golf majors, The Masters and 5 more
+title: Golf majors, The Masters and St Andrews
 unit: games-slams-majors
 visuals: cmap:Golf majors ; The Masters ; St Andrews ; Golf scoring ; Tiger Woods ; Jack Nicklaus ; Ryder Cup | links
 builds_on: games-slams-majors-2
 ---
+
+## Why it matters
+
+In this lesson: Golf majors, The Masters, St Andrews, Golf scoring, Tiger Woods, Jack Nicklaus and Ryder Cup.
 
 ## The basic idea
 

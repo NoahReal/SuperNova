@@ -1,10 +1,14 @@
 ---
 id: elections-6
-title: Joe Clark: elections won, Joe Clark: elections lost and 6 more
+title: Joe Clark: elections won, Joe Clark: elections lost and Joe Clark: election story
 unit: elections
 visuals: cmap:Joe Clark: elections won ; Joe Clark: elections lost ; Joe Clark: election story ; John Turner: no election wins ; John Turner: elections lost ; John Turner: election story ; Brian Mulroney: elections won ; Brian Mulroney: election story | links
 builds_on: elections-5
 ---
+
+## Why it matters
+
+In this lesson: Joe Clark: elections won, Joe Clark: elections lost, Joe Clark: election story, John Turner: no election wins, John Turner: elections lost, John Turner: election story, Brian Mulroney: elections won and Brian Mulroney: election story.
 
 ## The basic idea
 

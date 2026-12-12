@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Dualism, Personal identity and 6 more
+title: Dualism, Personal identity and Ethics
 unit: extended-core
 visuals: cmap:Dualism ; Personal identity ; Ethics ; Utilitarianism ; Deontology ; Categorical imperative ; Virtue ethics ; Golden mean | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Dualism, Personal identity, Ethics, Utilitarianism, Deontology, Categorical imperative, Virtue ethics and Golden mean.
 
 It raises how they interact. It matters for responsibility.
 

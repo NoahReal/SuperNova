@@ -1,10 +1,14 @@
 ---
 id: systems-databases-networ-5
-title: Load balancing, Latency vs throughput and 2 more
+title: Load balancing, Latency vs throughput and Loading a web page
 unit: systems-databases-networ
 visuals: cmap:Load balancing ; Latency vs throughput ; Loading a web page ; ACID properties | links
 builds_on: systems-databases-networ-4
 ---
+
+## Why it matters
+
+In this lesson: Load balancing, Latency vs throughput, Loading a web page and ACID properties.
 
 ## The basic idea
 

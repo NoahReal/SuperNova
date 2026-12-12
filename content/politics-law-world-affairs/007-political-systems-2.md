@@ -1,10 +1,14 @@
 ---
 id: political-systems-2
-title: Theocracy, Military junta and 5 more
+title: Theocracy, Military junta and Direct democracy
 unit: political-systems
 visuals: cmap:Theocracy ; Military junta ; Direct democracy ; First-past-the-post ; Proportional representation ; Ranked-choice voting ; Electoral College | map:Vatican City ; New Zealand ; Netherlands ; Afghanistan ; Germany ; Myanmar ; Israel ; Iran | links
 builds_on: political-systems-1
 ---
+
+## Why it matters
+
+In this lesson: Theocracy, Military junta, Direct democracy, First-past-the-post, Proportional representation, Ranked-choice voting and Electoral College.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-11
-title: Hawa Mahal, Hawa Mahal: what it is and 36 more
+title: Hawa Mahal, Hawa Mahal: what it is and Amber Fort
 unit: famous-monuments
 visuals: cmap:Hawa Mahal ; Hawa Mahal: what it is ; Amber Fort ; Amber Fort: what it is ; Dashashwamedh Ghat ; Dashashwamedh Ghat: what it is ; Golden Temple ; Golden Temple: what it is | map:Bangladesh ; Sri Lanka ; Pakistan ; Bhutan ; Nepal ; India ; China | links
 builds_on: famous-monuments-10
 ---
+
+## Why it matters
+
+In this lesson: Hawa Mahal, Hawa Mahal: what it is, Amber Fort, Amber Fort: what it is, Dashashwamedh Ghat, Dashashwamedh Ghat: what it is, Golden Temple, Golden Temple: what it is, City Palace, City Palace: what it is, Victoria Memorial, Victoria Memorial: what it is, Howrah Bridge, Howrah Bridge: what it is, Charminar, Charminar: what it is, Chinese Fishing Nets, Chinese Fishing Nets: what it is, Boudhanath Stupa, Boudhanath Stupa: what it is, Swayambhunath, Swayambhunath: what it is, Temple of the Tooth, Temple of the Tooth: what it is, Badshahi Mosque, Badshahi Mosque: what it is, Lahore Fort, Lahore Fort: what it is, Faisal Mosque, Faisal Mosque: what it is, Lalbagh Fort, Lalbagh Fort: what it is, Tashichho Dzong, Tashichho Dzong: what it is, Forbidden City, Forbidden City: what it is, Great Wall of China and Great Wall of China: what it is.
 
 ## The basic idea
 

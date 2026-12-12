@@ -1,10 +1,14 @@
 ---
 id: estimation-expected-valu-3
-title: Variance and risk, Fat tails and 3 more
+title: Variance and risk, Fat tails and Kelly criterion
 unit: estimation-expected-valu
 visuals: cmap:Variance and risk ; Fat tails ; Kelly criterion ; Overfitting ; Bias-variance trade-off | links
 builds_on: estimation-expected-valu-2
 ---
+
+## Why it matters
+
+In this lesson: Variance and risk, Fat tails, Kelly criterion, Overfitting and Bias-variance trade-off.
 
 ## The basic idea
 

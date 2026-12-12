@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Moral luck, Medical ethics and 6 more
+title: Moral luck, Medical ethics and Business ethics
 unit: extended-core
 visuals: cmap:Moral luck ; Medical ethics ; Business ethics ; Animal ethics ; Environmental ethics ; Existentialism ; Nihilism ; Stoicism | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Moral luck, Medical ethics, Business ethics, Animal ethics, Environmental ethics, Existentialism, Nihilism and Stoicism.
 
 It challenges responsibility. They guide clinicians.
 

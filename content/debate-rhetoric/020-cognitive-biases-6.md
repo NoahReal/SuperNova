@@ -6,6 +6,10 @@ visuals: cmap:Gambler's fallacy in sports: hot hand ; Spotlight on sunk costs: e
 builds_on: cognitive-biases-5
 ---
 
+## Why it matters
+
+In this lesson: Gambler's fallacy in sports: hot hand, Spotlight on sunk costs: escalation of c and Bias blind spot.
+
 ## The basic idea
 
 Gambler's fallacy in sports: hot hand: Believing a streak of success will continue (or reverse) without evidence.

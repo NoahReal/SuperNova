@@ -1,11 +1,13 @@
 ---
 id: diseases-1
-title: Cardiovascular disease, Cancer and 6 more
+title: Cardiovascular disease, Cancer and Stroke
 unit: diseases
 visuals: cmap:Cardiovascular disease ; Cancer ; Stroke ; Diabetes ; Alzheimer's disease ; Asthma ; Influenza ; COVID-19 | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Cardiovascular disease, Cancer, Stroke, Diabetes, Alzheimer's disease, Asthma, Influenza and COVID-19.
 
 How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
 

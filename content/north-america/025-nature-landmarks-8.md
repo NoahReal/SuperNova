@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-8
-title: Columbia River, Ohio River and 12 more
+title: Columbia River, Ohio River and Arkansas River
 unit: nature-landmarks
 visuals: cmap:Columbia River ; Ohio River ; Arkansas River ; Tennessee River ; Hudson River ; Potomac River ; Delaware River ; Snake River | links
 builds_on: nature-landmarks-7
 ---
+
+## Why it matters
+
+In this lesson: Columbia River, Ohio River, Arkansas River, Tennessee River, Hudson River, Potomac River, Delaware River, Snake River, Sacramento River, Ottawa River, Saint John River, Nelson River, Churchill River and Saskatchewan River.
 
 ## The basic idea
 

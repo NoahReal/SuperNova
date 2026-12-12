@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Informed consent, Conflict of interest and 4 more
+title: Informed consent, Conflict of interest and Moral courage
 unit: extended-core
 visuals: cmap:Informed consent ; Conflict of interest ; Moral courage ; Applied reasoning ; Metaethics ; Intuition | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Informed consent, Conflict of interest, Moral courage, Applied reasoning, Metaethics and Intuition.
 
 It protects autonomy. It must be disclosed.
 

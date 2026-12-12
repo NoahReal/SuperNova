@@ -1,10 +1,14 @@
 ---
 id: linear-algebra-2
-title: Systems of equations, Principal component analysis and 6 more
+title: Systems of equations, Principal component analysis and Vector
 unit: linear-algebra
 visuals: cmap:Systems of equations ; Principal component analysis ; Vector ; Dot product ; Linear combination ; Linear independence ; Span ; Basis and dimension | links
 builds_on: linear-algebra-1
 ---
+
+## Why it matters
+
+In this lesson: Systems of equations, Principal component analysis, Vector, Dot product, Linear combination, Linear independence, Span and Basis and dimension.
 
 ## The basic idea
 

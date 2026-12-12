@@ -1,10 +1,14 @@
 ---
 id: elections-2
-title: John Thompson: no election wins, John Thompson: election story and 6 more
+title: John Thompson: no election wins, John Thompson: election story and Mackenzie Bowell: no election wins
 unit: elections
 visuals: cmap:John Thompson: no election wins ; John Thompson: election story ; Mackenzie Bowell: no election wins ; Mackenzie Bowell: election story ; Charles Tupper: no election wins ; Charles Tupper: elections lost ; Charles Tupper: election story ; Wilfrid Laurier: elections won | links
 builds_on: elections-1
 ---
+
+## Why it matters
+
+In this lesson: John Thompson: no election wins, John Thompson: election story, Mackenzie Bowell: no election wins, Mackenzie Bowell: election story, Charles Tupper: no election wins, Charles Tupper: elections lost, Charles Tupper: election story and Wilfrid Laurier: elections won.
 
 ## The basic idea
 

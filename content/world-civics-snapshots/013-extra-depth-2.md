@@ -1,10 +1,14 @@
 ---
 id: extra-depth-2
-title: Russia, Japan and 6 more
+title: Russia, Japan and Brazil
 unit: extra-depth
 visuals: cmap:Russia ; Japan ; Brazil ; Mexico ; South Africa ; Australia ; EU institutions ; NATO | map:South Africa ; Australia ; Russia ; Mexico ; Brazil ; Japan | links
 builds_on: extra-depth-1
 ---
+
+## Why it matters
+
+In this lesson: Russia, Japan, Brazil, Mexico, South Africa, Australia, EU institutions and NATO.
 
 ## The basic idea
 

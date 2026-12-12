@@ -1,11 +1,13 @@
 ---
 id: clubs-1
-title: Manchester United, Manchester City and 17 more
+title: Manchester United, Manchester City and Liverpool
 unit: clubs
 visuals: cmap:Manchester United ; Manchester City ; Liverpool ; Arsenal ; Chelsea ; Tottenham Hotspur ; Newcastle United ; Aston Villa | links
 ---
 
 ## Why it matters
+
+In this lesson: Manchester United, Manchester City, Liverpool, Arsenal, Chelsea, Tottenham Hotspur, Newcastle United, Aston Villa, West Ham United, Everton, Leeds United, Nottingham Forest, Brighton & Hove Albion, Crystal Palace, Fulham, Wolverhampton Wanderers, Leicester City, Brentford and Sunderland.
 
 The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
 

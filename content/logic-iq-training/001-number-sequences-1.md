@@ -1,11 +1,13 @@
 ---
 id: number-sequences-1
-title: Doubling, Add three and 6 more
+title: Doubling, Add three and Squares
 unit: number-sequences
 visuals: cmap:Doubling ; Add three ; Squares ; Fibonacci ; Growing gaps ; Triangular numbers ; Divide by three ; Primes | links
 ---
 
 ## Why it matters
+
+In this lesson: Doubling, Add three, Squares, Fibonacci, Growing gaps, Triangular numbers, Divide by three and Primes.
 
 Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
 

@@ -1,10 +1,14 @@
 ---
 id: systems-regions-2
-title: Atlantic Canada, Prince Edward Island (deep dive) and 6 more
+title: Atlantic Canada, Prince Edward Island (deep dive) and Bay of Fundy (deep dive)
 unit: systems-regions
 visuals: cmap:Atlantic Canada ; Prince Edward Island (deep dive) ; Bay of Fundy (deep dive) ; Canada's Prairies ; Oil sands ; Mexico's economy ; Panama and Central America ; Caribbean economies | map:Panama ; Mexico ; Canada | links
 builds_on: systems-regions-1
 ---
+
+## Why it matters
+
+In this lesson: Atlantic Canada, Prince Edward Island (deep dive), Bay of Fundy (deep dive), Canada's Prairies, Oil sands, Mexico's economy, Panama and Central America and Caribbean economies.
 
 ## The basic idea
 

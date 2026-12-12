@@ -1,10 +1,14 @@
 ---
 id: championships-14
-title: Ballon d'Or (men) 1993, Ballon d'Or (men) 1994 and 26 more
+title: Ballon d'Or (men) 1993, Ballon d'Or (men) 1994 and Ballon d'Or (men) 1995
 unit: championships
 visuals: cmap:Ballon d'Or (men) 1993 ; Ballon d'Or (men) 1994 ; Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1997 ; Ballon d'Or (men) 1998 ; Ballon d'Or (men) 1999 ; Ballon d'Or (men) 2000 | map:Argentina ; Portugal ; Bulgaria ; Ukraine ; Liberia ; Germany ; Croatia ; France ; Brazil ; Italy | links
 builds_on: championships-13
 ---
+
+## Why it matters
+
+In this lesson: Ballon d'Or (men) 1993, Ballon d'Or (men) 1994, Ballon d'Or (men) 1995, Ballon d'Or (men) 1996, Ballon d'Or (men) 1997, Ballon d'Or (men) 1998, Ballon d'Or (men) 1999, Ballon d'Or (men) 2000, Ballon d'Or (men) 2001, Ballon d'Or (men) 2002, Ballon d'Or (men) 2003, Ballon d'Or (men) 2004, Ballon d'Or (men) 2005, Ballon d'Or (men) 2006, Ballon d'Or (men) 2007, Ballon d'Or (men) 2008, Ballon d'Or (men) 2009, Ballon d'Or (men) 2010, Ballon d'Or (men) 2011, Ballon d'Or (men) 2012, Ballon d'Or (men) 2013, Ballon d'Or (men) 2014, Ballon d'Or (men) 2015, Ballon d'Or (men) 2016, Ballon d'Or (men) 2017, Ballon d'Or (men) 2018, Ballon d'Or (men) 2019 and Ballon d'Or (men) 2020.
 
 ## The basic idea
 

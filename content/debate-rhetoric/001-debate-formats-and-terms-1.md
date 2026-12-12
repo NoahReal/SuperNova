@@ -1,11 +1,13 @@
 ---
 id: debate-formats-and-terms-1
-title: Resolution, Motion and 6 more
+title: Resolution, Motion and Affirmative
 unit: debate-formats-and-terms
 visuals: cmap:Resolution ; Motion ; Affirmative ; Negative ; Proposition (Government) ; Opposition ; Burden of proof ; Burden of rejoinder | links
 ---
 
 ## Why it matters
+
+In this lesson: Resolution, Motion, Affirmative, Negative, Proposition (Government), Opposition, Burden of proof and Burden of rejoinder.
 
 How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
 

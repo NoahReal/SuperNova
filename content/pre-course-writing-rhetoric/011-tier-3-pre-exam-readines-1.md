@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Logical fallacies, Rhetorical devices and 4 more
+title: Logical fallacies, Rhetorical devices and Kairos
 unit: tier-3-pre-exam-readines
 visuals: cmap:Logical fallacies ; Rhetorical devices ; Kairos ; Citing sources ; Concision ; Rhetorical analysis | links
 ---
 
 ## Why it matters
+
+In this lesson: Logical fallacies, Rhetorical devices, Kairos, Citing sources, Concision and Rhetorical analysis.
 
 Critique skills. Persuasion.
 

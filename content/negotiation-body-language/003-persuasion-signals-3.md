@@ -1,10 +1,14 @@
 ---
 id: persuasion-signals-3
-title: Microexpressions, Baselining and 6 more
+title: Microexpressions, Baselining and Power posing
 unit: persuasion-signals
 visuals: cmap:Microexpressions ; Baselining ; Power posing ; Handshake ; Cultural differences ; Saying no ; Concessions pattern ; Good cop bad cop | links
 builds_on: persuasion-signals-2
 ---
+
+## Why it matters
+
+In this lesson: Microexpressions, Baselining, Power posing, Handshake, Cultural differences, Saying no, Concessions pattern and Good cop bad cop.
 
 ## The basic idea
 

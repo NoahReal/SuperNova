@@ -1,12 +1,14 @@
 ---
 id: extra-practice-3
-title: Marketing research, SWOT and 5 more
+title: Marketing research, SWOT and Ansoff matrix
 unit: extra-practice
 visuals: cmap:Marketing research ; SWOT ; Ansoff matrix ; Customer lifetime value ; Operations basics ; Capacity utilization ; Bottleneck | links
 builds_on: extra-practice-2
 ---
 
 ## Why it matters
+
+In this lesson: Marketing research, SWOT, Ansoff matrix, Customer lifetime value, Operations basics, Capacity utilization and Bottleneck.
 
 Start with secondary data to save cost. It frames strategy choices.
 

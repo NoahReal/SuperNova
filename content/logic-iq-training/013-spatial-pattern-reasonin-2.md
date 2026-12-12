@@ -1,10 +1,14 @@
 ---
 id: spatial-pattern-reasonin-2
-title: Mirror letter, Rotation and 5 more
+title: Mirror letter, Rotation and Double rotation
 unit: spatial-pattern-reasonin
 visuals: cmap:Mirror letter ; Rotation ; Double rotation ; Paper folding ; Cube net ; Direction puzzle ; Matrix rule | links
 builds_on: spatial-pattern-reasonin-1
 ---
+
+## Why it matters
+
+In this lesson: Mirror letter, Rotation, Double rotation, Paper folding, Cube net, Direction puzzle and Matrix rule.
 
 ## The basic idea
 

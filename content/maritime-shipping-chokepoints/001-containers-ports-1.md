@@ -1,11 +1,13 @@
 ---
 id: containers-ports-1
-title: The shipping container, TEU and 4 more
+title: The shipping container, TEU and Economies of scale in ship size
 unit: containers-ports
 visuals: cmap:The shipping container ; TEU ; Economies of scale in ship size ; Transshipment hubs ; Flags of convenience ; Freight rate volatility | map:Marshall Islands ; Singapore ; Liberia ; Panama | links
 ---
 
 ## Why it matters
+
+In this lesson: The shipping container, TEU, Economies of scale in ship size, Transshipment hubs, Flags of convenience and Freight rate volatility.
 
 About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
 

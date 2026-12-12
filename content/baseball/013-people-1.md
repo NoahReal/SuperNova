@@ -1,11 +1,13 @@
 ---
 id: people-1
-title: Shohei Ohtani, Aaron Judge and 6 more
+title: Shohei Ohtani, Aaron Judge and Juan Soto
 unit: people
 visuals: cmap:Shohei Ohtani ; Aaron Judge ; Juan Soto ; Mookie Betts ; Freddie Freeman ; Mike Trout ; Bryce Harper ; Vladimir Guerrero Jr. | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Shohei Ohtani, Aaron Judge, Juan Soto, Mookie Betts, Freddie Freeman, Mike Trout, Bryce Harper and Vladimir Guerrero Jr..
 
 America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
 

@@ -1,11 +1,13 @@
 ---
 id: farm-to-fork-1
-title: Yield revolution, Farmer's share and 3 more
+title: Yield revolution, Farmer's share and Cold chain
 unit: farm-to-fork
 visuals: cmap:Yield revolution ; Farmer's share ; Cold chain ; Food waste ; Commodity grain trade | links
 ---
 
 ## Why it matters
+
+In this lesson: Yield revolution, Farmer's share, Cold chain, Food waste and Commodity grain trade.
 
 From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
 

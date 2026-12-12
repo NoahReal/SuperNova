@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Burden, QALY and 6 more
+title: Burden, QALY and HTA
 unit: extra-depth-ii
 visuals: cmap:Burden ; QALY ; HTA ; Telehealth ; Drug shortages ; AI health ; Privacy ; Nursing | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Burden, QALY, HTA, Telehealth, Drug shortages, AI health, Privacy and Nursing.
 
 ## The basic idea
 

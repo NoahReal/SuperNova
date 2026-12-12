@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Fermentation, Light reactions and 6 more
+title: Fermentation, Light reactions and Calvin cycle
 unit: extended-core
 visuals: cmap:Fermentation ; Light reactions ; Calvin cycle ; DNA structure ; Base pairing ; Replication ; Mutations ; Genes | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Fermentation, Light reactions, Calvin cycle, DNA structure, Base pairing, Replication, Mutations and Genes.
 
 Yeast makes ethanol; muscles make lactate. They power sugar building.
 

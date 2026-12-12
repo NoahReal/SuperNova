@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Photon, Atom and 2 more
+title: Photon, Atom and Radioactivity
 unit: extended-core
 visuals: cmap:Photon ; Atom ; Radioactivity ; Relativity | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Photon, Atom, Radioactivity and Relativity.
 
 Light has wave and particle features. It overturned the plum pudding model.
 

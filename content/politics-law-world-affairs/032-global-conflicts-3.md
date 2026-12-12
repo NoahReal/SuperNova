@@ -1,10 +1,14 @@
 ---
 id: global-conflicts-3
-title: Venezuela crisis, China-Taiwan tensions and 3 more
+title: Venezuela crisis, China-Taiwan tensions and India-Pakistan (Kashmir)
 unit: global-conflicts
 visuals: cmap:Venezuela crisis ; China-Taiwan tensions ; India-Pakistan (Kashmir) ; Korean Peninsula ; Armenia-Azerbaijan | map:Azerbaijan ; Venezuela ; Pakistan ; Armenia ; Taiwan ; India ; China | links
 builds_on: global-conflicts-2
 ---
+
+## Why it matters
+
+In this lesson: Venezuela crisis, China-Taiwan tensions, India-Pakistan (Kashmir), Korean Peninsula and Armenia-Azerbaijan.
 
 ## The basic idea
 

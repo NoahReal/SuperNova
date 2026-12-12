@@ -1,10 +1,14 @@
 ---
 id: countries-regions-6
-title: Bulgaria, Romania and 6 more
+title: Bulgaria, Romania and Moldova
 unit: countries-regions
 visuals: cmap:Bulgaria ; Romania ; Moldova ; Ukraine ; Belarus ; Russia ; Turkey ; Georgia | map:Bulgaria ; Ukraine ; Romania ; Moldova ; Georgia ; Belarus ; Russia | links
 builds_on: countries-regions-5
 ---
+
+## Why it matters
+
+In this lesson: Bulgaria, Romania, Moldova, Ukraine, Belarus, Russia, Turkey and Georgia.
 
 ## The basic idea
 

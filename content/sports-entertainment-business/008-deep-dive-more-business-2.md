@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-business-2
-title: Merchandising, Sponsorships and 5 more
+title: Merchandising, Sponsorships and Ticket pricing
 unit: deep-dive-more-business
 visuals: cmap:Merchandising ; Sponsorships ; Ticket pricing ; Esports ; Talent agents ; Film financing ; Live events | links
 builds_on: deep-dive-more-business-1
 ---
+
+## Why it matters
+
+In this lesson: Merchandising, Sponsorships, Ticket pricing, Esports, Talent agents, Film financing and Live events.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: east-asia-3
-title: Fukuoka, Nagasaki and 2 more
+title: Fukuoka, Nagasaki and Naha
 unit: east-asia
 visuals: cmap:Fukuoka ; Nagasaki ; Naha ; Sendai | map:Japan | links
 builds_on: east-asia-2
 ---
+
+## Why it matters
+
+In this lesson: Fukuoka, Nagasaki, Naha and Sendai.
 
 ## The basic idea
 

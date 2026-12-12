@@ -1,10 +1,14 @@
 ---
 id: cars-transport-4
-title: Titanic, Bluenose and 3 more
+title: Titanic, Bluenose and Panama and Suez canals
 unit: cars-transport
 visuals: cmap:Titanic ; Bluenose ; Panama and Suez canals ; Container ship ; Hyperloop | map:Panama | links
 builds_on: cars-transport-3
 ---
+
+## Why it matters
+
+In this lesson: Titanic, Bluenose, Panama and Suez canals, Container ship and Hyperloop.
 
 ## The basic idea
 

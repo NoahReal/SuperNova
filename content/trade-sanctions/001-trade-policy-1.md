@@ -1,11 +1,13 @@
 ---
 id: trade-policy-1
-title: Comparative advantage, Tariffs and 3 more
+title: Comparative advantage, Tariffs and Infant industry
 unit: trade-policy
 visuals: cmap:Comparative advantage ; Tariffs ; Infant industry ; Dumping and anti-dumping ; Global value chains | links
 ---
 
 ## Why it matters
+
+In this lesson: Comparative advantage, Tariffs, Infant industry, Dumping and anti-dumping and Global value chains.
 
 Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.
 

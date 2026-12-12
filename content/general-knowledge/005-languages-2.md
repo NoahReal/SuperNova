@@ -1,10 +1,14 @@
 ---
 id: languages-2
-title: Russian, Urdu and 6 more
+title: Russian, Urdu and Indonesian
 unit: languages
 visuals: cmap:Russian ; Urdu ; Indonesian ; German ; Japanese ; Swahili ; Korean ; Italian | map:Pakistan | links
 builds_on: languages-1
 ---
+
+## Why it matters
+
+In this lesson: Russian, Urdu, Indonesian, German, Japanese, Swahili, Korean and Italian.
 
 ## The basic idea
 

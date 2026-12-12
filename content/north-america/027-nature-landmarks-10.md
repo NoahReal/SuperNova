@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-10
-title: Atlantic Ocean, Pacific Ocean and 12 more
+title: Atlantic Ocean, Pacific Ocean and Arctic Ocean
 unit: nature-landmarks
 visuals: cmap:Atlantic Ocean ; Pacific Ocean ; Arctic Ocean ; Beaufort Sea ; Bering Sea and Strait ; Labrador Sea ; Gulf of California ; Gulf of Maine | map:Georgia ; Russia ; Mexico | links
 builds_on: nature-landmarks-9
 ---
+
+## Why it matters
+
+In this lesson: Atlantic Ocean, Pacific Ocean, Arctic Ocean, Beaufort Sea, Bering Sea and Strait, Labrador Sea, Gulf of California, Gulf of Maine, Northumberland Strait, Strait of Georgia, Chesapeake Bay, San Francisco Bay, Grand Banks and Puget Sound.
 
 ## The basic idea
 

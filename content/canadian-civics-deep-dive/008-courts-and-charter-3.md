@@ -1,10 +1,14 @@
 ---
 id: courts-and-charter-3
-title: Amending formula, Constitution Act, 1867 and 4 more
+title: Amending formula, Constitution Act, 1867 and Patriation
 unit: courts-and-charter
 visuals: cmap:Amending formula ; Constitution Act, 1867 ; Patriation ; Meech Lake ; Charlottetown Accord ; Clarity Act | links
 builds_on: courts-and-charter-2
 ---
+
+## Why it matters
+
+In this lesson: Amending formula, Constitution Act, 1867, Patriation, Meech Lake, Charlottetown Accord and Clarity Act.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: memory-learning-1
-title: Working memory, Forgetting curve and 5 more
+title: Working memory, Forgetting curve and Spacing effect
 unit: memory-learning
 visuals: cmap:Working memory ; Forgetting curve ; Spacing effect ; Testing effect ; Encoding specificity ; Levels of processing ; False memory | links
 ---
 
 ## Why it matters
+
+In this lesson: Working memory, Forgetting curve, Spacing effect, Testing effect, Encoding specificity, Levels of processing and False memory.
 
 How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
 

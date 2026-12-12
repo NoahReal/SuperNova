@@ -1,11 +1,13 @@
 ---
 id: tactics-pins-forks-skewe-1
-title: Knight fork, Pin and 3 more
+title: Knight fork, Pin and Skewer
 unit: tactics-pins-forks-skewe
 visuals: cmap:Knight fork ; Pin ; Skewer ; Discovered attack ; Double check | links
 ---
 
 ## Why it matters
+
+In this lesson: Knight fork, Pin, Skewer, Discovered attack and Double check.
 
 Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
 

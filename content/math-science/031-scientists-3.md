@@ -1,10 +1,14 @@
 ---
 id: scientists-3
-title: Gregor Mendel, Louis Pasteur and 6 more
+title: Gregor Mendel, Louis Pasteur and James Clerk Maxwell
 unit: scientists
 visuals: cmap:Gregor Mendel ; Louis Pasteur ; James Clerk Maxwell ; Dmitri Mendeleev ; Alexander Graham Bell ; Nikola Tesla ; Thomas Edison ; Marie Curie | links
 builds_on: scientists-2
 ---
+
+## Why it matters
+
+In this lesson: Gregor Mendel, Louis Pasteur, James Clerk Maxwell, Dmitri Mendeleev, Alexander Graham Bell, Nikola Tesla, Thomas Edison and Marie Curie.
 
 ## The basic idea
 

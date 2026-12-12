@@ -1,11 +1,13 @@
 ---
 id: statements-standards-1
-title: Balance sheet equation, Income statement and 6 more
+title: Balance sheet equation, Income statement and Cash flow statement
 unit: statements-standards
 visuals: cmap:Balance sheet equation ; Income statement ; Cash flow statement ; Accrual accounting ; Revenue recognition ; Depreciation methods ; Inventory methods ; Accounts receivable | links
 ---
 
 ## Why it matters
+
+In this lesson: Balance sheet equation, Income statement, Cash flow statement, Accrual accounting, Revenue recognition, Depreciation methods, Inventory methods and Accounts receivable.
 
 How the statements are built and read.
 

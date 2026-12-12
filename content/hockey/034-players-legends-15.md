@@ -1,10 +1,14 @@
 ---
 id: players-legends-15
-title: Toe Blake, Al Arbour and 7 more
+title: Toe Blake, Al Arbour and Herb Brooks
 unit: players-legends
 visuals: cmap:Toe Blake ; Al Arbour ; Herb Brooks ; Rod Brind'Amour ; Paul Maurice ; Jon Cooper ; Mike Babcock ; Don Cherry | map:Canada | links
 builds_on: players-legends-14
 ---
+
+## Why it matters
+
+In this lesson: Toe Blake, Al Arbour, Herb Brooks, Rod Brind'Amour, Paul Maurice, Jon Cooper, Mike Babcock, Don Cherry and Ron MacLean.
 
 ## The basic idea
 

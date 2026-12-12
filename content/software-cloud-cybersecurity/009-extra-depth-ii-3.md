@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Symmetric, Asymmetric and 6 more
+title: Symmetric, Asymmetric and Hashing
 unit: extra-depth-ii
 visuals: cmap:Symmetric ; Asymmetric ; Hashing ; TLS ; Certificate ; MFA ; Password manager ; Phishing | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Symmetric, Asymmetric, Hashing, TLS, Certificate, MFA, Password manager and Phishing.
 
 ## The basic idea
 

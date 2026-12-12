@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Grocery margin, Gross margin and 6 more
+title: Grocery margin, Gross margin and Markup
 unit: extra-depth-ii
 visuals: cmap:Grocery margin ; Gross margin ; Markup ; Inventory turnover ; Shrink ; Private label ; Loss leader ; Slotting fees | links
 ---
 
 ## Why it matters
+
+In this lesson: Grocery margin, Gross margin, Markup, Inventory turnover, Shrink, Private label, Loss leader and Slotting fees.
 
 Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
 

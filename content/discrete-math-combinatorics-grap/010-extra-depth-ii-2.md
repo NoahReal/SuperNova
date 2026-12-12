@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Factorial, Permutations with repeats and 6 more
+title: Factorial, Permutations with repeats and Combinations
 unit: extra-depth-ii
 visuals: cmap:Factorial ; Permutations with repeats ; Combinations ; Binomial theorem ; Pascal's triangle ; Stars and bars ; Recurrence ; Fibonacci | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Factorial, Permutations with repeats, Combinations, Binomial theorem, Pascal's triangle, Stars and bars, Recurrence and Fibonacci.
 
 ## The basic idea
 

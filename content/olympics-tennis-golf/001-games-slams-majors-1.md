@@ -1,11 +1,13 @@
 ---
 id: games-slams-majors-1
-title: Ancient Olympics, Modern Olympics and 5 more
+title: Ancient Olympics, Modern Olympics and Olympic rings
 unit: games-slams-majors
 visuals: cmap:Ancient Olympics ; Modern Olympics ; Olympic rings ; Olympic host cities ; Winter Olympics ; Berlin 1936 ; Olympic boycotts | map:Afghanistan ; Greece | links
 ---
 
 ## Why it matters
+
+In this lesson: Ancient Olympics, Modern Olympics, Olympic rings, Olympic host cities, Winter Olympics, Berlin 1936 and Olympic boycotts.
 
 The Games, the Grand Slams and the majors.
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Franchise, Salary cap and 5 more
+title: Franchise, Salary cap and Luxury tax
 unit: extra-depth
 visuals: cmap:Franchise ; Salary cap ; Luxury tax ; Draft ; Free agency ; Revenue sharing ; Broadcast rights | links
 ---
 
 ## Why it matters
+
+In this lesson: Franchise, Salary cap, Luxury tax, Draft, Free agency, Revenue sharing and Broadcast rights.
 
 How leagues, broadcasters, studios and streamers actually make and move money.
 

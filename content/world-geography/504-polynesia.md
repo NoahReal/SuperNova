@@ -7,35 +7,19 @@ visuals: flags:ws=Samoa;to=Tonga;tv=Tuvalu | map:Samoa ; Tonga | links
 
 ## Why it matters
 
-Polynesia has 3 countries. This lesson covers all 3: Samoa, Tonga and Tuvalu. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Polynesia: 3 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Samoa. Capital: Apia. Polynesian island nation; skipped December 30, 2011 to move west of the date line.
+Samoa: Capital Apia · 169th largest country · English and Samoan · Samoan tālā · island nation. Polynesian island nation; skipped December 30, 2011 to move west of the date line.
 
-Tonga. Capital: Nuku'alofa.
+Tonga: Capital Nuku'alofa · 177th largest country · English and Tongan · Tongan paʻanga · island nation.
 
-Tuvalu. Capital: Funafuti. One of the smallest and lowest-lying countries, threatened by rising seas; earns money from its ".tv" web domain.
-
-## How it works
-
-Samoa shares no land border with any country; it is surrounded by sea.
-
-Tonga shares no land border with any country; it is surrounded by sea.
-
-Tuvalu shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Samoa: 2,842 km², the 169th largest of the world's 197 countries. Main languages: English and Samoan. Currency: Samoan tālā.
-
-Tonga: 747 km², the 177th largest of the world's 197 countries. Main languages: English and Tongan. Currency: Tongan paʻanga.
-
-Tuvalu: 26 km², the 194th largest of the world's 197 countries. Main languages: English and Tuvaluan. Currency: Australian dollar and Tuvaluan dollar.
+Tuvalu: Capital Funafuti · 194th largest country · English and Tuvaluan · Australian dollar · island nation. One of the smallest and lowest-lying countries, threatened by rising seas; earns money from its ".tv" web domain.
 
 ## In context
 
-Biggest to smallest: Samoa, Tonga and Tuvalu. Polynesia is part of Oceania; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Samoa, Tonga and Tuvalu.
 
 ## Questions
 

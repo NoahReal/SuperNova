@@ -1,11 +1,13 @@
 ---
 id: jobs-and-economy-1
-title: GDP, Recession and 5 more
+title: GDP, Recession and Unemployment rate
 unit: jobs-and-economy
 visuals: cmap:GDP ; Recession ; Unemployment rate ; Labour force participation ; Employment insurance ; Minimum wage ; Productivity | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: GDP, Recession, Unemployment rate, Labour force participation, Employment insurance, Minimum wage and Productivity.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

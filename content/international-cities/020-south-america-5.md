@@ -1,10 +1,14 @@
 ---
 id: south-america-5
-title: Cartagena, Quito and 2 more
+title: Cartagena, Quito and Guayaquil
 unit: south-america
 visuals: cmap:Cartagena ; Quito ; Guayaquil ; La Paz | map:Colombia ; Ecuador ; Bolivia | links
 builds_on: south-america-4
 ---
+
+## Why it matters
+
+In this lesson: Cartagena, Quito, Guayaquil and La Paz.
 
 ## The basic idea
 

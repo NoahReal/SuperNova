@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-politics-3
-title: Liberalism, Theocracy and 3 more
+title: Liberalism, Theocracy and Authoritarianism
 unit: deep-dive-more-politics
 visuals: cmap:Liberalism ; Theocracy ; Authoritarianism ; Direct democracy ; Electoral threshold | map:Iran | links
 builds_on: deep-dive-more-politics-2
 ---
+
+## Why it matters
+
+In this lesson: Liberalism, Theocracy, Authoritarianism, Direct democracy and Electoral threshold.
 
 ## The basic idea
 

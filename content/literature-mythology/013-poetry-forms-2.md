@@ -1,10 +1,14 @@
 ---
 id: poetry-forms-2
-title: Alliteration, Personification and 5 more
+title: Alliteration, Personification and Irony
 unit: poetry-forms
 visuals: cmap:Alliteration ; Personification ; Irony ; Foreshadowing ; Allegory ; Protagonist / antagonist ; Tragic flaw (hamartia) | links
 builds_on: poetry-forms-1
 ---
+
+## Why it matters
+
+In this lesson: Alliteration, Personification, Irony, Foreshadowing, Allegory, Protagonist / antagonist and Tragic flaw (hamartia).
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: ideas-analysis-5
-title: Preclude, Engender and 3 more
+title: Preclude, Engender and Perpetuate
 unit: ideas-analysis
 visuals: cmap:Preclude ; Engender ; Perpetuate ; Abate ; Proliferate | links
 builds_on: ideas-analysis-4
 ---
+
+## Why it matters
+
+In this lesson: Preclude, Engender, Perpetuate, Abate and Proliferate.
 
 ## The basic idea
 

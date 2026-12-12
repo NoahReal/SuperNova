@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Sensitivity, Specificity and 5 more
+title: Sensitivity, Specificity and PPV
 unit: extra-depth-ii
 visuals: cmap:Sensitivity ; Specificity ; PPV ; Base rate ; Differential ; Occam ; Red flag | links
 ---
 
 ## Why it matters
+
+In this lesson: Sensitivity, Specificity, PPV, Base rate, Differential, Occam and Red flag.
 
 How clinicians think: history, differentials, tests and treatment trade-offs.
 

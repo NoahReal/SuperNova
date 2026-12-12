@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Sea level, Tide Bay of Fundy and 6 more
+title: Sea level, Tide Bay of Fundy and Waves
 unit: extra-depth-ii
 visuals: cmap:Sea level ; Tide Bay of Fundy ; Waves ; Tsunami ; Albedo ; Ice-albedo ; Radiative forcing ; CO2 level | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Sea level, Tide Bay of Fundy, Waves, Tsunami, Albedo, Ice-albedo, Radiative forcing and CO2 level.
 
 ## The basic idea
 

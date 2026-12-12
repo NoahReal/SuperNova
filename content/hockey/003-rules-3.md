@@ -1,10 +1,14 @@
 ---
 id: rules-3
-title: Power play, Penalty kill and 5 more
+title: Power play, Penalty kill and Pulling the goalie
 unit: rules
 visuals: cmap:Power play ; Penalty kill ; Pulling the goalie ; Goal ; Points ; Hat trick ; Gordie Howe hat trick | links
 builds_on: rules-2
 ---
+
+## Why it matters
+
+In this lesson: Power play, Penalty kill, Pulling the goalie, Goal, Points, Hat trick and Gordie Howe hat trick.
 
 ## The basic idea
 

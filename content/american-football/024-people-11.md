@@ -1,10 +1,14 @@
 ---
 id: people-11
-title: Vince Lombardi, Mike Macdonald and 4 more
+title: Vince Lombardi, Mike Macdonald and Mike Vrabel
 unit: people
 visuals: cmap:Vince Lombardi ; Mike Macdonald ; Mike Vrabel ; Sean McVay ; Nick Saban ; Curt Cignetti | links
 builds_on: people-10
 ---
+
+## Why it matters
+
+In this lesson: Vince Lombardi, Mike Macdonald, Mike Vrabel, Sean McVay, Nick Saban and Curt Cignetti.
 
 ## The basic idea
 

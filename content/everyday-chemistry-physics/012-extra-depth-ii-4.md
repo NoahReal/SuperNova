@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Speed of sound, Echo and 6 more
+title: Speed of sound, Echo and Light colours
 unit: extra-depth-ii
 visuals: cmap:Speed of sound ; Echo ; Light colours ; Sunsets ; Rainbow ; Mirror ; Lens ; Gravity | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Speed of sound, Echo, Light colours, Sunsets, Rainbow, Mirror, Lens and Gravity.
 
 ## The basic idea
 

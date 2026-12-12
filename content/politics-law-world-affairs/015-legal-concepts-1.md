@@ -1,11 +1,13 @@
 ---
 id: legal-concepts-1
-title: Rule of law, Common law vs civil law and 5 more
+title: Rule of law, Common law vs civil law and Stare decisis
 unit: legal-concepts
 visuals: cmap:Rule of law ; Common law vs civil law ; Stare decisis ; Criminal vs civil law ; Burden of proof ; Presumption of innocence ; Habeas corpus | map:France ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Rule of law, Common law vs civil law, Stare decisis, Criminal vs civil law, Burden of proof, Presumption of innocence and Habeas corpus.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

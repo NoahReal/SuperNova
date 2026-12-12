@@ -1,10 +1,14 @@
 ---
 id: championships-5
-title: European Cup / UEFA Champions…, European Cup / UEFA Champions… and 26 more
+title: European Cup / UEFA Champions…, European Cup / UEFA Champions… and European Cup / UEFA Champions…
 unit: championships
 visuals: cmap:European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 | links
 builds_on: championships-4
 ---
+
+## Why it matters
+
+In this lesson: European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 198, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199, European Cup / UEFA Champions League 199 and European Cup / UEFA Champions League 199.
 
 ## The basic idea
 

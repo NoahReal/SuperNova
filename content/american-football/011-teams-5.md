@@ -1,10 +1,14 @@
 ---
 id: teams-5
-title: Saskatchewan Roughriders, Edmonton Elks and 6 more
+title: Saskatchewan Roughriders, Edmonton Elks and Toronto Argonauts
 unit: teams
 visuals: cmap:Saskatchewan Roughriders ; Edmonton Elks ; Toronto Argonauts ; Montreal Alouettes ; Winnipeg Blue Bombers ; BC Lions ; Calgary Stampeders ; Hamilton Tiger-Cats | map:Canada | links
 builds_on: teams-4
 ---
+
+## Why it matters
+
+In this lesson: Saskatchewan Roughriders, Edmonton Elks, Toronto Argonauts, Montreal Alouettes, Winnipeg Blue Bombers, BC Lions, Calgary Stampeders and Hamilton Tiger-Cats.
 
 ## The basic idea
 

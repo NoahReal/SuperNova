@@ -1,10 +1,14 @@
 ---
 id: terms-3
-title: Genocide, Primary source and 4 more
+title: Genocide, Primary source and Columbian Exchange
 unit: terms
 visuals: cmap:Genocide ; Primary source ; Columbian Exchange ; Silk Road ; Residential schools ; Truth and Reconciliation Commission | map:Canada ; China | links
 builds_on: terms-2
 ---
+
+## Why it matters
+
+In this lesson: Genocide, Primary source, Columbian Exchange, Silk Road, Residential schools and Truth and Reconciliation Commission.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Perishables, Shelf placement and 6 more
+title: Perishables, Shelf placement and Planogram
 unit: extra-depth-ii
 visuals: cmap:Perishables ; Shelf placement ; Planogram ; Basket size ; Foot traffic ; Sales per square foot ; Same-store sales ; Big box | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Perishables, Shelf placement, Planogram, Basket size, Foot traffic, Sales per square foot, Same-store sales and Big box.
 
 ## The basic idea
 

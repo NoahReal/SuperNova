@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-7
-title: Grand Place, Grand Place: what it is and 36 more
+title: Grand Place, Grand Place: what it is and Belfry of Bruges
 unit: famous-monuments
 visuals: cmap:Grand Place ; Grand Place: what it is ; Belfry of Bruges ; Belfry of Bruges: what it is ; The Little Mermaid ; The Little Mermaid: what it is ; Tivoli Gardens ; Tivoli Gardens: what it is | map:United Kingdom ; Ireland ; Iceland ; Finland ; Denmark ; Belgium ; Sweden ; Russia ; Norway | links
 builds_on: famous-monuments-6
 ---
+
+## Why it matters
+
+In this lesson: Grand Place, Grand Place: what it is, Belfry of Bruges, Belfry of Bruges: what it is, The Little Mermaid, The Little Mermaid: what it is, Tivoli Gardens, Tivoli Gardens: what it is, Vasa Museum, Vasa Museum: what it is, Vigeland Sculpture Park, Vigeland Sculpture Park: what it is, Helsinki Cathedral, Helsinki Cathedral: what it is, Hallgrímskirkja, Hallgrímskirkja: what it is, Edinburgh Castle, Edinburgh Castle: what it is, Trinity College Library, Trinity College Library: what it is, Hagia Sophia, Hagia Sophia: what it is, Blue Mosque, Blue Mosque: what it is, Galata Tower, Galata Tower: what it is, Topkapı Palace, Topkapı Palace: what it is, Saint Basil's Cathedral, Saint Basil's Cathedral: what it is, The Kremlin, The Kremlin: what it is, Lenin's Mausoleum, Lenin's Mausoleum: what it is, Hermitage Museum, Hermitage Museum: what it is, Church of the Saviour on Blood and Church of the Saviour on Blood: what it .
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Accrual vs cash profit, Product vs period costs and 2 more
+title: Accrual vs cash profit, Product vs period costs and Overhead allocation
 unit: tier-3-pre-exam-readines
 visuals: cmap:Accrual vs cash profit ; Product vs period costs ; Overhead allocation ; Relevant costs | links
 ---
 
 ## Why it matters
+
+In this lesson: Accrual vs cash profit, Product vs period costs, Overhead allocation and Relevant costs.
 
 Cash flow versus income reasoning is a favourite exam scenario. Cost classification drives income statement versus inventory.
 

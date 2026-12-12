@@ -1,10 +1,14 @@
 ---
 id: clubs-4
-title: Málaga, Juventus and 17 more
+title: Málaga, Juventus and AC Milan
 unit: clubs
 visuals: cmap:Málaga ; Juventus ; AC Milan ; Inter Milan ; Napoli ; AS Roma ; Lazio ; Atalanta | map:Italy | links
 builds_on: clubs-3
 ---
+
+## Why it matters
+
+In this lesson: Málaga, Juventus, AC Milan, Inter Milan, Napoli, AS Roma, Lazio, Atalanta, Fiorentina, Bologna, Torino, Genoa, Sampdoria, Parma, Udinese, Cagliari, Como, Hellas Verona and Sassuolo.
 
 ## The basic idea
 

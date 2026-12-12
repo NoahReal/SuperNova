@@ -1,10 +1,14 @@
 ---
 id: scientific-reasoning-4
-title: Pseudoscience, Anecdotal evidence and 6 more
+title: Pseudoscience, Anecdotal evidence and Base rate
 unit: scientific-reasoning
 visuals: cmap:Pseudoscience ; Anecdotal evidence ; Base rate ; Blinding ; Operational definition ; Cherry picking data ; Sampling error ; Survivorship bias in data | links
 builds_on: scientific-reasoning-3
 ---
+
+## Why it matters
+
+In this lesson: Pseudoscience, Anecdotal evidence, Base rate, Blinding, Operational definition, Cherry picking data, Sampling error and Survivorship bias in data.
 
 ## The basic idea
 

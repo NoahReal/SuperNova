@@ -1,10 +1,14 @@
 ---
 id: battles-campaigns-2
-title: Somme, Stalingrad and 5 more
+title: Somme, Stalingrad and Midway
 unit: battles-campaigns
 visuals: cmap:Somme ; Stalingrad ; Midway ; D-Day (deep dive) ; Tet Offensive ; Six-Day War ; Gulf War (deep dive) | map:Vietnam ; Kuwait ; Jordan ; Israel ; Syria ; Egypt ; Iraq | links
 builds_on: battles-campaigns-1
 ---
+
+## Why it matters
+
+In this lesson: Somme, Stalingrad, Midway, D-Day (deep dive), Tet Offensive, Six-Day War and Gulf War (deep dive).
 
 ## The basic idea
 

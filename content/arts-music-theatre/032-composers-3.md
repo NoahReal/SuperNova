@@ -1,10 +1,14 @@
 ---
 id: composers-3
-title: Claude Debussy, Igor Stravinsky and 4 more
+title: Claude Debussy, Igor Stravinsky and George Gershwin
 unit: composers
 visuals: cmap:Claude Debussy ; Igor Stravinsky ; George Gershwin ; Glenn Gould ; John Williams ; Hans Zimmer | links
 builds_on: composers-2
 ---
+
+## Why it matters
+
+In this lesson: Claude Debussy, Igor Stravinsky, George Gershwin, Glenn Gould, John Williams and Hans Zimmer.
 
 ## The basic idea
 

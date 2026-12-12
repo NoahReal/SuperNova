@@ -1,10 +1,14 @@
 ---
 id: world-leaders-4
-title: Saudi Arabia, Turkey and 6 more
+title: Saudi Arabia, Turkey and Egypt
 unit: world-leaders
 visuals: cmap:Saudi Arabia ; Turkey ; Egypt ; South Africa ; Nigeria ; Indonesia ; Pakistan ; Syria | map:South Africa ; Saudi Arabia ; Indonesia ; Pakistan ; Nigeria ; Syria ; Egypt | links
 builds_on: world-leaders-3
 ---
+
+## Why it matters
+
+In this lesson: Saudi Arabia, Turkey, Egypt, South Africa, Nigeria, Indonesia, Pakistan and Syria.
 
 ## The basic idea
 

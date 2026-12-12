@@ -1,10 +1,14 @@
 ---
 id: disciplines-2
-title: Karate, Taekwondo and 4 more
+title: Karate, Taekwondo and Judo
 unit: disciplines
 visuals: cmap:Karate ; Taekwondo ; Judo ; Kung fu / Wushu ; Sambo ; Krav Maga | links
 builds_on: disciplines-1
 ---
+
+## Why it matters
+
+In this lesson: Karate, Taekwondo, Judo, Kung fu / Wushu, Sambo and Krav Maga.
 
 ## The basic idea
 

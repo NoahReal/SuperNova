@@ -1,10 +1,14 @@
 ---
 id: people-8
-title: Drew Brees, Brett Favre and 6 more
+title: Drew Brees, Brett Favre and Johnny Unitas
 unit: people
 visuals: cmap:Drew Brees ; Brett Favre ; Johnny Unitas ; Joe Namath ; Terry Bradshaw ; Randy Moss ; Larry Fitzgerald ; Calvin Johnson | links
 builds_on: people-7
 ---
+
+## Why it matters
+
+In this lesson: Drew Brees, Brett Favre, Johnny Unitas, Joe Namath, Terry Bradshaw, Randy Moss, Larry Fitzgerald and Calvin Johnson.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Depression, Help seeking and 6 more
+title: Depression, Help seeking and Substance use
 unit: extended-core
 visuals: cmap:Depression ; Help seeking ; Substance use ; Tobacco ; Vaccines ; Herd immunity ; Hand washing ; Infection | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Depression, Help seeking, Substance use, Tobacco, Vaccines, Herd immunity, Hand washing and Infection.
 
 Seeking help matters. Early help works best.
 

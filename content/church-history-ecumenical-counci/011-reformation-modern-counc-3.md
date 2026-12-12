@@ -1,10 +1,14 @@
 ---
 id: reformation-modern-counc-3
-title: Azusa Street, Vatican II (1962-65) and 5 more
+title: Azusa Street, Vatican II (1962-65) and Ecumenical movement
 unit: reformation-modern-counc
 visuals: cmap:Azusa Street ; Vatican II (1962-65) ; Ecumenical movement ; Lifting of 1054 anathemas ; Global Christianity ; Church councils summary ; Seven councils of the East | links
 builds_on: reformation-modern-counc-2
 ---
+
+## Why it matters
+
+In this lesson: Azusa Street, Vatican II (1962-65), Ecumenical movement, Lifting of 1054 anathemas, Global Christianity, Church councils summary and Seven councils of the East.
 
 ## The basic idea
 

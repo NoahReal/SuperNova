@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Point to point, Low-cost model and 6 more
+title: Point to point, Low-cost model and Fuel
 unit: extra-depth-ii
 visuals: cmap:Point to point ; Low-cost model ; Fuel ; Hedging ; Labour ; Yield management ; Fare buckets ; Overbooking | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Point to point, Low-cost model, Fuel, Hedging, Labour, Yield management, Fare buckets and Overbooking.
 
 ## The basic idea
 

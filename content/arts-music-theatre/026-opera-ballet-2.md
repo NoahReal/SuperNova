@@ -1,10 +1,14 @@
 ---
 id: opera-ballet-2
-title: La Bohème, Madama Butterfly and 5 more
+title: La Bohème, Madama Butterfly and Tosca
 unit: opera-ballet
 visuals: cmap:La Bohème ; Madama Butterfly ; Tosca ; Swan Lake ; The Sleeping Beauty ; The Nutcracker ; The Rite of Spring | links
 builds_on: opera-ballet-1
 ---
+
+## Why it matters
+
+In this lesson: La Bohème, Madama Butterfly, Tosca, Swan Lake, The Sleeping Beauty, The Nutcracker and The Rite of Spring.
 
 ## The basic idea
 

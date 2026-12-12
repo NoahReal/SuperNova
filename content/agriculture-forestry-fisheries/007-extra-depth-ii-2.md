@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Irrigation, Green Revolution and 5 more
+title: Irrigation, Green Revolution and Monoculture
 unit: extra-depth-ii
 visuals: cmap:Irrigation ; Green Revolution ; Monoculture ; Yield ; Hybrid seeds ; GMO ; Pesticides | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Irrigation, Green Revolution, Monoculture, Yield, Hybrid seeds, GMO and Pesticides.
 
 ## The basic idea
 

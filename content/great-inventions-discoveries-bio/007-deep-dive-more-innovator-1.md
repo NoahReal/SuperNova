@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-innovator-1
-title: Printing press, Steam engine and 4 more
+title: Printing press, Steam engine and Electricity
 unit: deep-dive-more-innovator
 visuals: cmap:Printing press ; Steam engine ; Electricity ; Telephone ; Light bulb ; Penicillin | links
 ---
 
 ## Why it matters
+
+In this lesson: Printing press, Steam engine, Electricity, Telephone, Light bulb and Penicillin.
 
 The breakthroughs and the people behind them, from the printing press to the internet.
 

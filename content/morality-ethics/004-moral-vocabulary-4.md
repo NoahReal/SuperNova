@@ -1,10 +1,14 @@
 ---
 id: moral-vocabulary-4
-title: Integrity, Moral injury and 5 more
+title: Integrity, Moral injury and Complicity
 unit: moral-vocabulary
 visuals: cmap:Integrity ; Moral injury ; Complicity ; Felicific calculus ; Hypothetical imperative ; Maxim ; Moral luck | links
 builds_on: moral-vocabulary-3
 ---
+
+## Why it matters
+
+In this lesson: Integrity, Moral injury, Complicity, Felicific calculus, Hypothetical imperative, Maxim and Moral luck.
 
 ## The basic idea
 

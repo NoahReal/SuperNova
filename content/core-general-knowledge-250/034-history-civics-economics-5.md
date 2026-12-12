@@ -1,10 +1,14 @@
 ---
 id: history-civics-economics-5
-title: Credit score basics, Fixed vs. variable expenses and 6 more
+title: Credit score basics, Fixed vs. variable expenses and Emergency fund purpose
 unit: history-civics-economics
 visuals: cmap:Credit score basics ; Fixed vs. variable expenses ; Emergency fund purpose ; Tax brackets (marginal vs. effective) ; Public goods (core) ; Externalities (core) ; Monopoly vs. competition ; Civic participation | links
 builds_on: history-civics-economics-4
 ---
+
+## Why it matters
+
+In this lesson: Credit score basics, Fixed vs. variable expenses, Emergency fund purpose, Tax brackets (marginal vs. effective), Public goods (core), Externalities (core), Monopoly vs. competition and Civic participation.
 
 ## The basic idea
 

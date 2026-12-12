@@ -1,10 +1,14 @@
 ---
 id: teams-2
-title: Carolina Hurricanes, Florida Panthers and 6 more
+title: Carolina Hurricanes, Florida Panthers and Vegas Golden Knights
 unit: teams
 visuals: cmap:Carolina Hurricanes ; Florida Panthers ; Vegas Golden Knights ; Tampa Bay Lightning ; Colorado Avalanche ; New York Islanders ; New Jersey Devils ; Philadelphia Flyers | links
 builds_on: teams-1
 ---
+
+## Why it matters
+
+In this lesson: Carolina Hurricanes, Florida Panthers, Vegas Golden Knights, Tampa Bay Lightning, Colorado Avalanche, New York Islanders, New Jersey Devils and Philadelphia Flyers.
 
 ## The basic idea
 

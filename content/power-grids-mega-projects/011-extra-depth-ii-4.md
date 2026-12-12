@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: LCOE, Smart grid and 6 more
+title: LCOE, Smart grid and Suez Canal
 unit: extra-depth-ii
 visuals: cmap:LCOE ; Smart grid ; Suez Canal ; Panama Canal ; Channel Tunnel ; Seaway ; Trans-Canada ; CPR | map:Panama ; France ; Canada | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: LCOE, Smart grid, Suez Canal, Panama Canal, Channel Tunnel, Seaway, Trans-Canada and CPR.
 
 ## The basic idea
 

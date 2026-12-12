@@ -1,10 +1,14 @@
 ---
 id: people-2
-title: Bobby Witt Jr., Paul Skenes and 6 more
+title: Bobby Witt Jr., Paul Skenes and Tarik Skubal
 unit: people
 visuals: cmap:Bobby Witt Jr. ; Paul Skenes ; Tarik Skubal ; Yoshinobu Yamamoto ; Gerrit Cole ; Jacob deGrom ; Clayton Kershaw ; Justin Verlander | links
 builds_on: people-1
 ---
+
+## Why it matters
+
+In this lesson: Bobby Witt Jr., Paul Skenes, Tarik Skubal, Yoshinobu Yamamoto, Gerrit Cole, Jacob deGrom, Clayton Kershaw and Justin Verlander.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-maintenance-1
-title: Winter tires, Wiper blades and 5 more
+title: Winter tires, Wiper blades and Engine air filter
 unit: deep-dive-maintenance
 visuals: cmap:Winter tires ; Wiper blades ; Engine air filter ; Spark plugs ; Timing belt ; Battery in cold ; Jump start | links
 ---
 
 ## Why it matters
+
+In this lesson: Winter tires, Wiper blades, Engine air filter, Spark plugs, Timing belt, Battery in cold and Jump start.
 
 The basic fixes and checks that save money and prevent breakdowns.
 

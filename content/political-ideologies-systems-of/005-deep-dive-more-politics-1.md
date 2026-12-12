@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-politics-1
-title: Federalism, Unitary state and 4 more
+title: Federalism, Unitary state and Parliamentary system
 unit: deep-dive-more-politics
 visuals: cmap:Federalism ; Unitary state ; Parliamentary system ; Presidential system ; First past the post ; Proportional representation | map:Germany ; France ; Canada ; Japan | links
 ---
 
 ## Why it matters
+
+In this lesson: Federalism, Unitary state, Parliamentary system, Presidential system, First past the post and Proportional representation.
 
 The ideas that organize politics and the structures that distribute power, side by side.
 

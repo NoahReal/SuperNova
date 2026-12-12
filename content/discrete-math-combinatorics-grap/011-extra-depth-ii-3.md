@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Proof by contradiction, Proof by contrapositive and 6 more
+title: Proof by contradiction, Proof by contrapositive and Strong induction
 unit: extra-depth-ii
 visuals: cmap:Proof by contradiction ; Proof by contrapositive ; Strong induction ; Relations ; Functions ; Bijection ; Modular ; Graph basics | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Proof by contradiction, Proof by contrapositive, Strong induction, Relations, Functions, Bijection, Modular and Graph basics.
 
 ## The basic idea
 

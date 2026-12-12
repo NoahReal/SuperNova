@@ -1,11 +1,13 @@
 ---
 id: chemistry-1
-title: Element, Periodic table and 6 more
+title: Element, Periodic table and Atomic number
 unit: chemistry
 visuals: cmap:Element ; Periodic table ; Atomic number ; Isotope ; Ion ; Molecule / compound ; Ionic bond ; Covalent bond | links
 ---
 
 ## Why it matters
+
+In this lesson: Element, Periodic table, Atomic number, Isotope, Ion, Molecule / compound, Ionic bond and Covalent bond.
 
 Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
 

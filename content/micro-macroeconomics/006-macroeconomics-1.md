@@ -1,11 +1,13 @@
 ---
 id: macroeconomics-1
-title: GDP, Inflation and 6 more
+title: GDP, Inflation and Unemployment types
 unit: macroeconomics
 visuals: cmap:GDP ; Inflation ; Unemployment types ; Fiscal policy ; Monetary policy ; Multiplier effect ; Business cycle ; Keynes vs classical | links
 ---
 
 ## Why it matters
+
+In this lesson: GDP, Inflation, Unemployment types, Fiscal policy, Monetary policy, Multiplier effect, Business cycle and Keynes vs classical.
 
 The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.
 

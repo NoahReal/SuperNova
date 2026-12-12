@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-4
-title: Lake Ladoga, Black Forest and 12 more
+title: Lake Ladoga, Black Forest and Eiffel Tower
 unit: nature-landmarks
 visuals: cmap:Lake Ladoga ; Black Forest ; Eiffel Tower ; Colosseum ; Acropolis ; Sagrada Família ; Big Ben ; Stonehenge | map:Germany | links
 builds_on: nature-landmarks-3
 ---
+
+## Why it matters
+
+In this lesson: Lake Ladoga, Black Forest, Eiffel Tower, Colosseum, Acropolis, Sagrada Família, Big Ben, Stonehenge, Brandenburg Gate, Neuschwanstein Castle, Leaning Tower of Pisa, Louvre, Kremlin and Red Square and Hagia Sophia.
 
 ## The basic idea
 

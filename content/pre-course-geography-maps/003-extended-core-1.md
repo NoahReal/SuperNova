@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Latitude, Longitude and 6 more
+title: Latitude, Longitude and Equator
 unit: extended-core
 visuals: cmap:Latitude ; Longitude ; Equator ; Prime meridian ; Hemispheres ; Map scale ; Projection ; Mercator | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Latitude, Longitude, Equator, Prime meridian, Hemispheres, Map scale, Projection and Mercator.
 
 It sets climate zones. It sets time zones.
 

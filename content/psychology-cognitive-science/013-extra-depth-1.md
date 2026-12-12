@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Dunning-Kruger, Cognitive dissonance and 3 more
+title: Dunning-Kruger, Cognitive dissonance and Spotlight effect
 unit: extra-depth
 visuals: cmap:Dunning-Kruger ; Cognitive dissonance ; Spotlight effect ; Hindsight bias ; Zeigarnik effect | links
 ---
 
 ## Why it matters
+
+In this lesson: Dunning-Kruger, Cognitive dissonance, Spotlight effect, Hindsight bias and Zeigarnik effect.
 
 How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
 

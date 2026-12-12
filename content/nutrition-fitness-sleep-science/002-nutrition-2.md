@@ -1,10 +1,14 @@
 ---
 id: nutrition-2
-title: Vitamin D, Iron (deep dive) and 3 more
+title: Vitamin D, Iron (deep dive) and Saturated vs unsaturated fat
 unit: nutrition
 visuals: cmap:Vitamin D ; Iron (deep dive) ; Saturated vs unsaturated fat ; Energy balance ; BMI limits | links
 builds_on: nutrition-1
 ---
+
+## Why it matters
+
+In this lesson: Vitamin D, Iron (deep dive), Saturated vs unsaturated fat, Energy balance and BMI limits.
 
 ## The basic idea
 

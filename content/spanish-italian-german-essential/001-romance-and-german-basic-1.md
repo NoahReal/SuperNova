@@ -1,11 +1,13 @@
 ---
 id: romance-and-german-basic-1
-title: Spanish subjunctive, Tu vs usted and 6 more
+title: Spanish subjunctive, Tu vs usted and Italian articles
 unit: romance-and-german-basic
 visuals: cmap:Spanish subjunctive ; Tu vs usted ; Italian articles ; German cases ; German noun capitalization ; German word order ; Spanish gendered nouns ; Italian vs Spanish | links
 ---
 
 ## Why it matters
+
+In this lesson: Spanish subjunctive, Tu vs usted, Italian articles, German cases, German noun capitalization, German word order, Spanish gendered nouns and Italian vs Spanish.
 
 Core conversational phrases, grammar patterns and travel tools for three major European languages.
 

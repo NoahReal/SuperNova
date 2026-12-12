@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Second law, Efficiency and 6 more
+title: Second law, Efficiency and Heat exchanger
 unit: extra-depth-ii
 visuals: cmap:Second law ; Efficiency ; Heat exchanger ; Bernoulli ; Lift ; Drag ; Pump ; Ohm's law | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Second law, Efficiency, Heat exchanger, Bernoulli, Lift, Drag, Pump and Ohm's law.
 
 ## The basic idea
 

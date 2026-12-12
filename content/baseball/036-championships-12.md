@@ -1,10 +1,14 @@
 ---
 id: championships-12
-title: World Series (MLB) 2024, World Series (MLB) 2025 and 9 more
+title: World Series (MLB) 2024, World Series (MLB) 2025 and World Series (MLB) 2026
 unit: championships
 visuals: cmap:World Series (MLB) 2024 ; World Series (MLB) 2025 ; World Series (MLB) 2026 ; World Baseball Classic 2006 ; World Baseball Classic 2009 ; World Baseball Classic 2013 ; World Baseball Classic 2017 ; World Baseball Classic 2023 | map:Dominican Republic ; Japan ; Cuba | links
 builds_on: championships-11
 ---
+
+## Why it matters
+
+In this lesson: World Series (MLB) 2024, World Series (MLB) 2025, World Series (MLB) 2026, World Baseball Classic 2006, World Baseball Classic 2009, World Baseball Classic 2013, World Baseball Classic 2017, World Baseball Classic 2023, World Baseball Classic 2026, Olympic baseball 1992 and Olympic baseball 1996.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: mandarin-chinese-2
-title: Hello and thanks, Particles and 2 more
+title: Hello and thanks, Particles and Pinyin
 unit: mandarin-chinese
 visuals: cmap:Hello and thanks ; Particles ; Pinyin ; Chinese numbers | links
 builds_on: mandarin-chinese-1
 ---
+
+## Why it matters
+
+In this lesson: Hello and thanks, Particles, Pinyin and Chinese numbers.
 
 ## The basic idea
 

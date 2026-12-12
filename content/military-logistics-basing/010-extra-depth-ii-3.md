@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Pre-positioning, Fuel and 6 more
+title: Pre-positioning, Fuel and Ammunition
 unit: extra-depth-ii
 visuals: cmap:Pre-positioning ; Fuel ; Ammunition ; Maintenance ; Medical ; Contractors ; Red Ball Express ; Berlin Airlift | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Pre-positioning, Fuel, Ammunition, Maintenance, Medical, Contractors, Red Ball Express and Berlin Airlift.
 
 ## The basic idea
 

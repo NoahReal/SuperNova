@@ -1,10 +1,14 @@
 ---
 id: championships-5
-title: Stanley Cup (NHL) 1985-86, Stanley Cup (NHL) 1986-87 and 9 more
+title: Stanley Cup (NHL) 1985-86, Stanley Cup (NHL) 1986-87 and Stanley Cup (NHL) 1987-88
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 1985-86 ; Stanley Cup (NHL) 1986-87 ; Stanley Cup (NHL) 1987-88 ; Stanley Cup (NHL) 1988-89 ; Stanley Cup (NHL) 1989-90 ; Stanley Cup (NHL) 1990-91 ; Stanley Cup (NHL) 1991-92 ; Stanley Cup (NHL) 1992-93 | links
 builds_on: championships-4
 ---
+
+## Why it matters
+
+In this lesson: Stanley Cup (NHL) 1985-86, Stanley Cup (NHL) 1986-87, Stanley Cup (NHL) 1987-88, Stanley Cup (NHL) 1988-89, Stanley Cup (NHL) 1989-90, Stanley Cup (NHL) 1990-91, Stanley Cup (NHL) 1991-92, Stanley Cup (NHL) 1992-93, Stanley Cup (NHL) 1993-94, Stanley Cup (NHL) 1994-95 and Stanley Cup (NHL) 1995-96.
 
 ## The basic idea
 

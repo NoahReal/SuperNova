@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: F1 champion, F1 points and 6 more
+title: F1 champion, F1 points and Pole
 unit: extra-depth-ii
 visuals: cmap:F1 champion ; F1 points ; Pole ; DRS ; Pit stop ; Undercut ; Tyre compounds ; Downforce | links
 ---
 
 ## Why it matters
+
+In this lesson: F1 champion, F1 points, Pole, DRS, Pit stop, Undercut, Tyre compounds and Downforce.
 
 Formula 1, endurance, NASCAR, MotoGP and the engineering behind speed.
 

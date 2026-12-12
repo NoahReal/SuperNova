@@ -1,10 +1,14 @@
 ---
 id: events-4
-title: Fall of Constantinople, Columbus reaches the Americas and 6 more
+title: Fall of Constantinople, Columbus reaches the Americas and John Cabot reaches Newfoundland
 unit: events
 visuals: cmap:Fall of Constantinople ; Columbus reaches the Americas ; John Cabot reaches Newfoundland ; Martin Luther's 95 Theses ; Magellan expedition circles the globe ; Jacques Cartier reaches the Gulf of St.  ; Defeat of the Spanish Armada ; Champlain founds Quebec City | map:France | links
 builds_on: events-3
 ---
+
+## Why it matters
+
+In this lesson: Fall of Constantinople, Columbus reaches the Americas, John Cabot reaches Newfoundland, Martin Luther's 95 Theses, Magellan expedition circles the globe, Jacques Cartier reaches the Gulf of St. , Defeat of the Spanish Armada and Champlain founds Quebec City.
 
 ## The basic idea
 

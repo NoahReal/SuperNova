@@ -1,10 +1,14 @@
 ---
 id: championships-9
-title: Hart Trophy (NHL MVP) 2012-13, Hart Trophy (NHL MVP) 2013-14 and 9 more
+title: Hart Trophy (NHL MVP) 2012-13, Hart Trophy (NHL MVP) 2013-14 and Hart Trophy (NHL MVP) 2014-15
 unit: championships
 visuals: cmap:Hart Trophy (NHL MVP) 2012-13 ; Hart Trophy (NHL MVP) 2013-14 ; Hart Trophy (NHL MVP) 2014-15 ; Hart Trophy (NHL MVP) 2015-16 ; Hart Trophy (NHL MVP) 2016-17 ; Hart Trophy (NHL MVP) 2017-18 ; Hart Trophy (NHL MVP) 2018-19 ; Hart Trophy (NHL MVP) 2019-20 | links
 builds_on: championships-8
 ---
+
+## Why it matters
+
+In this lesson: Hart Trophy (NHL MVP) 2012-13, Hart Trophy (NHL MVP) 2013-14, Hart Trophy (NHL MVP) 2014-15, Hart Trophy (NHL MVP) 2015-16, Hart Trophy (NHL MVP) 2016-17, Hart Trophy (NHL MVP) 2017-18, Hart Trophy (NHL MVP) 2018-19, Hart Trophy (NHL MVP) 2019-20, Hart Trophy (NHL MVP) 2020-21, Hart Trophy (NHL MVP) 2021-22 and Hart Trophy (NHL MVP) 2022-23.
 
 ## The basic idea
 

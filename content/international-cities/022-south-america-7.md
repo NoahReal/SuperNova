@@ -6,6 +6,10 @@ visuals: cmap:Georgetown ; Paramaribo | map:Suriname ; Guyana | links
 builds_on: south-america-6
 ---
 
+## Why it matters
+
+In this lesson: Georgetown and Paramaribo.
+
 ## The basic idea
 
 Where is Georgetown, and what is it best known for? Guyana. Wooden colonial buildings on the Atlantic coast.

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Heat exhaustion, Heatstroke and 6 more
+title: Heat exhaustion, Heatstroke and Frostbite
 unit: extra-depth-ii
 visuals: cmap:Heat exhaustion ; Heatstroke ; Frostbite ; Bleeding ; Tourniquet ; Burns ; Choking adult ; CPR | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Heat exhaustion, Heatstroke, Frostbite, Bleeding, Tourniquet, Burns, Choking adult and CPR.
 
 ## The basic idea
 

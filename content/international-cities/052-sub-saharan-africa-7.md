@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-7
-title: Entebbe, Kigali and 2 more
+title: Entebbe, Kigali and Dar es Salaam
 unit: sub-saharan-africa
 visuals: cmap:Entebbe ; Kigali ; Dar es Salaam ; Zanzibar City | map:Tanzania ; Uganda ; Rwanda | links
 builds_on: sub-saharan-africa-6
 ---
+
+## Why it matters
+
+In this lesson: Entebbe, Kigali, Dar es Salaam and Zanzibar City.
 
 ## The basic idea
 

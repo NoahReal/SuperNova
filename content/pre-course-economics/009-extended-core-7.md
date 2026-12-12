@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Institutions, Innovation and 5 more
+title: Institutions, Innovation and Sustainability
 unit: extended-core
 visuals: cmap:Institutions ; Innovation ; Sustainability ; Cost-benefit ; Discounting ; Information asymmetry ; Moral hazard | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Institutions, Innovation, Sustainability, Cost-benefit, Discounting, Information asymmetry and Moral hazard.
 
 They set the rules of the game. R&D and competition fuel it.
 

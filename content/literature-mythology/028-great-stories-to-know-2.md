@@ -1,10 +1,14 @@
 ---
 id: great-stories-to-know-2
-title: Beowulf, One Thousand and One Nights and 6 more
+title: Beowulf, One Thousand and One Nights and Shahnameh
 unit: great-stories-to-know
 visuals: cmap:Beowulf ; One Thousand and One Nights ; Shahnameh ; The Tale of Genji ; Song of Roland ; Divine Comedy ; The Decameron ; The Canterbury Tales | map:Iran | links
 builds_on: great-stories-to-know-1
 ---
+
+## Why it matters
+
+In this lesson: Beowulf, One Thousand and One Nights, Shahnameh, The Tale of Genji, Song of Roland, Divine Comedy, The Decameron and The Canterbury Tales.
 
 ## The basic idea
 

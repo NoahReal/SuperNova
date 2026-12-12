@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Iron, Eating disorders and 6 more
+title: Iron, Eating disorders and Body image
 unit: extended-core
 visuals: cmap:Iron ; Eating disorders ; Body image ; Healthy relationships ; Consent ; Safe sex ; Screen time ; Posture and ergonomics | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Iron, Eating disorders, Body image, Healthy relationships, Consent, Safe sex, Screen time and Posture and ergonomics.
 
 Low iron causes fatigue. Early treatment improves recovery.
 

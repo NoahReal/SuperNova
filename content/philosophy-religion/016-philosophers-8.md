@@ -1,10 +1,14 @@
 ---
 id: philosophers-8
-title: G. W. F. Hegel, Arthur Schopenhauer and 6 more
+title: G. W. F. Hegel, Arthur Schopenhauer and John Stuart Mill
 unit: philosophers
 visuals: cmap:G. W. F. Hegel ; Arthur Schopenhauer ; John Stuart Mill ; Søren Kierkegaard ; Karl Marx ; Friedrich Nietzsche ; William James ; Gottlob Frege | links
 builds_on: philosophers-7
 ---
+
+## Why it matters
+
+In this lesson: G. W. F. Hegel, Arthur Schopenhauer, John Stuart Mill, Søren Kierkegaard, Karl Marx, Friedrich Nietzsche, William James and Gottlob Frege.
 
 ## The basic idea
 

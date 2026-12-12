@@ -1,10 +1,14 @@
 ---
 id: southeast-asia-4
-title: Luang Prabang, Yangon and 2 more
+title: Luang Prabang, Yangon and Mandalay
 unit: southeast-asia
 visuals: cmap:Luang Prabang ; Yangon ; Mandalay ; Singapore | map:Singapore ; Myanmar ; Laos | links
 builds_on: southeast-asia-3
 ---
+
+## Why it matters
+
+In this lesson: Luang Prabang, Yangon, Mandalay and Singapore.
 
 ## The basic idea
 

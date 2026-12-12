@@ -1,10 +1,14 @@
 ---
 id: cities-7
-title: Tallinn, Riga and 4 more
+title: Tallinn, Riga and Vilnius
 unit: cities
 visuals: cmap:Tallinn ; Riga ; Vilnius ; Luxembourg City ; Strasbourg ; The Hague | map:Luxembourg | links
 builds_on: cities-6
 ---
+
+## Why it matters
+
+In this lesson: Tallinn, Riga, Vilnius, Luxembourg City, Strasbourg and The Hague.
 
 ## The basic idea
 
@@ -25,32 +29,32 @@ The Hague: Seat of the Dutch government and international courts.
 ## Questions
 
 Type: short
-Q: Which citie fits this description: Medieval Baltic old town.
+Q: Which city fits this description: Medieval Baltic old town.
 A: Tallinn
 Choices: Manchester ; Hamburg
 
 Type: short
-Q: Which citie fits this description: Largest Baltic city, known for Art Nouveau.
+Q: Which city fits this description: Largest Baltic city, known for Art Nouveau.
 A: Riga
 Choices: Berlin ; Dublin
 
 Type: short
-Q: Which citie fits this description: Lithuanian capital with a baroque old town.
+Q: Which city fits this description: Lithuanian capital with a baroque old town.
 A: Vilnius
 Choices: Nice ; Budapest
 
 Type: short
-Q: Which citie fits this description: Fortified capital and EU institution host.
+Q: Which city fits this description: Fortified capital and EU institution host.
 A: Luxembourg City
 Choices: Berlin ; Vienna
 
 Type: short
-Q: Which citie fits this description: Seat of the European Parliament.
+Q: Which city fits this description: Seat of the European Parliament.
 A: Strasbourg
 Choices: Paris ; Zurich
 
 Type: short
-Q: Which citie fits this description: Seat of the Dutch government and international courts.
+Q: Which city fits this description: Seat of the Dutch government and international courts.
 A: The Hague
 Choices: Rome ; Stockholm
 

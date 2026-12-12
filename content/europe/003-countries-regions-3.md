@@ -1,10 +1,14 @@
 ---
 id: countries-regions-3
-title: Monaco, San Marino and 6 more
+title: Monaco, San Marino and Vatican City
 unit: countries-regions
 visuals: cmap:Monaco ; San Marino ; Vatican City ; Andorra ; Denmark ; Norway ; Sweden ; Finland | map:Vatican City ; San Marino ; Finland ; Denmark ; Andorra ; Sweden ; Norway ; Monaco ; France ; Spain ; Italy | links
 builds_on: countries-regions-2
 ---
+
+## Why it matters
+
+In this lesson: Monaco, San Marino, Vatican City, Andorra, Denmark, Norway, Sweden and Finland.
 
 ## The basic idea
 

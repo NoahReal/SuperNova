@@ -1,10 +1,14 @@
 ---
 id: language-communication-m-5
-title: Version control concept, AI limitations (hallucinations) and 5 more
+title: Version control concept, AI limitations (hallucinations) and Prompt clarity
 unit: language-communication-m
 visuals: cmap:Version control concept ; AI limitations (hallucinations) ; Prompt clarity ; Public speaking essentials ; Negotiation basics ; Accountability ; Lifelong learning habit | links
 builds_on: language-communication-m-4
 ---
+
+## Why it matters
+
+In this lesson: Version control concept, AI limitations (hallucinations), Prompt clarity, Public speaking essentials, Negotiation basics, Accountability and Lifelong learning habit.
 
 ## The basic idea
 

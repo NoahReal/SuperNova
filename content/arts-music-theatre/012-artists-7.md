@@ -1,10 +1,14 @@
 ---
 id: artists-7
-title: Tom Thomson, Lawren Harris and 6 more
+title: Tom Thomson, Lawren Harris and Emily Carr
 unit: artists
 visuals: cmap:Tom Thomson ; Lawren Harris ; Emily Carr ; Alex Colville ; Maud Lewis ; Norval Morrisseau ; Jackson Pollock ; Mark Rothko | links
 builds_on: artists-6
 ---
+
+## Why it matters
+
+In this lesson: Tom Thomson, Lawren Harris, Emily Carr, Alex Colville, Maud Lewis, Norval Morrisseau, Jackson Pollock and Mark Rothko.
 
 ## The basic idea
 

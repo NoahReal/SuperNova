@@ -7,47 +7,23 @@ visuals: flags:tt=Trinidad and Tobago;dm=Dominica;lc=Saint Lucia;ag=Antigua and 
 
 ## Why it matters
 
-Caribbean has 13 countries. This lesson covers the next 5: Trinidad and Tobago, Dominica, Saint Lucia, Antigua and Barbuda and Barbados. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Caribbean: 13 countries, the next 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Trinidad and Tobago. Capital: Port of Spain.
+Trinidad and Tobago: Capital Port of Spain · 167th largest country · English · Trinidad and Tobago dollar · island nation.
 
-Dominica. Capital: Roseau. Green with a cross of yellow, black and white and a sisserou parrot.
+Dominica: Capital Roseau · 176th largest country · English · Eastern Caribbean dollar · island nation.
 
-Saint Lucia. Capital: Castries. Blue with a black, white and gold triangle.
+Saint Lucia: Capital Castries · 180th largest country · English · Eastern Caribbean dollar · island nation.
 
-Antigua and Barbuda. Capital: Saint John's. Red with a black, blue and white V-shape and a rising sun.
+Antigua and Barbuda: Capital Saint John's · 184th largest country · English · Eastern Caribbean dollar · island nation.
 
-Barbados. Capital: Bridgetown. Became a republic in 2021, replacing the British monarch.
-
-## How it works
-
-Trinidad and Tobago shares no land border with any country; it is surrounded by sea.
-
-Dominica shares no land border with any country; it is surrounded by sea.
-
-Saint Lucia shares no land border with any country; it is surrounded by sea.
-
-Antigua and Barbuda shares no land border with any country; it is surrounded by sea.
-
-Barbados shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Trinidad and Tobago: 5,130 km², the 167th largest of the world's 197 countries. Main language: English. Currency: Trinidad and Tobago dollar.
-
-Dominica: 751 km², the 176th largest of the world's 197 countries. Main language: English. Currency: Eastern Caribbean dollar.
-
-Saint Lucia: 616 km², the 180th largest of the world's 197 countries. Main language: English. Currency: Eastern Caribbean dollar.
-
-Antigua and Barbuda: 442 km², the 184th largest of the world's 197 countries. Main language: English. Currency: Eastern Caribbean dollar.
-
-Barbados: 430 km², the 185th largest of the world's 197 countries. Main language: English. Currency: Barbadian dollar.
+Barbados: Capital Bridgetown · 185th largest country · English · Barbadian dollar · island nation. Became a republic in 2021, replacing the British monarch.
 
 ## In context
 
-Biggest to smallest: Trinidad and Tobago, Dominica, Saint Lucia, Antigua and Barbuda and Barbados. Caribbean is part of the Americas; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Trinidad and Tobago, Dominica, Saint Lucia, Antigua and Barbuda and Barbados.
 
 ## Questions
 

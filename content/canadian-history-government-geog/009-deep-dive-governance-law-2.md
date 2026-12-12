@@ -1,10 +1,14 @@
 ---
 id: deep-dive-governance-law-2
-title: Treaties, Confederation and 4 more
+title: Treaties, Confederation and PEI
 unit: deep-dive-governance-law
 visuals: cmap:Treaties ; Confederation ; PEI ; Constitution Act 1982 ; Federal paramountcy ; Official languages | map:Canada | links
 builds_on: deep-dive-governance-law-1
 ---
+
+## Why it matters
+
+In this lesson: Treaties, Confederation, PEI, Constitution Act 1982, Federal paramountcy and Official languages.
 
 ## The basic idea
 

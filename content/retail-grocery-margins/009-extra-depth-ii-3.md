@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Walmart, Costco and 6 more
+title: Walmart, Costco and Aldi
 unit: extra-depth-ii
 visuals: cmap:Walmart ; Costco ; Aldi ; Dollar store ; Loblaw ; Sobeys ; Metro ; Grocery oligopoly | map:Canada | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Walmart, Costco, Aldi, Dollar store, Loblaw, Sobeys, Metro and Grocery oligopoly.
 
 ## The basic idea
 

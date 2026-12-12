@@ -7,59 +7,27 @@ visuals: flags:er=Eritrea;bi=Burundi;rw=Rwanda;dj=Djibouti;mu=Mauritius;km=Comor
 
 ## Why it matters
 
-Eastern Africa has 17 countries. This lesson covers the next 7: Eritrea, Burundi, Rwanda, Djibouti, Mauritius, Comoros and Seychelles. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Eastern Africa: 17 countries, the next 7 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Eritrea. Capital: Asmara. Red triangle with green and blue triangles and a gold olive wreath.
+Eritrea: Capital Asmara · 99th largest country · Arabic and English · Eritrean nakfa · borders Djibouti, Ethiopia and Sudan.
 
-Burundi. Capital: Gitega. White diagonal cross with red and green, three red stars in a circle.
+Burundi: Capital Gitega · 143rd largest country · French and Kirundi · Burundian franc · landlocked.
 
-Rwanda. Capital: Kigali. "Land of a Thousand Hills," known for mountain gorillas.
+Rwanda: Capital Kigali · 145th largest country · English and French · Rwandan franc · landlocked. "Land of a Thousand Hills," known for mountain gorillas.
 
-Djibouti. Capital: Djibouti. Strategic port at the mouth of the Red Sea, hosting several foreign military bases.
+Djibouti: Capital Djibouti · 147th largest country · Arabic and French · Djiboutian franc · borders Eritrea, Ethiopia and Somalia. Strategic port at the mouth of the Red Sea, hosting several foreign military bases.
 
-Mauritius. Capital: Port Louis. Indian Ocean island famous as the dodo's only home.
+Mauritius: Capital Port Louis · 171st largest country · English and French · Mauritian rupee · island nation. Indian Ocean island famous as the dodo's only home.
 
-Comoros. Capital: Moroni. Four stripes with a green triangle, white crescent and stars.
+Comoros: Capital Moroni · 172nd largest country · Arabic and French · Comorian franc · island nation.
 
-Seychelles. Capital: Victoria. Africa's smallest country by population, a chain of 115 Indian Ocean islands.
-
-## How it works
-
-Eritrea borders Djibouti, Ethiopia and Sudan.
-
-Burundi is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Rwanda and Tanzania.
-
-Rwanda is landlocked, with no coastline, and borders Burundi, the Democratic Republic of the Congo, Tanzania and Uganda.
-
-Djibouti borders Eritrea, Ethiopia and Somalia.
-
-Mauritius shares no land border with any country; it is surrounded by sea.
-
-Comoros shares no land border with any country; it is surrounded by sea.
-
-Seychelles shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Eritrea: 117,600 km², the 99th largest of the world's 197 countries. Main languages: Arabic, English and Tigrinya. Currency: Eritrean nakfa.
-
-Burundi: 27,834 km², the 143rd largest of the world's 197 countries. Main languages: French and Kirundi. Currency: Burundian franc.
-
-Rwanda: 26,338 km², the 145th largest of the world's 197 countries. Main languages: English, French and Kinyarwanda. Currency: Rwandan franc.
-
-Djibouti: 23,200 km², the 147th largest of the world's 197 countries. Main languages: Arabic and French. Currency: Djiboutian franc.
-
-Mauritius: 2,040 km², the 171st largest of the world's 197 countries. Main languages: English, French and Mauritian Creole. Currency: Mauritian rupee.
-
-Comoros: 1,862 km², the 172nd largest of the world's 197 countries. Main languages: Arabic, French and Comorian. Currency: Comorian franc.
-
-Seychelles: 452 km², the 183rd largest of the world's 197 countries. Main languages: Seychellois Creole, English and French. Currency: Seychellois rupee.
+Seychelles: Capital Victoria · 183rd largest country · Seychellois Creole and English · Seychellois rupee · island nation. Africa's smallest country by population, a chain of 115 Indian Ocean islands.
 
 ## In context
 
-Biggest to smallest: Eritrea, Burundi, Rwanda, Djibouti, Mauritius, Comoros and Seychelles. Eastern Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Eritrea, Burundi, Rwanda, Djibouti, Mauritius, Comoros and Seychelles.
 
 ## Questions
 

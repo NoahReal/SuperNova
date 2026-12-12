@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Replication, Polymerase and 6 more
+title: Replication, Polymerase and Mutation
 unit: extra-depth-ii
 visuals: cmap:Replication ; Polymerase ; Mutation ; Point mutation ; Allele ; Dominant ; Genotype ; Punnett | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Replication, Polymerase, Mutation, Point mutation, Allele, Dominant, Genotype and Punnett.
 
 ## The basic idea
 

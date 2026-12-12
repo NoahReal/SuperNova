@@ -1,10 +1,14 @@
 ---
 id: fighters-7
-title: Matt Hughes, Chuck Liddell and 6 more
+title: Matt Hughes, Chuck Liddell and Randy Couture
 unit: fighters
 visuals: cmap:Matt Hughes ; Chuck Liddell ; Randy Couture ; Dustin Poirier ; Jake Paul ; Bruce Lee ; Helio Gracie ; Gordon Ryan | links
 builds_on: fighters-6
 ---
+
+## Why it matters
+
+In this lesson: Matt Hughes, Chuck Liddell, Randy Couture, Dustin Poirier, Jake Paul, Bruce Lee, Helio Gracie and Gordon Ryan.
 
 ## The basic idea
 

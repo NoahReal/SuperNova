@@ -1,10 +1,14 @@
 ---
 id: abrahamic-branches-3
-title: Ibadi Islam, Ahmadiyya and 5 more
+title: Ibadi Islam, Ahmadiyya and Orthodox Judaism
 unit: abrahamic-branches
 visuals: cmap:Ibadi Islam ; Ahmadiyya ; Orthodox Judaism ; Conservative (Masorti) Judaism ; Reform Judaism ; Hasidic Judaism ; Ashkenazi / Sephardi / Mizrahi | map:Ukraine | links
 builds_on: abrahamic-branches-2
 ---
+
+## Why it matters
+
+In this lesson: Ibadi Islam, Ahmadiyya, Orthodox Judaism, Conservative (Masorti) Judaism, Reform Judaism, Hasidic Judaism and Ashkenazi / Sephardi / Mizrahi.
 
 ## The basic idea
 

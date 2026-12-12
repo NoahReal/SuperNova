@@ -7,47 +7,23 @@ visuals: flags:ki=Kiribati;fm=Micronesia;pw=Palau;mh=Marshall Islands;nr=Nauru |
 
 ## Why it matters
 
-Micronesia has 5 countries. This lesson covers all 5: Kiribati, Micronesia, Palau, Marshall Islands and Nauru. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Micronesia: 5 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Kiribati. Capital: South Tarawa. Spans all four hemispheres; first country to see each new year.
+Kiribati: Capital South Tarawa · 174th largest country · English and Gilbertese · Australian dollar · island nation. Spans all four hemispheres; first country to see each new year.
 
-Micronesia. Capital: Palikir. About 600 islands spread across the western Pacific.
+Micronesia: Capital Palikir · 179th largest country · English · island nation. About 600 islands spread across the western Pacific.
 
-Palau. Capital: Ngerulmud. Pacific island country known for Jellyfish Lake.
+Palau: Capital Ngerulmud · 182nd largest country · English and Palauan · United States dollar · island nation. Pacific island country known for Jellyfish Lake.
 
-Marshall Islands. Capital: Majuro. Coral atolls including Bikini, site of US nuclear tests.
+Marshall Islands: Capital Majuro · 191st largest country · English and Marshallese · United States dollar · island nation. Coral atolls including Bikini, site of US nuclear tests.
 
-Nauru. Capital: Yaren. World's smallest island country and only republic without an official capital.
-
-## How it works
-
-Kiribati shares no land border with any country; it is surrounded by sea.
-
-Micronesia shares no land border with any country; it is surrounded by sea.
-
-Palau shares no land border with any country; it is surrounded by sea.
-
-Marshall Islands shares no land border with any country; it is surrounded by sea.
-
-Nauru shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Kiribati: 811 km², the 174th largest of the world's 197 countries. Main languages: English and Gilbertese. Currency: Australian dollar and Kiribati dollar.
-
-Micronesia: 702 km², the 179th largest of the world's 197 countries. Main language: English.
-
-Palau: 459 km², the 182nd largest of the world's 197 countries. Main languages: English and Palauan. Currency: United States dollar.
-
-Marshall Islands: 181 km², the 191st largest of the world's 197 countries. Main languages: English and Marshallese. Currency: United States dollar.
-
-Nauru: 21 km², the 195th largest of the world's 197 countries. Main languages: English and Nauru. Currency: Australian dollar.
+Nauru: Capital Yaren · 195th largest country · English and Nauru · Australian dollar · island nation. World's smallest island country and only republic without an official capital.
 
 ## In context
 
-Biggest to smallest: Kiribati, Micronesia, Palau, Marshall Islands and Nauru. Micronesia is part of Oceania; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Kiribati, Micronesia, Palau, Marshall Islands and Nauru.
 
 ## Questions
 

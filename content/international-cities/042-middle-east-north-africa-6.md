@@ -1,10 +1,14 @@
 ---
 id: middle-east-north-africa-6
-title: Kuwait City, Manama and 2 more
+title: Kuwait City, Manama and Muscat
 unit: middle-east-north-africa
 visuals: cmap:Kuwait City ; Manama ; Muscat ; Baghdad | map:Bahrain ; Kuwait ; Oman ; Iraq | links
 builds_on: middle-east-north-africa-5
 ---
+
+## Why it matters
+
+In this lesson: Kuwait City, Manama, Muscat and Baghdad.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: argument-persuasion-1
-title: Refute, Concede and 5 more
+title: Refute, Concede and Vindicate
 unit: argument-persuasion
 visuals: cmap:Refute ; Concede ; Vindicate ; Exonerate ; Castigate ; Extol ; Disparage | links
 ---
 
 ## Why it matters
+
+In this lesson: Refute, Concede, Vindicate, Exonerate, Castigate, Extol and Disparage.
 
 Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-business-1
-title: Salary cap, Franchise valuation and 5 more
+title: Salary cap, Franchise valuation and Media rights
 unit: deep-dive-more-business
 visuals: cmap:Salary cap ; Franchise valuation ; Media rights ; Relegation ; Box office ; Streaming economics ; Intellectual property | links
 ---
 
 ## Why it matters
+
+In this lesson: Salary cap, Franchise valuation, Media rights, Relegation, Box office, Streaming economics and Intellectual property.
 
 How leagues, broadcasters, studios and streamers actually make and move money.
 

@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Ethos pathos logos, Counterargument and 5 more
+title: Ethos pathos logos, Counterargument and Evidence
 unit: tier-2-core-mechanics
 visuals: cmap:Ethos pathos logos ; Counterargument ; Evidence ; Transitions ; Active voice ; Tone ; Structure | links
 ---
 
 ## Why it matters
+
+In this lesson: Ethos pathos logos, Counterargument, Evidence, Transitions, Active voice, Tone and Structure.
 
 Aristotle's framework. Persuasive writing.
 

@@ -1,11 +1,13 @@
 ---
 id: medieval-church-the-west-1
-title: Charlemagne crowned, Filioque and 6 more
+title: Charlemagne crowned, Filioque and Photian schism
 unit: medieval-church-the-west
 visuals: cmap:Charlemagne crowned ; Filioque ; Photian schism ; Council of Constantinople IV (869-70) ; Cluniac reform ; Great Schism of 1054 ; Investiture Controversy ; First Crusade | map:Bulgaria ; Spain | links
 ---
 
 ## Why it matters
+
+In this lesson: Charlemagne crowned, Filioque, Photian schism, Council of Constantinople IV (869-70), Cluniac reform, Great Schism of 1054, Investiture Controversy and First Crusade.
 
 Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
 

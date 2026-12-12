@@ -1,10 +1,14 @@
 ---
 id: systems-regions-4
-title: Alaska (deep dive), Hawaii (deep dive) and 6 more
+title: Alaska (deep dive), Hawaii (deep dive) and Nunavut (deep dive)
 unit: systems-regions
 visuals: cmap:Alaska (deep dive) ; Hawaii (deep dive) ; Nunavut (deep dive) ; Border crossing ; NAFTA to USMCA ; Native nations ; Supreme Court of Canada ; US Senate vs House | map:Russia ; Canada | links
 builds_on: systems-regions-3
 ---
+
+## Why it matters
+
+In this lesson: Alaska (deep dive), Hawaii (deep dive), Nunavut (deep dive), Border crossing, NAFTA to USMCA, Native nations, Supreme Court of Canada and US Senate vs House.
 
 ## The basic idea
 

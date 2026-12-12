@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Triage, ABCDE and 5 more
+title: Triage, ABCDE and Vital signs
 unit: extra-depth-ii
 visuals: cmap:Triage ; ABCDE ; Vital signs ; Normal heart rate ; Blood pressure ; Fever ; Sepsis | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Triage, ABCDE, Vital signs, Normal heart rate, Blood pressure, Fever and Sepsis.
 
 ## The basic idea
 

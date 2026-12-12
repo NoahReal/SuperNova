@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Power, Transformer and 6 more
+title: Power, Transformer and Resistor
 unit: extra-depth-ii
 visuals: cmap:Power ; Transformer ; Resistor ; Capacitor ; Diode ; Transistor ; Control systems ; PID | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Power, Transformer, Resistor, Capacitor, Diode, Transistor, Control systems and PID.
 
 ## The basic idea
 

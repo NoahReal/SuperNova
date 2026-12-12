@@ -1,10 +1,14 @@
 ---
 id: north-america-4
-title: Phoenix, Honolulu and 3 more
+title: Phoenix, Honolulu and Anchorage
 unit: north-america
 visuals: cmap:Phoenix ; Honolulu ; Anchorage ; Nashville ; Detroit | map:United States | links
 builds_on: north-america-3
 ---
+
+## Why it matters
+
+In this lesson: Phoenix, Honolulu, Anchorage, Nashville and Detroit.
 
 ## The basic idea
 

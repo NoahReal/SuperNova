@@ -1,11 +1,13 @@
 ---
 id: core-engineering-ideas-1
-title: Factor of safety, Stress and strain and 6 more
+title: Factor of safety, Stress and strain and Tension vs compression
 unit: core-engineering-ideas
 visuals: cmap:Factor of safety ; Stress and strain ; Tension vs compression ; Fatigue failure ; Tacoma Narrows ; Redundancy ; Thermodynamics efficiency ; Control feedback | links
 ---
 
 ## Why it matters
+
+In this lesson: Factor of safety, Stress and strain, Tension vs compression, Fatigue failure, Tacoma Narrows, Redundancy, Thermodynamics efficiency and Control feedback.
 
 How engineers reason about loads, safety, trade-offs and failure.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Judicial review, Civil liberties and 4 more
+title: Judicial review, Civil liberties and Social contract
 unit: extra-depth-ii
 visuals: cmap:Judicial review ; Civil liberties ; Social contract ; Divine right ; Mixed economy ; Technocracy | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Judicial review, Civil liberties, Social contract, Divine right, Mixed economy and Technocracy.
 
 ## The basic idea
 

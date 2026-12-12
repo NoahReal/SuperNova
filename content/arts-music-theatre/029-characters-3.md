@@ -1,10 +1,14 @@
 ---
 id: characters-3
-title: Aaron Burr, Maria von Trapp and 5 more
+title: Aaron Burr, Maria von Trapp and Tevye
 unit: characters
 visuals: cmap:Aaron Burr ; Maria von Trapp ; Tevye ; Simba ; Anne Shirley ; Carmen ; Figaro | map:Canada | links
 builds_on: characters-2
 ---
+
+## Why it matters
+
+In this lesson: Aaron Burr, Maria von Trapp, Tevye, Simba, Anne Shirley, Carmen and Figaro.
 
 ## The basic idea
 

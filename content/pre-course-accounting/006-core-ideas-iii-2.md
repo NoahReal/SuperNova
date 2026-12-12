@@ -1,12 +1,14 @@
 ---
 id: core-ideas-iii-2
-title: Inventory, Gross margin and 5 more
+title: Inventory, Gross margin and Fixed assets
 unit: core-ideas-iii
 visuals: cmap:Inventory ; Gross margin ; Fixed assets ; Liabilities ; Equity ; Cost classification ; Product costs | links
 builds_on: core-ideas-iii-1
 ---
 
 ## Why it matters
+
+In this lesson: Inventory, Gross margin, Fixed assets, Liabilities, Equity, Cost classification and Product costs.
 
 It drives gross profit. It shows product profitability.
 

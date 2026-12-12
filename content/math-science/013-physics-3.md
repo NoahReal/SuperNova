@@ -1,10 +1,14 @@
 ---
 id: physics-3
-title: Quantum mechanics, Wave-particle duality and 6 more
+title: Quantum mechanics, Wave-particle duality and Heisenberg uncertainty principle
 unit: physics
 visuals: cmap:Quantum mechanics ; Wave-particle duality ; Heisenberg uncertainty principle ; Quantum entanglement ; Schrödinger's cat ; Four fundamental forces ; Standard Model ; Higgs boson | links
 builds_on: physics-2
 ---
+
+## Why it matters
+
+In this lesson: Quantum mechanics, Wave-particle duality, Heisenberg uncertainty principle, Quantum entanglement, Schrödinger's cat, Four fundamental forces, Standard Model and Higgs boson.
 
 ## The basic idea
 

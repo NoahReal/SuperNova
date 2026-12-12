@@ -1,10 +1,14 @@
 ---
 id: everyday-phrases-ii-7
-title: Arabic dialects, Arabic goodbye and 4 more
+title: Arabic dialects, Arabic goodbye and Arabic welcome
 unit: everyday-phrases-ii
 visuals: cmap:Arabic dialects ; Arabic goodbye ; Arabic welcome ; Arabic numbers ; Arabic names ; Language families | links
 builds_on: everyday-phrases-ii-6
 ---
+
+## Why it matters
+
+In this lesson: Arabic dialects, Arabic goodbye, Arabic welcome, Arabic numbers, Arabic names and Language families.
 
 ## The basic idea
 

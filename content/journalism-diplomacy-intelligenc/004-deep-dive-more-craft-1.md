@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-craft-1
-title: Attribution, Libel and 4 more
+title: Attribution, Libel and Fact-checking
 unit: deep-dive-more-craft
 visuals: cmap:Attribution ; Libel ; Fact-checking ; Press freedom ; Embargo ; Diplomatic immunity | links
 ---
 
 ## Why it matters
+
+In this lesson: Attribution, Libel, Fact-checking, Press freedom, Embargo and Diplomatic immunity.
 
 How information is gathered, verified, negotiated and weaponized.
 

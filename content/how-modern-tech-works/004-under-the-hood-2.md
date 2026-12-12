@@ -1,10 +1,14 @@
 ---
 id: under-the-hood-2
-title: Fabs and TSMC, Encryption and 3 more
+title: Fabs and TSMC, Encryption and Machine learning
 unit: under-the-hood
 visuals: cmap:Fabs and TSMC ; Encryption ; Machine learning ; 5G ; Fiber optics | links
 builds_on: under-the-hood-1
 ---
+
+## Why it matters
+
+In this lesson: Fabs and TSMC, Encryption, Machine learning, 5G and Fiber optics.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: terrain-resources-1
-title: Landlocked disadvantage, Russia's warm-water ports and 4 more
+title: Landlocked disadvantage, Russia's warm-water ports and Mountains and borders
 unit: terrain-resources
 visuals: cmap:Landlocked disadvantage ; Russia's warm-water ports ; Mountains and borders ; Deserts and oases ; Arable land ; Water scarcity | map:Ukraine ; Russia | links
 ---
 
 ## Why it matters
+
+In this lesson: Landlocked disadvantage, Russia's warm-water ports, Mountains and borders, Deserts and oases, Arable land and Water scarcity.
 
 Why geography decides which countries get rich, which fight, and which stay poor.
 

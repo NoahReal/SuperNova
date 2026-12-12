@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-8
-title: Saint Sophia Cathedral, Saint Sophia Cathedral: what it is and 36 more
+title: Saint Sophia Cathedral, Saint Sophia Cathedral: what it is and City Walls
 unit: famous-monuments
 visuals: cmap:Saint Sophia Cathedral ; Saint Sophia Cathedral: what it is ; City Walls ; City Walls: what it is ; Alexander Nevsky Cathedral ; Alexander Nevsky Cathedral: what it is ; Palace of Culture and Science ; Palace of Culture and Science: what it i | map:United Arab Emirates ; Ukraine ; Morocco ; Estonia ; Croatia ; Poland ; Egypt | links
 builds_on: famous-monuments-7
 ---
+
+## Why it matters
+
+In this lesson: Saint Sophia Cathedral, Saint Sophia Cathedral: what it is, City Walls, City Walls: what it is, Alexander Nevsky Cathedral, Alexander Nevsky Cathedral: what it is, Palace of Culture and Science, Palace of Culture and Science: what it i, Wawel Castle, Wawel Castle: what it is, Great Pyramid of Giza, Great Pyramid of Giza: what it is, Sphinx, Sphinx: what it is, Egyptian Museum, Egyptian Museum: what it is, Karnak Temple, Karnak Temple: what it is, Valley of the Kings, Valley of the Kings: what it is, Abu Simbel, Abu Simbel: what it is, Qaitbay Citadel, Qaitbay Citadel: what it is, Koutoubia Mosque, Koutoubia Mosque: what it is, Jemaa el-Fnaa, Jemaa el-Fnaa: what it is, Hassan II Mosque, Hassan II Mosque: what it is, Al-Qarawiyyin, Al-Qarawiyyin: what it is, Burj Khalifa, Burj Khalifa: what it is, Burj Al Arab, Burj Al Arab: what it is, Palm Jumeirah and Palm Jumeirah: what it is.
 
 ## The basic idea
 

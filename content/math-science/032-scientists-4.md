@@ -1,10 +1,14 @@
 ---
 id: scientists-4
-title: Ernest Rutherford, Max Planck and 6 more
+title: Ernest Rutherford, Max Planck and Albert Einstein
 unit: scientists
 visuals: cmap:Ernest Rutherford ; Max Planck ; Albert Einstein ; Niels Bohr ; Werner Heisenberg ; Erwin Schrödinger ; Frederick Banting and Charles Best ; Alexander Fleming | links
 builds_on: scientists-3
 ---
+
+## Why it matters
+
+In this lesson: Ernest Rutherford, Max Planck, Albert Einstein, Niels Bohr, Werner Heisenberg, Erwin Schrödinger, Frederick Banting and Charles Best and Alexander Fleming.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: artists-2
-title: Albrecht Dürer, Hieronymus Bosch and 6 more
+title: Albrecht Dürer, Hieronymus Bosch and Pieter Bruegel the Elder
 unit: artists
 visuals: cmap:Albrecht Dürer ; Hieronymus Bosch ; Pieter Bruegel the Elder ; El Greco ; Caravaggio ; Peter Paul Rubens ; Gian Lorenzo Bernini ; Diego Velázquez | links
 builds_on: artists-1
 ---
+
+## Why it matters
+
+In this lesson: Albrecht Dürer, Hieronymus Bosch, Pieter Bruegel the Elder, El Greco, Caravaggio, Peter Paul Rubens, Gian Lorenzo Bernini and Diego Velázquez.
 
 ## The basic idea
 

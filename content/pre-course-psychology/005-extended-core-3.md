@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Amygdala, Hippocampus and 6 more
+title: Amygdala, Hippocampus and Sensation vs perception
 unit: extended-core
 visuals: cmap:Amygdala ; Hippocampus ; Sensation vs perception ; Attention ; Sleep stages ; Learning ; Operant conditioning ; Reinforcement schedule | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Amygdala, Hippocampus, Sensation vs perception, Attention, Sleep stages, Learning, Operant conditioning and Reinforcement schedule.
 
 It prepares the body to react. Damage impairs new learning.
 

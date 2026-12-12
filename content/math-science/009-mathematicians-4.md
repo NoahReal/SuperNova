@@ -1,10 +1,14 @@
 ---
 id: mathematicians-4
-title: Georg Cantor, Henri Poincaré and 5 more
+title: Georg Cantor, Henri Poincaré and David Hilbert
 unit: mathematicians
 visuals: cmap:Georg Cantor ; Henri Poincaré ; David Hilbert ; Srinivasa Ramanujan ; Emmy Noether ; Kurt Gödel ; Alan Turing | links
 builds_on: mathematicians-3
 ---
+
+## Why it matters
+
+In this lesson: Georg Cantor, Henri Poincaré, David Hilbert, Srinivasa Ramanujan, Emmy Noether, Kurt Gödel and Alan Turing.
 
 ## The basic idea
 

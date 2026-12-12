@@ -1,11 +1,13 @@
 ---
 id: geography-shapes-power-1
-title: Navigable rivers, Landlocked penalty and 5 more
+title: Navigable rivers, Landlocked penalty and Mountains and unity
 unit: geography-shapes-power
 visuals: cmap:Navigable rivers ; Landlocked penalty ; Mountains and unity ; Russia's open plains ; Ice-free ports ; Resource curse ; Sovereign wealth funds | map:Russia | links
 ---
 
 ## Why it matters
+
+In this lesson: Navigable rivers, Landlocked penalty, Mountains and unity, Russia's open plains, Ice-free ports, Resource curse and Sovereign wealth funds.
 
 Why geography decides which countries get rich, which fight, and which stay poor.
 

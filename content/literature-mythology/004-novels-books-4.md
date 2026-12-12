@@ -1,10 +1,14 @@
 ---
 id: novels-books-4
-title: The Metamorphosis, Ulysses and 6 more
+title: The Metamorphosis, Ulysses and The Great Gatsby
 unit: novels-books
 visuals: cmap:The Metamorphosis ; Ulysses ; The Great Gatsby ; Mrs Dalloway ; Brave New World ; The Grapes of Wrath ; The Stranger ; Nineteen Eighty-Four | links
 builds_on: novels-books-3
 ---
+
+## Why it matters
+
+In this lesson: The Metamorphosis, Ulysses, The Great Gatsby, Mrs Dalloway, Brave New World, The Grapes of Wrath, The Stranger and Nineteen Eighty-Four.
 
 ## The basic idea
 

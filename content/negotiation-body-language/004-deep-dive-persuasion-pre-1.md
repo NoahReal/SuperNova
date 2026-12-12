@@ -1,11 +1,13 @@
 ---
 id: deep-dive-persuasion-pre-1
-title: Reservation point, Silence as a tool and 5 more
+title: Reservation point, Silence as a tool and Framing
 unit: deep-dive-persuasion-pre
 visuals: cmap:Reservation point ; Silence as a tool ; Framing ; Logrolling ; Fixed pie bias ; Labelling emotions ; Calibrated questions | links
 ---
 
 ## Why it matters
+
+In this lesson: Reservation point, Silence as a tool, Framing, Logrolling, Fixed pie bias, Labelling emotions and Calibrated questions.
 
 How to get better deals and read people honestly.
 

@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Customer lifetime value, Pricing methods and 5 more
+title: Customer lifetime value, Pricing methods and Branding
 unit: tier-2-core-mechanics
 visuals: cmap:Customer lifetime value ; Pricing methods ; Branding ; Channels ; Bottleneck ; Inventory ; Lean | links
 ---
 
 ## Why it matters
+
+In this lesson: Customer lifetime value, Pricing methods, Branding, Channels, Bottleneck, Inventory and Lean.
 
 Guides acquisition spending. Compare with value-based pricing.
 

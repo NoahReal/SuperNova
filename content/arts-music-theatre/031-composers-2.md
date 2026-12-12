@@ -1,10 +1,14 @@
 ---
 id: composers-2
-title: Frédéric Chopin, Richard Wagner and 5 more
+title: Frédéric Chopin, Richard Wagner and Giuseppe Verdi
 unit: composers
 visuals: cmap:Frédéric Chopin ; Richard Wagner ; Giuseppe Verdi ; Johannes Brahms ; Pyotr Ilyich Tchaikovsky ; Antonín Dvořák ; Giacomo Puccini | links
 builds_on: composers-1
 ---
+
+## Why it matters
+
+In this lesson: Frédéric Chopin, Richard Wagner, Giuseppe Verdi, Johannes Brahms, Pyotr Ilyich Tchaikovsky, Antonín Dvořák and Giacomo Puccini.
 
 ## The basic idea
 

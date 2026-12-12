@@ -1,11 +1,13 @@
 ---
 id: algebra-geometry-1
-title: Quadratic formula, Discriminant and 4 more
+title: Quadratic formula, Discriminant and Fundamental theorem of algebra
 unit: algebra-geometry
 visuals: cmap:Quadratic formula ; Discriminant ; Fundamental theorem of algebra ; Logarithm ; Linear independence ; Pythagorean theorem | links
 ---
 
 ## Why it matters
+
+In this lesson: Quadratic formula, Discriminant, Fundamental theorem of algebra, Logarithm, Linear independence and Pythagorean theorem.
 
 The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
 

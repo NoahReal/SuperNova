@@ -1,10 +1,14 @@
 ---
 id: more-works-authors-5
-title: Hemingway, Fitzgerald and 6 more
+title: Hemingway, Fitzgerald and Faulkner
 unit: more-works-authors
 visuals: cmap:Hemingway ; Fitzgerald ; Faulkner ; Steinbeck ; Morrison ; Marquez ; Borges ; Achebe | links
 builds_on: more-works-authors-4
 ---
+
+## Why it matters
+
+In this lesson: Hemingway, Fitzgerald, Faulkner, Steinbeck, Morrison, Marquez, Borges and Achebe.
 
 ## The basic idea
 

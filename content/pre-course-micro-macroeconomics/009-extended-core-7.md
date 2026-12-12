@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Inequality, Poverty and 6 more
+title: Inequality, Poverty and Market failure
 unit: extended-core
 visuals: cmap:Inequality ; Poverty ; Market failure ; Government failure ; Behavioural economics ; Game theory ; Central bank ; Opportunity cost of college | map:Canada | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Inequality, Poverty, Market failure, Government failure, Behavioural economics, Game theory, Central bank and Opportunity cost of college.
 
 It informs policy debate. It differs from absolute poverty.
 

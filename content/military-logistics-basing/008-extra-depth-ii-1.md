@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Logistics, Tooth to tail and 6 more
+title: Logistics, Tooth to tail and Supply line
 unit: extra-depth-ii
 visuals: cmap:Logistics ; Tooth to tail ; Supply line ; Forward base ; Power projection ; Aircraft carrier ; Overseas bases ; Ramstein | map:Germany | links
 ---
 
 ## Why it matters
+
+In this lesson: Logistics, Tooth to tail, Supply line, Forward base, Power projection, Aircraft carrier, Overseas bases and Ramstein.
 
 Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
 

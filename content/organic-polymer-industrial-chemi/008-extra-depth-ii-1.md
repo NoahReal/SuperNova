@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Hydrocarbon, Alkane and 5 more
+title: Hydrocarbon, Alkane and Alkene
 unit: extra-depth-ii
 visuals: cmap:Hydrocarbon ; Alkane ; Alkene ; Alkyne ; Aromatic ; Functional group ; Alcohol | links
 ---
 
 ## Why it matters
+
+In this lesson: Hydrocarbon, Alkane, Alkene, Alkyne, Aromatic, Functional group and Alcohol.
 
 The carbon chemistry behind plastics, fuels, drugs and the industrial processes that feed and power the world.
 

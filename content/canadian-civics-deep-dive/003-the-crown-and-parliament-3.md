@@ -1,10 +1,14 @@
 ---
 id: the-crown-and-parliament-3
-title: Whip, Private member's bill and 5 more
+title: Whip, Private member's bill and Committee stage
 unit: the-crown-and-parliament
 visuals: cmap:Whip ; Private member's bill ; Committee stage ; Readings ; Minority government ; Coalition ; Supply and confidence | links
 builds_on: the-crown-and-parliament-2
 ---
+
+## Why it matters
+
+In this lesson: Whip, Private member's bill, Committee stage, Readings, Minority government, Coalition and Supply and confidence.
 
 ## The basic idea
 

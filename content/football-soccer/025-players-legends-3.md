@@ -1,10 +1,14 @@
 ---
 id: players-legends-3
-title: Takefusa Kubo, Kaoru Mitoma and 31 more
+title: Takefusa Kubo, Kaoru Mitoma and Serhou Guirassy
 unit: players-legends
 visuals: cmap:Takefusa Kubo ; Kaoru Mitoma ; Serhou Guirassy ; Karim Adeyemi ; Patrik Schick ; Victor Boniface ; Randal Kolo Muani ; Gonçalo Ramos | map:Switzerland ; Canada ; Spain | links
 builds_on: players-legends-2
 ---
+
+## Why it matters
+
+In this lesson: Takefusa Kubo, Kaoru Mitoma, Serhou Guirassy, Karim Adeyemi, Patrik Schick, Victor Boniface, Randal Kolo Muani, Gonçalo Ramos, Evan Ferguson, Yoane Wissa, Antoine Semenyo, Alejandro Garnacho, Franco Mastantuono, Endrick, Loïs Openda, Mohammed Kudus, Ismaïla Sarr, Iliman Ndiaye, Cyle Larin, Tajon Buchanan, Rodri, Pedri, Gavi, Frenkie de Jong, Jude Bellingham, Declan Rice, Martin Ødegaard, Bruno Fernandes, Federico Valverde, Vitinha, João Neves, Fabián Ruiz and Jamal Musiala.
 
 ## The basic idea
 

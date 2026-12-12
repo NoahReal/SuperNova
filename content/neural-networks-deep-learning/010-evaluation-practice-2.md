@@ -1,10 +1,14 @@
 ---
 id: evaluation-practice-2
-title: Data augmentation, GPU and parallelism and 3 more
+title: Data augmentation, GPU and parallelism and Training vs inference
 unit: evaluation-practice
 visuals: cmap:Data augmentation ; GPU and parallelism ; Training vs inference ; Bias in training data ; Interpretability | links
 builds_on: evaluation-practice-1
 ---
+
+## Why it matters
+
+In this lesson: Data augmentation, GPU and parallelism, Training vs inference, Bias in training data and Interpretability.
 
 ## The basic idea
 

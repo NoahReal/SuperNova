@@ -1,11 +1,13 @@
 ---
 id: cities-building-1
-title: Zoning and mixed use, Concrete and rebar and 3 more
+title: Zoning and mixed use, Concrete and rebar and Cement and emissions
 unit: cities-building
 visuals: cmap:Zoning and mixed use ; Concrete and rebar ; Cement and emissions ; Skyscraper economics ; Elevators | links
 ---
 
 ## Why it matters
+
+In this lesson: Zoning and mixed use, Concrete and rebar, Cement and emissions, Skyscraper economics and Elevators.
 
 Why cities are shaped as they are, and why building anything is so expensive.
 

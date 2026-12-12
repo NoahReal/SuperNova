@@ -1,10 +1,14 @@
 ---
 id: currency-and-exchange-ra-2
-title: Floating exchange rate, Fixed peg and 5 more
+title: Floating exchange rate, Fixed peg and Capital flight
 unit: currency-and-exchange-ra
 visuals: cmap:Floating exchange rate ; Fixed peg ; Capital flight ; Remittances ; Dollar and oil prices ; Hedging ; Tourism and exchange rates | map:Canada | links
 builds_on: currency-and-exchange-ra-1
 ---
+
+## Why it matters
+
+In this lesson: Floating exchange rate, Fixed peg, Capital flight, Remittances, Dollar and oil prices, Hedging and Tourism and exchange rates.
 
 ## The basic idea
 

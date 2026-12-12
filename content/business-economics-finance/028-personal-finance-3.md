@@ -1,10 +1,14 @@
 ---
 id: personal-finance-3
-title: Mortgages, Student loans and 5 more
+title: Mortgages, Student loans and Index investing
 unit: personal-finance
 visuals: cmap:Mortgages ; Student loans ; Index investing ; Asset allocation ; Dollar-cost averaging ; MER / fees ; Robo-advisors | map:Canada | links
 builds_on: personal-finance-2
 ---
+
+## Why it matters
+
+In this lesson: Mortgages, Student loans, Index investing, Asset allocation, Dollar-cost averaging, MER / fees and Robo-advisors.
 
 ## The basic idea
 

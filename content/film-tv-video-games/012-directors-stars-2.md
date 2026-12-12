@@ -1,10 +1,14 @@
 ---
 id: directors-stars-2
-title: Denis Villeneuve, David Cronenberg and 6 more
+title: Denis Villeneuve, David Cronenberg and Hayao Miyazaki
 unit: directors-stars
 visuals: cmap:Denis Villeneuve ; David Cronenberg ; Hayao Miyazaki ; Greta Gerwig ; Charlie Chaplin ; Marilyn Monroe ; Marlon Brando ; Meryl Streep | links
 builds_on: directors-stars-1
 ---
+
+## Why it matters
+
+In this lesson: Denis Villeneuve, David Cronenberg, Hayao Miyazaki, Greta Gerwig, Charlie Chaplin, Marilyn Monroe, Marlon Brando and Meryl Streep.
 
 ## The basic idea
 

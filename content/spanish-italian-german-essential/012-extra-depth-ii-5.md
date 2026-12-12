@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Cognates, False friends and 6 more
+title: Cognates, False friends and Rolled R
 unit: extra-depth-ii
 visuals: cmap:Cognates ; False friends ; Rolled R ; Spanish J ; German W ; German V ; German Z ; Italian ch | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Cognates, False friends, Rolled R, Spanish J, German W, German V, German Z and Italian ch.
 
 ## The basic idea
 

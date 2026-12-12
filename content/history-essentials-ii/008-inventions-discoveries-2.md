@@ -1,10 +1,14 @@
 ---
 id: inventions-discoveries-2
-title: Telescope, Microscope and 5 more
+title: Telescope, Microscope and Steam engine
 unit: inventions-discoveries
 visuals: cmap:Telescope ; Microscope ; Steam engine ; Vaccine ; Battery ; Photography ; Telegraph and Morse code | links
 builds_on: inventions-discoveries-1
 ---
+
+## Why it matters
+
+In this lesson: Telescope, Microscope, Steam engine, Vaccine, Battery, Photography and Telegraph and Morse code.
 
 ## The basic idea
 

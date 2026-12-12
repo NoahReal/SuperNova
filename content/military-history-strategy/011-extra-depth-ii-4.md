@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Verdun, Midway and 6 more
+title: Verdun, Midway and Stalingrad
 unit: extra-depth-ii
 visuals: cmap:Verdun ; Midway ; Stalingrad ; D-Day ; Atomic bomb ; Deterrence ; MAD ; Guerrilla | map:France ; Japan | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Verdun, Midway, Stalingrad, D-Day, Atomic bomb, Deterrence, MAD and Guerrilla.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Arctic bases, Alert and 6 more
+title: Arctic bases, Alert and Host nation
 unit: extra-depth-ii
 visuals: cmap:Arctic bases ; Alert ; Host nation ; SOFA ; Cyber ; Drones ; Hubs ; Resilience | map:Canada | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Arctic bases, Alert, Host nation, SOFA, Cyber, Drones, Hubs and Resilience.
 
 ## The basic idea
 

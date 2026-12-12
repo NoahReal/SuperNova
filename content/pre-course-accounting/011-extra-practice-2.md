@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Retained earnings, Cost of goods sold and 5 more
+title: Retained earnings, Cost of goods sold and Standard costing
 unit: extra-practice
 visuals: cmap:Retained earnings ; Cost of goods sold ; Standard costing ; Cost behaviour ; Contribution margin ; Break-even point ; Margin of safety | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Retained earnings, Cost of goods sold, Standard costing, Cost behaviour, Contribution margin, Break-even point and Margin of safety.
 
 Connects the income statement to the balance sheet. Core formula in merchandising and costing.
 

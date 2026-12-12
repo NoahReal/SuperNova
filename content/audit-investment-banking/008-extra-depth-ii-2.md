@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Internal controls, Segregation duties and 5 more
+title: Internal controls, Segregation duties and Fraud triangle
 unit: extra-depth-ii
 visuals: cmap:Internal controls ; Segregation duties ; Fraud triangle ; Substantive tests ; Control tests ; Sampling ; Going concern | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Internal controls, Segregation duties, Fraud triangle, Substantive tests, Control tests, Sampling and Going concern.
 
 ## The basic idea
 

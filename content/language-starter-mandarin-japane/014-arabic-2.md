@@ -1,10 +1,14 @@
 ---
 id: arabic-2
-title: Gender, Definite article and 2 more
+title: Gender, Definite article and Sentence types
 unit: arabic
 visuals: cmap:Gender ; Definite article ; Sentence types ; Numbers and digits | links
 builds_on: arabic-1
 ---
+
+## Why it matters
+
+In this lesson: Gender, Definite article, Sentence types and Numbers and digits.
 
 ## The basic idea
 

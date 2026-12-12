@@ -1,10 +1,14 @@
 ---
 id: more-works-authors-7
-title: Ramayana, Tale of Two Cities and 7 more
+title: Ramayana, Tale of Two Cities and Frankenstein
 unit: more-works-authors
 visuals: cmap:Ramayana ; Tale of Two Cities ; Frankenstein ; Dracula ; Moby-Dick ; Huck Finn ; Alice ; Don Juan | links
 builds_on: more-works-authors-6
 ---
+
+## Why it matters
+
+In this lesson: Ramayana, Tale of Two Cities, Frankenstein, Dracula, Moby-Dick, Huck Finn, Alice, Don Juan and Mockingbird.
 
 ## The basic idea
 

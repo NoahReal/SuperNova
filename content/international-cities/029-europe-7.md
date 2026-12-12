@@ -1,10 +1,14 @@
 ---
 id: europe-7
-title: Frankfurt, Cologne and 6 more
+title: Frankfurt, Cologne and Stuttgart
 unit: europe
 visuals: cmap:Frankfurt ; Cologne ; Stuttgart ; Dresden ; Leipzig ; Düsseldorf ; Nuremberg ; Vienna | map:Germany ; Austria | links
 builds_on: europe-6
 ---
+
+## Why it matters
+
+In this lesson: Frankfurt, Cologne, Stuttgart, Dresden, Leipzig, Düsseldorf, Nuremberg and Vienna.
 
 ## The basic idea
 

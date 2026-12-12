@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-6
-title: Belém Tower, Belém Tower: what it is and 36 more
+title: Belém Tower, Belém Tower: what it is and Jerónimos Monastery
 unit: famous-monuments
 visuals: cmap:Belém Tower ; Belém Tower: what it is ; Jerónimos Monastery ; Jerónimos Monastery: what it is ; Dom Luís I Bridge ; Dom Luís I Bridge: what it is ; Brandenburg Gate ; Brandenburg Gate: what it is | map:Netherlands ; Portugal ; Hungary ; Germany ; Czechia ; Belgium ; Austria | links
 builds_on: famous-monuments-5
 ---
+
+## Why it matters
+
+In this lesson: Belém Tower, Belém Tower: what it is, Jerónimos Monastery, Jerónimos Monastery: what it is, Dom Luís I Bridge, Dom Luís I Bridge: what it is, Brandenburg Gate, Brandenburg Gate: what it is, Reichstag, Reichstag: what it is, Berlin Wall (East Side Gallery), Berlin Wall (East Side Gallery): what it, Neues Rathaus, Neues Rathaus: what it is, Cologne Cathedral, Cologne Cathedral: what it is, Schönbrunn Palace, Schönbrunn Palace: what it is, St. Stephen's Cathedral, St. Stephen's Cathedral: what it is, Hohensalzburg Fortress, Hohensalzburg Fortress: what it is, Charles Bridge, Charles Bridge: what it is, Prague Castle, Prague Castle: what it is, Astronomical Clock, Astronomical Clock: what it is, Hungarian Parliament Building, Hungarian Parliament Building: what it i, Széchenyi Chain Bridge, Széchenyi Chain Bridge: what it is, Rijksmuseum, Rijksmuseum: what it is, Anne Frank House, Anne Frank House: what it is, Atomium and Atomium: what it is.
 
 ## The basic idea
 

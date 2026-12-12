@@ -1,10 +1,14 @@
 ---
 id: moral-vocabulary-2
-title: Theological virtues, Phronesis and 5 more
+title: Theological virtues, Phronesis and Akrasia
 unit: moral-vocabulary
 visuals: cmap:Theological virtues ; Phronesis ; Akrasia ; Telos ; Duty ; Supererogation ; Obligation | links
 builds_on: moral-vocabulary-1
 ---
+
+## Why it matters
+
+In this lesson: Theological virtues, Phronesis, Akrasia, Telos, Duty, Supererogation and Obligation.
 
 ## The basic idea
 

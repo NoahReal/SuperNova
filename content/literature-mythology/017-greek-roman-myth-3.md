@@ -1,10 +1,14 @@
 ---
 id: greek-roman-myth-3
-title: Achilles, Odysseus and 6 more
+title: Achilles, Odysseus and Oedipus
 unit: greek-roman-myth
 visuals: cmap:Achilles ; Odysseus ; Oedipus ; Icarus ; Narcissus ; Midas ; Orpheus ; Sisyphus | links
 builds_on: greek-roman-myth-2
 ---
+
+## Why it matters
+
+In this lesson: Achilles, Odysseus, Oedipus, Icarus, Narcissus, Midas, Orpheus and Sisyphus.
 
 ## The basic idea
 

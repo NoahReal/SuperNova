@@ -6,6 +6,10 @@ visuals: cmap:Supply chain ; Reshoring ; WTO disputes | links
 builds_on: extra-depth-ii-5
 ---
 
+## Why it matters
+
+In this lesson: Supply chain, Reshoring and WTO disputes.
+
 ## The basic idea
 
 What is friend-shoring? Relocating supply chains to allies.

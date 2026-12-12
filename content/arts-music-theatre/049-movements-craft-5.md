@@ -1,10 +1,14 @@
 ---
 id: movements-craft-5
-title: Musical notation, Ballet and 5 more
+title: Musical notation, Ballet and Musical theatre
 unit: movements-craft
 visuals: cmap:Musical notation ; Ballet ; Musical theatre ; Sculpture techniques ; Renaissance patronage ; Folk music ; Film score | map:France | links
 builds_on: movements-craft-4
 ---
+
+## Why it matters
+
+In this lesson: Musical notation, Ballet, Musical theatre, Sculpture techniques, Renaissance patronage, Folk music and Film score.
 
 ## The basic idea
 

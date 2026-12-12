@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Recursion, Stack vs heap and 5 more
+title: Recursion, Stack vs heap and Big-O
 unit: extra-depth
 visuals: cmap:Recursion ; Stack vs heap ; Big-O ; Hash collision ; Graph traversal ; Dynamic programming ; Concurrency | links
 ---
 
 ## Why it matters
+
+In this lesson: Recursion, Stack vs heap, Big-O, Hash collision, Graph traversal, Dynamic programming and Concurrency.
 
 Core ideas behind all software: algorithms, data structures, complexity, databases, networks and how a computer actually runs code.
 

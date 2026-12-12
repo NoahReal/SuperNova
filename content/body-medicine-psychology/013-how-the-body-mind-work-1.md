@@ -1,11 +1,13 @@
 ---
 id: how-the-body-mind-work-1
-title: Immune system, Vaccines and 4 more
+title: Immune system, Vaccines and Antibiotics
 unit: how-the-body-mind-work
 visuals: cmap:Immune system ; Vaccines ; Antibiotics ; Heart and circulation ; Insulin and glucose ; Neurons | links
 ---
 
 ## Why it matters
+
+In this lesson: Immune system, Vaccines, Antibiotics, Heart and circulation, Insulin and glucose and Neurons.
 
 How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
 

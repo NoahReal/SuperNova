@@ -1,10 +1,14 @@
 ---
 id: deep-dive-scripts-of-the-3
-title: Chinese radicals, Pinyin and 4 more
+title: Chinese radicals, Pinyin and Arabic ligatures
 unit: deep-dive-scripts-of-the
 visuals: cmap:Chinese radicals ; Pinyin ; Arabic ligatures ; Cyrillic origins ; Emoji as writing ; Script direction | links
 builds_on: deep-dive-scripts-of-the-2
 ---
+
+## Why it matters
+
+In this lesson: Chinese radicals, Pinyin, Arabic ligatures, Cyrillic origins, Emoji as writing and Script direction.
 
 ## The basic idea
 

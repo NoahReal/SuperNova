@@ -1,10 +1,14 @@
 ---
 id: iq-test-strategy-2
-title: Priming and speed, Far transfer and 4 more
+title: Priming and speed, Far transfer and Fluid vs crystallized
 unit: iq-test-strategy
 visuals: cmap:Priming and speed ; Far transfer ; Fluid vs crystallized ; Sleep and testing ; Read carefully ; Solving a series | links
 builds_on: iq-test-strategy-1
 ---
+
+## Why it matters
+
+In this lesson: Priming and speed, Far transfer, Fluid vs crystallized, Sleep and testing, Read carefully and Solving a series.
 
 ## The basic idea
 

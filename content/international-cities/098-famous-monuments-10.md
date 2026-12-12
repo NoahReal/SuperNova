@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-10
-title: Apartheid Museum, Apartheid Museum: what it is and 36 more
+title: Apartheid Museum, Apartheid Museum: what it is and Union Buildings
 unit: famous-monuments
 visuals: cmap:Apartheid Museum ; Apartheid Museum: what it is ; Union Buildings ; Union Buildings: what it is ; House of Wonders ; House of Wonders: what it is ; Church of St. George ; Church of St. George: what it is | map:South Africa ; Tanzania ; Ethiopia ; Senegal ; Nigeria ; Zambia ; Rwanda ; Kenya ; India ; Ghana ; Mali | links
 builds_on: famous-monuments-9
 ---
+
+## Why it matters
+
+In this lesson: Apartheid Museum, Apartheid Museum: what it is, Union Buildings, Union Buildings: what it is, House of Wonders, House of Wonders: what it is, Church of St. George, Church of St. George: what it is, Victoria Falls, Victoria Falls: what it is, African Renaissance Monument, African Renaissance Monument: what it is, Independence Arch, Independence Arch: what it is, Djinguereber Mosque, Djinguereber Mosque: what it is, Fort Jesus, Fort Jesus: what it is, Aso Rock, Aso Rock: what it is, Kigali Genocide Memorial, Kigali Genocide Memorial: what it is, Taj Mahal, Taj Mahal: what it is, Agra Fort, Agra Fort: what it is, Red Fort, Red Fort: what it is, India Gate, India Gate: what it is, Qutub Minar, Qutub Minar: what it is, Humayun's Tomb, Humayun's Tomb: what it is, Gateway of India, Gateway of India: what it is, Chhatrapati Shivaji Terminus and Chhatrapati Shivaji Terminus: what it is.
 
 ## The basic idea
 

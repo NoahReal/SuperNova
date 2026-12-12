@@ -1,10 +1,14 @@
 ---
 id: environment-4
-title: Sustainability, Carbon footprint and 3 more
+title: Sustainability, Carbon footprint and Circular economy
 unit: environment
 visuals: cmap:Sustainability ; Carbon footprint ; Circular economy ; Wildfires ; Post-tropical storms (Fiona 2022) | map:Canada | links
 builds_on: environment-3
 ---
+
+## Why it matters
+
+In this lesson: Sustainability, Carbon footprint, Circular economy, Wildfires and Post-tropical storms (Fiona 2022).
 
 ## The basic idea
 

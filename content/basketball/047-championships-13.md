@@ -1,10 +1,14 @@
 ---
 id: championships-13
-title: NCAA men's basketball (March…, NCAA men's basketball (March… and 14 more
+title: NCAA men's basketball (March…, NCAA men's basketball (March… and NCAA men's basketball (March…
 unit: championships
 visuals: cmap:NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 | links
 builds_on: championships-12
 ---
+
+## Why it matters
+
+In this lesson: NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20 and NCAA men's basketball (March Madness) 20.
 
 ## The basic idea
 

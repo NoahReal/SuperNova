@@ -1,10 +1,14 @@
 ---
 id: animal-kingdom-2
-title: Insects, Arachnids and 3 more
+title: Insects, Arachnids and Crustaceans
 unit: animal-kingdom
 visuals: cmap:Insects ; Arachnids ; Crustaceans ; Molluscs ; Cnidarians | links
 builds_on: animal-kingdom-1
 ---
+
+## Why it matters
+
+In this lesson: Insects, Arachnids, Crustaceans, Molluscs and Cnidarians.
 
 ## The basic idea
 

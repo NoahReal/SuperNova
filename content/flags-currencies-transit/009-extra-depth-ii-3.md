@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Rupee, Franc and 5 more
+title: Rupee, Franc and Peso
 unit: extra-depth-ii
 visuals: cmap:Rupee ; Franc ; Peso ; Real ; Rand ; Loonie ; Toonie | map:South Africa ; Switzerland ; Sri Lanka ; Argentina ; Pakistan ; Mexico ; Brazil ; India | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Rupee, Franc, Peso, Real, Rand, Loonie and Toonie.
 
 ## The basic idea
 

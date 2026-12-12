@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Normal distribution, Central limit theorem and 5 more
+title: Normal distribution, Central limit theorem and Confidence interval
 unit: extra-practice
 visuals: cmap:Normal distribution ; Central limit theorem ; Confidence interval ; P-value ; Correlation vs causation ; Conditional probability ; Regression | links
 ---
 
 ## Why it matters
+
+In this lesson: Normal distribution, Central limit theorem, Confidence interval, P-value, Correlation vs causation, Conditional probability and Regression.
 
 Basis of many inference methods. Justifies confidence intervals and tests.
 

@@ -1,11 +1,13 @@
 ---
 id: computing-ai-1
-title: Transistors and Moore's law, GPUs and AI and 4 more
+title: Transistors and Moore's law, GPUs and AI and Large language models
 unit: computing-ai
 visuals: cmap:Transistors and Moore's law ; GPUs and AI ; Large language models ; Cloud computing ; Encryption and passwords ; Batteries | links
 ---
 
 ## Why it matters
+
+In this lesson: Transistors and Moore's law, GPUs and AI, Large language models, Cloud computing, Encryption and passwords and Batteries.
 
 What actually happens when you tap a screen, send a message or ask an AI.
 

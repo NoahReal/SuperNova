@@ -1,10 +1,14 @@
 ---
 id: grammar-for-c2-precision-3
-title: Neither nor, Preposition at end and 5 more
+title: Neither nor, Preposition at end and Split infinitive
 unit: grammar-for-c2-precision
 visuals: cmap:Neither nor ; Preposition at end ; Split infinitive ; Future perfect ; Used to vs be used to ; Would for habits ; Nominalization | links
 builds_on: grammar-for-c2-precision-2
 ---
+
+## Why it matters
+
+In this lesson: Neither nor, Preposition at end, Split infinitive, Future perfect, Used to vs be used to, Would for habits and Nominalization.
 
 ## The basic idea
 

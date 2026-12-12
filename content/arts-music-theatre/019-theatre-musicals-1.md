@@ -1,11 +1,13 @@
 ---
 id: theatre-musicals-1
-title: Oedipus Rex, Medea and 6 more
+title: Oedipus Rex, Medea and Antigone
 unit: theatre-musicals
 visuals: cmap:Oedipus Rex ; Medea ; Antigone ; Romeo and Juliet ; A Midsummer Night's Dream ; Julius Caesar ; Hamlet ; Othello | links
 ---
 
 ## Why it matters
+
+In this lesson: Oedipus Rex, Medea, Antigone, Romeo and Juliet, A Midsummer Night's Dream, Julius Caesar, Hamlet and Othello.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

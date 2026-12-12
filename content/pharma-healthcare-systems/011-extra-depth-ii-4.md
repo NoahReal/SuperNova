@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Capitation, Value-based and 6 more
+title: Capitation, Value-based and PBM
 unit: extra-depth-ii
 visuals: cmap:Capitation ; Value-based ; PBM ; Formulary ; Insurance ; Moral hazard ; Public health ; Epidemiology | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Capitation, Value-based, PBM, Formulary, Insurance, Moral hazard, Public health and Epidemiology.
 
 ## The basic idea
 

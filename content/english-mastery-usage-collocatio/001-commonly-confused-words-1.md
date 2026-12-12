@@ -1,11 +1,13 @@
 ---
 id: commonly-confused-words-1
-title: Affect vs effect, Imply vs infer and 5 more
+title: Affect vs effect, Imply vs infer and Fewer vs less
 unit: commonly-confused-words
 visuals: cmap:Affect vs effect ; Imply vs infer ; Fewer vs less ; Complement vs compliment ; Principal vs principle ; Discreet vs discrete ; Disinterested vs uninterested | links
 ---
 
 ## Why it matters
+
+In this lesson: Affect vs effect, Imply vs infer, Fewer vs less, Complement vs compliment, Principal vs principle, Discreet vs discrete and Disinterested vs uninterested.
 
 The small choices that mark a C2 speaker: the right word partner, the right near-synonym, and grammar that is precise rather than merely correct.
 

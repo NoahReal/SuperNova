@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Liver, Pancreas and 6 more
+title: Liver, Pancreas and Insulin
 unit: extra-depth-ii
 visuals: cmap:Liver ; Pancreas ; Insulin ; Kidneys ; Nephron ; Neuron ; Synapse ; Brain regions | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Liver, Pancreas, Insulin, Kidneys, Nephron, Neuron, Synapse and Brain regions.
 
 ## The basic idea
 

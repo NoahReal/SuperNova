@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-deep-time-1
-title: Law of superposition, End-Permian extinction and 6 more
+title: Law of superposition, End-Permian extinction and K-Pg extinction
 unit: deep-dive-more-deep-time
 visuals: cmap:Law of superposition ; End-Permian extinction ; K-Pg extinction ; Archaeopteryx ; Hominin evolution ; Plate tectonics ; Mass extinctions ; Trace fossils | map:Ethiopia | links
 ---
 
 ## Why it matters
+
+In this lesson: Law of superposition, End-Permian extinction, K-Pg extinction, Archaeopteryx, Hominin evolution, Plate tectonics, Mass extinctions and Trace fossils.
 
 How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
 

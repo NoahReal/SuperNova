@@ -1,10 +1,14 @@
 ---
 id: more-essentials-2
-title: Savoir vs connaître, Tutoiement and 4 more
+title: Savoir vs connaître, Tutoiement and Nasal vowels
 unit: more-essentials
 visuals: cmap:Savoir vs connaître ; Tutoiement ; Nasal vowels ; Silent letters ; Articles and gender ; Quebec French | links
 builds_on: more-essentials-1
 ---
+
+## Why it matters
+
+In this lesson: Savoir vs connaître, Tutoiement, Nasal vowels, Silent letters, Articles and gender and Quebec French.
 
 ## The basic idea
 

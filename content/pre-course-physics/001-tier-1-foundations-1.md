@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Vectors vs scalars, Acceleration and 3 more
+title: Vectors vs scalars, Acceleration and Newton's first law
 unit: tier-1-foundations
 visuals: cmap:Vectors vs scalars ; Acceleration ; Newton's first law ; Newton's second law ; Weight vs mass | links
 ---
 
 ## Why it matters
+
+In this lesson: Vectors vs scalars, Acceleration, Newton's first law, Newton's second law and Weight vs mass.
 
 Kinematics. All motion topics.
 

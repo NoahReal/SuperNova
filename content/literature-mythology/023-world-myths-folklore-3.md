@@ -1,10 +1,14 @@
 ---
 id: world-myths-folklore-3
-title: The Wendigo, Bigfoot / Sasquatch and 4 more
+title: The Wendigo, Bigfoot / Sasquatch and Loch Ness Monster
 unit: world-myths-folklore
 visuals: cmap:The Wendigo ; Bigfoot / Sasquatch ; Loch Ness Monster ; Vampires and werewolves ; Golem ; Tooth Fairy, Santa Claus | links
 builds_on: world-myths-folklore-2
 ---
+
+## Why it matters
+
+In this lesson: The Wendigo, Bigfoot / Sasquatch, Loch Ness Monster, Vampires and werewolves, Golem and Tooth Fairy, Santa Claus.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: south-asia-4
-title: Kochi, Panaji and 2 more
+title: Kochi, Panaji and Srinagar
 unit: south-asia
 visuals: cmap:Kochi ; Panaji ; Srinagar ; Leh | map:India | links
 builds_on: south-asia-3
 ---
+
+## Why it matters
+
+In this lesson: Kochi, Panaji, Srinagar and Leh.
 
 ## The basic idea
 

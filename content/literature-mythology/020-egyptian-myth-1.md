@@ -1,11 +1,13 @@
 ---
 id: egyptian-myth-1
-title: Ra, Osiris and 6 more
+title: Ra, Osiris and Isis
 unit: egyptian-myth
 visuals: cmap:Ra ; Osiris ; Isis ; Horus ; Set ; Anubis ; Thoth ; Bastet | links
 ---
 
 ## Why it matters
+
+In this lesson: Ra, Osiris, Isis, Horus, Set, Anubis, Thoth and Bastet.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

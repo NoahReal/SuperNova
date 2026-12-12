@@ -1,11 +1,13 @@
 ---
 id: islamic-world-ottomans-1
-title: Abbasid Baghdad, Islamic Golden Age science and 4 more
+title: Abbasid Baghdad, Islamic Golden Age science and Fall of Baghdad
 unit: islamic-world-ottomans
 visuals: cmap:Abbasid Baghdad ; Islamic Golden Age science ; Fall of Baghdad ; Mamluk Egypt ; Ottoman rise ; Devshirme and Janissaries | map:Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Abbasid Baghdad, Islamic Golden Age science, Fall of Baghdad, Mamluk Egypt, Ottoman rise and Devshirme and Janissaries.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: P/E ratio, Market cap and 5 more
+title: P/E ratio, Market cap and Enterprise value
 unit: extended-core
 visuals: cmap:P/E ratio ; Market cap ; Enterprise value ; DCF ; Terminal value ; Annuity ; Perpetuity | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: P/E ratio, Market cap, Enterprise value, DCF, Terminal value, Annuity and Perpetuity.
 
 It gauges valuation. It measures company size.
 

@@ -1,10 +1,14 @@
 ---
 id: canadian-government-2
-title: Constitution Act, 1982, Charter of Rights and Freedoms and 4 more
+title: Constitution Act, 1982, Charter of Rights and Freedoms and Section 33 (notwithstanding…
 unit: canadian-government
 visuals: cmap:Constitution Act, 1982 ; Charter of Rights and Freedoms ; Section 33 (notwithstanding clause) ; Supreme Court of Canada ; How a bill becomes law ; Political parties | map:Canada | links
 builds_on: canadian-government-1
 ---
+
+## Why it matters
+
+In this lesson: Constitution Act, 1982, Charter of Rights and Freedoms, Section 33 (notwithstanding clause), Supreme Court of Canada, How a bill becomes law and Political parties.
 
 ## The basic idea
 

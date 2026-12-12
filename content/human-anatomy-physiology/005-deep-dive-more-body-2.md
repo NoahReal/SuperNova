@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-body-2
-title: Endocrine system, Insulin and 5 more
+title: Endocrine system, Insulin and Kidney function
 unit: deep-dive-more-body
 visuals: cmap:Endocrine system ; Insulin ; Kidney function ; Digestive enzymes ; Small intestine ; Liver ; Skeletal muscle | links
 builds_on: deep-dive-more-body-1
 ---
+
+## Why it matters
+
+In this lesson: Endocrine system, Insulin, Kidney function, Digestive enzymes, Small intestine, Liver and Skeletal muscle.
 
 ## The basic idea
 

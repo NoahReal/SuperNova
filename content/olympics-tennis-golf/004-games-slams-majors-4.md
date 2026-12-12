@@ -1,10 +1,14 @@
 ---
 id: games-slams-majors-4
-title: Handicap, Olympic sports added and 2 more
+title: Handicap, Olympic sports added and Paralympics
 unit: games-slams-majors
 visuals: cmap:Handicap ; Olympic sports added ; Paralympics ; Olympic medals tally | map:United States | links
 builds_on: games-slams-majors-3
 ---
+
+## Why it matters
+
+In this lesson: Handicap, Olympic sports added, Paralympics and Olympic medals tally.
 
 ## The basic idea
 

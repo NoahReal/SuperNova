@@ -1,11 +1,13 @@
 ---
 id: core-ideas-iii-1
-title: Data types, Histogram and 6 more
+title: Data types, Histogram and Boxplot
 unit: core-ideas-iii
 visuals: cmap:Data types ; Histogram ; Boxplot ; Skewness ; Outlier ; IQR ; Percentile ; Normal curve | links
 ---
 
 ## Why it matters
+
+In this lesson: Data types, Histogram, Boxplot, Skewness, Outlier, IQR, Percentile and Normal curve.
 
 It determines methods. It shows shape and spread.
 

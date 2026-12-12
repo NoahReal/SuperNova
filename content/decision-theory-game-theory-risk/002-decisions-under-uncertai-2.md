@@ -1,10 +1,14 @@
 ---
 id: decisions-under-uncertai-2
-title: Decision tree, Kelly criterion and 3 more
+title: Decision tree, Kelly criterion and Diversification
 unit: decisions-under-uncertai
 visuals: cmap:Decision tree ; Kelly criterion ; Diversification ; Black swan ; Value at risk | links
 builds_on: decisions-under-uncertai-1
 ---
+
+## Why it matters
+
+In this lesson: Decision tree, Kelly criterion, Diversification, Black swan and Value at risk.
 
 ## The basic idea
 

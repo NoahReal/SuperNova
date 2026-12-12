@@ -1,10 +1,14 @@
 ---
 id: statements-standards-4
-title: Cost of goods sold, Double-entry and 6 more
+title: Cost of goods sold, Double-entry and Debits and credits
 unit: statements-standards
 visuals: cmap:Cost of goods sold ; Double-entry ; Debits and credits ; Balance sheet ; Income statement ; Cash flow statement ; Statement of equity ; Revenue recognition | links
 builds_on: statements-standards-3
 ---
+
+## Why it matters
+
+In this lesson: Cost of goods sold, Double-entry, Debits and credits, Balance sheet, Income statement, Cash flow statement, Statement of equity and Revenue recognition.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: teams-7
-title: Olympiacos, CSKA Moscow and 6 more
+title: Olympiacos, CSKA Moscow and Fenerbahçe Beko
 unit: teams
 visuals: cmap:Olympiacos ; CSKA Moscow ; Fenerbahçe Beko ; Anadolu Efes ; Maccabi Tel Aviv ; Žalgiris Kaunas ; Partizan Belgrade ; Crvena Zvezda (Red Star) | map:Lithuania ; Israel | links
 builds_on: teams-6
 ---
+
+## Why it matters
+
+In this lesson: Olympiacos, CSKA Moscow, Fenerbahçe Beko, Anadolu Efes, Maccabi Tel Aviv, Žalgiris Kaunas, Partizan Belgrade and Crvena Zvezda (Red Star).
 
 ## The basic idea
 

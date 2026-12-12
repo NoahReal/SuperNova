@@ -1,10 +1,14 @@
 ---
 id: deep-dive-turning-points-2
-title: Mass consumption, Keynesian economics and 5 more
+title: Mass consumption, Keynesian economics and Marshall Plan
 unit: deep-dive-turning-points
 visuals: cmap:Mass consumption ; Keynesian economics ; Marshall Plan ; Green Revolution ; Stagflation ; Neoliberalism ; Fall of the Berlin Wall | links
 builds_on: deep-dive-turning-points-1
 ---
+
+## Why it matters
+
+In this lesson: Mass consumption, Keynesian economics, Marshall Plan, Green Revolution, Stagflation, Neoliberalism and Fall of the Berlin Wall.
 
 ## The basic idea
 

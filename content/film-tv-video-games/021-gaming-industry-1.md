@@ -1,11 +1,13 @@
 ---
 id: gaming-industry-1
-title: Nintendo, Sony PlayStation and 6 more
+title: Nintendo, Sony PlayStation and Microsoft Xbox
 unit: gaming-industry
 visuals: cmap:Nintendo ; Sony PlayStation ; Microsoft Xbox ; Tencent ; Ubisoft Montreal ; BioWare ; Rockstar Toronto / Vancouver studios ; Esports | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Nintendo, Sony PlayStation, Microsoft Xbox, Tencent, Ubisoft Montreal, BioWare, Rockstar Toronto / Vancouver studios and Esports.
 
 The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
 

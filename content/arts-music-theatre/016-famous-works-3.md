@@ -1,10 +1,14 @@
 ---
 id: famous-works-3
-title: The Great Wave off Kanagawa, Liberty Leading the People and 6 more
+title: The Great Wave off Kanagawa, Liberty Leading the People and Wanderer above the Sea of Fog
 unit: famous-works
 visuals: cmap:The Great Wave off Kanagawa ; Liberty Leading the People ; Wanderer above the Sea of Fog ; Impression, Sunrise ; Water Lilies ; A Sunday on La Grande Jatte ; The Starry Night ; Sunflowers | links
 builds_on: famous-works-2
 ---
+
+## Why it matters
+
+In this lesson: The Great Wave off Kanagawa, Liberty Leading the People, Wanderer above the Sea of Fog, Impression, Sunrise, Water Lilies, A Sunday on La Grande Jatte, The Starry Night and Sunflowers.
 
 ## The basic idea
 

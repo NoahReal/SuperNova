@@ -6,6 +6,10 @@ visuals: cmap:Hemispheres ; World population ; Number of countries | map:Vatican
 builds_on: world-geography-facts-5
 ---
 
+## Why it matters
+
+In this lesson: Hemispheres, World population and Number of countries.
+
 ## The basic idea
 
 Hemispheres: About 90% of people live in the Northern Hemisphere.

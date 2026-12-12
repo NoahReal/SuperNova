@@ -1,10 +1,14 @@
 ---
 id: comedians-6
-title: John Mulaney, Hannah Gadsby and 3 more
+title: John Mulaney, Hannah Gadsby and Nate Bargatze
 unit: comedians
 visuals: cmap:John Mulaney ; Hannah Gadsby ; Nate Bargatze ; Shane Gillis ; Matt Rife | links
 builds_on: comedians-5
 ---
+
+## Why it matters
+
+In this lesson: John Mulaney, Hannah Gadsby, Nate Bargatze, Shane Gillis and Matt Rife.
 
 ## The basic idea
 

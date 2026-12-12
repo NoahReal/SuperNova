@@ -1,10 +1,14 @@
 ---
 id: famous-works-2
-title: David, Sistine Chapel ceiling and 6 more
+title: David, Sistine Chapel ceiling and The School of Athens
 unit: famous-works
 visuals: cmap:David ; Sistine Chapel ceiling ; The School of Athens ; The Garden of Earthly Delights ; The Night Watch ; Las Meninas ; Girl with a Pearl Earring ; The Third of May 1808 | links
 builds_on: famous-works-1
 ---
+
+## Why it matters
+
+In this lesson: David, Sistine Chapel ceiling, The School of Athens, The Garden of Earthly Delights, The Night Watch, Las Meninas, Girl with a Pearl Earring and The Third of May 1808.
 
 ## The basic idea
 

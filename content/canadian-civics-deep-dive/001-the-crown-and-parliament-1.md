@@ -1,11 +1,13 @@
 ---
 id: the-crown-and-parliament-1
-title: Constitutional monarchy, Governor General role and 6 more
+title: Constitutional monarchy, Governor General role and Royal assent
 unit: the-crown-and-parliament
 visuals: cmap:Constitutional monarchy ; Governor General role ; Royal assent ; House of Commons ; Senate ; Senate regions ; Sober second thought ; Money bills | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Constitutional monarchy, Governor General role, Royal assent, House of Commons, Senate, Senate regions, Sober second thought and Money bills.
 
 How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
 

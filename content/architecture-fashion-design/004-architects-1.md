@@ -1,11 +1,13 @@
 ---
 id: architects-1
-title: Imhotep, Vitruvius and 5 more
+title: Imhotep, Vitruvius and Filippo Brunelleschi
 unit: architects
 visuals: cmap:Imhotep ; Vitruvius ; Filippo Brunelleschi ; Andrea Palladio ; Christopher Wren ; Antoni Gaudí ; Louis Sullivan | links
 ---
 
 ## Why it matters
+
+In this lesson: Imhotep, Vitruvius, Filippo Brunelleschi, Andrea Palladio, Christopher Wren, Antoni Gaudí and Louis Sullivan.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

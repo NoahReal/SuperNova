@@ -1,10 +1,14 @@
 ---
 id: myths-sacred-stories-4
-title: The Twelve Labours of Heracles, Narcissus and 4 more
+title: The Twelve Labours of Heracles, Narcissus and Romulus and Remus
 unit: myths-sacred-stories
 visuals: cmap:The Twelve Labours of Heracles ; Narcissus ; Romulus and Remus ; Osiris and Isis ; Ragnarök ; King Arthur and the sword in the stone | links
 builds_on: myths-sacred-stories-3
 ---
+
+## Why it matters
+
+In this lesson: The Twelve Labours of Heracles, Narcissus, Romulus and Remus, Osiris and Isis, Ragnarök and King Arthur and the sword in the stone.
 
 ## The basic idea
 

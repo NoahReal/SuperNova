@@ -1,10 +1,14 @@
 ---
 id: historical-figures-6
-title: Catherine the Great, Toussaint Louverture and 6 more
+title: Catherine the Great, Toussaint Louverture and Napoleon Bonaparte
 unit: historical-figures
 visuals: cmap:Catherine the Great ; Toussaint Louverture ; Napoleon Bonaparte ; Simón Bolívar ; Tecumseh ; Isaac Brock ; Laura Secord ; Queen Victoria | map:Russia ; Canada | links
 builds_on: historical-figures-5
 ---
+
+## Why it matters
+
+In this lesson: Catherine the Great, Toussaint Louverture, Napoleon Bonaparte, Simón Bolívar, Tecumseh, Isaac Brock, Laura Secord and Queen Victoria.
 
 ## The basic idea
 

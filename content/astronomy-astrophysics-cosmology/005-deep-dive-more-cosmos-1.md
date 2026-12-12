@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-cosmos-1
-title: Stellar lifecycle, Red giant and 6 more
+title: Stellar lifecycle, Red giant and White dwarf
 unit: deep-dive-more-cosmos
 visuals: cmap:Stellar lifecycle ; Red giant ; White dwarf ; Black hole ; Hubble's law ; Redshift ; Dark energy ; Exoplanets | links
 ---
 
 ## Why it matters
+
+In this lesson: Stellar lifecycle, Red giant, White dwarf, Black hole, Hubble's law, Redshift, Dark energy and Exoplanets.
 
 From the Sun and stars to black holes and the fate of the universe.
 

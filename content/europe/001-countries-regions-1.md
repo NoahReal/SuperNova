@@ -1,11 +1,13 @@
 ---
 id: countries-regions-1
-title: United Kingdom, Ireland and 6 more
+title: United Kingdom, Ireland and France
 unit: countries-regions
 visuals: cmap:United Kingdom ; Ireland ; France ; Germany ; Netherlands ; Belgium ; Luxembourg ; Switzerland | map:United Kingdom ; Switzerland ; Netherlands ; Luxembourg ; Ireland ; Germany ; Belgium ; France | links
 ---
 
 ## Why it matters
+
+In this lesson: United Kingdom, Ireland, France, Germany, Netherlands, Belgium, Luxembourg and Switzerland.
 
 A crowded continent of about 45 countries. Learn the countries and capitals, the great cities, then the Alps, rivers like the Danube and Rhine, and the peninsulas and seas that shaped its history.
 

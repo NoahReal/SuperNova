@@ -1,10 +1,14 @@
 ---
 id: market-crashes-2
-title: Asian financial crisis, Dot-com bust and 4 more
+title: Asian financial crisis, Dot-com bust and Global financial crisis
 unit: market-crashes
 visuals: cmap:Asian financial crisis ; Dot-com bust ; Global financial crisis ; COVID crash ; 2022 bear market ; 2025 tariff shock | links
 builds_on: market-crashes-1
 ---
+
+## Why it matters
+
+In this lesson: Asian financial crisis, Dot-com bust, Global financial crisis, COVID crash, 2022 bear market and 2025 tariff shock.
 
 ## The basic idea
 

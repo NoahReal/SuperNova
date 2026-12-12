@@ -1,10 +1,14 @@
 ---
 id: plants-ecosystems-3
-title: Coral reef, Food web and 4 more
+title: Coral reef, Food web and Keystone species
 unit: plants-ecosystems
 visuals: cmap:Coral reef ; Food web ; Keystone species ; Invasive species ; Endangered species ; National parks | map:Canada | links
 builds_on: plants-ecosystems-2
 ---
+
+## Why it matters
+
+In this lesson: Coral reef, Food web, Keystone species, Invasive species, Endangered species and National parks.
 
 ## The basic idea
 

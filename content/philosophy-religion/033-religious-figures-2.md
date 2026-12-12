@@ -1,10 +1,14 @@
 ---
 id: religious-figures-2
-title: Muhammad, Ali ibn Abi Talib and 6 more
+title: Muhammad, Ali ibn Abi Talib and Siddhartha Gautama (Buddha)
 unit: religious-figures
 visuals: cmap:Muhammad ; Ali ibn Abi Talib ; Siddhartha Gautama (Buddha) ; Mahavira ; Guru Nanak ; Zoroaster (Zarathustra) ; Rumi ; Francis of Assisi | links
 builds_on: religious-figures-1
 ---
+
+## Why it matters
+
+In this lesson: Muhammad, Ali ibn Abi Talib, Siddhartha Gautama (Buddha), Mahavira, Guru Nanak, Zoroaster (Zarathustra), Rumi and Francis of Assisi.
 
 ## The basic idea
 

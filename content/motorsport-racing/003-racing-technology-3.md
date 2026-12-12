@@ -1,10 +1,14 @@
 ---
 id: racing-technology-3
-title: Michael Schumacher, Lewis Hamilton and 5 more
+title: Michael Schumacher, Lewis Hamilton and Cost cap
 unit: racing-technology
 visuals: cmap:Michael Schumacher ; Lewis Hamilton ; Cost cap ; Qualifying format ; Safety car ; Slipstream and setup ; Electric racing | map:Monaco | links
 builds_on: racing-technology-2
 ---
+
+## Why it matters
+
+In this lesson: Michael Schumacher, Lewis Hamilton, Cost cap, Qualifying format, Safety car, Slipstream and setup and Electric racing.
 
 ## The basic idea
 

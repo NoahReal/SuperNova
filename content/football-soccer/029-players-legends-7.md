@@ -1,10 +1,14 @@
 ---
 id: players-legends-7
-title: Levi Colwill, Reece James and 31 more
+title: Levi Colwill, Reece James and Wesley Fofana
 unit: players-legends
 visuals: cmap:Levi Colwill ; Reece James ; Wesley Fofana ; Lisandro Martínez ; Cristian Romero ; Pedro Porro ; Destiny Udogie ; Marc Guéhi | links
 builds_on: players-legends-6
 ---
+
+## Why it matters
+
+In this lesson: Levi Colwill, Reece James, Wesley Fofana, Lisandro Martínez, Cristian Romero, Pedro Porro, Destiny Udogie, Marc Guéhi, Leny Yoro, Matthijs de Ligt, Diogo Dalot, Kim Min-jae, Jonathan Tah, Nico Schlotterbeck, Josip Stanišić, Giovanni Di Lorenzo, Alessandro Buongiorno, Gleison Bremer, Lucas Hernández, Robin Le Normand, José María Giménez, Nahuel Molina, Pau Torres, Aymeric Laporte, Antonee Robinson, Moïse Bombito, Alistair Johnston, Alisson, Thibaut Courtois, Gianluigi Donnarumma, Emiliano Martínez, Ederson and Jan Oblak.
 
 ## The basic idea
 

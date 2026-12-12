@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Mill, Nietzsche and 4 more
+title: Mill, Nietzsche and Kierkegaard
 unit: extra-depth
 visuals: cmap:Mill ; Nietzsche ; Kierkegaard ; Wittgenstein ; Arendt ; Simone de Beauvoir | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Mill, Nietzsche, Kierkegaard, Wittgenstein, Arendt and Simone de Beauvoir.
 
 ## The basic idea
 

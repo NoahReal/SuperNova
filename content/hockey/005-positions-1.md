@@ -1,11 +1,13 @@
 ---
 id: positions-1
-title: Centre (C), Left wing (LW) and 3 more
+title: Centre (C), Left wing (LW) and Right wing (RW)
 unit: positions
 visuals: cmap:Centre (C) ; Left wing (LW) ; Right wing (RW) ; Defenceman (D) ; Goaltender (G) | links
 ---
 
 ## Why it matters
+
+In this lesson: Centre (C), Left wing (LW), Right wing (RW), Defenceman (D) and Goaltender (G).
 
 Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
 

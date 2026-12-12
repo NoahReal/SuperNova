@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-12
-title: Temple of Heaven, Temple of Heaven: what it is and 36 more
+title: Temple of Heaven, Temple of Heaven: what it is and Tiananmen Square
 unit: famous-monuments
 visuals: cmap:Temple of Heaven ; Temple of Heaven: what it is ; Tiananmen Square ; Tiananmen Square: what it is ; Summer Palace ; Summer Palace: what it is ; Oriental Pearl Tower ; Oriental Pearl Tower: what it is | map:Taiwan ; Japan ; China | links
 builds_on: famous-monuments-11
 ---
+
+## Why it matters
+
+In this lesson: Temple of Heaven, Temple of Heaven: what it is, Tiananmen Square, Tiananmen Square: what it is, Summer Palace, Summer Palace: what it is, Oriental Pearl Tower, Oriental Pearl Tower: what it is, Shanghai Tower, Shanghai Tower: what it is, The Bund, The Bund: what it is, Terracotta Army, Terracotta Army: what it is, Giant Wild Goose Pagoda, Giant Wild Goose Pagoda: what it is, Victoria Peak, Victoria Peak: what it is, Tian Tan Buddha, Tian Tan Buddha: what it is, Ruins of St. Paul's, Ruins of St. Paul's: what it is, Potala Palace, Potala Palace: what it is, Hongyadong, Hongyadong: what it is, Taipei 101, Taipei 101: what it is, Tokyo Tower, Tokyo Tower: what it is, Tokyo Skytree, Tokyo Skytree: what it is, Sensō-ji, Sensō-ji: what it is, Meiji Shrine, Meiji Shrine: what it is, Shibuya Crossing and Shibuya Crossing: what it is.
 
 ## The basic idea
 

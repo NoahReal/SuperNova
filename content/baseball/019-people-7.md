@@ -1,10 +1,14 @@
 ---
 id: people-7
-title: Mickey Mantle, Ty Cobb and 6 more
+title: Mickey Mantle, Ty Cobb and Roberto Clemente
 unit: people
 visuals: cmap:Mickey Mantle ; Ty Cobb ; Roberto Clemente ; Derek Jeter ; Ken Griffey Jr. ; Barry Bonds ; Pete Rose ; Cal Ripken Jr. | links
 builds_on: people-6
 ---
+
+## Why it matters
+
+In this lesson: Mickey Mantle, Ty Cobb, Roberto Clemente, Derek Jeter, Ken Griffey Jr., Barry Bonds, Pete Rose and Cal Ripken Jr..
 
 ## The basic idea
 

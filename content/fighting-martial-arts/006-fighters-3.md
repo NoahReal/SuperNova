@@ -1,10 +1,14 @@
 ---
 id: fighters-3
-title: Terence Crawford, Naoya Inoue and 6 more
+title: Terence Crawford, Naoya Inoue and Vasyl Lomachenko
 unit: fighters
 visuals: cmap:Terence Crawford ; Naoya Inoue ; Vasyl Lomachenko ; Julio César Chávez ; Sugar Ray Leonard ; Marvin Hagler ; Roberto Durán ; Bernard Hopkins | links
 builds_on: fighters-2
 ---
+
+## Why it matters
+
+In this lesson: Terence Crawford, Naoya Inoue, Vasyl Lomachenko, Julio César Chávez, Sugar Ray Leonard, Marvin Hagler, Roberto Durán and Bernard Hopkins.
 
 ## The basic idea
 

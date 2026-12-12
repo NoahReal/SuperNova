@@ -1,11 +1,13 @@
 ---
 id: legal-reasoning-1
-title: IRAC method, Precedent and 6 more
+title: IRAC method, Precedent and Contract elements
 unit: legal-reasoning
 visuals: cmap:IRAC method ; Precedent ; Contract elements ; Breach and remedies ; Liquidated damages ; Force majeure ; Negligence elements ; Vicarious liability | links
 ---
 
 ## Why it matters
+
+In this lesson: IRAC method, Precedent, Contract elements, Breach and remedies, Liquidated damages, Force majeure, Negligence elements and Vicarious liability.
 
 How lawyers analyze disputes, contracts and liability.
 

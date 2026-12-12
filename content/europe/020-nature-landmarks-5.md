@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-5
-title: Alhambra, Channel Tunnel and 12 more
+title: Alhambra, Channel Tunnel and Auschwitz-Birkenau
 unit: nature-landmarks
 visuals: cmap:Alhambra ; Channel Tunnel ; Auschwitz-Birkenau ; European Union ; Schengen Area ; NATO ; Dinaric Alps ; Balkan Mountains | map:Slovenia ; Bulgaria ; Albania ; Greece ; France ; Canada ; Spain | links
 builds_on: nature-landmarks-4
 ---
+
+## Why it matters
+
+In this lesson: Alhambra, Channel Tunnel, Auschwitz-Birkenau, European Union, Schengen Area, NATO, Dinaric Alps, Balkan Mountains, Rhodope Mountains, Pindus Mountains, Sierra Nevada (Spain), Cantabrian Mountains, Massif Central and Jura Mountains.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Atomic structure, Isotopes and 5 more
+title: Atomic structure, Isotopes and Periodic trends
 unit: core-ideas-ii
 visuals: cmap:Atomic structure ; Isotopes ; Periodic trends ; Ionic vs covalent ; Electronegativity ; The mole ; Molar mass | links
 ---
 
 ## Why it matters
+
+In this lesson: Atomic structure, Isotopes, Periodic trends, Ionic vs covalent, Electronegativity, The mole and Molar mass.
 
 Charge underlies bonding and reactions. Isotopes matter for dating, medicine and energy.
 

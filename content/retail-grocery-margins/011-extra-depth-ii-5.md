@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Rent, Labour and 5 more
+title: Rent, Labour and Self checkout
 unit: extra-depth-ii
 visuals: cmap:Rent ; Labour ; Self checkout ; Food waste ; Inflation ; Retail apocalypse ; Omnichannel | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Rent, Labour, Self checkout, Food waste, Inflation, Retail apocalypse and Omnichannel.
 
 ## The basic idea
 

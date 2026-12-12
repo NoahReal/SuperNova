@@ -1,10 +1,14 @@
 ---
 id: deep-dive-hotels-propert-2
-title: Debt service coverage, Triple net lease and 6 more
+title: Debt service coverage, Triple net lease and Gentrification
 unit: deep-dive-hotels-propert
 visuals: cmap:Debt service coverage ; Triple net lease ; Gentrification ; Rent control trade-off ; Mortgage rate sensitivity ; Vacancy rate ; Commercial vs residential real estate ; Tourism seasonality | links
 builds_on: deep-dive-hotels-propert-1
 ---
+
+## Why it matters
+
+In this lesson: Debt service coverage, Triple net lease, Gentrification, Rent control trade-off, Mortgage rate sensitivity, Vacancy rate, Commercial vs residential real estate and Tourism seasonality.
 
 ## The basic idea
 

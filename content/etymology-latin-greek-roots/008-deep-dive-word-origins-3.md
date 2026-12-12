@@ -1,10 +1,14 @@
 ---
 id: deep-dive-word-origins-3
-title: Root cogn, Prefix un and in and 4 more
+title: Root cogn, Prefix un and in and Word borrowing
 unit: deep-dive-word-origins
 visuals: cmap:Root cogn ; Prefix un and in ; Word borrowing ; Latin plurals ; Eponyms ; Portmanteau | links
 builds_on: deep-dive-word-origins-2
 ---
+
+## Why it matters
+
+In this lesson: Root cogn, Prefix un and in, Word borrowing, Latin plurals, Eponyms and Portmanteau.
 
 ## The basic idea
 

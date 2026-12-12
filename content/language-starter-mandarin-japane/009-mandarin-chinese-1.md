@@ -1,11 +1,13 @@
 ---
 id: mandarin-chinese-1
-title: Mandarin tones, Hanzi characters and 3 more
+title: Mandarin tones, Hanzi characters and Simplified vs traditional
 unit: mandarin-chinese
 visuals: cmap:Mandarin tones ; Hanzi characters ; Simplified vs traditional ; Word order Mandarin ; Measure words | map:Taiwan ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Mandarin tones, Hanzi characters, Simplified vs traditional, Word order Mandarin and Measure words.
 
 How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
 

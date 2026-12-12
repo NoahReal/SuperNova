@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Globalization, Democracy and 6 more
+title: Globalization, Democracy and Constitution
 unit: extended-core
 visuals: cmap:Globalization ; Democracy ; Constitution ; Rule of law ; Separation of powers ; Federalism ; Parliament ; Monarchy | map:Canada | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Globalization, Democracy, Constitution, Rule of law, Separation of powers, Federalism, Parliament and Monarchy.
 
 It has winners and losers. They enable accountability.
 

@@ -1,10 +1,14 @@
 ---
 id: video-games-3
-title: World of Warcraft, Wii Sports and 5 more
+title: World of Warcraft, Wii Sports and Minecraft
 unit: video-games
 visuals: cmap:World of Warcraft ; Wii Sports ; Minecraft ; League of Legends ; The Elder Scrolls V: Skyrim ; The Witcher 3 ; Fortnite | links
 builds_on: video-games-2
 ---
+
+## Why it matters
+
+In this lesson: World of Warcraft, Wii Sports, Minecraft, League of Legends, The Elder Scrolls V: Skyrim, The Witcher 3 and Fortnite.
 
 ## The basic idea
 

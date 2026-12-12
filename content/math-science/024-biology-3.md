@@ -1,10 +1,14 @@
 ---
 id: biology-3
-title: Viruses, Bacteria and 6 more
+title: Viruses, Bacteria and Immune system
 unit: biology
 visuals: cmap:Viruses ; Bacteria ; Immune system ; Homeostasis ; Ecosystem ; Food chain / web ; Biodiversity ; Symbiosis | links
 builds_on: biology-2
 ---
+
+## Why it matters
+
+In this lesson: Viruses, Bacteria, Immune system, Homeostasis, Ecosystem, Food chain / web, Biodiversity and Symbiosis.
 
 ## The basic idea
 

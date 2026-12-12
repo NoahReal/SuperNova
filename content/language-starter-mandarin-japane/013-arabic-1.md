@@ -1,11 +1,13 @@
 ---
 id: arabic-1
-title: Arabic script, Root system and 3 more
+title: Arabic script, Root system and Modern Standard Arabic
 unit: arabic
 visuals: cmap:Arabic script ; Root system ; Modern Standard Arabic ; Sounds ; Greetings | links
 ---
 
 ## Why it matters
+
+In this lesson: Arabic script, Root system, Modern Standard Arabic, Sounds and Greetings.
 
 How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
 

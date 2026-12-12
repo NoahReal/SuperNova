@@ -1,11 +1,13 @@
 ---
 id: myths-sacred-stories-1
-title: Creation in Genesis, The Fall and 6 more
+title: Creation in Genesis, The Fall and Noah's Ark
 unit: myths-sacred-stories
 visuals: cmap:Creation in Genesis ; The Fall ; Noah's Ark ; Tower of Babel ; Binding of Isaac ; Joseph and his brothers ; The Exodus ; David and Goliath | map:Israel ; Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Creation in Genesis, The Fall, Noah's Ark, Tower of Babel, Binding of Isaac, Joseph and his brothers, The Exodus and David and Goliath.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

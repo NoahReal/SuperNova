@@ -1,10 +1,14 @@
 ---
 id: fighters-8
-title: Jigoro Kano, Teddy Riner and 5 more
+title: Jigoro Kano, Teddy Riner and Buakaw Banchamek
 unit: fighters
 visuals: cmap:Jigoro Kano ; Teddy Riner ; Buakaw Banchamek ; Rico Verhoeven ; Ernesto Hoost ; Angelo Dundee ; Dana White | links
 builds_on: fighters-7
 ---
+
+## Why it matters
+
+In this lesson: Jigoro Kano, Teddy Riner, Buakaw Banchamek, Rico Verhoeven, Ernesto Hoost, Angelo Dundee and Dana White.
 
 ## The basic idea
 

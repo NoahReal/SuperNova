@@ -1,11 +1,13 @@
 ---
 id: religions-overview-1
-title: Christianity, Islam and 5 more
+title: Christianity, Islam and Judaism
 unit: religions-overview
 visuals: cmap:Christianity ; Islam ; Judaism ; Bahá'í Faith ; Druze ; Samaritanism ; Hinduism | map:Lebanon ; Israel ; Syria | links
 ---
 
 ## Why it matters
+
+In this lesson: Christianity, Islam, Judaism, Bahá'í Faith, Druze, Samaritanism and Hinduism.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

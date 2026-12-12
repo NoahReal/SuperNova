@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Cave art, Egyptian art and 5 more
+title: Cave art, Egyptian art and Greek art
 unit: extra-depth
 visuals: cmap:Cave art ; Egyptian art ; Greek art ; Gothic ; Renaissance art ; Leonardo ; Michelangelo | map:France | links
 ---
 
 ## Why it matters
+
+In this lesson: Cave art, Egyptian art, Greek art, Gothic, Renaissance art, Leonardo and Michelangelo.
 
 The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
 

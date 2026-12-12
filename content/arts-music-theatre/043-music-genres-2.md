@@ -1,10 +1,14 @@
 ---
 id: music-genres-2
-title: Soul and R&B, Folk and 4 more
+title: Soul and R&B, Folk and Celtic / Maritime folk
 unit: music-genres
 visuals: cmap:Soul and R&B ; Folk ; Celtic / Maritime folk ; Reggae ; Hard rock and metal ; Punk | links
 builds_on: music-genres-1
 ---
+
+## Why it matters
+
+In this lesson: Soul and R&B, Folk, Celtic / Maritime folk, Reggae, Hard rock and metal and Punk.
 
 ## The basic idea
 

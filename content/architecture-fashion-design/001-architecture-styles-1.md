@@ -1,11 +1,13 @@
 ---
 id: architecture-styles-1
-title: Ancient Egyptian, Classical Greek and 6 more
+title: Ancient Egyptian, Classical Greek and Roman
 unit: architecture-styles
 visuals: cmap:Ancient Egyptian ; Classical Greek ; Roman ; Byzantine ; Islamic ; Romanesque ; Gothic ; Renaissance | links
 ---
 
 ## Why it matters
+
+In this lesson: Ancient Egyptian, Classical Greek, Roman, Byzantine, Islamic, Romanesque, Gothic and Renaissance.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

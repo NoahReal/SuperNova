@@ -7,47 +7,23 @@ visuals: flags:sy=Syria;jo=Jordan;az=Azerbaijan;ae=United Arab Emirates;ge=Georg
 
 ## Why it matters
 
-Western Asia has 17 countries. This lesson covers the next 5: Syria, Jordan, Azerbaijan, United Arab Emirates and Georgia. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Western Asia: 17 countries, the next 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Syria. Capital: Damascus.
+Syria: Capital Damascus · 87th largest country · Arabic · Syrian pound · borders Iraq, Israel, Jordan and Lebanon and more.
 
-Jordan. Capital: Amman. Black, white and green stripes with a red triangle and white star.
+Jordan: Capital Amman · 110th largest country · Arabic · Jordanian dinar · borders Iraq, Israel, Palestine and Saudi Arabia and more.
 
-Azerbaijan. Capital: Baku. Oil-rich country on the Caspian Sea; Baku is below sea level.
+Azerbaijan: Capital Baku · 112th largest country · Azerbaijani and Russian · Azerbaijani manat · landlocked. Oil-rich country on the Caspian Sea; Baku is below sea level.
 
-United Arab Emirates. Capital: Abu Dhabi. Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.
+United Arab Emirates: Capital Abu Dhabi · 114th largest country · Arabic · United Arab Emirates dirham · borders Oman and Saudi Arabia. Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.
 
-Georgia. Capital: Tbilisi. Caucasus country often called the birthplace of wine.
-
-## How it works
-
-Syria borders Iraq, Israel, Jordan, Lebanon and Turkey (Türkiye).
-
-Jordan borders Iraq, Israel, Palestine, Saudi Arabia and Syria.
-
-Azerbaijan is landlocked, with no coastline, and borders Armenia, Georgia, Iran, Russia and Turkey (Türkiye).
-
-United Arab Emirates borders Oman and Saudi Arabia.
-
-Georgia borders Armenia, Azerbaijan, Russia and Turkey (Türkiye).
-
-## Going deeper
-
-Syria: 185,180 km², the 87th largest of the world's 197 countries. Main language: Arabic. Currency: Syrian pound.
-
-Jordan: 89,342 km², the 110th largest of the world's 197 countries. Main language: Arabic. Currency: Jordanian dinar.
-
-Azerbaijan: 86,600 km², the 112th largest of the world's 197 countries. Main languages: Azerbaijani and Russian. Currency: Azerbaijani manat.
-
-United Arab Emirates: 83,600 km², the 114th largest of the world's 197 countries. Main language: Arabic. Currency: United Arab Emirates dirham.
-
-Georgia: 69,700 km², the 119th largest of the world's 197 countries. Main language: Georgian. Currency: lari.
+Georgia: Capital Tbilisi · 119th largest country · Georgian · lari · borders Armenia, Azerbaijan, Russia and Turkey (Türkiye). Caucasus country often called the birthplace of wine.
 
 ## In context
 
-Biggest to smallest: Syria, Jordan, Azerbaijan, United Arab Emirates and Georgia. Western Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Syria, Jordan, Azerbaijan, United Arab Emirates and Georgia.
 
 ## Questions
 

@@ -1,11 +1,13 @@
 ---
 id: north-east-africa-1
-title: Ancient Egypt Nile, Kingdom of Kush and 3 more
+title: Ancient Egypt Nile, Kingdom of Kush and Carthage
 unit: north-east-africa
 visuals: cmap:Ancient Egypt Nile ; Kingdom of Kush ; Carthage ; Aksum ; Fatimids and Cairo | map:India ; Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Ancient Egypt Nile, Kingdom of Kush, Carthage, Aksum and Fatimids and Cairo.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

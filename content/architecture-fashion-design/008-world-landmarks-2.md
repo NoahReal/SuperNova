@@ -1,10 +1,14 @@
 ---
 id: world-landmarks-2
-title: Hagia Sophia, Machu Picchu and 5 more
+title: Hagia Sophia, Machu Picchu and Chichén Itzá
 unit: world-landmarks
 visuals: cmap:Hagia Sophia ; Machu Picchu ; Chichén Itzá ; Angkor Wat ; Taj Mahal ; Forbidden City ; Alhambra | links
 builds_on: world-landmarks-1
 ---
+
+## Why it matters
+
+In this lesson: Hagia Sophia, Machu Picchu, Chichén Itzá, Angkor Wat, Taj Mahal, Forbidden City and Alhambra.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: early-church-the-first-s-4
-title: Monasticism, Rule of Benedict and 4 more
+title: Monasticism, Rule of Benedict and Gregory the Great
 unit: early-church-the-first-s
 visuals: cmap:Monasticism ; Rule of Benedict ; Gregory the Great ; Synod of Whitby ; Rise of Islam and the church ; Pentarchy | map:Syria ; Egypt | links
 builds_on: early-church-the-first-s-3
 ---
+
+## Why it matters
+
+In this lesson: Monasticism, Rule of Benedict, Gregory the Great, Synod of Whitby, Rise of Islam and the church and Pentarchy.
 
 ## The basic idea
 

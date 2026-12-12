@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Handshake, Complete graph and 5 more
+title: Handshake, Complete graph and Bipartite
 unit: extra-depth-ii
 visuals: cmap:Handshake ; Complete graph ; Bipartite ; Planar graph ; Four colour ; Spanning tree ; Minimum spanning tree | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Handshake, Complete graph, Bipartite, Planar graph, Four colour, Spanning tree and Minimum spanning tree.
 
 ## The basic idea
 

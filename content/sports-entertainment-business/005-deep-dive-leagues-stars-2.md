@@ -1,10 +1,14 @@
 ---
 id: deep-dive-leagues-stars-2
-title: Secondary ticket market, Super Bowl economics and 5 more
+title: Secondary ticket market, Super Bowl economics and Broadcast rights bidding
 unit: deep-dive-leagues-stars
 visuals: cmap:Secondary ticket market ; Super Bowl economics ; Broadcast rights bidding ; Fantasy sports ; Sports betting ; Athlete image rights ; Merchandise licensing | links
 builds_on: deep-dive-leagues-stars-1
 ---
+
+## Why it matters
+
+In this lesson: Secondary ticket market, Super Bowl economics, Broadcast rights bidding, Fantasy sports, Sports betting, Athlete image rights and Merchandise licensing.
 
 ## The basic idea
 

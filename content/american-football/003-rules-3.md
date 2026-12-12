@@ -1,10 +1,14 @@
 ---
 id: rules-3
-title: NFL overtime, College overtime and 5 more
+title: NFL overtime, College overtime and NFL season
 unit: rules
 visuals: cmap:NFL overtime ; College overtime ; NFL season ; Conferences ; NFL Draft ; Salary cap ; Canadian rules | links
 builds_on: rules-2
 ---
+
+## Why it matters
+
+In this lesson: NFL overtime, College overtime, NFL season, Conferences, NFL Draft, Salary cap and Canadian rules.
 
 ## The basic idea
 

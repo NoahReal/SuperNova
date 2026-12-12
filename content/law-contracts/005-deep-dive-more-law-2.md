@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-law-2
-title: Duress and undue influence, Privity of contract and 4 more
+title: Duress and undue influence, Privity of contract and Unconscionability
 unit: deep-dive-more-law
 visuals: cmap:Duress and undue influence ; Privity of contract ; Unconscionability ; Statute of limitations ; Class action ; Arbitration | links
 builds_on: deep-dive-more-law-1
 ---
+
+## Why it matters
+
+In this lesson: Duress and undue influence, Privity of contract, Unconscionability, Statute of limitations, Class action and Arbitration.
 
 ## The basic idea
 

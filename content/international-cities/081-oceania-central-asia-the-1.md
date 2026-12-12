@@ -1,11 +1,13 @@
 ---
 id: oceania-central-asia-the-1
-title: Sydney, Melbourne and 2 more
+title: Sydney, Melbourne and Brisbane
 unit: oceania-central-asia-the
 visuals: cmap:Sydney ; Melbourne ; Brisbane ; Perth | map:Australia | links
 ---
 
 ## Why it matters
+
+In this lesson: Sydney, Melbourne, Brisbane and Perth.
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

@@ -1,11 +1,13 @@
 ---
 id: global-conflicts-1
-title: Russia-Ukraine war, Iran war and 4 more
+title: Russia-Ukraine war, Iran war and Israel-Gaza war
 unit: global-conflicts
 visuals: cmap:Russia-Ukraine war ; Iran war ; Israel-Gaza war ; Israel-Lebanon (Hezbollah) ; Sudan civil war ; Myanmar civil war | map:Ukraine ; Lebanon ; Myanmar ; Russia ; Israel ; Sudan ; Iran | links
 ---
 
 ## Why it matters
+
+In this lesson: Russia-Ukraine war, Iran war, Israel-Gaza war, Israel-Lebanon (Hezbollah), Sudan civil war and Myanmar civil war.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

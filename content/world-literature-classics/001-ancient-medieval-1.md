@@ -1,11 +1,13 @@
 ---
 id: ancient-medieval-1
-title: Epic of Gilgamesh, Homer's Iliad and 4 more
+title: Epic of Gilgamesh, Homer's Iliad and Odyssey
 unit: ancient-medieval
 visuals: cmap:Epic of Gilgamesh ; Homer's Iliad ; Odyssey ; Greek tragedy ; Sophocles' Oedipus ; Virgil's Aeneid | links
 ---
 
 ## Why it matters
+
+In this lesson: Epic of Gilgamesh, Homer's Iliad, Odyssey, Greek tragedy, Sophocles' Oedipus and Virgil's Aeneid.
 
 The great works and traditions that shaped storytelling, from epics and tragedy to the modern novel across cultures.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Real options, Monte Carlo and 5 more
+title: Real options, Monte Carlo and Expected utility
 unit: extra-depth-ii
 visuals: cmap:Real options ; Monte Carlo ; Expected utility ; Marginal utility ; Bayesian updating ; Prisoner's dilemma ; Mechanism design | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Real options, Monte Carlo, Expected utility, Marginal utility, Bayesian updating, Prisoner's dilemma and Mechanism design.
 
 ## The basic idea
 

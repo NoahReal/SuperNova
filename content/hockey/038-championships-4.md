@@ -1,10 +1,14 @@
 ---
 id: championships-4
-title: Stanley Cup (NHL) 1974-75, Stanley Cup (NHL) 1975-76 and 9 more
+title: Stanley Cup (NHL) 1974-75, Stanley Cup (NHL) 1975-76 and Stanley Cup (NHL) 1976-77
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 1974-75 ; Stanley Cup (NHL) 1975-76 ; Stanley Cup (NHL) 1976-77 ; Stanley Cup (NHL) 1977-78 ; Stanley Cup (NHL) 1978-79 ; Stanley Cup (NHL) 1979-80 ; Stanley Cup (NHL) 1980-81 ; Stanley Cup (NHL) 1981-82 | links
 builds_on: championships-3
 ---
+
+## Why it matters
+
+In this lesson: Stanley Cup (NHL) 1974-75, Stanley Cup (NHL) 1975-76, Stanley Cup (NHL) 1976-77, Stanley Cup (NHL) 1977-78, Stanley Cup (NHL) 1978-79, Stanley Cup (NHL) 1979-80, Stanley Cup (NHL) 1980-81, Stanley Cup (NHL) 1981-82, Stanley Cup (NHL) 1982-83, Stanley Cup (NHL) 1983-84 and Stanley Cup (NHL) 1984-85.
 
 ## The basic idea
 

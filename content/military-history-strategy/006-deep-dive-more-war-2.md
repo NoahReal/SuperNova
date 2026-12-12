@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-war-2
-title: Trench warfare, Stalingrad and 4 more
+title: Trench warfare, Stalingrad and Naval power
 unit: deep-dive-more-war
 visuals: cmap:Trench warfare ; Stalingrad ; Naval power ; Nuclear deterrence ; Guerrilla warfare ; Asymmetric conflict | map:Afghanistan ; Vietnam | links
 builds_on: deep-dive-more-war-1
 ---
+
+## Why it matters
+
+In this lesson: Trench warfare, Stalingrad, Naval power, Nuclear deterrence, Guerrilla warfare and Asymmetric conflict.
 
 ## The basic idea
 

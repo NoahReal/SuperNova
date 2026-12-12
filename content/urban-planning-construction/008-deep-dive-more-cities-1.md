@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-cities-1
-title: Zoning, Density and 4 more
+title: Zoning, Density and Transit-oriented development
 unit: deep-dive-more-cities
 visuals: cmap:Zoning ; Density ; Transit-oriented development ; Induced demand ; Gentrification ; Green space | links
 ---
 
 ## Why it matters
+
+In this lesson: Zoning, Density, Transit-oriented development, Induced demand, Gentrification and Green space.
 
 Why cities are shaped as they are, and why building anything is so expensive.
 

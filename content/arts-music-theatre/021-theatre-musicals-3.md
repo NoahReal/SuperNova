@@ -1,10 +1,14 @@
 ---
 id: theatre-musicals-3
-title: Our Town, The Glass Menagerie / A… and 6 more
+title: Our Town, The Glass Menagerie / A… and Death of a Salesman
 unit: theatre-musicals
 visuals: cmap:Our Town ; The Glass Menagerie / A Streetcar Named  ; Death of a Salesman ; The Crucible ; Waiting for Godot ; Anne of Green Gables – The Musical ; Oklahoma! ; The Sound of Music | links
 builds_on: theatre-musicals-2
 ---
+
+## Why it matters
+
+In this lesson: Our Town, The Glass Menagerie / A Streetcar Named , Death of a Salesman, The Crucible, Waiting for Godot, Anne of Green Gables – The Musical, Oklahoma! and The Sound of Music.
 
 ## The basic idea
 

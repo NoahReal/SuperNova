@@ -1,10 +1,14 @@
 ---
 id: teams-5
-title: Boston Fleet, Minnesota Frost and 6 more
+title: Boston Fleet, Minnesota Frost and Montréal Victoire
 unit: teams
 visuals: cmap:Boston Fleet ; Minnesota Frost ; Montréal Victoire ; New York Sirens ; Ottawa Charge ; Toronto Sceptres ; Seattle Torrent ; Vancouver Goldeneyes | links
 builds_on: teams-4
 ---
+
+## Why it matters
+
+In this lesson: Boston Fleet, Minnesota Frost, Montréal Victoire, New York Sirens, Ottawa Charge, Toronto Sceptres, Seattle Torrent and Vancouver Goldeneyes.
 
 ## The basic idea
 

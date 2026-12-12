@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Computer, CPU and 6 more
+title: Computer, CPU and RAM
 unit: extended-core
 visuals: cmap:Computer ; CPU ; RAM ; Storage ; Operating system ; Binary ; Bit and byte ; Source code | links
 ---
 
 ## Why it matters
+
+In this lesson: Computer, CPU, RAM, Storage, Operating system, Binary, Bit and byte and Source code.
 
 All software builds on it. It is the processing core.
 

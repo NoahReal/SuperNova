@@ -1,10 +1,14 @@
 ---
 id: fighters-6
-title: Francis Ngannou, Fedor Emelianenko and 6 more
+title: Francis Ngannou, Fedor Emelianenko and Royce Gracie
 unit: fighters
 visuals: cmap:Francis Ngannou ; Fedor Emelianenko ; Royce Gracie ; Ronda Rousey ; Amanda Nunes ; Valentina Shevchenko ; Zhang Weili ; Demetrious Johnson | map:China | links
 builds_on: fighters-5
 ---
+
+## Why it matters
+
+In this lesson: Francis Ngannou, Fedor Emelianenko, Royce Gracie, Ronda Rousey, Amanda Nunes, Valentina Shevchenko, Zhang Weili and Demetrious Johnson.
 
 ## The basic idea
 

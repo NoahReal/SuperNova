@@ -1,11 +1,13 @@
 ---
 id: dharmic-eastern-1
-title: Theravada, Mahayana and 5 more
+title: Theravada, Mahayana and Vajrayana (Tibetan)
 unit: dharmic-eastern
 visuals: cmap:Theravada ; Mahayana ; Vajrayana (Tibetan) ; Zen ; Pure Land ; Vaishnavism ; Shaivism | map:Sri Lanka ; Thailand ; Vietnam ; Myanmar ; Japan ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Theravada, Mahayana, Vajrayana (Tibetan), Zen, Pure Land, Vaishnavism and Shaivism.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-chemistry-1
-title: Functional group, Isomers and 5 more
+title: Functional group, Isomers and Chirality
 unit: deep-dive-more-chemistry
 visuals: cmap:Functional group ; Isomers ; Chirality ; Esterification ; Polymerization ; Polyethylene ; Nylon | links
 ---
 
 ## Why it matters
+
+In this lesson: Functional group, Isomers, Chirality, Esterification, Polymerization, Polyethylene and Nylon.
 
 The carbon chemistry behind plastics, fuels, drugs and the industrial processes that feed and power the world.
 

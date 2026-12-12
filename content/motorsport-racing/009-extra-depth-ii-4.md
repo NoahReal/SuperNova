@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Le Mans, Triple Crown and 6 more
+title: Le Mans, Triple Crown and Rally
 unit: extra-depth-ii
 visuals: cmap:Le Mans ; Triple Crown ; Rally ; Dakar ; MotoGP ; Formula E ; Karting ; Safety | map:Saudi Arabia ; Monaco ; France | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Le Mans, Triple Crown, Rally, Dakar, MotoGP, Formula E, Karting and Safety.
 
 ## The basic idea
 

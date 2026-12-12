@@ -1,10 +1,14 @@
 ---
 id: valuation-capital-2
-title: Modigliani-Miller, Capital structure trade-off and 6 more
+title: Modigliani-Miller, Capital structure trade-off and Dividend policy
 unit: valuation-capital
 visuals: cmap:Modigliani-Miller ; Capital structure trade-off ; Dividend policy ; Real options ; Sensitivity analysis ; Monte Carlo ; Efficient frontier ; Sharpe ratio | links
 builds_on: valuation-capital-1
 ---
+
+## Why it matters
+
+In this lesson: Modigliani-Miller, Capital structure trade-off, Dividend policy, Real options, Sensitivity analysis, Monte Carlo, Efficient frontier and Sharpe ratio.
 
 ## The basic idea
 

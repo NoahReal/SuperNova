@@ -1,10 +1,14 @@
 ---
 id: directors-stars-3
-title: Tom Hanks, Denzel Washington and 6 more
+title: Tom Hanks, Denzel Washington and Leonardo DiCaprio
 unit: directors-stars
 visuals: cmap:Tom Hanks ; Denzel Washington ; Leonardo DiCaprio ; Ryan Reynolds and Ryan Gosling ; Keanu Reeves ; Daniel Day-Lewis ; Katharine Hepburn ; Michael B. Jordan | map:Jordan | links
 builds_on: directors-stars-2
 ---
+
+## Why it matters
+
+In this lesson: Tom Hanks, Denzel Washington, Leonardo DiCaprio, Ryan Reynolds and Ryan Gosling, Keanu Reeves, Daniel Day-Lewis, Katharine Hepburn and Michael B. Jordan.
 
 ## The basic idea
 

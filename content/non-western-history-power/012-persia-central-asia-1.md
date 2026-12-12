@@ -1,11 +1,13 @@
 ---
 id: persia-central-asia-1
-title: Achaemenid Persia, Royal Road and 3 more
+title: Achaemenid Persia, Royal Road and Parthians and Sasanians
 unit: persia-central-asia
 visuals: cmap:Achaemenid Persia ; Royal Road ; Parthians and Sasanians ; Silk Road cities ; Mongol conquest of Khwarazm | links
 ---
 
 ## Why it matters
+
+In this lesson: Achaemenid Persia, Royal Road, Parthians and Sasanians, Silk Road cities and Mongol conquest of Khwarazm.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

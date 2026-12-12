@@ -1,10 +1,14 @@
 ---
 id: pronunciation-stress-3
-title: Albeit, Awry and 5 more
+title: Albeit, Awry and Rhythm
 unit: pronunciation-stress
 visuals: cmap:Albeit ; Awry ; Rhythm ; Library ; Island silent s ; Receipt silent p ; Knight silent k | links
 builds_on: pronunciation-stress-2
 ---
+
+## Why it matters
+
+In this lesson: Albeit, Awry, Rhythm, Library, Island silent s, Receipt silent p and Knight silent k.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: elections-7
-title: Kim Campbell: no election wins, Kim Campbell: elections lost and 6 more
+title: Kim Campbell: no election wins, Kim Campbell: elections lost and Kim Campbell: election story
 unit: elections
 visuals: cmap:Kim Campbell: no election wins ; Kim Campbell: elections lost ; Kim Campbell: election story ; Jean Chrétien: elections won ; Jean Chrétien: election story ; Paul Martin: elections won ; Paul Martin: elections lost ; Paul Martin: election story | links
 builds_on: elections-6
 ---
+
+## Why it matters
+
+In this lesson: Kim Campbell: no election wins, Kim Campbell: elections lost, Kim Campbell: election story, Jean Chrétien: elections won, Jean Chrétien: election story, Paul Martin: elections won, Paul Martin: elections lost and Paul Martin: election story.
 
 ## The basic idea
 

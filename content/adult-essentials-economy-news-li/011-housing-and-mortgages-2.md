@@ -1,10 +1,14 @@
 ---
 id: housing-and-mortgages-2
-title: Home equity, Rent vs buy and 3 more
+title: Home equity, Rent vs buy and Housing supply
 unit: housing-and-mortgages
 visuals: cmap:Home equity ; Rent vs buy ; Housing supply ; Property taxes ; Zoning | links
 builds_on: housing-and-mortgages-1
 ---
+
+## Why it matters
+
+In this lesson: Home equity, Rent vs buy, Housing supply, Property taxes and Zoning.
 
 ## The basic idea
 

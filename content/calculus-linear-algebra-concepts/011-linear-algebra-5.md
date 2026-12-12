@@ -1,10 +1,14 @@
 ---
 id: linear-algebra-5
-title: Change of basis, Null space and 2 more
+title: Change of basis, Null space and Invertibility conditions
 unit: linear-algebra
 visuals: cmap:Change of basis ; Null space ; Invertibility conditions ; Solving a linear system | links
 builds_on: linear-algebra-4
 ---
+
+## Why it matters
+
+In this lesson: Change of basis, Null space, Invertibility conditions and Solving a linear system.
 
 ## The basic idea
 

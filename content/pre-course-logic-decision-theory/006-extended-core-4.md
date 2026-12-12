@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Expected value, Decision tree and 6 more
+title: Expected value, Decision tree and Utility
 unit: extended-core
 visuals: cmap:Expected value ; Decision tree ; Utility ; Risk attitude ; Framing ; Loss aversion ; Overconfidence ; Planning fallacy | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Expected value, Decision tree, Utility, Risk attitude, Framing, Loss aversion, Overconfidence and Planning fallacy.
 
 It guides repeated bets. It structures choices.
 

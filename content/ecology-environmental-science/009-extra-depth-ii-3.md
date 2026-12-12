@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Exponential growth, Logistic growth and 6 more
+title: Exponential growth, Logistic growth and r vs K
 unit: extra-depth-ii
 visuals: cmap:Exponential growth ; Logistic growth ; r vs K ; Carbon cycle ; Nitrogen cycle ; Eutrophication ; Dead zone ; Biomagnification | map:Mexico | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Exponential growth, Logistic growth, r vs K, Carbon cycle, Nitrogen cycle, Eutrophication, Dead zone and Biomagnification.
 
 ## The basic idea
 

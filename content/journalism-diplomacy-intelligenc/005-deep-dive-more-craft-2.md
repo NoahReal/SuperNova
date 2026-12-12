@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-craft-2
-title: Persona non grata, Track two diplomacy and 4 more
+title: Persona non grata, Track two diplomacy and Treaty ratification
 unit: deep-dive-more-craft
 visuals: cmap:Persona non grata ; Track two diplomacy ; Treaty ratification ; Soft power ; Intelligence cycle ; SIGINT and HUMINT | links
 builds_on: deep-dive-more-craft-1
 ---
+
+## Why it matters
+
+In this lesson: Persona non grata, Track two diplomacy, Treaty ratification, Soft power, Intelligence cycle and SIGINT and HUMINT.
 
 ## The basic idea
 

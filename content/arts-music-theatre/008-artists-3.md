@@ -1,10 +1,14 @@
 ---
 id: artists-3
-title: Rembrandt van Rijn, Johannes Vermeer and 6 more
+title: Rembrandt van Rijn, Johannes Vermeer and Francisco Goya
 unit: artists
 visuals: cmap:Rembrandt van Rijn ; Johannes Vermeer ; Francisco Goya ; Jacques-Louis David ; J. M. W. Turner ; Caspar David Friedrich ; Eugène Delacroix ; Katsushika Hokusai | links
 builds_on: artists-2
 ---
+
+## Why it matters
+
+In this lesson: Rembrandt van Rijn, Johannes Vermeer, Francisco Goya, Jacques-Louis David, J. M. W. Turner, Caspar David Friedrich, Eugène Delacroix and Katsushika Hokusai.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-war-1
-title: Clausewitz, Sun Tzu and 4 more
+title: Clausewitz, Sun Tzu and Phalanx
 unit: deep-dive-more-war
 visuals: cmap:Clausewitz ; Sun Tzu ; Phalanx ; Roman legion ; Gunpowder ; Napoleonic warfare | links
 ---
 
 ## Why it matters
+
+In this lesson: Clausewitz, Sun Tzu, Phalanx, Roman legion, Gunpowder and Napoleonic warfare.
 
 Famous battles, the ideas behind warfare, and how armies and navies have changed.
 

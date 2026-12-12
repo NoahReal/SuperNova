@@ -1,11 +1,13 @@
 ---
 id: hotels-housing-property-1
-title: Franchise vs management, Leverage in real estate and 5 more
+title: Franchise vs management, Leverage in real estate and REIT
 unit: hotels-housing-property
 visuals: cmap:Franchise vs management ; Leverage in real estate ; REIT ; Zoning ; Mortgage mechanics ; Commercial office decline ; Casino economics | links
 ---
 
 ## Why it matters
+
+In this lesson: Franchise vs management, Leverage in real estate, REIT, Zoning, Mortgage mechanics, Commercial office decline and Casino economics.
 
 Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
 

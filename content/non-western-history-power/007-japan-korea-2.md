@@ -1,10 +1,14 @@
 ---
 id: japan-korea-2
-title: Meiji modernization, Russo-Japanese War and 3 more
+title: Meiji modernization, Russo-Japanese War and Joseon dynasty
 unit: japan-korea
 visuals: cmap:Meiji modernization ; Russo-Japanese War ; Joseon dynasty ; Hangul ; Korean War | map:Japan | links
 builds_on: japan-korea-1
 ---
+
+## Why it matters
+
+In this lesson: Meiji modernization, Russo-Japanese War, Joseon dynasty, Hangul and Korean War.
 
 ## The basic idea
 

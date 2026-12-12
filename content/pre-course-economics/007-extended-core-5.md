@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Inflation causes, Cost-push and 6 more
+title: Inflation causes, Cost-push and Deflation
 unit: extended-core
 visuals: cmap:Inflation causes ; Cost-push ; Deflation ; Money ; Banks ; Interest ; Central bank tools ; Quantitative easing | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Inflation causes, Cost-push, Deflation, Money, Banks, Interest, Central bank tools and Quantitative easing.
 
 Policy can cool demand. Supply shocks cause it.
 

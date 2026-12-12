@@ -1,10 +1,14 @@
 ---
 id: us-presidents-3
-title: Andrew Johnson, Ulysses S. Grant and 5 more
+title: Andrew Johnson, Ulysses S. Grant and Rutherford B. Hayes
 unit: us-presidents
 visuals: cmap:Andrew Johnson ; Ulysses S. Grant ; Rutherford B. Hayes ; James A. Garfield ; Chester A. Arthur ; Grover Cleveland ; Benjamin Harrison | links
 builds_on: us-presidents-2
 ---
+
+## Why it matters
+
+In this lesson: Andrew Johnson, Ulysses S. Grant, Rutherford B. Hayes, James A. Garfield, Chester A. Arthur, Grover Cleveland and Benjamin Harrison.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Antibiotics, Antibiotic resistance and 6 more
+title: Antibiotics, Antibiotic resistance and Chronic disease
 unit: extended-core
 visuals: cmap:Antibiotics ; Antibiotic resistance ; Chronic disease ; Blood pressure ; Cholesterol ; BMI ; Diabetes ; Cancer screening | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Antibiotics, Antibiotic resistance, Chronic disease, Blood pressure, Cholesterol, BMI, Diabetes and Cancer screening.
 
 Misuse drives resistance. It threatens modern medicine.
 

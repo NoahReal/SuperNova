@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Motivation: Maslow, Herzberg and 5 more
+title: Motivation: Maslow, Herzberg and Expectancy theory
 unit: core-ideas-ii
 visuals: cmap:Motivation: Maslow ; Herzberg ; Expectancy theory ; Equity theory ; Goal-setting theory ; Reinforcement ; Group stages | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Motivation: Maslow, Herzberg, Expectancy theory, Equity theory, Goal-setting theory, Reinforcement and Group stages.
 
 It popularized the idea that motivators differ by need. Removing dissatisfaction does not create motivation.
 

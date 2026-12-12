@@ -1,11 +1,13 @@
 ---
 id: players-legends-1
-title: LeBron James, Stephen Curry and 10 more
+title: LeBron James, Stephen Curry and Kevin Durant
 unit: players-legends
 visuals: cmap:LeBron James ; Stephen Curry ; Kevin Durant ; Nikola Jokić ; Giannis Antetokounmpo ; Shai Gilgeous-Alexander ; Victor Wembanyama ; Luka Dončić | links
 ---
 
 ## Why it matters
+
+In this lesson: LeBron James, Stephen Curry, Kevin Durant, Nikola Jokić, Giannis Antetokounmpo, Shai Gilgeous-Alexander, Victor Wembanyama, Luka Dončić, Jayson Tatum, Jaylen Brown, Joel Embiid and Anthony Edwards.
 
 Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
 

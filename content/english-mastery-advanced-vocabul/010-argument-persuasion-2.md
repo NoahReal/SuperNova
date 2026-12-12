@@ -1,10 +1,14 @@
 ---
 id: argument-persuasion-2
-title: Rebuke, Specious and 5 more
+title: Rebuke, Specious and Fallacious
 unit: argument-persuasion
 visuals: cmap:Rebuke ; Specious ; Fallacious ; Axiomatic ; Tautology ; Dichotomy ; Paradigm | links
 builds_on: argument-persuasion-1
 ---
+
+## Why it matters
+
+In this lesson: Rebuke, Specious, Fallacious, Axiomatic, Tautology, Dichotomy and Paradigm.
 
 ## The basic idea
 

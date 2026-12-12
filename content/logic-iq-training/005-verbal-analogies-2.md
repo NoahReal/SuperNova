@@ -1,10 +1,14 @@
 ---
 id: verbal-analogies-2
-title: Degree, Category and 4 more
+title: Degree, Category and Collective
 unit: verbal-analogies
 visuals: cmap:Degree ; Category ; Collective ; Defining feature ; Intensity ; Tool and material | links
 builds_on: verbal-analogies-1
 ---
+
+## Why it matters
+
+In this lesson: Degree, Category, Collective, Defining feature, Intensity and Tool and material.
 
 ## The basic idea
 

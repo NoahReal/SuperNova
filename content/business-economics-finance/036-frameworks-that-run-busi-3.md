@@ -1,10 +1,14 @@
 ---
 id: frameworks-that-run-busi-3
-title: Financial statements, Working capital and 6 more
+title: Financial statements, Working capital and Goodwill (deep dive)
 unit: frameworks-that-run-busi
 visuals: cmap:Financial statements ; Working capital ; Goodwill (deep dive) ; Moral hazard ; Business cycles ; Entrepreneurship funding ; Sole proprietorship vs corporation ; Blue ocean strategy | links
 builds_on: frameworks-that-run-busi-2
 ---
+
+## Why it matters
+
+In this lesson: Financial statements, Working capital, Goodwill (deep dive), Moral hazard, Business cycles, Entrepreneurship funding, Sole proprietorship vs corporation and Blue ocean strategy.
 
 ## The basic idea
 

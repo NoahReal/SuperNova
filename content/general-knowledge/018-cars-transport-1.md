@@ -1,11 +1,13 @@
 ---
 id: cars-transport-1
-title: Karl Benz, Ford Model T and 5 more
+title: Karl Benz, Ford Model T and Volkswagen Beetle
 unit: cars-transport
 visuals: cmap:Karl Benz ; Ford Model T ; Volkswagen Beetle ; Toyota Corolla ; Ford F-Series ; Tesla Model 3 / Y ; Ferrari, Lamborghini, Porsche | links
 ---
 
 ## Why it matters
+
+In this lesson: Karl Benz, Ford Model T, Volkswagen Beetle, Toyota Corolla, Ford F-Series, Tesla Model 3 / Y and Ferrari, Lamborghini, Porsche.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

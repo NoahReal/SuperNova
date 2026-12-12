@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-discrete-2
-title: Graph coloring, Boolean algebra and 6 more
+title: Graph coloring, Boolean algebra and Sets
 unit: deep-dive-more-discrete
 visuals: cmap:Graph coloring ; Boolean algebra ; Sets ; Relations ; Recurrence ; Probability basics ; Cryptographic hashing ; Counting principle | links
 builds_on: deep-dive-more-discrete-1
 ---
+
+## Why it matters
+
+In this lesson: Graph coloring, Boolean algebra, Sets, Relations, Recurrence, Probability basics, Cryptographic hashing and Counting principle.
 
 ## The basic idea
 

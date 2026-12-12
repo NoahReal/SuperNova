@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Argument, Valid vs sound and 3 more
+title: Argument, Valid vs sound and Deductive vs inductive
 unit: tier-1-foundations
 visuals: cmap:Argument ; Valid vs sound ; Deductive vs inductive ; Fallacy ; Expected value | links
 ---
 
 ## Why it matters
+
+In this lesson: Argument, Valid vs sound, Deductive vs inductive, Fallacy and Expected value.
 
 All critical thinking. Evaluating arguments.
 

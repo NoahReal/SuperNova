@@ -1,11 +1,13 @@
 ---
 id: reformation-modern-counc-1
-title: Luther's 95 Theses, Diet of Worms and 6 more
+title: Luther's 95 Theses, Diet of Worms and Sola scriptura
 unit: reformation-modern-counc
 visuals: cmap:Luther's 95 Theses ; Diet of Worms ; Sola scriptura ; Zwingli and Calvin ; English Reformation ; Anabaptists ; Peace of Augsburg ; Society of Jesus | map:Germany | links
 ---
 
 ## Why it matters
+
+In this lesson: Luther's 95 Theses, Diet of Worms, Sola scriptura, Zwingli and Calvin, English Reformation, Anabaptists, Peace of Augsburg and Society of Jesus.
 
 Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
 

@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Trial balance, Accounts receivable and 5 more
+title: Trial balance, Accounts receivable and Accrued expense
 unit: extra-practice
 visuals: cmap:Trial balance ; Accounts receivable ; Accrued expense ; Prepaid expense ; Matching principle ; Gross margin ; Working capital | links
 ---
 
 ## Why it matters
+
+In this lesson: Trial balance, Accounts receivable, Accrued expense, Prepaid expense, Matching principle, Gross margin and Working capital.
 
 Catches posting errors before statements are built. Explains why profit and cash differ.
 

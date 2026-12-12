@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-14
-title: Imperial City, Imperial City: what it is and 36 more
+title: Imperial City, Imperial City: what it is and Marina Bay Sands
 unit: famous-monuments
 visuals: cmap:Imperial City ; Imperial City: what it is ; Marina Bay Sands ; Marina Bay Sands: what it is ; Merlion ; Merlion: what it is ; Gardens by the Bay ; Gardens by the Bay: what it is | map:Philippines ; Singapore ; Indonesia ; Australia ; Malaysia ; Cambodia ; Vietnam ; Myanmar ; Brunei ; Laos | links
 builds_on: famous-monuments-13
 ---
+
+## Why it matters
+
+In this lesson: Imperial City, Imperial City: what it is, Marina Bay Sands, Marina Bay Sands: what it is, Merlion, Merlion: what it is, Gardens by the Bay, Gardens by the Bay: what it is, Petronas Towers, Petronas Towers: what it is, Batu Caves, Batu Caves: what it is, Shwedagon Pagoda, Shwedagon Pagoda: what it is, Mandalay Palace, Mandalay Palace: what it is, Wat Xieng Thong, Wat Xieng Thong: what it is, Borobudur, Borobudur: what it is, Prambanan, Prambanan: what it is, National Monument (Monas), National Monument (Monas): what it is, Intramuros, Intramuros: what it is, Omar Ali Saifuddien Mosque, Omar Ali Saifuddien Mosque: what it is, Royal Palace, Royal Palace: what it is, A Famosa, A Famosa: what it is, Sydney Opera House, Sydney Opera House: what it is, Sydney Harbour Bridge, Sydney Harbour Bridge: what it is, Flinders Street Station and Flinders Street Station: what it is.
 
 ## The basic idea
 

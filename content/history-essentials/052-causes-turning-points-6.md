@@ -1,10 +1,14 @@
 ---
 id: causes-turning-points-6
-title: 9/11 and aftermath, European Union origins and 6 more
+title: 9/11 and aftermath, European Union origins and Brexit (deep dive)
 unit: causes-turning-points
 visuals: cmap:9/11 and aftermath ; European Union origins ; Brexit (deep dive) ; Roman Republic to Empire ; Alexander the Great (deep dive) ; Greek city-states ; Roman law ; Byzantine Empire (deep dive) | map:Afghanistan ; Iraq | links
 builds_on: causes-turning-points-5
 ---
+
+## Why it matters
+
+In this lesson: 9/11 and aftermath, European Union origins, Brexit (deep dive), Roman Republic to Empire, Alexander the Great (deep dive), Greek city-states, Roman law and Byzantine Empire (deep dive).
 
 ## The basic idea
 

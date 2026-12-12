@@ -1,10 +1,14 @@
 ---
 id: medicine-history-3
-title: Insulin, Penicillin and 5 more
+title: Insulin, Penicillin and Norman Bethune
 unit: medicine-history
 visuals: cmap:Insulin ; Penicillin ; Norman Bethune ; Polio vaccine ; Medicare in Canada ; Heart transplant ; CT and MRI | map:Canada ; China | links
 builds_on: medicine-history-2
 ---
+
+## Why it matters
+
+In this lesson: Insulin, Penicillin, Norman Bethune, Polio vaccine, Medicare in Canada, Heart transplant and CT and MRI.
 
 ## The basic idea
 

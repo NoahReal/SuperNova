@@ -1,11 +1,13 @@
 ---
 id: rhetorical-devices-1
-title: Ethos, Pathos and 5 more
+title: Ethos, Pathos and Logos
 unit: rhetorical-devices
 visuals: cmap:Ethos ; Pathos ; Logos ; Kairos ; Anaphora ; Epistrophe ; Antithesis | links
 ---
 
 ## Why it matters
+
+In this lesson: Ethos, Pathos, Logos, Kairos, Anaphora, Epistrophe and Antithesis.
 
 How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
 

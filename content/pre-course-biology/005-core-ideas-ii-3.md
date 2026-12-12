@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-3
-title: Photosynthesis, Cellular respiration and 4 more
+title: Photosynthesis, Cellular respiration and Enzymes
 unit: core-ideas-ii
 visuals: cmap:Photosynthesis ; Cellular respiration ; Enzymes ; Homeostasis ; Negative feedback ; Ecosystem energy | links
 builds_on: core-ideas-ii-2
 ---
 
 ## Why it matters
+
+In this lesson: Photosynthesis, Cellular respiration, Enzymes, Homeostasis, Negative feedback and Ecosystem energy.
 
 It supplies the food and oxygen for most ecosystems. It is the energy engine of nearly all life.
 

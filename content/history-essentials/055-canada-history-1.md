@@ -1,11 +1,13 @@
 ---
 id: canada-history-1
-title: First Peoples arrive, L'Anse aux Meadows and 6 more
+title: First Peoples arrive, L'Anse aux Meadows and John Cabot reaches Newfoundland
 unit: canada-history
 visuals: cmap:First Peoples arrive ; L'Anse aux Meadows ; John Cabot reaches Newfoundland ; Jacques Cartier claims Gaspé for France ; Île Sainte-Croix and Port-Royal (1605) ; Quebec City founded ; Hudson's Bay Company chartered ; Treaty of Utrecht | map:France ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: First Peoples arrive, L'Anse aux Meadows, John Cabot reaches Newfoundland, Jacques Cartier claims Gaspé for France, Île Sainte-Croix and Port-Royal (1605), Quebec City founded, Hudson's Bay Company chartered and Treaty of Utrecht.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

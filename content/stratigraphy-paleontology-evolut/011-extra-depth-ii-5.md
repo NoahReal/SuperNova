@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Homo erectus, Neanderthals and 5 more
+title: Homo erectus, Neanderthals and Homo sapiens
 unit: extra-depth-ii
 visuals: cmap:Homo erectus ; Neanderthals ; Homo sapiens ; Natural selection ; Speciation ; Fossilization ; Mass extinctions | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Homo erectus, Neanderthals, Homo sapiens, Natural selection, Speciation, Fossilization and Mass extinctions.
 
 ## The basic idea
 

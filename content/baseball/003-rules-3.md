@@ -1,10 +1,14 @@
 ---
 id: rules-3
-title: Stolen base, Balk and 5 more
+title: Stolen base, Balk and Pitch clock
 unit: rules
 visuals: cmap:Stolen base ; Balk ; Pitch clock ; Designated hitter ; Save ; Batting average ; ERA | links
 builds_on: rules-2
 ---
+
+## Why it matters
+
+In this lesson: Stolen base, Balk, Pitch clock, Designated hitter, Save, Batting average and ERA.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: HIIT, VO2 max and 6 more
+title: HIIT, VO2 max and Recovery
 unit: extra-depth-ii
 visuals: cmap:HIIT ; VO2 max ; Recovery ; Warm-up ; Stretching ; Sleep need ; Sleep stages ; Deep sleep | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: HIIT, VO2 max, Recovery, Warm-up, Stretching, Sleep need, Sleep stages and Deep sleep.
 
 ## The basic idea
 

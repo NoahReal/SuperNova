@@ -1,10 +1,14 @@
 ---
 id: early-modern-enlightenme-2
-title: Utilitarianism, Social contract theory and 5 more
+title: Utilitarianism, Social contract theory and Rousseau
 unit: early-modern-enlightenme
 visuals: cmap:Utilitarianism ; Social contract theory ; Rousseau ; Rationalism vs empiricism ; Locke's tabula rasa ; Hobbes ; Locke's government | links
 builds_on: early-modern-enlightenme-1
 ---
+
+## Why it matters
+
+In this lesson: Utilitarianism, Social contract theory, Rousseau, Rationalism vs empiricism, Locke's tabula rasa, Hobbes and Locke's government.
 
 ## The basic idea
 

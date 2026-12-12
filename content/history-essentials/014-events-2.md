@@ -1,10 +1,14 @@
 ---
 id: events-2
-title: China unified by Qin Shi Huang, Hannibal crosses the Alps and 6 more
+title: China unified by Qin Shi Huang, Hannibal crosses the Alps and Assassination of Julius Caesar
 unit: events
 visuals: cmap:China unified by Qin Shi Huang ; Hannibal crosses the Alps ; Assassination of Julius Caesar ; Life of Jesus of Nazareth ; Eruption of Vesuvius ; Edict of Milan ; Fall of the Western Roman Empire ; Hijra of Muhammad | map:Italy ; China | links
 builds_on: events-1
 ---
+
+## Why it matters
+
+In this lesson: China unified by Qin Shi Huang, Hannibal crosses the Alps, Assassination of Julius Caesar, Life of Jesus of Nazareth, Eruption of Vesuvius, Edict of Milan, Fall of the Western Roman Empire and Hijra of Muhammad.
 
 ## The basic idea
 

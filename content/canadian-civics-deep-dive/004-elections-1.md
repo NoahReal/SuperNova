@@ -1,11 +1,13 @@
 ---
 id: elections-1
-title: First past the post, Riding and 5 more
+title: First past the post, Riding and Fixed election date
 unit: elections
 visuals: cmap:First past the post ; Riding ; Fixed election date ; Writ of election ; Minimum campaign length ; Elections Canada ; Voting age | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: First past the post, Riding, Fixed election date, Writ of election, Minimum campaign length, Elections Canada and Voting age.
 
 How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
 

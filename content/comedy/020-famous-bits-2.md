@@ -1,10 +1,14 @@
 ---
 id: famous-bits-2
-title: Chris Farley's motivational…, Mr. Bean at the dentist / church and 6 more
+title: Chris Farley's motivational…, Mr. Bean at the dentist / church and Key & Peele substitute teacher
 unit: famous-bits
 visuals: cmap:Chris Farley's motivational speaker ; Mr. Bean at the dentist / church ; Key & Peele substitute teacher ; Horse in a hospital ; The Office "fire drill" ; Kramer's entrances ; Pivot! ; Bubbles and the kitties | links
 builds_on: famous-bits-1
 ---
+
+## Why it matters
+
+In this lesson: Chris Farley's motivational speaker, Mr. Bean at the dentist / church, Key & Peele substitute teacher, Horse in a hospital, The Office "fire drill", Kramer's entrances, Pivot! and Bubbles and the kitties.
 
 ## The basic idea
 

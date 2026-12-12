@@ -1,10 +1,14 @@
 ---
 id: world-records-5
-title: Best-selling book, Best-selling album and 2 more
+title: Best-selling book, Best-selling album and Most Olympic medals
 unit: world-records
 visuals: cmap:Best-selling book ; Best-selling album ; Most Olympic medals ; Most-watched sport | links
 builds_on: world-records-4
 ---
+
+## Why it matters
+
+In this lesson: Best-selling book, Best-selling album, Most Olympic medals and Most-watched sport.
 
 ## The basic idea
 

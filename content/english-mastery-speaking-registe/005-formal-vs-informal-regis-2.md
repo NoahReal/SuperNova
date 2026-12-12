@@ -1,10 +1,14 @@
 ---
 id: formal-vs-informal-regis-2
-title: Regarding vs about, Sufficient vs enough and 6 more
+title: Regarding vs about, Sufficient vs enough and Require vs need
 unit: formal-vs-informal-regis
 visuals: cmap:Regarding vs about ; Sufficient vs enough ; Require vs need ; Demonstrate vs show ; Obtain vs get ; Approximately vs about ; Reside vs live ; Contractions | links
 builds_on: formal-vs-informal-regis-1
 ---
+
+## Why it matters
+
+In this lesson: Regarding vs about, Sufficient vs enough, Require vs need, Demonstrate vs show, Obtain vs get, Approximately vs about, Reside vs live and Contractions.
 
 ## The basic idea
 

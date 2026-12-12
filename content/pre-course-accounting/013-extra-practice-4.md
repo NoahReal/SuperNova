@@ -1,12 +1,14 @@
 ---
 id: extra-practice-4
-title: Price and quantity variance, Favourable variance and 5 more
+title: Price and quantity variance, Favourable variance and Relevant costs
 unit: extra-practice
 visuals: cmap:Price and quantity variance ; Favourable variance ; Relevant costs ; Make or buy ; Special order ; Return on investment ; Residual income | links
 builds_on: extra-practice-3
 ---
 
 ## Why it matters
+
+In this lesson: Price and quantity variance, Favourable variance, Relevant costs, Make or buy, Special order, Return on investment and Residual income.
 
 It separates paying more from using more. It flags where performance beat expectations.
 

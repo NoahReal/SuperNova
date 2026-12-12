@@ -1,10 +1,14 @@
 ---
 id: food-cuisine-3
-title: Hamburger, Barbecue and 5 more
+title: Hamburger, Barbecue and Poutine
 unit: food-cuisine
 visuals: cmap:Hamburger ; Barbecue ; Poutine ; Butter tart ; Nanaimo bar ; Montreal smoked meat ; Lobster supper | links
 builds_on: food-cuisine-2
 ---
+
+## Why it matters
+
+In this lesson: Hamburger, Barbecue, Poutine, Butter tart, Nanaimo bar, Montreal smoked meat and Lobster supper.
 
 ## The basic idea
 

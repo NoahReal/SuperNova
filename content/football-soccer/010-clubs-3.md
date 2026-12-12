@@ -1,10 +1,14 @@
 ---
 id: clubs-3
-title: Barcelona, Atlético Madrid and 17 more
+title: Barcelona, Atlético Madrid and Sevilla
 unit: clubs
 visuals: cmap:Barcelona ; Atlético Madrid ; Sevilla ; Valencia ; Real Betis ; Villarreal ; Athletic Club ; Real Sociedad | map:Spain | links
 builds_on: clubs-2
 ---
+
+## Why it matters
+
+In this lesson: Barcelona, Atlético Madrid, Sevilla, Valencia, Real Betis, Villarreal, Athletic Club, Real Sociedad, Celta Vigo, Espanyol, Girona, Osasuna, Getafe, Rayo Vallecano, Mallorca, Deportivo La Coruña, Real Zaragoza, Las Palmas and Alavés.
 
 ## The basic idea
 

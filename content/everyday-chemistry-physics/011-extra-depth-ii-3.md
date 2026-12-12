@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Acids, Bleach mixing and 6 more
+title: Acids, Bleach mixing and Static
 unit: extra-depth-ii
 visuals: cmap:Acids ; Bleach mixing ; Static ; Battery ; AC vs DC ; Circuit ; Magnets ; Sound | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Acids, Bleach mixing, Static, Battery, AC vs DC, Circuit, Magnets and Sound.
 
 ## The basic idea
 

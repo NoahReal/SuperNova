@@ -1,11 +1,13 @@
 ---
 id: deep-dive-reasoning-1
-title: Prime numbers, Fundamental theorem and 3 more
+title: Prime numbers, Fundamental theorem and GCD
 unit: deep-dive-reasoning
 visuals: cmap:Prime numbers ; Fundamental theorem ; GCD ; Modular arithmetic ; Quadratic formula | links
 ---
 
 ## Why it matters
+
+In this lesson: Prime numbers, Fundamental theorem, GCD, Modular arithmetic and Quadratic formula.
 
 The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
 

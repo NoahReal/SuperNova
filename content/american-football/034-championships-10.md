@@ -1,10 +1,14 @@
 ---
 id: championships-10
-title: NFL MVP (AP) 2022 season, NFL MVP (AP) 2023 season and 6 more
+title: NFL MVP (AP) 2022 season, NFL MVP (AP) 2023 season and NFL MVP (AP) 2024 season
 unit: championships
 visuals: cmap:NFL MVP (AP) 2022 season ; NFL MVP (AP) 2023 season ; NFL MVP (AP) 2024 season ; NFL MVP (AP) 2025 season ; Grey Cup (CFL) 2010 ; Grey Cup (CFL) 2011 ; Grey Cup (CFL) 2012 ; Grey Cup (CFL) 2013 | links
 builds_on: championships-9
 ---
+
+## Why it matters
+
+In this lesson: NFL MVP (AP) 2022 season, NFL MVP (AP) 2023 season, NFL MVP (AP) 2024 season, NFL MVP (AP) 2025 season, Grey Cup (CFL) 2010, Grey Cup (CFL) 2011, Grey Cup (CFL) 2012 and Grey Cup (CFL) 2013.
 
 ## The basic idea
 

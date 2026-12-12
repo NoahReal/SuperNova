@@ -1,10 +1,14 @@
 ---
 id: world-geography-facts-3
-title: Largest river by volume, Largest lake and 6 more
+title: Largest river by volume, Largest lake and Largest freshwater lake by area
 unit: world-geography-facts
 visuals: cmap:Largest river by volume ; Largest lake ; Largest freshwater lake by area ; Deepest and largest freshwater lake by v ; Largest desert ; Largest hot desert ; Driest place ; Largest rainforest | map:Brazil | links
 builds_on: world-geography-facts-2
 ---
+
+## Why it matters
+
+In this lesson: Largest river by volume, Largest lake, Largest freshwater lake by area, Deepest and largest freshwater lake by v, Largest desert, Largest hot desert, Driest place and Largest rainforest.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: themes-systems-1
-title: Silk Road exchange, Ancient Mesopotamia and 6 more
+title: Silk Road exchange, Ancient Mesopotamia and Code of Hammurabi
 unit: themes-systems
 visuals: cmap:Silk Road exchange ; Ancient Mesopotamia ; Code of Hammurabi ; Phoenician trade ; Ancient Greece democracy ; Punic Wars ; Pax Romana ; Decline of Han and Rome | map:Greece ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Silk Road exchange, Ancient Mesopotamia, Code of Hammurabi, Phoenician trade, Ancient Greece democracy, Punic Wars, Pax Romana and Decline of Han and Rome.
 
 The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
 

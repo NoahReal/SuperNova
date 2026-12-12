@@ -1,10 +1,14 @@
 ---
 id: south-america-6
-title: Sucre, Caracas and 2 more
+title: Sucre, Caracas and Montevideo
 unit: south-america
 visuals: cmap:Sucre ; Caracas ; Montevideo ; Asunción | map:Venezuela ; Paraguay ; Uruguay ; Bolivia | links
 builds_on: south-america-5
 ---
+
+## Why it matters
+
+In this lesson: Sucre, Caracas, Montevideo and Asunción.
 
 ## The basic idea
 

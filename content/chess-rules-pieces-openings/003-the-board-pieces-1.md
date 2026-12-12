@@ -1,11 +1,13 @@
 ---
 id: the-board-pieces-1
-title: King, Queen and 3 more
+title: King, Queen and Rook
 unit: the-board-pieces
 visuals: cmap:King ; Queen ; Rook ; Bishop ; Knight | links
 ---
 
 ## Why it matters
+
+In this lesson: King, Queen, Rook, Bishop and Knight.
 
 Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
 

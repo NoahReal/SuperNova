@@ -1,10 +1,14 @@
 ---
 id: people-5
-title: Nick Bosa, Aaron Donald and 6 more
+title: Nick Bosa, Aaron Donald and Sauce Gardner
 unit: people
 visuals: cmap:Nick Bosa ; Aaron Donald ; Sauce Gardner ; Fred Warner ; Lane Johnson ; Justin Tucker ; Jason Myers ; Cody Fajardo | links
 builds_on: people-4
 ---
+
+## Why it matters
+
+In this lesson: Nick Bosa, Aaron Donald, Sauce Gardner, Fred Warner, Lane Johnson, Justin Tucker, Jason Myers and Cody Fajardo.
 
 ## The basic idea
 

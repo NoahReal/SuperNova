@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Ser vs estar, Ciao and 6 more
+title: Ser vs estar, Ciao and Grazie
 unit: extra-depth-ii
 visuals: cmap:Ser vs estar ; Ciao ; Grazie ; Per favore ; Buongiorno ; Dov'e ; Quanto costa ; Acqua | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Ser vs estar, Ciao, Grazie, Per favore, Buongiorno, Dov'e, Quanto costa and Acqua.
 
 ## The basic idea
 

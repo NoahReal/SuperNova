@@ -1,10 +1,14 @@
 ---
 id: teams-2
-title: Houston Astros, Atlanta Braves and 6 more
+title: Houston Astros, Atlanta Braves and Philadelphia Phillies
 unit: teams
 visuals: cmap:Houston Astros ; Atlanta Braves ; Philadelphia Phillies ; New York Mets ; Oakland/Athletics ; Cleveland Guardians ; Detroit Tigers ; Baltimore Orioles | links
 builds_on: teams-1
 ---
+
+## Why it matters
+
+In this lesson: Houston Astros, Atlanta Braves, Philadelphia Phillies, New York Mets, Oakland/Athletics, Cleveland Guardians, Detroit Tigers and Baltimore Orioles.
 
 ## The basic idea
 

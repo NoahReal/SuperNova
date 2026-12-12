@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-molecular-1
-title: Mutation, Gel electrophoresis and 5 more
+title: Mutation, Gel electrophoresis and Innate immunity
 unit: deep-dive-more-molecular
 visuals: cmap:Mutation ; Gel electrophoresis ; Innate immunity ; Adaptive immunity ; Antibodies ; Vaccines ; mRNA vaccines | links
 ---
 
 ## Why it matters
+
+In this lesson: Mutation, Gel electrophoresis, Innate immunity, Adaptive immunity, Antibodies, Vaccines and mRNA vaccines.
 
 From DNA to proteins to heredity to how your body recognizes and fights invaders.
 

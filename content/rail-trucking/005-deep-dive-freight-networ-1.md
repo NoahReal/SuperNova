@@ -1,11 +1,13 @@
 ---
 id: deep-dive-freight-networ-1
-title: Rail vs truck cost, Unit trains and 5 more
+title: Rail vs truck cost, Unit trains and Rail gauge break
 unit: deep-dive-freight-networ
 visuals: cmap:Rail vs truck cost ; Unit trains ; Rail gauge break ; Rail yards ; Common carrier obligation ; Passenger vs freight conflict ; Trucking deregulation | map:Russia ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Rail vs truck cost, Unit trains, Rail gauge break, Rail yards, Common carrier obligation, Passenger vs freight conflict and Trucking deregulation.
 
 Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.
 

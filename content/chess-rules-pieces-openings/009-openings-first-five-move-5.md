@@ -1,10 +1,14 @@
 ---
 id: openings-first-five-move-5
-title: Benoni Defence, Trompowsky Attack and 2 more
+title: Benoni Defence, Trompowsky Attack and Budapest Gambit
 unit: openings-first-five-move
 visuals: cmap:Benoni Defence ; Trompowsky Attack ; Budapest Gambit ; Colle System | links
 builds_on: openings-first-five-move-4
 ---
+
+## Why it matters
+
+In this lesson: Benoni Defence, Trompowsky Attack, Budapest Gambit and Colle System.
 
 ## The basic idea
 

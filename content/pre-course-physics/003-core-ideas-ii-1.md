@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Vectors vs scalars, Newton's first law and 5 more
+title: Vectors vs scalars, Newton's first law and Newton's second law
 unit: core-ideas-ii
 visuals: cmap:Vectors vs scalars ; Newton's first law ; Newton's second law ; Newton's third law ; Free fall ; Work ; Energy conservation | links
 ---
 
 ## Why it matters
+
+In this lesson: Vectors vs scalars, Newton's first law, Newton's second law, Newton's third law, Free fall, Work and Energy conservation.
 
 Forces and velocities need direction. It defines inertia.
 

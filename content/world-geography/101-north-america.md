@@ -7,35 +7,19 @@ visuals: flags:ca=Canada;us=United States;mx=Mexico | map:Canada ; United States
 
 ## Why it matters
 
-North America has 3 countries. This lesson covers all 3: Canada, United States and Mexico. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+North America: 3 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Canada. Capital: Ottawa. Second-largest country by area with the world's longest coastline and border with the US.
+Canada: Capital Ottawa · 2nd largest country · English and French · Canadian dollar · borders the United States. Second-largest country by area with the world's longest coastline and border with the US.
 
-United States. Capital: Washington D.C. Third most populous country and the world's largest economy.
+United States: Capital Washington D.C. · 4th largest country · English · United States dollar · borders Canada and Mexico. Third most populous country and the world's largest economy.
 
-Mexico. Capital: Mexico City. Most populous Spanish-speaking country; co-hosted the 2026 World Cup.
-
-## How it works
-
-Canada borders the United States.
-
-United States borders Canada and Mexico.
-
-Mexico borders Belize, Guatemala and the United States.
-
-## Going deeper
-
-Canada: 9,984,670 km², the 2nd largest of the world's 197 countries. Main languages: English and French. Currency: Canadian dollar.
-
-United States: 9,372,610 km², the 4th largest of the world's 197 countries. Main language: English. Currency: United States dollar.
-
-Mexico: 1,964,375 km², the 13th largest of the world's 197 countries. Main language: Spanish. Currency: Mexican peso.
+Mexico: Capital Mexico City · 13th largest country · Spanish · Mexican peso · borders Belize, Guatemala and the United States. Most populous Spanish-speaking country; co-hosted the 2026 World Cup.
 
 ## In context
 
-Biggest to smallest: Canada, United States and Mexico. North America is part of the Americas; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Canada, United States and Mexico.
 
 ## Questions
 

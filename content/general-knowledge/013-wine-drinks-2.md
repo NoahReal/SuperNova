@@ -1,10 +1,14 @@
 ---
 id: wine-drinks-2
-title: Riesling, Champagne and 5 more
+title: Riesling, Champagne and Prosecco
 unit: wine-drinks
 visuals: cmap:Riesling ; Champagne ; Prosecco ; Icewine ; Nova Scotia Tidal Bay ; Port and sherry ; Wine terms | map:Canada | links
 builds_on: wine-drinks-1
 ---
+
+## Why it matters
+
+In this lesson: Riesling, Champagne, Prosecco, Icewine, Nova Scotia Tidal Bay, Port and sherry and Wine terms.
 
 ## The basic idea
 

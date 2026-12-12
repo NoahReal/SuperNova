@@ -1,11 +1,13 @@
 ---
 id: accounting-1
-title: Accounting equation, Double-entry bookkeeping and 6 more
+title: Accounting equation, Double-entry bookkeeping and Debits and credits
 unit: accounting
 visuals: cmap:Accounting equation ; Double-entry bookkeeping ; Debits and credits ; GAAP / IFRS / ASPE ; Accrual vs cash basis ; Revenue recognition ; Matching principle ; Going concern | links
 ---
 
 ## Why it matters
+
+In this lesson: Accounting equation, Double-entry bookkeeping, Debits and credits, GAAP / IFRS / ASPE, Accrual vs cash basis, Revenue recognition, Matching principle and Going concern.
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

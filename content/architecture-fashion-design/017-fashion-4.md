@@ -1,10 +1,14 @@
 ---
 id: fashion-4
-title: Roots, Canada Goose and 3 more
+title: Roots, Canada Goose and Aritzia
 unit: fashion
 visuals: cmap:Roots ; Canada Goose ; Aritzia ; Fashion weeks ; Met Gala | map:Canada | links
 builds_on: fashion-3
 ---
+
+## Why it matters
+
+In this lesson: Roots, Canada Goose, Aritzia, Fashion weeks and Met Gala.
 
 ## The basic idea
 

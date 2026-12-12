@@ -1,10 +1,14 @@
 ---
 id: inventions-discoveries-6
-title: Internet, World Wide Web and 4 more
+title: Internet, World Wide Web and Smartphone
 unit: inventions-discoveries
 visuals: cmap:Internet ; World Wide Web ; Smartphone ; CRISPR gene editing ; mRNA vaccines ; Canadian inventions | links
 builds_on: inventions-discoveries-5
 ---
+
+## Why it matters
+
+In this lesson: Internet, World Wide Web, Smartphone, CRISPR gene editing, mRNA vaccines and Canadian inventions.
 
 ## The basic idea
 

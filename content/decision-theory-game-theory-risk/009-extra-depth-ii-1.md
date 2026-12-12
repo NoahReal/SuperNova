@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Dominant strategy, Mixed strategy and 6 more
+title: Dominant strategy, Mixed strategy and Chicken game
 unit: extra-depth-ii
 visuals: cmap:Dominant strategy ; Mixed strategy ; Chicken game ; Stag hunt ; Ultimatum game ; Dictator game ; Auction ; Winner's curse | links
 ---
 
 ## Why it matters
+
+In this lesson: Dominant strategy, Mixed strategy, Chicken game, Stag hunt, Ultimatum game, Dictator game, Auction and Winner's curse.
 
 How to choose well under uncertainty and how rational players behave in strategic situations.
 

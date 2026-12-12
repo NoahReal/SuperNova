@@ -7,53 +7,25 @@ visuals: flags:pl=Poland;hu=Hungary;at=Austria;cz=Czechia;sk=Slovakia;si=Sloveni
 
 ## Why it matters
 
-Central Europe has 6 countries. This lesson covers all 6: Poland, Hungary, Austria, Czechia, Slovakia and Slovenia. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Central Europe: 6 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Poland. Capital: Warsaw. Central European country with one of the fastest-growing EU economies.
+Poland: Capital Warsaw · 70th largest country · Polish · Polish złoty · borders Belarus, Czechia, Germany and Lithuania and more. Central European country with one of the fastest-growing EU economies.
 
-Hungary. Capital: Budapest. Landlocked, with Lake Balaton and the Danube through Budapest.
+Hungary: Capital Budapest · 108th largest country · Hungarian · Hungarian forint · landlocked. Landlocked, with Lake Balaton and the Danube through Budapest.
 
-Austria. Capital: Vienna. Alpine country; one of the world's oldest flag designs.
+Austria: Capital Vienna · 113th largest country · Austro-Bavarian German · Euro · landlocked. Alpine country; one of the world's oldest flag designs.
 
-Czechia. Capital: Prague. Landlocked heart of Central Europe, famous for beer and castles.
+Czechia: Capital Prague · 115th largest country · Czech and Slovak · Czech koruna · landlocked. Landlocked heart of Central Europe, famous for beer and castles.
 
-Slovakia. Capital: Bratislava. Has more castles per person than almost anywhere; Bratislava borders two countries.
+Slovakia: Capital Bratislava · 127th largest country · Slovak · Euro · landlocked. Has more castles per person than almost anywhere; Bratislava borders two countries.
 
-Slovenia. Capital: Ljubljana. White, blue and red stripes with a shield showing Triglav.
-
-## How it works
-
-Poland borders Belarus, Czechia, Germany, Lithuania, Russia, Slovakia and Ukraine.
-
-Hungary is landlocked, with no coastline, and borders Austria, Croatia, Romania, Serbia, Slovakia, Slovenia and Ukraine.
-
-Austria is landlocked, with no coastline, and borders Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia and Switzerland.
-
-Czechia is landlocked, with no coastline, and borders Austria, Germany, Poland and Slovakia.
-
-Slovakia is landlocked, with no coastline, and borders Austria, Czechia, Hungary, Poland and Ukraine.
-
-Slovenia borders Austria, Croatia, Italy and Hungary.
-
-## Going deeper
-
-Poland: 312,679 km², the 70th largest of the world's 197 countries. Main language: Polish. Currency: Polish złoty.
-
-Hungary: 93,028 km², the 108th largest of the world's 197 countries. Main language: Hungarian. Currency: Hungarian forint.
-
-Austria: 83,871 km², the 113th largest of the world's 197 countries. Main language: Austro-Bavarian German. Currency: Euro.
-
-Czechia: 78,865 km², the 115th largest of the world's 197 countries. Main languages: Czech and Slovak. Currency: Czech koruna.
-
-Slovakia: 49,037 km², the 127th largest of the world's 197 countries. Main language: Slovak. Currency: Euro.
-
-Slovenia: 20,273 km², the 151st largest of the world's 197 countries. Main language: Slovene. Currency: Euro.
+Slovenia: Capital Ljubljana · 151st largest country · Slovene · Euro · borders Austria, Croatia, Italy and Hungary.
 
 ## In context
 
-Biggest to smallest: Poland, Hungary, Austria, Czechia, Slovakia and Slovenia. Central Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Poland, Hungary, Austria, Czechia, Slovakia and Slovenia.
 
 ## Questions
 

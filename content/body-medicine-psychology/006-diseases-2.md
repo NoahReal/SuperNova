@@ -1,10 +1,14 @@
 ---
 id: diseases-2
-title: HIV/AIDS, Malaria and 6 more
+title: HIV/AIDS, Malaria and Tuberculosis
 unit: diseases
 visuals: cmap:HIV/AIDS ; Malaria ; Tuberculosis ; Measles ; Polio ; Ebola ; Cholera ; Antibiotic resistance | links
 builds_on: diseases-1
 ---
+
+## Why it matters
+
+In this lesson: HIV/AIDS, Malaria, Tuberculosis, Measles, Polio, Ebola, Cholera and Antibiotic resistance.
 
 ## The basic idea
 

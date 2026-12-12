@@ -1,10 +1,14 @@
 ---
 id: order-and-years-2
-title: Arthur Meighen, William Lyon Mackenzie King and 6 more
+title: Arthur Meighen, William Lyon Mackenzie King and R. B. Bennett
 unit: order-and-years
 visuals: cmap:Arthur Meighen ; William Lyon Mackenzie King ; R. B. Bennett ; Louis St. Laurent ; John Diefenbaker ; Lester B. Pearson ; Pierre Trudeau ; Joe Clark | links
 builds_on: order-and-years-1
 ---
+
+## Why it matters
+
+In this lesson: Arthur Meighen, William Lyon Mackenzie King, R. B. Bennett, Louis St. Laurent, John Diefenbaker, Lester B. Pearson, Pierre Trudeau and Joe Clark.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: north-america-5
-title: Austin, San Diego and 3 more
+title: Austin, San Diego and Portland
 unit: north-america
 visuals: cmap:Austin ; San Diego ; Portland ; Salt Lake City ; Pittsburgh | map:United States | links
 builds_on: north-america-4
 ---
+
+## Why it matters
+
+In this lesson: Austin, San Diego, Portland, Salt Lake City and Pittsburgh.
 
 ## The basic idea
 

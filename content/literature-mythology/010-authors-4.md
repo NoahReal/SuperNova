@@ -1,10 +1,14 @@
 ---
 id: authors-4
-title: Chinua Achebe, Haruki Murakami and 5 more
+title: Chinua Achebe, Haruki Murakami and Stephen King
 unit: authors
 visuals: cmap:Chinua Achebe ; Haruki Murakami ; Stephen King ; J. K. Rowling ; L. M. Montgomery ; Margaret Atwood ; Alice Munro | links
 builds_on: authors-3
 ---
+
+## Why it matters
+
+In this lesson: Chinua Achebe, Haruki Murakami, Stephen King, J. K. Rowling, L. M. Montgomery, Margaret Atwood and Alice Munro.
 
 ## The basic idea
 

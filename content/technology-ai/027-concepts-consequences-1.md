@@ -1,11 +1,13 @@
 ---
 id: concepts-consequences-1
-title: Moore's law (deep dive), Algorithms bias and 6 more
+title: Moore's law (deep dive), Algorithms bias and Neural networks
 unit: concepts-consequences
 visuals: cmap:Moore's law (deep dive) ; Algorithms bias ; Neural networks ; Large language models ; Transformers ; GPUs and AI ; Open source (deep dive) ; Blockchain (deep dive) | links
 ---
 
 ## Why it matters
+
+In this lesson: Moore's law (deep dive), Algorithms bias, Neural networks, Large language models, Transformers, GPUs and AI, Open source (deep dive) and Blockchain (deep dive).
 
 How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
 

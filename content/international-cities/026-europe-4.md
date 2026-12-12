@@ -1,10 +1,14 @@
 ---
 id: europe-4
-title: Venice, Florence and 6 more
+title: Venice, Florence and Naples
 unit: europe
 visuals: cmap:Venice ; Florence ; Naples ; Turin ; Bologna ; Palermo ; Genoa ; Verona | map:Italy | links
 builds_on: europe-3
 ---
+
+## Why it matters
+
+In this lesson: Venice, Florence, Naples, Turin, Bologna, Palermo, Genoa and Verona.
 
 ## The basic idea
 

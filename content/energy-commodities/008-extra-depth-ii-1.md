@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Brent, WTI and 6 more
+title: Brent, WTI and WCS
 unit: extra-depth-ii
 visuals: cmap:Brent ; WTI ; WCS ; Oil sands ; Refining ; Crack spread ; OPEC+ ; Shale | map:Russia | links
 ---
 
 ## Why it matters
+
+In this lesson: Brent, WTI, WCS, Oil sands, Refining, Crack spread, OPEC+ and Shale.
 
 How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
 

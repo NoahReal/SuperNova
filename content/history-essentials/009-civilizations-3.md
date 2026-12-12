@@ -1,10 +1,14 @@
 ---
 id: civilizations-3
-title: Ancient Greece, Hellenistic world and 5 more
+title: Ancient Greece, Hellenistic world and Roman Republic
 unit: civilizations
 visuals: cmap:Ancient Greece ; Hellenistic world ; Roman Republic ; Roman Empire ; Maurya Empire ; Qin and Han China ; Carthage | map:Greece ; China | links
 builds_on: civilizations-2
 ---
+
+## Why it matters
+
+In this lesson: Ancient Greece, Hellenistic world, Roman Republic, Roman Empire, Maurya Empire, Qin and Han China and Carthage.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: apply-it-1
-title: Shop display, Mail acceptance and 2 more
+title: Shop display, Mail acceptance and Past promise
 unit: apply-it
 visuals: cmap:Shop display ; Mail acceptance ; Past promise ; Spilled coffee | links
 ---
 
 ## Why it matters
+
+In this lesson: Shop display, Mail acceptance, Past promise and Spilled coffee.
 
 The shop can accept or reject the customer's offer. Mailed acceptance is effective on sending, not receipt.
 

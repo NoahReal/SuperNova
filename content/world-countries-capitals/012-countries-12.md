@@ -1,10 +1,14 @@
 ---
 id: countries-12
-title: Singapore, Slovakia and 12 more
+title: Singapore, Slovakia and Slovenia
 unit: countries
 visuals: cmap:Singapore ; Slovakia ; Slovenia ; Solomon Islands ; Somalia ; South Africa ; South Korea ; South Sudan | map:Solomon Islands ; South Africa ; Switzerland ; South Sudan ; South Korea ; Sri Lanka ; Singapore ; Suriname ; Slovakia ; Slovenia ; Somalia ; Sweden | links
 builds_on: countries-11
 ---
+
+## Why it matters
+
+In this lesson: Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Sweden and Switzerland.
 
 ## The basic idea
 
@@ -41,52 +45,52 @@ Switzerland: Neutral, with four national languages; one of only two square natio
 ## Questions
 
 Type: short
-Q: Which countrie fits this description: City-state and one of the world's busiest ports and richest countries.
+Q: Which country fits this description: City-state and one of the world's busiest ports and richest countries.
 A: Singapore
 Choices: Kiribati ; Tajikistan
 
 Type: short
-Q: Which countrie fits this description: Has more castles per person than almost anywhere, Bratislava borders two countries.
+Q: Which country fits this description: Has more castles per person than almost anywhere, Bratislava borders two countries.
 A: Slovakia
 Choices: Qatar ; Fiji
 
 Type: short
-Q: Which countrie fits this description: White, blue and red stripes with a shield showing Triglav
+Q: Which country fits this description: White, blue and red stripes with a shield showing Triglav
 A: Slovenia
 Choices: Japan ; Belgium
 
 Type: short
-Q: Which countrie fits this description: Has mainland Africa's longest coastline, on the Horn of Africa.
+Q: Which country fits this description: Has mainland Africa's longest coastline, on the Horn of Africa.
 A: Somalia
 Choices: North Macedonia ; Liechtenstein
 
 Type: short
-Q: Which countrie fits this description: Has three capitals, known for Table Mountain, Kruger Park and Nelson Mandela.
+Q: Which country fits this description: Has three capitals, known for Table Mountain, Kruger Park and Nelson Mandela.
 A: South Africa
 Choices: Palau ; Switzerland
 
 Type: short
-Q: Which countrie fits this description: Black, red and green stripes with a blue triangle and gold star
+Q: Which country fits this description: Black, red and green stripes with a blue triangle and gold star
 A: South Sudan
 Choices: Kenya ; Turkey (Türkiye)
 
 Type: short
-Q: Which countrie fits this description: Second most visited country, includes the Canary and Balearic islands, 2026 world football champions.
+Q: Which country fits this description: Second most visited country, includes the Canary and Balearic islands, 2026 world football champions.
 A: Spain
 Choices: Sweden ; India
 
 Type: short
-Q: Which countrie fits this description: Sri Jayawardenepura Kotte (official), Colombo (commercial)
+Q: Which country fits this description: Sri Jayawardenepura Kotte (official), Colombo (commercial)
 A: Sri Lanka
 Choices: Bolivia ; Liberia
 
 Type: short
-Q: Which countrie fits this description: Smallest South American country, Dutch-speaking and mostly rainforest.
+Q: Which country fits this description: Smallest South American country, Dutch-speaking and mostly rainforest.
 A: Suriname
 Choices: Finland ; Uruguay
 
 Type: short
-Q: Which countrie fits this description: Largest Nordic country by population, home of IKEA and the Nobel Prizes.
+Q: Which country fits this description: Largest Nordic country by population, home of IKEA and the Nobel Prizes.
 A: Sweden
 Choices: Greece ; Hungary
 

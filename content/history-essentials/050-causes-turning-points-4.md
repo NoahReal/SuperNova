@@ -1,10 +1,14 @@
 ---
 id: causes-turning-points-4
-title: Women's suffrage, Spanish flu and 6 more
+title: Women's suffrage, Spanish flu and Printing and literacy
 unit: causes-turning-points
 visuals: cmap:Women's suffrage ; Spanish flu ; Printing and literacy ; Crusades (deep dive) ; Viking Age (deep dive) ; Feudalism (deep dive) ; Hundred Years' War (deep dive) ; American Revolution | map:New Zealand ; France | links
 builds_on: causes-turning-points-3
 ---
+
+## Why it matters
+
+In this lesson: Women's suffrage, Spanish flu, Printing and literacy, Crusades (deep dive), Viking Age (deep dive), Feudalism (deep dive), Hundred Years' War (deep dive) and American Revolution.
 
 ## The basic idea
 

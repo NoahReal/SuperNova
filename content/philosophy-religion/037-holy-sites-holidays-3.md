@@ -1,10 +1,14 @@
 ---
 id: holy-sites-holidays-3
-title: Diwali, Holi and 4 more
+title: Diwali, Holi and Vesak
 unit: holy-sites-holidays
 visuals: cmap:Diwali ; Holi ; Vesak ; Vaisakhi ; Lunar New Year ; Nowruz | links
 builds_on: holy-sites-holidays-2
 ---
+
+## Why it matters
+
+In this lesson: Diwali, Holi, Vesak, Vaisakhi, Lunar New Year and Nowruz.
 
 ## The basic idea
 

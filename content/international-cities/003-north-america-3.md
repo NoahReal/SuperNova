@@ -1,10 +1,14 @@
 ---
 id: north-america-3
-title: Atlanta, Philadelphia and 3 more
+title: Atlanta, Philadelphia and New Orleans
 unit: north-america
 visuals: cmap:Atlanta ; Philadelphia ; New Orleans ; Las Vegas ; Denver | map:United States | links
 builds_on: north-america-2
 ---
+
+## Why it matters
+
+In this lesson: Atlanta, Philadelphia, New Orleans, Las Vegas and Denver.
 
 ## The basic idea
 

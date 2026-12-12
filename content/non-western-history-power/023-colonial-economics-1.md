@@ -1,11 +1,13 @@
 ---
 id: colonial-economics-1
-title: Mercantilism, Triangular trade and 3 more
+title: Mercantilism, Triangular trade and Plantation economics
 unit: colonial-economics
 visuals: cmap:Mercantilism ; Triangular trade ; Plantation economics ; Silver and Potosi ; Indian textiles | map:Bolivia ; Spain ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Mercantilism, Triangular trade, Plantation economics, Silver and Potosi and Indian textiles.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

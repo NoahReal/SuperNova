@@ -1,10 +1,14 @@
 ---
 id: deep-dive-freight-networ-3
-title: Railway electrification, High-speed rail case and 4 more
+title: Railway electrification, High-speed rail case and Trans-Siberian railway
 unit: deep-dive-freight-networ
 visuals: cmap:Railway electrification ; High-speed rail case ; Trans-Siberian railway ; Canadian railways ; Rail safety ; Tram and metro economics | links
 builds_on: deep-dive-freight-networ-2
 ---
+
+## Why it matters
+
+In this lesson: Railway electrification, High-speed rail case, Trans-Siberian railway, Canadian railways, Rail safety and Tram and metro economics.
 
 ## The basic idea
 

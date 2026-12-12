@@ -1,10 +1,14 @@
 ---
 id: argument-and-logic-vocab-2
-title: Cogent argument, Syllogism and 6 more
+title: Cogent argument, Syllogism and Modus ponens
 unit: argument-and-logic-vocab
 visuals: cmap:Cogent argument ; Syllogism ; Modus ponens ; Modus tollens ; Affirming the consequent ; Denying the antecedent ; Contrapositive ; Converse | links
 builds_on: argument-and-logic-vocab-1
 ---
+
+## Why it matters
+
+In this lesson: Cogent argument, Syllogism, Modus ponens, Modus tollens, Affirming the consequent, Denying the antecedent, Contrapositive and Converse.
 
 ## The basic idea
 

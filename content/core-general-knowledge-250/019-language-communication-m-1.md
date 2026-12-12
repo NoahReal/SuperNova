@@ -1,11 +1,13 @@
 ---
 id: language-communication-m-1
-title: Fact vs. opinion, Source evaluation (lateral… and 5 more
+title: Fact vs. opinion, Source evaluation (lateral… and Clickbait & outrage incentives
 unit: language-communication-m
 visuals: cmap:Fact vs. opinion ; Source evaluation (lateral reading) ; Clickbait & outrage incentives ; Deepfakes & manipulated media ; Algorithmic echo chambers ; Straw man argument ; Ad hominem attack | links
 ---
 
 ## Why it matters
+
+In this lesson: Fact vs. opinion, Source evaluation (lateral reading), Clickbait & outrage incentives, Deepfakes & manipulated media, Algorithmic echo chambers, Straw man argument and Ad hominem attack.
 
 A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
 

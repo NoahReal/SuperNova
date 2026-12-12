@@ -1,10 +1,14 @@
 ---
 id: math-concepts-3
-title: Calculus, Limits and 6 more
+title: Calculus, Limits and Infinity
 unit: math-concepts
 visuals: cmap:Calculus ; Limits ; Infinity ; Set theory ; Probability ; Statistics ; Normal distribution ; Correlation vs causation | links
 builds_on: math-concepts-2
 ---
+
+## Why it matters
+
+In this lesson: Calculus, Limits, Infinity, Set theory, Probability, Statistics, Normal distribution and Correlation vs causation.
 
 ## The basic idea
 

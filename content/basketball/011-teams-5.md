@@ -1,10 +1,14 @@
 ---
 id: teams-5
-title: Minnesota Lynx, Seattle Storm and 6 more
+title: Minnesota Lynx, Seattle Storm and Phoenix Mercury
 unit: teams
 visuals: cmap:Minnesota Lynx ; Seattle Storm ; Phoenix Mercury ; Indiana Fever ; Chicago Sky ; Connecticut Sun ; Atlanta Dream ; Dallas Wings | links
 builds_on: teams-4
 ---
+
+## Why it matters
+
+In this lesson: Minnesota Lynx, Seattle Storm, Phoenix Mercury, Indiana Fever, Chicago Sky, Connecticut Sun, Atlanta Dream and Dallas Wings.
 
 ## The basic idea
 

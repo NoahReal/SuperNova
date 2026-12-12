@@ -1,10 +1,14 @@
 ---
 id: scientists-5
-title: Edwin Hubble, Enrico Fermi and 6 more
+title: Edwin Hubble, Enrico Fermi and J. Robert Oppenheimer
 unit: scientists
 visuals: cmap:Edwin Hubble ; Enrico Fermi ; J. Robert Oppenheimer ; Richard Feynman ; Rosalind Franklin ; James Watson and Francis Crick ; Jane Goodall ; Stephen Hawking | links
 builds_on: scientists-4
 ---
+
+## Why it matters
+
+In this lesson: Edwin Hubble, Enrico Fermi, J. Robert Oppenheimer, Richard Feynman, Rosalind Franklin, James Watson and Francis Crick, Jane Goodall and Stephen Hawking.
 
 ## The basic idea
 

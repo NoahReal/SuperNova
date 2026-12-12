@@ -1,10 +1,14 @@
 ---
 id: north-america-13
-title: Savannah, Charleston and 3 more
+title: Savannah, Charleston and Santa Fe
 unit: north-america
 visuals: cmap:Savannah ; Charleston ; Santa Fe ; Cleveland ; Baltimore | map:United States | links
 builds_on: north-america-12
 ---
+
+## Why it matters
+
+In this lesson: Savannah, Charleston, Santa Fe, Cleveland and Baltimore.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: explorers-3
-title: Alexander Mackenzie, Lewis and Clark and 5 more
+title: Alexander Mackenzie, Lewis and Clark and John Franklin
 unit: explorers
 visuals: cmap:Alexander Mackenzie ; Lewis and Clark ; John Franklin ; David Livingstone ; Roald Amundsen ; Robert Peary and Matthew Henson ; Ernest Shackleton | map:Mexico | links
 builds_on: explorers-2
 ---
+
+## Why it matters
+
+In this lesson: Alexander Mackenzie, Lewis and Clark, John Franklin, David Livingstone, Roald Amundsen, Robert Peary and Matthew Henson and Ernest Shackleton.
 
 ## The basic idea
 

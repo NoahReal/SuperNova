@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Independence, SOX and 5 more
+title: Independence, SOX and PCAOB
 unit: extra-depth-ii
 visuals: cmap:Independence ; SOX ; PCAOB ; Big Four ; Forensic ; Investment banking ; Glass-Steagall | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Independence, SOX, PCAOB, Big Four, Forensic, Investment banking and Glass-Steagall.
 
 ## The basic idea
 

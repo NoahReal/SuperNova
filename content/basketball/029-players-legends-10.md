@@ -1,10 +1,14 @@
 ---
 id: players-legends-10
-title: Steve Nash, Allen Iverson and 10 more
+title: Steve Nash, Allen Iverson and Dwyane Wade
 unit: players-legends
 visuals: cmap:Steve Nash ; Allen Iverson ; Dwyane Wade ; Chris Paul ; Carmelo Anthony ; Kevin Garnett ; Paul Pierce ; Ray Allen | map:Canada | links
 builds_on: players-legends-9
 ---
+
+## Why it matters
+
+In this lesson: Steve Nash, Allen Iverson, Dwyane Wade, Chris Paul, Carmelo Anthony, Kevin Garnett, Paul Pierce, Ray Allen, Vince Carter, Tracy McGrady, Charles Barkley and Karl Malone.
 
 ## The basic idea
 

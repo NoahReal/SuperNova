@@ -1,10 +1,14 @@
 ---
 id: oceania-central-asia-the-2
-title: Adelaide, Canberra and 2 more
+title: Adelaide, Canberra and Darwin
 unit: oceania-central-asia-the
 visuals: cmap:Adelaide ; Canberra ; Darwin ; Hobart | map:Australia | links
 builds_on: oceania-central-asia-the-1
 ---
+
+## Why it matters
+
+In this lesson: Adelaide, Canberra, Darwin and Hobart.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: biology-1
-title: Cell theory, Prokaryotes vs eukaryotes and 6 more
+title: Cell theory, Prokaryotes vs eukaryotes and Organelles
 unit: biology
 visuals: cmap:Cell theory ; Prokaryotes vs eukaryotes ; Organelles ; DNA ; Genes and chromosomes ; RNA and protein synthesis ; Mendelian inheritance ; Mutation | links
 ---
 
 ## Why it matters
+
+In this lesson: Cell theory, Prokaryotes vs eukaryotes, Organelles, DNA, Genes and chromosomes, RNA and protein synthesis, Mendelian inheritance and Mutation.
 
 Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
 

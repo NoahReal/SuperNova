@@ -1,10 +1,14 @@
 ---
 id: information-statecraft-3
-title: Intelligence failures, Counterintelligence and 6 more
+title: Intelligence failures, Counterintelligence and Propaganda
 unit: information-statecraft
 visuals: cmap:Intelligence failures ; Counterintelligence ; Propaganda ; Press conference tactics ; Leak dynamics ; Treaty ratification ; International mediation ; Soft power diplomacy | map:Iraq | links
 builds_on: information-statecraft-2
 ---
+
+## Why it matters
+
+In this lesson: Intelligence failures, Counterintelligence, Propaganda, Press conference tactics, Leak dynamics, Treaty ratification, International mediation and Soft power diplomacy.
 
 ## The basic idea
 

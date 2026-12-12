@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: Trawling, Cod moratorium and 4 more
+title: Trawling, Cod moratorium and MSC
 unit: extra-depth-ii
 visuals: cmap:Trawling ; Cod moratorium ; MSC ; EEZ ; Salmon ; Food security | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Trawling, Cod moratorium, MSC, EEZ, Salmon and Food security.
 
 ## The basic idea
 

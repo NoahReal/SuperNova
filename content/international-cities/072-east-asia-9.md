@@ -1,10 +1,14 @@
 ---
 id: east-asia-9
-title: Guilin, Lhasa and 3 more
+title: Guilin, Lhasa and Qingdao
 unit: east-asia
 visuals: cmap:Guilin ; Lhasa ; Qingdao ; Taipei ; Kaohsiung | map:Taiwan ; China | links
 builds_on: east-asia-8
 ---
+
+## Why it matters
+
+In this lesson: Guilin, Lhasa, Qingdao, Taipei and Kaohsiung.
 
 ## The basic idea
 

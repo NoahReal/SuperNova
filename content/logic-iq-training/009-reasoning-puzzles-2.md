@@ -1,10 +1,14 @@
 ---
 id: reasoning-puzzles-2
-title: Light switches, Sock drawer and 5 more
+title: Light switches, Sock drawer and River crossing
 unit: reasoning-puzzles
 visuals: cmap:Light switches ; Sock drawer ; River crossing ; Heavier ball ; Truth in numbers ; Age puzzle ; Solving puzzles | links
 builds_on: reasoning-puzzles-1
 ---
+
+## Why it matters
+
+In this lesson: Light switches, Sock drawer, River crossing, Heavier ball, Truth in numbers, Age puzzle and Solving puzzles.
 
 ## The basic idea
 

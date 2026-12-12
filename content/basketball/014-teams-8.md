@@ -1,10 +1,14 @@
 ---
 id: teams-8
-title: Olimpia Milano, Virtus Bologna and 6 more
+title: Olimpia Milano, Virtus Bologna and Bayern Munich Basketball
 unit: teams
 visuals: cmap:Olimpia Milano ; Virtus Bologna ; Bayern Munich Basketball ; ALBA Berlin ; Baskonia ; Valencia Basket ; Monaco Basket ; Paris Basketball | map:Monaco ; Italy | links
 builds_on: teams-7
 ---
+
+## Why it matters
+
+In this lesson: Olimpia Milano, Virtus Bologna, Bayern Munich Basketball, ALBA Berlin, Baskonia, Valencia Basket, Monaco Basket and Paris Basketball.
 
 ## The basic idea
 

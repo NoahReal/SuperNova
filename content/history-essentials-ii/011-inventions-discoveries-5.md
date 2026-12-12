@@ -1,10 +1,14 @@
 ---
 id: inventions-discoveries-5
-title: Nuclear fission, Computer (electronic) and 5 more
+title: Nuclear fission, Computer (electronic) and Transistor
 unit: inventions-discoveries
 visuals: cmap:Nuclear fission ; Computer (electronic) ; Transistor ; DNA structure ; Polio vaccine ; Laser ; Pacemaker | links
 builds_on: inventions-discoveries-4
 ---
+
+## Why it matters
+
+In this lesson: Nuclear fission, Computer (electronic), Transistor, DNA structure, Polio vaccine, Laser and Pacemaker.
 
 ## The basic idea
 

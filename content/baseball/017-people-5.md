@@ -1,10 +1,14 @@
 ---
 id: people-5
-title: William Contreras, Jackson Chourio and 6 more
+title: William Contreras, Jackson Chourio and Christian Yelich
 unit: people
 visuals: cmap:William Contreras ; Jackson Chourio ; Christian Yelich ; George Springer ; Bo Bichette ; Ernie Clement ; Josh Naylor ; Tyler O'Neill | links
 builds_on: people-4
 ---
+
+## Why it matters
+
+In this lesson: William Contreras, Jackson Chourio, Christian Yelich, George Springer, Bo Bichette, Ernie Clement, Josh Naylor and Tyler O'Neill.
 
 ## The basic idea
 

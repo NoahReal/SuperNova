@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Strict liability, Defamation and 6 more
+title: Strict liability, Defamation and Nuisance
 unit: extra-depth-ii
 visuals: cmap:Strict liability ; Defamation ; Nuisance ; Trespass ; Property ; Easement ; Lease ; Trust | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Strict liability, Defamation, Nuisance, Trespass, Property, Easement, Lease and Trust.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: math-numbers-everyday-lo-3
-title: Pi (π) (core), Circle formulas and 6 more
+title: Pi (π) (core), Circle formulas and Basic geometry areas
 unit: math-numbers-everyday-lo
 visuals: cmap:Pi (π) (core) ; Circle formulas ; Basic geometry areas ; Scientific notation ; Metric prefixes ; Temperature benchmarks ; Quick Celsius ↔ Fahrenheit ; Binary and data units | links
 builds_on: math-numbers-everyday-lo-2
 ---
+
+## Why it matters
+
+In this lesson: Pi (π) (core), Circle formulas, Basic geometry areas, Scientific notation, Metric prefixes, Temperature benchmarks, Quick Celsius ↔ Fahrenheit and Binary and data units.
 
 ## The basic idea
 

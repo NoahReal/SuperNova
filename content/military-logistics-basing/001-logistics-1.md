@@ -1,11 +1,13 @@
 ---
 id: logistics-1
-title: Tooth-to-tail, Supply lines and 3 more
+title: Tooth-to-tail, Supply lines and Railheads and ports
 unit: logistics
 visuals: cmap:Tooth-to-tail ; Supply lines ; Railheads and ports ; Strategic airlift ; Ammunition consumption | links
 ---
 
 ## Why it matters
+
+In this lesson: Tooth-to-tail, Supply lines, Railheads and ports, Strategic airlift and Ammunition consumption.
 
 Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
 

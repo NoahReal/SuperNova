@@ -1,10 +1,14 @@
 ---
 id: reading-the-rocks-2
-title: Geologic time scale, Age of Earth and 5 more
+title: Geologic time scale, Age of Earth and Fossilization
 unit: reading-the-rocks
 visuals: cmap:Geologic time scale ; Age of Earth ; Fossilization ; Lagerstatten ; Mass extinction ; Permian extinction ; Cretaceous extinction | links
 builds_on: reading-the-rocks-1
 ---
+
+## Why it matters
+
+In this lesson: Geologic time scale, Age of Earth, Fossilization, Lagerstatten, Mass extinction, Permian extinction and Cretaceous extinction.
 
 ## The basic idea
 

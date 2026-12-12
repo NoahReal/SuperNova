@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-aviation-1
-title: Lift, Stall and 5 more
+title: Lift, Stall and Hub-and-spoke
 unit: deep-dive-more-aviation
 visuals: cmap:Lift ; Stall ; Hub-and-spoke ; Point-to-point ; Load factor ; Yield management ; Fuel costs | links
 ---
 
 ## Why it matters
+
+In this lesson: Lift, Stall, Hub-and-spoke, Point-to-point, Load factor, Yield management and Fuel costs.
 
 How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
 

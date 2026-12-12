@@ -1,12 +1,14 @@
 ---
 id: core-ideas-iii-3
-title: Job costing, Process costing and 5 more
+title: Job costing, Process costing and CVP
 unit: core-ideas-iii
 visuals: cmap:Job costing ; Process costing ; CVP ; Budgets ; Variances ; Responsibility accounting ; Relevant costs | links
 builds_on: core-ideas-iii-2
 ---
 
 ## Why it matters
+
+In this lesson: Job costing, Process costing, CVP, Budgets, Variances, Responsibility accounting and Relevant costs.
 
 It suits custom work. It suits mass production.
 

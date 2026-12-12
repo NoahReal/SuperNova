@@ -1,10 +1,14 @@
 ---
 id: finance-2
-title: Bonds (fixed income), Mutual funds and ETFs and 6 more
+title: Bonds (fixed income), Mutual funds and ETFs and Index funds
 unit: finance
 visuals: cmap:Bonds (fixed income) ; Mutual funds and ETFs ; Index funds ; Derivatives ; IPO ; Stock exchanges ; Market capitalisation ; P/E ratio | links
 builds_on: finance-1
 ---
+
+## Why it matters
+
+In this lesson: Bonds (fixed income), Mutual funds and ETFs, Index funds, Derivatives, IPO, Stock exchanges, Market capitalisation and P/E ratio.
 
 ## The basic idea
 

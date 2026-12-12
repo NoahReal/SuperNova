@@ -7,6 +7,8 @@ visuals: cmap:Brazil system ; Brazilian Congress ; Brazil vote | map:Brazil | li
 
 ## Why it matters
 
+In this lesson: Brazil system, Brazilian Congress and Brazil vote.
+
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 
 ## The basic idea

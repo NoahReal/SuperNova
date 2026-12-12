@@ -1,11 +1,13 @@
 ---
 id: verbs-grammar-1
-title: Être and avoir, Passé composé with être and 3 more
+title: Être and avoir, Passé composé with être and Tu vs vous
 unit: verbs-grammar
 visuals: cmap:Être and avoir ; Passé composé with être ; Tu vs vous ; Gender of nouns ; Subjunctive | links
 ---
 
 ## Why it matters
+
+In this lesson: Être and avoir, Passé composé with être, Tu vs vous, Gender of nouns and Subjunctive.
 
 Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
 

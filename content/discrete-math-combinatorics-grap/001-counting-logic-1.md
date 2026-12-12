@@ -1,11 +1,13 @@
 ---
 id: counting-logic-1
-title: Multiplication principle, Permutations and 4 more
+title: Multiplication principle, Permutations and Combinations
 unit: counting-logic
 visuals: cmap:Multiplication principle ; Permutations ; Combinations ; Pigeonhole principle ; Inclusion-exclusion ; Binomial theorem | links
 ---
 
 ## Why it matters
+
+In this lesson: Multiplication principle, Permutations, Combinations, Pigeonhole principle, Inclusion-exclusion and Binomial theorem.
 
 Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
 

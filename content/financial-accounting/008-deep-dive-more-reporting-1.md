@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-reporting-1
-title: IFRS vs ASPE, Revenue recognition and 4 more
+title: IFRS vs ASPE, Revenue recognition and Accrual accounting
 unit: deep-dive-more-reporting
 visuals: cmap:IFRS vs ASPE ; Revenue recognition ; Accrual accounting ; FIFO vs LIFO ; Straight-line depreciation ; Current ratio | links
 ---
 
 ## Why it matters
+
+In this lesson: IFRS vs ASPE, Revenue recognition, Accrual accounting, FIFO vs LIFO, Straight-line depreciation and Current ratio.
 
 How the statements are built and read.
 

@@ -1,10 +1,14 @@
 ---
 id: world-records-2
-title: Deepest point, Largest lake and 6 more
+title: Deepest point, Largest lake and Highest waterfall
 unit: world-records
 visuals: cmap:Deepest point ; Largest lake ; Highest waterfall ; Largest island ; Highest tides ; Largest animal ever ; Tallest animal ; Fastest land animal | map:Venezuela | links
 builds_on: world-records-1
 ---
+
+## Why it matters
+
+In this lesson: Deepest point, Largest lake, Highest waterfall, Largest island, Highest tides, Largest animal ever, Tallest animal and Fastest land animal.
 
 ## The basic idea
 

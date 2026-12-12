@@ -1,10 +1,14 @@
 ---
 id: comedy-shows-3
-title: Friends, Frasier and 5 more
+title: Friends, Frasier and Trailer Park Boys
 unit: comedy-shows
 visuals: cmap:Friends ; Frasier ; Trailer Park Boys ; Corner Gas ; Letterkenny ; Kim's Convenience ; Schitt's Creek | links
 builds_on: comedy-shows-2
 ---
+
+## Why it matters
+
+In this lesson: Friends, Frasier, Trailer Park Boys, Corner Gas, Letterkenny, Kim's Convenience and Schitt's Creek.
 
 ## The basic idea
 

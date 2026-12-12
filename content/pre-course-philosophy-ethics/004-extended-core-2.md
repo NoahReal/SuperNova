@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Justified true belief, Empiricism and 6 more
+title: Justified true belief, Empiricism and Rationalism
 unit: extended-core
 visuals: cmap:Justified true belief ; Empiricism ; Rationalism ; Skepticism ; Metaphysics ; Free will ; Determinism ; Mind-body | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Justified true belief, Empiricism, Rationalism, Skepticism, Metaphysics, Free will, Determinism and Mind-body.
 
 Gettier cases challenged it. Locke and Hume defended it.
 

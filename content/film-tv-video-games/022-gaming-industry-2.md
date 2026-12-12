@@ -1,10 +1,14 @@
 ---
 id: gaming-industry-2
-title: Faker, Twitch and streaming and 5 more
+title: Faker, Twitch and streaming and Steam
 unit: gaming-industry
 visuals: cmap:Faker ; Twitch and streaming ; Steam ; Game genres ; Microtransactions and loot boxes ; Game engines ; The 1983 crash | links
 builds_on: gaming-industry-1
 ---
+
+## Why it matters
+
+In this lesson: Faker, Twitch and streaming, Steam, Game genres, Microtransactions and loot boxes, Game engines and The 1983 crash.
 
 ## The basic idea
 

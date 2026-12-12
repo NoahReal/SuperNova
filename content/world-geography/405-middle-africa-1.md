@@ -7,47 +7,23 @@ visuals: flags:cd=Democratic Republic of the Congo;td=Chad;ao=Angola;cf=Central 
 
 ## Why it matters
 
-Middle Africa has 10 countries. This lesson covers the largest 5: Democratic Republic of the Congo, Chad, Angola, Central African Republic and South Sudan. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Middle Africa: 10 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Democratic Republic of the Congo. Capital: Kinshasa. Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth.
+Democratic Republic of the Congo: Capital Kinshasa · 11th largest country · French and Kikongo · Congolese franc · borders Angola, Burundi, the Central African Republic and the Republic of the Congo and more. Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth.
 
-Chad. Capital: N'Djamena. Named after Lake Chad, which has shrunk dramatically.
+Chad: Capital N'Djamena · 20th largest country · Arabic and French · Central African CFA franc · landlocked. Named after Lake Chad, which has shrunk dramatically.
 
-Angola. Capital: Luanda. Major oil producer on the Atlantic coast, a former Portuguese colony.
+Angola: Capital Luanda · 22nd largest country · Portuguese · Angolan kwanza · borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia. Major oil producer on the Atlantic coast, a former Portuguese colony.
 
-Central African Republic. Capital: Bangui. Four horizontal stripes crossed by a red vertical band, with a yellow star.
+Central African Republic: Capital Bangui · 42nd largest country · French and Sango · Central African CFA franc · landlocked.
 
-South Sudan. Capital: Juba. Black, red and green stripes with a blue triangle and gold star.
-
-## How it works
-
-Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
-
-Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
-
-Angola borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia.
-
-Central African Republic is landlocked, with no coastline, and borders Cameroon, Chad, the Democratic Republic of the Congo, the Republic of the Congo, South Sudan and Sudan.
-
-South Sudan is landlocked, with no coastline, and borders the Central African Republic, the Democratic Republic of the Congo, Ethiopia, Kenya, Sudan and Uganda.
-
-## Going deeper
-
-Democratic Republic of the Congo: 2,344,858 km², the 11th largest of the world's 197 countries. Main languages: French, Kikongo, Lingala and Tshiluba. Currency: Congolese franc.
-
-Chad: 1,284,000 km², the 20th largest of the world's 197 countries. Main languages: Arabic and French. Currency: Central African CFA franc.
-
-Angola: 1,246,700 km², the 22nd largest of the world's 197 countries. Main language: Portuguese. Currency: Angolan kwanza.
-
-Central African Republic: 622,984 km², the 42nd largest of the world's 197 countries. Main languages: French and Sango. Currency: Central African CFA franc.
-
-South Sudan: 619,745 km², the 43rd largest of the world's 197 countries. Main language: English. Currency: South Sudanese pound.
+South Sudan: Capital Juba · 43rd largest country · English · South Sudanese pound · landlocked.
 
 ## In context
 
-Biggest to smallest: Democratic Republic of the Congo, Chad, Angola, Central African Republic and South Sudan. Middle Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Democratic Republic of the Congo, Chad, Angola, Central African Republic and South Sudan.
 
 ## Questions
 

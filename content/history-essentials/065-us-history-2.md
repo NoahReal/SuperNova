@@ -1,10 +1,14 @@
 ---
 id: us-history-2
-title: Yorktown, US Constitution written and 5 more
+title: Yorktown, US Constitution written and Louisiana Purchase
 unit: us-history
 visuals: cmap:Yorktown ; US Constitution written ; Louisiana Purchase ; Lewis and Clark Expedition ; Indian Removal and the Trail of Tears ; Mexican-American War ; California Gold Rush | links
 builds_on: us-history-1
 ---
+
+## Why it matters
+
+In this lesson: Yorktown, US Constitution written, Louisiana Purchase, Lewis and Clark Expedition, Indian Removal and the Trail of Tears, Mexican-American War and California Gold Rush.
 
 ## The basic idea
 

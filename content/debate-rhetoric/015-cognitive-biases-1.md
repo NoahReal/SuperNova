@@ -1,11 +1,13 @@
 ---
 id: cognitive-biases-1
-title: Confirmation bias, Anchoring bias and 6 more
+title: Confirmation bias, Anchoring bias and Availability heuristic
 unit: cognitive-biases
 visuals: cmap:Confirmation bias ; Anchoring bias ; Availability heuristic ; Dunning-Kruger effect ; Hindsight bias ; Survivorship bias ; Framing effect ; Halo effect | links
 ---
 
 ## Why it matters
+
+In this lesson: Confirmation bias, Anchoring bias, Availability heuristic, Dunning-Kruger effect, Hindsight bias, Survivorship bias, Framing effect and Halo effect.
 
 How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
 

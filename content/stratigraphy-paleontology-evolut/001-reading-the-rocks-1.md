@@ -1,11 +1,13 @@
 ---
 id: reading-the-rocks-1
-title: Law of superposition, Original horizontality and 5 more
+title: Law of superposition, Original horizontality and Cross-cutting relationships
 unit: reading-the-rocks
 visuals: cmap:Law of superposition ; Original horizontality ; Cross-cutting relationships ; Unconformity ; Index fossil ; Radiometric dating ; Carbon-14 limit | links
 ---
 
 ## Why it matters
+
+In this lesson: Law of superposition, Original horizontality, Cross-cutting relationships, Unconformity, Index fossil, Radiometric dating and Carbon-14 limit.
 
 How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
 

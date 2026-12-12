@@ -1,10 +1,14 @@
 ---
 id: languages-3
-title: Turkish, Latin and 6 more
+title: Turkish, Latin and Mi'kmaw
 unit: languages
 visuals: cmap:Turkish ; Latin ; Mi'kmaw ; Cree ; Inuktitut ; Gaelic (Scottish) ; Esperanto ; Sign languages | map:Canada | links
 builds_on: languages-2
 ---
+
+## Why it matters
+
+In this lesson: Turkish, Latin, Mi'kmaw, Cree, Inuktitut, Gaelic (Scottish), Esperanto and Sign languages.
 
 ## The basic idea
 

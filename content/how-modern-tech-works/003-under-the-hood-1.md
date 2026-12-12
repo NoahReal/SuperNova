@@ -1,11 +1,13 @@
 ---
 id: under-the-hood-1
-title: Internet packet switching, GPS and 3 more
+title: Internet packet switching, GPS and Lithium-ion battery
 unit: under-the-hood
 visuals: cmap:Internet packet switching ; GPS ; Lithium-ion battery ; Touchscreens ; Semiconductors | links
 ---
 
 ## Why it matters
+
+In this lesson: Internet packet switching, GPS, Lithium-ion battery, Touchscreens and Semiconductors.
 
 What actually happens when you tap a screen, send a message or ask an AI.
 

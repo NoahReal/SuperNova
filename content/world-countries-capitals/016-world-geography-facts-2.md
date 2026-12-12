@@ -1,10 +1,14 @@
 ---
 id: world-geography-facts-2
-title: Number of continents, Number of oceans and 6 more
+title: Number of continents, Number of oceans and Highest mountain
 unit: world-geography-facts
 visuals: cmap:Number of continents ; Number of oceans ; Highest mountain ; Second-highest mountain ; Highest peaks by continent (Seven Summit ; Deepest point in the ocean ; Lowest point on land ; Longest river | map:Australia | links
 builds_on: world-geography-facts-1
 ---
+
+## Why it matters
+
+In this lesson: Number of continents, Number of oceans, Highest mountain, Second-highest mountain, Highest peaks by continent (Seven Summit, Deepest point in the ocean, Lowest point on land and Longest river.
 
 ## The basic idea
 

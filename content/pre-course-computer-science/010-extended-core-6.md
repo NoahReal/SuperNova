@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Encryption, Hashing and 8 more
+title: Encryption, Hashing and Security
 unit: extended-core
 visuals: cmap:Encryption ; Hashing ; Security ; Two-factor ; Cloud ; AI ; Algorithms ; Stack | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Encryption, Hashing, Security, Two-factor, Cloud, AI, Algorithms, Stack, Queue and Testing.
 
 It protects privacy. Passwords use it.
 

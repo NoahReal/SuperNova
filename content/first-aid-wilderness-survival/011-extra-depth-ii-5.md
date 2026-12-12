@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Avalanche, River crossing and 4 more
+title: Avalanche, River crossing and Foraging
 unit: extra-depth-ii
 visuals: cmap:Avalanche ; River crossing ; Foraging ; Leave No Trace ; First aid kit ; Trip plan | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Avalanche, River crossing, Foraging, Leave No Trace, First aid kit and Trip plan.
 
 ## The basic idea
 

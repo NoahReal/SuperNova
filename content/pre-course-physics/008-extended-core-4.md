@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Specific heat, Phase change and 6 more
+title: Specific heat, Phase change and Thermodynamics
 unit: extended-core
 visuals: cmap:Specific heat ; Phase change ; Thermodynamics ; Entropy ; Pressure ; Buoyancy ; Fluids ; Electric charge | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Specific heat, Phase change, Thermodynamics, Entropy, Pressure, Buoyancy, Fluids and Electric charge.
 
 Water's is high. Latent heat explains it.
 

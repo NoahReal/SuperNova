@@ -1,10 +1,14 @@
 ---
 id: modern-contemporary-2
-title: Chinese Room, Philosophy of science and 5 more
+title: Chinese Room, Philosophy of science and Paradigm shift
 unit: modern-contemporary
 visuals: cmap:Chinese Room ; Philosophy of science ; Paradigm shift ; Free will debate ; Nietzsche ; Existentialism ; Absurdism | links
 builds_on: modern-contemporary-1
 ---
+
+## Why it matters
+
+In this lesson: Chinese Room, Philosophy of science, Paradigm shift, Free will debate, Nietzsche, Existentialism and Absurdism.
 
 ## The basic idea
 

@@ -7,6 +7,8 @@ visuals: cmap:Pay and motivation ; Team slowdown ; Interview bias | links
 
 ## Why it matters
 
+In this lesson: Pay and motivation, Team slowdown and Interview bias.
+
 Fixing hygiene factors only removes dissatisfaction. Individual accountability cuts free riding.
 
 ## The basic idea

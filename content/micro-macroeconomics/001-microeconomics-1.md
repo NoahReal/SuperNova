@@ -1,11 +1,13 @@
 ---
 id: microeconomics-1
-title: Supply and demand, Elasticity and 6 more
+title: Supply and demand, Elasticity and Consumer surplus
 unit: microeconomics
 visuals: cmap:Supply and demand ; Elasticity ; Consumer surplus ; Marginal cost ; Perfect competition ; Monopoly ; Oligopoly ; Externality | links
 ---
 
 ## Why it matters
+
+In this lesson: Supply and demand, Elasticity, Consumer surplus, Marginal cost, Perfect competition, Monopoly, Oligopoly and Externality.
 
 The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.
 

@@ -1,10 +1,14 @@
 ---
 id: character-emotion-2
-title: Tenacious, Sycophant and 6 more
+title: Tenacious, Sycophant and Nonchalant
 unit: character-emotion
 visuals: cmap:Tenacious ; Sycophant ; Nonchalant ; Pensive ; Jubilant ; Cantankerous ; Affable ; Audacious | links
 builds_on: character-emotion-1
 ---
+
+## Why it matters
+
+In this lesson: Tenacious, Sycophant, Nonchalant, Pensive, Jubilant, Cantankerous, Affable and Audacious.
 
 ## The basic idea
 

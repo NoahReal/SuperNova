@@ -1,10 +1,14 @@
 ---
 id: countries-6
-title: Haiti, Honduras and 12 more
+title: Haiti, Honduras and Hungary
 unit: countries
 visuals: cmap:Haiti ; Honduras ; Hungary ; Iceland ; India ; Indonesia ; Iran ; Iraq | map:Vatican City ; San Marino ; Indonesia ; Honduras ; Jamaica ; Ireland ; Iceland ; Hungary ; Jordan ; Israel ; France ; Japan | links
 builds_on: countries-5
 ---
+
+## Why it matters
+
+In this lesson: Haiti, Honduras, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Israel, Italy, Jamaica, Japan and Jordan.
 
 ## The basic idea
 
@@ -41,52 +45,52 @@ Jordan: Black, white and green stripes with a red triangle and white star.
 ## Questions
 
 Type: short
-Q: Which countrie fits this description: First Black republic, independent from France in 1804.
+Q: Which country fits this description: First Black republic, independent from France in 1804.
 A: Haiti
 Choices: Ireland ; Kosovo
 
 Type: short
-Q: Which countrie fits this description: Blue, white and blue stripes with five blue stars
+Q: Which country fits this description: Blue, white and blue stripes with five blue stars
 A: Honduras
 Choices: Bangladesh ; Nepal
 
 Type: short
-Q: Which countrie fits this description: Landlocked, with Lake Balaton and the Danube through Budapest.
+Q: Which country fits this description: Landlocked, with Lake Balaton and the Danube through Budapest.
 A: Hungary
 Choices: Zimbabwe ; Tuvalu
 
 Type: short
-Q: Which countrie fits this description: Saffron, white and green stripes with a blue wheel (Ashoka Chakra)
+Q: Which country fits this description: Saffron, white and green stripes with a blue wheel (Ashoka Chakra)
 A: India
 Choices: Indonesia ; Switzerland
 
 Type: short
-Q: Which countrie fits this description: World's largest archipelago with over 17,000 islands and the largest Muslim population.
+Q: Which country fits this description: World's largest archipelago with over 17,000 islands and the largest Muslim population.
 A: Indonesia
 Choices: Iraq ; Haiti
 
 Type: short
-Q: Which countrie fits this description: Ancient Mesopotamia between the Tigris and Euphrates, "cradle of civilization."
+Q: Which country fits this description: Ancient Mesopotamia between the Tigris and Euphrates, "cradle of civilization."
 A: Iraq
 Choices: Iran ; China
 
 Type: short
-Q: Which countrie fits this description: "The Emerald Isle", a European tech and pharma hub.
+Q: Which country fits this description: "The Emerald Isle", a European tech and pharma hub.
 A: Ireland
 Choices: Spain ; Niger
 
 Type: short
-Q: Which countrie fits this description: Contains the Dead Sea, the lowest point on land, its capital's status is disputed.
+Q: Which country fits this description: Contains the Dead Sea, the lowest point on land, its capital's status is disputed.
 A: Israel
 Choices: Antigua and Barbuda ; Ireland
 
 Type: short
-Q: Which countrie fits this description: Gold diagonal cross with green and black triangles
+Q: Which country fits this description: Gold diagonal cross with green and black triangles
 A: Jamaica
 Choices: Spain ; Pakistan
 
 Type: short
-Q: Which countrie fits this description: Island nation of four main islands, Tokyo is the world's largest metro area.
+Q: Which country fits this description: Island nation of four main islands, Tokyo is the world's largest metro area.
 A: Japan
 Choices: Antigua and Barbuda ; Togo
 

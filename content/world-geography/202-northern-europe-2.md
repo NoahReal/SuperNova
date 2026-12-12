@@ -7,47 +7,23 @@ visuals: flags:ie=Ireland;lt=Lithuania;lv=Latvia;ee=Estonia;dk=Denmark | map:Ire
 
 ## Why it matters
 
-Northern Europe has 10 countries. This lesson covers the next 5: Ireland, Lithuania, Latvia, Estonia and Denmark. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Northern Europe: 10 countries, the next 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Ireland. Capital: Dublin. "The Emerald Isle"; a European tech and pharma hub.
+Ireland: Capital Dublin · 118th largest country · English and Irish · Euro · borders the United Kingdom. "The Emerald Isle"; a European tech and pharma hub.
 
-Lithuania. Capital: Vilnius. First Soviet republic to declare independence (1990).
+Lithuania: Capital Vilnius · 121st largest country · Lithuanian · Euro · borders Belarus, Latvia, Poland and Russia. First Soviet republic to declare independence (1990).
 
-Latvia. Capital: Riga. Half covered by forest, with a long Baltic coastline.
+Latvia: Capital Riga · 122nd largest country · Latvian · Euro · borders Belarus, Estonia, Lithuania and Russia. Half covered by forest, with a long Baltic coastline.
 
-Estonia. Capital: Tallinn. One of the most digital societies in the world, birthplace of Skype.
+Estonia: Capital Tallinn · 129th largest country · Estonian · Euro · borders Latvia and Russia. One of the most digital societies in the world, birthplace of Skype.
 
-Denmark. Capital: Copenhagen. Its flag, the Dannebrog, is the oldest national flag still in use.
-
-## How it works
-
-Ireland borders the United Kingdom.
-
-Lithuania borders Belarus, Latvia, Poland and Russia.
-
-Latvia borders Belarus, Estonia, Lithuania and Russia.
-
-Estonia borders Latvia and Russia.
-
-Denmark borders Germany.
-
-## Going deeper
-
-Ireland: 70,273 km², the 118th largest of the world's 197 countries. Main languages: English and Irish. Currency: Euro.
-
-Lithuania: 65,300 km², the 121st largest of the world's 197 countries. Main language: Lithuanian. Currency: Euro.
-
-Latvia: 64,559 km², the 122nd largest of the world's 197 countries. Main language: Latvian. Currency: Euro.
-
-Estonia: 45,227 km², the 129th largest of the world's 197 countries. Main language: Estonian. Currency: Euro.
-
-Denmark: 43,094 km², the 130th largest of the world's 197 countries. Main language: Danish. Currency: Danish krone.
+Denmark: Capital Copenhagen · 130th largest country · Danish · Danish krone · borders Germany. Its flag, the Dannebrog, is the oldest national flag still in use.
 
 ## In context
 
-Biggest to smallest: Ireland, Lithuania, Latvia, Estonia and Denmark. Northern Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Ireland, Lithuania, Latvia, Estonia and Denmark.
 
 ## Questions
 

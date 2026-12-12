@@ -1,10 +1,14 @@
 ---
 id: championships-10
-title: Olympic basketball (men) 2024, Olympic basketball (women) 1996 and 14 more
+title: Olympic basketball (men) 2024, Olympic basketball (women) 1996 and Olympic basketball (women) 2000
 unit: championships
 visuals: cmap:Olympic basketball (men) 2024 ; Olympic basketball (women) 1996 ; Olympic basketball (women) 2000 ; Olympic basketball (women) 2004 ; Olympic basketball (women) 2008 ; Olympic basketball (women) 2012 ; Olympic basketball (women) 2016 ; Olympic basketball (women) 2020 | map:France ; Canada ; Spain | links
 builds_on: championships-9
 ---
+
+## Why it matters
+
+In this lesson: Olympic basketball (men) 2024, Olympic basketball (women) 1996, Olympic basketball (women) 2000, Olympic basketball (women) 2004, Olympic basketball (women) 2008, Olympic basketball (women) 2012, Olympic basketball (women) 2016, Olympic basketball (women) 2020, Olympic basketball (women) 2024, FIBA Basketball World Cup (men) 2002, FIBA Basketball World Cup (men) 2006, FIBA Basketball World Cup (men) 2010, FIBA Basketball World Cup (men) 2014, FIBA Basketball World Cup (men) 2019, FIBA Basketball World Cup (men) 2023 and EuroLeague 2000.
 
 ## The basic idea
 

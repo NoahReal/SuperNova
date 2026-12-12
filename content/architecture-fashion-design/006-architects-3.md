@@ -1,10 +1,14 @@
 ---
 id: architects-3
-title: Frank Gehry, Zaha Hadid and 3 more
+title: Frank Gehry, Zaha Hadid and Norman Foster
 unit: architects
 visuals: cmap:Frank Gehry ; Zaha Hadid ; Norman Foster ; Renzo Piano ; Bjarke Ingels | links
 builds_on: architects-2
 ---
+
+## Why it matters
+
+In this lesson: Frank Gehry, Zaha Hadid, Norman Foster, Renzo Piano and Bjarke Ingels.
 
 ## The basic idea
 

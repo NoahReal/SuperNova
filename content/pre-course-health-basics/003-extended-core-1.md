@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Health definition, Balanced diet and 6 more
+title: Health definition, Balanced diet and Macronutrients
 unit: extended-core
 visuals: cmap:Health definition ; Balanced diet ; Macronutrients ; Micronutrients ; Calories ; Fibre ; Hydration ; Sugar | links
 ---
 
 ## Why it matters
+
+In this lesson: Health definition, Balanced diet, Macronutrients, Micronutrients, Calories, Fibre, Hydration and Sugar.
 
 It frames health broadly. It supports energy and prevents disease.
 

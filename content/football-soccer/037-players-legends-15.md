@@ -1,10 +1,14 @@
 ---
 id: players-legends-15
-title: Lionel Scaloni, Luis de la Fuente and 19 more
+title: Lionel Scaloni, Luis de la Fuente and Thomas Tuchel
 unit: players-legends
 visuals: cmap:Lionel Scaloni ; Luis de la Fuente ; Thomas Tuchel ; Mauricio Pochettino ; Jesse Marsch ; Roberto Martínez ; Eddie Howe ; Oliver Glasner | map:Netherlands ; Argentina ; Portugal ; Canada ; Spain | links
 builds_on: players-legends-14
 ---
+
+## Why it matters
+
+In this lesson: Lionel Scaloni, Luis de la Fuente, Thomas Tuchel, Mauricio Pochettino, Jesse Marsch, Roberto Martínez, Eddie Howe, Oliver Glasner, Andoni Iraola, Sarina Wiegman, Emma Hayes, Alex Ferguson, Arsène Wenger, Rinus Michels, Arrigo Sacchi, Bob Paisley, Bill Shankly, Brian Clough, Vicente del Bosque, Marcelo Bielsa and Louis van Gaal.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Galaxy, Big Bang and 6 more
+title: Galaxy, Big Bang and Expansion
 unit: extended-core
 visuals: cmap:Galaxy ; Big Bang ; Expansion ; Black hole ; Asteroids and comets ; Meteor ; Satellites ; Climate change | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Galaxy, Big Bang, Expansion, Black hole, Asteroids and comets, Meteor, Satellites and Climate change.
 
 Our galaxy is the Milky Way. It explains cosmic evolution.
 

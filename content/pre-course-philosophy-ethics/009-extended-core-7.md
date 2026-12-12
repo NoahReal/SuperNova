@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Occam's razor, Thought experiment and 6 more
+title: Occam's razor, Thought experiment and Applied ethics
 unit: extended-core
 visuals: cmap:Occam's razor ; Thought experiment ; Applied ethics ; Consequentialism ; Doctrine of double effect ; Whistleblowing ; Privacy ; AI ethics | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Occam's razor, Thought experiment, Applied ethics, Consequentialism, Doctrine of double effect, Whistleblowing, Privacy and AI ethics.
 
 It guides theory choice. They isolate variables.
 

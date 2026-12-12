@@ -1,10 +1,14 @@
 ---
 id: key-elements-4
-title: Platinum, Gold and 4 more
+title: Platinum, Gold and Mercury
 unit: key-elements
 visuals: cmap:Platinum ; Gold ; Mercury ; Lead ; Uranium ; Plutonium | map:Canada | links
 builds_on: key-elements-3
 ---
+
+## Why it matters
+
+In this lesson: Platinum, Gold, Mercury, Lead, Uranium and Plutonium.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: sacred-texts-3
-title: Guru Granth Sahib, Tao Te Ching and 4 more
+title: Guru Granth Sahib, Tao Te Ching and Analects
 unit: sacred-texts
 visuals: cmap:Guru Granth Sahib ; Tao Te Ching ; Analects ; Avesta ; Kojiki ; Book of Mormon | map:Japan | links
 builds_on: sacred-texts-2
 ---
+
+## Why it matters
+
+In this lesson: Guru Granth Sahib, Tao Te Ching, Analects, Avesta, Kojiki and Book of Mormon.
 
 ## The basic idea
 

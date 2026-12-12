@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Accounting equation, Accrual accounting and 4 more
+title: Accounting equation, Accrual accounting and Matching principle
 unit: core-ideas-ii
 visuals: cmap:Accounting equation ; Accrual accounting ; Matching principle ; Depreciation ; Income statement ; Balance sheet | links
 ---
 
 ## Why it matters
+
+In this lesson: Accounting equation, Accrual accounting, Matching principle, Depreciation, Income statement and Balance sheet.
 
 Every transaction keeps it in balance. It matches performance to the period.
 

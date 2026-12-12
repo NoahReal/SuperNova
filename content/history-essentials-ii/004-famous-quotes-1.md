@@ -1,11 +1,13 @@
 ---
 id: famous-quotes-1
-title: "I think, therefore I am.", "The unexamined life is not… and 5 more
+title: "I think, therefore I am.", "The unexamined life is not… and "Veni, vidi, vici."
 unit: famous-quotes
 visuals: cmap:"I think, therefore I am." ; "The unexamined life is not worth living ; "Veni, vidi, vici." ; "Et tu, Brute?" ; "To be, or not to be." ; "Knowledge is power." ; "Give me liberty, or give me death!" | links
 ---
 
 ## Why it matters
+
+In this lesson: "I think, therefore I am.", "The unexamined life is not worth living, "Veni, vidi, vici.", "Et tu, Brute?", "To be, or not to be.", "Knowledge is power." and "Give me liberty, or give me death!".
 
 The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
 

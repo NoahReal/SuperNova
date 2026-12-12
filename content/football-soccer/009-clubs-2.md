@@ -1,10 +1,14 @@
 ---
 id: clubs-2
-title: Bournemouth, Southampton and 17 more
+title: Bournemouth, Southampton and Ipswich Town
 unit: clubs
 visuals: cmap:Bournemouth ; Southampton ; Ipswich Town ; Burnley ; West Bromwich Albion ; Sheffield United ; Sheffield Wednesday ; Blackburn Rovers | links
 builds_on: clubs-1
 ---
+
+## Why it matters
+
+In this lesson: Bournemouth, Southampton, Ipswich Town, Burnley, West Bromwich Albion, Sheffield United, Sheffield Wednesday, Blackburn Rovers, Middlesbrough, Norwich City, Stoke City, Derby County, Wrexham, Watford, Queens Park Rangers, Coventry City, Portsmouth, Birmingham City and Real Madrid.
 
 ## The basic idea
 

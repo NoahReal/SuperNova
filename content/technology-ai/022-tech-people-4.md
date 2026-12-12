@@ -1,10 +1,14 @@
 ---
 id: tech-people-4
-title: Yann LeCun, Fei-Fei Li and 5 more
+title: Yann LeCun, Fei-Fei Li and Andrew Ng
 unit: tech-people
 visuals: cmap:Yann LeCun ; Fei-Fei Li ; Andrew Ng ; Linus Torvalds ; Satoshi Nakamoto ; Tobias Lütke ; Mike Lazaridis | links
 builds_on: tech-people-3
 ---
+
+## Why it matters
+
+In this lesson: Yann LeCun, Fei-Fei Li, Andrew Ng, Linus Torvalds, Satoshi Nakamoto, Tobias Lütke and Mike Lazaridis.
 
 ## The basic idea
 

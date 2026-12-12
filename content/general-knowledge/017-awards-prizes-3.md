@@ -1,10 +1,14 @@
 ---
 id: awards-prizes-3
-title: Ballon d'Or, Order of Canada and 4 more
+title: Ballon d'Or, Order of Canada and Victoria Cross
 unit: awards-prizes
 visuals: cmap:Ballon d'Or ; Order of Canada ; Victoria Cross ; Time Person of the Year ; Pritzker Prize ; Michelin stars | map:Canada | links
 builds_on: awards-prizes-2
 ---
+
+## Why it matters
+
+In this lesson: Ballon d'Or, Order of Canada, Victoria Cross, Time Person of the Year, Pritzker Prize and Michelin stars.
 
 ## The basic idea
 

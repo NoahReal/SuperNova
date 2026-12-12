@@ -1,10 +1,14 @@
 ---
 id: investors-2
-title: Ray Dalio, Carl Icahn and 4 more
+title: Ray Dalio, Carl Icahn and Cathie Wood
 unit: investors
 visuals: cmap:Ray Dalio ; Carl Icahn ; Cathie Wood ; Michael Burry ; Prem Watsa ; Kevin O'Leary | map:Canada | links
 builds_on: investors-1
 ---
+
+## Why it matters
+
+In this lesson: Ray Dalio, Carl Icahn, Cathie Wood, Michael Burry, Prem Watsa and Kevin O'Leary.
 
 ## The basic idea
 

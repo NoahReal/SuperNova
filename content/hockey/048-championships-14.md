@@ -1,10 +1,14 @@
 ---
 id: championships-14
-title: World Junior Championship (U20)…, World Junior Championship (U20)… and 10 more
+title: World Junior Championship (U20)…, World Junior Championship (U20)… and PWHL Walter Cup 2024
 unit: championships
 visuals: cmap:World Junior Championship (U20) 2024 ; World Junior Championship (U20) 2025 ; PWHL Walter Cup 2024 ; PWHL Walter Cup 2025 ; Memorial Cup (CHL) 2016 ; Memorial Cup (CHL) 2017 ; Memorial Cup (CHL) 2018 ; Memorial Cup (CHL) 2019 | links
 builds_on: championships-13
 ---
+
+## Why it matters
+
+In this lesson: World Junior Championship (U20) 2024, World Junior Championship (U20) 2025, PWHL Walter Cup 2024, PWHL Walter Cup 2025, Memorial Cup (CHL) 2016, Memorial Cup (CHL) 2017, Memorial Cup (CHL) 2018, Memorial Cup (CHL) 2019, Memorial Cup (CHL) 2022, Memorial Cup (CHL) 2023, Memorial Cup (CHL) 2024 and Memorial Cup (CHL) 2025.
 
 ## The basic idea
 

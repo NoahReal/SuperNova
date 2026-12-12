@@ -1,10 +1,14 @@
 ---
 id: deep-dive-tariffs-deals-2
-title: GATT, NAFTA to CUSMA and 5 more
+title: GATT, NAFTA to CUSMA and Economic coercion
 unit: deep-dive-tariffs-deals
 visuals: cmap:GATT ; NAFTA to CUSMA ; Economic coercion ; Embargo vs sanction ; Asset freezes ; Sanctions evasion ; Frozen reserves | map:Russia | links
 builds_on: deep-dive-tariffs-deals-1
 ---
+
+## Why it matters
+
+In this lesson: GATT, NAFTA to CUSMA, Economic coercion, Embargo vs sanction, Asset freezes, Sanctions evasion and Frozen reserves.
 
 ## The basic idea
 

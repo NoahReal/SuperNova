@@ -1,10 +1,14 @@
 ---
 id: atmosphere-weather-2
-title: Fronts, Hurricane formation and 3 more
+title: Fronts, Hurricane formation and El Nino
 unit: atmosphere-weather
 visuals: cmap:Fronts ; Hurricane formation ; El Nino ; Adiabatic cooling ; Ozone layer | links
 builds_on: atmosphere-weather-1
 ---
+
+## Why it matters
+
+In this lesson: Fronts, Hurricane formation, El Nino, Adiabatic cooling and Ozone layer.
 
 ## The basic idea
 

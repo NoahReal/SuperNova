@@ -1,10 +1,14 @@
 ---
 id: canada-pms-2
-title: Arthur Meighen, William Lyon Mackenzie King and 6 more
+title: Arthur Meighen, William Lyon Mackenzie King and R. B. Bennett
 unit: canada-pms
 visuals: cmap:Arthur Meighen ; William Lyon Mackenzie King ; R. B. Bennett ; Louis St. Laurent ; John Diefenbaker ; Lester B. Pearson ; Pierre Elliott Trudeau ; Joe Clark | map:Canada | links
 builds_on: canada-pms-1
 ---
+
+## Why it matters
+
+In this lesson: Arthur Meighen, William Lyon Mackenzie King, R. B. Bennett, Louis St. Laurent, John Diefenbaker, Lester B. Pearson, Pierre Elliott Trudeau and Joe Clark.
 
 ## The basic idea
 

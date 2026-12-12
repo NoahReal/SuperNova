@@ -1,10 +1,14 @@
 ---
 id: people-3
-title: Max Scherzer, Corbin Carroll and 6 more
+title: Max Scherzer, Corbin Carroll and Gunnar Henderson
 unit: people
 visuals: cmap:Max Scherzer ; Corbin Carroll ; Gunnar Henderson ; Elly De La Cruz ; Julio Rodríguez ; Ronald Acuña Jr. ; Fernando Tatís Jr. ; Manny Machado | links
 builds_on: people-2
 ---
+
+## Why it matters
+
+In this lesson: Max Scherzer, Corbin Carroll, Gunnar Henderson, Elly De La Cruz, Julio Rodríguez, Ronald Acuña Jr., Fernando Tatís Jr. and Manny Machado.
 
 ## The basic idea
 

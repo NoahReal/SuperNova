@@ -1,10 +1,14 @@
 ---
 id: rules-2
-title: Throw-in, Goal kick and 5 more
+title: Throw-in, Goal kick and Corner kick
 unit: rules
 visuals: cmap:Throw-in ; Goal kick ; Corner kick ; Drop ball ; Offside rule ; No offside from ; Direct free kick | links
 builds_on: rules-1
 ---
+
+## Why it matters
+
+In this lesson: Throw-in, Goal kick, Corner kick, Drop ball, Offside rule, No offside from and Direct free kick.
 
 ## The basic idea
 

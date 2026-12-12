@@ -1,10 +1,14 @@
 ---
 id: units-measures-2
-title: Pound vs kilogram, Litre vs gallon and 4 more
+title: Pound vs kilogram, Litre vs gallon and Light-year
 unit: units-measures
 visuals: cmap:Pound vs kilogram ; Litre vs gallon ; Light-year ; Nautical mile and knot ; Byte ; Metrication in Canada | map:Canada | links
 builds_on: units-measures-1
 ---
+
+## Why it matters
+
+In this lesson: Pound vs kilogram, Litre vs gallon, Light-year, Nautical mile and knot, Byte and Metrication in Canada.
 
 ## The basic idea
 

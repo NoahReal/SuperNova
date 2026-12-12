@@ -1,10 +1,14 @@
 ---
 id: calculus-2
-title: Exponential growth, Partial derivatives and 6 more
+title: Exponential growth, Partial derivatives and Gradient descent
 unit: calculus
 visuals: cmap:Exponential growth ; Partial derivatives ; Gradient descent ; Derivative as slope ; Derivative notation ; Power rule ; Product rule ; Quotient rule | links
 builds_on: calculus-1
 ---
+
+## Why it matters
+
+In this lesson: Exponential growth, Partial derivatives, Gradient descent, Derivative as slope, Derivative notation, Power rule, Product rule and Quotient rule.
 
 ## The basic idea
 

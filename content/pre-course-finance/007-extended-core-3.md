@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Sharpe ratio, CAPM and 5 more
+title: Sharpe ratio, CAPM and WACC
 unit: extended-core
 visuals: cmap:Sharpe ratio ; CAPM ; WACC ; Capital structure ; Leverage ; Dividends ; Share buyback | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Sharpe ratio, CAPM, WACC, Capital structure, Leverage, Dividends and Share buyback.
 
 It compares risk-adjusted performance. It prices equity risk.
 

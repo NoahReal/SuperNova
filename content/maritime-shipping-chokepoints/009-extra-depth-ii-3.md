@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Slow steaming, Shipping share and 6 more
+title: Slow steaming, Shipping share and Freight rates
 unit: extra-depth-ii
 visuals: cmap:Slow steaming ; Shipping share ; Freight rates ; Alliances ; Maersk ; Port congestion ; Transshipment ; Singapore | map:Singapore | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Slow steaming, Shipping share, Freight rates, Alliances, Maersk, Port congestion, Transshipment and Singapore.
 
 ## The basic idea
 

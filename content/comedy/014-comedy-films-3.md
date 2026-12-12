@@ -1,10 +1,14 @@
 ---
 id: comedy-films-3
-title: Borat, Superbad and 3 more
+title: Borat, Superbad and The Hangover
 unit: comedy-films
 visuals: cmap:Borat ; Superbad ; The Hangover ; Bridesmaids ; Barbie | links
 builds_on: comedy-films-2
 ---
+
+## Why it matters
+
+In this lesson: Borat, Superbad, The Hangover, Bridesmaids and Barbie.
 
 ## The basic idea
 

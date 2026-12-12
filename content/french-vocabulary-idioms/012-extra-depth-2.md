@@ -1,10 +1,14 @@
 ---
 id: extra-depth-2
-title: Comment allez-vous, Excusez-moi and 5 more
+title: Comment allez-vous, Excusez-moi and Je ne comprends pas
 unit: extra-depth
 visuals: cmap:Comment allez-vous ; Excusez-moi ; Je ne comprends pas ; Parlez-vous anglais ; Ou est ; Combien ; L'addition | links
 builds_on: extra-depth-1
 ---
+
+## Why it matters
+
+In this lesson: Comment allez-vous, Excusez-moi, Je ne comprends pas, Parlez-vous anglais, Ou est, Combien and L'addition.
 
 ## The basic idea
 

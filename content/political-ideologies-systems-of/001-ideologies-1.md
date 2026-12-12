@@ -1,11 +1,13 @@
 ---
 id: ideologies-1
-title: Left and right, Liberalism and 4 more
+title: Left and right, Liberalism and Conservatism (deep dive)
 unit: ideologies
 visuals: cmap:Left and right ; Liberalism ; Conservatism (deep dive) ; Socialism (deep dive) ; Communism (deep dive) ; Social democracy (deep dive) | links
 ---
 
 ## Why it matters
+
+In this lesson: Left and right, Liberalism, Conservatism (deep dive), Socialism (deep dive), Communism (deep dive) and Social democracy (deep dive).
 
 The ideas that organize politics and the structures that distribute power, side by side.
 

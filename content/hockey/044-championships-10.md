@@ -1,10 +1,14 @@
 ---
 id: championships-10
-title: Hart Trophy (NHL MVP) 2023-24, Hart Trophy (NHL MVP) 2024-25 and 9 more
+title: Hart Trophy (NHL MVP) 2023-24, Hart Trophy (NHL MVP) 2024-25 and Hart Trophy (NHL MVP) 2025-26
 unit: championships
 visuals: cmap:Hart Trophy (NHL MVP) 2023-24 ; Hart Trophy (NHL MVP) 2024-25 ; Hart Trophy (NHL MVP) 2025-26 ; Olympic hockey (men) 1980 ; Olympic hockey (men) 1984 ; Olympic hockey (men) 1988 ; Olympic hockey (men) 1992 ; Olympic hockey (men) 1994 | map:Sweden | links
 builds_on: championships-9
 ---
+
+## Why it matters
+
+In this lesson: Hart Trophy (NHL MVP) 2023-24, Hart Trophy (NHL MVP) 2024-25, Hart Trophy (NHL MVP) 2025-26, Olympic hockey (men) 1980, Olympic hockey (men) 1984, Olympic hockey (men) 1988, Olympic hockey (men) 1992, Olympic hockey (men) 1994, Olympic hockey (men) 1998, Olympic hockey (men) 2002 and Olympic hockey (men) 2006.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: world-landmarks-4
-title: Golden Gate Bridge, Empire State Building and 5 more
+title: Golden Gate Bridge, Empire State Building and Christ the Redeemer
 unit: world-landmarks
 visuals: cmap:Golden Gate Bridge ; Empire State Building ; Christ the Redeemer ; Sydney Opera House ; Burj Khalifa ; CN Tower ; Parliament Hill | links
 builds_on: world-landmarks-3
 ---
+
+## Why it matters
+
+In this lesson: Golden Gate Bridge, Empire State Building, Christ the Redeemer, Sydney Opera House, Burj Khalifa, CN Tower and Parliament Hill.
 
 ## The basic idea
 

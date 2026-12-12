@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Mount Everest, Mediterranean and 6 more
+title: Mount Everest, Mediterranean and Suez Canal
 unit: extended-core
 visuals: cmap:Mount Everest ; Mediterranean ; Suez Canal ; Panama Canal ; Strait ; Peninsula ; Archipelago ; Delta | map:Indonesia ; Panama ; Japan | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Mount Everest, Mediterranean, Suez Canal, Panama Canal, Strait, Peninsula, Archipelago and Delta.
 
 It stands about 8,849 metres. It was the centre of ancient trade.
 

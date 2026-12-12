@@ -1,10 +1,14 @@
 ---
 id: logical-fallacies-4
-title: Genetic fallacy, No true Scotsman and 6 more
+title: Genetic fallacy, No true Scotsman and Moving the goalposts
 unit: logical-fallacies
 visuals: cmap:Genetic fallacy ; No true Scotsman ; Moving the goalposts ; Loaded question ; Shifting the burden of proof ; Argument to moderation (middle ground) ; Sunk cost fallacy ; Gambler's fallacy | links
 builds_on: logical-fallacies-3
 ---
+
+## Why it matters
+
+In this lesson: Genetic fallacy, No true Scotsman, Moving the goalposts, Loaded question, Shifting the burden of proof, Argument to moderation (middle ground), Sunk cost fallacy and Gambler's fallacy.
 
 ## The basic idea
 

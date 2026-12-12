@@ -1,11 +1,13 @@
 ---
 id: events-1
-title: Invention of writing, Great Pyramid of Giza built and 6 more
+title: Invention of writing, Great Pyramid of Giza built and Code of Hammurabi
 unit: events
 visuals: cmap:Invention of writing ; Great Pyramid of Giza built ; Code of Hammurabi ; First recorded Olympic Games ; Traditional founding of Rome ; Athenian democracy founded ; Battles of Marathon, Thermopylae and Sal ; Conquests of Alexander the Great | links
 ---
 
 ## Why it matters
+
+In this lesson: Invention of writing, Great Pyramid of Giza built, Code of Hammurabi, First recorded Olympic Games, Traditional founding of Rome, Athenian democracy founded, Battles of Marathon, Thermopylae and Sal and Conquests of Alexander the Great.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

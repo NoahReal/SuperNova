@@ -1,10 +1,14 @@
 ---
 id: debate-formats-and-terms-5
-title: Counterplan, Topicality and 6 more
+title: Counterplan, Topicality and Kritik
 unit: debate-formats-and-terms
 visuals: cmap:Counterplan ; Topicality ; Kritik ; Spreading ; Dropped argument ; Extension ; Concession ; Steelmanning | links
 builds_on: debate-formats-and-terms-4
 ---
+
+## Why it matters
+
+In this lesson: Counterplan, Topicality, Kritik, Spreading, Dropped argument, Extension, Concession and Steelmanning.
 
 ## The basic idea
 

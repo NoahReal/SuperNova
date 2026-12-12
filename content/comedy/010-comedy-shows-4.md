@@ -1,10 +1,14 @@
 ---
 id: comedy-shows-4
-title: The Office (UK / US), Curb Your Enthusiasm and 5 more
+title: The Office (UK / US), Curb Your Enthusiasm and Arrested Development
 unit: comedy-shows
 visuals: cmap:The Office (UK / US) ; Curb Your Enthusiasm ; Arrested Development ; It's Always Sunny in Philadelphia ; 30 Rock ; Parks and Recreation ; Brooklyn Nine-Nine | links
 builds_on: comedy-shows-3
 ---
+
+## Why it matters
+
+In this lesson: The Office (UK / US), Curb Your Enthusiasm, Arrested Development, It's Always Sunny in Philadelphia, 30 Rock, Parks and Recreation and Brooklyn Nine-Nine.
 
 ## The basic idea
 

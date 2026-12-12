@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Sun safety, First aid basics and 6 more
+title: Sun safety, First aid basics and CPR
 unit: extended-core
 visuals: cmap:Sun safety ; First aid basics ; CPR ; Choking ; Burns ; Nutrition labels ; Protein ; Vitamin D | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Sun safety, First aid basics, CPR, Choking, Burns, Nutrition labels, Protein and Vitamin D.
 
 UV damage accumulates. Safety protects rescuers.
 

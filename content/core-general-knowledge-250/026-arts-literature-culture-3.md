@@ -1,10 +1,14 @@
 ---
 id: arts-literature-culture-3
-title: Project scope & deadlines, Basic sewing & mending and 6 more
+title: Project scope & deadlines, Basic sewing & mending and Laundry care basics
 unit: arts-literature-culture
 visuals: cmap:Project scope & deadlines ; Basic sewing & mending ; Laundry care basics ; Knife safety in the kitchen ; Seasoning & balancing food ; Basic cooking methods ; Grocery unit pricing ; Seasonal eating | links
 builds_on: arts-literature-culture-2
 ---
+
+## Why it matters
+
+In this lesson: Project scope & deadlines, Basic sewing & mending, Laundry care basics, Knife safety in the kitchen, Seasoning & balancing food, Basic cooking methods, Grocery unit pricing and Seasonal eating.
 
 ## The basic idea
 

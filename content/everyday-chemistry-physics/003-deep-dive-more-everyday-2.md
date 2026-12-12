@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-everyday-2
-title: Refrigerator, Bleach and 4 more
+title: Refrigerator, Bleach and Why salt melts ice
 unit: deep-dive-more-everyday
 visuals: cmap:Refrigerator ; Bleach ; Why salt melts ice ; Diffusion ; Buoyancy ; Friction | links
 builds_on: deep-dive-more-everyday-1
 ---
+
+## Why it matters
+
+In this lesson: Refrigerator, Bleach, Why salt melts ice, Diffusion, Buoyancy and Friction.
 
 ## The basic idea
 

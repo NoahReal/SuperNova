@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Array vs linked list, Hash tables and 4 more
+title: Array vs linked list, Hash tables and Recursion
 unit: core-ideas-ii
 visuals: cmap:Array vs linked list ; Hash tables ; Recursion ; Git ; HTTP ; Databases | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Array vs linked list, Hash tables, Recursion, Git, HTTP and Databases.
 
 The choice of data structure changes performance. Dictionaries and sets rely on them.
 

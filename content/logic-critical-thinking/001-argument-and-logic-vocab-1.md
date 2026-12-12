@@ -1,11 +1,13 @@
 ---
 id: argument-and-logic-vocab-1
-title: Argument, Premise and 6 more
+title: Argument, Premise and Conclusion
 unit: argument-and-logic-vocab
 visuals: cmap:Argument ; Premise ; Conclusion ; Deductive argument ; Inductive argument ; Abductive reasoning ; Valid argument ; Sound argument | links
 ---
 
 ## Why it matters
+
+In this lesson: Argument, Premise, Conclusion, Deductive argument, Inductive argument, Abductive reasoning, Valid argument and Sound argument.
 
 The toolkit for thinking clearly: argument structure, formal logic, the razors that cut away weak explanations, and how to judge scientific evidence.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Periodic table, Radioactivity and 5 more
+title: Periodic table, Radioactivity and Computer
 unit: extra-depth
 visuals: cmap:Periodic table ; Radioactivity ; Computer ; Turing ; Internet ; Transistor ; Steam | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Periodic table, Radioactivity, Computer, Turing, Internet, Transistor and Steam.
 
 ## The basic idea
 

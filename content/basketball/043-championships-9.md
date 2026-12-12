@@ -1,10 +1,14 @@
 ---
 id: championships-9
-title: WNBA Finals 2019, WNBA Finals 2020 and 14 more
+title: WNBA Finals 2019, WNBA Finals 2020 and WNBA Finals 2021
 unit: championships
 visuals: cmap:WNBA Finals 2019 ; WNBA Finals 2020 ; WNBA Finals 2021 ; WNBA Finals 2022 ; WNBA Finals 2023 ; WNBA Finals 2024 ; WNBA Finals 2025 ; WNBA Finals 2026 | map:Jordan | links
 builds_on: championships-8
 ---
+
+## Why it matters
+
+In this lesson: WNBA Finals 2019, WNBA Finals 2020, WNBA Finals 2021, WNBA Finals 2022, WNBA Finals 2023, WNBA Finals 2024, WNBA Finals 2025, WNBA Finals 2026, Olympic basketball (men) 1992, Olympic basketball (men) 1996, Olympic basketball (men) 2000, Olympic basketball (men) 2004, Olympic basketball (men) 2008, Olympic basketball (men) 2012, Olympic basketball (men) 2016 and Olympic basketball (men) 2020.
 
 ## The basic idea
 

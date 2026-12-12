@@ -1,10 +1,14 @@
 ---
 id: players-legends-4
-title: Paolo Banchero, Franz Wagner and 10 more
+title: Paolo Banchero, Franz Wagner and Cade Cunningham
 unit: players-legends
 visuals: cmap:Paolo Banchero ; Franz Wagner ; Cade Cunningham ; Evan Mobley ; Darius Garland ; Tyrese Maxey ; Scottie Barnes ; LaMelo Ball | map:Germany | links
 builds_on: players-legends-3
 ---
+
+## Why it matters
+
+In this lesson: Paolo Banchero, Franz Wagner, Cade Cunningham, Evan Mobley, Darius Garland, Tyrese Maxey, Scottie Barnes, LaMelo Ball, Alperen Şengün, Jalen Green, Amen Thompson and Lauri Markkanen.
 
 ## The basic idea
 

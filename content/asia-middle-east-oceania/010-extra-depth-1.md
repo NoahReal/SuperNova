@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Japan capital, South Korea capital and 6 more
+title: Japan capital, South Korea capital and India capital
 unit: extra-depth
 visuals: cmap:Japan capital ; South Korea capital ; India capital ; Pakistan capital ; Indonesia capital ; Thailand ; Vietnam ; Philippines | map:South Korea ; Philippines ; Indonesia ; Thailand ; Pakistan ; Vietnam ; Japan ; India | links
 ---
 
 ## Why it matters
+
+In this lesson: Japan capital, South Korea capital, India capital, Pakistan capital, Indonesia capital, Thailand, Vietnam and Philippines.
 
 Regions, economies, chokepoints and cultures of Asia and the Pacific.
 

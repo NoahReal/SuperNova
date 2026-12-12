@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Cell theory, Prokaryote vs eukaryote and 4 more
+title: Cell theory, Prokaryote vs eukaryote and Mitochondria
 unit: core-ideas-ii
 visuals: cmap:Cell theory ; Prokaryote vs eukaryote ; Mitochondria ; DNA vs RNA ; Central dogma ; Transcription vs translation | links
 ---
 
 ## Why it matters
+
+In this lesson: Cell theory, Prokaryote vs eukaryote, Mitochondria, DNA vs RNA, Central dogma and Transcription vs translation.
 
 It is the foundation of modern biology and medicine. It underlies how antibiotics and cell processes are classified.
 

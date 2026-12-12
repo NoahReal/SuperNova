@@ -1,10 +1,14 @@
 ---
 id: deep-dive-french-in-use-2
-title: Il faut, Depuis and 5 more
+title: Il faut, Depuis and Y and en
 unit: deep-dive-french-in-use
 visuals: cmap:Il faut ; Depuis ; Y and en ; Partitive articles ; Reflexive verbs ; Adjective placement ; Elision | links
 builds_on: deep-dive-french-in-use-1
 ---
+
+## Why it matters
+
+In this lesson: Il faut, Depuis, Y and en, Partitive articles, Reflexive verbs, Adjective placement and Elision.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: championships-9
-title: World Series (MLB) 1991, World Series (MLB) 1992 and 9 more
+title: World Series (MLB) 1991, World Series (MLB) 1992 and World Series (MLB) 1993
 unit: championships
 visuals: cmap:World Series (MLB) 1991 ; World Series (MLB) 1992 ; World Series (MLB) 1993 ; World Series (MLB) 1994 ; World Series (MLB) 1995 ; World Series (MLB) 1996 ; World Series (MLB) 1997 ; World Series (MLB) 1998 | links
 builds_on: championships-8
 ---
+
+## Why it matters
+
+In this lesson: World Series (MLB) 1991, World Series (MLB) 1992, World Series (MLB) 1993, World Series (MLB) 1994, World Series (MLB) 1995, World Series (MLB) 1996, World Series (MLB) 1997, World Series (MLB) 1998, World Series (MLB) 1999, World Series (MLB) 2000 and World Series (MLB) 2001.
 
 ## The basic idea
 

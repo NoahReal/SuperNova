@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Cell membrane, Mitochondria and 3 more
+title: Cell membrane, Mitochondria and DNA replication
 unit: extra-practice
 visuals: cmap:Cell membrane ; Mitochondria ; DNA replication ; Transcription ; Natural selection | links
 ---
 
 ## Why it matters
+
+In this lesson: Cell membrane, Mitochondria, DNA replication, Transcription and Natural selection.
 
 Cell function. Metabolism.
 

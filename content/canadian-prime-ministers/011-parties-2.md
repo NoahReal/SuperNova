@@ -1,10 +1,14 @@
 ---
 id: parties-2
-title: Robert Borden: party, Arthur Meighen: party and 5 more
+title: Robert Borden: party, Arthur Meighen: party and William Lyon Mackenzie King: party
 unit: parties
 visuals: cmap:Robert Borden: party ; Arthur Meighen: party ; William Lyon Mackenzie King: party ; R. B. Bennett: party ; Louis St. Laurent: party ; John Diefenbaker: party ; Lester B. Pearson: party | links
 builds_on: parties-1
 ---
+
+## Why it matters
+
+In this lesson: Robert Borden: party, Arthur Meighen: party, William Lyon Mackenzie King: party, R. B. Bennett: party, Louis St. Laurent: party, John Diefenbaker: party and Lester B. Pearson: party.
 
 ## The basic idea
 

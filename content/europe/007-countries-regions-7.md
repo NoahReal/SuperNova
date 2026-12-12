@@ -1,10 +1,14 @@
 ---
 id: countries-regions-7
-title: Armenia, Azerbaijan and 6 more
+title: Armenia, Azerbaijan and England
 unit: countries-regions
 visuals: cmap:Armenia ; Azerbaijan ; England ; Scotland ; Wales ; Northern Ireland ; Catalonia ; Bavaria | map:Azerbaijan ; Ireland ; Germany ; Armenia | links
 builds_on: countries-regions-6
 ---
+
+## Why it matters
+
+In this lesson: Armenia, Azerbaijan, England, Scotland, Wales, Northern Ireland, Catalonia and Bavaria.
 
 ## The basic idea
 

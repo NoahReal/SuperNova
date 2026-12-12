@@ -1,10 +1,14 @@
 ---
 id: deep-dive-symbols-money-3
-title: Metro systems, Cable cars as transit and 3 more
+title: Metro systems, Cable cars as transit and Bike share
 unit: deep-dive-symbols-money
 visuals: cmap:Metro systems ; Cable cars as transit ; Bike share ; Airport codes ; High-speed rail Japan | map:Japan ; China | links
 builds_on: deep-dive-symbols-money-2
 ---
+
+## Why it matters
+
+In this lesson: Metro systems, Cable cars as transit, Bike share, Airport codes and High-speed rail Japan.
 
 ## The basic idea
 

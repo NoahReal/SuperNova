@@ -1,11 +1,13 @@
 ---
 id: kitchen-home-nature-1
-title: Why salt melts ice, Rust and 3 more
+title: Why salt melts ice, Rust and Boiling and altitude
 unit: kitchen-home-nature
 visuals: cmap:Why salt melts ice ; Rust ; Boiling and altitude ; Microwaves ; Why the sky is blue | links
 ---
 
 ## Why it matters
+
+In this lesson: Why salt melts ice, Rust, Boiling and altitude, Microwaves and Why the sky is blue.
 
 How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
 

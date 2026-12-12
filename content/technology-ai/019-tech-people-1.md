@@ -1,11 +1,13 @@
 ---
 id: tech-people-1
-title: Charles Babbage, Ada Lovelace and 6 more
+title: Charles Babbage, Ada Lovelace and Alan Turing
 unit: tech-people
 visuals: cmap:Charles Babbage ; Ada Lovelace ; Alan Turing ; John von Neumann ; Grace Hopper ; Claude Shannon ; Tim Berners-Lee ; Vint Cerf and Bob Kahn | links
 ---
 
 ## Why it matters
+
+In this lesson: Charles Babbage, Ada Lovelace, Alan Turing, John von Neumann, Grace Hopper, Claude Shannon, Tim Berners-Lee and Vint Cerf and Bob Kahn.
 
 How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
 

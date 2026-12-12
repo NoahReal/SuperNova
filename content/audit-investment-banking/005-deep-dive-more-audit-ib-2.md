@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-audit-ib-2
-title: IPO process, M&A advisory and 5 more
+title: IPO process, M&A advisory and Valuation multiples
 unit: deep-dive-more-audit-ib
 visuals: cmap:IPO process ; M&A advisory ; Valuation multiples ; Discounted cash flow ; Leveraged buyout ; Syndicated loan ; Bookrunner | links
 builds_on: deep-dive-more-audit-ib-1
 ---
+
+## Why it matters
+
+In this lesson: IPO process, M&A advisory, Valuation multiples, Discounted cash flow, Leveraged buyout, Syndicated loan and Bookrunner.
 
 ## The basic idea
 

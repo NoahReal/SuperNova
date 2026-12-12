@@ -1,11 +1,13 @@
 ---
 id: ecosystems-populations-1
-title: Ecosystem (deep dive), Trophic levels and 4 more
+title: Ecosystem (deep dive), Trophic levels and Ten percent rule
 unit: ecosystems-populations
 visuals: cmap:Ecosystem (deep dive) ; Trophic levels ; Ten percent rule ; Keystone species (deep dive) ; Trophic cascade ; Niche | links
 ---
 
 ## Why it matters
+
+In this lesson: Ecosystem (deep dive), Trophic levels, Ten percent rule, Keystone species (deep dive), Trophic cascade and Niche.
 
 How living things interact with each other and their environment, and how humans change the balance.
 

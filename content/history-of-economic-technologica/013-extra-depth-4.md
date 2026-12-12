@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: AI, Creative destruction and 2 more
+title: AI, Creative destruction and Luddites
 unit: extra-depth
 visuals: cmap:AI ; Creative destruction ; Luddites ; Productivity | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: AI, Creative destruction, Luddites and Productivity.
 
 ## The basic idea
 

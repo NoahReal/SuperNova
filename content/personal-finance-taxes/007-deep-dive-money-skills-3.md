@@ -1,10 +1,14 @@
 ---
 id: deep-dive-money-skills-3
-title: Inflation and cash, Risk tolerance and 5 more
+title: Inflation and cash, Risk tolerance and Asset allocation
 unit: deep-dive-money-skills
 visuals: cmap:Inflation and cash ; Risk tolerance ; Asset allocation ; Expense ratio ; Sequence of returns ; Scams ; Wills and estates | links
 builds_on: deep-dive-money-skills-2
 ---
+
+## Why it matters
+
+In this lesson: Inflation and cash, Risk tolerance, Asset allocation, Expense ratio, Sequence of returns, Scams and Wills and estates.
 
 ## The basic idea
 

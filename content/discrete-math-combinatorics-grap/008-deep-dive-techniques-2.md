@@ -1,10 +1,14 @@
 ---
 id: deep-dive-techniques-2
-title: Degree, Euler path and 2 more
+title: Degree, Euler path and Tree
 unit: deep-dive-techniques
 visuals: cmap:Degree ; Euler path ; Tree ; Shortest path | links
 builds_on: deep-dive-techniques-1
 ---
+
+## Why it matters
+
+In this lesson: Degree, Euler path, Tree and Shortest path.
 
 ## The basic idea
 

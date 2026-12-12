@@ -7,35 +7,19 @@ visuals: flags:vc=Saint Vincent and the Grenadines;gd=Grenada;kn=Saint Kitts and
 
 ## Why it matters
 
-Caribbean has 13 countries. This lesson covers the next 3: Saint Vincent and the Grenadines, Grenada and Saint Kitts and Nevis. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Caribbean: 13 countries, the next 3 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Saint Vincent and the Grenadines. Capital: Kingstown. Blue, gold and green stripes with three green diamonds.
+Saint Vincent and the Grenadines: Capital Kingstown · 186th largest country · English · Eastern Caribbean dollar · island nation.
 
-Grenada. Capital: St. George's. Red border with yellow and green triangles and a nutmeg.
+Grenada: Capital St. George's · 187th largest country · English · Eastern Caribbean dollar · island nation.
 
-Saint Kitts and Nevis. Capital: Basseterre. Green and red triangles divided by a black band with two white stars.
-
-## How it works
-
-Saint Vincent and the Grenadines shares no land border with any country; it is surrounded by sea.
-
-Grenada shares no land border with any country; it is surrounded by sea.
-
-Saint Kitts and Nevis shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Saint Vincent and the Grenadines: 389 km², the 186th largest of the world's 197 countries. Main language: English. Currency: Eastern Caribbean dollar.
-
-Grenada: 344 km², the 187th largest of the world's 197 countries. Main language: English. Currency: Eastern Caribbean dollar.
-
-Saint Kitts and Nevis: 261 km², the 190th largest of the world's 197 countries. Main language: English. Currency: Eastern Caribbean dollar.
+Saint Kitts and Nevis: Capital Basseterre · 190th largest country · English · Eastern Caribbean dollar · island nation.
 
 ## In context
 
-Biggest to smallest: Saint Vincent and the Grenadines, Grenada and Saint Kitts and Nevis. Caribbean is part of the Americas; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Saint Vincent and the Grenadines, Grenada and Saint Kitts and Nevis.
 
 ## Questions
 

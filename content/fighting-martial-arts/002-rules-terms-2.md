@@ -1,10 +1,14 @@
 ---
 id: rules-terms-2
-title: 10-point must system, Draw and 4 more
+title: 10-point must system, Draw and Undisputed champion
 unit: rules-terms
 visuals: cmap:10-point must system ; Draw ; Undisputed champion ; Pound-for-pound ; Southpaw ; Ground and pound | links
 builds_on: rules-terms-1
 ---
+
+## Why it matters
+
+In this lesson: 10-point must system, Draw, Undisputed champion, Pound-for-pound, Southpaw and Ground and pound.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-valuation-3
-title: Weighted cost of debt, Enterprise value and 4 more
+title: Weighted cost of debt, Enterprise value and Sensitivity analysis
 unit: deep-dive-more-valuation
 visuals: cmap:Weighted cost of debt ; Enterprise value ; Sensitivity analysis ; Hurdle rate ; Convertible bonds ; Mergers valuation | links
 builds_on: deep-dive-more-valuation-2
 ---
+
+## Why it matters
+
+In this lesson: Weighted cost of debt, Enterprise value, Sensitivity analysis, Hurdle rate, Convertible bonds and Mergers valuation.
 
 ## The basic idea
 

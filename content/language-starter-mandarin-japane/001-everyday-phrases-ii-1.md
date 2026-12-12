@@ -1,11 +1,13 @@
 ---
 id: everyday-phrases-ii-1
-title: Mandarin hello, Mandarin thanks and 6 more
+title: Mandarin hello, Mandarin thanks and Mandarin goodbye
 unit: everyday-phrases-ii
 visuals: cmap:Mandarin hello ; Mandarin thanks ; Mandarin goodbye ; Mandarin sorry ; Mandarin yes and no ; Mandarin tones ; Mandarin ma ; Pinyin | links
 ---
 
 ## Why it matters
+
+In this lesson: Mandarin hello, Mandarin thanks, Mandarin goodbye, Mandarin sorry, Mandarin yes and no, Mandarin tones, Mandarin ma and Pinyin.
 
 How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
 

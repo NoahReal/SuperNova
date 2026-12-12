@@ -1,12 +1,14 @@
 ---
 id: extra-practice-3
-title: Operating leverage, Direct vs indirect cost and 5 more
+title: Operating leverage, Direct vs indirect cost and Overhead allocation
 unit: extra-practice
 visuals: cmap:Operating leverage ; Direct vs indirect cost ; Overhead allocation ; Job vs process costing ; Activity-based costing ; Budget purpose ; Static vs flexible budget | links
 builds_on: extra-practice-2
 ---
 
 ## Why it matters
+
+In this lesson: Operating leverage, Direct vs indirect cost, Overhead allocation, Job vs process costing, Activity-based costing, Budget purpose and Static vs flexible budget.
 
 It explains why risk differs between cost structures. Costing accuracy depends on how overhead is allocated.
 

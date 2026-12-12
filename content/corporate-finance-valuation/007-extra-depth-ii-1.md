@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: NPV, IRR and 6 more
+title: NPV, IRR and Payback
 unit: extra-depth-ii
 visuals: cmap:NPV ; IRR ; Payback ; WACC ; CAPM ; Beta ; Cost of debt ; Tax shield | links
 ---
 
 ## Why it matters
+
+In this lesson: NPV, IRR, Payback, WACC, CAPM, Beta, Cost of debt and Tax shield.
 
 How firms decide what to invest in and what companies are worth.
 

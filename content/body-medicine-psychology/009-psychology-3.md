@@ -1,10 +1,14 @@
 ---
 id: psychology-3
-title: Stanford Prison Experiment, Bystander effect and 6 more
+title: Stanford Prison Experiment, Bystander effect and Fundamental attribution error
 unit: psychology
 visuals: cmap:Stanford Prison Experiment ; Bystander effect ; Fundamental attribution error ; Confirmation bias ; Anchoring ; Availability heuristic ; Loss aversion ; Dunning-Kruger effect | links
 builds_on: psychology-2
 ---
+
+## Why it matters
+
+In this lesson: Stanford Prison Experiment, Bystander effect, Fundamental attribution error, Confirmation bias, Anchoring, Availability heuristic, Loss aversion and Dunning-Kruger effect.
 
 ## The basic idea
 

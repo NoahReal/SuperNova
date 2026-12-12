@@ -1,10 +1,14 @@
 ---
 id: teams-3
-title: Indiana Pacers, Phoenix Suns and 6 more
+title: Indiana Pacers, Phoenix Suns and Los Angeles Clippers
 unit: teams
 visuals: cmap:Indiana Pacers ; Phoenix Suns ; Los Angeles Clippers ; Portland Trail Blazers ; Utah Jazz ; Sacramento Kings ; Minnesota Timberwolves ; Memphis Grizzlies | links
 builds_on: teams-2
 ---
+
+## Why it matters
+
+In this lesson: Indiana Pacers, Phoenix Suns, Los Angeles Clippers, Portland Trail Blazers, Utah Jazz, Sacramento Kings, Minnesota Timberwolves and Memphis Grizzlies.
 
 ## The basic idea
 

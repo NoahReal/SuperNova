@@ -1,10 +1,14 @@
 ---
 id: geography-earth-science-4
-title: G7 vs. G20, North American countries and 4 more
+title: G7 vs. G20, North American countries and European Union vs. Europe
 unit: geography-earth-science
 visuals: cmap:G7 vs. G20 ; North American countries ; European Union vs. Europe ; Bering Strait ; Suez and Panama Canals ; Elevation & air pressure | map:United States ; Russia ; Panama ; Mexico ; Canada | links
 builds_on: geography-earth-science-3
 ---
+
+## Why it matters
+
+In this lesson: G7 vs. G20, North American countries, European Union vs. Europe, Bering Strait, Suez and Panama Canals and Elevation & air pressure.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Coulomb, Electric field and 6 more
+title: Coulomb, Electric field and Current
 unit: extended-core
 visuals: cmap:Coulomb ; Electric field ; Current ; Voltage ; Resistance ; Power ; Series circuit ; Parallel circuit | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Coulomb, Electric field, Current, Voltage, Resistance, Power, Series circuit and Parallel circuit.
 
 It resembles gravity. It shows influence at distance.
 

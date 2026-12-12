@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Earth layers, Rock cycle and 5 more
+title: Earth layers, Rock cycle and Seasons
 unit: tier-1-foundations
 visuals: cmap:Earth layers ; Rock cycle ; Seasons ; Moon phases ; Solar system ; Water cycle ; Atmosphere | links
 ---
 
 ## Why it matters
+
+In this lesson: Earth layers, Rock cycle, Seasons, Moon phases, Solar system, Water cycle and Atmosphere.
 
 Basis of geology. Core geology.
 

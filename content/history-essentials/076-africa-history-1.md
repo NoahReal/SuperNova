@@ -1,11 +1,13 @@
 ---
 id: africa-history-1
-title: Homo sapiens emerges, Ancient Egypt and 6 more
+title: Homo sapiens emerges, Ancient Egypt and Kingdom of Kush (Nubia)
 unit: africa-history
 visuals: cmap:Homo sapiens emerges ; Ancient Egypt ; Kingdom of Kush (Nubia) ; Carthage ; Aksum ; Bantu migrations ; Arab conquest of North Africa ; Ghana Empire | map:Mauritania ; Ethiopia ; Tunisia ; Morocco ; Eritrea ; Sudan ; Ghana ; Egypt ; Mali | links
 ---
 
 ## Why it matters
+
+In this lesson: Homo sapiens emerges, Ancient Egypt, Kingdom of Kush (Nubia), Carthage, Aksum, Bantu migrations, Arab conquest of North Africa and Ghana Empire.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

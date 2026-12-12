@@ -1,11 +1,13 @@
 ---
 id: federalism-and-provinces-1
-title: Provinces and territories, Premier and 5 more
+title: Provinces and territories, Premier and Lieutenant governor
 unit: federalism-and-provinces
 visuals: cmap:Provinces and territories ; Premier ; Lieutenant governor ; Unicameral legislatures ; Territorial governments ; Consensus government ; Equalization | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Provinces and territories, Premier, Lieutenant governor, Unicameral legislatures, Territorial governments, Consensus government and Equalization.
 
 How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
 

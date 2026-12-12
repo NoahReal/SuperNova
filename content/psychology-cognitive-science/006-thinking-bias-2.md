@@ -1,10 +1,14 @@
 ---
 id: thinking-bias-2
-title: System 1 and System 2, Cognitive dissonance and 4 more
+title: System 1 and System 2, Cognitive dissonance and Hindsight bias
 unit: thinking-bias
 visuals: cmap:System 1 and System 2 ; Cognitive dissonance ; Hindsight bias ; Framing effect ; System 1 and 2 ; Sunk cost fallacy | links
 builds_on: thinking-bias-1
 ---
+
+## Why it matters
+
+In this lesson: System 1 and System 2, Cognitive dissonance, Hindsight bias, Framing effect, System 1 and 2 and Sunk cost fallacy.
 
 ## The basic idea
 

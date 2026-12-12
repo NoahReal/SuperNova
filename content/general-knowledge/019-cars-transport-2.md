@@ -1,10 +1,14 @@
 ---
 id: cars-transport-2
-title: Rolls-Royce and Bentley, BYD and 5 more
+title: Rolls-Royce and Bentley, BYD and Internal combustion engine
 unit: cars-transport
 visuals: cmap:Rolls-Royce and Bentley ; BYD ; Internal combustion engine ; Hybrid vs EV ; Wright brothers ; Silver Dart ; Boeing 747 | map:Canada | links
 builds_on: cars-transport-1
 ---
+
+## Why it matters
+
+In this lesson: Rolls-Royce and Bentley, BYD, Internal combustion engine, Hybrid vs EV, Wright brothers, Silver Dart and Boeing 747.
 
 ## The basic idea
 

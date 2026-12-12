@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Permian, Triassic and 5 more
+title: Permian, Triassic and Jurassic
 unit: extra-depth-ii
 visuals: cmap:Permian ; Triassic ; Jurassic ; Cretaceous ; Chicxulub ; Cenozoic ; Quaternary | map:Mexico | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Permian, Triassic, Jurassic, Cretaceous, Chicxulub, Cenozoic and Quaternary.
 
 ## The basic idea
 

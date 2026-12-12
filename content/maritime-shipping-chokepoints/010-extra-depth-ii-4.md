@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Shanghai, Rotterdam and 6 more
+title: Shanghai, Rotterdam and Halifax
 unit: extra-depth-ii
 visuals: cmap:Shanghai ; Rotterdam ; Halifax ; Prince Rupert ; Ice ; Seafarers ; Crew change ; Flag convenience | map:Netherlands ; Panama ; China | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Shanghai, Rotterdam, Halifax, Prince Rupert, Ice, Seafarers, Crew change and Flag convenience.
 
 ## The basic idea
 

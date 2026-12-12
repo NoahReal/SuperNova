@@ -1,10 +1,14 @@
 ---
 id: artists-5
-title: Vincent van Gogh, Paul Gauguin and 6 more
+title: Vincent van Gogh, Paul Gauguin and Georges Seurat
 unit: artists
 visuals: cmap:Vincent van Gogh ; Paul Gauguin ; Georges Seurat ; Edvard Munch ; Gustav Klimt ; Henri Matisse ; Pablo Picasso ; Wassily Kandinsky | links
 builds_on: artists-4
 ---
+
+## Why it matters
+
+In this lesson: Vincent van Gogh, Paul Gauguin, Georges Seurat, Edvard Munch, Gustav Klimt, Henri Matisse, Pablo Picasso and Wassily Kandinsky.
 
 ## The basic idea
 

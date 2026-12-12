@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-2
-title: Liberty Bell, Liberty Bell: what it is and 36 more
+title: Liberty Bell, Liberty Bell: what it is and Independence Hall
 unit: famous-monuments
 visuals: cmap:Liberty Bell ; Liberty Bell: what it is ; Independence Hall ; Independence Hall: what it is ; Gateway Arch ; Gateway Arch: what it is ; Diamond Head ; Diamond Head: what it is | map:United States ; Mexico ; Canada | links
 builds_on: famous-monuments-1
 ---
+
+## Why it matters
+
+In this lesson: Liberty Bell, Liberty Bell: what it is, Independence Hall, Independence Hall: what it is, Gateway Arch, Gateway Arch: what it is, Diamond Head, Diamond Head: what it is, USS Arizona Memorial, USS Arizona Memorial: what it is, St. Louis Cathedral, St. Louis Cathedral: what it is, CN Tower, CN Tower: what it is, Notre-Dame Basilica, Notre-Dame Basilica: what it is, Olympic Stadium, Olympic Stadium: what it is, Peace Tower, Peace Tower: what it is, Rideau Canal, Rideau Canal: what it is, Château Frontenac, Château Frontenac: what it is, Citadel Hill, Citadel Hill: what it is, Province House, Province House: what it is, Stanley Park, Stanley Park: what it is, Calgary Tower, Calgary Tower: what it is, Metropolitan Cathedral, Metropolitan Cathedral: what it is, Angel of Independence, Angel of Independence: what it is, Teotihuacan and Teotihuacan: what it is.
 
 ## The basic idea
 

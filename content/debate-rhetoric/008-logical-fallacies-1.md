@@ -1,11 +1,13 @@
 ---
 id: logical-fallacies-1
-title: Ad hominem, Straw man and 6 more
+title: Ad hominem, Straw man and Red herring
 unit: logical-fallacies
 visuals: cmap:Ad hominem ; Straw man ; Red herring ; Slippery slope ; Appeal to authority ; Bandwagon (appeal to popularity) ; Appeal to tradition ; Appeal to novelty | links
 ---
 
 ## Why it matters
+
+In this lesson: Ad hominem, Straw man, Red herring, Slippery slope, Appeal to authority, Bandwagon (appeal to popularity), Appeal to tradition and Appeal to novelty.
 
 How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
 

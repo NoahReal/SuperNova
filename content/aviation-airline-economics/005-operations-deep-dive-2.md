@@ -1,10 +1,14 @@
 ---
 id: operations-deep-dive-2
-title: Fleet commonality, Leasing and 2 more
+title: Fleet commonality, Leasing and Airline alliances
 unit: operations-deep-dive
 visuals: cmap:Fleet commonality ; Leasing ; Airline alliances ; Pilot shortage economics | links
 builds_on: operations-deep-dive-1
 ---
+
+## Why it matters
+
+In this lesson: Fleet commonality, Leasing, Airline alliances and Pilot shortage economics.
 
 ## The basic idea
 

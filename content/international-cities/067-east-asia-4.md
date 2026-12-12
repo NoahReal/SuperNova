@@ -1,10 +1,14 @@
 ---
 id: east-asia-4
-title: Seoul, Busan and 2 more
+title: Seoul, Busan and Incheon
 unit: east-asia
 visuals: cmap:Seoul ; Busan ; Incheon ; Jeju City | map:South Korea | links
 builds_on: east-asia-3
 ---
+
+## Why it matters
+
+In this lesson: Seoul, Busan, Incheon and Jeju City.
 
 ## The basic idea
 

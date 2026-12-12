@@ -1,11 +1,13 @@
 ---
 id: fixes-checks-1
-title: Oil changes, Tire pressure and 6 more
+title: Oil changes, Tire pressure and Tire tread
 unit: fixes-checks
 visuals: cmap:Oil changes ; Tire pressure ; Tire tread ; Brake warning signs ; Car battery ; Check engine light ; Winter driving ; Circuit breaker | links
 ---
 
 ## Why it matters
+
+In this lesson: Oil changes, Tire pressure, Tire tread, Brake warning signs, Car battery, Check engine light, Winter driving and Circuit breaker.
 
 The basic fixes and checks that save money and prevent breakdowns.
 

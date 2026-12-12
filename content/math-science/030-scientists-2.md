@@ -1,10 +1,14 @@
 ---
 id: scientists-2
-title: Isaac Newton, Antonie van Leeuwenhoek and 6 more
+title: Isaac Newton, Antonie van Leeuwenhoek and Carl Linnaeus
 unit: scientists
 visuals: cmap:Isaac Newton ; Antonie van Leeuwenhoek ; Carl Linnaeus ; Antoine Lavoisier ; Edward Jenner ; John Dalton ; Michael Faraday ; Charles Darwin | links
 builds_on: scientists-1
 ---
+
+## Why it matters
+
+In this lesson: Isaac Newton, Antonie van Leeuwenhoek, Carl Linnaeus, Antoine Lavoisier, Edward Jenner, John Dalton, Michael Faraday and Charles Darwin.
 
 ## The basic idea
 

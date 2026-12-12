@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Utilitarianism, Deontology and 5 more
+title: Utilitarianism, Deontology and Virtue ethics
 unit: tier-2-core-mechanics
 visuals: cmap:Utilitarianism ; Deontology ; Virtue ethics ; Categorical imperative ; Free will vs determinism ; Mind-body problem ; Social contract | links
 ---
 
 ## Why it matters
+
+In this lesson: Utilitarianism, Deontology, Virtue ethics, Categorical imperative, Free will vs determinism, Mind-body problem and Social contract.
 
 Contrasts with duty-based ethics. Kant is the standard example.
 

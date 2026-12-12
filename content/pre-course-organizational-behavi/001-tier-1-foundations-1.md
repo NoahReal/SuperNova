@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: What OB studies, Personality traits and 3 more
+title: What OB studies, Personality traits and Attribution
 unit: tier-1-foundations
 visuals: cmap:What OB studies ; Personality traits ; Attribution ; Motivation ; Group vs team | links
 ---
 
 ## Why it matters
+
+In this lesson: What OB studies, Personality traits, Attribution, Motivation and Group vs team.
 
 Frames every module. Used in selection and performance topics.
 

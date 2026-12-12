@@ -1,10 +1,14 @@
 ---
 id: politics-economies-lands-3
-title: Russia Europe, Danube (deep dive) and 6 more
+title: Russia Europe, Danube (deep dive) and Scandinavian geography
 unit: politics-economies-lands
 visuals: cmap:Russia Europe ; Danube (deep dive) ; Scandinavian geography ; Italy's north-south gap ; European languages ; Catalonia (deep dive) ; Venice and flooding ; Greece debt crisis | map:Germany ; Denmark ; Russia ; Norway ; Greece ; Italy | links
 builds_on: politics-economies-lands-2
 ---
+
+## Why it matters
+
+In this lesson: Russia Europe, Danube (deep dive), Scandinavian geography, Italy's north-south gap, European languages, Catalonia (deep dive), Venice and flooding and Greece debt crisis.
 
 ## The basic idea
 

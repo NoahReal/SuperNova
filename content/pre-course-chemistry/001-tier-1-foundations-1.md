@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Atom structure, Periodic trends and 3 more
+title: Atom structure, Periodic trends and Ionic vs covalent
 unit: tier-1-foundations
 visuals: cmap:Atom structure ; Periodic trends ; Ionic vs covalent ; Mole ; States of matter | links
 ---
 
 ## Why it matters
+
+In this lesson: Atom structure, Periodic trends, Ionic vs covalent, Mole and States of matter.
 
 Periodic table logic. Predicting reactivity.
 

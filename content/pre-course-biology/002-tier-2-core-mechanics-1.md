@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Mitosis vs meiosis, Enzymes and 4 more
+title: Mitosis vs meiosis, Enzymes and Natural selection
 unit: tier-2-core-mechanics
 visuals: cmap:Mitosis vs meiosis ; Enzymes ; Natural selection ; Genotype vs phenotype ; Membrane transport ; Punnett squares | links
 ---
 
 ## Why it matters
+
+In this lesson: Mitosis vs meiosis, Enzymes, Natural selection, Genotype vs phenotype, Membrane transport and Punnett squares.
 
 Genetics and inheritance. Metabolic pathways.
 

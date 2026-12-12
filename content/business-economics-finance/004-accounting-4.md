@@ -1,10 +1,14 @@
 ---
 id: accounting-4
-title: ROE / ROA, EBITDA and 6 more
+title: ROE / ROA, EBITDA and Managerial accounting
 unit: accounting
 visuals: cmap:ROE / ROA ; EBITDA ; Managerial accounting ; Cost behaviour ; Contribution margin ; Break-even point ; CVP analysis ; Job-order vs process costing | links
 builds_on: accounting-3
 ---
+
+## Why it matters
+
+In this lesson: ROE / ROA, EBITDA, Managerial accounting, Cost behaviour, Contribution margin, Break-even point, CVP analysis and Job-order vs process costing.
 
 ## The basic idea
 

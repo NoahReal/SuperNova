@@ -1,11 +1,13 @@
 ---
 id: deep-dive-key-ideas-1
-title: Light-year, Stellar life and 6 more
+title: Light-year, Stellar life and Main sequence
 unit: deep-dive-key-ideas
 visuals: cmap:Light-year ; Stellar life ; Main sequence ; Redshift ; Big Bang ; Dark matter ; Exoplanets ; Seasons | links
 ---
 
 ## Why it matters
+
+In this lesson: Light-year, Stellar life, Main sequence, Redshift, Big Bang, Dark matter, Exoplanets and Seasons.
 
 From the Sun and stars to black holes and the fate of the universe.
 

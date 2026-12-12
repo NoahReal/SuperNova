@@ -1,10 +1,14 @@
 ---
 id: championships-6
-title: NBA MVP (regular season) 1999-00, NBA MVP (regular season) 2000-01 and 14 more
+title: NBA MVP (regular season) 1999-00, NBA MVP (regular season) 2000-01 and NBA MVP (regular season) 2001-02
 unit: championships
 visuals: cmap:NBA MVP (regular season) 1999-00 ; NBA MVP (regular season) 2000-01 ; NBA MVP (regular season) 2001-02 ; NBA MVP (regular season) 2002-03 ; NBA MVP (regular season) 2003-04 ; NBA MVP (regular season) 2004-05 ; NBA MVP (regular season) 2005-06 ; NBA MVP (regular season) 2006-07 | map:Canada | links
 builds_on: championships-5
 ---
+
+## Why it matters
+
+In this lesson: NBA MVP (regular season) 1999-00, NBA MVP (regular season) 2000-01, NBA MVP (regular season) 2001-02, NBA MVP (regular season) 2002-03, NBA MVP (regular season) 2003-04, NBA MVP (regular season) 2004-05, NBA MVP (regular season) 2005-06, NBA MVP (regular season) 2006-07, NBA MVP (regular season) 2007-08, NBA MVP (regular season) 2008-09, NBA MVP (regular season) 2009-10, NBA MVP (regular season) 2010-11, NBA MVP (regular season) 2011-12, NBA MVP (regular season) 2012-13, NBA MVP (regular season) 2013-14 and NBA MVP (regular season) 2014-15.
 
 ## The basic idea
 

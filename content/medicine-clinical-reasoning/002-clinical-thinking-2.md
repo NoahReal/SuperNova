@@ -1,10 +1,14 @@
 ---
 id: clinical-thinking-2
-title: Randomized evidence, Number needed to treat and 5 more
+title: Randomized evidence, Number needed to treat and Antibiotic stewardship
 unit: clinical-thinking
 visuals: cmap:Randomized evidence ; Number needed to treat ; Antibiotic stewardship ; Diagnostic imaging ; Blood pressure ; Pain assessment ; Informed consent | links
 builds_on: clinical-thinking-1
 ---
+
+## Why it matters
+
+In this lesson: Randomized evidence, Number needed to treat, Antibiotic stewardship, Diagnostic imaging, Blood pressure, Pain assessment and Informed consent.
 
 ## The basic idea
 

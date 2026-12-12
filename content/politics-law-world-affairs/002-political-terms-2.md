@@ -1,10 +1,14 @@
 ---
 id: political-terms-2
-title: Soft vs hard power, Geopolitics and 6 more
+title: Soft vs hard power, Geopolitics and Sanctions
 unit: political-terms
 visuals: cmap:Soft vs hard power ; Geopolitics ; Sanctions ; Diplomatic immunity ; Separation of powers ; Civil liberties ; Propaganda ; Authoritarianism | links
 builds_on: political-terms-1
 ---
+
+## Why it matters
+
+In this lesson: Soft vs hard power, Geopolitics, Sanctions, Diplomatic immunity, Separation of powers, Civil liberties, Propaganda and Authoritarianism.
 
 ## The basic idea
 

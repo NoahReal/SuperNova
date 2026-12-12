@@ -1,11 +1,13 @@
 ---
 id: order-and-years-1
-title: John A. Macdonald, Alexander Mackenzie and 6 more
+title: John A. Macdonald, Alexander Mackenzie and John Abbott
 unit: order-and-years
 visuals: cmap:John A. Macdonald ; Alexander Mackenzie ; John Abbott ; John Thompson ; Mackenzie Bowell ; Charles Tupper ; Wilfrid Laurier ; Robert Borden | links
 ---
 
 ## Why it matters
+
+In this lesson: John A. Macdonald, Alexander Mackenzie, John Abbott, John Thompson, Mackenzie Bowell, Charles Tupper, Wilfrid Laurier and Robert Borden.
 
 All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.
 

@@ -1,11 +1,13 @@
 ---
 id: housing-and-mortgages-1
-title: Mortgage basics, Amortization and 4 more
+title: Mortgage basics, Amortization and Mortgage term
 unit: housing-and-mortgages
 visuals: cmap:Mortgage basics ; Amortization ; Mortgage term ; Down payment ; Mortgage insurance ; Stress test | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Mortgage basics, Amortization, Mortgage term, Down payment, Mortgage insurance and Stress test.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

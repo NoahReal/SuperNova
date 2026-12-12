@@ -1,10 +1,14 @@
 ---
 id: motivation-emotion-devel-3
-title: Hedonic adaptation, Attachment theory and 3 more
+title: Hedonic adaptation, Attachment theory and Piaget stages
 unit: motivation-emotion-devel
 visuals: cmap:Hedonic adaptation ; Attachment theory ; Piaget stages ; Zone of proximal development ; Emotion regulation | links
 builds_on: motivation-emotion-devel-2
 ---
+
+## Why it matters
+
+In this lesson: Hedonic adaptation, Attachment theory, Piaget stages, Zone of proximal development and Emotion regulation.
 
 ## The basic idea
 

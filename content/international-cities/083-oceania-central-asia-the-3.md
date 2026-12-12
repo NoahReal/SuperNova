@@ -1,10 +1,14 @@
 ---
 id: oceania-central-asia-the-3
-title: Cairns, Alice Springs and 2 more
+title: Cairns, Alice Springs and Auckland
 unit: oceania-central-asia-the
 visuals: cmap:Cairns ; Alice Springs ; Auckland ; Wellington | map:New Zealand ; Australia | links
 builds_on: oceania-central-asia-the-2
 ---
+
+## Why it matters
+
+In this lesson: Cairns, Alice Springs, Auckland and Wellington.
 
 ## The basic idea
 

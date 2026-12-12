@@ -1,10 +1,14 @@
 ---
 id: players-legends-5
-title: Jason Robertson, Kyle Connor and 7 more
+title: Jason Robertson, Kyle Connor and Mark Scheifele
 unit: players-legends
 visuals: cmap:Jason Robertson ; Kyle Connor ; Mark Scheifele ; Elias Pettersson ; J.T. Miller ; Brad Marchand ; Tim Stützle ; Lucas Raymond | links
 builds_on: players-legends-4
 ---
+
+## Why it matters
+
+In this lesson: Jason Robertson, Kyle Connor, Mark Scheifele, Elias Pettersson, J.T. Miller, Brad Marchand, Tim Stützle, Lucas Raymond and Jake Guentzel.
 
 ## The basic idea
 

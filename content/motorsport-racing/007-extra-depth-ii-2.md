@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Ground effect, Monaco and 6 more
+title: Ground effect, Monaco and Monza
 unit: extra-depth-ii
 visuals: cmap:Ground effect ; Monaco ; Monza ; Silverstone ; Montreal ; Gilles ; Jacques ; Senna | map:Monaco | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Ground effect, Monaco, Monza, Silverstone, Montreal, Gilles, Jacques and Senna.
 
 ## The basic idea
 

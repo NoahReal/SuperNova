@@ -1,10 +1,14 @@
 ---
 id: ideologies-2
-title: Anarchism, Populism and 5 more
+title: Anarchism, Populism and Nationalism
 unit: ideologies
 visuals: cmap:Anarchism ; Populism ; Nationalism ; Fascism ; Green politics ; Feminism ; Centrism | links
 builds_on: ideologies-1
 ---
+
+## Why it matters
+
+In this lesson: Anarchism, Populism, Nationalism, Fascism, Green politics, Feminism and Centrism.
 
 ## The basic idea
 

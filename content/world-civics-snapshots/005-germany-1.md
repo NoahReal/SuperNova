@@ -1,11 +1,13 @@
 ---
 id: germany-1
-title: German federalism, Chancellor and 3 more
+title: German federalism, Chancellor and Mixed-member proportional
 unit: germany
 visuals: cmap:German federalism ; Chancellor ; Mixed-member proportional ; Constructive no confidence ; Bundesrat | map:Germany | links
 ---
 
 ## Why it matters
+
+In this lesson: German federalism, Chancellor, Mixed-member proportional, Constructive no confidence and Bundesrat.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

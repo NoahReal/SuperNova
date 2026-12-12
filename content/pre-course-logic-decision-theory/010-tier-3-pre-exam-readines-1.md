@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Bayesian updating, Straw man and 2 more
+title: Bayesian updating, Straw man and Framing effects
 unit: tier-3-pre-exam-readines
 visuals: cmap:Bayesian updating ; Straw man ; Framing effects ; Nash equilibrium | links
 ---
 
 ## Why it matters
+
+In this lesson: Bayesian updating, Straw man, Framing effects and Nash equilibrium.
 
 Probability questions. Debate analysis.
 

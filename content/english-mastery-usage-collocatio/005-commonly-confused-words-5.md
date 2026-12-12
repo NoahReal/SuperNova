@@ -1,10 +1,14 @@
 ---
 id: commonly-confused-words-5
-title: Alternate vs alternative, Precede vs proceed and 3 more
+title: Alternate vs alternative, Precede vs proceed and Stationary vs stationery
 unit: commonly-confused-words
 visuals: cmap:Alternate vs alternative ; Precede vs proceed ; Stationary vs stationery ; Council vs counsel ; E.g. vs i.e. | links
 builds_on: commonly-confused-words-4
 ---
+
+## Why it matters
+
+In this lesson: Alternate vs alternative, Precede vs proceed, Stationary vs stationery, Council vs counsel and E.g. vs i.e..
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: metals-crops-markets-1
-title: Futures markets, Contango and backwardation and 3 more
+title: Futures markets, Contango and backwardation and Copper as indicator
 unit: metals-crops-markets
 visuals: cmap:Futures markets ; Contango and backwardation ; Copper as indicator ; Critical minerals concentration ; Crop price shocks | map:China | links
 ---
 
 ## Why it matters
+
+In this lesson: Futures markets, Contango and backwardation, Copper as indicator, Critical minerals concentration and Crop price shocks.
 
 How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
 

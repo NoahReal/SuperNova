@@ -1,11 +1,13 @@
 ---
 id: false-friends-1
-title: Actuellement, Librairie and 3 more
+title: Actuellement, Librairie and Rester
 unit: false-friends
 visuals: cmap:Actuellement ; Librairie ; Rester ; Demander ; Sensible | links
 ---
 
 ## Why it matters
+
+In this lesson: Actuellement, Librairie, Rester, Demander and Sensible.
 
 Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
 

@@ -1,10 +1,14 @@
 ---
 id: poker-hands-rules-2
-title: Three of a kind, Two pair and one pair and 4 more
+title: Three of a kind, Two pair and one pair and High card
 unit: poker-hands-rules
 visuals: cmap:Three of a kind ; Two pair and one pair ; High card ; Texas Hold'em basics ; Betting rounds ; Blinds and button | links
 builds_on: poker-hands-rules-1
 ---
+
+## Why it matters
+
+In this lesson: Three of a kind, Two pair and one pair, High card, Texas Hold'em basics, Betting rounds and Blinds and button.
 
 ## The basic idea
 

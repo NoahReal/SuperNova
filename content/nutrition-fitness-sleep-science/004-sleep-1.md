@@ -1,11 +1,13 @@
 ---
 id: sleep-1
-title: Sleep stages (deep dive), Circadian rhythm and 5 more
+title: Sleep stages (deep dive), Circadian rhythm and Melatonin
 unit: sleep
 visuals: cmap:Sleep stages (deep dive) ; Circadian rhythm ; Melatonin ; Caffeine half-life ; Sleep debt ; Sleep hygiene ; Memory and sleep | links
 ---
 
 ## Why it matters
+
+In this lesson: Sleep stages (deep dive), Circadian rhythm, Melatonin, Caffeine half-life, Sleep debt, Sleep hygiene and Memory and sleep.
 
 What science says about food, training and sleep for a healthy body.
 

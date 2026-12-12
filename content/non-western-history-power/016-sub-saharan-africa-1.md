@@ -1,11 +1,13 @@
 ---
 id: sub-saharan-africa-1
-title: Bantu expansion, Trans-Saharan trade and 4 more
+title: Bantu expansion, Trans-Saharan trade and Ghana Empire
 unit: sub-saharan-africa
 visuals: cmap:Bantu expansion ; Trans-Saharan trade ; Ghana Empire ; Songhai and Timbuktu ; Swahili Coast ; Kingdom of Kongo | map:Portugal ; Niger ; India ; Ghana | links
 ---
 
 ## Why it matters
+
+In this lesson: Bantu expansion, Trans-Saharan trade, Ghana Empire, Songhai and Timbuktu, Swahili Coast and Kingdom of Kongo.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

@@ -1,10 +1,14 @@
 ---
 id: tariffs-embargoes-2
-title: Dollar dominance, Free trade agreements and 2 more
+title: Dollar dominance, Free trade agreements and Trade deficit
 unit: tariffs-embargoes
 visuals: cmap:Dollar dominance ; Free trade agreements ; Trade deficit ; Supply chain resilience | links
 builds_on: tariffs-embargoes-1
 ---
+
+## Why it matters
+
+In this lesson: Dollar dominance, Free trade agreements, Trade deficit and Supply chain resilience.
 
 ## The basic idea
 

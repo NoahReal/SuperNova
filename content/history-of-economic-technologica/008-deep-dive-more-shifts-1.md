@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-shifts-1
-title: Railways, Telegraph and 5 more
+title: Railways, Telegraph and Gold standard
 unit: deep-dive-more-shifts
 visuals: cmap:Railways ; Telegraph ; Gold standard ; Great Depression ; Containerisation ; Oil shocks ; Computing revolution | links
 ---
 
 ## Why it matters
+
+In this lesson: Railways, Telegraph, Gold standard, Great Depression, Containerisation, Oil shocks and Computing revolution.
 
 How a few inventions and institutions rewired the economy, and what each cost.
 

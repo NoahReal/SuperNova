@@ -1,11 +1,13 @@
 ---
 id: ideologies-1
-title: Liberalism (classical), Modern liberalism / social… and 6 more
+title: Liberalism (classical), Modern liberalism / social… and Conservatism
 unit: ideologies
 visuals: cmap:Liberalism (classical) ; Modern liberalism / social liberalism ; Conservatism ; Libertarianism ; Social democracy ; Democratic socialism ; Socialism ; Communism | links
 ---
 
 ## Why it matters
+
+In this lesson: Liberalism (classical), Modern liberalism / social liberalism, Conservatism, Libertarianism, Social democracy, Democratic socialism, Socialism and Communism.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

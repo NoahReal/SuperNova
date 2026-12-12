@@ -1,10 +1,14 @@
 ---
 id: positions-2
-title: Combo guard, Wing and 2 more
+title: Combo guard, Wing and Stretch big
 unit: positions
 visuals: cmap:Combo guard ; Wing ; Stretch big ; Sixth man | links
 builds_on: positions-1
 ---
+
+## Why it matters
+
+In this lesson: Combo guard, Wing, Stretch big and Sixth man.
 
 ## The basic idea
 

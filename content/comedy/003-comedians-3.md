@@ -1,10 +1,14 @@
 ---
 id: comedians-3
-title: Eddie Murphy, Jerry Seinfeld and 6 more
+title: Eddie Murphy, Jerry Seinfeld and Rowan Atkinson
 unit: comedians
 visuals: cmap:Eddie Murphy ; Jerry Seinfeld ; Rowan Atkinson ; John Candy ; Jim Carrey ; Mike Myers ; Martin Short ; Dan Aykroyd | links
 builds_on: comedians-2
 ---
+
+## Why it matters
+
+In this lesson: Eddie Murphy, Jerry Seinfeld, Rowan Atkinson, John Candy, Jim Carrey, Mike Myers, Martin Short and Dan Aykroyd.
 
 ## The basic idea
 

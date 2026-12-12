@@ -1,10 +1,14 @@
 ---
 id: games-slams-majors-2
-title: Olympic doping, Tennis Grand Slams and 5 more
+title: Olympic doping, Tennis Grand Slams and Surfaces
 unit: games-slams-majors
 visuals: cmap:Olympic doping ; Tennis Grand Slams ; Surfaces ; Wimbledon ; Federer Nadal Djokovic ; Serena Williams ; Tennis scoring | map:Russia | links
 builds_on: games-slams-majors-1
 ---
+
+## Why it matters
+
+In this lesson: Olympic doping, Tennis Grand Slams, Surfaces, Wimbledon, Federer Nadal Djokovic, Serena Williams and Tennis scoring.
 
 ## The basic idea
 

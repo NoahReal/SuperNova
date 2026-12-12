@@ -1,10 +1,14 @@
 ---
 id: calculus-6
-title: Differentiability checks, Chain rule recognition and 3 more
+title: Differentiability checks, Chain rule recognition and Optimization steps
 unit: calculus
 visuals: cmap:Differentiability checks ; Chain rule recognition ; Optimization steps ; Fence optimization ; Falling ball | links
 builds_on: calculus-5
 ---
+
+## Why it matters
+
+In this lesson: Differentiability checks, Chain rule recognition, Optimization steps, Fence optimization and Falling ball.
 
 ## The basic idea
 

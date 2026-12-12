@@ -1,10 +1,14 @@
 ---
 id: cities-4
-title: Naples, Munich and 6 more
+title: Naples, Munich and Hamburg
 unit: cities
 visuals: cmap:Naples ; Munich ; Hamburg ; Frankfurt ; Cologne ; Zurich ; Geneva ; Istanbul | map:Switzerland ; Germany | links
 builds_on: cities-3
 ---
+
+## Why it matters
+
+In this lesson: Naples, Munich, Hamburg, Frankfurt, Cologne, Zurich, Geneva and Istanbul.
 
 ## The basic idea
 
@@ -29,42 +33,42 @@ Istanbul: Former Constantinople, straddling Europe and Asia on the Bosphorus.
 ## Questions
 
 Type: short
-Q: Which citie fits this description: Southern Italian city near Pompeii, the birthplace of pizza.
+Q: Which city fits this description: Southern Italian city near Pompeii, the birthplace of pizza.
 A: Naples
 Choices: Seville ; Marseille
 
 Type: short
-Q: Which citie fits this description: Bavarian capital, home of Oktoberfest and BMW.
+Q: Which city fits this description: Bavarian capital, home of Oktoberfest and BMW.
 A: Munich
 Choices: Cologne ; Milan
 
 Type: short
-Q: Which citie fits this description: Germany's second city and biggest port.
+Q: Which city fits this description: Germany's second city and biggest port.
 A: Hamburg
 Choices: Berlin ; Cologne
 
 Type: short
-Q: Which citie fits this description: Financial centre and seat of the European Central Bank.
+Q: Which city fits this description: Financial centre and seat of the European Central Bank.
 A: Frankfurt
 Choices: Naples ; Madrid
 
 Type: short
-Q: Which citie fits this description: Rhine city with a giant Gothic cathedral.
+Q: Which city fits this description: Rhine city with a giant Gothic cathedral.
 A: Cologne
 Choices: Vilnius ; Madrid
 
 Type: short
-Q: Which citie fits this description: Switzerland's largest city and banking centre.
+Q: Which city fits this description: Switzerland's largest city and banking centre.
 A: Zurich
 Choices: Strasbourg ; Frankfurt
 
 Type: short
-Q: Which citie fits this description: Home of the UN's European office and the Red Cross.
+Q: Which city fits this description: Home of the UN's European office and the Red Cross.
 A: Geneva
 Choices: Manchester ; Moscow
 
 Type: short
-Q: Which citie fits this description: Former Constantinople, straddling Europe and Asia on the Bosphorus.
+Q: Which city fits this description: Former Constantinople, straddling Europe and Asia on the Bosphorus.
 A: Istanbul
 Choices: London ; Strasbourg
 

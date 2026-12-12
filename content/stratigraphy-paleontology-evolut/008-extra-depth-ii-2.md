@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Half-life, Uranium lead and 5 more
+title: Half-life, Uranium lead and Geologic time
 unit: extra-depth-ii
 visuals: cmap:Half-life ; Uranium lead ; Geologic time ; Cambrian ; Ordovician ; Devonian ; Carboniferous | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Half-life, Uranium lead, Geologic time, Cambrian, Ordovician, Devonian and Carboniferous.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: growing-money-1
-title: Compound interest, Rule of 72 and 2 more
+title: Compound interest, Rule of 72 and Diversification
 unit: growing-money
 visuals: cmap:Compound interest ; Rule of 72 ; Diversification ; Index funds and fees | links
 ---
 
 ## Why it matters
+
+In this lesson: Compound interest, Rule of 72, Diversification and Index funds and fees.
 
 The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
 

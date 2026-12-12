@@ -1,11 +1,13 @@
 ---
 id: treaties-courts-1
-title: How treaties bind, ICJ and ITLOS and 3 more
+title: How treaties bind, ICJ and ITLOS and Sovereignty and recognition
 unit: treaties-courts
 visuals: cmap:How treaties bind ; ICJ and ITLOS ; Sovereignty and recognition ; Piracy and universal jurisdiction ; Right of hot pursuit | links
 ---
 
 ## Why it matters
+
+In this lesson: How treaties bind, ICJ and ITLOS, Sovereignty and recognition, Piracy and universal jurisdiction and Right of hot pursuit.
 
 Who owns the sea, how borders and treaties work, and what happens when states disagree.
 

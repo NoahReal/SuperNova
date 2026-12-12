@@ -1,10 +1,14 @@
 ---
 id: craft-history-2
-title: Slapstick (deep dive), Sitcom format and 4 more
+title: Slapstick (deep dive), Sitcom format and Sketch comedy
 unit: craft-history
 visuals: cmap:Slapstick (deep dive) ; Sitcom format ; Sketch comedy ; Dark comedy (deep dive) ; Comedy of manners ; Late-night TV | links
 builds_on: craft-history-1
 ---
+
+## Why it matters
+
+In this lesson: Slapstick (deep dive), Sitcom format, Sketch comedy, Dark comedy (deep dive), Comedy of manners and Late-night TV.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: art-movements-5
-title: Abstract Expressionism, Pop Art and 4 more
+title: Abstract Expressionism, Pop Art and Minimalism
 unit: art-movements
 visuals: cmap:Abstract Expressionism ; Pop Art ; Minimalism ; Conceptual art ; Street art ; Contemporary art | links
 builds_on: art-movements-4
 ---
+
+## Why it matters
+
+In this lesson: Abstract Expressionism, Pop Art, Minimalism, Conceptual art, Street art and Contemporary art.
 
 ## The basic idea
 

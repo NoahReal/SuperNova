@@ -1,10 +1,14 @@
 ---
 id: landmark-films-3
-title: Jaws, Star Wars and 5 more
+title: Jaws, Star Wars and Raiders of the Lost Ark
 unit: landmark-films
 visuals: cmap:Jaws ; Star Wars ; Raiders of the Lost Ark ; E.T. ; Blade Runner ; Back to the Future ; Jurassic Park | links
 builds_on: landmark-films-2
 ---
+
+## Why it matters
+
+In this lesson: Jaws, Star Wars, Raiders of the Lost Ark, E.T., Blade Runner, Back to the Future and Jurassic Park.
 
 ## The basic idea
 

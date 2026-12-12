@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Equilibrium, Work-energy and 6 more
+title: Equilibrium, Work-energy and Potential energy
 unit: extended-core
 visuals: cmap:Equilibrium ; Work-energy ; Potential energy ; Efficiency ; Impulse ; Collisions ; Temperature ; Heat | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Equilibrium, Work-energy, Potential energy, Efficiency, Impulse, Collisions, Temperature and Heat.
 
 Structures depend on it. It links force and motion.
 

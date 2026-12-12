@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Strings, Boolean and 6 more
+title: Strings, Boolean and Arrays
 unit: extended-core
 visuals: cmap:Strings ; Boolean ; Arrays ; Index ; Loops ; Conditionals ; Functions ; Return value | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Strings, Boolean, Arrays, Index, Loops, Conditionals, Functions and Return value.
 
 It holds text. Conditions use it.
 

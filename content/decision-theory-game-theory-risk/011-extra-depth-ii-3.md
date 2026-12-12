@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Certainty effect, Allais paradox and 6 more
+title: Certainty effect, Allais paradox and Ellsberg
 unit: extra-depth-ii
 visuals: cmap:Certainty effect ; Allais paradox ; Ellsberg ; Value at risk ; Tail risk ; Black swan ; Diversification ; Kelly criterion | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Certainty effect, Allais paradox, Ellsberg, Value at risk, Tail risk, Black swan, Diversification and Kelly criterion.
 
 ## The basic idea
 

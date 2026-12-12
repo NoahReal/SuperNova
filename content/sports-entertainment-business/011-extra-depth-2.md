@@ -1,10 +1,14 @@
 ---
 id: extra-depth-2
-title: Streaming, Ticket pricing and 5 more
+title: Streaming, Ticket pricing and Sponsorship
 unit: extra-depth
 visuals: cmap:Streaming ; Ticket pricing ; Sponsorship ; Naming rights ; Merchandising ; Athlete endorsements ; Player agents | links
 builds_on: extra-depth-1
 ---
+
+## Why it matters
+
+In this lesson: Streaming, Ticket pricing, Sponsorship, Naming rights, Merchandising, Athlete endorsements and Player agents.
 
 ## The basic idea
 

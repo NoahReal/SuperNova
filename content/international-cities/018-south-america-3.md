@@ -1,10 +1,14 @@
 ---
 id: south-america-3
-title: Ushuaia, Santiago and 2 more
+title: Ushuaia, Santiago and Valparaíso
 unit: south-america
 visuals: cmap:Ushuaia ; Santiago ; Valparaíso ; Lima | map:Argentina ; Chile ; Peru | links
 builds_on: south-america-2
 ---
+
+## Why it matters
+
+In this lesson: Ushuaia, Santiago, Valparaíso and Lima.
 
 ## The basic idea
 

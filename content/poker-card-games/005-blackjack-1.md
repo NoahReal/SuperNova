@@ -1,11 +1,13 @@
 ---
 id: blackjack-1
-title: Blackjack rules, House edge and 6 more
+title: Blackjack rules, House edge and Basic strategy
 unit: blackjack
 visuals: cmap:Blackjack rules ; House edge ; Basic strategy ; Hit or stand 12 vs 2 ; Soft totals ; Always split aces and eights ; Never take insurance ; Hi-Lo card counting | links
 ---
 
 ## Why it matters
+
+In this lesson: Blackjack rules, House edge, Basic strategy, Hit or stand 12 vs 2, Soft totals, Always split aces and eights, Never take insurance and Hi-Lo card counting.
 
 Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
 

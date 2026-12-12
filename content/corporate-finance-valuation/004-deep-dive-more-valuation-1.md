@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-valuation-1
-title: Capital structure, Modigliani-Miller and 4 more
+title: Capital structure, Modigliani-Miller and Beta
 unit: deep-dive-more-valuation
 visuals: cmap:Capital structure ; Modigliani-Miller ; Beta ; CAPM ; IRR ; Payback period | links
 ---
 
 ## Why it matters
+
+In this lesson: Capital structure, Modigliani-Miller, Beta, CAPM, IRR and Payback period.
 
 How firms decide what to invest in and what companies are worth.
 

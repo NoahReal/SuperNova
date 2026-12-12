@@ -1,10 +1,14 @@
 ---
 id: world-geography-facts-5
-title: Longest international border, Country in the most time zones and 6 more
+title: Longest international border, Country in the most time zones and Equator
 unit: world-geography-facts
 visuals: cmap:Longest international border ; Country in the most time zones ; Equator ; Prime Meridian ; International Date Line ; Tropics ; Polar circles ; Plate tectonics | map:Indonesia ; Ecuador ; Russia ; Brazil ; Kenya | links
 builds_on: world-geography-facts-4
 ---
+
+## Why it matters
+
+In this lesson: Longest international border, Country in the most time zones, Equator, Prime Meridian, International Date Line, Tropics, Polar circles and Plate tectonics.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Scarcity, Comparative advantage and 6 more
+title: Scarcity, Comparative advantage and Resource curse
 unit: extra-depth-ii
 visuals: cmap:Scarcity ; Comparative advantage ; Resource curse ; Dutch disease ; Rent ; Chokepoint ; Landlocked ; Port access | links
 ---
 
 ## Why it matters
+
+In this lesson: Scarcity, Comparative advantage, Resource curse, Dutch disease, Rent, Chokepoint, Landlocked and Port access.
 
 Why geography decides which countries get rich, which fight, and which stay poor.
 

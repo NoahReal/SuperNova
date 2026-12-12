@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-9
-title: Pierre Trudeau: signature legacy, Joe Clark: Petro-Canada plan and 6 more
+title: Pierre Trudeau: signature legacy, Joe Clark: Petro-Canada plan and Joe Clark: Budget defeat
 unit: notable-achievements
 visuals: cmap:Pierre Trudeau: signature legacy ; Joe Clark: Petro-Canada plan ; Joe Clark: Budget defeat ; Joe Clark: signature legacy ; John Turner: Patronage appointments ; John Turner: Free trade debate ; John Turner: signature legacy ; Brian Mulroney: Canada-US Free Trade Agr | map:Canada | links
 builds_on: notable-achievements-8
 ---
+
+## Why it matters
+
+In this lesson: Pierre Trudeau: signature legacy, Joe Clark: Petro-Canada plan, Joe Clark: Budget defeat, Joe Clark: signature legacy, John Turner: Patronage appointments, John Turner: Free trade debate, John Turner: signature legacy and Brian Mulroney: Canada-US Free Trade Agr.
 
 ## The basic idea
 

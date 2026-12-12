@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Supply management, Commodity prices and 5 more
+title: Supply management, Commodity prices and Forestry
 unit: extra-depth-ii
 visuals: cmap:Supply management ; Commodity prices ; Forestry ; Clearcutting ; Selective logging ; Old growth ; Boreal forest | map:Russia ; Canada | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Supply management, Commodity prices, Forestry, Clearcutting, Selective logging, Old growth and Boreal forest.
 
 ## The basic idea
 

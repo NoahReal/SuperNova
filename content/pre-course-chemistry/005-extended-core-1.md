@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Matter, Element and 6 more
+title: Matter, Element and Compound
 unit: extended-core
 visuals: cmap:Matter ; Element ; Compound ; Mixture ; Physical change ; Chemical change ; Atomic number ; Mass number | links
 ---
 
 ## Why it matters
+
+In this lesson: Matter, Element, Compound, Mixture, Physical change, Chemical change, Atomic number and Mass number.
 
 Particles move differently in each. The periodic table lists them.
 

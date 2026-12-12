@@ -1,10 +1,14 @@
 ---
 id: discourse-hedging-diplom-3
-title: I take your point, With respect and 4 more
+title: I take your point, With respect and Pushing back politely
 unit: discourse-hedging-diplom
 visuals: cmap:I take your point ; With respect ; Pushing back politely ; In a nutshell ; Admittedly ; Granted | links
 builds_on: discourse-hedging-diplom-2
 ---
+
+## Why it matters
+
+In this lesson: I take your point, With respect, Pushing back politely, In a nutshell, Admittedly and Granted.
 
 ## The basic idea
 

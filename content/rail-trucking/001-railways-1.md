@@ -1,11 +1,13 @@
 ---
 id: railways-1
-title: Rail efficiency, Track gauge and 3 more
+title: Rail efficiency, Track gauge and Intermodal rail
 unit: railways
 visuals: cmap:Rail efficiency ; Track gauge ; Intermodal rail ; Double-stack trains ; Precision scheduled railroading | map:Russia ; Spain | links
 ---
 
 ## Why it matters
+
+In this lesson: Rail efficiency, Track gauge, Intermodal rail, Double-stack trains and Precision scheduled railroading.
 
 Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.
 

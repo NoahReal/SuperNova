@@ -1,10 +1,14 @@
 ---
 id: ideas-analysis-2
-title: Nuanced, Esoteric and 5 more
+title: Nuanced, Esoteric and Laconic
 unit: ideas-analysis
 visuals: cmap:Nuanced ; Esoteric ; Laconic ; Pernicious ; Tenuous ; Salient ; Disparate | links
 builds_on: ideas-analysis-1
 ---
+
+## Why it matters
+
+In this lesson: Nuanced, Esoteric, Laconic, Pernicious, Tenuous, Salient and Disparate.
 
 ## The basic idea
 

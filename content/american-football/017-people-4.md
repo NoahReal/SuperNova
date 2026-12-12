@@ -1,10 +1,14 @@
 ---
 id: people-4
-title: Jaxon Smith-Njigba, Puka Nacua and 6 more
+title: Jaxon Smith-Njigba, Puka Nacua and Davante Adams
 unit: people
 visuals: cmap:Jaxon Smith-Njigba ; Puka Nacua ; Davante Adams ; Travis Kelce ; George Kittle ; Micah Parsons ; Myles Garrett ; T.J. Watt | links
 builds_on: people-3
 ---
+
+## Why it matters
+
+In this lesson: Jaxon Smith-Njigba, Puka Nacua, Davante Adams, Travis Kelce, George Kittle, Micah Parsons, Myles Garrett and T.J. Watt.
 
 ## The basic idea
 

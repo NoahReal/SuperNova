@@ -1,11 +1,13 @@
 ---
 id: early-modern-19th-centur-1
-title: Don Quixote, Shakespeare's tragedies and 4 more
+title: Don Quixote, Shakespeare's tragedies and Paradise Lost
 unit: early-modern-19th-centur
 visuals: cmap:Don Quixote ; Shakespeare's tragedies ; Paradise Lost ; Moliere ; Jane Austen ; Frankenstein | links
 ---
 
 ## Why it matters
+
+In this lesson: Don Quixote, Shakespeare's tragedies, Paradise Lost, Moliere, Jane Austen and Frankenstein.
 
 The great works and traditions that shaped storytelling, from epics and tragedy to the modern novel across cultures.
 

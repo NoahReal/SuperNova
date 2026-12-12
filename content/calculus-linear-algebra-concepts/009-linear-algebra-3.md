@@ -1,10 +1,14 @@
 ---
 id: linear-algebra-3
-title: Matrix as transformation, Matrix multiplication order and 6 more
+title: Matrix as transformation, Matrix multiplication order and Identity and inverse
 unit: linear-algebra
 visuals: cmap:Matrix as transformation ; Matrix multiplication order ; Identity and inverse ; Determinant ; Solving linear systems ; Rank ; Eigenvectors ; Eigenvalue use | links
 builds_on: linear-algebra-2
 ---
+
+## Why it matters
+
+In this lesson: Matrix as transformation, Matrix multiplication order, Identity and inverse, Determinant, Solving linear systems, Rank, Eigenvectors and Eigenvalue use.
 
 ## The basic idea
 

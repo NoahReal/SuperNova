@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: bio, geo and 6 more
+title: bio, geo and hydro
 unit: extra-depth-ii
 visuals: cmap:bio ; geo ; hydro ; aero ; photo ; phon ; graph ; scope | links
 ---
 
 ## Why it matters
+
+In this lesson: bio, geo, hydro, aero, photo, phon, graph and scope.
 
 Decode thousands of English words by learning the Latin and Greek pieces they are built from.
 

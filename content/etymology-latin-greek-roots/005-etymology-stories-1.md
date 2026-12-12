@@ -1,11 +1,13 @@
 ---
 id: etymology-stories-1
-title: Salary, Quarantine and 2 more
+title: Salary, Quarantine and Sabotage
 unit: etymology-stories
 visuals: cmap:Salary ; Quarantine ; Sabotage ; Disaster | links
 ---
 
 ## Why it matters
+
+In this lesson: Salary, Quarantine, Sabotage and Disaster.
 
 Decode thousands of English words by learning the Latin and Greek pieces they are built from.
 

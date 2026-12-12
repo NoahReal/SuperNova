@@ -1,10 +1,14 @@
 ---
 id: branches-concepts-3
-title: Rationalism vs empiricism, Idealism and 5 more
+title: Rationalism vs empiricism, Idealism and Materialism / physicalism
 unit: branches-concepts
 visuals: cmap:Rationalism vs empiricism ; Idealism ; Materialism / physicalism ; Dualism ; Free will vs determinism ; Nihilism ; Absurdism | links
 builds_on: branches-concepts-2
 ---
+
+## Why it matters
+
+In this lesson: Rationalism vs empiricism, Idealism, Materialism / physicalism, Dualism, Free will vs determinism, Nihilism and Absurdism.
 
 ## The basic idea
 

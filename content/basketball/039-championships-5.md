@@ -1,10 +1,14 @@
 ---
 id: championships-5
-title: NBA Finals 2011, NBA Finals 2012 and 14 more
+title: NBA Finals 2011, NBA Finals 2012 and NBA Finals 2013
 unit: championships
 visuals: cmap:NBA Finals 2011 ; NBA Finals 2012 ; NBA Finals 2013 ; NBA Finals 2014 ; NBA Finals 2015 ; NBA Finals 2016 ; NBA Finals 2017 ; NBA Finals 2018 | links
 builds_on: championships-4
 ---
+
+## Why it matters
+
+In this lesson: NBA Finals 2011, NBA Finals 2012, NBA Finals 2013, NBA Finals 2014, NBA Finals 2015, NBA Finals 2016, NBA Finals 2017, NBA Finals 2018, NBA Finals 2019, NBA Finals 2020, NBA Finals 2021, NBA Finals 2022, NBA Finals 2023, NBA Finals 2024, NBA Finals 2025 and NBA Finals 2026.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Observational learning, Memory stages and 6 more
+title: Observational learning, Memory stages and Working memory
 unit: extended-core
 visuals: cmap:Observational learning ; Memory stages ; Working memory ; Encoding ; Retrieval ; Spacing effect ; Forgetting curve ; Misinformation effect | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Observational learning, Memory stages, Working memory, Encoding, Retrieval, Spacing effect, Forgetting curve and Misinformation effect.
 
 People learn by watching models. Encoding moves information along.
 

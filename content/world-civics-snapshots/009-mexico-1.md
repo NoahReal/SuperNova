@@ -7,6 +7,8 @@ visuals: cmap:Mexico system ; Mexico term limit ; Mexican Congress | map:Mexico 
 
 ## Why it matters
 
+In this lesson: Mexico system, Mexico term limit and Mexican Congress.
+
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 
 ## The basic idea

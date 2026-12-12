@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Ca va, Idiom: coup de foudre and 5 more
+title: Ca va, Idiom: coup de foudre and Idiom: avoir le cafard
 unit: extra-depth
 visuals: cmap:Ca va ; Idiom: coup de foudre ; Idiom: avoir le cafard ; Idiom: poser un lapin ; Idiom: tomber dans les pommes ; Idiom: ce n'est pas la mer a boire ; Gender | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Ca va, Idiom: coup de foudre, Idiom: avoir le cafard, Idiom: poser un lapin, Idiom: tomber dans les pommes, Idiom: ce n'est pas la mer a boire and Gender.
 
 ## The basic idea
 

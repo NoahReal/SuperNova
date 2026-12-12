@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Competitive exclusion, Succession and 6 more
+title: Competitive exclusion, Succession and Primary succession
 unit: extra-depth-ii
 visuals: cmap:Competitive exclusion ; Succession ; Primary succession ; Biodiversity ; Hotspots ; Invasive species ; Extinction ; Carrying capacity | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Competitive exclusion, Succession, Primary succession, Biodiversity, Hotspots, Invasive species, Extinction and Carrying capacity.
 
 ## The basic idea
 

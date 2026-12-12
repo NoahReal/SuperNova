@@ -1,10 +1,14 @@
 ---
 id: north-east-africa-2
-title: Saladin, Ethiopian highlands and 3 more
+title: Saladin, Ethiopian highlands and Muhammad Ali's Egypt
 unit: north-east-africa
 visuals: cmap:Saladin ; Ethiopian highlands ; Muhammad Ali's Egypt ; Algerian War ; Ghana independence | map:Ethiopia ; Algeria ; France ; Syria ; Ghana ; Egypt | links
 builds_on: north-east-africa-1
 ---
+
+## Why it matters
+
+In this lesson: Saladin, Ethiopian highlands, Muhammad Ali's Egypt, Algerian War and Ghana independence.
 
 ## The basic idea
 

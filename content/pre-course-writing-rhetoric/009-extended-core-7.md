@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Public speaking, Active listening and 6 more
+title: Public speaking, Active listening and Feedback
 unit: extended-core
 visuals: cmap:Public speaking ; Active listening ; Feedback ; Plain language ; Bias in language ; Fact vs opinion ; Logical fallacies ; Source evaluation | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Public speaking, Active listening, Feedback, Plain language, Bias in language, Fact vs opinion, Logical fallacies and Source evaluation.
 
 Preparation builds confidence. It improves communication.
 

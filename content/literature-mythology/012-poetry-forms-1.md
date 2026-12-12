@@ -1,11 +1,13 @@
 ---
 id: poetry-forms-1
-title: Epic, Sonnet and 5 more
+title: Epic, Sonnet and Haiku
 unit: poetry-forms
 visuals: cmap:Epic ; Sonnet ; Haiku ; Limerick ; Free verse ; Iambic pentameter ; Metaphor vs simile | links
 ---
 
 ## Why it matters
+
+In this lesson: Epic, Sonnet, Haiku, Limerick, Free verse, Iambic pentameter and Metaphor vs simile.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

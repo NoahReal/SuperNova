@@ -1,11 +1,13 @@
 ---
 id: championships-1
-title: World Series (MLB) 1903, World Series (MLB) 1904 and 9 more
+title: World Series (MLB) 1903, World Series (MLB) 1904 and World Series (MLB) 1905
 unit: championships
 visuals: cmap:World Series (MLB) 1903 ; World Series (MLB) 1904 ; World Series (MLB) 1905 ; World Series (MLB) 1906 ; World Series (MLB) 1907 ; World Series (MLB) 1908 ; World Series (MLB) 1909 ; World Series (MLB) 1910 | links
 ---
 
 ## Why it matters
+
+In this lesson: World Series (MLB) 1903, World Series (MLB) 1904, World Series (MLB) 1905, World Series (MLB) 1906, World Series (MLB) 1907, World Series (MLB) 1908, World Series (MLB) 1909, World Series (MLB) 1910, World Series (MLB) 1911, World Series (MLB) 1912 and World Series (MLB) 1913.
 
 America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
 

@@ -1,10 +1,14 @@
 ---
 id: theatre-musicals-6
-title: Wicked, Come From Away and 5 more
+title: Wicked, Come From Away and The Book of Mormon
 unit: theatre-musicals
 visuals: cmap:Wicked ; Come From Away ; The Book of Mormon ; Hamilton ; Dear Evan Hansen ; Hadestown ; Six | map:Uganda | links
 builds_on: theatre-musicals-5
 ---
+
+## Why it matters
+
+In this lesson: Wicked, Come From Away, The Book of Mormon, Hamilton, Dear Evan Hansen, Hadestown and Six.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: historical-figures-4
-title: Joan of Arc, Johannes Gutenberg and 6 more
+title: Joan of Arc, Johannes Gutenberg and Christopher Columbus
 unit: historical-figures
 visuals: cmap:Joan of Arc ; Johannes Gutenberg ; Christopher Columbus ; Leonardo da Vinci ; Martin Luther ; Henry VIII ; Suleiman the Magnificent ; Elizabeth I | links
 builds_on: historical-figures-3
 ---
+
+## Why it matters
+
+In this lesson: Joan of Arc, Johannes Gutenberg, Christopher Columbus, Leonardo da Vinci, Martin Luther, Henry VIII, Suleiman the Magnificent and Elizabeth I.
 
 ## The basic idea
 

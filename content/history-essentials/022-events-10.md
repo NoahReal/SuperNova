@@ -1,10 +1,14 @@
 ---
 id: events-10
-title: Dissolution of the Soviet Union, Rwandan genocide and 5 more
+title: Dissolution of the Soviet Union, Rwandan genocide and End of apartheid
 unit: events
 visuals: cmap:Dissolution of the Soviet Union ; Rwandan genocide ; End of apartheid ; September 11 attacks ; Global financial crisis ; COVID-19 pandemic ; Russian invasion of Ukraine | map:Afghanistan ; Ukraine ; Iraq | links
 builds_on: events-9
 ---
+
+## Why it matters
+
+In this lesson: Dissolution of the Soviet Union, Rwandan genocide, End of apartheid, September 11 attacks, Global financial crisis, COVID-19 pandemic and Russian invasion of Ukraine.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Hypothesis test, Type I and II errors and 2 more
+title: Hypothesis test, Type I and II errors and Sample size and error
 unit: tier-3-pre-exam-readines
 visuals: cmap:Hypothesis test ; Type I and II errors ; Sample size and error ; Base rate fallacy | links
 ---
 
 ## Why it matters
+
+In this lesson: Hypothesis test, Type I and II errors, Sample size and error and Base rate fallacy.
 
 Test interpretation shows up on every exam. Power and significance depend on them.
 

@@ -1,11 +1,13 @@
 ---
 id: currency-and-exchange-ra-1
-title: Exchange rate, Weaker Canadian dollar and 5 more
+title: Exchange rate, Weaker Canadian dollar and Stronger dollar and travel
 unit: currency-and-exchange-ra
 visuals: cmap:Exchange rate ; Weaker Canadian dollar ; Stronger dollar and travel ; Exporters and the dollar ; Commodity currency ; Interest rate differentials ; Purchasing power | links
 ---
 
 ## Why it matters
+
+In this lesson: Exchange rate, Weaker Canadian dollar, Stronger dollar and travel, Exporters and the dollar, Commodity currency, Interest rate differentials and Purchasing power.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

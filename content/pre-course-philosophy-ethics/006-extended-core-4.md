@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Social contract, Hobbes and 6 more
+title: Social contract, Hobbes and Locke
 unit: extended-core
 visuals: cmap:Social contract ; Hobbes ; Locke ; Rawls ; Justice ; Rights ; Relativism ; Trolley problem | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Social contract, Hobbes, Locke, Rawls, Justice, Rights, Relativism and Trolley problem.
 
 Hobbes, Locke and Rousseau developed it. It justifies sovereign power.
 

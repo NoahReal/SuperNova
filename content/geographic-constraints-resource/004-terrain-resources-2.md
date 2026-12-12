@@ -1,10 +1,14 @@
 ---
 id: terrain-resources-2
-title: Island chains, Natural harbors and 3 more
+title: Island chains, Natural harbors and Permafrost and Arctic routes
 unit: terrain-resources
 visuals: cmap:Island chains ; Natural harbors ; Permafrost and Arctic routes ; Rare earths ; Sea level and delta cities | map:Philippines ; Taiwan ; Japan ; China | links
 builds_on: terrain-resources-1
 ---
+
+## Why it matters
+
+In this lesson: Island chains, Natural harbors, Permafrost and Arctic routes, Rare earths and Sea level and delta cities.
 
 ## The basic idea
 

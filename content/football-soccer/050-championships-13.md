@@ -1,10 +1,14 @@
 ---
 id: championships-13
-title: Ballon d'Or (men) 1965, Ballon d'Or (men) 1966 and 26 more
+title: Ballon d'Or (men) 1965, Ballon d'Or (men) 1966 and Ballon d'Or (men) 1967
 unit: championships
 visuals: cmap:Ballon d'Or (men) 1965 ; Ballon d'Or (men) 1966 ; Ballon d'Or (men) 1967 ; Ballon d'Or (men) 1968 ; Ballon d'Or (men) 1969 ; Ballon d'Or (men) 1970 ; Ballon d'Or (men) 1971 ; Ballon d'Or (men) 1972 | map:Netherlands ; Portugal ; Ireland ; Hungary ; Germany ; Denmark ; France ; Italy | links
 builds_on: championships-12
 ---
+
+## Why it matters
+
+In this lesson: Ballon d'Or (men) 1965, Ballon d'Or (men) 1966, Ballon d'Or (men) 1967, Ballon d'Or (men) 1968, Ballon d'Or (men) 1969, Ballon d'Or (men) 1970, Ballon d'Or (men) 1971, Ballon d'Or (men) 1972, Ballon d'Or (men) 1973, Ballon d'Or (men) 1974, Ballon d'Or (men) 1975, Ballon d'Or (men) 1976, Ballon d'Or (men) 1977, Ballon d'Or (men) 1978, Ballon d'Or (men) 1979, Ballon d'Or (men) 1980, Ballon d'Or (men) 1981, Ballon d'Or (men) 1982, Ballon d'Or (men) 1983, Ballon d'Or (men) 1984, Ballon d'Or (men) 1985, Ballon d'Or (men) 1986, Ballon d'Or (men) 1987, Ballon d'Or (men) 1988, Ballon d'Or (men) 1989, Ballon d'Or (men) 1990, Ballon d'Or (men) 1991 and Ballon d'Or (men) 1992.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: southeast-asia-1
-title: Bangkok, Chiang Mai and 2 more
+title: Bangkok, Chiang Mai and Phuket
 unit: southeast-asia
 visuals: cmap:Bangkok ; Chiang Mai ; Phuket ; Pattaya | map:Thailand | links
 ---
 
 ## Why it matters
+
+In this lesson: Bangkok, Chiang Mai, Phuket and Pattaya.
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

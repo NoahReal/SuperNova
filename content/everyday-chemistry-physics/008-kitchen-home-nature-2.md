@@ -1,10 +1,14 @@
 ---
 id: kitchen-home-nature-2
-title: Baking soda and vinegar, Insulation and 3 more
+title: Baking soda and vinegar, Insulation and Static electricity
 unit: kitchen-home-nature
 visuals: cmap:Baking soda and vinegar ; Insulation ; Static electricity ; Lever and mechanical advantage ; Why ice floats | links
 builds_on: kitchen-home-nature-1
 ---
+
+## Why it matters
+
+In this lesson: Baking soda and vinegar, Insulation, Static electricity, Lever and mechanical advantage and Why ice floats.
 
 ## The basic idea
 

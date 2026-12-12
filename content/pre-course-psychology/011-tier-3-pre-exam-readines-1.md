@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Correlation vs causation, Replication crisis and 5 more
+title: Correlation vs causation, Replication crisis and Ethics
 unit: tier-3-pre-exam-readines
 visuals: cmap:Correlation vs causation ; Replication crisis ; Ethics ; Reliability vs validity ; Placebo effect ; Memory reconstruction ; Mental health basics | links
 ---
 
 ## Why it matters
+
+In this lesson: Correlation vs causation, Replication crisis, Ethics, Reliability vs validity, Placebo effect, Memory reconstruction and Mental health basics.
 
 Appears on almost every exam. Explains modern emphasis on pre-registration.
 

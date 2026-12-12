@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Rebellions 1837, Durham Report and 6 more
+title: Rebellions 1837, Durham Report and Fathers of Confederation
 unit: extra-depth-ii
 visuals: cmap:Rebellions 1837 ; Durham Report ; Fathers of Confederation ; Railway ; Riel ; Alberta Saskatchewan ; Vimy Ridge ; Statute of Westminster | map:Canada | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Rebellions 1837, Durham Report, Fathers of Confederation, Railway, Riel, Alberta Saskatchewan, Vimy Ridge and Statute of Westminster.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: styles-why-they-happened-1
-title: Gothic architecture, Bauhaus and 4 more
+title: Gothic architecture, Bauhaus and Modernism
 unit: styles-why-they-happened
 visuals: cmap:Gothic architecture ; Bauhaus ; Modernism ; Brutalism (deep dive) ; Art Deco (deep dive) ; Renaissance architecture | map:Germany | links
 ---
 
 ## Why it matters
+
+In this lesson: Gothic architecture, Bauhaus, Modernism, Brutalism (deep dive), Art Deco (deep dive) and Renaissance architecture.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

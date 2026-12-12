@@ -1,11 +1,13 @@
 ---
 id: south-asia-1
-title: Indus Valley urbanism, Mauryan Empire and 3 more
+title: Indus Valley urbanism, Mauryan Empire and Gupta golden age
 unit: south-asia
 visuals: cmap:Indus Valley urbanism ; Mauryan Empire ; Gupta golden age ; Delhi Sultanate ; Mughal administration | map:India | links
 ---
 
 ## Why it matters
+
+In this lesson: Indus Valley urbanism, Mauryan Empire, Gupta golden age, Delhi Sultanate and Mughal administration.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-engineeri-1
-title: Stress and strain, Fatigue failure and 4 more
+title: Stress and strain, Fatigue failure and Thermodynamic efficiency
 unit: deep-dive-more-engineeri
 visuals: cmap:Stress and strain ; Fatigue failure ; Thermodynamic efficiency ; Torque and power ; Signal and noise ; Circuits series and parallel | links
 ---
 
 ## Why it matters
+
+In this lesson: Stress and strain, Fatigue failure, Thermodynamic efficiency, Torque and power, Signal and noise and Circuits series and parallel.
 
 How engineers reason about loads, safety, trade-offs and failure.
 

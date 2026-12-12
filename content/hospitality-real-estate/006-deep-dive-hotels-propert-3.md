@@ -1,10 +1,14 @@
 ---
 id: deep-dive-hotels-propert-3
-title: Timeshare economics, Airbnb regulation and 5 more
+title: Timeshare economics, Airbnb regulation and Land value
 unit: deep-dive-hotels-propert
 visuals: cmap:Timeshare economics ; Airbnb regulation ; Land value ; Property depreciation ; Hospitality labour ; Boutique vs chain ; Real estate crowdfunding | links
 builds_on: deep-dive-hotels-propert-2
 ---
+
+## Why it matters
+
+In this lesson: Timeshare economics, Airbnb regulation, Land value, Property depreciation, Hospitality labour, Boutique vs chain and Real estate crowdfunding.
 
 ## The basic idea
 

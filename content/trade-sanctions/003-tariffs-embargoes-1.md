@@ -1,11 +1,13 @@
 ---
 id: tariffs-embargoes-1
-title: Smoot-Hawley, Comparative advantage in trade and 3 more
+title: Smoot-Hawley, Comparative advantage in trade and WTO
 unit: tariffs-embargoes
 visuals: cmap:Smoot-Hawley ; Comparative advantage in trade ; WTO ; Sanctions effectiveness ; SWIFT | links
 ---
 
 ## Why it matters
+
+In this lesson: Smoot-Hawley, Comparative advantage in trade, WTO, Sanctions effectiveness and SWIFT.
 
 Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.
 

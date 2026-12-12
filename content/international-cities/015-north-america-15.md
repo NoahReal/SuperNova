@@ -1,10 +1,14 @@
 ---
 id: north-america-15
-title: Fredericton, Whitehorse and 2 more
+title: Fredericton, Whitehorse and Banff
 unit: north-america
 visuals: cmap:Fredericton ; Whitehorse ; Banff ; Kelowna | map:Canada | links
 builds_on: north-america-14
 ---
+
+## Why it matters
+
+In this lesson: Fredericton, Whitehorse, Banff and Kelowna.
 
 ## The basic idea
 

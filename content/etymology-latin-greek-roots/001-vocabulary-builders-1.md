@@ -1,11 +1,13 @@
 ---
 id: vocabulary-builders-1
-title: Language families, Cognates and 4 more
+title: Language families, Cognates and False friends
 unit: vocabulary-builders
 visuals: cmap:Language families ; Cognates ; False friends ; Tonal languages ; Phonemes ; Language death | links
 ---
 
 ## Why it matters
+
+In this lesson: Language families, Cognates, False friends, Tonal languages, Phonemes and Language death.
 
 Decode thousands of English words by learning the Latin and Greek pieces they are built from.
 

@@ -1,10 +1,14 @@
 ---
 id: teams-3
-title: Washington Capitals, Dallas Stars and 6 more
+title: Washington Capitals, Dallas Stars and Los Angeles Kings
 unit: teams
 visuals: cmap:Washington Capitals ; Dallas Stars ; Los Angeles Kings ; St. Louis Blues ; Anaheim Ducks ; Calgary Flames ; Vancouver Canucks ; Ottawa Senators | links
 builds_on: teams-2
 ---
+
+## Why it matters
+
+In this lesson: Washington Capitals, Dallas Stars, Los Angeles Kings, St. Louis Blues, Anaheim Ducks, Calgary Flames, Vancouver Canucks and Ottawa Senators.
 
 ## The basic idea
 

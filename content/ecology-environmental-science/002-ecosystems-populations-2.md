@@ -1,10 +1,14 @@
 ---
 id: ecosystems-populations-2
-title: Carrying capacity, Symbiosis (deep dive) and 3 more
+title: Carrying capacity, Symbiosis (deep dive) and Succession (deep dive)
 unit: ecosystems-populations
 visuals: cmap:Carrying capacity ; Symbiosis (deep dive) ; Succession (deep dive) ; Biome ; Nitrogen cycle (deep dive) | links
 builds_on: ecosystems-populations-1
 ---
+
+## Why it matters
+
+In this lesson: Carrying capacity, Symbiosis (deep dive), Succession (deep dive), Biome and Nitrogen cycle (deep dive).
 
 ## The basic idea
 

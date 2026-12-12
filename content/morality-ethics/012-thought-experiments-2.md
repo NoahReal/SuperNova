@@ -1,10 +1,14 @@
 ---
 id: thought-experiments-2
-title: Lifeboat ethics, Ticking time bomb and 5 more
+title: Lifeboat ethics, Ticking time bomb and Drowning child
 unit: thought-experiments
 visuals: cmap:Lifeboat ethics ; Ticking time bomb ; Drowning child ; Heinz dilemma ; The violinist ; Utility monster ; Repugnant conclusion | links
 builds_on: thought-experiments-1
 ---
+
+## Why it matters
+
+In this lesson: Lifeboat ethics, Ticking time bomb, Drowning child, Heinz dilemma, The violinist, Utility monster and Repugnant conclusion.
 
 ## The basic idea
 

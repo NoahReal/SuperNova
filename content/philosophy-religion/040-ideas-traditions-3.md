@@ -1,10 +1,14 @@
 ---
 id: ideas-traditions-3
-title: Nietzsche, Kant's categorical imperative and 6 more
+title: Nietzsche, Kant's categorical imperative and Eastern vs Western philosophy
 unit: ideas-traditions
 visuals: cmap:Nietzsche ; Kant's categorical imperative ; Eastern vs Western philosophy ; Utilitarian vs deontological religion ; Aristotle's golden mean ; Hume's problem of induction ; Free will vs determinism (deep dive) ; Theory of forms | links
 builds_on: ideas-traditions-2
 ---
+
+## Why it matters
+
+In this lesson: Nietzsche, Kant's categorical imperative, Eastern vs Western philosophy, Utilitarian vs deontological religion, Aristotle's golden mean, Hume's problem of induction, Free will vs determinism (deep dive) and Theory of forms.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: the-crown-and-parliament-2
-title: Speaker, Cabinet and 6 more
+title: Speaker, Cabinet and Responsible government
 unit: the-crown-and-parliament
 visuals: cmap:Speaker ; Cabinet ; Responsible government ; Confidence vote ; Throne speech ; Prorogation ; Dissolution ; Opposition | links
 builds_on: the-crown-and-parliament-1
 ---
+
+## Why it matters
+
+In this lesson: Speaker, Cabinet, Responsible government, Confidence vote, Throne speech, Prorogation, Dissolution and Opposition.
 
 ## The basic idea
 

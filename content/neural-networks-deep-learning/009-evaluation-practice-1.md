@@ -1,11 +1,13 @@
 ---
 id: evaluation-practice-1
-title: Train / validation / test split, Accuracy, precision and recall and 4 more
+title: Train / validation / test split, Accuracy, precision and recall and Confusion matrix
 unit: evaluation-practice
 visuals: cmap:Train / validation / test split ; Accuracy, precision and recall ; Confusion matrix ; Cross-entropy loss ; Hyperparameters ; Transfer learning | links
 ---
 
 ## Why it matters
+
+In this lesson: Train / validation / test split, Accuracy, precision and recall, Confusion matrix, Cross-entropy loss, Hyperparameters and Transfer learning.
 
 How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
 

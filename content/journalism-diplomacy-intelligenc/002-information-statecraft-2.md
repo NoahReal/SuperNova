@@ -1,10 +1,14 @@
 ---
 id: information-statecraft-2
-title: Track two diplomacy, Embassy vs consulate and 6 more
+title: Track two diplomacy, Embassy vs consulate and Summit diplomacy
 unit: information-statecraft
 visuals: cmap:Track two diplomacy ; Embassy vs consulate ; Summit diplomacy ; Shuttle diplomacy ; Sanctions diplomacy ; Intelligence cycle ; HUMINT and SIGINT ; OSINT | links
 builds_on: information-statecraft-1
 ---
+
+## Why it matters
+
+In this lesson: Track two diplomacy, Embassy vs consulate, Summit diplomacy, Shuttle diplomacy, Sanctions diplomacy, Intelligence cycle, HUMINT and SIGINT and OSINT.
 
 ## The basic idea
 

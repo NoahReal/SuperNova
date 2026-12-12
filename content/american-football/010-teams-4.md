@@ -1,10 +1,14 @@
 ---
 id: teams-4
-title: Atlanta Falcons, Carolina Panthers and 6 more
+title: Atlanta Falcons, Carolina Panthers and Arizona Cardinals
 unit: teams
 visuals: cmap:Atlanta Falcons ; Carolina Panthers ; Arizona Cardinals ; Los Angeles Chargers ; Houston Texans ; Tennessee Titans ; Jacksonville Jaguars ; New York Jets | links
 builds_on: teams-3
 ---
+
+## Why it matters
+
+In this lesson: Atlanta Falcons, Carolina Panthers, Arizona Cardinals, Los Angeles Chargers, Houston Texans, Tennessee Titans, Jacksonville Jaguars and New York Jets.
 
 ## The basic idea
 

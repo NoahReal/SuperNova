@@ -1,10 +1,14 @@
 ---
 id: southeast-asia-5
-title: Kuala Lumpur, George Town and 3 more
+title: Kuala Lumpur, George Town and Malacca
 unit: southeast-asia
 visuals: cmap:Kuala Lumpur ; George Town ; Malacca ; Kota Kinabalu ; Jakarta | map:Indonesia ; Malaysia | links
 builds_on: southeast-asia-4
 ---
+
+## Why it matters
+
+In this lesson: Kuala Lumpur, George Town, Malacca, Kota Kinabalu and Jakarta.
 
 ## The basic idea
 

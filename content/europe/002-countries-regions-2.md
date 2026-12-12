@@ -1,10 +1,14 @@
 ---
 id: countries-regions-2
-title: Austria, Liechtenstein and 6 more
+title: Austria, Liechtenstein and Spain
 unit: countries-regions
 visuals: cmap:Austria ; Liechtenstein ; Spain ; Portugal ; Italy ; Greece ; Malta ; Cyprus | map:Liechtenstein ; Switzerland ; Portugal ; Austria ; Greece ; Cyprus ; Spain ; Malta ; Italy | links
 builds_on: countries-regions-1
 ---
+
+## Why it matters
+
+In this lesson: Austria, Liechtenstein, Spain, Portugal, Italy, Greece, Malta and Cyprus.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: best-picture-winners-1
-title: Wings, Gone with the Wind and 6 more
+title: Wings, Gone with the Wind and Casablanca
 unit: best-picture-winners
 visuals: cmap:Wings ; Gone with the Wind ; Casablanca ; Ben-Hur ; The Sound of Music ; The Godfather ; The Godfather Part II ; Annie Hall | map:Morocco ; Georgia ; Austria | links
 ---
 
 ## Why it matters
+
+In this lesson: Wings, Gone with the Wind, Casablanca, Ben-Hur, The Sound of Music, The Godfather, The Godfather Part II and Annie Hall.
 
 The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
 

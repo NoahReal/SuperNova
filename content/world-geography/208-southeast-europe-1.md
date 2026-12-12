@@ -7,47 +7,23 @@ visuals: flags:ro=Romania;bg=Bulgaria;rs=Serbia;hr=Croatia;ba=Bosnia and Herzego
 
 ## Why it matters
 
-Southeast Europe has 9 countries. This lesson covers the largest 5: Romania, Bulgaria, Serbia, Croatia and Bosnia and Herzegovina. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Southeast Europe: 9 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Romania. Capital: Bucharest. Home of Transylvania, the Carpathians and the Danube Delta.
+Romania: Capital Bucharest · 81st largest country · Romanian · Romanian leu · borders Bulgaria, Hungary, Moldova and Serbia and more. Home of Transylvania, the Carpathians and the Danube Delta.
 
-Bulgaria. Capital: Sofia. Black Sea country where the Cyrillic alphabet developed.
+Bulgaria: Capital Sofia · 103rd largest country · Bulgarian · Euro · borders Greece, North Macedonia, Romania and Serbia and more. Black Sea country where the Cyrillic alphabet developed.
 
-Serbia. Capital: Belgrade. Landlocked Balkan country where the Sava meets the Danube.
+Serbia: Capital Belgrade · 111th largest country · Serbian · Serbian dinar · landlocked. Landlocked Balkan country where the Sava meets the Danube.
 
-Croatia. Capital: Zagreb. Red, white and blue stripes with a red-and-white checkerboard shield.
+Croatia: Capital Zagreb · 124th largest country · Croatian · Euro · borders Bosnia and Herzegovina, Hungary, Montenegro and Serbia and more.
 
-Bosnia and Herzegovina. Capital: Sarajevo. Mountainous Balkan country rebuilt after the 1990s war.
-
-## How it works
-
-Romania borders Bulgaria, Hungary, Moldova, Serbia and Ukraine.
-
-Bulgaria borders Greece, North Macedonia, Romania, Serbia and Turkey (Türkiye).
-
-Serbia is landlocked, with no coastline, and borders Bosnia and Herzegovina, Bulgaria, Croatia, Hungary, Kosovo, North Macedonia, Montenegro and Romania.
-
-Croatia borders Bosnia and Herzegovina, Hungary, Montenegro, Serbia and Slovenia.
-
-Bosnia and Herzegovina borders Croatia, Montenegro and Serbia.
-
-## Going deeper
-
-Romania: 238,391 km², the 81st largest of the world's 197 countries. Main language: Romanian. Currency: Romanian leu.
-
-Bulgaria: 110,879 km², the 103rd largest of the world's 197 countries. Main language: Bulgarian. Currency: Euro.
-
-Serbia: 88,361 km², the 111th largest of the world's 197 countries. Main language: Serbian. Currency: Serbian dinar.
-
-Croatia: 56,594 km², the 124th largest of the world's 197 countries. Main language: Croatian. Currency: Euro.
-
-Bosnia and Herzegovina: 51,209 km², the 125th largest of the world's 197 countries. Main languages: Bosnian, Croatian and Serbian. Currency: Bosnia and Herzegovina convertible mark.
+Bosnia and Herzegovina: Capital Sarajevo · 125th largest country · Bosnian and Croatian · Bosnia and Herzegovina convertible mark · borders Croatia, Montenegro and Serbia. Mountainous Balkan country rebuilt after the 1990s war.
 
 ## In context
 
-Biggest to smallest: Romania, Bulgaria, Serbia, Croatia and Bosnia and Herzegovina. Southeast Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Romania, Bulgaria, Serbia, Croatia and Bosnia and Herzegovina.
 
 ## Questions
 

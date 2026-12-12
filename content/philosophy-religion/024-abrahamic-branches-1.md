@@ -1,11 +1,13 @@
 ---
 id: abrahamic-branches-1
-title: Catholicism, Eastern Orthodoxy and 5 more
+title: Catholicism, Eastern Orthodoxy and Protestantism
 unit: abrahamic-branches
 visuals: cmap:Catholicism ; Eastern Orthodoxy ; Protestantism ; Lutheranism ; Anglicanism ; Calvinism / Reformed / Presbyterian ; Baptists | map:Netherlands ; Germany ; Russia ; Greece ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Catholicism, Eastern Orthodoxy, Protestantism, Lutheranism, Anglicanism, Calvinism / Reformed / Presbyterian and Baptists.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

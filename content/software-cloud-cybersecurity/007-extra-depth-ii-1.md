@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Cloud model, Elasticity and 6 more
+title: Cloud model, Elasticity and Region
 unit: extra-depth-ii
 visuals: cmap:Cloud model ; Elasticity ; Region ; Availability zone ; Container ; Kubernetes ; Serverless ; CDN | links
 ---
 
 ## Why it matters
+
+In this lesson: Cloud model, Elasticity, Region, Availability zone, Container, Kubernetes, Serverless and CDN.
 
 How software is built, deployed and attacked.
 

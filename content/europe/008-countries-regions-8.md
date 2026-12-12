@@ -1,10 +1,14 @@
 ---
 id: countries-regions-8
-title: Tuscany, Provence and 3 more
+title: Tuscany, Provence and Transylvania
 unit: countries-regions
 visuals: cmap:Tuscany ; Provence ; Transylvania ; Scandinavia ; Balkans | map:Bulgaria ; Iceland ; Finland ; Denmark ; Albania ; Sweden ; Norway ; Greece | links
 builds_on: countries-regions-7
 ---
+
+## Why it matters
+
+In this lesson: Tuscany, Provence, Transylvania, Scandinavia and Balkans.
 
 ## The basic idea
 

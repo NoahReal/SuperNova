@@ -1,10 +1,14 @@
 ---
 id: accounting-2
-title: Conservatism / prudence, Balance sheet and 6 more
+title: Conservatism / prudence, Balance sheet and Income statement
 unit: accounting
 visuals: cmap:Conservatism / prudence ; Balance sheet ; Income statement ; Cash flow statement ; Statement of changes in equity ; Current vs non-current ; Depreciation ; Amortization | links
 builds_on: accounting-1
 ---
+
+## Why it matters
+
+In this lesson: Conservatism / prudence, Balance sheet, Income statement, Cash flow statement, Statement of changes in equity, Current vs non-current, Depreciation and Amortization.
 
 ## The basic idea
 

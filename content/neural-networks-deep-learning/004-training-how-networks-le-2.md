@@ -1,10 +1,14 @@
 ---
 id: training-how-networks-le-2
-title: Overfitting, Underfitting and 5 more
+title: Overfitting, Underfitting and Regularization (L2 / weight decay)
 unit: training-how-networks-le
 visuals: cmap:Overfitting ; Underfitting ; Regularization (L2 / weight decay) ; Dropout ; Vanishing and exploding gradients ; Batch normalization ; Early stopping | links
 builds_on: training-how-networks-le-1
 ---
+
+## Why it matters
+
+In this lesson: Overfitting, Underfitting, Regularization (L2 / weight decay), Dropout, Vanishing and exploding gradients, Batch normalization and Early stopping.
 
 ## The basic idea
 

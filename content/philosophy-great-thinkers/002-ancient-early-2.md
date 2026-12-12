@@ -1,10 +1,14 @@
 ---
 id: ancient-early-2
-title: Confucius, Taoism and 6 more
+title: Confucius, Taoism and Plato's Forms
 unit: ancient-early
 visuals: cmap:Confucius ; Taoism ; Plato's Forms ; Allegory of the cave ; Aristotle's virtue ; Stoicism ; Epicureanism ; Skepticism | links
 builds_on: ancient-early-1
 ---
+
+## Why it matters
+
+In this lesson: Confucius, Taoism, Plato's Forms, Allegory of the cave, Aristotle's virtue, Stoicism, Epicureanism and Skepticism.
 
 ## The basic idea
 

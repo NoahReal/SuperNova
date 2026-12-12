@@ -1,10 +1,14 @@
 ---
 id: movements-craft-2
-title: Blues (deep dive), Rock and roll (deep dive) and 6 more
+title: Blues (deep dive), Rock and roll (deep dive) and Hip hop (deep dive)
 unit: movements-craft
 visuals: cmap:Blues (deep dive) ; Rock and roll (deep dive) ; Hip hop (deep dive) ; Orchestra sections ; Opera ; Shakespeare ; Greek theatre ; Broadway | map:Italy | links
 builds_on: movements-craft-1
 ---
+
+## Why it matters
+
+In this lesson: Blues (deep dive), Rock and roll (deep dive), Hip hop (deep dive), Orchestra sections, Opera, Shakespeare, Greek theatre and Broadway.
 
 ## The basic idea
 

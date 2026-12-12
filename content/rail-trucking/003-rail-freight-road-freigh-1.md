@@ -1,11 +1,13 @@
 ---
 id: rail-freight-road-freigh-1
-title: Railroad operating ratio, Intermodal and 4 more
+title: Railroad operating ratio, Intermodal and Class I railroads
 unit: rail-freight-road-freigh
 visuals: cmap:Railroad operating ratio ; Intermodal ; Class I railroads ; Double stacking ; Truckload vs LTL ; Trucker hours of service | links
 ---
 
 ## Why it matters
+
+In this lesson: Railroad operating ratio, Intermodal, Class I railroads, Double stacking, Truckload vs LTL and Trucker hours of service.
 
 Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.
 

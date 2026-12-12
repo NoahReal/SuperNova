@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Bonjour, Bonsoir and 5 more
+title: Bonjour, Bonsoir and Merci
 unit: extra-depth
 visuals: cmap:Bonjour ; Bonsoir ; Merci ; S'il vous plait ; Au revoir ; Tu and vous ; Je m'appelle | links
 ---
 
 ## Why it matters
+
+In this lesson: Bonjour, Bonsoir, Merci, S'il vous plait, Au revoir, Tu and vous and Je m'appelle.
 
 Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
 

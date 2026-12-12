@@ -1,10 +1,14 @@
 ---
 id: theology-terms-2
-title: Resurrection, Salvation / grace and 5 more
+title: Resurrection, Salvation / grace and Sacraments
 unit: theology-terms
 visuals: cmap:Resurrection ; Salvation / grace ; Sacraments ; Original sin ; Tawhid ; Five Pillars ; Sharia | links
 builds_on: theology-terms-1
 ---
+
+## Why it matters
+
+In this lesson: Resurrection, Salvation / grace, Sacraments, Original sin, Tawhid, Five Pillars and Sharia.
 
 ## The basic idea
 

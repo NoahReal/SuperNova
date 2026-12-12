@@ -1,11 +1,13 @@
 ---
 id: endgames-1
-title: King and queen mate, Opposition and 4 more
+title: King and queen mate, Opposition and Lucena position
 unit: endgames
 visuals: cmap:King and queen mate ; Opposition ; Lucena position ; Philidor position ; King and pawn vs king ; Stalemate trap | links
 ---
 
 ## Why it matters
+
+In this lesson: King and queen mate, Opposition, Lucena position, Philidor position, King and pawn vs king and Stalemate trap.
 
 Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
 

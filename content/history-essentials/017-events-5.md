@@ -1,10 +1,14 @@
 ---
 id: events-5
-title: First enslaved Africans arrive…, Peace of Westphalia and 6 more
+title: First enslaved Africans arrive…, Peace of Westphalia and Glorious Revolution
 unit: events
 visuals: cmap:First enslaved Africans arrive in Englis ; Peace of Westphalia ; Glorious Revolution ; Expulsion of the Acadians (Le Grand Déra ; Battle of the Plains of Abraham ; American Declaration of Independence ; French Revolution begins ; Haitian Revolution | map:France | links
 builds_on: events-4
 ---
+
+## Why it matters
+
+In this lesson: First enslaved Africans arrive in Englis, Peace of Westphalia, Glorious Revolution, Expulsion of the Acadians (Le Grand Déra, Battle of the Plains of Abraham, American Declaration of Independence, French Revolution begins and Haitian Revolution.
 
 ## The basic idea
 

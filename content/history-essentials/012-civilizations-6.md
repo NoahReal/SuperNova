@@ -1,10 +1,14 @@
 ---
 id: civilizations-6
-title: Mughal Empire, Ming and Qing China and 5 more
+title: Mughal Empire, Ming and Qing China and Spanish Empire
 unit: civilizations
 visuals: cmap:Mughal Empire ; Ming and Qing China ; Spanish Empire ; British Empire ; Haudenosaunee (Iroquois) Confederacy ; Mi'kmaq nation ; Soviet Union (USSR) | map:China | links
 builds_on: civilizations-5
 ---
+
+## Why it matters
+
+In this lesson: Mughal Empire, Ming and Qing China, Spanish Empire, British Empire, Haudenosaunee (Iroquois) Confederacy, Mi'kmaq nation and Soviet Union (USSR).
 
 ## The basic idea
 

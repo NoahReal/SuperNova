@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Opportunity cost, Marginal thinking and 7 more
+title: Opportunity cost, Marginal thinking and Probability basics
 unit: extended-core
 visuals: cmap:Opportunity cost ; Marginal thinking ; Probability basics ; Independence ; At least one ; Inference to best explanation ; Ceteris paribus ; Equivocation | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Opportunity cost, Marginal thinking, Probability basics, Independence, At least one, Inference to best explanation, Ceteris paribus, Equivocation and Slippery slope.
 
 It clarifies trade-offs. Optimal choices equate them.
 

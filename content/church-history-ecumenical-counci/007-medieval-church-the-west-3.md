@@ -1,10 +1,14 @@
 ---
 id: medieval-church-the-west-3
-title: Medieval Inquisition, First Council of Lyon (1245) and 6 more
+title: Medieval Inquisition, First Council of Lyon (1245) and Second Council of Lyon (1274)
 unit: medieval-church-the-west
 visuals: cmap:Medieval Inquisition ; First Council of Lyon (1245) ; Second Council of Lyon (1274) ; Council of Vienne (1311-12) ; Avignon papacy ; Western Schism ; Wycliffe and Hus ; Council of Constance (1414-18) | map:France | links
 builds_on: medieval-church-the-west-2
 ---
+
+## Why it matters
+
+In this lesson: Medieval Inquisition, First Council of Lyon (1245), Second Council of Lyon (1274), Council of Vienne (1311-12), Avignon papacy, Western Schism, Wycliffe and Hus and Council of Constance (1414-18).
 
 ## The basic idea
 

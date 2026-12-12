@@ -1,10 +1,14 @@
 ---
 id: estimation-expected-valu-2
-title: Standard deviation, Normal distribution and 4 more
+title: Standard deviation, Normal distribution and Central limit theorem
 unit: estimation-expected-valu
 visuals: cmap:Standard deviation ; Normal distribution ; Central limit theorem ; Standard error ; Expected value ; Risk vs uncertainty | links
 builds_on: estimation-expected-valu-1
 ---
+
+## Why it matters
+
+In this lesson: Standard deviation, Normal distribution, Central limit theorem, Standard error, Expected value and Risk vs uncertainty.
 
 ## The basic idea
 

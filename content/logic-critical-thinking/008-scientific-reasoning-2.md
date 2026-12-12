@@ -1,10 +1,14 @@
 ---
 id: scientific-reasoning-2
-title: Effect size, Sample size and 6 more
+title: Effect size, Sample size and Selection bias
 unit: scientific-reasoning
 visuals: cmap:Effect size ; Sample size ; Selection bias ; Publication bias ; Replication crisis ; Peer review ; Meta-analysis ; Systematic review | links
 builds_on: scientific-reasoning-1
 ---
+
+## Why it matters
+
+In this lesson: Effect size, Sample size, Selection bias, Publication bias, Replication crisis, Peer review, Meta-analysis and Systematic review.
 
 ## The basic idea
 

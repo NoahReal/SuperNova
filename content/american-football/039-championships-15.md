@@ -6,6 +6,10 @@ visuals: cmap:Heisman Trophy 2022 ; Heisman Trophy 2023 ; Heisman Trophy 2024 | 
 builds_on: championships-14
 ---
 
+## Why it matters
+
+In this lesson: Heisman Trophy 2022, Heisman Trophy 2023 and Heisman Trophy 2024.
+
 ## The basic idea
 
 Heisman Trophy 2022: Caleb Williams.

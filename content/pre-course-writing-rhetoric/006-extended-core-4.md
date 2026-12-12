@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Subject-verb agreement, Parallelism and 6 more
+title: Subject-verb agreement, Parallelism and Pronoun reference
 unit: extended-core
 visuals: cmap:Subject-verb agreement ; Parallelism ; Pronoun reference ; Semicolon ; Apostrophe ; Citations ; Plagiarism ; Paraphrase | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Subject-verb agreement, Parallelism, Pronoun reference, Semicolon, Apostrophe, Citations, Plagiarism and Paraphrase.
 
 It keeps grammar correct. It improves rhythm and clarity.
 

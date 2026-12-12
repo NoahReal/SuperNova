@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Mitosis vs meiosis, Allele and 4 more
+title: Mitosis vs meiosis, Allele and Genotype vs phenotype
 unit: core-ideas-ii
 visuals: cmap:Mitosis vs meiosis ; Allele ; Genotype vs phenotype ; Dominant allele ; Natural selection ; Evolution | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Mitosis vs meiosis, Allele, Genotype vs phenotype, Dominant allele, Natural selection and Evolution.
 
 Meiosis produces gametes and genetic variation. Genetics problems track which alleles an organism carries.
 

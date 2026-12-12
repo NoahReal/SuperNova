@@ -1,12 +1,14 @@
 ---
 id: core-ideas-iii-2
-title: Standard normal, Probability rules and 6 more
+title: Standard normal, Probability rules and Binomial
 unit: core-ideas-iii
 visuals: cmap:Standard normal ; Probability rules ; Binomial ; Expected value ; Sampling methods ; Confidence level ; t distribution ; One-sample test | links
 builds_on: core-ideas-iii-1
 ---
 
 ## Why it matters
+
+In this lesson: Standard normal, Probability rules, Binomial, Expected value, Sampling methods, Confidence level, t distribution and One-sample test.
 
 Z-scores map to it. It avoids double counting.
 

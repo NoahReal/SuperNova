@@ -1,10 +1,14 @@
 ---
 id: championships-2
-title: FIFA Women's World Cup 2011, FIFA Women's World Cup 2015 and 26 more
+title: FIFA Women's World Cup 2011, FIFA Women's World Cup 2015 and FIFA Women's World Cup 2019
 unit: championships
 visuals: cmap:FIFA Women's World Cup 2011 ; FIFA Women's World Cup 2015 ; FIFA Women's World Cup 2019 ; FIFA Women's World Cup 2023 ; UEFA European Championship (Euros) 1960 ; UEFA European Championship (Euros) 1964 ; UEFA European Championship (Euros) 1968 ; UEFA European Championship (Euros) 1972 | map:Netherlands ; Argentina ; Portugal ; Uruguay ; Germany ; France ; Canada ; Brazil ; Spain ; Japan ; Italy | links
 builds_on: championships-1
 ---
+
+## Why it matters
+
+In this lesson: FIFA Women's World Cup 2011, FIFA Women's World Cup 2015, FIFA Women's World Cup 2019, FIFA Women's World Cup 2023, UEFA European Championship (Euros) 1960, UEFA European Championship (Euros) 1964, UEFA European Championship (Euros) 1968, UEFA European Championship (Euros) 1972, UEFA European Championship (Euros) 1976, UEFA European Championship (Euros) 1980, UEFA European Championship (Euros) 1984, UEFA European Championship (Euros) 1988, UEFA European Championship (Euros) 1992, UEFA European Championship (Euros) 1996, UEFA European Championship (Euros) 2000, UEFA European Championship (Euros) 2004, UEFA European Championship (Euros) 2008, UEFA European Championship (Euros) 2012, UEFA European Championship (Euros) 2016, UEFA European Championship (Euros) 2020, UEFA European Championship (Euros) 2024, UEFA Women's Euro 2017, UEFA Women's Euro 2022, UEFA Women's Euro 2025, Copa América 1991, Copa América 1993, Copa América 1995 and Copa América 1997.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: macroeconomics-3
-title: Nominal vs real GDP, Inflation and 6 more
+title: Nominal vs real GDP, Inflation and CPI
 unit: macroeconomics
 visuals: cmap:Nominal vs real GDP ; Inflation ; CPI ; Unemployment rate ; Aggregate demand ; Aggregate supply ; Multiplier ; Monetary policy | links
 builds_on: macroeconomics-2
 ---
+
+## Why it matters
+
+In this lesson: Nominal vs real GDP, Inflation, CPI, Unemployment rate, Aggregate demand, Aggregate supply, Multiplier and Monetary policy.
 
 ## The basic idea
 

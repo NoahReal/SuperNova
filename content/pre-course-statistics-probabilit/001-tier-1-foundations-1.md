@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Mean median mode, Standard deviation and 3 more
+title: Mean median mode, Standard deviation and Population vs sample
 unit: tier-1-foundations
 visuals: cmap:Mean median mode ; Standard deviation ; Population vs sample ; Probability basics ; Independence | links
 ---
 
 ## Why it matters
+
+In this lesson: Mean median mode, Standard deviation, Population vs sample, Probability basics and Independence.
 
 Choosing the right summary is a basic exam skill. It underlies z-scores, confidence intervals and tests.
 

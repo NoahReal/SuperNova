@@ -1,11 +1,13 @@
 ---
 id: money-credit-and-retirem-1
-title: Credit score, Credit utilization and 6 more
+title: Credit score, Credit utilization and Compound interest
 unit: money-credit-and-retirem
 visuals: cmap:Credit score ; Credit utilization ; Compound interest ; APR ; Emergency fund ; Diversification ; Index fund ; Stocks vs bonds | links
 ---
 
 ## Why it matters
+
+In this lesson: Credit score, Credit utilization, Compound interest, APR, Emergency fund, Diversification, Index fund and Stocks vs bonds.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

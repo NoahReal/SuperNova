@@ -1,11 +1,13 @@
 ---
 id: rules-terms-1
-title: Rounds (boxing), Rounds (MMA) and 4 more
+title: Rounds (boxing), Rounds (MMA) and Knockout (KO)
 unit: rules-terms
 visuals: cmap:Rounds (boxing) ; Rounds (MMA) ; Knockout (KO) ; Technical knockout (TKO) ; Submission ; Decision | links
 ---
 
 ## Why it matters
+
+In this lesson: Rounds (boxing), Rounds (MMA), Knockout (KO), Technical knockout (TKO), Submission and Decision.
 
 Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
 

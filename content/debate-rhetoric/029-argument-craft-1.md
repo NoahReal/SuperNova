@@ -1,11 +1,13 @@
 ---
 id: argument-craft-1
-title: Ethos pathos logos, Burden of proof (deep dive) and 6 more
+title: Ethos pathos logos, Burden of proof (deep dive) and Rebuttal structure
 unit: argument-craft
 visuals: cmap:Ethos pathos logos ; Burden of proof (deep dive) ; Rebuttal structure ; Steelmanning (deep dive) ; Slippery slope (deep dive) ; False dilemma ; Red herring (deep dive) ; Cross-examination (deep dive) | links
 ---
 
 ## Why it matters
+
+In this lesson: Ethos pathos logos, Burden of proof (deep dive), Rebuttal structure, Steelmanning (deep dive), Slippery slope (deep dive), False dilemma, Red herring (deep dive) and Cross-examination (deep dive).
 
 How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
 

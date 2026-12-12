@@ -1,10 +1,14 @@
 ---
 id: players-legends-9
-title: Jordi Alba, Marco Reus and 31 more
+title: Jordi Alba, Marco Reus and Edin Džeko
 unit: players-legends
 visuals: cmap:Jordi Alba ; Marco Reus ; Edin Džeko ; Olivier Giroud ; Pierre-Emerick Aubameyang ; Hugo Lloris ; Keylor Navas ; Thiago Silva | map:Germany ; Georgia ; France | links
 builds_on: players-legends-8
 ---
+
+## Why it matters
+
+In this lesson: Jordi Alba, Marco Reus, Edin Džeko, Olivier Giroud, Pierre-Emerick Aubameyang, Hugo Lloris, Keylor Navas, Thiago Silva, Sergio Ramos, Nicolás Otamendi, Aitana Bonmatí, Alexia Putellas, Alessia Russo, Lauren James, Mariona Caldentey, Ewa Pajor, Barbra Banda, Trinity Rodman, Sam Kerr, Lucy Bronze, Leah Williamson, Millie Bright, Mary Earps, Hannah Hampton, Chloe Kelly, Beth Mead, Georgia Stanway, Keira Walsh, Ella Toone, Lauren Hemp, Sophia Wilson, Mallory Swanson and Lindsey Horan.
 
 ## The basic idea
 

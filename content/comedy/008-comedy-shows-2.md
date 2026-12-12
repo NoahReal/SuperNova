@@ -1,10 +1,14 @@
 ---
 id: comedy-shows-2
-title: Fawlty Towers, Cheers and 5 more
+title: Fawlty Towers, Cheers and Blackadder
 unit: comedy-shows
 visuals: cmap:Fawlty Towers ; Cheers ; Blackadder ; Kids in the Hall ; The Simpsons ; Seinfeld ; This Hour Has 22 Minutes | links
 builds_on: comedy-shows-1
 ---
+
+## Why it matters
+
+In this lesson: Fawlty Towers, Cheers, Blackadder, Kids in the Hall, The Simpsons, Seinfeld and This Hour Has 22 Minutes.
 
 ## The basic idea
 

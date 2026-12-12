@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Dew point, Cloud formation and 6 more
+title: Dew point, Cloud formation and Hurricane
 unit: extra-depth-ii
 visuals: cmap:Dew point ; Cloud formation ; Hurricane ; Saffir-Simpson ; Tornado ; Monsoon ; ENSO ; La Nina | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Dew point, Cloud formation, Hurricane, Saffir-Simpson, Tornado, Monsoon, ENSO and La Nina.
 
 ## The basic idea
 

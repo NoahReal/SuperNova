@@ -1,11 +1,13 @@
 ---
 id: arts-literature-culture-1
-title: Three-act story structure, Protagonist vs. antagonist and 6 more
+title: Three-act story structure, Protagonist vs. antagonist and Show, don't just tell
 unit: arts-literature-culture
 visuals: cmap:Three-act story structure ; Protagonist vs. antagonist ; Show, don't just tell ; Mythic archetypes ; Musical rhythm & meter ; Major vs. minor keys ; Visual composition basics ; Perspective & scale | links
 ---
 
 ## Why it matters
+
+In this lesson: Three-act story structure, Protagonist vs. antagonist, Show, don't just tell, Mythic archetypes, Musical rhythm & meter, Major vs. minor keys, Visual composition basics and Perspective & scale.
 
 A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
 

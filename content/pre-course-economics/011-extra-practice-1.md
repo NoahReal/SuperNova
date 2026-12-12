@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Supply and demand, Elasticity and 6 more
+title: Supply and demand, Elasticity and Marginal analysis
 unit: extra-practice
 visuals: cmap:Supply and demand ; Elasticity ; Marginal analysis ; Sunk costs ; Externalities ; Public goods ; GDP ; Inflation | links
 ---
 
 ## Why it matters
+
+In this lesson: Supply and demand, Elasticity, Marginal analysis, Sunk costs, Externalities, Public goods, GDP and Inflation.
 
 Foundation of market analysis. Predicts revenue effects of price changes.
 

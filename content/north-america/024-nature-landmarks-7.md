@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-7
-title: Gulf Coastal Plain, Hudson Bay Lowlands and 12 more
+title: Gulf Coastal Plain, Hudson Bay Lowlands and Great Lakes-St. Lawrence Lowlands
 unit: nature-landmarks
 visuals: cmap:Gulf Coastal Plain ; Hudson Bay Lowlands ; Great Lakes-St. Lawrence Lowlands ; Arctic Lowlands ; Mississippi Delta ; Central Valley ; Okanagan Valley ; Annapolis Valley | map:Mexico ; Canada | links
 builds_on: nature-landmarks-6
 ---
+
+## Why it matters
+
+In this lesson: Gulf Coastal Plain, Hudson Bay Lowlands, Great Lakes-St. Lawrence Lowlands, Arctic Lowlands, Mississippi Delta, Central Valley, Okanagan Valley, Annapolis Valley, Silicon Valley, Colorado Plateau, Columbia Plateau, Mexican Plateau, Great Basin and Badlands.
 
 ## The basic idea
 

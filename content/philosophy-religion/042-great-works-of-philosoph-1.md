@@ -1,11 +1,13 @@
 ---
 id: great-works-of-philosoph-1
-title: The Republic, Apology and 5 more
+title: The Republic, Apology and Nicomachean Ethics
 unit: great-works-of-philosoph
 visuals: cmap:The Republic ; Apology ; Nicomachean Ethics ; Politics ; Meditations ; Consolation of Philosophy ; The Prince | links
 ---
 
 ## Why it matters
+
+In this lesson: The Republic, Apology, Nicomachean Ethics, Politics, Meditations, Consolation of Philosophy and The Prince.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

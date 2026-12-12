@@ -1,10 +1,14 @@
 ---
 id: number-sequences-3
-title: Halving, Doubling gaps and 5 more
+title: Halving, Doubling gaps and Letter jump
 unit: number-sequences
 visuals: cmap:Halving ; Doubling gaps ; Letter jump ; Reverse letters ; Growing letter gaps ; Arithmetic sequences ; Geometric sequences | links
 builds_on: number-sequences-2
 ---
+
+## Why it matters
+
+In this lesson: Halving, Doubling gaps, Letter jump, Reverse letters, Growing letter gaps, Arithmetic sequences and Geometric sequences.
 
 ## The basic idea
 

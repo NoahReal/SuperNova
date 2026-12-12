@@ -1,11 +1,13 @@
 ---
 id: deep-dive-kitchen-scienc-1
-title: Searing and browning, Salt and flavour and 5 more
+title: Searing and browning, Salt and flavour and Deglazing
 unit: deep-dive-kitchen-scienc
 visuals: cmap:Searing and browning ; Salt and flavour ; Deglazing ; Roux ; Blanching ; Braising ; Yeast fermentation | links
 ---
 
 ## Why it matters
+
+In this lesson: Searing and browning, Salt and flavour, Deglazing, Roux, Blanching, Braising and Yeast fermentation.
 
 Why cooking works: heat, chemistry, safety and technique.
 

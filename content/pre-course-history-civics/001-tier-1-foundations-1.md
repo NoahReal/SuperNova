@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Primary source, Secondary source and 5 more
+title: Primary source, Secondary source and Chronology
 unit: tier-1-foundations
 visuals: cmap:Primary source ; Secondary source ; Chronology ; Causation ; Bias ; Government types ; Rights and responsibilities | links
 ---
 
 ## Why it matters
+
+In this lesson: Primary source, Secondary source, Chronology, Causation, Bias, Government types and Rights and responsibilities.
 
 Basis for historical argument. Used to read historians' arguments.
 

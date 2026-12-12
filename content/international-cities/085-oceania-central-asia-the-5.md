@@ -1,10 +1,14 @@
 ---
 id: oceania-central-asia-the-5
-title: Port Moresby, Nouméa and 2 more
+title: Port Moresby, Nouméa and Papeete
 unit: oceania-central-asia-the
 visuals: cmap:Port Moresby ; Nouméa ; Papeete ; Honiara | map:Papua New Guinea ; Solomon Islands | links
 builds_on: oceania-central-asia-the-4
 ---
+
+## Why it matters
+
+In this lesson: Port Moresby, Nouméa, Papeete and Honiara.
 
 ## The basic idea
 

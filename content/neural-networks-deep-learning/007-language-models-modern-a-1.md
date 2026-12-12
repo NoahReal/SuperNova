@@ -1,11 +1,13 @@
 ---
 id: language-models-modern-a-1
-title: Large language model (LLM), Token and 4 more
+title: Large language model (LLM), Token and Next-token prediction
 unit: language-models-modern-a
 visuals: cmap:Large language model (LLM) ; Token ; Next-token prediction ; Pretraining vs fine-tuning ; RLHF ; Context window | links
 ---
 
 ## Why it matters
+
+In this lesson: Large language model (LLM), Token, Next-token prediction, Pretraining vs fine-tuning, RLHF and Context window.
 
 How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
 

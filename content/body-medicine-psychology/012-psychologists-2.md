@@ -1,10 +1,14 @@
 ---
 id: psychologists-2
-title: Carl Rogers, Albert Bandura and 5 more
+title: Carl Rogers, Albert Bandura and Stanley Milgram
 unit: psychologists
 visuals: cmap:Carl Rogers ; Albert Bandura ; Stanley Milgram ; Daniel Kahneman ; Elizabeth Loftus ; Steven Pinker ; Jordan Peterson | map:Jordan | links
 builds_on: psychologists-1
 ---
+
+## Why it matters
+
+In this lesson: Carl Rogers, Albert Bandura, Stanley Milgram, Daniel Kahneman, Elizabeth Loftus, Steven Pinker and Jordan Peterson.
 
 ## The basic idea
 

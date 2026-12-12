@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Ancillary, Alliances and 6 more
+title: Ancillary, Alliances and Codeshare
 unit: extra-depth-ii
 visuals: cmap:Ancillary ; Alliances ; Codeshare ; Slots ; Open skies ; Freedoms of air ; Cabotage ; Turnaround | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Ancillary, Alliances, Codeshare, Slots, Open skies, Freedoms of air, Cabotage and Turnaround.
 
 ## The basic idea
 

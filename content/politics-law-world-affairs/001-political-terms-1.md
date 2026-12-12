@@ -1,11 +1,13 @@
 ---
 id: political-terms-1
-title: Left vs right, Bipartisan and 6 more
+title: Left vs right, Bipartisan and Coalition government
 unit: political-terms
 visuals: cmap:Left vs right ; Bipartisan ; Coalition government ; Confidence vote ; Gerrymandering ; Lobbying ; Referendum ; Sovereignty | links
 ---
 
 ## Why it matters
+
+In this lesson: Left vs right, Bipartisan, Coalition government, Confidence vote, Gerrymandering, Lobbying, Referendum and Sovereignty.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

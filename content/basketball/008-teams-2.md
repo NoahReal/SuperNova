@@ -1,10 +1,14 @@
 ---
 id: teams-2
-title: Denver Nuggets, Milwaukee Bucks and 6 more
+title: Denver Nuggets, Milwaukee Bucks and Toronto Raptors
 unit: teams
 visuals: cmap:Denver Nuggets ; Milwaukee Bucks ; Toronto Raptors ; Dallas Mavericks ; Philadelphia 76ers ; Cleveland Cavaliers ; Houston Rockets ; Detroit Pistons | map:Canada | links
 builds_on: teams-1
 ---
+
+## Why it matters
+
+In this lesson: Denver Nuggets, Milwaukee Bucks, Toronto Raptors, Dallas Mavericks, Philadelphia 76ers, Cleveland Cavaliers, Houston Rockets and Detroit Pistons.
 
 ## The basic idea
 

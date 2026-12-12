@@ -1,10 +1,14 @@
 ---
 id: countries-regions-2
-title: Costa Rica, Panama and 6 more
+title: Costa Rica, Panama and Cuba
 unit: countries-regions
 visuals: cmap:Costa Rica ; Panama ; Cuba ; Jamaica ; Haiti ; Dominican Republic ; Bahamas ; Trinidad and Tobago | map:Trinidad and Tobago ; Dominican Republic ; Costa Rica ; Venezuela ; Jamaica ; Bahamas ; Panama ; Spain ; Haiti ; Cuba | links
 builds_on: countries-regions-1
 ---
+
+## Why it matters
+
+In this lesson: Costa Rica, Panama, Cuba, Jamaica, Haiti, Dominican Republic, Bahamas and Trinidad and Tobago.
 
 ## The basic idea
 

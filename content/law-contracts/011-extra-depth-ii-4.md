@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Wills, Intellectual property and 4 more
+title: Wills, Intellectual property and Patent
 unit: extra-depth-ii
 visuals: cmap:Wills ; Intellectual property ; Patent ; Trademark ; Arbitration ; Mediation | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Wills, Intellectual property, Patent, Trademark, Arbitration and Mediation.
 
 ## The basic idea
 

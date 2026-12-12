@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: intra, sub and 6 more
+title: intra, sub and super
 unit: extra-depth-ii
 visuals: cmap:intra ; sub ; super ; anti ; pre ; re ; mis ; hyper | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: intra, sub, super, anti, pre, re, mis and hyper.
 
 ## The basic idea
 

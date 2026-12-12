@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Watershed, Population and 6 more
+title: Watershed, Population and Urbanization
 unit: extended-core
 visuals: cmap:Watershed ; Population ; Urbanization ; Megacity ; Migration ; Developing vs developed ; Climate zones ; Rain shadow | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Watershed, Population, Urbanization, Megacity, Migration, Developing vs developed, Climate zones and Rain shadow.
 
 It guides water management. It shows crowding.
 

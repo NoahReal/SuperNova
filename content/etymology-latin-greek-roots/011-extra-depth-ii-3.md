@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: dict, scrib and 6 more
+title: dict, scrib and port
 unit: extra-depth-ii
 visuals: cmap:dict ; scrib ; port ; rupt ; struct ; duc ; ject ; mit | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: dict, scrib, port, rupt, struct, duc, ject and mit.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-leagues-stars-3
-title: Opening weekend, Film financing and 5 more
+title: Opening weekend, Film financing and Streaming churn
 unit: deep-dive-leagues-stars
 visuals: cmap:Opening weekend ; Film financing ; Streaming churn ; Music streaming payouts ; Concert economics ; Video game business models ; Live event insurance | links
 builds_on: deep-dive-leagues-stars-2
 ---
+
+## Why it matters
+
+In this lesson: Opening weekend, Film financing, Streaming churn, Music streaming payouts, Concert economics, Video game business models and Live event insurance.
 
 ## The basic idea
 

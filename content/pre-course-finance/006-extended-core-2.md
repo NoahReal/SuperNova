@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Index, Liquidity and 5 more
+title: Index, Liquidity and Diversification
 unit: extended-core
 visuals: cmap:Index ; Liquidity ; Diversification ; Systematic risk ; Unsystematic risk ; Risk premium ; Standard deviation | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Index, Liquidity, Diversification, Systematic risk, Unsystematic risk, Risk premium and Standard deviation.
 
 It shows market performance. It affects risk.
 

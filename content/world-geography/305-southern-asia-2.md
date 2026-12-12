@@ -7,41 +7,21 @@ visuals: flags:np=Nepal;lk=Sri Lanka;bt=Bhutan;mv=Maldives | map:Nepal ; Sri Lan
 
 ## Why it matters
 
-Southern Asia has 9 countries. This lesson covers the next 4: Nepal, Sri Lanka, Bhutan and Maldives. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Southern Asia: 9 countries, the next 4 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Nepal. Capital: Kathmandu. Only non-rectangular national flag; has eight of the world's ten highest peaks, including Everest.
+Nepal: Capital Kathmandu · 93rd largest country · Nepali · Nepalese rupee · landlocked. Only non-rectangular national flag; has eight of the world's ten highest peaks, including Everest.
 
-Sri Lanka. Capital: Colombo. Sri Jayawardenepura Kotte (official), Colombo (commercial).
+Sri Lanka: Capital Colombo · 120th largest country · Sinhala and Tamil · Sri Lankan rupee · borders India. Sri Jayawardenepura Kotte (official), Colombo (commercial).
 
-Bhutan. Capital: Thimphu. Himalayan kingdom that measures "Gross National Happiness" and is carbon-negative.
+Bhutan: Capital Thimphu · 133rd largest country · Dzongkha · Bhutanese ngultrum · landlocked. Himalayan kingdom that measures "Gross National Happiness" and is carbon-negative.
 
-Maldives. Capital: Malé. World's lowest-lying country, about 1.5 m above sea level on average.
-
-## How it works
-
-Nepal is landlocked, with no coastline, and borders China and India.
-
-Sri Lanka borders India.
-
-Bhutan is landlocked, with no coastline, and borders China and India.
-
-Maldives shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Nepal: 147,181 km², the 93rd largest of the world's 197 countries. Main language: Nepali. Currency: Nepalese rupee.
-
-Sri Lanka: 65,610 km², the 120th largest of the world's 197 countries. Main languages: Sinhala and Tamil. Currency: Sri Lankan rupee.
-
-Bhutan: 38,394 km², the 133rd largest of the world's 197 countries. Main language: Dzongkha. Currency: Bhutanese ngultrum and Indian rupee.
-
-Maldives: 300 km², the 189th largest of the world's 197 countries. Main language: Maldivian. Currency: Maldivian rufiyaa.
+Maldives: Capital Malé · 189th largest country · Maldivian · Maldivian rufiyaa · island nation. World's lowest-lying country, about 1.5 m above sea level on average.
 
 ## In context
 
-Biggest to smallest: Nepal, Sri Lanka, Bhutan and Maldives. Southern Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Nepal, Sri Lanka, Bhutan and Maldives.
 
 ## Questions
 

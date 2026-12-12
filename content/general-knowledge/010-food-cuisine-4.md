@@ -1,10 +1,14 @@
 ---
 id: food-cuisine-4
-title: PEI potatoes, Malpeque oysters and 5 more
+title: PEI potatoes, Malpeque oysters and Donair
 unit: food-cuisine
 visuals: cmap:PEI potatoes ; Malpeque oysters ; Donair ; Fish cakes and Jiggs dinner ; Maple syrup ; Jollof rice ; Injera | map:Nigeria ; Canada ; Ghana | links
 builds_on: food-cuisine-3
 ---
+
+## Why it matters
+
+In this lesson: PEI potatoes, Malpeque oysters, Donair, Fish cakes and Jiggs dinner, Maple syrup, Jollof rice and Injera.
 
 ## The basic idea
 

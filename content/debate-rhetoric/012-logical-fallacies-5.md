@@ -1,10 +1,14 @@
 ---
 id: logical-fallacies-5
-title: Ecological fallacy, Anecdotal fallacy and 6 more
+title: Ecological fallacy, Anecdotal fallacy and Argument from fallacy
 unit: logical-fallacies
 visuals: cmap:Ecological fallacy ; Anecdotal fallacy ; Argument from fallacy ; Special pleading ; Poisoning the well ; Guilt by association ; Whataboutism ; Non sequitur | links
 builds_on: logical-fallacies-4
 ---
+
+## Why it matters
+
+In this lesson: Ecological fallacy, Anecdotal fallacy, Argument from fallacy, Special pleading, Poisoning the well, Guilt by association, Whataboutism and Non sequitur.
 
 ## The basic idea
 

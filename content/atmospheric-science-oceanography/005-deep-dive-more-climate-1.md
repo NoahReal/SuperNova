@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-climate-1
-title: Coriolis effect, Hadley cell and 5 more
+title: Coriolis effect, Hadley cell and Thermohaline circulation
 unit: deep-dive-more-climate
 visuals: cmap:Coriolis effect ; Hadley cell ; Thermohaline circulation ; Albedo ; Greenhouse effect ; Ocean acidification ; Sea level rise | links
 ---
 
 ## Why it matters
+
+In this lesson: Coriolis effect, Hadley cell, Thermohaline circulation, Albedo, Greenhouse effect, Ocean acidification and Sea level rise.
 
 How air and water move energy around the planet and what drives weather, ocean currents and climate change.
 

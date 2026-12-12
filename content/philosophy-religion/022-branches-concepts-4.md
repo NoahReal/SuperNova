@@ -1,10 +1,14 @@
 ---
 id: branches-concepts-4
-title: Pragmatism, Socratic method and 5 more
+title: Pragmatism, Socratic method and Dialectic
 unit: branches-concepts
 visuals: cmap:Pragmatism ; Socratic method ; Dialectic ; Occam's razor ; Categorical imperative ; Trolley problem ; Ship of Theseus | links
 builds_on: branches-concepts-3
 ---
+
+## Why it matters
+
+In this lesson: Pragmatism, Socratic method, Dialectic, Occam's razor, Categorical imperative, Trolley problem and Ship of Theseus.
 
 ## The basic idea
 

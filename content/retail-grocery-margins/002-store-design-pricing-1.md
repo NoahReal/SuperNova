@@ -1,11 +1,13 @@
 ---
 id: store-design-pricing-1
-title: Store layout, Psychological pricing and 3 more
+title: Store layout, Psychological pricing and Anchoring and decoys
 unit: store-design-pricing
 visuals: cmap:Store layout ; Psychological pricing ; Anchoring and decoys ; Dynamic pricing ; Inventory turnover | links
 ---
 
 ## Why it matters
+
+In this lesson: Store layout, Psychological pricing, Anchoring and decoys, Dynamic pricing and Inventory turnover.
 
 Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
 

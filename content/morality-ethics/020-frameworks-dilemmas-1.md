@@ -1,11 +1,13 @@
 ---
 id: frameworks-dilemmas-1
-title: Utilitarianism (deep dive), Deontology (deep dive) and 6 more
+title: Utilitarianism (deep dive), Deontology (deep dive) and Virtue ethics (deep dive)
 unit: frameworks-dilemmas
 visuals: cmap:Utilitarianism (deep dive) ; Deontology (deep dive) ; Virtue ethics (deep dive) ; Trolley problem (deep dive) ; Social contract ; Veil of ignorance (deep dive) ; Moral relativism (deep dive) ; Rights theory | links
 ---
 
 ## Why it matters
+
+In this lesson: Utilitarianism (deep dive), Deontology (deep dive), Virtue ethics (deep dive), Trolley problem (deep dive), Social contract, Veil of ignorance (deep dive), Moral relativism (deep dive) and Rights theory.
 
 How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
 

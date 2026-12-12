@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Base rate neglect, Framing effect and 2 more
+title: Base rate neglect, Framing effect and Prisoner's dilemma
 unit: extra-practice
 visuals: cmap:Base rate neglect ; Framing effect ; Prisoner's dilemma ; Opportunity framing | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Base rate neglect, Framing effect, Prisoner's dilemma and Opportunity framing.
 
 Bayesian reasoning. Behavioural decisions.
 

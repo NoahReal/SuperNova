@@ -1,10 +1,14 @@
 ---
 id: players-legends-4
-title: Florian Wirtz, Kevin De Bruyne and 31 more
+title: Florian Wirtz, Kevin De Bruyne and Bernardo Silva
 unit: players-legends
 visuals: cmap:Florian Wirtz ; Kevin De Bruyne ; Bernardo Silva ; Moisés Caicedo ; Enzo Fernández ; Alexis Mac Allister ; Nicolò Barella ; Joshua Kimmich | map:Germany ; France ; Spain | links
 builds_on: players-legends-3
 ---
+
+## Why it matters
+
+In this lesson: Florian Wirtz, Kevin De Bruyne, Bernardo Silva, Moisés Caicedo, Enzo Fernández, Alexis Mac Allister, Nicolò Barella, Joshua Kimmich, Aurélien Tchouaméni, Cole Palmer, Phil Foden, Dominik Szoboszlai, Eduardo Camavinga, Arda Güler, Martín Zubimendi, Mikel Merino, Dani Olmo, Fermín López, Marc Casadó, Bruno Guimarães, Sandro Tonali, Ryan Gravenberch, Curtis Jones, Kobbie Mainoo, Mason Mount, Casemiro, Manuel Ugarte, Rodrigo De Paul, Koke, Pablo Barrios, Hakan Çalhanoğlu, Henrikh Mkhitaryan and Scott McTominay.
 
 ## The basic idea
 

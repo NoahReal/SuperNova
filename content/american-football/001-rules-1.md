@@ -1,11 +1,13 @@
 ---
 id: rules-1
-title: The aim, Game length and 5 more
+title: The aim, Game length and Downs
 unit: rules
 visuals: cmap:The aim ; Game length ; Downs ; Punting ; Touchdown ; Extra point / two-point conversion ; Field goal | links
 ---
 
 ## Why it matters
+
+In this lesson: The aim, Game length, Downs, Punting, Touchdown, Extra point / two-point conversion and Field goal.
 
 Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
 

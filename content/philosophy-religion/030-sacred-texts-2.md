@@ -1,10 +1,14 @@
 ---
 id: sacred-texts-2
-title: Vedas, Upanishads and 4 more
+title: Vedas, Upanishads and Bhagavad Gita
 unit: sacred-texts
 visuals: cmap:Vedas ; Upanishads ; Bhagavad Gita ; Ramayana and Mahabharata ; Tripitaka (Pali Canon) ; Lotus Sutra / Heart Sutra | links
 builds_on: sacred-texts-1
 ---
+
+## Why it matters
+
+In this lesson: Vedas, Upanishads, Bhagavad Gita, Ramayana and Mahabharata, Tripitaka (Pali Canon) and Lotus Sutra / Heart Sutra.
 
 ## The basic idea
 

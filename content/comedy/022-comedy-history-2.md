@@ -1,10 +1,14 @@
 ---
 id: comedy-history-2
-title: Silent film comedy, Radio comedy and 4 more
+title: Silent film comedy, Radio comedy and Golden age of TV
 unit: comedy-history
 visuals: cmap:Silent film comedy ; Radio comedy ; Golden age of TV ; Counterculture stand-up ; Sketch boom ; Stand-up boom | map:Canada | links
 builds_on: comedy-history-1
 ---
+
+## Why it matters
+
+In this lesson: Silent film comedy, Radio comedy, Golden age of TV, Counterculture stand-up, Sketch boom and Stand-up boom.
 
 ## The basic idea
 

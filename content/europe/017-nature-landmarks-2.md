@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-2
-title: Volga, Thames and 12 more
+title: Volga, Thames and Seine
 unit: nature-landmarks
 visuals: cmap:Volga ; Thames ; Seine ; Elbe ; Dnipro ; Po ; Mediterranean Sea ; North Sea | map:Bulgaria ; Ukraine ; Romania ; Germany ; Georgia ; Czechia ; Russia ; France ; Italy | links
 builds_on: nature-landmarks-1
 ---
+
+## Why it matters
+
+In this lesson: Volga, Thames, Seine, Elbe, Dnipro, Po, Mediterranean Sea, North Sea, Baltic Sea, Black Sea, Adriatic Sea, Aegean Sea, Caspian Sea and English Channel.
 
 ## The basic idea
 

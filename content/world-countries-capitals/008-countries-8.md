@@ -1,10 +1,14 @@
 ---
 id: countries-8
-title: Luxembourg, Madagascar and 12 more
+title: Luxembourg, Madagascar and Malawi
 unit: countries
 visuals: cmap:Luxembourg ; Madagascar ; Malawi ; Malaysia ; Maldives ; Mali ; Malta ; Marshall Islands | map:Marshall Islands ; Micronesia ; Mauritania ; Madagascar ; Luxembourg ; Mauritius ; Maldives ; Malaysia ; Moldova ; Monaco ; Mexico ; Malawi | links
 builds_on: countries-7
 ---
+
+## Why it matters
+
+In this lesson: Luxembourg, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Mexico, Micronesia, Moldova and Monaco.
 
 ## The basic idea
 
@@ -41,52 +45,52 @@ Monaco: Second-smallest country and most densely populated; hosts a famous F1 Gr
 ## Questions
 
 Type: short
-Q: Which countrie fits this description: Among the world's richest countries per person, the last grand duchy.
+Q: Which country fits this description: Among the world's richest countries per person, the last grand duchy.
 A: Luxembourg
 Choices: North Macedonia ; Taiwan
 
 Type: short
-Q: Which countrie fits this description: World's fourth-largest island, about 90% of its wildlife, like lemurs, is found nowhere else.
+Q: Which country fits this description: World's fourth-largest island, about 90% of its wildlife, like lemurs, is found nowhere else.
 A: Madagascar
 Choices: Germany ; Turkey (Türkiye)
 
 Type: short
-Q: Which countrie fits this description: Black, red and green stripes with a red rising sun
+Q: Which country fits this description: Black, red and green stripes with a red rising sun
 A: Malawi
 Choices: Solomon Islands ; Jordan
 
 Type: short
-Q: Which countrie fits this description: World's lowest-lying country, about 1.5 m above sea level on average.
+Q: Which country fits this description: World's lowest-lying country, about 1.5 m above sea level on average.
 A: Maldives
 Choices: Cabo Verde ; Uruguay
 
 Type: short
-Q: Which countrie fits this description: Home of historic Timbuktu and the Great Mosque of Djenné.
+Q: Which country fits this description: Home of historic Timbuktu and the Great Mosque of Djenné.
 A: Mali
 Choices: São Tomé and Príncipe ; Côte d'Ivoire (Ivory Coast)
 
 Type: short
-Q: Which countrie fits this description: Coral atolls including Bikini, site of US nuclear tests.
+Q: Which country fits this description: Coral atolls including Bikini, site of US nuclear tests.
 A: Marshall Islands
 Choices: Azerbaijan ; Cyprus
 
 Type: short
-Q: Which countrie fits this description: Mostly Sahara, home of the giant "Eye of the Sahara" rock formation.
+Q: Which country fits this description: Mostly Sahara, home of the giant "Eye of the Sahara" rock formation.
 A: Mauritania
 Choices: Kuwait ; São Tomé and Príncipe
 
 Type: short
-Q: Which countrie fits this description: Indian Ocean island famous as the dodo's only home.
+Q: Which country fits this description: Indian Ocean island famous as the dodo's only home.
 A: Mauritius
 Choices: Serbia ; Timor-Leste
 
 Type: short
-Q: Which countrie fits this description: About 600 islands spread across the western Pacific.
+Q: Which country fits this description: About 600 islands spread across the western Pacific.
 A: Micronesia
 Choices: North Korea ; Senegal
 
 Type: short
-Q: Which countrie fits this description: Blue, yellow and red stripes with an eagle coat of arms
+Q: Which country fits this description: Blue, yellow and red stripes with an eagle coat of arms
 A: Moldova
 Choices: Honduras ; Saint Kitts and Nevis
 

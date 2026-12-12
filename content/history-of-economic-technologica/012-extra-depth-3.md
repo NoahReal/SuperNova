@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Nixon shock, Container shipping and 5 more
+title: Nixon shock, Container shipping and Computers
 unit: extra-depth
 visuals: cmap:Nixon shock ; Container shipping ; Computers ; Internet ; Globalization ; Financial crisis ; Smartphones | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Nixon shock, Container shipping, Computers, Internet, Globalization, Financial crisis and Smartphones.
 
 ## The basic idea
 

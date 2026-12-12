@@ -1,10 +1,14 @@
 ---
 id: elections-4
-title: William Lyon Mackenzie King:…, William Lyon Mackenzie King:… and 6 more
+title: William Lyon Mackenzie King:…, William Lyon Mackenzie King:… and R. B. Bennett: elections won
 unit: elections
 visuals: cmap:William Lyon Mackenzie King: elections l ; William Lyon Mackenzie King: election st ; R. B. Bennett: elections won ; R. B. Bennett: elections lost ; R. B. Bennett: election story ; Louis St. Laurent: elections won ; Louis St. Laurent: elections lost ; Louis St. Laurent: election story | links
 builds_on: elections-3
 ---
+
+## Why it matters
+
+In this lesson: William Lyon Mackenzie King: elections l, William Lyon Mackenzie King: election st, R. B. Bennett: elections won, R. B. Bennett: elections lost, R. B. Bennett: election story, Louis St. Laurent: elections won, Louis St. Laurent: elections lost and Louis St. Laurent: election story.
 
 ## The basic idea
 

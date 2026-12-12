@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: International Date Line, Continents and 6 more
+title: International Date Line, Continents and Oceans
 unit: extended-core
 visuals: cmap:International Date Line ; Continents ; Oceans ; Largest country ; Canada provinces ; Canada capital ; Atlantic Canada ; Great Lakes | map:Russia ; Canada | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: International Date Line, Continents, Oceans, Largest country, Canada provinces, Canada capital, Atlantic Canada and Great Lakes.
 
 Crossing it shifts the date. Names organize world geography.
 

@@ -1,11 +1,13 @@
 ---
 id: poker-hands-rules-1
-title: Royal flush, Straight flush and 4 more
+title: Royal flush, Straight flush and Four of a kind
 unit: poker-hands-rules
 visuals: cmap:Royal flush ; Straight flush ; Four of a kind ; Full house ; Flush ; Straight | links
 ---
 
 ## Why it matters
+
+In this lesson: Royal flush, Straight flush, Four of a kind, Full house, Flush and Straight.
 
 Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
 

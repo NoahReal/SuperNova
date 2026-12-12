@@ -6,6 +6,10 @@ visuals: cmap:Kaohsiung ; Ulaanbaatar | map:Mongolia ; Taiwan | links
 builds_on: east-asia-9
 ---
 
+## Why it matters
+
+In this lesson: Kaohsiung and Ulaanbaatar.
+
 ## The basic idea
 
 Kaohsiung, Taiwan.: A southern port and the Dragon and Tiger Pagodas.

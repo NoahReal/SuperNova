@@ -1,11 +1,13 @@
 ---
 id: oceania-pacific-1
-title: Polynesian navigation, Polynesian triangle and 6 more
+title: Polynesian navigation, Polynesian triangle and Rapa Nui
 unit: oceania-pacific
 visuals: cmap:Polynesian navigation ; Polynesian triangle ; Rapa Nui ; Maori and Treaty of Waitangi ; Aboriginal Australia ; Captain Cook ; Pacific nuclear testing ; Hawaii annexation | map:New Zealand ; Australia | links
 ---
 
 ## Why it matters
+
+In this lesson: Polynesian navigation, Polynesian triangle, Rapa Nui, Maori and Treaty of Waitangi, Aboriginal Australia, Captain Cook, Pacific nuclear testing and Hawaii annexation.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

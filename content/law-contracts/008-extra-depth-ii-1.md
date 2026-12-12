@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Offer, Acceptance rule and 6 more
+title: Offer, Acceptance rule and Revocation
 unit: extra-depth-ii
 visuals: cmap:Offer ; Acceptance rule ; Revocation ; Option contract ; Implied terms ; Parol evidence ; Mistake ; Illegality | links
 ---
 
 ## Why it matters
+
+In this lesson: Offer, Acceptance rule, Revocation, Option contract, Implied terms, Parol evidence, Mistake and Illegality.
 
 How lawyers analyze disputes, contracts and liability.
 

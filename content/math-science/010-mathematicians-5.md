@@ -1,10 +1,14 @@
 ---
 id: mathematicians-5
-title: John von Neumann, John Nash and 5 more
+title: John von Neumann, John Nash and Benoit Mandelbrot
 unit: mathematicians
 visuals: cmap:John von Neumann ; John Nash ; Benoit Mandelbrot ; Andrew Wiles ; Terence Tao ; Maryam Mirzakhani ; Robert Langlands | map:Poland ; France | links
 builds_on: mathematicians-4
 ---
+
+## Why it matters
+
+In this lesson: John von Neumann, John Nash, Benoit Mandelbrot, Andrew Wiles, Terence Tao, Maryam Mirzakhani and Robert Langlands.
 
 ## The basic idea
 

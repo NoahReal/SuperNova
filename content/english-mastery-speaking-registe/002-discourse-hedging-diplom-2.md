@@ -1,10 +1,14 @@
 ---
 id: discourse-hedging-diplom-2
-title: With regard to, That said and 5 more
+title: With regard to, That said and To be fair
 unit: discourse-hedging-diplom
 visuals: cmap:With regard to ; That said ; To be fair ; Arguably ; Tend to ; It seems that ; To some extent | links
 builds_on: discourse-hedging-diplom-1
 ---
+
+## Why it matters
+
+In this lesson: With regard to, That said, To be fair, Arguably, Tend to, It seems that and To some extent.
 
 ## The basic idea
 

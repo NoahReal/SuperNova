@@ -1,10 +1,14 @@
 ---
 id: everyday-facts-worth-kno-2
-title: Currencies, Calendar systems and 6 more
+title: Currencies, Calendar systems and Famous inventors
 unit: everyday-facts-worth-kno
 visuals: cmap:Currencies ; Calendar systems ; Famous inventors ; Longest river (deep dive) ; Highest mountain ; Speed of sound ; Languages spoken ; World religions | map:Japan ; China | links
 builds_on: everyday-facts-worth-kno-1
 ---
+
+## Why it matters
+
+In this lesson: Currencies, Calendar systems, Famous inventors, Longest river (deep dive), Highest mountain, Speed of sound, Languages spoken and World religions.
 
 ## The basic idea
 

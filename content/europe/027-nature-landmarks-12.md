@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-12
-title: Balearic Islands, Azores and 12 more
+title: Balearic Islands, Azores and Madeira
 unit: nature-landmarks
 visuals: cmap:Balearic Islands ; Azores ; Madeira ; Cyclades ; Santorini ; Orkney and Shetland ; Isle of Skye ; Gotland | map:Ireland ; France | links
 builds_on: nature-landmarks-11
 ---
+
+## Why it matters
+
+In this lesson: Balearic Islands, Azores, Madeira, Cyclades, Santorini, Orkney and Shetland, Isle of Skye, Gotland, Mediterranean climate, Oceanic climate, Continental climate, North Atlantic Drift, Mistral and Sirocco.
 
 ## The basic idea
 

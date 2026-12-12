@@ -1,10 +1,14 @@
 ---
 id: racing-technology-2
-title: Le Mans, Indianapolis 500 and 6 more
+title: Le Mans, Indianapolis 500 and NASCAR
 unit: racing-technology
 visuals: cmap:Le Mans ; Indianapolis 500 ; NASCAR ; Drafting ; MotoGP ; Rally racing ; Safety innovations ; Ayrton Senna | map:Monaco ; France | links
 builds_on: racing-technology-1
 ---
+
+## Why it matters
+
+In this lesson: Le Mans, Indianapolis 500, NASCAR, Drafting, MotoGP, Rally racing, Safety innovations and Ayrton Senna.
 
 ## The basic idea
 

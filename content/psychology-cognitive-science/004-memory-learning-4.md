@@ -1,10 +1,14 @@
 ---
 id: memory-learning-4
-title: Misinformation effect, Procedural vs declarative and 4 more
+title: Misinformation effect, Procedural vs declarative and Illusion of knowing
 unit: memory-learning
 visuals: cmap:Misinformation effect ; Procedural vs declarative ; Illusion of knowing ; Effective study strategies ; Memory stages ; Exam plan | links
 builds_on: memory-learning-3
 ---
+
+## Why it matters
+
+In this lesson: Misinformation effect, Procedural vs declarative, Illusion of knowing, Effective study strategies, Memory stages and Exam plan.
 
 ## The basic idea
 

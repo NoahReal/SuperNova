@@ -1,10 +1,14 @@
 ---
 id: how-tech-works-2
-title: Algorithm, Internet and 6 more
+title: Algorithm, Internet and World Wide Web
 unit: how-tech-works
 visuals: cmap:Algorithm ; Internet ; World Wide Web ; IP address ; DNS ; HTTP/HTTPS ; Router and modem ; Wi-Fi | links
 builds_on: how-tech-works-1
 ---
+
+## Why it matters
+
+In this lesson: Algorithm, Internet, World Wide Web, IP address, DNS, HTTP/HTTPS, Router and modem and Wi-Fi.
 
 ## The basic idea
 

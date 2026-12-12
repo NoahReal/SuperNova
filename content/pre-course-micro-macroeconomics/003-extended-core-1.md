@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Scarcity, Opportunity cost and 6 more
+title: Scarcity, Opportunity cost and Marginal analysis
 unit: extended-core
 visuals: cmap:Scarcity ; Opportunity cost ; Marginal analysis ; Demand ; Supply ; Equilibrium ; Shift vs movement ; Substitutes | links
 ---
 
 ## Why it matters
+
+In this lesson: Scarcity, Opportunity cost, Marginal analysis, Demand, Supply, Equilibrium, Shift vs movement and Substitutes.
 
 It is why economics exists. Every choice has one.
 

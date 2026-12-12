@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Tolerance, CAD and 5 more
+title: Tolerance, CAD and Prototyping
 unit: extra-depth-ii
 visuals: cmap:Tolerance ; CAD ; Prototyping ; Systems thinking ; Reliability ; Safety ; Ethics | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Tolerance, CAD, Prototyping, Systems thinking, Reliability, Safety and Ethics.
 
 ## The basic idea
 

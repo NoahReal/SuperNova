@@ -1,10 +1,14 @@
 ---
 id: more-works-authors-4
-title: Tolstoy, Dostoevsky and 6 more
+title: Tolstoy, Dostoevsky and Flaubert
 unit: more-works-authors
 visuals: cmap:Tolstoy ; Dostoevsky ; Flaubert ; Kafka ; Joyce ; Woolf ; Orwell ; Huxley | links
 builds_on: more-works-authors-3
 ---
+
+## Why it matters
+
+In this lesson: Tolstoy, Dostoevsky, Flaubert, Kafka, Joyce, Woolf, Orwell and Huxley.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-3
-title: Rebalancing, Asset allocation and 5 more
+title: Rebalancing, Asset allocation and Tax deduction
 unit: deep-dive-more
 visuals: cmap:Rebalancing ; Asset allocation ; Tax deduction ; Tax brackets ; Capital gains ; Dividend credit ; Filing taxes | map:Canada | links
 builds_on: deep-dive-more-2
 ---
+
+## Why it matters
+
+In this lesson: Rebalancing, Asset allocation, Tax deduction, Tax brackets, Capital gains, Dividend credit and Filing taxes.
 
 ## The basic idea
 

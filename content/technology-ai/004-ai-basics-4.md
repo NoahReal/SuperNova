@@ -1,10 +1,14 @@
 ---
 id: ai-basics-4
-title: Embeddings, RAG (retrieval-augmented… and 6 more
+title: Embeddings, RAG (retrieval-augmented… and AI agents
 unit: ai-basics
 visuals: cmap:Embeddings ; RAG (retrieval-augmented generation) ; AI agents ; Computer vision ; Natural language processing (NLP) ; Recommendation systems ; Scaling laws ; AGI | links
 builds_on: ai-basics-3
 ---
+
+## Why it matters
+
+In this lesson: Embeddings, RAG (retrieval-augmented generation), AI agents, Computer vision, Natural language processing (NLP), Recommendation systems, Scaling laws and AGI.
 
 ## The basic idea
 

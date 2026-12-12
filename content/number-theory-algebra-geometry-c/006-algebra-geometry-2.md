@@ -1,10 +1,14 @@
 ---
 id: algebra-geometry-2
-title: Euclid's fifth postulate, Pi and 3 more
+title: Euclid's fifth postulate, Pi and Euler's identity
 unit: algebra-geometry
 visuals: cmap:Euclid's fifth postulate ; Pi ; Euler's identity ; Similar triangles ; Area and scale | links
 builds_on: algebra-geometry-1
 ---
+
+## Why it matters
+
+In this lesson: Euclid's fifth postulate, Pi, Euler's identity, Similar triangles and Area and scale.
 
 ## The basic idea
 

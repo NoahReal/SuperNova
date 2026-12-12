@@ -1,10 +1,14 @@
 ---
 id: championships-2
-title: World Series (MLB) 1914, World Series (MLB) 1915 and 9 more
+title: World Series (MLB) 1914, World Series (MLB) 1915 and World Series (MLB) 1916
 unit: championships
 visuals: cmap:World Series (MLB) 1914 ; World Series (MLB) 1915 ; World Series (MLB) 1916 ; World Series (MLB) 1917 ; World Series (MLB) 1918 ; World Series (MLB) 1919 ; World Series (MLB) 1920 ; World Series (MLB) 1921 | links
 builds_on: championships-1
 ---
+
+## Why it matters
+
+In this lesson: World Series (MLB) 1914, World Series (MLB) 1915, World Series (MLB) 1916, World Series (MLB) 1917, World Series (MLB) 1918, World Series (MLB) 1919, World Series (MLB) 1920, World Series (MLB) 1921, World Series (MLB) 1922, World Series (MLB) 1923 and World Series (MLB) 1924.
 
 ## The basic idea
 

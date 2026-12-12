@@ -1,10 +1,14 @@
 ---
 id: deep-dive-decisions-2
-title: Interest on debt, Index funds and 3 more
+title: Interest on debt, Index funds and Inflation
 unit: deep-dive-decisions
 visuals: cmap:Interest on debt ; Index funds ; Inflation ; Insurance ; Deductible | links
 builds_on: deep-dive-decisions-1
 ---
+
+## Why it matters
+
+In this lesson: Interest on debt, Index funds, Inflation, Insurance and Deductible.
 
 ## The basic idea
 

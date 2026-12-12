@@ -1,10 +1,14 @@
 ---
 id: deep-dive-money-skills-2
-title: Down payment, Amortisation and 5 more
+title: Down payment, Amortisation and RESP
 unit: deep-dive-money-skills
 visuals: cmap:Down payment ; Amortisation ; RESP ; FHSA ; Capital gains ; Tax deductions vs credits ; Employer matching | map:Canada | links
 builds_on: deep-dive-money-skills-1
 ---
+
+## Why it matters
+
+In this lesson: Down payment, Amortisation, RESP, FHSA, Capital gains, Tax deductions vs credits and Employer matching.
 
 ## The basic idea
 

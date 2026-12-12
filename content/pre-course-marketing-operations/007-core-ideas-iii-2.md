@@ -1,12 +1,14 @@
 ---
 id: core-ideas-iii-2
-title: Pricing methods, Value pricing and 4 more
+title: Pricing methods, Value pricing and Promotion
 unit: core-ideas-iii
 visuals: cmap:Pricing methods ; Value pricing ; Promotion ; Digital marketing ; CRM ; Ethics | links
 builds_on: core-ideas-iii-1
 ---
 
 ## Why it matters
+
+In this lesson: Pricing methods, Value pricing, Promotion, Digital marketing, CRM and Ethics.
 
 It is simple but ignores demand. It captures willingness to pay.
 

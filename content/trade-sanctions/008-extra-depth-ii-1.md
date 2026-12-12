@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Tariff, Quota and 6 more
+title: Tariff, Quota and Free trade
 unit: extra-depth-ii
 visuals: cmap:Tariff ; Quota ; Free trade ; CUSMA ; NAFTA ; CETA ; CPTPP ; WTO | map:Mexico ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Tariff, Quota, Free trade, CUSMA, NAFTA, CETA, CPTPP and WTO.
 
 Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.
 

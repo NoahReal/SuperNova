@@ -7,47 +7,23 @@ visuals: flags:in=India;ir=Iran;pk=Pakistan;af=Afghanistan;bd=Bangladesh | map:I
 
 ## Why it matters
 
-Southern Asia has 9 countries. This lesson covers the largest 5: India, Iran, Pakistan, Afghanistan and Bangladesh. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Southern Asia: 9 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-India. Capital: New Delhi. Saffron, white and green stripes with a blue wheel (Ashoka Chakra).
+India: Capital New Delhi · 7th largest country · English and Hindi · Indian rupee · borders Bangladesh, Bhutan, Myanmar and China and more.
 
-Iran. Capital: Tehran. Ancient Persia; has huge oil and gas reserves and the Zagros and Alborz mountains.
+Iran: Capital Tehran · 17th largest country · Persian (Farsi) · Iranian rial · borders Afghanistan, Armenia, Azerbaijan and Iraq and more. Ancient Persia; has huge oil and gas reserves and the Zagros and Alborz mountains.
 
-Pakistan. Capital: Islamabad. Fifth most populous country; home of K2, the second-highest mountain.
+Pakistan: Capital Islamabad · 33rd largest country · English and Urdu · Pakistani rupee · borders Afghanistan, China, India and Iran. Fifth most populous country; home of K2, the second-highest mountain.
 
-Afghanistan. Capital: Kabul. Black, red and green stripes with an emblem (Taliban use a white flag with the Shahada).
+Afghanistan: Capital Kabul · 40th largest country · Dari and Pashto · Afghan afghani · landlocked.
 
-Bangladesh. Capital: Dhaka. One of the most densely populated countries; formed by the Ganges-Brahmaputra delta.
-
-## How it works
-
-India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
-
-Iran borders Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkey (Türkiye) and Turkmenistan.
-
-Pakistan borders Afghanistan, China, India and Iran.
-
-Afghanistan is landlocked, with no coastline, and borders Iran, Pakistan, Turkmenistan, Uzbekistan, Tajikistan and China.
-
-Bangladesh borders Myanmar and India.
-
-## Going deeper
-
-India: 3,287,590 km², the 7th largest of the world's 197 countries. Main languages: English, Hindi and Tamil. Currency: Indian rupee.
-
-Iran: 1,648,195 km², the 17th largest of the world's 197 countries. Main language: Persian (Farsi). Currency: Iranian rial.
-
-Pakistan: 881,912 km², the 33rd largest of the world's 197 countries. Main languages: English and Urdu. Currency: Pakistani rupee.
-
-Afghanistan: 652,230 km², the 40th largest of the world's 197 countries. Main languages: Dari, Pashto and Turkmen. Currency: Afghan afghani.
-
-Bangladesh: 147,570 km², the 92nd largest of the world's 197 countries. Main language: Bengali. Currency: Bangladeshi taka.
+Bangladesh: Capital Dhaka · 92nd largest country · Bengali · Bangladeshi taka · borders Myanmar and India. One of the most densely populated countries; formed by the Ganges-Brahmaputra delta.
 
 ## In context
 
-Biggest to smallest: India, Iran, Pakistan, Afghanistan and Bangladesh. Southern Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: India, Iran, Pakistan, Afghanistan and Bangladesh.
 
 ## Questions
 

@@ -1,11 +1,13 @@
 ---
 id: phrasal-verbs-1
-title: Carry out, Put off and 6 more
+title: Carry out, Put off and Call off
 unit: phrasal-verbs
 visuals: cmap:Carry out ; Put off ; Call off ; Bring up ; Come across ; Figure out ; Get away with ; Hold up | links
 ---
 
 ## Why it matters
+
+In this lesson: Carry out, Put off, Call off, Bring up, Come across, Figure out, Get away with and Hold up.
 
 The informal and semi-formal backbone of fluent speech: phrasal verbs and idioms that native speakers use all day, with example sentences and register notes.
 

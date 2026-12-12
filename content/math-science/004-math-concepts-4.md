@@ -1,10 +1,14 @@
 ---
 id: math-concepts-4
-title: Bayes' theorem, Linear algebra and 6 more
+title: Bayes' theorem, Linear algebra and Graph theory
 unit: math-concepts
 visuals: cmap:Bayes' theorem ; Linear algebra ; Graph theory ; Game theory ; Topology ; Fractals ; Chaos theory ; Binary | links
 builds_on: math-concepts-3
 ---
+
+## Why it matters
+
+In this lesson: Bayes' theorem, Linear algebra, Graph theory, Game theory, Topology, Fractals, Chaos theory and Binary.
 
 ## The basic idea
 

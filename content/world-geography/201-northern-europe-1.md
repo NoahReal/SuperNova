@@ -7,47 +7,23 @@ visuals: flags:se=Sweden;fi=Finland;no=Norway;gb=United Kingdom;is=Iceland | map
 
 ## Why it matters
 
-Northern Europe has 10 countries. This lesson covers the largest 5: Sweden, Finland, Norway, United Kingdom and Iceland. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Northern Europe: 10 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Sweden. Capital: Stockholm. Largest Nordic country by population, home of IKEA and the Nobel Prizes.
+Sweden: Capital Stockholm · 55th largest country · Swedish · Swedish krona · borders Finland and Norway. Largest Nordic country by population, home of IKEA and the Nobel Prizes.
 
-Finland. Capital: Helsinki. "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys.
+Finland: Capital Helsinki · 65th largest country · Finnish and Swedish · Euro · borders Norway, Sweden and Russia. "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys.
 
-Norway. Capital: Oslo. Famous for fjords, oil wealth and its huge sovereign wealth fund.
+Norway: Capital Oslo · 68th largest country · Norwegian Nynorsk and Norwegian Bokmål · Norwegian krone · borders Finland, Sweden and Russia. Famous for fjords, oil wealth and its huge sovereign wealth fund.
 
-United Kingdom. Capital: London. The Union Jack, combining the crosses of England, Scotland and Ireland.
+United Kingdom: Capital London · 78th largest country · English · British pound · borders Ireland. The Union Jack, combining the crosses of England, Scotland and Ireland.
 
-Iceland. Capital: Reykjavik. Land of volcanoes, glaciers and geysers on the Mid-Atlantic Ridge.
-
-## How it works
-
-Sweden borders Finland and Norway.
-
-Finland borders Norway, Sweden and Russia.
-
-Norway borders Finland, Sweden and Russia.
-
-United Kingdom borders Ireland.
-
-Iceland shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Sweden: 450,295 km², the 55th largest of the world's 197 countries. Main language: Swedish. Currency: Swedish krona.
-
-Finland: 338,424 km², the 65th largest of the world's 197 countries. Main languages: Finnish and Swedish. Currency: Euro.
-
-Norway: 323,802 km², the 68th largest of the world's 197 countries. Main languages: Norwegian Nynorsk, Norwegian Bokmål and Sami. Currency: Norwegian krone.
-
-United Kingdom: 242,900 km², the 78th largest of the world's 197 countries. Main language: English. Currency: British pound.
-
-Iceland: 103,000 km², the 106th largest of the world's 197 countries. Main language: Icelandic. Currency: Icelandic króna.
+Iceland: Capital Reykjavik · 106th largest country · Icelandic · Icelandic króna · island nation. Land of volcanoes, glaciers and geysers on the Mid-Atlantic Ridge.
 
 ## In context
 
-Biggest to smallest: Sweden, Finland, Norway, United Kingdom and Iceland. Northern Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Sweden, Finland, Norway, United Kingdom and Iceland.
 
 ## Questions
 

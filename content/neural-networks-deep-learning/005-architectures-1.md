@@ -1,11 +1,13 @@
 ---
 id: architectures-1
-title: Convolutional neural network (CNN), Convolution and filters and 4 more
+title: Convolutional neural network (CNN), Convolution and filters and Pooling
 unit: architectures
 visuals: cmap:Convolutional neural network (CNN) ; Convolution and filters ; Pooling ; Recurrent neural network (RNN) ; LSTM ; Attention mechanism | links
 ---
 
 ## Why it matters
+
+In this lesson: Convolutional neural network (CNN), Convolution and filters, Pooling, Recurrent neural network (RNN), LSTM and Attention mechanism.
 
 How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
 

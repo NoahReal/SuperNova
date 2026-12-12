@@ -1,10 +1,14 @@
 ---
 id: players-legends-8
-title: Kelsey Plum, Jewell Loyd and 10 more
+title: Kelsey Plum, Jewell Loyd and Arike Ogunbowale
 unit: players-legends
 visuals: cmap:Kelsey Plum ; Jewell Loyd ; Arike Ogunbowale ; Jackie Young ; Alyssa Thomas ; Aliyah Boston ; Kahleah Copper ; Jonquel Jones | links
 builds_on: players-legends-7
 ---
+
+## Why it matters
+
+In this lesson: Kelsey Plum, Jewell Loyd, Arike Ogunbowale, Jackie Young, Alyssa Thomas, Aliyah Boston, Kahleah Copper, Jonquel Jones, Chelsea Gray, Juju Watkins, Kia Nurse and Natalie Achonwa.
 
 ## The basic idea
 

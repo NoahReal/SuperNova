@@ -1,10 +1,14 @@
 ---
 id: movements-craft-4
-title: Abstract expressionism, Van Gogh and 6 more
+title: Abstract expressionism, Van Gogh and Leonardo da Vinci (deep dive)
 unit: movements-craft
 visuals: cmap:Abstract expressionism ; Van Gogh ; Leonardo da Vinci (deep dive) ; Beethoven ; Mozart ; Motown ; Electronic music ; Record industry shifts | links
 builds_on: movements-craft-3
 ---
+
+## Why it matters
+
+In this lesson: Abstract expressionism, Van Gogh, Leonardo da Vinci (deep dive), Beethoven, Mozart, Motown, Electronic music and Record industry shifts.
 
 ## The basic idea
 

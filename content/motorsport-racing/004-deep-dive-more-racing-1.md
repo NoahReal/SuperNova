@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-racing-1
-title: Formula One points, DRS and 6 more
+title: Formula One points, DRS and Ground effect
 unit: deep-dive-more-racing
 visuals: cmap:Formula One points ; DRS ; Ground effect ; Pit stop strategy ; Tyre compounds ; 24 Hours of Le Mans ; Triple Crown of Motorsport ; NASCAR | map:United States ; Monaco ; France | links
 ---
 
 ## Why it matters
+
+In this lesson: Formula One points, DRS, Ground effect, Pit stop strategy, Tyre compounds, 24 Hours of Le Mans, Triple Crown of Motorsport and NASCAR.
 
 Formula 1, endurance, NASCAR, MotoGP and the engineering behind speed.
 

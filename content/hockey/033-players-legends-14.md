@@ -1,10 +1,14 @@
 ---
 id: players-legends-14
-title: Marc-André Fleury, Henrik Sedin and 7 more
+title: Marc-André Fleury, Henrik Sedin and Daniel Sedin
 unit: players-legends
 visuals: cmap:Marc-André Fleury ; Henrik Sedin ; Daniel Sedin ; Zdeno Chára ; Duncan Keith ; Al MacInnis ; Gerard Gallant ; Brad Richards | links
 builds_on: players-legends-13
 ---
+
+## Why it matters
+
+In this lesson: Marc-André Fleury, Henrik Sedin, Daniel Sedin, Zdeno Chára, Duncan Keith, Al MacInnis, Gerard Gallant, Brad Richards and Scotty Bowman.
 
 ## The basic idea
 

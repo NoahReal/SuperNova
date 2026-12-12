@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Indigenous peoples, Residential schools and 4 more
+title: Indigenous peoples, Residential schools and Treaties
 unit: extended-core
 visuals: cmap:Indigenous peoples ; Residential schools ; Treaties ; Immigration ; Multiculturalism ; Civic engagement | map:Canada | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Indigenous peoples, Residential schools, Treaties, Immigration, Multiculturalism and Civic engagement.
 
 Their rights and treaties matter today. The Truth and Reconciliation Commission documented the harm.
 

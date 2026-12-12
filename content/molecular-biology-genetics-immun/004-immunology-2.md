@@ -1,10 +1,14 @@
 ---
 id: immunology-2
-title: Herd immunity, Allergy and 3 more
+title: Herd immunity, Allergy and Autoimmunity
 unit: immunology
 visuals: cmap:Herd immunity ; Allergy ; Autoimmunity ; Mutating pathogens ; Antibiotics | links
 builds_on: immunology-1
 ---
+
+## Why it matters
+
+In this lesson: Herd immunity, Allergy, Autoimmunity, Mutating pathogens and Antibiotics.
 
 ## The basic idea
 

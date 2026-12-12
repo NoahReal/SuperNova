@@ -1,11 +1,13 @@
 ---
 id: construction-1
-title: Why building costs keep rising, Reinforced concrete and 3 more
+title: Why building costs keep rising, Reinforced concrete and Load paths
 unit: construction
 visuals: cmap:Why building costs keep rising ; Reinforced concrete ; Load paths ; Critical path ; Foundations and soil | links
 ---
 
 ## Why it matters
+
+In this lesson: Why building costs keep rising, Reinforced concrete, Load paths, Critical path and Foundations and soil.
 
 Why cities are shaped as they are, and why building anything is so expensive.
 

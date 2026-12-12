@@ -1,10 +1,14 @@
 ---
 id: players-legends-2
-title: Matthew Tkachuk, Aleksander Barkov and 7 more
+title: Matthew Tkachuk, Aleksander Barkov and Sam Reinhart
 unit: players-legends
 visuals: cmap:Matthew Tkachuk ; Aleksander Barkov ; Sam Reinhart ; Brady Tkachuk ; Kirill Kaprizov ; David Pastrňák ; Jack Eichel ; Mitch Marner | links
 builds_on: players-legends-1
 ---
+
+## Why it matters
+
+In this lesson: Matthew Tkachuk, Aleksander Barkov, Sam Reinhart, Brady Tkachuk, Kirill Kaprizov, David Pastrňák, Jack Eichel, Mitch Marner and William Nylander.
 
 ## The basic idea
 

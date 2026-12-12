@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Goal-setting, Conflict types and 2 more
+title: Goal-setting, Conflict types and Organizational culture
 unit: tier-3-pre-exam-readines
 visuals: cmap:Goal-setting ; Conflict types ; Organizational culture ; Power and influence | links
 ---
 
 ## Why it matters
+
+In this lesson: Goal-setting, Conflict types, Organizational culture and Power and influence.
 
 Goal-setting theory questions. Conflict management topics.
 

@@ -1,11 +1,13 @@
 ---
 id: south-asia-1
-title: Delhi, Mumbai and 2 more
+title: Delhi, Mumbai and Kolkata
 unit: south-asia
 visuals: cmap:Delhi ; Mumbai ; Kolkata ; Chennai | map:India | links
 ---
 
 ## Why it matters
+
+In this lesson: Delhi, Mumbai, Kolkata and Chennai.
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

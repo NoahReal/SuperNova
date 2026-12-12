@@ -1,10 +1,14 @@
 ---
 id: championships-11
-title: Serie A (Italy) 2023-24, Serie A (Italy) 2024-25 and 26 more
+title: Serie A (Italy) 2023-24, Serie A (Italy) 2024-25 and Serie A (Italy) 2025-26
 unit: championships
 visuals: cmap:Serie A (Italy) 2023-24 ; Serie A (Italy) 2024-25 ; Serie A (Italy) 2025-26 ; Bundesliga (Germany) 2004-05 ; Bundesliga (Germany) 2005-06 ; Bundesliga (Germany) 2006-07 ; Bundesliga (Germany) 2007-08 ; Bundesliga (Germany) 2008-09 | map:Germany ; France ; Italy | links
 builds_on: championships-10
 ---
+
+## Why it matters
+
+In this lesson: Serie A (Italy) 2023-24, Serie A (Italy) 2024-25, Serie A (Italy) 2025-26, Bundesliga (Germany) 2004-05, Bundesliga (Germany) 2005-06, Bundesliga (Germany) 2006-07, Bundesliga (Germany) 2007-08, Bundesliga (Germany) 2008-09, Bundesliga (Germany) 2009-10, Bundesliga (Germany) 2010-11, Bundesliga (Germany) 2011-12, Bundesliga (Germany) 2012-13, Bundesliga (Germany) 2013-14, Bundesliga (Germany) 2014-15, Bundesliga (Germany) 2015-16, Bundesliga (Germany) 2016-17, Bundesliga (Germany) 2017-18, Bundesliga (Germany) 2018-19, Bundesliga (Germany) 2019-20, Bundesliga (Germany) 2020-21, Bundesliga (Germany) 2021-22, Bundesliga (Germany) 2022-23, Bundesliga (Germany) 2023-24, Bundesliga (Germany) 2024-25, Bundesliga (Germany) 2025-26, Ligue 1 (France) 2004-05, Ligue 1 (France) 2005-06 and Ligue 1 (France) 2006-07.
 
 ## The basic idea
 

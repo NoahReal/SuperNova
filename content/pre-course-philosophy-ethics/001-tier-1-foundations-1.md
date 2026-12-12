@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Argument, Validity and 5 more
+title: Argument, Validity and Soundness
 unit: tier-1-foundations
 visuals: cmap:Argument ; Validity ; Soundness ; Deduction and induction ; Epistemology ; Metaphysics ; Ethics branches | links
 ---
 
 ## Why it matters
+
+In this lesson: Argument, Validity, Soundness, Deduction and induction, Epistemology, Metaphysics and Ethics branches.
 
 Every later topic is built from arguments. Validity is about form, soundness adds true premises.
 

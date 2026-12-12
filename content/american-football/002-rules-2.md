@@ -1,10 +1,14 @@
 ---
 id: rules-2
-title: Safety, Forward pass and 5 more
+title: Safety, Forward pass and Fumble and interception
 unit: rules
 visuals: cmap:Safety ; Forward pass ; Fumble and interception ; Offside / false start ; Holding ; Pass interference ; Roughing the passer | links
 builds_on: rules-1
 ---
+
+## Why it matters
+
+In this lesson: Safety, Forward pass, Fumble and interception, Offside / false start, Holding, Pass interference and Roughing the passer.
 
 ## The basic idea
 

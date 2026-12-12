@@ -1,11 +1,13 @@
 ---
 id: build-run-defend-1
-title: Big-O in practice, Database indexing and 5 more
+title: Big-O in practice, Database indexing and SQL vs NoSQL
 unit: build-run-defend
 visuals: cmap:Big-O in practice ; Database indexing ; SQL vs NoSQL ; ACID ; CAP theorem ; Load balancer ; Caching | links
 ---
 
 ## Why it matters
+
+In this lesson: Big-O in practice, Database indexing, SQL vs NoSQL, ACID, CAP theorem, Load balancer and Caching.
 
 How software is built, deployed and attacked.
 

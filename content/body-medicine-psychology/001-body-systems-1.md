@@ -1,11 +1,13 @@
 ---
 id: body-systems-1
-title: Skeletal, Muscular and 4 more
+title: Skeletal, Muscular and Circulatory
 unit: body-systems
 visuals: cmap:Skeletal ; Muscular ; Circulatory ; Respiratory ; Digestive ; Nervous | links
 ---
 
 ## Why it matters
+
+In this lesson: Skeletal, Muscular, Circulatory, Respiratory, Digestive and Nervous.
 
 How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
 

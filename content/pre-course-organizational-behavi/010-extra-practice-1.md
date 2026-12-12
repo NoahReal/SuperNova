@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Intrinsic motivation, Equity theory and 6 more
+title: Intrinsic motivation, Equity theory and Leadership styles
 unit: extra-practice
 visuals: cmap:Intrinsic motivation ; Equity theory ; Leadership styles ; Job design ; Organisational culture ; Conflict resolution ; Motivation basics ; Maslow vs ERG | links
 ---
 
 ## Why it matters
+
+In this lesson: Intrinsic motivation, Equity theory, Leadership styles, Job design, Organisational culture, Conflict resolution, Motivation basics and Maslow vs ERG.
 
 Design of engaging jobs. Explains pay dissatisfaction.
 

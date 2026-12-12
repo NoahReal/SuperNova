@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Prost, Verstappen and 6 more
+title: Prost, Verstappen and Constructors
 unit: extra-depth-ii
 visuals: cmap:Prost ; Verstappen ; Constructors ; Ferrari ; Budget cap ; Indy 500 ; NASCAR ; Daytona 500 | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Prost, Verstappen, Constructors, Ferrari, Budget cap, Indy 500, NASCAR and Daytona 500.
 
 ## The basic idea
 

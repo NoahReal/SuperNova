@@ -1,10 +1,14 @@
 ---
 id: deep-dive-freight-networ-2
-title: Owner-operators, Detention time and 5 more
+title: Owner-operators, Detention time and Autonomous trucks
 unit: deep-dive-freight-networ
 visuals: cmap:Owner-operators ; Detention time ; Autonomous trucks ; Freight brokers ; Cold chain trucking ; Port drayage ; Hours of service | links
 builds_on: deep-dive-freight-networ-1
 ---
+
+## Why it matters
+
+In this lesson: Owner-operators, Detention time, Autonomous trucks, Freight brokers, Cold chain trucking, Port drayage and Hours of service.
 
 ## The basic idea
 

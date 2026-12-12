@@ -1,10 +1,14 @@
 ---
 id: championships-11
-title: Olympic hockey (men) 2010, Olympic hockey (men) 2014 and 9 more
+title: Olympic hockey (men) 2010, Olympic hockey (men) 2014 and Olympic hockey (men) 2018
 unit: championships
 visuals: cmap:Olympic hockey (men) 2010 ; Olympic hockey (men) 2014 ; Olympic hockey (men) 2018 ; Olympic hockey (men) 2022 ; Olympic hockey (men) 2026 ; Olympic hockey (women) 1998 ; Olympic hockey (women) 2002 ; Olympic hockey (women) 2006 | map:Russia ; Canada | links
 builds_on: championships-10
 ---
+
+## Why it matters
+
+In this lesson: Olympic hockey (men) 2010, Olympic hockey (men) 2014, Olympic hockey (men) 2018, Olympic hockey (men) 2022, Olympic hockey (men) 2026, Olympic hockey (women) 1998, Olympic hockey (women) 2002, Olympic hockey (women) 2006, Olympic hockey (women) 2010, Olympic hockey (women) 2014 and Olympic hockey (women) 2018.
 
 ## The basic idea
 

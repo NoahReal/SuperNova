@@ -1,11 +1,13 @@
 ---
 id: music-genres-1
-title: Classical, Blues and 4 more
+title: Classical, Blues and Jazz
 unit: music-genres
 visuals: cmap:Classical ; Blues ; Jazz ; Country ; Gospel ; Rock and roll | links
 ---
 
 ## Why it matters
+
+In this lesson: Classical, Blues, Jazz, Country, Gospel and Rock and roll.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

@@ -1,10 +1,14 @@
 ---
 id: modern-global-2
-title: Lu Xun, Haruki Murakami and 3 more
+title: Lu Xun, Haruki Murakami and Toni Morrison
 unit: modern-global
 visuals: cmap:Lu Xun ; Haruki Murakami ; Toni Morrison ; Existential novel ; Postcolonial literature | map:Algeria | links
 builds_on: modern-global-1
 ---
+
+## Why it matters
+
+In this lesson: Lu Xun, Haruki Murakami, Toni Morrison, Existential novel and Postcolonial literature.
 
 ## The basic idea
 

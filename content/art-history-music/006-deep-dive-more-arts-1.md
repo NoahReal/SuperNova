@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-arts-1
-title: Linear perspective, Cubism and 6 more
+title: Linear perspective, Cubism and Pop art
 unit: deep-dive-more-arts
 visuals: cmap:Linear perspective ; Cubism ; Pop art ; Gothic cathedrals ; Classical music periods ; Sonata form ; Beethoven ; Jazz origins | links
 ---
 
 ## Why it matters
+
+In this lesson: Linear perspective, Cubism, Pop art, Gothic cathedrals, Classical music periods, Sonata form, Beethoven and Jazz origins.
 
 The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
 

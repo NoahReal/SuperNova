@@ -1,11 +1,13 @@
 ---
 id: cosmos-life-1
-title: Big Bang (deep dive), Black holes and 6 more
+title: Big Bang (deep dive), Black holes and Life cycle of stars
 unit: cosmos-life
 visuals: cmap:Big Bang (deep dive) ; Black holes ; Life cycle of stars ; Exoplanets (deep dive) ; Goldilocks zone ; Moon formation ; Mars exploration ; Tides | links
 ---
 
 ## Why it matters
+
+In this lesson: Big Bang (deep dive), Black holes, Life cycle of stars, Exoplanets (deep dive), Goldilocks zone, Moon formation, Mars exploration and Tides.
 
 The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
 

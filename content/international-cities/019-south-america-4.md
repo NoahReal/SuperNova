@@ -1,10 +1,14 @@
 ---
 id: south-america-4
-title: Cusco, Arequipa and 2 more
+title: Cusco, Arequipa and Bogotá
 unit: south-america
 visuals: cmap:Cusco ; Arequipa ; Bogotá ; Medellín | map:Colombia ; Peru | links
 builds_on: south-america-3
 ---
+
+## Why it matters
+
+In this lesson: Cusco, Arequipa, Bogotá and Medellín.
 
 ## The basic idea
 

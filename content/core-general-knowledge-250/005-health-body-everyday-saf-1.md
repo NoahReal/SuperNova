@@ -1,11 +1,13 @@
 ---
 id: health-body-everyday-saf-1
-title: Major organ systems, Heart and circulation (core) and 5 more
+title: Major organ systems, Heart and circulation (core) and Breathing basics
 unit: health-body-everyday-saf
 visuals: cmap:Major organ systems ; Heart and circulation (core) ; Breathing basics ; Sleep fundamentals ; Hydration ; Macronutrients (core) ; Fiber & gut health | links
 ---
 
 ## Why it matters
+
+In this lesson: Major organ systems, Heart and circulation (core), Breathing basics, Sleep fundamentals, Hydration, Macronutrients (core) and Fiber & gut health.
 
 A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
 

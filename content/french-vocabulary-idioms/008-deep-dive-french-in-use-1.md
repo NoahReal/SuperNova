@@ -1,11 +1,13 @@
 ---
 id: deep-dive-french-in-use-1
-title: Merci beaucoup, Excusez-moi and 5 more
+title: Merci beaucoup, Excusez-moi and Comment allez-vous
 unit: deep-dive-french-in-use
 visuals: cmap:Merci beaucoup ; Excusez-moi ; Comment allez-vous ; Il fait beau ; Je ne comprends pas ; Avoir de la chance ; Avoir raison | links
 ---
 
 ## Why it matters
+
+In this lesson: Merci beaucoup, Excusez-moi, Comment allez-vous, Il fait beau, Je ne comprends pas, Avoir de la chance and Avoir raison.
 
 Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
 

@@ -1,10 +1,14 @@
 ---
 id: europe-14
-title: Ankara, Moscow and 7 more
+title: Ankara, Moscow and Saint Petersburg
 unit: europe
 visuals: cmap:Ankara ; Moscow ; Saint Petersburg ; Kyiv ; Lviv ; Minsk ; Chișinău ; Monaco | map:Ukraine ; Moldova ; Belarus ; Russia ; Monaco ; Italy | links
 builds_on: europe-13
 ---
+
+## Why it matters
+
+In this lesson: Ankara, Moscow, Saint Petersburg, Kyiv, Lviv, Minsk, Chișinău, Monaco and Pisa.
 
 ## The basic idea
 

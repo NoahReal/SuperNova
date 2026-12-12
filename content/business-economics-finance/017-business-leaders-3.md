@@ -1,10 +1,14 @@
 ---
 id: business-leaders-3
-title: Indra Nooyi, Mary Barra and 6 more
+title: Indra Nooyi, Mary Barra and Jamie Dimon
 unit: business-leaders
 visuals: cmap:Indra Nooyi ; Mary Barra ; Jamie Dimon ; Larry Fink ; Ray Dalio ; Jack Ma ; Bernard Arnault ; Ingvar Kamprad | links
 builds_on: business-leaders-2
 ---
+
+## Why it matters
+
+In this lesson: Indra Nooyi, Mary Barra, Jamie Dimon, Larry Fink, Ray Dalio, Jack Ma, Bernard Arnault and Ingvar Kamprad.
 
 ## The basic idea
 

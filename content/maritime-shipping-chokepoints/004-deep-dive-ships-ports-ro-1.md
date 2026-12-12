@@ -1,11 +1,13 @@
 ---
 id: deep-dive-ships-ports-ro-1
-title: Panamax and Suezmax, Port congestion and 5 more
+title: Panamax and Suezmax, Port congestion and Ship scrapping
 unit: deep-dive-ships-ports-ro
 visuals: cmap:Panamax and Suezmax ; Port congestion ; Ship scrapping ; Bunker fuel regulation ; Charter parties ; Baltic Dry Index ; Tanker types | map:Panama | links
 ---
 
 ## Why it matters
+
+In this lesson: Panamax and Suezmax, Port congestion, Ship scrapping, Bunker fuel regulation, Charter parties, Baltic Dry Index and Tanker types.
 
 About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
 

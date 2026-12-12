@@ -1,10 +1,14 @@
 ---
 id: players-legends-10
-title: Patrick Roy, Martin Brodeur and 7 more
+title: Patrick Roy, Martin Brodeur and Dominik Hašek
 unit: players-legends
 visuals: cmap:Patrick Roy ; Martin Brodeur ; Dominik Hašek ; Ken Dryden ; Terry Sawchuk ; Jacques Plante ; Nicklas Lidström ; Ray Bourque | links
 builds_on: players-legends-9
 ---
+
+## Why it matters
+
+In this lesson: Patrick Roy, Martin Brodeur, Dominik Hašek, Ken Dryden, Terry Sawchuk, Jacques Plante, Nicklas Lidström, Ray Bourque and Paul Coffey.
 
 ## The basic idea
 

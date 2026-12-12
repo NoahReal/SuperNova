@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Time value of money, Compounding and 3 more
+title: Time value of money, Compounding and Present value
 unit: extra-practice
 visuals: cmap:Time value of money ; Compounding ; Present value ; NPV rule ; Risk and return | links
 ---
 
 ## Why it matters
+
+In this lesson: Time value of money, Compounding, Present value, NPV rule and Risk and return.
 
 Foundation of all valuation. Explains retirement savings and debt costs.
 

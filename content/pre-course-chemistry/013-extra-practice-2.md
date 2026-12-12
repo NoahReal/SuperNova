@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Exothermic reaction, Catalyst and 2 more
+title: Exothermic reaction, Catalyst and Oxidation
 unit: extra-practice
 visuals: cmap:Exothermic reaction ; Catalyst ; Oxidation ; Periodic trends | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Exothermic reaction, Catalyst, Oxidation and Periodic trends.
 
 Energy changes. Speeds reactions.
 

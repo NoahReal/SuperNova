@@ -1,10 +1,14 @@
 ---
 id: events-8
-title: World War II, The Holocaust and 6 more
+title: World War II, The Holocaust and D-Day
 unit: events
 visuals: cmap:World War II ; The Holocaust ; D-Day ; Atomic bombings of Hiroshima and Nagasak ; United Nations founded ; Partition of India ; Universal Declaration of Human Rights ; People's Republic of China founded | map:Pakistan ; Germany ; Canada ; India ; China | links
 builds_on: events-7
 ---
+
+## Why it matters
+
+In this lesson: World War II, The Holocaust, D-Day, Atomic bombings of Hiroshima and Nagasak, United Nations founded, Partition of India, Universal Declaration of Human Rights and People's Republic of China founded.
 
 ## The basic idea
 

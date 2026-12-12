@@ -1,10 +1,14 @@
 ---
 id: key-elements-3
-title: Calcium, Iron and 5 more
+title: Calcium, Iron and Copper
 unit: key-elements
 visuals: cmap:Calcium ; Iron ; Copper ; Zinc ; Silver ; Tin ; Iodine | links
 builds_on: key-elements-2
 ---
+
+## Why it matters
+
+In this lesson: Calcium, Iron, Copper, Zinc, Silver, Tin and Iodine.
 
 ## The basic idea
 

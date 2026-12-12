@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Nationalism, Environmentalism and 6 more
+title: Nationalism, Environmentalism and Populism
 unit: extra-depth-ii
 visuals: cmap:Nationalism ; Environmentalism ; Populism ; Democracy ; Direct democracy ; Representative ; Republic ; Constitutional monarchy | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Nationalism, Environmentalism, Populism, Democracy, Direct democracy, Representative, Republic and Constitutional monarchy.
 
 ## The basic idea
 

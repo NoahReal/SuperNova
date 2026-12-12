@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Perfect number, Infinite primes and 6 more
+title: Perfect number, Infinite primes and Modular
 unit: extra-depth-ii
 visuals: cmap:Perfect number ; Infinite primes ; Modular ; Fermat little ; RSA ; Quadratic formula ; Discriminant ; Factoring | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Perfect number, Infinite primes, Modular, Fermat little, RSA, Quadratic formula, Discriminant and Factoring.
 
 ## The basic idea
 

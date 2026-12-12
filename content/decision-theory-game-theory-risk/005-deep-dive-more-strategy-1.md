@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-strategy-1
-title: Repeated games, Mixed strategies and 5 more
+title: Repeated games, Mixed strategies and Commitment
 unit: deep-dive-more-strategy
 visuals: cmap:Repeated games ; Mixed strategies ; Commitment ; Auctions ; Winner's curse ; Expected utility ; Risk vs uncertainty | links
 ---
 
 ## Why it matters
+
+In this lesson: Repeated games, Mixed strategies, Commitment, Auctions, Winner's curse, Expected utility and Risk vs uncertainty.
 
 How to choose well under uncertainty and how rational players behave in strategic situations.
 

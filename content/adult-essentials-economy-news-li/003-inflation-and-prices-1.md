@@ -1,11 +1,13 @@
 ---
 id: inflation-and-prices-1
-title: Inflation, CPI and 5 more
+title: Inflation, CPI and Bank of Canada target
 unit: inflation-and-prices
 visuals: cmap:Inflation ; CPI ; Bank of Canada target ; Cost-push inflation ; Demand-pull inflation ; Deflation ; Disinflation | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Inflation, CPI, Bank of Canada target, Cost-push inflation, Demand-pull inflation, Deflation and Disinflation.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

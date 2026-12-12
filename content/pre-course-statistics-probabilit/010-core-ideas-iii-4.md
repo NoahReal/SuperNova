@@ -1,12 +1,14 @@
 ---
 id: core-ideas-iii-4
-title: Confounding, Observational study and 4 more
+title: Confounding, Observational study and Bias types
 unit: core-ideas-iii
 visuals: cmap:Confounding ; Observational study ; Bias types ; Ethics ; P-hacking ; Effect size | links
 builds_on: core-ideas-iii-3
 ---
 
 ## Why it matters
+
+In this lesson: Confounding, Observational study, Bias types, Ethics, P-hacking and Effect size.
 
 It misleads conclusions. Randomization is needed.
 

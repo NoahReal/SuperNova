@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Sodium, Physical activity and 6 more
+title: Sodium, Physical activity and Strength training
 unit: extended-core
 visuals: cmap:Sodium ; Physical activity ; Strength training ; Sleep ; Sleep hygiene ; Stress ; Mental health ; Anxiety | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Sodium, Physical activity, Strength training, Sleep, Sleep hygiene, Stress, Mental health and Anxiety.
 
 Processed foods contain the most. It lowers risk of chronic disease.
 

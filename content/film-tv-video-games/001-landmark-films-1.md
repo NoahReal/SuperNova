@@ -1,11 +1,13 @@
 ---
 id: landmark-films-1
-title: A Trip to the Moon, The Birth of a Nation and 5 more
+title: A Trip to the Moon, The Birth of a Nation and Metropolis
 unit: landmark-films
 visuals: cmap:A Trip to the Moon ; The Birth of a Nation ; Metropolis ; The Jazz Singer ; Snow White and the Seven Dwarfs ; The Wizard of Oz ; Gone with the Wind | map:Georgia | links
 ---
 
 ## Why it matters
+
+In this lesson: A Trip to the Moon, The Birth of a Nation, Metropolis, The Jazz Singer, Snow White and the Seven Dwarfs, The Wizard of Oz and Gone with the Wind.
 
 The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
 

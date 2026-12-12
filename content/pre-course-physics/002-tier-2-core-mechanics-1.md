@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Free fall, Newton's third law and 4 more
+title: Free fall, Newton's third law and Work and energy
 unit: tier-2-core-mechanics
 visuals: cmap:Free fall ; Newton's third law ; Work and energy ; Conservation of energy ; Momentum ; Circuits | links
 ---
 
 ## Why it matters
+
+In this lesson: Free fall, Newton's third law, Work and energy, Conservation of energy, Momentum and Circuits.
 
 Kinematics problems. Force diagrams.
 

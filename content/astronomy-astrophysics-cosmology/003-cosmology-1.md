@@ -1,11 +1,13 @@
 ---
 id: cosmology-1
-title: Hubble expansion, Big Bang and 4 more
+title: Hubble expansion, Big Bang and CMB
 unit: cosmology
 visuals: cmap:Hubble expansion ; Big Bang ; CMB ; Dark matter ; Dark energy ; Nucleosynthesis | links
 ---
 
 ## Why it matters
+
+In this lesson: Hubble expansion, Big Bang, CMB, Dark matter, Dark energy and Nucleosynthesis.
 
 From the Sun and stars to black holes and the fate of the universe.
 

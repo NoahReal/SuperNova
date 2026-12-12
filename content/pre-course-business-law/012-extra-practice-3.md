@@ -1,12 +1,14 @@
 ---
 id: extra-practice-3
-title: Types of misrepresentation, Duress and undue influence and 6 more
+title: Types of misrepresentation, Duress and undue influence and Unconscionability
 unit: extra-practice
 visuals: cmap:Types of misrepresentation ; Duress and undue influence ; Unconscionability ; Express and implied terms ; Condition vs warranty ; Exclusion clause ; Breach remedies ; Mitigation | links
 builds_on: extra-practice-2
 ---
 
 ## Why it matters
+
+In this lesson: Types of misrepresentation, Duress and undue influence, Unconscionability, Express and implied terms, Condition vs warranty, Exclusion clause, Breach remedies and Mitigation.
 
 The type affects the remedies available. Both undermine genuine consent.
 

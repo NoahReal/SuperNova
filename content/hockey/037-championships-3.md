@@ -1,10 +1,14 @@
 ---
 id: championships-3
-title: Stanley Cup (NHL) 1963-64, Stanley Cup (NHL) 1964-65 and 9 more
+title: Stanley Cup (NHL) 1963-64, Stanley Cup (NHL) 1964-65 and Stanley Cup (NHL) 1965-66
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 1963-64 ; Stanley Cup (NHL) 1964-65 ; Stanley Cup (NHL) 1965-66 ; Stanley Cup (NHL) 1966-67 ; Stanley Cup (NHL) 1967-68 ; Stanley Cup (NHL) 1968-69 ; Stanley Cup (NHL) 1969-70 ; Stanley Cup (NHL) 1970-71 | links
 builds_on: championships-2
 ---
+
+## Why it matters
+
+In this lesson: Stanley Cup (NHL) 1963-64, Stanley Cup (NHL) 1964-65, Stanley Cup (NHL) 1965-66, Stanley Cup (NHL) 1966-67, Stanley Cup (NHL) 1967-68, Stanley Cup (NHL) 1968-69, Stanley Cup (NHL) 1969-70, Stanley Cup (NHL) 1970-71, Stanley Cup (NHL) 1971-72, Stanley Cup (NHL) 1972-73 and Stanley Cup (NHL) 1973-74.
 
 ## The basic idea
 

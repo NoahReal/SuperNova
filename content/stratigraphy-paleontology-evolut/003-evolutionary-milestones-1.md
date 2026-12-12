@@ -1,11 +1,13 @@
 ---
 id: evolutionary-milestones-1
-title: First life, Great Oxidation Event and 4 more
+title: First life, Great Oxidation Event and Endosymbiosis
 unit: evolutionary-milestones
 visuals: cmap:First life ; Great Oxidation Event ; Endosymbiosis ; Cambrian explosion ; Tiktaalik ; Land plants | links
 ---
 
 ## Why it matters
+
+In this lesson: First life, Great Oxidation Event, Endosymbiosis, Cambrian explosion, Tiktaalik and Land plants.
 
 How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
 

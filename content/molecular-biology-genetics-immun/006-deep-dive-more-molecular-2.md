@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-molecular-2
-title: Autoimmune disease, Antibiotic resistance and 5 more
+title: Autoimmune disease, Antibiotic resistance and Stem cells
 unit: deep-dive-more-molecular
 visuals: cmap:Autoimmune disease ; Antibiotic resistance ; Stem cells ; Gene expression ; Sickle cell trait ; Genome sequencing ; Prions | links
 builds_on: deep-dive-more-molecular-1
 ---
+
+## Why it matters
+
+In this lesson: Autoimmune disease, Antibiotic resistance, Stem cells, Gene expression, Sickle cell trait, Genome sequencing and Prions.
 
 ## The basic idea
 

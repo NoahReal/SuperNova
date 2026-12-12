@@ -1,10 +1,14 @@
 ---
 id: global-conflicts-2
-title: DR Congo (eastern), Sahel insurgency and 4 more
+title: DR Congo (eastern), Sahel insurgency and Yemen
 unit: global-conflicts
 visuals: cmap:DR Congo (eastern) ; Sahel insurgency ; Yemen ; Haiti gang crisis ; Ethiopia (Amhara, Tigray tensions) ; Somalia | map:Ethiopia ; Somalia ; Yemen ; Haiti | links
 builds_on: global-conflicts-1
 ---
+
+## Why it matters
+
+In this lesson: DR Congo (eastern), Sahel insurgency, Yemen, Haiti gang crisis, Ethiopia (Amhara, Tigray tensions) and Somalia.
 
 ## The basic idea
 

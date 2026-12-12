@@ -1,10 +1,14 @@
 ---
 id: comedians-2
-title: Joan Rivers, George Carlin and 6 more
+title: Joan Rivers, George Carlin and Richard Pryor
 unit: comedians
 visuals: cmap:Joan Rivers ; George Carlin ; Richard Pryor ; Monty Python ; Mel Brooks ; Woody Allen ; Steve Martin ; Robin Williams | links
 builds_on: comedians-1
 ---
+
+## Why it matters
+
+In this lesson: Joan Rivers, George Carlin, Richard Pryor, Monty Python, Mel Brooks, Woody Allen, Steve Martin and Robin Williams.
 
 ## The basic idea
 

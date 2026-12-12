@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Snake bite, Tick and 6 more
+title: Snake bite, Tick and Bear safety
 unit: extra-depth-ii
 visuals: cmap:Snake bite ; Tick ; Bear safety ; Navigation ; Declination ; Signal ; Stay put ; Lightning | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Snake bite, Tick, Bear safety, Navigation, Declination, Signal, Stay put and Lightning.
 
 ## The basic idea
 

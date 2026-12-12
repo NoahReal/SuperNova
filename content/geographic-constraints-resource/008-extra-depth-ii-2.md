@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Navigable rivers, Climate and 6 more
+title: Navigable rivers, Climate and Latitude
 unit: extra-depth-ii
 visuals: cmap:Navigable rivers ; Climate ; Latitude ; Mountains ; Deserts ; Water ; Hydropolitics ; Aquifer | map:Ethiopia | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Navigable rivers, Climate, Latitude, Mountains, Deserts, Water, Hydropolitics and Aquifer.
 
 ## The basic idea
 

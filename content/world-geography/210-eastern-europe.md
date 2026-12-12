@@ -7,41 +7,21 @@ visuals: flags:ru=Russia;ua=Ukraine;by=Belarus;md=Moldova | map:Russia ; Ukraine
 
 ## Why it matters
 
-Eastern Europe has 4 countries. This lesson covers all 4: Russia, Ukraine, Belarus and Moldova. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Eastern Europe: 4 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Russia. Capital: Moscow. Largest country on Earth, spanning 11 time zones; Lake Baikal is the deepest lake.
+Russia: Capital Moscow · 1st largest country · Russian · Russian ruble · borders Azerbaijan, Belarus, China and Estonia and more. Largest country on Earth, spanning 11 time zones; Lake Baikal is the deepest lake.
 
-Ukraine. Capital: Kyiv. Largest country entirely in Europe, a major grain exporter; invaded by Russia in 2022.
+Ukraine: Capital Kyiv · 44th largest country · Ukrainian · Ukrainian hryvnia · borders Belarus, Hungary, Moldova and Poland and more. Largest country entirely in Europe, a major grain exporter; invaded by Russia in 2022.
 
-Belarus. Capital: Minsk. Landlocked, flat and heavily forested, closely tied to Russia.
+Belarus: Capital Minsk · 84th largest country · Belarusian and Russian · Belarusian ruble · landlocked. Landlocked, flat and heavily forested, closely tied to Russia.
 
-Moldova. Capital: Chișinău. Blue, yellow and red stripes with an eagle coat of arms.
-
-## How it works
-
-Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
-
-Ukraine borders Belarus, Hungary, Moldova, Poland, Romania, Russia and Slovakia.
-
-Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
-
-Moldova is landlocked, with no coastline, and borders Romania and Ukraine.
-
-## Going deeper
-
-Russia: 17,098,242 km², the 1st largest of the world's 197 countries. Main language: Russian. Currency: Russian ruble.
-
-Ukraine: 603,500 km², the 44th largest of the world's 197 countries. Main language: Ukrainian. Currency: Ukrainian hryvnia.
-
-Belarus: 207,600 km², the 84th largest of the world's 197 countries. Main languages: Belarusian and Russian. Currency: Belarusian ruble.
-
-Moldova: 33,846 km², the 136th largest of the world's 197 countries. Main language: Moldavian. Currency: Moldovan leu.
+Moldova: Capital Chișinău · 136th largest country · Moldavian · Moldovan leu · landlocked.
 
 ## In context
 
-Biggest to smallest: Russia, Ukraine, Belarus and Moldova. Eastern Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Russia, Ukraine, Belarus and Moldova.
 
 ## Questions
 

@@ -1,10 +1,14 @@
 ---
 id: causes-turning-points-3
-title: Holocaust, Why Allies won WWII and 6 more
+title: Holocaust, Why Allies won WWII and Atomic bomb
 unit: causes-turning-points
 visuals: cmap:Holocaust ; Why Allies won WWII ; Atomic bomb ; Marshall Plan ; Cuban Missile Crisis (deep dive) ; Fall of Berlin Wall ; Collapse of USSR ; Civil Rights Movement | map:Japan ; Cuba | links
 builds_on: causes-turning-points-2
 ---
+
+## Why it matters
+
+In this lesson: Holocaust, Why Allies won WWII, Atomic bomb, Marshall Plan, Cuban Missile Crisis (deep dive), Fall of Berlin Wall, Collapse of USSR and Civil Rights Movement.
 
 ## The basic idea
 

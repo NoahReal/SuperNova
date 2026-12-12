@@ -1,11 +1,13 @@
 ---
 id: chokepoints-1
-title: Suez Canal, Panama Canal locks and 4 more
+title: Suez Canal, Panama Canal locks and Strait of Hormuz
 unit: chokepoints
 visuals: cmap:Suez Canal ; Panama Canal locks ; Strait of Hormuz ; Strait of Malacca ; Bab-el-Mandeb ; Cape route and rerouting | map:Malaysia ; Panama ; Yemen ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Suez Canal, Panama Canal locks, Strait of Hormuz, Strait of Malacca, Bab-el-Mandeb and Cape route and rerouting.
 
 About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
 

@@ -1,10 +1,14 @@
 ---
 id: video-games-4
-title: The Legend of Zelda: Breath of…, Red Dead Redemption 2 and 5 more
+title: The Legend of Zelda: Breath of…, Red Dead Redemption 2 and Elden Ring
 unit: video-games
 visuals: cmap:The Legend of Zelda: Breath of the Wild ; Red Dead Redemption 2 ; Elden Ring ; Baldur's Gate 3 ; Astro Bot ; Clair Obscur: Expedition 33 ; Grand Theft Auto VI | links
 builds_on: video-games-3
 ---
+
+## Why it matters
+
+In this lesson: The Legend of Zelda: Breath of the Wild, Red Dead Redemption 2, Elden Ring, Baldur's Gate 3, Astro Bot, Clair Obscur: Expedition 33 and Grand Theft Auto VI.
 
 ## The basic idea
 

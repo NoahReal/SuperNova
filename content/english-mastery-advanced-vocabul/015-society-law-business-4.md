@@ -1,10 +1,14 @@
 ---
 id: society-law-business-4
-title: Scrupulous, Unscrupulous and 2 more
+title: Scrupulous, Unscrupulous and Benevolent
 unit: society-law-business
 visuals: cmap:Scrupulous ; Unscrupulous ; Benevolent ; Altruistic | links
 builds_on: society-law-business-3
 ---
+
+## Why it matters
+
+In this lesson: Scrupulous, Unscrupulous, Benevolent and Altruistic.
 
 ## The basic idea
 

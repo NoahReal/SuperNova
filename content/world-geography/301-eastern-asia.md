@@ -7,53 +7,25 @@ visuals: flags:cn=China;mn=Mongolia;jp=Japan;kp=North Korea;kr=South Korea;tw=Ta
 
 ## Why it matters
 
-Eastern Asia has 6 countries. This lesson covers all 6: China, Mongolia, Japan, North Korea, South Korea and Taiwan. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Eastern Asia: 6 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-China. Capital: Beijing. Second most populous country; has the Great Wall, the Yangtze and Mount Everest's north side.
+China: Capital Beijing · 3rd largest country · Chinese · Chinese yuan · borders Afghanistan, Bhutan, Myanmar and India and more. Second most populous country; has the Great Wall, the Yangtze and Mount Everest's north side.
 
-Mongolia. Capital: Ulan Bator. Least densely populated country; Ulaanbaatar is the coldest capital.
+Mongolia: Capital Ulan Bator · 18th largest country · Mongolian · Mongolian tögrög · landlocked. Least densely populated country; Ulaanbaatar is the coldest capital.
 
-Japan. Capital: Tokyo. Island nation of four main islands; Tokyo is the world's largest metro area.
+Japan: Capital Tokyo · 61st largest country · Japanese · Japanese yen · island nation. Island nation of four main islands; Tokyo is the world's largest metro area.
 
-North Korea. Capital: Pyongyang. Blue, red and blue stripes with a white circle and red star.
+North Korea: Capital Pyongyang · 97th largest country · Korean · North Korean won · borders China, South Korea and Russia.
 
-South Korea. Capital: Seoul. White with a red-and-blue taegeuk circle and four black trigrams.
+South Korea: Capital Seoul · 107th largest country · Korean · South Korean won · borders North Korea.
 
-Taiwan. Capital: Taipei.
-
-## How it works
-
-China borders Afghanistan, Bhutan, Myanmar, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Mongolia, Pakistan, Russia, Tajikistan and Vietnam.
-
-Mongolia is landlocked, with no coastline, and borders China and Russia.
-
-Japan shares no land border with any country; it is surrounded by sea.
-
-North Korea borders China, South Korea and Russia.
-
-South Korea borders North Korea.
-
-Taiwan shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-China: 9,706,961 km², the 3rd largest of the world's 197 countries. Main language: Chinese. Currency: Chinese yuan.
-
-Mongolia: 1,564,110 km², the 18th largest of the world's 197 countries. Main language: Mongolian. Currency: Mongolian tögrög.
-
-Japan: 377,930 km², the 61st largest of the world's 197 countries. Main language: Japanese. Currency: Japanese yen.
-
-North Korea: 120,538 km², the 97th largest of the world's 197 countries. Main language: Korean. Currency: North Korean won.
-
-South Korea: 100,210 km², the 107th largest of the world's 197 countries. Main language: Korean. Currency: South Korean won.
-
-Taiwan: 36,193 km², the 134th largest of the world's 197 countries. Main language: Chinese. Currency: New Taiwan dollar.
+Taiwan: Capital Taipei · 134th largest country · Chinese · New Taiwan dollar · island nation.
 
 ## In context
 
-Biggest to smallest: China, Mongolia, Japan, North Korea, South Korea and Taiwan. Eastern Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: China, Mongolia, Japan, North Korea, South Korea and Taiwan.
 
 ## Questions
 

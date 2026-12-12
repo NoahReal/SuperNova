@@ -1,11 +1,13 @@
 ---
 id: extra-depth-iii-1
-title: Spot price, Strategic reserve and 3 more
+title: Spot price, Strategic reserve and Heating oil
 unit: extra-depth-iii
 visuals: cmap:Spot price ; Strategic reserve ; Heating oil ; Capacity ; Merchant | links
 ---
 
 ## Why it matters
+
+In this lesson: Spot price, Strategic reserve, Heating oil, Capacity and Merchant.
 
 How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
 

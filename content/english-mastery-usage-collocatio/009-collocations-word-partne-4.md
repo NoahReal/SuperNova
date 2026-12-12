@@ -1,10 +1,14 @@
 ---
 id: collocations-word-partne-4
-title: Fierce competition, Vested interest and 4 more
+title: Fierce competition, Vested interest and Burning issue
 unit: collocations-word-partne
 visuals: cmap:Fierce competition ; Vested interest ; Burning issue ; Bitter disappointment ; Hold a meeting ; Catch a cold | links
 builds_on: collocations-word-partne-3
 ---
+
+## Why it matters
+
+In this lesson: Fierce competition, Vested interest, Burning issue, Bitter disappointment, Hold a meeting and Catch a cold.
 
 ## The basic idea
 

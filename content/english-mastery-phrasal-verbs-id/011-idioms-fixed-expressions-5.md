@@ -1,10 +1,14 @@
 ---
 id: idioms-fixed-expressions-5
-title: Miss the boat, Add insult to injury and 2 more
+title: Miss the boat, Add insult to injury and Call it a day
 unit: idioms-fixed-expressions
 visuals: cmap:Miss the boat ; Add insult to injury ; Call it a day ; Get the ball rolling | links
 builds_on: idioms-fixed-expressions-4
 ---
+
+## Why it matters
+
+In this lesson: Miss the boat, Add insult to injury, Call it a day and Get the ball rolling.
 
 ## The basic idea
 

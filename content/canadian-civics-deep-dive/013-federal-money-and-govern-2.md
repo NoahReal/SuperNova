@@ -1,10 +1,14 @@
 ---
 id: federal-money-and-govern-2
-title: Lobbying, Federal debt and 4 more
+title: Lobbying, Federal debt and Federal tax sources
 unit: federal-money-and-govern
 visuals: cmap:Lobbying ; Federal debt ; Federal tax sources ; Crown prerogative ; Emergencies Act ; War Measures Act | links
 builds_on: federal-money-and-govern-1
 ---
+
+## Why it matters
+
+In this lesson: Lobbying, Federal debt, Federal tax sources, Crown prerogative, Emergencies Act and War Measures Act.
 
 ## The basic idea
 

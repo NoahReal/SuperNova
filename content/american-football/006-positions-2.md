@@ -1,10 +1,14 @@
 ---
 id: positions-2
-title: Linebacker (LB), Cornerback (CB) and 5 more
+title: Linebacker (LB), Cornerback (CB) and Safety (S)
 unit: positions
 visuals: cmap:Linebacker (LB) ; Cornerback (CB) ; Safety (S) ; Kicker (K) ; Punter (P) ; Long snapper (LS) ; Returner (KR/PR) | links
 builds_on: positions-1
 ---
+
+## Why it matters
+
+In this lesson: Linebacker (LB), Cornerback (CB), Safety (S), Kicker (K), Punter (P), Long snapper (LS) and Returner (KR/PR).
 
 ## The basic idea
 

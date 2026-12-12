@@ -1,10 +1,14 @@
 ---
 id: civilizations-5
-title: Holy Roman Empire, Vikings and 5 more
+title: Holy Roman Empire, Vikings and Khmer Empire
 unit: civilizations
 visuals: cmap:Holy Roman Empire ; Vikings ; Khmer Empire ; Mongol Empire ; Aztec Empire ; Inca Empire ; Ottoman Empire | map:Iceland | links
 builds_on: civilizations-4
 ---
+
+## Why it matters
+
+In this lesson: Holy Roman Empire, Vikings, Khmer Empire, Mongol Empire, Aztec Empire, Inca Empire and Ottoman Empire.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: founding-early-republic-2
-title: Marbury v. Madison, Louisiana Purchase and 2 more
+title: Marbury v. Madison, Louisiana Purchase and Manifest Destiny
 unit: founding-early-republic
 visuals: cmap:Marbury v. Madison ; Louisiana Purchase ; Manifest Destiny ; Indian Removal Act | map:Mexico ; France | links
 builds_on: founding-early-republic-1
 ---
+
+## Why it matters
+
+In this lesson: Marbury v. Madison, Louisiana Purchase, Manifest Destiny and Indian Removal Act.
 
 ## The basic idea
 

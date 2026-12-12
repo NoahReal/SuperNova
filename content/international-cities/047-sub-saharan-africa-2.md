@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-2
-title: Abidjan, Bamako and 2 more
+title: Abidjan, Bamako and Timbuktu
 unit: sub-saharan-africa
 visuals: cmap:Abidjan ; Bamako ; Timbuktu ; Freetown | map:Sierra Leone ; Niger ; Mali | links
 builds_on: sub-saharan-africa-1
 ---
+
+## Why it matters
+
+In this lesson: Abidjan, Bamako, Timbuktu and Freetown.
 
 ## The basic idea
 

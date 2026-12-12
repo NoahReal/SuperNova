@@ -1,10 +1,14 @@
 ---
 id: world-landmarks-3
-title: Notre-Dame de Paris, Mont-Saint-Michel and 5 more
+title: Notre-Dame de Paris, Mont-Saint-Michel and Versailles
 unit: world-landmarks
 visuals: cmap:Notre-Dame de Paris ; Mont-Saint-Michel ; Versailles ; St. Basil's Cathedral ; Neuschwanstein Castle ; Eiffel Tower ; Statue of Liberty | map:France | links
 builds_on: world-landmarks-2
 ---
+
+## Why it matters
+
+In this lesson: Notre-Dame de Paris, Mont-Saint-Michel, Versailles, St. Basil's Cathedral, Neuschwanstein Castle, Eiffel Tower and Statue of Liberty.
 
 ## The basic idea
 

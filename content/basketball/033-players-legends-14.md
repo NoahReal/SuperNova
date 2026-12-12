@@ -1,10 +1,14 @@
 ---
 id: players-legends-14
-title: Vassilis Spanoulis, Šarūnas Jasikevičius and 10 more
+title: Vassilis Spanoulis, Šarūnas Jasikevičius and Juan Carlos Navarro
 unit: players-legends
 visuals: cmap:Vassilis Spanoulis ; Šarūnas Jasikevičius ; Juan Carlos Navarro ; Sergio Llull ; Facundo Campazzo ; Nikola Mirotić ; Mike James ; Gregg Popovich | map:Montenegro ; Spain | links
 builds_on: players-legends-13
 ---
+
+## Why it matters
+
+In this lesson: Vassilis Spanoulis, Šarūnas Jasikevičius, Juan Carlos Navarro, Sergio Llull, Facundo Campazzo, Nikola Mirotić, Mike James, Gregg Popovich, Phil Jackson, Red Auerbach, Pat Riley and Steve Kerr.
 
 ## The basic idea
 

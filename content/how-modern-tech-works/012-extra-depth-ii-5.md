@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Inference, Blockchain and 5 more
+title: Inference, Blockchain and Cookies
 unit: extra-depth-ii
 visuals: cmap:Inference ; Blockchain ; Cookies ; Compression ; Pixels ; Refresh rate ; OLED | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Inference, Blockchain, Cookies, Compression, Pixels, Refresh rate and OLED.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: players-legends-10
-title: Rose Lavelle, Naomi Girma and 31 more
+title: Rose Lavelle, Naomi Girma and Alex Morgan
 unit: players-legends
 visuals: cmap:Rose Lavelle ; Naomi Girma ; Alex Morgan ; Megan Rapinoe ; Salma Paralluelo ; Patri Guijarro ; Irene Paredes ; Caroline Graham Hansen | map:Netherlands ; Canada | links
 builds_on: players-legends-9
 ---
+
+## Why it matters
+
+In this lesson: Rose Lavelle, Naomi Girma, Alex Morgan, Megan Rapinoe, Salma Paralluelo, Patri Guijarro, Irene Paredes, Caroline Graham Hansen, Ada Hegerberg, Kadidiatou Diani, Wendie Renard, Marie-Antoinette Katoto, Grace Geyoro, Lea Schüller, Giulia Gwinn, Lena Oberdorf, Melchie Dumornay, Tabitha Chawinga, Khadija Shaw, Marta, Vivianne Miedema, Lieke Martens, Fridolina Rolfö, Stina Blackstenius, Yui Hasegawa, Jessie Fleming, Kadeisha Buchanan, Vanessa Gilles, Ashley Lawrence, Kailen Sheridan, Adriana Leon, Christine Sinclair and Pelé.
 
 ## The basic idea
 

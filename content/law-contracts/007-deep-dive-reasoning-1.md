@@ -1,11 +1,13 @@
 ---
 id: deep-dive-reasoning-1
-title: Precedent, Burden of proof and 6 more
+title: Precedent, Burden of proof and Offer and acceptance
 unit: deep-dive-reasoning
 visuals: cmap:Precedent ; Burden of proof ; Offer and acceptance ; Consideration ; Remedy ; Specific performance ; Fiduciary ; Negligence | links
 ---
 
 ## Why it matters
+
+In this lesson: Precedent, Burden of proof, Offer and acceptance, Consideration, Remedy, Specific performance, Fiduciary and Negligence.
 
 How lawyers analyze disputes, contracts and liability.
 

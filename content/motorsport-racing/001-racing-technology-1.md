@@ -1,11 +1,13 @@
 ---
 id: racing-technology-1
-title: Formula 1 basics, Points system and 6 more
+title: Formula 1 basics, Points system and Aerodynamic downforce
 unit: racing-technology
 visuals: cmap:Formula 1 basics ; Points system ; Aerodynamic downforce ; DRS ; Pit stops ; Tire compounds ; Hybrid power unit ; Monaco Grand Prix | map:Monaco | links
 ---
 
 ## Why it matters
+
+In this lesson: Formula 1 basics, Points system, Aerodynamic downforce, DRS, Pit stops, Tire compounds, Hybrid power unit and Monaco Grand Prix.
 
 Formula 1, endurance, NASCAR, MotoGP and the engineering behind speed.
 

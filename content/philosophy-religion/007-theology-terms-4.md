@@ -1,10 +1,14 @@
 ---
 id: theology-terms-4
-title: Dharma, Samsara and 5 more
+title: Dharma, Samsara and Moksha
 unit: theology-terms
 visuals: cmap:Dharma ; Samsara ; Moksha ; Nirvana ; Four Noble Truths ; Ahimsa ; Atman and Brahman | links
 builds_on: theology-terms-3
 ---
+
+## Why it matters
+
+In this lesson: Dharma, Samsara, Moksha, Nirvana, Four Noble Truths, Ahimsa and Atman and Brahman.
 
 ## The basic idea
 

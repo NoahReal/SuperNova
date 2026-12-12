@@ -1,10 +1,14 @@
 ---
 id: championships-10
-title: La Liga (Spain) 2016-17, La Liga (Spain) 2017-18 and 26 more
+title: La Liga (Spain) 2016-17, La Liga (Spain) 2017-18 and La Liga (Spain) 2018-19
 unit: championships
 visuals: cmap:La Liga (Spain) 2016-17 ; La Liga (Spain) 2017-18 ; La Liga (Spain) 2018-19 ; La Liga (Spain) 2019-20 ; La Liga (Spain) 2020-21 ; La Liga (Spain) 2021-22 ; La Liga (Spain) 2022-23 ; La Liga (Spain) 2023-24 | map:Spain ; Italy | links
 builds_on: championships-9
 ---
+
+## Why it matters
+
+In this lesson: La Liga (Spain) 2016-17, La Liga (Spain) 2017-18, La Liga (Spain) 2018-19, La Liga (Spain) 2019-20, La Liga (Spain) 2020-21, La Liga (Spain) 2021-22, La Liga (Spain) 2022-23, La Liga (Spain) 2023-24, La Liga (Spain) 2024-25, La Liga (Spain) 2025-26, Serie A (Italy) 2005-06, Serie A (Italy) 2006-07, Serie A (Italy) 2007-08, Serie A (Italy) 2008-09, Serie A (Italy) 2009-10, Serie A (Italy) 2010-11, Serie A (Italy) 2011-12, Serie A (Italy) 2012-13, Serie A (Italy) 2013-14, Serie A (Italy) 2014-15, Serie A (Italy) 2015-16, Serie A (Italy) 2016-17, Serie A (Italy) 2017-18, Serie A (Italy) 2018-19, Serie A (Italy) 2019-20, Serie A (Italy) 2020-21, Serie A (Italy) 2021-22 and Serie A (Italy) 2022-23.
 
 ## The basic idea
 

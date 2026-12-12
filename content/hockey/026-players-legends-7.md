@@ -1,10 +1,14 @@
 ---
 id: players-legends-7
-title: Nick Suzuki, Cole Caufield and 7 more
+title: Nick Suzuki, Cole Caufield and Brayden Point
 unit: players-legends
 visuals: cmap:Nick Suzuki ; Cole Caufield ; Brayden Point ; Marie-Philip Poulin ; Sarah Nurse ; Sarah Fillier ; Natalie Spooner ; Ann-Renée Desbiens | map:Canada | links
 builds_on: players-legends-6
 ---
+
+## Why it matters
+
+In this lesson: Nick Suzuki, Cole Caufield, Brayden Point, Marie-Philip Poulin, Sarah Nurse, Sarah Fillier, Natalie Spooner, Ann-Renée Desbiens and Brianne Jenner.
 
 ## The basic idea
 

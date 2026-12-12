@@ -1,11 +1,13 @@
 ---
 id: industrial-age-to-modern-1
-title: Industrialization, Progressive Era and 6 more
+title: Industrialization, Progressive Era and Great Depression and New Deal
 unit: industrial-age-to-modern
 visuals: cmap:Industrialization ; Progressive Era ; Great Depression and New Deal ; World War II home front ; Cold War containment ; Civil Rights Movement ; Vietnam War ; Watergate | map:Vietnam | links
 ---
 
 ## Why it matters
+
+In this lesson: Industrialization, Progressive Era, Great Depression and New Deal, World War II home front, Cold War containment, Civil Rights Movement, Vietnam War and Watergate.
 
 How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
 

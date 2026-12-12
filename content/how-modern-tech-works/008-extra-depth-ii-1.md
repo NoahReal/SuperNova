@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Binary, Bit byte and 5 more
+title: Binary, Bit byte and CPU
 unit: extra-depth-ii
 visuals: cmap:Binary ; Bit byte ; CPU ; GPU ; RAM ; SSD ; Operating system | links
 ---
 
 ## Why it matters
+
+In this lesson: Binary, Bit byte, CPU, GPU, RAM, SSD and Operating system.
 
 What actually happens when you tap a screen, send a message or ask an AI.
 

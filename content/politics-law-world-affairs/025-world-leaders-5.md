@@ -1,10 +1,14 @@
 ---
 id: world-leaders-5
-title: North Korea, Vatican City and 3 more
+title: North Korea, Vatican City and United Nations
 unit: world-leaders
 visuals: cmap:North Korea ; Vatican City ; United Nations ; NATO ; European Union | map:Vatican City ; North Korea | links
 builds_on: world-leaders-4
 ---
+
+## Why it matters
+
+In this lesson: North Korea, Vatican City, United Nations, NATO and European Union.
 
 ## The basic idea
 

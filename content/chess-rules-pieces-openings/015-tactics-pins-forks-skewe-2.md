@@ -1,10 +1,14 @@
 ---
 id: tactics-pins-forks-skewe-2
-title: Deflection and decoy, Zwischenzug and 2 more
+title: Deflection and decoy, Zwischenzug and Overloading
 unit: tactics-pins-forks-skewe
 visuals: cmap:Deflection and decoy ; Zwischenzug ; Overloading ; Removing the defender | links
 builds_on: tactics-pins-forks-skewe-1
 ---
+
+## Why it matters
+
+In this lesson: Deflection and decoy, Zwischenzug, Overloading and Removing the defender.
 
 ## The basic idea
 

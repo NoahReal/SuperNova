@@ -1,10 +1,14 @@
 ---
 id: farm-to-table-2
-title: Supermarket buying power, Export bans and 3 more
+title: Supermarket buying power, Export bans and Seed patents
 unit: farm-to-table
 visuals: cmap:Supermarket buying power ; Export bans ; Seed patents ; Cold storage and ripening ; Fishing quotas | map:India | links
 builds_on: farm-to-table-1
 ---
+
+## Why it matters
+
+In this lesson: Supermarket buying power, Export bans, Seed patents, Cold storage and ripening and Fishing quotas.
 
 ## The basic idea
 

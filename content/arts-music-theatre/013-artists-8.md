@@ -1,10 +1,14 @@
 ---
 id: artists-8
-title: Andy Warhol, Roy Lichtenstein and 5 more
+title: Andy Warhol, Roy Lichtenstein and Jean-Michel Basquiat
 unit: artists
 visuals: cmap:Andy Warhol ; Roy Lichtenstein ; Jean-Michel Basquiat ; Yayoi Kusama ; David Hockney ; Banksy ; Ai Weiwei | links
 builds_on: artists-7
 ---
+
+## Why it matters
+
+In this lesson: Andy Warhol, Roy Lichtenstein, Jean-Michel Basquiat, Yayoi Kusama, David Hockney, Banksy and Ai Weiwei.
 
 ## The basic idea
 

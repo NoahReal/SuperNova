@@ -1,10 +1,14 @@
 ---
 id: cognitive-biases-4
-title: Belief perseverance, Bystander effect and 6 more
+title: Belief perseverance, Bystander effect and Spotlight effect
 unit: cognitive-biases
 visuals: cmap:Belief perseverance ; Bystander effect ; Spotlight effect ; Illusion of control ; Authority bias ; In-group bias ; Actor-observer bias ; False consensus effect | links
 builds_on: cognitive-biases-3
 ---
+
+## Why it matters
+
+In this lesson: Belief perseverance, Bystander effect, Spotlight effect, Illusion of control, Authority bias, In-group bias, Actor-observer bias and False consensus effect.
 
 ## The basic idea
 

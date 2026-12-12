@@ -1,10 +1,14 @@
 ---
 id: pronunciation-stress-4
-title: Intonation, Sentence stress and 2 more
+title: Intonation, Sentence stress and Linking
 unit: pronunciation-stress
 visuals: cmap:Intonation ; Sentence stress ; Linking ; Minimal pairs | links
 builds_on: pronunciation-stress-3
 ---
+
+## Why it matters
+
+In this lesson: Intonation, Sentence stress, Linking and Minimal pairs.
 
 ## The basic idea
 

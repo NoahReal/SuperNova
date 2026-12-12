@@ -1,11 +1,13 @@
 ---
 id: branches-concepts-1
-title: Metaphysics, Epistemology and 5 more
+title: Metaphysics, Epistemology and Ethics
 unit: branches-concepts
 visuals: cmap:Metaphysics ; Epistemology ; Ethics ; Logic ; Aesthetics ; Political philosophy ; Philosophy of mind | links
 ---
 
 ## Why it matters
+
+In this lesson: Metaphysics, Epistemology, Ethics, Logic, Aesthetics, Political philosophy and Philosophy of mind.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

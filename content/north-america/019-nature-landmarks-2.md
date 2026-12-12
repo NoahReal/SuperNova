@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-2
-title: Colorado River, Rio Grande and 12 more
+title: Colorado River, Rio Grande and Yukon River
 unit: nature-landmarks
 visuals: cmap:Colorado River ; Rio Grande ; Yukon River ; Fraser River ; Hudson Bay ; Gulf of Mexico ; Gulf of St. Lawrence ; Bay of Fundy | map:Panama ; Mexico ; Canada ; Cuba | links
 builds_on: nature-landmarks-1
 ---
+
+## Why it matters
+
+In this lesson: Colorado River, Rio Grande, Yukon River, Fraser River, Hudson Bay, Gulf of Mexico, Gulf of St. Lawrence, Bay of Fundy, Caribbean Sea, Northwest Passage, Panama Canal, Niagara Falls, Grand Canyon and Yellowstone National Park.
 
 ## The basic idea
 

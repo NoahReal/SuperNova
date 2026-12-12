@@ -1,11 +1,13 @@
 ---
 id: more-essentials-1
-title: Être de retour, Au revoir and 4 more
+title: Être de retour, Au revoir and Bon appétit
 unit: more-essentials
 visuals: cmap:Être de retour ; Au revoir ; Bon appétit ; À la carte ; Déjà vu ; Rendez-vous | links
 ---
 
 ## Why it matters
+
+In this lesson: Être de retour, Au revoir, Bon appétit, À la carte, Déjà vu and Rendez-vous.
 
 Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
 

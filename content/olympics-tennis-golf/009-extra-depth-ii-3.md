@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: French Open, Nadal and 6 more
+title: French Open, Nadal and Federer
 unit: extra-depth-ii
 visuals: cmap:French Open ; Nadal ; Federer ; Djokovic ; Serena ; Margaret Court ; Tiebreak ; Scoring | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: French Open, Nadal, Federer, Djokovic, Serena, Margaret Court, Tiebreak and Scoring.
 
 ## The basic idea
 

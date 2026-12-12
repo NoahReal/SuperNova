@@ -1,10 +1,14 @@
 ---
 id: pre-columbian-americas-2
-title: Conquest of Peru, Cahokia and 3 more
+title: Conquest of Peru, Cahokia and Haudenosaunee Confederacy
 unit: pre-columbian-americas
 visuals: cmap:Conquest of Peru ; Cahokia ; Haudenosaunee Confederacy ; Mesoamerican chinampas ; Haitian Revolution | map:Peru | links
 builds_on: pre-columbian-americas-1
 ---
+
+## Why it matters
+
+In this lesson: Conquest of Peru, Cahokia, Haudenosaunee Confederacy, Mesoamerican chinampas and Haitian Revolution.
 
 ## The basic idea
 

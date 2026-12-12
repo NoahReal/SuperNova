@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Value-based pricing, Distribution channels and 5 more
+title: Value-based pricing, Distribution channels and Promotion mix
 unit: extra-practice
 visuals: cmap:Value-based pricing ; Distribution channels ; Promotion mix ; AIDA ; Consumer buying process ; Cognitive dissonance in buying ; Brand equity | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Value-based pricing, Distribution channels, Promotion mix, AIDA, Consumer buying process, Cognitive dissonance in buying and Brand equity.
 
 It can support higher margins. Channel choice affects reach, control and cost.
 

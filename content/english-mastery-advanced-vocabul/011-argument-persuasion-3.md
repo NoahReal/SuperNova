@@ -1,10 +1,14 @@
 ---
 id: argument-persuasion-3
-title: Contentious, Dogmatic and 4 more
+title: Contentious, Dogmatic and Pedantic
 unit: argument-persuasion
 visuals: cmap:Contentious ; Dogmatic ; Pedantic ; Platitude ; Tantamount ; Rationalize | links
 builds_on: argument-persuasion-2
 ---
+
+## Why it matters
+
+In this lesson: Contentious, Dogmatic, Pedantic, Platitude, Tantamount and Rationalize.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: players-legends-6
-title: Steven Stamkos, Evgeni Malkin and 7 more
+title: Steven Stamkos, Evgeni Malkin and Kris Letang
 unit: players-legends
 visuals: cmap:Steven Stamkos ; Evgeni Malkin ; Kris Letang ; Jordan Staal ; Sebastian Aho ; Logan Stankoven ; Gavin McKenna ; Ivan Demidov | map:Jordan | links
 builds_on: players-legends-5
 ---
+
+## Why it matters
+
+In this lesson: Steven Stamkos, Evgeni Malkin, Kris Letang, Jordan Staal, Sebastian Aho, Logan Stankoven, Gavin McKenna, Ivan Demidov and Lane Hutson.
 
 ## The basic idea
 

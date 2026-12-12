@@ -1,10 +1,14 @@
 ---
 id: music-artists-2
-title: Johnny Cash, Ray Charles and 6 more
+title: Johnny Cash, Ray Charles and Aretha Franklin
 unit: music-artists
 visuals: cmap:Johnny Cash ; Ray Charles ; Aretha Franklin ; The Beatles ; The Rolling Stones ; Bob Dylan ; The Beach Boys ; Jimi Hendrix | links
 builds_on: music-artists-1
 ---
+
+## Why it matters
+
+In this lesson: Johnny Cash, Ray Charles, Aretha Franklin, The Beatles, The Rolling Stones, Bob Dylan, The Beach Boys and Jimi Hendrix.
 
 ## The basic idea
 

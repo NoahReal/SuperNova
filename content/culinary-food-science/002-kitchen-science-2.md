@@ -1,10 +1,14 @@
 ---
 id: kitchen-science-2
-title: Cross-contamination, Poultry doneness and 6 more
+title: Cross-contamination, Poultry doneness and Sous vide
 unit: kitchen-science
 visuals: cmap:Cross-contamination ; Poultry doneness ; Sous vide ; Knife skills ; Mise en place ; Acid in cooking ; Umami ; Fat and flavor | links
 builds_on: kitchen-science-1
 ---
+
+## Why it matters
+
+In this lesson: Cross-contamination, Poultry doneness, Sous vide, Knife skills, Mise en place, Acid in cooking, Umami and Fat and flavor.
 
 ## The basic idea
 

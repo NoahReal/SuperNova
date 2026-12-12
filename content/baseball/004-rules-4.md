@@ -1,10 +1,14 @@
 ---
 id: rules-4
-title: OPS and WAR, MLB season and 5 more
+title: OPS and WAR, MLB season and Leagues
 unit: rules
 visuals: cmap:OPS and WAR ; MLB season ; Leagues ; No-hitter / perfect game ; Triple Crown ; Cycle ; Walk-off | links
 builds_on: rules-3
 ---
+
+## Why it matters
+
+In this lesson: OPS and WAR, MLB season, Leagues, No-hitter / perfect game, Triple Crown, Cycle and Walk-off.
 
 ## The basic idea
 

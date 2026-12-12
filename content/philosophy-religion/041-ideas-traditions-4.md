@@ -1,10 +1,14 @@
 ---
 id: ideas-traditions-4
-title: Mind-body problem, Rene Descartes vs Locke and 6 more
+title: Mind-body problem, Rene Descartes vs Locke and Christian denominations
 unit: ideas-traditions
 visuals: cmap:Mind-body problem ; Rene Descartes vs Locke ; Christian denominations ; Islam sects ; Buddhist schools ; Karma and rebirth ; Secularism ; Agnosticism vs atheism | links
 builds_on: ideas-traditions-3
 ---
+
+## Why it matters
+
+In this lesson: Mind-body problem, Rene Descartes vs Locke, Christian denominations, Islam sects, Buddhist schools, Karma and rebirth, Secularism and Agnosticism vs atheism.
 
 ## The basic idea
 

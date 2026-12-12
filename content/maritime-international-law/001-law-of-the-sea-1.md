@@ -1,11 +1,13 @@
 ---
 id: law-of-the-sea-1
-title: Territorial sea, EEZ and 3 more
+title: Territorial sea, EEZ and Freedom of navigation
 unit: law-of-the-sea
 visuals: cmap:Territorial sea ; EEZ ; Freedom of navigation ; Straits transit passage ; South China Sea | map:China | links
 ---
 
 ## Why it matters
+
+In this lesson: Territorial sea, EEZ, Freedom of navigation, Straits transit passage and South China Sea.
 
 Who owns the sea, how borders and treaties work, and what happens when states disagree.
 

@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-4
-title: Yaoundé, Libreville and 2 more
+title: Yaoundé, Libreville and Kinshasa
 unit: sub-saharan-africa
 visuals: cmap:Yaoundé ; Libreville ; Kinshasa ; Luanda | map:Democratic Republic of the Congo ; Cameroon ; Guinea ; Angola ; Gabon | links
 builds_on: sub-saharan-africa-3
 ---
+
+## Why it matters
+
+In this lesson: Yaoundé, Libreville, Kinshasa and Luanda.
 
 ## The basic idea
 

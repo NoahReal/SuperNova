@@ -1,10 +1,14 @@
 ---
 id: people-10
-title: Doug Flutie, Warren Moon and 6 more
+title: Doug Flutie, Warren Moon and Russ Jackson
 unit: people
 visuals: cmap:Doug Flutie ; Warren Moon ; Russ Jackson ; Anthony Calvillo ; Nathan Rourke ; Chuba Hubbard ; Bill Belichick ; Andy Reid | links
 builds_on: people-9
 ---
+
+## Why it matters
+
+In this lesson: Doug Flutie, Warren Moon, Russ Jackson, Anthony Calvillo, Nathan Rourke, Chuba Hubbard, Bill Belichick and Andy Reid.
 
 ## The basic idea
 

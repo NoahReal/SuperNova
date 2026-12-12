@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Stress, Strain and 6 more
+title: Stress, Strain and Elastic
 unit: extra-depth-ii
 visuals: cmap:Stress ; Strain ; Elastic ; Plastic ; Yield strength ; Fatigue ; Factor of safety ; Tension compression | links
 ---
 
 ## Why it matters
+
+In this lesson: Stress, Strain, Elastic, Plastic, Yield strength, Fatigue, Factor of safety and Tension compression.
 
 How engineers reason about loads, safety, trade-offs and failure.
 

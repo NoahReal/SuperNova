@@ -1,10 +1,14 @@
 ---
 id: rhetorical-devices-5
-title: Synecdoche, Hypophora and 5 more
+title: Synecdoche, Hypophora and Aposiopesis
 unit: rhetorical-devices
 visuals: cmap:Synecdoche ; Hypophora ; Aposiopesis ; Zeugma ; Pleonasm ; Ad nauseam ; Rule of three | links
 builds_on: rhetorical-devices-4
 ---
+
+## Why it matters
+
+In this lesson: Synecdoche, Hypophora, Aposiopesis, Zeugma, Pleonasm, Ad nauseam and Rule of three.
 
 ## The basic idea
 

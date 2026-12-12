@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: US system, Medicare US and 6 more
+title: US system, Medicare US and Medicaid
 unit: extra-depth-ii
 visuals: cmap:US system ; Medicare US ; Medicaid ; Cost drivers ; Wait times ; Primary care ; Gatekeeper ; Fee for service | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: US system, Medicare US, Medicaid, Cost drivers, Wait times, Primary care, Gatekeeper and Fee for service.
 
 ## The basic idea
 

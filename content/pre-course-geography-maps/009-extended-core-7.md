@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Monsoon, Tundra and 5 more
+title: Monsoon, Tundra and Biodiversity
 unit: extended-core
 visuals: cmap:Monsoon ; Tundra ; Biodiversity ; Natural resources ; Borders ; Landlocked ; Capital cities | map:Australia | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Monsoon, Tundra, Biodiversity, Natural resources, Borders, Landlocked and Capital cities.
 
 It sustains South Asian agriculture. It has few trees.
 

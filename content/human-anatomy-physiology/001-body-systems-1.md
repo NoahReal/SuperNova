@@ -1,11 +1,13 @@
 ---
 id: body-systems-1
-title: Heart chambers, Blood types and 6 more
+title: Heart chambers, Blood types and Lungs gas exchange
 unit: body-systems
 visuals: cmap:Heart chambers ; Blood types ; Lungs gas exchange ; Digestive tract ; Liver functions ; Kidney filtration ; Skeletal system ; Muscle types | links
 ---
 
 ## Why it matters
+
+In this lesson: Heart chambers, Blood types, Lungs gas exchange, Digestive tract, Liver functions, Kidney filtration, Skeletal system and Muscle types.
 
 Body systems, how they work and what goes wrong.
 

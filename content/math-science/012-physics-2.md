@@ -1,10 +1,14 @@
 ---
 id: physics-2
-title: Entropy, Waves and 6 more
+title: Entropy, Waves and Electromagnetic spectrum
 unit: physics
 visuals: cmap:Entropy ; Waves ; Electromagnetic spectrum ; Speed of light ; Electricity ; Magnetism ; Special relativity ; General relativity | links
 builds_on: physics-1
 ---
+
+## Why it matters
+
+In this lesson: Entropy, Waves, Electromagnetic spectrum, Speed of light, Electricity, Magnetism, Special relativity and General relativity.
 
 ## The basic idea
 

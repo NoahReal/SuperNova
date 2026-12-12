@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-8
-title: Garonne, Tagus (Tejo) and 12 more
+title: Garonne, Tagus (Tejo) and Ebro
 unit: nature-landmarks
 visuals: cmap:Garonne ; Tagus (Tejo) ; Ebro ; Douro ; Guadalquivir ; Tiber ; Arno ; Oder | map:Ireland ; Poland | links
 builds_on: nature-landmarks-7
 ---
+
+## Why it matters
+
+In this lesson: Garonne, Tagus (Tejo), Ebro, Douro, Guadalquivir, Tiber, Arno, Oder, Vistula, Moselle, Main, Shannon, Severn and Neva.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: modern-contemporary-3
-title: Pragmatism, Wittgenstein and 5 more
+title: Pragmatism, Wittgenstein and Logical positivism
 unit: modern-contemporary
 visuals: cmap:Pragmatism ; Wittgenstein ; Logical positivism ; Popper falsification ; Kuhn paradigms ; Nozick ; Philosophy of mind | links
 builds_on: modern-contemporary-2
 ---
+
+## Why it matters
+
+In this lesson: Pragmatism, Wittgenstein, Logical positivism, Popper falsification, Kuhn paradigms, Nozick and Philosophy of mind.
 
 ## The basic idea
 

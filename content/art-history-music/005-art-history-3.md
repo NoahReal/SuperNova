@@ -1,10 +1,14 @@
 ---
 id: art-history-3
-title: Surrealism (deep dive), Abstract Expressionism (deep dive) and 4 more
+title: Surrealism (deep dive), Abstract Expressionism (deep dive) and Pop Art (deep dive)
 unit: art-history
 visuals: cmap:Surrealism (deep dive) ; Abstract Expressionism (deep dive) ; Pop Art (deep dive) ; Hokusai ; Frida Kahlo (deep dive) ; Perspective | links
 builds_on: art-history-2
 ---
+
+## Why it matters
+
+In this lesson: Surrealism (deep dive), Abstract Expressionism (deep dive), Pop Art (deep dive), Hokusai, Frida Kahlo (deep dive) and Perspective.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: systems-databases-networ-2
-title: TCP/IP, DNS and 6 more
+title: TCP/IP, DNS and HTTP and HTTPS
 unit: systems-databases-networ
 visuals: cmap:TCP/IP ; DNS ; HTTP and HTTPS ; Public key cryptography ; CPU, RAM, disk ; Caching hierarchy ; Process vs thread ; Race condition | links
 builds_on: systems-databases-networ-1
 ---
+
+## Why it matters
+
+In this lesson: TCP/IP, DNS, HTTP and HTTPS, Public key cryptography, CPU, RAM, disk, Caching hierarchy, Process vs thread and Race condition.
 
 ## The basic idea
 

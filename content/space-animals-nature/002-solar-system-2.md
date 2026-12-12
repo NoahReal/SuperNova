@@ -1,10 +1,14 @@
 ---
 id: solar-system-2
-title: Jupiter, Saturn and 5 more
+title: Jupiter, Saturn and Uranus
 unit: solar-system
 visuals: cmap:Jupiter ; Saturn ; Uranus ; Neptune ; Pluto ; Kuiper Belt and Oort Cloud ; Comets | links
 builds_on: solar-system-1
 ---
+
+## Why it matters
+
+In this lesson: Jupiter, Saturn, Uranus, Neptune, Pluto, Kuiper Belt and Oort Cloud and Comets.
 
 ## The basic idea
 

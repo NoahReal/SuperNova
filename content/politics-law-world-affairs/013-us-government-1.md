@@ -1,11 +1,13 @@
 ---
 id: us-government-1
-title: Constitution, Bill of Rights and 4 more
+title: Constitution, Bill of Rights and Three branches
 unit: us-government
 visuals: cmap:Constitution ; Bill of Rights ; Three branches ; Congress ; President ; Supreme Court | links
 ---
 
 ## Why it matters
+
+In this lesson: Constitution, Bill of Rights, Three branches, Congress, President and Supreme Court.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

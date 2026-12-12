@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Pre-industrial, Methane and 6 more
+title: Pre-industrial, Methane and Climate sensitivity
 unit: extra-depth-ii
 visuals: cmap:Pre-industrial ; Methane ; Climate sensitivity ; Paleoclimate ; Milankovitch ; Permafrost ; Tipping point ; Paris Agreement | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Pre-industrial, Methane, Climate sensitivity, Paleoclimate, Milankovitch, Permafrost, Tipping point and Paris Agreement.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: scientists-6
-title: David Suzuki, Donna Strickland and 2 more
+title: David Suzuki, Donna Strickland and Geoffrey Hinton
 unit: scientists
 visuals: cmap:David Suzuki ; Donna Strickland ; Geoffrey Hinton ; Jennifer Doudna | links
 builds_on: scientists-5
 ---
+
+## Why it matters
+
+In this lesson: David Suzuki, Donna Strickland, Geoffrey Hinton and Jennifer Doudna.
 
 ## The basic idea
 

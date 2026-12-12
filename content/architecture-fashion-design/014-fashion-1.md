@@ -1,11 +1,13 @@
 ---
 id: fashion-1
-title: Charles Frederick Worth, Louis Vuitton and 5 more
+title: Charles Frederick Worth, Louis Vuitton and Hermès
 unit: fashion
 visuals: cmap:Charles Frederick Worth ; Louis Vuitton ; Hermès ; Coco Chanel ; Gucci ; Prada ; Christian Dior | links
 ---
 
 ## Why it matters
+
+In this lesson: Charles Frederick Worth, Louis Vuitton, Hermès, Coco Chanel, Gucci, Prada and Christian Dior.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

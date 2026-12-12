@@ -1,11 +1,13 @@
 ---
 id: iconic-tv-1
-title: The Twilight Zone, Star Trek and 5 more
+title: The Twilight Zone, Star Trek and Sesame Street
 unit: iconic-tv
 visuals: cmap:The Twilight Zone ; Star Trek ; Sesame Street ; Hockey Night in Canada ; The Simpsons ; Twin Peaks ; The X-Files | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: The Twilight Zone, Star Trek, Sesame Street, Hockey Night in Canada, The Simpsons, Twin Peaks and The X-Files.
 
 The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
 

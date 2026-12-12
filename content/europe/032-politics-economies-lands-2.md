@@ -1,10 +1,14 @@
 ---
 id: politics-economies-lands-2
-title: Iberian peninsula, Balkans (deep dive) and 6 more
+title: Iberian peninsula, Balkans (deep dive) and Poland and Baltics
 unit: politics-economies-lands
 visuals: cmap:Iberian peninsula ; Balkans (deep dive) ; Poland and Baltics ; Switzerland neutrality ; Dutch land reclamation ; Ireland's economy ; Brussels as capital ; UK nations | map:Switzerland ; Netherlands ; Portugal ; Ireland ; Poland ; France ; Spain | links
 builds_on: politics-economies-lands-1
 ---
+
+## Why it matters
+
+In this lesson: Iberian peninsula, Balkans (deep dive), Poland and Baltics, Switzerland neutrality, Dutch land reclamation, Ireland's economy, Brussels as capital and UK nations.
 
 ## The basic idea
 

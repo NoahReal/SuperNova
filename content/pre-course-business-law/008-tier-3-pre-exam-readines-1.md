@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Misrepresentation, Exclusion clauses and 2 more
+title: Misrepresentation, Exclusion clauses and Duty of care
 unit: tier-3-pre-exam-readines
 visuals: cmap:Misrepresentation ; Exclusion clauses ; Duty of care ; Mitigation | links
 ---
 
 ## Why it matters
+
+In this lesson: Misrepresentation, Exclusion clauses, Duty of care and Mitigation.
 
 Exam fact patterns test the distinction. Standard form contracts are common problems.
 

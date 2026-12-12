@@ -1,10 +1,14 @@
 ---
 id: audit-deals-3
-title: Credit ratings, Chinese walls and 6 more
+title: Credit ratings, Chinese walls and Pitch and fees
 unit: audit-deals
 visuals: cmap:Credit ratings ; Chinese walls ; Pitch and fees ; Sell-side vs buy-side ; Due diligence ; Working capital peg ; Short selling ; Hedge funds | links
 builds_on: audit-deals-2
 ---
+
+## Why it matters
+
+In this lesson: Credit ratings, Chinese walls, Pitch and fees, Sell-side vs buy-side, Due diligence, Working capital peg, Short selling and Hedge funds.
 
 ## The basic idea
 

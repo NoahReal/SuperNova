@@ -1,10 +1,14 @@
 ---
 id: famous-works-4
-title: The Scream, The Kiss and 6 more
+title: The Scream, The Kiss and Les Demoiselles d'Avignon
 unit: famous-works
 visuals: cmap:The Scream ; The Kiss ; Les Demoiselles d'Avignon ; Guernica ; Fountain ; The Persistence of Memory ; American Gothic ; Nighthawks | links
 builds_on: famous-works-3
 ---
+
+## Why it matters
+
+In this lesson: The Scream, The Kiss, Les Demoiselles d'Avignon, Guernica, Fountain, The Persistence of Memory, American Gothic and Nighthawks.
 
 ## The basic idea
 

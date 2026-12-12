@@ -1,10 +1,14 @@
 ---
 id: how-power-works-3
-title: Nuclear deterrence, Refugees vs migrants and 6 more
+title: Nuclear deterrence, Refugees vs migrants and Sovereign debt
 unit: how-power-works
 visuals: cmap:Nuclear deterrence ; Refugees vs migrants ; Sovereign debt ; Treaty vs executive agreement ; Freedom of the press ; Election administration ; Authoritarian vs democratic ; Rule of law (deep dive) | map:Canada | links
 builds_on: how-power-works-2
 ---
+
+## Why it matters
+
+In this lesson: Nuclear deterrence, Refugees vs migrants, Sovereign debt, Treaty vs executive agreement, Freedom of the press, Election administration, Authoritarian vs democratic and Rule of law (deep dive).
 
 ## The basic idea
 

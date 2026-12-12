@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: World War II, Holocaust and 6 more
+title: World War II, Holocaust and United Nations
 unit: extended-core
 visuals: cmap:World War II ; Holocaust ; United Nations ; Cold War ; Decolonization ; Civil rights ; Berlin Wall ; Soviet collapse | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: World War II, Holocaust, United Nations, Cold War, Decolonization, Civil rights, Berlin Wall and Soviet collapse.
 
 It killed tens of millions. It shaped human rights law.
 

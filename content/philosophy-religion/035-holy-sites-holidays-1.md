@@ -1,11 +1,13 @@
 ---
 id: holy-sites-holidays-1
-title: Jerusalem, Mecca and 6 more
+title: Jerusalem, Mecca and Medina
 unit: holy-sites-holidays
 visuals: cmap:Jerusalem ; Mecca ; Medina ; Vatican City ; Bethlehem ; Bodh Gaya ; Varanasi ; Amritsar (Golden Temple) | map:Vatican City | links
 ---
 
 ## Why it matters
+
+In this lesson: Jerusalem, Mecca, Medina, Vatican City, Bethlehem, Bodh Gaya, Varanasi and Amritsar (Golden Temple).
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

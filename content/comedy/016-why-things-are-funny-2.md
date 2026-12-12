@@ -1,10 +1,14 @@
 ---
 id: why-things-are-funny-2
-title: Timing and the pause, Misdirection and 5 more
+title: Timing and the pause, Misdirection and Exaggeration (hyperbole)
 unit: why-things-are-funny
 visuals: cmap:Timing and the pause ; Misdirection ; Exaggeration (hyperbole) ; Understatement ; Irony and sarcasm ; Wordplay and puns ; Observational comedy | links
 builds_on: why-things-are-funny-1
 ---
+
+## Why it matters
+
+In this lesson: Timing and the pause, Misdirection, Exaggeration (hyperbole), Understatement, Irony and sarcasm, Wordplay and puns and Observational comedy.
 
 ## The basic idea
 

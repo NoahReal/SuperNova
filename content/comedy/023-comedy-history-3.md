@@ -1,10 +1,14 @@
 ---
 id: comedy-history-3
-title: Sitcom golden age, Cringe and mockumentary and 3 more
+title: Sitcom golden age, Cringe and mockumentary and Internet comedy
 unit: comedy-history
 visuals: cmap:Sitcom golden age ; Cringe and mockumentary ; Internet comedy ; Podcast and streaming era ; Canadian comedy pipeline | links
 builds_on: comedy-history-2
 ---
+
+## Why it matters
+
+In this lesson: Sitcom golden age, Cringe and mockumentary, Internet comedy, Podcast and streaming era and Canadian comedy pipeline.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: explorers-2
-title: Pedro Álvares Cabral, Ferdinand Magellan and 5 more
+title: Pedro Álvares Cabral, Ferdinand Magellan and Jacques Cartier
 unit: explorers
 visuals: cmap:Pedro Álvares Cabral ; Ferdinand Magellan ; Jacques Cartier ; Samuel de Champlain ; Henry Hudson ; Abel Tasman ; James Cook | map:New Zealand ; Australia ; Canada ; Brazil | links
 builds_on: explorers-1
 ---
+
+## Why it matters
+
+In this lesson: Pedro Álvares Cabral, Ferdinand Magellan, Jacques Cartier, Samuel de Champlain, Henry Hudson, Abel Tasman and James Cook.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Elasticity, Shifts of demand and 5 more
+title: Elasticity, Shifts of demand and Marginal analysis
 unit: tier-2-core-mechanics
 visuals: cmap:Elasticity ; Shifts of demand ; Marginal analysis ; Market structures ; Externalities ; Fiscal policy ; Monetary policy | links
 ---
 
 ## Why it matters
+
+In this lesson: Elasticity, Shifts of demand, Marginal analysis, Market structures, Externalities, Fiscal policy and Monetary policy.
 
 Used for pricing and tax incidence. Standard exam question.
 

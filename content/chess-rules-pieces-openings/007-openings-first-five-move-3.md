@@ -1,10 +1,14 @@
 ---
 id: openings-first-five-move-3
-title: Scandinavian Defence, Pirc Defence and 6 more
+title: Scandinavian Defence, Pirc Defence and Alekhine's Defence
 unit: openings-first-five-move
 visuals: cmap:Scandinavian Defence ; Pirc Defence ; Alekhine's Defence ; Queen's Gambit Declined ; Queen's Gambit Accepted ; Slav Defence ; Nimzo-Indian Defence ; Queen's Indian Defence | links
 builds_on: openings-first-five-move-2
 ---
+
+## Why it matters
+
+In this lesson: Scandinavian Defence, Pirc Defence, Alekhine's Defence, Queen's Gambit Declined, Queen's Gambit Accepted, Slav Defence, Nimzo-Indian Defence and Queen's Indian Defence.
 
 ## The basic idea
 

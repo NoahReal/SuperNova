@@ -1,10 +1,14 @@
 ---
 id: drugs-payers-hospitals-2
-title: Orphan drug, FDA approval and 2 more
+title: Orphan drug, FDA approval and Hospital margins
 unit: drugs-payers-hospitals
 visuals: cmap:Orphan drug ; FDA approval ; Hospital margins ; Telemedicine | links
 builds_on: drugs-payers-hospitals-1
 ---
+
+## Why it matters
+
+In this lesson: Orphan drug, FDA approval, Hospital margins and Telemedicine.
 
 ## The basic idea
 

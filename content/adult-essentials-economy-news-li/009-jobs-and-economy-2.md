@@ -1,10 +1,14 @@
 ---
 id: jobs-and-economy-2
-title: Business cycle, Stagflation and 5 more
+title: Business cycle, Stagflation and Gig economy
 unit: jobs-and-economy
 visuals: cmap:Business cycle ; Stagflation ; Gig economy ; Labour market tightness ; Underemployment ; Trade deficit ; Supply and demand | links
 builds_on: jobs-and-economy-1
 ---
+
+## Why it matters
+
+In this lesson: Business cycle, Stagflation, Gig economy, Labour market tightness, Underemployment, Trade deficit and Supply and demand.
 
 ## The basic idea
 

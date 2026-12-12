@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: UNCLOS, Territorial sea and 5 more
+title: UNCLOS, Territorial sea and Contiguous zone
 unit: extra-depth-ii
 visuals: cmap:UNCLOS ; Territorial sea ; Contiguous zone ; EEZ ; Continental shelf ; High seas ; Innocent passage | links
 ---
 
 ## Why it matters
+
+In this lesson: UNCLOS, Territorial sea, Contiguous zone, EEZ, Continental shelf, High seas and Innocent passage.
 
 Who owns the sea, how borders and treaties work, and what happens when states disagree.
 

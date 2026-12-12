@@ -1,10 +1,14 @@
 ---
 id: fighters-5
-title: Conor McGregor, Anderson Silva and 6 more
+title: Conor McGregor, Anderson Silva and Alexander Volkanovski
 unit: fighters
 visuals: cmap:Conor McGregor ; Anderson Silva ; Alexander Volkanovski ; Max Holloway ; Israel Adesanya ; Alex Pereira ; Daniel Cormier ; Stipe Miocic | map:Israel | links
 builds_on: fighters-4
 ---
+
+## Why it matters
+
+In this lesson: Conor McGregor, Anderson Silva, Alexander Volkanovski, Max Holloway, Israel Adesanya, Alex Pereira, Daniel Cormier and Stipe Miocic.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: authors-3
-title: Ernest Hemingway, F. Scott Fitzgerald and 5 more
+title: Ernest Hemingway, F. Scott Fitzgerald and George Orwell
 unit: authors
 visuals: cmap:Ernest Hemingway ; F. Scott Fitzgerald ; George Orwell ; J. R. R. Tolkien ; C. S. Lewis ; Gabriel García Márquez ; Toni Morrison | links
 builds_on: authors-2
 ---
+
+## Why it matters
+
+In this lesson: Ernest Hemingway, F. Scott Fitzgerald, George Orwell, J. R. R. Tolkien, C. S. Lewis, Gabriel García Márquez and Toni Morrison.
 
 ## The basic idea
 

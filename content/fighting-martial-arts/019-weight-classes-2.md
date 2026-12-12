@@ -1,10 +1,14 @@
 ---
 id: weight-classes-2
-title: Middleweight, Super middleweight and 3 more
+title: Middleweight, Super middleweight and Light heavyweight
 unit: weight-classes
 visuals: cmap:Middleweight ; Super middleweight ; Light heavyweight ; Cruiserweight ; Heavyweight | links
 builds_on: weight-classes-1
 ---
+
+## Why it matters
+
+In this lesson: Middleweight, Super middleweight, Light heavyweight, Cruiserweight and Heavyweight.
 
 ## The basic idea
 

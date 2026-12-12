@@ -1,11 +1,13 @@
 ---
 id: rules-1
-title: The aim, Points and 6 more
+title: The aim, Points and Three-point line
 unit: rules
 visuals: cmap:The aim ; Points ; Three-point line ; Game length ; Overtime ; Shot clock ; 8-second rule ; Travelling | links
 ---
 
 ## Why it matters
+
+In this lesson: The aim, Points, Three-point line, Game length, Overtime, Shot clock, 8-second rule and Travelling.
 
 Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
 

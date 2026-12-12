@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Subway, Tokyo rail and 5 more
+title: Subway, Tokyo rail and Shinkansen
 unit: extra-depth-ii
 visuals: cmap:Subway ; Tokyo rail ; Shinkansen ; TGV ; Light rail ; BRT ; Transit funding | map:France ; Japan | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Subway, Tokyo rail, Shinkansen, TGV, Light rail, BRT and Transit funding.
 
 ## The basic idea
 

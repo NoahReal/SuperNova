@@ -1,10 +1,14 @@
 ---
 id: countries-10
-title: North Macedonia, Norway and 12 more
+title: North Macedonia, Norway and Oman
 unit: countries
 visuals: cmap:North Macedonia ; Norway ; Oman ; Pakistan ; Palau ; Palestine ; Panama ; Papua New Guinea | map:Papua New Guinea ; North Macedonia ; Philippines ; Palestine ; Portugal ; Paraguay ; Pakistan ; Poland ; Panama ; Norway ; Qatar ; Palau | links
 builds_on: countries-9
 ---
+
+## Why it matters
+
+In this lesson: North Macedonia, Norway, Oman, Pakistan, Palau, Palestine, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal and Qatar.
 
 ## The basic idea
 
@@ -41,52 +45,52 @@ Qatar: Peninsula with very high income per person; hosted the 2022 World Cup.
 ## Questions
 
 Type: short
-Q: Which countrie fits this description: Landlocked Balkan country renamed in 2019, home of Lake Ohrid.
+Q: Which country fits this description: Landlocked Balkan country renamed in 2019, home of Lake Ohrid.
 A: North Macedonia
 Choices: Eritrea ; Sri Lanka
 
 Type: short
-Q: Which countrie fits this description: Famous for fjords, oil wealth and its huge sovereign wealth fund.
+Q: Which country fits this description: Famous for fjords, oil wealth and its huge sovereign wealth fund.
 A: Norway
 Choices: Saint Kitts and Nevis ; Germany
 
 Type: short
-Q: Which countrie fits this description: White, red and green stripes with a red vertical band and emblem
+Q: Which country fits this description: White, red and green stripes with a red vertical band and emblem
 A: Oman
 Choices: Moldova ; Bangladesh
 
 Type: short
-Q: Which countrie fits this description: Pacific island country known for Jellyfish Lake.
+Q: Which country fits this description: Pacific island country known for Jellyfish Lake.
 A: Palau
 Choices: Turkmenistan ; Spain
 
 Type: short
-Q: Which countrie fits this description: Made up of the West Bank and Gaza, recognized as a state by most UN members.
+Q: Which country fits this description: Made up of the West Bank and Gaza, recognized as a state by most UN members.
 A: Palestine
 Choices: Bosnia and Herzegovina ; Timor-Leste
 
 Type: short
-Q: Which countrie fits this description: Red and black halves with a bird of paradise and Southern Cross
+Q: Which country fits this description: Red and black halves with a bird of paradise and Southern Cross
 A: Papua New Guinea
 Choices: San Marino ; Peru
 
 Type: short
-Q: Which countrie fits this description: Landlocked, one of the few flags with a different design on each side.
+Q: Which country fits this description: Landlocked, one of the few flags with a different design on each side.
 A: Paraguay
 Choices: Republic of the Congo ; Democratic Republic of the Congo
 
 Type: short
-Q: Which countrie fits this description: Home of Machu Picchu and the source of the Amazon.
+Q: Which country fits this description: Home of Machu Picchu and the source of the Amazon.
 A: Peru
 Choices: Grenada ; Canada
 
 Type: short
-Q: Which countrie fits this description: Central European country with one of the fastest-growing EU economies.
+Q: Which country fits this description: Central European country with one of the fastest-growing EU economies.
 A: Poland
 Choices: The Gambia ; Mauritius
 
 Type: short
-Q: Which countrie fits this description: Westernmost country in mainland Europe, once ruled a global empire.
+Q: Which country fits this description: Westernmost country in mainland Europe, once ruled a global empire.
 A: Portugal
 Choices: Comoros ; Sudan
 

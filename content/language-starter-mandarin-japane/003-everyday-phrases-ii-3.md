@@ -1,10 +1,14 @@
 ---
 id: everyday-phrases-ii-3
-title: Japanese thanks, Japanese good morning and 6 more
+title: Japanese thanks, Japanese good morning and Japanese goodnight
 unit: everyday-phrases-ii
 visuals: cmap:Japanese thanks ; Japanese good morning ; Japanese goodnight ; Japanese sorry ; Japanese scripts ; Hiragana ; Katakana ; Kanji | links
 builds_on: everyday-phrases-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Japanese thanks, Japanese good morning, Japanese goodnight, Japanese sorry, Japanese scripts, Hiragana, Katakana and Kanji.
 
 ## The basic idea
 

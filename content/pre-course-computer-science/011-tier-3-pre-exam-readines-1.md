@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Binary search, Sorting trade-offs and 2 more
+title: Binary search, Sorting trade-offs and Floating point
 unit: tier-3-pre-exam-readines
 visuals: cmap:Binary search ; Sorting trade-offs ; Floating point ; Off-by-one | links
 ---
 
 ## Why it matters
+
+In this lesson: Binary search, Sorting trade-offs, Floating point and Off-by-one.
 
 Common exam algorithm. Algorithm trade-off questions.
 

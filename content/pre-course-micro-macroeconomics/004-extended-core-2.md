@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Complements, Elasticity and 6 more
+title: Complements, Elasticity and Normal goods
 unit: extended-core
 visuals: cmap:Complements ; Elasticity ; Normal goods ; Consumer surplus ; Producer surplus ; Price ceiling ; Price floor ; Tax incidence | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Complements, Elasticity, Normal goods, Consumer surplus, Producer surplus, Price ceiling, Price floor and Tax incidence.
 
 Demand for one falls if the other's price rises. It predicts revenue effects.
 

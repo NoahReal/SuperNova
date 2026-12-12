@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Private equity, M&A and 5 more
+title: Private equity, M&A and Options
 unit: extended-core
 visuals: cmap:Private equity ; M&A ; Options ; Futures ; Hedging ; Inflation and bonds ; Behavioural finance | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Private equity, M&A, Options, Futures, Hedging, Inflation and bonds and Behavioural finance.
 
 It seeks exits for gains. It aims at synergy.
 

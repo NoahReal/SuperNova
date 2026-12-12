@@ -1,10 +1,14 @@
 ---
 id: middle-east-north-africa-2
-title: Marrakesh, Casablanca and 2 more
+title: Marrakesh, Casablanca and Rabat
 unit: middle-east-north-africa
 visuals: cmap:Marrakesh ; Casablanca ; Rabat ; Fez | map:Morocco | links
 builds_on: middle-east-north-africa-1
 ---
+
+## Why it matters
+
+In this lesson: Marrakesh, Casablanca, Rabat and Fez.
 
 ## The basic idea
 

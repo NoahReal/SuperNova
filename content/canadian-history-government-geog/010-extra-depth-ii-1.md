@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Jacques Cartier, Champlain and 6 more
+title: Jacques Cartier, Champlain and New France
 unit: extra-depth-ii
 visuals: cmap:Jacques Cartier ; Champlain ; New France ; Plains of Abraham ; Treaty of Paris ; Quebec Act ; Loyalists ; War of 1812 | map:France ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Jacques Cartier, Champlain, New France, Plains of Abraham, Treaty of Paris, Quebec Act, Loyalists and War of 1812.
 
 How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
 

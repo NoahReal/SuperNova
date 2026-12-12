@@ -1,10 +1,14 @@
 ---
 id: courts-and-charter-2
-title: Section 15, Language rights and 6 more
+title: Section 15, Language rights and Oakes test
 unit: courts-and-charter
 visuals: cmap:Section 15 ; Language rights ; Oakes test ; Reference case ; Division of powers ; Federal powers ; Provincial powers ; Paramountcy | map:Canada | links
 builds_on: courts-and-charter-1
 ---
+
+## Why it matters
+
+In this lesson: Section 15, Language rights, Oakes test, Reference case, Division of powers, Federal powers, Provincial powers and Paramountcy.
 
 ## The basic idea
 

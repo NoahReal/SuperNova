@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Primary vs secondary data, Quantitative vs qualitative and 5 more
+title: Primary vs secondary data, Quantitative vs qualitative and Price elasticity
 unit: core-ideas-ii
 visuals: cmap:Primary vs secondary data ; Quantitative vs qualitative ; Price elasticity ; Skimming vs penetration ; Product life cycle ; Distribution channels ; Integrated marketing | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Primary vs secondary data, Quantitative vs qualitative, Price elasticity, Skimming vs penetration, Product life cycle, Distribution channels and Integrated marketing.
 
 Starting with secondary data saves time and money. Focus groups find the questions; surveys measure the answers.
 

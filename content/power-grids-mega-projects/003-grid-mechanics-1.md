@@ -1,11 +1,13 @@
 ---
 id: grid-mechanics-1
-title: Baseload vs peaking, Merit order and 3 more
+title: Baseload vs peaking, Merit order and Frequency balance
 unit: grid-mechanics
 visuals: cmap:Baseload vs peaking ; Merit order ; Frequency balance ; Capacity factor ; Transmission losses | links
 ---
 
 ## Why it matters
+
+In this lesson: Baseload vs peaking, Merit order, Frequency balance, Capacity factor and Transmission losses.
 
 How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
 

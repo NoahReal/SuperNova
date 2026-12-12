@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Check engine, Winter tires and 6 more
+title: Check engine, Winter tires and Jump start
 unit: extra-depth-ii
 visuals: cmap:Check engine ; Winter tires ; Jump start ; Fuses ; Circuit breaker ; GFCI ; Smoke alarm ; CO alarm | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Check engine, Winter tires, Jump start, Fuses, Circuit breaker, GFCI, Smoke alarm and CO alarm.
 
 ## The basic idea
 

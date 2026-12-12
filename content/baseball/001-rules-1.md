@@ -1,11 +1,13 @@
 ---
 id: rules-1
-title: The aim, Innings and 5 more
+title: The aim, Innings and Extra innings
 unit: rules
 visuals: cmap:The aim ; Innings ; Extra innings ; Run ; Home run ; Strike ; Ball and walk | links
 ---
 
 ## Why it matters
+
+In this lesson: The aim, Innings, Extra innings, Run, Home run, Strike and Ball and walk.
 
 America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
 

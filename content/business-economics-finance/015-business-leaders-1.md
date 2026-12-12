@@ -1,11 +1,13 @@
 ---
 id: business-leaders-1
-title: Andrew Carnegie, John D. Rockefeller and 6 more
+title: Andrew Carnegie, John D. Rockefeller and J. P. Morgan
 unit: business-leaders
 visuals: cmap:Andrew Carnegie ; John D. Rockefeller ; J. P. Morgan ; Henry Ford ; Walt Disney ; Sam Walton ; Ray Kroc ; Akio Morita | map:Japan | links
 ---
 
 ## Why it matters
+
+In this lesson: Andrew Carnegie, John D. Rockefeller, J. P. Morgan, Henry Ford, Walt Disney, Sam Walton, Ray Kroc and Akio Morita.
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

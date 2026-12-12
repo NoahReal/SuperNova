@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Marketing mix, Segmentation and 5 more
+title: Marketing mix, Segmentation and Targeting
 unit: core-ideas-ii
 visuals: cmap:Marketing mix ; Segmentation ; Targeting ; Positioning ; STP ; Consumer decision process ; Customer lifetime value | links
 ---
 
 ## Why it matters
+
+In this lesson: Marketing mix, Segmentation, Targeting, Positioning, STP, Consumer decision process and Customer lifetime value.
 
 Every marketing decision falls under one of them and they must fit together. You cannot target or position well without it.
 

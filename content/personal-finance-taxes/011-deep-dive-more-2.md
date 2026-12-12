@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-2
-title: Student loans, RESP and 5 more
+title: Student loans, RESP and FHSA
 unit: deep-dive-more
 visuals: cmap:Student loans ; RESP ; FHSA ; CPP ; OAS ; GIC ; Dollar cost averaging | map:Canada | links
 builds_on: deep-dive-more-1
 ---
+
+## Why it matters
+
+In this lesson: Student loans, RESP, FHSA, CPP, OAS, GIC and Dollar cost averaging.
 
 ## The basic idea
 

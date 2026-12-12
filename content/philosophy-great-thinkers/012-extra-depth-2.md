@@ -1,10 +1,14 @@
 ---
 id: extra-depth-2
-title: Augustine, Aquinas and 4 more
+title: Augustine, Aquinas and Machiavelli
 unit: extra-depth
 visuals: cmap:Augustine ; Aquinas ; Machiavelli ; Spinoza ; Leibniz ; Rousseau | links
 builds_on: extra-depth-1
 ---
+
+## Why it matters
+
+In this lesson: Augustine, Aquinas, Machiavelli, Spinoza, Leibniz and Rousseau.
 
 ## The basic idea
 

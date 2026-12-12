@@ -1,11 +1,13 @@
 ---
 id: extra-depth-iii-1
-title: Draft, Panamax and 2 more
+title: Draft, Panamax and Suezmax
 unit: extra-depth-iii
 visuals: cmap:Draft ; Panamax ; Suezmax ; Feeder | map:Panama | links
 ---
 
 ## Why it matters
+
+In this lesson: Draft, Panamax, Suezmax and Feeder.
 
 About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
 

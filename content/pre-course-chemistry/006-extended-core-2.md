@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Electron shells, Valence electrons and 6 more
+title: Electron shells, Valence electrons and Periodic groups
 unit: extended-core
 visuals: cmap:Electron shells ; Valence electrons ; Periodic groups ; Noble gases ; Metals ; Ions ; Ionic compounds ; Covalent compounds | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Electron shells, Valence electrons, Periodic groups, Noble gases, Metals, Ions, Ionic compounds and Covalent compounds.
 
 It sets bonding. Group numbers hint at them.
 

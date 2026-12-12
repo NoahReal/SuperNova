@@ -7,47 +7,23 @@ visuals: flags:sa=Saudi Arabia;tr=Turkey (Türkiye);ye=Yemen;iq=Iraq;om=Oman | m
 
 ## Why it matters
 
-Western Asia has 17 countries. This lesson covers the largest 5: Saudi Arabia, Turkey (Türkiye), Yemen, Iraq and Oman. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Western Asia: 17 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Saudi Arabia. Capital: Riyadh. Home of Mecca and Medina; the largest country without a river.
+Saudi Arabia: Capital Riyadh · 12th largest country · Arabic · Saudi riyal · borders Iraq, Jordan, Kuwait and Oman and more. Home of Mecca and Medina; the largest country without a river.
 
-Turkey (Türkiye). Capital: Ankara.
+Turkey (Türkiye): Capital Ankara · 36th largest country · Turkish · Turkish lira · borders Armenia, Azerbaijan, Bulgaria and Georgia and more.
 
-Yemen. Capital: Sana'a. At the southern tip of Arabia, in a long civil war.
+Yemen: Capital Sana'a · 49th largest country · Arabic · Yemeni rial · borders Oman and Saudi Arabia. At the southern tip of Arabia, in a long civil war.
 
-Iraq. Capital: Baghdad. Ancient Mesopotamia between the Tigris and Euphrates, "cradle of civilization.".
+Iraq: Capital Baghdad · 58th largest country · Arabic and Aramaic · Iraqi dinar · borders Iran, Jordan, Kuwait and Saudi Arabia and more. Ancient Mesopotamia between the Tigris and Euphrates, "cradle of civilization.".
 
-Oman. Capital: Muscat. White, red and green stripes with a red vertical band and emblem.
-
-## How it works
-
-Saudi Arabia borders Iraq, Jordan, Kuwait, Oman, Qatar, the United Arab Emirates and Yemen.
-
-Turkey (Türkiye) borders Armenia, Azerbaijan, Bulgaria, Georgia, Greece, Iran, Iraq and Syria.
-
-Yemen borders Oman and Saudi Arabia.
-
-Iraq borders Iran, Jordan, Kuwait, Saudi Arabia, Syria and Turkey (Türkiye).
-
-Oman borders Saudi Arabia, the United Arab Emirates and Yemen.
-
-## Going deeper
-
-Saudi Arabia: 2,149,690 km², the 12th largest of the world's 197 countries. Main language: Arabic. Currency: Saudi riyal.
-
-Turkey (Türkiye): 783,562 km², the 36th largest of the world's 197 countries. Main language: Turkish. Currency: Turkish lira.
-
-Yemen: 527,968 km², the 49th largest of the world's 197 countries. Main language: Arabic. Currency: Yemeni rial.
-
-Iraq: 438,317 km², the 58th largest of the world's 197 countries. Main languages: Arabic, Aramaic and Sorani. Currency: Iraqi dinar.
-
-Oman: 309,500 km², the 71st largest of the world's 197 countries. Main language: Arabic. Currency: Omani rial.
+Oman: Capital Muscat · 71st largest country · Arabic · Omani rial · borders Saudi Arabia, the United Arab Emirates and Yemen.
 
 ## In context
 
-Biggest to smallest: Saudi Arabia, Turkey (Türkiye), Yemen, Iraq and Oman. Western Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Saudi Arabia, Turkey (Türkiye), Yemen, Iraq and Oman.
 
 ## Questions
 

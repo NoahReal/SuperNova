@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-2
-title: Alexander Mackenzie: Auditor…, Alexander Mackenzie: signature… and 6 more
+title: Alexander Mackenzie: Auditor…, Alexander Mackenzie: signature… and John Abbott: Steadying the party
 unit: notable-achievements
 visuals: cmap:Alexander Mackenzie: Auditor General ; Alexander Mackenzie: signature legacy ; John Abbott: Steadying the party ; John Abbott: Senate PM ; John Abbott: signature legacy ; John Thompson: Criminal Code ; John Thompson: Bering Sea arbitration ; John Thompson: signature legacy | map:Canada | links
 builds_on: notable-achievements-1
 ---
+
+## Why it matters
+
+In this lesson: Alexander Mackenzie: Auditor General, Alexander Mackenzie: signature legacy, John Abbott: Steadying the party, John Abbott: Senate PM, John Abbott: signature legacy, John Thompson: Criminal Code, John Thompson: Bering Sea arbitration and John Thompson: signature legacy.
 
 ## The basic idea
 

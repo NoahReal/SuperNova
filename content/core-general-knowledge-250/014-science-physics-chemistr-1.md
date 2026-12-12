@@ -1,11 +1,13 @@
 ---
 id: science-physics-chemistr-1
-title: States of matter (core), Atoms and 5 more
+title: States of matter (core), Atoms and Atomic number (core)
 unit: science-physics-chemistr
 visuals: cmap:States of matter (core) ; Atoms ; Atomic number (core) ; Isotopes ; Molecules and compounds ; Periodic table layout ; Key elements to recognize | links
 ---
 
 ## Why it matters
+
+In this lesson: States of matter (core), Atoms, Atomic number (core), Isotopes, Molecules and compounds, Periodic table layout and Key elements to recognize.
 
 A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
 

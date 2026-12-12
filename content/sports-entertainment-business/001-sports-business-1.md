@@ -1,11 +1,13 @@
 ---
 id: sports-business-1
-title: Media rights, Salary cap and 3 more
+title: Media rights, Salary cap and Revenue sharing
 unit: sports-business
 visuals: cmap:Media rights ; Salary cap ; Revenue sharing ; Promotion and relegation ; Stadium subsidies | links
 ---
 
 ## Why it matters
+
+In this lesson: Media rights, Salary cap, Revenue sharing, Promotion and relegation and Stadium subsidies.
 
 How leagues, broadcasters, studios and streamers actually make and move money.
 

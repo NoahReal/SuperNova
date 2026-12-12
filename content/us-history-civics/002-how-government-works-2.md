@@ -1,10 +1,14 @@
 ---
 id: how-government-works-2
-title: Judicial review, Filibuster and 2 more
+title: Judicial review, Filibuster and Amendment process
 unit: how-government-works
 visuals: cmap:Judicial review ; Filibuster ; Amendment process ; First Amendment | links
 builds_on: how-government-works-1
 ---
+
+## Why it matters
+
+In this lesson: Judicial review, Filibuster, Amendment process and First Amendment.
 
 ## The basic idea
 

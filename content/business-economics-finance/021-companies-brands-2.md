@@ -1,10 +1,14 @@
 ---
 id: companies-brands-2
-title: Louis Vuitton (LVMH), Hermès and 6 more
+title: Louis Vuitton (LVMH), Hermès and Toyota
 unit: companies-brands
 visuals: cmap:Louis Vuitton (LVMH) ; Hermès ; Toyota ; Volkswagen ; Ford ; General Motors ; Boeing and Airbus ; Berkshire Hathaway | links
 builds_on: companies-brands-1
 ---
+
+## Why it matters
+
+In this lesson: Louis Vuitton (LVMH), Hermès, Toyota, Volkswagen, Ford, General Motors, Boeing and Airbus and Berkshire Hathaway.
 
 ## The basic idea
 

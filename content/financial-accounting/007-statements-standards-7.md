@@ -1,10 +1,14 @@
 ---
 id: statements-standards-7
-title: Leases, Auditor role and 6 more
+title: Leases, Auditor role and Earnings quality
 unit: statements-standards
 visuals: cmap:Leases ; Auditor role ; Earnings quality ; Free cash flow ; The financial statements ; Current assets ; Accounting cycle ; Profit but no cash | links
 builds_on: statements-standards-6
 ---
+
+## Why it matters
+
+In this lesson: Leases, Auditor role, Earnings quality, Free cash flow, The financial statements, Current assets, Accounting cycle and Profit but no cash.
 
 ## The basic idea
 

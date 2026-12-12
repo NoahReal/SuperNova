@@ -1,11 +1,13 @@
 ---
 id: deep-dive-techniques-1
-title: Permutations, Combinations and 3 more
+title: Permutations, Combinations and Pigeonhole
 unit: deep-dive-techniques
 visuals: cmap:Permutations ; Combinations ; Pigeonhole ; Induction ; Graph | links
 ---
 
 ## Why it matters
+
+In this lesson: Permutations, Combinations, Pigeonhole, Induction and Graph.
 
 Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
 

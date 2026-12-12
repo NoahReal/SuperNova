@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Boycott, Jesse Owens and 6 more
+title: Boycott, Jesse Owens and Phelps
 unit: extra-depth-ii
 visuals: cmap:Boycott ; Jesse Owens ; Phelps ; Bolt ; Nadia ; Grand Slams ; Surfaces ; Wimbledon | map:Jamaica | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Boycott, Jesse Owens, Phelps, Bolt, Nadia, Grand Slams, Surfaces and Wimbledon.
 
 ## The basic idea
 

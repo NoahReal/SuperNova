@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Intermodal, Container and 6 more
+title: Intermodal, Container and TEU
 unit: extra-depth-ii
 visuals: cmap:Intermodal ; Container ; TEU ; Rail efficiency ; Class I ; CN ; CPKC ; Short line | map:Mexico ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Intermodal, Container, TEU, Rail efficiency, Class I, CN, CPKC and Short line.
 
 Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.
 

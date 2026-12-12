@@ -1,10 +1,14 @@
 ---
 id: space-exploration-3
-title: Chris Hadfield, SpaceX reusable rockets and 4 more
+title: Chris Hadfield, SpaceX reusable rockets and James Webb Space Telescope
 unit: space-exploration
 visuals: cmap:Chris Hadfield ; SpaceX reusable rockets ; James Webb Space Telescope ; Chandrayaan-3 ; Artemis II ; Starship | map:Canada | links
 builds_on: space-exploration-2
 ---
+
+## Why it matters
+
+In this lesson: Chris Hadfield, SpaceX reusable rockets, James Webb Space Telescope, Chandrayaan-3, Artemis II and Starship.
 
 ## The basic idea
 

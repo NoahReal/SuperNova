@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Lysosome, Chloroplast and 6 more
+title: Lysosome, Chloroplast and Osmosis
 unit: extended-core
 visuals: cmap:Lysosome ; Chloroplast ; Osmosis ; Diffusion ; Active transport ; ATP ; Glycolysis ; Krebs | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Lysosome, Chloroplast, Osmosis, Diffusion, Active transport, ATP, Glycolysis and Krebs.
 
 They recycle. They capture light.
 

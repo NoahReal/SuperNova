@@ -1,10 +1,14 @@
 ---
 id: canadian-government-3
-title: Elections, Minority government and 4 more
+title: Elections, Minority government and Provinces and territories
 unit: canadian-government
 visuals: cmap:Elections ; Minority government ; Provinces and territories ; PEI government ; Municipal government ; Indigenous self-government | links
 builds_on: canadian-government-2
 ---
+
+## Why it matters
+
+In this lesson: Elections, Minority government, Provinces and territories, PEI government, Municipal government and Indigenous self-government.
 
 ## The basic idea
 

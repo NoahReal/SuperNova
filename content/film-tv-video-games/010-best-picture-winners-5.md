@@ -1,10 +1,14 @@
 ---
 id: best-picture-winners-5
-title: Parasite, Nomadland and 5 more
+title: Parasite, Nomadland and CODA
 unit: best-picture-winners
 visuals: cmap:Parasite ; Nomadland ; CODA ; Everything Everywhere All at Once ; Oppenheimer ; Anora ; One Battle After Another | links
 builds_on: best-picture-winners-4
 ---
+
+## Why it matters
+
+In this lesson: Parasite, Nomadland, CODA, Everything Everywhere All at Once, Oppenheimer, Anora and One Battle After Another.
 
 ## The basic idea
 

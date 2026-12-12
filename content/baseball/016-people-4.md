@@ -1,10 +1,14 @@
 ---
 id: people-4
-title: José Ramírez, Rafael Devers and 6 more
+title: José Ramírez, Rafael Devers and Francisco Lindor
 unit: people
 visuals: cmap:José Ramírez ; Rafael Devers ; Francisco Lindor ; Corey Seager ; Kyle Tucker ; Pete Alonso ; Cal Raleigh ; Will Smith | links
 builds_on: people-3
 ---
+
+## Why it matters
+
+In this lesson: José Ramírez, Rafael Devers, Francisco Lindor, Corey Seager, Kyle Tucker, Pete Alonso, Cal Raleigh and Will Smith.
 
 ## The basic idea
 

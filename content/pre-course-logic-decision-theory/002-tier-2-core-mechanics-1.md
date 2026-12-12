@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Affirming the consequent, Modus ponens and tollens and 4 more
+title: Affirming the consequent, Modus ponens and tollens and Ad hominem
 unit: tier-2-core-mechanics
 visuals: cmap:Affirming the consequent ; Modus ponens and tollens ; Ad hominem ; Decision tree ; Utility ; Prisoner's dilemma | links
 ---
 
 ## Why it matters
+
+In this lesson: Affirming the consequent, Modus ponens and tollens, Ad hominem, Decision tree, Utility and Prisoner's dilemma.
 
 Common fallacy. Core valid forms.
 

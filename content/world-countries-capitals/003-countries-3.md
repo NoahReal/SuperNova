@@ -1,10 +1,14 @@
 ---
 id: countries-3
-title: Cabo Verde, Cambodia and 12 more
+title: Cabo Verde, Cambodia and Cameroon
 unit: countries
 visuals: cmap:Cabo Verde ; Cambodia ; Cameroon ; Canada ; Central African Republic ; Chad ; Chile ; China | map:Central African Republic ; Costa Rica ; Cabo Verde ; Colombia ; Cameroon ; Cambodia ; Croatia ; Comoros ; Cyprus ; Canada ; China ; Chile | links
 builds_on: countries-2
 ---
+
+## Why it matters
+
+In this lesson: Cabo Verde, Cambodia, Cameroon, Canada, Central African Republic, Chad, Chile, China, Colombia, Comoros, Costa Rica, Croatia, Cuba and Cyprus.
 
 ## The basic idea
 
@@ -41,42 +45,42 @@ Cyprus: White with a copper-coloured map of the island and olive branches.
 ## Questions
 
 Type: short
-Q: Which countrie fits this description: Blue with white and red stripes and a ring of 10 yellow stars
+Q: Which country fits this description: Blue with white and red stripes and a ring of 10 yellow stars
 A: Cabo Verde
 Choices: Saint Vincent and the Grenadines ; Tonga
 
 Type: short
-Q: Which countrie fits this description: Home of Angkor Wat, the world's largest religious monument.
+Q: Which country fits this description: Home of Angkor Wat, the world's largest religious monument.
 A: Cambodia
 Choices: Tunisia ; Sierra Leone
 
 Type: short
-Q: Which countrie fits this description: Four horizontal stripes crossed by a red vertical band, with a yellow star
+Q: Which country fits this description: Four horizontal stripes crossed by a red vertical band, with a yellow star
 A: Central African Republic
 Choices: Sri Lanka ; Liechtenstein
 
 Type: short
-Q: Which countrie fits this description: Second most populous country, has the Great Wall, the Yangtze and Mount Everest's north side.
+Q: Which country fits this description: Second most populous country, has the Great Wall, the Yangtze and Mount Everest's north side.
 A: China
 Choices: Liechtenstein ; Nauru
 
 Type: short
-Q: Which countrie fits this description: Only South American country with Pacific and Caribbean coasts, famous for coffee.
+Q: Which country fits this description: Only South American country with Pacific and Caribbean coasts, famous for coffee.
 A: Colombia
 Choices: Central African Republic ; Kuwait
 
 Type: short
-Q: Which countrie fits this description: Four stripes with a green triangle, white crescent and stars
+Q: Which country fits this description: Four stripes with a green triangle, white crescent and stars
 A: Comoros
 Choices: Barbados ; Maldives
 
 Type: short
-Q: Which countrie fits this description: Red, white and blue stripes with a red-and-white checkerboard shield
+Q: Which country fits this description: Red, white and blue stripes with a red-and-white checkerboard shield
 A: Croatia
 Choices: Micronesia ; Kyrgyzstan
 
 Type: short
-Q: Which countrie fits this description: Blue and white stripes with a red triangle and white star
+Q: Which country fits this description: Blue and white stripes with a red triangle and white star
 A: Cuba
 Choices: Gabon ; Republic of the Congo
 

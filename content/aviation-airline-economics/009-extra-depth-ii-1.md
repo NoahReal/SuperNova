@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Load factor, ASK and 6 more
+title: Load factor, ASK and RPK
 unit: extra-depth-ii
 visuals: cmap:Load factor ; ASK ; RPK ; CASK ; RASK ; Yield ; Breakeven load factor ; Hub and spoke | links
 ---
 
 ## Why it matters
+
+In this lesson: Load factor, ASK, RPK, CASK, RASK, Yield, Breakeven load factor and Hub and spoke.
 
 How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
 

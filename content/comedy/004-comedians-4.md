@@ -1,10 +1,14 @@
 ---
 id: comedians-4
-title: Catherine O'Hara and Eugene Levy, Rick Mercer and 6 more
+title: Catherine O'Hara and Eugene Levy, Rick Mercer and Russell Peters
 unit: comedians
 visuals: cmap:Catherine O'Hara and Eugene Levy ; Rick Mercer ; Russell Peters ; Norm Macdonald ; Seth Rogen ; Ricky Gervais ; Chris Rock ; Dave Chappelle | links
 builds_on: comedians-3
 ---
+
+## Why it matters
+
+In this lesson: Catherine O'Hara and Eugene Levy, Rick Mercer, Russell Peters, Norm Macdonald, Seth Rogen, Ricky Gervais, Chris Rock and Dave Chappelle.
 
 ## The basic idea
 

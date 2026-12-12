@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Skin, Endocrine and 5 more
+title: Skin, Endocrine and Thyroid
 unit: extra-depth-ii
 visuals: cmap:Skin ; Endocrine ; Thyroid ; Adrenal ; Immune ; Lymph ; Reproductive | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Skin, Endocrine, Thyroid, Adrenal, Immune, Lymph and Reproductive.
 
 ## The basic idea
 

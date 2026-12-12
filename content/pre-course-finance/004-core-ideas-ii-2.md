@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Diversification, Beta and 3 more
+title: Diversification, Beta and Bonds
 unit: core-ideas-ii
 visuals: cmap:Diversification ; Beta ; Bonds ; Inflation ; Efficient markets | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Diversification, Beta, Bonds, Inflation and Efficient markets.
 
 It is the free lunch of investing. It feeds the cost of equity in CAPM.
 

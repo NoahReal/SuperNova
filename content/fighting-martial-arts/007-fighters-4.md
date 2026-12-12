@@ -1,10 +1,14 @@
 ---
 id: fighters-4
-title: Óscar De La Hoya, Claressa Shields and 6 more
+title: Óscar De La Hoya, Claressa Shields and Katie Taylor
 unit: fighters
 visuals: cmap:Óscar De La Hoya ; Claressa Shields ; Katie Taylor ; George Chuvalo ; Jon Jones ; Georges St-Pierre ; Khabib Nurmagomedov ; Islam Makhachev | map:Ireland | links
 builds_on: fighters-3
 ---
+
+## Why it matters
+
+In this lesson: Óscar De La Hoya, Claressa Shields, Katie Taylor, George Chuvalo, Jon Jones, Georges St-Pierre, Khabib Nurmagomedov and Islam Makhachev.
 
 ## The basic idea
 

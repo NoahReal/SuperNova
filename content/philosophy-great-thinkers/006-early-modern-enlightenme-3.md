@@ -1,10 +1,14 @@
 ---
 id: early-modern-enlightenme-3
-title: Utilitarianism, Mill and 3 more
+title: Utilitarianism, Mill and Spinoza
 unit: early-modern-enlightenme
 visuals: cmap:Utilitarianism ; Mill ; Spinoza ; Leibniz ; Empiricists | links
 builds_on: early-modern-enlightenme-2
 ---
+
+## Why it matters
+
+In this lesson: Utilitarianism, Mill, Spinoza, Leibniz and Empiricists.
 
 ## The basic idea
 

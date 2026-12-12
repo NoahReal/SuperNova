@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-3
-title: Banff National Park, Yosemite National Park and 12 more
+title: Banff National Park, Yosemite National Park and Gros Morne National Park
 unit: nature-landmarks
 visuals: cmap:Banff National Park ; Yosemite National Park ; Gros Morne National Park ; Cabot Trail ; Death Valley ; Mojave Desert ; Sonoran Desert ; Everglades | map:Canada | links
 builds_on: nature-landmarks-2
 ---
+
+## Why it matters
+
+In this lesson: Banff National Park, Yosemite National Park, Gros Morne National Park, Cabot Trail, Death Valley, Mojave Desert, Sonoran Desert, Everglades, Yucatán Peninsula, Baja California, Florida Keys, Vancouver Island, Cape Breton Island and Newfoundland.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: apply-it-1
-title: Break-even scenario, Accept special order and 2 more
+title: Break-even scenario, Accept special order and Variance meaning
 unit: apply-it
 visuals: cmap:Break-even scenario ; Accept special order ; Variance meaning ; Make or buy | links
 ---
 
 ## Why it matters
+
+In this lesson: Break-even scenario, Accept special order, Variance meaning and Make or buy.
 
 Contribution margin is 8 per unit, and 4,000 divided by 8 is 500. Relevant cost is the incremental variable cost, not the full cost.
 

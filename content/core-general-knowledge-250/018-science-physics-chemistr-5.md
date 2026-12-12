@@ -1,10 +1,14 @@
 ---
 id: science-physics-chemistr-5
-title: Evolution by natural selection…, Viruses vs. bacteria and 5 more
+title: Evolution by natural selection…, Viruses vs. bacteria and Solar System order from Sun
 unit: science-physics-chemistr
 visuals: cmap:Evolution by natural selection (core) ; Viruses vs. bacteria ; Solar System order from Sun ; Rocky vs. gas/ice giants ; Moon phases ; Solar vs. lunar eclipse ; Light-year (core) | links
 builds_on: science-physics-chemistr-4
 ---
+
+## Why it matters
+
+In this lesson: Evolution by natural selection (core), Viruses vs. bacteria, Solar System order from Sun, Rocky vs. gas/ice giants, Moon phases, Solar vs. lunar eclipse and Light-year (core).
 
 ## The basic idea
 

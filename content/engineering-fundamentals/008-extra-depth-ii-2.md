@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Beam, Truss and 6 more
+title: Beam, Truss and Arch
 unit: extra-depth-ii
 visuals: cmap:Beam ; Truss ; Arch ; Suspension bridge ; Concrete ; Steel ; Corrosion ; Thermodynamics | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Beam, Truss, Arch, Suspension bridge, Concrete, Steel, Corrosion and Thermodynamics.
 
 ## The basic idea
 

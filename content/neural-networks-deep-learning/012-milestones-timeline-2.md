@@ -1,10 +1,14 @@
 ---
 id: milestones-timeline-2
-title: 2016 · AlphaGo, 2017 · Transformer and 3 more
+title: 2016 · AlphaGo, 2017 · Transformer and 2020 · GPT-3
 unit: milestones-timeline
 visuals: cmap:2016 · AlphaGo ; 2017 · Transformer ; 2020 · GPT-3 ; 2022 · ChatGPT ; 2024 · Nobel Prizes for neural networks | links
 builds_on: milestones-timeline-1
 ---
+
+## Why it matters
+
+In this lesson: 2016 · AlphaGo, 2017 · Transformer, 2020 · GPT-3, 2022 · ChatGPT and 2024 · Nobel Prizes for neural networks.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Alphabet, Latin and 6 more
+title: Alphabet, Latin and Cyrillic
 unit: extra-depth-ii
 visuals: cmap:Alphabet ; Latin ; Cyrillic ; Greek ; Phoenician ; Abjad ; Arabic ; Hebrew | links
 ---
 
 ## Why it matters
+
+In this lesson: Alphabet, Latin, Cyrillic, Greek, Phoenician, Abjad, Arabic and Hebrew.
 
 Recognise the world's major scripts and understand how each encodes sound or meaning.
 

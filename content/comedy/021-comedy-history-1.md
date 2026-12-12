@@ -1,11 +1,13 @@
 ---
 id: comedy-history-1
-title: Ancient Greek comedy, Roman comedy and 4 more
+title: Ancient Greek comedy, Roman comedy and Commedia dell'arte
 unit: comedy-history
 visuals: cmap:Ancient Greek comedy ; Roman comedy ; Commedia dell'arte ; Shakespearean comedy ; Molière ; Vaudeville and music hall | links
 ---
 
 ## Why it matters
+
+In this lesson: Ancient Greek comedy, Roman comedy, Commedia dell'arte, Shakespearean comedy, Molière and Vaudeville and music hall.
 
 The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
 

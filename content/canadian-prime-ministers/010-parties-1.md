@@ -1,11 +1,13 @@
 ---
 id: parties-1
-title: John A. Macdonald: party, Alexander Mackenzie: party and 5 more
+title: John A. Macdonald: party, Alexander Mackenzie: party and John Abbott: party
 unit: parties
 visuals: cmap:John A. Macdonald: party ; Alexander Mackenzie: party ; John Abbott: party ; John Thompson: party ; Mackenzie Bowell: party ; Charles Tupper: party ; Wilfrid Laurier: party | links
 ---
 
 ## Why it matters
+
+In this lesson: John A. Macdonald: party, Alexander Mackenzie: party, John Abbott: party, John Thompson: party, Mackenzie Bowell: party, Charles Tupper: party and Wilfrid Laurier: party.
 
 All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.
 

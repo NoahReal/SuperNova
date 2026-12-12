@@ -1,11 +1,13 @@
 ---
 id: deep-dive-retail-economi-1
-title: Gross margin vs net margin, Markup vs margin and 6 more
+title: Gross margin vs net margin, Markup vs margin and Cost of goods sold
 unit: deep-dive-retail-economi
 visuals: cmap:Gross margin vs net margin ; Markup vs margin ; Cost of goods sold ; Inventory shrink causes ; Planogram ; Category management ; Halo effect of loss leaders ; Basket size | links
 ---
 
 ## Why it matters
+
+In this lesson: Gross margin vs net margin, Markup vs margin, Cost of goods sold, Inventory shrink causes, Planogram, Category management, Halo effect of loss leaders and Basket size.
 
 Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
 

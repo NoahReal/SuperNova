@@ -1,10 +1,14 @@
 ---
 id: east-asia-2
-title: Nagoya, Sapporo and 2 more
+title: Nagoya, Sapporo and Nara
 unit: east-asia
 visuals: cmap:Nagoya ; Sapporo ; Nara ; Yokohama | map:Japan | links
 builds_on: east-asia-1
 ---
+
+## Why it matters
+
+In this lesson: Nagoya, Sapporo, Nara and Yokohama.
 
 ## The basic idea
 

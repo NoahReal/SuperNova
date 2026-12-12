@@ -1,11 +1,13 @@
 ---
 id: thought-experiments-1
-title: Trolley problem, Footbridge case and 5 more
+title: Trolley problem, Footbridge case and Experience machine
 unit: thought-experiments
 visuals: cmap:Trolley problem ; Footbridge case ; Experience machine ; Veil of ignorance ; Ring of Gyges ; Prisoner's dilemma ; Tragedy of the commons | links
 ---
 
 ## Why it matters
+
+In this lesson: Trolley problem, Footbridge case, Experience machine, Veil of ignorance, Ring of Gyges, Prisoner's dilemma and Tragedy of the commons.
 
 How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
 

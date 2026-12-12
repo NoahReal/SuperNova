@@ -1,10 +1,14 @@
 ---
 id: teams-6
-title: Team Canada, Brooklyn Dodgers and 3 more
+title: Team Canada, Brooklyn Dodgers and New York Giants (baseball)
 unit: teams
 visuals: cmap:Team Canada ; Brooklyn Dodgers ; New York Giants (baseball) ; Negro Leagues ; LSU Tigers baseball | map:Canada | links
 builds_on: teams-5
 ---
+
+## Why it matters
+
+In this lesson: Team Canada, Brooklyn Dodgers, New York Giants (baseball), Negro Leagues and LSU Tigers baseball.
 
 ## The basic idea
 

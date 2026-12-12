@@ -1,10 +1,14 @@
 ---
 id: latin-america-history-4
-title: Mexican Revolution, Panama Canal opens and 5 more
+title: Mexican Revolution, Panama Canal opens and Perón era in Argentina
 unit: latin-america-history
 visuals: cmap:Mexican Revolution ; Panama Canal opens ; Perón era in Argentina ; Cuban Revolution ; Military rule in Brazil ; Chilean coup ; Argentina's "Dirty War" | map:Argentina ; Panama ; Brazil | links
 builds_on: latin-america-history-3
 ---
+
+## Why it matters
+
+In this lesson: Mexican Revolution, Panama Canal opens, Perón era in Argentina, Cuban Revolution, Military rule in Brazil, Chilean coup and Argentina's "Dirty War".
 
 ## The basic idea
 

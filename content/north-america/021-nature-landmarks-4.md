@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-4
-title: Baffin Island, Chichén Itzá and 12 more
+title: Baffin Island, Chichén Itzá and Teotihuacan
 unit: nature-landmarks
 visuals: cmap:Baffin Island ; Chichén Itzá ; Teotihuacan ; Statue of Liberty ; Golden Gate Bridge ; Mount Rushmore ; CN Tower ; Parliament Hill | map:Mexico ; France ; Canada | links
 builds_on: nature-landmarks-3
 ---
+
+## Why it matters
+
+In this lesson: Baffin Island, Chichén Itzá, Teotihuacan, Statue of Liberty, Golden Gate Bridge, Mount Rushmore, CN Tower, Parliament Hill, Old Quebec, Province House, L'Anse aux Meadows, Hoover Dam, San Andreas Fault and Ring of Fire.
 
 ## The basic idea
 

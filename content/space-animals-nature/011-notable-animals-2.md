@@ -1,10 +1,14 @@
 ---
 id: notable-animals-2
-title: Red fox, Dolphin and 6 more
+title: Red fox, Dolphin and Bat
 unit: notable-animals
 visuals: cmap:Red fox ; Dolphin ; Bat ; Platypus ; Peregrine falcon ; Bald eagle ; Common loon ; Arctic tern | links
 builds_on: notable-animals-1
 ---
+
+## Why it matters
+
+In this lesson: Red fox, Dolphin, Bat, Platypus, Peregrine falcon, Bald eagle, Common loon and Arctic tern.
 
 ## The basic idea
 

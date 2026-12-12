@@ -1,10 +1,14 @@
 ---
 id: people-2
-title: C.J. Stroud, Jayden Daniels and 6 more
+title: C.J. Stroud, Jayden Daniels and Justin Herbert
 unit: people
 visuals: cmap:C.J. Stroud ; Jayden Daniels ; Justin Herbert ; Aaron Rodgers ; Caleb Williams ; Brock Purdy ; Christian McCaffrey ; Saquon Barkley | links
 builds_on: people-1
 ---
+
+## Why it matters
+
+In this lesson: C.J. Stroud, Jayden Daniels, Justin Herbert, Aaron Rodgers, Caleb Williams, Brock Purdy, Christian McCaffrey and Saquon Barkley.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: players-legends-13
-title: Bobby Moore, Gordon Banks and 31 more
+title: Bobby Moore, Gordon Banks and Stanley Matthews
 unit: players-legends
 visuals: cmap:Bobby Moore ; Gordon Banks ; Stanley Matthews ; Kevin Keegan ; Alan Shearer ; Paul Scholes ; Paul Gascoigne ; Michael Owen | map:Liberia ; France | links
 builds_on: players-legends-12
 ---
+
+## Why it matters
+
+In this lesson: Bobby Moore, Gordon Banks, Stanley Matthews, Kevin Keegan, Alan Shearer, Paul Scholes, Paul Gascoigne, Michael Owen, Rio Ferdinand, John Terry, Ryan Giggs, Kenny Dalglish, Eric Cantona, Patrick Vieira, Claude Makélélé, Lilian Thuram, Franck Ribéry, Peter Schmeichel, Michael Laudrup, Nemanja Vidić, Hristo Stoichkov, Gheorghe Hagi, Andriy Shevchenko, George Weah, Samuel Eto'o, Roger Milla, Didier Drogba, Yaya Touré, Mohamed Aboutrika, Gabriel Batistuta, Juan Román Riquelme, Mario Kempes and Sergio Agüero.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: society-law-business-2
-title: Austerity, Solvent and 5 more
+title: Austerity, Solvent and Remuneration
 unit: society-law-business
 visuals: cmap:Austerity ; Solvent ; Remuneration ; Lucrative ; Exorbitant ; Frugal ; Affluent | links
 builds_on: society-law-business-1
 ---
+
+## Why it matters
+
+In this lesson: Austerity, Solvent, Remuneration, Lucrative, Exorbitant, Frugal and Affluent.
 
 ## The basic idea
 

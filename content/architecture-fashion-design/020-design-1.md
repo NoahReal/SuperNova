@@ -1,11 +1,13 @@
 ---
 id: design-1
-title: Graphic design, Typography and 6 more
+title: Graphic design, Typography and Helvetica
 unit: design
 visuals: cmap:Graphic design ; Typography ; Helvetica ; Colour theory ; Grid systems ; Swiss / International Style ; Logos ; Canada's 1965 flag design | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Graphic design, Typography, Helvetica, Colour theory, Grid systems, Swiss / International Style, Logos and Canada's 1965 flag design.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

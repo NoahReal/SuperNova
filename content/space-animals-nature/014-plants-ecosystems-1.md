@@ -1,11 +1,13 @@
 ---
 id: plants-ecosystems-1
-title: Photosynthesis, Trees and 4 more
+title: Photosynthesis, Trees and Sugar maple
 unit: plants-ecosystems
 visuals: cmap:Photosynthesis ; Trees ; Sugar maple ; Red oak ; Fungi ; Tropical rainforest | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Photosynthesis, Trees, Sugar maple, Red oak, Fungi and Tropical rainforest.
 
 The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
 

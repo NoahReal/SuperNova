@@ -1,10 +1,14 @@
 ---
 id: art-movements-3
-title: Romanticism, Realism and 6 more
+title: Romanticism, Realism and Pre-Raphaelites
 unit: art-movements
 visuals: cmap:Romanticism ; Realism ; Pre-Raphaelites ; Impressionism ; Post-Impressionism ; Art Nouveau ; Expressionism ; Fauvism | links
 builds_on: art-movements-2
 ---
+
+## Why it matters
+
+In this lesson: Romanticism, Realism, Pre-Raphaelites, Impressionism, Post-Impressionism, Art Nouveau, Expressionism and Fauvism.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-2
-title: Flight, Penicillin and 5 more
+title: Flight, Penicillin and Vaccination
 unit: extra-depth
 visuals: cmap:Flight ; Penicillin ; Vaccination ; Germ theory ; DNA structure ; Relativity ; Evolution | links
 builds_on: extra-depth-1
 ---
+
+## Why it matters
+
+In this lesson: Flight, Penicillin, Vaccination, Germ theory, DNA structure, Relativity and Evolution.
 
 ## The basic idea
 

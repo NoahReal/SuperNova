@@ -1,10 +1,14 @@
 ---
 id: elections-3
-title: Wilfrid Laurier: elections lost, Wilfrid Laurier: election story and 6 more
+title: Wilfrid Laurier: elections lost, Wilfrid Laurier: election story and Robert Borden: elections won
 unit: elections
 visuals: cmap:Wilfrid Laurier: elections lost ; Wilfrid Laurier: election story ; Robert Borden: elections won ; Robert Borden: election story ; Arthur Meighen: no election wins ; Arthur Meighen: elections lost ; Arthur Meighen: election story ; William Lyon Mackenzie King: elections w | links
 builds_on: elections-2
 ---
+
+## Why it matters
+
+In this lesson: Wilfrid Laurier: elections lost, Wilfrid Laurier: election story, Robert Borden: elections won, Robert Borden: election story, Arthur Meighen: no election wins, Arthur Meighen: elections lost, Arthur Meighen: election story and William Lyon Mackenzie King: elections w.
 
 ## The basic idea
 

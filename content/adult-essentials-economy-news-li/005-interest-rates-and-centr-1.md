@@ -1,11 +1,13 @@
 ---
 id: interest-rates-and-centr-1
-title: Central bank, Policy rate and 4 more
+title: Central bank, Policy rate and Raising rates
 unit: interest-rates-and-centr
 visuals: cmap:Central bank ; Policy rate ; Raising rates ; Lowering rates ; Transmission lag ; Prime rate | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Central bank, Policy rate, Raising rates, Lowering rates, Transmission lag and Prime rate.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

@@ -1,11 +1,13 @@
 ---
 id: frameworks-that-run-busi-1
-title: SWOT, Porter's five forces and 6 more
+title: SWOT, Porter's five forces and Economies of scale
 unit: frameworks-that-run-busi
 visuals: cmap:SWOT ; Porter's five forces ; Economies of scale ; Network effects ; Gross vs net margin ; Time value ; Supply chain bullwhip ; Opportunity cost business | links
 ---
 
 ## Why it matters
+
+In this lesson: SWOT, Porter's five forces, Economies of scale, Network effects, Gross vs net margin, Time value, Supply chain bullwhip and Opportunity cost business.
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

@@ -1,10 +1,14 @@
 ---
 id: north-america-11
-title: Port-au-Prince, Panama City and 3 more
+title: Port-au-Prince, Panama City and San José
 unit: north-america
 visuals: cmap:Port-au-Prince ; Panama City ; San José ; Guatemala City ; Antigua Guatemala | map:Costa Rica ; Guatemala ; Panama ; Haiti | links
 builds_on: north-america-10
 ---
+
+## Why it matters
+
+In this lesson: Port-au-Prince, Panama City, San José, Guatemala City and Antigua Guatemala.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: society-law-business-3
-title: Mandate, Ratify and 5 more
+title: Mandate, Ratify and Moratorium
 unit: society-law-business
 visuals: cmap:Mandate ; Ratify ; Moratorium ; Nepotism ; Clemency ; Precedent ; Jurisdiction | links
 builds_on: society-law-business-2
 ---
+
+## Why it matters
+
+In this lesson: Mandate, Ratify, Moratorium, Nepotism, Clemency, Precedent and Jurisdiction.
 
 ## The basic idea
 

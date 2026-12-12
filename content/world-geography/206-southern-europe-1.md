@@ -7,47 +7,23 @@ visuals: flags:es=Spain;it=Italy;gr=Greece;pt=Portugal;cy=Cyprus | map:Spain ; I
 
 ## Why it matters
 
-Southern Europe has 9 countries. This lesson covers the largest 5: Spain, Italy, Greece, Portugal and Cyprus. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Southern Europe: 9 countries, the largest 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Spain. Capital: Madrid. Second most visited country; includes the Canary and Balearic islands; 2026 world football champions.
+Spain: Capital Madrid · 51st largest country · Spanish · Euro · borders Andorra, France, Portugal and Morocco. Second most visited country; includes the Canary and Balearic islands; 2026 world football champions.
 
-Italy. Capital: Rome. Has the most UNESCO World Heritage Sites (tied with China); surrounds San Marino and Vatican City.
+Italy: Capital Rome · 72nd largest country · Italian · Euro · borders Austria, France, San Marino and Slovenia and more. Has the most UNESCO World Heritage Sites (tied with China); surrounds San Marino and Vatican City.
 
-Greece. Capital: Athens. About 6,000 islands; birthplace of democracy and the Olympics.
+Greece: Capital Athens · 95th largest country · Greek · Euro · borders Albania, Bulgaria, Turkey (Türkiye) and North Macedonia. About 6,000 islands; birthplace of democracy and the Olympics.
 
-Portugal. Capital: Lisbon. Westernmost country in mainland Europe; once ruled a global empire.
+Portugal: Capital Lisbon · 109th largest country · Portuguese · Euro · borders Spain. Westernmost country in mainland Europe; once ruled a global empire.
 
-Cyprus. Capital: Nicosia. White with a copper-coloured map of the island and olive branches.
-
-## How it works
-
-Spain borders Andorra, France, Portugal and Morocco.
-
-Italy borders Austria, France, San Marino, Slovenia, Switzerland and the Vatican City.
-
-Greece borders Albania, Bulgaria, Turkey (Türkiye) and North Macedonia.
-
-Portugal borders Spain.
-
-Cyprus shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Spain: 505,992 km², the 51st largest of the world's 197 countries. Main language: Spanish. Currency: Euro.
-
-Italy: 301,336 km², the 72nd largest of the world's 197 countries. Main language: Italian. Currency: Euro.
-
-Greece: 131,990 km², the 95th largest of the world's 197 countries. Main language: Greek. Currency: Euro.
-
-Portugal: 92,090 km², the 109th largest of the world's 197 countries. Main language: Portuguese. Currency: Euro.
-
-Cyprus: 9,251 km², the 164th largest of the world's 197 countries. Main languages: Greek and Turkish. Currency: Euro.
+Cyprus: Capital Nicosia · 164th largest country · Greek and Turkish · Euro · island nation. White with a copper-coloured map of the island and olive branches.
 
 ## In context
 
-Biggest to smallest: Spain, Italy, Greece, Portugal and Cyprus. Southern Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Spain, Italy, Greece, Portugal and Cyprus.
 
 ## Questions
 

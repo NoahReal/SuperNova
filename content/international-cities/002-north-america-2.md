@@ -1,10 +1,14 @@
 ---
 id: north-america-2
-title: Boston, Miami and 3 more
+title: Boston, Miami and Seattle
 unit: north-america
 visuals: cmap:Boston ; Miami ; Seattle ; Houston ; Dallas | map:United States | links
 builds_on: north-america-1
 ---
+
+## Why it matters
+
+In this lesson: Boston, Miami, Seattle, Houston and Dallas.
 
 ## The basic idea
 

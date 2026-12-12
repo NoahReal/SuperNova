@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Athenian democracy, Roman Republic and 6 more
+title: Athenian democracy, Roman Republic and Roman Empire
 unit: extended-core
 visuals: cmap:Athenian democracy ; Roman Republic ; Roman Empire ; Fall of Rome ; Feudalism ; Magna Carta ; Black Death ; Renaissance | map:Italy | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Athenian democracy, Roman Republic, Roman Empire, Fall of Rome, Feudalism, Magna Carta, Black Death and Renaissance.
 
 It influenced later ideas of democracy. It shaped checks on power.
 

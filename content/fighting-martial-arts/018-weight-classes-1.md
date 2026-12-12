@@ -1,11 +1,13 @@
 ---
 id: weight-classes-1
-title: Strawweight, Flyweight and 4 more
+title: Strawweight, Flyweight and Bantamweight
 unit: weight-classes
 visuals: cmap:Strawweight ; Flyweight ; Bantamweight ; Featherweight ; Lightweight ; Welterweight | links
 ---
 
 ## Why it matters
+
+In this lesson: Strawweight, Flyweight, Bantamweight, Featherweight, Lightweight and Welterweight.
 
 Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
 

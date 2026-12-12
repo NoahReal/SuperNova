@@ -1,10 +1,14 @@
 ---
 id: how-the-body-mind-work-2
-title: Sleep stages, Memory formation and 4 more
+title: Sleep stages, Memory formation and Spaced repetition
 unit: how-the-body-mind-work
 visuals: cmap:Sleep stages ; Memory formation ; Spaced repetition ; Cognitive biases ; Placebo effect (deep dive) ; Anatomy of lungs | links
 builds_on: how-the-body-mind-work-1
 ---
+
+## Why it matters
+
+In this lesson: Sleep stages, Memory formation, Spaced repetition, Cognitive biases, Placebo effect (deep dive) and Anatomy of lungs.
 
 ## The basic idea
 

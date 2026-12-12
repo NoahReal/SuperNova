@@ -1,11 +1,13 @@
 ---
 id: explorers-1
-title: Leif Erikson, Marco Polo and 5 more
+title: Leif Erikson, Marco Polo and Ibn Battuta
 unit: explorers
 visuals: cmap:Leif Erikson ; Marco Polo ; Ibn Battuta ; Zheng He ; Christopher Columbus ; John Cabot ; Vasco da Gama | map:India ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Leif Erikson, Marco Polo, Ibn Battuta, Zheng He, Christopher Columbus, John Cabot and Vasco da Gama.
 
 The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
 

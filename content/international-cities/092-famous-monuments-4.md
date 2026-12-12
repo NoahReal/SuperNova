@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-4
-title: Alcázar de Colón, Alcázar de Colón: what it is and 36 more
+title: Alcázar de Colón, Alcázar de Colón: what it is and Big Ben
 unit: famous-monuments
 visuals: cmap:Alcázar de Colón ; Alcázar de Colón: what it is ; Big Ben ; Big Ben: what it is ; Tower Bridge ; Tower Bridge: what it is ; London Eye ; London Eye: what it is | map:Dominican Republic ; United Kingdom ; France ; Italy | links
 builds_on: famous-monuments-3
 ---
+
+## Why it matters
+
+In this lesson: Alcázar de Colón, Alcázar de Colón: what it is, Big Ben, Big Ben: what it is, Tower Bridge, Tower Bridge: what it is, London Eye, London Eye: what it is, Buckingham Palace, Buckingham Palace: what it is, St Paul's Cathedral, St Paul's Cathedral: what it is, Tower of London, Tower of London: what it is, British Museum, British Museum: what it is, Eiffel Tower, Eiffel Tower: what it is, Arc de Triomphe, Arc de Triomphe: what it is, Notre-Dame, Notre-Dame: what it is, Louvre Pyramid, Louvre Pyramid: what it is, Sacré-Cœur, Sacré-Cœur: what it is, Palace of Versailles, Palace of Versailles: what it is, Colosseum, Colosseum: what it is, Pantheon, Pantheon: what it is, Trevi Fountain, Trevi Fountain: what it is, St. Peter's Basilica, St. Peter's Basilica: what it is, Roman Forum and Roman Forum: what it is.
 
 ## The basic idea
 

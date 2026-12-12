@@ -1,10 +1,14 @@
 ---
 id: character-emotion-3
-title: Diffident, Ebullient and 5 more
+title: Diffident, Ebullient and Vindictive
 unit: character-emotion
 visuals: cmap:Diffident ; Ebullient ; Vindictive ; Fastidious ; Equanimity ; Lethargic ; Stoic | links
 builds_on: character-emotion-2
 ---
+
+## Why it matters
+
+In this lesson: Diffident, Ebullient, Vindictive, Fastidious, Equanimity, Lethargic and Stoic.
 
 ## The basic idea
 

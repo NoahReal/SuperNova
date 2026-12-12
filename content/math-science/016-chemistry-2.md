@@ -1,10 +1,14 @@
 ---
 id: chemistry-2
-title: Metallic bond, States of matter and 6 more
+title: Metallic bond, States of matter and Mole
 unit: chemistry
 visuals: cmap:Metallic bond ; States of matter ; Mole ; Chemical reaction ; Exothermic vs endothermic ; Catalyst ; Oxidation and reduction (redox) ; Acids and bases | links
 builds_on: chemistry-1
 ---
+
+## Why it matters
+
+In this lesson: Metallic bond, States of matter, Mole, Chemical reaction, Exothermic vs endothermic, Catalyst, Oxidation and reduction (redox) and Acids and bases.
 
 ## The basic idea
 

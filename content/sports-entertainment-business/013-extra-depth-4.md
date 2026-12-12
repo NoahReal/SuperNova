@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: Gaming, IP and 3 more
+title: Gaming, IP and Esports
 unit: extra-depth
 visuals: cmap:Gaming ; IP ; Esports ; Olympics economics ; Sports betting | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: Gaming, IP, Esports, Olympics economics and Sports betting.
 
 ## The basic idea
 

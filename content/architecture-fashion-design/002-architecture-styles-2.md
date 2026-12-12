@@ -1,10 +1,14 @@
 ---
 id: architecture-styles-2
-title: Baroque, Neoclassical and 6 more
+title: Baroque, Neoclassical and Gothic Revival
 unit: architecture-styles
 visuals: cmap:Baroque ; Neoclassical ; Gothic Revival ; Georgian / Colonial ; Victorian ; Beaux-Arts ; Art Nouveau ; Chicago School / early skyscrapers | map:Canada | links
 builds_on: architecture-styles-1
 ---
+
+## Why it matters
+
+In this lesson: Baroque, Neoclassical, Gothic Revival, Georgian / Colonial, Victorian, Beaux-Arts, Art Nouveau and Chicago School / early skyscrapers.
 
 ## The basic idea
 

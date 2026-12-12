@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Abugida, Devanagari and 6 more
+title: Abugida, Devanagari and Thai
 unit: extra-depth-ii
 visuals: cmap:Abugida ; Devanagari ; Thai ; Syllabary ; Kana ; Kanji ; Chinese characters ; Simplified | map:China | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Abugida, Devanagari, Thai, Syllabary, Kana, Kanji, Chinese characters and Simplified.
 
 ## The basic idea
 

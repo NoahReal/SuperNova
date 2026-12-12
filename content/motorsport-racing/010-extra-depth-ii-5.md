@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Safety car, Red flag and 6 more
+title: Safety car, Red flag and Black flag
 unit: extra-depth-ii
 visuals: cmap:Safety car ; Red flag ; Black flag ; Blue flag ; Hybrid ; Engine Brake ; Cost ; Aerodynamics | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Safety car, Red flag, Black flag, Blue flag, Hybrid, Engine Brake, Cost and Aerodynamics.
 
 ## The basic idea
 

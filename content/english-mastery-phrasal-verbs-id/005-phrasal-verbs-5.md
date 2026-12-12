@@ -1,10 +1,14 @@
 ---
 id: phrasal-verbs-5
-title: Opt out, Phase out and 6 more
+title: Opt out, Phase out and Play down
 unit: phrasal-verbs
 visuals: cmap:Opt out ; Phase out ; Play down ; Rule out ; Scale back ; Sort out ; Stand out ; Step down | links
 builds_on: phrasal-verbs-4
 ---
+
+## Why it matters
+
+In this lesson: Opt out, Phase out, Play down, Rule out, Scale back, Sort out, Stand out and Step down.
 
 ## The basic idea
 

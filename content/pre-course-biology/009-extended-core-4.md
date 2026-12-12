@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Chromosomes, Karyotype and 6 more
+title: Chromosomes, Karyotype and Punnett
 unit: extended-core
 visuals: cmap:Chromosomes ; Karyotype ; Punnett ; Incomplete dominance ; Sex linkage ; Evolution evidence ; Adaptation ; Speciation | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Chromosomes, Karyotype, Punnett, Incomplete dominance, Sex linkage, Evolution evidence, Adaptation and Speciation.
 
 Gametes have 23. It detects abnormalities.
 

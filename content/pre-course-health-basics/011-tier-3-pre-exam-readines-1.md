@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Risk factors, Prevention levels and 4 more
+title: Risk factors, Prevention levels and Evidence quality
 unit: tier-3-pre-exam-readines
 visuals: cmap:Risk factors ; Prevention levels ; Evidence quality ; Mental health ; Nutrition myths ; Seeking care | links
 ---
 
 ## Why it matters
+
+In this lesson: Risk factors, Prevention levels, Evidence quality, Mental health, Nutrition myths and Seeking care.
 
 Epidemiology. Public health.
 

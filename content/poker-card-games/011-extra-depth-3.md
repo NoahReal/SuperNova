@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Kicker, Draw and 6 more
+title: Kicker, Draw and Variance
 unit: extra-depth
 visuals: cmap:Kicker ; Draw ; Variance ; GTO ; Exploitative ; Bridge ; Blackjack ; Basic strategy | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Kicker, Draw, Variance, GTO, Exploitative, Bridge, Blackjack and Basic strategy.
 
 ## The basic idea
 

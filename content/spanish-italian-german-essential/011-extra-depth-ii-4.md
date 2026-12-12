@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Italian gender, German gender and 6 more
+title: Italian gender, German gender and German cases
 unit: extra-depth-ii
 visuals: cmap:Italian gender ; German gender ; German cases ; Verb final ; V2 ; Formal you ; Italian formal ; German formal | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Italian gender, German gender, German cases, Verb final, V2, Formal you, Italian formal and German formal.
 
 ## The basic idea
 

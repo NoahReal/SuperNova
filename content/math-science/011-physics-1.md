@@ -1,11 +1,13 @@
 ---
 id: physics-1
-title: Newton's 1st law, Newton's 2nd law and 6 more
+title: Newton's 1st law, Newton's 2nd law and Newton's 3rd law
 unit: physics
 visuals: cmap:Newton's 1st law ; Newton's 2nd law ; Newton's 3rd law ; Universal gravitation ; Energy ; Conservation of energy ; Momentum ; Laws of thermodynamics | links
 ---
 
 ## Why it matters
+
+In this lesson: Newton's 1st law, Newton's 2nd law, Newton's 3rd law, Universal gravitation, Energy, Conservation of energy, Momentum and Laws of thermodynamics.
 
 Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
 

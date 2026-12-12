@@ -1,11 +1,13 @@
 ---
 id: companies-brands-1
-title: Coca-Cola, PepsiCo and 6 more
+title: Coca-Cola, PepsiCo and McDonald's
 unit: companies-brands
 visuals: cmap:Coca-Cola ; PepsiCo ; McDonald's ; Starbucks ; Walmart ; Costco ; Nike ; Adidas | links
 ---
 
 ## Why it matters
+
+In this lesson: Coca-Cola, PepsiCo, McDonald's, Starbucks, Walmart, Costco, Nike and Adidas.
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

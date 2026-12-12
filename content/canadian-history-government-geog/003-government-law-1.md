@@ -1,11 +1,13 @@
 ---
 id: government-law-1
-title: Parliament (deep dive), Prime minister selection and 3 more
+title: Parliament (deep dive), Prime minister selection and Federalism (deep dive)
 unit: government-law
 visuals: cmap:Parliament (deep dive) ; Prime minister selection ; Federalism (deep dive) ; Charter ; Notwithstanding clause | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Parliament (deep dive), Prime minister selection, Federalism (deep dive), Charter and Notwithstanding clause.
 
 How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
 

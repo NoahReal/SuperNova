@@ -1,11 +1,13 @@
 ---
 id: africa-the-americas-1
-title: Mali Empire and Mansa Musa, Great Zimbabwe and 4 more
+title: Mali Empire and Mansa Musa, Great Zimbabwe and Atlantic slave trade
 unit: africa-the-americas
 visuals: cmap:Mali Empire and Mansa Musa ; Great Zimbabwe ; Atlantic slave trade ; Inca road system ; Aztec Tenochtitlan ; Columbian Exchange | map:Zimbabwe ; Mali | links
 ---
 
 ## Why it matters
+
+In this lesson: Mali Empire and Mansa Musa, Great Zimbabwe, Atlantic slave trade, Inca road system, Aztec Tenochtitlan and Columbian Exchange.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

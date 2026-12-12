@@ -1,10 +1,14 @@
 ---
 id: canada-history-4
-title: Durham Report, Act of Union and 6 more
+title: Durham Report, Act of Union and Responsible government
 unit: canada-history
 visuals: cmap:Durham Report ; Act of Union ; Responsible government ; Charlottetown and Quebec Conferences ; Confederation ; Red River Resistance ; British Columbia joins ; Numbered Treaties 1-11 | map:Canada | links
 builds_on: canada-history-3
 ---
+
+## Why it matters
+
+In this lesson: Durham Report, Act of Union, Responsible government, Charlottetown and Quebec Conferences, Confederation, Red River Resistance, British Columbia joins and Numbered Treaties 1-11.
 
 ## The basic idea
 

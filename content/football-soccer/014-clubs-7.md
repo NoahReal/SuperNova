@@ -1,10 +1,14 @@
 ---
 id: clubs-7
-title: Brest, Benfica and 17 more
+title: Brest, Benfica and Porto
 unit: clubs
 visuals: cmap:Brest ; Benfica ; Porto ; Sporting CP ; Braga ; Vitória Guimarães ; Boavista ; Ajax | map:Portugal ; Belgium ; France | links
 builds_on: clubs-6
 ---
+
+## Why it matters
+
+In this lesson: Brest, Benfica, Porto, Sporting CP, Braga, Vitória Guimarães, Boavista, Ajax, PSV Eindhoven, Feyenoord, AZ Alkmaar, Twente, Utrecht, Celtic, Rangers, Aberdeen, Heart of Midlothian, Hibernian and Club Brugge.
 
 ## The basic idea
 

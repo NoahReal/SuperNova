@@ -1,10 +1,14 @@
 ---
 id: rules-4
-title: Hail Mary, Two-minute warning and 2 more
+title: Hail Mary, Two-minute warning and Red zone
 unit: rules
 visuals: cmap:Hail Mary ; Two-minute warning ; Red zone ; Sack | links
 builds_on: rules-3
 ---
+
+## Why it matters
+
+In this lesson: Hail Mary, Two-minute warning, Red zone and Sack.
 
 ## The basic idea
 

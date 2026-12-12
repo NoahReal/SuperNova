@@ -1,10 +1,14 @@
 ---
 id: philosophers-2
-title: Aristotle, Diogenes and 6 more
+title: Aristotle, Diogenes and Epicurus
 unit: philosophers
 visuals: cmap:Aristotle ; Diogenes ; Epicurus ; Zeno of Citium ; Seneca ; Epictetus ; Marcus Aurelius ; Laozi | links
 builds_on: philosophers-1
 ---
+
+## Why it matters
+
+In this lesson: Aristotle, Diogenes, Epicurus, Zeno of Citium, Seneca, Epictetus, Marcus Aurelius and Laozi.
 
 ## The basic idea
 

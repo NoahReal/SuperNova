@@ -1,10 +1,14 @@
 ---
 id: championships-3
-title: Copa América 1999, Copa América 2001 and 26 more
+title: Copa América 1999, Copa América 2001 and Copa América 2004
 unit: championships
 visuals: cmap:Copa América 1999 ; Copa América 2001 ; Copa América 2004 ; Copa América 2007 ; Copa América 2011 ; Copa América 2015 ; Copa América 2016 ; Copa América 2019 | map:Colombia ; Cameroon ; Tunisia ; Senegal ; Nigeria ; Morocco ; Algeria ; Zambia ; Mexico ; Canada ; Brazil ; Egypt | links
 builds_on: championships-2
 ---
+
+## Why it matters
+
+In this lesson: Copa América 1999, Copa América 2001, Copa América 2004, Copa América 2007, Copa América 2011, Copa América 2015, Copa América 2016, Copa América 2019, Copa América 2021, Copa América 2024, Africa Cup of Nations (AFCON) 2000, Africa Cup of Nations (AFCON) 2002, Africa Cup of Nations (AFCON) 2004, Africa Cup of Nations (AFCON) 2006, Africa Cup of Nations (AFCON) 2008, Africa Cup of Nations (AFCON) 2010, Africa Cup of Nations (AFCON) 2012, Africa Cup of Nations (AFCON) 2013, Africa Cup of Nations (AFCON) 2015, Africa Cup of Nations (AFCON) 2017, Africa Cup of Nations (AFCON) 2019, Africa Cup of Nations (AFCON) 2021, Africa Cup of Nations (AFCON) 2023, Africa Cup of Nations (AFCON) 2025, CONCACAF Gold Cup 2000, CONCACAF Gold Cup 2017, CONCACAF Gold Cup 2019 and CONCACAF Gold Cup 2021.
 
 ## The basic idea
 

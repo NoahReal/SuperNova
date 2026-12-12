@@ -1,10 +1,14 @@
 ---
 id: us-presidents-2
-title: William Henry Harrison, John Tyler and 6 more
+title: William Henry Harrison, John Tyler and James K. Polk
 unit: us-presidents
 visuals: cmap:William Henry Harrison ; John Tyler ; James K. Polk ; Zachary Taylor ; Millard Fillmore ; Franklin Pierce ; James Buchanan ; Abraham Lincoln | links
 builds_on: us-presidents-1
 ---
+
+## Why it matters
+
+In this lesson: William Henry Harrison, John Tyler, James K. Polk, Zachary Taylor, Millard Fillmore, Franklin Pierce, James Buchanan and Abraham Lincoln.
 
 ## The basic idea
 

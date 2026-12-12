@@ -1,10 +1,14 @@
 ---
 id: players-legends-12
-title: Cafu, Sócrates and 31 more
+title: Cafu, Sócrates and Michel Platini
 unit: players-legends
 visuals: cmap:Cafu ; Sócrates ; Michel Platini ; Just Fontaine ; Raymond Kopa ; Lothar Matthäus ; Karl-Heinz Rummenigge ; Jürgen Klinsmann | map:Germany ; Brazil ; Spain ; Italy | links
 builds_on: players-legends-11
 ---
+
+## Why it matters
+
+In this lesson: Cafu, Sócrates, Michel Platini, Just Fontaine, Raymond Kopa, Lothar Matthäus, Karl-Heinz Rummenigge, Jürgen Klinsmann, Miroslav Klose, Philipp Lahm, Oliver Kahn, Bastian Schweinsteiger, Ruud Gullit, Frank Rijkaard, Dennis Bergkamp, Johan Neeskens, Robin van Persie, Arjen Robben, Wesley Sneijder, Roberto Baggio, Paolo Rossi, Francesco Totti, Alessandro Del Piero, Fabio Cannavaro, Dino Zoff, Gianfranco Zola, Luís Figo, Rui Costa, Raúl, Carles Puyol, Fernando Torres, David Villa and Gary Lineker.
 
 ## The basic idea
 

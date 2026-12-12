@@ -1,10 +1,14 @@
 ---
 id: tech-timeline-4
-title: Transformer paper, AlphaFold 2 and 4 more
+title: Transformer paper, AlphaFold 2 and ChatGPT
 unit: tech-timeline
 visuals: cmap:Transformer paper ; AlphaFold 2 ; ChatGPT ; GPT-4, Claude, Gemini ; AI Nobels ; AI agents and data-centre boom | links
 builds_on: tech-timeline-3
 ---
+
+## Why it matters
+
+In this lesson: Transformer paper, AlphaFold 2, ChatGPT, GPT-4, Claude, Gemini, AI Nobels and AI agents and data-centre boom.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: middle-east-north-africa-1
-title: Cairo, Alexandria and 2 more
+title: Cairo, Alexandria and Luxor
 unit: middle-east-north-africa
 visuals: cmap:Cairo ; Alexandria ; Luxor ; Aswan | map:Egypt | links
 ---
 
 ## Why it matters
+
+In this lesson: Cairo, Alexandria, Luxor and Aswan.
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

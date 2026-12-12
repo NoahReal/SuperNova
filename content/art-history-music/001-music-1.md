@@ -1,11 +1,13 @@
 ---
 id: music-1
-title: Musical eras, Bach and 6 more
+title: Musical eras, Bach and Mozart and Beethoven
 unit: music
 visuals: cmap:Musical eras ; Bach ; Mozart and Beethoven ; Symphony structure ; Orchestra families ; Scale and interval ; Major and minor ; Circle of fifths | links
 ---
 
 ## Why it matters
+
+In this lesson: Musical eras, Bach, Mozart and Beethoven, Symphony structure, Orchestra families, Scale and interval, Major and minor and Circle of fifths.
 
 The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
 

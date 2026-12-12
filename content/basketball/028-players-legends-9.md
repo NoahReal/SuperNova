@@ -1,10 +1,14 @@
 ---
 id: players-legends-9
-title: Bridget Carleton, Michael Jordan and 10 more
+title: Bridget Carleton, Michael Jordan and Kobe Bryant
 unit: players-legends
 visuals: cmap:Bridget Carleton ; Michael Jordan ; Kobe Bryant ; Magic Johnson ; Larry Bird ; Kareem Abdul-Jabbar ; Bill Russell ; Wilt Chamberlain | map:Jordan | links
 builds_on: players-legends-8
 ---
+
+## Why it matters
+
+In this lesson: Bridget Carleton, Michael Jordan, Kobe Bryant, Magic Johnson, Larry Bird, Kareem Abdul-Jabbar, Bill Russell, Wilt Chamberlain, Shaquille O'Neal, Tim Duncan, Hakeem Olajuwon and Dirk Nowitzki.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Labour shortage, Real estate cycle and 6 more
+title: Labour shortage, Real estate cycle and Location
 unit: extra-depth-ii
 visuals: cmap:Labour shortage ; Real estate cycle ; Location ; Cap rate ; NOI ; Appraisal ; Comparable sales ; Mortgage | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Labour shortage, Real estate cycle, Location, Cap rate, NOI, Appraisal, Comparable sales and Mortgage.
 
 ## The basic idea
 

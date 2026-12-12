@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Piracy, Salvage and 5 more
+title: Piracy, Salvage and General average
 unit: extra-depth-ii
 visuals: cmap:Piracy ; Salvage ; General average ; Bill of lading ; Charter party ; Incoterms ; FOB | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Piracy, Salvage, General average, Bill of lading, Charter party, Incoterms and FOB.
 
 ## The basic idea
 

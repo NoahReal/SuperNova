@@ -1,10 +1,14 @@
 ---
 id: great-works-of-philosoph-2
-title: Utopia, Essays and 5 more
+title: Utopia, Essays and Meditations on First Philosophy
 unit: great-works-of-philosoph
 visuals: cmap:Utopia ; Essays ; Meditations on First Philosophy ; Leviathan ; Pensées ; Ethics ; Two Treatises of Government | links
 builds_on: great-works-of-philosoph-1
 ---
+
+## Why it matters
+
+In this lesson: Utopia, Essays, Meditations on First Philosophy, Leviathan, Pensées, Ethics and Two Treatises of Government.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Cross-docking, Drayage and 6 more
+title: Cross-docking, Drayage and Transit time
 unit: extra-depth-ii
 visuals: cmap:Cross-docking ; Drayage ; Transit time ; Fuel surcharge ; Diesel ; Electric trucks ; Platooning ; Weight limits | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Cross-docking, Drayage, Transit time, Fuel surcharge, Diesel, Electric trucks, Platooning and Weight limits.
 
 ## The basic idea
 

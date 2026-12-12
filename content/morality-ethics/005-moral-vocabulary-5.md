@@ -1,10 +1,14 @@
 ---
 id: moral-vocabulary-5
-title: Whistleblower, Metaethics and 3 more
+title: Whistleblower, Metaethics and Normative ethics
 unit: moral-vocabulary
 visuals: cmap:Whistleblower ; Metaethics ; Normative ethics ; Applied ethics ; Naturalistic fallacy | links
 builds_on: moral-vocabulary-4
 ---
+
+## Why it matters
+
+In this lesson: Whistleblower, Metaethics, Normative ethics, Applied ethics and Naturalistic fallacy.
 
 ## The basic idea
 

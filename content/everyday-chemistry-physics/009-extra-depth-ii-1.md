@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Boiling point, Freezing and 6 more
+title: Boiling point, Freezing and Altitude cooking
 unit: extra-depth-ii
 visuals: cmap:Boiling point ; Freezing ; Altitude cooking ; Pressure cooker ; Salt on roads ; Soap ; Surface tension ; Capillary action | links
 ---
 
 ## Why it matters
+
+In this lesson: Boiling point, Freezing, Altitude cooking, Pressure cooker, Salt on roads, Soap, Surface tension and Capillary action.
 
 How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
 

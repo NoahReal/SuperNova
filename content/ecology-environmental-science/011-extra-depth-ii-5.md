@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Pollinators, Wetlands and 5 more
+title: Pollinators, Wetlands and Coral reefs
 unit: extra-depth-ii
 visuals: cmap:Pollinators ; Wetlands ; Coral reefs ; Mangroves ; Conservation ; Sustainability ; Tragedy commons | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Pollinators, Wetlands, Coral reefs, Mangroves, Conservation, Sustainability and Tragedy commons.
 
 ## The basic idea
 

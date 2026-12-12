@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Mindfulness, Social connection and 6 more
+title: Mindfulness, Social connection and Public health
 unit: extended-core
 visuals: cmap:Mindfulness ; Social connection ; Public health ; Health literacy ; Allergies ; Anaphylaxis ; Concussion ; Hydration | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Mindfulness, Social connection, Public health, Health literacy, Allergies, Anaphylaxis, Concussion and Hydration.
 
 It can reduce stress. Loneliness harms health.
 

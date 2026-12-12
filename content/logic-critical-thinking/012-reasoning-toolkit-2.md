@@ -1,10 +1,14 @@
 ---
 id: reasoning-toolkit-2
-title: Falsifiability (deep dive), Confirmation bias and 4 more
+title: Falsifiability (deep dive), Confirmation bias and Anchoring
 unit: reasoning-toolkit
 visuals: cmap:Falsifiability (deep dive) ; Confirmation bias ; Anchoring ; Availability heuristic ; Argument mapping ; Necessary vs sufficient | links
 builds_on: reasoning-toolkit-1
 ---
+
+## Why it matters
+
+In this lesson: Falsifiability (deep dive), Confirmation bias, Anchoring, Availability heuristic, Argument mapping and Necessary vs sufficient.
 
 ## The basic idea
 

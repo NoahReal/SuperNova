@@ -1,10 +1,14 @@
 ---
 id: best-picture-winners-3
-title: The Lord of the Rings: The…, Million Dollar Baby and 6 more
+title: The Lord of the Rings: The…, Million Dollar Baby and Crash
 unit: best-picture-winners
 visuals: cmap:The Lord of the Rings: The Return of the ; Million Dollar Baby ; Crash ; The Departed ; No Country for Old Men ; Slumdog Millionaire ; The Hurt Locker ; The King's Speech | map:India ; Iraq | links
 builds_on: best-picture-winners-2
 ---
+
+## Why it matters
+
+In this lesson: The Lord of the Rings: The Return of the, Million Dollar Baby, Crash, The Departed, No Country for Old Men, Slumdog Millionaire, The Hurt Locker and The King's Speech.
 
 ## The basic idea
 

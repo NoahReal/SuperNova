@@ -1,11 +1,13 @@
 ---
 id: tech-companies-1
-title: Apple, Microsoft and 6 more
+title: Apple, Microsoft and Alphabet (Google)
 unit: tech-companies
 visuals: cmap:Apple ; Microsoft ; Alphabet (Google) ; Amazon ; Meta (Facebook) ; Nvidia ; Tesla ; SpaceX | links
 ---
 
 ## Why it matters
+
+In this lesson: Apple, Microsoft, Alphabet (Google), Amazon, Meta (Facebook), Nvidia, Tesla and SpaceX.
 
 How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
 
@@ -30,37 +32,37 @@ SpaceX: Reusable rockets (Falcon 9), Starship, Starlink satellite internet.
 ## Questions
 
 Type: short
-Q: Which tech companie fits this description: Windows, Office, Azure cloud, Xbox, LinkedIn, GitHub, major OpenAI investor.
+Q: Which tech company fits this description: Windows, Office, Azure cloud, Xbox, LinkedIn, GitHub, major OpenAI investor.
 A: Microsoft
 Choices: Alibaba ; TSMC
 
 Type: short
-Q: Which tech companie fits this description: Search, YouTube, Android, Chrome, Google Cloud, DeepMind and Gemini AI, Waymo.
+Q: Which tech company fits this description: Search, YouTube, Android, Chrome, Google Cloud, DeepMind and Gemini AI, Waymo.
 A: Alphabet (Google)
 Choices: BlackBerry (RIM) ; Adobe
 
 Type: short
-Q: Which tech companie fits this description: Online retail, AWS (largest cloud provider), Prime Video, Alexa.
+Q: Which tech company fits this description: Online retail, AWS (largest cloud provider), Prime Video, Alexa.
 A: Amazon
 Choices: Tencent ; ByteDance (TikTok)
 
 Type: short
-Q: Which tech companie fits this description: Facebook, Instagram, WhatsApp, Threads, Llama AI models, Quest VR.
+Q: Which tech company fits this description: Facebook, Instagram, WhatsApp, Threads, Llama AI models, Quest VR.
 A: Meta (Facebook)
 Choices: Nintendo ; OpenAI
 
 Type: short
-Q: Which tech companie fits this description: GPUs powering AI, became the world's most valuable company.
+Q: Which tech company fits this description: GPUs powering AI, became the world's most valuable company.
 A: Nvidia
 Choices: Airbnb ; Google DeepMind
 
 Type: short
-Q: Which tech companie fits this description: Martin Eberhard, Marc Tarpenning (Elon Musk an early investor and later CEO)
+Q: Which tech company fits this description: Martin Eberhard, Marc Tarpenning (Elon Musk an early investor and later CEO)
 A: Tesla
 Choices: IBM ; Spotify
 
 Type: short
-Q: Which tech companie fits this description: Reusable rockets (Falcon 9), Starship, Starlink satellite internet.
+Q: Which tech company fits this description: Reusable rockets (Falcon 9), Starship, Starlink satellite internet.
 A: SpaceX
 Choices: Uber ; BlackBerry (RIM)
 

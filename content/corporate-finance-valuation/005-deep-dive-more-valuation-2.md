@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-valuation-2
-title: Terminal value, Dividend policy and 4 more
+title: Terminal value, Dividend policy and Share buybacks
 unit: deep-dive-more-valuation
 visuals: cmap:Terminal value ; Dividend policy ; Share buybacks ; Working capital management ; Agency problem ; Bond covenants | links
 builds_on: deep-dive-more-valuation-1
 ---
+
+## Why it matters
+
+In this lesson: Terminal value, Dividend policy, Share buybacks, Working capital management, Agency problem and Bond covenants.
 
 ## The basic idea
 

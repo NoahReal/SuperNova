@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: Pharma synthesis, Spectroscopy and 5 more
+title: Pharma synthesis, Spectroscopy and Mass spec
 unit: extra-depth-ii
 visuals: cmap:Pharma synthesis ; Spectroscopy ; Mass spec ; Petrochemicals ; Ethylene ; Fertilizer ; Concrete chemistry | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Pharma synthesis, Spectroscopy, Mass spec, Petrochemicals, Ethylene, Fertilizer and Concrete chemistry.
 
 ## The basic idea
 

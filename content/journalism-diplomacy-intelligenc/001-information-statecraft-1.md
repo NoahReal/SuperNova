@@ -1,11 +1,13 @@
 ---
 id: information-statecraft-1
-title: Inverted pyramid, Source verification and 6 more
+title: Inverted pyramid, Source verification and Anonymous sources
 unit: information-statecraft
 visuals: cmap:Inverted pyramid ; Source verification ; Anonymous sources ; Media bias ; Press freedom ; Disinformation ; Media literacy ; Diplomatic immunity | links
 ---
 
 ## Why it matters
+
+In this lesson: Inverted pyramid, Source verification, Anonymous sources, Media bias, Press freedom, Disinformation, Media literacy and Diplomatic immunity.
 
 How information is gathered, verified, negotiated and weaponized.
 

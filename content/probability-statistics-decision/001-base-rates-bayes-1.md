@@ -1,11 +1,13 @@
 ---
 id: base-rates-bayes-1
-title: Base rate neglect, Bayes' rule and 4 more
+title: Base rate neglect, Bayes' rule and Prosecutor's fallacy
 unit: base-rates-bayes
 visuals: cmap:Base rate neglect ; Bayes' rule ; Prosecutor's fallacy ; Regression to the mean ; Gambler's fallacy ; Probability basics | links
 ---
 
 ## Why it matters
+
+In this lesson: Base rate neglect, Bayes' rule, Prosecutor's fallacy, Regression to the mean, Gambler's fallacy and Probability basics.
 
 Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
 

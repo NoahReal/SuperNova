@@ -1,10 +1,14 @@
 ---
 id: championships-12
-title: EuroLeague 2017, EuroLeague 2018 and 14 more
+title: EuroLeague 2017, EuroLeague 2018 and EuroLeague 2019
 unit: championships
 visuals: cmap:EuroLeague 2017 ; EuroLeague 2018 ; EuroLeague 2019 ; EuroLeague 2020 ; EuroLeague 2021 ; EuroLeague 2022 ; EuroLeague 2023 ; EuroLeague 2024 | links
 builds_on: championships-11
 ---
+
+## Why it matters
+
+In this lesson: EuroLeague 2017, EuroLeague 2018, EuroLeague 2019, EuroLeague 2020, EuroLeague 2021, EuroLeague 2022, EuroLeague 2023, EuroLeague 2024, EuroLeague 2025, EuroLeague 2026, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20 and NCAA men's basketball (March Madness) 20.
 
 ## The basic idea
 

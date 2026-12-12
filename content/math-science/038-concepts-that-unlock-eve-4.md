@@ -1,10 +1,14 @@
 ---
 id: concepts-that-unlock-eve-4
-title: Fibonacci and golden ratio, Algebra and variables and 2 more
+title: Fibonacci and golden ratio, Algebra and variables and Probability of independent events
 unit: concepts-that-unlock-eve
 visuals: cmap:Fibonacci and golden ratio ; Algebra and variables ; Probability of independent events ; Binary numbers | links
 builds_on: concepts-that-unlock-eve-3
 ---
+
+## Why it matters
+
+In this lesson: Fibonacci and golden ratio, Algebra and variables, Probability of independent events and Binary numbers.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: valuation-capital-1
-title: NPV rule, IRR pitfalls and 6 more
+title: NPV rule, IRR pitfalls and Payback period
 unit: valuation-capital
 visuals: cmap:NPV rule ; IRR pitfalls ; Payback period ; WACC ; CAPM ; Beta ; Terminal value ; Free cash flow | links
 ---
 
 ## Why it matters
+
+In this lesson: NPV rule, IRR pitfalls, Payback period, WACC, CAPM, Beta, Terminal value and Free cash flow.
 
 How firms decide what to invest in and what companies are worth.
 

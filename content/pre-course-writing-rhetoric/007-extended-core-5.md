@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Quotation, Evidence quality and 6 more
+title: Quotation, Evidence quality and Counterargument
 unit: extended-core
 visuals: cmap:Quotation ; Evidence quality ; Counterargument ; Rebuttal ; Rhetorical situation ; Metaphor ; Analogy ; Repetition | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Quotation, Evidence quality, Counterargument, Rebuttal, Rhetorical situation, Metaphor, Analogy and Repetition.
 
 Short quotes work best. Weak evidence weakens claims.
 

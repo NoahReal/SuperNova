@@ -1,11 +1,13 @@
 ---
 id: deep-dive-turning-points-1
-title: Enclosure movement, Mercantilism and 5 more
+title: Enclosure movement, Mercantilism and Adam Smith
 unit: deep-dive-turning-points
 visuals: cmap:Enclosure movement ; Mercantilism ; Adam Smith ; Spinning jenny ; Luddites ; Telegraph ; Assembly line | links
 ---
 
 ## Why it matters
+
+In this lesson: Enclosure movement, Mercantilism, Adam Smith, Spinning jenny, Luddites, Telegraph and Assembly line.
 
 How a few inventions and institutions rewired the economy, and what each cost.
 

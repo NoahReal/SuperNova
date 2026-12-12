@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Metallic bonding, Intermolecular forces and 6 more
+title: Metallic bonding, Intermolecular forces and Polarity
 unit: extended-core
 visuals: cmap:Metallic bonding ; Intermolecular forces ; Polarity ; Solubility ; Molarity ; Dilution ; Gas laws ; Ideal gas | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Metallic bonding, Intermolecular forces, Polarity, Solubility, Molarity, Dilution, Gas laws and Ideal gas.
 
 It explains conductivity. It explains water's properties.
 

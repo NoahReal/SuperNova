@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-11
-title: Strait of Messina, Øresund and 12 more
+title: Strait of Messina, Øresund and Skagerrak and Kattegat
 unit: nature-landmarks
 visuals: cmap:Strait of Messina ; Øresund ; Skagerrak and Kattegat ; Jutland ; Crimea ; Kola Peninsula ; Peloponnese ; Brittany | map:Ireland ; Iceland ; Denmark ; Russia ; Italy | links
 builds_on: nature-landmarks-10
 ---
+
+## Why it matters
+
+In this lesson: Strait of Messina, Øresund, Skagerrak and Kattegat, Jutland, Crimea, Kola Peninsula, Peloponnese, Brittany, Cornwall, Ireland (island), Iceland (island), Svalbard, Faroe Islands and Canary Islands.
 
 ## The basic idea
 

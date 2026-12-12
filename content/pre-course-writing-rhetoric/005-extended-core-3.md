@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Concision, Clarity and 6 more
+title: Concision, Clarity and Jargon
 unit: extended-core
 visuals: cmap:Concision ; Clarity ; Jargon ; Tone ; Formal vs informal ; Comma splice ; Run-on ; Fragment | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Concision, Clarity, Jargon, Tone, Formal vs informal, Comma splice, Run-on and Fragment.
 
 Readers value time. Clear writing builds trust.
 

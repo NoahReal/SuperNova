@@ -6,6 +6,10 @@ visuals: cmap:Bad Bunny ; BTS ; Billie Eilish | links
 builds_on: music-artists-8
 ---
 
+## Why it matters
+
+In this lesson: Bad Bunny, BTS and Billie Eilish.
+
 ## The basic idea
 
 Bad Bunny: Most-streamed artist on Spotify for multiple years; Super Bowl LX halftime show.

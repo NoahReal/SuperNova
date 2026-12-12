@@ -1,11 +1,13 @@
 ---
 id: canadian-government-1
-title: Constitutional monarchy, Parliament and 4 more
+title: Constitutional monarchy, Parliament and Prime Minister
 unit: canadian-government
 visuals: cmap:Constitutional monarchy ; Parliament ; Prime Minister ; Cabinet ; Responsible government ; Federalism | links
 ---
 
 ## Why it matters
+
+In this lesson: Constitutional monarchy, Parliament, Prime Minister, Cabinet, Responsible government and Federalism.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

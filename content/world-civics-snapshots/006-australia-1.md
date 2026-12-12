@@ -1,11 +1,13 @@
 ---
 id: australia-1
-title: Australian system, Compulsory voting and 3 more
+title: Australian system, Compulsory voting and Preferential voting
 unit: australia
 visuals: cmap:Australian system ; Compulsory voting ; Preferential voting ; Australian Senate ; Governor-General of Australia | map:Australia ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Australian system, Compulsory voting, Preferential voting, Australian Senate and Governor-General of Australia.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

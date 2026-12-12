@@ -1,11 +1,13 @@
 ---
 id: famous-works-1
-title: Venus of Willendorf, Lascaux cave paintings and 6 more
+title: Venus of Willendorf, Lascaux cave paintings and Bust of Nefertiti
 unit: famous-works
 visuals: cmap:Venus of Willendorf ; Lascaux cave paintings ; Bust of Nefertiti ; Venus de Milo ; Winged Victory of Samothrace ; The Birth of Venus ; The Last Supper ; Mona Lisa | links
 ---
 
 ## Why it matters
+
+In this lesson: Venus of Willendorf, Lascaux cave paintings, Bust of Nefertiti, Venus de Milo, Winged Victory of Samothrace, The Birth of Venus, The Last Supper and Mona Lisa.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

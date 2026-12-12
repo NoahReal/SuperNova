@@ -1,10 +1,14 @@
 ---
 id: famous-speeches-2
-title: Freedom or Death, Blood, Toil, Tears and Sweat and 6 more
+title: Freedom or Death, Blood, Toil, Tears and Sweat and We Shall Fight on the Beaches
 unit: famous-speeches
 visuals: cmap:Freedom or Death ; Blood, Toil, Tears and Sweat ; We Shall Fight on the Beaches ; Day of Infamy Speech ; Quit India Speech ; Tryst with Destiny ; Ask Not Inaugural Address ; I Have a Dream | map:Japan ; India | links
 builds_on: famous-speeches-1
 ---
+
+## Why it matters
+
+In this lesson: Freedom or Death, Blood, Toil, Tears and Sweat, We Shall Fight on the Beaches, Day of Infamy Speech, Quit India Speech, Tryst with Destiny, Ask Not Inaugural Address and I Have a Dream.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: medicine-history-2
-title: Anesthesia, Handwashing and 5 more
+title: Anesthesia, Handwashing and Nursing reform
 unit: medicine-history
 visuals: cmap:Anesthesia ; Handwashing ; Nursing reform ; Germ theory ; Antiseptic surgery ; X-rays ; Aspirin | links
 builds_on: medicine-history-1
 ---
+
+## Why it matters
+
+In this lesson: Anesthesia, Handwashing, Nursing reform, Germ theory, Antiseptic surgery, X-rays and Aspirin.
 
 ## The basic idea
 

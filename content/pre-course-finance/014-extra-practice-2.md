@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Diversification, Bond price and rates and 3 more
+title: Diversification, Bond price and rates and Cost of capital
 unit: extra-practice
 visuals: cmap:Diversification ; Bond price and rates ; Cost of capital ; Leverage ; Efficient markets | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Diversification, Bond price and rates, Cost of capital, Leverage and Efficient markets.
 
 Explains portfolio construction. Central to fixed income and rate risk.
 

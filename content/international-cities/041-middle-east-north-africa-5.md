@@ -1,10 +1,14 @@
 ---
 id: middle-east-north-africa-5
-title: Riyadh, Jeddah and 2 more
+title: Riyadh, Jeddah and Mecca
 unit: middle-east-north-africa
 visuals: cmap:Riyadh ; Jeddah ; Mecca ; Medina | map:Saudi Arabia | links
 builds_on: middle-east-north-africa-4
 ---
+
+## Why it matters
+
+In this lesson: Riyadh, Jeddah, Mecca and Medina.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: philosophers-6
-title: Thomas Hobbes, René Descartes and 6 more
+title: Thomas Hobbes, René Descartes and Blaise Pascal
 unit: philosophers
 visuals: cmap:Thomas Hobbes ; René Descartes ; Blaise Pascal ; Baruch Spinoza ; John Locke ; Gottfried Leibniz ; George Berkeley ; David Hume | links
 builds_on: philosophers-5
 ---
+
+## Why it matters
+
+In this lesson: Thomas Hobbes, René Descartes, Blaise Pascal, Baruch Spinoza, John Locke, Gottfried Leibniz, George Berkeley and David Hume.
 
 ## The basic idea
 

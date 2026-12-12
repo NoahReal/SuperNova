@@ -1,10 +1,14 @@
 ---
 id: causes-turning-points-2
-title: Congress of Vienna (deep dive), Industrial Revolution (deep dive) and 6 more
+title: Congress of Vienna (deep dive), Industrial Revolution (deep dive) and Unification of Germany
 unit: causes-turning-points
 visuals: cmap:Congress of Vienna (deep dive) ; Industrial Revolution (deep dive) ; Unification of Germany ; Unification of Italy ; Causes of World War I ; Treaty of Versailles (deep dive) ; Russian Revolution (deep dive) ; Rise of Hitler | map:Germany ; Denmark ; Austria ; France ; Italy | links
 builds_on: causes-turning-points-1
 ---
+
+## Why it matters
+
+In this lesson: Congress of Vienna (deep dive), Industrial Revolution (deep dive), Unification of Germany, Unification of Italy, Causes of World War I, Treaty of Versailles (deep dive), Russian Revolution (deep dive) and Rise of Hitler.
 
 ## The basic idea
 

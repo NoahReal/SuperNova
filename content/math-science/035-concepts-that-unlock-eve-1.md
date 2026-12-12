@@ -1,11 +1,13 @@
 ---
 id: concepts-that-unlock-eve-1
-title: Exponential growth, Logarithms (deep dive) and 5 more
+title: Exponential growth, Logarithms (deep dive) and Pythagorean theorem (deep dive)
 unit: concepts-that-unlock-eve
 visuals: cmap:Exponential growth ; Logarithms (deep dive) ; Pythagorean theorem (deep dive) ; Derivatives ; Integrals ; Prime numbers (deep dive) ; Newton's laws | links
 ---
 
 ## Why it matters
+
+In this lesson: Exponential growth, Logarithms (deep dive), Pythagorean theorem (deep dive), Derivatives, Integrals, Prime numbers (deep dive) and Newton's laws.
 
 Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
 

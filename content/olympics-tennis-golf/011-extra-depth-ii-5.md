@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Eagle, Handicap and 6 more
+title: Eagle, Handicap and Ryder Cup
 unit: extra-depth-ii
 visuals: cmap:Eagle ; Handicap ; Ryder Cup ; Tiger Woods ; Nicklaus ; Brooke Henderson ; Tennis Canada ; Doping | map:Canada | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Eagle, Handicap, Ryder Cup, Tiger Woods, Nicklaus, Brooke Henderson, Tennis Canada and Doping.
 
 ## The basic idea
 

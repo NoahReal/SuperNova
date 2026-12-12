@@ -1,11 +1,13 @@
 ---
 id: reading-news-and-numbers-1
-title: Mean vs median, Percentage vs percentage point and 5 more
+title: Mean vs median, Percentage vs percentage point and Correlation vs causation
 unit: reading-news-and-numbers
 visuals: cmap:Mean vs median ; Percentage vs percentage point ; Correlation vs causation ; Sample size and margin of error ; Poll bias ; Relative vs absolute risk ; Base rates | links
 ---
 
 ## Why it matters
+
+In this lesson: Mean vs median, Percentage vs percentage point, Correlation vs causation, Sample size and margin of error, Poll bias, Relative vs absolute risk and Base rates.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

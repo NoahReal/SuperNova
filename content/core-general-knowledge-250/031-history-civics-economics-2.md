@@ -1,10 +1,14 @@
 ---
 id: history-civics-economics-2
-title: Fiscal vs. monetary policy, GDP (Gross Domestic Product) and 6 more
+title: Fiscal vs. monetary policy, GDP (Gross Domestic Product) and Comparative advantage (core)
 unit: history-civics-economics
 visuals: cmap:Fiscal vs. monetary policy ; GDP (Gross Domestic Product) ; Comparative advantage (core) ; Tariffs, quotas, and subsidies ; Asset vs. liability ; Diversification (core) ; Liquidity ; Agricultural Revolution (core) | links
 builds_on: history-civics-economics-1
 ---
+
+## Why it matters
+
+In this lesson: Fiscal vs. monetary policy, GDP (Gross Domestic Product), Comparative advantage (core), Tariffs, quotas, and subsidies, Asset vs. liability, Diversification (core), Liquidity and Agricultural Revolution (core).
 
 ## The basic idea
 

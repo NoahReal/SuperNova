@@ -7,6 +7,8 @@ visuals: cmap:Council of Nicaea ; Council of Constantinople ; Council of Chalced
 
 ## Why it matters
 
+In this lesson: Council of Nicaea, Council of Constantinople and Council of Chalcedon.
+
 Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
 
 ## The basic idea

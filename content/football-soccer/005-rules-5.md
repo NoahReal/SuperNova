@@ -1,10 +1,14 @@
 ---
 id: rules-5
-title: Hat-trick, Own goal and 3 more
+title: Hat-trick, Own goal and Derby
 unit: rules
 visuals: cmap:Hat-trick ; Own goal ; Derby ; Formation ; Treble | links
 builds_on: rules-4
 ---
+
+## Why it matters
+
+In this lesson: Hat-trick, Own goal, Derby, Formation and Treble.
 
 ## The basic idea
 

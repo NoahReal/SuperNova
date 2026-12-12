@@ -1,10 +1,14 @@
 ---
 id: rules-4
-title: Triple-double, Rebound and 3 more
+title: Triple-double, Rebound and Assist
 unit: rules
 visuals: cmap:Triple-double ; Rebound ; Assist ; Pick-and-roll ; Alley-oop | links
 builds_on: rules-3
 ---
+
+## Why it matters
+
+In this lesson: Triple-double, Rebound, Assist, Pick-and-roll and Alley-oop.
 
 ## The basic idea
 

@@ -7,47 +7,23 @@ visuals: flags:kz=Kazakhstan;tm=Turkmenistan;uz=Uzbekistan;kg=Kyrgyzstan;tj=Taji
 
 ## Why it matters
 
-Central Asia has 5 countries. This lesson covers all 5: Kazakhstan, Turkmenistan, Uzbekistan, Kyrgyzstan and Tajikistan. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Central Asia: 5 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Kazakhstan. Capital: Astana. World's largest landlocked country; home of the Baikonur Cosmodrome.
+Kazakhstan: Capital Astana · 9th largest country · Kazakh and Russian · Kazakhstani tenge · landlocked. World's largest landlocked country; home of the Baikonur Cosmodrome.
 
-Turkmenistan. Capital: Ashgabat.
+Turkmenistan: Capital Ashgabat · 52nd largest country · Russian and Turkmen · Turkmenistan manat · landlocked.
 
-Uzbekistan. Capital: Tashkent. Silk Road cities Samarkand and Bukhara; one of two double-landlocked countries.
+Uzbekistan: Capital Tashkent · 56th largest country · Russian and Uzbek · Uzbekistani soʻm · landlocked. Silk Road cities Samarkand and Bukhara; one of two double-landlocked countries.
 
-Kyrgyzstan. Capital: Bishkek. Mountainous country, over 90% covered by the Tian Shan range.
+Kyrgyzstan: Capital Bishkek · 85th largest country · Kyrgyz and Russian · Kyrgyzstani som · landlocked. Mountainous country, over 90% covered by the Tian Shan range.
 
-Tajikistan. Capital: Dushanbe.
-
-## How it works
-
-Kazakhstan is landlocked, with no coastline, and borders China, Kyrgyzstan, Russia, Turkmenistan and Uzbekistan.
-
-Turkmenistan is landlocked, with no coastline, and borders Afghanistan, Iran, Kazakhstan and Uzbekistan.
-
-Uzbekistan is landlocked, with no coastline, and borders Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.
-
-Kyrgyzstan is landlocked, with no coastline, and borders China, Kazakhstan, Tajikistan and Uzbekistan.
-
-Tajikistan is landlocked, with no coastline, and borders Afghanistan, China, Kyrgyzstan and Uzbekistan.
-
-## Going deeper
-
-Kazakhstan: 2,724,900 km², the 9th largest of the world's 197 countries. Main languages: Kazakh and Russian. Currency: Kazakhstani tenge.
-
-Turkmenistan: 488,100 km², the 52nd largest of the world's 197 countries. Main languages: Russian and Turkmen. Currency: Turkmenistan manat.
-
-Uzbekistan: 447,400 km², the 56th largest of the world's 197 countries. Main languages: Russian and Uzbek. Currency: Uzbekistani soʻm.
-
-Kyrgyzstan: 199,951 km², the 85th largest of the world's 197 countries. Main languages: Kyrgyz and Russian. Currency: Kyrgyzstani som.
-
-Tajikistan: 143,100 km², the 94th largest of the world's 197 countries. Main languages: Russian and Tajik. Currency: Tajikistani somoni.
+Tajikistan: Capital Dushanbe · 94th largest country · Russian and Tajik · Tajikistani somoni · landlocked.
 
 ## In context
 
-Biggest to smallest: Kazakhstan, Turkmenistan, Uzbekistan, Kyrgyzstan and Tajikistan. Central Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Kazakhstan, Turkmenistan, Uzbekistan, Kyrgyzstan and Tajikistan.
 
 ## Questions
 

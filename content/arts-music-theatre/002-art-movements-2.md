@@ -1,10 +1,14 @@
 ---
 id: art-movements-2
-title: Early Renaissance, High Renaissance and 6 more
+title: Early Renaissance, High Renaissance and Northern Renaissance
 unit: art-movements
 visuals: cmap:Early Renaissance ; High Renaissance ; Northern Renaissance ; Mannerism ; Baroque ; Dutch Golden Age ; Rococo ; Neoclassicism | links
 builds_on: art-movements-1
 ---
+
+## Why it matters
+
+In this lesson: Early Renaissance, High Renaissance, Northern Renaissance, Mannerism, Baroque, Dutch Golden Age, Rococo and Neoclassicism.
 
 ## The basic idea
 

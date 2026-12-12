@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: Card counting, House edge and 4 more
+title: Card counting, House edge and Solitaire
 unit: extra-depth
 visuals: cmap:Card counting ; House edge ; Solitaire ; Rummy ; Cribbage ; Hearts | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: Card counting, House edge, Solitaire, Rummy, Cribbage and Hearts.
 
 ## The basic idea
 

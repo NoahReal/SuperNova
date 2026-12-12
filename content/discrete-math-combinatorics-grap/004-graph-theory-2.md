@@ -1,10 +1,14 @@
 ---
 id: graph-theory-2
-title: Graph coloring, Bipartite graph and 3 more
+title: Graph coloring, Bipartite graph and BFS vs DFS
 unit: graph-theory
 visuals: cmap:Graph coloring ; Bipartite graph ; BFS vs DFS ; Network flow ; Hash collision | links
 builds_on: graph-theory-1
 ---
+
+## Why it matters
+
+In this lesson: Graph coloring, Bipartite graph, BFS vs DFS, Network flow and Hash collision.
 
 ## The basic idea
 

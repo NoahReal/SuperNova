@@ -1,10 +1,14 @@
 ---
 id: championships-13
-title: College football national…, College football national… and 6 more
+title: College football national…, College football national… and College football national…
 unit: championships
 visuals: cmap:College football national champion 2017  ; College football national champion 2018  ; College football national champion 2019  ; College football national champion 2020  ; College football national champion 2021  ; College football national champion 2022  ; College football national champion 2023  ; College football national champion 2024  | map:Georgia | links
 builds_on: championships-12
 ---
+
+## Why it matters
+
+In this lesson: College football national champion 2017 , College football national champion 2018 , College football national champion 2019 , College football national champion 2020 , College football national champion 2021 , College football national champion 2022 , College football national champion 2023  and College football national champion 2024 .
 
 ## The basic idea
 

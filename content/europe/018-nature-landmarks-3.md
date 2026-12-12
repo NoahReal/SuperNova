@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-3
-title: Strait of Gibraltar, Bosphorus and 12 more
+title: Strait of Gibraltar, Bosphorus and Iberian Peninsula
 unit: nature-landmarks
 visuals: cmap:Strait of Gibraltar ; Bosphorus ; Iberian Peninsula ; Scandinavian Peninsula ; Italian Peninsula ; Balkan Peninsula ; Sicily ; Sardinia | map:Switzerland ; Portugal ; Norway ; France ; Spain | links
 builds_on: nature-landmarks-2
 ---
+
+## Why it matters
+
+In this lesson: Strait of Gibraltar, Bosphorus, Iberian Peninsula, Scandinavian Peninsula, Italian Peninsula, Balkan Peninsula, Sicily, Sardinia, Corsica, Crete, Great Britain, Norwegian fjords, Lake Geneva and Lake Como.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Farm to fork, Farm share and 6 more
+title: Farm to fork, Farm share and Processors
 unit: extra-depth-ii
 visuals: cmap:Farm to fork ; Farm share ; Processors ; Meatpacking ; Cold chain ; Reefer ; Grain elevator ; Canadian Wheat Board | links
 ---
 
 ## Why it matters
+
+In this lesson: Farm to fork, Farm share, Processors, Meatpacking, Cold chain, Reefer, Grain elevator and Canadian Wheat Board.
 
 From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
 

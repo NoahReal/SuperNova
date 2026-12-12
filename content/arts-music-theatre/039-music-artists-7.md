@@ -1,10 +1,14 @@
 ---
 id: music-artists-7
-title: Eminem, Radiohead and 6 more
+title: Eminem, Radiohead and Oasis
 unit: music-artists
 visuals: cmap:Eminem ; Radiohead ; Oasis ; Coldplay ; Beyoncé ; Kanye West (Ye) ; Rihanna ; Lady Gaga | links
 builds_on: music-artists-6
 ---
+
+## Why it matters
+
+In this lesson: Eminem, Radiohead, Oasis, Coldplay, Beyoncé, Kanye West (Ye), Rihanna and Lady Gaga.
 
 ## The basic idea
 

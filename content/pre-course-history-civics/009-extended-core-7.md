@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Citizenship, Voting systems and 6 more
+title: Citizenship, Voting systems and Proportional representation
 unit: extended-core
 visuals: cmap:Citizenship ; Voting systems ; Proportional representation ; Political parties ; Interest groups ; Media ; Human rights ; Charter | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Citizenship, Voting systems, Proportional representation, Political parties, Interest groups, Media, Human rights and Charter.
 
 Rights come with responsibilities. It can distort seat shares.
 

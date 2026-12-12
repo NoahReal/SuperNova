@@ -1,10 +1,14 @@
 ---
 id: europe-6
-title: Palma, Santiago de Compostela and 6 more
+title: Palma, Santiago de Compostela and Lisbon
 unit: europe
 visuals: cmap:Palma ; Santiago de Compostela ; Lisbon ; Porto ; Berlin ; Munich ; Hamburg ; Frankfurt | map:Portugal ; Germany ; Spain | links
 builds_on: europe-5
 ---
+
+## Why it matters
+
+In this lesson: Palma, Santiago de Compostela, Lisbon, Porto, Berlin, Munich, Hamburg and Frankfurt.
 
 ## The basic idea
 

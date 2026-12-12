@@ -1,11 +1,13 @@
 ---
 id: languages-1
-title: English, Mandarin Chinese and 6 more
+title: English, Mandarin Chinese and Hindi
 unit: languages
 visuals: cmap:English ; Mandarin Chinese ; Hindi ; Spanish ; French ; Arabic ; Bengali ; Portuguese | map:Bangladesh ; Mexico ; Canada ; Brazil | links
 ---
 
 ## Why it matters
+
+In this lesson: English, Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali and Portuguese.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

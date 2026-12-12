@@ -1,11 +1,13 @@
 ---
 id: people-1
-title: Patrick Mahomes, Josh Allen and 6 more
+title: Patrick Mahomes, Josh Allen and Lamar Jackson
 unit: people
 visuals: cmap:Patrick Mahomes ; Josh Allen ; Lamar Jackson ; Joe Burrow ; Jalen Hurts ; Matthew Stafford ; Drake Maye ; Sam Darnold | links
 ---
 
 ## Why it matters
+
+In this lesson: Patrick Mahomes, Josh Allen, Lamar Jackson, Joe Burrow, Jalen Hurts, Matthew Stafford, Drake Maye and Sam Darnold.
 
 Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
 

@@ -1,10 +1,14 @@
 ---
 id: decolonization-cold-war-2
-title: Congo crisis, Non-Aligned Movement and 3 more
+title: Congo crisis, Non-Aligned Movement and Cuban Revolution
 unit: decolonization-cold-war
 visuals: cmap:Congo crisis ; Non-Aligned Movement ; Cuban Revolution ; Latin American coups ; Proxy wars | map:Afghanistan ; Guatemala ; Angola ; Chile ; Cuba | links
 builds_on: decolonization-cold-war-1
 ---
+
+## Why it matters
+
+In this lesson: Congo crisis, Non-Aligned Movement, Cuban Revolution, Latin American coups and Proxy wars.
 
 ## The basic idea
 

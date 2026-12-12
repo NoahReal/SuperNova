@@ -1,10 +1,14 @@
 ---
 id: deep-dive-devices-networ-2
-title: Pixels and displays, Camera sensors and 5 more
+title: Pixels and displays, Camera sensors and Digital vs analogue
 unit: deep-dive-devices-networ
 visuals: cmap:Pixels and displays ; Camera sensors ; Digital vs analogue ; Compression ; Cookies ; Search engines ; Recommendation algorithms | links
 builds_on: deep-dive-devices-networ-1
 ---
+
+## Why it matters
+
+In this lesson: Pixels and displays, Camera sensors, Digital vs analogue, Compression, Cookies, Search engines and Recommendation algorithms.
 
 ## The basic idea
 

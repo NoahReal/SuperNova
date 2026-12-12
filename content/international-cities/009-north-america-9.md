@@ -1,10 +1,14 @@
 ---
 id: north-america-9
-title: Cancún, Puebla and 4 more
+title: Cancún, Puebla and Oaxaca
 unit: north-america
 visuals: cmap:Cancún ; Puebla ; Oaxaca ; Mérida ; Tijuana ; Guanajuato | map:Mexico | links
 builds_on: north-america-8
 ---
+
+## Why it matters
+
+In this lesson: Cancún, Puebla, Oaxaca, Mérida, Tijuana and Guanajuato.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: us-history-3
-title: Dred Scott decision, Civil War and 5 more
+title: Dred Scott decision, Civil War and 13th Amendment
 unit: us-history
 visuals: cmap:Dred Scott decision ; Civil War ; 13th Amendment ; Reconstruction ; Transcontinental Railroad ; Battle of the Little Bighorn ; Wounded Knee Massacre | links
 builds_on: us-history-2
 ---
+
+## Why it matters
+
+In this lesson: Dred Scott decision, Civil War, 13th Amendment, Reconstruction, Transcontinental Railroad, Battle of the Little Bighorn and Wounded Knee Massacre.
 
 ## The basic idea
 

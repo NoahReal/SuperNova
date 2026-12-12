@@ -1,10 +1,14 @@
 ---
 id: people-8
-title: Nolan Ryan, Sandy Koufax and 6 more
+title: Nolan Ryan, Sandy Koufax and Randy Johnson
 unit: people
 visuals: cmap:Nolan Ryan ; Sandy Koufax ; Randy Johnson ; Pedro Martínez ; Greg Maddux ; Mariano Rivera ; David Ortiz ; Albert Pujols | links
 builds_on: people-7
 ---
+
+## Why it matters
+
+In this lesson: Nolan Ryan, Sandy Koufax, Randy Johnson, Pedro Martínez, Greg Maddux, Mariano Rivera, David Ortiz and Albert Pujols.
 
 ## The basic idea
 

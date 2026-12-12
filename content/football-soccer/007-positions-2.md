@@ -1,10 +1,14 @@
 ---
 id: positions-2
-title: Attacking midfielder (CAM, 'the…, Wide midfielder (RM/LM) and 4 more
+title: Attacking midfielder (CAM, 'the…, Wide midfielder (RM/LM) and Winger (RW/LW)
 unit: positions
 visuals: cmap:Attacking midfielder (CAM, 'the 10') ; Wide midfielder (RM/LM) ; Winger (RW/LW) ; Striker / Centre-forward (ST/CF, 'the 9' ; False 9 ; Second striker / Shadow striker | links
 builds_on: positions-1
 ---
+
+## Why it matters
+
+In this lesson: Attacking midfielder (CAM, 'the 10'), Wide midfielder (RM/LM), Winger (RW/LW), Striker / Centre-forward (ST/CF, 'the 9', False 9 and Second striker / Shadow striker.
 
 ## The basic idea
 

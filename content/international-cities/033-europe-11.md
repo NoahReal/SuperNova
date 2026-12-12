@@ -1,10 +1,14 @@
 ---
 id: europe-11
-title: Vilnius, Warsaw and 6 more
+title: Vilnius, Warsaw and Kraków
 unit: europe
 visuals: cmap:Vilnius ; Warsaw ; Kraków ; Gdańsk ; Prague ; Brno ; Bratislava ; Budapest | map:Lithuania ; Slovakia ; Hungary ; Czechia ; Austria ; Poland | links
 builds_on: europe-10
 ---
+
+## Why it matters
+
+In this lesson: Vilnius, Warsaw, Kraków, Gdańsk, Prague, Brno, Bratislava and Budapest.
 
 ## The basic idea
 

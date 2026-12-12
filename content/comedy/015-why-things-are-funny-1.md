@@ -1,11 +1,13 @@
 ---
 id: why-things-are-funny-1
-title: Incongruity theory, Superiority theory and 5 more
+title: Incongruity theory, Superiority theory and Relief theory
 unit: why-things-are-funny
 visuals: cmap:Incongruity theory ; Superiority theory ; Relief theory ; Benign violation theory ; Setup and punchline ; Rule of three ; Callback | links
 ---
 
 ## Why it matters
+
+In this lesson: Incongruity theory, Superiority theory, Relief theory, Benign violation theory, Setup and punchline, Rule of three and Callback.
 
 The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
 

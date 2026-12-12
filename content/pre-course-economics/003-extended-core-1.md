@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Economics, Microeconomics and 6 more
+title: Economics, Microeconomics and Macroeconomics
 unit: extended-core
 visuals: cmap:Economics ; Microeconomics ; Macroeconomics ; Trade-offs ; Incentives ; Rational choice ; Sunk costs ; Specialization | links
 ---
 
 ## Why it matters
+
+In this lesson: Economics, Microeconomics, Macroeconomics, Trade-offs, Incentives, Rational choice, Sunk costs and Specialization.
 
 It guides choices at every scale. It explains prices.
 

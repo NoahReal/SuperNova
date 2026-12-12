@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Intellectual property, Remedies and 6 more
+title: Intellectual property, Remedies and Offer
 unit: extra-practice
 visuals: cmap:Intellectual property ; Remedies ; Offer ; Acceptance ; Past consideration ; Intention to create legal relations ; Capacity ; Legality | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Intellectual property, Remedies, Offer, Acceptance, Past consideration, Intention to create legal relations, Capacity and Legality.
 
 Frames IP strategy. Shapes litigation decisions.
 

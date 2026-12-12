@@ -1,10 +1,14 @@
 ---
 id: countries-regions-11
-title: West Virginia, Wisconsin and 6 more
+title: West Virginia, Wisconsin and Wyoming
 unit: countries-regions
 visuals: cmap:West Virginia ; Wisconsin ; Wyoming ; Washington, D.C. ; Canadian Shield ; Great Plains ; Arctic Archipelago ; Tornado Alley | map:Canada | links
 builds_on: countries-regions-10
 ---
+
+## Why it matters
+
+In this lesson: West Virginia, Wisconsin, Wyoming, Washington, D.C., Canadian Shield, Great Plains, Arctic Archipelago and Tornado Alley.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: taxes-budgets-and-debt-1
-title: Progressive tax, Marginal tax rate and 5 more
+title: Progressive tax, Marginal tax rate and GST and HST
 unit: taxes-budgets-and-debt
 visuals: cmap:Progressive tax ; Marginal tax rate ; GST and HST ; Deficit and debt ; Debt to GDP ; Debt servicing ; Income vs sales tax | links
 ---
 
 ## Why it matters
+
+In this lesson: Progressive tax, Marginal tax rate, GST and HST, Deficit and debt, Debt to GDP, Debt servicing and Income vs sales tax.
 
 What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
 

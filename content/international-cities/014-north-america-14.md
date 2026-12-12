@@ -1,10 +1,14 @@
 ---
 id: north-america-14
-title: San Antonio, Albuquerque and 3 more
+title: San Antonio, Albuquerque and Juneau
 unit: north-america
 visuals: cmap:San Antonio ; Albuquerque ; Juneau ; Regina ; Saskatoon | map:United States ; Canada | links
 builds_on: north-america-13
 ---
+
+## Why it matters
+
+In this lesson: San Antonio, Albuquerque, Juneau, Regina and Saskatoon.
 
 ## The basic idea
 

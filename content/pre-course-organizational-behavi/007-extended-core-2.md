@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Change, Resistance and 4 more
+title: Change, Resistance and Structure
 unit: extended-core
 visuals: cmap:Change ; Resistance ; Structure ; Culture ; Diversity ; Communication | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Change, Resistance, Structure, Culture, Diversity and Communication.
 
 It frames organizational change. Communication and involvement help.
 

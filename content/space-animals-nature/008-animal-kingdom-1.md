@@ -1,11 +1,13 @@
 ---
 id: animal-kingdom-1
-title: Mammals, Birds and 3 more
+title: Mammals, Birds and Reptiles
 unit: animal-kingdom
 visuals: cmap:Mammals ; Birds ; Reptiles ; Amphibians ; Fish | links
 ---
 
 ## Why it matters
+
+In this lesson: Mammals, Birds, Reptiles, Amphibians and Fish.
 
 The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
 

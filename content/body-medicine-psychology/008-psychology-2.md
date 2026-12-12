@@ -1,10 +1,14 @@
 ---
 id: psychology-2
-title: Nature vs nurture, Piaget's stages and 6 more
+title: Nature vs nurture, Piaget's stages and Attachment theory
 unit: psychology
 visuals: cmap:Nature vs nurture ; Piaget's stages ; Attachment theory ; Big Five personality traits ; Myers-Briggs (MBTI) ; Cognitive dissonance ; Conformity (Asch) ; Obedience (Milgram) | links
 builds_on: psychology-1
 ---
+
+## Why it matters
+
+In this lesson: Nature vs nurture, Piaget's stages, Attachment theory, Big Five personality traits, Myers-Briggs (MBTI), Cognitive dissonance, Conformity (Asch) and Obedience (Milgram).
 
 ## The basic idea
 

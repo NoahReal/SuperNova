@@ -1,10 +1,14 @@
 ---
 id: why-things-are-funny-3
-title: Self-deprecation, Satire and 5 more
+title: Self-deprecation, Satire and Parody
 unit: why-things-are-funny
 visuals: cmap:Self-deprecation ; Satire ; Parody ; Slapstick ; Deadpan ; Absurdism / surreal ; Cringe comedy | links
 builds_on: why-things-are-funny-2
 ---
+
+## Why it matters
+
+In this lesson: Self-deprecation, Satire, Parody, Slapstick, Deadpan, Absurdism / surreal and Cringe comedy.
 
 ## The basic idea
 

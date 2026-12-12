@@ -1,10 +1,14 @@
 ---
 id: countries-regions-8
-title: Mississippi, Missouri and 6 more
+title: Mississippi, Missouri and Montana
 unit: countries-regions
 visuals: cmap:Mississippi ; Missouri ; Montana ; Nebraska ; Nevada ; New Hampshire ; New Jersey ; New Mexico | map:Mexico | links
 builds_on: countries-regions-7
 ---
+
+## Why it matters
+
+In this lesson: Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey and New Mexico.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: teams-1
-title: Kansas City Chiefs, New England Patriots and 6 more
+title: Kansas City Chiefs, New England Patriots and Pittsburgh Steelers
 unit: teams
 visuals: cmap:Kansas City Chiefs ; New England Patriots ; Pittsburgh Steelers ; San Francisco 49ers ; Dallas Cowboys ; Green Bay Packers ; New York Giants ; Philadelphia Eagles | links
 ---
 
 ## Why it matters
+
+In this lesson: Kansas City Chiefs, New England Patriots, Pittsburgh Steelers, San Francisco 49ers, Dallas Cowboys, Green Bay Packers, New York Giants and Philadelphia Eagles.
 
 Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
 

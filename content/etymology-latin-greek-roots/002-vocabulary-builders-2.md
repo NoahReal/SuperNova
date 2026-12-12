@@ -1,10 +1,14 @@
 ---
 id: vocabulary-builders-2
-title: Pidgins and creoles, Grammatical gender and 4 more
+title: Pidgins and creoles, Grammatical gender and Sapir-Whorf
 unit: vocabulary-builders
 visuals: cmap:Pidgins and creoles ; Grammatical gender ; Sapir-Whorf ; Lingua franca ; Script vs language ; Word order | links
 builds_on: vocabulary-builders-1
 ---
+
+## Why it matters
+
+In this lesson: Pidgins and creoles, Grammatical gender, Sapir-Whorf, Lingua franca, Script vs language and Word order.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-8
-title: Arusha, Lusaka and 2 more
+title: Arusha, Lusaka and Livingstone
 unit: sub-saharan-africa
 visuals: cmap:Arusha ; Lusaka ; Livingstone ; Harare | map:Zimbabwe ; Tanzania ; Zambia | links
 builds_on: sub-saharan-africa-7
 ---
+
+## Why it matters
+
+In this lesson: Arusha, Lusaka, Livingstone and Harare.
 
 ## The basic idea
 

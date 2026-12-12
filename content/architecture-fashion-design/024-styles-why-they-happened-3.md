@@ -1,10 +1,14 @@
 ---
 id: styles-why-they-happened-3
-title: Coco Chanel (deep dive), Typography (deep dive) and 4 more
+title: Coco Chanel (deep dive), Typography (deep dive) and Color theory
 unit: styles-why-they-happened
 visuals: cmap:Coco Chanel (deep dive) ; Typography (deep dive) ; Color theory ; Industrial design (deep dive) ; Urban landmarks ; Islamic architecture | links
 builds_on: styles-why-they-happened-2
 ---
+
+## Why it matters
+
+In this lesson: Coco Chanel (deep dive), Typography (deep dive), Color theory, Industrial design (deep dive), Urban landmarks and Islamic architecture.
 
 ## The basic idea
 

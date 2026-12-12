@@ -1,10 +1,14 @@
 ---
 id: revolutions-crashes-2
-title: Container revolution, Dot-com bubble and 2 more
+title: Container revolution, Dot-com bubble and 2008 financial crisis
 unit: revolutions-crashes
 visuals: cmap:Container revolution ; Dot-com bubble ; 2008 financial crisis ; Smartphone era | links
 builds_on: revolutions-crashes-1
 ---
+
+## Why it matters
+
+In this lesson: Container revolution, Dot-com bubble, 2008 financial crisis and Smartphone era.
 
 ## The basic idea
 

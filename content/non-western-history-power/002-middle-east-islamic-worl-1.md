@@ -1,11 +1,13 @@
 ---
 id: middle-east-islamic-worl-1
-title: Early caliphates, House of Wisdom and 2 more
+title: Early caliphates, House of Wisdom and Ottoman Empire
 unit: middle-east-islamic-worl
 visuals: cmap:Early caliphates ; House of Wisdom ; Ottoman Empire ; Oil and the modern Middle East | links
 ---
 
 ## Why it matters
+
+In this lesson: Early caliphates, House of Wisdom, Ottoman Empire and Oil and the modern Middle East.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

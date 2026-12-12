@@ -1,10 +1,14 @@
 ---
 id: why-things-are-funny-4
-title: Dark comedy, Crowd work and 5 more
+title: Dark comedy, Crowd work and Running gag
 unit: why-things-are-funny
 visuals: cmap:Dark comedy ; Crowd work ; Running gag ; Straight man and comic ; Punching up vs punching down ; Bombing ; Tight five | links
 builds_on: why-things-are-funny-3
 ---
+
+## Why it matters
+
+In this lesson: Dark comedy, Crowd work, Running gag, Straight man and comic, Punching up vs punching down, Bombing and Tight five.
 
 ## The basic idea
 

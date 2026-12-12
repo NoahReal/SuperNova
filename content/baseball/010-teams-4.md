@@ -1,10 +1,14 @@
 ---
 id: teams-4
-title: Los Angeles Angels, San Diego Padres and 6 more
+title: Los Angeles Angels, San Diego Padres and Arizona Diamondbacks
 unit: teams
 visuals: cmap:Los Angeles Angels ; San Diego Padres ; Arizona Diamondbacks ; Colorado Rockies ; Miami Marlins ; Washington Nationals ; Tampa Bay Rays ; Yomiuri Giants | map:Japan | links
 builds_on: teams-3
 ---
+
+## Why it matters
+
+In this lesson: Los Angeles Angels, San Diego Padres, Arizona Diamondbacks, Colorado Rockies, Miami Marlins, Washington Nationals, Tampa Bay Rays and Yomiuri Giants.
 
 ## The basic idea
 

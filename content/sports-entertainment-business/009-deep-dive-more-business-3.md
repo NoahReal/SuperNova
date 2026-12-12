@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-business-3
-title: Antitrust in sports, Stadium subsidies and 3 more
+title: Antitrust in sports, Stadium subsidies and Fantasy sports
 unit: deep-dive-more-business
 visuals: cmap:Antitrust in sports ; Stadium subsidies ; Fantasy sports ; Sports betting ; Player unions | links
 builds_on: deep-dive-more-business-2
 ---
+
+## Why it matters
+
+In this lesson: Antitrust in sports, Stadium subsidies, Fantasy sports, Sports betting and Player unions.
 
 ## The basic idea
 

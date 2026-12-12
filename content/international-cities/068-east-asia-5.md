@@ -1,10 +1,14 @@
 ---
 id: east-asia-5
-title: Daegu, Pyongyang and 2 more
+title: Daegu, Pyongyang and Beijing
 unit: east-asia
 visuals: cmap:Daegu ; Pyongyang ; Beijing ; Shanghai | map:South Korea ; North Korea ; China | links
 builds_on: east-asia-4
 ---
+
+## Why it matters
+
+In this lesson: Daegu, Pyongyang, Beijing and Shanghai.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: economics-1
-title: Scarcity, Opportunity cost and 6 more
+title: Scarcity, Opportunity cost and Supply and demand
 unit: economics
 visuals: cmap:Scarcity ; Opportunity cost ; Supply and demand ; Elasticity ; Marginal analysis ; Diminishing returns ; Perfect competition / monopoly / oligopo ; Externalities | links
 ---
 
 ## Why it matters
+
+In this lesson: Scarcity, Opportunity cost, Supply and demand, Elasticity, Marginal analysis, Diminishing returns, Perfect competition / monopoly / oligopo and Externalities.
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

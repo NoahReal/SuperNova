@@ -1,11 +1,13 @@
 ---
 id: elections-1
-title: John A. Macdonald: elections won, John A. Macdonald: elections lost and 6 more
+title: John A. Macdonald: elections won, John A. Macdonald: elections lost and John A. Macdonald: election story
 unit: elections
 visuals: cmap:John A. Macdonald: elections won ; John A. Macdonald: elections lost ; John A. Macdonald: election story ; Alexander Mackenzie: elections won ; Alexander Mackenzie: elections lost ; Alexander Mackenzie: election story ; John Abbott: no election wins ; John Abbott: election story | links
 ---
 
 ## Why it matters
+
+In this lesson: John A. Macdonald: elections won, John A. Macdonald: elections lost, John A. Macdonald: election story, Alexander Mackenzie: elections won, Alexander Mackenzie: elections lost, Alexander Mackenzie: election story, John Abbott: no election wins and John Abbott: election story.
 
 All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.
 

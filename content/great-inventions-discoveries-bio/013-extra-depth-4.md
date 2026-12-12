@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: Ford, Nikola Tesla and 3 more
+title: Ford, Nikola Tesla and Insulin
 unit: extra-depth
 visuals: cmap:Ford ; Nikola Tesla ; Insulin ; Basketball ; Zipper and more | map:Canada | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: Ford, Nikola Tesla, Insulin, Basketball and Zipper and more.
 
 ## The basic idea
 

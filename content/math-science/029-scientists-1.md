@@ -1,11 +1,13 @@
 ---
 id: scientists-1
-title: Aristotle, Hippocrates and 6 more
+title: Aristotle, Hippocrates and Ptolemy
 unit: scientists
 visuals: cmap:Aristotle ; Hippocrates ; Ptolemy ; Ibn al-Haytham ; Nicolaus Copernicus ; Galileo Galilei ; Johannes Kepler ; Robert Hooke | links
 ---
 
 ## Why it matters
+
+In this lesson: Aristotle, Hippocrates, Ptolemy, Ibn al-Haytham, Nicolaus Copernicus, Galileo Galilei, Johannes Kepler and Robert Hooke.
 
 Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
 

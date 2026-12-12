@@ -1,11 +1,13 @@
 ---
 id: politics-economies-lands-1
-title: Schengen Area (deep dive), Eurozone (deep dive) and 6 more
+title: Schengen Area (deep dive), Eurozone (deep dive) and Rhine corridor
 unit: politics-economies-lands
 visuals: cmap:Schengen Area (deep dive) ; Eurozone (deep dive) ; Rhine corridor ; Alps (deep dive) ; Mediterranean climate (deep dive) ; Nordic model ; Germany's Mittelstand ; Rotterdam port | map:Germany | links
 ---
 
 ## Why it matters
+
+In this lesson: Schengen Area (deep dive), Eurozone (deep dive), Rhine corridor, Alps (deep dive), Mediterranean climate (deep dive), Nordic model, Germany's Mittelstand and Rotterdam port.
 
 A crowded continent of about 45 countries. Learn the countries and capitals, the great cities, then the Alps, rivers like the Danube and Rhine, and the peninsulas and seas that shaped its history.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Diplomacy, Embassy and 6 more
+title: Diplomacy, Embassy and Consulate
 unit: extra-depth-ii
 visuals: cmap:Diplomacy ; Embassy ; Consulate ; Vienna Convention ; Persona non grata ; Treaty ; Soft power ; Hard power | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Diplomacy, Embassy, Consulate, Vienna Convention, Persona non grata, Treaty, Soft power and Hard power.
 
 ## The basic idea
 

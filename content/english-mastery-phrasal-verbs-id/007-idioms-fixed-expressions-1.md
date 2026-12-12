@@ -1,11 +1,13 @@
 ---
 id: idioms-fixed-expressions-1
-title: Break the ice, Bite the bullet and 6 more
+title: Break the ice, Bite the bullet and Hit the nail on the head
 unit: idioms-fixed-expressions
 visuals: cmap:Break the ice ; Bite the bullet ; Hit the nail on the head ; Elephant in the room ; Blessing in disguise ; Once in a blue moon ; Ball is in your court ; Cut corners | links
 ---
 
 ## Why it matters
+
+In this lesson: Break the ice, Bite the bullet, Hit the nail on the head, Elephant in the room, Blessing in disguise, Once in a blue moon, Ball is in your court and Cut corners.
 
 The informal and semi-formal backbone of fluent speech: phrasal verbs and idioms that native speakers use all day, with example sentences and register notes.
 

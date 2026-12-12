@@ -1,11 +1,13 @@
 ---
 id: rhetorical-devices-1
-title: Metaphor, Simile and 6 more
+title: Metaphor, Simile and Hyperbole
 unit: rhetorical-devices
 visuals: cmap:Metaphor ; Simile ; Hyperbole ; Understatement ; Litotes ; Irony ; Oxymoron ; Alliteration | links
 ---
 
 ## Why it matters
+
+In this lesson: Metaphor, Simile, Hyperbole, Understatement, Litotes, Irony, Oxymoron and Alliteration.
 
 The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.
 

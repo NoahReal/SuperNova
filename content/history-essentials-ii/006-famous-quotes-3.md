@@ -1,10 +1,14 @@
 ---
 id: famous-quotes-3
-title: "In Flanders fields the poppies…, "Peace, order and good government" and 4 more
+title: "In Flanders fields the poppies…, "Peace, order and good government" and "Float like a butterfly, sting…
 unit: famous-quotes
 visuals: cmap:"In Flanders fields the poppies blow" ; "Peace, order and good government" ; "Float like a butterfly, sting like a be ; "Stay hungry, stay foolish." ; "Houston, we've had a problem." ; "Elementary, my dear Watson." | map:Canada | links
 builds_on: famous-quotes-2
 ---
+
+## Why it matters
+
+In this lesson: "In Flanders fields the poppies blow", "Peace, order and good government", "Float like a butterfly, sting like a be, "Stay hungry, stay foolish.", "Houston, we've had a problem." and "Elementary, my dear Watson.".
 
 ## The basic idea
 

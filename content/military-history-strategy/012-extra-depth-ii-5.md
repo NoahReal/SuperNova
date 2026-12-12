@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Counterinsurgency, Asymmetric war and 2 more
+title: Counterinsurgency, Asymmetric war and Logistics
 unit: extra-depth-ii
 visuals: cmap:Counterinsurgency ; Asymmetric war ; Logistics ; Combined arms | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Counterinsurgency, Asymmetric war, Logistics and Combined arms.
 
 ## The basic idea
 

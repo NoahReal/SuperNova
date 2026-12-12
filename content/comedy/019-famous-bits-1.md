@@ -1,11 +1,13 @@
 ---
 id: famous-bits-1
-title: Who's on First?, Dead Parrot sketch and 6 more
+title: Who's on First?, Dead Parrot sketch and Ministry of Silly Walks
 unit: famous-bits
 visuals: cmap:Who's on First? ; Dead Parrot sketch ; Ministry of Silly Walks ; The Black Knight ; Seven Dirty Words ; More Cowbell ; Lazy Sunday ; The moth joke | links
 ---
 
 ## Why it matters
+
+In this lesson: Who's on First?, Dead Parrot sketch, Ministry of Silly Walks, The Black Knight, Seven Dirty Words, More Cowbell, Lazy Sunday and The moth joke.
 
 The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
 

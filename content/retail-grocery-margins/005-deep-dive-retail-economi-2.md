@@ -1,10 +1,14 @@
 ---
 id: deep-dive-retail-economi-2
-title: Cross-docking, Walmart supply chain and 6 more
+title: Cross-docking, Walmart supply chain and Hard discount model
 unit: deep-dive-retail-economi
 visuals: cmap:Cross-docking ; Walmart supply chain ; Hard discount model ; Self-checkout trade-off ; Online grocery economics ; Perishables and markdowns ; Stockout cost ; Bullwhip effect | links
 builds_on: deep-dive-retail-economi-1
 ---
+
+## Why it matters
+
+In this lesson: Cross-docking, Walmart supply chain, Hard discount model, Self-checkout trade-off, Online grocery economics, Perishables and markdowns, Stockout cost and Bullwhip effect.
 
 ## The basic idea
 

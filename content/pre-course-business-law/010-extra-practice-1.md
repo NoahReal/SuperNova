@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Offer and acceptance, Consideration and 6 more
+title: Offer and acceptance, Consideration and Capacity
 unit: extra-practice
 visuals: cmap:Offer and acceptance ; Consideration ; Capacity ; Misrepresentation ; Tort of negligence ; Vicarious liability ; Limited liability ; Fiduciary duty | links
 ---
 
 ## Why it matters
+
+In this lesson: Offer and acceptance, Consideration, Capacity, Misrepresentation, Tort of negligence, Vicarious liability, Limited liability and Fiduciary duty.
 
 Basis of contract formation. Distinguishes contracts from promises.
 

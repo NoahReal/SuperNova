@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Canada flag, Japan flag and 5 more
+title: Canada flag, Japan flag and Tricolour France
 unit: extra-depth-ii
 visuals: cmap:Canada flag ; Japan flag ; Tricolour France ; Italy ; Nepal ; Switzerland ; Union Jack | map:Switzerland ; Ireland ; France ; Canada ; Nepal ; Japan ; Italy | links
 ---
 
 ## Why it matters
+
+In this lesson: Canada flag, Japan flag, Tricolour France, Italy, Nepal, Switzerland and Union Jack.
 
 Symbols, money and how people move around the world.
 

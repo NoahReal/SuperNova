@@ -1,10 +1,14 @@
 ---
 id: famous-monuments-13
-title: Fushimi Inari Shrine, Fushimi Inari Shrine: what it is and 36 more
+title: Fushimi Inari Shrine, Fushimi Inari Shrine: what it is and Kinkaku-ji
 unit: famous-monuments
 visuals: cmap:Fushimi Inari Shrine ; Fushimi Inari Shrine: what it is ; Kinkaku-ji ; Kinkaku-ji: what it is ; Kiyomizu-dera ; Kiyomizu-dera: what it is ; Osaka Castle ; Osaka Castle: what it is | map:South Korea ; North Korea ; Thailand ; Mongolia ; Cambodia ; Vietnam ; Japan ; China | links
 builds_on: famous-monuments-12
 ---
+
+## Why it matters
+
+In this lesson: Fushimi Inari Shrine, Fushimi Inari Shrine: what it is, Kinkaku-ji, Kinkaku-ji: what it is, Kiyomizu-dera, Kiyomizu-dera: what it is, Osaka Castle, Osaka Castle: what it is, Atomic Bomb Dome, Atomic Bomb Dome: what it is, Itsukushima Shrine, Itsukushima Shrine: what it is, Tōdai-ji, Tōdai-ji: what it is, Gyeongbokgung Palace, Gyeongbokgung Palace: what it is, N Seoul Tower, N Seoul Tower: what it is, Juche Tower, Juche Tower: what it is, Genghis Khan Equestrian Statue, Genghis Khan Equestrian Statue: what it , Sun Yat-sen Mausoleum, Sun Yat-sen Mausoleum: what it is, Grand Palace, Grand Palace: what it is, Wat Arun, Wat Arun: what it is, Wat Pho, Wat Pho: what it is, Angkor Wat, Angkor Wat: what it is, Temple of Literature, Temple of Literature: what it is, Ho Chi Minh Mausoleum, Ho Chi Minh Mausoleum: what it is, Japanese Covered Bridge and Japanese Covered Bridge: what it is.
 
 ## The basic idea
 

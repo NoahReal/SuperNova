@@ -1,10 +1,14 @@
 ---
 id: economics-3
-title: Business cycle, Recession and 6 more
+title: Business cycle, Recession and Fiscal policy
 unit: economics
 visuals: cmap:Business cycle ; Recession ; Fiscal policy ; Monetary policy ; Central bank ; Quantitative easing ; Exchange rates ; Balance of trade | map:Canada | links
 builds_on: economics-2
 ---
+
+## Why it matters
+
+In this lesson: Business cycle, Recession, Fiscal policy, Monetary policy, Central bank, Quantitative easing, Exchange rates and Balance of trade.
 
 ## The basic idea
 

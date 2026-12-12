@@ -1,11 +1,13 @@
 ---
 id: united-states-1
-title: US separation of powers, Congress and 3 more
+title: US separation of powers, Congress and Presidential election
 unit: united-states
 visuals: cmap:US separation of powers ; Congress ; Presidential election ; President term limit ; Federal vs state | links
 ---
 
 ## Why it matters
+
+In this lesson: US separation of powers, Congress, Presidential election, President term limit and Federal vs state.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

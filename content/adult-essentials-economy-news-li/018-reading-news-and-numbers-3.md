@@ -1,10 +1,14 @@
 ---
 id: reading-news-and-numbers-3
-title: Confirmation bias, Deepfakes and 3 more
+title: Confirmation bias, Deepfakes and Economic indicators
 unit: reading-news-and-numbers
 visuals: cmap:Confirmation bias ; Deepfakes ; Economic indicators ; Seasonal adjustment ; Revisions | links
 builds_on: reading-news-and-numbers-2
 ---
+
+## Why it matters
+
+In this lesson: Confirmation bias, Deepfakes, Economic indicators, Seasonal adjustment and Revisions.
 
 ## The basic idea
 

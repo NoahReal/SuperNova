@@ -1,11 +1,13 @@
 ---
 id: pharma-economics-1
-title: Drug development funnel, Patent cliff and 3 more
+title: Drug development funnel, Patent cliff and Biologics and biosimilars
 unit: pharma-economics
 visuals: cmap:Drug development funnel ; Patent cliff ; Biologics and biosimilars ; Pharmacy benefit managers ; Orphan drugs | links
 ---
 
 ## Why it matters
+
+In this lesson: Drug development funnel, Patent cliff, Biologics and biosimilars, Pharmacy benefit managers and Orphan drugs.
 
 Why drugs cost so much, who pays for care, and how healthcare systems differ.
 

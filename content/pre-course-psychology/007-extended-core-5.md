@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Cognitive bias, Heuristics and 6 more
+title: Cognitive bias, Heuristics and Anchoring
 unit: extended-core
 visuals: cmap:Cognitive bias ; Heuristics ; Anchoring ; Intelligence ; Motivation ; Self-determination ; Emotion ; Stress response | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Cognitive bias, Heuristics, Anchoring, Intelligence, Motivation, Self-determination, Emotion and Stress response.
 
 It distorts judgement. It exaggerates vivid risks.
 

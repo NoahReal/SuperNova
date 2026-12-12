@@ -1,11 +1,13 @@
 ---
 id: organizations-1
-title: UFC (Ultimate Fighting…, PFL (Professional Fighters League) and 4 more
+title: UFC (Ultimate Fighting…, PFL (Professional Fighters League) and Bellator MMA
 unit: organizations
 visuals: cmap:UFC (Ultimate Fighting Championship) ; PFL (Professional Fighters League) ; Bellator MMA ; ONE Championship ; Pride Fighting Championships ; WBC (World Boxing Council) | map:Singapore | links
 ---
 
 ## Why it matters
+
+In this lesson: UFC (Ultimate Fighting Championship), PFL (Professional Fighters League), Bellator MMA, ONE Championship, Pride Fighting Championships and WBC (World Boxing Council).
 
 Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
 

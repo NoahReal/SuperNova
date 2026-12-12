@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Earth layers, Plate tectonics and 6 more
+title: Earth layers, Plate tectonics and Plate boundaries
 unit: extended-core
 visuals: cmap:Earth layers ; Plate tectonics ; Plate boundaries ; Earthquakes ; Richter scale ; Volcano types ; Rock cycle ; Igneous rock | links
 ---
 
 ## Why it matters
+
+In this lesson: Earth layers, Plate tectonics, Plate boundaries, Earthquakes, Richter scale, Volcano types, Rock cycle and Igneous rock.
 
 Layers explain earthquakes and magnetism. It explains mountains, volcanoes and quakes.
 

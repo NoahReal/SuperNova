@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Optimisation, Critical points and 4 more
+title: Optimisation, Critical points and Eigenvalue
 unit: tier-3-pre-exam-readines
 visuals: cmap:Optimisation ; Critical points ; Eigenvalue ; Linear independence ; Inverse matrix ; Units and sense checks | links
 ---
 
 ## Why it matters
+
+In this lesson: Optimisation, Critical points, Eigenvalue, Linear independence, Inverse matrix and Units and sense checks.
 
 Used in economics and engineering. Foundation of curve sketching.
 

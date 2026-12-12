@@ -1,10 +1,14 @@
 ---
 id: sampling-correlation-cau-2
-title: Margin of error, Confidence interval and 6 more
+title: Margin of error, Confidence interval and p-value
 unit: sampling-correlation-cau
 visuals: cmap:Margin of error ; Confidence interval ; p-value ; Statistical significance ; Multiple comparisons ; p-hacking ; Correlation vs causation ; Confounding | links
 builds_on: sampling-correlation-cau-1
 ---
+
+## Why it matters
+
+In this lesson: Margin of error, Confidence interval, p-value, Statistical significance, Multiple comparisons, p-hacking, Correlation vs causation and Confounding.
 
 ## The basic idea
 

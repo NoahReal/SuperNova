@@ -1,11 +1,13 @@
 ---
 id: inventions-discoveries-1
-title: Printing press (deep dive), Heliocentrism and 5 more
+title: Printing press (deep dive), Heliocentrism and Galileo's telescope
 unit: inventions-discoveries
 visuals: cmap:Printing press (deep dive) ; Heliocentrism ; Galileo's telescope ; Newton's Principia ; Vaccination (deep dive) ; Germ theory (deep dive) ; Telephone (deep dive) | links
 ---
 
 ## Why it matters
+
+In this lesson: Printing press (deep dive), Heliocentrism, Galileo's telescope, Newton's Principia, Vaccination (deep dive), Germ theory (deep dive) and Telephone (deep dive).
 
 The breakthroughs and the people behind them, from the printing press to the internet.
 

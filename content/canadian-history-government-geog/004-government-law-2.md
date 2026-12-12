@@ -1,10 +1,14 @@
 ---
 id: government-law-2
-title: Supreme Court (deep dive), Official languages and 3 more
+title: Supreme Court (deep dive), Official languages and Medicare
 unit: government-law
 visuals: cmap:Supreme Court (deep dive) ; Official languages ; Medicare ; Quebec referendums ; Constitutional accords | map:Canada | links
 builds_on: government-law-1
 ---
+
+## Why it matters
+
+In this lesson: Supreme Court (deep dive), Official languages, Medicare, Quebec referendums and Constitutional accords.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: europe-9
-title: Rotterdam, The Hague and 6 more
+title: Rotterdam, The Hague and Brussels
 unit: europe
 visuals: cmap:Rotterdam ; The Hague ; Brussels ; Bruges ; Antwerp ; Luxembourg City ; Copenhagen ; Stockholm | map:Netherlands ; Luxembourg ; Denmark ; Belgium ; Sweden | links
 builds_on: europe-8
 ---
+
+## Why it matters
+
+In this lesson: Rotterdam, The Hague, Brussels, Bruges, Antwerp, Luxembourg City, Copenhagen and Stockholm.
 
 ## The basic idea
 

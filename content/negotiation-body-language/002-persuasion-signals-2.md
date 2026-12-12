@@ -1,10 +1,14 @@
 ---
 id: persuasion-signals-2
-title: Mirroring, Deadlines and 6 more
+title: Mirroring, Deadlines and Reciprocity
 unit: persuasion-signals
 visuals: cmap:Mirroring ; Deadlines ; Reciprocity ; Social proof ; Scarcity ; Authority bias ; Open posture ; Eye contact | links
 builds_on: persuasion-signals-1
 ---
+
+## Why it matters
+
+In this lesson: Mirroring, Deadlines, Reciprocity, Social proof, Scarcity, Authority bias, Open posture and Eye contact.
 
 ## The basic idea
 

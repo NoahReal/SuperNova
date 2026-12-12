@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-7
-title: Louis St. Laurent: Equalization, Louis St. Laurent: signature… and 6 more
+title: Louis St. Laurent: Equalization, Louis St. Laurent: signature… and John Diefenbaker: Canadian Bill…
 unit: notable-achievements
 visuals: cmap:Louis St. Laurent: Equalization ; Louis St. Laurent: signature legacy ; John Diefenbaker: Canadian Bill of Right ; John Diefenbaker: First Nations federal  ; John Diefenbaker: Avro Arrow ; John Diefenbaker: Women in cabinet ; John Diefenbaker: signature legacy ; Lester B. Pearson: Maple Leaf flag | links
 builds_on: notable-achievements-6
 ---
+
+## Why it matters
+
+In this lesson: Louis St. Laurent: Equalization, Louis St. Laurent: signature legacy, John Diefenbaker: Canadian Bill of Right, John Diefenbaker: First Nations federal , John Diefenbaker: Avro Arrow, John Diefenbaker: Women in cabinet, John Diefenbaker: signature legacy and Lester B. Pearson: Maple Leaf flag.
 
 ## The basic idea
 

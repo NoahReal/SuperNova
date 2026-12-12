@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Financial statements, Ratios and 5 more
+title: Financial statements, Ratios and ROE
 unit: extended-core
 visuals: cmap:Financial statements ; Ratios ; ROE ; Debt ratio ; Interest coverage ; IPO ; Venture capital | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Financial statements, Ratios, ROE, Debt ratio, Interest coverage, IPO and Venture capital.
 
 It summarizes performance. Above one is usually safe.
 

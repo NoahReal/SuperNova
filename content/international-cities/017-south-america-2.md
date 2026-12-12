@@ -1,10 +1,14 @@
 ---
 id: south-america-2
-title: Manaus, Buenos Aires and 2 more
+title: Manaus, Buenos Aires and Córdoba
 unit: south-america
 visuals: cmap:Manaus ; Buenos Aires ; Córdoba ; Mendoza | map:Argentina ; Brazil | links
 builds_on: south-america-1
 ---
+
+## Why it matters
+
+In this lesson: Manaus, Buenos Aires, Córdoba and Mendoza.
 
 ## The basic idea
 

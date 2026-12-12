@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Transit passage, Flag state and 5 more
+title: Transit passage, Flag state and Flag of convenience
 unit: extra-depth-ii
 visuals: cmap:Transit passage ; Flag state ; Flag of convenience ; Port state control ; IMO ; SOLAS ; MARPOL | map:Liberia ; Panama | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Transit passage, Flag state, Flag of convenience, Port state control, IMO, SOLAS and MARPOL.
 
 ## The basic idea
 

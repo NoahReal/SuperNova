@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-foundatio-3
-title: Trigonometric identity, Vectors and 3 more
+title: Trigonometric identity, Vectors and Coordinate geometry
 unit: deep-dive-more-foundatio
 visuals: cmap:Trigonometric identity ; Vectors ; Coordinate geometry ; Proof by contradiction ; Irrational root of two | links
 builds_on: deep-dive-more-foundatio-2
 ---
+
+## Why it matters
+
+In this lesson: Trigonometric identity, Vectors, Coordinate geometry, Proof by contradiction and Irrational root of two.
 
 ## The basic idea
 

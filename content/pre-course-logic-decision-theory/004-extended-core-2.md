@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Truth tables, Tautology and 6 more
+title: Truth tables, Tautology and Contradiction
 unit: extended-core
 visuals: cmap:Truth tables ; Tautology ; Contradiction ; Deduction ; Induction ; Abduction ; Syllogism ; Modus ponens | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Truth tables, Tautology, Contradiction, Deduction, Induction, Abduction, Syllogism and Modus ponens.
 
 It checks logical equivalence. It carries no information.
 

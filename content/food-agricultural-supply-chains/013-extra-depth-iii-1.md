@@ -1,11 +1,13 @@
 ---
 id: extra-depth-iii-1
-title: Farmgate price, Middlemen and 2 more
+title: Farmgate price, Middlemen and Vertical coordination
 unit: extra-depth-iii
 visuals: cmap:Farmgate price ; Middlemen ; Vertical coordination ; Post-harvest loss | links
 ---
 
 ## Why it matters
+
+In this lesson: Farmgate price, Middlemen, Vertical coordination and Post-harvest loss.
 
 From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
 

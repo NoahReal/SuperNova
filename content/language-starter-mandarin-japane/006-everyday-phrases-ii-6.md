@@ -1,10 +1,14 @@
 ---
 id: everyday-phrases-ii-6
-title: Arabic please, Arabic yes no and 6 more
+title: Arabic please, Arabic yes no and Arabic direction
 unit: everyday-phrases-ii
 visuals: cmap:Arabic please ; Arabic yes no ; Arabic direction ; Arabic alphabet ; Arabic vowels ; Arabic gender ; Arabic water ; Arabic I and you | links
 builds_on: everyday-phrases-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Arabic please, Arabic yes no, Arabic direction, Arabic alphabet, Arabic vowels, Arabic gender, Arabic water and Arabic I and you.
 
 ## The basic idea
 

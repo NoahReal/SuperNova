@@ -1,10 +1,14 @@
 ---
 id: countries-7
-title: Kazakhstan, Kenya and 12 more
+title: Kazakhstan, Kenya and Kiribati
 unit: countries
 visuals: cmap:Kazakhstan ; Kenya ; Kiribati ; Kosovo ; Kuwait ; Kyrgyzstan ; Laos ; Latvia | map:Liechtenstein ; South Africa ; Kyrgyzstan ; Kazakhstan ; Lithuania ; Kiribati ; Liberia ; Lesotho ; Lebanon ; Serbia ; Latvia ; Kuwait | links
 builds_on: countries-6
 ---
+
+## Why it matters
+
+In this lesson: Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein and Lithuania.
 
 ## The basic idea
 
@@ -41,52 +45,52 @@ Lithuania: First Soviet republic to declare independence (1990).
 ## Questions
 
 Type: short
-Q: Which countrie fits this description: World's largest landlocked country, home of the Baikonur Cosmodrome.
+Q: Which country fits this description: World's largest landlocked country, home of the Baikonur Cosmodrome.
 A: Kazakhstan
 Choices: Uganda ; United States
 
 Type: short
-Q: Which countrie fits this description: Known for safaris, the Great Rift Valley and elite distance runners.
+Q: Which country fits this description: Known for safaris, the Great Rift Valley and elite distance runners.
 A: Kenya
 Choices: Tajikistan ; Timor-Leste
 
 Type: short
-Q: Which countrie fits this description: Spans all four hemispheres, first country to see each new year.
+Q: Which country fits this description: Spans all four hemispheres, first country to see each new year.
 A: Kiribati
 Choices: Dominica ; Bolivia
 
 Type: short
-Q: Which countrie fits this description: Small oil-rich state invaded by Iraq in 1990, triggering the Gulf War.
+Q: Which country fits this description: Small oil-rich state invaded by Iraq in 1990, triggering the Gulf War.
 A: Kuwait
 Choices: Burkina Faso ; Kyrgyzstan
 
 Type: short
-Q: Which countrie fits this description: Mountainous country, over 90% covered by the Tian Shan range.
+Q: Which country fits this description: Mountainous country, over 90% covered by the Tian Shan range.
 A: Kyrgyzstan
 Choices: Germany ; Libya
 
 Type: short
-Q: Which countrie fits this description: Half covered by forest, with a long Baltic coastline.
+Q: Which country fits this description: Half covered by forest, with a long Baltic coastline.
 A: Latvia
 Choices: Sweden ; Australia
 
 Type: short
-Q: Which countrie fits this description: Small Mediterranean country famous for its cedars and diverse religions.
+Q: Which country fits this description: Small Mediterranean country famous for its cedars and diverse religions.
 A: Lebanon
 Choices: Tonga ; Indonesia
 
 Type: short
-Q: Which countrie fits this description: Entirely surrounded by South Africa, the lowest point is over 1,400 m above sea level.
+Q: Which country fits this description: Entirely surrounded by South Africa, the lowest point is over 1,400 m above sea level.
 A: Lesotho
 Choices: Trinidad and Tobago ; Taiwan
 
 Type: short
-Q: Which countrie fits this description: Red, black and green stripes with a white crescent and star
+Q: Which country fits this description: Red, black and green stripes with a white crescent and star
 A: Libya
 Choices: Malawi ; Haiti
 
 Type: short
-Q: Which countrie fits this description: Double-landlocked Alpine principality.
+Q: Which country fits this description: Double-landlocked Alpine principality.
 A: Liechtenstein
 Choices: Lebanon ; Albania
 

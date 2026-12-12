@@ -1,10 +1,14 @@
 ---
 id: language-models-modern-a-2
-title: Temperature, Hallucination and 4 more
+title: Temperature, Hallucination and Retrieval-augmented generation…
 unit: language-models-modern-a
 visuals: cmap:Temperature ; Hallucination ; Retrieval-augmented generation (RAG) ; Scaling laws ; In-context learning ; Multimodal model | links
 builds_on: language-models-modern-a-1
 ---
+
+## Why it matters
+
+In this lesson: Temperature, Hallucination, Retrieval-augmented generation (RAG), Scaling laws, In-context learning and Multimodal model.
 
 ## The basic idea
 

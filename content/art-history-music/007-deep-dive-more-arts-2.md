@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-arts-2
-title: Blues, Rock and roll and 5 more
+title: Blues, Rock and roll and Hip hop
 unit: deep-dive-more-arts
 visuals: cmap:Blues ; Rock and roll ; Hip hop ; Harmony vs melody ; Music theory scale ; Michelangelo ; Mona Lisa | links
 builds_on: deep-dive-more-arts-1
 ---
+
+## Why it matters
+
+In this lesson: Blues, Rock and roll, Hip hop, Harmony vs melody, Music theory scale, Michelangelo and Mona Lisa.
 
 ## The basic idea
 

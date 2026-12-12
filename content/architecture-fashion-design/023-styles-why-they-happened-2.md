@@ -1,10 +1,14 @@
 ---
 id: styles-why-they-happened-2
-title: Baroque (deep dive), Skyscraper steel frame and 4 more
+title: Baroque (deep dive), Skyscraper steel frame and Frank Lloyd Wright (deep dive)
 unit: styles-why-they-happened
 visuals: cmap:Baroque (deep dive) ; Skyscraper steel frame ; Frank Lloyd Wright (deep dive) ; Sustainable building ; Fast fashion ; Haute couture | links
 builds_on: styles-why-they-happened-1
 ---
+
+## Why it matters
+
+In this lesson: Baroque (deep dive), Skyscraper steel frame, Frank Lloyd Wright (deep dive), Sustainable building, Fast fashion and Haute couture.
 
 ## The basic idea
 

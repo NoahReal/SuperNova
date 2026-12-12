@@ -1,10 +1,14 @@
 ---
 id: cities-3
-title: Stockholm, Oslo and 6 more
+title: Stockholm, Oslo and Helsinki
 unit: cities
 visuals: cmap:Stockholm ; Oslo ; Helsinki ; Reykjavík ; Barcelona ; Milan ; Venice ; Florence | map:Italy | links
 builds_on: cities-2
 ---
+
+## Why it matters
+
+In this lesson: Stockholm, Oslo, Helsinki, Reykjavík, Barcelona, Milan, Venice and Florence.
 
 ## The basic idea
 
@@ -29,42 +33,42 @@ Florence: Birthplace of the Renaissance.
 ## Questions
 
 Type: short
-Q: Which citie fits this description: Swedish capital built on 14 islands.
+Q: Which city fits this description: Swedish capital built on 14 islands.
 A: Stockholm
 Choices: Vienna ; Kyiv
 
 Type: short
-Q: Which citie fits this description: Norwegian capital at the head of a fjord.
+Q: Which city fits this description: Norwegian capital at the head of a fjord.
 A: Oslo
 Choices: London ; Belgrade
 
 Type: short
-Q: Which citie fits this description: Finnish capital on the Baltic Sea.
+Q: Which city fits this description: Finnish capital on the Baltic Sea.
 A: Helsinki
 Choices: Moscow ; Rome
 
 Type: short
-Q: Which citie fits this description: World's northernmost capital of a sovereign state.
+Q: Which city fits this description: World's northernmost capital of a sovereign state.
 A: Reykjavík
 Choices: London ; Paris
 
 Type: short
-Q: Which citie fits this description: Catalan capital with Gaudí's Sagrada Família.
+Q: Which city fits this description: Catalan capital with Gaudí's Sagrada Família.
 A: Barcelona
 Choices: Nice ; Amsterdam
 
 Type: short
-Q: Which citie fits this description: Italy's fashion and finance capital.
+Q: Which city fits this description: Italy's fashion and finance capital.
 A: Milan
 Choices: Paris ; Athens
 
 Type: short
-Q: Which citie fits this description: City of canals built on 118 islands in a lagoon.
+Q: Which city fits this description: City of canals built on 118 islands in a lagoon.
 A: Venice
 Choices: Paris ; Stockholm
 
 Type: short
-Q: Which citie fits this description: Birthplace of the Renaissance.
+Q: Which city fits this description: Birthplace of the Renaissance.
 A: Florence
 Choices: Rome ; Kyiv
 

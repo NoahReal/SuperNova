@@ -1,11 +1,13 @@
 ---
 id: craft-business-history-1
-title: Three-act structure, Montage and 4 more
+title: Three-act structure, Montage and Cinematography basics
 unit: craft-business-history
 visuals: cmap:Three-act structure ; Montage ; Cinematography basics ; Golden age of Hollywood ; Silent to sound ; Blockbuster era | links
 ---
 
 ## Why it matters
+
+In this lesson: Three-act structure, Montage, Cinematography basics, Golden age of Hollywood, Silent to sound and Blockbuster era.
 
 The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
 

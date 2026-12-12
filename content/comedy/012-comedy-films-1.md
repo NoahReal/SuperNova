@@ -1,11 +1,13 @@
 ---
 id: comedy-films-1
-title: The Gold Rush, Some Like It Hot and 4 more
+title: The Gold Rush, Some Like It Hot and Dr. Strangelove
 unit: comedy-films
 visuals: cmap:The Gold Rush ; Some Like It Hot ; Dr. Strangelove ; Monty Python and the Holy Grail ; Annie Hall ; Airplane! | links
 ---
 
 ## Why it matters
+
+In this lesson: The Gold Rush, Some Like It Hot, Dr. Strangelove, Monty Python and the Holy Grail, Annie Hall and Airplane!.
 
 The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
 

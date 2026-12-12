@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Algorithm, Variables and types and 3 more
+title: Algorithm, Variables and types and Binary
 unit: tier-1-foundations
 visuals: cmap:Algorithm ; Variables and types ; Binary ; Loops and conditionals ; Function | links
 ---
 
 ## Why it matters
+
+In this lesson: Algorithm, Variables and types, Binary, Loops and conditionals and Function.
 
 Everything is analysed as an algorithm. Type errors are common bugs.
 

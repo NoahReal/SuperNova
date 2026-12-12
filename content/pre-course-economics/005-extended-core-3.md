@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Price system, Surplus and 6 more
+title: Price system, Surplus and Shortage
 unit: extended-core
 visuals: cmap:Price system ; Surplus ; Shortage ; Elasticity ; Revenue ; Production costs ; Competition ; Barriers to entry | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Price system, Surplus, Shortage, Elasticity, Revenue, Production costs, Competition and Barriers to entry.
 
 They carry information. Markets adjust.
 

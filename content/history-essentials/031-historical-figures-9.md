@@ -1,10 +1,14 @@
 ---
 id: historical-figures-9
-title: Benito Mussolini, Mao Zedong and 6 more
+title: Benito Mussolini, Mao Zedong and William Lyon Mackenzie King
 unit: historical-figures
 visuals: cmap:Benito Mussolini ; Mao Zedong ; William Lyon Mackenzie King ; Lester B. Pearson ; Pierre Elliott Trudeau ; Martin Luther King Jr. ; Nelson Mandela ; John F. Kennedy | map:Canada | links
 builds_on: historical-figures-8
 ---
+
+## Why it matters
+
+In this lesson: Benito Mussolini, Mao Zedong, William Lyon Mackenzie King, Lester B. Pearson, Pierre Elliott Trudeau, Martin Luther King Jr., Nelson Mandela and John F. Kennedy.
 
 ## The basic idea
 

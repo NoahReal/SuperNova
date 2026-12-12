@@ -1,11 +1,13 @@
 ---
 id: southeast-asia-1
-title: Khmer Empire, Srivijaya and 3 more
+title: Khmer Empire, Srivijaya and Majapahit
 unit: southeast-asia
 visuals: cmap:Khmer Empire ; Srivijaya ; Majapahit ; Malacca Sultanate ; Spice Trade | map:India ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Khmer Empire, Srivijaya, Majapahit, Malacca Sultanate and Spice Trade.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

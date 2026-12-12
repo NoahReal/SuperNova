@@ -1,10 +1,14 @@
 ---
 id: inventions-discoveries-3
-title: Transistor (deep dive), DNA structure (deep dive) and 3 more
+title: Transistor (deep dive), DNA structure (deep dive) and Turing and computing
 unit: inventions-discoveries
 visuals: cmap:Transistor (deep dive) ; DNA structure (deep dive) ; Turing and computing ; World Wide Web (deep dive) ; GPS (deep dive) | links
 builds_on: inventions-discoveries-2
 ---
+
+## Why it matters
+
+In this lesson: Transistor (deep dive), DNA structure (deep dive), Turing and computing, World Wide Web (deep dive) and GPS (deep dive).
 
 ## The basic idea
 

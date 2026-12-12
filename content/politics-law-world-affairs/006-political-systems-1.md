@@ -1,11 +1,13 @@
 ---
 id: political-systems-1
-title: Parliamentary democracy, Presidential democracy and 6 more
+title: Parliamentary democracy, Presidential democracy and Semi-presidential
 unit: political-systems
 visuals: cmap:Parliamentary democracy ; Presidential democracy ; Semi-presidential ; Constitutional monarchy ; Absolute monarchy ; Federal system ; Unitary system ; One-party state | map:Vatican City ; Saudi Arabia ; North Korea ; Eswatini ; Vietnam ; Brunei ; China ; Cuba | links
 ---
 
 ## Why it matters
+
+In this lesson: Parliamentary democracy, Presidential democracy, Semi-presidential, Constitutional monarchy, Absolute monarchy, Federal system, Unitary system and One-party state.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

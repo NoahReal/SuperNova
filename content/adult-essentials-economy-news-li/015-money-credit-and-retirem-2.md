@@ -1,10 +1,14 @@
 ---
 id: money-credit-and-retirem-2
-title: Inflation and savings, CPP and OAS and 5 more
+title: Inflation and savings, CPP and OAS and Insurance basics
 unit: money-credit-and-retirem
 visuals: cmap:Inflation and savings ; CPP and OAS ; Insurance basics ; Deductible ; Wills and estate ; Risk and return ; Scams | map:Canada | links
 builds_on: money-credit-and-retirem-1
 ---
+
+## Why it matters
+
+In this lesson: Inflation and savings, CPP and OAS, Insurance basics, Deductible, Wills and estate, Risk and return and Scams.
 
 ## The basic idea
 

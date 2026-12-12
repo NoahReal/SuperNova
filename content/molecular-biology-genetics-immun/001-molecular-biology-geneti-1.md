@@ -1,11 +1,13 @@
 ---
 id: molecular-biology-geneti-1
-title: Central dogma, DNA replication and 5 more
+title: Central dogma, DNA replication and Transcription
 unit: molecular-biology-geneti
 visuals: cmap:Central dogma ; DNA replication ; Transcription ; Codon ; Translation ; Mutation types ; Mendelian inheritance | links
 ---
 
 ## Why it matters
+
+In this lesson: Central dogma, DNA replication, Transcription, Codon, Translation, Mutation types and Mendelian inheritance.
 
 From DNA to proteins to heredity to how your body recognizes and fights invaders.
 

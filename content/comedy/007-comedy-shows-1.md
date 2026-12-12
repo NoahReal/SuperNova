@@ -1,11 +1,13 @@
 ---
 id: comedy-shows-1
-title: I Love Lucy, The Honeymooners and 5 more
+title: I Love Lucy, The Honeymooners and Monty Python's Flying Circus
 unit: comedy-shows
 visuals: cmap:I Love Lucy ; The Honeymooners ; Monty Python's Flying Circus ; All in the Family ; M*A*S*H ; Saturday Night Live ; SCTV | links
 ---
 
 ## Why it matters
+
+In this lesson: I Love Lucy, The Honeymooners, Monty Python's Flying Circus, All in the Family, M*A*S*H, Saturday Night Live and SCTV.
 
 The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
 

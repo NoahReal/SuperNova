@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Added sugar, Saturated fat and 6 more
+title: Added sugar, Saturated fat and Trans fat
 unit: extra-depth-ii
 visuals: cmap:Added sugar ; Saturated fat ; Trans fat ; Omega-3 ; Vitamin D ; Iron ; Sodium ; Hydration | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Added sugar, Saturated fat, Trans fat, Omega-3, Vitamin D, Iron, Sodium and Hydration.
 
 ## The basic idea
 

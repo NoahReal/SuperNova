@@ -1,10 +1,14 @@
 ---
 id: europe-5
-title: Verona, Madrid and 6 more
+title: Verona, Madrid and Barcelona
 unit: europe
 visuals: cmap:Verona ; Madrid ; Barcelona ; Seville ; Valencia ; Granada ; Bilbao ; Málaga | map:Spain ; Italy | links
 builds_on: europe-4
 ---
+
+## Why it matters
+
+In this lesson: Verona, Madrid, Barcelona, Seville, Valencia, Granada, Bilbao and Málaga.
 
 ## The basic idea
 

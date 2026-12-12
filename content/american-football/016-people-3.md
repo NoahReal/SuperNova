@@ -1,10 +1,14 @@
 ---
 id: people-3
-title: Derrick Henry, Kenneth Walker III and 6 more
+title: Derrick Henry, Kenneth Walker III and Bijan Robinson
 unit: people
 visuals: cmap:Derrick Henry ; Kenneth Walker III ; Bijan Robinson ; Jahmyr Gibbs ; Justin Jefferson ; Ja'Marr Chase ; Tyreek Hill ; CeeDee Lamb | links
 builds_on: people-2
 ---
+
+## Why it matters
+
+In this lesson: Derrick Henry, Kenneth Walker III, Bijan Robinson, Jahmyr Gibbs, Justin Jefferson, Ja'Marr Chase, Tyreek Hill and CeeDee Lamb.
 
 ## The basic idea
 

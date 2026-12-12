@@ -1,10 +1,14 @@
 ---
 id: cosmos-2
-title: Exoplanets, Big Bang and 6 more
+title: Exoplanets, Big Bang and Cosmic microwave background
 unit: cosmos
 visuals: cmap:Exoplanets ; Big Bang ; Cosmic microwave background ; Dark matter and dark energy ; Constellations ; North Star (Polaris) ; Aurora borealis ; Eclipses | map:Canada | links
 builds_on: cosmos-1
 ---
+
+## Why it matters
+
+In this lesson: Exoplanets, Big Bang, Cosmic microwave background, Dark matter and dark energy, Constellations, North Star (Polaris), Aurora borealis and Eclipses.
 
 ## The basic idea
 

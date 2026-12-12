@@ -1,10 +1,14 @@
 ---
 id: polymers-industry-2
-title: Contact process, Chlor-alkali and 3 more
+title: Contact process, Chlor-alkali and Le Chatelier in industry
 unit: polymers-industry
 visuals: cmap:Contact process ; Chlor-alkali ; Le Chatelier in industry ; Green chemistry ; Catalyst role | links
 builds_on: polymers-industry-1
 ---
+
+## Why it matters
+
+In this lesson: Contact process, Chlor-alkali, Le Chatelier in industry, Green chemistry and Catalyst role.
 
 ## The basic idea
 

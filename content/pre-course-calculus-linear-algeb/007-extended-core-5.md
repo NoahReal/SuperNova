@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Critical point, First derivative test and 6 more
+title: Critical point, First derivative test and Concavity
 unit: extended-core
 visuals: cmap:Critical point ; First derivative test ; Concavity ; Inflection point ; Mean value theorem ; L'Hopital ; Linearization ; Antiderivative | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Critical point, First derivative test, Concavity, Inflection point, Mean value theorem, L'Hopital, Linearization and Antiderivative.
 
 Maxima and minima occur there. It classifies critical points.
 

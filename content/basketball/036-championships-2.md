@@ -1,10 +1,14 @@
 ---
 id: championships-2
-title: NBA Finals 1963, NBA Finals 1964 and 14 more
+title: NBA Finals 1963, NBA Finals 1964 and NBA Finals 1965
 unit: championships
 visuals: cmap:NBA Finals 1963 ; NBA Finals 1964 ; NBA Finals 1965 ; NBA Finals 1966 ; NBA Finals 1967 ; NBA Finals 1968 ; NBA Finals 1969 ; NBA Finals 1970 | links
 builds_on: championships-1
 ---
+
+## Why it matters
+
+In this lesson: NBA Finals 1963, NBA Finals 1964, NBA Finals 1965, NBA Finals 1966, NBA Finals 1967, NBA Finals 1968, NBA Finals 1969, NBA Finals 1970, NBA Finals 1971, NBA Finals 1972, NBA Finals 1973, NBA Finals 1974, NBA Finals 1975, NBA Finals 1976, NBA Finals 1977 and NBA Finals 1978.
 
 ## The basic idea
 

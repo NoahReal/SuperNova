@@ -1,10 +1,14 @@
 ---
 id: canons-archetypes-3
-title: Arthurian legend, The Bible as literature and 3 more
+title: Arthurian legend, The Bible as literature and Russian novels
 unit: canons-archetypes
 visuals: cmap:Arthurian legend ; The Bible as literature ; Russian novels ; Beowulf (deep dive) ; Harlem Renaissance | links
 builds_on: canons-archetypes-2
 ---
+
+## Why it matters
+
+In this lesson: Arthurian legend, The Bible as literature, Russian novels, Beowulf (deep dive) and Harlem Renaissance.
 
 ## The basic idea
 

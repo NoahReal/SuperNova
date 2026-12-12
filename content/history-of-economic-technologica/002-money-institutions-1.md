@@ -1,11 +1,13 @@
 ---
 id: money-institutions-1
-title: Joint-stock companies, Gold standard and 3 more
+title: Joint-stock companies, Gold standard and Bretton Woods
 unit: money-institutions
 visuals: cmap:Joint-stock companies ; Gold standard ; Bretton Woods ; Printing money and inflation ; Technological unemployment | links
 ---
 
 ## Why it matters
+
+In this lesson: Joint-stock companies, Gold standard, Bretton Woods, Printing money and inflation and Technological unemployment.
 
 How a few inventions and institutions rewired the economy, and what each cost.
 

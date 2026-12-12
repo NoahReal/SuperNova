@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-9
-title: Bulawayo, Maputo and 2 more
+title: Bulawayo, Maputo and Antananarivo
 unit: sub-saharan-africa
 visuals: cmap:Bulawayo ; Maputo ; Antananarivo ; Port Louis | map:Mozambique ; Madagascar ; Mauritius ; Zimbabwe | links
 builds_on: sub-saharan-africa-8
 ---
+
+## Why it matters
+
+In this lesson: Bulawayo, Maputo, Antananarivo and Port Louis.
 
 ## The basic idea
 

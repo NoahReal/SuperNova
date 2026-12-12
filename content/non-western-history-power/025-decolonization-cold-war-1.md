@@ -1,11 +1,13 @@
 ---
 id: decolonization-cold-war-1
-title: Bandung Conference, Indian independence and 3 more
+title: Bandung Conference, Indian independence and Indonesian independence
 unit: decolonization-cold-war
 visuals: cmap:Bandung Conference ; Indian independence ; Indonesian independence ; Vietnam from Dien Bien Phu ; Mau Mau | map:Indonesia ; Vietnam ; France ; India | links
 ---
 
 ## Why it matters
+
+In this lesson: Bandung Conference, Indian independence, Indonesian independence, Vietnam from Dien Bien Phu and Mau Mau.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

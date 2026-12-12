@@ -1,10 +1,14 @@
 ---
 id: deep-dive-cities-buildin-3
-title: Building codes, Passive house and 4 more
+title: Building codes, Passive house and Urban sprawl costs
 unit: deep-dive-cities-buildin
 visuals: cmap:Building codes ; Passive house ; Urban sprawl costs ; Tax increment financing ; Green roofs ; Stormwater | links
 builds_on: deep-dive-cities-buildin-2
 ---
+
+## Why it matters
+
+In this lesson: Building codes, Passive house, Urban sprawl costs, Tax increment financing, Green roofs and Stormwater.
 
 ## The basic idea
 

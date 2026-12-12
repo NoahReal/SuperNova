@@ -1,10 +1,14 @@
 ---
 id: language-communication-m-3
-title: Cultural humility, Idioms vs. literal meaning and 5 more
+title: Cultural humility, Idioms vs. literal meaning and Grammar basics (subject, verb,…
 unit: language-communication-m
 visuals: cmap:Cultural humility ; Idioms vs. literal meaning ; Grammar basics (subject, verb, object) ; Active vs. passive voice ; Citation & plagiarism ; Privacy & digital footprint ; Strong passwords & MFA | links
 builds_on: language-communication-m-2
 ---
+
+## Why it matters
+
+In this lesson: Cultural humility, Idioms vs. literal meaning, Grammar basics (subject, verb, object), Active vs. passive voice, Citation & plagiarism, Privacy & digital footprint and Strong passwords & MFA.
 
 ## The basic idea
 

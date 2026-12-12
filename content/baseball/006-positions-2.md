@@ -1,10 +1,14 @@
 ---
 id: positions-2
-title: Left field (LF / 7), Centre field (CF / 8) and 4 more
+title: Left field (LF / 7), Centre field (CF / 8) and Right field (RF / 9)
 unit: positions
 visuals: cmap:Left field (LF / 7) ; Centre field (CF / 8) ; Right field (RF / 9) ; Designated hitter (DH) ; Closer ; Utility player | links
 builds_on: positions-1
 ---
+
+## Why it matters
+
+In this lesson: Left field (LF / 7), Centre field (CF / 8), Right field (RF / 9), Designated hitter (DH), Closer and Utility player.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: debate-formats-and-terms-6
-title: Signposting, Prep time and 6 more
+title: Signposting, Prep time and Ballot
 unit: debate-formats-and-terms
 visuals: cmap:Signposting ; Prep time ; Ballot ; Reason for decision (RFD) ; Judge paradigm ; Break ; Lincoln-Douglas debate ; Public Forum debate | links
 builds_on: debate-formats-and-terms-5
 ---
+
+## Why it matters
+
+In this lesson: Signposting, Prep time, Ballot, Reason for decision (RFD), Judge paradigm, Break, Lincoln-Douglas debate and Public Forum debate.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: east-asia-1
-title: Tokyo, Kyoto and 2 more
+title: Tokyo, Kyoto and Osaka
 unit: east-asia
 visuals: cmap:Tokyo ; Kyoto ; Osaka ; Hiroshima | map:Japan | links
 ---
 
 ## Why it matters
+
+In this lesson: Tokyo, Kyoto, Osaka and Hiroshima.
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

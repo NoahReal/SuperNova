@@ -1,10 +1,14 @@
 ---
 id: people-6
-title: Cal Quantrill, Lou Gehrig and 6 more
+title: Cal Quantrill, Lou Gehrig and Babe Ruth
 unit: people
 visuals: cmap:Cal Quantrill ; Lou Gehrig ; Babe Ruth ; Jackie Robinson ; Hank Aaron ; Willie Mays ; Ted Williams ; Joe DiMaggio | links
 builds_on: people-5
 ---
+
+## Why it matters
+
+In this lesson: Cal Quantrill, Lou Gehrig, Babe Ruth, Jackie Robinson, Hank Aaron, Willie Mays, Ted Williams and Joe DiMaggio.
 
 ## The basic idea
 

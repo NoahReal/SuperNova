@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Accounting equation, Debit and credit and 3 more
+title: Accounting equation, Debit and credit and Revenue vs cash
 unit: tier-1-foundations
 visuals: cmap:Accounting equation ; Debit and credit ; Revenue vs cash ; Expense vs asset ; Three statements | links
 ---
 
 ## Why it matters
+
+In this lesson: Accounting equation, Debit and credit, Revenue vs cash, Expense vs asset and Three statements.
 
 Every statement and journal entry later is built on this identity. Every journal entry needs equal debits and credits, so mixing them up breaks the trial balance.
 

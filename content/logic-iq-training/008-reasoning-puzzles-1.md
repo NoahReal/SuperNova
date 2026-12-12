@@ -1,11 +1,13 @@
 ---
 id: reasoning-puzzles-1
-title: Bat and ball, Machines and 6 more
+title: Bat and ball, Machines and Lily pads
 unit: reasoning-puzzles
 visuals: cmap:Bat and ball ; Machines ; Lily pads ; Race position ; Handshakes ; Day puzzle ; Monty Hall ; Clock angle | links
 ---
 
 ## Why it matters
+
+In this lesson: Bat and ball, Machines, Lily pads, Race position, Handshakes, Day puzzle, Monty Hall and Clock angle.
 
 Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-7
-title: Vector, Dot product and 6 more
+title: Vector, Dot product and Matrix
 unit: extended-core
 visuals: cmap:Vector ; Dot product ; Matrix ; Matrix multiplication ; System of equations ; Gaussian elimination ; Determinant ; Inverse matrix | links
 builds_on: extended-core-6
 ---
 
 ## Why it matters
+
+In this lesson: Vector, Dot product, Matrix, Matrix multiplication, System of equations, Gaussian elimination, Determinant and Inverse matrix.
 
 It is the basic object of linear algebra. Zero means perpendicular.
 

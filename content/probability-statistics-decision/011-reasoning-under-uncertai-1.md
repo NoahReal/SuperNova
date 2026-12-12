@@ -1,11 +1,13 @@
 ---
 id: reasoning-under-uncertai-1
-title: Randomized trials, Birthday problem and 2 more
+title: Randomized trials, Birthday problem and Monty Hall
 unit: reasoning-under-uncertai
 visuals: cmap:Randomized trials ; Birthday problem ; Monty Hall ; Expected value decisions | links
 ---
 
 ## Why it matters
+
+In this lesson: Randomized trials, Birthday problem, Monty Hall and Expected value decisions.
 
 Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
 

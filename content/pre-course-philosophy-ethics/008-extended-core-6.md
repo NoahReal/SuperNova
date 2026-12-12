@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Socratic method, Plato and 6 more
+title: Socratic method, Plato and Aristotle
 unit: extended-core
 visuals: cmap:Socratic method ; Plato ; Aristotle ; Descartes ; Hume ; Problem of induction ; Kant ; Falsifiability | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Socratic method, Plato, Aristotle, Descartes, Hume, Problem of induction, Kant and Falsifiability.
 
 It sharpens thinking. They explain knowledge.
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Agricultural revolution, Bronze Age and 5 more
+title: Agricultural revolution, Bronze Age and Silk Road
 unit: extra-depth
 visuals: cmap:Agricultural revolution ; Bronze Age ; Silk Road ; Guilds ; Mercantilism ; Joint-stock ; Steam engine | map:India ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Agricultural revolution, Bronze Age, Silk Road, Guilds, Mercantilism, Joint-stock and Steam engine.
 
 How a few inventions and institutions rewired the economy, and what each cost.
 

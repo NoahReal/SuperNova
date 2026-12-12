@@ -1,10 +1,14 @@
 ---
 id: interest-rates-and-centr-3
-title: Federal Reserve, Dual mandate and 3 more
+title: Federal Reserve, Dual mandate and Lender of last resort
 unit: interest-rates-and-centr
 visuals: cmap:Federal Reserve ; Dual mandate ; Lender of last resort ; Deposit insurance ; Money supply | map:Canada | links
 builds_on: interest-rates-and-centr-2
 ---
+
+## Why it matters
+
+In this lesson: Federal Reserve, Dual mandate, Lender of last resort, Deposit insurance and Money supply.
 
 ## The basic idea
 

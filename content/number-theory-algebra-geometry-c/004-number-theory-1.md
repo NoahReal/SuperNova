@@ -1,11 +1,13 @@
 ---
 id: number-theory-1
-title: Prime numbers, Fundamental theorem and 6 more
+title: Prime numbers, Fundamental theorem and GCD
 unit: number-theory
 visuals: cmap:Prime numbers ; Fundamental theorem ; GCD ; Modular arithmetic ; Fermat's little theorem ; RSA ; Infinite primes ; Perfect numbers | links
 ---
 
 ## Why it matters
+
+In this lesson: Prime numbers, Fundamental theorem, GCD, Modular arithmetic, Fermat's little theorem, RSA, Infinite primes and Perfect numbers.
 
 The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
 

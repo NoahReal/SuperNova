@@ -6,6 +6,10 @@ visuals: cmap:Thimphu ; Malé ; Kabul | map:Afghanistan ; Maldives ; Bhutan | li
 builds_on: south-asia-6
 ---
 
+## Why it matters
+
+In this lesson: Thimphu, Malé and Kabul.
+
 ## The basic idea
 
 Where is Thimphu, and what is it best known for? Bhutan. A capital with no traffic lights in the Himalayan kingdom.

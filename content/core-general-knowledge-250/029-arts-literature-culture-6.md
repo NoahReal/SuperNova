@@ -1,10 +1,14 @@
 ---
 id: arts-literature-culture-6
-title: Gratitude & perspective, Curiosity over judgment and 3 more
+title: Gratitude & perspective, Curiosity over judgment and Consistency beats intensity
 unit: arts-literature-culture
 visuals: cmap:Gratitude & perspective ; Curiosity over judgment ; Consistency beats intensity ; Respecting institutional memory ; Keeping a personal "mental index" | links
 builds_on: arts-literature-culture-5
 ---
+
+## Why it matters
+
+In this lesson: Gratitude & perspective, Curiosity over judgment, Consistency beats intensity, Respecting institutional memory and Keeping a personal "mental index".
 
 ## The basic idea
 

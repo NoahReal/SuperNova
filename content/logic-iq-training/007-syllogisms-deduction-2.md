@@ -1,10 +1,14 @@
 ---
 id: syllogisms-deduction-2
-title: Some overlap, Contrapositive and 6 more
+title: Some overlap, Contrapositive and Ordering deduction
 unit: syllogisms-deduction
 visuals: cmap:Some overlap ; Contrapositive ; Ordering deduction ; Hidden contradiction ; Knights and knaves ; Three boxes ; Truth teller ; Valid argument forms | links
 builds_on: syllogisms-deduction-1
 ---
+
+## Why it matters
+
+In this lesson: Some overlap, Contrapositive, Ordering deduction, Hidden contradiction, Knights and knaves, Three boxes, Truth teller and Valid argument forms.
 
 ## The basic idea
 

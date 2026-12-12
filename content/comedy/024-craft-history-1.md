@@ -1,11 +1,13 @@
 ---
 id: craft-history-1
-title: Rule of three (deep dive), Misdirection (deep dive) and 4 more
+title: Rule of three (deep dive), Misdirection (deep dive) and Tension and release
 unit: craft-history
 visuals: cmap:Rule of three (deep dive) ; Misdirection (deep dive) ; Tension and release ; Improv yes-and ; Stand-up structure ; Satire (deep dive) | links
 ---
 
 ## Why it matters
+
+In this lesson: Rule of three (deep dive), Misdirection (deep dive), Tension and release, Improv yes-and, Stand-up structure and Satire (deep dive).
 
 The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
 

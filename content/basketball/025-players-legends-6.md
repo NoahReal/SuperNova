@@ -1,10 +1,14 @@
 ---
 id: players-legends-6
-title: Andrew Wiggins, RJ Barrett and 10 more
+title: Andrew Wiggins, RJ Barrett and Dillon Brooks
 unit: players-legends
 visuals: cmap:Andrew Wiggins ; RJ Barrett ; Dillon Brooks ; Lu Dort ; Bennedict Mathurin ; Kelly Olynyk ; Zach Edey ; Dennis Schröder | map:Canada | links
 builds_on: players-legends-5
 ---
+
+## Why it matters
+
+In this lesson: Andrew Wiggins, RJ Barrett, Dillon Brooks, Lu Dort, Bennedict Mathurin, Kelly Olynyk, Zach Edey, Dennis Schröder, Josh Giddey, Breanna Stewart, A'ja Wilson and Caitlin Clark.
 
 ## The basic idea
 

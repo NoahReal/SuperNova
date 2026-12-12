@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: IMINT, Counterintelligence and 5 more
+title: IMINT, Counterintelligence and Five Eyes
 unit: extra-depth-ii
 visuals: cmap:IMINT ; Counterintelligence ; Five Eyes ; CSIS ; Analytic bias ; Estimative language ; Oversight | map:New Zealand ; Australia ; Canada | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: IMINT, Counterintelligence, Five Eyes, CSIS, Analytic bias, Estimative language and Oversight.
 
 ## The basic idea
 

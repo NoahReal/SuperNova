@@ -6,6 +6,10 @@ visuals: cmap:Yerevan ; Novosibirsk ; Vladivostok | map:Armenia ; Russia | links
 builds_on: oceania-central-asia-the-7
 ---
 
+## Why it matters
+
+In this lesson: Yerevan, Novosibirsk and Vladivostok.
+
 ## The basic idea
 
 Where is Yerevan, and what is it best known for? Armenia. A pink-tuff city beneath Mount Ararat.

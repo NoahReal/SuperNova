@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-body-1
-title: Cardiac cycle, Blood pressure and 5 more
+title: Cardiac cycle, Blood pressure and Pulmonary circulation
 unit: deep-dive-more-body
 visuals: cmap:Cardiac cycle ; Blood pressure ; Pulmonary circulation ; Gas exchange ; Neuron ; Synapse ; Reflex arc | links
 ---
 
 ## Why it matters
+
+In this lesson: Cardiac cycle, Blood pressure, Pulmonary circulation, Gas exchange, Neuron, Synapse and Reflex arc.
 
 Body systems, how they work and what goes wrong.
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-seas-treaties-1
-title: Innocent passage, Contiguous zone and 5 more
+title: Innocent passage, Contiguous zone and High seas freedoms
 unit: deep-dive-seas-treaties
 visuals: cmap:Innocent passage ; Contiguous zone ; High seas freedoms ; Archipelagic waters ; Maritime boundaries ; Law of the Sea Tribunal ; Flag state duty | map:Philippines ; Indonesia | links
 ---
 
 ## Why it matters
+
+In this lesson: Innocent passage, Contiguous zone, High seas freedoms, Archipelagic waters, Maritime boundaries, Law of the Sea Tribunal and Flag state duty.
 
 Who owns the sea, how borders and treaties work, and what happens when states disagree.
 

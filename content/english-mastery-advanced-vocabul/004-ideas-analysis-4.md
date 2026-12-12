@@ -1,10 +1,14 @@
 ---
 id: ideas-analysis-4
-title: Substantiate, Corroborate and 5 more
+title: Substantiate, Corroborate and Juxtapose
 unit: ideas-analysis
 visuals: cmap:Substantiate ; Corroborate ; Juxtapose ; Conflate ; Delineate ; Extrapolate ; Circumvent | links
 builds_on: ideas-analysis-3
 ---
+
+## Why it matters
+
+In this lesson: Substantiate, Corroborate, Juxtapose, Conflate, Delineate, Extrapolate and Circumvent.
 
 ## The basic idea
 

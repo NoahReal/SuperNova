@@ -1,11 +1,13 @@
 ---
 id: quantitative-reasoning-1
-title: Percent of, Ratio split and 6 more
+title: Percent of, Ratio split and Speed
 unit: quantitative-reasoning
 visuals: cmap:Percent of ; Ratio split ; Speed ; Percent up and down ; Work rate ; Average speed ; Compound interest ; Coin flips | links
 ---
 
 ## Why it matters
+
+In this lesson: Percent of, Ratio split, Speed, Percent up and down, Work rate, Average speed, Compound interest and Coin flips.
 
 Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
 

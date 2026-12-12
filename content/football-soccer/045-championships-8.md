@@ -1,10 +1,14 @@
 ---
 id: championships-8
-title: MLS Cup 2016, MLS Cup 2017 and 26 more
+title: MLS Cup 2016, MLS Cup 2017 and MLS Cup 2018
 unit: championships
 visuals: cmap:MLS Cup 2016 ; MLS Cup 2017 ; MLS Cup 2018 ; MLS Cup 2019 ; MLS Cup 2020 ; MLS Cup 2021 ; MLS Cup 2022 ; MLS Cup 2023 | links
 builds_on: championships-7
 ---
+
+## Why it matters
+
+In this lesson: MLS Cup 2016, MLS Cup 2017, MLS Cup 2018, MLS Cup 2019, MLS Cup 2020, MLS Cup 2021, MLS Cup 2022, MLS Cup 2023, MLS Cup 2024, MLS Cup 2025, Premier League (England) 1992-93, Premier League (England) 1993-94, Premier League (England) 1994-95, Premier League (England) 1995-96, Premier League (England) 1996-97, Premier League (England) 1997-98, Premier League (England) 1998-99, Premier League (England) 1999-00, Premier League (England) 2000-01, Premier League (England) 2001-02, Premier League (England) 2002-03, Premier League (England) 2003-04, Premier League (England) 2004-05, Premier League (England) 2005-06, Premier League (England) 2006-07, Premier League (England) 2007-08, Premier League (England) 2008-09 and Premier League (England) 2009-10.
 
 ## The basic idea
 

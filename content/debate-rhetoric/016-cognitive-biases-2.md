@@ -1,10 +1,14 @@
 ---
 id: cognitive-biases-2
-title: Horn effect, Groupthink and 6 more
+title: Horn effect, Groupthink and Fundamental attribution error
 unit: cognitive-biases
 visuals: cmap:Horn effect ; Groupthink ; Fundamental attribution error ; Self-serving bias ; Optimism bias ; Negativity bias ; Status quo bias ; Loss aversion | links
 builds_on: cognitive-biases-1
 ---
+
+## Why it matters
+
+In this lesson: Horn effect, Groupthink, Fundamental attribution error, Self-serving bias, Optimism bias, Negativity bias, Status quo bias and Loss aversion.
 
 ## The basic idea
 

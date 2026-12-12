@@ -1,10 +1,14 @@
 ---
 id: elections-5
-title: John Diefenbaker: elections won, John Diefenbaker: elections lost and 6 more
+title: John Diefenbaker: elections won, John Diefenbaker: elections lost and John Diefenbaker: election story
 unit: elections
 visuals: cmap:John Diefenbaker: elections won ; John Diefenbaker: elections lost ; John Diefenbaker: election story ; Lester B. Pearson: elections won ; Lester B. Pearson: election story ; Pierre Trudeau: elections won ; Pierre Trudeau: elections lost ; Pierre Trudeau: election story | links
 builds_on: elections-4
 ---
+
+## Why it matters
+
+In this lesson: John Diefenbaker: elections won, John Diefenbaker: elections lost, John Diefenbaker: election story, Lester B. Pearson: elections won, Lester B. Pearson: election story, Pierre Trudeau: elections won, Pierre Trudeau: elections lost and Pierre Trudeau: election story.
 
 ## The basic idea
 

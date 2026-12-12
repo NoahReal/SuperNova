@@ -1,10 +1,14 @@
 ---
 id: rules-4
-title: Officials, Equipment and 5 more
+title: Officials, Equipment and NHL season
 unit: rules
 visuals: cmap:Officials ; Equipment ; NHL season ; Body checking ; Plus-minus ; Shutout ; Save percentage / GAA | links
 builds_on: rules-3
 ---
+
+## Why it matters
+
+In this lesson: Officials, Equipment, NHL season, Body checking, Plus-minus, Shutout and Save percentage / GAA.
 
 ## The basic idea
 

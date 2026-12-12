@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Finance, Stocks and 5 more
+title: Finance, Stocks and Bonds
 unit: extended-core
 visuals: cmap:Finance ; Stocks ; Bonds ; Coupon ; Yield ; Mutual funds ; ETF | links
 ---
 
 ## Why it matters
+
+In this lesson: Finance, Stocks, Bonds, Coupon, Yield, Mutual funds and ETF.
 
 It underlies investing and corporate decisions. Holders share profits and risk.
 

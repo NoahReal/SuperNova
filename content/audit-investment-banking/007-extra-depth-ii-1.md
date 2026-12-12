@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Audit purpose, Unqualified opinion and 5 more
+title: Audit purpose, Unqualified opinion and Qualified opinion
 unit: extra-depth-ii
 visuals: cmap:Audit purpose ; Unqualified opinion ; Qualified opinion ; Adverse opinion ; Disclaimer ; Materiality ; Audit risk | links
 ---
 
 ## Why it matters
+
+In this lesson: Audit purpose, Unqualified opinion, Qualified opinion, Adverse opinion, Disclaimer, Materiality and Audit risk.
 
 How auditors test numbers and bankers value and finance deals.
 

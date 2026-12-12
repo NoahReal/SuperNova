@@ -1,10 +1,14 @@
 ---
 id: founding-confederation-2
-title: Confederation (deep dive), John A. Macdonald (deep dive) and 4 more
+title: Confederation (deep dive), John A. Macdonald (deep dive) and Provincial entry
 unit: founding-confederation
 visuals: cmap:Confederation (deep dive) ; John A. Macdonald (deep dive) ; Provincial entry ; Canadian Pacific Railway (deep dive) ; Statute of Westminster (deep dive) ; Patriation | map:Canada | links
 builds_on: founding-confederation-1
 ---
+
+## Why it matters
+
+In this lesson: Confederation (deep dive), John A. Macdonald (deep dive), Provincial entry, Canadian Pacific Railway (deep dive), Statute of Westminster (deep dive) and Patriation.
 
 ## The basic idea
 

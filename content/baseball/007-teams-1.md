@@ -1,11 +1,13 @@
 ---
 id: teams-1
-title: New York Yankees, Los Angeles Dodgers and 6 more
+title: New York Yankees, Los Angeles Dodgers and Boston Red Sox
 unit: teams
 visuals: cmap:New York Yankees ; Los Angeles Dodgers ; Boston Red Sox ; San Francisco Giants ; St. Louis Cardinals ; Chicago Cubs ; Toronto Blue Jays ; Montreal Expos | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: New York Yankees, Los Angeles Dodgers, Boston Red Sox, San Francisco Giants, St. Louis Cardinals, Chicago Cubs, Toronto Blue Jays and Montreal Expos.
 
 America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
 

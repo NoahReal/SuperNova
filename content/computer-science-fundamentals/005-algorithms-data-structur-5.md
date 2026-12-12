@@ -1,10 +1,14 @@
 ---
 id: algorithms-data-structur-5
-title: O(n log n) sorts, Hash table facts and 3 more
+title: O(n log n) sorts, Hash table facts and Binary search steps
 unit: algorithms-data-structur
 visuals: cmap:O(n log n) sorts ; Hash table facts ; Binary search steps ; Searching a contact list ; Duplicate check | links
 builds_on: algorithms-data-structur-4
 ---
+
+## Why it matters
+
+In this lesson: O(n log n) sorts, Hash table facts, Binary search steps, Searching a contact list and Duplicate check.
 
 ## The basic idea
 

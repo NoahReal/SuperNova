@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Light-year, Parsec and 6 more
+title: Light-year, Parsec and Parallax
 unit: extra-depth-ii
 visuals: cmap:Light-year ; Parsec ; Parallax ; Redshift ; Hubble law ; Big Bang ; CMB ; Dark matter | links
 ---
 
 ## Why it matters
+
+In this lesson: Light-year, Parsec, Parallax, Redshift, Hubble law, Big Bang, CMB and Dark matter.
 
 From the Sun and stars to black holes and the fate of the universe.
 

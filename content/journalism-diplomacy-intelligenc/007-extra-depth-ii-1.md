@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Inverted pyramid, Five Ws and 6 more
+title: Inverted pyramid, Five Ws and Lede
 unit: extra-depth-ii
 visuals: cmap:Inverted pyramid ; Five Ws ; Lede ; Sourcing ; On the record ; Off the record ; Background ; Libel | links
 ---
 
 ## Why it matters
+
+In this lesson: Inverted pyramid, Five Ws, Lede, Sourcing, On the record, Off the record, Background and Libel.
 
 How information is gathered, verified, negotiated and weaponized.
 

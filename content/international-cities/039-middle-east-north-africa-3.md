@@ -1,10 +1,14 @@
 ---
 id: middle-east-north-africa-3
-title: Tangier, Tunis and 2 more
+title: Tangier, Tunis and Algiers
 unit: middle-east-north-africa
 visuals: cmap:Tangier ; Tunis ; Algiers ; Tripoli | map:Tunisia ; Morocco ; Algeria ; Libya | links
 builds_on: middle-east-north-africa-2
 ---
+
+## Why it matters
+
+In this lesson: Tangier, Tunis, Algiers and Tripoli.
 
 ## The basic idea
 

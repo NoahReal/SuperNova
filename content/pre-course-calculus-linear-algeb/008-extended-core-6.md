@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Indefinite integral, Definite integral and 6 more
+title: Indefinite integral, Definite integral and FTC part 2
 unit: extended-core
 visuals: cmap:Indefinite integral ; Definite integral ; FTC part 2 ; Substitution ; Integration by parts ; Area between curves ; Sequences and series ; Convergence | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Indefinite integral, Definite integral, FTC part 2, Substitution, Integration by parts, Area between curves, Sequences and series and Convergence.
 
 It captures the whole family. It gives total accumulation.
 

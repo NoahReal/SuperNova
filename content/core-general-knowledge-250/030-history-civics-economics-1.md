@@ -1,11 +1,13 @@
 ---
 id: history-civics-economics-1
-title: Separation of powers (core), Rule of law (core) and 6 more
+title: Separation of powers (core), Rule of law (core) and Democracy vs. republic
 unit: history-civics-economics
 visuals: cmap:Separation of powers (core) ; Rule of law (core) ; Democracy vs. republic ; Constitutionalism ; Supply and demand (core) ; Inflation (core) ; Deflation vs. disinflation ; Central banks | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Separation of powers (core), Rule of law (core), Democracy vs. republic, Constitutionalism, Supply and demand (core), Inflation (core), Deflation vs. disinflation and Central banks.
 
 A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
 

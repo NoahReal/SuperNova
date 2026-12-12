@@ -1,10 +1,14 @@
 ---
 id: openings-first-five-move-4
-title: King's Indian Defence, Grünfeld Defence and 6 more
+title: King's Indian Defence, Grünfeld Defence and Dutch Defence (Leningrad)
 unit: openings-first-five-move
 visuals: cmap:King's Indian Defence ; Grünfeld Defence ; Dutch Defence (Leningrad) ; London System ; Catalan Opening ; English Opening ; Réti Opening ; Bird's Opening | links
 builds_on: openings-first-five-move-3
 ---
+
+## Why it matters
+
+In this lesson: King's Indian Defence, Grünfeld Defence, Dutch Defence (Leningrad), London System, Catalan Opening, English Opening, Réti Opening and Bird's Opening.
 
 ## The basic idea
 

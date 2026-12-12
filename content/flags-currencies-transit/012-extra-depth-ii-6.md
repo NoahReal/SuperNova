@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: Fare box, Presto and 5 more
+title: Fare box, Presto and Oyster
 unit: extra-depth-ii
 visuals: cmap:Fare box ; Presto ; Oyster ; TOD ; Congestion pricing ; Gauge ; Hub airport | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Fare box, Presto, Oyster, TOD, Congestion pricing, Gauge and Hub airport.
 
 ## The basic idea
 

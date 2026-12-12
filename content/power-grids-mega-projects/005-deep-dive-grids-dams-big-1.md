@@ -1,11 +1,13 @@
 ---
 id: deep-dive-grids-dams-big-1
-title: Grid frequency, Spinning reserve and 5 more
+title: Grid frequency, Spinning reserve and Black start
 unit: deep-dive-grids-dams-big
 visuals: cmap:Grid frequency ; Spinning reserve ; Black start ; Demand response ; Smart grid ; Transmission siting ; Pumped hydro | links
 ---
 
 ## Why it matters
+
+In this lesson: Grid frequency, Spinning reserve, Black start, Demand response, Smart grid, Transmission siting and Pumped hydro.
 
 How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
 

@@ -1,11 +1,13 @@
 ---
 id: grocery-economics-1
-title: Thin margins, fast turns, Negative working capital and 4 more
+title: Thin margins, fast turns, Negative working capital and Slotting fees
 unit: grocery-economics
 visuals: cmap:Thin margins, fast turns ; Negative working capital ; Slotting fees ; Private label ; Loss leaders ; Shrink | links
 ---
 
 ## Why it matters
+
+In this lesson: Thin margins, fast turns, Negative working capital, Slotting fees, Private label, Loss leaders and Shrink.
 
 Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
 

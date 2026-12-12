@@ -1,10 +1,14 @@
 ---
 id: collocations-word-partne-2
-title: Meet a deadline, Run a business and 6 more
+title: Meet a deadline, Run a business and Bear in mind
 unit: collocations-word-partne
 visuals: cmap:Meet a deadline ; Run a business ; Bear in mind ; Commit a crime ; Give rise to ; Launch a campaign ; Tackle a problem ; Wage war | links
 builds_on: collocations-word-partne-1
 ---
+
+## Why it matters
+
+In this lesson: Meet a deadline, Run a business, Bear in mind, Commit a crime, Give rise to, Launch a campaign, Tackle a problem and Wage war.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: politics-economies-lands-5
-title: Mediterranean migration, Berlin as capital and 4 more
+title: Mediterranean migration, Berlin as capital and Norway's oil fund
 unit: politics-economies-lands
 visuals: cmap:Mediterranean migration ; Berlin as capital ; Norway's oil fund ; Cyprus division ; Northern Ireland (deep dive) ; Iceland geology | map:Tunisia ; Ireland ; Iceland ; Norway ; Cyprus ; Libya ; Italy | links
 builds_on: politics-economies-lands-4
 ---
+
+## Why it matters
+
+In this lesson: Mediterranean migration, Berlin as capital, Norway's oil fund, Cyprus division, Northern Ireland (deep dive) and Iceland geology.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: rhetorical-devices-3
-title: Personification, Paradox and 6 more
+title: Personification, Paradox and Ethos pathos logos
 unit: rhetorical-devices
 visuals: cmap:Personification ; Paradox ; Ethos pathos logos ; Zeugma ; Asyndeton ; Allusion ; Pun ; Bathos | links
 builds_on: rhetorical-devices-2
 ---
+
+## Why it matters
+
+In this lesson: Personification, Paradox, Ethos pathos logos, Zeugma, Asyndeton, Allusion, Pun and Bathos.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: players-legends-8
-title: Hilary Knight, Kendall Coyne Schofield and 7 more
+title: Hilary Knight, Kendall Coyne Schofield and Taylor Heise
 unit: players-legends
 visuals: cmap:Hilary Knight ; Kendall Coyne Schofield ; Taylor Heise ; Aerin Frankel ; Caroline Ouellette ; Hayley Wickenheiser ; Cassie Campbell-Pascall ; Angela James | links
 builds_on: players-legends-7
 ---
+
+## Why it matters
+
+In this lesson: Hilary Knight, Kendall Coyne Schofield, Taylor Heise, Aerin Frankel, Caroline Ouellette, Hayley Wickenheiser, Cassie Campbell-Pascall, Angela James and Wayne Gretzky.
 
 ## The basic idea
 

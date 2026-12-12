@@ -1,11 +1,13 @@
 ---
 id: units-measures-1
-title: Metre, Kilogram and 4 more
+title: Metre, Kilogram and Second
 unit: units-measures
 visuals: cmap:Metre ; Kilogram ; Second ; Celsius vs Fahrenheit ; Kelvin ; Mile vs kilometre | links
 ---
 
 ## Why it matters
+
+In this lesson: Metre, Kilogram, Second, Celsius vs Fahrenheit, Kelvin and Mile vs kilometre.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

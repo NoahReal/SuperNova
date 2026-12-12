@@ -1,11 +1,13 @@
 ---
 id: cities-1
-title: London, Paris and 6 more
+title: London, Paris and Berlin
 unit: cities
 visuals: cmap:London ; Paris ; Berlin ; Madrid ; Rome ; Amsterdam ; Brussels ; Vienna | map:Spain | links
 ---
 
 ## Why it matters
+
+In this lesson: London, Paris, Berlin, Madrid, Rome, Amsterdam, Brussels and Vienna.
 
 A crowded continent of about 45 countries. Learn the countries and capitals, the great cities, then the Alps, rivers like the Danube and Rhine, and the peninsulas and seas that shaped its history.
 
@@ -30,37 +32,37 @@ Vienna: Imperial capital of music and coffee houses.
 ## Questions
 
 Type: short
-Q: Which citie fits this description: UK capital and global financial centre on the Thames.
+Q: Which city fits this description: UK capital and global financial centre on the Thames.
 A: London
 Choices: Dublin ; Luxembourg City
 
 Type: short
-Q: Which citie fits this description: "City of Light," with the Eiffel Tower and Louvre.
+Q: Which city fits this description: "City of Light," with the Eiffel Tower and Louvre.
 A: Paris
 Choices: Bucharest ; Moscow
 
 Type: short
-Q: Which citie fits this description: Spain's capital and home of the Prado museum.
+Q: Which city fits this description: Spain's capital and home of the Prado museum.
 A: Madrid
 Choices: Porto ; Kyiv
 
 Type: short
-Q: Which citie fits this description: "Eternal City" of the Colosseum and Vatican.
+Q: Which city fits this description: "Eternal City" of the Colosseum and Vatican.
 A: Rome
 Choices: Frankfurt ; Vilnius
 
 Type: short
-Q: Which citie fits this description: Canal city known for bikes and the Anne Frank House.
+Q: Which city fits this description: Canal city known for bikes and the Anne Frank House.
 A: Amsterdam
 Choices: Geneva ; Madrid
 
 Type: short
-Q: Which citie fits this description: Home of the EU institutions and NATO headquarters.
+Q: Which city fits this description: Home of the EU institutions and NATO headquarters.
 A: Brussels
 Choices: Dublin ; Moscow
 
 Type: short
-Q: Which citie fits this description: Imperial capital of music and coffee houses.
+Q: Which city fits this description: Imperial capital of music and coffee houses.
 A: Vienna
 Choices: Tallinn ; Warsaw
 

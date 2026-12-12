@@ -1,10 +1,14 @@
 ---
 id: championships-6
-title: European Cup / UEFA Champions…, European Cup / UEFA Champions… and 26 more
+title: European Cup / UEFA Champions…, European Cup / UEFA Champions… and European Cup / UEFA Champions…
 unit: championships
 visuals: cmap:European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 | links
 builds_on: championships-5
 ---
+
+## Why it matters
+
+In this lesson: European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 201, European Cup / UEFA Champions League 202, European Cup / UEFA Champions League 202, European Cup / UEFA Champions League 202, European Cup / UEFA Champions League 202, European Cup / UEFA Champions League 202, European Cup / UEFA Champions League 202, European Cup / UEFA Champions League 202 and UEFA Women's Champions League 2019.
 
 ## The basic idea
 

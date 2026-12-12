@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Common fallacies, Straw man and 4 more
+title: Common fallacies, Straw man and Trolley problem
 unit: tier-3-pre-exam-readines
 visuals: cmap:Common fallacies ; Straw man ; Trolley problem ; Is-ought gap ; Relativism ; Skepticism | links
 ---
 
 ## Why it matters
+
+In this lesson: Common fallacies, Straw man, Trolley problem, Is-ought gap, Relativism and Skepticism.
 
 Fallacies appear in every exam. Learn to rebuild opposing views fairly.
 

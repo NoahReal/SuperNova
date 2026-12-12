@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Normal distribution, Z-score and 4 more
+title: Normal distribution, Z-score and Conditional probability
 unit: tier-2-core-mechanics
 visuals: cmap:Normal distribution ; Z-score ; Conditional probability ; Central limit theorem ; Confidence interval ; Correlation | links
 ---
 
 ## Why it matters
+
+In this lesson: Normal distribution, Z-score, Conditional probability, Central limit theorem, Confidence interval and Correlation.
 
 It is the basis for z-scores and confidence intervals. Standardising lets you use normal tables.
 

@@ -1,11 +1,13 @@
 ---
 id: linear-algebra-1
-title: Vector, Dot product and 6 more
+title: Vector, Dot product and Matrix
 unit: linear-algebra
 visuals: cmap:Vector ; Dot product ; Matrix ; Matrix multiplication ; Determinant ; Inverse ; Eigenvector ; Linear independence | links
 ---
 
 ## Why it matters
+
+In this lesson: Vector, Dot product, Matrix, Matrix multiplication, Determinant, Inverse, Eigenvector and Linear independence.
 
 The ideas behind change and structure: limits, derivatives, integrals, vectors and matrices, explained for understanding rather than calculation.
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-stats-2
-title: Poisson distribution, Expected value fallacy and 6 more
+title: Poisson distribution, Expected value fallacy and Gambler's fallacy
 unit: deep-dive-more-stats
 visuals: cmap:Poisson distribution ; Expected value fallacy ; Gambler's fallacy ; Monty Hall ; Birthday problem ; Correlation coefficient ; Causal inference ; Forecast calibration | links
 builds_on: deep-dive-more-stats-1
 ---
+
+## Why it matters
+
+In this lesson: Poisson distribution, Expected value fallacy, Gambler's fallacy, Monty Hall, Birthday problem, Correlation coefficient, Causal inference and Forecast calibration.
 
 ## The basic idea
 

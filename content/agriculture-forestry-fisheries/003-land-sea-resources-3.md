@@ -1,10 +1,14 @@
 ---
 id: land-sea-resources-3
-title: Fertilizer runoff, Organic farming and 6 more
+title: Fertilizer runoff, Organic farming and GMO crops
 unit: land-sea-resources
 visuals: cmap:Fertilizer runoff ; Organic farming ; GMO crops ; Farm subsidies ; Agroforestry ; Seed saving ; Commodity price risk ; Wetlands | links
 builds_on: land-sea-resources-2
 ---
+
+## Why it matters
+
+In this lesson: Fertilizer runoff, Organic farming, GMO crops, Farm subsidies, Agroforestry, Seed saving, Commodity price risk and Wetlands.
 
 ## The basic idea
 

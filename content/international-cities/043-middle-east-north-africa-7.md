@@ -1,10 +1,14 @@
 ---
 id: middle-east-north-africa-7
-title: Tehran, Isfahan and 2 more
+title: Tehran, Isfahan and Shiraz
 unit: middle-east-north-africa
 visuals: cmap:Tehran ; Isfahan ; Shiraz ; Jerusalem | map:Israel ; Iran | links
 builds_on: middle-east-north-africa-6
 ---
+
+## Why it matters
+
+In this lesson: Tehran, Isfahan, Shiraz and Jerusalem.
 
 ## The basic idea
 

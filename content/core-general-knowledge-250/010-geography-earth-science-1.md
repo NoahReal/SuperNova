@@ -1,11 +1,13 @@
 ---
 id: geography-earth-science-1
-title: Seven continents, Five oceans and 6 more
+title: Seven continents, Five oceans and Largest ocean and continent
 unit: geography-earth-science
 visuals: cmap:Seven continents ; Five oceans ; Largest ocean and continent ; Equator vs. Prime Meridian ; Hemispheres (core) ; Earth's axial tilt ; Earth's rotation and revolution ; Atmosphere composition | map:Australia | links
 ---
 
 ## Why it matters
+
+In this lesson: Seven continents, Five oceans, Largest ocean and continent, Equator vs. Prime Meridian, Hemispheres (core), Earth's axial tilt, Earth's rotation and revolution and Atmosphere composition.
 
 A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
 

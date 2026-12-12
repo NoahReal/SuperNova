@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Cameco, Copper and 6 more
+title: Cameco, Copper and Gold
 unit: extra-depth-ii
 visuals: cmap:Cameco ; Copper ; Gold ; Silver ; Lithium ; Nickel ; Iron ore ; Potash | map:Indonesia ; Australia ; Canada ; Brazil | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Cameco, Copper, Gold, Silver, Lithium, Nickel, Iron ore and Potash.
 
 ## The basic idea
 

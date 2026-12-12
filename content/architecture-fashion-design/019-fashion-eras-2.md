@@ -1,10 +1,14 @@
 ---
 id: fashion-eras-2
-title: Hippie and disco, Power dressing and 4 more
+title: Hippie and disco, Power dressing and Grunge and minimalism
 unit: fashion-eras
 visuals: cmap:Hippie and disco ; Power dressing ; Grunge and minimalism ; Y2K ; Athleisure and streetwear ; Quiet luxury and resale | links
 builds_on: fashion-eras-1
 ---
+
+## Why it matters
+
+In this lesson: Hippie and disco, Power dressing, Grunge and minimalism, Y2K, Athleisure and streetwear and Quiet luxury and resale.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Kelvin, Stoichiometry and 6 more
+title: Kelvin, Stoichiometry and Percent yield
 unit: extended-core
 visuals: cmap:Kelvin ; Stoichiometry ; Percent yield ; Reaction types ; Redox ; Electrochemistry ; Acid ; Base | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Kelvin, Stoichiometry, Percent yield, Reaction types, Redox, Electrochemistry, Acid and Base.
 
 Temperatures must be absolute. It converts between substances.
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-retail-economi-3
-title: Retail media networks, Barcode and POS data and 4 more
+title: Retail media networks, Barcode and POS data and Convenience store economics
 unit: deep-dive-retail-economi
 visuals: cmap:Retail media networks ; Barcode and POS data ; Convenience store economics ; Slow-moving inventory ; Price elasticity in grocery ; Same-store sales | links
 builds_on: deep-dive-retail-economi-2
 ---
+
+## Why it matters
+
+In this lesson: Retail media networks, Barcode and POS data, Convenience store economics, Slow-moving inventory, Price elasticity in grocery and Same-store sales.
 
 ## The basic idea
 

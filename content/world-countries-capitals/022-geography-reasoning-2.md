@@ -1,10 +1,14 @@
 ---
 id: geography-reasoning-2
-title: Multiple capitals, Island nations and 5 more
+title: Multiple capitals, Island nations and Sahel
 unit: geography-reasoning
 visuals: cmap:Multiple capitals ; Island nations ; Sahel ; Himalayan nations ; Gulf states ; Stans ; Southeast Asia countries | map:Turkmenistan ; South Africa ; Saudi Arabia ; Uzbekistan ; Tajikistan ; Kyrgyzstan ; Kazakhstan ; Indonesia ; Thailand ; Pakistan ; Cambodia ; Vietnam | links
 builds_on: geography-reasoning-1
 ---
+
+## Why it matters
+
+In this lesson: Multiple capitals, Island nations, Sahel, Himalayan nations, Gulf states, Stans and Southeast Asia countries.
 
 ## The basic idea
 

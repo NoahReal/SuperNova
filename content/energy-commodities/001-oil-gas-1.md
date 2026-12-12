@@ -1,11 +1,13 @@
 ---
 id: oil-gas-1
-title: Inelastic demand, OPEC and spare capacity and 3 more
+title: Inelastic demand, OPEC and spare capacity and Shale economics
 unit: oil-gas
 visuals: cmap:Inelastic demand ; OPEC and spare capacity ; Shale economics ; LNG ; Refining crack spread | map:Saudi Arabia | links
 ---
 
 ## Why it matters
+
+In this lesson: Inelastic demand, OPEC and spare capacity, Shale economics, LNG and Refining crack spread.
 
 How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
 

@@ -1,10 +1,14 @@
 ---
 id: military-history-3
-title: Nuclear deterrence, Guerrilla warfare and 5 more
+title: Nuclear deterrence, Guerrilla warfare and Drone warfare
 unit: military-history
 visuals: cmap:Nuclear deterrence ; Guerrilla warfare ; Drone warfare ; Peacekeeping ; Canadian Armed Forces ; Military ranks ; Famous generals | map:Afghanistan ; Vietnam ; Ukraine ; Canada | links
 builds_on: military-history-2
 ---
+
+## Why it matters
+
+In this lesson: Nuclear deterrence, Guerrilla warfare, Drone warfare, Peacekeeping, Canadian Armed Forces, Military ranks and Famous generals.
 
 ## The basic idea
 

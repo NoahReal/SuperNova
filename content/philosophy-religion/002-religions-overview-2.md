@@ -1,10 +1,14 @@
 ---
 id: religions-overview-2
-title: Buddhism, Sikhism and 5 more
+title: Buddhism, Sikhism and Jainism
 unit: religions-overview
 visuals: cmap:Buddhism ; Sikhism ; Jainism ; Taoism (Daoism) ; Confucianism ; Shinto ; Zoroastrianism | links
 builds_on: religions-overview-1
 ---
+
+## Why it matters
+
+In this lesson: Buddhism, Sikhism, Jainism, Taoism (Daoism), Confucianism, Shinto and Zoroastrianism.
 
 ## The basic idea
 

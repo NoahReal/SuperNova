@@ -1,10 +1,14 @@
 ---
 id: rules-3
-title: Indirect free kick, Penalty kick and 5 more
+title: Indirect free kick, Penalty kick and Handball
 unit: rules
 visuals: cmap:Indirect free kick ; Penalty kick ; Handball ; Advantage ; Yellow card ; Red card ; Referee team | links
 builds_on: rules-2
 ---
+
+## Why it matters
+
+In this lesson: Indirect free kick, Penalty kick, Handball, Advantage, Yellow card, Red card and Referee team.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: fighters-2
-title: George Foreman, Evander Holyfield and 6 more
+title: George Foreman, Evander Holyfield and Lennox Lewis
 unit: fighters
 visuals: cmap:George Foreman ; Evander Holyfield ; Lennox Lewis ; Oleksandr Usyk ; Tyson Fury ; Anthony Joshua ; Wladimir Klitschko ; Canelo Álvarez | map:Mexico | links
 builds_on: fighters-1
 ---
+
+## Why it matters
+
+In this lesson: George Foreman, Evander Holyfield, Lennox Lewis, Oleksandr Usyk, Tyson Fury, Anthony Joshua, Wladimir Klitschko and Canelo Álvarez.
 
 ## The basic idea
 

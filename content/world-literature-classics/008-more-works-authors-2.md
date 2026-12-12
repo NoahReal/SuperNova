@@ -1,10 +1,14 @@
 ---
 id: more-works-authors-2
-title: Aristophanes, Plato and 6 more
+title: Aristophanes, Plato and Dante
 unit: more-works-authors
 visuals: cmap:Aristophanes ; Plato ; Dante ; Boccaccio ; Chaucer ; Beowulf ; Cervantes ; Shakespeare | links
 builds_on: more-works-authors-1
 ---
+
+## Why it matters
+
+In this lesson: Aristophanes, Plato, Dante, Boccaccio, Chaucer, Beowulf, Cervantes and Shakespeare.
 
 ## The basic idea
 

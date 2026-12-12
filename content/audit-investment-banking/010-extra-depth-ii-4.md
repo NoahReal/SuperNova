@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: M&A advisory, Underwriting and 5 more
+title: M&A advisory, Underwriting and Bookbuilding
 unit: extra-depth-ii
 visuals: cmap:M&A advisory ; Underwriting ; Bookbuilding ; Greenshoe ; Roadshow ; Pitchbook ; Fairness opinion | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: M&A advisory, Underwriting, Bookbuilding, Greenshoe, Roadshow, Pitchbook and Fairness opinion.
 
 ## The basic idea
 

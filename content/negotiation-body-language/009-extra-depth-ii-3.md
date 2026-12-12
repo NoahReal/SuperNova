@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Deadline, Good cop and 6 more
+title: Deadline, Good cop and Nibble
 unit: extra-depth-ii
 visuals: cmap:Deadline ; Good cop ; Nibble ; Walk away ; Preparation ; Multi-issue ; Ethics ; Cross-cultural | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Deadline, Good cop, Nibble, Walk away, Preparation, Multi-issue, Ethics and Cross-cultural.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-sport-2
-title: The Big Three, The Masters and 6 more
+title: The Big Three, The Masters and Par
 unit: deep-dive-more-sport
 visuals: cmap:The Big Three ; The Masters ; Par ; Handicap ; Olympic sports added ; Paralympics ; Doping ; Olympic hosting costs | links
 builds_on: deep-dive-more-sport-1
 ---
+
+## Why it matters
+
+In this lesson: The Big Three, The Masters, Par, Handicap, Olympic sports added, Paralympics, Doping and Olympic hosting costs.
 
 ## The basic idea
 

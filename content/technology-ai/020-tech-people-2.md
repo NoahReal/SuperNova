@@ -1,10 +1,14 @@
 ---
 id: tech-people-2
-title: Bill Gates, Steve Jobs and 6 more
+title: Bill Gates, Steve Jobs and Steve Wozniak
 unit: tech-people
 visuals: cmap:Bill Gates ; Steve Jobs ; Steve Wozniak ; Tim Cook ; Satya Nadella ; Larry Page and Sergey Brin ; Sundar Pichai ; Jeff Bezos | links
 builds_on: tech-people-1
 ---
+
+## Why it matters
+
+In this lesson: Bill Gates, Steve Jobs, Steve Wozniak, Tim Cook, Satya Nadella, Larry Page and Sergey Brin, Sundar Pichai and Jeff Bezos.
 
 ## The basic idea
 

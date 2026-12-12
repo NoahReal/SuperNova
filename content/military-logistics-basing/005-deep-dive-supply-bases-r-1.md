@@ -1,11 +1,13 @@
 ---
 id: deep-dive-supply-bases-r-1
-title: Forward operating bases, Logistics tail and 5 more
+title: Forward operating bases, Logistics tail and Pipelines and fuel
 unit: deep-dive-supply-bases-r
 visuals: cmap:Forward operating bases ; Logistics tail ; Pipelines and fuel ; Rail in war ; Naval blockade ; Convoy system ; Strategic bombing | links
 ---
 
 ## Why it matters
+
+In this lesson: Forward operating bases, Logistics tail, Pipelines and fuel, Rail in war, Naval blockade, Convoy system and Strategic bombing.
 
 Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
 

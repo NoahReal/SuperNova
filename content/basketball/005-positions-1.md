@@ -1,11 +1,13 @@
 ---
 id: positions-1
-title: Point guard (PG / 1), Shooting guard (SG / 2) and 3 more
+title: Point guard (PG / 1), Shooting guard (SG / 2) and Small forward (SF / 3)
 unit: positions
 visuals: cmap:Point guard (PG / 1) ; Shooting guard (SG / 2) ; Small forward (SF / 3) ; Power forward (PF / 4) ; Center (C / 5) | map:Jordan | links
 ---
 
 ## Why it matters
+
+In this lesson: Point guard (PG / 1), Shooting guard (SG / 2), Small forward (SF / 3), Power forward (PF / 4) and Center (C / 5).
 
 Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
 

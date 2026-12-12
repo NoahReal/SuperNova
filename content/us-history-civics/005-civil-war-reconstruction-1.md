@@ -1,11 +1,13 @@
 ---
 id: civil-war-reconstruction-1
-title: Missouri Compromise, Dred Scott and 5 more
+title: Missouri Compromise, Dred Scott and Emancipation Proclamation
 unit: civil-war-reconstruction
 visuals: cmap:Missouri Compromise ; Dred Scott ; Emancipation Proclamation ; Gettysburg ; 13th 14th 15th Amendments ; Reconstruction ; Jim Crow | links
 ---
 
 ## Why it matters
+
+In this lesson: Missouri Compromise, Dred Scott, Emancipation Proclamation, Gettysburg, 13th 14th 15th Amendments, Reconstruction and Jim Crow.
 
 How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
 

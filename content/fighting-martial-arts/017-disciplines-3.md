@@ -1,10 +1,14 @@
 ---
 id: disciplines-3
-title: Capoeira, Aikido and 4 more
+title: Capoeira, Aikido and Sumo
 unit: disciplines
 visuals: cmap:Capoeira ; Aikido ; Sumo ; Jeet Kune Do ; Fencing ; Pro wrestling | links
 builds_on: disciplines-2
 ---
+
+## Why it matters
+
+In this lesson: Capoeira, Aikido, Sumo, Jeet Kune Do, Fencing and Pro wrestling.
 
 ## The basic idea
 

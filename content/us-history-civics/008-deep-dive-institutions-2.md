@@ -1,10 +1,14 @@
 ---
 id: deep-dive-institutions-2
-title: Amendments, Louisiana Purchase and 4 more
+title: Amendments, Louisiana Purchase and Civil War
 unit: deep-dive-institutions
 visuals: cmap:Amendments ; Louisiana Purchase ; Civil War ; Reconstruction ; New Deal ; Civil rights | map:France | links
 builds_on: deep-dive-institutions-1
 ---
+
+## Why it matters
+
+In this lesson: Amendments, Louisiana Purchase, Civil War, Reconstruction, New Deal and Civil rights.
 
 ## The basic idea
 

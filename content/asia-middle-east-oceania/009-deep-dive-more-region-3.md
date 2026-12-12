@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-region-3
-title: Aboriginal Australians, Pacific islands and 4 more
+title: Aboriginal Australians, Pacific islands and Central Asia
 unit: deep-dive-more-region
 visuals: cmap:Aboriginal Australians ; Pacific islands ; Central Asia ; Middle East water ; Taiwan ; India's demography | map:Australia ; Taiwan ; India | links
 builds_on: deep-dive-more-region-2
 ---
+
+## Why it matters
+
+In this lesson: Aboriginal Australians, Pacific islands, Central Asia, Middle East water, Taiwan and India's demography.
 
 ## The basic idea
 

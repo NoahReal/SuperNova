@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Neutralization, Buffer and 6 more
+title: Neutralization, Buffer and Titration
 unit: extended-core
 visuals: cmap:Neutralization ; Buffer ; Titration ; Enthalpy ; Endothermic ; Activation energy ; Reaction rate ; Equilibrium constant | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Neutralization, Buffer, Titration, Enthalpy, Endothermic, Activation energy, Reaction rate and Equilibrium constant.
 
 It moves pH toward seven. Blood uses buffers.
 

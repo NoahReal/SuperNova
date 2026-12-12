@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Time value of money, Present and future value and 3 more
+title: Time value of money, Present and future value and Risk and return
 unit: tier-1-foundations
 visuals: cmap:Time value of money ; Present and future value ; Risk and return ; Stocks vs bonds ; Interest rate effect | links
 ---
 
 ## Why it matters
+
+In this lesson: Time value of money, Present and future value, Risk and return, Stocks vs bonds and Interest rate effect.
 
 Every valuation technique is built on discounting. Formulas and calculators appear in every module.
 

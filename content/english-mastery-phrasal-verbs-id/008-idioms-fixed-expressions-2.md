@@ -1,10 +1,14 @@
 ---
 id: idioms-fixed-expressions-2
-title: Back to square one, Burn the midnight oil and 6 more
+title: Back to square one, Burn the midnight oil and Spill the beans
 unit: idioms-fixed-expressions
 visuals: cmap:Back to square one ; Burn the midnight oil ; Spill the beans ; Under the weather ; Beat around the bush ; Go the extra mile ; On the fence ; Throw in the towel | links
 builds_on: idioms-fixed-expressions-1
 ---
+
+## Why it matters
+
+In this lesson: Back to square one, Burn the midnight oil, Spill the beans, Under the weather, Beat around the bush, Go the extra mile, On the fence and Throw in the towel.
 
 ## The basic idea
 

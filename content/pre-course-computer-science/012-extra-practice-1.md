@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Big O, Hash table and 6 more
+title: Big O, Hash table and Recursion
 unit: extra-practice
 visuals: cmap:Big O ; Hash table ; Recursion ; Stack and queue ; Database primary key ; Client and server ; Encryption ; Abstraction | links
 ---
 
 ## Why it matters
+
+In this lesson: Big O, Hash table, Recursion, Stack and queue, Database primary key, Client and server, Encryption and Abstraction.
 
 Compares algorithm efficiency. Used in dictionaries.
 

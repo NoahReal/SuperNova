@@ -1,11 +1,13 @@
 ---
 id: the-grid-1
-title: Real-time balance, High-voltage transmission and 4 more
+title: Real-time balance, High-voltage transmission and AC versus DC
 unit: the-grid
 visuals: cmap:Real-time balance ; High-voltage transmission ; AC versus DC ; Baseload and peakers ; Duck curve ; Cascading blackout | links
 ---
 
 ## Why it matters
+
+In this lesson: Real-time balance, High-voltage transmission, AC versus DC, Baseload and peakers, Duck curve and Cascading blackout.
 
 How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
 

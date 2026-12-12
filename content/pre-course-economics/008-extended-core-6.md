@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Fiscal stimulus, Automatic stabilizers and 6 more
+title: Fiscal stimulus, Automatic stabilizers and Crowding out
 unit: extended-core
 visuals: cmap:Fiscal stimulus ; Automatic stabilizers ; Crowding out ; Trade gains ; Protectionism ; Exchange rates ; WTO ; Development | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Fiscal stimulus, Automatic stabilizers, Crowding out, Trade gains, Protectionism, Exchange rates, WTO and Development.
 
 It supports recoveries. They cushion cycles.
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-tech-1
-title: Version control, API and 6 more
+title: Version control, API and REST
 unit: deep-dive-more-tech
 visuals: cmap:Version control ; API ; REST ; Database indexing ; SQL vs NoSQL ; Cloud models ; Containers ; CDN | links
 ---
 
 ## Why it matters
+
+In this lesson: Version control, API, REST, Database indexing, SQL vs NoSQL, Cloud models, Containers and CDN.
 
 How software is built, deployed and attacked.
 

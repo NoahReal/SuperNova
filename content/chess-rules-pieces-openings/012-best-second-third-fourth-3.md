@@ -1,10 +1,14 @@
 ---
 id: best-second-third-fourth-3
-title: After 1.d4, After 1.d4 d5 and 6 more
+title: After 1.d4, After 1.d4 d5 and After 1.d4 d5 2.c4
 unit: best-second-third-fourth
 visuals: cmap:After 1.d4 ; After 1.d4 d5 ; After 1.d4 d5 2.c4 ; After 1.d4 d5 2.c4 e6 3.Nc3 Nf6 ; After 1.d4 Nf6 ; After 1.d4 Nf6 2.c4 e6 ; After 1.d4 Nf6 2.c4 g6 ; After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 | links
 builds_on: best-second-third-fourth-2
 ---
+
+## Why it matters
+
+In this lesson: After 1.d4, After 1.d4 d5, After 1.d4 d5 2.c4, After 1.d4 d5 2.c4 e6 3.Nc3 Nf6, After 1.d4 Nf6, After 1.d4 Nf6 2.c4 e6, After 1.d4 Nf6 2.c4 g6 and After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7.
 
 ## The basic idea
 

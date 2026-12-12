@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Rule of threes, Hypothermia and 6 more
+title: Rule of threes, Hypothermia and Shelter
 unit: extra-depth-ii
 visuals: cmap:Rule of threes ; Hypothermia ; Shelter ; Cotton ; Fire ; Water purification ; Boiling ; Dehydration | links
 ---
 
 ## Why it matters
+
+In this lesson: Rule of threes, Hypothermia, Shelter, Cotton, Fire, Water purification, Boiling and Dehydration.
 
 The first-minute decisions that save lives indoors and outdoors.
 

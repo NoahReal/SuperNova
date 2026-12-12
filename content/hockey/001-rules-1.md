@@ -1,11 +1,13 @@
 ---
 id: rules-1
-title: The aim, Game length and 5 more
+title: The aim, Game length and Rink
 unit: rules
 visuals: cmap:The aim ; Game length ; Rink ; Line changes ; Regular season OT ; Playoff OT ; Offside | links
 ---
 
 ## Why it matters
+
+In this lesson: The aim, Game length, Rink, Line changes, Regular season OT, Playoff OT and Offside.
 
 Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
 

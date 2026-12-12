@@ -1,11 +1,13 @@
 ---
 id: nature-landmarks-1
-title: Rocky Mountains, Appalachian Mountains and 12 more
+title: Rocky Mountains, Appalachian Mountains and Sierra Nevada
 unit: nature-landmarks
 visuals: cmap:Rocky Mountains ; Appalachian Mountains ; Sierra Nevada ; Sierra Madre ; Denali ; Mount Logan ; Great Lakes ; Lake Superior | map:Mexico ; France ; Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Rocky Mountains, Appalachian Mountains, Sierra Nevada, Sierra Madre, Denali, Mount Logan, Great Lakes, Lake Superior, Great Bear Lake, Lake Winnipeg, Mississippi River, Missouri River, St. Lawrence River and Mackenzie River.
 
 Canada, the United States, Mexico, Central America and the Caribbean. Learn the countries, provinces and states, major cities, then the physical geography: the Rockies, Canadian Shield, Great Lakes, Mississippi and coastlines.
 

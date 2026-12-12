@@ -1,10 +1,14 @@
 ---
 id: argument-and-logic-vocab-3
-title: Tautology, Contradiction and 6 more
+title: Tautology, Contradiction and Necessary condition
 unit: argument-and-logic-vocab
 visuals: cmap:Tautology ; Contradiction ; Necessary condition ; Sufficient condition ; Law of non-contradiction ; Law of excluded middle ; Law of identity ; De Morgan's laws | links
 builds_on: argument-and-logic-vocab-2
 ---
+
+## Why it matters
+
+In this lesson: Tautology, Contradiction, Necessary condition, Sufficient condition, Law of non-contradiction, Law of excluded middle, Law of identity and De Morgan's laws.
 
 ## The basic idea
 

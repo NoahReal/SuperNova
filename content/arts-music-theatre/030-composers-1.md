@@ -1,11 +1,13 @@
 ---
 id: composers-1
-title: Johann Sebastian Bach, Antonio Vivaldi and 5 more
+title: Johann Sebastian Bach, Antonio Vivaldi and George Frideric Handel
 unit: composers
 visuals: cmap:Johann Sebastian Bach ; Antonio Vivaldi ; George Frideric Handel ; Joseph Haydn ; Wolfgang Amadeus Mozart ; Ludwig van Beethoven ; Franz Schubert | links
 ---
 
 ## Why it matters
+
+In this lesson: Johann Sebastian Bach, Antonio Vivaldi, George Frideric Handel, Joseph Haydn, Wolfgang Amadeus Mozart, Ludwig van Beethoven and Franz Schubert.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

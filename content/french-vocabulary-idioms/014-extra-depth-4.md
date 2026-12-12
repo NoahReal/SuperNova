@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: Articles, Verbs and 4 more
+title: Articles, Verbs and Negation
 unit: extra-depth
 visuals: cmap:Articles ; Verbs ; Negation ; Numbers ; Quebec French ; Silent letters | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: Articles, Verbs, Negation, Numbers, Quebec French and Silent letters.
 
 ## The basic idea
 

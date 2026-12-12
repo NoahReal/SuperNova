@@ -1,10 +1,14 @@
 ---
 id: markets-mechanics-2
-title: Coal to gas switching, Commodity cycles and 2 more
+title: Coal to gas switching, Commodity cycles and Lithium and critical minerals
 unit: markets-mechanics
 visuals: cmap:Coal to gas switching ; Commodity cycles ; Lithium and critical minerals ; Carbon pricing | map:Indonesia ; Australia ; Chile | links
 builds_on: markets-mechanics-1
 ---
+
+## Why it matters
+
+In this lesson: Coal to gas switching, Commodity cycles, Lithium and critical minerals and Carbon pricing.
 
 ## The basic idea
 

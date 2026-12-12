@@ -1,11 +1,13 @@
 ---
 id: deep-dive-drugs-health-p-1
-title: Clinical trial phases, Cost of drug development and 5 more
+title: Clinical trial phases, Cost of drug development and Patent protection
 unit: deep-dive-drugs-health-p
 visuals: cmap:Clinical trial phases ; Cost of drug development ; Patent protection ; Evergreening ; Generic substitution ; Drug pricing in the US ; Rebates | links
 ---
 
 ## Why it matters
+
+In this lesson: Clinical trial phases, Cost of drug development, Patent protection, Evergreening, Generic substitution, Drug pricing in the US and Rebates.
 
 Why drugs cost so much, who pays for care, and how healthcare systems differ.
 

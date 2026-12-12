@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Kinked demand, Phillips curve and 2 more
+title: Kinked demand, Phillips curve and Money supply
 unit: extended-core
 visuals: cmap:Kinked demand ; Phillips curve ; Money supply ; Okun's law | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Kinked demand, Phillips curve, Money supply and Okun's law.
 
 Rivals match cuts but not rises. It breaks down in the long run.
 

@@ -1,10 +1,14 @@
 ---
 id: order-and-years-9
-title: After Turner, After Mulroney and 5 more
+title: After Turner, After Mulroney and After Campbell
 unit: order-and-years
 visuals: cmap:After Turner ; After Mulroney ; After Campbell ; After Chrétien ; After Martin ; After Harper ; After Trudeau | links
 builds_on: order-and-years-8
 ---
+
+## Why it matters
+
+In this lesson: After Turner, After Mulroney, After Campbell, After Chrétien, After Martin, After Harper and After Trudeau.
 
 ## The basic idea
 

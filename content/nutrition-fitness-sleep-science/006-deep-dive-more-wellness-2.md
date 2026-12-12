@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-wellness-2
-title: VO2 max, Sleep stages and 6 more
+title: VO2 max, Sleep stages and Sleep debt
 unit: deep-dive-more-wellness
 visuals: cmap:VO2 max ; Sleep stages ; Sleep debt ; Ultra-processed foods ; Sodium ; Mediterranean diet ; Stretching ; Habit formation | links
 builds_on: deep-dive-more-wellness-1
 ---
+
+## Why it matters
+
+In this lesson: VO2 max, Sleep stages, Sleep debt, Ultra-processed foods, Sodium, Mediterranean diet, Stretching and Habit formation.
 
 ## The basic idea
 

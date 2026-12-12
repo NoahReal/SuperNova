@@ -7,29 +7,17 @@ visuals: flags:au=Australia;nz=New Zealand | map:Australia ; New Zealand | links
 
 ## Why it matters
 
-Australia and New Zealand has 2 countries. This lesson covers all 2: Australia and New Zealand. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Australia and New Zealand: 2 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Australia. Capital: Canberra. Sixth-largest country and a continent of its own; Great Barrier Reef.
+Australia: Capital Canberra · 6th largest country · English · Australian dollar · island nation. Sixth-largest country and a continent of its own; Great Barrier Reef.
 
-New Zealand. Capital: Wellington. Two main islands; first country to give women the vote (1893).
-
-## How it works
-
-Australia shares no land border with any country; it is surrounded by sea.
-
-New Zealand shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Australia: 7,692,024 km², the 6th largest of the world's 197 countries. Main language: English. Currency: Australian dollar.
-
-New Zealand: 270,467 km², the 75th largest of the world's 197 countries. Main languages: English, Māori and New Zealand Sign Language. Currency: New Zealand dollar.
+New Zealand: Capital Wellington · 75th largest country · English and Māori · New Zealand dollar · island nation. Two main islands; first country to give women the vote (1893).
 
 ## In context
 
-Biggest to smallest: Australia and New Zealand. Australia and New Zealand is part of Oceania; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Australia and New Zealand.
 
 ## Questions
 

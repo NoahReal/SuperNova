@@ -1,10 +1,14 @@
 ---
 id: intl-organizations-3
-title: European Union, G7 and 5 more
+title: European Union, G7 and G20
 unit: intl-organizations
 visuals: cmap:European Union ; G7 ; G20 ; Commonwealth of Nations ; La Francophonie ; OPEC ; African Union | map:Germany ; France ; Canada ; Japan ; Italy | links
 builds_on: intl-organizations-2
 ---
+
+## Why it matters
+
+In this lesson: European Union, G7, G20, Commonwealth of Nations, La Francophonie, OPEC and African Union.
 
 ## The basic idea
 

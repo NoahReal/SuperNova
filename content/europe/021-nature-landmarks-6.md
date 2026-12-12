@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-6
-title: Vosges, Harz Mountains and 12 more
+title: Vosges, Harz Mountains and Sudetes
 unit: nature-landmarks
 visuals: cmap:Vosges ; Harz Mountains ; Sudetes ; Tatra Mountains ; Dolomites ; Scottish Highlands ; Pennines ; Snowdonia (Eryri) | map:Germany ; Greece ; France ; Spain ; Italy | links
 builds_on: nature-landmarks-5
 ---
+
+## Why it matters
+
+In this lesson: Vosges, Harz Mountains, Sudetes, Tatra Mountains, Dolomites, Scottish Highlands, Pennines, Snowdonia (Eryri), Kjölen, Ben Nevis, Zugspitze, Mount Olympus, Mulhacén and Mount Teide.
 
 ## The basic idea
 

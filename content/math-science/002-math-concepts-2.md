@@ -1,10 +1,14 @@
 ---
 id: math-concepts-2
-title: Fibonacci sequence, Pythagorean theorem and 6 more
+title: Fibonacci sequence, Pythagorean theorem and Euclidean geometry
 unit: math-concepts
 visuals: cmap:Fibonacci sequence ; Pythagorean theorem ; Euclidean geometry ; Non-Euclidean geometry ; Algebra ; Functions ; Logarithms ; Trigonometry | links
 builds_on: math-concepts-1
 ---
+
+## Why it matters
+
+In this lesson: Fibonacci sequence, Pythagorean theorem, Euclidean geometry, Non-Euclidean geometry, Algebra, Functions, Logarithms and Trigonometry.
 
 ## The basic idea
 

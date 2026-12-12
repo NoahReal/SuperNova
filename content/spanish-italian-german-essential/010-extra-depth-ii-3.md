@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Hallo, Danke and 6 more
+title: Hallo, Danke and Bitte
 unit: extra-depth-ii
 visuals: cmap:Hallo ; Danke ; Bitte ; Guten Morgen ; Wo ist ; Wie viel ; Wasser ; Gender | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Hallo, Danke, Bitte, Guten Morgen, Wo ist, Wie viel, Wasser and Gender.
 
 ## The basic idea
 

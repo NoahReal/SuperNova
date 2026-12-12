@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Balancing equations, Limiting reagent and 5 more
+title: Balancing equations, Limiting reagent and Acids and bases
 unit: core-ideas-ii
 visuals: cmap:Balancing equations ; Limiting reagent ; Acids and bases ; Equilibrium ; Le Chatelier ; Thermodynamics ; Rates | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Balancing equations, Limiting reagent, Acids and bases, Equilibrium, Le Chatelier, Thermodynamics and Rates.
 
 Quantities in reactions depend on the ratios. It determines yield in real processes.
 

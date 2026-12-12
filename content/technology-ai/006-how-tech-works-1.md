@@ -1,11 +1,13 @@
 ---
 id: how-tech-works-1
-title: Computer, Transistor and 6 more
+title: Computer, Transistor and CPU
 unit: how-tech-works
 visuals: cmap:Computer ; Transistor ; CPU ; GPU ; RAM ; Storage (SSD/HDD) ; Operating system ; Programming language | links
 ---
 
 ## Why it matters
+
+In this lesson: Computer, Transistor, CPU, GPU, RAM, Storage (SSD/HDD), Operating system and Programming language.
 
 How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
 

@@ -1,10 +1,14 @@
 ---
 id: order-and-years-6
-title: PM number 17, PM number 18 and 6 more
+title: PM number 17, PM number 18 and PM number 19
 unit: order-and-years
 visuals: cmap:PM number 17 ; PM number 18 ; PM number 19 ; PM number 20 ; PM number 21 ; PM number 22 ; PM number 23 ; PM number 24 | map:Canada | links
 builds_on: order-and-years-5
 ---
+
+## Why it matters
+
+In this lesson: PM number 17, PM number 18, PM number 19, PM number 20, PM number 21, PM number 22, PM number 23 and PM number 24.
 
 ## The basic idea
 

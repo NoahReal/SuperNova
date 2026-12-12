@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: South China Sea, Arbitration 2016 and 5 more
+title: South China Sea, Arbitration 2016 and Northwest Passage
 unit: extra-depth-ii
 visuals: cmap:South China Sea ; Arbitration 2016 ; Northwest Passage ; Maritime boundary ; Gulf of Maine ; Machias Seal ; Hans Island | map:Philippines ; Denmark ; Canada ; China | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: South China Sea, Arbitration 2016, Northwest Passage, Maritime boundary, Gulf of Maine, Machias Seal and Hans Island.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: legal-reasoning-2
-title: Burden of proof, Corporate veil and 6 more
+title: Burden of proof, Corporate veil and Intellectual property
 unit: legal-reasoning
 visuals: cmap:Burden of proof ; Corporate veil ; Intellectual property ; Copyright duration ; Trademark ; Non-compete clauses ; Fiduciary duty ; Arbitration | links
 builds_on: legal-reasoning-1
 ---
+
+## Why it matters
+
+In this lesson: Burden of proof, Corporate veil, Intellectual property, Copyright duration, Trademark, Non-compete clauses, Fiduciary duty and Arbitration.
 
 ## The basic idea
 

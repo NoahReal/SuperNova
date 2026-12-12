@@ -1,10 +1,14 @@
 ---
 id: build-run-defend-4
-title: Encryption at rest and transit, Incident response and 2 more
+title: Encryption at rest and transit, Incident response and Rate limiting
 unit: build-run-defend
 visuals: cmap:Encryption at rest and transit ; Incident response ; Rate limiting ; Observability | links
 builds_on: build-run-defend-3
 ---
+
+## Why it matters
+
+In this lesson: Encryption at rest and transit, Incident response, Rate limiting and Observability.
 
 ## The basic idea
 

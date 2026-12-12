@@ -1,10 +1,14 @@
 ---
 id: players-legends-12
-title: Vladislav Tretiak, Viacheslav Fetisov and 7 more
+title: Vladislav Tretiak, Viacheslav Fetisov and Brett Hull
 unit: players-legends
 visuals: cmap:Vladislav Tretiak ; Viacheslav Fetisov ; Brett Hull ; Bobby Hull ; Phil Esposito ; Paul Henderson ; Mike Bossy ; Bryan Trottier | links
 builds_on: players-legends-11
 ---
+
+## Why it matters
+
+In this lesson: Vladislav Tretiak, Viacheslav Fetisov, Brett Hull, Bobby Hull, Phil Esposito, Paul Henderson, Mike Bossy, Bryan Trottier and Denis Potvin.
 
 ## The basic idea
 

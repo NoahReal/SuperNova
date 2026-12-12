@@ -1,10 +1,14 @@
 ---
 id: philosophers-4
-title: Augustine of Hippo, Boethius and 6 more
+title: Augustine of Hippo, Boethius and Al-Kindi
 unit: philosophers
 visuals: cmap:Augustine of Hippo ; Boethius ; Al-Kindi ; Al-Farabi ; Avicenna (Ibn Sina) ; Al-Ghazali ; Averroes (Ibn Rushd) ; Maimonides | links
 builds_on: philosophers-3
 ---
+
+## Why it matters
+
+In this lesson: Augustine of Hippo, Boethius, Al-Kindi, Al-Farabi, Avicenna (Ibn Sina), Al-Ghazali, Averroes (Ibn Rushd) and Maimonides.
 
 ## The basic idea
 

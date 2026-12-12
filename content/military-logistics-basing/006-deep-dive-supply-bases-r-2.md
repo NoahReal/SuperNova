@@ -1,10 +1,14 @@
 ---
 id: deep-dive-supply-bases-r-2
-title: Mobilisation timetables, Overseas basing and 5 more
+title: Mobilisation timetables, Overseas basing and Status of Forces Agreement
 unit: deep-dive-supply-bases-r
 visuals: cmap:Mobilisation timetables ; Overseas basing ; Status of Forces Agreement ; Aircraft carrier strike group ; Cyber and logistics ; Space assets ; Mobilisation and reserves | links
 builds_on: deep-dive-supply-bases-r-1
 ---
+
+## Why it matters
+
+In this lesson: Mobilisation timetables, Overseas basing, Status of Forces Agreement, Aircraft carrier strike group, Cyber and logistics, Space assets and Mobilisation and reserves.
 
 ## The basic idea
 

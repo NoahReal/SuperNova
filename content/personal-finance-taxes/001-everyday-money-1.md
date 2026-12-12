@@ -1,11 +1,13 @@
 ---
 id: everyday-money-1
-title: Index funds, Diversification personal and 6 more
+title: Index funds, Diversification personal and TFSA and RRSP
 unit: everyday-money
 visuals: cmap:Index funds ; Diversification personal ; TFSA and RRSP ; Inflation and savings ; Credit card interest ; Insurance basics ; Home buying costs ; Dollar-cost averaging | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Index funds, Diversification personal, TFSA and RRSP, Inflation and savings, Credit card interest, Insurance basics, Home buying costs and Dollar-cost averaging.
 
 The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
 

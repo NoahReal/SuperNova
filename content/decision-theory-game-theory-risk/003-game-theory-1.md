@@ -1,11 +1,13 @@
 ---
 id: game-theory-1
-title: Prisoner's dilemma, Nash equilibrium and 4 more
+title: Prisoner's dilemma, Nash equilibrium and Dominant strategy
 unit: game-theory
 visuals: cmap:Prisoner's dilemma ; Nash equilibrium ; Dominant strategy ; Zero-sum game ; Tit for tat ; Chicken game | links
 ---
 
 ## Why it matters
+
+In this lesson: Prisoner's dilemma, Nash equilibrium, Dominant strategy, Zero-sum game, Tit for tat and Chicken game.
 
 How to choose well under uncertainty and how rational players behave in strategic situations.
 

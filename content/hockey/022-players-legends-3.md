@@ -1,10 +1,14 @@
 ---
 id: players-legends-3
-title: Connor Bedard, Macklin Celebrini and 7 more
+title: Connor Bedard, Macklin Celebrini and Matthew Schaefer
 unit: players-legends
 visuals: cmap:Connor Bedard ; Macklin Celebrini ; Matthew Schaefer ; Jack Hughes ; Mikko Rantanen ; Artemi Panarin ; Igor Shesterkin ; Andrei Vasilevskiy | links
 builds_on: players-legends-2
 ---
+
+## Why it matters
+
+In this lesson: Connor Bedard, Macklin Celebrini, Matthew Schaefer, Jack Hughes, Mikko Rantanen, Artemi Panarin, Igor Shesterkin, Andrei Vasilevskiy and Connor Hellebuyck.
 
 ## The basic idea
 

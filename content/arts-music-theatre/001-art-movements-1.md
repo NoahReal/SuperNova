@@ -1,11 +1,13 @@
 ---
 id: art-movements-1
-title: Prehistoric art, Ancient Egyptian art and 6 more
+title: Prehistoric art, Ancient Egyptian art and Classical Greek art
 unit: art-movements
 visuals: cmap:Prehistoric art ; Ancient Egyptian art ; Classical Greek art ; Roman art ; Byzantine art ; Islamic art ; Romanesque ; Gothic | links
 ---
 
 ## Why it matters
+
+In this lesson: Prehistoric art, Ancient Egyptian art, Classical Greek art, Roman art, Byzantine art, Islamic art, Romanesque and Gothic.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Signalling, Screening and 6 more
+title: Signalling, Screening and Commitment
 unit: extra-depth-ii
 visuals: cmap:Signalling ; Screening ; Commitment ; Tragedy of commons ; Coordination ; Pareto ; Risk and return ; Prospect theory | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Signalling, Screening, Commitment, Tragedy of commons, Coordination, Pareto, Risk and return and Prospect theory.
 
 ## The basic idea
 

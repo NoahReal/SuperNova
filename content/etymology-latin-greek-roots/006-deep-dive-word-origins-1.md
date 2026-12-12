@@ -1,11 +1,13 @@
 ---
 id: deep-dive-word-origins-1
-title: Root aud, Root vid vis and 5 more
+title: Root aud, Root vid vis and Root ject
 unit: deep-dive-word-origins
 visuals: cmap:Root aud ; Root vid vis ; Root ject ; Root duc duct ; Root ced cess ; Root mit miss ; Root cred | links
 ---
 
 ## Why it matters
+
+In this lesson: Root aud, Root vid vis, Root ject, Root duc duct, Root ced cess, Root mit miss and Root cred.
 
 Decode thousands of English words by learning the Latin and Greek pieces they are built from.
 

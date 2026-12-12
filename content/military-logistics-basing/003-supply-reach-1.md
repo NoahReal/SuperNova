@@ -1,11 +1,13 @@
 ---
 id: supply-reach-1
-title: Aerial refueling, Diego Garcia and 3 more
+title: Aerial refueling, Diego Garcia and Sealift and airlift
 unit: supply-reach
 visuals: cmap:Aerial refueling ; Diego Garcia ; Sealift and airlift ; Prepositioning ; Fuel logistics | links
 ---
 
 ## Why it matters
+
+In this lesson: Aerial refueling, Diego Garcia, Sealift and airlift, Prepositioning and Fuel logistics.
 
 Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
 

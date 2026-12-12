@@ -1,11 +1,13 @@
 ---
 id: kitchen-science-1
-title: Maillard reaction, Caramelization and 6 more
+title: Maillard reaction, Caramelization and Salting meat
 unit: kitchen-science
 visuals: cmap:Maillard reaction ; Caramelization ; Salting meat ; Resting meat ; Gluten ; Leavening ; Emulsions ; Food safety temperatures | links
 ---
 
 ## Why it matters
+
+In this lesson: Maillard reaction, Caramelization, Salting meat, Resting meat, Gluten, Leavening, Emulsions and Food safety temperatures.
 
 Why cooking works: heat, chemistry, safety and technique.
 

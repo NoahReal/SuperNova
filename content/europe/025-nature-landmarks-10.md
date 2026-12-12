@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-10
-title: Arctic Ocean (Europe), Norwegian Sea and 12 more
+title: Arctic Ocean (Europe), Norwegian Sea and Barents Sea
 unit: nature-landmarks
 visuals: cmap:Arctic Ocean (Europe) ; Norwegian Sea ; Barents Sea ; Irish Sea ; Celtic Sea ; Bay of Biscay ; Tyrrhenian Sea ; Ionian Sea | map:Ireland ; Iceland ; Finland ; Russia ; Norway ; Greece ; France ; Spain ; Italy | links
 builds_on: nature-landmarks-9
 ---
+
+## Why it matters
+
+In this lesson: Arctic Ocean (Europe), Norwegian Sea, Barents Sea, Irish Sea, Celtic Sea, Bay of Biscay, Tyrrhenian Sea, Ionian Sea, Ligurian Sea, Sea of Azov, Gulf of Bothnia, Gulf of Finland, Strait of Dover and Dardanelles.
 
 ## The basic idea
 

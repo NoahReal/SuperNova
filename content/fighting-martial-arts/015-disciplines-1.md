@@ -1,11 +1,13 @@
 ---
 id: disciplines-1
-title: Boxing, Mixed martial arts (MMA) and 4 more
+title: Boxing, Mixed martial arts (MMA) and Brazilian jiu-jitsu (BJJ)
 unit: disciplines
 visuals: cmap:Boxing ; Mixed martial arts (MMA) ; Brazilian jiu-jitsu (BJJ) ; Wrestling (freestyle, Greco-Roman, folks ; Muay Thai ; Kickboxing | links
 ---
 
 ## Why it matters
+
+In this lesson: Boxing, Mixed martial arts (MMA), Brazilian jiu-jitsu (BJJ), Wrestling (freestyle, Greco-Roman, folks, Muay Thai and Kickboxing.
 
 Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
 

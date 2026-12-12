@@ -1,11 +1,13 @@
 ---
 id: calculus-1
-title: Limit, Derivative and 6 more
+title: Limit, Derivative and Chain rule
 unit: calculus
 visuals: cmap:Limit ; Derivative ; Chain rule ; Optimization ; Integral ; Fundamental theorem of calculus ; Taylor series ; Differential equation | links
 ---
 
 ## Why it matters
+
+In this lesson: Limit, Derivative, Chain rule, Optimization, Integral, Fundamental theorem of calculus, Taylor series and Differential equation.
 
 The ideas behind change and structure: limits, derivatives, integrals, vectors and matrices, explained for understanding rather than calculation.
 

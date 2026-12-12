@@ -7,6 +7,8 @@ visuals: cmap:Japan system ; Japanese Diet ; Article 9 | map:Japan | links
 
 ## Why it matters
 
+In this lesson: Japan system, Japanese Diet and Article 9.
+
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 
 ## The basic idea

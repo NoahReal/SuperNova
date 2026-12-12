@@ -1,10 +1,14 @@
 ---
 id: music-2
-title: Tempo terms, Dynamics and 6 more
+title: Tempo terms, Dynamics and Blues (deep dive)
 unit: music
 visuals: cmap:Tempo terms ; Dynamics ; Blues (deep dive) ; Jazz origins (deep dive) ; Rock and roll (deep dive) ; Hip hop origins ; Syncopation ; The Rite of Spring (deep dive) | links
 builds_on: music-1
 ---
+
+## Why it matters
+
+In this lesson: Tempo terms, Dynamics, Blues (deep dive), Jazz origins (deep dive), Rock and roll (deep dive), Hip hop origins, Syncopation and The Rite of Spring (deep dive).
 
 ## The basic idea
 

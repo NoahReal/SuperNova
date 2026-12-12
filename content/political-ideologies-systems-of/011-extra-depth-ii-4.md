@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Parliamentary, Presidential and 6 more
+title: Parliamentary, Presidential and FPTP
 unit: extra-depth-ii
 visuals: cmap:Parliamentary ; Presidential ; FPTP ; Proportional ; Duverger ; Left right ; Welfare state ; Rule of law | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Parliamentary, Presidential, FPTP, Proportional, Duverger, Left right, Welfare state and Rule of law.
 
 ## The basic idea
 

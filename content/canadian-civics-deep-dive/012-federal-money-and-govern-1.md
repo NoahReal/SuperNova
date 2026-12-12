@@ -1,11 +1,13 @@
 ---
 id: federal-money-and-govern-1
-title: Budget, Auditor General and 4 more
+title: Budget, Auditor General and Parliamentary Budget Officer
 unit: federal-money-and-govern
 visuals: cmap:Budget ; Auditor General ; Parliamentary Budget Officer ; Crown corporations ; Public service ; Access to information | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Budget, Auditor General, Parliamentary Budget Officer, Crown corporations, Public service and Access to information.
 
 How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
 

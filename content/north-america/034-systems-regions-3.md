@@ -1,10 +1,14 @@
 ---
 id: systems-regions-3
-title: Hurricane belt, Tornado Alley (deep dive) and 6 more
+title: Hurricane belt, Tornado Alley (deep dive) and Appalachia
 unit: systems-regions
 visuals: cmap:Hurricane belt ; Tornado Alley (deep dive) ; Appalachia ; Sun Belt ; Rust Belt ; New York City economy ; Hollywood ; Texas economy | map:Canada | links
 builds_on: systems-regions-2
 ---
+
+## Why it matters
+
+In this lesson: Hurricane belt, Tornado Alley (deep dive), Appalachia, Sun Belt, Rust Belt, New York City economy, Hollywood and Texas economy.
 
 ## The basic idea
 

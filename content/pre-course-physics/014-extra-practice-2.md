@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Work, Gravity and mass and 3 more
+title: Work, Gravity and mass and Ohm's law
 unit: extra-practice
 visuals: cmap:Work ; Gravity and mass ; Ohm's law ; Waves ; Heat and temperature | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Work, Gravity and mass, Ohm's law, Waves and Heat and temperature.
 
 Energy. Free fall.
 

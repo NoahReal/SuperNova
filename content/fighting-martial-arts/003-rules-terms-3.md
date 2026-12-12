@@ -1,10 +1,14 @@
 ---
 id: rules-terms-3
-title: Takedown, Clinch and 4 more
+title: Takedown, Clinch and Illegal strikes in MMA
 unit: rules-terms
 visuals: cmap:Takedown ; Clinch ; Illegal strikes in MMA ; Weigh-in ; Pay-per-view (PPV) ; Belt colours (BJJ) | links
 builds_on: rules-terms-2
 ---
+
+## Why it matters
+
+In this lesson: Takedown, Clinch, Illegal strikes in MMA, Weigh-in, Pay-per-view (PPV) and Belt colours (BJJ).
 
 ## The basic idea
 

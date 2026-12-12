@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Correlation, Relative risk and 5 more
+title: Correlation, Relative risk and NNT
 unit: extra-depth-ii
 visuals: cmap:Correlation ; Relative risk ; NNT ; Evidence hierarchy ; Screening ; Anchoring ; Premature closure | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Correlation, Relative risk, NNT, Evidence hierarchy, Screening, Anchoring and Premature closure.
 
 ## The basic idea
 

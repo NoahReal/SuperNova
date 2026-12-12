@@ -1,11 +1,13 @@
 ---
 id: extra-depth-iii-1
-title: GOP, Break-even occupancy and 2 more
+title: GOP, Break-even occupancy and Absorption rate
 unit: extra-depth-iii
 visuals: cmap:GOP ; Break-even occupancy ; Absorption rate ; Price to rent | links
 ---
 
 ## Why it matters
+
+In this lesson: GOP, Break-even occupancy, Absorption rate and Price to rent.
 
 Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
 

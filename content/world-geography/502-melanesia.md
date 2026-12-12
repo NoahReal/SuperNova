@@ -7,41 +7,21 @@ visuals: flags:pg=Papua New Guinea;sb=Solomon Islands;fj=Fiji;vu=Vanuatu | map:P
 
 ## Why it matters
 
-Melanesia has 4 countries. This lesson covers all 4: Papua New Guinea, Solomon Islands, Fiji and Vanuatu. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Melanesia: 4 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Papua New Guinea. Capital: Port Moresby. Red and black halves with a bird of paradise and Southern Cross.
+Papua New Guinea: Capital Port Moresby · 54th largest country · English and Hiri Motu · Papua New Guinean kina · borders Indonesia.
 
-Solomon Islands. Capital: Honiara. Blue and green split by a yellow diagonal with five stars.
+Solomon Islands: Capital Honiara · 140th largest country · English · Solomon Islands dollar · island nation.
 
-Fiji. Capital: Suva. Light blue with the Union Jack and a shield.
+Fiji: Capital Suva · 152nd largest country · English and Fijian · Fijian dollar · island nation. Light blue with the Union Jack and a shield.
 
-Vanuatu. Capital: Port Vila. Red and green with a black triangle and a gold boar's tusk.
-
-## How it works
-
-Papua New Guinea borders Indonesia.
-
-Solomon Islands shares no land border with any country; it is surrounded by sea.
-
-Fiji shares no land border with any country; it is surrounded by sea.
-
-Vanuatu shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Papua New Guinea: 462,840 km², the 54th largest of the world's 197 countries. Main languages: English, Hiri Motu and Tok Pisin. Currency: Papua New Guinean kina.
-
-Solomon Islands: 28,896 km², the 140th largest of the world's 197 countries. Main language: English. Currency: Solomon Islands dollar.
-
-Fiji: 18,272 km², the 152nd largest of the world's 197 countries. Main languages: English, Fijian and Fiji Hindi. Currency: Fijian dollar.
-
-Vanuatu: 12,189 km², the 158th largest of the world's 197 countries. Main languages: Bislama, English and French. Currency: Vanuatu vatu.
+Vanuatu: Capital Port Vila · 158th largest country · Bislama and English · Vanuatu vatu · island nation.
 
 ## In context
 
-Biggest to smallest: Papua New Guinea, Solomon Islands, Fiji and Vanuatu. Melanesia is part of Oceania; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Papua New Guinea, Solomon Islands, Fiji and Vanuatu.
 
 ## Questions
 

@@ -1,10 +1,14 @@
 ---
 id: companies-brands-3
-title: JPMorgan Chase, Visa and Mastercard and 6 more
+title: JPMorgan Chase, Visa and Mastercard and Johnson & Johnson
 unit: companies-brands
 visuals: cmap:JPMorgan Chase ; Visa and Mastercard ; Johnson & Johnson ; Pfizer ; Novo Nordisk ; ExxonMobil ; Saudi Aramco ; Shell and BP | links
 builds_on: companies-brands-2
 ---
+
+## Why it matters
+
+In this lesson: JPMorgan Chase, Visa and Mastercard, Johnson & Johnson, Pfizer, Novo Nordisk, ExxonMobil, Saudi Aramco and Shell and BP.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-money-skills-1
-title: Budgeting 50 30 20, Pay yourself first and 5 more
+title: Budgeting 50 30 20, Pay yourself first and High-interest debt
 unit: deep-dive-money-skills
 visuals: cmap:Budgeting 50 30 20 ; Pay yourself first ; High-interest debt ; Debt snowball ; Credit utilisation ; Hard vs soft inquiry ; Fixed vs variable mortgage | links
 ---
 
 ## Why it matters
+
+In this lesson: Budgeting 50 30 20, Pay yourself first, High-interest debt, Debt snowball, Credit utilisation, Hard vs soft inquiry and Fixed vs variable mortgage.
 
 The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
 

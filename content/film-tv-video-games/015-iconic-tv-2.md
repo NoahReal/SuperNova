@@ -1,10 +1,14 @@
 ---
 id: iconic-tv-2
-title: The Sopranos, The Wire and 5 more
+title: The Sopranos, The Wire and Lost
 unit: iconic-tv
 visuals: cmap:The Sopranos ; The Wire ; Lost ; Mad Men ; Breaking Bad ; Game of Thrones ; Stranger Things | links
 builds_on: iconic-tv-1
 ---
+
+## Why it matters
+
+In this lesson: The Sopranos, The Wire, Lost, Mad Men, Breaking Bad, Game of Thrones and Stranger Things.
 
 ## The basic idea
 

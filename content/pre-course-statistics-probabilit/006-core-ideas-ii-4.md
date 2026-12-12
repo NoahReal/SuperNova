@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-4
-title: Practical significance, Conditional probability and 3 more
+title: Practical significance, Conditional probability and Independence
 unit: core-ideas-ii
 visuals: cmap:Practical significance ; Conditional probability ; Independence ; Mutually exclusive ; Bayes rule | links
 builds_on: core-ideas-ii-3
 ---
 
 ## Why it matters
+
+In this lesson: Practical significance, Conditional probability, Independence, Mutually exclusive and Bayes rule.
 
 Managers need effect size, not only p-values. Medical tests, risk and Bayes rule all rest on it.
 

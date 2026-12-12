@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Macronutrients, Calories per gram and 6 more
+title: Macronutrients, Calories per gram and Alcohol energy
 unit: extra-depth-ii
 visuals: cmap:Macronutrients ; Calories per gram ; Alcohol energy ; Fibre ; Protein need ; Essential amino acids ; Complete protein ; Glycemic index | links
 ---
 
 ## Why it matters
+
+In this lesson: Macronutrients, Calories per gram, Alcohol energy, Fibre, Protein need, Essential amino acids, Complete protein and Glycemic index.
 
 What science says about food, training and sleep for a healthy body.
 

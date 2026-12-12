@@ -1,10 +1,14 @@
 ---
 id: concepts-consequences-3
-title: Python and JavaScript, Recommendation algorithms and 4 more
+title: Python and JavaScript, Recommendation algorithms and Deepfakes
 unit: concepts-consequences
 visuals: cmap:Python and JavaScript ; Recommendation algorithms ; Deepfakes ; Open vs closed AI models ; Cloud vs on-premise ; Edge computing (deep dive) | links
 builds_on: concepts-consequences-2
 ---
+
+## Why it matters
+
+In this lesson: Python and JavaScript, Recommendation algorithms, Deepfakes, Open vs closed AI models, Cloud vs on-premise and Edge computing (deep dive).
 
 ## The basic idea
 

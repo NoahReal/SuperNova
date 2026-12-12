@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-innovator-3
-title: Ada Lovelace, Alan Turing and 4 more
+title: Ada Lovelace, Alan Turing and Compass
 unit: deep-dive-more-innovator
 visuals: cmap:Ada Lovelace ; Alan Turing ; Compass ; Agricultural revolution ; Alfred Nobel ; Rosalind Franklin | map:China | links
 builds_on: deep-dive-more-innovator-2
 ---
+
+## Why it matters
+
+In this lesson: Ada Lovelace, Alan Turing, Compass, Agricultural revolution, Alfred Nobel and Rosalind Franklin.
 
 ## The basic idea
 

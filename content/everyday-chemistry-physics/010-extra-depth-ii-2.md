@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Heat transfer, Insulation and 6 more
+title: Heat transfer, Insulation and Metal feel
 unit: extra-depth-ii
 visuals: cmap:Heat transfer ; Insulation ; Metal feel ; Microwave ; Rust ; Baking soda ; Yeast ; pH | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Heat transfer, Insulation, Metal feel, Microwave, Rust, Baking soda, Yeast and pH.
 
 ## The basic idea
 

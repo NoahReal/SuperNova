@@ -1,10 +1,14 @@
 ---
 id: cities-building-2
-title: Construction cost disease, Transit-oriented development and 2 more
+title: Construction cost disease, Transit-oriented development and Public housing
 unit: cities-building
 visuals: cmap:Construction cost disease ; Transit-oriented development ; Public housing ; Heat islands | links
 builds_on: cities-building-1
 ---
+
+## Why it matters
+
+In this lesson: Construction cost disease, Transit-oriented development, Public housing and Heat islands.
 
 ## The basic idea
 

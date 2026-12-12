@@ -1,11 +1,13 @@
 ---
 id: mathematicians-1
-title: Pythagoras, Euclid and 5 more
+title: Pythagoras, Euclid and Archimedes
 unit: mathematicians
 visuals: cmap:Pythagoras ; Euclid ; Archimedes ; Eratosthenes ; Hypatia ; Aryabhata ; Brahmagupta | links
 ---
 
 ## Why it matters
+
+In this lesson: Pythagoras, Euclid, Archimedes, Eratosthenes, Hypatia, Aryabhata and Brahmagupta.
 
 Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
 

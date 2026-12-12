@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Quotient rule, Chain rule and 6 more
+title: Quotient rule, Chain rule and Derivative of e^x
 unit: extended-core
 visuals: cmap:Quotient rule ; Chain rule ; Derivative of e^x ; Derivative of ln x ; Derivative of sin ; Implicit differentiation ; Related rates ; Increasing/decreasing | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Quotient rule, Chain rule, Derivative of e^x, Derivative of ln x, Derivative of sin, Implicit differentiation, Related rates and Increasing/decreasing.
 
 It handles ratios. It differentiates nested functions.
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Division of labour, Invisible hand and 6 more
+title: Division of labour, Invisible hand and Market economy
 unit: extended-core
 visuals: cmap:Division of labour ; Invisible hand ; Market economy ; Command economy ; Mixed economy ; Circular flow ; Production possibilities ; Efficiency | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Division of labour, Invisible hand, Market economy, Command economy, Mixed economy, Circular flow, Production possibilities and Efficiency.
 
 It raises productivity. It is Smith's metaphor.
 

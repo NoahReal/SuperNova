@@ -1,11 +1,13 @@
 ---
 id: tech-terms-1
-title: Bit / byte, Bandwidth and 5 more
+title: Bit / byte, Bandwidth and Latency
 unit: tech-terms
 visuals: cmap:Bit / byte ; Bandwidth ; Latency ; Open source ; Front end / back end ; Full stack ; Framework | links
 ---
 
 ## Why it matters
+
+In this lesson: Bit / byte, Bandwidth, Latency, Open source, Front end / back end, Full stack and Framework.
 
 How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
 

@@ -1,11 +1,13 @@
 ---
 id: nature-landmarks-1
-title: Alps, Pyrenees and 12 more
+title: Alps, Pyrenees and Carpathian Mountains
 unit: nature-landmarks
 visuals: cmap:Alps ; Pyrenees ; Carpathian Mountains ; Apennines ; Ural Mountains ; Caucasus Mountains ; Scandinavian Mountains ; Mont Blanc | map:Slovakia ; Ukraine ; Romania ; Germany ; Poland ; Italy | links
 ---
 
 ## Why it matters
+
+In this lesson: Alps, Pyrenees, Carpathian Mountains, Apennines, Ural Mountains, Caucasus Mountains, Scandinavian Mountains, Mont Blanc, Mount Elbrus, Matterhorn, Mount Etna, Mount Vesuvius, Danube and Rhine.
 
 A crowded continent of about 45 countries. Learn the countries and capitals, the great cities, then the Alps, rivers like the Danube and Rhine, and the peninsulas and seas that shaped its history.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Chronic vs acute, Prognosis and 4 more
+title: Chronic vs acute, Prognosis and Etiology
 unit: extra-depth-ii
 visuals: cmap:Chronic vs acute ; Prognosis ; Etiology ; Informed consent ; Four principles ; Palliative care | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Chronic vs acute, Prognosis, Etiology, Informed consent, Four principles and Palliative care.
 
 ## The basic idea
 

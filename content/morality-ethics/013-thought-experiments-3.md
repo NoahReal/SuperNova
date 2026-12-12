@@ -1,10 +1,14 @@
 ---
 id: thought-experiments-3
-title: Moral luck, Euthyphro dilemma and 5 more
+title: Moral luck, Euthyphro dilemma and Is-ought problem
 unit: thought-experiments
 visuals: cmap:Moral luck ; Euthyphro dilemma ; Is-ought problem ; Open question argument ; Survival lottery ; Transplant surgeon ; The ones who walk away from Omelas | links
 builds_on: thought-experiments-2
 ---
+
+## Why it matters
+
+In this lesson: Moral luck, Euthyphro dilemma, Is-ought problem, Open question argument, Survival lottery, Transplant surgeon and The ones who walk away from Omelas.
 
 ## The basic idea
 

@@ -1,12 +1,14 @@
 ---
 id: extra-practice-5
-title: Transfer pricing, Balanced scorecard and 4 more
+title: Transfer pricing, Balanced scorecard and Manufacturing cost flow
 unit: extra-practice
 visuals: cmap:Transfer pricing ; Balanced scorecard ; Manufacturing cost flow ; Absorption vs variable costing ; Capital budgeting NPV ; Payback period | links
 builds_on: extra-practice-4
 ---
 
 ## Why it matters
+
+In this lesson: Transfer pricing, Balanced scorecard, Manufacturing cost flow, Absorption vs variable costing, Capital budgeting NPV and Payback period.
 
 It affects divisional profit and incentives. It links strategy to non-financial drivers.
 

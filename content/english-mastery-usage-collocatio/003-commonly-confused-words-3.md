@@ -1,10 +1,14 @@
 ---
 id: commonly-confused-words-3
-title: Farther vs further, Historic vs historical and 5 more
+title: Farther vs further, Historic vs historical and Practice vs practise
 unit: commonly-confused-words
 visuals: cmap:Farther vs further ; Historic vs historical ; Practice vs practise ; Then vs than ; Whose vs who's ; Its vs it's ; Who vs whom | links
 builds_on: commonly-confused-words-2
 ---
+
+## Why it matters
+
+In this lesson: Farther vs further, Historic vs historical, Practice vs practise, Then vs than, Whose vs who's, Its vs it's and Who vs whom.
 
 ## The basic idea
 

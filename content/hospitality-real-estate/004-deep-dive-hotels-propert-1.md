@@ -1,11 +1,13 @@
 ---
 id: deep-dive-hotels-propert-1
-title: ADR and occupancy, Hotel management contracts and 6 more
+title: ADR and occupancy, Hotel management contracts and Franchise fees
 unit: deep-dive-hotels-propert
 visuals: cmap:ADR and occupancy ; Hotel management contracts ; Franchise fees ; Online travel agencies ; Revenue management ; Real estate cycle ; Net operating income ; Loan to value | links
 ---
 
 ## Why it matters
+
+In this lesson: ADR and occupancy, Hotel management contracts, Franchise fees, Online travel agencies, Revenue management, Real estate cycle, Net operating income and Loan to value.
 
 Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
 

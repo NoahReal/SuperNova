@@ -1,10 +1,14 @@
 ---
 id: federalism-and-provinces-2
-title: Canada Health Act, Canada Health Transfer and 5 more
+title: Canada Health Act, Canada Health Transfer and Quebec civil law
 unit: federalism-and-provinces
 visuals: cmap:Canada Health Act ; Canada Health Transfer ; Quebec civil law ; Municipal governments ; Municipal responsibilities ; Mayor and council ; Property tax | map:Canada | links
 builds_on: federalism-and-provinces-1
 ---
+
+## Why it matters
+
+In this lesson: Canada Health Act, Canada Health Transfer, Quebec civil law, Municipal governments, Municipal responsibilities, Mayor and council and Property tax.
 
 ## The basic idea
 

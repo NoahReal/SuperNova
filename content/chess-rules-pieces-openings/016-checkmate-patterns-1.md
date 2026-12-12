@@ -1,11 +1,13 @@
 ---
 id: checkmate-patterns-1
-title: Back-rank mate, Smothered mate and 6 more
+title: Back-rank mate, Smothered mate and Arabian mate
 unit: checkmate-patterns
 visuals: cmap:Back-rank mate ; Smothered mate ; Arabian mate ; Anastasia's mate ; Ladder mate ; Fool's mate ; Scholar's mate ; Legal's mate | links
 ---
 
 ## Why it matters
+
+In this lesson: Back-rank mate, Smothered mate, Arabian mate, Anastasia's mate, Ladder mate, Fool's mate, Scholar's mate and Legal's mate.
 
 Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
 

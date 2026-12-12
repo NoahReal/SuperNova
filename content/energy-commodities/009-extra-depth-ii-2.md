@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Fracking, Natural gas and 6 more
+title: Fracking, Natural gas and LNG
 unit: extra-depth-ii
 visuals: cmap:Fracking ; Natural gas ; LNG ; Pipeline ; Henry Hub ; Coal ; Thermal vs met ; Uranium | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Fracking, Natural gas, LNG, Pipeline, Henry Hub, Coal, Thermal vs met and Uranium.
 
 ## The basic idea
 

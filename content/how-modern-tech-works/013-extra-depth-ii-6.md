@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: Camera, Noise cancelling and 4 more
+title: Camera, Noise cancelling and Wireless charging
 unit: extra-depth-ii
 visuals: cmap:Camera ; Noise cancelling ; Wireless charging ; Moore's law ; Semiconductor ; Chips | map:Taiwan | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Camera, Noise cancelling, Wireless charging, Moore's law, Semiconductor and Chips.
 
 ## The basic idea
 

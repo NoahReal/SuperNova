@@ -1,10 +1,14 @@
 ---
 id: order-and-years-3
-title: John Turner, Brian Mulroney and 6 more
+title: John Turner, Brian Mulroney and Kim Campbell
 unit: order-and-years
 visuals: cmap:John Turner ; Brian Mulroney ; Kim Campbell ; Jean Chrétien ; Paul Martin ; Stephen Harper ; Justin Trudeau ; Mark Carney | links
 builds_on: order-and-years-2
 ---
+
+## Why it matters
+
+In this lesson: John Turner, Brian Mulroney, Kim Campbell, Jean Chrétien, Paul Martin, Stephen Harper, Justin Trudeau and Mark Carney.
 
 ## The basic idea
 

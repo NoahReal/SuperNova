@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Osmosis, Homeostasis and 2 more
+title: Osmosis, Homeostasis and Mendelian inheritance
 unit: extra-practice
 visuals: cmap:Osmosis ; Homeostasis ; Mendelian inheritance ; Food web | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Osmosis, Homeostasis, Mendelian inheritance and Food web.
 
 Cell homeostasis. Physiology.
 

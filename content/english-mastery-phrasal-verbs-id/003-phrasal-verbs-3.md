@@ -1,10 +1,14 @@
 ---
 id: phrasal-verbs-3
-title: Turn down, Back down and 6 more
+title: Turn down, Back down and Brush up on
 unit: phrasal-verbs
 visuals: cmap:Turn down ; Back down ; Brush up on ; Catch on ; Cut back on ; Dwell on ; Fall through ; Follow up on | links
 builds_on: phrasal-verbs-2
 ---
+
+## Why it matters
+
+In this lesson: Turn down, Back down, Brush up on, Catch on, Cut back on, Dwell on, Fall through and Follow up on.
 
 ## The basic idea
 

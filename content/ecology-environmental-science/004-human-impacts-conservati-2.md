@@ -1,10 +1,14 @@
 ---
 id: human-impacts-conservati-2
-title: Endangered species (deep dive), Overfishing (deep dive) and 4 more
+title: Endangered species (deep dive), Overfishing (deep dive) and Deforestation (deep dive)
 unit: human-impacts-conservati
 visuals: cmap:Endangered species (deep dive) ; Overfishing (deep dive) ; Deforestation (deep dive) ; Coral reefs (deep dive) ; Protected areas ; Sixth extinction | links
 builds_on: human-impacts-conservati-1
 ---
+
+## Why it matters
+
+In this lesson: Endangered species (deep dive), Overfishing (deep dive), Deforestation (deep dive), Coral reefs (deep dive), Protected areas and Sixth extinction.
 
 ## The basic idea
 

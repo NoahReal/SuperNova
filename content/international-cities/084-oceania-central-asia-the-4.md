@@ -1,10 +1,14 @@
 ---
 id: oceania-central-asia-the-4
-title: Christchurch, Queenstown and 2 more
+title: Christchurch, Queenstown and Rotorua
 unit: oceania-central-asia-the
 visuals: cmap:Christchurch ; Queenstown ; Rotorua ; Suva | map:New Zealand ; Fiji | links
 builds_on: oceania-central-asia-the-3
 ---
+
+## Why it matters
+
+In this lesson: Christchurch, Queenstown, Rotorua and Suva.
 
 ## The basic idea
 

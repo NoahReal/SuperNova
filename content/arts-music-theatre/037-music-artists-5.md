@@ -1,10 +1,14 @@
 ---
 id: music-artists-5
-title: Michael Jackson, Madonna and 6 more
+title: Michael Jackson, Madonna and Prince
 unit: music-artists
 visuals: cmap:Michael Jackson ; Madonna ; Prince ; Bruce Springsteen ; Whitney Houston ; U2 ; AC/DC ; Metallica | links
 builds_on: music-artists-4
 ---
+
+## Why it matters
+
+In this lesson: Michael Jackson, Madonna, Prince, Bruce Springsteen, Whitney Houston, U2, AC/DC and Metallica.
 
 ## The basic idea
 

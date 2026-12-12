@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Taxonomy, Domains and 6 more
+title: Taxonomy, Domains and Bacteria
 unit: extended-core
 visuals: cmap:Taxonomy ; Domains ; Bacteria ; Viruses ; Immune system ; Antibodies ; Nervous system ; Hormones | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Taxonomy, Domains, Bacteria, Viruses, Immune system, Antibodies, Nervous system and Hormones.
 
 It organizes life. Based on cell type.
 

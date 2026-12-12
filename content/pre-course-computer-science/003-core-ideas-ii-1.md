@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Algorithm, Variables and types and 4 more
+title: Algorithm, Variables and types and Control flow
 unit: core-ideas-ii
 visuals: cmap:Algorithm ; Variables and types ; Control flow ; Functions ; Big-O ; Binary search | links
 ---
 
 ## Why it matters
+
+In this lesson: Algorithm, Variables and types, Control flow, Functions, Big-O and Binary search.
 
 Every program implements algorithms. Type errors are a common source of bugs.
 

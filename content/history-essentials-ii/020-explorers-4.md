@@ -1,10 +1,14 @@
 ---
 id: explorers-4
-title: Edmund Hillary and Tenzing Norgay, Yuri Gagarin and 3 more
+title: Edmund Hillary and Tenzing Norgay, Yuri Gagarin and Neil Armstrong and Buzz Aldrin
 unit: explorers
 visuals: cmap:Edmund Hillary and Tenzing Norgay ; Yuri Gagarin ; Neil Armstrong and Buzz Aldrin ; Jacques Piccard and Don Walsh ; Chris Hadfield | links
 builds_on: explorers-3
 ---
+
+## Why it matters
+
+In this lesson: Edmund Hillary and Tenzing Norgay, Yuri Gagarin, Neil Armstrong and Buzz Aldrin, Jacques Piccard and Don Walsh and Chris Hadfield.
 
 ## The basic idea
 

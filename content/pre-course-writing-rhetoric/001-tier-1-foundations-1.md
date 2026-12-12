@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Thesis, Audience and 5 more
+title: Thesis, Audience and Purpose
 unit: tier-1-foundations
 visuals: cmap:Thesis ; Audience ; Purpose ; Paragraph structure ; Clarity ; Revision ; Plagiarism | links
 ---
 
 ## Why it matters
+
+In this lesson: Thesis, Audience, Purpose, Paragraph structure, Clarity, Revision and Plagiarism.
 
 Everything else in an essay depends on it. Basis of rhetoric.
 

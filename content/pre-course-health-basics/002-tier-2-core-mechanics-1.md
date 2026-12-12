@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Germs, Immune system and 5 more
+title: Germs, Immune system and Heart and blood pressure
 unit: tier-2-core-mechanics
 visuals: cmap:Germs ; Immune system ; Heart and blood pressure ; Digestion ; Energy balance ; Stress response ; Chronic vs acute | links
 ---
 
 ## Why it matters
+
+In this lesson: Germs, Immune system, Heart and blood pressure, Digestion, Energy balance, Stress response and Chronic vs acute.
 
 Infection basics. Public health.
 

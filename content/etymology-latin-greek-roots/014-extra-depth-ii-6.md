@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: hypo, auto and 5 more
+title: hypo, auto and mono
 unit: extra-depth-ii
 visuals: cmap:hypo ; auto ; mono ; bi ; poly ; omni ; pan | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: hypo, auto, mono, bi, poly, omni and pan.
 
 ## The basic idea
 

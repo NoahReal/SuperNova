@@ -1,10 +1,14 @@
 ---
 id: business-leaders-2
-title: Warren Buffett, Charlie Munger and 6 more
+title: Warren Buffett, Charlie Munger and Jack Welch
 unit: business-leaders
 visuals: cmap:Warren Buffett ; Charlie Munger ; Jack Welch ; Steve Jobs ; Bill Gates ; Jeff Bezos ; Elon Musk ; Oprah Winfrey | links
 builds_on: business-leaders-1
 ---
+
+## Why it matters
+
+In this lesson: Warren Buffett, Charlie Munger, Jack Welch, Steve Jobs, Bill Gates, Jeff Bezos, Elon Musk and Oprah Winfrey.
 
 ## The basic idea
 

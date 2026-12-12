@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Track two, Summit and 6 more
+title: Track two, Summit and Sanctions
 unit: extra-depth-ii
 visuals: cmap:Track two ; Summit ; Sanctions ; Mediation ; Intelligence cycle ; HUMINT ; SIGINT ; OSINT | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Track two, Summit, Sanctions, Mediation, Intelligence cycle, HUMINT, SIGINT and OSINT.
 
 ## The basic idea
 

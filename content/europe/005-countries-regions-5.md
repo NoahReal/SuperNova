@@ -1,10 +1,14 @@
 ---
 id: countries-regions-5
-title: Slovenia, Croatia and 6 more
+title: Slovenia, Croatia and Bosnia and Herzegovina
 unit: countries-regions
 visuals: cmap:Slovenia ; Croatia ; Bosnia and Herzegovina ; Serbia ; Montenegro ; Kosovo ; North Macedonia ; Albania | map:Bosnia and Herzegovina ; North Macedonia ; Montenegro ; Slovenia ; Croatia ; Albania ; Serbia ; Kosovo ; Greece | links
 builds_on: countries-regions-4
 ---
+
+## Why it matters
+
+In this lesson: Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro, Kosovo, North Macedonia and Albania.
 
 ## The basic idea
 

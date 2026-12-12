@@ -1,10 +1,14 @@
 ---
 id: teams-9
-title: Rimouski Océanic, Halifax Mooseheads and 6 more
+title: Rimouski Océanic, Halifax Mooseheads and Moncton Wildcats
 unit: teams
 visuals: cmap:Rimouski Océanic ; Halifax Mooseheads ; Moncton Wildcats ; Saint John Sea Dogs ; Cape Breton Eagles ; Quebec Remparts ; Shawinigan Cataractes ; Medicine Hat Tigers | links
 builds_on: teams-8
 ---
+
+## Why it matters
+
+In this lesson: Rimouski Océanic, Halifax Mooseheads, Moncton Wildcats, Saint John Sea Dogs, Cape Breton Eagles, Quebec Remparts, Shawinigan Cataractes and Medicine Hat Tigers.
 
 ## The basic idea
 

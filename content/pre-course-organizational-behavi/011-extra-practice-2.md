@@ -1,12 +1,14 @@
 ---
 id: extra-practice-2
-title: Herzberg, Expectancy theory and 6 more
+title: Herzberg, Expectancy theory and Equity theory
 unit: extra-practice
 visuals: cmap:Herzberg ; Expectancy theory ; Equity theory ; Goal-setting theory ; Reinforcement ; Perception ; Halo effect ; Big Five | links
 builds_on: extra-practice-1
 ---
 
 ## Why it matters
+
+In this lesson: Herzberg, Expectancy theory, Equity theory, Goal-setting theory, Reinforcement, Perception, Halo effect and Big Five.
 
 It explains why pay alone does not motivate. Motivation falls if any link is weak.
 

@@ -1,10 +1,14 @@
 ---
 id: statements-standards-6
-title: Gross margin, Net margin and 6 more
+title: Gross margin, Net margin and Return on equity
 unit: statements-standards
 visuals: cmap:Gross margin ; Net margin ; Return on equity ; Weighted average cost ; Goodwill ; Impairment ; Bad debt ; Deferred revenue | links
 builds_on: statements-standards-5
 ---
+
+## Why it matters
+
+In this lesson: Gross margin, Net margin, Return on equity, Weighted average cost, Goodwill, Impairment, Bad debt and Deferred revenue.
 
 ## The basic idea
 

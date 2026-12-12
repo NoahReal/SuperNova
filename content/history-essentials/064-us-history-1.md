@@ -1,11 +1,13 @@
 ---
 id: us-history-1
-title: Jamestown founded, Mayflower and Plymouth and 5 more
+title: Jamestown founded, Mayflower and Plymouth and Salem witch trials
 unit: us-history
 visuals: cmap:Jamestown founded ; Mayflower and Plymouth ; Salem witch trials ; French and Indian War ; Boston Tea Party ; Lexington and Concord ; Declaration of Independence | links
 ---
 
 ## Why it matters
+
+In this lesson: Jamestown founded, Mayflower and Plymouth, Salem witch trials, French and Indian War, Boston Tea Party, Lexington and Concord and Declaration of Independence.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

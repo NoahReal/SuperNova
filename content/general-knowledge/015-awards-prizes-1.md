@@ -1,11 +1,13 @@
 ---
 id: awards-prizes-1
-title: Nobel Prizes, Fields Medal and 5 more
+title: Nobel Prizes, Fields Medal and Abel Prize
 unit: awards-prizes
 visuals: cmap:Nobel Prizes ; Fields Medal ; Abel Prize ; Turing Award ; Pulitzer Prize ; Booker Prize ; Giller Prize | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Nobel Prizes, Fields Medal, Abel Prize, Turing Award, Pulitzer Prize, Booker Prize and Giller Prize.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

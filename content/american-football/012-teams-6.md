@@ -1,10 +1,14 @@
 ---
 id: teams-6
-title: LSU Tigers (football), Clemson Tigers and 7 more
+title: LSU Tigers (football), Clemson Tigers and Oklahoma Sooners
 unit: teams
 visuals: cmap:LSU Tigers (football) ; Clemson Tigers ; Oklahoma Sooners ; Indiana Hoosiers ; Miami Hurricanes ; Florida State Seminoles ; Penn State Nittany Lions ; Oregon Ducks | links
 builds_on: teams-5
 ---
+
+## Why it matters
+
+In this lesson: LSU Tigers (football), Clemson Tigers, Oklahoma Sooners, Indiana Hoosiers, Miami Hurricanes, Florida State Seminoles, Penn State Nittany Lions, Oregon Ducks and Houston Oilers.
 
 ## The basic idea
 

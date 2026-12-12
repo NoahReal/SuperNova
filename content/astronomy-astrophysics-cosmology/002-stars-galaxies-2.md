@@ -1,10 +1,14 @@
 ---
 id: stars-galaxies-2
-title: Parallax, Cepheids and 3 more
+title: Parallax, Cepheids and Type Ia supernova
 unit: stars-galaxies
 visuals: cmap:Parallax ; Cepheids ; Type Ia supernova ; Milky Way ; Exoplanet detection | links
 builds_on: stars-galaxies-1
 ---
+
+## Why it matters
+
+In this lesson: Parallax, Cepheids, Type Ia supernova, Milky Way and Exoplanet detection.
 
 ## The basic idea
 

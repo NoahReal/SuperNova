@@ -7,41 +7,21 @@ visuals: flags:al=Albania;mk=North Macedonia;me=Montenegro;xk=Kosovo | map:Alban
 
 ## Why it matters
 
-Southeast Europe has 9 countries. This lesson covers the next 4: Albania, North Macedonia, Montenegro and Kosovo. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Southeast Europe: 9 countries, the next 4 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Albania. Capital: Tirana. Adriatic country that was one of Europe's most closed communist states.
+Albania: Capital Tirana · 141st largest country · Albanian · Albanian lek · borders Montenegro, Greece, North Macedonia and Kosovo. Adriatic country that was one of Europe's most closed communist states.
 
-North Macedonia. Capital: Skopje. Landlocked Balkan country renamed in 2019; home of Lake Ohrid.
+North Macedonia: Capital Skopje · 146th largest country · Macedonian · denar · landlocked. Landlocked Balkan country renamed in 2019; home of Lake Ohrid.
 
-Montenegro. Capital: Podgorica. Name means "black mountain"; independent since 2006.
+Montenegro: Capital Podgorica · 157th largest country · Montenegrin · Euro · borders Albania, Bosnia and Herzegovina, Croatia and Kosovo and more. Name means "black mountain"; independent since 2006.
 
-Kosovo. Capital: Pristina. Declared independence from Serbia in 2008; not recognized by every country.
-
-## How it works
-
-Albania borders Montenegro, Greece, North Macedonia and Kosovo.
-
-North Macedonia is landlocked, with no coastline, and borders Albania, Bulgaria, Greece, Kosovo and Serbia.
-
-Montenegro borders Albania, Bosnia and Herzegovina, Croatia, Kosovo and Serbia.
-
-Kosovo is landlocked, with no coastline, and borders Albania, North Macedonia, Montenegro and Serbia.
-
-## Going deeper
-
-Albania: 28,748 km², the 141st largest of the world's 197 countries. Main language: Albanian. Currency: Albanian lek.
-
-North Macedonia: 25,713 km², the 146th largest of the world's 197 countries. Main language: Macedonian. Currency: denar.
-
-Montenegro: 13,812 km², the 157th largest of the world's 197 countries. Main language: Montenegrin. Currency: Euro.
-
-Kosovo: 10,908 km², the 161st largest of the world's 197 countries. Main languages: Albanian and Serbian. Currency: Euro.
+Kosovo: Capital Pristina · 161st largest country · Albanian and Serbian · Euro · landlocked. Declared independence from Serbia in 2008; not recognized by every country.
 
 ## In context
 
-Biggest to smallest: Albania, North Macedonia, Montenegro and Kosovo. Southeast Europe is part of Europe; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Albania, North Macedonia, Montenegro and Kosovo.
 
 ## Questions
 

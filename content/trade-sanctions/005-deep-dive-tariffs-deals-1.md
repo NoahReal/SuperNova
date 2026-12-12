@@ -1,11 +1,13 @@
 ---
 id: deep-dive-tariffs-deals-1
-title: Tariff incidence, Quotas vs tariffs and 5 more
+title: Tariff incidence, Quotas vs tariffs and Rules of origin
 unit: deep-dive-tariffs-deals
 visuals: cmap:Tariff incidence ; Quotas vs tariffs ; Rules of origin ; Customs unions ; Non-tariff barriers ; Trade remedies ; WTO dispute settlement | links
 ---
 
 ## Why it matters
+
+In this lesson: Tariff incidence, Quotas vs tariffs, Rules of origin, Customs unions, Non-tariff barriers, Trade remedies and WTO dispute settlement.
 
 Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.
 

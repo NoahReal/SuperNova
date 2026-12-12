@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-war-3
-title: Air power, Logistics and 4 more
+title: Air power, Logistics and Intelligence in war
 unit: deep-dive-more-war
 visuals: cmap:Air power ; Logistics ; Intelligence in war ; Cyber warfare ; Drones ; Hybrid warfare | links
 builds_on: deep-dive-more-war-2
 ---
+
+## Why it matters
+
+In this lesson: Air power, Logistics, Intelligence in war, Cyber warfare, Drones and Hybrid warfare.
 
 ## The basic idea
 

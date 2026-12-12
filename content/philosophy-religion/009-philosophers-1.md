@@ -1,11 +1,13 @@
 ---
 id: philosophers-1
-title: Thales, Pythagoras and 6 more
+title: Thales, Pythagoras and Heraclitus
 unit: philosophers
 visuals: cmap:Thales ; Pythagoras ; Heraclitus ; Parmenides ; Zeno of Elea ; Democritus ; Socrates ; Plato | links
 ---
 
 ## Why it matters
+
+In this lesson: Thales, Pythagoras, Heraclitus, Parmenides, Zeno of Elea, Democritus, Socrates and Plato.
 
 Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
 

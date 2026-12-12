@@ -1,11 +1,13 @@
 ---
 id: movements-craft-1
-title: Impressionism (deep dive), Cubism (deep dive) and 6 more
+title: Impressionism (deep dive), Cubism (deep dive) and Surrealism (deep dive)
 unit: movements-craft
 visuals: cmap:Impressionism (deep dive) ; Cubism (deep dive) ; Surrealism (deep dive) ; Renaissance perspective ; Michelangelo (deep dive) ; Baroque music ; Classical symphony ; Jazz origins | links
 ---
 
 ## Why it matters
+
+In this lesson: Impressionism (deep dive), Cubism (deep dive), Surrealism (deep dive), Renaissance perspective, Michelangelo (deep dive), Baroque music, Classical symphony and Jazz origins.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

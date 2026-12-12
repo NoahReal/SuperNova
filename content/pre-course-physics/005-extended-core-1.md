@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Physics, SI units and 6 more
+title: Physics, SI units and Speed
 unit: extended-core
 visuals: cmap:Physics ; SI units ; Speed ; Velocity ; Acceleration ; Free fall ; Projectile ; Inertia | links
 ---
 
 ## Why it matters
+
+In this lesson: Physics, SI units, Speed, Velocity, Acceleration, Free fall, Projectile and Inertia.
 
 It explains natural laws. They standardize measurement.
 

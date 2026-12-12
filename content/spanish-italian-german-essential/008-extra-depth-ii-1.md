@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Hola, Gracias and 6 more
+title: Hola, Gracias and Por favor
 unit: extra-depth-ii
 visuals: cmap:Hola ; Gracias ; Por favor ; Adios ; Buenos dias ; Donde esta ; Cuanto cuesta ; Agua | links
 ---
 
 ## Why it matters
+
+In this lesson: Hola, Gracias, Por favor, Adios, Buenos dias, Donde esta, Cuanto cuesta and Agua.
 
 Core conversational phrases, grammar patterns and travel tools for three major European languages.
 

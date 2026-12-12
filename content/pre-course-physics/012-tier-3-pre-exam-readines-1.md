@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Free-body diagrams, Units and dimensions and 2 more
+title: Free-body diagrams, Units and dimensions and Projectile motion
 unit: tier-3-pre-exam-readines
 visuals: cmap:Free-body diagrams ; Units and dimensions ; Projectile motion ; Centripetal force | links
 ---
 
 ## Why it matters
+
+In this lesson: Free-body diagrams, Units and dimensions, Projectile motion and Centripetal force.
 
 Dynamics problems. Exam marking.
 

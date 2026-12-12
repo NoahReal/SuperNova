@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Eigenvalue, Linear independence and 4 more
+title: Eigenvalue, Linear independence and Span
 unit: extended-core
 visuals: cmap:Eigenvalue ; Linear independence ; Span ; Basis ; Rank ; Linear transformation | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Eigenvalue, Linear independence, Span, Basis, Rank and Linear transformation.
 
 Eigenvalues reveal growth and stability. It defines dimension and bases.
 

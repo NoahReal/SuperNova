@@ -1,11 +1,13 @@
 ---
 id: pre-columbian-americas-1
-title: Olmec, Maya city-states and 4 more
+title: Olmec, Maya city-states and Teotihuacan
 unit: pre-columbian-americas
 visuals: cmap:Olmec ; Maya city-states ; Teotihuacan ; Aztec Triple Alliance ; Conquest of Mexico ; Inca Empire | map:Mexico | links
 ---
 
 ## Why it matters
+
+In this lesson: Olmec, Maya city-states, Teotihuacan, Aztec Triple Alliance, Conquest of Mexico and Inca Empire.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

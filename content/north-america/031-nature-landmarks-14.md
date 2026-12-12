@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-14
-title: Glacier National Park, Jasper National Park and 14 more
+title: Glacier National Park, Jasper National Park and Wood Buffalo National Park
 unit: nature-landmarks
 visuals: cmap:Glacier National Park ; Jasper National Park ; Wood Buffalo National Park ; Fundy National Park ; PEI National Park ; Algonquin Provincial Park ; Cenotes ; Copper Canyon | map:Switzerland ; Bahamas ; Mexico ; Canada ; Belize | links
 builds_on: nature-landmarks-13
 ---
+
+## Why it matters
+
+In this lesson: Glacier National Park, Jasper National Park, Wood Buffalo National Park, Fundy National Park, PEI National Park, Algonquin Provincial Park, Cenotes, Copper Canyon, Mesoamerican Barrier Reef, New Madrid Seismic Zone, Cascadia Subduction Zone, Latitude 49th parallel, Canada-US border, Time zones of North America, Arctic Circle and Tropic of Cancer.
 
 ## The basic idea
 

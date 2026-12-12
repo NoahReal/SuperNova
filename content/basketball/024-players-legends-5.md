@@ -1,10 +1,14 @@
 ---
 id: players-legends-5
-title: Desmond Bane, Jaren Jackson Jr. and 10 more
+title: Desmond Bane, Jaren Jackson Jr. and Pascal Siakam
 unit: players-legends
 visuals: cmap:Desmond Bane ; Jaren Jackson Jr. ; Pascal Siakam ; Rudy Gobert ; Draymond Green ; Klay Thompson ; Jrue Holiday ; Derrick White | links
 builds_on: players-legends-4
 ---
+
+## Why it matters
+
+In this lesson: Desmond Bane, Jaren Jackson Jr., Pascal Siakam, Rudy Gobert, Draymond Green, Klay Thompson, Jrue Holiday, Derrick White, Jaime Jaquez Jr., Cooper Flagg, Dylan Harper and Stephon Castle.
 
 ## The basic idea
 

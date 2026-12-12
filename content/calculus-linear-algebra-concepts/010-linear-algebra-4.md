@@ -1,10 +1,14 @@
 ---
 id: linear-algebra-4
-title: Orthogonality, Projection and 6 more
+title: Orthogonality, Projection and Least squares
 unit: linear-algebra
 visuals: cmap:Orthogonality ; Projection ; Least squares ; PCA idea ; Transpose ; Symmetric matrix ; Singular matrix ; SVD idea | links
 builds_on: linear-algebra-3
 ---
+
+## Why it matters
+
+In this lesson: Orthogonality, Projection, Least squares, PCA idea, Transpose, Symmetric matrix, Singular matrix and SVD idea.
 
 ## The basic idea
 

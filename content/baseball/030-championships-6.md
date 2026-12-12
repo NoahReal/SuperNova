@@ -1,10 +1,14 @@
 ---
 id: championships-6
-title: World Series (MLB) 1958, World Series (MLB) 1959 and 9 more
+title: World Series (MLB) 1958, World Series (MLB) 1959 and World Series (MLB) 1960
 unit: championships
 visuals: cmap:World Series (MLB) 1958 ; World Series (MLB) 1959 ; World Series (MLB) 1960 ; World Series (MLB) 1961 ; World Series (MLB) 1962 ; World Series (MLB) 1963 ; World Series (MLB) 1964 ; World Series (MLB) 1965 | links
 builds_on: championships-5
 ---
+
+## Why it matters
+
+In this lesson: World Series (MLB) 1958, World Series (MLB) 1959, World Series (MLB) 1960, World Series (MLB) 1961, World Series (MLB) 1962, World Series (MLB) 1963, World Series (MLB) 1964, World Series (MLB) 1965, World Series (MLB) 1966, World Series (MLB) 1967 and World Series (MLB) 1968.
 
 ## The basic idea
 

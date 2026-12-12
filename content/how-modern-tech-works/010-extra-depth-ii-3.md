@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: 5G, GPS and 5 more
+title: 5G, GPS and Bluetooth
 unit: extra-depth-ii
 visuals: cmap:5G ; GPS ; Bluetooth ; Touchscreen ; Battery ; Cloud ; Encryption | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: 5G, GPS, Bluetooth, Touchscreen, Battery, Cloud and Encryption.
 
 ## The basic idea
 

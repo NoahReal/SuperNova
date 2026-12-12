@@ -1,11 +1,13 @@
 ---
 id: core-ideas-ii-1
-title: Sources of law, Public vs private and 5 more
+title: Sources of law, Public vs private and Stare decisis
 unit: core-ideas-ii
 visuals: cmap:Sources of law ; Public vs private ; Stare decisis ; Civil standard ; Tort ; Negligence ; Vicarious liability | links
 ---
 
 ## Why it matters
+
+In this lesson: Sources of law, Public vs private, Stare decisis, Civil standard, Tort, Negligence and Vicarious liability.
 
 You must know which source governs your problem. Business law is mostly private law.
 

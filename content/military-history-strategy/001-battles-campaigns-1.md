@@ -1,11 +1,13 @@
 ---
 id: battles-campaigns-1
-title: Thermopylae, Cannae and 6 more
+title: Thermopylae, Cannae and Hastings
 unit: battles-campaigns
 visuals: cmap:Thermopylae ; Cannae ; Hastings ; Agincourt ; Lepanto ; Trafalgar ; Waterloo ; Gettysburg | links
 ---
 
 ## Why it matters
+
+In this lesson: Thermopylae, Cannae, Hastings, Agincourt, Lepanto, Trafalgar, Waterloo and Gettysburg.
 
 Famous battles, the ideas behind warfare, and how armies and navies have changed.
 

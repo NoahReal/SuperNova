@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Naval power, Trafalgar and 6 more
+title: Naval power, Trafalgar and Napoleon
 unit: extra-depth-ii
 visuals: cmap:Naval power ; Trafalgar ; Napoleon ; Waterloo ; Moscow 1812 ; Gettysburg ; Total war ; Somme | map:Russia | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Naval power, Trafalgar, Napoleon, Waterloo, Moscow 1812, Gettysburg, Total war and Somme.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: cities-4
-title: San Antonio, San Diego and 6 more
+title: San Antonio, San Diego and Dallas
 unit: cities
 visuals: cmap:San Antonio ; San Diego ; Dallas ; San Francisco ; Seattle ; Boston ; Miami ; Atlanta | links
 builds_on: cities-3
 ---
+
+## Why it matters
+
+In this lesson: San Antonio, San Diego, Dallas, San Francisco, Seattle, Boston, Miami and Atlanta.
 
 ## The basic idea
 
@@ -29,37 +33,37 @@ Atlanta: Capital of the US South, home of Coca-Cola and the busiest airport.
 ## Questions
 
 Type: short
-Q: Which citie fits this description: Texas city with the Alamo and River Walk.
+Q: Which city fits this description: Texas city with the Alamo and River Walk.
 A: San Antonio
 Choices: Cancún ; Mexico City
 
 Type: short
-Q: Which citie fits this description: Sunny Pacific city near the Mexican border with a large navy base.
+Q: Which city fits this description: Sunny Pacific city near the Mexican border with a large navy base.
 A: San Diego
 Choices: Calgary ; New Orleans
 
 Type: short
-Q: Which citie fits this description: Hilly Bay Area city with the Golden Gate Bridge, near Silicon Valley.
+Q: Which city fits this description: Hilly Bay Area city with the Golden Gate Bridge, near Silicon Valley.
 A: San Francisco
 Choices: Guadalajara ; Kitchener-Waterloo
 
 Type: short
-Q: Which citie fits this description: Pacific Northwest city, home of Amazon, Starbucks and the Space Needle.
+Q: Which city fits this description: Pacific Northwest city, home of Amazon, Starbucks and the Space Needle.
 A: Seattle
 Choices: New Orleans ; Havana
 
 Type: short
-Q: Which citie fits this description: Historic New England city with Harvard, MIT and the Freedom Trail.
+Q: Which city fits this description: Historic New England city with Harvard, MIT and the Freedom Trail.
 A: Boston
 Choices: Panama City ; Toronto
 
 Type: short
-Q: Which citie fits this description: Latin American-influenced city with beaches and finance.
+Q: Which city fits this description: Latin American-influenced city with beaches and finance.
 A: Miami
 Choices: Victoria ; Havana
 
 Type: short
-Q: Which citie fits this description: Capital of the US South, home of Coca-Cola and the busiest airport.
+Q: Which city fits this description: Capital of the US South, home of Coca-Cola and the busiest airport.
 A: Atlanta
 Choices: Boston ; Hamilton
 

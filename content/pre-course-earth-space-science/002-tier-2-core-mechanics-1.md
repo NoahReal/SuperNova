@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Plate tectonics, Weathering and erosion and 5 more
+title: Plate tectonics, Weathering and erosion and Greenhouse effect
 unit: tier-2-core-mechanics
 visuals: cmap:Plate tectonics ; Weathering and erosion ; Greenhouse effect ; Ocean currents ; Stars ; Light-years ; Gravity | links
 ---
 
 ## Why it matters
+
+In this lesson: Plate tectonics, Weathering and erosion, Greenhouse effect, Ocean currents, Stars, Light-years and Gravity.
 
 Explains quakes and volcanoes. Landform formation.
 

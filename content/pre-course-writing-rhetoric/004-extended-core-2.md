@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Transitions, Introduction and 6 more
+title: Transitions, Introduction and Conclusion
 unit: extended-core
 visuals: cmap:Transitions ; Introduction ; Conclusion ; Outline ; Drafting ; Revising ; Proofreading ; Active voice | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Transitions, Introduction, Conclusion, Outline, Drafting, Revising, Proofreading and Active voice.
 
 They improve flow. It frames the argument.
 

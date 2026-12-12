@@ -1,11 +1,13 @@
 ---
 id: bridge-cribbage-others-1
-title: Bridge: high card points, Bridge: the contract and 4 more
+title: Bridge: high card points, Bridge: the contract and Bridge: 1NT opening
 unit: bridge-cribbage-others
 visuals: cmap:Bridge: high card points ; Bridge: the contract ; Bridge: 1NT opening ; Cribbage: counting 15 ; Cribbage: pegging ; Cribbage: 121 | links
 ---
 
 ## Why it matters
+
+In this lesson: Bridge: high card points, Bridge: the contract, Bridge: 1NT opening, Cribbage: counting 15, Cribbage: pegging and Cribbage: 121.
 
 Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
 

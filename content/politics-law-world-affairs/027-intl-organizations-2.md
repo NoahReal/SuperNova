@@ -1,10 +1,14 @@
 ---
 id: intl-organizations-2
-title: UNICEF, UNHCR and 5 more
+title: UNICEF, UNHCR and World Food Programme
 unit: intl-organizations
 visuals: cmap:UNICEF ; UNHCR ; World Food Programme ; IMF ; World Bank ; WTO ; NATO | map:Canada | links
 builds_on: intl-organizations-1
 ---
+
+## Why it matters
+
+In this lesson: UNICEF, UNHCR, World Food Programme, IMF, World Bank, WTO and NATO.
 
 ## The basic idea
 

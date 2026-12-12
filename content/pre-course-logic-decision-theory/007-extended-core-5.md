@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Gambler's fallacy, Hot hand and 6 more
+title: Gambler's fallacy, Hot hand and Survivorship bias
 unit: extended-core
 visuals: cmap:Gambler's fallacy ; Hot hand ; Survivorship bias ; Correlation vs cause ; Occam ; Game theory ; Nash equilibrium ; Zero-sum | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Gambler's fallacy, Hot hand, Survivorship bias, Correlation vs cause, Occam, Game theory, Nash equilibrium and Zero-sum.
 
 Independent events have no memory. Evidence is mixed.
 

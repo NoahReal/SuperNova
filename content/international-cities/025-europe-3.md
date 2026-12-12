@@ -1,10 +1,14 @@
 ---
 id: europe-3
-title: Marseille, Nice and 6 more
+title: Marseille, Nice and Bordeaux
 unit: europe
 visuals: cmap:Marseille ; Nice ; Bordeaux ; Strasbourg ; Toulouse ; Nantes ; Rome ; Milan | map:France ; Italy | links
 builds_on: europe-2
 ---
+
+## Why it matters
+
+In this lesson: Marseille, Nice, Bordeaux, Strasbourg, Toulouse, Nantes, Rome and Milan.
 
 ## The basic idea
 

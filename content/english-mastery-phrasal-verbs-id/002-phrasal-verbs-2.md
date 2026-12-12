@@ -1,10 +1,14 @@
 ---
 id: phrasal-verbs-2
-title: Look into, Make up for and 6 more
+title: Look into, Make up for and Pass away
 unit: phrasal-verbs
 visuals: cmap:Look into ; Make up for ; Pass away ; Pull off ; Put up with ; Run into ; Set up ; Take after | links
 builds_on: phrasal-verbs-1
 ---
+
+## Why it matters
+
+In this lesson: Look into, Make up for, Pass away, Pull off, Put up with, Run into, Set up and Take after.
 
 ## The basic idea
 

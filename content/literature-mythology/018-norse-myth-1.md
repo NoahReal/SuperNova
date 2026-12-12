@@ -1,11 +1,13 @@
 ---
 id: norse-myth-1
-title: Odin, Thor and 4 more
+title: Odin, Thor and Loki
 unit: norse-myth
 visuals: cmap:Odin ; Thor ; Loki ; Freya ; Frigg ; Baldr | links
 ---
 
 ## Why it matters
+
+In this lesson: Odin, Thor, Loki, Freya, Frigg and Baldr.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

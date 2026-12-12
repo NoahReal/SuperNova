@@ -1,11 +1,13 @@
 ---
 id: real-estate-1
-title: Leverage, Cap rate and 3 more
+title: Leverage, Cap rate and Location premium
 unit: real-estate
 visuals: cmap:Leverage ; Cap rate ; Location premium ; Zoning and supply ; Property cycle | links
 ---
 
 ## Why it matters
+
+In this lesson: Leverage, Cap rate, Location premium, Zoning and supply and Property cycle.
 
 Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
 

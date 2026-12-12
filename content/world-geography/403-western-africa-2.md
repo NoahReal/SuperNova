@@ -7,47 +7,23 @@ visuals: flags:bf=Burkina Faso;gn=Guinea;gh=Ghana;sn=Senegal;bj=Benin | map:Burk
 
 ## Why it matters
 
-Western Africa has 16 countries. This lesson covers the next 5: Burkina Faso, Guinea, Ghana, Senegal and Benin. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Western Africa: 16 countries, the next 5 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Burkina Faso. Capital: Ouagadougou. Landlocked Sahel country whose name means "land of upright people.".
+Burkina Faso: Capital Ouagadougou · 74th largest country · French · West African CFA franc · landlocked. Landlocked Sahel country whose name means "land of upright people.".
 
-Guinea. Capital: Conakry. Source of the Niger, Senegal and Gambia rivers; major bauxite producer.
+Guinea: Capital Conakry · 77th largest country · French · Guinean franc · borders Côte d'Ivoire (Ivory Coast), Guinea-Bissau, Liberia and Mali and more. Source of the Niger, Senegal and Gambia rivers; major bauxite producer.
 
-Ghana. Capital: Accra. First sub-Saharan colony to gain independence (1957); Lake Volta is one of the largest reservoirs.
+Ghana: Capital Accra · 80th largest country · English · Ghanaian cedi · borders Burkina Faso, Côte d'Ivoire (Ivory Coast) and Togo. First sub-Saharan colony to gain independence (1957); Lake Volta is one of the largest reservoirs.
 
-Senegal. Capital: Dakar. Green, yellow and red stripes with a green star.
+Senegal: Capital Dakar · 86th largest country · French · West African CFA franc · borders The Gambia, Guinea, Guinea-Bissau and Mali and more.
 
-Benin. Capital: Porto-Novo. Birthplace of the Vodun (voodoo) religion; Cotonou is the largest city.
-
-## How it works
-
-Burkina Faso is landlocked, with no coastline, and borders Benin, Côte d'Ivoire (Ivory Coast), Ghana, Mali, Niger and Togo.
-
-Guinea borders Côte d'Ivoire (Ivory Coast), Guinea-Bissau, Liberia, Mali, Senegal and Sierra Leone.
-
-Ghana borders Burkina Faso, Côte d'Ivoire (Ivory Coast) and Togo.
-
-Senegal borders The Gambia, Guinea, Guinea-Bissau, Mali and Mauritania.
-
-Benin borders Burkina Faso, Niger, Nigeria and Togo.
-
-## Going deeper
-
-Burkina Faso: 272,967 km², the 74th largest of the world's 197 countries. Main language: French. Currency: West African CFA franc.
-
-Guinea: 245,857 km², the 77th largest of the world's 197 countries. Main language: French. Currency: Guinean franc.
-
-Ghana: 238,533 km², the 80th largest of the world's 197 countries. Main language: English. Currency: Ghanaian cedi.
-
-Senegal: 196,722 km², the 86th largest of the world's 197 countries. Main language: French. Currency: West African CFA franc.
-
-Benin: 112,622 km², the 100th largest of the world's 197 countries. Main language: French. Currency: West African CFA franc.
+Benin: Capital Porto-Novo · 100th largest country · French · West African CFA franc · borders Burkina Faso, Niger, Nigeria and Togo. Birthplace of the Vodun (voodoo) religion; Cotonou is the largest city.
 
 ## In context
 
-Biggest to smallest: Burkina Faso, Guinea, Ghana, Senegal and Benin. Western Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Burkina Faso, Guinea, Ghana, Senegal and Benin.
 
 ## Questions
 

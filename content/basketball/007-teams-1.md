@@ -1,11 +1,13 @@
 ---
 id: teams-1
-title: Boston Celtics, Los Angeles Lakers and 6 more
+title: Boston Celtics, Los Angeles Lakers and Golden State Warriors
 unit: teams
 visuals: cmap:Boston Celtics ; Los Angeles Lakers ; Golden State Warriors ; Chicago Bulls ; San Antonio Spurs ; New York Knicks ; Miami Heat ; Oklahoma City Thunder | map:Jordan | links
 ---
 
 ## Why it matters
+
+In this lesson: Boston Celtics, Los Angeles Lakers, Golden State Warriors, Chicago Bulls, San Antonio Spurs, New York Knicks, Miami Heat and Oklahoma City Thunder.
 
 Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
 

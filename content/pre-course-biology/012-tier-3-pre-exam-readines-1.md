@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Evolution misconceptions, Control and variable and 2 more
+title: Evolution misconceptions, Control and variable and Homeostasis
 unit: tier-3-pre-exam-readines
 visuals: cmap:Evolution misconceptions ; Control and variable ; Homeostasis ; Ecosystem energy | links
 ---
 
 ## Why it matters
+
+In this lesson: Evolution misconceptions, Control and variable, Homeostasis and Ecosystem energy.
 
 Common exam misconception. Experimental design.
 

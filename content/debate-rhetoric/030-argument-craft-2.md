@@ -1,10 +1,14 @@
 ---
 id: argument-craft-2
-title: Policy debate (deep dive), Parliamentary debate and 6 more
+title: Policy debate (deep dive), Parliamentary debate and Pathos in speeches
 unit: argument-craft
 visuals: cmap:Policy debate (deep dive) ; Parliamentary debate ; Pathos in speeches ; Rhetorical devices ; Appeal to authority (deep dive) ; Framing ; Public speaking tips ; Ad populum | links
 builds_on: argument-craft-1
 ---
+
+## Why it matters
+
+In this lesson: Policy debate (deep dive), Parliamentary debate, Pathos in speeches, Rhetorical devices, Appeal to authority (deep dive), Framing, Public speaking tips and Ad populum.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: pronunciation-stress-1
-title: Noun verb stress, Schwa and 5 more
+title: Noun verb stress, Schwa and Comfortable
 unit: pronunciation-stress
 visuals: cmap:Noun verb stress ; Schwa ; Comfortable ; Wednesday ; February ; Colonel ; Subtle | links
 ---
 
 ## Why it matters
+
+In this lesson: Noun verb stress, Schwa, Comfortable, Wednesday, February, Colonel and Subtle.
 
 The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.
 

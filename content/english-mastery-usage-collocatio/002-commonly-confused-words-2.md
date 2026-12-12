@@ -1,10 +1,14 @@
 ---
 id: commonly-confused-words-2
-title: Flaunt vs flout, Continual vs continuous and 5 more
+title: Flaunt vs flout, Continual vs continuous and Eminent vs imminent
 unit: commonly-confused-words
 visuals: cmap:Flaunt vs flout ; Continual vs continuous ; Eminent vs imminent ; Elicit vs illicit ; Ensure vs insure vs assure ; Lie vs lay ; Comprise vs compose | links
 builds_on: commonly-confused-words-1
 ---
+
+## Why it matters
+
+In this lesson: Flaunt vs flout, Continual vs continuous, Eminent vs imminent, Elicit vs illicit, Ensure vs insure vs assure, Lie vs lay and Comprise vs compose.
 
 ## The basic idea
 

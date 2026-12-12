@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Contract: intention, Contract: certainty and 4 more
+title: Contract: intention, Contract: certainty and Unconscionability
 unit: extended-core
 visuals: cmap:Contract: intention ; Contract: certainty ; Unconscionability ; Duress ; Undue influence ; Frustration | links
 ---
 
 ## Why it matters
+
+In this lesson: Contract: intention, Contract: certainty, Unconscionability, Duress, Undue influence and Frustration.
 
 Courts enforce commercial bargains. Clear terms prevent disputes.
 

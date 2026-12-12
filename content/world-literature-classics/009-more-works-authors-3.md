@@ -1,10 +1,14 @@
 ---
 id: more-works-authors-3
-title: Milton, Moliere and 6 more
+title: Milton, Moliere and Voltaire
 unit: more-works-authors
 visuals: cmap:Milton ; Moliere ; Voltaire ; Goethe ; Austen ; Bronte ; Dickens ; Hugo | links
 builds_on: more-works-authors-2
 ---
+
+## Why it matters
+
+In this lesson: Milton, Moliere, Voltaire, Goethe, Austen, Bronte, Dickens and Hugo.
 
 ## The basic idea
 

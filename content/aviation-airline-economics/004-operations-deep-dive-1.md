@@ -1,11 +1,13 @@
 ---
 id: operations-deep-dive-1
-title: Point-to-point, Cost per available seat mile and 3 more
+title: Point-to-point, Cost per available seat mile and RASM and yield
 unit: operations-deep-dive
 visuals: cmap:Point-to-point ; Cost per available seat mile ; RASM and yield ; Aircraft turnaround ; Slot controls | links
 ---
 
 ## Why it matters
+
+In this lesson: Point-to-point, Cost per available seat mile, RASM and yield, Aircraft turnaround and Slot controls.
 
 How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
 

@@ -1,10 +1,14 @@
 ---
 id: novels-books-6
-title: The Handmaid's Tale, Life of Pi and 3 more
+title: The Handmaid's Tale, Life of Pi and Harry Potter series
 unit: novels-books
 visuals: cmap:The Handmaid's Tale ; Life of Pi ; Harry Potter series ; The Hunger Games ; The Kite Runner | map:Afghanistan | links
 builds_on: novels-books-5
 ---
+
+## Why it matters
+
+In this lesson: The Handmaid's Tale, Life of Pi, Harry Potter series, The Hunger Games and The Kite Runner.
 
 ## The basic idea
 

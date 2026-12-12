@@ -1,12 +1,14 @@
 ---
 id: extra-practice-4
-title: Inventory trade-off, Total quality management and 2 more
+title: Inventory trade-off, Total quality management and Pricing a new gadget
 unit: extra-practice
 visuals: cmap:Inventory trade-off ; Total quality management ; Pricing a new gadget ; Bottleneck fix | links
 builds_on: extra-practice-3
 ---
 
 ## Why it matters
+
+In this lesson: Inventory trade-off, Total quality management, Pricing a new gadget and Bottleneck fix.
 
 Models like EOQ balance them. Quality is built into processes.
 

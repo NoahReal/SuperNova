@@ -1,10 +1,14 @@
 ---
 id: best-second-third-fourth-4
-title: After 1.c4, After 1.Nf3 and 3 more
+title: After 1.c4, After 1.Nf3 and After 1.e4 e5 2.Nf3 Nf6
 unit: best-second-third-fourth
 visuals: cmap:After 1.c4 ; After 1.Nf3 ; After 1.e4 e5 2.Nf3 Nf6 ; After 1.e4 d5 ; After 1.e4 e5 2.Bc4 | links
 builds_on: best-second-third-fourth-3
 ---
+
+## Why it matters
+
+In this lesson: After 1.c4, After 1.Nf3, After 1.e4 e5 2.Nf3 Nf6, After 1.e4 d5 and After 1.e4 e5 2.Bc4.
 
 ## The basic idea
 

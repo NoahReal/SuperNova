@@ -1,11 +1,13 @@
 ---
 id: land-provinces-modern-ca-1
-title: Provinces and territories (deep…, Smallest and largest and 4 more
+title: Provinces and territories (deep…, Smallest and largest and Canadian Shield (deep dive)
 unit: land-provinces-modern-ca
 visuals: cmap:Provinces and territories (deep dive) ; Smallest and largest ; Canadian Shield (deep dive) ; Bay of Fundy (deep dive) ; Great Lakes and St. Lawrence ; Time zones (deep dive) | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Provinces and territories (deep dive), Smallest and largest, Canadian Shield (deep dive), Bay of Fundy (deep dive), Great Lakes and St. Lawrence and Time zones (deep dive).
 
 How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
 

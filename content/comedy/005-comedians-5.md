@@ -1,10 +1,14 @@
 ---
 id: comedians-5
-title: Bill Burr, Louis C.K. and 6 more
+title: Bill Burr, Louis C.K. and Tina Fey and Amy Poehler
 unit: comedians
 visuals: cmap:Bill Burr ; Louis C.K. ; Tina Fey and Amy Poehler ; Conan O'Brien ; Stephen Colbert ; Jon Stewart ; Kevin Hart ; Ali Wong | links
 builds_on: comedians-4
 ---
+
+## Why it matters
+
+In this lesson: Bill Burr, Louis C.K., Tina Fey and Amy Poehler, Conan O'Brien, Stephen Colbert, Jon Stewart, Kevin Hart and Ali Wong.
 
 ## The basic idea
 

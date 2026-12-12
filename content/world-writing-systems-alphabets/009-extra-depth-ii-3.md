@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Pinyin, Hangul and 6 more
+title: Pinyin, Hangul and Cuneiform
 unit: extra-depth-ii
 visuals: cmap:Pinyin ; Hangul ; Cuneiform ; Hieroglyphs ; Rosetta Stone ; Linear B ; Runes ; Braille | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Pinyin, Hangul, Cuneiform, Hieroglyphs, Rosetta Stone, Linear B, Runes and Braille.
 
 ## The basic idea
 

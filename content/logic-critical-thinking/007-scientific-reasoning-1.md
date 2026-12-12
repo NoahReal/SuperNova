@@ -1,11 +1,13 @@
 ---
 id: scientific-reasoning-1
-title: Correlation versus causation, Confounding variable and 6 more
+title: Correlation versus causation, Confounding variable and Randomized controlled trial
 unit: scientific-reasoning
 visuals: cmap:Correlation versus causation ; Confounding variable ; Randomized controlled trial ; Double-blind study ; Placebo effect ; Control group ; Statistical significance ; p-value | links
 ---
 
 ## Why it matters
+
+In this lesson: Correlation versus causation, Confounding variable, Randomized controlled trial, Double-blind study, Placebo effect, Control group, Statistical significance and p-value.
 
 The toolkit for thinking clearly: argument structure, formal logic, the razors that cut away weak explanations, and how to judge scientific evidence.
 

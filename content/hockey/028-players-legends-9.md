@@ -1,10 +1,14 @@
 ---
 id: players-legends-9
-title: Mario Lemieux, Gordie Howe and 7 more
+title: Mario Lemieux, Gordie Howe and Bobby Orr
 unit: players-legends
 visuals: cmap:Mario Lemieux ; Gordie Howe ; Bobby Orr ; Maurice Richard ; Jean Béliveau ; Guy Lafleur ; Mark Messier ; Steve Yzerman | links
 builds_on: players-legends-8
 ---
+
+## Why it matters
+
+In this lesson: Mario Lemieux, Gordie Howe, Bobby Orr, Maurice Richard, Jean Béliveau, Guy Lafleur, Mark Messier, Steve Yzerman and Joe Sakic.
 
 ## The basic idea
 

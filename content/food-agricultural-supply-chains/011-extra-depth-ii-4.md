@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Crop insurance, Food safety and 6 more
+title: Crop insurance, Food safety and CFIA
 unit: extra-depth-ii
 visuals: cmap:Crop insurance ; Food safety ; CFIA ; Traceability ; Recall ; Fortification ; Packaging ; Palm oil | map:Indonesia ; Canada | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Crop insurance, Food safety, CFIA, Traceability, Recall, Fortification, Packaging and Palm oil.
 
 ## The basic idea
 

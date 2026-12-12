@@ -1,10 +1,14 @@
 ---
 id: systems-regions-5
-title: Prairie provinces water, Canada's immigration and 6 more
+title: Prairie provinces water, Canada's immigration and Quebec Act and French rights
 unit: systems-regions
 visuals: cmap:Prairie provinces water ; Canada's immigration ; Quebec Act and French rights ; Louisiana Purchase ; Panama Canal handover ; Mexican Revolution ; Cuba and the Caribbean ; Louisiana Cajuns | map:Panama ; France ; Canada ; Cuba | links
 builds_on: systems-regions-4
 ---
+
+## Why it matters
+
+In this lesson: Prairie provinces water, Canada's immigration, Quebec Act and French rights, Louisiana Purchase, Panama Canal handover, Mexican Revolution, Cuba and the Caribbean and Louisiana Cajuns.
 
 ## The basic idea
 

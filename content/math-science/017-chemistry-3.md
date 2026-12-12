@@ -1,10 +1,14 @@
 ---
 id: chemistry-3
-title: Combustion, Organic chemistry and 5 more
+title: Combustion, Organic chemistry and Polymers
 unit: chemistry
 visuals: cmap:Combustion ; Organic chemistry ; Polymers ; Noble gases ; Alkali metals ; Halogens ; Transition metals | links
 builds_on: chemistry-2
 ---
+
+## Why it matters
+
+In this lesson: Combustion, Organic chemistry, Polymers, Noble gases, Alkali metals, Halogens and Transition metals.
 
 ## The basic idea
 

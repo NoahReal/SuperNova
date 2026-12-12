@@ -1,10 +1,14 @@
 ---
 id: food-cuisine-2
-title: Peking duck, Pho and 5 more
+title: Peking duck, Pho and Pad thai
 unit: food-cuisine
 visuals: cmap:Peking duck ; Pho ; Pad thai ; Kimchi ; Paella ; Croissant ; Fish and chips | links
 builds_on: food-cuisine-1
 ---
+
+## Why it matters
+
+In this lesson: Peking duck, Pho, Pad thai, Kimchi, Paella, Croissant and Fish and chips.
 
 ## The basic idea
 

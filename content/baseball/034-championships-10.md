@@ -1,10 +1,14 @@
 ---
 id: championships-10
-title: World Series (MLB) 2002, World Series (MLB) 2003 and 9 more
+title: World Series (MLB) 2002, World Series (MLB) 2003 and World Series (MLB) 2004
 unit: championships
 visuals: cmap:World Series (MLB) 2002 ; World Series (MLB) 2003 ; World Series (MLB) 2004 ; World Series (MLB) 2005 ; World Series (MLB) 2006 ; World Series (MLB) 2007 ; World Series (MLB) 2008 ; World Series (MLB) 2009 | links
 builds_on: championships-9
 ---
+
+## Why it matters
+
+In this lesson: World Series (MLB) 2002, World Series (MLB) 2003, World Series (MLB) 2004, World Series (MLB) 2005, World Series (MLB) 2006, World Series (MLB) 2007, World Series (MLB) 2008, World Series (MLB) 2009, World Series (MLB) 2010, World Series (MLB) 2011 and World Series (MLB) 2012.
 
 ## The basic idea
 

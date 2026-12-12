@@ -1,11 +1,13 @@
 ---
 id: research-methods-social-1
-title: Replication crisis, Milgram experiment and 5 more
+title: Replication crisis, Milgram experiment and Stanford prison experiment
 unit: research-methods-social
 visuals: cmap:Replication crisis ; Milgram experiment ; Stanford prison experiment ; Bystander effect ; Conformity ; Correlation and causation ; Placebo and blinding | links
 ---
 
 ## Why it matters
+
+In this lesson: Replication crisis, Milgram experiment, Stanford prison experiment, Bystander effect, Conformity, Correlation and causation and Placebo and blinding.
 
 How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
 

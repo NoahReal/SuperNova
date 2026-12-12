@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Printing press, Reformation and 6 more
+title: Printing press, Reformation and Exploration
 unit: extended-core
 visuals: cmap:Printing press ; Reformation ; Exploration ; Columbian Exchange ; Enlightenment ; American Revolution ; French Revolution ; Industrial Revolution | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Printing press, Reformation, Exploration, Columbian Exchange, Enlightenment, American Revolution, French Revolution and Industrial Revolution.
 
 It fuelled the Reformation and science. It split Western Christianity.
 

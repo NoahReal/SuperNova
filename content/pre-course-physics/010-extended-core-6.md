@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Magnetism, Induction and 6 more
+title: Magnetism, Induction and Waves
 unit: extended-core
 visuals: cmap:Magnetism ; Induction ; Waves ; Frequency ; Light ; Reflection ; Refraction ; Doppler | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Magnetism, Induction, Waves, Frequency, Light, Reflection, Refraction and Doppler.
 
 Magnets and currents produce it. Generators use it.
 

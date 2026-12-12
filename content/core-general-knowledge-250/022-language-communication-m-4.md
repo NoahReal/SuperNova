@@ -1,10 +1,14 @@
 ---
 id: language-communication-m-4
-title: Phishing red flags, Metadata awareness and 5 more
+title: Phishing red flags, Metadata awareness and Intellectual property basics
 unit: language-communication-m
 visuals: cmap:Phishing red flags ; Metadata awareness ; Intellectual property basics ; Open source vs. proprietary ; Data backups (3-2-1 mindset) ; Bandwidth vs. latency ; Encryption basics | links
 builds_on: language-communication-m-3
 ---
+
+## Why it matters
+
+In this lesson: Phishing red flags, Metadata awareness, Intellectual property basics, Open source vs. proprietary, Data backups (3-2-1 mindset), Bandwidth vs. latency and Encryption basics.
 
 ## The basic idea
 

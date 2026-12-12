@@ -1,10 +1,14 @@
 ---
 id: music-artists-4
-title: Joni Mitchell, Leonard Cohen and 6 more
+title: Joni Mitchell, Leonard Cohen and Neil Young
 unit: music-artists
 visuals: cmap:Joni Mitchell ; Leonard Cohen ; Neil Young ; Gordon Lightfoot ; Anne Murray ; Stan Rogers ; Rush ; The Tragically Hip | map:Canada | links
 builds_on: music-artists-3
 ---
+
+## Why it matters
+
+In this lesson: Joni Mitchell, Leonard Cohen, Neil Young, Gordon Lightfoot, Anne Murray, Stan Rogers, Rush and The Tragically Hip.
 
 ## The basic idea
 

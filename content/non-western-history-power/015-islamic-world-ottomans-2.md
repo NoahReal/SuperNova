@@ -1,10 +1,14 @@
 ---
 id: islamic-world-ottomans-2
-title: Millet system, Tanzimat reforms and 3 more
+title: Millet system, Tanzimat reforms and Sykes-Picot and mandates
 unit: islamic-world-ottomans
 visuals: cmap:Millet system ; Tanzimat reforms ; Sykes-Picot and mandates ; Suez Crisis 1956 ; OPEC | map:Palestine ; Lebanon ; Israel ; France ; Syria ; Egypt ; Iraq | links
 builds_on: islamic-world-ottomans-1
 ---
+
+## Why it matters
+
+In this lesson: Millet system, Tanzimat reforms, Sykes-Picot and mandates, Suez Crisis 1956 and OPEC.
 
 ## The basic idea
 

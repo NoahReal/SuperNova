@@ -1,10 +1,14 @@
 ---
 id: medieval-church-the-west-4
-title: Council of…, Fall of Constantinople and 3 more
+title: Council of…, Fall of Constantinople and Gutenberg Bible
 unit: medieval-church-the-west
 visuals: cmap:Council of Basel-Ferrara-Florence (1431- ; Fall of Constantinople ; Gutenberg Bible ; Spanish Inquisition ; Fifth Lateran Council (1512-17) | links
 builds_on: medieval-church-the-west-3
 ---
+
+## Why it matters
+
+In this lesson: Council of Basel-Ferrara-Florence (1431-, Fall of Constantinople, Gutenberg Bible, Spanish Inquisition and Fifth Lateran Council (1512-17).
 
 ## The basic idea
 

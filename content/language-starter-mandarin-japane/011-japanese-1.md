@@ -1,11 +1,13 @@
 ---
 id: japanese-1
-title: Three scripts, Word order Japanese and 3 more
+title: Three scripts, Word order Japanese and Particles wa and ga
 unit: japanese
 visuals: cmap:Three scripts ; Word order Japanese ; Particles wa and ga ; Politeness levels ; Counters | links
 ---
 
 ## Why it matters
+
+In this lesson: Three scripts, Word order Japanese, Particles wa and ga, Politeness levels and Counters.
 
 How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
 

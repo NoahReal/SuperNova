@@ -1,10 +1,14 @@
 ---
 id: statements-standards-2
-title: Goodwill, Leases and 6 more
+title: Goodwill, Leases and Deferred taxes
 unit: statements-standards
 visuals: cmap:Goodwill ; Leases ; Deferred taxes ; Equity statement ; Ratios liquidity ; Profitability ratios ; Earnings quality ; GAAP vs IFRS | links
 builds_on: statements-standards-1
 ---
+
+## Why it matters
+
+In this lesson: Goodwill, Leases, Deferred taxes, Equity statement, Ratios liquidity, Profitability ratios, Earnings quality and GAAP vs IFRS.
 
 ## The basic idea
 

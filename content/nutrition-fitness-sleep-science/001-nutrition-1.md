@@ -1,11 +1,13 @@
 ---
 id: nutrition-1
-title: Macronutrient energy, Protein function and 3 more
+title: Macronutrient energy, Protein function and Essential nutrients
 unit: nutrition
 visuals: cmap:Macronutrient energy ; Protein function ; Essential nutrients ; Fibre ; Glycemic index | links
 ---
 
 ## Why it matters
+
+In this lesson: Macronutrient energy, Protein function, Essential nutrients, Fibre and Glycemic index.
 
 What science says about food, training and sleep for a healthy body.
 

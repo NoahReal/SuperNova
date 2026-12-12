@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Dividends, Buybacks and 6 more
+title: Dividends, Buybacks and Signalling
 unit: extra-depth-ii
 visuals: cmap:Dividends ; Buybacks ; Signalling ; IPO ; Underwriter ; Seasoned offering ; Working capital ; Cash cycle | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Dividends, Buybacks, Signalling, IPO, Underwriter, Seasoned offering, Working capital and Cash cycle.
 
 ## The basic idea
 

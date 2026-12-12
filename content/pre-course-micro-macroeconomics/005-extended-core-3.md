@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Externalities, Public goods and 6 more
+title: Externalities, Public goods and Free rider
 unit: extended-core
 visuals: cmap:Externalities ; Public goods ; Free rider ; Monopoly ; Oligopoly ; Perfect competition ; Costs ; Marginal cost | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Externalities, Public goods, Free rider, Monopoly, Oligopoly, Perfect competition, Costs and Marginal cost.
 
 Markets overproduce it. Markets underprovide them.
 

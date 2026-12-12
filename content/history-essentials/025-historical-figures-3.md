@@ -1,10 +1,14 @@
 ---
 id: historical-figures-3
-title: Constantine the Great, Justinian I and 6 more
+title: Constantine the Great, Justinian I and Muhammad
 unit: historical-figures
 visuals: cmap:Constantine the Great ; Justinian I ; Muhammad ; Charlemagne ; Genghis Khan ; Saladin ; Mansa Musa ; Marco Polo | map:China | links
 builds_on: historical-figures-2
 ---
+
+## Why it matters
+
+In this lesson: Constantine the Great, Justinian I, Muhammad, Charlemagne, Genghis Khan, Saladin, Mansa Musa and Marco Polo.
 
 ## The basic idea
 

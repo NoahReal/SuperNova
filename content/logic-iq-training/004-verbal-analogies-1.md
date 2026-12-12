@@ -1,11 +1,13 @@
 ---
 id: verbal-analogies-1
-title: Opposites, Home and 5 more
+title: Opposites, Home and Tool and action
 unit: verbal-analogies
 visuals: cmap:Opposites ; Home ; Tool and action ; Part and whole ; Person and place ; Growth ; Covering | links
 ---
 
 ## Why it matters
+
+In this lesson: Opposites, Home, Tool and action, Part and whole, Person and place, Growth and Covering.
 
 Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
 

@@ -1,10 +1,14 @@
 ---
 id: rhetorical-devices-2
-title: Chiasmus, Tricolon and 5 more
+title: Chiasmus, Tricolon and Hyperbole
 unit: rhetorical-devices
 visuals: cmap:Chiasmus ; Tricolon ; Hyperbole ; Litotes ; Metaphor ; Simile ; Analogy | links
 builds_on: rhetorical-devices-1
 ---
+
+## Why it matters
+
+In this lesson: Chiasmus, Tricolon, Hyperbole, Litotes, Metaphor, Simile and Analogy.
 
 ## The basic idea
 

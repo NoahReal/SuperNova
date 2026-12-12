@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-discrete-1
-title: Permutations, Combinations and 6 more
+title: Permutations, Combinations and Pigeonhole principle
 unit: deep-dive-more-discrete
 visuals: cmap:Permutations ; Combinations ; Pigeonhole principle ; Inclusion-exclusion ; Induction ; Graph ; Euler path ; Hamiltonian path | links
 ---
 
 ## Why it matters
+
+In this lesson: Permutations, Combinations, Pigeonhole principle, Inclusion-exclusion, Induction, Graph, Euler path and Hamiltonian path.
 
 Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Correlation, Sampling and 6 more
+title: Correlation, Sampling and Replication
 unit: extended-core
 visuals: cmap:Correlation ; Sampling ; Replication ; Ethics in research ; Neuron ; Synapse ; Neurotransmitter ; Brain regions | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Correlation, Sampling, Replication, Ethics in research, Neuron, Synapse, Neurotransmitter and Brain regions.
 
 Experiments establish cause. Many studies use students.
 

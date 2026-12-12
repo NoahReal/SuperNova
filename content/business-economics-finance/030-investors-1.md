@@ -1,11 +1,13 @@
 ---
 id: investors-1
-title: Benjamin Graham, Warren Buffett and 4 more
+title: Benjamin Graham, Warren Buffett and Peter Lynch
 unit: investors
 visuals: cmap:Benjamin Graham ; Warren Buffett ; Peter Lynch ; John Bogle ; George Soros ; Jim Simons | links
 ---
 
 ## Why it matters
+
+In this lesson: Benjamin Graham, Warren Buffett, Peter Lynch, John Bogle, George Soros and Jim Simons.
 
 Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
 

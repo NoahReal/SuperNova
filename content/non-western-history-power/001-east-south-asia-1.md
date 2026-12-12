@@ -1,11 +1,13 @@
 ---
 id: east-south-asia-1
-title: Tang and Song China, Silk Road economics and 4 more
+title: Tang and Song China, Silk Road economics and Mongol Empire
 unit: east-south-asia
 visuals: cmap:Tang and Song China ; Silk Road economics ; Mongol Empire ; Edo Japan ; Mughal India ; British Raj economics | map:Japan ; India ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Tang and Song China, Silk Road economics, Mongol Empire, Edo Japan, Mughal India and British Raj economics.
 
 The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
 

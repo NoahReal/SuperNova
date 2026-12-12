@@ -1,11 +1,13 @@
 ---
 id: famous-monuments-1
-title: Statue of Liberty, Statue of Liberty: what it is and 36 more
+title: Statue of Liberty, Statue of Liberty: what it is and Empire State Building
 unit: famous-monuments
 visuals: cmap:Statue of Liberty ; Statue of Liberty: what it is ; Empire State Building ; Empire State Building: what it is ; Brooklyn Bridge ; Brooklyn Bridge: what it is ; One World Trade Center ; One World Trade Center: what it is | map:United States ; France | links
 ---
 
 ## Why it matters
+
+In this lesson: Statue of Liberty, Statue of Liberty: what it is, Empire State Building, Empire State Building: what it is, Brooklyn Bridge, Brooklyn Bridge: what it is, One World Trade Center, One World Trade Center: what it is, Central Park, Central Park: what it is, Times Square, Times Square: what it is, Hollywood Sign, Hollywood Sign: what it is, Griffith Observatory, Griffith Observatory: what it is, Santa Monica Pier, Santa Monica Pier: what it is, Willis Tower, Willis Tower: what it is, Cloud Gate, Cloud Gate: what it is, Golden Gate Bridge, Golden Gate Bridge: what it is, Alcatraz Island, Alcatraz Island: what it is, Washington Monument, Washington Monument: what it is, Lincoln Memorial, Lincoln Memorial: what it is, US Capitol, US Capitol: what it is, The White House, The White House: what it is, Space Needle, Space Needle: what it is, STRAT Tower and STRAT Tower: what it is.
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

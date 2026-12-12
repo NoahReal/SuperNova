@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Capital cities, European Union and 2 more
+title: Capital cities, European Union and Prime meridian time
 unit: extended-core
 visuals: cmap:Capital cities ; European Union ; Prime meridian time ; Spatial thinking | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Capital cities, European Union, Prime meridian time and Spatial thinking.
 
 Istanbul is larger but not the capital. It shapes trade and borders.
 

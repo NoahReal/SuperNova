@@ -1,10 +1,14 @@
 ---
 id: elections-2
-title: Party status, Leaders' debates and 4 more
+title: Party status, Leaders' debates and Political finance
 unit: elections
 visuals: cmap:Party status ; Leaders' debates ; Political finance ; By-election ; Floor crossing ; Popular vote vs seats | links
 builds_on: elections-1
 ---
+
+## Why it matters
+
+In this lesson: Party status, Leaders' debates, Political finance, By-election, Floor crossing and Popular vote vs seats.
 
 ## The basic idea
 

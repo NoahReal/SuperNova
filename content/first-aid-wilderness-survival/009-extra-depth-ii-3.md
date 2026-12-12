@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: AED, Recovery position and 6 more
+title: AED, Recovery position and Fracture
 unit: extra-depth-ii
 visuals: cmap:AED ; Recovery position ; Fracture ; Sprain RICE ; Shock ; Stroke FAST ; Heart attack ; Anaphylaxis | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: AED, Recovery position, Fracture, Sprain RICE, Shock, Stroke FAST, Heart attack and Anaphylaxis.
 
 ## The basic idea
 

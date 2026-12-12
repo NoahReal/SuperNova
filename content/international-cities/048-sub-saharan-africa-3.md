@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-3
-title: Monrovia, Lomé and 2 more
+title: Monrovia, Lomé and Cotonou
 unit: sub-saharan-africa
 visuals: cmap:Monrovia ; Lomé ; Cotonou ; Douala | map:Cameroon ; Liberia ; Ghana ; Benin ; Togo | links
 builds_on: sub-saharan-africa-2
 ---
+
+## Why it matters
+
+In this lesson: Monrovia, Lomé, Cotonou and Douala.
 
 ## The basic idea
 

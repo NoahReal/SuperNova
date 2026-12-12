@@ -1,10 +1,14 @@
 ---
 id: teams-6
-title: SKA Saint Petersburg, CSKA Moscow and 6 more
+title: SKA Saint Petersburg, CSKA Moscow and Ak Bars Kazan
 unit: teams
 visuals: cmap:SKA Saint Petersburg ; CSKA Moscow ; Ak Bars Kazan ; Metallurg Magnitogorsk ; Lokomotiv Yaroslavl ; Dynamo Moscow ; Frölunda HC ; Färjestad BK | map:Sweden | links
 builds_on: teams-5
 ---
+
+## Why it matters
+
+In this lesson: SKA Saint Petersburg, CSKA Moscow, Ak Bars Kazan, Metallurg Magnitogorsk, Lokomotiv Yaroslavl, Dynamo Moscow, Frölunda HC and Färjestad BK.
 
 ## The basic idea
 

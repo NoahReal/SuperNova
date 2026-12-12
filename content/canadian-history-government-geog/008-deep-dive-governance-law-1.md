@@ -1,11 +1,13 @@
 ---
 id: deep-dive-governance-law-1
-title: Responsible government, Confidence and 5 more
+title: Responsible government, Confidence and Division of powers
 unit: deep-dive-governance-law
 visuals: cmap:Responsible government ; Confidence ; Division of powers ; Charter ; Notwithstanding clause ; Supreme Court ; Senate | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Responsible government, Confidence, Division of powers, Charter, Notwithstanding clause, Supreme Court and Senate.
 
 How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
 

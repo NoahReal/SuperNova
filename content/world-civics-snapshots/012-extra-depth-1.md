@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Canada system, US system and 6 more
+title: Canada system, US system and UK system
 unit: extra-depth
 visuals: cmap:Canada system ; US system ; UK system ; France ; Germany ; Switzerland ; China ; India | map:Switzerland ; Germany ; France ; Canada ; India ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Canada system, US system, UK system, France, Germany, Switzerland, China and India.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Correlation vs causation, Regression slope and 6 more
+title: Correlation vs causation, Regression slope and Extrapolation
 unit: core-ideas-ii
 visuals: cmap:Correlation vs causation ; Regression slope ; Extrapolation ; Sampling bias ; Random sampling ; Random assignment ; Sampling distribution ; Central limit theorem | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Correlation vs causation, Regression slope, Extrapolation, Sampling bias, Random sampling, Random assignment, Sampling distribution and Central limit theorem.
 
 Business decisions based on a mistaken cause waste money. It is the number managers use to forecast effects.
 

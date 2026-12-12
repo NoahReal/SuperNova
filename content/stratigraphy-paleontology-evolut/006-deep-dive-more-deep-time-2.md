@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-deep-time-2
-title: Fossilization, Geologic time scale and 5 more
+title: Fossilization, Geologic time scale and Snowball Earth
 unit: deep-dive-more-deep-time
 visuals: cmap:Fossilization ; Geologic time scale ; Snowball Earth ; Convergent evolution ; Vestigial structures ; Coal formation ; Ice ages | links
 builds_on: deep-dive-more-deep-time-1
 ---
+
+## Why it matters
+
+In this lesson: Fossilization, Geologic time scale, Snowball Earth, Convergent evolution, Vestigial structures, Coal formation and Ice ages.
 
 ## The basic idea
 

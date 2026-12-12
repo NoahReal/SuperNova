@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Homeostasis, Organ systems and 5 more
+title: Homeostasis, Organ systems and Cells
 unit: tier-1-foundations
 visuals: cmap:Homeostasis ; Organ systems ; Cells ; Macronutrients ; Sleep ; Exercise ; Hygiene | links
 ---
 
 ## Why it matters
+
+In this lesson: Homeostasis, Organ systems, Cells, Macronutrients, Sleep, Exercise and Hygiene.
 
 Core concept in physiology. Body basics.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: US flag, Pan-Arab colours and 5 more
+title: US flag, Pan-Arab colours and Dollar
 unit: extra-depth-ii
 visuals: cmap:US flag ; Pan-Arab colours ; Dollar ; Euro ; Pound ; Yen ; Yuan | map:Japan ; China | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: US flag, Pan-Arab colours, Dollar, Euro, Pound, Yen and Yuan.
 
 ## The basic idea
 

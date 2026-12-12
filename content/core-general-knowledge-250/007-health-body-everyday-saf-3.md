@@ -1,10 +1,14 @@
 ---
 id: health-body-everyday-saf-3
-title: Never put water on a grease/oil…, Electrical & water hazard and 5 more
+title: Never put water on a grease/oil…, Electrical & water hazard and Carbon monoxide danger
 unit: health-body-everyday-saf
 visuals: cmap:Never put water on a grease/oil fire ; Electrical & water hazard ; Carbon monoxide danger ; Basic first aid for bleeding ; Burns basics ; Choking response ; Recovery position (core) | links
 builds_on: health-body-everyday-saf-2
 ---
+
+## Why it matters
+
+In this lesson: Never put water on a grease/oil fire, Electrical & water hazard, Carbon monoxide danger, Basic first aid for bleeding, Burns basics, Choking response and Recovery position (core).
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: collocations-word-partne-3
-title: Foster collaboration, Spark debate and 6 more
+title: Foster collaboration, Spark debate and Pose a threat
 unit: collocations-word-partne
 visuals: cmap:Foster collaboration ; Spark debate ; Pose a threat ; Shed light on ; Strike a balance ; Gain momentum ; Harbour doubts ; Grapple with | links
 builds_on: collocations-word-partne-2
 ---
+
+## Why it matters
+
+In this lesson: Foster collaboration, Spark debate, Pose a threat, Shed light on, Strike a balance, Gain momentum, Harbour doubts and Grapple with.
 
 ## The basic idea
 

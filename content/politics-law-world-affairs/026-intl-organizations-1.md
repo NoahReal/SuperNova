@@ -1,11 +1,13 @@
 ---
 id: intl-organizations-1
-title: United Nations (UN), UN Security Council and 5 more
+title: United Nations (UN), UN Security Council and UN General Assembly
 unit: intl-organizations
 visuals: cmap:United Nations (UN) ; UN Security Council ; UN General Assembly ; International Court of Justice ; International Criminal Court ; WHO ; UNESCO | map:Russia ; France ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: United Nations (UN), UN Security Council, UN General Assembly, International Court of Justice, International Criminal Court, WHO and UNESCO.
 
 How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
 

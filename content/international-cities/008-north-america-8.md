@@ -1,10 +1,14 @@
 ---
 id: north-america-8
-title: Victoria, Yellowknife and 4 more
+title: Victoria, Yellowknife and Mexico City
 unit: north-america
 visuals: cmap:Victoria ; Yellowknife ; Mexico City ; Guadalajara ; Monterrey ; Cancún | map:Mexico ; Canada | links
 builds_on: north-america-7
 ---
+
+## Why it matters
+
+In this lesson: Victoria, Yellowknife, Mexico City, Guadalajara, Monterrey and Cancún.
 
 ## The basic idea
 

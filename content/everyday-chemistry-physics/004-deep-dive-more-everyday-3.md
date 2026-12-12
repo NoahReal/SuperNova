@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-everyday-3
-title: Insulation, Light bulbs and 3 more
+title: Insulation, Light bulbs and Sound
 unit: deep-dive-more-everyday
 visuals: cmap:Insulation ; Light bulbs ; Sound ; Combustion ; pH of foods | links
 builds_on: deep-dive-more-everyday-2
 ---
+
+## Why it matters
+
+In this lesson: Insulation, Light bulbs, Sound, Combustion and pH of foods.
 
 ## The basic idea
 

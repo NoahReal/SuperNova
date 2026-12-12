@@ -1,10 +1,14 @@
 ---
 id: latin-america-history-3
-title: Spanish American wars of…, Brazil independence and 5 more
+title: Spanish American wars of…, Brazil independence and Mexican-American War
 unit: latin-america-history
 visuals: cmap:Spanish American wars of independence ; Brazil independence ; Mexican-American War ; Paraguayan War ; War of the Pacific ; Brazil abolishes slavery ; Cuban independence from Spain | map:Argentina ; Paraguay ; Uruguay ; Bolivia ; Mexico ; Brazil ; Spain ; Chile ; Peru | links
 builds_on: latin-america-history-2
 ---
+
+## Why it matters
+
+In this lesson: Spanish American wars of independence, Brazil independence, Mexican-American War, Paraguayan War, War of the Pacific, Brazil abolishes slavery and Cuban independence from Spain.
 
 ## The basic idea
 

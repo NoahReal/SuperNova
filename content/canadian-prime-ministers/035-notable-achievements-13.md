@@ -1,10 +1,14 @@
 ---
 id: notable-achievements-13
-title: Justin Trudeau: Carbon pricing, Justin Trudeau: Dental care and… and 5 more
+title: Justin Trudeau: Carbon pricing, Justin Trudeau: Dental care and… and Justin Trudeau: signature legacy
 unit: notable-achievements
 visuals: cmap:Justin Trudeau: Carbon pricing ; Justin Trudeau: Dental care and child ca ; Justin Trudeau: signature legacy ; Mark Carney: Ended consumer carbon price ; Mark Carney: One Canadian Economy Act ; Mark Carney: Central banker ; Mark Carney: signature legacy | map:Canada | links
 builds_on: notable-achievements-12
 ---
+
+## Why it matters
+
+In this lesson: Justin Trudeau: Carbon pricing, Justin Trudeau: Dental care and child ca, Justin Trudeau: signature legacy, Mark Carney: Ended consumer carbon price, Mark Carney: One Canadian Economy Act, Mark Carney: Central banker and Mark Carney: signature legacy.
 
 ## The basic idea
 

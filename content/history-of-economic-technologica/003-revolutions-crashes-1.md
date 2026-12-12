@@ -1,11 +1,13 @@
 ---
 id: revolutions-crashes-1
-title: Agricultural Revolution, Steam engine and 3 more
+title: Agricultural Revolution, Steam engine and Railway mania
 unit: revolutions-crashes
 visuals: cmap:Agricultural Revolution ; Steam engine ; Railway mania ; Great Depression ; Oil shocks | links
 ---
 
 ## Why it matters
+
+In this lesson: Agricultural Revolution, Steam engine, Railway mania, Great Depression and Oil shocks.
 
 How a few inventions and institutions rewired the economy, and what each cost.
 

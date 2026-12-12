@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Organic, Hydrocarbons and 4 more
+title: Organic, Hydrocarbons and Functional groups
 unit: extended-core
 visuals: cmap:Organic ; Hydrocarbons ; Functional groups ; Polymers ; Nuclear ; Lab safety | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Organic, Hydrocarbons, Functional groups, Polymers, Nuclear and Lab safety.
 
 Life is carbon based. Methane is the simplest.
 

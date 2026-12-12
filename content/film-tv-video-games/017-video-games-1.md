@@ -1,11 +1,13 @@
 ---
 id: video-games-1
-title: Pong, Space Invaders and 5 more
+title: Pong, Space Invaders and Pac-Man
 unit: video-games
 visuals: cmap:Pong ; Space Invaders ; Pac-Man ; Tetris ; Super Mario Bros. ; The Legend of Zelda ; Street Fighter II | links
 ---
 
 ## Why it matters
+
+In this lesson: Pong, Space Invaders, Pac-Man, Tetris, Super Mario Bros., The Legend of Zelda and Street Fighter II.
 
 The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
 

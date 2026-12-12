@@ -1,11 +1,13 @@
 ---
 id: world-records-1
-title: Tallest mountain, Longest river and 6 more
+title: Tallest mountain, Longest river and Largest ocean
 unit: world-records
 visuals: cmap:Tallest mountain ; Longest river ; Largest ocean ; Largest desert ; Largest country ; Smallest country ; Most populous country ; Longest coastline | map:Vatican City ; Russia ; Canada ; Nepal ; India ; China | links
 ---
 
 ## Why it matters
+
+In this lesson: Tallest mountain, Longest river, Largest ocean, Largest desert, Largest country, Smallest country, Most populous country and Longest coastline.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

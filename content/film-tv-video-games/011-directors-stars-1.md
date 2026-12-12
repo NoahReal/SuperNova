@@ -1,11 +1,13 @@
 ---
 id: directors-stars-1
-title: Alfred Hitchcock, Stanley Kubrick and 6 more
+title: Alfred Hitchcock, Stanley Kubrick and Akira Kurosawa
 unit: directors-stars
 visuals: cmap:Alfred Hitchcock ; Stanley Kubrick ; Akira Kurosawa ; Steven Spielberg ; Martin Scorsese ; Christopher Nolan ; Quentin Tarantino ; James Cameron | links
 ---
 
 ## Why it matters
+
+In this lesson: Alfred Hitchcock, Stanley Kubrick, Akira Kurosawa, Steven Spielberg, Martin Scorsese, Christopher Nolan, Quentin Tarantino and James Cameron.
 
 The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
 

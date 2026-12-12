@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Product life cycle, Market research and 4 more
+title: Product life cycle, Market research and Capacity
 unit: tier-3-pre-exam-readines
 visuals: cmap:Product life cycle ; Market research ; Capacity ; Supply chain ; Six Sigma ; Digital marketing metrics | links
 ---
 
 ## Why it matters
+
+In this lesson: Product life cycle, Market research, Capacity, Supply chain, Six Sigma and Digital marketing metrics.
 
 Guides marketing strategy by stage. Used in cases.
 

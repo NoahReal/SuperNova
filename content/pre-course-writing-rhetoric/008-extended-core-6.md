@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Rule of three, Storytelling and 6 more
+title: Rule of three, Storytelling and Business writing
 unit: extended-core
 visuals: cmap:Rule of three ; Storytelling ; Business writing ; Email ; Memo ; Executive summary ; Report structure ; Presentation | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Rule of three, Storytelling, Business writing, Email, Memo, Executive summary, Report structure and Presentation.
 
 Common in speeches. It engages readers.
 

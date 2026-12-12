@@ -1,12 +1,14 @@
 ---
 id: extra-practice-3
-title: Emotional intelligence, Group stages and 6 more
+title: Emotional intelligence, Group stages and Social loafing
 unit: extra-practice
 visuals: cmap:Emotional intelligence ; Group stages ; Social loafing ; Groupthink ; Conflict types ; Conflict styles ; Power bases ; Leadership vs management | links
 builds_on: extra-practice-2
 ---
 
 ## Why it matters
+
+In this lesson: Emotional intelligence, Group stages, Social loafing, Groupthink, Conflict types, Conflict styles, Power bases and Leadership vs management.
 
 It supports leadership and teamwork. Teams need time to reach performing.
 

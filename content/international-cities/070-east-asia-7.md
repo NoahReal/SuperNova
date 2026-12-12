@@ -1,10 +1,14 @@
 ---
 id: east-asia-7
-title: Chengdu, Xi'an and 2 more
+title: Chengdu, Xi'an and Hangzhou
 unit: east-asia
 visuals: cmap:Chengdu ; Xi'an ; Hangzhou ; Chongqing | map:China | links
 builds_on: east-asia-6
 ---
+
+## Why it matters
+
+In this lesson: Chengdu, Xi'an, Hangzhou and Chongqing.
 
 ## The basic idea
 

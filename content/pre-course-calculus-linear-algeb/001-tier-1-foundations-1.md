@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Function, Limit and 5 more
+title: Function, Limit and Derivative
 unit: tier-1-foundations
 visuals: cmap:Function ; Limit ; Derivative ; Integral ; Vector ; Matrix ; System of equations | links
 ---
 
 ## Why it matters
+
+In this lesson: Function, Limit, Derivative, Integral, Vector, Matrix and System of equations.
 
 Everything in calculus is about functions. Derivatives and integrals are built from limits.
 

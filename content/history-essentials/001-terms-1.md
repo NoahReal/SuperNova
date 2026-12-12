@@ -1,11 +1,13 @@
 ---
 id: terms-1
-title: BCE / CE, Feudalism and 4 more
+title: BCE / CE, Feudalism and Colonialism
 unit: terms
 visuals: cmap:BCE / CE ; Feudalism ; Colonialism ; Imperialism ; Mercantilism ; Absolute monarchy | links
 ---
 
 ## Why it matters
+
+In this lesson: BCE / CE, Feudalism, Colonialism, Imperialism, Mercantilism and Absolute monarchy.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

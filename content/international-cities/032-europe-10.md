@@ -1,10 +1,14 @@
 ---
 id: europe-10
-title: Stockholm, Gothenburg and 6 more
+title: Stockholm, Gothenburg and Oslo
 unit: europe
 visuals: cmap:Stockholm ; Gothenburg ; Oslo ; Bergen ; Helsinki ; Reykjavík ; Tallinn ; Riga | map:Iceland ; Finland ; Estonia ; Sweden ; Norway ; Latvia | links
 builds_on: europe-9
 ---
+
+## Why it matters
+
+In this lesson: Stockholm, Gothenburg, Oslo, Bergen, Helsinki, Reykjavík, Tallinn and Riga.
 
 ## The basic idea
 

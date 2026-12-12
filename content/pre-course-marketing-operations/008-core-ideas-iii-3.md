@@ -1,12 +1,14 @@
 ---
 id: core-ideas-iii-3
-title: Operations strategy, Lean and 4 more
+title: Operations strategy, Lean and JIT
 unit: core-ideas-iii
 visuals: cmap:Operations strategy ; Lean ; JIT ; Six Sigma ; Process types ; Forecasting | links
 builds_on: core-ideas-iii-2
 ---
 
 ## Why it matters
+
+In this lesson: Operations strategy, Lean, JIT, Six Sigma, Process types and Forecasting.
 
 Trade-offs exist. Toyota pioneered it.
 

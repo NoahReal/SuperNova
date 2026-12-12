@@ -1,11 +1,13 @@
 ---
 id: deep-dive-three-language-1
-title: Spanish verb endings, Spanish ¿ and ¡ and 6 more
+title: Spanish verb endings, Spanish ¿ and ¡ and Spanish rolled r
 unit: deep-dive-three-language
 visuals: cmap:Spanish verb endings ; Spanish ¿ and ¡ ; Spanish rolled r ; Tener expressions ; Gustar ; Spanish dialects ; Italian pronunciation ; Italian pasta names | map:Spain | links
 ---
 
 ## Why it matters
+
+In this lesson: Spanish verb endings, Spanish ¿ and ¡, Spanish rolled r, Tener expressions, Gustar, Spanish dialects, Italian pronunciation and Italian pasta names.
 
 Core conversational phrases, grammar patterns and travel tools for three major European languages.
 

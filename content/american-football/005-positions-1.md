@@ -1,11 +1,13 @@
 ---
 id: positions-1
-title: Quarterback (QB), Running back (RB) and 5 more
+title: Quarterback (QB), Running back (RB) and Fullback (FB)
 unit: positions
 visuals: cmap:Quarterback (QB) ; Running back (RB) ; Fullback (FB) ; Wide receiver (WR) ; Tight end (TE) ; Offensive line (C, G, T) ; Defensive line (DE, DT) | links
 ---
 
 ## Why it matters
+
+In this lesson: Quarterback (QB), Running back (RB), Fullback (FB), Wide receiver (WR), Tight end (TE), Offensive line (C, G, T) and Defensive line (DE, DT).
 
 Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
 

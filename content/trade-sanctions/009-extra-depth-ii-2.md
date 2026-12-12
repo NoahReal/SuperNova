@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Most favoured nation, Customs union and 6 more
+title: Most favoured nation, Customs union and Single market
 unit: extra-depth-ii
 visuals: cmap:Most favoured nation ; Customs union ; Single market ; Dumping ; Countervailing ; Softwood lumber ; Supply management ; Non-tariff barriers | map:Canada | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Most favoured nation, Customs union, Single market, Dumping, Countervailing, Softwood lumber, Supply management and Non-tariff barriers.
 
 ## The basic idea
 

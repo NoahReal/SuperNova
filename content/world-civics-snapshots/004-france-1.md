@@ -1,11 +1,13 @@
 ---
 id: france-1
-title: French Fifth Republic, French president and 3 more
+title: French Fifth Republic, French president and French parliament
 unit: france
 visuals: cmap:French Fifth Republic ; French president ; French parliament ; Cohabitation ; Laïcité | map:France | links
 ---
 
 ## Why it matters
+
+In this lesson: French Fifth Republic, French president, French parliament, Cohabitation and Laïcité.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

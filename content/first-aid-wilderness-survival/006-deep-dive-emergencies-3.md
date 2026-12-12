@@ -1,10 +1,14 @@
 ---
 id: deep-dive-emergencies-3
-title: Wildfire evacuation, Carbon monoxide poisoning and 4 more
+title: Wildfire evacuation, Carbon monoxide poisoning and Insect stings
 unit: deep-dive-emergencies
 visuals: cmap:Wildfire evacuation ; Carbon monoxide poisoning ; Insect stings ; Ticks and Lyme ; Cold water immersion ; Mental first aid | links
 builds_on: deep-dive-emergencies-2
 ---
+
+## Why it matters
+
+In this lesson: Wildfire evacuation, Carbon monoxide poisoning, Insect stings, Ticks and Lyme, Cold water immersion and Mental first aid.
 
 ## The basic idea
 

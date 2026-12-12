@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-ecology-2
-title: Carbon sinks, Wetlands and 5 more
+title: Carbon sinks, Wetlands and Sustainable yield
 unit: deep-dive-more-ecology
 visuals: cmap:Carbon sinks ; Wetlands ; Sustainable yield ; Ecological footprint ; Pollinator decline ; Soil health ; Rewilding | links
 builds_on: deep-dive-more-ecology-1
 ---
+
+## Why it matters
+
+In this lesson: Carbon sinks, Wetlands, Sustainable yield, Ecological footprint, Pollinator decline, Soil health and Rewilding.
 
 ## The basic idea
 

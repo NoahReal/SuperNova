@@ -1,10 +1,14 @@
 ---
 id: historical-figures-5
-title: Akbar the Great, Samuel de Champlain and 6 more
+title: Akbar the Great, Samuel de Champlain and Galileo Galilei
 unit: historical-figures
 visuals: cmap:Akbar the Great ; Samuel de Champlain ; Galileo Galilei ; Isaac Newton ; Louis XIV ; Peter the Great ; George Washington ; Thomas Jefferson | map:Russia ; France | links
 builds_on: historical-figures-4
 ---
+
+## Why it matters
+
+In this lesson: Akbar the Great, Samuel de Champlain, Galileo Galilei, Isaac Newton, Louis XIV, Peter the Great, George Washington and Thomas Jefferson.
 
 ## The basic idea
 

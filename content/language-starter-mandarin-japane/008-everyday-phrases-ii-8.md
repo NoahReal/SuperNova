@@ -6,6 +6,10 @@ visuals: cmap:Learning ; Culture | links
 builds_on: everyday-phrases-ii-7
 ---
 
+## Why it matters
+
+In this lesson: Learning and Culture.
+
 ## The basic idea
 
 How can you learn a new script faster? Practise reading and writing in short daily sessions.

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: ITLOS, Deep seabed and 4 more
+title: ITLOS, Deep seabed and ISA
 unit: extra-depth-ii
 visuals: cmap:ITLOS ; Deep seabed ; ISA ; Fisheries ; Illegal fishing ; Customary law | map:Jamaica | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: ITLOS, Deep seabed, ISA, Fisheries, Illegal fishing and Customary law.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: psychologists-1
-title: Wilhelm Wundt, William James and 6 more
+title: Wilhelm Wundt, William James and Sigmund Freud
 unit: psychologists
 visuals: cmap:Wilhelm Wundt ; William James ; Sigmund Freud ; Carl Jung ; Ivan Pavlov ; B. F. Skinner ; Jean Piaget ; Abraham Maslow | links
 ---
 
 ## Why it matters
+
+In this lesson: Wilhelm Wundt, William James, Sigmund Freud, Carl Jung, Ivan Pavlov, B. F. Skinner, Jean Piaget and Abraham Maslow.
 
 How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
 

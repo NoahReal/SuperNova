@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Press freedom, Editorial and 6 more
+title: Press freedom, Editorial and Fact-checking
 unit: extra-depth-ii
 visuals: cmap:Press freedom ; Editorial ; Fact-checking ; Misinformation ; Media bias ; Wire service ; Embargo ; Shield law | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Press freedom, Editorial, Fact-checking, Misinformation, Media bias, Wire service, Embargo and Shield law.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Big-O, Recursion and 4 more
+title: Big-O, Recursion and Array vs linked list
 unit: tier-2-core-mechanics
 visuals: cmap:Big-O ; Recursion ; Array vs linked list ; Hash table ; Stack and queue ; Pass by value vs reference | links
 ---
 
 ## Why it matters
+
+In this lesson: Big-O, Recursion, Array vs linked list, Hash table, Stack and queue and Pass by value vs reference.
 
 Algorithm comparison. Trees and divide and conquer.
 

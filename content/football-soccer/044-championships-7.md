@@ -1,10 +1,14 @@
 ---
 id: championships-7
-title: UEFA Women's Champions League 2020, UEFA Women's Champions League 2021 and 26 more
+title: UEFA Women's Champions League 2020, UEFA Women's Champions League 2021 and UEFA Women's Champions League 2022
 unit: championships
 visuals: cmap:UEFA Women's Champions League 2020 ; UEFA Women's Champions League 2021 ; UEFA Women's Champions League 2022 ; UEFA Women's Champions League 2023 ; UEFA Women's Champions League 2024 ; UEFA Women's Champions League 2025 ; UEFA Europa League 2016 ; UEFA Europa League 2017 | links
 builds_on: championships-6
 ---
+
+## Why it matters
+
+In this lesson: UEFA Women's Champions League 2020, UEFA Women's Champions League 2021, UEFA Women's Champions League 2022, UEFA Women's Champions League 2023, UEFA Women's Champions League 2024, UEFA Women's Champions League 2025, UEFA Europa League 2016, UEFA Europa League 2017, UEFA Europa League 2018, UEFA Europa League 2019, UEFA Europa League 2020, UEFA Europa League 2021, UEFA Europa League 2022, UEFA Europa League 2023, UEFA Europa League 2024, UEFA Europa League 2025, FIFA Club World Cup 2025, Copa Libertadores 2015, Copa Libertadores 2016, Copa Libertadores 2017, Copa Libertadores 2018, Copa Libertadores 2019, Copa Libertadores 2020, Copa Libertadores 2021, Copa Libertadores 2022, Copa Libertadores 2023, Copa Libertadores 2024 and Copa Libertadores 2025.
 
 ## The basic idea
 

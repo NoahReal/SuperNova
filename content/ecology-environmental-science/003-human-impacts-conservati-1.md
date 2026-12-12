@@ -1,11 +1,13 @@
 ---
 id: human-impacts-conservati-1
-title: Biodiversity hotspot, Invasive species (deep dive) and 4 more
+title: Biodiversity hotspot, Invasive species (deep dive) and Habitat fragmentation
 unit: human-impacts-conservati
 visuals: cmap:Biodiversity hotspot ; Invasive species (deep dive) ; Habitat fragmentation ; Eutrophication ; Biomagnification ; Ecosystem services | map:Madagascar | links
 ---
 
 ## Why it matters
+
+In this lesson: Biodiversity hotspot, Invasive species (deep dive), Habitat fragmentation, Eutrophication, Biomagnification and Ecosystem services.
 
 How living things interact with each other and their environment, and how humans change the balance.
 

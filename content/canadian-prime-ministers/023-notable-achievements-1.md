@@ -1,11 +1,13 @@
 ---
 id: notable-achievements-1
-title: John A. Macdonald: Confederation, John A. Macdonald: Canadian… and 6 more
+title: John A. Macdonald: Confederation, John A. Macdonald: Canadian… and John A. Macdonald: National Policy
 unit: notable-achievements
 visuals: cmap:John A. Macdonald: Confederation ; John A. Macdonald: Canadian Pacific Rail ; John A. Macdonald: National Policy ; John A. Macdonald: North-West Mounted Po ; John A. Macdonald: signature legacy ; Alexander Mackenzie: Supreme Court of Ca ; Alexander Mackenzie: Secret ballot ; Alexander Mackenzie: Royal Military Coll | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: John A. Macdonald: Confederation, John A. Macdonald: Canadian Pacific Rail, John A. Macdonald: National Policy, John A. Macdonald: North-West Mounted Po, John A. Macdonald: signature legacy, Alexander Mackenzie: Supreme Court of Ca, Alexander Mackenzie: Secret ballot and Alexander Mackenzie: Royal Military Coll.
 
 All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.
 

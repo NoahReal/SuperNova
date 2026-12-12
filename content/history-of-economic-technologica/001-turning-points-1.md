@@ -1,11 +1,13 @@
 ---
 id: turning-points-1
-title: Agricultural surplus, Printing press and 3 more
+title: Agricultural surplus, Printing press and Steam and factories
 unit: turning-points
 visuals: cmap:Agricultural surplus ; Printing press ; Steam and factories ; Electrification ; Containerisation | links
 ---
 
 ## Why it matters
+
+In this lesson: Agricultural surplus, Printing press, Steam and factories, Electrification and Containerisation.
 
 How a few inventions and institutions rewired the economy, and what each cost.
 

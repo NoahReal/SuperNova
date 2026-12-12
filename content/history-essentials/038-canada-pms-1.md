@@ -1,11 +1,13 @@
 ---
 id: canada-pms-1
-title: Sir John A. Macdonald, Alexander Mackenzie and 6 more
+title: Sir John A. Macdonald, Alexander Mackenzie and Sir John Abbott
 unit: canada-pms
 visuals: cmap:Sir John A. Macdonald ; Alexander Mackenzie ; Sir John Abbott ; Sir John Thompson ; Sir Mackenzie Bowell ; Sir Charles Tupper ; Sir Wilfrid Laurier ; Sir Robert Borden | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Sir John A. Macdonald, Alexander Mackenzie, Sir John Abbott, Sir John Thompson, Sir Mackenzie Bowell, Sir Charles Tupper, Sir Wilfrid Laurier and Sir Robert Borden.
 
 From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
 

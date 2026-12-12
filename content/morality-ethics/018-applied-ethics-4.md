@@ -1,10 +1,14 @@
 ---
 id: applied-ethics-4
-title: Reparations, Cultural appropriation and 5 more
+title: Reparations, Cultural appropriation and Stakeholder versus shareholder…
 unit: applied-ethics
 visuals: cmap:Reparations ; Cultural appropriation ; Stakeholder versus shareholder capitalis ; Insider trading ; Sweatshop labour ; Medical triage ; Informed consent | links
 builds_on: applied-ethics-3
 ---
+
+## Why it matters
+
+In this lesson: Reparations, Cultural appropriation, Stakeholder versus shareholder capitalis, Insider trading, Sweatshop labour, Medical triage and Informed consent.
 
 ## The basic idea
 

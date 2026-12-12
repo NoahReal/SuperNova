@@ -1,10 +1,14 @@
 ---
 id: countries-regions-3
-title: Barbados, Puerto Rico and 6 more
+title: Barbados, Puerto Rico and Greenland
 unit: countries-regions
 visuals: cmap:Barbados ; Puerto Rico ; Greenland ; Saint Pierre and Miquelon ; Ontario ; Quebec ; British Columbia ; Alberta | map:Barbados ; Denmark ; France ; Canada | links
 builds_on: countries-regions-2
 ---
+
+## Why it matters
+
+In this lesson: Barbados, Puerto Rico, Greenland, Saint Pierre and Miquelon, Ontario, Quebec, British Columbia and Alberta.
 
 ## The basic idea
 

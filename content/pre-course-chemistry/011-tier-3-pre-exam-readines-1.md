@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Unit conversion, Significant figures and 2 more
+title: Unit conversion, Significant figures and Oxidation and reduction
 unit: tier-3-pre-exam-readines
 visuals: cmap:Unit conversion ; Significant figures ; Oxidation and reduction ; Intermolecular forces | links
 ---
 
 ## Why it matters
+
+In this lesson: Unit conversion, Significant figures, Oxidation and reduction and Intermolecular forces.
 
 Marks depend on units. Lab and exam marking.
 

@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-stats-1
-title: Sampling bias, Bayes in practice and 6 more
+title: Sampling bias, Bayes in practice and Outliers
 unit: deep-dive-more-stats
 visuals: cmap:Sampling bias ; Bayes in practice ; Outliers ; Variance ; Sample size ; Hypothesis testing ; Multiple comparisons ; Effect size | links
 ---
 
 ## Why it matters
+
+In this lesson: Sampling bias, Bayes in practice, Outliers, Variance, Sample size, Hypothesis testing, Multiple comparisons and Effect size.
 
 Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
 

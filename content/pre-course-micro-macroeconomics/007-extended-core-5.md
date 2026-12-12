@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Unemployment, Types of unemployment and 6 more
+title: Unemployment, Types of unemployment and Business cycle
 unit: extended-core
 visuals: cmap:Unemployment ; Types of unemployment ; Business cycle ; Recession ; Fiscal policy ; Monetary policy ; Interest rates ; Multiplier | map:Canada | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Unemployment, Types of unemployment, Business cycle, Recession, Fiscal policy, Monetary policy, Interest rates and Multiplier.
 
 It indicates labour slack. It lasts longer than frictional.
 

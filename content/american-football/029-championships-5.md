@@ -1,10 +1,14 @@
 ---
 id: championships-5
-title: Super Bowl XXXIII (1999), Super Bowl XXXIV (2000) and 6 more
+title: Super Bowl XXXIII (1999), Super Bowl XXXIV (2000) and Super Bowl XXXV (2001)
 unit: championships
 visuals: cmap:Super Bowl XXXIII (1999) ; Super Bowl XXXIV (2000) ; Super Bowl XXXV (2001) ; Super Bowl XXXVI (2002) ; Super Bowl XXXVII (2003) ; Super Bowl XXXVIII (2004) ; Super Bowl XXXIX (2005) ; Super Bowl XL (2006) | links
 builds_on: championships-4
 ---
+
+## Why it matters
+
+In this lesson: Super Bowl XXXIII (1999), Super Bowl XXXIV (2000), Super Bowl XXXV (2001), Super Bowl XXXVI (2002), Super Bowl XXXVII (2003), Super Bowl XXXVIII (2004), Super Bowl XXXIX (2005) and Super Bowl XL (2006).
 
 ## The basic idea
 

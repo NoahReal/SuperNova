@@ -1,10 +1,14 @@
 ---
 id: deep-dive-tariffs-deals-3
-title: Magnitsky acts, Export controls on chips and 3 more
+title: Magnitsky acts, Export controls on chips and Trade war
 unit: deep-dive-tariffs-deals
 visuals: cmap:Magnitsky acts ; Export controls on chips ; Trade war ; Free trade zones ; Digital trade | map:China | links
 builds_on: deep-dive-tariffs-deals-2
 ---
+
+## Why it matters
+
+In this lesson: Magnitsky acts, Export controls on chips, Trade war, Free trade zones and Digital trade.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: number-sequences-2
-title: Increasing gaps, Double plus one and 6 more
+title: Increasing gaps, Double plus one and Cubes
 unit: number-sequences
 visuals: cmap:Increasing gaps ; Double plus one ; Cubes ; Powers of two gaps ; Interleaved ; Tribonacci ; Double minus one ; Factorials | links
 builds_on: number-sequences-1
 ---
+
+## Why it matters
+
+In this lesson: Increasing gaps, Double plus one, Cubes, Powers of two gaps, Interleaved, Tribonacci, Double minus one and Factorials.
 
 ## The basic idea
 

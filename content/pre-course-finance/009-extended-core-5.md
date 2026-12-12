@@ -1,12 +1,14 @@
 ---
 id: extended-core-5
-title: Amortization, APR vs APY and 5 more
+title: Amortization, APR vs APY and Payback
 unit: extended-core
 visuals: cmap:Amortization ; APR vs APY ; Payback ; Profitability index ; Capital rationing ; Working capital ; Cash conversion | links
 builds_on: extended-core-4
 ---
 
 ## Why it matters
+
+In this lesson: Amortization, APR vs APY, Payback, Profitability index, Capital rationing, Working capital and Cash conversion.
 
 Early payments are mostly interest. It shows true yearly cost.
 

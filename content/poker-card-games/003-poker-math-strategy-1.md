@@ -1,11 +1,13 @@
 ---
 id: poker-math-strategy-1
-title: Outs, Rule of 2 and 4 and 4 more
+title: Outs, Rule of 2 and 4 and Pot odds
 unit: poker-math-strategy
 visuals: cmap:Outs ; Rule of 2 and 4 ; Pot odds ; Implied odds ; Position ; Starting hand selection | links
 ---
 
 ## Why it matters
+
+In this lesson: Outs, Rule of 2 and 4, Pot odds, Implied odds, Position and Starting hand selection.
 
 Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
 

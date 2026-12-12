@@ -1,10 +1,14 @@
 ---
 id: science-physics-chemistr-4
-title: Voltage, current, and resistance, AC vs. DC and 5 more
+title: Voltage, current, and resistance, AC vs. DC and Kinetic vs. potential energy
 unit: science-physics-chemistr
 visuals: cmap:Voltage, current, and resistance ; AC vs. DC ; Kinetic vs. potential energy ; Photosynthesis basics ; Cellular respiration basics ; DNA fundamentals ; Cells (core) | links
 builds_on: science-physics-chemistr-3
 ---
+
+## Why it matters
+
+In this lesson: Voltage, current, and resistance, AC vs. DC, Kinetic vs. potential energy, Photosynthesis basics, Cellular respiration basics, DNA fundamentals and Cells (core).
 
 ## The basic idea
 

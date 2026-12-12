@@ -1,10 +1,14 @@
 ---
 id: motivation-emotion-devel-2
-title: Marshmallow test, Flow and 4 more
+title: Marshmallow test, Flow and Intrinsic vs extrinsic motivation
 unit: motivation-emotion-devel
 visuals: cmap:Marshmallow test ; Flow ; Intrinsic vs extrinsic motivation ; Maslow hierarchy ; Self-efficacy ; Habit formation | links
 builds_on: motivation-emotion-devel-1
 ---
+
+## Why it matters
+
+In this lesson: Marshmallow test, Flow, Intrinsic vs extrinsic motivation, Maslow hierarchy, Self-efficacy and Habit formation.
 
 ## The basic idea
 

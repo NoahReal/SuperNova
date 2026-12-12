@@ -1,10 +1,14 @@
 ---
 id: teams-4
-title: Winnipeg Jets, Minnesota Wild and 6 more
+title: Winnipeg Jets, Minnesota Wild and Nashville Predators
 unit: teams
 visuals: cmap:Winnipeg Jets ; Minnesota Wild ; Nashville Predators ; Buffalo Sabres ; Columbus Blue Jackets ; San Jose Sharks ; Seattle Kraken ; Utah Mammoth | links
 builds_on: teams-3
 ---
+
+## Why it matters
+
+In this lesson: Winnipeg Jets, Minnesota Wild, Nashville Predators, Buffalo Sabres, Columbus Blue Jackets, San Jose Sharks, Seattle Kraken and Utah Mammoth.
 
 ## The basic idea
 

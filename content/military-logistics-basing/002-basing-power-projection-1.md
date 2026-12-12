@@ -1,11 +1,13 @@
 ---
 id: basing-power-projection-1
-title: Aircraft carriers, Overseas bases and 3 more
+title: Aircraft carriers, Overseas bases and Island chains
 unit: basing-power-projection
 visuals: cmap:Aircraft carriers ; Overseas bases ; Island chains ; A2/AD ; Logistics of nuclear deterrence | map:Philippines ; Taiwan ; Japan | links
 ---
 
 ## Why it matters
+
+In this lesson: Aircraft carriers, Overseas bases, Island chains, A2/AD and Logistics of nuclear deterrence.
 
 Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
 

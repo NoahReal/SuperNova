@@ -1,10 +1,14 @@
 ---
 id: artists-4
-title: Gustave Courbet, Édouard Manet and 6 more
+title: Gustave Courbet, Édouard Manet and Claude Monet
 unit: artists
 visuals: cmap:Gustave Courbet ; Édouard Manet ; Claude Monet ; Edgar Degas ; Pierre-Auguste Renoir ; Berthe Morisot ; Mary Cassatt ; Paul Cézanne | links
 builds_on: artists-3
 ---
+
+## Why it matters
+
+In this lesson: Gustave Courbet, Édouard Manet, Claude Monet, Edgar Degas, Pierre-Auguste Renoir, Berthe Morisot, Mary Cassatt and Paul Cézanne.
 
 ## The basic idea
 

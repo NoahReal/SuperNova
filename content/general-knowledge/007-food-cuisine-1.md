@@ -1,11 +1,13 @@
 ---
 id: food-cuisine-1
-title: Pizza, Pasta and 5 more
+title: Pizza, Pasta and Sushi
 unit: food-cuisine
 visuals: cmap:Pizza ; Pasta ; Sushi ; Ramen ; Tacos ; Curry ; Dim sum | links
 ---
 
 ## Why it matters
+
+In this lesson: Pizza, Pasta, Sushi, Ramen, Tacos, Curry and Dim sum.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

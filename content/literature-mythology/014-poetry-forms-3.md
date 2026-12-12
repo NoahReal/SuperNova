@@ -1,10 +1,14 @@
 ---
 id: poetry-forms-3
-title: Unreliable narrator, Stream of consciousness and 4 more
+title: Unreliable narrator, Stream of consciousness and Magical realism
 unit: poetry-forms
 visuals: cmap:Unreliable narrator ; Stream of consciousness ; Magical realism ; Dystopia vs utopia ; Bildungsroman ; Romanticism / Realism / Modernism / Post | links
 builds_on: poetry-forms-2
 ---
+
+## Why it matters
+
+In this lesson: Unreliable narrator, Stream of consciousness, Magical realism, Dystopia vs utopia, Bildungsroman and Romanticism / Realism / Modernism / Post.
 
 ## The basic idea
 

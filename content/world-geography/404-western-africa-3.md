@@ -7,53 +7,25 @@ visuals: flags:lr=Liberia;sl=Sierra Leone;tg=Togo;gw=Guinea-Bissau;gm=The Gambia
 
 ## Why it matters
 
-Western Africa has 16 countries. This lesson covers the next 6: Liberia, Sierra Leone, Togo, Guinea-Bissau, The Gambia and Cabo Verde. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Western Africa: 16 countries, the next 6 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Liberia. Capital: Monrovia. Red and white stripes with a white star on blue, like the US flag.
+Liberia: Capital Monrovia · 102nd largest country · English · Liberian dollar · borders Guinea, Côte d'Ivoire (Ivory Coast) and Sierra Leone.
 
-Sierra Leone. Capital: Freetown. Freetown was founded for freed slaves; rich in diamonds.
+Sierra Leone: Capital Freetown · 117th largest country · English · Sierra Leonean leone · borders Guinea and Liberia. Freetown was founded for freed slaves; rich in diamonds.
 
-Togo. Capital: Lomé.
+Togo: Capital Lomé · 123rd largest country · French · West African CFA franc · borders Benin, Burkina Faso and Ghana.
 
-Guinea-Bissau. Capital: Bissau. Small West African country with the Bijagós island archipelago.
+Guinea-Bissau: Capital Bissau · 135th largest country · Portuguese and Upper Guinea Creole · West African CFA franc · borders Guinea and Senegal. Small West African country with the Bijagós island archipelago.
 
-The Gambia. Capital: Banjul.
+The Gambia: Capital Banjul · 162nd largest country · English · dalasi · borders Senegal.
 
-Cabo Verde. Capital: Praia. Blue with white and red stripes and a ring of 10 yellow stars.
-
-## How it works
-
-Liberia borders Guinea, Côte d'Ivoire (Ivory Coast) and Sierra Leone.
-
-Sierra Leone borders Guinea and Liberia.
-
-Togo borders Benin, Burkina Faso and Ghana.
-
-Guinea-Bissau borders Guinea and Senegal.
-
-The Gambia borders Senegal.
-
-Cabo Verde shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Liberia: 111,369 km², the 102nd largest of the world's 197 countries. Main language: English. Currency: Liberian dollar.
-
-Sierra Leone: 71,740 km², the 117th largest of the world's 197 countries. Main language: English. Currency: Sierra Leonean leone.
-
-Togo: 56,785 km², the 123rd largest of the world's 197 countries. Main language: French. Currency: West African CFA franc.
-
-Guinea-Bissau: 36,125 km², the 135th largest of the world's 197 countries. Main languages: Portuguese and Upper Guinea Creole. Currency: West African CFA franc.
-
-The Gambia: 10,689 km², the 162nd largest of the world's 197 countries. Main language: English. Currency: dalasi.
-
-Cabo Verde: 4,033 km², the 168th largest of the world's 197 countries. Main language: Portuguese. Currency: Cape Verdean escudo.
+Cabo Verde: Capital Praia · 168th largest country · Portuguese · Cape Verdean escudo · island nation.
 
 ## In context
 
-Biggest to smallest: Liberia, Sierra Leone, Togo, Guinea-Bissau, The Gambia and Cabo Verde. Western Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Liberia, Sierra Leone, Togo, Guinea-Bissau, The Gambia and Cabo Verde.
 
 ## Questions
 

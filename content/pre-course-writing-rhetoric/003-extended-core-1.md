@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Thesis, Audience and 6 more
+title: Thesis, Audience and Purpose
 unit: extended-core
 visuals: cmap:Thesis ; Audience ; Purpose ; Ethos ; Pathos ; Logos ; Claim and evidence ; Topic sentence | links
 ---
 
 ## Why it matters
+
+In this lesson: Thesis, Audience, Purpose, Ethos, Pathos, Logos, Claim and evidence and Topic sentence.
 
 It anchors structure. Writing is for readers.
 

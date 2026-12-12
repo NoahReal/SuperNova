@@ -1,10 +1,14 @@
 ---
 id: systems-institutions-2
-title: Gerrymandering (deep dive), Electoral College (deep dive) and 4 more
+title: Gerrymandering (deep dive), Electoral College (deep dive) and Judicial review (deep dive)
 unit: systems-institutions
 visuals: cmap:Gerrymandering (deep dive) ; Electoral College (deep dive) ; Judicial review (deep dive) ; Authoritarian vs totalitarian ; Constitutional monarchy (deep dive) ; Oligarchy and theocracy | map:Germany ; Canada | links
 builds_on: systems-institutions-1
 ---
+
+## Why it matters
+
+In this lesson: Gerrymandering (deep dive), Electoral College (deep dive), Judicial review (deep dive), Authoritarian vs totalitarian, Constitutional monarchy (deep dive) and Oligarchy and theocracy.
 
 ## The basic idea
 

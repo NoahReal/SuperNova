@@ -1,10 +1,14 @@
 ---
 id: legal-concepts-2
-title: Due process, Mens rea and actus reus and 5 more
+title: Due process, Mens rea and actus reus and Contract
 unit: legal-concepts
 visuals: cmap:Due process ; Mens rea and actus reus ; Contract ; Tort ; Negligence ; Corporation ; Agency | links
 builds_on: legal-concepts-1
 ---
+
+## Why it matters
+
+In this lesson: Due process, Mens rea and actus reus, Contract, Tort, Negligence, Corporation and Agency.
 
 ## The basic idea
 

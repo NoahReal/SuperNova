@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Revision strategy, Voice and 4 more
+title: Revision strategy, Voice and Show vs tell
 unit: extended-core
 visuals: cmap:Revision strategy ; Voice ; Show vs tell ; Hook ; Signposting ; Editing | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Revision strategy, Voice, Show vs tell, Hook, Signposting and Editing.
 
 It exposes gaps. It makes writing memorable.
 

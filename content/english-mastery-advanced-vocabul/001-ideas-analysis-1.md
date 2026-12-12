@@ -1,11 +1,13 @@
 ---
 id: ideas-analysis-1
-title: Ephemeral, Ubiquitous and 5 more
+title: Ephemeral, Ubiquitous and Pragmatic
 unit: ideas-analysis
 visuals: cmap:Ephemeral ; Ubiquitous ; Pragmatic ; Meticulous ; Equivocal ; Ambivalent ; Cogent | links
 ---
 
 ## Why it matters
+
+In this lesson: Ephemeral, Ubiquitous, Pragmatic, Meticulous, Equivocal, Ambivalent and Cogent.
 
 Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
 

@@ -1,10 +1,14 @@
 ---
 id: north-america-12
-title: Minneapolis, Kansas City and 3 more
+title: Minneapolis, Kansas City and St. Louis
 unit: north-america
 visuals: cmap:Minneapolis ; Kansas City ; St. Louis ; Charlotte ; Orlando | map:United States | links
 builds_on: north-america-11
 ---
+
+## Why it matters
+
+In this lesson: Minneapolis, Kansas City, St. Louis, Charlotte and Orlando.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Organic, Greenhouse and 5 more
+title: Organic, Greenhouse and Hydroponics
 unit: extra-depth-ii
 visuals: cmap:Organic ; Greenhouse ; Hydroponics ; Livestock ; Feed conversion ; Dairy ; Farm subsidies | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Organic, Greenhouse, Hydroponics, Livestock, Feed conversion, Dairy and Farm subsidies.
 
 ## The basic idea
 

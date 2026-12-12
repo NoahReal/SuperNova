@@ -1,10 +1,14 @@
 ---
 id: championships-7
-title: World Series (MLB) 1969, World Series (MLB) 1970 and 9 more
+title: World Series (MLB) 1969, World Series (MLB) 1970 and World Series (MLB) 1971
 unit: championships
 visuals: cmap:World Series (MLB) 1969 ; World Series (MLB) 1970 ; World Series (MLB) 1971 ; World Series (MLB) 1972 ; World Series (MLB) 1973 ; World Series (MLB) 1974 ; World Series (MLB) 1975 ; World Series (MLB) 1976 | links
 builds_on: championships-6
 ---
+
+## Why it matters
+
+In this lesson: World Series (MLB) 1969, World Series (MLB) 1970, World Series (MLB) 1971, World Series (MLB) 1972, World Series (MLB) 1973, World Series (MLB) 1974, World Series (MLB) 1975, World Series (MLB) 1976, World Series (MLB) 1977, World Series (MLB) 1978 and World Series (MLB) 1979.
 
 ## The basic idea
 

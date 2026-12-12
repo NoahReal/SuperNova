@@ -1,11 +1,13 @@
 ---
 id: biases-persuasion-1
-title: Anchoring, Loss aversion and 4 more
+title: Anchoring, Loss aversion and Confirmation bias
 unit: biases-persuasion
 visuals: cmap:Anchoring ; Loss aversion ; Confirmation bias ; Sunk cost fallacy ; Reciprocity and labeling ; BATNA | links
 ---
 
 ## Why it matters
+
+In this lesson: Anchoring, Loss aversion, Confirmation bias, Sunk cost fallacy, Reciprocity and labeling and BATNA.
 
 Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
 

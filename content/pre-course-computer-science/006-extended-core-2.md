@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Compiler, Interpreter and 6 more
+title: Compiler, Interpreter and Debugging
 unit: extended-core
 visuals: cmap:Compiler ; Interpreter ; Debugging ; Syntax error ; Logic error ; Pseudocode ; Flowchart ; Variables | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Compiler, Interpreter, Debugging, Syntax error, Logic error, Pseudocode, Flowchart and Variables.
 
 It catches many errors early. Python is commonly interpreted.
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Liberalism, Conservatism and 6 more
+title: Liberalism, Conservatism and Socialism
 unit: extra-depth-ii
 visuals: cmap:Liberalism ; Conservatism ; Socialism ; Communism ; Social democracy ; Fascism ; Anarchism ; Libertarianism | links
 ---
 
 ## Why it matters
+
+In this lesson: Liberalism, Conservatism, Socialism, Communism, Social democracy, Fascism, Anarchism and Libertarianism.
 
 The ideas that organize politics and the structures that distribute power, side by side.
 

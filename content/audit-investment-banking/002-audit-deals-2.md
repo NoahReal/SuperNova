@@ -1,10 +1,14 @@
 ---
 id: audit-deals-2
-title: IPO process, Discounted cash flow and 6 more
+title: IPO process, Discounted cash flow and Comparable companies
 unit: audit-deals
 visuals: cmap:IPO process ; Discounted cash flow ; Comparable companies ; EV vs equity value ; EBITDA ; M&A synergies ; Leveraged buyout ; Bond underwriting | links
 builds_on: audit-deals-1
 ---
+
+## Why it matters
+
+In this lesson: IPO process, Discounted cash flow, Comparable companies, EV vs equity value, EBITDA, M&A synergies, Leveraged buyout and Bond underwriting.
 
 ## The basic idea
 

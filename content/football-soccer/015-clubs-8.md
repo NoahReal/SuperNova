@@ -1,10 +1,14 @@
 ---
 id: clubs-8
-title: Anderlecht, Genk and 17 more
+title: Anderlecht, Genk and Galatasaray
 unit: clubs
 visuals: cmap:Anderlecht ; Genk ; Galatasaray ; Fenerbahçe ; Beşiktaş ; Trabzonspor ; Red Bull Salzburg ; Rapid Vienna | map:Ukraine ; Croatia ; Belgium ; Austria ; Greece | links
 builds_on: clubs-7
 ---
+
+## Why it matters
+
+In this lesson: Anderlecht, Genk, Galatasaray, Fenerbahçe, Beşiktaş, Trabzonspor, Red Bull Salzburg, Rapid Vienna, Sturm Graz, Olympiacos, Panathinaikos, PAOK, AEK Athens, Red Star Belgrade, Partizan, Dinamo Zagreb, Hajduk Split, Shakhtar Donetsk and Dynamo Kyiv.
 
 ## The basic idea
 

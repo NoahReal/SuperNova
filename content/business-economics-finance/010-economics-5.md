@@ -1,10 +1,14 @@
 ---
 id: economics-5
-title: Gini coefficient, Invisible hand and 4 more
+title: Gini coefficient, Invisible hand and Creative destruction
 unit: economics
 visuals: cmap:Gini coefficient ; Invisible hand ; Creative destruction ; Great Depression ; Bretton Woods (1944) ; 2008 financial crisis | links
 builds_on: economics-4
 ---
+
+## Why it matters
+
+In this lesson: Gini coefficient, Invisible hand, Creative destruction, Great Depression, Bretton Woods (1944) and 2008 financial crisis.
 
 ## The basic idea
 

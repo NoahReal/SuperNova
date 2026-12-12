@@ -1,11 +1,13 @@
 ---
 id: fighters-1
-title: Muhammad Ali, Mike Tyson and 6 more
+title: Muhammad Ali, Mike Tyson and Floyd Mayweather Jr.
 unit: fighters
 visuals: cmap:Muhammad Ali ; Mike Tyson ; Floyd Mayweather Jr. ; Manny Pacquiao ; Sugar Ray Robinson ; Joe Louis ; Rocky Marciano ; Joe Frazier | map:Vietnam | links
 ---
 
 ## Why it matters
+
+In this lesson: Muhammad Ali, Mike Tyson, Floyd Mayweather Jr., Manny Pacquiao, Sugar Ray Robinson, Joe Louis, Rocky Marciano and Joe Frazier.
 
 Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
 

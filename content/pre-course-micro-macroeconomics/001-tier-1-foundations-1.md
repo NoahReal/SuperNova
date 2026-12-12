@@ -1,11 +1,13 @@
 ---
 id: tier-1-foundations-1
-title: Scarcity, Opportunity cost and 5 more
+title: Scarcity, Opportunity cost and Demand
 unit: tier-1-foundations
 visuals: cmap:Scarcity ; Opportunity cost ; Demand ; Supply ; Equilibrium ; GDP ; Inflation | links
 ---
 
 ## Why it matters
+
+In this lesson: Scarcity, Opportunity cost, Demand, Supply, Equilibrium, GDP and Inflation.
 
 Source of every trade-off. Used in every decision problem.
 

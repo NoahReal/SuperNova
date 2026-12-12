@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-region-1
-title: Himalayas, Strait of Hormuz and 4 more
+title: Himalayas, Strait of Hormuz and Persian Gulf states
 unit: deep-dive-more-region
 visuals: cmap:Himalayas ; Strait of Hormuz ; Persian Gulf states ; Indonesia ; Great Barrier Reef ; Monsoon Asia | map:Indonesia ; Australia ; India | links
 ---
 
 ## Why it matters
+
+In this lesson: Himalayas, Strait of Hormuz, Persian Gulf states, Indonesia, Great Barrier Reef and Monsoon Asia.
 
 Regions, economies, chokepoints and cultures of Asia and the Pacific.
 

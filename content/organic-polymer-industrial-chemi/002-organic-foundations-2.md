@@ -1,10 +1,14 @@
 ---
 id: organic-foundations-2
-title: Esterification, Aromaticity and 3 more
+title: Esterification, Aromaticity and Fractional distillation
 unit: organic-foundations
 visuals: cmap:Esterification ; Aromaticity ; Fractional distillation ; Cracking ; Octane rating | links
 builds_on: organic-foundations-1
 ---
+
+## Why it matters
+
+In this lesson: Esterification, Aromaticity, Fractional distillation, Cracking and Octane rating.
 
 ## The basic idea
 

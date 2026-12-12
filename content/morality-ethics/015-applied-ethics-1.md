@@ -1,11 +1,13 @@
 ---
 id: applied-ethics-1
-title: Medical assistance in dying (MAID), Abortion and 5 more
+title: Medical assistance in dying (MAID), Abortion and Capital punishment
 unit: applied-ethics
 visuals: cmap:Medical assistance in dying (MAID) ; Abortion ; Capital punishment ; Animal testing ; Eating meat ; Gene editing (CRISPR) ; AI and automation ethics | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Medical assistance in dying (MAID), Abortion, Capital punishment, Animal testing, Eating meat, Gene editing (CRISPR) and AI and automation ethics.
 
 How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
 

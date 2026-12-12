@@ -1,10 +1,14 @@
 ---
 id: us-presidents-4
-title: William McKinley, Theodore Roosevelt and 6 more
+title: William McKinley, Theodore Roosevelt and William Howard Taft
 unit: us-presidents
 visuals: cmap:William McKinley ; Theodore Roosevelt ; William Howard Taft ; Woodrow Wilson ; Warren G. Harding ; Calvin Coolidge ; Herbert Hoover ; Franklin D. Roosevelt | map:Panama | links
 builds_on: us-presidents-3
 ---
+
+## Why it matters
+
+In this lesson: William McKinley, Theodore Roosevelt, William Howard Taft, Woodrow Wilson, Warren G. Harding, Calvin Coolidge, Herbert Hoover and Franklin D. Roosevelt.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: countries-regions-4
-title: Iceland, Estonia and 6 more
+title: Iceland, Estonia and Latvia
 unit: countries-regions
 visuals: cmap:Iceland ; Estonia ; Latvia ; Lithuania ; Poland ; Czechia ; Slovakia ; Hungary | map:Lithuania ; Slovakia ; Iceland ; Hungary ; Estonia ; Czechia ; Poland ; Latvia | links
 builds_on: countries-regions-3
 ---
+
+## Why it matters
+
+In this lesson: Iceland, Estonia, Latvia, Lithuania, Poland, Czechia, Slovakia and Hungary.
 
 ## The basic idea
 

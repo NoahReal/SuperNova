@@ -1,10 +1,14 @@
 ---
 id: history-civics-economics-3
-title: Printing press impact, Industrial Revolution (core) and 6 more
+title: Printing press impact, Industrial Revolution (core) and World War I (1914–1918)
 unit: history-civics-economics
 visuals: cmap:Printing press impact ; Industrial Revolution (core) ; World War I (1914–1918) ; Great Depression (1930s) ; World War II (1939–1945) ; The Holocaust (core) ; United Nations (founded 1945) ; Cold War (core) | map:Germany | links
 builds_on: history-civics-economics-2
 ---
+
+## Why it matters
+
+In this lesson: Printing press impact, Industrial Revolution (core), World War I (1914–1918), Great Depression (1930s), World War II (1939–1945), The Holocaust (core), United Nations (founded 1945) and Cold War (core).
 
 ## The basic idea
 

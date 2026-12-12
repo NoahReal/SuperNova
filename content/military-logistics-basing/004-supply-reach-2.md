@@ -1,10 +1,14 @@
 ---
 id: supply-reach-2
-title: Napoleon's Russian campaign, Berlin Airlift and 2 more
+title: Napoleon's Russian campaign, Berlin Airlift and Logistics of drones
 unit: supply-reach
 visuals: cmap:Napoleon's Russian campaign ; Berlin Airlift ; Logistics of drones ; Anti-access area denial | links
 builds_on: supply-reach-1
 ---
+
+## Why it matters
+
+In this lesson: Napoleon's Russian campaign, Berlin Airlift, Logistics of drones and Anti-access area denial.
 
 ## The basic idea
 

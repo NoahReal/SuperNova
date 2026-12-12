@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Emotional intelligence, Organizational citizenship and 5 more
+title: Emotional intelligence, Organizational citizenship and Job design
 unit: extended-core
 visuals: cmap:Emotional intelligence ; Organizational citizenship ; Job design ; Teams ; Team roles ; Decision making ; Negotiation | links
 ---
 
 ## Why it matters
+
+In this lesson: Emotional intelligence, Organizational citizenship, Job design, Teams, Team roles, Decision making and Negotiation.
 
 It supports leadership. It improves team functioning.
 

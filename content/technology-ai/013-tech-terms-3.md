@@ -1,10 +1,14 @@
 ---
 id: tech-terms-3
-title: Cookies, VPN and 4 more
+title: Cookies, VPN and Firewall
 unit: tech-terms
 visuals: cmap:Cookies ; VPN ; Firewall ; Zero-day ; Deepfake ; Silicon Valley | links
 builds_on: tech-terms-2
 ---
+
+## Why it matters
+
+In this lesson: Cookies, VPN, Firewall, Zero-day, Deepfake and Silicon Valley.
 
 ## The basic idea
 

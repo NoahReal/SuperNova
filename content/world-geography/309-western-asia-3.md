@@ -7,59 +7,27 @@ visuals: flags:am=Armenia;il=Israel;kw=Kuwait;qa=Qatar;lb=Lebanon;ps=Palestine;b
 
 ## Why it matters
 
-Western Asia has 17 countries. This lesson covers the next 7: Armenia, Israel, Kuwait, Qatar, Lebanon, Palestine and Bahrain. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Western Asia: 17 countries, the next 7 here. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-Armenia. Capital: Yerevan. First country to adopt Christianity as state religion (301 AD).
+Armenia: Capital Yerevan · 139th largest country · Armenian · Armenian dram · landlocked. First country to adopt Christianity as state religion (301 AD).
 
-Israel. Capital: Jerusalem. Contains the Dead Sea, the lowest point on land; its capital's status is disputed.
+Israel: Capital Jerusalem · 150th largest country · Arabic and Hebrew · Israeli new shekel · borders Egypt, Jordan, Lebanon and Palestine and more. Contains the Dead Sea, the lowest point on land; its capital's status is disputed.
 
-Kuwait. Capital: Kuwait City. Small oil-rich state invaded by Iraq in 1990, triggering the Gulf War.
+Kuwait: Capital Kuwait City · 153rd largest country · Arabic · Kuwaiti dinar · borders Iraq and Saudi Arabia. Small oil-rich state invaded by Iraq in 1990, triggering the Gulf War.
 
-Qatar. Capital: Doha. Peninsula with very high income per person; hosted the 2022 World Cup.
+Qatar: Capital Doha · 159th largest country · Arabic · Qatari riyal · borders Saudi Arabia. Peninsula with very high income per person; hosted the 2022 World Cup.
 
-Lebanon. Capital: Beirut. Small Mediterranean country famous for its cedars and diverse religions.
+Lebanon: Capital Beirut · 163rd largest country · Arabic and French · Lebanese pound · borders Israel and Syria. Small Mediterranean country famous for its cedars and diverse religions.
 
-Palestine. Capital: Ramallah. Made up of the West Bank and Gaza; recognized as a state by most UN members.
+Palestine: Capital Ramallah · 165th largest country · Arabic · Egyptian pound · borders Israel, Egypt and Jordan. Made up of the West Bank and Gaza; recognized as a state by most UN members.
 
-Bahrain. Capital: Manama. Island kingdom in the Persian Gulf linked to Saudi Arabia by a causeway.
-
-## How it works
-
-Armenia is landlocked, with no coastline, and borders Azerbaijan, Georgia, Iran and Turkey (Türkiye).
-
-Israel borders Egypt, Jordan, Lebanon, Palestine and Syria.
-
-Kuwait borders Iraq and Saudi Arabia.
-
-Qatar borders Saudi Arabia.
-
-Lebanon borders Israel and Syria.
-
-Palestine borders Israel, Egypt and Jordan.
-
-Bahrain shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Armenia: 29,743 km², the 139th largest of the world's 197 countries. Main language: Armenian. Currency: Armenian dram.
-
-Israel: 20,770 km², the 150th largest of the world's 197 countries. Main languages: Arabic and Hebrew. Currency: Israeli new shekel.
-
-Kuwait: 17,818 km², the 153rd largest of the world's 197 countries. Main language: Arabic. Currency: Kuwaiti dinar.
-
-Qatar: 11,586 km², the 159th largest of the world's 197 countries. Main language: Arabic. Currency: Qatari riyal.
-
-Lebanon: 10,452 km², the 163rd largest of the world's 197 countries. Main languages: Arabic and French. Currency: Lebanese pound.
-
-Palestine: 6,220 km², the 165th largest of the world's 197 countries. Main language: Arabic. Currency: Egyptian pound and Israeli new shekel.
-
-Bahrain: 765 km², the 175th largest of the world's 197 countries. Main language: Arabic. Currency: Bahraini dinar.
+Bahrain: Capital Manama · 175th largest country · Arabic · Bahraini dinar · island nation. Island kingdom in the Persian Gulf linked to Saudi Arabia by a causeway.
 
 ## In context
 
-Biggest to smallest: Armenia, Israel, Kuwait, Qatar, Lebanon, Palestine and Bahrain. Western Asia is part of Asia; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: Armenia, Israel, Kuwait, Qatar, Lebanon, Palestine and Bahrain.
 
 ## Questions
 

@@ -1,10 +1,14 @@
 ---
 id: oceania-central-asia-the-7
-title: Astana, Bishkek and 2 more
+title: Astana, Bishkek and Ashgabat
 unit: oceania-central-asia-the
 visuals: cmap:Astana ; Bishkek ; Ashgabat ; Tbilisi | map:Turkmenistan ; Kyrgyzstan ; Kazakhstan ; Georgia | links
 builds_on: oceania-central-asia-the-6
 ---
+
+## Why it matters
+
+In this lesson: Astana, Bishkek, Ashgabat and Tbilisi.
 
 ## The basic idea
 

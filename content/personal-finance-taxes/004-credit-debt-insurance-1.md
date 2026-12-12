@@ -1,11 +1,13 @@
 ---
 id: credit-debt-insurance-1
-title: Credit score, Mortgage amortisation and 3 more
+title: Credit score, Mortgage amortisation and Interest rates and prices
 unit: credit-debt-insurance
 visuals: cmap:Credit score ; Mortgage amortisation ; Interest rates and prices ; Insurance principle ; Emergency fund | links
 ---
 
 ## Why it matters
+
+In this lesson: Credit score, Mortgage amortisation, Interest rates and prices, Insurance principle and Emergency fund.
 
 The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
 

@@ -1,12 +1,14 @@
 ---
 id: core-ideas-ii-2
-title: Kinetic energy, Momentum and 4 more
+title: Kinetic energy, Momentum and Power
 unit: core-ideas-ii
 visuals: cmap:Kinetic energy ; Momentum ; Power ; Circuits: Ohm ; Waves ; Heat transfer | links
 builds_on: core-ideas-ii-1
 ---
 
 ## Why it matters
+
+In this lesson: Kinetic energy, Momentum, Power, Circuits: Ohm, Waves and Heat transfer.
 
 Doubling speed quadruples the energy and stopping distance. It governs collisions.
 

@@ -1,12 +1,14 @@
 ---
 id: extended-core-3
-title: Infinite limit, Limits at infinity and 6 more
+title: Infinite limit, Limits at infinity and Secant slope
 unit: extended-core
 visuals: cmap:Infinite limit ; Limits at infinity ; Secant slope ; Derivative notation ; Tangent line ; Constant rule ; Sum rule ; Product rule | links
 builds_on: extended-core-2
 ---
 
 ## Why it matters
+
+In this lesson: Infinite limit, Limits at infinity, Secant slope, Derivative notation, Tangent line, Constant rule, Sum rule and Product rule.
 
 It marks where a function blows up. It shows long-run behaviour of models.
 

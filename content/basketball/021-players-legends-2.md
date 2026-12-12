@@ -1,10 +1,14 @@
 ---
 id: players-legends-2
-title: Jalen Brunson, Donovan Mitchell and 10 more
+title: Jalen Brunson, Donovan Mitchell and Anthony Davis
 unit: players-legends
 visuals: cmap:Jalen Brunson ; Donovan Mitchell ; Anthony Davis ; Kawhi Leonard ; Ja Morant ; Devin Booker ; Damian Lillard ; Kyrie Irving | links
 builds_on: players-legends-1
 ---
+
+## Why it matters
+
+In this lesson: Jalen Brunson, Donovan Mitchell, Anthony Davis, Kawhi Leonard, Ja Morant, Devin Booker, Damian Lillard, Kyrie Irving, James Harden, Paul George, Jimmy Butler and Tyrese Haliburton.
 
 ## The basic idea
 

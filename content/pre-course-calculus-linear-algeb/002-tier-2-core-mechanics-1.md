@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Power rule, Chain rule and 5 more
+title: Power rule, Chain rule and Product rule
 unit: tier-2-core-mechanics
 visuals: cmap:Power rule ; Chain rule ; Product rule ; Fundamental theorem ; Dot product ; Matrix multiplication ; Determinant | links
 ---
 
 ## Why it matters
+
+In this lesson: Power rule, Chain rule, Product rule, Fundamental theorem, Dot product, Matrix multiplication and Determinant.
 
 Basic differentiation. Used constantly in applications.
 

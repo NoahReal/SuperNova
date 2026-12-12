@@ -1,11 +1,13 @@
 ---
 id: how-flight-works-1
-title: Lift and angle of attack, ETOPS and 3 more
+title: Lift and angle of attack, ETOPS and Jet streams
 unit: how-flight-works
 visuals: cmap:Lift and angle of attack ; ETOPS ; Jet streams ; Cruise altitude ; Flaps and slats | links
 ---
 
 ## Why it matters
+
+In this lesson: Lift and angle of attack, ETOPS, Jet streams, Cruise altitude and Flaps and slats.
 
 How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
 

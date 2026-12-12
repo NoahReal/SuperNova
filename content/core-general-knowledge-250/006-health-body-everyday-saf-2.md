@@ -1,10 +1,14 @@
 ---
 id: health-body-everyday-saf-2
-title: Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise and 5 more
+title: Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise and Vaccines (core)
 unit: health-body-everyday-saf
 visuals: cmap:Ultraprocessed vs. whole foods ; Aerobic vs. resistance exercise ; Vaccines (core) ; Antibiotic resistance (core) ; Handwashing technique ; Food safety basics ; Fire triangle | links
 builds_on: health-body-everyday-saf-1
 ---
+
+## Why it matters
+
+In this lesson: Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise, Vaccines (core), Antibiotic resistance (core), Handwashing technique, Food safety basics and Fire triangle.
 
 ## The basic idea
 

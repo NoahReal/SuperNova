@@ -1,10 +1,14 @@
 ---
 id: how-tech-works-4
-title: Encryption, Password hashing and 6 more
+title: Encryption, Password hashing and Two-factor authentication
 unit: how-tech-works
 visuals: cmap:Encryption ; Password hashing ; Two-factor authentication ; Malware, phishing and ransomware ; Blockchain ; Bitcoin ; Touchscreen ; Lithium-ion battery | links
 builds_on: how-tech-works-3
 ---
+
+## Why it matters
+
+In this lesson: Encryption, Password hashing, Two-factor authentication, Malware, phishing and ransomware, Blockchain, Bitcoin, Touchscreen and Lithium-ion battery.
 
 ## The basic idea
 

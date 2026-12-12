@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-1
-title: Budget, Pay yourself first and 5 more
+title: Budget, Pay yourself first and Net worth
 unit: deep-dive-more
 visuals: cmap:Budget ; Pay yourself first ; Net worth ; Credit utilization ; Mortgage ; Variable rate ; Down payment | links
 ---
 
 ## Why it matters
+
+In this lesson: Budget, Pay yourself first, Net worth, Credit utilization, Mortgage, Variable rate and Down payment.
 
 The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
 

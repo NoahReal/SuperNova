@@ -1,12 +1,14 @@
 ---
 id: extended-core-2
-title: Privity, Assignment and 4 more
+title: Privity, Assignment and Sale of goods
 unit: extended-core
 visuals: cmap:Privity ; Assignment ; Sale of goods ; Consumer protection ; Employment law ; Wrongful dismissal | links
 builds_on: extended-core-1
 ---
 
 ## Why it matters
+
+In this lesson: Privity, Assignment, Sale of goods, Consumer protection, Employment law and Wrongful dismissal.
 
 Exceptions exist. Burdens usually cannot be assigned alone.
 

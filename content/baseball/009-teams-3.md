@@ -1,10 +1,14 @@
 ---
 id: teams-3
-title: Cincinnati Reds, Pittsburgh Pirates and 6 more
+title: Cincinnati Reds, Pittsburgh Pirates and Milwaukee Brewers
 unit: teams
 visuals: cmap:Cincinnati Reds ; Pittsburgh Pirates ; Milwaukee Brewers ; Minnesota Twins ; Kansas City Royals ; Chicago White Sox ; Texas Rangers ; Seattle Mariners | links
 builds_on: teams-2
 ---
+
+## Why it matters
+
+In this lesson: Cincinnati Reds, Pittsburgh Pirates, Milwaukee Brewers, Minnesota Twins, Kansas City Royals, Chicago White Sox, Texas Rangers and Seattle Mariners.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: comedy-shows-5
-title: Key & Peele, Veep and 5 more
+title: Key & Peele, Veep and Fleabag
 unit: comedy-shows
 visuals: cmap:Key & Peele ; Veep ; Fleabag ; What We Do in the Shadows ; Ted Lasso ; Abbott Elementary ; The Bear | links
 builds_on: comedy-shows-4
 ---
+
+## Why it matters
+
+In this lesson: Key & Peele, Veep, Fleabag, What We Do in the Shadows, Ted Lasso, Abbott Elementary and The Bear.
 
 ## The basic idea
 

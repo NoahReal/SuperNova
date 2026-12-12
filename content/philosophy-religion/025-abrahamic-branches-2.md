@@ -1,10 +1,14 @@
 ---
 id: abrahamic-branches-2
-title: Methodism, Pentecostalism and 5 more
+title: Methodism, Pentecostalism and Oriental Orthodoxy
 unit: abrahamic-branches
 visuals: cmap:Methodism ; Pentecostalism ; Oriental Orthodoxy ; Jehovah's Witnesses ; Sunni Islam ; Shia Islam ; Sufism | map:Canada ; Iraq ; Iran | links
 builds_on: abrahamic-branches-1
 ---
+
+## Why it matters
+
+In this lesson: Methodism, Pentecostalism, Oriental Orthodoxy, Jehovah's Witnesses, Sunni Islam, Shia Islam and Sufism.
 
 ## The basic idea
 

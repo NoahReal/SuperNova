@@ -1,11 +1,13 @@
 ---
 id: founding-early-republic-1
-title: Declaration of Independence, Articles of Confederation and 3 more
+title: Declaration of Independence, Articles of Confederation and Constitutional Convention
 unit: founding-early-republic
 visuals: cmap:Declaration of Independence ; Articles of Confederation ; Constitutional Convention ; Federalist Papers ; Bill of Rights | links
 ---
 
 ## Why it matters
+
+In this lesson: Declaration of Independence, Articles of Confederation, Constitutional Convention, Federalist Papers and Bill of Rights.
 
 How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-6
-title: Syndicated loan, Bridge loan and 4 more
+title: Syndicated loan, Bridge loan and Sales and trading
 unit: extra-depth-ii
 visuals: cmap:Syndicated loan ; Bridge loan ; Sales and trading ; Research ; Chinese wall ; Analyst | links
 builds_on: extra-depth-ii-5
 ---
+
+## Why it matters
+
+In this lesson: Syndicated loan, Bridge loan, Sales and trading, Research, Chinese wall and Analyst.
 
 ## The basic idea
 

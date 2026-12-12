@@ -1,11 +1,13 @@
 ---
 id: modern-global-1
-title: Kafka, Ulysses and 3 more
+title: Kafka, Ulysses and Magical realism
 unit: modern-global
 visuals: cmap:Kafka ; Ulysses ; Magical realism ; Things Fall Apart ; Orwell | links
 ---
 
 ## Why it matters
+
+In this lesson: Kafka, Ulysses, Magical realism, Things Fall Apart and Orwell.
 
 The great works and traditions that shaped storytelling, from epics and tragedy to the modern novel across cultures.
 

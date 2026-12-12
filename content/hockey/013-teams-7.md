@@ -1,10 +1,14 @@
 ---
 id: teams-7
-title: Djurgårdens IF, HIFK and 6 more
+title: Djurgårdens IF, HIFK and Tappara
 unit: teams
 visuals: cmap:Djurgårdens IF ; HIFK ; Tappara ; Kärpät ; HC Davos ; ZSC Lions ; HC Sparta Prague ; Eisbären Berlin | map:Germany ; Czechia | links
 builds_on: teams-6
 ---
+
+## Why it matters
+
+In this lesson: Djurgårdens IF, HIFK, Tappara, Kärpät, HC Davos, ZSC Lions, HC Sparta Prague and Eisbären Berlin.
 
 ## The basic idea
 

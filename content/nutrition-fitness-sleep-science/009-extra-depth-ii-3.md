@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: BMR, TDEE and 6 more
+title: BMR, TDEE and Energy balance
 unit: extra-depth-ii
 visuals: cmap:BMR ; TDEE ; Energy balance ; Deficit ; Progressive overload ; Hypertrophy ; Rep ranges ; Cardio | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: BMR, TDEE, Energy balance, Deficit, Progressive overload, Hypertrophy, Rep ranges and Cardio.
 
 ## The basic idea
 

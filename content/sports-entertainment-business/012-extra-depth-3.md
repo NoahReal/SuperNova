@@ -1,10 +1,14 @@
 ---
 id: extra-depth-3
-title: Collective bargaining, Lockout and 5 more
+title: Collective bargaining, Lockout and Relegation
 unit: extra-depth
 visuals: cmap:Collective bargaining ; Lockout ; Relegation ; Closed leagues ; Box office ; Streaming economics ; Music industry | links
 builds_on: extra-depth-2
 ---
+
+## Why it matters
+
+In this lesson: Collective bargaining, Lockout, Relegation, Closed leagues, Box office, Streaming economics and Music industry.
 
 ## The basic idea
 

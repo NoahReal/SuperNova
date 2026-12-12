@@ -1,11 +1,13 @@
 ---
 id: symbols-money-movement-1
-title: Flag of Canada, Flag of Japan and 6 more
+title: Flag of Canada, Flag of Japan and Flag of the UK
 unit: symbols-money-movement
 visuals: cmap:Flag of Canada ; Flag of Japan ; Flag of the UK ; Pan-African colors ; Nordic cross ; Flag oddities ; Euro ; US dollar | map:Ethiopia ; Ireland ; Iceland ; Germany ; Finland ; Denmark ; Croatia ; Sweden ; Norway ; France ; Canada ; Nepal | links
 ---
 
 ## Why it matters
+
+In this lesson: Flag of Canada, Flag of Japan, Flag of the UK, Pan-African colors, Nordic cross, Flag oddities, Euro and US dollar.
 
 Symbols, money and how people move around the world.
 

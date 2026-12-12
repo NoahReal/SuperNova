@@ -1,11 +1,13 @@
 ---
 id: mega-projects-1
-title: Cost overruns, Hoover and Three Gorges and 3 more
+title: Cost overruns, Hoover and Three Gorges and Nuclear build costs
 unit: mega-projects
 visuals: cmap:Cost overruns ; Hoover and Three Gorges ; Nuclear build costs ; Interconnectors ; Permitting bottleneck | links
 ---
 
 ## Why it matters
+
+In this lesson: Cost overruns, Hoover and Three Gorges, Nuclear build costs, Interconnectors and Permitting bottleneck.
 
 How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
 

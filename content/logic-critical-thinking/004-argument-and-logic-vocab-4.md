@@ -1,10 +1,14 @@
 ---
 id: argument-and-logic-vocab-4
-title: Truth table, Conjunction and 6 more
+title: Truth table, Conjunction and Disjunction
 unit: argument-and-logic-vocab
 visuals: cmap:Truth table ; Conjunction ; Disjunction ; Conditional ; Biconditional ; Universal quantifier ; Existential quantifier ; Reductio ad absurdum | links
 builds_on: argument-and-logic-vocab-3
 ---
+
+## Why it matters
+
+In this lesson: Truth table, Conjunction, Disjunction, Conditional, Biconditional, Universal quantifier, Existential quantifier and Reductio ad absurdum.
 
 ## The basic idea
 

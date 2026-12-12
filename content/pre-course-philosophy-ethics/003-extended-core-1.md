@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Philosophy, Argument and 6 more
+title: Philosophy, Argument and Valid argument
 unit: extended-core
 visuals: cmap:Philosophy ; Argument ; Valid argument ; Sound argument ; Fallacy ; Straw man ; Begging the question ; Epistemology | links
 ---
 
 ## Why it matters
+
+In this lesson: Philosophy, Argument, Valid argument, Sound argument, Fallacy, Straw man, Begging the question and Epistemology.
 
 It trains careful argument. It is the unit of analysis.
 

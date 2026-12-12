@@ -1,10 +1,14 @@
 ---
 id: early-church-the-first-s-3
-title: Iconoclasm, Council of Nicaea II (787) and 5 more
+title: Iconoclasm, Council of Nicaea II (787) and Triumph of Orthodoxy
 unit: early-church-the-first-s
 visuals: cmap:Iconoclasm ; Council of Nicaea II (787) ; Triumph of Orthodoxy ; Council of Carthage canon ; Augustine of Hippo ; Pelagian controversy ; Donatism | links
 builds_on: early-church-the-first-s-2
 ---
+
+## Why it matters
+
+In this lesson: Iconoclasm, Council of Nicaea II (787), Triumph of Orthodoxy, Council of Carthage canon, Augustine of Hippo, Pelagian controversy and Donatism.
 
 ## The basic idea
 

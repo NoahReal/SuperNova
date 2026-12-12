@@ -1,11 +1,13 @@
 ---
 id: milestones-timeline-1
-title: 1943 · McCulloch–Pitts neuron, 1958 · Perceptron and 4 more
+title: 1943 · McCulloch–Pitts neuron, 1958 · Perceptron and 1986 · Backpropagation popularised
 unit: milestones-timeline
 visuals: cmap:1943 · McCulloch–Pitts neuron ; 1958 · Perceptron ; 1986 · Backpropagation popularised ; 1998 · LeNet-5 ; 2012 · AlexNet ; 2014 · GANs | links
 ---
 
 ## Why it matters
+
+In this lesson: 1943 · McCulloch–Pitts neuron, 1958 · Perceptron, 1986 · Backpropagation popularised, 1998 · LeNet-5, 2012 · AlexNet and 2014 · GANs.
 
 How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
 

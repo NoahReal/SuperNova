@@ -1,10 +1,14 @@
 ---
 id: countries-regions-5
-title: Nunavut, Alabama and 6 more
+title: Nunavut, Alabama and Alaska
 unit: countries-regions
 visuals: cmap:Nunavut ; Alabama ; Alaska ; Arizona ; Arkansas ; California ; Colorado ; Connecticut | map:Russia ; Canada | links
 builds_on: countries-regions-4
 ---
+
+## Why it matters
+
+In this lesson: Nunavut, Alabama, Alaska, Arizona, Arkansas, California, Colorado and Connecticut.
 
 ## The basic idea
 

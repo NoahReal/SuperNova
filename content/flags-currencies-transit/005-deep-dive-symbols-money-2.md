@@ -1,10 +1,14 @@
 ---
 id: deep-dive-symbols-money-2
-title: Canadian dollar, Reserve currency and 5 more
+title: Canadian dollar, Reserve currency and Pegged exchange rate
 unit: deep-dive-symbols-money
 visuals: cmap:Canadian dollar ; Reserve currency ; Pegged exchange rate ; Floating rates ; Eurozone ; Hyperinflation ; Central bank digital currency | map:Zimbabwe ; Germany ; Canada | links
 builds_on: deep-dive-symbols-money-1
 ---
+
+## Why it matters
+
+In this lesson: Canadian dollar, Reserve currency, Pegged exchange rate, Floating rates, Eurozone, Hyperinflation and Central bank digital currency.
 
 ## The basic idea
 

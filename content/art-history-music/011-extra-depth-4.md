@@ -1,10 +1,14 @@
 ---
 id: extra-depth-4
-title: Jazz, Blues and 3 more
+title: Jazz, Blues and Rock and roll
 unit: extra-depth
 visuals: cmap:Jazz ; Blues ; Rock and roll ; Hip hop ; Instruments | links
 builds_on: extra-depth-3
 ---
+
+## Why it matters
+
+In this lesson: Jazz, Blues, Rock and roll, Hip hop and Instruments.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: countries-2
-title: Barbados, Belarus and 12 more
+title: Barbados, Belarus and Belgium
 unit: countries
 visuals: cmap:Barbados ; Belarus ; Belgium ; Belize ; Benin ; Bhutan ; Bolivia ; Bosnia and Herzegovina | map:Bosnia and Herzegovina ; Burkina Faso ; Bulgaria ; Botswana ; Barbados ; Burundi ; Bolivia ; Belgium ; Belarus ; Russia ; Brunei ; Brazil | links
 builds_on: countries-1
 ---
+
+## Why it matters
+
+In this lesson: Barbados, Belarus, Belgium, Belize, Benin, Bhutan, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei, Bulgaria, Burkina Faso and Burundi.
 
 ## The basic idea
 
@@ -41,52 +45,52 @@ Burundi: White diagonal cross with red and green, three red stars in a circle.
 ## Questions
 
 Type: short
-Q: Which countrie fits this description: Became a republic in 2021, replacing the British monarch.
+Q: Which country fits this description: Became a republic in 2021, replacing the British monarch.
 A: Barbados
 Choices: Mali ; Belarus
 
 Type: short
-Q: Which countrie fits this description: Landlocked, flat and heavily forested, closely tied to Russia.
+Q: Which country fits this description: Landlocked, flat and heavily forested, closely tied to Russia.
 A: Belarus
 Choices: Germany ; Ethiopia
 
 Type: short
-Q: Which countrie fits this description: Home of the EU and NATO headquarters, famous for chocolate, waffles and fries.
+Q: Which country fits this description: Home of the EU and NATO headquarters, famous for chocolate, waffles and fries.
 A: Belgium
 Choices: Barbados ; Denmark
 
 Type: short
-Q: Which countrie fits this description: Birthplace of the Vodun (voodoo) religion, Cotonou is the largest city.
+Q: Which country fits this description: Birthplace of the Vodun (voodoo) religion, Cotonou is the largest city.
 A: Benin
 Choices: United Arab Emirates ; Bangladesh
 
 Type: short
-Q: Which countrie fits this description: Himalayan kingdom that measures "Gross National Happiness" and is carbon-negative.
+Q: Which country fits this description: Himalayan kingdom that measures "Gross National Happiness" and is carbon-negative.
 A: Bhutan
 Choices: Nicaragua ; Malaysia
 
 Type: short
-Q: Which countrie fits this description: Mountainous Balkan country rebuilt after the 1990s war.
+Q: Which country fits this description: Mountainous Balkan country rebuilt after the 1990s war.
 A: Bosnia and Herzegovina
 Choices: Mongolia ; Maldives
 
 Type: short
-Q: Which countrie fits this description: Home to the Okavango Delta and one of the world's biggest diamond producers.
+Q: Which country fits this description: Home to the Okavango Delta and one of the world's biggest diamond producers.
 A: Botswana
 Choices: Zimbabwe ; Ecuador
 
 Type: short
-Q: Which countrie fits this description: Fifth-largest country, with most of the Amazon rainforest, five-time World Cup winners.
+Q: Which country fits this description: Fifth-largest country, with most of the Amazon rainforest, five-time World Cup winners.
 A: Brazil
 Choices: Zambia ; Slovenia
 
 Type: short
-Q: Which countrie fits this description: Black Sea country where the Cyrillic alphabet developed.
+Q: Which country fits this description: Black Sea country where the Cyrillic alphabet developed.
 A: Bulgaria
 Choices: Bangladesh ; Honduras
 
 Type: short
-Q: Which countrie fits this description: Landlocked Sahel country whose name means "land of upright people."
+Q: Which country fits this description: Landlocked Sahel country whose name means "land of upright people."
 A: Burkina Faso
 Choices: Mauritius ; Guinea
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-body-3
-title: Bone remodeling, Skin layers and 4 more
+title: Bone remodeling, Skin layers and Lymphatic system
 unit: deep-dive-more-body
 visuals: cmap:Bone remodeling ; Skin layers ; Lymphatic system ; Thermoregulation ; Blood types ; Eye and vision | links
 builds_on: deep-dive-more-body-2
 ---
+
+## Why it matters
+
+In this lesson: Bone remodeling, Skin layers, Lymphatic system, Thermoregulation, Blood types and Eye and vision.
 
 ## The basic idea
 

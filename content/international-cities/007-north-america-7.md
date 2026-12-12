@@ -1,10 +1,14 @@
 ---
 id: north-america-7
-title: Winnipeg, Halifax and 4 more
+title: Winnipeg, Halifax and Quebec City
 unit: north-america
 visuals: cmap:Winnipeg ; Halifax ; Quebec City ; Charlottetown ; St. John's ; Victoria | map:Canada | links
 builds_on: north-america-6
 ---
+
+## Why it matters
+
+In this lesson: Winnipeg, Halifax, Quebec City, Charlottetown, St. John's and Victoria.
 
 ## The basic idea
 

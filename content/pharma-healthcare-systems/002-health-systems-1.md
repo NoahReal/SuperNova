@@ -1,11 +1,13 @@
 ---
 id: health-systems-1
-title: Single payer vs multi payer, Insurance and adverse selection and 3 more
+title: Single payer vs multi payer, Insurance and adverse selection and Fee for service vs capitation
 unit: health-systems
 visuals: cmap:Single payer vs multi payer ; Insurance and adverse selection ; Fee for service vs capitation ; Emergency room economics ; Cost disease | links
 ---
 
 ## Why it matters
+
+In this lesson: Single payer vs multi payer, Insurance and adverse selection, Fee for service vs capitation, Emergency room economics and Cost disease.
 
 Why drugs cost so much, who pays for care, and how healthcare systems differ.
 

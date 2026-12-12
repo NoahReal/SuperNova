@@ -1,11 +1,13 @@
 ---
 id: fitness-1
-title: Progressive overload, Aerobic base and 6 more
+title: Progressive overload, Aerobic base and HIIT
 unit: fitness
 visuals: cmap:Progressive overload ; Aerobic base ; HIIT ; VO2 max ; Muscle recovery ; Resistance training benefits ; Stretching ; Exercise guidelines | links
 ---
 
 ## Why it matters
+
+In this lesson: Progressive overload, Aerobic base, HIIT, VO2 max, Muscle recovery, Resistance training benefits, Stretching and Exercise guidelines.
 
 What science says about food, training and sleep for a healthy body.
 

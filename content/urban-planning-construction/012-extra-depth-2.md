@@ -1,10 +1,14 @@
 ---
 id: extra-depth-2
-title: Inclusionary zoning, NIMBY and 5 more
+title: Inclusionary zoning, NIMBY and Gentrification
 unit: extra-depth
 visuals: cmap:Inclusionary zoning ; NIMBY ; Gentrification ; Green space ; Heat island ; Stormwater ; Concrete | links
 builds_on: extra-depth-1
 ---
+
+## Why it matters
+
+In this lesson: Inclusionary zoning, NIMBY, Gentrification, Green space, Heat island, Stormwater and Concrete.
 
 ## The basic idea
 

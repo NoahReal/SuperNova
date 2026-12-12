@@ -1,11 +1,13 @@
 ---
 id: extended-core-1
-title: Proposition, Conjunction and 6 more
+title: Proposition, Conjunction and Disjunction
 unit: extended-core
 visuals: cmap:Proposition ; Conjunction ; Disjunction ; Negation ; Conditional ; Converse ; Contrapositive ; De Morgan | links
 ---
 
 ## Why it matters
+
+In this lesson: Proposition, Conjunction, Disjunction, Negation, Conditional, Converse, Contrapositive and De Morgan.
 
 Logic works on them. It combines conditions.
 

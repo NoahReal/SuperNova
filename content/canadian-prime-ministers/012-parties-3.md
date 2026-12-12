@@ -1,10 +1,14 @@
 ---
 id: parties-3
-title: Pierre Trudeau: party, Joe Clark: party and 5 more
+title: Pierre Trudeau: party, Joe Clark: party and John Turner: party
 unit: parties
 visuals: cmap:Pierre Trudeau: party ; Joe Clark: party ; John Turner: party ; Brian Mulroney: party ; Kim Campbell: party ; Jean Chrétien: party ; Paul Martin: party | links
 builds_on: parties-2
 ---
+
+## Why it matters
+
+In this lesson: Pierre Trudeau: party, Joe Clark: party, John Turner: party, Brian Mulroney: party, Kim Campbell: party, Jean Chrétien: party and Paul Martin: party.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-persuasion-pre-3
-title: Deception cues, Voice tone and 3 more
+title: Deception cues, Voice tone and Power in negotiation
 unit: deep-dive-persuasion-pre
 visuals: cmap:Deception cues ; Voice tone ; Power in negotiation ; Conflict styles ; Persuasion principles | links
 builds_on: deep-dive-persuasion-pre-2
 ---
+
+## Why it matters
+
+In this lesson: Deception cues, Voice tone, Power in negotiation, Conflict styles and Persuasion principles.
 
 ## The basic idea
 

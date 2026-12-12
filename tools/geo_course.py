@@ -99,14 +99,16 @@ for uid, uname, subs in UNITS:
             lid = re.sub(r'[^a-z0-9]+', '-', sub.lower()).strip('-') + (f'-{gi + 1}' if len(groups) > 1 else '')
             title = f"{sub}{part}: {lst([c['n'].split(' (')[0] for c in g])}"
             total = len(cs)
-            why = [f"{sub} has {total} {'country' if total == 1 else 'countries'}. "
-                   + (f"This lesson covers {'the largest' if gi == 0 and len(groups) > 1 else 'the next' if len(groups) > 1 else 'all'} {len(g)}: {lst([c['n'] for c in g])}." if total > 1 else f"This lesson covers {g[0]['n']}.")
-                   + " For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below."]
-            basic = [f"{c['n']}. Capital: {c['cap'].rstrip('.')}{' (also ' + lst(c['caps'][1:]) + ')' if len(c['caps']) > 1 else ''}. {old(c)}".strip() for c in g]
-            how = [where(c) for c in g]
-            deeper = [f"{c['n']}: {area(c)}, the {ordinal(RANK[c['n']])} largest of the world's {len(C)} countries. {say_lang(c)} {say_cur(c)}".strip() for c in g]
+            why = [f"{sub}: {total} {'country' if total == 1 else 'countries'}" + (f", the {'largest' if gi == 0 else 'next'} {len(g)} here." if len(groups) > 1 else ".") + " Learn each flag, capital and place on the map."]
+            FLAGWORDS = re.compile(r'\b(stripes?|bands?|stars?|cross|crescent|triangle|emblem|canton|chevron|tricolou?r|red|white|blue|green|yellow|gold|black)\b', re.I)
+            def line(c):
+                bits = [f"Capital {c['cap']}", f"{ordinal(RANK[c['n']])} largest country", ' and '.join(c['lang'][:2]) if c['lang'] else '', list(c['cur'].values())[0] if c['cur'] else '',
+                        'landlocked' if c['land'] else ('island nation' if not c['borders'] else 'borders ' + lst(nb(c)[:4]) + (' and more' if len(nb(c)) > 4 else ''))]
+                f = old(c); f = '' if not f or len(FLAGWORDS.findall(f)) >= 2 else ' ' + f
+                s = ' · '.join(b for b in bits if b); return f"{c['n']}: " + s + ('' if s.endswith('.') else '.') + f
+            basic = [line(c) for c in g]
+            context = [f"Biggest to smallest: {lst([c['n'] for c in g])}."]
             biggest = g[0]
-            context = [f"Biggest to smallest: {lst([c['n'] for c in g])}. {sub} is part of {'the Americas' if uid == 'americas' else uname}; the other lessons in this unit cover the rest of the region."]
             pool = [c for c in C if c['reg'] == REG[uid]]
             qs = []
             for c in g:
@@ -118,7 +120,7 @@ for uid, uname, subs in UNITS:
                 qs.append({'q': 'Which country is highlighted on the map?', 'map': c['n'], 'a': c['n'], 'also': ALSO.get(c['n']), 'ch': others(c, g + pool), 'why': where(c)})
             if len(g) >= 3:
                 qs.append({'t': 'order', 'q': 'Put these countries in order from largest to smallest by area.', 'items': [c['n'] for c in g], 'why': ' '.join(f"{c['n']}: {area(c)}." for c in g)})
-            write(uid, lid, title, [flagvis(g), mapvis(g), 'links'], [('Why it matters', why), ('The basic idea', basic), ('How it works', how), ('Going deeper', deeper), ('In context', context)], qs,
+            write(uid, lid, title, [flagvis(g), mapvis(g), 'links'], [('Why it matters', why), ('The countries', basic), ('In context', context)], qs,
                   (f"Describe where {biggest['n']} is and one thing that makes it distinctive.", f"{where(biggest)} Its capital is {biggest['cap']}. {old(biggest)}"))
 left = [c['n'] for c in C if c['n'] not in used]
 if left: print('not placed:', left)

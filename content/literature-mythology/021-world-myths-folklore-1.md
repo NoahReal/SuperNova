@@ -1,11 +1,13 @@
 ---
 id: world-myths-folklore-1
-title: Brahma, Vishnu, Shiva, Ganesha and 6 more
+title: Brahma, Vishnu, Shiva, Ganesha and Ramayana
 unit: world-myths-folklore
 visuals: cmap:Brahma, Vishnu, Shiva ; Ganesha ; Ramayana ; Sun Wukong (Monkey King) ; Amaterasu ; Quetzalcoatl ; Popol Vuh ; Glooscap (Kluskap) | links
 ---
 
 ## Why it matters
+
+In this lesson: Brahma, Vishnu, Shiva, Ganesha, Ramayana, Sun Wukong (Monkey King), Amaterasu, Quetzalcoatl, Popol Vuh and Glooscap (Kluskap).
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

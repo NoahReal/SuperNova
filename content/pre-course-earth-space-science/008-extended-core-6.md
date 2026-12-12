@@ -1,12 +1,14 @@
 ---
 id: extended-core-6
-title: Carbon cycle, Ozone layer and 6 more
+title: Carbon cycle, Ozone layer and Renewable energy
 unit: extended-core
 visuals: cmap:Carbon cycle ; Ozone layer ; Renewable energy ; Fossil fuels ; Soil ; Groundwater ; Glaciers ; Ice cores | links
 builds_on: extended-core-5
 ---
 
 ## Why it matters
+
+In this lesson: Carbon cycle, Ozone layer, Renewable energy, Fossil fuels, Soil, Groundwater, Glaciers and Ice cores.
 
 Burning fossil fuels adds stored carbon. Its protection supports life.
 

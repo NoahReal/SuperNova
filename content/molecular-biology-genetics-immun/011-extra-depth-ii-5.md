@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: B cells, Antigen and 5 more
+title: B cells, Antigen and Memory cells
 unit: extra-depth-ii
 visuals: cmap:B cells ; Antigen ; Memory cells ; Autoimmune ; Allergy ; mRNA vaccine ; Monoclonal | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: B cells, Antigen, Memory cells, Autoimmune, Allergy, mRNA vaccine and Monoclonal.
 
 ## The basic idea
 

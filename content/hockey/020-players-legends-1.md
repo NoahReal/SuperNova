@@ -1,11 +1,13 @@
 ---
 id: players-legends-1
-title: Connor McDavid, Leon Draisaitl and 7 more
+title: Connor McDavid, Leon Draisaitl and Nathan MacKinnon
 unit: players-legends
 visuals: cmap:Connor McDavid ; Leon Draisaitl ; Nathan MacKinnon ; Sidney Crosby ; Alex Ovechkin ; Auston Matthews ; Nikita Kucherov ; Cale Makar | links
 ---
 
 ## Why it matters
+
+In this lesson: Connor McDavid, Leon Draisaitl, Nathan MacKinnon, Sidney Crosby, Alex Ovechkin, Auston Matthews, Nikita Kucherov, Cale Makar and Quinn Hughes.
 
 Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
 

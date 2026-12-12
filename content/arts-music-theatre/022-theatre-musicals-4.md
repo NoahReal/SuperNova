@@ -1,10 +1,14 @@
 ---
 id: theatre-musicals-4
-title: West Side Story, My Fair Lady and 6 more
+title: West Side Story, My Fair Lady and Fiddler on the Roof
 unit: theatre-musicals
 visuals: cmap:West Side Story ; My Fair Lady ; Fiddler on the Roof ; Cabaret ; Jesus Christ Superstar ; Chicago ; A Chorus Line ; Evita | map:Argentina | links
 builds_on: theatre-musicals-3
 ---
+
+## Why it matters
+
+In this lesson: West Side Story, My Fair Lady, Fiddler on the Roof, Cabaret, Jesus Christ Superstar, Chicago, A Chorus Line and Evita.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: compare-and-contrast-1
-title: Parliament vs presidential, Unitary vs federal and 4 more
+title: Parliament vs presidential, Unitary vs federal and Head of state vs head of…
 unit: compare-and-contrast
 visuals: cmap:Parliament vs presidential ; Unitary vs federal ; Head of state vs head of government ; Proportional representation ; Compulsory voting nations ; Upper house selection | map:Australia ; Germany ; France ; Canada ; Brazil ; Japan | links
 ---
 
 ## Why it matters
+
+In this lesson: Parliament vs presidential, Unitary vs federal, Head of state vs head of government, Proportional representation, Compulsory voting nations and Upper house selection.
 
 Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
 

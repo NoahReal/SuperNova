@@ -1,11 +1,13 @@
 ---
 id: symbols-flags-1
-title: Maple leaf, Beaver and 5 more
+title: Maple leaf, Beaver and Canadian flag colours
 unit: symbols-flags
 visuals: cmap:Maple leaf ; Beaver ; Canadian flag colours ; PEI flag ; Lady's slipper ; Blue jay ; Stars and Stripes | links
 ---
 
 ## Why it matters
+
+In this lesson: Maple leaf, Beaver, Canadian flag colours, PEI flag, Lady's slipper, Blue jay and Stars and Stripes.
 
 World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
 

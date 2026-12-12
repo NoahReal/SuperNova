@@ -1,10 +1,14 @@
 ---
 id: food-cuisine-5
-title: Tagine, Hummus and falafel and 5 more
+title: Tagine, Hummus and falafel and Feijoada
 unit: food-cuisine
 visuals: cmap:Tagine ; Hummus and falafel ; Feijoada ; Ceviche ; Chocolate ; Coffee ; Tea | map:Ethiopia ; Yemen | links
 builds_on: food-cuisine-4
 ---
+
+## Why it matters
+
+In this lesson: Tagine, Hummus and falafel, Feijoada, Ceviche, Chocolate, Coffee and Tea.
 
 ## The basic idea
 

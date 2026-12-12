@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Habit, Flow and 3 more
+title: Habit, Flow and Phineas Gage
 unit: extended-core
 visuals: cmap:Habit ; Flow ; Phineas Gage ; Mirror neurons ; Cognitive load | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Habit, Flow, Phineas Gage, Mirror neurons and Cognitive load.
 
 Small cues help. It aids performance.
 

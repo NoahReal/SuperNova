@@ -1,10 +1,14 @@
 ---
 id: south-asia-5
-title: Karachi, Lahore and 2 more
+title: Karachi, Lahore and Islamabad
 unit: south-asia
 visuals: cmap:Karachi ; Lahore ; Islamabad ; Dhaka | map:Bangladesh ; Pakistan | links
 builds_on: south-asia-4
 ---
+
+## Why it matters
+
+In this lesson: Karachi, Lahore, Islamabad and Dhaka.
 
 ## The basic idea
 

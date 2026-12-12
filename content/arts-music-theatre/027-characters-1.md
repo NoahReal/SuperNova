@@ -1,11 +1,13 @@
 ---
 id: characters-1
-title: Hamlet, Lady Macbeth and 6 more
+title: Hamlet, Lady Macbeth and Iago
 unit: characters
 visuals: cmap:Hamlet ; Lady Macbeth ; Iago ; Romeo and Juliet ; King Lear ; Prospero ; Puck ; Oedipus | links
 ---
 
 ## Why it matters
+
+In this lesson: Hamlet, Lady Macbeth, Iago, Romeo and Juliet, King Lear, Prospero, Puck and Oedipus.
 
 Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
 

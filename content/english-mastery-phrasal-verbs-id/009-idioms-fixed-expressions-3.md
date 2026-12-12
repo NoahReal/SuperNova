@@ -1,10 +1,14 @@
 ---
 id: idioms-fixed-expressions-3
-title: Red herring, The last straw and 6 more
+title: Red herring, The last straw and Devil's advocate
 unit: idioms-fixed-expressions
 visuals: cmap:Red herring ; The last straw ; Devil's advocate ; In the loop ; Pull strings ; Cold turkey ; Par for the course ; Bite off more than you can chew | links
 builds_on: idioms-fixed-expressions-2
 ---
+
+## Why it matters
+
+In this lesson: Red herring, The last straw, Devil's advocate, In the loop, Pull strings, Cold turkey, Par for the course and Bite off more than you can chew.
 
 ## The basic idea
 

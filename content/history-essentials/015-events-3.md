@@ -1,10 +1,14 @@
 ---
 id: events-3
-title: Battle of Tours, Charlemagne crowned emperor and 6 more
+title: Battle of Tours, Charlemagne crowned emperor and Vikings reach North America
 unit: events
 visuals: cmap:Battle of Tours ; Charlemagne crowned emperor ; Vikings reach North America ; Norman Conquest of England ; The Crusades ; Magna Carta ; Black Death ; Gutenberg's printing press | links
 builds_on: events-2
 ---
+
+## Why it matters
+
+In this lesson: Battle of Tours, Charlemagne crowned emperor, Vikings reach North America, Norman Conquest of England, The Crusades, Magna Carta, Black Death and Gutenberg's printing press.
 
 ## The basic idea
 

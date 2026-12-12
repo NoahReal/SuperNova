@@ -1,11 +1,13 @@
 ---
 id: oceans-climate-1
-title: Thermohaline circulation, Gulf Stream and 3 more
+title: Thermohaline circulation, Gulf Stream and Upwelling
 unit: oceans-climate
 visuals: cmap:Thermohaline circulation ; Gulf Stream ; Upwelling ; Ocean acidification ; Sea level rise | map:Mexico | links
 ---
 
 ## Why it matters
+
+In this lesson: Thermohaline circulation, Gulf Stream, Upwelling, Ocean acidification and Sea level rise.
 
 How air and water move energy around the planet and what drives weather, ocean currents and climate change.
 

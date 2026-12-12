@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-3
-title: Mandela, Colonial borders and 6 more
+title: Mandela, Colonial borders and Berlin Conference
 unit: extra-depth-ii
 visuals: cmap:Mandela ; Colonial borders ; Berlin Conference ; Ethiopia ; Cocoa ; Resources ; Oil Nigeria ; African Union | map:Ethiopia ; Nigeria ; Italy ; Ghana | links
 builds_on: extra-depth-ii-2
 ---
+
+## Why it matters
+
+In this lesson: Mandela, Colonial borders, Berlin Conference, Ethiopia, Cocoa, Resources, Oil Nigeria and African Union.
 
 ## The basic idea
 

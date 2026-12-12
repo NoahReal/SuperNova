@@ -1,10 +1,14 @@
 ---
 id: players-legends-2
-title: Benjamin Šeško, Darwin Núñez and 31 more
+title: Benjamin Šeško, Darwin Núñez and Gabriel Martinelli
 unit: players-legends
 visuals: cmap:Benjamin Šeško ; Darwin Núñez ; Gabriel Martinelli ; Leandro Trossard ; Jarrod Bowen ; Ollie Watkins ; Dominic Solanke ; Bryan Mbeumo | map:Saudi Arabia ; Belgium ; Spain ; Italy | links
 builds_on: players-legends-1
 ---
+
+## Why it matters
+
+In this lesson: Benjamin Šeško, Darwin Núñez, Gabriel Martinelli, Leandro Trossard, Jarrod Bowen, Ollie Watkins, Dominic Solanke, Bryan Mbeumo, Matheus Cunha, Morgan Rogers, Anthony Gordon, Jérémy Doku, Omar Marmoush, Savinho, Nicolas Jackson, Pedro Neto, João Pedro, Estêvão, Leroy Sané, Serge Gnabry, Kingsley Coman, Rasmus Højlund, Marcus Rashford, Jadon Sancho, Ivan Toney, Mateo Retegui, Moise Kean, Federico Chiesa, Christian Pulisic, Romelu Lukaku, Paulo Dybala, Álvaro Morata and Mikel Oyarzabal.
 
 ## The basic idea
 

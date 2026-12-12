@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Aircraft leasing, Narrowbody and 6 more
+title: Aircraft leasing, Narrowbody and Widebody
 unit: extra-depth-ii
 visuals: cmap:Aircraft leasing ; Narrowbody ; Widebody ; ETOPS ; Duopoly ; Regional jets ; Airport charges ; Maintenance | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Aircraft leasing, Narrowbody, Widebody, ETOPS, Duopoly, Regional jets, Airport charges and Maintenance.
 
 ## The basic idea
 

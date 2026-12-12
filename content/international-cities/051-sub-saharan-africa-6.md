@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-6
-title: Asmara, Djibouti and 2 more
+title: Asmara, Djibouti and Mogadishu
 unit: sub-saharan-africa
 visuals: cmap:Asmara ; Djibouti ; Mogadishu ; Kampala | map:Djibouti ; Somalia ; Eritrea ; Uganda | links
 builds_on: sub-saharan-africa-5
 ---
+
+## Why it matters
+
+In this lesson: Asmara, Djibouti, Mogadishu and Kampala.
 
 ## The basic idea
 

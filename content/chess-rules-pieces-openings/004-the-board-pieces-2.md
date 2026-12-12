@@ -1,10 +1,14 @@
 ---
 id: the-board-pieces-2
-title: Pawn, Board setup and 2 more
+title: Pawn, Board setup and Algebraic notation
 unit: the-board-pieces
 visuals: cmap:Pawn ; Board setup ; Algebraic notation ; Piece values | links
 builds_on: the-board-pieces-1
 ---
+
+## Why it matters
+
+In this lesson: Pawn, Board setup, Algebraic notation and Piece values.
 
 ## The basic idea
 

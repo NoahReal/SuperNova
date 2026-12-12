@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-strategy-2
-title: Monte Carlo simulation, Insurance and 5 more
+title: Monte Carlo simulation, Insurance and Moral hazard
 unit: deep-dive-more-strategy
 visuals: cmap:Monte Carlo simulation ; Insurance ; Moral hazard ; Adverse selection ; Bayes' rule ; Heuristics ; Regret minimization | links
 builds_on: deep-dive-more-strategy-1
 ---
+
+## Why it matters
+
+In this lesson: Monte Carlo simulation, Insurance, Moral hazard, Adverse selection, Bayes' rule, Heuristics and Regret minimization.
 
 ## The basic idea
 

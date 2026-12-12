@@ -1,11 +1,13 @@
 ---
 id: core-ideas-iii-1
-title: Marketing research, Survey and 4 more
+title: Marketing research, Survey and Brand
 unit: core-ideas-iii
 visuals: cmap:Marketing research ; Survey ; Brand ; Packaging ; Services ; B2B | links
 ---
 
 ## Why it matters
+
+In this lesson: Marketing research, Survey, Brand, Packaging, Services and B2B.
 
 It generates ideas. It distorts data.
 

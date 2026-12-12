@@ -1,10 +1,14 @@
 ---
 id: players-legends-7
-title: Napheesa Collier, Sabrina Ionescu and 10 more
+title: Napheesa Collier, Sabrina Ionescu and Angel Reese
 unit: players-legends
 visuals: cmap:Napheesa Collier ; Sabrina Ionescu ; Angel Reese ; Paige Bueckers ; Diana Taurasi ; Sue Bird ; Candace Parker ; Maya Moore | links
 builds_on: players-legends-6
 ---
+
+## Why it matters
+
+In this lesson: Napheesa Collier, Sabrina Ionescu, Angel Reese, Paige Bueckers, Diana Taurasi, Sue Bird, Candace Parker, Maya Moore, Lisa Leslie, Sheryl Swoopes, Cynthia Cooper and Elena Delle Donne.
 
 ## The basic idea
 

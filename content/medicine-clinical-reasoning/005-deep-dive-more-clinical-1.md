@@ -1,11 +1,13 @@
 ---
 id: deep-dive-more-clinical-1
-title: Sensitivity, Specificity and 6 more
+title: Sensitivity, Specificity and Positive predictive value
 unit: deep-dive-more-clinical
 visuals: cmap:Sensitivity ; Specificity ; Positive predictive value ; Randomised trial ; Placebo effect ; Absolute vs relative risk ; Adverse events ; Antibiotics vs viruses | links
 ---
 
 ## Why it matters
+
+In this lesson: Sensitivity, Specificity, Positive predictive value, Randomised trial, Placebo effect, Absolute vs relative risk, Adverse events and Antibiotics vs viruses.
 
 How clinicians think: history, differentials, tests and treatment trade-offs.
 

@@ -1,10 +1,14 @@
 ---
 id: craft-business-history-3
-title: Video game consoles, Video game crash and 4 more
+title: Video game consoles, Video game crash and Open world design
 unit: craft-business-history
 visuals: cmap:Video game consoles ; Video game crash ; Open world design ; Free-to-play ; Indie games ; Auteur theory | links
 builds_on: craft-business-history-2
 ---
+
+## Why it matters
+
+In this lesson: Video game consoles, Video game crash, Open world design, Free-to-play, Indie games and Auteur theory.
 
 ## The basic idea
 

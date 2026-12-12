@@ -1,10 +1,14 @@
 ---
 id: best-picture-winners-4
-title: The Artist, Argo and 6 more
+title: The Artist, Argo and 12 Years a Slave
 unit: best-picture-winners
 visuals: cmap:The Artist ; Argo ; 12 Years a Slave ; Birdman ; Spotlight ; Moonlight ; The Shape of Water ; Green Book | map:Canada ; Iran | links
 builds_on: best-picture-winners-3
 ---
+
+## Why it matters
+
+In this lesson: The Artist, Argo, 12 Years a Slave, Birdman, Spotlight, Moonlight, The Shape of Water and Green Book.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: players-legends-12
-title: Pete Maravich, Bob Cousy and 10 more
+title: Pete Maravich, Bob Cousy and Manu Ginóbili
 unit: players-legends
 visuals: cmap:Pete Maravich ; Bob Cousy ; Manu Ginóbili ; Tony Parker ; Pau Gasol ; Yao Ming ; Dražen Petrović ; Arvydas Sabonis | map:China | links
 builds_on: players-legends-11
 ---
+
+## Why it matters
+
+In this lesson: Pete Maravich, Bob Cousy, Manu Ginóbili, Tony Parker, Pau Gasol, Yao Ming, Dražen Petrović, Arvydas Sabonis, Toni Kukoč, Peja Stojaković, Vlade Divac and Dikembe Mutombo.
 
 ## The basic idea
 

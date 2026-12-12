@@ -1,10 +1,14 @@
 ---
 id: reading-news-and-numbers-2
-title: Truncated axes, Cherry picking and 5 more
+title: Truncated axes, Cherry picking and Primary vs secondary source
 unit: reading-news-and-numbers
 visuals: cmap:Truncated axes ; Cherry picking ; Primary vs secondary source ; Headline vs article ; Opinion vs news ; Native advertising ; Lateral reading | links
 builds_on: reading-news-and-numbers-1
 ---
+
+## Why it matters
+
+In this lesson: Truncated axes, Cherry picking, Primary vs secondary source, Headline vs article, Opinion vs news, Native advertising and Lateral reading.
 
 ## The basic idea
 

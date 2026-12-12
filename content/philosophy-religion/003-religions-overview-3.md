@@ -1,10 +1,14 @@
 ---
 id: religions-overview-3
-title: Indigenous spiritualities, Traditional African religions and 5 more
+title: Indigenous spiritualities, Traditional African religions and Chinese folk religion
 unit: religions-overview
 visuals: cmap:Indigenous spiritualities ; Traditional African religions ; Chinese folk religion ; Wicca / Neopaganism ; Rastafari ; Mormonism (LDS) ; Unaffiliated / Atheism / Agnosticism | links
 builds_on: religions-overview-2
 ---
+
+## Why it matters
+
+In this lesson: Indigenous spiritualities, Traditional African religions, Chinese folk religion, Wicca / Neopaganism, Rastafari, Mormonism (LDS) and Unaffiliated / Atheism / Agnosticism.
 
 ## The basic idea
 

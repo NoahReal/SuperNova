@@ -1,0 +1,66 @@
+# World History, six more Basic lessons, slotted into the survey by file name (files ending in -b.md).
+H('egypt', 'Ancient Egypt', '-2560 | c. 3100-30 BC', 'first', 'Giza pyramid complex',
+  "Ancient Egypt lasted about 3,000 years, longer than any other civilisation, and its pyramids, writing and beliefs still fascinate the world.",
+  "Egypt grew along the Nile River, whose yearly flood left rich soil in a narrow strip through the desert. Around 3100 BC Upper and Lower Egypt were united under one king, later called a pharaoh, who was seen as a living god. Egypt's history is divided into the Old, Middle and New Kingdoms, with periods of disorder between them.",
+  "The Old Kingdom built the pyramids at Giza around 2560 BC as royal tombs. Egyptians wrote in hieroglyphs, picture-signs carved on monuments, and kept records on papyrus. They believed in an afterlife and preserved bodies as mummies. The New Kingdom (about 1550-1070 BC) built an empire into the Levant and Nubia, under pharaohs such as Hatshepsut and Ramesses II.",
+  "Most Egyptians were farmers who paid taxes in grain and worked on royal projects. Egypt was later ruled by Persians, by Alexander's successors the Ptolemies, and from 30 BC by Rome. Hieroglyphs were deciphered in 1822 by Jean-François Champollion using the Rosetta Stone, which carried the same text in three scripts.",
+  "Egypt's long stability came from the Nile's reliable flood and the protection of deserts on both sides.",
+  [dict(q='Which river made Egyptian civilisation possible?', a='The Nile', also=['Nile'], ch=['The Euphrates', 'The Indus'], why='Its yearly flood left fertile soil.'),
+   dict(q='What were the pyramids at Giza built as?', a='Royal tombs', also=['tombs', 'tombs for pharaohs'], ch=['Temples for public worship', 'Grain stores'], why='They were built as tombs for Old Kingdom pharaohs around 2560 BC.'),
+   dict(q='Which object helped decipher hieroglyphs in 1822?', a='The Rosetta Stone', also=['Rosetta Stone'], ch=['The Code of Hammurabi', 'The Dead Sea Scrolls'], why='It carries the same decree in hieroglyphs, Demotic and Greek.')],
+  mp=['Egypt', 'Sudan'], pre='writing', fn='02b-egypt-b.md')
+
+H('persia', 'The Persian Empire', '-550 | 550-330 BC', 'first', 'Persepolis',
+  "Persia built the largest empire the world had yet seen, and its tolerant style of rule became a model for later empires.",
+  "Cyrus the Great founded the Achaemenid Persian Empire around 550 BC, conquering the Medes, Lydia and Babylon. At its height under Darius I it stretched from Egypt and the Aegean to the Indus River, with perhaps 40 percent of the world's population. It lasted until Alexander the Great conquered it in 330 BC.",
+  "Darius divided the empire into provinces called satrapies, each with a governor, and set regular taxes. The Royal Road, about 2,500 km long, with relay stations, let messengers cross the empire in about a week. Persian kings generally let conquered peoples keep their religions and customs; Cyrus allowed the Jews exiled in Babylon to return to Jerusalem. The main religion of the Persian kings was Zoroastrianism.",
+  "Persia's wars with the Greek city-states (490-479 BC) are famous from the Greek side, which portrayed Persians as tyrants; Persian inscriptions present the king as a guardian of order and justice. Later Persian empires, the Parthians and Sasanians, rivalled Rome until the Arab conquests of the 600s.",
+  "Persepolis, the ceremonial capital, was burned by Alexander in 330 BC.",
+  [dict(q='Who founded the Persian Empire around 550 BC?', a='Cyrus the Great', also=['Cyrus'], ch=['Darius I', 'Xerxes'], why='Cyrus conquered the Medes, Lydia and Babylon.'),
+   dict(q='What were the Persian provinces called?', a='Satrapies', also=['satrapy'], ch=['Nomes', 'Provinces of the Sun'], why='Each satrapy had a governor, a satrap.'),
+   dict(q='What helped messengers cross the Persian Empire quickly?', a='The Royal Road', also=['Royal Road', 'roads with relay stations'], ch=['A canal', 'Camel trains only'], why='Relay stations let riders swap horses.')],
+  mp=['Iran', 'Iraq', 'Turkey (Türkiye)', 'Egypt'], pre='writing', fn='02c-persia-b.md')
+
+H('silk', 'The Silk Roads', '-130 | c. 130 BC-1450', 'faith', 'Registan',
+  "For over 1,500 years the Silk Roads linked China, India, Persia, the Islamic world and Europe, carrying goods, religions, technologies and diseases.",
+  "The Silk Roads were a network of land and sea routes, not a single road. They opened around 130 BC, when Han China sent envoys west. Silk, porcelain and tea moved west; horses, glass, silver and wool moved east. Most traders travelled only part of the way, passing goods along chains of cities and oases such as Samarkand and Bukhara.",
+  "Ideas travelled too. Buddhism spread from India to China along the routes; later Islam spread into Central Asia. Paper, gunpowder and the compass travelled west from China. The routes flourished when large empires kept them safe: under the Tang dynasty and again under the Mongols, when travellers such as Marco Polo and Ibn Battuta made their journeys.",
+  "The Black Death probably reached Europe along these trade routes in the 1340s. Overland trade declined as sea routes grew after 1500. China's modern Belt and Road Initiative deliberately recalls the Silk Roads.",
+  "Historians use the term 'Silk Roads', coined by a German geographer in 1877, for a web of connections that many people at the time would not have seen as one system.",
+  [dict(q='Name one good that travelled west from China along the Silk Roads.', a='Silk', t='recall', also=['porcelain', 'tea', 'paper'], ch=['Horses', 'Wool'], why='Silk, porcelain, tea and paper went west.'),
+   dict(q='Which religion spread from India to China along the Silk Roads?', a='Buddhism', ch=['Christianity', 'Hinduism'], why='Monks and merchants carried Buddhism into China from the first century AD.'),
+   dict(q='Which empire made the Silk Roads safest in the 1200s and 1300s?', a='The Mongol Empire', also=['the Mongols', 'Mongols'], ch=['The Roman Empire', 'The Ottoman Empire'], why='The "Pax Mongolica" protected trade across Eurasia.')],
+  mp=['China', 'Uzbekistan', 'Iran', 'Turkey (Türkiye)'], pre='mongol', fn='08b-silk-b.md')
+
+H('mughal', 'The Mughal Empire', '1526 | 1526-1857', 'rebirth', 'Taj Mahal',
+  "At its height the Mughal Empire ruled most of South Asia and was one of the world's richest states. Its art and architecture, like the Taj Mahal, are world famous.",
+  "Babur, a descendant of Timur and Genghis Khan, founded the Mughal Empire after winning the Battle of Panipat in 1526. His grandson Akbar (ruled 1556-1605) expanded and organised it. Under Shah Jahan, who built the Taj Mahal as a tomb for his wife Mumtaz Mahal, and Aurangzeb, it reached its greatest size around 1700.",
+  "The Mughals were Muslim rulers of a mostly Hindu population. Akbar promoted tolerance, abolished a tax on non-Muslims, married a Hindu princess and held debates among religious scholars. A system of ranked officials, the mansabdars, collected land revenue. India's textile industry made it a centre of world trade, producing perhaps a quarter of the world's manufactured goods.",
+  "After Aurangzeb, whose stricter religious policies and endless wars strained the empire, power passed to regional rulers such as the Marathas. The British East India Company gained control of Bengal after 1757 and gradually of most of India. The last Mughal emperor was exiled after the 1857 uprising.",
+  "Mughal culture blended Persian, Islamic and Indian traditions in painting, music, food and the Urdu language.",
+  [dict(q='Who founded the Mughal Empire in 1526?', a='Babur', ch=['Akbar', 'Shah Jahan'], why='Babur won the First Battle of Panipat.'),
+   dict(q='Which emperor was known for religious tolerance?', a='Akbar', ch=['Aurangzeb', 'Babur'], why='Akbar abolished the jizya tax on non-Muslims and hosted religious debates.'),
+   dict(q='Who built the Taj Mahal?', a='Shah Jahan', ch=['Akbar', 'Aurangzeb'], why='He built it as a tomb for his wife Mumtaz Mahal.')],
+  mp=['India', 'Pakistan', 'Bangladesh'], pre='ottoman', fn='12c-mughal-b.md')
+
+H('europe', 'Europe after 1945: from war to union', '1957 | 1945-today', 'modern', 'Berlaymont building',
+  "After two world wars, western Europeans built institutions that made war between them unthinkable. The European Union is the result.",
+  "In 1945 Europe lay in ruins. The US Marshall Plan (1948) funded recovery. In 1951 six countries (France, West Germany, Italy, Belgium, the Netherlands and Luxembourg) pooled their coal and steel industries, the materials of war. The Treaty of Rome (1957) created the European Economic Community, a common market. It grew into the European Union (1993) with 27 members today.",
+  "The founders, such as Robert Schuman and Jean Monnet, aimed to tie France and Germany together economically so that war between them would be impossible. The EU has a single market with free movement of goods, services, money and people; most members share the euro currency since 1999 (notes and coins from 2002). After the Cold War, many former communist countries joined in 2004 and 2007.",
+  "The EU has faced crises: the eurozone debt crisis from 2010, the 2015 refugee crisis, and Britain's vote in 2016 to leave, completed in 2020 (Brexit). Debates continue about how much power should belong to Brussels and how much to national governments.",
+  "The EU won the Nobel Peace Prize in 2012 for its role in turning Europe from a continent of war to one of peace.",
+  [dict(q='Which 1957 treaty created the European Economic Community?', a='The Treaty of Rome', also=['Treaty of Rome'], ch=['The Treaty of Versailles', 'The Maastricht Treaty'], why='Six countries founded a common market.'),
+   dict(q='What was the main aim of pooling coal and steel in 1951?', a='To make war between France and Germany impossible', t='recall', also=['prevent war', 'peace between France and Germany'], ch=['To compete with China', 'To build a European army'], why='Coal and steel were the materials of war.'),
+   dict(q='In which year did the United Kingdom leave the EU?', a='2020', ch=['2016', '2004'], why='Britain voted to leave in 2016 and left on 31 January 2020.')],
+  mp=['France', 'Germany', 'Italy', 'Belgium', 'Netherlands'], pre='ww2', fn='25b-europe-b.md')
+
+H('digital', 'The digital revolution', '1991 | 1945-today', 'modern', 'ENIAC',
+  "Computers and the internet changed how people work, learn, shop and talk faster than any earlier technology. You are using them right now.",
+  "The first electronic computers, such as ENIAC (1945), filled rooms. The transistor (1947) and the integrated circuit, or microchip (1958-59), made computers smaller, cheaper and more powerful; the number of transistors on a chip doubled roughly every two years, a trend called Moore's law. Personal computers spread from the late 1970s, the World Wide Web from 1991, and smartphones from 2007.",
+  "The internet grew from ARPANET, a US research network begun in 1969. Tim Berners-Lee invented the World Wide Web at CERN in 1989-91, making the internet easy to use. Search engines, social media and online shopping followed, creating some of the world's largest companies. By 2023 about two thirds of the world's people used the internet.",
+  "The digital revolution brought new freedoms and knowledge, but also concerns about privacy, misinformation, online harassment and the concentration of power in a few companies. Artificial intelligence, advancing rapidly since the 2010s, is the latest stage, and its effects on work and society are still unfolding.",
+  "Canada contributed through companies like BlackBerry and research in artificial intelligence at Toronto and Montreal.",
+  [dict(q='Who invented the World Wide Web?', a='Tim Berners-Lee', also=['Berners-Lee'], ch=['Bill Gates', 'Steve Jobs'], why='He created it at CERN between 1989 and 1991.'),
+   dict(q='What is Moore\'s law?', a='The number of transistors on a chip doubled roughly every two years', t='recall', also=['transistors doubling', 'chips doubling in power'], ch=['Computers halve in size every year', 'Internet users double every month'], why='Gordon Moore observed the trend in 1965.'),
+   dict(q='From which US research network did the internet grow?', a='ARPANET', ch=['NASA Net', 'BITNET'], why='ARPANET began in 1969.')],
+  pre='global', fn='26a-digital-b.md')

@@ -6,6 +6,10 @@ visuals: cmap:Red tape of authority: ipse dixit ; Weak analogy ; Burden of the h
 builds_on: logical-fallacies-6
 ---
 
+## Why it matters
+
+In this lesson: Red tape of authority: ipse dixit, Weak analogy and Burden of the hasty cure.
+
 ## The basic idea
 
 Red tape of authority: ipse dixit: Asserting something is true simply because "I said so".

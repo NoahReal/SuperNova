@@ -1,11 +1,13 @@
 ---
 id: positions-1
-title: Goalkeeper (GK), Centre-back (CB) and 5 more
+title: Goalkeeper (GK), Centre-back (CB) and Full-back (RB/LB)
 unit: positions
 visuals: cmap:Goalkeeper (GK) ; Centre-back (CB) ; Full-back (RB/LB) ; Wing-back (RWB/LWB) ; Sweeper / Libero ; Defensive midfielder (CDM, 'the 6') ; Central midfielder (CM, 'the 8') | links
 ---
 
 ## Why it matters
+
+In this lesson: Goalkeeper (GK), Centre-back (CB), Full-back (RB/LB), Wing-back (RWB/LWB), Sweeper / Libero, Defensive midfielder (CDM, 'the 6') and Central midfielder (CM, 'the 8').
 
 The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
 

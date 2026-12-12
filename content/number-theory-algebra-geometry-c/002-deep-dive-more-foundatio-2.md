@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-foundatio-2
-title: Rings and fields, Quadratic formula and 4 more
+title: Rings and fields, Quadratic formula and Complex numbers
 unit: deep-dive-more-foundatio
 visuals: cmap:Rings and fields ; Quadratic formula ; Complex numbers ; Pythagorean theorem ; Similar triangles ; Euclid's parallel postulate | links
 builds_on: deep-dive-more-foundatio-1
 ---
+
+## Why it matters
+
+In this lesson: Rings and fields, Quadratic formula, Complex numbers, Pythagorean theorem, Similar triangles and Euclid's parallel postulate.
 
 ## The basic idea
 

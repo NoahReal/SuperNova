@@ -1,10 +1,14 @@
 ---
 id: thinking-bias-3
-title: Dunning-Kruger effect, Overconfidence and 3 more
+title: Dunning-Kruger effect, Overconfidence and Fundamental attribution error
 unit: thinking-bias
 visuals: cmap:Dunning-Kruger effect ; Overconfidence ; Fundamental attribution error ; Growth mindset ; Cognitive biases | links
 builds_on: thinking-bias-2
 ---
+
+## Why it matters
+
+In this lesson: Dunning-Kruger effect, Overconfidence, Fundamental attribution error, Growth mindset and Cognitive biases.
 
 ## The basic idea
 

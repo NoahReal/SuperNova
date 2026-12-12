@@ -1,12 +1,14 @@
 ---
 id: extended-core-8
-title: Vaccination schedule, Fitness components and 6 more
+title: Vaccination schedule, Fitness components and Warm-up
 unit: extended-core
 visuals: cmap:Vaccination schedule ; Fitness components ; Warm-up ; RICE ; Mental health crisis ; Health screening ; Drug safety ; Alcohol guidance | links
 builds_on: extended-core-7
 ---
 
 ## Why it matters
+
+In this lesson: Vaccination schedule, Fitness components, Warm-up, RICE, Mental health crisis, Health screening, Drug safety and Alcohol guidance.
 
 Boosters maintain protection. Programs balance them.
 

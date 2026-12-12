@@ -1,10 +1,14 @@
 ---
 id: accounting-3
-title: Inventory methods, Accounts receivable / payable and 6 more
+title: Inventory methods, Accounts receivable / payable and Retained earnings
 unit: accounting
 visuals: cmap:Inventory methods ; Accounts receivable / payable ; Retained earnings ; Goodwill ; Gross margin ; Net margin ; Current ratio ; Debt-to-equity | links
 builds_on: accounting-2
 ---
+
+## Why it matters
+
+In this lesson: Inventory methods, Accounts receivable / payable, Retained earnings, Goodwill, Gross margin, Net margin, Current ratio and Debt-to-equity.
 
 ## The basic idea
 

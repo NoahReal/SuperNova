@@ -1,10 +1,14 @@
 ---
 id: fashion-2
-title: Yves Saint Laurent, Giorgio Armani and 5 more
+title: Yves Saint Laurent, Giorgio Armani and Gianni Versace
 unit: fashion
 visuals: cmap:Yves Saint Laurent ; Giorgio Armani ; Gianni Versace ; Ralph Lauren ; Calvin Klein ; Vivienne Westwood ; Alexander McQueen | links
 builds_on: fashion-1
 ---
+
+## Why it matters
+
+In this lesson: Yves Saint Laurent, Giorgio Armani, Gianni Versace, Ralph Lauren, Calvin Klein, Vivienne Westwood and Alexander McQueen.
 
 ## The basic idea
 

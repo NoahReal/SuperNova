@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-cosmos-2
-title: Habitable zone, Light year and 5 more
+title: Habitable zone, Light year and Nuclear fusion in stars
 unit: deep-dive-more-cosmos
 visuals: cmap:Habitable zone ; Light year ; Nuclear fusion in stars ; Supernova ; Gravitational waves ; Kepler's laws ; Solar system formation | links
 builds_on: deep-dive-more-cosmos-1
 ---
+
+## Why it matters
+
+In this lesson: Habitable zone, Light year, Nuclear fusion in stars, Supernova, Gravitational waves, Kepler's laws and Solar system formation.
 
 ## The basic idea
 

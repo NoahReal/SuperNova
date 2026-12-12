@@ -1,10 +1,14 @@
 ---
 id: players-legends-11
-title: Diego Maradona, Johan Cruyff and 31 more
+title: Diego Maradona, Johan Cruyff and Franz Beckenbauer
 unit: players-legends
 visuals: cmap:Diego Maradona ; Johan Cruyff ; Franz Beckenbauer ; Alfredo Di Stéfano ; Ferenc Puskás ; Eusébio ; George Best ; Bobby Charlton | map:Mozambique ; France ; Spain | links
 builds_on: players-legends-10
 ---
+
+## Why it matters
+
+In this lesson: Diego Maradona, Johan Cruyff, Franz Beckenbauer, Alfredo Di Stéfano, Ferenc Puskás, Eusébio, George Best, Bobby Charlton, Gerd Müller, Lev Yashin, Marco van Basten, Franco Baresi, Paolo Maldini, Zinedine Zidane, Ronaldo Nazário, Ronaldinho, Kaká, Thierry Henry, Andrés Iniesta, Xavi, Andrea Pirlo, Gianluigi Buffon, Iker Casillas, Steven Gerrard, Frank Lampard, Wayne Rooney, David Beckham, Zlatan Ibrahimović, Garrincha, Zico, Romário, Rivaldo and Roberto Carlos.
 
 ## The basic idea
 

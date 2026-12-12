@@ -1,10 +1,14 @@
 ---
 id: championships-3
-title: NBA Finals 1979, NBA Finals 1980 and 14 more
+title: NBA Finals 1979, NBA Finals 1980 and NBA Finals 1981
 unit: championships
 visuals: cmap:NBA Finals 1979 ; NBA Finals 1980 ; NBA Finals 1981 ; NBA Finals 1982 ; NBA Finals 1983 ; NBA Finals 1984 ; NBA Finals 1985 ; NBA Finals 1986 | links
 builds_on: championships-2
 ---
+
+## Why it matters
+
+In this lesson: NBA Finals 1979, NBA Finals 1980, NBA Finals 1981, NBA Finals 1982, NBA Finals 1983, NBA Finals 1984, NBA Finals 1985, NBA Finals 1986, NBA Finals 1987, NBA Finals 1988, NBA Finals 1989, NBA Finals 1990, NBA Finals 1991, NBA Finals 1992, NBA Finals 1993 and NBA Finals 1994.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Consideration, Acceptance and 4 more
+title: Consideration, Acceptance and Negligence test
 unit: tier-2-core-mechanics
 visuals: cmap:Consideration ; Acceptance ; Negligence test ; Vicarious liability ; Limited liability ; Remedies | links
 ---
 
 ## Why it matters
+
+In this lesson: Consideration, Acceptance, Negligence test, Vicarious liability, Limited liability and Remedies.
 
 Consideration problems recur. Offer and acceptance analysis.
 

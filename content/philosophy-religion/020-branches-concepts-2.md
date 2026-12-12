@@ -1,10 +1,14 @@
 ---
 id: branches-concepts-2
-title: Philosophy of science, Existentialism and 5 more
+title: Philosophy of science, Existentialism and Stoicism
 unit: branches-concepts
 visuals: cmap:Philosophy of science ; Existentialism ; Stoicism ; Utilitarianism ; Deontology ; Virtue ethics ; Social contract | links
 builds_on: branches-concepts-1
 ---
+
+## Why it matters
+
+In this lesson: Philosophy of science, Existentialism, Stoicism, Utilitarianism, Deontology, Virtue ethics and Social contract.
 
 ## The basic idea
 

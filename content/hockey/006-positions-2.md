@@ -1,10 +1,14 @@
 ---
 id: positions-2
-title: Power forward, Two-way forward and 3 more
+title: Power forward, Two-way forward and Enforcer
 unit: positions
 visuals: cmap:Power forward ; Two-way forward ; Enforcer ; Offensive defenceman ; Stay-at-home defenceman | links
 builds_on: positions-1
 ---
+
+## Why it matters
+
+In this lesson: Power forward, Two-way forward, Enforcer, Offensive defenceman and Stay-at-home defenceman.
 
 ## The basic idea
 

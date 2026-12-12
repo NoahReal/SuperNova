@@ -1,10 +1,14 @@
 ---
 id: famous-quotes-2
-title: "Let them eat cake.", "The only thing we have to fear… and 5 more
+title: "Let them eat cake.", "The only thing we have to fear… and "That's one small step for man..."
 unit: famous-quotes
 visuals: cmap:"Let them eat cake." ; "The only thing we have to fear is fear  ; "That's one small step for man..." ; "Be the change..." (paraphrase) ; "An eye for an eye leaves the whole worl ; "Injustice anywhere is a threat to justi ; "The medium is the message." | links
 builds_on: famous-quotes-1
 ---
+
+## Why it matters
+
+In this lesson: "Let them eat cake.", "The only thing we have to fear is fear , "That's one small step for man...", "Be the change..." (paraphrase), "An eye for an eye leaves the whole worl, "Injustice anywhere is a threat to justi and "The medium is the message.".
 
 ## The basic idea
 

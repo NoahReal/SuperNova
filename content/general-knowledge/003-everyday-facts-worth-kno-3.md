@@ -1,10 +1,14 @@
 ---
 id: everyday-facts-worth-kno-3
-title: National symbols, Famous explorers and 4 more
+title: National symbols, Famous explorers and Everyday economics
 unit: everyday-facts-worth-kno
 visuals: cmap:National symbols ; Famous explorers ; Everyday economics ; Maps and projections ; Human rights ; Famous bridges | map:Canada ; Japan | links
 builds_on: everyday-facts-worth-kno-2
 ---
+
+## Why it matters
+
+In this lesson: National symbols, Famous explorers, Everyday economics, Maps and projections, Human rights and Famous bridges.
 
 ## The basic idea
 

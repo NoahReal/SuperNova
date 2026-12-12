@@ -1,11 +1,13 @@
 ---
 id: great-stories-to-know-1
-title: Epic of Gilgamesh, The Iliad and 6 more
+title: Epic of Gilgamesh, The Iliad and The Odyssey
 unit: great-stories-to-know
 visuals: cmap:Epic of Gilgamesh ; The Iliad ; The Odyssey ; Oedipus Rex ; Antigone ; Medea ; The Aeneid ; Metamorphoses | map:Italy | links
 ---
 
 ## Why it matters
+
+In this lesson: Epic of Gilgamesh, The Iliad, The Odyssey, Oedipus Rex, Antigone, Medea, The Aeneid and Metamorphoses.
 
 The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
 

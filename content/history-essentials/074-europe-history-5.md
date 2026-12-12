@@ -1,10 +1,14 @@
 ---
 id: europe-history-5
-title: Nazi Germany (Third Reich), World War II and 6 more
+title: Nazi Germany (Third Reich), World War II and Cold War division
 unit: europe-history
 visuals: cmap:Nazi Germany (Third Reich) ; World War II ; Cold War division ; Berlin Airlift ; Treaty of Rome ; Prague Spring and May 1968 ; Revolutions of 1989 ; German reunification | map:Germany ; Poland ; France | links
 builds_on: europe-history-4
 ---
+
+## Why it matters
+
+In this lesson: Nazi Germany (Third Reich), World War II, Cold War division, Berlin Airlift, Treaty of Rome, Prague Spring and May 1968, Revolutions of 1989 and German reunification.
 
 ## The basic idea
 

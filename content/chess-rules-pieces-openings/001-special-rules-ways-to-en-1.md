@@ -1,11 +1,13 @@
 ---
 id: special-rules-ways-to-en-1
-title: Castling, En passant and 3 more
+title: Castling, En passant and Promotion
 unit: special-rules-ways-to-en
 visuals: cmap:Castling ; En passant ; Promotion ; Check ; Checkmate | links
 ---
 
 ## Why it matters
+
+In this lesson: Castling, En passant, Promotion, Check and Checkmate.
 
 Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
 

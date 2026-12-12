@@ -1,10 +1,14 @@
 ---
 id: historical-figures-8
-title: Wilfrid Laurier, Emmeline Pankhurst and 6 more
+title: Wilfrid Laurier, Emmeline Pankhurst and Mahatma Gandhi
 unit: historical-figures
 visuals: cmap:Wilfrid Laurier ; Emmeline Pankhurst ; Mahatma Gandhi ; Vladimir Lenin ; Winston Churchill ; Franklin D. Roosevelt ; Joseph Stalin ; Adolf Hitler | map:Germany | links
 builds_on: historical-figures-7
 ---
+
+## Why it matters
+
+In this lesson: Wilfrid Laurier, Emmeline Pankhurst, Mahatma Gandhi, Vladimir Lenin, Winston Churchill, Franklin D. Roosevelt, Joseph Stalin and Adolf Hitler.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: tier-2-core-mechanics-1
-title: Adjusting entries, Depreciation and 4 more
+title: Adjusting entries, Depreciation and Contribution margin
 unit: tier-2-core-mechanics
 visuals: cmap:Adjusting entries ; Depreciation ; Contribution margin ; Fixed vs variable cost ; Break-even point ; Inventory methods | links
 ---
 
 ## Why it matters
+
+In this lesson: Adjusting entries, Depreciation, Contribution margin, Fixed vs variable cost, Break-even point and Inventory methods.
 
 Adjusting entries are a standard exam problem at period end. It appears in income, balance sheet and cash flow reconciliation.
 

@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Hand ranking, Royal flush and 6 more
+title: Hand ranking, Royal flush and Full house
 unit: extra-depth
 visuals: cmap:Hand ranking ; Royal flush ; Full house ; Pot odds ; Outs ; Rule of 4 and 2 ; Position ; Bluffing | links
 ---
 
 ## Why it matters
+
+In this lesson: Hand ranking, Royal flush, Full house, Pot odds, Outs, Rule of 4 and 2, Position and Bluffing.
 
 Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
 

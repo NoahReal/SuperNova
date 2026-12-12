@@ -1,10 +1,14 @@
 ---
 id: emergencies-survival-3
-title: Bear safety, Snake bites and 6 more
+title: Bear safety, Snake bites and Poisoning
 unit: emergencies-survival
 visuals: cmap:Bear safety ; Snake bites ; Poisoning ; Drowning ; Recovery position ; Concussion ; Avalanche safety ; Signaling for rescue | links
 builds_on: emergencies-survival-2
 ---
+
+## Why it matters
+
+In this lesson: Bear safety, Snake bites, Poisoning, Drowning, Recovery position, Concussion, Avalanche safety and Signaling for rescue.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: rules-1
-title: The aim, Match length and 5 more
+title: The aim, Match length and Extra time and penalties
 unit: rules
 visuals: cmap:The aim ; Match length ; Extra time and penalties ; Scoring a goal ; Using hands ; Pitch ; Kick-off | links
 ---
 
 ## Why it matters
+
+In this lesson: The aim, Match length, Extra time and penalties, Scoring a goal, Using hands, Pitch and Kick-off.
 
 The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
 

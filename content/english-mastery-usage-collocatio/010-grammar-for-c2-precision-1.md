@@ -1,11 +1,13 @@
 ---
 id: grammar-for-c2-precision-1
-title: Subjunctive, Negative inversion and 5 more
+title: Subjunctive, Negative inversion and Cleft sentence
 unit: grammar-for-c2-precision
 visuals: cmap:Subjunctive ; Negative inversion ; Cleft sentence ; Mixed conditional ; Wish and if only ; Passive reporting verbs ; Participle clauses | links
 ---
 
 ## Why it matters
+
+In this lesson: Subjunctive, Negative inversion, Cleft sentence, Mixed conditional, Wish and if only, Passive reporting verbs and Participle clauses.
 
 The small choices that mark a C2 speaker: the right word partner, the right near-synonym, and grammar that is precise rather than merely correct.
 

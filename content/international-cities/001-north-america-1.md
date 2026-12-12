@@ -1,11 +1,13 @@
 ---
 id: north-america-1
-title: New York City, Los Angeles and 3 more
+title: New York City, Los Angeles and Chicago
 unit: north-america
 visuals: cmap:New York City ; Los Angeles ; Chicago ; San Francisco ; Washington, D.C. | map:United States | links
 ---
 
 ## Why it matters
+
+In this lesson: New York City, Los Angeles, Chicago, San Francisco and Washington, D.C..
 
 More than 400 cities across every continent: where each is, what it is known for, and its famous monuments. Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.
 

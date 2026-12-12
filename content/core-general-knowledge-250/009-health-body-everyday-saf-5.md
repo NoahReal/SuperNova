@@ -1,10 +1,14 @@
 ---
 id: health-body-everyday-saf-5
-title: Lightning safety, Hypothermia & heatstroke and 5 more
+title: Lightning safety, Hypothermia & heatstroke and Medication label literacy
 unit: health-body-everyday-saf
 visuals: cmap:Lightning safety ; Hypothermia & heatstroke ; Medication label literacy ; Allergic reactions vs. intolerance ; Vision & hearing protection ; Travel health basics ; Informed consent (core) | links
 builds_on: health-body-everyday-saf-4
 ---
+
+## Why it matters
+
+In this lesson: Lightning safety, Hypothermia & heatstroke, Medication label literacy, Allergic reactions vs. intolerance, Vision & hearing protection, Travel health basics and Informed consent (core).
 
 ## The basic idea
 

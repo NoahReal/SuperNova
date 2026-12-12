@@ -1,11 +1,13 @@
 ---
 id: extra-practice-1
-title: Marketing concept, STP and 5 more
+title: Marketing concept, STP and Segmentation bases
 unit: extra-practice
 visuals: cmap:Marketing concept ; STP ; Segmentation bases ; Positioning ; Product levels ; Product life cycle ; Pricing strategies | links
 ---
 
 ## Why it matters
+
+In this lesson: Marketing concept, STP, Segmentation bases, Positioning, Product levels, Product life cycle and Pricing strategies.
 
 It puts the customer at the centre. It guides the whole marketing mix.
 

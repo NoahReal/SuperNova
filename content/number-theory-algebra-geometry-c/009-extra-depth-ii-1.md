@@ -1,11 +1,13 @@
 ---
 id: extra-depth-ii-1
-title: Prime, Composite and 6 more
+title: Prime, Composite and FTA
 unit: extra-depth-ii
 visuals: cmap:Prime ; Composite ; FTA ; GCD ; LCM ; Euclid ; Divisibility 3 ; Divisibility 9 | links
 ---
 
 ## Why it matters
+
+In this lesson: Prime, Composite, FTA, GCD, LCM, Euclid, Divisibility 3 and Divisibility 9.
 
 The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
 

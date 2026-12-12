@@ -1,10 +1,14 @@
 ---
 id: landmark-films-2
-title: Citizen Kane, Casablanca and 5 more
+title: Citizen Kane, Casablanca and Seven Samurai
 unit: landmark-films
 visuals: cmap:Citizen Kane ; Casablanca ; Seven Samurai ; Vertigo / Psycho ; Lawrence of Arabia ; 2001: A Space Odyssey ; The Godfather | map:Morocco ; Japan | links
 builds_on: landmark-films-1
 ---
+
+## Why it matters
+
+In this lesson: Citizen Kane, Casablanca, Seven Samurai, Vertigo / Psycho, Lawrence of Arabia, 2001: A Space Odyssey and The Godfather.
 
 ## The basic idea
 

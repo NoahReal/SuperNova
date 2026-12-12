@@ -1,10 +1,14 @@
 ---
 id: japanese-2
-title: Hello and thanks, Kanji readings and 2 more
+title: Hello and thanks, Kanji readings and Dropped subjects
 unit: japanese
 visuals: cmap:Hello and thanks ; Kanji readings ; Dropped subjects ; Honorifics | links
 builds_on: japanese-1
 ---
+
+## Why it matters
+
+In this lesson: Hello and thanks, Kanji readings, Dropped subjects and Honorifics.
 
 ## The basic idea
 

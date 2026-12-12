@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-reporting-2
-title: Debt-to-equity, Return on equity and 4 more
+title: Debt-to-equity, Return on equity and Statement of cash flows
 unit: deep-dive-more-reporting
 visuals: cmap:Debt-to-equity ; Return on equity ; Statement of cash flows ; Contingent liability ; Earnings quality ; Consolidation | links
 builds_on: deep-dive-more-reporting-1
 ---
+
+## Why it matters
+
+In this lesson: Debt-to-equity, Return on equity, Statement of cash flows, Contingent liability, Earnings quality and Consolidation.
 
 ## The basic idea
 

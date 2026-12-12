@@ -1,10 +1,14 @@
 ---
 id: championships-11
-title: EuroLeague 2001, EuroLeague 2002 and 14 more
+title: EuroLeague 2001, EuroLeague 2002 and EuroLeague 2003
 unit: championships
 visuals: cmap:EuroLeague 2001 ; EuroLeague 2002 ; EuroLeague 2003 ; EuroLeague 2004 ; EuroLeague 2005 ; EuroLeague 2006 ; EuroLeague 2007 ; EuroLeague 2008 | links
 builds_on: championships-10
 ---
+
+## Why it matters
+
+In this lesson: EuroLeague 2001, EuroLeague 2002, EuroLeague 2003, EuroLeague 2004, EuroLeague 2005, EuroLeague 2006, EuroLeague 2007, EuroLeague 2008, EuroLeague 2009, EuroLeague 2010, EuroLeague 2011, EuroLeague 2012, EuroLeague 2013, EuroLeague 2014, EuroLeague 2015 and EuroLeague 2016.
 
 ## The basic idea
 

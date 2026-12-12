@@ -1,10 +1,14 @@
 ---
 id: middle-east-north-africa-8
-title: Tel Aviv, Amman and 2 more
+title: Tel Aviv, Amman and Beirut
 unit: middle-east-north-africa
 visuals: cmap:Tel Aviv ; Amman ; Beirut ; Damascus | map:Lebanon ; Jordan ; Israel ; Syria | links
 builds_on: middle-east-north-africa-7
 ---
+
+## Why it matters
+
+In this lesson: Tel Aviv, Amman, Beirut and Damascus.
 
 ## The basic idea
 

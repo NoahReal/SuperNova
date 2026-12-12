@@ -1,11 +1,13 @@
 ---
 id: physics-in-everyday-tech-1
-title: Refrigeration, Lithium battery and 5 more
+title: Refrigeration, Lithium battery and Lenses
 unit: physics-in-everyday-tech
 visuals: cmap:Refrigeration ; Lithium battery ; Lenses ; Sound and speakers ; Fibre optics ; Heat pumps ; Microwave oven | links
 ---
 
 ## Why it matters
+
+In this lesson: Refrigeration, Lithium battery, Lenses, Sound and speakers, Fibre optics, Heat pumps and Microwave oven.
 
 How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
 

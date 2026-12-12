@@ -1,11 +1,13 @@
 ---
 id: openings-first-five-move-1
-title: Ruy Lopez, Italian Game (Giuoco Piano) and 6 more
+title: Ruy Lopez, Italian Game (Giuoco Piano) and Evans Gambit
 unit: openings-first-five-move
 visuals: cmap:Ruy Lopez ; Italian Game (Giuoco Piano) ; Evans Gambit ; Two Knights Defence ; Scotch Game ; Petroff Defence ; Vienna Game ; King's Gambit Accepted | links
 ---
 
 ## Why it matters
+
+In this lesson: Ruy Lopez, Italian Game (Giuoco Piano), Evans Gambit, Two Knights Defence, Scotch Game, Petroff Defence, Vienna Game and King's Gambit Accepted.
 
 Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
 

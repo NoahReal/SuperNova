@@ -1,10 +1,14 @@
 ---
 id: sub-saharan-africa-11
-title: Pretoria, Cape Town and 3 more
+title: Pretoria, Cape Town and Durban
 unit: sub-saharan-africa
 visuals: cmap:Pretoria ; Cape Town ; Durban ; Stellenbosch ; Gqeberha | map:South Africa | links
 builds_on: sub-saharan-africa-10
 ---
+
+## Why it matters
+
+In this lesson: Pretoria, Cape Town, Durban, Stellenbosch and Gqeberha.
 
 ## The basic idea
 

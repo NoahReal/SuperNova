@@ -7,47 +7,23 @@ visuals: flags:za=South Africa;na=Namibia;bw=Botswana;ls=Lesotho;sz=Eswatini | m
 
 ## Why it matters
 
-Southern Africa has 5 countries. This lesson covers all 5: South Africa, Namibia, Botswana, Lesotho and Eswatini. For each one, learn the flag, the capital and where it sits on the map. The flags and the map are just below.
+Southern Africa: 5 countries. Learn each flag, capital and place on the map.
 
-## The basic idea
+## The countries
 
-South Africa. Capital: Pretoria (also Bloemfontein and Cape Town). Has three capitals; known for Table Mountain, Kruger Park and Nelson Mandela.
+South Africa: Capital Pretoria · 24th largest country · Afrikaans and English · South African rand · borders Botswana, Lesotho, Mozambique and Namibia and more. Has three capitals; known for Table Mountain, Kruger Park and Nelson Mandela.
 
-Namibia. Capital: Windhoek. Home of the Namib, possibly the world's oldest desert, and huge red dunes.
+Namibia: Capital Windhoek · 34th largest country · Afrikaans and German · Namibian dollar · borders Angola, Botswana, South Africa and Zambia. Home of the Namib, possibly the world's oldest desert, and huge red dunes.
 
-Botswana. Capital: Gaborone. Home to the Okavango Delta and one of the world's biggest diamond producers.
+Botswana: Capital Gaborone · 46th largest country · English and Tswana · Botswana pula · landlocked. Home to the Okavango Delta and one of the world's biggest diamond producers.
 
-Lesotho. Capital: Maseru. Entirely surrounded by South Africa; the lowest point is over 1,400 m above sea level.
+Lesotho: Capital Maseru · 138th largest country · English and Sotho · Lesotho loti · landlocked. Entirely surrounded by South Africa; the lowest point is over 1,400 m above sea level.
 
-Eswatini. Capital: Lobamba. One of the world's last absolute monarchies, formerly Swaziland.
-
-## How it works
-
-South Africa borders Botswana, Lesotho, Mozambique, Namibia, Eswatini and Zimbabwe.
-
-Namibia borders Angola, Botswana, South Africa and Zambia.
-
-Botswana is landlocked, with no coastline, and borders Namibia, South Africa, Zambia and Zimbabwe.
-
-Lesotho is landlocked, with no coastline, and borders South Africa.
-
-Eswatini is landlocked, with no coastline, and borders Mozambique and South Africa.
-
-## Going deeper
-
-South Africa: 1,221,037 km², the 24th largest of the world's 197 countries. Main languages: Afrikaans, English, Southern Ndebele and Northern Sotho. Currency: South African rand.
-
-Namibia: 825,615 km², the 34th largest of the world's 197 countries. Main languages: Afrikaans, German, English and Herero. Currency: Namibian dollar and South African rand.
-
-Botswana: 582,000 km², the 46th largest of the world's 197 countries. Main languages: English and Tswana. Currency: Botswana pula.
-
-Lesotho: 30,355 km², the 138th largest of the world's 197 countries. Main languages: English and Sotho. Currency: Lesotho loti and South African rand.
-
-Eswatini: 17,364 km², the 154th largest of the world's 197 countries. Main languages: English and Swazi. Currency: Swazi lilangeni and South African rand.
+Eswatini: Capital Lobamba · 154th largest country · English and Swazi · Swazi lilangeni · landlocked. One of the world's last absolute monarchies, formerly Swaziland.
 
 ## In context
 
-Biggest to smallest: South Africa, Namibia, Botswana, Lesotho and Eswatini. Southern Africa is part of Africa; the other lessons in this unit cover the rest of the region.
+Biggest to smallest: South Africa, Namibia, Botswana, Lesotho and Eswatini.
 
 ## Questions
 

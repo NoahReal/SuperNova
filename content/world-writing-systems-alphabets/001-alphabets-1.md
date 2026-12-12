@@ -1,11 +1,13 @@
 ---
 id: alphabets-1
-title: Latin alphabet, Cyrillic and 5 more
+title: Latin alphabet, Cyrillic and Greek alphabet
 unit: alphabets
 visuals: cmap:Latin alphabet ; Cyrillic ; Greek alphabet ; Hangul ; Arabic script ; Hebrew script ; Devanagari | links
 ---
 
 ## Why it matters
+
+In this lesson: Latin alphabet, Cyrillic, Greek alphabet, Hangul, Arabic script, Hebrew script and Devanagari.
 
 Recognise the world's major scripts and understand how each encodes sound or meaning.
 

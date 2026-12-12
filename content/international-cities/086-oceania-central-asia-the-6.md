@@ -1,10 +1,14 @@
 ---
 id: oceania-central-asia-the-6
-title: Tashkent, Samarkand and 2 more
+title: Tashkent, Samarkand and Bukhara
 unit: oceania-central-asia-the
 visuals: cmap:Tashkent ; Samarkand ; Bukhara ; Almaty | map:Uzbekistan ; Kazakhstan | links
 builds_on: oceania-central-asia-the-5
 ---
+
+## Why it matters
+
+In this lesson: Tashkent, Samarkand, Bukhara and Almaty.
 
 ## The basic idea
 

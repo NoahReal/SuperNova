@@ -1,10 +1,14 @@
 ---
 id: math-numbers-everyday-lo-4
-title: Sampling bias, Survivorship bias (core) and 4 more
+title: Sampling bias, Survivorship bias (core) and Margin of error
 unit: math-numbers-everyday-lo
 visuals: cmap:Sampling bias ; Survivorship bias (core) ; Margin of error ; Exponential vs. linear growth ; Law of large numbers (core) ; Occam's razor (core) | links
 builds_on: math-numbers-everyday-lo-3
 ---
+
+## Why it matters
+
+In this lesson: Sampling bias, Survivorship bias (core), Margin of error, Exponential vs. linear growth, Law of large numbers (core) and Occam's razor (core).
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Morse, Ogham and 6 more
+title: Morse, Ogham and Cherokee
 unit: extra-depth-ii
 visuals: cmap:Morse ; Ogham ; Cherokee ; Canadian Aboriginal syllabics ; Inuktitut ; Mi'kmaw ; Georgian ; Armenian | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Morse, Ogham, Cherokee, Canadian Aboriginal syllabics, Inuktitut, Mi'kmaw, Georgian and Armenian.
 
 ## The basic idea
 

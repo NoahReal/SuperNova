@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Revenue recognition, Contra account and 6 more
+title: Revenue recognition, Contra account and Closing entries
 unit: extra-depth
 visuals: cmap:Revenue recognition ; Contra account ; Closing entries ; Inventory methods ; Trial balance ; Accounts receivable ; Goodwill ; Equity | links
 ---
 
 ## Why it matters
+
+In this lesson: Revenue recognition, Contra account, Closing entries, Inventory methods, Trial balance, Accounts receivable, Goodwill and Equity.
 
 How the statements are built and read.
 

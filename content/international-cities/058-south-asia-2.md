@@ -1,10 +1,14 @@
 ---
 id: south-asia-2
-title: Bengaluru, Hyderabad and 2 more
+title: Bengaluru, Hyderabad and Jaipur
 unit: south-asia
 visuals: cmap:Bengaluru ; Hyderabad ; Jaipur ; Agra | map:India | links
 builds_on: south-asia-1
 ---
+
+## Why it matters
+
+In this lesson: Bengaluru, Hyderabad, Jaipur and Agra.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: countries-regions-6
-title: Delaware, Florida and 6 more
+title: Delaware, Florida and Georgia
 unit: countries-regions
 visuals: cmap:Delaware ; Florida ; Georgia ; Hawaii ; Idaho ; Illinois ; Indiana ; Iowa | map:Georgia | links
 builds_on: countries-regions-5
 ---
+
+## Why it matters
+
+In this lesson: Delaware, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana and Iowa.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: video-games-2
-title: Doom, Pokémon Red/Green and 5 more
+title: Doom, Pokémon Red/Green and Super Mario 64
 unit: video-games
 visuals: cmap:Doom ; Pokémon Red/Green ; Super Mario 64 ; Half-Life ; The Sims ; Grand Theft Auto III / V ; Halo | links
 builds_on: video-games-1
 ---
+
+## Why it matters
+
+In this lesson: Doom, Pokémon Red/Green, Super Mario 64, Half-Life, The Sims, Grand Theft Auto III / V and Halo.
 
 ## The basic idea
 

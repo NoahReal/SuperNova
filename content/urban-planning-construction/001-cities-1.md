@@ -1,11 +1,13 @@
 ---
 id: cities-1
-title: Induced demand, Density and transit and 3 more
+title: Induced demand, Density and transit and Parking minimums
 unit: cities
 visuals: cmap:Induced demand ; Density and transit ; Parking minimums ; Sewers and water ; Urban heat island | links
 ---
 
 ## Why it matters
+
+In this lesson: Induced demand, Density and transit, Parking minimums, Sewers and water and Urban heat island.
 
 Why cities are shaped as they are, and why building anything is so expensive.
 

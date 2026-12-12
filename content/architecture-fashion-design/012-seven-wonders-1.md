@@ -1,11 +1,13 @@
 ---
 id: seven-wonders-1
-title: Great Pyramid of Giza, Hanging Gardens of Babylon and 5 more
+title: Great Pyramid of Giza, Hanging Gardens of Babylon and Statue of Zeus at Olympia
 unit: seven-wonders
 visuals: cmap:Great Pyramid of Giza ; Hanging Gardens of Babylon ; Statue of Zeus at Olympia ; Temple of Artemis ; Mausoleum at Halicarnassus ; Colossus of Rhodes ; Lighthouse of Alexandria | links
 ---
 
 ## Why it matters
+
+In this lesson: Great Pyramid of Giza, Hanging Gardens of Babylon, Statue of Zeus at Olympia, Temple of Artemis, Mausoleum at Halicarnassus, Colossus of Rhodes and Lighthouse of Alexandria.
 
 Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
 

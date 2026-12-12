@@ -1,10 +1,14 @@
 ---
 id: canada-history-6
-title: Halifax Explosion, Conscription Crisis and 6 more
+title: Halifax Explosion, Conscription Crisis and Women win the federal vote
 unit: canada-history
 visuals: cmap:Halifax Explosion ; Conscription Crisis ; Women win the federal vote ; Winnipeg General Strike ; Persons Case ; Statute of Westminster ; Great Depression ; World War II | map:Netherlands ; Canada ; Italy | links
 builds_on: canada-history-5
 ---
+
+## Why it matters
+
+In this lesson: Halifax Explosion, Conscription Crisis, Women win the federal vote, Winnipeg General Strike, Persons Case, Statute of Westminster, Great Depression and World War II.
 
 ## The basic idea
 

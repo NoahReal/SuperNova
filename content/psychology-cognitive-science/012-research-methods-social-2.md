@@ -1,10 +1,14 @@
 ---
 id: research-methods-social-2
-title: Operational definition, Reliability and validity and 5 more
+title: Operational definition, Reliability and validity and Conformity
 unit: research-methods-social
 visuals: cmap:Operational definition ; Reliability and validity ; Conformity ; Obedience ; Groupthink ; Stereotypes and bias ; Nudge | links
 builds_on: research-methods-social-1
 ---
+
+## Why it matters
+
+In this lesson: Operational definition, Reliability and validity, Conformity, Obedience, Groupthink, Stereotypes and bias and Nudge.
 
 ## The basic idea
 

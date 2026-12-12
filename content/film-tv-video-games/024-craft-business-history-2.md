@@ -1,10 +1,14 @@
 ---
 id: craft-business-history-2
-title: Franchises, Streaming wars and 4 more
+title: Franchises, Streaming wars and Golden age of TV
 unit: craft-business-history
 visuals: cmap:Franchises ; Streaming wars ; Golden age of TV ; Box office metrics ; Foley and sound design ; Visual effects | links
 builds_on: craft-business-history-1
 ---
+
+## Why it matters
+
+In this lesson: Franchises, Streaming wars, Golden age of TV, Box office metrics, Foley and sound design and Visual effects.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: debate-formats-and-terms-4
-title: Value premise, Value criterion and 6 more
+title: Value premise, Value criterion and Prima facie
 unit: debate-formats-and-terms
 visuals: cmap:Value premise ; Value criterion ; Prima facie ; Status quo ; Plan ; Inherency ; Solvency ; Disadvantage | links
 builds_on: debate-formats-and-terms-3
 ---
+
+## Why it matters
+
+In this lesson: Value premise, Value criterion, Prima facie, Status quo, Plan, Inherency, Solvency and Disadvantage.
 
 ## The basic idea
 

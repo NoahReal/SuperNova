@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-reporting-3
-title: Lease accounting, Interim reporting and 3 more
+title: Lease accounting, Interim reporting and Auditor's report
 unit: deep-dive-more-reporting
 visuals: cmap:Lease accounting ; Interim reporting ; Auditor's report ; Inventory turnover ; Deferred tax | links
 builds_on: deep-dive-more-reporting-2
 ---
+
+## Why it matters
+
+In this lesson: Lease accounting, Interim reporting, Auditor's report, Inventory turnover and Deferred tax.
 
 ## The basic idea
 

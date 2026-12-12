@@ -1,10 +1,14 @@
 ---
 id: frameworks-dilemmas-2
-title: Medical ethics, Business ethics and 5 more
+title: Medical ethics, Business ethics and Animal ethics
 unit: frameworks-dilemmas
 visuals: cmap:Medical ethics ; Business ethics ; Animal ethics ; Whistleblowing (deep dive) ; Justice types ; Moral luck (deep dive) ; Care ethics | links
 builds_on: frameworks-dilemmas-1
 ---
+
+## Why it matters
+
+In this lesson: Medical ethics, Business ethics, Animal ethics, Whistleblowing (deep dive), Justice types, Moral luck (deep dive) and Care ethics.
 
 ## The basic idea
 

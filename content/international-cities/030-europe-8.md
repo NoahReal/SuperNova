@@ -1,10 +1,14 @@
 ---
 id: europe-8
-title: Salzburg, Innsbruck and 6 more
+title: Salzburg, Innsbruck and Graz
 unit: europe
 visuals: cmap:Salzburg ; Innsbruck ; Graz ; Zurich ; Geneva ; Bern ; Lucerne ; Amsterdam | map:Switzerland ; Netherlands ; Austria | links
 builds_on: europe-7
 ---
+
+## Why it matters
+
+In this lesson: Salzburg, Innsbruck, Graz, Zurich, Geneva, Bern, Lucerne and Amsterdam.
 
 ## The basic idea
 

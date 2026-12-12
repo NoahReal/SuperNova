@@ -1,10 +1,14 @@
 ---
 id: quantitative-reasoning-2
-title: At least one head, Dice sum and 5 more
+title: At least one head, Dice sum and Percent change
 unit: quantitative-reasoning
 visuals: cmap:At least one head ; Dice sum ; Percent change ; Percent drop ; Unit rate ; Mixture ; Age ratio | links
 builds_on: quantitative-reasoning-1
 ---
+
+## Why it matters
+
+In this lesson: At least one head, Dice sum, Percent change, Percent drop, Unit rate, Mixture and Age ratio.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: world-records-3
-title: Fastest animal, Tallest tree and 6 more
+title: Fastest animal, Tallest tree and Oldest individual tree
 unit: world-records
 visuals: cmap:Fastest animal ; Tallest tree ; Oldest individual tree ; Tallest person ; Oldest verified person ; Fastest human ; Tallest building ; Longest wall | map:France ; China | links
 builds_on: world-records-2
 ---
+
+## Why it matters
+
+In this lesson: Fastest animal, Tallest tree, Oldest individual tree, Tallest person, Oldest verified person, Fastest human, Tallest building and Longest wall.
 
 ## The basic idea
 

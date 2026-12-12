@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-tech-2
-title: Phishing, Multi-factor authentication and 6 more
+title: Phishing, Multi-factor authentication and Zero trust
 unit: deep-dive-more-tech
 visuals: cmap:Phishing ; Multi-factor authentication ; Zero trust ; Encryption in transit ; Ransomware ; DevOps ; Agile ; Open source | links
 builds_on: deep-dive-more-tech-1
 ---
+
+## Why it matters
+
+In this lesson: Phishing, Multi-factor authentication, Zero trust, Encryption in transit, Ransomware, DevOps, Agile and Open source.
 
 ## The basic idea
 

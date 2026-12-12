@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Rocky Mountains, Canadian Shield and 6 more
+title: Rocky Mountains, Canadian Shield and Prairies
 unit: extended-core
 visuals: cmap:Rocky Mountains ; Canadian Shield ; Prairies ; Amazon ; Nile ; Sahara ; Antarctica ; Himalayas | map:United States ; Canada ; Egypt | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Rocky Mountains, Canadian Shield, Prairies, Amazon, Nile, Sahara, Antarctica and Himalayas.
 
 They split watersheds. It holds mineral wealth.
 

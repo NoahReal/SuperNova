@@ -1,10 +1,14 @@
 ---
 id: ai-basics-3
-title: Pre-training, Fine-tuning and RLHF and 6 more
+title: Pre-training, Fine-tuning and RLHF and Context window
 unit: ai-basics
 visuals: cmap:Pre-training ; Fine-tuning and RLHF ; Context window ; Prompt and prompt engineering ; Hallucination ; Bias ; Multimodal AI ; Diffusion models | links
 builds_on: ai-basics-2
 ---
+
+## Why it matters
+
+In this lesson: Pre-training, Fine-tuning and RLHF, Context window, Prompt and prompt engineering, Hallucination, Bias, Multimodal AI and Diffusion models.
 
 ## The basic idea
 

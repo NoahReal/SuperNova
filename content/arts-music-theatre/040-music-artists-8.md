@@ -1,10 +1,14 @@
 ---
 id: music-artists-8
-title: Adele, Justin Bieber and 6 more
+title: Adele, Justin Bieber and Drake
 unit: music-artists
 visuals: cmap:Adele ; Justin Bieber ; Drake ; The Weeknd ; Bruno Mars ; Ed Sheeran ; Kendrick Lamar ; Taylor Swift | links
 builds_on: music-artists-7
 ---
+
+## Why it matters
+
+In this lesson: Adele, Justin Bieber, Drake, The Weeknd, Bruno Mars, Ed Sheeran, Kendrick Lamar and Taylor Swift.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Insulation, Attic and 6 more
+title: Insulation, Attic and Gutters
 unit: extra-depth-ii
 visuals: cmap:Insulation ; Attic ; Gutters ; Roof ; Dryer vent ; Sump pump ; Stud ; Wall anchors | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Insulation, Attic, Gutters, Roof, Dryer vent, Sump pump, Stud and Wall anchors.
 
 ## The basic idea
 

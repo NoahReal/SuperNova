@@ -1,11 +1,13 @@
 ---
 id: disasters-pandemics-1
-title: Eruption of Vesuvius, Plague of Justinian and 5 more
+title: Eruption of Vesuvius, Plague of Justinian and Black Death
 unit: disasters-pandemics
 visuals: cmap:Eruption of Vesuvius ; Plague of Justinian ; Black Death ; Lisbon earthquake ; Tambora eruption ; Irish Great Famine ; Krakatoa | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Eruption of Vesuvius, Plague of Justinian, Black Death, Lisbon earthquake, Tambora eruption, Irish Great Famine and Krakatoa.
 
 The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
 

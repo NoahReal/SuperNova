@@ -1,11 +1,13 @@
 ---
 id: strategy-odds-1
-title: Hand rankings, Bluffing and 5 more
+title: Hand rankings, Bluffing and Expected value in poker
 unit: strategy-odds
 visuals: cmap:Hand rankings ; Bluffing ; Expected value in poker ; Blackjack basic strategy ; Card counting ; Bridge bidding ; Trick-taking | links
 ---
 
 ## Why it matters
+
+In this lesson: Hand rankings, Bluffing, Expected value in poker, Blackjack basic strategy, Card counting, Bridge bidding and Trick-taking.
 
 Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
 

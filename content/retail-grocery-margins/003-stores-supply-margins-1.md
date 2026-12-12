@@ -1,11 +1,13 @@
 ---
 id: stores-supply-margins-1
-title: Grocery margins, Everyday low price and 6 more
+title: Grocery margins, Everyday low price and Loss leader
 unit: stores-supply-margins
 visuals: cmap:Grocery margins ; Everyday low price ; Loss leader ; Cold chain ; Sales per square foot ; Amazon marketplace ; Dollar stores ; Loyalty programs | links
 ---
 
 ## Why it matters
+
+In this lesson: Grocery margins, Everyday low price, Loss leader, Cold chain, Sales per square foot, Amazon marketplace, Dollar stores and Loyalty programs.
 
 Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
 

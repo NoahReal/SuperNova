@@ -1,10 +1,14 @@
 ---
 id: molecular-biology-geneti-2
-title: Dominance, Linked genes and 4 more
+title: Dominance, Linked genes and Gene regulation
 unit: molecular-biology-geneti
 visuals: cmap:Dominance ; Linked genes ; Gene regulation ; CRISPR ; PCR ; Epigenetics | links
 builds_on: molecular-biology-geneti-1
 ---
+
+## Why it matters
+
+In this lesson: Dominance, Linked genes, Gene regulation, CRISPR, PCR and Epigenetics.
 
 ## The basic idea
 

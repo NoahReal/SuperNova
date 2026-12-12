@@ -1,11 +1,13 @@
 ---
 id: countries-regions-1
-title: Canada, United States and 6 more
+title: Canada, United States and Mexico
 unit: countries-regions
 visuals: cmap:Canada ; United States ; Mexico ; Guatemala ; Belize ; Honduras ; El Salvador ; Nicaragua | map:United States ; El Salvador ; Nicaragua ; Guatemala ; Honduras ; Mexico ; Canada ; Belize | links
 ---
 
 ## Why it matters
+
+In this lesson: Canada, United States, Mexico, Guatemala, Belize, Honduras, El Salvador and Nicaragua.
 
 Canada, the United States, Mexico, Central America and the Caribbean. Learn the countries, provinces and states, major cities, then the physical geography: the Rockies, Canadian Shield, Great Lakes, Mississippi and coastlines.
 

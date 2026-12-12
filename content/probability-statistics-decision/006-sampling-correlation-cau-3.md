@@ -1,10 +1,14 @@
 ---
 id: sampling-correlation-cau-3
-title: Randomized controlled trial, Placebo and blinding and 4 more
+title: Randomized controlled trial, Placebo and blinding and Simpson's paradox
 unit: sampling-correlation-cau
 visuals: cmap:Randomized controlled trial ; Placebo and blinding ; Simpson's paradox ; Regression to the mean ; Biases in sampling ; Causation evidence | links
 builds_on: sampling-correlation-cau-2
 ---
+
+## Why it matters
+
+In this lesson: Randomized controlled trial, Placebo and blinding, Simpson's paradox, Regression to the mean, Biases in sampling and Causation evidence.
 
 ## The basic idea
 

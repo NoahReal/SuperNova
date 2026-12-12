@@ -1,10 +1,14 @@
 ---
 id: players-legends-15
-title: Erik Spoelstra, Mike Krzyzewski and 9 more
+title: Erik Spoelstra, Mike Krzyzewski and John Wooden
 unit: players-legends
 visuals: cmap:Erik Spoelstra ; Mike Krzyzewski ; John Wooden ; Geno Auriemma ; Pat Summitt ; Dawn Staley ; Mark Daigneault ; Joe Mazzulla | map:Canada | links
 builds_on: players-legends-14
 ---
+
+## Why it matters
+
+In this lesson: Erik Spoelstra, Mike Krzyzewski, John Wooden, Geno Auriemma, Pat Summitt, Dawn Staley, Mark Daigneault, Joe Mazzulla, Mike Brown, Nick Nurse and Željko Obradović.
 
 ## The basic idea
 

@@ -1,11 +1,13 @@
 ---
 id: syllogisms-deduction-1
-title: Chain syllogism, Undistributed middle and 6 more
+title: Chain syllogism, Undistributed middle and Some are
 unit: syllogisms-deduction
 visuals: cmap:Chain syllogism ; Undistributed middle ; Some are ; Modus ponens ; Modus tollens ; Affirming the consequent ; Denying the antecedent ; No A are B | links
 ---
 
 ## Why it matters
+
+In this lesson: Chain syllogism, Undistributed middle, Some are, Modus ponens, Modus tollens, Affirming the consequent, Denying the antecedent and No A are B.
 
 Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
 

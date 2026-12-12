@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Logrolling, Concessions and 6 more
+title: Logrolling, Concessions and Silence
 unit: extra-depth-ii
 visuals: cmap:Logrolling ; Concessions ; Silence ; Active listening ; Mirroring ; Labeling ; Calibrated questions ; Tactical empathy | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Logrolling, Concessions, Silence, Active listening, Mirroring, Labeling, Calibrated questions and Tactical empathy.
 
 ## The basic idea
 

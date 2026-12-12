@@ -1,10 +1,14 @@
 ---
 id: people-10
-title: Joey Votto, Justin Morneau and 6 more
+title: Joey Votto, Justin Morneau and Éric Gagné
 unit: people
 visuals: cmap:Joey Votto ; Justin Morneau ; Éric Gagné ; Dennis Martínez ; Andre Dawson ; Vladimir Guerrero ; Roger Clemens ; Yogi Berra | links
 builds_on: people-9
 ---
+
+## Why it matters
+
+In this lesson: Joey Votto, Justin Morneau, Éric Gagné, Dennis Martínez, Andre Dawson, Vladimir Guerrero, Roger Clemens and Yogi Berra.
 
 ## The basic idea
 

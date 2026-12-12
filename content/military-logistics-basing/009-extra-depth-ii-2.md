@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Diego Garcia, Guam and 6 more
+title: Diego Garcia, Guam and Okinawa
 unit: extra-depth-ii
 visuals: cmap:Diego Garcia ; Guam ; Okinawa ; Djibouti ; String of pearls ; Airlift ; Sealift ; Aerial refuelling | map:Djibouti ; Japan ; China | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Diego Garcia, Guam, Okinawa, Djibouti, String of pearls, Airlift, Sealift and Aerial refuelling.
 
 ## The basic idea
 

@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-4
-title: Midpoint, Pythagoras and 6 more
+title: Midpoint, Pythagoras and Angle sum
 unit: extra-depth-ii
 visuals: cmap:Midpoint ; Pythagoras ; Angle sum ; Polygon angles ; Circle area ; Circumference ; Sphere volume ; Similar triangles | links
 builds_on: extra-depth-ii-3
 ---
+
+## Why it matters
+
+In this lesson: Midpoint, Pythagoras, Angle sum, Polygon angles, Circle area, Circumference, Sphere volume and Similar triangles.
 
 ## The basic idea
 

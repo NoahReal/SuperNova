@@ -1,11 +1,13 @@
 ---
 id: ai-basics-1
-title: Artificial intelligence (AI), Machine learning (ML) and 6 more
+title: Artificial intelligence (AI), Machine learning (ML) and Deep learning
 unit: ai-basics
 visuals: cmap:Artificial intelligence (AI) ; Machine learning (ML) ; Deep learning ; Neural network ; Parameters / weights ; Training ; Backpropagation ; Gradient descent | links
 ---
 
 ## Why it matters
+
+In this lesson: Artificial intelligence (AI), Machine learning (ML), Deep learning, Neural network, Parameters / weights, Training, Backpropagation and Gradient descent.
 
 How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
 

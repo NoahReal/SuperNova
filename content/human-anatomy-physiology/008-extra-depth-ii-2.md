@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Red cells, White cells and 6 more
+title: Red cells, White cells and Platelets
 unit: extra-depth-ii
 visuals: cmap:Red cells ; White cells ; Platelets ; Lungs ; Diaphragm ; Breathing control ; Digestion ; Stomach | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Red cells, White cells, Platelets, Lungs, Diaphragm, Breathing control, Digestion and Stomach.
 
 ## The basic idea
 

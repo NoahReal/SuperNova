@@ -1,11 +1,13 @@
 ---
 id: deep-dive-oil-gas-power-1
-title: Oil benchmarks, Upstream midstream downstream and 5 more
+title: Oil benchmarks, Upstream midstream downstream and Shale decline
 unit: deep-dive-oil-gas-power
 visuals: cmap:Oil benchmarks ; Upstream midstream downstream ; Shale decline ; Breakeven price ; Natural gas pricing ; Power purchase agreements ; Levelized cost of energy | links
 ---
 
 ## Why it matters
+
+In this lesson: Oil benchmarks, Upstream midstream downstream, Shale decline, Breakeven price, Natural gas pricing, Power purchase agreements and Levelized cost of energy.
 
 How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
 

@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-innovator-2
-title: Germ theory, X-rays and 4 more
+title: Germ theory, X-rays and Radioactivity
 unit: deep-dive-more-innovator
 visuals: cmap:Germ theory ; X-rays ; Radioactivity ; Relativity ; Wright brothers ; Internet | links
 builds_on: deep-dive-more-innovator-1
 ---
+
+## Why it matters
+
+In this lesson: Germ theory, X-rays, Radioactivity, Relativity, Wright brothers and Internet.
 
 ## The basic idea
 

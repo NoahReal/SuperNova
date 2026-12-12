@@ -1,11 +1,13 @@
 ---
 id: graph-theory-1
-title: Graph basics, Degree sum and 4 more
+title: Graph basics, Degree sum and Euler path
 unit: graph-theory
 visuals: cmap:Graph basics ; Degree sum ; Euler path ; Tree ; Spanning tree ; Shortest path | links
 ---
 
 ## Why it matters
+
+In this lesson: Graph basics, Degree sum, Euler path, Tree, Spanning tree and Shortest path.
 
 Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
 

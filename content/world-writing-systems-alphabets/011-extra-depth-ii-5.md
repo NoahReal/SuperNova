@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-5
-title: Ethiopic, Tifinagh and 6 more
+title: Ethiopic, Tifinagh and Writing direction
 unit: extra-depth-ii
 visuals: cmap:Ethiopic ; Tifinagh ; Writing direction ; Orthography ; Digraph ; Diacritics ; Printing ; Unicode | map:Ethiopia | links
 builds_on: extra-depth-ii-4
 ---
+
+## Why it matters
+
+In this lesson: Ethiopic, Tifinagh, Writing direction, Orthography, Digraph, Diacritics, Printing and Unicode.
 
 ## The basic idea
 

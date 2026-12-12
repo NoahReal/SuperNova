@@ -1,11 +1,13 @@
 ---
 id: spatial-pattern-reasonin-1
-title: Cube basics, Painted cube two faces and 6 more
+title: Cube basics, Painted cube two faces and Painted cube three faces
 unit: spatial-pattern-reasonin
 visuals: cmap:Cube basics ; Painted cube two faces ; Painted cube three faces ; Painted cube one face ; Painted cube hidden ; Squares in grid ; Squares in 4 grid ; Triangle count | links
 ---
 
 ## Why it matters
+
+In this lesson: Cube basics, Painted cube two faces, Painted cube three faces, Painted cube one face, Painted cube hidden, Squares in grid, Squares in 4 grid and Triangle count.
 
 Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
 

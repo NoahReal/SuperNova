@@ -1,11 +1,13 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Choropleth maps, Geopolitics and 4 more
+title: Choropleth maps, Geopolitics and Chokepoints
 unit: tier-3-pre-exam-readines
 visuals: cmap:Choropleth maps ; Geopolitics ; Chokepoints ; Migration ; Sustainability ; Spatial thinking | links
 ---
 
 ## Why it matters
+
+In this lesson: Choropleth maps, Geopolitics, Chokepoints, Migration, Sustainability and Spatial thinking.
 
 Data maps. Links to world affairs.
 

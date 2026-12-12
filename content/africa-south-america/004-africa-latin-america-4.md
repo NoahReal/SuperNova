@@ -1,10 +1,14 @@
 ---
 id: africa-latin-america-4
-title: Andean altitude, Lake Titicaca and 3 more
+title: Andean altitude, Lake Titicaca and Panama to Patagonia
 unit: africa-latin-america
 visuals: cmap:Andean altitude ; Lake Titicaca ; Panama to Patagonia ; Colonial borders in Africa ; Lithium triangle | map:Argentina ; Bolivia ; Panama ; Chile ; Peru | links
 builds_on: africa-latin-america-3
 ---
+
+## Why it matters
+
+In this lesson: Andean altitude, Lake Titicaca, Panama to Patagonia, Colonial borders in Africa and Lithium triangle.
 
 ## The basic idea
 

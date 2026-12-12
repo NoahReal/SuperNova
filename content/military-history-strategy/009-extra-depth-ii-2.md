@@ -1,10 +1,14 @@
 ---
 id: extra-depth-ii-2
-title: Thermopylae, Cannae and 6 more
+title: Thermopylae, Cannae and Alexander
 unit: extra-depth-ii
 visuals: cmap:Thermopylae ; Cannae ; Alexander ; Legion ; Mongols ; Hastings ; Agincourt ; Gunpowder | links
 builds_on: extra-depth-ii-1
 ---
+
+## Why it matters
+
+In this lesson: Thermopylae, Cannae, Alexander, Legion, Mongols, Hastings, Agincourt and Gunpowder.
 
 ## The basic idea
 

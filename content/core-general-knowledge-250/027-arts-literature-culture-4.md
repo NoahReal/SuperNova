@@ -1,10 +1,14 @@
 ---
 id: arts-literature-culture-4
-title: Reading a lease or contract, Compound vs. simple personal… and 6 more
+title: Reading a lease or contract, Compound vs. simple personal… and Tire pressure & basic car…
 unit: arts-literature-culture
 visuals: cmap:Reading a lease or contract ; Compound vs. simple personal habits ; Tire pressure & basic car awareness ; Public transit etiquette ; Navigation without GPS ; Packing light ; Tipping & service norms ; Documenting agreements | links
 builds_on: arts-literature-culture-3
 ---
+
+## Why it matters
+
+In this lesson: Reading a lease or contract, Compound vs. simple personal habits, Tire pressure & basic car awareness, Public transit etiquette, Navigation without GPS, Packing light, Tipping & service norms and Documenting agreements.
 
 ## The basic idea
 

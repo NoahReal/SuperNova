@@ -1,11 +1,13 @@
 ---
 id: notable-animals-1
-title: Blue whale, African elephant and 6 more
+title: Blue whale, African elephant and Cheetah
 unit: notable-animals
 visuals: cmap:Blue whale ; African elephant ; Cheetah ; Giraffe ; Polar bear ; Beaver ; Moose ; Caribou | map:Canada | links
 ---
 
 ## Why it matters
+
+In this lesson: Blue whale, African elephant, Cheetah, Giraffe, Polar bear, Beaver, Moose and Caribou.
 
 The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
 

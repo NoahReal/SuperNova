@@ -1,10 +1,14 @@
 ---
 id: nature-landmarks-13
-title: Steppe, Taiga (Europe) and 12 more
+title: Steppe, Taiga (Europe) and Tundra (Europe)
 unit: nature-landmarks
 visuals: cmap:Steppe ; Taiga (Europe) ; Tundra (Europe) ; Lapland ; Low Countries ; Benelux ; Baltic states ; Iberia | map:Netherlands ; Luxembourg ; Lithuania ; Portugal ; Ukraine ; Germany ; Finland ; Estonia ; Belgium ; Andorra ; Sweden ; Russia | links
 builds_on: nature-landmarks-12
 ---
+
+## Why it matters
+
+In this lesson: Steppe, Taiga (Europe), Tundra (Europe), Lapland, Low Countries, Benelux, Baltic states, Iberia, Riviera, Ruhr, Andalusia, Basque Country, Flanders and Wallonia.
 
 ## The basic idea
 

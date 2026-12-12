@@ -1,11 +1,13 @@
 ---
 id: extra-depth-1
-title: Confucius, Laozi and 4 more
+title: Confucius, Laozi and Wu wei
 unit: extra-depth
 visuals: cmap:Confucius ; Laozi ; Wu wei ; Mencius ; Epicurus ; Marcus Aurelius | links
 ---
 
 ## Why it matters
+
+In this lesson: Confucius, Laozi, Wu wei, Mencius, Epicurus and Marcus Aurelius.
 
 The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
 

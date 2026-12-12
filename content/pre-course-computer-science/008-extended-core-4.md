@@ -1,12 +1,14 @@
 ---
 id: extended-core-4
-title: Scope, Objects and 6 more
+title: Scope, Objects and Class
 unit: extended-core
 visuals: cmap:Scope ; Objects ; Class ; Inheritance ; API ; JSON ; HTML ; CSS | links
 builds_on: extended-core-3
 ---
 
 ## Why it matters
+
+In this lesson: Scope, Objects, Class, Inheritance, API, JSON, HTML and CSS.
 
 It prevents clashes. It models real things.
 

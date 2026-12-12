@@ -1,10 +1,14 @@
 ---
 id: deep-dive-more-primary-i-2
-title: Aquaculture, Cod moratorium and 6 more
+title: Aquaculture, Cod moratorium and Quotas
 unit: deep-dive-more-primary-i
 visuals: cmap:Aquaculture ; Cod moratorium ; Quotas ; Soil salinity ; Fertiliser use ; GMOs ; Farm consolidation ; Food security | links
 builds_on: deep-dive-more-primary-i-1
 ---
+
+## Why it matters
+
+In this lesson: Aquaculture, Cod moratorium, Quotas, Soil salinity, Fertiliser use, GMOs, Farm consolidation and Food security.
 
 ## The basic idea
 

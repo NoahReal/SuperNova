@@ -1,10 +1,14 @@
 ---
 id: kitchen-science-3
-title: Boiling vs simmering, Stock and braising and 6 more
+title: Boiling vs simmering, Stock and braising and Fermentation
 unit: kitchen-science
 visuals: cmap:Boiling vs simmering ; Stock and braising ; Fermentation ; Egg science ; Chocolate tempering ; Spice blooming ; Altitude baking ; Cast iron care | links
 builds_on: kitchen-science-2
 ---
+
+## Why it matters
+
+In this lesson: Boiling vs simmering, Stock and braising, Fermentation, Egg science, Chocolate tempering, Spice blooming, Altitude baking and Cast iron care.
 
 ## The basic idea
 

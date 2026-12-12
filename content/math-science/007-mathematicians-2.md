@@ -1,10 +1,14 @@
 ---
 id: mathematicians-2
-title: Al-Khwarizmi, Omar Khayyam and 5 more
+title: Al-Khwarizmi, Omar Khayyam and Fibonacci
 unit: mathematicians
 visuals: cmap:Al-Khwarizmi ; Omar Khayyam ; Fibonacci ; René Descartes ; Pierre de Fermat ; Blaise Pascal ; Isaac Newton | links
 builds_on: mathematicians-1
 ---
+
+## Why it matters
+
+In this lesson: Al-Khwarizmi, Omar Khayyam, Fibonacci, René Descartes, Pierre de Fermat, Blaise Pascal and Isaac Newton.
 
 ## The basic idea
 
