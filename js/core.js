@@ -2,7 +2,9 @@
 
 // ---------- saved progress (one object in localStorage) ----------
 const KEY = 'supernova-v2';
-const blank = () => ({ v: 2, enrolled: [], paused: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, units: {}, feedback: [], pilot: null, settings: { theme: 'auto' } });
+const blank = () => ({ v: 2, enrolled: [], paused: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, units: {}, feedback: [], pilot: null, settings: { theme: 'auto', rate: 1, voice: '' },
+  goal: { min: 30, days: [0, 1, 2, 3, 4, 5, 6], at: '19:00' }, setup: false, time: {}, journal: {}, levels: {}, day: null,
+  prof: { course: {}, type: {}, hour: {}, unit: {}, r30: { n: 0, ok: 0 }, ms: { n: 0, sum: 0 }, miss: {} } });
 export let S = load();
 function load() {
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2) return { ...blank(), ...s }; } catch (e) {}
@@ -77,10 +79,31 @@ export const lessonKey = (c, l) => `${c}/${l}`;
 export const passed = (c, l) => !!(S.lessons[lessonKey(c, l)] || {}).passed;
 export function courseStats(course) {
   const ls = course.lessons, done = ls.filter(l => passed(course.id, l.id)).length;
-  const next = ls.find(l => !passed(course.id, l.id)) || null;
+  // with a placement, start from the highest level you tested into
+  const floor = Math.max(0, ...LEVELS.map((x, i) => placed(course, x) ? i : 0));
+  const next = ls.find(l => !passed(course.id, l.id) && LEVELS.indexOf(lv(l)) >= floor && levelOpen(course, lv(l)))
+    || ls.find(l => !passed(course.id, l.id) && levelOpen(course, lv(l))) || null;
   return { done, total: ls.length, next };
 }
-export function isOpen(course, idx) { return idx === 0 || passed(course.id, course.lessons[idx - 1].id); }
+// ---------- levels: Basic, then Moderate, then Advanced ----------
+export const LEVELS = ['basic', 'moderate', 'advanced'];
+export const LEVEL_NAME = { basic: 'Basic', moderate: 'Moderate', advanced: 'Advanced' };
+const lv = l => l.level || 'basic';
+export const levelLessons = (course, level) => course.lessons.filter(l => lv(l) === level);
+export const levelDone = (course, level) => { const ls = levelLessons(course, level); return ls.length > 0 && ls.every(l => passed(course.id, l.id)); };
+export const placed = (course, level) => !!S.levels[`${course.id}/${level}`];
+// A level is open when every lesson in the level below is passed, or you tested out of the level below.
+export function levelOpen(course, level) {
+  const i = LEVELS.indexOf(level); if (i <= 0) return true;
+  const below = LEVELS[i - 1];
+  return placed(course, level) || ((levelDone(course, below) || !levelLessons(course, below).length) && levelOpen(course, below));
+}
+export function isOpen(course, idx) {
+  const l = course.lessons[idx]; if (!levelOpen(course, lv(l))) return false;
+  if (idx === 0) return true;
+  const prev = course.lessons[idx - 1];
+  return passed(course.id, prev.id) || lv(prev) !== lv(l);
+}
 // Connection questions: once you have passed a lesson and one it builds on (at least a day ago), you are asked how they connect.
 export function connections(course) {
   const by = id => course.lessons.find(l => l.id === id), out = [];
@@ -107,3 +130,39 @@ export function retained(course) {
   course.lessons.forEach(l => { if (!passed(course.id, l.id)) return; t++; const i = l.questions.findIndex(q => q.type === 'explain'); const st = S.q[`${course.id}/${l.id}/${i}`]; if (st && st.due > Date.now() - 7 * 864e5 && !st.failedLast) n++; });
   return { n, t };
 }
+
+// ---------- daily goal, time studied and streaks ----------
+export const minutesOn = d => Math.round((S.time[d] || 0) / 60);
+export function addTime(sec) { const d = today(); S.time[d] = (S.time[d] || 0) + sec; }
+const dstr = t => new Date(t).toLocaleDateString('en-CA');
+// met: goal reached; part: at least half; rest: not a study day; miss: a study day with less than half
+export function dayStatus(d) {
+  const m = minutesOn(d), g = S.goal.min, wd = new Date(d + 'T12:00').getDay();
+  if (m >= g) return 'met'; if (m * 2 >= g) return 'part';
+  if (!S.goal.days.includes(wd)) return 'rest'; if (d === today()) return 'open';
+  return Object.keys(S.log).length || Object.keys(S.time).length ? 'miss' : 'none';
+}
+// The streak counts days met or partly met. Rest days and one missed day per week are forgiven.
+export function streak() {
+  let n = 0, free = 1, week = null;
+  for (let i = 0; i < 3650; i++) {
+    const t = Date.now() - i * 864e5, d = dstr(t), st = dayStatus(d), wk = Math.floor((t / 864e5 + 4) / 7);
+    if (wk !== week) { week = wk; free = 1; }
+    if (st === 'met' || st === 'part') n++;
+    else if (st === 'open' || st === 'rest') continue;
+    else if (st === 'miss' && free && n) { free = 0; continue; }
+    else break;
+  }
+  return n;
+}
+export function bestStreak() { return Math.max(streak(), S.bestStreak || 0); }
+
+// ---------- learning profile: built from every answer ----------
+export function record({ cid, unit, type, ok, ms, gapDays, lessonId }) {
+  const P = S.prof, bump = (o, k) => { o[k] = o[k] || { n: 0, ok: 0 }; o[k].n++; if (ok) o[k].ok++; };
+  bump(P.course, cid); if (unit) bump(P.unit, cid + '/' + unit); bump(P.type, type || 'short'); bump(P.hour, String(new Date().getHours()));
+  if (ms > 0 && ms < 5 * 60e3) { P.ms.n++; P.ms.sum += ms; }
+  if (gapDays >= 30) { P.r30.n++; if (ok) P.r30.ok++; }
+  if (!ok && lessonId) P.miss[cid + '/' + lessonId] = (P.miss[cid + '/' + lessonId] || 0) + 1;
+}
+export const rate = o => o && o.n ? Math.round(o.ok / o.n * 100) : null;

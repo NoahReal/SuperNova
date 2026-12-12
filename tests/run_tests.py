@@ -59,7 +59,10 @@ async def main():
         await pg.evaluate('localStorage.clear()'); await pg.goto(base); await pg.wait_for_timeout(400)
         check(await pg.evaluate("location.hash") == '#/welcome', 'a new visitor lands on the course picker')
         await pg.click('.lcard >> nth=0'); await pg.click('text=Start learning'); await pg.wait_for_timeout(300)
-        await pg.click('.session .btn'); await pg.wait_for_timeout(400)
+        check(await pg.evaluate("location.hash") == '#/setup', 'after picking courses, a new learner sets a daily goal')
+        await pg.click('.gopt >> nth=0'); await pg.click('text=Start my first session'); await pg.wait_for_timeout(600)
+        st0 = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
+        check(st0['goal']['min'] == 15 and st0['setup'], 'the chosen goal is saved')
         cid, lid = (await pg.evaluate("location.hash")).split('/')[2:4]
         course = json.loads(await pg.evaluate(f"fetch('data/{cid}.json').then(r=>r.text())"))
         L = next(l for l in course['lessons'] if l['id'] == lid)
@@ -86,10 +89,10 @@ async def main():
         check(f'{cid}/{lid}' in st['lessons'] and len([k for k in st['q'] if k.startswith(f'{cid}/{lid}/')]) == len(qs), 'passing a lesson schedules all its questions for review')
 
         # 4. reviews come only from the course you are in
-        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));for(const k in s.q)s.q[k].due=Date.now()-1000;s.sess=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));for(const k in s.q)s.q[k].due=Date.now()-1000;s.sess=null;s.day=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
         await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(400)
-        await pg.click('.session .btn'); await pg.wait_for_timeout(400)
-        check((await pg.evaluate("location.hash")) == f'#/review/{cid}', "today's session starts with reviews")
+        await pg.click('.sessmain .btn'); await pg.wait_for_timeout(500)
+        check((await pg.evaluate("location.hash")) == '#/day' and 'warm-up' in (await pg.inner_text('#rv .eyebrow')).lower(), "today's session starts with a warm-up review")
         froms = set()
         for _ in range(10):
             if not await pg.locator('.qbox').count(): break
@@ -99,7 +102,8 @@ async def main():
             else: await pg.click("text=I don't know")
             await pg.wait_for_timeout(60); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(60)
         check(froms == {L['title']}, f'reviews only come from lessons you passed in this course ({len(froms)} source)')
-        check(await pg.locator("text=Now today").count() == 1, 'after reviews, the session moves on to the next lesson')
+        await pg.wait_for_timeout(400)
+        check((await pg.evaluate("location.hash")).startswith(f'#/c/{cid}/'), 'after the warm-up, the session moves on to the next lesson')
 
         # 5. typed answers: right, wrong and unsure are told apart
         m = await pg.evaluate("import('./js/core.js').then(c=>[c.match('Edict of milan',['Edict of Milan']),c.match('x',['Hajj']),c.match('nicaea',['Council of Nicaea'])].join(','))")
@@ -158,9 +162,40 @@ async def main():
         d = await dl.value
         check(ok and fb == 1 and d.suggested_filename.startswith('supernova-pilot-TEST-01') and len(errs) == n0, 'timeline, people, feedback and pilot export all work')
 
+        # 6b. levels, placement, goals, path and audio
+        hist = json.loads(await pg.evaluate("fetch('data/history.json').then(r=>r.text())"))
+        lvls = [l['level'] for l in hist['lessons']]
+        check(lvls[0] == 'basic' and lvls[-1] == 'advanced' and lvls == sorted(lvls, key=['basic', 'moderate', 'advanced'].index), 'courses run Basic, then Moderate, then Advanced')
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['history'];s.lessons={};localStorage.setItem('supernova-v2',JSON.stringify(s))")
+        await pg.goto(base + '#/c/history'); await pg.reload(); await pg.wait_for_timeout(500)
+        check(await pg.locator('.band').count() == 3 and await pg.locator('.band.locked').count() == 2, 'the course page shows three levels, with Moderate and Advanced locked')
+        await pg.goto(base + '#/place/history/moderate'); await pg.wait_for_timeout(500)
+        basic = {l['id']: l for l in hist['lessons'] if l['level'] == 'basic'}
+        for _ in range(12):
+            if not await pg.locator('.qbox').count(): break
+            qtext = await pg.inner_text('.qbox .q')
+            btns = set(await pg.locator('.order button').all_inner_texts()) if await pg.locator('.order').count() else None
+            q = next((q for l in basic.values() for q in l['questions'] if q['q'] == qtext and (btns is None or set(q.get('items', [])) == {b.split('\n')[-1].strip() for b in btns})), None)
+            if q is None: q = next((q for l in basic.values() for q in l['questions'] if q['q'] == qtext), None)
+            await answer(q)
+        st = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
+        check(st['levels'].get('history/moderate'), 'passing the placement check opens the next level')
+        await pg.goto(base + '#/c/history'); await pg.wait_for_timeout(400)
+        nxt = await pg.inner_text('.chead .btn')
+        mod_titles = [l['title'] for l in hist['lessons'] if l['level'] == 'moderate']
+        check(any(t in nxt for t in mod_titles), 'after placement, your next lesson starts in the new level')
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));const d=new Date().toLocaleDateString('en-CA');const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');s.goal.min=30;s.time={[d]:1900,[y]:1000};localStorage.setItem('supernova-v2',JSON.stringify(s))")
+        await pg.goto(base + '#/progress'); await pg.reload(); await pg.wait_for_timeout(500)
+        streak_n = await pg.evaluate("document.querySelector('.progress b').textContent")
+        check(streak_n == '2' and await pg.locator('.wd.met').count() == 1 and await pg.locator('.wd.part').count() == 1, 'a met day and a half-met day both count toward the streak')
+        await pg.goto(base + '#/path'); await pg.wait_for_timeout(400)
+        check(await pg.locator('.year').count() == 5, 'the Path page shows five years')
+        await pg.goto(base + f'#/c/history/{hist["lessons"][0]["id"]}'); await pg.wait_for_timeout(400)
+        check(await pg.locator('.audiobar').count() == 1, 'lessons can be listened to')
+
         # 7. phone width: no sideways scrolling on the main screens
         await pg.set_viewport_size({'width': 390, 'height': 844}); over = []
-        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity']:
+        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library']:
             await pg.goto(base + h); await pg.wait_for_timeout(150)
             if await pg.evaluate('document.documentElement.scrollWidth > innerWidth + 1'): over.append(h)
         check(not over, 'no sideways scrolling on a phone' + (': ' + ', '.join(over) if over else ''))

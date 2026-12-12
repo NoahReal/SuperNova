@@ -1,5 +1,7 @@
 // Supernova: screens and flow. Six screens: Welcome, Today, Lesson, Review, Course, Settings (+ Religious Studies reference pages).
-import { S, save, today, logToday, schedule, match, getIndex, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState } from './core.js';
+import { S, save, today, logToday, schedule, match, getIndex, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
+  LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate } from './core.js';
+import { audioBar } from './audio.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, coverArt, nova } from './visuals.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
@@ -20,7 +22,7 @@ applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('chang
 // ---------- layout ----------
 function nav(active) {
   const a = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}">${l}</a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav></div></header>`;
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav></div></header>`;
 }
 function page(active, inner, cls = '') {
   app.innerHTML = nav(active) + `<main class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a></footer>`;
@@ -35,7 +37,7 @@ const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0))
 async function route() {
   INDEX = await getIndex();
   const h = location.hash.replace(/^#\/?/, ''), p = h.split('/').map(decodeURIComponent);
-  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -43,6 +45,11 @@ async function route() {
     if (p[0] === 'library') return libraryView();
     if (p[0] === 'progress') return progressView();
     if (p[0] === 'settings') return settings();
+    if (p[0] === 'setup') return setupView();
+    if (p[0] === 'day') return dayFlow();
+    if (p[0] === 'path') return pathView();
+    if (p[0] === 'place') return placeTest(p[1], p[2]);
+    if (p[0] === 'lfinal') return levelFinal(p[1], p[2]);
     if (p[0] === 'session') return startSession(p[1]);
     if (p[0] === 'review') return reviewView(p[1]);
     if (p[0] === 'unit') return unitTest(p[1], p[2]);
@@ -57,6 +64,13 @@ async function route() {
   location.hash = '#/';
 }
 addEventListener('hashchange', route);
+// Study time: counted in 15-second steps while a study screen is open, visible and in use.
+let lastAct = Date.now();
+['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(e => addEventListener(e, () => { lastAct = Date.now(); }, { passive: true }));
+setInterval(() => {
+  const h = location.hash, study = /^#\/(day|session|review|unit|final|place|lfinal)|^#\/c\/[^/]+\/[^/]+/.test(h);
+  if (study && document.visibilityState === 'visible' && (Date.now() - lastAct < 120e3 || (window.speechSynthesis && speechSynthesis.speaking))) { addTime(15); save(); }
+}, 15e3);
 
 // ---------- Welcome: pick 1 to 3 courses ----------
 let PICK = new Set();
@@ -118,32 +132,9 @@ function welcome() {
   SN.find('');
 }
 SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return alert('Three at most. Depth beats breadth.'); PICK.add(id); } document.querySelectorAll(`.lcard[data-id="${id}"]`).forEach(e => { e.classList.toggle('sel', PICK.has(id)); e.setAttribute('aria-pressed', PICK.has(id)); }); const n = document.getElementById('pickn'); if (n) n.textContent = PICK.size + ' of 3 picked'; };
-SN.enroll = () => { if (!PICK.size) return alert('Pick at least one course.'); S.enrolled = [...PICK]; if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0]; save(); location.hash = '#/'; };
+SN.enroll = () => { if (!PICK.size) return alert('Pick at least one course.'); S.enrolled = [...PICK]; if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0]; save(); location.hash = S.setup ? '#/' : '#/setup'; };
 
 // ---------- Today ----------
-async function todayView() {
-  const cid = S.enrolled.includes(S.active) ? S.active : S.enrolled[0];
-  const full = await getCourse(cid), st = courseStats(full), due = dueQuestions(full).slice(0, MAXREV);
-  const sess = S.sess && S.sess.date === today() && S.sess.cid === cid ? S.sess : null;
-  const newDone = sess && sess.newDone, doneToday = newDone && !due.length;
-  const others = S.enrolled.filter(x => x !== cid);
-  const ret = retained(full);
-  const days = Object.keys(S.log).filter(d => d > new Date(Date.now() - 7 * 864e5).toLocaleDateString('en-CA')).length;
-  const hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
-  const strip = Array.from({ length: 14 }, (_, i) => { const d = new Date(Date.now() - (13 - i) * 864e5).toLocaleDateString('en-CA'); return `<i class="${S.log[d] ? 'on' : ''}${i === 13 ? ' today' : ''}" title="${d}"></i>`; }).join('');
-  page('today', `<section class="homehead"><div><h1 class="greet">${greet}.</h1><p class="muted">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })} · ${streakDays()} day streak</p></div><div class="strip" aria-label="Days studied in the last two weeks">${strip}</div></section>
-  <div class="sesswrap" style="--accent:${full.accent}"><div class="sesscover">${cover(course(cid))}</div><div class="sessmain">
-  <p class="eyebrow">${esc(full.title)}</p>
-  ${doneToday ? `<section class="session done"><h1>Done for today.</h1><p>You reviewed what was due and learned a new lesson. Tomorrow, the reviews will be waiting at the right moment.</p>${st.next ? `<button class="btn ghost" onclick="SN.more('${cid}')">One more lesson</button>` : ''}</section>`
-  : `<section class="session"><h1>${due.length ? `${due.length} review${due.length > 1 ? 's' : ''}${st.next && !newDone ? ', then a new lesson' : ''}` : st.next ? 'Today’s lesson' : 'Course complete'}</h1>
-    ${st.next ? `<p class="next"><span class="muted">Lesson ${full.lessons.indexOf(st.next) + 1} of ${st.total}</span><br><b>${esc(st.next.title)}</b></p>` : `<p>You have passed every lesson. Keep reviewing so it stays with you.</p>`}
-    <p class="muted">About ${minutes(due.length, st.next && !newDone)} minutes</p>
-    ${due.length || st.next ? `<button class="btn big" onclick="location.hash='#/session/${cid}'">${sess ? 'Continue' : 'Start'}</button>` : ''}</section>`}</div></div>
-  <h2 class="sub">My courses <a class="more" href="#/library">Library</a></h2>
-  <div class="mcards">${S.enrolled.map(o => courseCard(course(o), true)).join('')}</div>
-  ${others.length ? `<p class="muted">Today's session is for ${esc(full.title)}. Switch: ${others.map(o => `<button class="linkbtn" onclick="SN.active('${o}')">${esc(course(o).title)}</button>`).join(' · ')}</p>` : ''}
-  <section class="progress"><div><b>${st.done}</b><span>of ${st.total} lessons understood</span></div><div><b>${ret.n}</b><span>ideas you can still explain${ret.t ? ` (of ${ret.t})` : ''}</span></div><div><b>${days}</b><span>days studied this week</span></div></section>`);
-}
 SN.active = id => { S.active = id; save(); todayView(); };
 SN.more = cid => { S.sess.newDone = false; save(); location.hash = '#/session/' + cid; };
 
@@ -156,6 +147,187 @@ async function startSession(cid) {
   const st = courseStats(full);
   if (st.next && !S.sess.newDone) { location.hash = `#/c/${cid}/${st.next.id}`; return; }
   location.hash = '#/';
+}
+
+
+// ---------- goals: set at sign-up and in Settings ----------
+const GOALS = { 15: { rev: 15, n: 1 }, 30: { rev: 25, n: 1 }, 60: { rev: 40, n: 2 }, 120: { rev: 60, n: 4 } };
+const goalPlan = m => GOALS[m] || { rev: Math.max(10, Math.round(m * 0.6)), n: Math.max(1, Math.round(m / 30)) };
+const DAYN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+function goalForm() {
+  const g = S.goal, custom = !GOALS[g.min];
+  return `<div class="goalform"><p class="lbl">Daily goal</p><div class="goalopts">${[15, 30, 60, 120].map(m => `<button class="gopt ${g.min === m ? 'on' : ''}" onclick="SN.setGoal(${m})"><b>${m < 60 ? m + ' min' : m / 60 + (m === 60 ? ' hour' : ' hours')}</b><span>${goalPlan(m).n} new lesson${goalPlan(m).n > 1 ? 's' : ''}, ${goalPlan(m).rev} reviews</span></button>`).join('')}
+    <label class="gopt ${custom ? 'on' : ''}"><b>Custom</b><span><input type="number" min="5" max="300" step="5" value="${custom ? g.min : ''}" placeholder="minutes" onchange="SN.setGoal(Number(this.value))"></span></label></div>
+  <p class="lbl">Study days</p><div class="days">${DAYN.map((d, i) => `<button class="dopt ${g.days.includes(i) ? 'on' : ''}" onclick="SN.toggleDay(${i})">${d}</button>`).join('')}</div>
+  <p class="muted">Days you do not study are rest days: they never break your streak. One missed study day a week is forgiven too.</p>
+  <p class="lbl">Usual study time</p><input type="time" value="${esc(g.at || '19:00')}" onchange="SN.setAt(this.value)"></div>`;
+}
+const regoal = () => { save(); const f = document.querySelector('.goalform'); if (f) f.outerHTML = goalForm(); };
+SN.setGoal = m => { if (!m || m < 5) return; S.goal.min = Math.min(300, Math.round(m)); S.day = null; regoal(); };
+SN.toggleDay = i => { const d = S.goal.days; S.goal.days = d.includes(i) ? d.filter(x => x !== i) : [...d, i].sort(); if (!S.goal.days.length) S.goal.days = [i]; regoal(); };
+SN.setAt = v => { S.goal.at = v; save(); };
+function setupView() {
+  page('', `<section class="setup"><p class="eyebrow">Set up</p><h1>How much time do you want to give this each day?</h1>
+  <p class="lead">Your goal sets the pace: how many new lessons and reviews each day brings. A day counts toward your streak when you meet it. You can change it any time in Settings.</p>
+  ${goalForm()}
+  <p class="muted">Already know some of a course? Each course page has a short placement check that lets you skip ahead.</p>
+  <button class="btn big" onclick="SN.finishSetup()">Start my first session</button></section>`);
+}
+SN.finishSetup = () => { S.setup = true; S.day = null; save(); location.hash = '#/day'; };
+
+// ---------- the daily session: warm-up, new lessons, reviews, close ----------
+async function enrolledFull() { return Promise.all(S.enrolled.map(id => getCourse(id))); }
+function mixedDue(fulls) {
+  const per = fulls.map(c => dueQuestions(c).map(x => ({ ...x, c, cid: c.id })));
+  const out = [], conns = [];
+  for (let i = 0; per.some(a => a.length > i); i++) per.forEach(a => { const x = a[i]; if (!x) return; (x.conn ? conns : out).push(x); });
+  return { items: out, conns };
+}
+function dayNumber() { return Math.floor(new Date(today() + 'T12:00').getTime() / 864e5); }
+async function planDay() {
+  const fulls = await enrolledFull(), gp = goalPlan(S.goal.min), due = mixedDue(fulls);
+  const withNext = fulls.filter(c => courseStats(c).next), k = dayNumber();
+  const catchUp = due.items.length > gp.rev * 1.5;
+  const n = catchUp ? 0 : gp.n, plan = [];
+  for (let i = 0; i < n && withNext.length; i++) plan.push(withNext[(k + i) % withNext.length].id);
+  return { fulls, gp, due, plan, catchUp };
+}
+function startMixed(list, label, onEnd) {
+  RV = { list, i: 0, right: 0, label, onEnd, cur: list.length ? fresh(list[0].q) : null, c: list[0] ? list[0].c : null };
+  page('today', `<div class="review" id="rv"></div>`, 'narrow'); renderReview();
+}
+async function dayFlow() {
+  if (!S.day || S.day.date !== today()) { const p = await planDay(); S.day = { date: today(), step: 'warm', plan: p.plan, newDone: 0, revDone: 0, catchUp: p.catchUp }; save(); }
+  const D = S.day, { fulls, gp, due } = await planDay();
+  const go = step => { D.step = step; save(); dayFlow(); };
+  if (D.step === 'warm') {
+    const list = due.items.slice(0, 5);
+    if (!list.length) return go('learn');
+    return startMixed(list, 'Warm-up', () => { D.revDone += RV.list.length; go('learn'); });
+  }
+  if (D.step === 'learn') {
+    while (D.newDone < D.plan.length) {
+      const c = fulls.find(x => x.id === D.plan[D.newDone]), nx = c && courseStats(c).next;
+      if (nx) { location.hash = `#/c/${c.id}/${nx.id}`; return; }
+      D.newDone++;
+    }
+    return go('review');
+  }
+  if (D.step === 'review') {
+    const left = Math.max(0, gp.rev - D.revDone), list = [...due.items.slice(0, left), ...due.conns.slice(0, 1)];
+    if (!list.length) return go('close');
+    return startMixed(list, 'Review', () => { D.revDone += RV.list.length; go('close'); });
+  }
+  if (D.step === 'close') {
+    page('today', `<section class="close narrow"><p class="eyebrow">Last step</p><h1>In one line: what did you learn today?</h1><p class="muted">Writing it down is one more act of recall. Your lines are kept in your journal on the Progress page.</p>
+      <textarea id="jl" rows="3" placeholder="Today I learned that…">${esc(S.journal[today()] || '')}</textarea><div class="actions"><button class="btn big" onclick="SN.closeDay()">Finish</button><button class="linkbtn" onclick="SN.closeDay(true)">Skip</button></div></section>`, 'narrow');
+    return;
+  }
+  const m = minutesOn(today()), st = dayStatus(today());
+  page('today', `<section class="daydone"><p class="eyebrow">Today</p><h1>${st === 'met' ? 'Goal met.' : 'Session done.'}</h1>
+    <p class="lead">${m} of ${S.goal.min} minutes today · ${D.newDone} new lesson${D.newDone === 1 ? '' : 's'} · ${D.revDone} reviews · ${streak()} day streak</p>
+    ${st !== 'met' ? `<p>${S.goal.min - m} more minutes to meet today's goal. Read ahead, or do one more lesson.</p>` : '<p>Tomorrow, your reviews will be waiting at the right moment.</p>'}
+    <div class="actions"><button class="btn" onclick="SN.oneMore()">One more lesson</button><a class="btn ghost" href="#/">Home</a></div></section>`);
+}
+SN.closeDay = skip => { if (!skip) { const v = document.getElementById('jl').value.trim(); if (v) S.journal[today()] = v; } S.day.step = 'done'; save(); dayFlow(); };
+SN.oneMore = async () => { const fulls = await enrolledFull(), c = fulls.find(x => courseStats(x).next); if (!c) return alert('Every lesson in your courses is done. Take a new course from the Library.'); S.day.plan.push(c.id); S.day.step = 'learn'; save(); dayFlow(); };
+
+// ---------- Home ----------
+async function todayView() {
+  if (!S.setup) { location.hash = '#/setup'; return; }
+  const { fulls, gp, due, plan, catchUp } = await planDay();
+  const D = S.day && S.day.date === today() ? S.day : null, m = minutesOn(today()), g = S.goal.min, pct = Math.min(100, Math.round(m / g * 100));
+  const newPlan = D ? D.plan : plan, revN = Math.min(gp.rev, due.items.length), est = Math.round(revN * 0.6 + newPlan.length * 14 + 2);
+  const first = course(newPlan[0] || S.enrolled[0]);
+  const hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
+  const strip = Array.from({ length: 14 }, (_, i) => { const d = new Date(Date.now() - (13 - i) * 864e5).toLocaleDateString('en-CA'); return `<i class="${dayStatus(d)}${i === 13 ? ' today' : ''}" title="${d}: ${minutesOn(d)} min"></i>`; }).join('');
+  const done = D && D.step === 'done';
+  page('today', `<section class="homehead"><div><h1 class="greet">${greet}.</h1><p class="muted">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })} · ${streak()} day streak</p></div><div class="strip" aria-label="Last two weeks: goal met, partly met, rest day or missed">${strip}</div></section>
+  <div class="sesswrap" style="--accent:${first.accent}"><div class="sesscover">${cover(first)}</div><div class="sessmain">
+    <div class="goalring" style="--p:${pct}"><span><b>${m}</b>/${g} min</span></div>
+    <p class="eyebrow">Today's session</p>
+    <h1>${done ? 'Done for today' : catchUp && !D ? 'Catching up on reviews' : 'Your plan'}</h1>
+    ${done ? `<p>${dayStatus(today()) === 'met' ? 'Goal met. ' : `${Math.max(0, g - m)} minutes left to meet your goal. `}See you tomorrow.</p>` : `<ol class="plan">
+      ${due.items.length ? `<li><b>Warm-up</b> <span class="muted">${Math.min(5, due.items.length)} quick reviews</span></li>` : ''}
+      ${newPlan.map(id => { const c = fulls.find(x => x.id === id), nx = c && courseStats(c).next; return nx ? `<li><b>New lesson</b> <span class="muted">${esc(c.title)}: ${esc(nx.title)}</span></li>` : ''; }).join('')}
+      ${revN > 5 ? `<li><b>Reviews</b> <span class="muted">${revN - Math.min(5, revN)} more, mixed across your courses</span></li>` : ''}
+      <li><b>Close</b> <span class="muted">one line on what you learned</span></li></ol>
+      ${catchUp ? '<p class="muted">Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}
+      <p class="muted">About ${est} minutes</p>`}
+    <div class="actions">${done ? `<button class="btn" onclick="SN.oneMore()">One more lesson</button>` : `<a class="btn big" href="#/day">${D ? 'Continue' : 'Start'}</a>`}</div></div></div>
+  <h2 class="sub">My courses <a class="more" href="#/library">Library</a></h2>
+  <div class="mcards">${S.enrolled.map(o => courseCard(course(o), true)).join('')}</div>`);
+}
+
+// ---------- levels on the course page ----------
+function levelBands(c, st) {
+  return LEVELS.map(lv => {
+    const ls = levelLessons(c, lv); if (!ls.length) return '';
+    const open = levelOpen(c, lv), done = levelDone(c, lv), n = ls.filter(l => passed(c.id, l.id)).length, i = LEVELS.indexOf(lv);
+    const units = c.units.filter(u => ls.some(l => l.unit === u.id));
+    const fin = S.units[`${c.id}/final-${lv}`];
+    return `<section class="band ${open ? '' : 'locked'}"><div class="bandhead"><div><p class="eyebrow">Level ${i + 1}</p><h2>${LEVEL_NAME[lv]}</h2><p class="muted">${n} of ${ls.length} lessons${placed(c, lv) ? ' · placed in by test' : ''}</p></div>
+      <div class="bandact">${done ? `<a class="btn ghost" href="#/lfinal/${c.id}/${lv}">${fin ? `${LEVEL_NAME[lv]} final: best ${fin.best}%` : `Take the ${LEVEL_NAME[lv]} final`}</a>`
+        : !open ? `<span class="muted">Opens when you finish ${LEVEL_NAME[LEVELS[i - 1]]}.</span><a class="btn ghost" href="#/place/${c.id}/${lv}">Test out: 10 questions</a>` : ''}</div></div>
+      <div class="bbar"><i style="width:${n / ls.length * 100}%"></i></div>
+      ${units.map(u => unitBlock(c, u, st)).join('')}</section>`;
+  }).join('');
+}
+async function placeTest(cid, lv) {
+  const c = await getCourse(cid), i = LEVELS.indexOf(lv);
+  if (i < 1) { location.hash = `#/c/${cid}`; return; }
+  const below = levelLessons(c, LEVELS[i - 1]), items = pickItems(c, below, 10, 0).filter(x => x.q.type !== 'explain');
+  startTest(c, `Placement: skip to ${LEVEL_NAME[lv]}`, `${cid}/place-${lv}`, items);
+  TS.onDone = (pct, el) => {
+    if (pct >= 80) { S.levels[`${cid}/${lv}`] = today(); save(); }
+    el.innerHTML = `<p class="eyebrow">${esc(c.title)}</p><h1>${pct >= 80 ? `You tested into ${LEVEL_NAME[lv]}` : 'Not yet'}</h1><div class="pass"><h2>${pct}%</h2>
+      <p>${pct >= 80 ? `${LEVEL_NAME[lv]} is open now, and your next lesson starts there. You can still go back to any ${LEVEL_NAME[LEVELS[i - 1]]} lesson.` : `80 percent is needed to skip ahead. Working through ${LEVEL_NAME[LEVELS[i - 1]]} will be quick where you already know it.`}</p>
+      <a class="btn" href="#/c/${cid}">Back to the course</a></div>`;
+  };
+}
+async function levelFinal(cid, lv) {
+  const c = await getCourse(cid);
+  if (!levelDone(c, lv)) { location.hash = `#/c/${cid}`; return; }
+  startTest(c, `${LEVEL_NAME[lv]} final`, `${cid}/final-${lv}`, pickItems(c, levelLessons(c, lv), 15, 2));
+}
+
+// ---------- learning profile on the Progress page ----------
+function profileHTML(names) {
+  const P = S.prof, rows = (o, f, min) => Object.entries(o).filter(([, v]) => v.n >= min).map(([k, v]) => ({ k, label: f(k), r: rate(v), n: v.n }));
+  const units = rows(P.unit, k => names(k), 5).sort((a, b) => b.r - a.r);
+  const TYPES = { short: 'Short answers', recall: 'Longer recall', order: 'Putting things in order', explain: 'Explaining in your own words' };
+  const types = rows(P.type, k => TYPES[k] || k, 3).sort((a, b) => b.r - a.r);
+  const hours = rows(P.hour, k => `${k}:00`, 10).sort((a, b) => b.r - a.r);
+  const avg = P.ms.n ? Math.round(P.ms.sum / P.ms.n / 1000) : null, r30 = rate(P.r30);
+  const li = x => `<li><span>${esc(x.label)}</span><b>${x.r}%</b><span class="muted">${x.n} answers</span></li>`;
+  if (!Object.keys(P.type).length) return '<p class="muted">Your profile builds up as you answer questions. Come back after a few sessions.</p>';
+  return `<div class="profgrid">
+    <div class="pcard"><h3>Strongest areas</h3><ul class="plist">${units.slice(0, 3).map(li).join('') || '<li class="muted">Needs at least 5 answers in a unit</li>'}</ul></div>
+    <div class="pcard"><h3>Areas to work on</h3><ul class="plist">${units.length > 3 ? units.slice(-3).reverse().map(li).join('') : '<li class="muted">Needs answers in more units</li>'}</ul></div>
+    <div class="pcard"><h3>Question types</h3><ul class="plist">${types.map(li).join('')}</ul></div>
+    <div class="pcard"><h3>Habits</h3><ul class="plist">${avg !== null ? `<li><span>Average time to answer</span><b>${avg}s</b></li>` : ''}${hours[0] ? `<li><span>Your best hour</span><b>${esc(hours[0].label)}</b><span class="muted">${hours[0].r}% right</span></li>` : ''}<li><span>Recall after 30+ days</span><b>${r30 === null ? 'not yet' : r30 + '%'}</b><span class="muted">target 85%</span></li></ul></div></div>`;
+}
+
+// ---------- the five-year path ----------
+const PATH = [
+  { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-countries-capitals', 'basic'], ['math-science', 'basic'], ['micro-macroeconomics', 'basic'], ['canadian-history-government-geog', 'basic'], ['everyday-chemistry-physics', 'basic'], ['football-soccer', 'basic']] },
+  { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['micro-macroeconomics', 'moderate'], ['computer-science-fundamentals', 'basic'], ['number-theory-algebra-geometry-c', 'basic']] },
+  { y: 3, name: 'Depth', goal: 'Names, dates, debates and comparisons', items: [['empires', 'moderate'], ['religions', 'moderate'], ['philosophy', 'moderate'], ['molecular-biology-genetics-immun', 'basic'], ['probability-statistics-decision', 'basic'], ['english-mastery-advanced-vocabul', 'basic'], ['world-literature-classics', 'basic']] },
+  { y: 4, name: 'Mastery', goal: 'Thinking like an expert', items: [['history', 'advanced'], ['empires', 'advanced'], ['religions', 'advanced'], ['philosophy', 'advanced'], ['micro-macroeconomics', 'advanced'], ['calculus-linear-algebra-concepts', 'basic'], ['psychology-cognitive-science', 'basic']] },
+  { y: 5, name: 'Synthesis', goal: 'Connecting everything', items: [['calculus-linear-algebra-concepts', 'moderate'], ['astronomy-astrophysics-cosmology', 'basic'], ['political-ideologies-systems-of', 'basic'], ['art-history-music', 'basic'], ['military-history-strategy', 'basic'], ['debate-rhetoric', 'basic']] },
+];
+function pathView() {
+  const prog = ([id, lv]) => { const c = course(id); if (!c) return null; const ls = c.lessons.filter(l => (l.level || 'basic') === lv); return { c, lv, n: ls.filter(l => passed(id, l.id)).length, t: ls.length }; };
+  const years = PATH.map(Y => { const it = Y.items.map(prog).filter(x => x && x.t), n = it.reduce((a, x) => a + x.n, 0), t = it.reduce((a, x) => a + x.t, 0); return { ...Y, it, n, t }; });
+  const cur = years.find(Y => Y.n < Y.t) || years[years.length - 1], nx = cur.it.find(x => x.n < x.t);
+  const total = years.reduce((a, Y) => a + Y.t, 0), doneAll = years.reduce((a, Y) => a + Y.n, 0), perDay = goalPlan(S.goal.min).n;
+  const left = total - doneAll, daysPerWeek = S.goal.days.length || 7, weeks = Math.ceil(left / Math.max(1, perDay * daysPerWeek));
+  page('path', `<section class="pathhead"><p class="eyebrow">The five-year path</p><h1>Year ${cur.y}: ${esc(cur.name)}</h1><p class="lead">${esc(cur.goal)}. ${doneAll} of ${total} path lessons done. At ${S.goal.min} minutes a day, ${S.goal.days.length} days a week, the rest takes about ${weeks > 104 ? Math.round(weeks / 52) + ' years' : weeks + ' weeks'}.</p>
+    ${nx ? `<p>Next on the path: <b>${esc(nx.c.title)}</b>, ${LEVEL_NAME[nx.lv]} level. ${S.enrolled.includes(nx.c.id) ? `<a class="btn small" href="#/c/${nx.c.id}">Continue</a>` : `<button class="btn small" onclick="SN.toggle('${nx.c.id}')">Take this course</button>`}</p>` : ''}</section>
+  <ol class="years">${years.map(Y => `<li class="year ${Y === cur ? 'cur' : Y.n >= Y.t && Y.t ? 'done' : ''}"><div class="yhead"><span class="ynum">${Y.y}</span><div><h2>${esc(Y.name)}</h2><p class="muted">${esc(Y.goal)} · ${Y.n} of ${Y.t} lessons</p></div></div>
+    <div class="bbar"><i style="width:${Y.t ? Y.n / Y.t * 100 : 0}%"></i></div>
+    <ul class="pitems">${Y.it.map(x => `<li style="--accent:${x.c.accent}"><a href="#/c/${x.c.id}">${esc(x.c.title)}</a><span class="muted">${LEVEL_NAME[x.lv]} · ${x.n}/${x.t}</span></li>`).join('')}</ul></li>`).join('')}</ol>
+  <p class="muted">You can take any course at any time. The path just keeps the order that builds best: basics first, then depth.</p>`);
 }
 
 // ---------- Courses (enrol / leave) ----------
@@ -183,13 +355,21 @@ function libraryView() {
   ${library(INDEX, 'browse')}`);
   SN.find('');
 }
-function streakDays() { let n = 0; for (let i = 0; ; i++) { const d = new Date(Date.now() - i * 864e5).toLocaleDateString('en-CA'); if (S.log[d]) n++; else if (i > 0) break; } return n; }
+const streakDays = () => streak();
+function weekGoal() {
+  const days = Array.from({ length: 7 }, (_, i) => new Date(Date.now() - (6 - i) * 864e5).toLocaleDateString('en-CA'));
+  const LBL = { met: 'Goal met', part: 'Partly met', rest: 'Rest day', miss: 'Missed', open: 'Today', none: '' };
+  const met = days.filter(d => dayStatus(d) === 'met').length, planned = days.filter(d => S.goal.days.includes(new Date(d + 'T12:00').getDay())).length;
+  return `<div class="week">${days.map(d => `<div class="wd ${dayStatus(d)}"><span>${new Date(d + 'T12:00').toLocaleDateString(undefined, { weekday: 'short' })}</span><b>${minutesOn(d)}</b><span class="muted">${LBL[dayStatus(d)]}</span></div>`).join('')}</div>
+  <p class="muted">${met} of ${planned} study days met at ${S.goal.min} minutes a day. <a href="#/settings">Change your goal</a>.</p>
+  ${Object.keys(S.journal).length ? `<details class="journal"><summary>Your journal (${Object.keys(S.journal).length} ${Object.keys(S.journal).length === 1 ? 'line' : 'lines'})</summary><ul>${Object.entries(S.journal).sort((a, b) => b[0] < a[0] ? -1 : 1).slice(0, 60).map(([d, t]) => `<li><span class="muted">${d}</span> ${esc(t)}</li>`).join('')}</ul></details>` : ''}`;
+}
 function heat(weeks = 12) {
   const days = [], now = new Date(); now.setHours(12);
   const start = new Date(now - (weeks * 7 - 1) * 864e5);
-  for (let i = 0; i < weeks * 7; i++) { const d = new Date(+start + i * 864e5).toLocaleDateString('en-CA'); const v = S.log[d] ? Object.values(S.log[d]).reduce((a, b) => a + b, 0) : 0; days.push({ d, v }); }
-  const lvl = v => v === 0 ? 0 : v < 5 ? 1 : v < 15 ? 2 : v < 30 ? 3 : 4;
-  return `<div class="heat" role="img" aria-label="Study activity over the last ${weeks} weeks">${days.map(x => `<i class="h${lvl(x.v)}" title="${x.d}: ${x.v} actions"></i>`).join('')}</div>`;
+  for (let i = 0; i < weeks * 7; i++) { const d = new Date(+start + i * 864e5).toLocaleDateString('en-CA'); const v = minutesOn(d) || (S.log[d] ? 5 : 0); days.push({ d, v }); }
+  const g = S.goal.min, lvl = v => v === 0 ? 0 : v * 2 < g ? 1 : v < g ? 2 : v < g * 2 ? 3 : 4;
+  return `<div class="heat" role="img" aria-label="Study activity over the last ${weeks} weeks">${days.map(x => `<i class="h${lvl(x.v)}" title="${x.d}: ${x.v} minutes"></i>`).join('')}</div>`;
 }
 async function progressView() {
   const taken = INDEX.filter(c => S.enrolled.includes(c.id) || (S.paused || []).includes(c.id) || courseStats(c).done);
@@ -198,7 +378,9 @@ async function progressView() {
   const kept = fulls.reduce((n, f) => n + retained(f).n, 0);
   page('progress', `<h1>Progress</h1>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
-  <h2 class="sub">The last 12 weeks</h2>${heat()}<p class="muted">Each square is a day. Darker means more studying.</p>
+  <h2 class="sub">Your goal this week</h2>${weekGoal()}
+  <h2 class="sub">Your learning profile</h2>${profileHTML(k => { const [cid, uid] = k.split('/'), c = course(cid), u = c && c.units.find(x => x.id === uid); return u ? `${u.title} (${c.title})` : k; })}
+  <h2 class="sub">The last 12 weeks</h2>${heat()}<p class="muted">Each square is a day. Darker means more minutes studied, measured against your goal.</p>
   <h2 class="sub">Courses</h2>
   ${taken.length ? `<div class="pcourses">${taken.map(c => { const st = courseStats(c), pct = Math.round(st.done / st.total * 100), us = c.units.map(u => S.units[c.id + '/' + u.id]).filter(Boolean);
     return `<a class="prow" href="#/c/${c.id}" style="--accent:${c.accent}"><span class="pc">${cover(c)}</span><span class="pb"><b>${esc(c.title)}</b><span class="lbar"><i style="width:${pct}%"></i></span><span class="muted">${st.done} of ${st.total} lessons · ${pct}%${us.length ? ` · ${us.length} unit review${us.length > 1 ? 's' : ''} passed` : ''}${(S.paused || []).includes(c.id) ? ' · paused' : ''}</span></span></a>`; }).join('')}</div>` : '<p class="muted">Take a course to see your progress here.</p>'}`);
@@ -208,13 +390,16 @@ SN.resume = id => { if (S.enrolled.length >= 3) return alert('You are taking thr
 SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
 
 // ---------- Course page ----------
-async function courseView(cid) {
-  const c = await getCourse(cid), st = courseStats(c);
-  const unitHTML = c.units.map((u, ui) => { const ls = c.lessons.map((l, i) => ({ l, i })).filter(x => x.l.unit === u.id);
-    return `<section class="unit"><p class="eyebrow">Unit ${ui + 1}</p><h2>${esc(u.title)}</h2><p class="muted">${esc(u.question)}</p><ol class="lessons">${ls.map(({ l, i }) => {
+function unitBlock(c, u, st) {
+  const cid = c.id, ui = c.units.indexOf(u), ls = c.lessons.map((l, i) => ({ l, i })).filter(x => x.l.unit === u.id);
+  return `<section class="unit"><p class="eyebrow">Unit ${ui + 1}</p><h3>${esc(u.title)}</h3><p class="muted">${esc(u.question)}</p><ol class="lessons">${ls.map(({ l, i }) => {
       const ok = passed(cid, l.id), open = isOpen(c, i), nx = st.next && st.next.id === l.id;
       return `<li class="${ok ? 'ok' : nx ? 'nx' : open ? '' : 'lock'}"><span class="num">${i + 1}</span>${open || ok ? `<a href="#/c/${cid}/${l.id}">${esc(l.title)}</a>` : `<span>${esc(l.title)}</span>`}<span class="st">${ok ? 'Understood' : nx ? 'Next' : open ? '' : 'Locked'}</span></li>`; }).join('')}</ol>
-    ${unitDone(c, u.id) ? `<p><a class="btn ghost" href="#/unit/${cid}/${u.id}">${S.units[cid + '/' + u.id] ? 'Retake the unit review (best ' + S.units[cid + '/' + u.id].best + '%)' : 'Take the unit review'}</a></p>` : `<p class="muted">Unit review opens when you pass every lesson in this unit.</p>`}</section>`; }).join('');
+    ${unitDone(c, u.id) ? `<p><a class="btn ghost" href="#/unit/${cid}/${u.id}">${S.units[cid + '/' + u.id] ? 'Retake the unit review (best ' + S.units[cid + '/' + u.id].best + '%)' : 'Take the unit review'}</a></p>` : ''}</section>`;
+}
+async function courseView(cid) {
+  const c = await getCourse(cid), st = courseStats(c);
+  const unitHTML = levelBands(c, st);
   page('courses', `<div class="chead" style="--accent:${c.accent}"><p class="eyebrow">Course</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div>
@@ -239,7 +424,7 @@ async function lessonView(cid, lid) {
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
-  <h1>${esc(l.title)}</h1>${l.when.label ? `<p class="muted when">${esc(l.when.label)} · <a href="#/timeline/${cid}">see it on the course timeline</a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
+  <h1>${esc(l.title)}</h1>${audioBar()}${l.when.label ? `<p class="muted when">${esc(l.when.label)} · <a href="#/timeline/${cid}">see it on the course timeline</a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${sections.join('')}
   ${vis('links').length ? links(c, l) : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}
@@ -270,10 +455,11 @@ function renderCheck() {
       if (first) qs.forEach((q, i) => { S.q[`${L.cid}/${L.lid}/${i}`] = schedule(null, L.firstTry[i] ? 3 : 1); });
       if (first) logToday('lessons');
       const inSess = S.sess && S.sess.date === today() && S.sess.cid === L.cid; if (inSess && first) S.sess.newDone = true;
+      const inDay = S.day && S.day.date === today() && S.day.step === 'learn'; if (inDay && first) S.day.newDone = (S.day.newDone || 0) + 1;
       save();
       const nx = courseStats(L.c).next;
       el.innerHTML = `<div class="pass"><h2>Lesson passed</h2><p>${Object.values(L.firstTry).filter(Boolean).length} of ${qs.length} right the first time. These questions will come back in your reviews over the next days and weeks, which is what makes them stick.</p>
-      <div class="actions">${inSess && first ? `<a class="btn" href="#/">Finish today’s session</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}<a class="btn ghost" href="#/c/${L.cid}">Back to the course</a></div></div>`;
+      <div class="actions">${inDay && first ? `<a class="btn big" href="#/day">Continue today’s session</a>` : inSess && first ? `<a class="btn" href="#/">Finish today’s session</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}<a class="btn ghost" href="#/c/${L.cid}">Back to the course</a></div></div>`;
       return;
     }
     const srcs = [...new Set(wrong.map(i => (qs[i].from || {}).section).filter(Boolean))];
@@ -287,7 +473,7 @@ function lDone(ok) { const i = L.order[L.pos]; L.ok[i] = ok; if (!L.retry) L.fir
 
 // ---------- one question (shared by lessons and reviews) ----------
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-function fresh(q) { return { q, typed: '', state: 'ask', verdict: null, hinted: false, picked: [], sh: q.type === 'order' ? shuffle(q.items.map((_, i) => i)) : null, choices: null, fb: '' }; }
+function fresh(q) { return { t0: Date.now(), q, typed: '', state: 'ask', verdict: null, hinted: false, picked: [], sh: q.type === 'order' ? shuffle(q.items.map((_, i) => i)) : null, choices: null, fb: '' }; }
 function focusInput() { setTimeout(() => { const i = document.querySelector('.qbox textarea, .qbox input'); if (i) i.focus(); }, 40); }
 function explanation(q) {
   if (q.why) return `<p>${esc(q.why)}</p>`;
@@ -331,7 +517,9 @@ SN.choose = (who, t) => { const st = CUR(who); st.typed = t; finishQ(who, t === 
 SN.self = (who, y) => finishQ(who, y);
 SN.ord = (who, k) => { const st = CUR(who); st.picked.push(k); if (st.picked.length === st.q.items.length) finishQ(who, st.picked.every((v, i) => v === i)); else rerenderQ(who); };
 SN.ordReset = who => { CUR(who).picked = []; rerenderQ(who); };
-function finishQ(who, ok) { const st = CUR(who); st.state = 'done'; st.verdict = ok; if (who === 'L') lDone(ok); else if (who === 'T') tsDone(ok); else rvDone(ok); rerenderQ(who); }
+function finishQ(who, ok) { const st = CUR(who); st.state = 'done'; st.verdict = ok;
+  try { const l = lessonOf(who), it = who === 'R' ? RV.list[RV.i] : null, cid = who === 'L' ? L.cid : who === 'T' ? TS.c.id : it.cid, prev = it && S.q[it.key];
+    record({ cid, unit: l.unit, type: st.q.type, ok, ms: Date.now() - st.t0, gapDays: prev && prev.last ? (Date.now() - prev.last) / 864e5 : 0, lessonId: l.id }); } catch (e) {} if (who === 'L') lDone(ok); else if (who === 'T') tsDone(ok); else rvDone(ok); rerenderQ(who); }
 SN.next = who => who === 'L' ? lNext() : who === 'T' ? tsNext() : rvNext();
 
 // ---------- Review ----------
@@ -339,12 +527,14 @@ let RV = null;
 async function reviewView(cid) {
   const c = await getCourse(cid), all = dueQuestions(c), conns = all.filter(x => x.conn).slice(0, 2), list = [...all.filter(x => !x.conn).slice(0, MAXREV - conns.length), ...conns];
   const inSess = S.sess && S.sess.date === today() && S.sess.cid === cid;
+  list.forEach(x => { x.c = c; x.cid = cid; });
   RV = { c, cid, list, i: 0, right: 0, inSess, cur: list.length ? fresh(list[0].q) : null };
   page('today', `<div class="review" id="rv"></div>`, 'narrow');
   renderReview();
 }
 function renderReview() {
   const el = document.getElementById('rv'); if (!el) return;
+  if ((!RV.list.length || RV.i >= RV.list.length) && RV.onEnd) return RV.onEnd();
   if (!RV.list.length || RV.i >= RV.list.length) {
     const st = courseStats(RV.c), more = RV.inSess && st.next && !S.sess.newDone;
     el.innerHTML = `<p class="eyebrow">${esc(RV.c.title)} · Review</p><h1>${RV.list.length ? 'Reviews done' : 'Nothing to review'}</h1>${RV.list.length ? `<p>${RV.right} of ${RV.list.length} remembered.</p>` : '<p>Reviews appear here as lessons you passed come due.</p>'}
@@ -352,8 +542,8 @@ function renderReview() {
     return;
   }
   const item = RV.list[RV.i];
-  el.innerHTML = `<p class="eyebrow">${esc(RV.c.title)} · Review ${RV.i + 1} of ${RV.list.length}</p><div class="bar thin"><div style="width:${RV.i / RV.list.length * 100}%"></div></div>
-  <p class="muted">${item.conn ? 'Connection question: ' : 'From: '}<a href="#/c/${RV.cid}/${item.lesson.id}">${esc(item.lesson.title)}</a></p>${qView(item.q, RV.cur, 'R')}`;
+  el.innerHTML = `<p class="eyebrow">${esc(RV.label || item.c.title)} · ${esc(item.c.title)} · ${RV.i + 1} of ${RV.list.length}</p><div class="bar thin"><div style="width:${RV.i / RV.list.length * 100}%"></div></div>
+  <p class="muted">${item.conn ? 'Connection question: ' : 'From: '}<a href="#/c/${item.cid}/${item.lesson.id}">${esc(item.lesson.title)}</a></p>${qView(item.q, RV.cur, 'R')}`;
   focusInput();
 }
 function rvDone(ok) {
@@ -369,6 +559,7 @@ function rvNext() { RV.i++; RV.cur = RV.i < RV.list.length ? fresh(RV.list[RV.i]
 function settings() {
   const lessonsDone = Object.values(S.lessons).filter(x => x.passed).length, revs = Object.values(S.log).reduce((a, d) => a + (d.reviews || 0), 0);
   page('settings', `<h1>Settings</h1>
+  <section class="set"><h2>Your goal</h2>${goalForm()}</section>
   <section class="set"><h2>Your progress</h2><p>${lessonsDone} lessons passed, ${revs} reviews answered, ${Object.keys(S.log).length} days studied.</p>
    <div class="actions"><button class="btn ghost" onclick="SN.export()">Download a backup</button><label class="btn ghost">Restore a backup<input type="file" accept=".json" hidden onchange="SN.import(this.files[0])"></label></div></section>
   <section class="set"><h2>Courses</h2><p><a href="#/courses">Choose your courses</a> (up to three).</p></section>
@@ -419,6 +610,7 @@ function renderTest() {
   if (TS.i >= TS.items.length) {
     const pct = Math.round(TS.right / TS.items.length * 100), prev = S.units[TS.key];
     S.units[TS.key] = { best: Math.max(pct, prev ? prev.best : 0), last: pct, date: today() }; save();
+    if (TS.onDone) return TS.onDone(pct, el);
     const rev = [...new Map(TS.missed.map(x => [x.lesson.id, x.lesson])).values()];
     el.innerHTML = `<p class="eyebrow">${esc(TS.c.title)}</p><h1>${esc(TS.title)}</h1><div class="pass"><h2>${pct}%</h2><p>${TS.right} of ${TS.items.length} right.${pct >= 80 ? ' Strong result.' : ' The questions you missed come back in your reviews soon.'}</p>
     ${rev.length ? `<p>Worth re-reading:</p><ul>${rev.map(l => `<li><a href="#/c/${TS.c.id}/${l.id}">${esc(l.title)}</a></li>`).join('')}</ul>` : ''}<a class="btn" href="#/c/${TS.c.id}">Back to the course</a></div>`;

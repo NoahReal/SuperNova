@@ -108,7 +108,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
         if not when and course.get('timeline', True): errors.append(f'{name}: missing when (year | label) for the timeline')
         lessons.append({'id': lid, 'when': {'y': int(wy.strip() or 0), 'label': wl.strip()}, 'title': meta.get('title'), 'unit': meta.get('unit'), 'pre': pre, 'sections': sections, 'questions': out_q,
                         'visuals': visuals, 'reference': meta.get('reference', ''), 'drills': [x.strip() for x in meta.get('drills', '').split(',') if x.strip()],
-                        'bridge': meta.get('bridge', '')})
+                        'bridge': meta.get('bridge', ''), 'level': meta.get('level', '').strip().lower()})
         seen.add(lid)
     ids = [l['id'] for l in lessons]
     order = []
@@ -116,6 +116,18 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
         if not order or order[-1] != l['unit']:
             if l['unit'] in order: errors.append(f'{cid}: lesson {l["id"]} returns to unit {l["unit"]} after another unit; keep each unit together')
             order.append(l['unit'])
+    # Levels: a lesson's own `level:` wins; otherwise each unit takes the level of the third of the course it sits in,
+    # so every course runs Basic, then Moderate, then Advanced. Courses can also set "level" on a unit in course.json.
+    ulevel = {u['id']: u.get('level') for u in course['units']}
+    n, seen_n, at = len(lessons), {}, 0
+    for u in order:
+        cnt = sum(1 for l in lessons if l['unit'] == u); mid = (at + cnt / 2) / max(1, n); at += cnt
+        seen_n[u] = ulevel.get(u) or ('basic' if mid < 1 / 3 or len(order) == 1 else 'moderate' if mid < 2 / 3 else 'advanced')
+    for l in lessons:
+        if l['level'] not in ('basic', 'moderate', 'advanced'): l['level'] = seen_n[l['unit']]
+    rank = {'basic': 0, 'moderate': 1, 'advanced': 2}
+    for a, b in zip(lessons, lessons[1:]):
+        if rank[b['level']] < rank[a['level']]: errors.append(f'{cid}: lesson {b["id"]} is {b["level"]} but comes after {a["id"]} ({a["level"]}); levels must run basic, moderate, advanced')
     for l in lessons:
         l['leads'] = [m['id'] for m in lessons if l['id'] in m['pre']]
     course['lessons'] = lessons
@@ -133,7 +145,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
                   'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True),
-                  'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit']} for l in lessons],
+                  'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit'], 'level': l['level']} for l in lessons],
                   'cover': covers.get(cid) or next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))
 json.dump(index, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

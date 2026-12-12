@@ -254,3 +254,49 @@ header.top nav{display:flex;gap:4px;flex-wrap:wrap}
 .mcard .mbody>p.muted{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .feature{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
 .progress{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+
+/* goals and setup */
+.setup{max-width:760px;margin:28px auto}
+.goalform .lbl{font-weight:600;margin:18px 0 8px}
+.goalopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.gopt{display:flex;flex-direction:column;gap:2px;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.gopt span{font-size:13px;color:var(--mute)}.gopt input{width:100%;margin-top:4px}
+.gopt.on,.dopt.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.days{display:flex;flex-wrap:wrap;gap:6px}
+.dopt{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+/* home */
+.sessmain{position:relative}
+.goalring{position:absolute;top:16px;right:18px;width:78px;height:78px;border-radius:50%;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center}
+.goalring span{width:62px;height:62px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:12px;text-align:center;line-height:1.1}
+.goalring b{display:block;font-size:18px}
+ol.plan{margin:8px 0 6px;padding-left:20px}ol.plan li{margin:4px 0}ol.plan b{margin-right:6px}
+.strip i.met{background:var(--accent)}.strip i.part{background:color-mix(in srgb,var(--accent) 45%,var(--line))}.strip i.rest{background:transparent;border:1px dashed var(--line)}.strip i.miss{background:var(--line)}
+.close,.daydone{max-width:680px;margin:28px auto}.close textarea{width:100%}
+/* levels */
+.band{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:18px 0;background:var(--card)}
+.band.locked{opacity:.85}.band.locked .lessons a{pointer-events:none}
+.bandhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.bandhead h2{margin:2px 0}.bandact{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.bbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:10px 0 4px}.bbar i{display:block;height:100%;background:var(--accent)}
+.band .unit h3{margin:4px 0}
+/* profile and goal week */
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.wd{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:13px}
+.wd b{font-size:18px}.wd.met{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--card))}.wd.part{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}.wd.rest{border-style:dashed}
+.profgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.pcard h3{margin:0 0 8px;font-size:1rem}
+.plist{list-style:none;margin:0;padding:0}.plist li{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:5px 0;border-top:1px solid var(--line)}.plist li:first-child{border-top:0}.plist li .muted{grid-column:1/-1;font-size:12px}
+.journal{margin-top:10px}.journal ul{list-style:none;padding:0}.journal li{padding:4px 0}
+/* path */
+.pathhead{margin:22px 0 10px}
+ol.years{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+.year{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.year.cur{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}.year.done{opacity:.8}
+.yhead{display:flex;gap:12px;align-items:center}.yhead h2{margin:0}.yhead p{margin:2px 0 0}
+.ynum{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;flex:none}
+.pitems{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px}
+.pitems li{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-left:3px solid var(--accent);background:var(--bg);border-radius:6px}
+/* audio */
+.audiobar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:6px 0 14px}.audiobar select{max-width:200px}
+.speaking{background:color-mix(in srgb,var(--accent) 16%,transparent);border-radius:6px;transition:background .3s}
+@media (max-width:640px){.goalring{position:static;margin-bottom:8px}.week{grid-template-columns:repeat(7,minmax(38px,1fr));font-size:11px}}
