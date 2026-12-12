@@ -149,7 +149,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
     course['people'] = people
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
-                  'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True),
+                  'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True), 'merged': course.get('merged'),
                   'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit'], 'level': l['level']} for l in lessons],
                   'cover': covers.get(cid) or next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))

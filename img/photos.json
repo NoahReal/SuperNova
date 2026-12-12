@@ -1166,5 +1166,277 @@
   "link": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
   "w": 960,
   "h": 673
+ },
+ "history/sources": {
+  "src": "img/history/sources.webp",
+  "alt": "Code of Hammurabi",
+  "credit": "Mbzt · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+  "w": 583,
+  "h": 960
+ },
+ "history/korea": {
+  "src": "img/history/korea.webp",
+  "alt": "Korean Demilitarized Zone",
+  "credit": "Driedprawns at en.wikipedia · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:070401_Panmunjeom3.jpg",
+  "w": 960,
+  "h": 638
+ },
+ "history/money": {
+  "src": "img/history/money.webp",
+  "alt": "Mount Washington Hotel",
+  "credit": "w_lemay · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mount_Washington_Hotel%2C_Bretton_Woods%2C_NH.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "history/debates": {
+  "src": "img/history/debates.webp",
+  "alt": "Hiroshima Peace Memorial",
+  "credit": "Oilstreet · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG",
+  "w": 330,
+  "h": 220
+ },
+ "history/un": {
+  "src": "img/history/un.webp",
+  "alt": "Headquarters of the United Nations",
+  "credit": "Kidfly182 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "history/feudal": {
+  "src": "img/history/feudal.webp",
+  "alt": "Bodiam Castle",
+  "credit": "Antony McCallum · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bodiam-castle-10My8-1197.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "history/iran": {
+  "src": "img/history/iran.webp",
+  "alt": "Azadi Tower",
+  "credit": "Blondinrikard Fröberg from Göteborg, Sweden · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Azadi_Tower_%2829358497718%29.jpg",
+  "w": 960,
+  "h": 540
+ },
+ "history/suffrage": {
+  "src": "img/history/suffrage.webp",
+  "alt": "Women's Rights National Historical Park",
+  "credit": "National Park Service · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:WesleyanChapel.JPG",
+  "w": 500,
+  "h": 333
+ },
+ "history/cambodia": {
+  "src": "img/history/cambodia.webp",
+  "alt": "Tuol Sleng Genocide Museum",
+  "credit": "Michael Gruijters at Dutch Wikipedia · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tuol_Sleng.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "history/climate": {
+  "src": "img/history/climate.webp",
+  "alt": "River Thames frost fairs",
+  "credit": "Thomas Wyke · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Thomas_Wyke-_Thames_frost_fair.JPG",
+  "w": 920,
+  "h": 960
+ },
+ "history/spain": {
+  "src": "img/history/spain.webp",
+  "alt": "Valley of the Fallen",
+  "credit": "Godot13 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:SPA-2014-San_Lorenzo_de_El_Escorial-Valley_of_the_Fallen_%28Valle_de_los_Ca%C3%ADdos%29.jpg",
+  "w": 330,
+  "h": 282
+ },
+ "history/napoleon": {
+  "src": "img/history/napoleon.webp",
+  "alt": "Arc de Triomphe",
+  "credit": "ZeusUpsistos · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "history/schools": {
+  "src": "img/history/schools.webp",
+  "alt": "Bibliothèque nationale de France",
+  "credit": "Arthur Weidmann · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_Mitterrand_Mai_2022.jpg",
+  "w": 960,
+  "h": 540
+ },
+ "history/rwanda": {
+  "src": "img/history/rwanda.webp",
+  "alt": "Kigali Genocide Memorial",
+  "credit": "Hanay · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%AA%D7%A8_%D7%94%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%A8%D7%A6%D7%97_%D7%94%D7%A2%D7%9D_%D7%91%D7%A8%D7%95%D7%90%D7%A0%D7%93%D7%94_%D7%91%D7%A7%D7%99%D7%92%D7%90%D7%9C%D7%99_12.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "history/genocide": {
+  "src": "img/history/genocide.webp",
+  "alt": "Peace Palace",
+  "credit": "Thomas Wolf, www.foto-tw.de · CC BY-SA 3.0 de",
+  "link": "https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_%28100MP%29.jpg",
+  "w": 960,
+  "h": 781
+ },
+ "history/armenian": {
+  "src": "img/history/armenian.webp",
+  "alt": "Tsitsernakaberd",
+  "credit": "Aleksey Chalabyan a.k.a Xelgen · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Armenian_Genocide_Memorial_and_traiditional_red_tulipss_of_alley_2023_2.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history/disease": {
+  "src": "img/history/disease.webp",
+  "alt": "Smallpox vaccine",
+  "credit": "Photo Credit: James Gathany\nContent Providers(s): CDC · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg",
+  "w": 500,
+  "h": 331
+ },
+ "history/srebrenica": {
+  "src": "img/history/srebrenica.webp",
+  "alt": "Srebrenica Genocide Memorial",
+  "credit": "Michael Büker · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Srebrenica_massacre_memorial_gravestones_2009_1.jpg",
+  "w": 960,
+  "h": 570
+ },
+ "history/holodomor": {
+  "src": "img/history/holodomor.webp",
+  "alt": "Holodomor Genocide Memorial",
+  "credit": "MaxHerz · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Field_of_Wheat_%28memorial%29.jpg",
+  "w": 500,
+  "h": 374
+ },
+ "history/crusades": {
+  "src": "img/history/crusades.webp",
+  "alt": "Krak des Chevaliers",
+  "credit": "Gianfranco Gazzetti · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg",
+  "w": 330,
+  "h": 221
+ },
+ "history/divergence": {
+  "src": "img/history/divergence.webp",
+  "alt": "Spinning jenny",
+  "credit": "Markus Schweiß · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Spinning_jenny.jpg",
+  "w": 500,
+  "h": 413
+ },
+ "history/magna": {
+  "src": "img/history/magna.webp",
+  "alt": "Magna Carta",
+  "credit": "Original authors were the barons and King John of England. Uploaded by Earthsoun · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "history/glorious": {
+  "src": "img/history/glorious.webp",
+  "alt": "Banqueting House",
+  "credit": "en:User:ChrisO · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Banqueting_House_London.jpg",
+  "w": 960,
+  "h": 843
+ },
+ "history/mao": {
+  "src": "img/history/mao.webp",
+  "alt": "Great Hall of the People",
+  "credit": "Zheng Zhou · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:China_Senate_House.jpg",
+  "w": 500,
+  "h": 281
+ },
+ "history/cuba": {
+  "src": "img/history/cuba.webp",
+  "alt": "National Capitol of Cuba",
+  "credit": "Nigel Pacquette · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:El_Capitolio_Havana_Cuba.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "history/space": {
+  "src": "img/history/space.webp",
+  "alt": "Saturn V",
+  "credit": "NASA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg",
+  "w": 768,
+  "h": 960
+ },
+ "history/vikings": {
+  "src": "img/history/vikings.webp",
+  "alt": "Oseberg ship",
+  "credit": "Petter Ulleland · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Osebergskipet_2016.jpg",
+  "w": 330,
+  "h": 237
+ },
+ "history/mexrev": {
+  "src": "img/history/mexrev.webp",
+  "alt": "Monumento a la Revolución",
+  "credit": "ismael villafranco · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Monumento_a_la_Revoluci%C3%B3n_Mexico.jpg",
+  "w": 330,
+  "h": 221
+ },
+ "history/causes": {
+  "src": "img/history/causes.webp",
+  "alt": "Latin Bridge",
+  "credit": "sundeviljeff · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Latin_Bridge_02_%2822757259615%29.jpg",
+  "w": 960,
+  "h": 670
+ },
+ "history/israel": {
+  "src": "img/history/israel.webp",
+  "alt": "Old City of Jerusalem",
+  "credit": "Edmund Gall · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2014-06_East_Jerusalem_090_%2814936890061%29.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "history/greece": {
+  "src": "img/history/greece.webp",
+  "alt": "Parthenon",
+  "credit": "Steve Swayne · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+  "w": 960,
+  "h": 675
+ },
+ "history/unify": {
+  "src": "img/history/unify.webp",
+  "alt": "Palace of Versailles",
+  "credit": "ToucanWings · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+  "w": 960,
+  "h": 503
+ },
+ "history/hundred": {
+  "src": "img/history/hundred.webp",
+  "alt": "Battle of Agincourt",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Schlacht_von_Azincourt.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "history/holocaust": {
+  "src": "img/history/holocaust.webp",
+  "alt": "Memorial to the Murdered Jews of Europe",
+  "credit": "Alexander Blum · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Memorial_to_the_Murdered_Jews_of_Europeabove.jpg",
+  "w": 960,
+  "h": 540
  }
 }

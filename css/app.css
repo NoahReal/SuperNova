@@ -297,3 +297,10 @@ ol.steps{margin:6px 0 10px;padding-left:22px}ol.steps li{margin:3px 0}
 .mathviz .ghost{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:6 5}
 .mathviz .dash{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4}
 .mathviz rect.on{fill:var(--accent);stroke:var(--card);stroke-width:2}.mathviz rect.off{fill:var(--line);stroke:var(--card);stroke-width:2}
+/* merged-course note and credits */
+.note { border-left: 2px solid var(--line, #ccc); padding: .2rem 0 .2rem .8rem; color: var(--muted, #666); margin: 0 0 1rem; }
+.credits td { padding: .35rem .6rem .35rem 0; border-bottom: 1px solid var(--line, #ddd); vertical-align: top; font-size: .92rem; }
+.credits { border-collapse: collapse; width: 100%; }
+.credits { table-layout: fixed; }
+.credits td { overflow-wrap: anywhere; }
+@media (max-width: 600px) { .credits td:nth-child(2) { display: none; } }

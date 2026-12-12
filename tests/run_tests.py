@@ -202,9 +202,21 @@ async def main():
         await pg.click('#practice >> text=Show me how'); await pg.wait_for_timeout(100)
         check(await pg.locator('#practice ol.steps li').count() >= 2 and await pg.locator('.mathviz').count() >= 1, 'maths lessons have a diagram and practice problems with step-by-step solutions')
 
+        # 6d. World History has all three levels; merged courses carry progress over; photo credits page
+        hd = json.load(open(os.path.join(ROOT, 'data', 'history.json')))
+        lvn = {x: sum(1 for l in hd['lessons'] if l['level'] == x) for x in ('basic', 'moderate', 'advanced')}
+        check(all(v >= 8 for v in lvn.values()), f'World History has lessons at every level {lvn}')
+        he = json.load(open(os.path.join(ROOT, 'data', 'history-essentials.json')))
+        await pg.evaluate("ids => {const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['history-essentials'];s.mergedDone={};s.levels={};ids.forEach(i=>s.lessons['history-essentials/'+i]={passed:Date.now()});localStorage.setItem('supernova-v2',JSON.stringify(s))}", [l['id'] for l in he['lessons']])
+        await pg.goto(base + '#/library'); await pg.reload(); await pg.wait_for_timeout(500)
+        st = await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2'))")
+        check('history' in st['enrolled'] and st['levels'].get('history/moderate'), 'progress in History Essentials carries over to World History')
+        await pg.goto(base + '#/credits'); await pg.wait_for_timeout(600)
+        check(await pg.locator('.credits tr').count() > 100, 'the photo credits page lists every photo')
+
         # 7. phone width: no sideways scrolling on the main screens
         await pg.set_viewport_size({'width': 390, 'height': 844}); over = []
-        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library', '#/c/maths-foundations/pythag']:
+        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library', '#/c/maths-foundations/pythag', '#/credits', '#/c/history', '#/c/history/rwanda']:
             await pg.goto(base + h); await pg.wait_for_timeout(150)
             if await pg.evaluate('document.documentElement.scrollWidth > innerWidth + 1'): over.append(h)
         check(not over, 'no sideways scrolling on a phone' + (': ' + ', '.join(over) if over else ''))

@@ -7,27 +7,68 @@
   {
    "id": "first",
    "title": "The first civilisations",
-   "question": "How did people go from farming villages to empires?"
+   "question": "How did people go from farming villages to empires?",
+   "level": "basic"
   },
   {
    "id": "faith",
    "title": "Faith, empire and plague",
-   "question": "How did religions, empires and trade connect the old world?"
+   "question": "How did religions, empires and trade connect the old world?",
+   "level": "basic"
   },
   {
    "id": "rebirth",
    "title": "Renaissance to Enlightenment",
-   "question": "How did Europe's ideas about God, nature and power change?"
+   "question": "How did Europe's ideas about God, nature and power change?",
+   "level": "basic"
   },
   {
    "id": "revolutions",
    "title": "Revolutions",
-   "question": "How did political and industrial revolutions remake the world?"
+   "question": "How did political and industrial revolutions remake the world?",
+   "level": "basic"
   },
   {
    "id": "modern",
    "title": "The twentieth century and after",
-   "question": "How did two world wars, a cold war and globalisation shape today?"
+   "question": "How did two world wars, a cold war and globalisation shape today?",
+   "level": "basic"
+  },
+  {
+   "id": "olddepth",
+   "title": "The ancient and medieval world in depth",
+   "question": "How did Greece, the Vikings, feudal Europe and the Crusades shape the West?",
+   "level": "moderate"
+  },
+  {
+   "id": "nations",
+   "title": "Revolutions and nations",
+   "question": "How did parliaments, Napoleon, nationalism and votes for women remake politics?",
+   "level": "moderate"
+  },
+  {
+   "id": "century",
+   "title": "The twentieth century in depth",
+   "question": "Which conflicts and revolutions after 1930 still shape the world?",
+   "level": "moderate"
+  },
+  {
+   "id": "genocide",
+   "title": "Genocide and human rights",
+   "question": "How do genocides happen, and how has the world tried to stop them?",
+   "level": "moderate"
+  },
+  {
+   "id": "historians",
+   "title": "How historians think",
+   "question": "How do we know what happened, and how do historians argue about it?",
+   "level": "advanced"
+  },
+  {
+   "id": "forces",
+   "title": "Forces that shaped history",
+   "question": "How did disease, climate, money and economics drive history, and what are the great debates?",
+   "level": "advanced"
   }
  ],
  "order": 1

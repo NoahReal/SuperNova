@@ -1,5 +1,5 @@
 // Supernova: screens and flow. Six screens: Welcome, Today, Lesson, Review, Course, Settings (+ Religious Studies reference pages).
-import { S, save, today, logToday, schedule, match, getIndex, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
+import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
 import { audioBar } from './audio.js';
 import { GEN, mathVisual } from './maths.js';
@@ -26,19 +26,30 @@ function nav(active) {
   return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav></div></header>`;
 }
 function page(active, inner, cls = '') {
-  app.innerHTML = nav(active) + `<main class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a></footer>`;
+  app.innerHTML = nav(active) + `<main class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a> · <a href="#/credits">Photo credits</a></footer>`;
   window.scrollTo(0, 0);
 }
 const course = id => INDEX.find(c => c.id === id);
+// Retired courses folded into a deeper one: enrol the learner in the new course, keep the old reviews running,
+// and if they had passed at least half of the old course, place them past the new course's Basic level.
+function mergeOld() {
+  S.mergedDone = S.mergedDone || {};
+  INDEX.filter(c => c.merged && !S.mergedDone[c.id]).forEach(c => {
+    const had = S.enrolled.includes(c.id) || S.paused.includes(c.id), done = c.lessons.filter(l => passed(c.id, l.id)).length;
+    if (had && !S.enrolled.includes(c.merged) && !S.paused.includes(c.merged)) S.enrolled.push(c.merged);
+    if (done && done >= c.lessons.length / 2) S.levels[`${c.merged}/moderate`] = true;
+    S.mergedDone[c.id] = 1; save();
+  });
+}
 const groupOf = c => c.imported ? c.group : 'Deep course';
 const cover = (c, label) => c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : coverArt(c, label);
 const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0)));
 
 // ---------- router ----------
 async function route() {
-  INDEX = await getIndex();
+  INDEX = await getIndex(); mergeOld();
   const h = location.hash.replace(/^#\/?/, ''), p = h.split('/').map(decodeURIComponent);
-  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -47,6 +58,7 @@ async function route() {
     if (p[0] === 'progress') return progressView();
     if (p[0] === 'settings') return settings();
     if (p[0] === 'setup') return setupView();
+    if (p[0] === 'credits') return creditsView();
     if (p[0] === 'day') return dayFlow();
     if (p[0] === 'path') return pathView();
     if (p[0] === 'place') return placeTest(p[1], p[2]);
@@ -101,6 +113,7 @@ function libCard(c, mode) {
   return `<div class="lcard" ${data}><a class="lmain" href="#/c/${c.id}">${inner}</a><div class="lacts">${act}</div></div>`;
 }
 function library(list, mode) {
+  list = list.filter(c => !c.merged || S.enrolled.includes(c.id));
   const gs = groups(list);
   if (!gs.some(([g]) => g === LIBG)) LIBG = 'All';
   return `<div class="lib"><div class="finder"><input type="search" id="find" placeholder="Search ${list.length} courses" oninput="SN.find(this.value)" aria-label="Search courses"></div>
@@ -121,7 +134,7 @@ function welcome() {
   PICK = new Set(S.enrolled);
   const deep = INDEX.filter(c => !c.imported), lessons = INDEX.reduce((n, c) => n + c.lessons.length, 0);
   page('', `<section class="landing"><div class="ltext"><p class="eyebrow">Supernova</p><h1>Understand the world, one idea a day.</h1>
-    <p class="lead">${INDEX.length} courses and ${lessons.toLocaleString()} lessons, from empires and religions to physics and finance. Learn a lesson, explain it in your own words, and let spaced review keep it for good.</p>
+    <p class="lead">${INDEX.filter(c => !c.merged).length} courses and ${lessons.toLocaleString()} lessons, from empires and religions to physics and finance. Learn a lesson, explain it in your own words, and let spaced review keep it for good.</p>
     <p><a class="btn big" href="#pickhere" onclick="document.getElementById('pickhere').scrollIntoView({behavior:'smooth'});return false">Choose your courses</a></p></div>
     <div class="lart">${nova(260)}</div></section>
   <section class="how">${[['1', 'Learn', 'A short lesson with a picture, map or diagram. About ten minutes.'], ['2', 'Explain', 'Say it back in your own words, then answer a few questions. Miss one and you re-read and try again.'], ['3', 'Keep it', 'Reviews come back at the moment you are about to forget, so ideas stay for years.']].map(([n, t, d]) => `<div class="step"><span class="num">${n}</span><h3>${t}</h3><p class="muted">${d}</p></div>`).join('')}</section>
@@ -188,7 +201,7 @@ function mixedDue(fulls) {
 function dayNumber() { return Math.floor(new Date(today() + 'T12:00').getTime() / 864e5); }
 async function planDay() {
   const fulls = await enrolledFull(), gp = goalPlan(S.goal.min), due = mixedDue(fulls);
-  const withNext = fulls.filter(c => courseStats(c).next), k = dayNumber();
+  const withNext = fulls.filter(c => !(course(c.id) || {}).merged && courseStats(c).next), k = dayNumber();
   const catchUp = due.items.length > gp.rev * 1.5;
   const n = catchUp ? 0 : gp.n, plan = [];
   for (let i = 0; i < n && withNext.length; i++) plan.push(withNext[(k + i) % withNext.length].id);
@@ -346,10 +359,10 @@ function coursesView() {
   page('courses', `<h1>My courses</h1>
   ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : `<p class="lead">You are not taking any courses right now. ${paused.length ? 'Resume a paused one or pick' : 'Pick'} one from the library below.</p>`}
   ${paused.length ? `<h2 class="sub">Paused</h2><p class="muted">Paused courses keep all your progress. Their reviews wait until you resume.</p><div class="mcards">${paused.map(c => courseCard(c, 'paused')).join('')}</div>` : ''}
-  <p><a class="btn ghost" href="#/library">Browse the library (${INDEX.length} courses)</a></p>`);
+  <p><a class="btn ghost" href="#/library">Browse the library (${INDEX.filter(c => !c.merged).length} courses)</a></p>`);
 }
 function libraryView() {
-  page('library', `<section class="libhero"><h1>Library</h1><p class="lead">${INDEX.length} courses. Open any course to look inside. Take up to three at a time, and pause one to make room for another.</p></section>
+  page('library', `<section class="libhero"><h1>Library</h1><p class="lead">${INDEX.filter(c => !c.merged).length} courses. Open any course to look inside. Take up to three at a time, and pause one to make room for another.</p></section>
   ${library(INDEX, 'browse')}`);
   SN.find('');
 }
@@ -398,7 +411,7 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead" style="--accent:${c.accent}"><p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
+  page('courses', `<div class="chead" style="--accent:${c.accent}">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your reviews here keep going; new lessons come from the new course.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
@@ -568,6 +581,14 @@ function rvDone(ok) {
 function rvNext() { RV.i++; RV.cur = RV.i < RV.list.length ? fresh(RV.list[RV.i].q) : null; renderReview(); window.scrollTo(0, 0); }
 
 // ---------- Settings ----------
+// Every photo and cover with its author, licence and source page on Wikimedia Commons.
+async function creditsView() {
+  const [ph, cv] = await Promise.all([getJSON('img/photos.json').catch(() => ({})), getJSON('img/covers.json').catch(() => ({}))]);
+  const rows = [...Object.entries(ph).map(([k, v]) => [course(k.split('/')[0]), v]), ...Object.entries(cv).filter(([, v]) => v.kind === 'photo').map(([k, v]) => [course(k), v])]
+    .filter(([c]) => c).sort((x, y) => x[0].title.localeCompare(y[0].title));
+  page('settings', `<p class="eyebrow">About</p><h1>Photo credits</h1><p class="lead">Every photo in Supernova is freely licensed, from Wikimedia Commons. ${rows.length} photos, with the author, the licence and a link to the original.</p>
+  <table class="credits"><tbody>${rows.map(([c, v]) => `<tr><td>${esc(c.title)}</td><td>${esc(v.alt || '')}</td><td>${esc(v.credit || 'Wikimedia Commons')}</td><td><a href="${esc(v.link || '#')}" rel="noopener" target="_blank">Source</a></td></tr>`).join('')}</tbody></table>`);
+}
 function settings() {
   const lessonsDone = Object.values(S.lessons).filter(x => x.passed).length, revs = Object.values(S.log).reduce((a, d) => a + (d.reviews || 0), 0);
   page('settings', `<h1>Settings</h1>
