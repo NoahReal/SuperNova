@@ -53,37 +53,37 @@ Technocracy: Elected.
 Type: short
 Q: What is judicial review?
 A: Courts can strike down unconstitutional laws.
-Choices: Loyalty and identity based on nation. ; Pitting the people against elites.
+Choices: Legislative, executive and judicial. ; Individual liberty and minimal state.
 Why: Marbury v Madison. Parliament.
 
 Type: short
 Q: What are civil liberties?
 A: Protections against government interference.
-Choices: A society without the state. ; Rule by a small elite.
+Choices: Rule by experts. ; Authoritarian ultranationalism with a strong leader.
 Why: Speech and religion. Services.
 
 Type: recall
 Q: What is the social contract?
 A: People accept authority in exchange for protection.
-Choices: The executive comes from and answers to the legislature. ; Individual rights, limited government and free markets.
+Choices: Power divided between central and regional governments. ; The executive comes from and answers to the legislature.
 Why: Hobbes, Locke, Rousseau. Divine right.
 
 Type: short
 Q: What was the divine right of kings?
 A: Monarchs derive authority from God.
-Choices: The executive is elected separately. ; Rule by experts.
+Choices: Policy centred on ecological sustainability. ; Citizens vote on decisions themselves.
 Why: Challenged by Enlightenment. People.
 
 Type: short
 Q: What is a mixed economy?
 A: Markets plus government involvement.
-Choices: The monarch holds ultimate power. ; The executive is elected separately.
+Choices: Pitting the people against elites. ; Individual liberty and minimal state.
 Why: Most countries. Pure.
 
 Type: short
 Q: What is technocracy?
 A: Rule by experts.
-Choices: The monarch holds ultimate power. ; Policy centred on ecological sustainability.
+Choices: Legislative, executive and judicial. ; Government by religious authority.
 Why: Trade-offs. Elected.
 
 Type: explain

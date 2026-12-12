@@ -65,49 +65,49 @@ Section 232: Cars.
 Type: short
 Q: What are rules of origin?
 A: Criteria determining a product's nationality.
-Choices: Panels and an appellate process. ; Sets trade rules and settles disputes.
+Choices: Tariffs offsetting foreign subsidies. ; Escalating tariffs between countries.
 Why: FTAs. Taxes.
 
 Type: short
 Q: What is a trade deficit?
 A: Imports exceed exports.
-Choices: Collect duties and enforce import rules. ; A tax on imported goods.
+Choices: Dairy quotas limit imports. ; Relocating supply chains to allies.
 Why: Not always bad. Surplus.
 
 Type: short
 Q: What does the current account include?
 A: Trade, income and transfers.
-Choices: Selling below cost abroad. ; Temporarily protect new industries.
+Choices: Panels and an appellate process. ; Selling below cost abroad.
 Why: Balance of payments. Capital.
 
 Type: short
 Q: What is protectionism?
 A: Shielding domestic industry from imports.
-Choices: Blocking access to funds. ; The US agency administering sanctions.
+Choices: A deal reducing barriers among members. ; Bringing production back home.
 Why: Tariffs. Free.
 
 Type: short
 Q: What is the infant industry argument?
 A: Temporarily protect new industries.
-Choices: Rules and standards restricting trade. ; 1994.
+Choices: Low-value imports are exempt from duties. ; A long Canada-US dispute over duties.
 Why: Development. Permanent.
 
 Type: recall
 Q: What did the Smoot-Hawley tariff do?
 A: Raised US tariffs in 1930 and worsened trade collapse.
-Choices: Penalties on third parties dealing with a target. ; The 2020 trade deal between Canada, the US and Mexico.
+Choices: It limits access to global payments messaging. ; A US law allowing tariffs on national security grounds.
 Why: Depression. Boosted.
 
 Type: short
 Q: What is a trade war?
 A: Escalating tariffs between countries.
-Choices: Measures aimed at individuals or sectors. ; Restrictions imposed to pressure a state.
+Choices: Temporarily protect new industries. ; Criteria determining a product's nationality.
 Why: Retaliation. Peace.
 
 Type: recall
 Q: What is Section 232?
 A: A US law allowing tariffs on national security grounds.
-Choices: Free movement of goods, services, capital and people. ; Oil and finance over the nuclear programme.
+Choices: The 2020 trade deal between Canada, the US and Mexico. ; Banks, energy and elites after the invasion.
 Why: Steel. Cars.
 
 Type: explain

@@ -31,42 +31,42 @@ Philadelphia Flyers: The "Broad Street Bullies" who won back-to-back Cups in 197
 Type: short
 Q: Which team fits this description: Won the 2026 Stanley Cup over Vegas, their second title after 2006.
 A: Carolina Hurricanes
-Choices: Team USA (women) ; HC Davos
+Choices: Colorado Avalanche ; Erie Otters
 
 Type: short
 Q: Which team fits this description: Back-to-back Stanley Cup champions in 2024 and 2025, led by Matthew Tkachuk and Aleksander Barkov.
 A: Florida Panthers
-Choices: Tampa Bay Lightning ; St. Louis Blues
+Choices: Detroit Red Wings ; UPEI Panthers
 
 Type: short
 Q: Which team fits this description: Reached the Final in their first season (2018), won the 2023 Cup and lost the 2026 Final.
 A: Vegas Golden Knights
-Choices: Shawinigan Cataractes ; Team Canada (men)
+Choices: Team USA (women) ; ZSC Lions
 
 Type: short
 Q: Which team fits this description: Three-time champions, including back-to-back in 2020 and 2021.
 A: Tampa Bay Lightning
-Choices: Calgary Flames ; Red Bull Munich
+Choices: Dynamo Moscow ; Red Bull Munich
 
 Type: short
 Q: Which team fits this description: Formerly the Quebec Nordiques, won Cups in 1996, 2001 and 2022.
 A: Colorado Avalanche
-Choices: Metallurg Magnitogorsk ; Quebec Remparts
+Choices: Anaheim Ducks ; Seattle Kraken
 
 Type: short
 Q: Which team fits this description: Won four straight Cups from 1980 to 1983.
 A: New York Islanders
-Choices: Quebec Remparts ; Tappara
+Choices: ZSC Lions ; Färjestad BK
 
 Type: short
 Q: Which team fits this description: Three-time champions with Martin Brodeur and the neutral-zone trap.
 A: New Jersey Devils
-Choices: Charlottetown Islanders ; Washington Capitals
+Choices: Shawinigan Cataractes ; Western Michigan Broncos
 
 Type: short
 Q: Which team fits this description: The "Broad Street Bullies" who won back-to-back Cups in 1974 and 1975.
 A: Philadelphia Flyers
-Choices: Eisbären Berlin ; Pittsburgh Penguins
+Choices: Frölunda HC ; Washington Capitals
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carolina Hurricanes, Florida Panthers, Vegas Golden Knights, Tampa Bay Lightning).

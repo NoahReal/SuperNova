@@ -47,52 +47,52 @@ Who was the winner of EuroLeague 2000? Panathinaikos.
 Type: short
 Q: Which championship fits this description: Beat hosts France
 A: Olympic basketball (men) 2024
-Choices: NBA MVP (regular season) 2017-18 ; Chicago Bulls
+Choices: Golden State Warriors ; WNBA Finals 2024
 
 Type: short
 Q: Who was the winner of Olympic basketball (women) 1996?
 A: USA
-Choices: Seattle Storm ; Chicago Bulls
+Choices: NBA Finals 2007 ; South Carolina
 
 Type: short
 Q: Who was the winner of Olympic basketball (women) 2004?
 A: USA
-Choices: Nikola Jokić ; NCAA men's basketball (March Madness) 2018
+Choices: Philadelphia 76ers ; Minneapolis Lakers
 
 Type: short
 Q: Who was the winner of Olympic basketball (women) 2008?
 A: USA
-Choices: NCAA men's basketball (March Madness) 2016 ; NBA MVP (regular season) 2014-15
+Choices: NBA Finals 1989 ; Philadelphia 76ers
 
 Type: short
 Q: Who was the winner of Olympic basketball (women) 2016?
 A: USA
-Choices: NCAA men's basketball (March Madness) 2002 ; Nikola Jokić
+Choices: NBA MVP (regular season) 2022-23 ; NCAA women's basketball 2011
 
 Type: short
 Q: Which championship fits this description: Eighth straight gold
 A: Olympic basketball (women) 2024
-Choices: Anadolu Efes ; NBA Finals 2026
+Choices: NBA MVP (regular season) 2010-11 ; NBA Finals 2007
 
 Type: short
 Q: Which championship fits this description: Yugoslavia
 A: FIBA Basketball World Cup (men) 2002
-Choices: NBA Finals 1977 ; NBA MVP (regular season) 2000-01
+Choices: NBA Finals 2015 ; NCAA women's basketball 2011
 
 Type: short
 Q: Who was the winner of FIBA Basketball World Cup (men) 2010?
 A: USA
-Choices: FIBA Basketball World Cup (men) 2002 ; EuroLeague 2001
+Choices: NBA MVP (regular season) 2007-08 ; Detroit Shock
 
 Type: short
 Q: Who was the winner of FIBA Basketball World Cup (men) 2014?
 A: USA
-Choices: WNBA Finals 2021 ; North Carolina
+Choices: New York Knicks ; NBA Finals 2014
 
 Type: short
 Q: Which championship fits this description: Canada won bronze, its first medal
 A: FIBA Basketball World Cup (men) 2023
-Choices: NBA MVP (regular season) 2010-11 ; NBA Finals 1981
+Choices: NCAA men's basketball (March Madness) 2012 ; EuroLeague 2001
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olympic basketball (men) 2024, Olympic basketball (women) 1996, Olympic basketball (women) 2000, Olympic basketball (women) 2004).

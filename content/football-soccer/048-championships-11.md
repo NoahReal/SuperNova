@@ -71,52 +71,52 @@ Who was the winner of Ligue 1 (France) 2006-07? Lyon.
 Type: short
 Q: Who was the winner of Serie A (Italy) 2023-24?
 A: Inter Milan
-Choices: AC Milan ; Karl-Heinz Rummenigge (West Germany)
+Choices: MLS Cup 2018 ; MLS Cup 2017
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2025-26?
 A: Inter Milan
-Choices: Premier League (England) 2015-16 ; FIFA World Cup 1994
+Choices: Flamengo ; Franz Beckenbauer (West Germany)
 
 Type: short
 Q: Which championship fits this description: VfB Stuttgart
 A: Bundesliga (Germany) 2006-07
-Choices: UEFA Women's Champions League 2022 ; Karl-Heinz Rummenigge (West Germany)
+Choices: Ballon d'Or Féminin (women) 2019 ; Ballon d'Or (men) 1960
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2009-10?
 A: Bayern Munich
-Choices: UEFA European Championship (Euros) 1988 ; Ajax
+Choices: Marseille ; Ballon d'Or (men) 1967
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2012-13?
 A: Bayern Munich
-Choices: Alexia Putellas (Spain) ; Ballon d'Or (men) 1998
+Choices: MLS Cup 2024 ; Real Madrid
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2015-16?
 A: Bayern Munich
-Choices: UEFA European Championship (Euros) 2012 ; FIFA World Cup 1998
+Choices: Marseille ; FIFA Women's World Cup 1991
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2017-18?
 A: Bayern Munich
-Choices: Ballon d'Or (men) 2005 ; FIFA World Cup 1930
+Choices: Brazil ; Ballon d'Or (men) 1993
 
 Type: short
 Q: Who was the winner of Bundesliga (Germany) 2020-21?
 A: Bayern Munich
-Choices: FIFA World Cup 2022 ; Ballon d'Or (men) 2005
+Choices: Ballon d'Or (men) 2018 ; Africa Cup of Nations (AFCON) 2010
 
 Type: short
 Q: Which championship fits this description: Leverkusen went unbeaten under Xabi Alonso
 A: Bundesliga (Germany) 2023-24
-Choices: Palmeiras ; Serie A (Italy) 2005-06
+Choices: Alfredo Di Stéfano (Spain) ; Ballon d'Or (men) 2007
 
 Type: short
 Q: Who was the winner of Ligue 1 (France) 2004-05?
 A: Lyon
-Choices: West Germany ; Atlético Madrid
+Choices: Bundesliga (Germany) 2008-09 ; Liverpool
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Serie A (Italy) 2023-24, Serie A (Italy) 2024-25, Serie A (Italy) 2025-26, Bundesliga (Germany) 2004-05).

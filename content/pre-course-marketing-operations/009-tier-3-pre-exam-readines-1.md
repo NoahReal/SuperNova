@@ -56,7 +56,7 @@ Digital marketing metrics: Treating clicks as sales.
 Type: short
 Q: What are the stages of the product life cycle?
 A: Introduction, growth, maturity and decline.
-Choices: Reduce defects and variation. ; The share of capacity actually used.
+Choices: The share of capacity actually used. ; Reduce defects and variation.
 Why: Guides marketing strategy by stage. Treating every product the same.
 
 Type: recall
@@ -75,19 +75,19 @@ Why: Links to cost and flexibility. Aiming for 100 percent always.
 Type: recall
 Q: What is the bullwhip effect?
 A: Small demand changes amplify upstream in the supply chain.
-Choices: Primary is collected new, secondary uses existing data. ; Share who click and share who complete the goal.
+Choices: Share who click and share who complete the goal. ; Primary is collected new, secondary uses existing data.
 Why: Classic supply chain issue. Blaming suppliers only.
 
 Type: short
 Q: What does Six Sigma aim to do?
 A: Reduce defects and variation.
-Choices: Introduction, growth, maturity and decline. ; The share of capacity actually used.
+Choices: The share of capacity actually used. ; Introduction, growth, maturity and decline.
 Why: Quality management. Confusing with lean, which targets waste.
 
 Type: recall
 Q: What do click-through rate and conversion rate measure?
 A: Share who click and share who complete the goal.
-Choices: Primary is collected new, secondary uses existing data. ; Small demand changes amplify upstream in the supply chain.
+Choices: Small demand changes amplify upstream in the supply chain. ; Primary is collected new, secondary uses existing data.
 Why: Analytics questions. Treating clicks as sales.
 
 Type: explain

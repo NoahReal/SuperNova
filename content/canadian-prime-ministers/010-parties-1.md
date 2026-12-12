@@ -62,37 +62,37 @@ Wilfrid Laurier: party: Parties changed names; Borden's 1917 coalition was Union
 Type: short
 Q: Which party did John A. Macdonald lead as prime minister?
 A: Liberal-Conservative.
-Choices: Conservative. ; Progressive Conservative.
+Choices: Liberal. ; Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Alexander Mackenzie lead as prime minister?
 A: Liberal.
-Choices: Progressive Conservative. ; The Liberal-Conservative Party.
+Choices: Conservative. ; The Liberal-Conservative Party.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did John Abbott lead as prime minister?
 A: Conservative.
-Choices: Liberal. ; Liberal-Conservative.
+Choices: Conservative, later Unionist. ; Liberal.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did John Thompson lead as prime minister?
 A: Conservative.
-Choices: Conservative, later Unionist. ; The Liberal-Conservative Party.
+Choices: Liberal. ; Progressive Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Mackenzie Bowell lead as prime minister?
 A: Conservative.
-Choices: Liberal. ; Progressive Conservative.
+Choices: Progressive Conservative. ; Conservative, later Unionist.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Charles Tupper lead as prime minister?
 A: Conservative.
-Choices: Conservative, later Unionist. ; Liberal-Conservative.
+Choices: Progressive Conservative. ; Liberal.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short

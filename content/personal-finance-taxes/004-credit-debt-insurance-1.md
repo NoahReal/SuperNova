@@ -50,31 +50,31 @@ Emergency fund: Cash loses to inflation, so keep it to a sensible level.
 Type: recall
 Q: What affects a credit score most?
 A: Payment history and credit utilisation (balance as a share of limits) carry the most weight.
-Choices: Many pay small premiums to cover rare large losses, pooling risk. ; It absorbs shocks without forcing debt or selling investments at bad times.
+Choices: Many pay small premiums to cover rare large losses, pooling risk. ; Interest is charged on the outstanding balance, which is largest at the start.
 Why: Lenders use it to estimate the chance of default. Closing old cards or maxing balances can lower the score.
 
 Type: recall
 Q: Why is early mortgage payment mostly interest?
 A: Interest is charged on the outstanding balance, which is largest at the start.
-Choices: Many pay small premiums to cover rare large losses, pooling risk. ; It absorbs shocks without forcing debt or selling investments at bad times.
+Choices: Higher discount rates reduce the present value of future payments, and borrowing becomes costlier. ; Payment history and credit utilisation (balance as a share of limits) carry the most weight.
 Why: Fixed payments split between interest and principal, shifting over time. Longer amortisation lowers payments but costs more interest overall.
 
 Type: recall
 Q: Why do rising rates cut house and bond prices?
 A: Higher discount rates reduce the present value of future payments, and borrowing becomes costlier.
-Choices: Interest is charged on the outstanding balance, which is largest at the start. ; Payment history and credit utilisation (balance as a share of limits) carry the most weight.
+Choices: Payment history and credit utilisation (balance as a share of limits) carry the most weight. ; It absorbs shocks without forcing debt or selling investments at bad times.
 Why: Price equals discounted future cash flows. Locked-in rates can trap owners from moving.
 
 Type: recall
 Q: How does insurance work economically?
 A: Many pay small premiums to cover rare large losses, pooling risk.
-Choices: Interest is charged on the outstanding balance, which is largest at the start. ; Payment history and credit utilisation (balance as a share of limits) carry the most weight.
+Choices: Interest is charged on the outstanding balance, which is largest at the start. ; Higher discount rates reduce the present value of future payments, and borrowing becomes costlier.
 Why: The law of large numbers makes total claims predictable. Adverse selection and moral hazard raise costs.
 
 Type: recall
 Q: Why keep 3-6 months of expenses in cash?
 A: It absorbs shocks without forcing debt or selling investments at bad times.
-Choices: Payment history and credit utilisation (balance as a share of limits) carry the most weight. ; Interest is charged on the outstanding balance, which is largest at the start.
+Choices: Many pay small premiums to cover rare large losses, pooling risk. ; Higher discount rates reduce the present value of future payments, and borrowing becomes costlier.
 Why: Liquid savings convert emergencies into inconveniences. Cash loses to inflation, so keep it to a sensible level.
 
 Type: explain

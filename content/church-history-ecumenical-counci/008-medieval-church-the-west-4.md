@@ -47,31 +47,31 @@ Fifth Lateran Council (1512-17): Reforms were too little and too late.
 Type: recall
 Q: What was the Council of Florence?
 A: It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope.
-Choices: It suppressed the Knights Templar at the urging of Philip IV of France. ; It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
+Choices: It deposed Emperor Frederick II and organized a crusade. ; Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation.
 Why: Byzantines hoped for aid against the Ottomans. The union was rejected in the East after Constantinople fell in 1453.
 
 Type: recall
 Q: What did 1453 mean for Christianity?
 A: Ottoman conquest ended the Byzantine Empire, with Hagia Sophia becoming a mosque.
-Choices: A struggle between popes and emperors over who appoints bishops, symbolized by Henry IV at Canossa (1077). ; Seven popes lived in Avignon under French influence instead of Rome.
+Choices: They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415. ; Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty.
 Why: Moscow later claimed to be the Third Rome. The Greek church lived under Ottoman rule.
 
 Type: recall
 Q: How did printing affect the church?
 A: Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation.
-Choices: A royal-controlled tribunal from 1478 that investigated conversos and later Protestants. ; Annual confession and Easter communion, transubstantiation as doctrine and rules against heresy.
+Choices: They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415. ; A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
 Why: Cheap texts reached laypeople. Authorities lost control of ideas.
 
 Type: recall
 Q: What was the Spanish Inquisition?
 A: A royal-controlled tribunal from 1478 that investigated conversos and later Protestants.
-Choices: It deposed Emperor Frederick II and organized a crusade. ; Reunion with the Greek church and the establishment of papal election rules.
+Choices: It addressed reform and condemned conciliarism, ending as Luther began. ; Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III.
 Why: Ferdinand and Isabella used it to enforce unity. The 1492 expulsion of Jews and later Moors followed.
 
 Type: recall
 Q: What did the Fifth Lateran Council do?
 A: It addressed reform and condemned conciliarism, ending as Luther began.
-Choices: Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power. ; It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope.
+Choices: It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid. ; It ended the Western Schism by electing Martin V and condemned Wycliffe and Hus.
 Why: Julius II called it. Reforms were too little and too late.
 
 Type: explain

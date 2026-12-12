@@ -41,25 +41,25 @@ Removing the defender: Exchanges may help the opponent if they recapture with a 
 Type: recall
 Q: What is the difference between deflection and decoy?
 A: Deflection drags a defender away from its task, decoy lures a piece onto a bad square.
-Choices: A piece cannot move without exposing a more valuable piece (or the king) behind it. ; Capture or chase away a piece that guards a key target, then take the target.
+Choices: An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture. ; Instead of the expected recapture, you insert a forcing move such as a check first.
 Why: Both exploit the fact that a piece can only do one job at a time. The sacrifice needed can backfire if the opponent declines.
 
 Type: recall
 Q: What is a zwischenzug (in-between move)?
 A: Instead of the expected recapture, you insert a forcing move such as a check first.
-Choices: A defender with too many duties is forced to give up one of them. ; An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture.
+Choices: One piece attacks two or more enemy pieces at once so the opponent can save only one. ; Deflection drags a defender away from its task, decoy lures a piece onto a bad square.
 Why: Forcing moves change the position before the expected exchange completes. Forgetting the expected recapture can leave you down material.
 
 Type: recall
 Q: What does overloading mean?
 A: A defender with too many duties is forced to give up one of them.
-Choices: Capture or chase away a piece that guards a key target, then take the target. ; One piece attacks two or more enemy pieces at once so the opponent can save only one.
+Choices: A piece cannot move without exposing a more valuable piece (or the king) behind it. ; Moving one piece reveals an attack by another piece behind it, often creating two threats at once.
 Why: Attack one duty and the defender abandons the other. Overloading requires accurate calculation of every defender.
 
 Type: recall
 Q: What is removing the defender?
 A: Capture or chase away a piece that guards a key target, then take the target.
-Choices: A piece cannot move without exposing a more valuable piece (or the king) behind it. ; Moving one piece reveals an attack by another piece behind it, often creating two threats at once.
+Choices: Deflection drags a defender away from its task, decoy lures a piece onto a bad square. ; Two pieces give check at once, so the only reply is a king move.
 Why: The target's protection is only as good as its defenders. Exchanges may help the opponent if they recapture with a gain.
 
 Type: explain

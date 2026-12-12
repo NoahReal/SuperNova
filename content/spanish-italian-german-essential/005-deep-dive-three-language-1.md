@@ -68,49 +68,49 @@ Italian pasta names: Regions use different shapes.
 Type: recall
 Q: How do Spanish regular verbs end in the present?
 A: -ar, -er and -ir verbs have different endings per person.
-Choices: Verbs split around the sentence, with the second verb at the end. ; They show stress and distinguish words like si and sí.
+Choices: They add emphasis and meaning to speech. ; Verbs split around the sentence, with the second verb at the end.
 Why: Hablo, hablas, habla. Irregulars are common.
 
 Type: recall
 Q: Why does Spanish use inverted question marks?
 A: They mark the start of a question or exclamation.
-Choices: A letter that stands for ss after long vowels. ; The compound past tense, like ho mangiato.
+Choices: By joining nouns into one long word. ; It is a rolled or trilled r.
 Why: They help readers know tone early. Used in written Spanish.
 
 Type: recall
 Q: What is special about the Spanish rr?
 A: It is a rolled or trilled r.
-Choices: Many words share Latin roots, like nation and nación. ; By joining nouns into one long word.
+Choices: Verbs split around the sentence, with the second verb at the end. ; It means to be pleasing: me gusta el café.
 Why: Single r is a tap. Learners find rolling hard.
 
 Type: short
 Q: Which Spanish verb expresses age and hunger?
 A: Tener: tengo veinte años, tengo hambre.
-Choices: Hello and goodbye, informal. ; Pregnant, not embarrassed.
+Choices: Little strings. ; Masculine der, feminine die, neuter das.
 Why: English uses to be. Common error to use ser.
 
 Type: recall
 Q: How does gustar work in Spanish?
 A: It means to be pleasing: me gusta el café.
-Choices: They add emphasis and meaning to speech. ; They mark the start of a question or exclamation.
+Choices: They show stress and distinguish words like si and sí. ; By joining nouns into one long word.
 Why: The thing liked is the subject. Plural uses gustan.
 
 Type: short
 Q: Why does Spanish vary across countries?
 A: Regional vocabulary and pronunciation differ.
-Choices: Little strings. ; Frequent listening, speaking and spaced repetition.
+Choices: Pregnant, not embarrassed. ; Frequent listening, speaking and spaced repetition.
 Why: Vosotros is used in Spain, ustedes in Latin America. Mutual understanding is high.
 
 Type: short
 Q: How is the Italian c pronounced before e and i?
 A: As ch in church.
-Choices: Pregnant, not embarrassed. ; With strangers and in formal settings.
+Choices: Hello and goodbye, informal. ; Pregnant, not embarrassed.
 Why: Ci is chee, chi is kee. Rules are consistent.
 
 Type: short
 Q: What does spaghetti literally mean?
 A: Little strings.
-Choices: Frequent listening, speaking and spaced repetition. ; Pregnant, not embarrassed.
+Choices: Masculine der, feminine die, neuter das. ; Pregnant, not embarrassed.
 Why: Many pasta names describe shape. Regions use different shapes.
 
 Type: explain

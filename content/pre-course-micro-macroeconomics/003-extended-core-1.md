@@ -68,49 +68,49 @@ Substitutes: Calling complements substitutes.
 Type: short
 Q: What is scarcity?
 A: Limited resources against unlimited wants.
-Choices: When intervention makes outcomes worse. ; Skills, knowledge and health of workers.
+Choices: Price rigidity in oligopoly. ; Capital, labour, technology and institutions.
 Why: It is why economics exists. Calling it only shortage.
 
 Type: recall
 Q: What is opportunity cost?
 A: The value of the next best alternative given up.
-Choices: The cost of producing one more unit. ; The market value of final goods and services produced in a country in a period.
+Choices: Having income well below the typical level in your society. ; The idea that an initial spending change creates larger total changes in output.
 Why: Every choice has one. Counting only money spent.
 
 Type: recall
 Q: What is marginal thinking?
 A: Comparing the extra benefit and extra cost of one more unit.
-Choices: When markets do not allocate resources efficiently. ; A sustained rise in the general price level.
+Choices: A market dominated by a few firms who consider each other's actions. ; Borrowing costs rise, slowing spending and inflation.
 Why: Good decisions weigh the margin. Using averages instead.
 
 Type: recall
 Q: What does the law of demand say?
 A: Quantity demanded falls as price rises, other things equal.
-Choices: The idea that an initial spending change creates larger total changes in output. ; A broad measure of money including cash and deposits.
+Choices: Central bank control of interest rates and money supply. ; The ability to produce at a lower opportunity cost than others.
 Why: It shapes pricing. Ignoring other factors.
 
 Type: short
 Q: What does the law of supply say?
 A: Quantity supplied rises as price rises.
-Choices: Expansion, peak, contraction and trough. ; Price rigidity in oligopoly.
+Choices: Capital, labour, technology and institutions. ; Expansion, peak, contraction and trough.
 Why: It guides production. Confusing it with demand.
 
 Type: recall
 Q: What is market equilibrium?
 A: The price where quantity demanded equals quantity supplied.
-Choices: A cost imposed on others not reflected in the price, like pollution. ; Changes in income, tastes, related goods or expectations.
+Choices: Goods one can replace with another, like tea and coffee. ; A mismatch between workers' skills and available jobs.
 Why: Markets tend toward it. Calling it fair.
 
 Type: recall
 Q: What shifts the demand curve?
 A: Changes in income, tastes, related goods or expectations.
-Choices: Changes in the price of a typical basket of consumer goods. ; The share of the labour force looking for work but without a job.
+Choices: Changes in the price of a typical basket of consumer goods. ; Both buyers and sellers, depending on elasticity.
 Why: Price changes cause movement along it. Mixing the two.
 
 Type: recall
 Q: What are substitute goods?
 A: Goods one can replace with another, like tea and coffee.
-Choices: A broad measure of money including cash and deposits. ; How sensitive quantity demanded is to a price change.
+Choices: A market dominated by a few firms who consider each other's actions. ; When markets do not allocate resources efficiently.
 Why: A price rise in one raises demand for the other. Calling complements substitutes.
 
 Type: explain

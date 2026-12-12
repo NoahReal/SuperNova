@@ -30,37 +30,37 @@ Miranda v. Arizona: Police must inform suspects of their rights.
 Type: short
 Q: Which landmark case fits this description: Established judicial review: courts can strike down unconstitutional laws.
 A: Marbury v. Madison
-Choices: Obergefell v. Hodges ; Dobbs v. Jackson
+Choices: Carter v. Canada ; Dobbs v. Jackson
 
 Type: short
 Q: Which landmark case fits this description: Denied citizenship to Black Americans, overturned by the 14th Amendment.
 A: Dred Scott v. Sandford
-Choices: Edwards v. Canada (Persons Case) ; Delgamuukw v. British Columbia
+Choices: Dobbs v. Jackson ; Brown v. Board of Education
 
 Type: short
 Q: Which landmark case fits this description: Upheld "separate but equal" segregation.
 A: Plessy v. Ferguson
-Choices: Trump v. United States ; Brown v. Board of Education
+Choices: R. v. Oakes ; Donoghue v. Stevenson
 
 Type: short
 Q: Which landmark case fits this description: Women are "persons" eligible for the Senate, "living tree" doctrine.
 A: Edwards v. Canada (Persons Case)
-Choices: Roe v. Wade ; Bush v. Gore
+Choices: R. v. Oakes ; Donoghue v. Stevenson
 
 Type: short
 Q: Which landmark case fits this description: Snail-in-a-bottle case founding modern negligence law.
 A: Donoghue v. Stevenson
-Choices: Roe v. Wade ; Plessy v. Ferguson
+Choices: R. v. Morgentaler ; Bush v. Gore
 
 Type: short
 Q: Which landmark case fits this description: Ended school segregation.
 A: Brown v. Board of Education
-Choices: Edwards v. Canada (Persons Case) ; Roe v. Wade
+Choices: R. v. Morgentaler ; Marbury v. Madison
 
 Type: short
 Q: Which landmark case fits this description: Police must inform suspects of their rights.
 A: Miranda v. Arizona
-Choices: Brown v. Board of Education ; Donoghue v. Stevenson
+Choices: Carter v. Canada ; Brown v. Board of Education
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marbury v. Madison, Dred Scott v. Sandford, Plessy v. Ferguson, Edwards v. Canada (Persons Case)).

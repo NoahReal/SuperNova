@@ -53,37 +53,37 @@ Friction: Wear.
 Type: recall
 Q: How does a refrigerator keep food cold?
 A: A refrigerant absorbs heat inside and releases it outside.
-Choices: They displace water equal to their weight. ; Frozen water forms a lattice that is less dense than liquid water.
+Choices: It needs a medium to travel through. ; It doesn't form scum with calcium and magnesium.
 Why: Compressor cycles. Uses energy.
 
 Type: short
 Q: Why shouldn't you mix bleach and ammonia?
 A: It releases toxic chloramine gas.
-Choices: It slows heat transfer. ; Fuel, oxygen and heat.
+Choices: Hydrogen ions stimulate sour taste receptors. ; Iron reacting with oxygen and water.
 Why: Never mix cleaners. Ventilate.
 
 Type: recall
 Q: Why does salt melt ice?
 A: It lowers the freezing point of water.
-Choices: Molecules move from high to low concentration. ; Frozen water forms a lattice that is less dense than liquid water.
+Choices: Surface tension makes the water surface act like a skin. ; They convert more electricity into light, less into heat.
 Why: Works above a minimum temperature. Corrosive to roads.
 
 Type: recall
 Q: Why does perfume spread across a room?
 A: Molecules move from high to low concentration.
-Choices: Surface tension makes the water surface act like a skin. ; Frozen water forms a lattice that is less dense than liquid water.
+Choices: A refrigerant absorbs heat inside and releases it outside. ; It lets us walk but wastes energy as heat.
 Why: Faster when warm. Slow over long distances.
 
 Type: recall
 Q: Why do ships float?
 A: They displace water equal to their weight.
-Choices: Surface tension makes the water surface act like a skin. ; Frozen water forms a lattice that is less dense than liquid water.
+Choices: A refrigerant absorbs heat inside and releases it outside. ; Surface tension makes the water surface act like a skin.
 Why: Archimedes' principle. Overloading sinks them.
 
 Type: recall
 Q: Why is friction both useful and harmful?
 A: It lets us walk but wastes energy as heat.
-Choices: A refrigerant absorbs heat inside and releases it outside. ; They convert more electricity into light, less into heat.
+Choices: Frozen water forms a lattice that is less dense than liquid water. ; It needs a medium to travel through.
 Why: Lubricants reduce it. Wear.
 
 Type: explain

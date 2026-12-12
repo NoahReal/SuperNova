@@ -68,49 +68,49 @@ Blackout 2003: Texas.
 Type: recall
 Q: What is an electrical grid?
 A: A network delivering electricity from producers to consumers.
-Choices: A link between grids for trading power. ; A grid using digital sensors and controls.
+Choices: Linked Canada from coast to coast by 1885. ; A huge hydro dam on the Brazil-Paraguay border.
 Why: Transmission and distribution. Single plant.
 
 Type: recall
 Q: What is baseload power?
 A: Continuous minimum supply, such as nuclear or hydro.
-Choices: A system of locks letting ships reach the Great Lakes. ; Linked Canada from coast to coast by 1885.
+Choices: A 2011 earthquake and tsunami damaging reactors. ; A plant run only at high demand.
 Why: Steady. Peak.
 
 Type: recall
 Q: What is a peaker plant?
 A: A plant run only at high demand.
-Choices: A link between grids for trading power. ; A 2011 earthquake and tsunami damaging reactors.
+Choices: A link between the Atlantic and Pacific. ; A route between the Mediterranean and Red Sea.
 Why: Gas turbines. Baseload.
 
 Type: short
 Q: What frequency does the North American grid use?
 A: 60 Hz.
-Choices: A highway across all ten provinces. ; The world's tallest building, in Dubai.
+Choices: The world's tallest building, in Dubai. ; A large hydro station in Labrador.
 Why: Europe uses 50. 100.
 
 Type: short
 Q: Why transmit at high voltage?
 A: It reduces losses over distance.
-Choices: It depends on weather. ; The world's tallest building, in Dubai.
+Choices: Complexity, optimism bias and scope change. ; Levelized cost of electricity.
 Why: Transformers. Low.
 
 Type: recall
 Q: What is an interconnector?
 A: A link between grids for trading power.
-Choices: Continuous minimum supply, such as nuclear or hydro. ; The world's longest railway tunnel, in Switzerland.
+Choices: A huge hydro dam on the Brazil-Paraguay border. ; A cascading failure affecting Ontario and the US.
 Why: Resilience. Plant.
 
 Type: recall
 Q: Why must grids balance supply and demand?
 A: Imbalance changes frequency and can cause blackouts.
-Choices: Pumping water uphill to store energy for later. ; A route between the Mediterranean and Red Sea.
+Choices: A link between grids for trading power. ; A plant run only at high demand.
 Why: Real time. Not needed.
 
 Type: recall
 Q: What was the 2003 Northeast blackout?
 A: A cascading failure affecting Ontario and the US.
-Choices: A system of locks letting ships reach the Great Lakes. ; Imbalance changes frequency and can cause blackouts.
+Choices: Linked Canada from coast to coast by 1885. ; A network delivering electricity from producers to consumers.
 Why: 50 million people. Texas.
 
 Type: explain

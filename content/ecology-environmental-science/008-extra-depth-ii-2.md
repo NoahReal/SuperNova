@@ -65,49 +65,49 @@ Carrying capacity: Birth rate.
 Type: recall
 Q: What does competitive exclusion state?
 A: Two species cannot occupy the same niche indefinitely.
-Choices: A species' role and conditions it needs. ; Climate is long-term average, weather is short-term.
+Choices: An organism making food from sunlight or chemicals. ; Effects of predators rippling down food webs.
 Why: Gause. Coexist.
 
 Type: recall
 Q: What is ecological succession?
 A: Gradual change in community composition over time.
-Choices: An organism making food from sunlight or chemicals. ; Filter water, absorb floods and store carbon.
+Choices: Colonization of bare rock with no soil. ; Excess nutrients causing algal blooms and oxygen loss.
 Why: Pioneer species. Instant.
 
 Type: recall
 Q: What is primary succession?
 A: Colonization of bare rock with no soil.
-Choices: Movement of carbon through air, life, oceans and rocks. ; One with outsized effect on its ecosystem.
+Choices: Living things and their physical environment interacting. ; Two species cannot occupy the same niche indefinitely.
 Why: Lichens. After fire.
 
 Type: short
 Q: What are the levels of biodiversity?
 A: Genetic, species and ecosystem diversity.
-Choices: They outcompete natives without natural predators. ; Break down dead matter, recycling nutrients.
+Choices: Warming and acidification cause bleaching. ; Benefits nature gives people.
 Why: Resilience. One.
 
 Type: recall
 Q: What is a biodiversity hotspot?
 A: A region with many endemic species under threat.
-Choices: One with outsized effect on its ecosystem. ; Movement of carbon through air, life, oceans and rocks.
+Choices: About 10 percent of energy passes to the next trophic level. ; Coasts from storms and nurseries for fish.
 Why: Prioritized. Desert.
 
 Type: short
 Q: Why are invasive species harmful?
 A: They outcompete natives without natural predators.
-Choices: Many crops depend on them. ; Toxins concentrating up the food chain.
+Choices: Preserving habitats and species. ; Warming and acidification cause bleaching.
 Why: Zebra mussels. Helpful.
 
 Type: short
 Q: What is the main driver of extinction today?
 A: Habitat loss.
-Choices: Growth levelling off at carrying capacity. ; Environmental, social and economic.
+Choices: Break down dead matter, recycling nutrients. ; Environmental, social and economic.
 Why: Climate also. Meteors.
 
 Type: recall
 Q: What is carrying capacity?
 A: The maximum population an environment can sustain.
-Choices: A region with many endemic species under threat. ; Filter water, absorb floods and store carbon.
+Choices: One with outsized effect on its ecosystem. ; Colonization of bare rock with no soil.
 Why: Limits growth. Birth rate.
 
 Type: explain

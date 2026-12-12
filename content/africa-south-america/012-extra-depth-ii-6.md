@@ -47,31 +47,31 @@ Falklands: Chile.
 Type: short
 Q: Who was Simon Bolivar?
 A: A leader of independence from Spain.
-Choices: Portuguese. ; Many endemic species like lemurs.
+Choices: Brazil's planned capital. ; Peru's capital on the Pacific coast.
 Why: Liberator. Colonizer.
 
 Type: short
 Q: What is Chile's key export?
 A: Copper.
-Choices: The Amazon. ; Crude oil.
+Choices: 1994. ; Crude oil.
 Why: Largest producer. Wine.
 
 Type: short
 Q: Where is the lithium triangle?
 A: Chile, Argentina and Bolivia.
-Choices: Algeria. ; Fertile grasslands of Argentina.
+Choices: Brazil's largest city and economic hub. ; The wealthy 14th-century ruler of Mali.
 Why: Battery metal. Brazil.
 
 Type: short
 Q: What does Venezuela hold?
 A: The world's largest proven oil reserves.
-Choices: Cusco. ; 1884 to 1885.
+Choices: Crude oil. ; Tanzania, Africa's highest peak.
 Why: Economic crisis. Gold.
 
 Type: recall
 Q: What happened in 1982?
 A: Britain and Argentina fought over the Falkland Islands.
-Choices: A tectonic zone where Africa is splitting. ; The semi-arid belt south of the Sahara.
+Choices: The semi-arid belt south of the Sahara. ; Nigeria's largest city and a major port.
 Why: Short war. Chile.
 
 Type: explain

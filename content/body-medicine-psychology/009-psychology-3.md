@@ -31,42 +31,42 @@ Dunning-Kruger effect: People with little skill tend to overestimate their abili
 Type: short
 Q: Which psychology fits this description: Zimbardo's 1971 study of roles, now heavily criticised.
 A: Stanford Prison Experiment
-Choices: Placebo effect ; Nature vs nurture
+Choices: Operant conditioning ; Obedience (Milgram)
 
 Type: short
 Q: Which psychology fits this description: People are less likely to help when others are present.
 A: Bystander effect
-Choices: Classical conditioning ; Attachment theory
+Choices: Organisational behaviour ; Classical conditioning
 
 Type: short
 Q: Which psychology fits this description: Blaming others' behaviour on character rather than situation.
 A: Fundamental attribution error
-Choices: Memory types ; Placebo effect
+Choices: Stanford Prison Experiment ; Behaviourism
 
 Type: short
 Q: Which psychology fits this description: Favouring information that supports what you already believe.
 A: Confirmation bias
-Choices: Obedience (Milgram) ; Bystander effect
+Choices: Obedience (Milgram) ; Flow
 
 Type: short
 Q: Which psychology fits this description: Relying too heavily on the first number you hear.
 A: Anchoring
-Choices: Flow ; Myers-Briggs (MBTI)
+Choices: Memory types ; Stanford Prison Experiment
 
 Type: short
 Q: Which psychology fits this description: Judging likelihood by how easily examples come to mind.
 A: Availability heuristic
-Choices: Flow ; Operant conditioning
+Choices: Operant conditioning ; Classical conditioning
 
 Type: short
 Q: Which psychology fits this description: Losses hurt about twice as much as equal gains feel good (Kahneman and Tversky).
 A: Loss aversion
-Choices: Behaviourism ; Psychoanalysis
+Choices: Bystander effect ; Fundamental attribution error
 
 Type: short
 Q: Which psychology fits this description: People with little skill tend to overestimate their ability.
 A: Dunning-Kruger effect
-Choices: Flow ; Memory types
+Choices: Operant conditioning ; System 1 vs System 2
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanford Prison Experiment, Bystander effect, Fundamental attribution error, Confirmation bias).

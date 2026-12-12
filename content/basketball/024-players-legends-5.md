@@ -39,52 +39,52 @@ Stephon Castle: Spurs guard who won the 2025 Rookie of the Year.
 Type: short
 Q: Which players & legend fits this description: Strong, sharpshooting guard.
 A: Desmond Bane
-Choices: Angel Reese ; Anthony Davis
+Choices: Stephon Castle ; Jaime Jaquez Jr.
 
 Type: short
 Q: Which players & legend fits this description: Shot-blocking big man and 2023 Defensive Player of the Year.
 A: Jaren Jackson Jr.
-Choices: Scottie Barnes ; Zion Williamson
+Choices: Angel Reese ; Anthony Davis
 
 Type: short
 Q: Which players & legend fits this description: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals.
 A: Pascal Siakam
-Choices: Bennedict Mathurin ; Stephen Curry
+Choices: Scottie Barnes ; Zion Williamson
 
 Type: short
 Q: Which players & legend fits this description: French center and four-time Defensive Player of the Year.
 A: Rudy Gobert
-Choices: Jonquel Jones ; Russell Westbrook
+Choices: Bennedict Mathurin ; Stephen Curry
 
 Type: short
 Q: Which players & legend fits this description: Fiery defensive leader of Golden State's four titles.
 A: Draymond Green
-Choices: Mikal Bridges ; Sue Bird
+Choices: Jonquel Jones ; Russell Westbrook
 
 Type: short
 Q: Which players & legend fits this description: Elite defensive guard who won titles with Milwaukee and Boston.
 A: Jrue Holiday
-Choices: Kia Nurse ; Joel Embiid
+Choices: Mikal Bridges ; Sue Bird
 
 Type: short
 Q: Which players & legend fits this description: Celtics guard famous for blocks and big shots.
 A: Derrick White
-Choices: Geno Auriemma ; Klay Thompson
+Choices: Kia Nurse ; Joel Embiid
 
 Type: short
 Q: Which players & legend fits this description: Miami forward and UCLA product.
 A: Jaime Jaquez Jr.
-Choices: Sabrina Ionescu ; Tracy McGrady
+Choices: Geno Auriemma ; Klay Thompson
 
 Type: short
 Q: Which players & legend fits this description: Duke phenom taken first overall by Dallas in 2025.
 A: Cooper Flagg
-Choices: LaMelo Ball ; Maya Moore
+Choices: Sabrina Ionescu ; Tracy McGrady
 
 Type: short
 Q: Which players & legend fits this description: Second pick in 2025, joined the Spurs alongside Wembanyama.
 A: Dylan Harper
-Choices: Hakeem Olajuwon ; Facundo Campazzo
+Choices: LaMelo Ball ; Maya Moore
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Desmond Bane, Jaren Jackson Jr., Pascal Siakam, Rudy Gobert).

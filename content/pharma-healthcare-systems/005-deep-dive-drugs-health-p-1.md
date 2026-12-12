@@ -62,31 +62,31 @@ Rebates: Opaque rebates can raise patients' costs.
 Type: recall
 Q: What are the clinical trial phases?
 A: Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval.
-Choices: Typically 20 years from filing, though effective market time is shorter. ; Higher prices, administrative costs and more intensive services.
+Choices: Insurer approval required before a treatment is covered. ; Discounts manufacturers give to insurers or PBMs for formulary placement.
 Why: Each phase filters out failures. Most drugs fail before approval.
 
 Type: recall
 Q: Why does a new drug cost billions to develop?
 A: Most candidates fail, and trials are long and expensive.
-Choices: Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval. ; Discounts manufacturers give to insurers or PBMs for formulary placement.
+Choices: Devices often get cleared by showing similarity to an existing device. ; Making minor changes to a drug to extend patent protection.
 Why: Successes must pay for failures. Estimates vary and are disputed.
 
 Type: recall
 Q: How long does a drug patent last?
 A: Typically 20 years from filing, though effective market time is shorter.
-Choices: Insurer approval required before a treatment is covered. ; Charges vary by payer and are negotiated confidentially.
+Choices: Long training times and burnout reduce supply while demand rises with ageing. ; A measure combining length and quality of life, used to assess cost-effectiveness.
 Why: Trials consume patent life. Extensions can add several years.
 
 Type: recall
 Q: What is evergreening?
 A: Making minor changes to a drug to extend patent protection.
-Choices: Higher prices, administrative costs and more intensive services. ; Discounts manufacturers give to insurers or PBMs for formulary placement.
+Choices: Long training times and burnout reduce supply while demand rises with ageing. ; Higher prices, administrative costs and more intensive services.
 Why: Sellers file new formulations. Critics say it delays cheaper generics.
 
 Type: recall
 Q: Why do prices fall when generics enter?
 A: Competition among several makers drives prices down by large amounts.
-Choices: Higher prices, administrative costs and more intensive services. ; Typically 20 years from filing, though effective market time is shorter.
+Choices: Higher prices, administrative costs and more intensive services. ; Making minor changes to a drug to extend patent protection.
 Why: Generics must show bioequivalence. Few makers can mean shortages.
 
 Type: short
@@ -97,7 +97,7 @@ Why: Other countries negotiate as a single payer. Higher US prices fund much glo
 Type: recall
 Q: What are pharmaceutical rebates?
 A: Discounts manufacturers give to insurers or PBMs for formulary placement.
-Choices: Sicker people are more likely to buy coverage, pushing up premiums. ; Many screenings cost more than treating the few who get sick.
+Choices: Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval. ; Devices often get cleared by showing similarity to an existing device.
 Why: Net prices can be far lower than list prices. Opaque rebates can raise patients' costs.
 
 Type: explain

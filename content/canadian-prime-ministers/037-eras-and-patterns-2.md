@@ -47,19 +47,19 @@ Why: Remember the cause and the effect together. Scandals shaped many early elec
 Type: short
 Q: Which PM won the Nobel Peace Prize, and when?
 A: Lester Pearson, in 1957.
-Choices: Charles Tupper. ; Laurier, Borden, Meighen, King, Bennett.
+Choices: Charles Tupper. ; Macdonald through Tupper: six names.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: recall
 Q: Which scandal forced Macdonald out in 1873?
 A: The Pacific Scandal over railway contract campaign donations.
-Choices: Mulroney, Campbell, Chrétien, Martin, Harper, J. Trudeau, Carney. ; St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
+Choices: Governor General Byng refused King's request for dissolution and let Meighen try to govern. ; St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: recall
 Q: What was the 1926 King-Byng affair about?
 A: Governor General Byng refused King's request for dissolution and let Meighen try to govern.
-Choices: Mulroney, Campbell, Chrétien, Martin, Harper, J. Trudeau, Carney. ; St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
+Choices: Mulroney, Campbell, Chrétien, Martin, Harper, J. Trudeau, Carney. ; The Pacific Scandal over railway contract campaign donations.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: explain

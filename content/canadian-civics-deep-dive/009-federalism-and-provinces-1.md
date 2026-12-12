@@ -62,43 +62,43 @@ Equalization: It is not a transfer between provinces.
 Type: short
 Q: How many provinces and territories does Canada have?
 A: Ten provinces and three territories.
-Choices: Represents the Crown in each province. ; No, provincial legislatures are unicameral.
+Choices: Federal funding for provincial health care. ; Property taxes.
 Why: Territories are federally created. Nunavut became a territory in 1999.
 
 Type: short
 Q: What is a premier?
 A: The head of a provincial government.
-Choices: Federal funding for provincial health care. ; Property taxes.
+Choices: Federal funding for provincial health care. ; Ten provinces and three territories.
 Why: Leads the party with the most seats. Not the same as a federal PM.
 
 Type: short
 Q: What does a lieutenant governor do?
 A: Represents the Crown in each province.
-Choices: Provincial governments. ; Property taxes.
+Choices: Ten provinces and three territories. ; 94 Calls to Action.
 Why: Appointed by the Governor General on the PM's advice. They act on the advice of the premier and cabinet.
 
 Type: short
 Q: Do provinces have senates?
 A: No, provincial legislatures are unicameral.
-Choices: Ten provinces and three territories. ; Property taxes.
+Choices: Property taxes. ; 94 Calls to Action.
 Why: Quebec abolished its upper house in 1968. Only the federal level has two houses.
 
 Type: recall
 Q: How do territories differ from provinces?
 A: Their powers are delegated by Parliament, not constitutionally guaranteed.
-Choices: Local roads, transit, water, policing, parks and zoning. ; Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
+Choices: A comprehensive land claim agreement like Nunavut's. ; Crown must consult Indigenous peoples before actions that affect their rights.
 Why: Territories get devolution agreements. Nunavut and NWT use consensus government.
 
 Type: recall
 Q: What is consensus government?
 A: A system without political parties used in Nunavut and the NWT.
-Choices: Their powers are delegated by Parliament, not constitutionally guaranteed. ; A comprehensive land claim agreement like Nunavut's.
+Choices: Crown must consult Indigenous peoples before actions that affect their rights. ; Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
 Why: MLAs elect the premier and cabinet. Yukon does have parties.
 
 Type: recall
 Q: What is equalization?
 A: Federal payments that help poorer provinces provide comparable services.
-Choices: A federal law of 1876 governing First Nations status and bands. ; Elected citywide, with councillors elected by ward or at large.
+Choices: Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north. ; Quebec uses civil law, the other provinces common law.
 Why: Funded from federal revenue. It is not a transfer between provinces.
 
 Type: explain

@@ -31,42 +31,42 @@ Italian: Closest major language to Latin.
 Type: short
 Q: Which language fits this description: Indo-European (Slavic)
 A: Russian
-Choices: Inuktitut ; Cree
+Choices: Mandarin Chinese ; Italian
 
 Type: short
 Q: Which language fits this description: Pakistan's national language, Perso-Arabic script.
 A: Urdu
-Choices: Indonesian ; Mandarin Chinese
+Choices: Cree ; Esperanto
 
 Type: short
 Q: Which language fits this description: Standardised Malay, simple grammar.
 A: Indonesian
-Choices: Mandarin Chinese ; Italian
+Choices: Turkish ; Urdu
 
 Type: short
 Q: Which language fits this description: Long compound words, capitalises all nouns.
 A: German
-Choices: Esperanto ; Mandarin Chinese
+Choices: Inuktitut ; Russian
 
 Type: short
 Q: Which language fits this description: Three scripts: hiragana, katakana and kanji.
 A: Japanese
-Choices: Russian ; Latin
+Choices: Spanish ; Turkish
 
 Type: short
 Q: Which language fits this description: Lingua franca of East Africa.
 A: Swahili
-Choices: Korean ; Inuktitut
+Choices: Mandarin Chinese ; Russian
 
 Type: short
 Q: Which language fits this description: Hangul alphabet invented in 1443 by King Sejong.
 A: Korean
-Choices: Mi'kmaw ; English
+Choices: Swahili ; Mandarin Chinese
 
 Type: short
 Q: Which language fits this description: Closest major language to Latin.
 A: Italian
-Choices: Portuguese ; Hindi
+Choices: Mi'kmaw ; English
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Russian, Urdu, Indonesian, German).

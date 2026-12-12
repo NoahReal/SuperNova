@@ -29,37 +29,37 @@ Canada's AI role: Toronto (Hinton, Vector Institute), Montreal (Bengio, Mila) an
 Type: short
 Q: Which ai basic fits this description: Making sure AI systems do what humans intend and avoid harm.
 A: Alignment and AI safety
-Choices: Embeddings ; Backpropagation
+Choices: AI winters ; Machine learning (ML)
 
 Type: short
 Q: Which ai basic fits this description: Alan Turing's 1950 test: can a machine's conversation pass for a human's?
 A: Turing test
-Choices: AGI ; Pre-training
+Choices: AGI ; Embeddings
 
 Type: short
 Q: Which ai basic fits this description: Periods (1970s, late 1980s) when funding dried up after hype.
 A: AI winters
-Choices: Machine learning (ML) ; Diffusion models
+Choices: Reinforcement learning ; ChatGPT launch (2022)
 
 Type: short
 Q: Which ai basic fits this description: AlexNet, from Hinton's Toronto lab, crushed an image contest and launched the deep learning boom.
 A: ImageNet moment (2012)
-Choices: Turing test ; AI agents
+Choices: Context window ; Training vs inference
 
 Type: short
 Q: Which ai basic fits this description: DeepMind's AI beat Go champion Lee Sedol.
 A: AlphaGo (2016)
-Choices: Transformer ; RAG (retrieval-augmented generation)
+Choices: AI winters ; RAG (retrieval-augmented generation)
 
 Type: short
 Q: Which ai basic fits this description: OpenAI's chatbot reached 100 million users in about two months and started the generative AI boom.
 A: ChatGPT launch (2022)
-Choices: Natural language processing (NLP) ; RAG (retrieval-augmented generation)
+Choices: Supervised learning ; Embeddings
 
 Type: short
 Q: Which ai basic fits this description: Toronto (Hinton, Vector Institute), Montreal (Bengio, Mila) and Edmonton (Sutton, Amii) were key deep learning hubs, Cohere is a major Canadian AI firm.
 A: Canada's AI role
-Choices: Computer vision ; Attention
+Choices: Parameters / weights ; Deep learning
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alignment and AI safety, Turing test, AI winters, ImageNet moment (2012)).

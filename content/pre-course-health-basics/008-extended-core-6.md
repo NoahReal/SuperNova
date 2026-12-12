@@ -69,49 +69,49 @@ Posture and ergonomics: Ignoring it until pain appears.
 Type: short
 Q: What does iron do?
 A: It helps blood carry oxygen.
-Choices: Rest, ice, compression and elevation. ; Carbohydrates, proteins and fats.
+Choices: Thirst, dark urine, dizziness and fatigue. ; High blood pressure.
 Why: Low iron causes fatigue. Taking large supplements without need.
 
 Type: recall
 Q: Are eating disorders only about food?
 A: No, they are serious mental health conditions needing professional care.
-Choices: A doctor, counsellor, helpline or trusted person. ; Systolic is pressure when the heart beats, diastolic is pressure between beats.
+Choices: They reduce the risk of sexually transmitted infections and pregnancy. ; Weight divided by height squared, a rough screening measure.
 Why: Early treatment improves recovery. Seeing them as a choice.
 
 Type: recall
 Q: How can social media affect body image?
 A: Comparison to edited images can harm self-esteem.
-Choices: Lower risk means limiting weekly and daily drinks. ; A state of complete physical, mental and social wellbeing, not merely absence of disease.
+Choices: Persistent low mood, loss of interest, and changes in sleep or appetite. ; Vitamins and minerals needed in small amounts.
 Why: Awareness helps healthy use. Assuming it has no effect.
 
 Type: short
 Q: What marks a healthy relationship?
 A: Respect, honesty, consent and communication.
-Choices: Dose, interactions and warnings prevent harm. ; It helps blood carry oxygen.
+Choices: Dose, interactions and warnings prevent harm. ; About 7 to 9 hours.
 Why: It supports wellbeing. Accepting control as caring.
 
 Type: recall
 Q: What is consent?
 A: A clear, voluntary agreement that can be withdrawn at any time.
-Choices: A doctor, counsellor, helpline or trusted person. ; Bacteria evolve to survive drugs, making infections harder to treat.
+Choices: A doctor, counsellor, helpline or trusted person. ; Paying attention to the present moment without judgement.
 Why: It is essential in every relationship. Treating silence as yes.
 
 Type: recall
 Q: How do condoms help?
 A: They reduce the risk of sexually transmitted infections and pregnancy.
-Choices: It removes and kills germs, reducing infection spread. ; Bacteria evolve to survive drugs, making infections harder to treat.
+Choices: Persistent low mood, loss of interest, and changes in sleep or appetite. ; The body cannot properly regulate blood glucose.
 Why: Protection requires consistent use. Believing other methods prevent infection.
 
 Type: short
 Q: Why limit screen time before bed?
 A: Light and stimulation can delay sleep.
-Choices: Good setup reduces strain and injury. ; Respect, honesty, consent and communication.
+Choices: Thirst, dark urine, dizziness and fatigue. ; High blood pressure.
 Why: Sleep quality affects health. Using devices as a sleep aid.
 
 Type: short
 Q: Why does ergonomics matter?
 A: Good setup reduces strain and injury.
-Choices: Carbohydrates, proteins and fats. ; Bacterial infections, not viral ones.
+Choices: Mind and body affect each other. ; About 7 to 9 hours.
 Why: Desk workers risk back and neck pain. Ignoring it until pain appears.
 
 Type: explain

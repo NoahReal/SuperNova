@@ -68,49 +68,49 @@ Ramstein: Japan.
 Type: recall
 Q: What is military logistics?
 A: Supplying forces with fuel, ammunition, food and equipment.
-Choices: It hosts several foreign bases near Bab-el-Mandeb. ; Canada's largest army training base, in New Brunswick.
+Choices: The main Royal Canadian Navy Atlantic base. ; The northernmost permanently inhabited place, a Canadian station.
 Why: Sustainment. Combat.
 
 Type: short
 Q: What is the tooth-to-tail ratio?
 A: Combat troops relative to support troops.
-Choices: Efficient distribution. ; Disruption can halt operations.
+Choices: They can be cut or stretched. ; Dispersal, redundancy and stockpiles.
 Why: Support heavy. Equal.
 
 Type: short
 Q: Why are long supply lines vulnerable?
 A: They can be cut or stretched.
-Choices: Dispersal, redundancy and stockpiles. ; They supply flexible support services.
+Choices: A US Pacific territory hosting bases. ; The joint US-Canada aerospace defence command.
 Why: Interdiction. Safe.
 
 Type: short
 Q: What is a forward operating base?
 A: A small base near the front.
-Choices: A US Pacific territory hosting bases. ; The Royal Canadian Navy's Pacific base.
+Choices: Disruption can halt operations. ; Most heavy equipment moves by sea.
 Why: Temporary. Home.
 
 Type: recall
 Q: What is power projection?
 A: Ability to deploy force far from home.
-Choices: Moves troops and cargo quickly by air. ; A status of forces agreement defining legal status of troops.
+Choices: Moves troops and cargo quickly by air. ; A US-UK base in the Indian Ocean.
 Why: Carriers. Defence.
 
 Type: recall
 Q: Why are carriers key to projection?
 A: They bring air power anywhere at sea.
-Choices: It hosts major US forces in Japan. ; The local government provides facilities and services.
+Choices: A major US air base in Germany. ; Canada's largest army training base, in New Brunswick.
 Why: Mobile. Static.
 
 Type: short
 Q: Why does the US keep overseas bases?
 A: Forward presence and rapid response.
-Choices: A small base near the front. ; They can be cut or stretched.
+Choices: Extends range of aircraft. ; A US Pacific territory hosting bases.
 Why: Allies. Colonies.
 
 Type: recall
 Q: What is Ramstein?
 A: A major US air base in Germany.
-Choices: A status of forces agreement defining legal status of troops. ; The main Royal Canadian Navy Atlantic base.
+Choices: Supplying West Berlin by air 1948 to 1949. ; A truck convoy system supplying Allied forces in 1944.
 Why: Europe hub. Japan.
 
 Type: explain

@@ -69,43 +69,43 @@ Legality: Ignoring statutes that make terms unenforceable.
 Type: recall
 Q: How do patents and copyright differ?
 A: Patents protect inventions, copyright protects expression of ideas.
-Choices: To put the innocent party in the position as if performed. ; A duty to act in the best interests of another, avoiding conflicts.
+Choices: A duty to act in the best interests of another, avoiding conflicts. ; Joint and several unlimited liability for partnership debts.
 Why: Frames IP strategy. Thinking copyright protects ideas.
 
 Type: recall
 Q: What is the usual aim of contract damages?
 A: To put the innocent party in the position as if performed.
-Choices: What a reasonable person would do in the circumstances. ; Minors, people with mental incapacity and intoxicated persons in some cases.
+Choices: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression. ; A corporation is a separate legal person with limited liability, a sole proprietor is personally liable.
 Why: Shapes litigation decisions. Expecting punitive damages.
 
 Type: recall
 Q: What makes a valid offer in contract law?
 A: A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
-Choices: The law protects those lacking capacity to contract. ; When the employee acts in the course of employment.
+Choices: Duty of care, breach of the standard of care, causation and damage. ; Something of value exchanged by each party.
 Why: Without a valid offer there is nothing to accept. Confusing an invitation to treat, like a shop display, with an offer.
 
 Type: recall
 Q: When is acceptance effective?
 A: When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance.
-Choices: When the employee acts in the course of employment. ; To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
+Choices: The parties intend their agreement to be legally binding. ; What a reasonable person would do in the circumstances.
 Why: A counteroffer rejects the original offer. Treating silence as acceptance.
 
 Type: recall
 Q: Why is past consideration generally not valid?
 A: It was given before the promise, so it was not exchanged for it.
-Choices: Something of value exchanged by each party. ; An employer is liable for torts of an employee committed in the course of employment.
+Choices: When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance. ; Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
 Why: Consideration must be part of the bargain. Believing any earlier favour supports a new promise.
 
 Type: recall
 Q: What does intention to create legal relations mean?
 A: The parties intend their agreement to be legally binding.
-Choices: Duty of care, breach of the standard of care, causation and damage. ; Damages meant to place the innocent party in the position it would have been in if performed.
+Choices: A false statement of fact that induces a contract. ; Something of value exchanged by each party.
 Why: Commercial agreements are presumed binding and social ones are not. Assuming the presumption cannot be rebutted.
 
 Type: recall
 Q: Who may lack capacity to contract?
 A: Minors, people with mental incapacity and intoxicated persons in some cases.
-Choices: Duty of care, breach of the standard of care, causation and damage. ; The injured party must take reasonable steps to reduce its loss.
+Choices: When it was properly brought to the party's attention, is not unconscionable and covers the breach. ; One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
 Why: Contracts with them may be voidable. Assuming every such contract is automatically void.
 
 Type: short

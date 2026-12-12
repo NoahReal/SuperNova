@@ -47,52 +47,52 @@ Tropic of Cancer: Latitude 23.4°N, passing through Mexico and the Bahamas.
 Type: short
 Q: Which nature & landmark fits this description: Montana park joined with Canada's Waterton Lakes as an International Peace Park.
 A: Glacier National Park
-Choices: Lake Erie ; Rio Grande
+Choices: Labrador Sea ; Chihuahuan Desert
 
 Type: short
 Q: Which nature & landmark fits this description: Largest national park in the Canadian Rockies.
 A: Jasper National Park
-Choices: Golden Gate Bridge ; Great Lakes-St. Lawrence Lowlands
+Choices: Ellesmere Island ; Zion National Park
 
 Type: short
 Q: Which nature & landmark fits this description: New Brunswick park on the Bay of Fundy.
 A: Fundy National Park
-Choices: Northumberland Strait ; Monument Valley
+Choices: Wood Buffalo National Park ; Alaska Range
 
 Type: short
 Q: Which nature & landmark fits this description: Beaches and dunes on PEI's north shore, including Green Gables.
 A: PEI National Park
-Choices: Popocatépetl ; Lake Ontario
+Choices: Northwest Passage ; Bering Sea and Strait
 
 Type: short
 Q: Which nature & landmark fits this description: Sinkholes filled with water across the Yucatán.
 A: Cenotes
-Choices: Canadian Prairies ; Florida Peninsula
+Choices: Long Island ; Florida Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Second-largest barrier reef in the world, off Belize and Mexico.
 A: Mesoamerican Barrier Reef
-Choices: Hoover Dam ; Canada-US border
+Choices: Hudson Bay Lowlands ; Colorado Plateau
 
 Type: short
 Q: Which nature & landmark fits this description: Earthquake zone in the central US.
 A: New Madrid Seismic Zone
-Choices: Ring of Fire ; Alaska Range
+Choices: PEI National Park ; Hurricane Alley
 
 Type: short
 Q: Which nature & landmark fits this description: Line forming much of the western Canada-US border.
 A: Latitude 49th parallel
-Choices: Interior Plains ; Statue of Liberty
+Choices: Lake Louise ; Mount Logan
 
 Type: short
 Q: Which nature & landmark fits this description: World's longest international land border at about 8,890 km.
 A: Canada-US border
-Choices: Ohio River ; Arctic tundra
+Choices: Bering Sea and Strait ; Newfoundland
 
 Type: short
 Q: Which nature & landmark fits this description: Latitude 66.5°N, above which the sun doesn't set on the summer solstice.
 A: Arctic Circle
-Choices: Mount Washington ; Saint Elias Mountains
+Choices: Mount Logan ; St. Lawrence River
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Glacier National Park, Jasper National Park, Wood Buffalo National Park, Fundy National Park).

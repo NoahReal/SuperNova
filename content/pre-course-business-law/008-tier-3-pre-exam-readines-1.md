@@ -44,13 +44,13 @@ Mitigation: Ignoring the duty and claiming full damages.
 Type: recall
 Q: How does misrepresentation differ from a term of the contract?
 A: A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract.
-Choices: No: it must be properly incorporated and not unconscionable or against public policy. ; By proximity and foreseeable harm, subject to policy limits.
+Choices: By proximity and foreseeable harm, subject to policy limits. ; No: it must be properly incorporated and not unconscionable or against public policy.
 Why: Exam fact patterns test the distinction. Classifying all statements as terms.
 
 Type: recall
 Q: Can a party always rely on an exclusion clause?
 A: No: it must be properly incorporated and not unconscionable or against public policy.
-Choices: A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract. ; By proximity and foreseeable harm, subject to policy limits.
+Choices: By proximity and foreseeable harm, subject to policy limits. ; A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract.
 Why: Standard form contracts are common problems. Assuming signed means enforceable in every case.
 
 Type: recall

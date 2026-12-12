@@ -56,37 +56,37 @@ Renaissance architecture: Strict rules limited invention.
 Type: recall
 Q: What made Gothic cathedrals possible?
 A: Pointed arches, ribbed vaults and flying buttresses carried weight outward, allowing tall walls and large windows.
-Choices: Dramatic, ornate style with movement and contrast, used by the Church and kings in the 1600s. ; Colors opposite on the color wheel, such as blue and orange, creating strong contrast.
+Choices: Geometric patterns, luxury materials and streamlined forms of the 1920s-30s, as in the Chrysler Building. ; Serifs have small strokes at letter ends, sans-serif does not.
 Why: Load moved to external supports rather than thick walls. Cost and decades of construction strained towns.
 
 Type: recall
 Q: What did the Bauhaus school promote?
 A: Form follows function, uniting art, craft and industrial production, founded 1919 in Germany.
-Choices: Cheap clothes rapidly produced to follow trends, as with Zara and Shein. ; Custom-fitted high fashion made by hand in Paris, with legal protection of the name.
+Choices: Efficient insulation, passive design, renewable energy and low-carbon materials. ; It revived classical columns, symmetry and domes, as with Brunelleschi's dome.
 Why: Simple geometric design suited mass production. The Nazis closed it in 1933, spreading its teachers abroad.
 
 Type: recall
 Q: What defined modernist architecture?
 A: Steel, glass and concrete, minimal ornament and open plans, as with Mies van der Rohe.
-Choices: Jorn Utzon's shell-like sails, completed in 1973 after costly delays. ; Dramatic, ornate style with movement and contrast, used by the Church and kings in the 1600s.
+Choices: She freed women from corsets with simple jersey designs and the little black dress. ; Function, manufacturability, cost and appeal, as in Dieter Rams's principles.
 Why: New materials freed walls from carrying load. Critics found it cold and uniform.
 
 Type: recall
 Q: What is Brutalism?
 A: A mid-century style using raw concrete (beton brut) in massive geometric forms.
-Choices: Cheap clothes rapidly produced to follow trends, as with Zara and Shein. ; Jorn Utzon's shell-like sails, completed in 1973 after costly delays.
+Choices: Dramatic, ornate style with movement and contrast, used by the Church and kings in the 1600s. ; Form follows function, uniting art, craft and industrial production, founded 1919 in Germany.
 Why: Cheap durable concrete suited public buildings. Staining and austerity made many disliked, and demolished.
 
 Type: recall
 Q: What marks Art Deco?
 A: Geometric patterns, luxury materials and streamlined forms of the 1920s-30s, as in the Chrysler Building.
-Choices: Form follows function, uniting art, craft and industrial production, founded 1919 in Germany. ; She freed women from corsets with simple jersey designs and the little black dress.
+Choices: Pointed arches, ribbed vaults and flying buttresses carried weight outward, allowing tall walls and large windows. ; She freed women from corsets with simple jersey designs and the little black dress.
 Why: It signaled glamor and modern machines. Fell out of fashion with Depression austerity.
 
 Type: recall
 Q: How did Renaissance architecture differ from Gothic?
 A: It revived classical columns, symmetry and domes, as with Brunelleschi's dome.
-Choices: Dramatic, ornate style with movement and contrast, used by the Church and kings in the 1600s. ; Pointed arches, ribbed vaults and flying buttresses carried weight outward, allowing tall walls and large windows.
+Choices: Cheap clothes rapidly produced to follow trends, as with Zara and Shein. ; Domes, minarets, courtyards and geometric patterns avoiding figural images.
 Why: Proportion and order replaced vertical height. Strict rules limited invention.
 
 Type: explain

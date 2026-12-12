@@ -53,49 +53,49 @@ Language families: Linking it to Persian.
 Type: recall
 Q: How do spoken Arabic dialects differ?
 A: Regional dialects vary widely and differ from Modern Standard Arabic.
-Choices: Ma ismuk (to a man) or ma ismuki (to a woman). ; A system that writes Mandarin sounds with the Latin alphabet.
+Choices: Wo jiao (我叫) followed by your name. ; Usually omitted except in learning texts and Quran.
 Why: MSA is used in writing and news. Assuming one spoken form.
 
 Type: short
 Q: How do you say goodbye in Arabic?
 A: Ma'a as-salama (مع السلامة).
-Choices: Hanzi. ; Zai jian (再见).
+Choices: Ni hao ma (你好吗). ; Shukran (شكرا).
 Why: Literally with peace. Using hello phrases.
 
 Type: short
 Q: How do you say welcome in Arabic?
 A: Ahlan wa sahlan (أهلا وسهلا).
-Choices: Marhaba (مرحبا). ; Sumimasen (すみません).
+Choices: Ichi, ni, san (一, 二, 三). ; Social relationships shape speech levels.
 Why: Hospitality phrase. Replying with thanks only.
 
 Type: recall
 Q: What are Arabic numerals?
 A: Arabic uses its own digits, while Western numerals came from them.
-Choices: Ma ismuk (to a man) or ma ismuki (to a woman). ; Practise reading and writing in short daily sessions.
+Choices: Wo jiao (我叫) followed by your name. ; Ana (أنا) and anta or anti (you, masculine or feminine).
 Why: Digits are used in writing. Thinking they are identical.
 
 Type: recall
 Q: How do you ask someone's name in Arabic?
 A: Ma ismuk (to a man) or ma ismuki (to a woman).
-Choices: Greetings often include enquiries about health and family. ; Ana (أنا) and anta or anti (you, masculine or feminine).
+Choices: A system that writes Mandarin sounds with the Latin alphabet. ; They give quick social wins and motivation.
 Why: Basic introduction. Using one form.
 
 Type: short
 Q: Which language family is Arabic part of?
 A: Semitic, shared with Hebrew.
-Choices: Na'am (نعم) and la (لا). ; Watashi (私).
+Choices: Hiragana, katakana and kanji. ; Xie xie (谢谢).
 Why: Roots shape words. Linking it to Persian.
 
 Type: recall
 Q: Is Japanese related to Chinese?
 A: No, they are unrelated languages, though Japanese borrowed characters.
-Choices: Greetings often include enquiries about health and family. ; Sayonara (さようなら) or ja ne (じゃあね) for friends.
+Choices: Wo jiao (我叫) followed by your name. ; Ma ismuk (to a man) or ma ismuki (to a woman).
 Why: Writing was borrowed. Assuming a family tie.
 
 Type: short
 Q: What family is Mandarin in?
 A: Sino-Tibetan.
-Choices: Foreign loanwords and emphasis. ; Ma' (ماء).
+Choices: Hanzi. ; Subject, object, verb.
 Why: Shares roots with Tibetan and Burmese. Calling it related to Japanese.
 
 Type: explain

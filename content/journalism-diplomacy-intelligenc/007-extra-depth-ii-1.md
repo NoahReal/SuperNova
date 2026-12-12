@@ -68,49 +68,49 @@ Libel: Spoken.
 Type: short
 Q: What is the inverted pyramid?
 A: Most important facts first, details later.
-Choices: Favouring evidence that fits prior beliefs. ; Who, what, when, where and why.
+Choices: Intelligence from open sources. ; Helps parties reach agreement.
 Why: News writing. Story.
 
 Type: short
 Q: What are the five Ws?
 A: Who, what, when, where and why.
-Choices: Verifies claims before or after publication. ; To prevent abuse and ensure accountability.
+Choices: Diplomatic immunity and embassy inviolability. ; Planning, collection, processing, analysis and dissemination.
 Why: Basics. Four.
 
 Type: recall
 Q: What is a lede?
 A: The opening sentence or paragraph of a news story.
-Choices: Intelligence alliance of the US, UK, Canada, Australia and New Zealand. ; Efforts to detect and stop enemy spying.
+Choices: Efforts to detect and stop enemy spying. ; Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
 Why: Hook. Ending.
 
 Type: short
 Q: Why is multiple sourcing important?
 A: It corroborates facts.
-Choices: Favouring evidence that fits prior beliefs. ; A diplomat declared unwelcome and expelled.
+Choices: Diplomatic immunity and embassy inviolability. ; Canada's civilian security intelligence agency.
 Why: Accuracy. Speed.
 
 Type: short
 Q: What does on the record mean?
 A: Statements can be quoted and attributed.
-Choices: Disinformation is spread deliberately. ; It corroborates facts.
+Choices: Diplomatic immunity and embassy inviolability. ; Information used without naming the source.
 Why: Default. Hidden.
 
 Type: short
 Q: What does off the record mean?
 A: Information not to be published.
-Choices: A meeting of heads of state. ; Intelligence from human sources.
+Choices: Serves citizens and handles visas. ; Verifies claims before or after publication.
 Why: Agreed first. Anything.
 
 Type: short
 Q: What does on background mean?
 A: Information used without naming the source.
-Choices: Unofficial dialogue between non-government actors. ; Intelligence from imagery.
+Choices: Influence through force or economic pressure. ; Unofficial dialogue between non-government actors.
 Why: Attributed vaguely. Named.
 
 Type: short
 Q: What is libel?
 A: Written defamation.
-Choices: Managing relations between states by negotiation. ; Information used without naming the source.
+Choices: A binding agreement between states. ; Canada's civilian security intelligence agency.
 Why: Truth defends. Spoken.
 
 Type: explain

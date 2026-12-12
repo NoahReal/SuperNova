@@ -65,37 +65,37 @@ Why: Most organisms decay. Bias to hard parts.
 Type: short
 Q: What are the main eras?
 A: Paleozoic, Mesozoic and Cenozoic.
-Choices: Five major ones. ; Orbital cycles amplified by feedbacks.
+Choices: Rapid burial and mineralization are needed. ; Five major ones.
 Why: Boundaries marked by extinctions. Precambrian covers most time.
 
 Type: recall
 Q: What was Snowball Earth?
 A: Periods when ice may have covered much of the planet.
-Choices: A 3.2 million-year-old Australopithecus showing upright walking. ; In undisturbed layers, older strata lie beneath younger ones.
+Choices: In undisturbed layers, older strata lie beneath younger ones. ; Matching fossils and rock across oceans and seafloor spreading.
 Why: Evidence in glacial deposits. Extent debated.
 
 Type: recall
 Q: What is convergent evolution?
 A: Unrelated species evolve similar traits under similar pressures.
-Choices: The end-Permian extinction killed about 90 percent of marine species. ; Vast swamp forests were buried before decay.
+Choices: A large asteroid impact, with volcanism as a contributor. ; Vast swamp forests were buried before decay.
 Why: Wings of bats and birds. Shows adaptation shapes form.
 
 Type: recall
 Q: What is a vestigial structure?
 A: A reduced feature that lost its original function.
-Choices: Vast swamp forests were buried before decay. ; Matching fossils and rock across oceans and seafloor spreading.
+Choices: It has both reptilian and bird features, linking dinosaurs to birds. ; Matching fossils and rock across oceans and seafloor spreading.
 Why: Whale hip bones. Evidence of descent.
 
 Type: recall
 Q: Why is the Carboniferous known for coal?
 A: Vast swamp forests were buried before decay.
-Choices: In undisturbed layers, older strata lie beneath younger ones. ; The end-Permian extinction killed about 90 percent of marine species.
+Choices: It has both reptilian and bird features, linking dinosaurs to birds. ; In undisturbed layers, older strata lie beneath younger ones.
 Why: Lacked wood-decaying fungi to a degree. Takes millions of years.
 
 Type: short
 Q: What drives ice ages?
 A: Orbital cycles amplified by feedbacks.
-Choices: Rapid burial and mineralization are needed. ; Paleozoic, Mesozoic and Cenozoic.
+Choices: Five major ones. ; Paleozoic, Mesozoic and Cenozoic.
 Why: We are in an interglacial. Human emissions may delay the next.
 
 Type: explain

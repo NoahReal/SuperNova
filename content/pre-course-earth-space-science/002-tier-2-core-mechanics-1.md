@@ -68,19 +68,19 @@ Why: Explains quakes and volcanoes. Thinking plates only collide.
 Type: recall
 Q: What is the difference between weathering and erosion?
 A: Weathering breaks rock down, erosion moves the material.
-Choices: The Sun's gravity balanced with the planet's motion. ; Gases trap heat in the atmosphere, warming Earth.
+Choices: The distance light travels in one year. ; Gases trap heat in the atmosphere, warming Earth.
 Why: Landform formation. Treating them as the same.
 
 Type: recall
 Q: What is the greenhouse effect?
 A: Gases trap heat in the atmosphere, warming Earth.
-Choices: Weathering breaks rock down, erosion moves the material. ; The Sun's gravity balanced with the planet's motion.
+Choices: The distance light travels in one year. ; Weathering breaks rock down, erosion moves the material.
 Why: Climate science. Thinking it is only harmful.
 
 Type: short
 Q: How do ocean currents affect climate?
 A: They move heat around the globe.
-Choices: Nuclear fusion in its core. ; Divergent, convergent and transform.
+Choices: Divergent, convergent and transform. ; Nuclear fusion in its core.
 Why: Regional climates. Ignoring winds.
 
 Type: short
@@ -92,13 +92,13 @@ Why: Astronomy. Thinking it burns like fire.
 Type: recall
 Q: What is a light-year?
 A: The distance light travels in one year.
-Choices: The Sun's gravity balanced with the planet's motion. ; Weathering breaks rock down, erosion moves the material.
+Choices: The Sun's gravity balanced with the planet's motion. ; Gases trap heat in the atmosphere, warming Earth.
 Why: Cosmic distances. Treating it as time.
 
 Type: recall
 Q: What keeps planets in orbit?
 A: The Sun's gravity balanced with the planet's motion.
-Choices: The distance light travels in one year. ; Gases trap heat in the atmosphere, warming Earth.
+Choices: Gases trap heat in the atmosphere, warming Earth. ; The distance light travels in one year.
 Why: Mechanics of the solar system. Saying there is no gravity in space.
 
 Type: explain

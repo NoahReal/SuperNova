@@ -32,42 +32,42 @@ Amritsar (Golden Temple): Sikhism's holiest gurdwara.
 Type: short
 Q: Which holy sites & holiday fits this description: Western Wall, Church of the Holy Sepulchre and Al-Aqsa Mosque / Dome of the Rock.
 A: Jerusalem
-Choices: Vesak ; Holi
+Choices: Passover (Pesach) ; Mecca
 
 Type: short
 Q: Which holy sites & holiday fits this description: Kaaba, destination of the hajj, only Muslims may enter.
 A: Mecca
-Choices: Bethlehem ; Diwali
+Choices: Nowruz ; Medina
 
 Type: short
 Q: Which holy sites & holiday fits this description: Muhammad's mosque and tomb.
 A: Medina
-Choices: Holi ; Hanukkah
+Choices: Vatican City ; Varanasi
 
 Type: short
 Q: Which holy sites & holiday fits this description: St. Peter's Basilica, seat of the Pope.
 A: Vatican City
-Choices: Rosh Hashanah ; Vesak
+Choices: Rosh Hashanah ; Hanukkah
 
 Type: short
 Q: Which holy sites & holiday fits this description: Birthplace of Jesus.
 A: Bethlehem
-Choices: Yom Kippur ; Lunar New Year
+Choices: Lunar New Year ; Rosh Hashanah
 
 Type: short
 Q: Which holy sites & holiday fits this description: Where the Buddha reached enlightenment.
 A: Bodh Gaya
-Choices: Ramadan ; Eid al-Adha
+Choices: Amritsar (Golden Temple) ; Christmas
 
 Type: short
 Q: Which holy sites & holiday fits this description: On the Ganges, cremation ghats.
 A: Varanasi
-Choices: Hanukkah ; Nowruz
+Choices: Nowruz ; Easter
 
 Type: short
 Q: Which holy sites & holiday fits this description: Sikhism's holiest gurdwara.
 A: Amritsar (Golden Temple)
-Choices: Ramadan ; Rosh Hashanah
+Choices: Mecca ; Holi
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jerusalem, Mecca, Medina, Vatican City).

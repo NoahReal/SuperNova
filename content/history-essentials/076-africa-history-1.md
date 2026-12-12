@@ -32,42 +32,42 @@ Ghana Empire: Gold trade in West Africa (in modern Mali/Mauritania).
 Type: short
 Q: Which africa history fits this description: Earliest modern humans are from Africa (e.g., Jebel Irhoud, Morocco).
 A: Homo sapiens emerges
-Choices: Mali Empire ; Second Congo War
+Choices: Cape Colony founded ; Arab Spring and South Sudan
 
 Type: short
 Q: Which africa history fits this description: Pharaohs, pyramids and hieroglyphs.
 A: Ancient Egypt
-Choices: Arab Spring and South Sudan ; Songhai Empire
+Choices: Angola and Mozambique independent ; Second Boer War
 
 Type: short
 Q: Which africa history fits this description: Sudan, ruled Egypt as the 25th Dynasty, Meroë's pyramids.
 A: Kingdom of Kush (Nubia)
-Choices: Second Boer War ; Zulu Kingdom under Shaka
+Choices: Carthage ; Sudan civil war
 
 Type: short
 Q: Which africa history fits this description: Phoenician city in Tunisia, rival of Rome.
 A: Carthage
-Choices: Cape Colony founded ; Ghana Empire
+Choices: Homo sapiens emerges ; Kingdom of Kongo
 
 Type: short
 Q: Which africa history fits this description: Ethiopia/Eritrea, adopted Christianity in the 300s.
 A: Aksum
-Choices: Nigerian Civil War (Biafra) ; Swahili Coast city-states
+Choices: Kingdom of Kush (Nubia) ; Great Zimbabwe
 
 Type: short
 Q: Which africa history fits this description: Spread of Bantu-speaking peoples and iron working across central and southern Africa.
 A: Bantu migrations
-Choices: Mali Empire ; Ghana Empire
+Choices: Year of Africa ; Ghana independence
 
 Type: short
 Q: Which africa history fits this description: Spread of Islam and Arabic.
 A: Arab conquest of North Africa
-Choices: Kingdom of Kush (Nubia) ; Transatlantic slave trade
+Choices: Berlin Conference ; Organisation of African Unity
 
 Type: short
 Q: Which africa history fits this description: Gold trade in West Africa (in modern Mali/Mauritania).
 A: Ghana Empire
-Choices: Arab conquest of North Africa ; Cape Colony founded
+Choices: Angola and Mozambique independent ; Great Zimbabwe
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Homo sapiens emerges, Ancient Egypt, Kingdom of Kush (Nubia), Carthage).

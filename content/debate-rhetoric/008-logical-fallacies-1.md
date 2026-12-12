@@ -32,42 +32,42 @@ Appeal to novelty: "The new model must be better because it just came out.".
 Type: short
 Q: Which logical fallacie fits this description: Attacking the person making an argument instead of the argument itself
 A: Ad hominem
-Choices: Appeal to tradition ; Weak analogy
+Choices: Red herring ; Genetic fallacy
 
 Type: short
 Q: Which logical fallacie fits this description: Misrepresenting an opponent's position so it is easier to attack
 A: Straw man
-Choices: Shifting the burden of proof ; Correlation implies causation
+Choices: Bandwagon (appeal to popularity) ; Guilt by association
 
 Type: short
 Q: Which logical fallacie fits this description: Introducing an irrelevant topic to divert attention from the real issue
 A: Red herring
-Choices: Appeal to consequences ; Texas sharpshooter
+Choices: Slothful induction ; Genetic fallacy
 
 Type: short
 Q: Which logical fallacie fits this description: Claiming one step will inevitably lead to extreme consequences without evidence
 A: Slippery slope
-Choices: Argument from fallacy ; Hasty generalization
+Choices: Fallacy of composition ; Guilt by association
 
 Type: short
 Q: Which logical fallacie fits this description: Treating a claim as true only because an authority said it, outside their expertise or against evidence
 A: Appeal to authority
-Choices: Appeal to novelty ; Correlation implies causation
+Choices: Appeal to pity ; Ecological fallacy
 
 Type: short
 Q: Which logical fallacie fits this description: Arguing something is true or good because many people believe or do it
 A: Bandwagon (appeal to popularity)
-Choices: Appeal to fear ; Tu quoque ("you too")
+Choices: Moving the goalposts ; Red tape of authority: ipse dixit
 
 Type: short
 Q: Which logical fallacie fits this description: Arguing something is right because it has always been done that way
 A: Appeal to tradition
-Choices: Equivocation ; Begging the question (circular reasoning)
+Choices: Appeal to nature ; Appeal to the stone
 
 Type: short
 Q: Which logical fallacie fits this description: "The new model must be better because it just came out."
 A: Appeal to novelty
-Choices: False cause ; Appeal to tradition
+Choices: Begging the question (circular reasoning) ; Red tape of authority: ipse dixit
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ad hominem, Straw man, Red herring, Slippery slope).

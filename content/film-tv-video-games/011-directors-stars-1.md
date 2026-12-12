@@ -32,42 +32,42 @@ James Cameron: Canadian; Titanic, Avatar, Terminator.
 Type: short
 Q: Which directors & star fits this description: Psycho, Vertigo, Rear Window, "Master of Suspense."
 A: Alfred Hitchcock
-Choices: Martin Scorsese ; Steven Spielberg
+Choices: Akira Kurosawa ; David Cronenberg
 
 Type: short
 Q: Which directors & star fits this description: 2001, The Shining, Dr. Strangelove.
 A: Stanley Kubrick
-Choices: Martin Scorsese ; Akira Kurosawa
+Choices: Marilyn Monroe ; Steven Spielberg
 
 Type: short
 Q: Which directors & star fits this description: Seven Samurai, Rashomon.
 A: Akira Kurosawa
-Choices: James Cameron ; Daniel Day-Lewis
+Choices: Greta Gerwig ; Stanley Kubrick
 
 Type: short
 Q: Which directors & star fits this description: Highest-grossing director career, Jaws, E.T., Schindler's List.
 A: Steven Spielberg
-Choices: Charlie Chaplin ; Leonardo DiCaprio
+Choices: Katharine Hepburn ; Daniel Day-Lewis
 
 Type: short
 Q: Which directors & star fits this description: Taxi Driver, Goodfellas, The Departed.
 A: Martin Scorsese
-Choices: Alfred Hitchcock ; Hayao Miyazaki
+Choices: Keanu Reeves ; Quentin Tarantino
 
 Type: short
 Q: Which directors & star fits this description: The Dark Knight, Inception, Oppenheimer.
 A: Christopher Nolan
-Choices: Keanu Reeves ; Charlie Chaplin
+Choices: Marilyn Monroe ; Meryl Streep
 
 Type: short
 Q: Which directors & star fits this description: Pulp Fiction, Kill Bill.
 A: Quentin Tarantino
-Choices: Alfred Hitchcock ; Michael B. Jordan
+Choices: Leonardo DiCaprio ; Denis Villeneuve
 
 Type: short
 Q: Which directors & star fits this description: Canadian, Titanic, Avatar, Terminator.
 A: James Cameron
-Choices: Alfred Hitchcock ; David Cronenberg
+Choices: Meryl Streep ; Christopher Nolan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alfred Hitchcock, Stanley Kubrick, Akira Kurosawa, Steven Spielberg).

@@ -65,49 +65,49 @@ Non-tariff barriers: Tariffs.
 Type: short
 Q: What is MFN?
 A: Giving all members equal tariff treatment.
-Choices: Dairy quotas limit imports. ; Restrictions imposed to pressure a state.
+Choices: Low-value imports are exempt from duties. ; Evasion and workarounds.
 Why: Non-discrimination. Special.
 
 Type: short
 Q: What is a customs union?
 A: Members share a common external tariff.
-Choices: Escalating tariffs between countries. ; Allows sanctions on human rights abusers.
+Choices: Shielding domestic industry from imports. ; A tax on imported goods.
 Why: EU. FTA.
 
 Type: recall
 Q: What is a single market?
 A: Free movement of goods, services, capital and people.
-Choices: Penalties on third parties dealing with a target. ; A US law allowing tariffs on national security grounds.
+Choices: Banks, energy and elites after the invasion. ; A US law allowing tariffs on national security grounds.
 Why: EU. FTA.
 
 Type: short
 Q: What is dumping?
 A: Selling below cost abroad.
-Choices: Bringing production back home. ; Shielding domestic industry from imports.
+Choices: Tariffs offsetting foreign subsidies. ; A limit on quantity imported.
 Why: Anti-dumping duties. Fair.
 
 Type: short
 Q: What are countervailing duties?
 A: Tariffs offsetting foreign subsidies.
-Choices: 1994. ; Selling below cost abroad.
+Choices: Selling below cost abroad. ; Restrictions imposed to pressure a state.
 Why: Trade remedy. Tax.
 
 Type: short
 Q: What is the softwood lumber dispute?
 A: A long Canada-US dispute over duties.
-Choices: Imports exceed exports. ; A deal reducing barriers among members.
+Choices: Restrictions imposed to pressure a state. ; Collect duties and enforce import rules.
 Why: Trade. Oil.
 
 Type: short
 Q: Why is supply management in trade talks?
 A: Dairy quotas limit imports.
-Choices: The Canada-EU trade agreement. ; A tax on imported goods.
+Choices: Temporarily protect new industries. ; Selling below cost abroad.
 Why: Sensitive. Free.
 
 Type: short
 Q: What are non-tariff barriers?
 A: Rules and standards restricting trade.
-Choices: Collect duties and enforce import rules. ; A deal reducing barriers among members.
+Choices: Low-value imports are exempt from duties. ; Blocking access to funds.
 Why: Regulations. Tariffs.
 
 Type: explain

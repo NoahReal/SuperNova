@@ -65,49 +65,49 @@ Huxley: Mixing authors.
 Type: recall
 Q: What is War and Peace?
 A: Tolstoy's epic of Russian society during the Napoleonic wars.
-Choices: A poem journeying through Hell, Purgatory and Paradise. ; The wrath of Achilles during the Trojan War.
+Choices: A collection of tales told by Scheherazade. ; Chinua Achebe's novel of Igbo society and colonialism.
 Why: It blends history and fiction. Crediting Dostoevsky.
 
 Type: recall
 Q: What is Crime and Punishment about?
 A: A student who murders and struggles with guilt.
-Choices: Southern novels like The Sound and the Fury. ; An epic poem about the fall of Adam and Eve.
+Choices: A man arrested and prosecuted without knowing the charge. ; Flaubert's realist novel about a woman's romantic delusions.
 Why: It probes morality. Crediting Tolstoy.
 
 Type: recall
 Q: What is Madame Bovary?
 A: Flaubert's realist novel about a woman's romantic delusions.
-Choices: The wrath of Achilles during the Trojan War. ; A collection of tales told by Scheherazade.
+Choices: A novel of a family displaced during the Depression. ; Chinua Achebe's novel of Igbo society and colonialism.
 Why: It shaped the modern novel. Crediting Balzac.
 
 Type: recall
 Q: What is The Trial about?
 A: A man arrested and prosecuted without knowing the charge.
-Choices: A collection of tales told by people avoiding the plague. ; A poem journeying through Hell, Purgatory and Paradise.
+Choices: Chinua Achebe's novel of Igbo society and colonialism. ; Garcia Marquez's novel of the Buendia family.
 Why: It shows bureaucratic absurdity. Calling it a thriller.
 
 Type: recall
 Q: What is Ulysses?
 A: Joyce's novel following one day in Dublin.
-Choices: Pride and Prejudice, Emma and Sense and Sensibility. ; A collection of tales told by Scheherazade.
+Choices: A collection of tales told by people avoiding the plague. ; A scholar who makes a pact with the devil.
 Why: It mirrors the Odyssey. Mixing with Finnegans Wake.
 
 Type: short
 Q: What did Virginia Woolf write?
 A: Mrs Dalloway and To the Lighthouse.
-Choices: The Iliad and the Odyssey. ; Harper Lee.
+Choices: French comedies such as Tartuffe. ; Prince Rama's rescue of Sita.
 Why: She used stream of consciousness. Crediting Joyce only.
 
 Type: short
 Q: What are Orwell's famous novels?
 A: Animal Farm and Nineteen Eighty-Four.
-Choices: Hamlet, Othello, King Lear and Macbeth. ; French comedies such as Tartuffe.
+Choices: Sartre's novel about existential disgust. ; The Aeneid, Rome's epic about Aeneas.
 Why: They critique totalitarianism. Naming Huxley.
 
 Type: short
 Q: What is Brave New World?
 A: A dystopia of engineered conformity.
-Choices: Sophocles. ; Harper Lee.
+Choices: A satire of optimism by Voltaire. ; Herman Melville.
 Why: It differs from Orwell's. Mixing authors.
 
 Type: explain

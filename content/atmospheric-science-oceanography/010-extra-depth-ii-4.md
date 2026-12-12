@@ -65,49 +65,49 @@ CO2 level: 280.
 Type: short
 Q: What drives sea level rise?
 A: Thermal expansion and melting ice.
-Choices: The ozone layer. ; Orbital changes driving ice ages.
+Choices: Temperature at which air becomes saturated. ; The Atlantic overturning circulation.
 Why: Warming. Rain.
 
 Type: recall
 Q: Why are Fundy tides high?
 A: The bay's shape resonates with tidal timing.
-Choices: Ocean circulation driven by temperature and salinity. ; Moisture as a share of the maximum the air can hold.
+Choices: A cold current flowing south off eastern Canada. ; Cold nutrient-rich water rising to the surface.
 Why: Over 15 m. Wind.
 
 Type: short
 Q: What generates ocean waves?
 A: Wind blowing over water.
-Choices: Warming from doubling CO2. ; A threshold causing abrupt, hard-to-reverse change.
+Choices: The reflectivity of a surface. ; Warm ocean water.
 Why: Fetch. Tides.
 
 Type: short
 Q: What causes a tsunami?
 A: Sudden seafloor displacement from quakes.
-Choices: The ozone layer. ; The Atlantic overturning circulation.
+Choices: Warm Pacific waters affecting global weather. ; The Atlantic overturning circulation.
 Why: Long wavelength. Wind.
 
 Type: short
 Q: What is albedo?
 A: The reflectivity of a surface.
-Choices: Melting ice lowers reflectivity, increasing warming. ; Warm ocean water.
+Choices: About 35 parts per thousand. ; Temperature at which air becomes saturated.
 Why: Ice is high. Heat.
 
 Type: short
 Q: What is the ice-albedo feedback?
 A: Melting ice lowers reflectivity, increasing warming.
-Choices: About 280 parts per million. ; The reflectivity of a surface.
+Choices: The reflectivity of a surface. ; Temperature at which air becomes saturated.
 Why: Positive. Negative.
 
 Type: short
 Q: What is radiative forcing?
 A: A change in Earth's energy balance.
-Choices: Cooler than normal eastern Pacific waters. ; Warm Pacific waters affecting global weather.
+Choices: It releases stored carbon and methane. ; Toward the equator from the east.
 Why: Watts per square metre. Temperature.
 
 Type: short
 Q: What is the approximate atmospheric CO2 now?
 A: About 420 parts per million.
-Choices: Warm ocean water. ; Sudden seafloor displacement from quakes.
+Choices: Cooler than normal eastern Pacific waters. ; About 280 parts per million.
 Why: Rising. 280.
 
 Type: explain

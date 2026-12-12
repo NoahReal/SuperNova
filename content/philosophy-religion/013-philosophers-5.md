@@ -31,42 +31,42 @@ Francis Bacon: Scientific method based on observation; "knowledge is power.".
 Type: short
 Q: Which philosopher fits this description: Ontological argument for God's existence.
 A: Anselm of Canterbury
-Choices: Marcus Aurelius ; Laozi
+Choices: Epicurus ; Michel de Montaigne
 
 Type: short
 Q: Which philosopher fits this description: Summa Theologica, Five Ways to prove God, joined Aristotle and Christianity.
 A: Thomas Aquinas
-Choices: Confucius ; George Berkeley
+Choices: Sun Tzu ; John Rawls
 
 Type: short
 Q: Which philosopher fits this description: Ockham's razor: don't multiply entities beyond necessity.
 A: William of Ockham
-Choices: Epictetus ; William James
+Choices: John Rawls ; Simone de Beauvoir
 
 Type: short
 Q: Which philosopher fits this description: The Prince: rulers must be willing to be feared, "ends justify the means" is a popular summary.
 A: Niccolò Machiavelli
-Choices: Charles Taylor ; Jacques Derrida
+Choices: René Descartes ; Bertrand Russell
 
 Type: short
 Q: Which philosopher fits this description: Utopia, an imagined ideal society.
 A: Thomas More
-Choices: Democritus ; Zeno of Elea
+Choices: Jacques Derrida ; Adam Smith
 
 Type: short
 Q: Which philosopher fits this description: In Praise of Folly, critic of Church corruption.
 A: Erasmus
-Choices: Al-Kindi ; Mary Wollstonecraft
+Choices: Pythagoras ; Edmund Husserl
 
 Type: short
 Q: Which philosopher fits this description: Invented the personal essay: "What do I know?"
 A: Michel de Montaigne
-Choices: Seneca ; William James
+Choices: Charles Taylor ; Laozi
 
 Type: short
 Q: Which philosopher fits this description: Scientific method based on observation, "knowledge is power."
 A: Francis Bacon
-Choices: Plato ; Zhuangzi
+Choices: Gottlob Frege ; Adi Shankara
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anselm of Canterbury, Thomas Aquinas, William of Ockham, Niccolò Machiavelli).

@@ -29,37 +29,37 @@ Potassium: Essential nutrient (bananas); Saskatchewan has the world's largest po
 Type: short
 Q: Which key element fits this description: Half of table salt.
 A: Sodium
-Choices: Calcium ; Copper
+Choices: Helium ; Silicon
 
 Type: short
 Q: Which key element fits this description: Light metal, cans and planes.
 A: Aluminum
-Choices: Zinc ; Phosphorus
+Choices: Sulfur ; Lead
 
 Type: short
 Q: Which key element fits this description: Computer chips, sand and glass.
 A: Silicon
-Choices: Mercury ; Potassium
+Choices: Aluminum ; Plutonium
 
 Type: short
 Q: Which key element fits this description: DNA, bones and fertiliser.
 A: Phosphorus
-Choices: Oxygen ; Chlorine
+Choices: Chlorine ; Lead
 
 Type: short
 Q: Which key element fits this description: Rotten-egg smell, gunpowder.
 A: Sulfur
-Choices: Nitrogen ; Neon
+Choices: Silver ; Neon
 
 Type: short
 Q: Which key element fits this description: Disinfects pools and water.
 A: Chlorine
-Choices: Silver ; Lead
+Choices: Gold ; Neon
 
 Type: short
 Q: Which key element fits this description: Essential nutrient (bananas), Saskatchewan has the world's largest potash reserves.
 A: Potassium
-Choices: Platinum ; Chlorine
+Choices: Silver ; Nitrogen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sodium, Aluminum, Silicon, Phosphorus).

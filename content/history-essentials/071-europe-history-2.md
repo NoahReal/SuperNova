@@ -31,42 +31,42 @@ Fall of Constantinople: Ottomans conquered the Byzantine capital.
 Type: short
 Q: Which europe history fits this description: Split between Catholic and Orthodox churches.
 A: Great Schism
-Choices: Norman Conquest ; Ancient Greece
+Choices: Brexit ; Thirty Years' War
 
 Type: short
 Q: Which europe history fits this description: Normans took England.
 A: Norman Conquest
-Choices: World War II ; World War I
+Choices: Rome (Republic and Empire) ; Treaty of Versailles
 
 Type: short
 Q: Which europe history fits this description: Wars over the Holy Land.
 A: Crusades
-Choices: Treaty of Versailles ; Yugoslav Wars
+Choices: Berlin Airlift ; Italian and German unification
 
 Type: short
 Q: Which europe history fits this description: Limited English royal power.
 A: Magna Carta
-Choices: Fascist Italy ; Siege of Vienna
+Choices: Treaty of Rome ; Thirty Years' War
 
 Type: short
 Q: Which europe history fits this description: England vs France.
 A: Hundred Years' War
-Choices: Treaty of Rome ; Italian and German unification
+Choices: Napoleonic Empire ; German reunification
 
 Type: short
 Q: Which europe history fits this description: Killed 30-50% of Europe.
 A: Black Death
-Choices: Brexit ; Reconquista completed
+Choices: Revolutions of 1848 ; Magna Carta
 
 Type: short
 Q: Which europe history fits this description: Italian-led revival of art and learning.
 A: Renaissance
-Choices: Rome (Republic and Empire) ; Thirty Years' War
+Choices: World War II ; Norman Conquest
 
 Type: short
 Q: Which europe history fits this description: Ottomans conquered the Byzantine capital.
 A: Fall of Constantinople
-Choices: Russian Empire ; Viking Age
+Choices: Thirty Years' War ; Russian Revolution
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Schism, Norman Conquest, Crusades, Magna Carta).

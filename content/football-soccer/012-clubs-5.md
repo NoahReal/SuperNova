@@ -53,52 +53,52 @@ Hertha BSC: Berlin's biggest traditional club, playing at the Olympiastadion. Ha
 Type: short
 Q: Which club fits this description: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs.
 A: Palermo
-Choices: Utrecht ; Melbourne Victory
+Choices: Lens ; Lille
 
 Type: short
 Q: Which club fits this description: Southern Italian club from Puglia known for surviving in Serie A on a small budget.
 A: Lecce
-Choices: Al Sadd ; Nacional
+Choices: Athletico Paranaense ; Sampdoria
 
 Type: short
 Q: Which club fits this description: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent.
 A: Borussia Dortmund
-Choices: Zamalek ; Portland Timbers
+Choices: Olimpia ; Wrexham
 
 Type: short
 Q: Which club fits this description: Red Bull-backed club founded in 2009 that rose rapidly to the Bundesliga's top end. Controversial with traditional German fans.
 A: RB Leipzig
-Choices: Eintracht Frankfurt ; Chelsea
+Choices: Montpellier ; Lyon
 
 Type: short
 Q: Which club fits this description: Massively supported Ruhr club with seven German titles, mostly pre-war. Fell into the second tier in the 2020s.
 A: Schalke 04
-Choices: Maccabi Haifa ; Villarreal
+Choices: Sheffield Wednesday ; Udinese
 
 Type: short
 Q: Which club fits this description: Five-time German champions who finished second in 2024 and won the 2025 German Cup.
 A: VfB Stuttgart
-Choices: Torino ; Lecce
+Choices: Inter Milan ; Atlético Nacional
 
 Type: short
 Q: Which club fits this description: Won the 1983 European Cup and was the only original club never relegated from the Bundesliga until 2018. Returned to the top flight in 2025.
 A: Hamburger SV
-Choices: Atalanta ; Anderlecht
+Choices: Liverpool ; Mallorca
 
 Type: short
 Q: Which club fits this description: Volkswagen-backed club that won a surprise Bundesliga title in 2009. Also one of Europe's best women's teams.
 A: VfL Wolfsburg
-Choices: Talleres ; Inter Miami
+Choices: Toronto FC ; Yokohama F. Marinos
 
 Type: short
 Q: Which club fits this description: Village club funded by SAP co-founder Dietmar Hopp that climbed from the amateur leagues to the Champions League.
 A: Hoffenheim
-Choices: Dinamo Bucharest ; Celta Vigo
+Choices: Manchester City ; Toronto FC
 
 Type: short
 Q: Which club fits this description: Cologne club with a goat mascot and three German titles, including the first Bundesliga title in 1964.
 A: 1. FC Köln
-Choices: Celta Vigo ; Rayo Vallecano
+Choices: Urawa Red Diamonds ; Marseille
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Palermo, Lecce, Bayern Munich, Borussia Dortmund).

@@ -37,52 +37,52 @@ Who was the winner of Stanley Cup (NHL) 1962-63? Toronto Maple Leafs.
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1952-53?
 A: Montreal Canadiens
-Choices: Finland ; Hart Trophy (NHL MVP) 2017-18
+Choices: Stanley Cup (NHL) 2024-25 ; Stanley Cup (NHL) 1975-76
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1953-54?
 A: Detroit Red Wings
-Choices: Hart Trophy (NHL MVP) 2019-20 ; Hart Trophy (NHL MVP) 2025-26
+Choices: World Junior Championship (U20) 2025 ; Stanley Cup (NHL) 1959-60
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1954-55?
 A: Detroit Red Wings
-Choices: Olympic hockey (women) 2026 ; Stanley Cup (NHL) 1998-99
+Choices: Olympic hockey (men) 2022 ; Stanley Cup (NHL) 1994-95
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1955-56?
 A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 1965-66 ; Hart Trophy (NHL MVP) 2019-20
+Choices: Hart Trophy (NHL MVP) 2018-19 ; Canada
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1956-57?
 A: Montreal Canadiens
-Choices: Hart Trophy (NHL MVP) 2009-10 ; Stanley Cup (NHL) 1977-78
+Choices: Hart Trophy (NHL MVP) 2015-16 ; Stanley Cup (NHL) 1983-84
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1957-58?
 A: Montreal Canadiens
-Choices: Hart Trophy (NHL MVP) 2012-13 ; Olympic hockey (men) 2002
+Choices: World Junior Championship (U20) 2025 ; Hart Trophy (NHL MVP) 2024-25
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1958-59?
 A: Montreal Canadiens
-Choices: London Knights ; World Junior Championship (U20) 2022
+Choices: Stanley Cup (NHL) 1993-94 ; Soviet Union
 
 Type: short
 Q: Which championship fits this description: Montreal's record five straight
 A: Stanley Cup (NHL) 1959-60
-Choices: Stanley Cup (NHL) 1977-78 ; Stanley Cup (NHL) 2004-05
+Choices: Finland ; Olympic hockey (women) 2014
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1960-61?
 A: Chicago Black Hawks
-Choices: Pittsburgh Penguins ; Olympic hockey (women) 1998
+Choices: Olympic hockey (women) 1998 ; Stanley Cup (NHL) 2012-13
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1961-62?
 A: Toronto Maple Leafs
-Choices: Hart Trophy (NHL MVP) 2024-25 ; Stanley Cup (NHL) 1967-68
+Choices: Olympic hockey (men) 2010 ; World Junior Championship (U20) 2025
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1952-53, Stanley Cup (NHL) 1953-54, Stanley Cup (NHL) 1954-55, Stanley Cup (NHL) 1955-56).

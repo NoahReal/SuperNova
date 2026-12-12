@@ -30,37 +30,37 @@ Krakatoa: Explosion heard thousands of kilometres away.
 Type: short
 Q: Which disasters & pandemic fits this description: Buried Pompeii.
 A: Eruption of Vesuvius
-Choices: Great Chilean earthquake ; Tambora eruption
+Choices: Great Chinese famine ; Black Death
 
 Type: short
 Q: Which disasters & pandemic fits this description: Killed perhaps tens of millions.
 A: Plague of Justinian
-Choices: Haiti earthquake ; Spanish flu
+Choices: Fukushima ; HIV/AIDS pandemic
 
 Type: short
 Q: Which disasters & pandemic fits this description: Killed 75–200 million.
 A: Black Death
-Choices: Tambora eruption ; Spanish flu
+Choices: COVID-19 ; Titanic
 
 Type: short
 Q: Which disasters & pandemic fits this description: Quake, tsunami and fire killed tens of thousands, shook Enlightenment thinking.
 A: Lisbon earthquake
-Choices: Fukushima ; Canada's 2023 wildfires
+Choices: HIV/AIDS pandemic ; Fukushima
 
 Type: short
 Q: Which disasters & pandemic fits this description: Caused 1816's "Year Without a Summer."
 A: Tambora eruption
-Choices: Krakatoa ; Hurricane Katrina
+Choices: Hurricane Katrina ; Krakatoa
 
 Type: short
 Q: Which disasters & pandemic fits this description: About a million died and a million emigrated, many to Canada.
 A: Irish Great Famine
-Choices: Lac-Mégantic ; Lisbon earthquake
+Choices: Canada's 2023 wildfires ; Eruption of Vesuvius
 
 Type: short
 Q: Which disasters & pandemic fits this description: Explosion heard thousands of kilometres away.
 A: Krakatoa
-Choices: Spanish flu ; Titanic
+Choices: Lisbon earthquake ; Chernobyl
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eruption of Vesuvius, Plague of Justinian, Black Death, Lisbon earthquake).

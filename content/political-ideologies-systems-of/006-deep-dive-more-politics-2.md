@@ -53,37 +53,37 @@ Conservatism: Defines what to conserve differs.
 Type: recall
 Q: What does the separation of powers aim to do?
 A: Divide authority among legislative, executive and judicial branches.
-Choices: Limit opposition, control media and use coercion. ; Market economy with strong welfare and regulation.
+Choices: A classless society with shared ownership of production. ; Limit opposition, control media and use coercion.
 Why: Checks abuse. Slows decisions.
 
 Type: recall
 Q: What does social democracy combine?
 A: Market economy with strong welfare and regulation.
-Choices: The candidate with most votes in a riding wins. ; Minimum vote share a party needs for seats.
+Choices: The president is elected separately from the legislature. ; Divide authority among legislative, executive and judicial branches.
 Why: Nordic model. High taxes.
 
 Type: short
 Q: What does neoliberalism emphasise?
 A: Free markets, deregulation and privatisation.
-Choices: Individual rights, liberty and limited government. ; Citizens vote on laws themselves.
+Choices: Government based on religious authority. ; Compulsory hierarchical authority, including the state.
 Why: Thatcher and Reagan. Critics cite inequality.
 
 Type: recall
 Q: What is the communist ideal?
 A: A classless society with shared ownership of production.
-Choices: The legislature selects the government, led by a prime minister. ; The president is elected separately from the legislature.
+Choices: The candidate with most votes in a riding wins. ; Market economy with strong welfare and regulation.
 Why: Marx and Engels. State versions centralised power.
 
 Type: short
 Q: What do anarchists oppose?
 A: Compulsory hierarchical authority, including the state.
-Choices: Free markets, deregulation and privatisation. ; Individual rights, liberty and limited government.
+Choices: Citizens vote on laws themselves. ; Seats match parties' vote shares.
 Why: Prefer voluntary cooperation. Varied strands.
 
 Type: short
 Q: What does conservatism prioritise?
 A: Tradition, gradual change and institutions.
-Choices: Citizens vote on laws themselves. ; Government based on religious authority.
+Choices: Individual rights, liberty and limited government. ; Citizens vote on laws themselves.
 Why: Edmund Burke. Defines what to conserve differs.
 
 Type: explain

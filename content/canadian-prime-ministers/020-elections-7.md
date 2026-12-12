@@ -65,49 +65,49 @@ Paul Martin: election story: Do not assume every win was a majority.
 Type: recall
 Q: Did Kim Campbell win a federal election as leader?
 A: No. Her party fell from a majority to two seats in the 1993 election.
-Choices: Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power. ; Charles Tupper with 68 days in 1896.
+Choices: First French-Canadian PM, and he lost in 1911 on the reciprocity issue. ; Known as Uncle Louis, the Pipeline Debate helped end his government.
 Why: The short terms are the clue. People assume every PM won at least once.
 
 Type: short
 Q: In which election did Kim Campbell lose power or lose as leader?
 A: 1993.
-Choices: 1963, 1965. ; 2015, 2019, 2021.
+Choices: 1980. ; 1874.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Kim Campbell?
 A: Her party fell from a majority to two seats in the 1993 election.
-Choices: First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal. ; No. Served 79 days and lost the 1984 election.
+Choices: Won a majority in 2015 and minorities in 2019 and 2021, he announced his resignation in January 2025. ; No. Replaced by Charles Tupper after a cabinet revolt.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Jean Chrétien win government as leader?
 A: 1993, 1997, 2000.
-Choices: 2004. ; 2015, 2019, 2021.
+Choices: 1979. ; Wilfrid Laurier in 1896.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: recall
 Q: What is the key election note on Jean Chrétien?
 A: Won three straight majorities and balanced the budget with Paul Martin as finance minister.
-Choices: No. Served 79 days and lost the 1984 election. ; Won a majority in 2015 and minorities in 2019 and 2021, he announced his resignation in January 2025.
+Choices: Replaced by Charles Tupper after a cabinet revolt. ; No. Her party fell from a majority to two seats in the 1993 election.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Paul Martin win government as leader?
 A: 2004.
-Choices: 1963, 1965. ; 1968, 1972, 1974, 1980.
+Choices: 1921, 1925, 1926, 1935, 1940, 1945. ; 2011.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: short
 Q: In which election did Paul Martin lose power or lose as leader?
 A: 2006.
-Choices: 1930. ; 1980.
+Choices: 1980. ; 1984, 1988.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Paul Martin?
 A: Led a minority government weakened by the Sponsorship Scandal.
-Choices: Held two very short terms, losing both elections to Mackenzie King. ; Macdonald in 1891 and Thompson in 1894.
+Choices: No. Her party fell from a majority to two seats in the 1993 election. ; No. Held two very short terms, losing both elections to Mackenzie King.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: explain

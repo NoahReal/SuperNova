@@ -25,27 +25,27 @@ Matt Rife: Viral TikTok crowd-work clips.
 Type: short
 Q: Which comedian fits this description: "Horse in a hospital" metaphor, SNL writer.
 A: John Mulaney
-Choices: Matt Rife ; Seth Rogen
+Choices: Woody Allen ; Chris Rock
 
 Type: short
 Q: Which comedian fits this description: Nanette questioned what stand-up should do.
 A: Hannah Gadsby
-Choices: Jim Carrey ; Catherine O'Hara and Eugene Levy
+Choices: Jon Stewart ; Catherine O'Hara and Eugene Levy
 
 Type: short
 Q: Which comedian fits this description: "Nicest man in stand-up", huge arena tours.
 A: Nate Bargatze
-Choices: Ali Wong ; Russell Peters
+Choices: Johnny Carson ; Eddie Murphy
 
 Type: short
 Q: Which comedian fits this description: Tires, fired from SNL then hosted it in 2024.
 A: Shane Gillis
-Choices: Johnny Carson ; Kevin Hart
+Choices: Ricky Gervais ; Richard Pryor
 
 Type: short
 Q: Which comedian fits this description: Viral TikTok crowd-work clips.
 A: Matt Rife
-Choices: Conan O'Brien ; Mel Brooks
+Choices: Norm Macdonald ; Louis C.K.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John Mulaney, Hannah Gadsby, Nate Bargatze, Shane Gillis).

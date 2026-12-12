@@ -50,31 +50,31 @@ Federalism US: Overlap causes conflict.
 Type: short
 Q: What are the three branches of US government?
 A: Legislative, executive and judicial.
-Choices: To balance population-based and state-based representation. ; Religion, speech, press, assembly and petition.
+Choices: To balance population-based and state-based representation. ; By ruling laws unconstitutional.
 Why: Each checks the others. Slows action.
 
 Type: recall
 Q: Give an example of checks and balances.
 A: The president can veto bills but Congress can override with two-thirds.
-Choices: Two-thirds of Congress and three-quarters of states ratify. ; Power is divided between federal and state governments.
+Choices: Power is divided between federal and state governments. ; Two-thirds of Congress and three-quarters of states ratify.
 Why: Senate confirms appointments. Gridlock.
 
 Type: short
 Q: Why does the US have a House and Senate?
 A: To balance population-based and state-based representation.
-Choices: Religion, speech, press, assembly and petition. ; By ruling laws unconstitutional.
+Choices: By ruling laws unconstitutional. ; Religion, speech, press, assembly and petition.
 Why: Great Compromise. Senate overrepresents small states.
 
 Type: recall
 Q: How does the Electoral College work?
 A: States cast electors, and a candidate needs 270 to win.
-Choices: The president can veto bills but Congress can override with two-thirds. ; Two-thirds of Congress and three-quarters of states ratify.
+Choices: The president can veto bills but Congress can override with two-thirds. ; Power is divided between federal and state governments.
 Why: Winner can lose popular vote. Reform debates.
 
 Type: recall
 Q: What does federalism mean in the US?
 A: Power is divided between federal and state governments.
-Choices: A Senate tactic to delay a vote, ended by 60 votes. ; The president can veto bills but Congress can override with two-thirds.
+Choices: States cast electors, and a candidate needs 270 to win. ; A Senate tactic to delay a vote, ended by 60 votes.
 Why: Tenth Amendment reserves powers to states. Overlap causes conflict.
 
 Type: explain

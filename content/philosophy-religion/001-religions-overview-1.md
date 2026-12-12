@@ -30,37 +30,37 @@ Hinduism: Brahman (ultimate reality), many deities, karma, reincarnation and mok
 Type: short
 Q: Which religions overview fits this description: Jesus is the Son of God, died for humanity's sins and rose again, the Trinity, Bible.
 A: Christianity
-Choices: Unaffiliated / Atheism / Agnosticism ; Confucianism
+Choices: Samaritanism ; Druze
 
 Type: short
 Q: Which religions overview fits this description: One God (Allah), Muhammad is the final prophet, Quran, Five Pillars.
 A: Islam
-Choices: Confucianism ; Samaritanism
+Choices: Unaffiliated / Atheism / Agnosticism ; Wicca / Neopaganism
 
 Type: short
 Q: Which religions overview fits this description: One God's covenant with the Jewish people, Torah and Talmud, observance of commandments.
 A: Judaism
-Choices: Samaritanism ; Islam
+Choices: Islam ; Hinduism
 
 Type: short
 Q: Which religions overview fits this description: Founded by Bahá'u'lláh, unity of God, religions and humanity.
 A: Bahá'í Faith
-Choices: Indigenous spiritualities ; Hinduism
+Choices: Mormonism (LDS) ; Taoism (Daoism)
 
 Type: short
 Q: Which religions overview fits this description: Closed, secretive monotheistic faith in Lebanon, Syria and Israel.
 A: Druze
-Choices: Samaritanism ; Hinduism
+Choices: Judaism ; Unaffiliated / Atheism / Agnosticism
 
 Type: short
 Q: Which religions overview fits this description: Close relative of Judaism, centred on Mount Gerizim.
 A: Samaritanism
-Choices: Unaffiliated / Atheism / Agnosticism ; Christianity
+Choices: Islam ; Christianity
 
 Type: short
 Q: Which religions overview fits this description: Brahman (ultimate reality), many deities, karma, reincarnation and moksha (liberation).
 A: Hinduism
-Choices: Christianity ; Indigenous spiritualities
+Choices: Sikhism ; Wicca / Neopaganism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Christianity, Islam, Judaism, Bahá'í Faith).

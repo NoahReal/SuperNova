@@ -65,49 +65,49 @@ Punnett: Certainty.
 Type: short
 Q: What is DNA replication?
 A: Copying DNA before cell division.
-Choices: Building protein from mRNA at ribosomes. ; A change in DNA sequence.
+Choices: Genetic instructions. ; They enable faster responses on re-exposure.
 Why: Semi-conservative. Random.
 
 Type: short
 Q: What does DNA polymerase do?
 A: Builds new DNA strands.
-Choices: Lab-made identical antibodies targeting one antigen. ; Genetic makeup versus observable traits.
+Choices: A version of a gene. ; Males have one X chromosome.
 Why: Proofreads. Cuts.
 
 Type: short
 Q: What is a mutation?
 A: A change in DNA sequence.
-Choices: Genetic instructions. ; Kill infected cells and coordinate responses.
+Choices: Males have one X chromosome. ; Specific defence with memory.
 Why: Source of variation. Always harmful.
 
 Type: short
 Q: What is a point mutation?
 A: A change of a single base.
-Choices: A version of a gene. ; Genetic instructions.
+Choices: Genetic instructions. ; Copying DNA before cell division.
 Why: Silent possible. Large deletion.
 
 Type: short
 Q: What is an allele?
 A: A version of a gene.
-Choices: Probabilities of offspring genotypes. ; An overreaction to a harmless antigen.
+Choices: Specific defence with memory. ; They enable faster responses on re-exposure.
 Why: Variation. Chromosome.
 
 Type: recall
 Q: What is a dominant allele?
 A: One that shows in the phenotype with one copy.
-Choices: A gene-editing tool using guided Cas9 cuts. ; Heritable changes in gene expression without altering DNA.
+Choices: The immune system attacks the body's own tissue. ; They instruct cells to make an antigen to train immunity.
 Why: Expressed. Hidden.
 
 Type: short
 Q: What is genotype vs phenotype?
 A: Genetic makeup versus observable traits.
-Choices: A version of a gene. ; Making RNA from a DNA template.
+Choices: Amplifies DNA. ; Builds new DNA strands.
 Why: Environment too. Same.
 
 Type: short
 Q: What does a Punnett square predict?
 A: Probabilities of offspring genotypes.
-Choices: Separates DNA fragments by size. ; Genetic instructions.
+Choices: A change of a single base. ; A change in DNA sequence.
 Why: Mendel. Certainty.
 
 Type: explain

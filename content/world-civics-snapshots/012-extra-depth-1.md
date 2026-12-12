@@ -68,49 +68,49 @@ India: Calling it presidential.
 Type: short
 Q: What system of government does Canada have?
 A: A federal parliamentary constitutional monarchy.
-Choices: Settles disputes between states. ; A continental union of African states.
+Choices: A continental union of African states. ; Proposes laws and enforces EU rules.
 Why: The Crown is the head of state. Calling it a republic.
 
 Type: recall
 Q: How does the US differ?
 A: It is a presidential republic with separated powers.
-Choices: The US, UK, France, Russia and China. ; A group of oil-producing countries coordinating production.
+Choices: One with central government holding main power. ; By a federal council with strong direct democracy through referendums.
 Why: The president is elected separately. Calling it parliamentary.
 
 Type: short
 Q: What is the UK's system?
 A: A parliamentary constitutional monarchy.
-Choices: Funds development projects and reduces poverty. ; A semi-presidential republic.
+Choices: By perception indices like Transparency International's. ; Settles disputes between states.
 Why: The Prime Minister leads government. Saying the King governs.
 
 Type: short
 Q: What is France's political system?
 A: A semi-presidential republic.
-Choices: The Chancellor. ; The UN health agency.
+Choices: The Chancellor. ; By perception indices like Transparency International's.
 Why: Both a president and prime minister have roles. Calling it purely presidential.
 
 Type: short
 Q: What is the head of government in Germany?
 A: The Chancellor.
-Choices: Settles disputes between states. ; Funds development projects and reduces poverty.
+Choices: A parliamentary republic. ; Proposes laws and enforces EU rules.
 Why: The President is largely ceremonial. Naming the President.
 
 Type: recall
 Q: How is Switzerland governed?
 A: By a federal council with strong direct democracy through referendums.
-Choices: A system combining local seats with party list seats for proportionality. ; A forum of major economies including emerging ones.
+Choices: A group of oil-producing countries coordinating production. ; Provides financial stability support and policy advice.
 Why: Cantons hold power. Calling it a monarchy.
 
 Type: recall
 Q: What is China's political system?
 A: A one-party state led by the Communist Party.
-Choices: One with central government holding main power. ; A system combining local seats with party list seats for proportionality.
+Choices: A system combining local seats with party list seats for proportionality. ; A parliamentary constitutional monarchy with an emperor as symbol.
 Why: National People's Congress is formal. Calling it multiparty.
 
 Type: short
 Q: What is India's system?
 A: A federal parliamentary republic.
-Choices: A federation with a strong presidency. ; A federal presidential republic.
+Choices: A parliamentary constitutional monarchy. ; A continental union of African states.
 Why: It is the largest democracy. Calling it presidential.
 
 Type: explain

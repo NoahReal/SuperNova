@@ -57,25 +57,25 @@ Organizational culture: Believing culture is what the mission statement says.
 Type: recall
 Q: What is social loafing?
 A: The tendency to put in less effort in a group than alone.
-Choices: People compare their input-to-outcome ratio with others and act to restore balance if it feels unfair. ; Crediting your own successes to ability and blaming failures on circumstances.
+Choices: Specific, difficult but achievable goals, with feedback. ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
 Why: Clear individual accountability reduces it. Assuming larger teams are always more productive.
 
 Type: recall
 Q: What is groupthink?
 A: A group's drive for harmony overrides realistic appraisal of alternatives.
-Choices: Specific, difficult but achievable goals, with feedback. ; The shared assumptions and values that shape how members behave.
+Choices: Specific, difficult but achievable goals, with feedback. ; Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
 Why: Devil's advocates and outside opinions reduce it. Confusing cohesion itself with groupthink.
 
 Type: recall
 Q: What is the difference between task and relationship conflict?
 A: Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
-Choices: Positive adds a desired consequence, negative removes an unpleasant one, both raise the behaviour. ; A group's drive for harmony overrides realistic appraisal of alternatives.
+Choices: Forming, storming, norming, performing, and later adjourning. ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
 Why: Moderate task conflict can improve quality. Treating all conflict as harmful.
 
 Type: recall
 Q: What is the difference between transactional and transformational leadership?
 A: Transactional uses rewards and corrections, transformational inspires followers around a vision.
-Choices: Crediting your own successes to ability and blaming failures on circumstances. ; Over-attributing others' behaviour to personality and under-attributing it to the situation.
+Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
 Why: Transformational adds to, rather than replaces, transactional. Assuming transformational leaders do not manage performance.
 
 Type: short
@@ -86,7 +86,7 @@ Why: Expert and referent power tend to produce more commitment. Equating power w
 Type: recall
 Q: What is organizational culture?
 A: The shared assumptions and values that shape how members behave.
-Choices: Over-attributing others' behaviour to personality and under-attributing it to the situation. ; Letting one favourable trait colour your overall judgement of a person.
+Choices: Only a modest positive link, satisfaction relates more strongly to commitment and turnover. ; Letting one favourable trait colour your overall judgement of a person.
 Why: It guides behaviour when no rules apply. Believing culture is what the mission statement says.
 
 Type: explain

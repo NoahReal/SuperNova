@@ -27,32 +27,32 @@ Explain: Occam's razor. Among competing explanations that fit the facts equally 
 Type: recall
 Q: Explain: Sampling bias.
 A: If your sample isn't representative of the population, your conclusions will be skewed regardless of sample size.
-Choices: Our tendency to notice and remember information that confirms existing beliefs while discounting contradictions. ; Extreme performances or measurements tend to be followed by more moderate ones simply by chance.
+Choices: Among competing explanations that fit the facts equally well, the one requiring fewer assumptions is usually preferable. ; Circumference = 2πr = πd, Area = πr².
 
 Type: recall
 Q: Explain: Survivorship bias.
 A: Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view.
-Choices: Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%). ; Over-relying on the first number or piece of information encountered when estimating or negotiating.
+Choices: Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised. ; In a right triangle, a² + b² = c², where c is the hypotenuse.
 
 Type: recall
 Q: Explain: Margin of error.
 A: Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised.
-Choices: Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right). ; Multiply each outcome by its probability and sum them, guides smart risk decisions over repeated trials.
+Choices: Linear adds a constant amount per step, exponential multiplies by a constant factor and explodes rapidly. ; Multiply each outcome by its probability and sum them, guides smart risk decisions over repeated trials.
 
 Type: recall
 Q: Explain: Exponential vs. linear growth.
 A: Linear adds a constant amount per step, exponential multiplies by a constant factor and explodes rapidly.
-Choices: Ratio of a circle's circumference to its diameter (≈ 3.14159). ; As sample size or number of trials grows, the sample average converges closer to the true expected value.
+Choices: Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%). ; Ignore prior probabilities at your peril—a high-accuracy test on a rare condition still yields many false positives.
 
 Type: recall
 Q: Explain: Law of large numbers.
 A: As sample size or number of trials grows, the sample average converges closer to the true expected value.
-Choices: Mean is the arithmetic average, median is the middle value and resists distortion by extreme outliers. ; Extreme performances or measurements tend to be followed by more moderate ones simply by chance.
+Choices: Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view. ; Rectangle = length × width, Triangle = 1/2 × base × height.
 
 Type: recall
 Q: Explain: Occam's razor.
 A: Among competing explanations that fit the facts equally well, the one requiring fewer assumptions is usually preferable.
-Choices: Our tendency to notice and remember information that confirms existing beliefs while discounting contradictions. ; Two variables moving together doesn't prove one causes the other without ruling out confounders or reverse causation.
+Choices: Circumference = 2πr = πd, Area = πr². ; Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%).
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sampling bias, Survivorship bias (core), Margin of error, Exponential vs. linear growth).

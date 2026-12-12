@@ -65,49 +65,49 @@ Olympic hosting costs: Bidding has declined.
 Type: short
 Q: Who are tennis's Big Three?
 A: Federer, Nadal and Djokovic.
-Choices: Moscow 1980 and Los Angeles 1984. ; Infrastructure and security costs exceed estimates.
+Choices: Moscow 1980 and Los Angeles 1984. ; Slower bounce favours long rallies.
 Why: Shared dozens of Slams. Era defined men's tennis.
 
 Type: recall
 Q: What is The Masters?
 A: The first golf major of the year, at Augusta National.
-Choices: Testing blood and urine for banned substances. ; Winning 23 Grand Slam singles titles in the Open era.
+Choices: A game played at six games all to decide the set. ; Citius, Altius, Fortius, meaning Faster, Higher, Stronger.
 Why: Winner gets a green jacket. Invitation only.
 
 Type: recall
 Q: What does par mean in golf?
 A: The expected number of strokes for a hole.
-Choices: Citius, Altius, Fortius, meaning Faster, Higher, Stronger. ; Pierre de Coubertin, with the first Games in Athens in 1896.
+Choices: Pierre de Coubertin, with the first Games in Athens in 1896. ; Australian Open, French Open, Wimbledon and US Open.
 Why: Birdie is one under. Course length varies.
 
 Type: recall
 Q: What does a golf handicap do?
 A: Adjusts scores so players of different ability compete evenly.
-Choices: Winning 23 Grand Slam singles titles in the Open era. ; The expected number of strokes for a hole.
+Choices: An elite multi-sport event for athletes with disabilities. ; Testing blood and urine for banned substances.
 Why: Based on recent rounds. Can be manipulated.
 
 Type: short
 Q: Which sports recently joined the Olympics?
 A: Skateboarding, surfing and sport climbing.
-Choices: Slower bounce favours long rallies. ; Moscow 1980 and Los Angeles 1984.
+Choices: Federer, Nadal and Djokovic. ; Moscow 1980 and Los Angeles 1984.
 Why: Aimed to attract youth. Debate on tradition.
 
 Type: recall
 Q: What are the Paralympics?
 A: An elite multi-sport event for athletes with disabilities.
-Choices: Adjusts scores so players of different ability compete evenly. ; Australian Open, French Open, Wimbledon and US Open.
+Choices: Pierre de Coubertin, with the first Games in Athens in 1896. ; The first golf major of the year, at Augusta National.
 Why: Held after the Olympics. Growing visibility.
 
 Type: recall
 Q: How is doping detected?
 A: Testing blood and urine for banned substances.
-Choices: Australian Open, French Open, Wimbledon and US Open. ; Winning 23 Grand Slam singles titles in the Open era.
+Choices: The expected number of strokes for a hole. ; Australian Open, French Open, Wimbledon and US Open.
 Why: WADA sets rules. Cheaters evolve.
 
 Type: short
 Q: Why are Olympic Games often over budget?
 A: Infrastructure and security costs exceed estimates.
-Choices: 1924 in Chamonix. ; Skateboarding, surfing and sport climbing.
+Choices: Federer, Nadal and Djokovic. ; Slower bounce favours long rallies.
 Why: Cities left with unused venues. Bidding has declined.
 
 Type: explain

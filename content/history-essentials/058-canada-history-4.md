@@ -31,42 +31,42 @@ Numbered Treaties 1-11: Treaties with First Nations across the Prairies and Nort
 Type: short
 Q: Which canada history fits this description: Recommended uniting the Canadas and responsible government.
 A: Durham Report
-Choices: North-West Resistance and the Last Spike ; Confederation Bridge opens
+Choices: South African (Boer) War ; Halifax founded
 
 Type: short
 Q: Which canada history fits this description: Created the Province of Canada.
 A: Act of Union
-Choices: Maple Leaf flag ; Treaty of Utrecht
+Choices: Afghanistan mission ; Cannabis legalised
 
 Type: short
 Q: Which canada history fits this description: Nova Scotia first (under Joseph Howe), then the Province of Canada (Baldwin and LaFontaine).
 A: Responsible government
-Choices: Women win the federal vote ; Loyalist migration
+Choices: Alexander Mackenzie reaches the Pacific ; Confederation Bridge opens
 
 Type: short
 Q: Which canada history fits this description: Charlottetown hosted the first meeting toward Confederation, Quebec drafted the 72 Resolutions.
 A: Charlottetown and Quebec Conferences
-Choices: Great Depression ; Conscription Crisis
+Choices: Confederation Bridge opens ; Klondike Gold Rush
 
 Type: short
 Q: Which canada history fits this description: British North America Act, July 1 Dominion of Canada with Ontario, Quebec, Nova Scotia and New Brunswick.
 A: Confederation
-Choices: Universal medicare legislation ; Winnipeg General Strike
+Choices: Rebellions in Upper and Lower Canada ; Indian Act
 
 Type: short
 Q: Which canada history fits this description: Louis Riel's Métis provisional government, led to Manitoba (1870).
 A: Red River Resistance
-Choices: Constitution Act ; St. Lawrence Seaway opens
+Choices: Women win the federal vote ; Summit Series
 
 Type: short
 Q: Which canada history fits this description: Promised a transcontinental railway.
 A: British Columbia joins
-Choices: Alberta and Saskatchewan created ; PEI becomes a separate colony
+Choices: Residential schools apology ; Winnipeg General Strike
 
 Type: short
 Q: Which canada history fits this description: Treaties with First Nations across the Prairies and North.
 A: Numbered Treaties 1-11
-Choices: Constitution Act ; Residential schools apology
+Choices: Nova Scotia mass shooting ; Same-sex marriage legalised
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Durham Report, Act of Union, Responsible government, Charlottetown and Quebec Conferences).

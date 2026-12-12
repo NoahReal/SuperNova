@@ -53,37 +53,37 @@ Mediation: Using them interchangeably.
 Type: short
 Q: What makes a will valid?
 A: Writing, signature and witnesses.
-Choices: A false statement harming reputation. ; Unreasonable interference with enjoying your land.
+Choices: Unreasonable interference with enjoying your land. ; Liability without proof of fault.
 Why: Formalities protect intent. Relying on oral wishes.
 
 Type: short
 Q: What does copyright protect?
 A: Original expression, not ideas.
-Choices: Writing, signature and witnesses. ; Acceptance must match the offer exactly.
+Choices: Writing, signature and witnesses. ; A false statement harming reputation.
 Why: It lasts for a set period. Protecting facts.
 
 Type: short
 Q: What does a patent grant?
 A: A time-limited monopoly on an invention.
-Choices: The plaintiff's own fault reduces damages. ; Brand identifiers that distinguish goods.
+Choices: They punish rather than compensate. ; Foreseeability and proximity.
 Why: It rewards disclosure. Protecting ideas alone.
 
 Type: short
 Q: What does a trademark protect?
 A: Brand identifiers that distinguish goods.
-Choices: A pre-agreed sum payable on breach. ; Unreasonable interference with enjoying your land.
+Choices: A pre-agreed sum payable on breach. ; Acceptance must match the offer exactly.
 Why: It prevents confusion. Protecting inventions.
 
 Type: recall
 Q: What is arbitration?
 A: Resolving a dispute by a private neutral decision maker.
-Choices: You owe a duty to those foreseeably affected by your actions. ; The strongest form of ownership of land.
+Choices: Terms not written but included by law, custom or necessity. ; Before acceptance, unless an option is bought.
 Why: It is faster than court. Calling it mediation.
 
 Type: recall
 Q: How does mediation differ from arbitration?
 A: The mediator helps parties agree, the arbitrator decides.
-Choices: You owe a duty to those foreseeably affected by your actions. ; A holding of property by one person for another's benefit.
+Choices: Before acceptance, unless an option is bought. ; An offer shows willingness to be bound once accepted.
 Why: Mediation is non-binding. Using them interchangeably.
 
 Type: explain

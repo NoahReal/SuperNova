@@ -31,42 +31,42 @@ Ingvar Kamprad: Flat-pack furniture.
 Type: short
 Q: Which business leader fits this description: Long-time PepsiCo CEO.
 A: Indra Nooyi
-Choices: Tobias Lütke ; Akio Morita
+Choices: K. C. Irving ; Larry Fink
 
 Type: short
 Q: Which business leader fits this description: First female CEO of a major automaker.
 A: Mary Barra
-Choices: Akio Morita ; John Bragg
+Choices: Frank Stronach ; Bill Gates
 
 Type: short
 Q: Which business leader fits this description: Long-time head of the largest US bank.
 A: Jamie Dimon
-Choices: Ray Kroc ; Frank Stronach
+Choices: Warren Buffett ; Ratan Tata
 
 Type: short
 Q: Which business leader fits this description: Built the world's largest asset manager.
 A: Larry Fink
-Choices: Sobey family ; Jack Welch
+Choices: Masayoshi Son ; K. C. Irving
 
 Type: short
 Q: Which business leader fits this description: Built the largest hedge fund, Principles.
 A: Ray Dalio
-Choices: Tobias Lütke ; Jack Welch
+Choices: K. C. Irving ; Oprah Winfrey
 
 Type: short
 Q: Which business leader fits this description: E-commerce pioneer.
 A: Jack Ma
-Choices: Mukesh Ambani ; Sam Walton
+Choices: Larry Fink ; Amancio Ortega
 
 Type: short
 Q: Which business leader fits this description: Luxury empire (Louis Vuitton, Dior, Moët), among the richest people.
 A: Bernard Arnault
-Choices: Lord Thomson of Fleet ; Jeff Bezos
+Choices: J. P. Morgan ; Walt Disney
 
 Type: short
 Q: Which business leader fits this description: Flat-pack furniture.
 A: Ingvar Kamprad
-Choices: Sam Walton ; Jeff Bezos
+Choices: Tobias Lütke ; J. P. Morgan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indra Nooyi, Mary Barra, Jamie Dimon, Larry Fink).

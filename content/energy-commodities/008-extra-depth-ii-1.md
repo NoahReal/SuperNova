@@ -68,49 +68,49 @@ Shale: Fell.
 Type: recall
 Q: What is Brent crude?
 A: A global oil price benchmark from the North Sea.
-Choices: A heavy crude benchmark trading at a discount. ; An agreement to buy or sell at a set price on a future date.
+Choices: It tends to hold value in crises. ; A potassium fertilizer, with Saskatchewan a top producer.
 Why: Reference. Canadian.
 
 Type: recall
 Q: What is WTI?
 A: West Texas Intermediate, the US oil benchmark.
-Choices: A potassium fertilizer, with Saskatchewan a top producer. ; It tends to hold value in crises.
+Choices: The margin between crude and refined products. ; OPEC plus allied producers like Russia coordinating output.
 Why: Cushing. Brent.
 
 Type: recall
 Q: What is Western Canadian Select?
 A: A heavy crude benchmark trading at a discount.
-Choices: It briefly went negative due to storage limits. ; Raise demand for lithium, cobalt and copper.
+Choices: It tends to hold value in crises. ; It emits about half the CO2 when burned.
 Why: Alberta. Light.
 
 Type: recall
 Q: What are oil sands?
 A: Bitumen deposits in Alberta needing heavy processing.
-Choices: Shift from fossil fuels to low-carbon sources. ; Raise demand for lithium, cobalt and copper.
+Choices: West Texas Intermediate, the US oil benchmark. ; Raise demand for lithium, cobalt and copper.
 Why: Costly. Easy.
 
 Type: short
 Q: What does refining do?
 A: Separates crude into fuels and products.
-Choices: Provide liquidity but can add volatility. ; The US natural gas pricing point.
+Choices: A charge on greenhouse emissions. ; A Saskatchewan uranium producer.
 Why: Distillation. Drilling.
 
 Type: recall
 Q: What is the crack spread?
 A: The margin between crude and refined products.
-Choices: It emits about half the CO2 when burned. ; It tends to hold value in crises.
+Choices: A global oil price benchmark from the North Sea. ; It tends to hold value in crises.
 Why: Refiner profit. Tax.
 
 Type: recall
 Q: What is OPEC+?
 A: OPEC plus allied producers like Russia coordinating output.
-Choices: Raise demand for lithium, cobalt and copper. ; An agreement to buy or sell at a set price on a future date.
+Choices: Injecting fluid to crack rock and release oil or gas. ; It briefly went negative due to storage limits.
 Why: Cartel. Importers.
 
 Type: short
 Q: What changed with shale oil?
 A: US output surged via fracking.
-Choices: Locking in prices with futures. ; Separates crude into fuels and products.
+Choices: Coal used to make steel. ; Its price signals economic health.
 Why: Swing producer. Fell.
 
 Type: explain

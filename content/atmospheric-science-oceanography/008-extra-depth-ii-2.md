@@ -65,49 +65,49 @@ La Nina: Warm.
 Type: short
 Q: What is the dew point?
 A: Temperature at which air becomes saturated.
-Choices: Hurricane wind intensity. ; Cooler than normal eastern Pacific waters.
+Choices: Seawater absorbing carbon dioxide. ; A pressure pattern affecting Atlantic weather.
 Why: Condensation. Freezing.
 
 Type: recall
 Q: How do clouds form?
 A: Rising air cools and water vapour condenses on particles.
-Choices: Moisture as a share of the maximum the air can hold. ; A warm Atlantic current warming Western Europe.
+Choices: A cold current flowing south off eastern Canada. ; A warm Atlantic current warming Western Europe.
 Why: Condensation nuclei. Smoke.
 
 Type: short
 Q: What fuels a hurricane?
 A: Warm ocean water.
-Choices: Toward the equator from the east. ; Thermal expansion and melting ice.
+Choices: Cooler than normal eastern Pacific waters. ; Warming from doubling CO2.
 Why: Above 26.5 C. Cold.
 
 Type: short
 Q: What does the Saffir-Simpson scale rate?
 A: Hurricane wind intensity.
-Choices: Thermal expansion and melting ice. ; Warming from doubling CO2.
+Choices: Orbital changes driving ice ages. ; The ozone layer.
 Why: Categories 1 to 5. Rainfall.
 
 Type: recall
 Q: What is a tornado?
 A: A rotating column of air touching the ground.
-Choices: Deflection of moving air or water due to Earth's rotation. ; Ocean circulation driven by temperature and salinity.
+Choices: The bay's shape resonates with tidal timing. ; Deflection of moving air or water due to Earth's rotation.
 Why: Fujita. Cloud.
 
 Type: recall
 Q: What is a monsoon?
 A: A seasonal wind reversal bringing heavy rain.
-Choices: Cold nutrient-rich water rising to the surface. ; It traps far more heat per molecule than CO2.
+Choices: A rotating column of air touching the ground. ; It traps far more heat per molecule than CO2.
 Why: Asia. Storm.
 
 Type: short
 Q: What is El Nino?
 A: Warm Pacific waters affecting global weather.
-Choices: The ozone layer. ; About 280 parts per million.
+Choices: About 420 parts per million. ; The ozone layer.
 Why: ENSO cycle. Cold.
 
 Type: short
 Q: What is La Nina?
 A: Cooler than normal eastern Pacific waters.
-Choices: Fast high-altitude winds steering weather. ; Limiting warming well below 2 C.
+Choices: Thermal expansion and melting ice. ; Fast high-altitude winds steering weather.
 Why: Opposite. Warm.
 
 Type: explain

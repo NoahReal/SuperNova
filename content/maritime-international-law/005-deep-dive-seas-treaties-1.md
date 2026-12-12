@@ -62,13 +62,13 @@ Flag state duty: Weak enforcement allows abuse.
 Type: recall
 Q: What is innocent passage?
 A: A ship's right to cross another state's territorial sea if not harmful.
-Choices: Waters enclosed by an island chain, under the state's sovereignty. ; States can't be sued in another country's courts without consent.
+Choices: Rules protecting civilians and limiting weapons and methods. ; It must regulate safety, labour and pollution on its ships.
 Why: Submarines must surface. Warships' rights are debated.
 
 Type: recall
 Q: What is the contiguous zone?
 A: An area up to 24 nautical miles where a state can enforce customs and immigration laws.
-Choices: It must regulate safety, labour and pollution on its ships. ; Japan, China and Taiwan claim islands in the East China Sea.
+Choices: Rules protecting civilians and limiting weapons and methods. ; States can't be sued in another country's courts without consent.
 Why: It lies beyond the territorial sea. Rights are limited.
 
 Type: short
@@ -80,25 +80,25 @@ Why: No state can claim them. Overfishing threatens them.
 Type: recall
 Q: What are archipelagic waters?
 A: Waters enclosed by an island chain, under the state's sovereignty.
-Choices: By agreement or equidistance, adjusted for fairness. ; They set catch limits for shared fish stocks.
+Choices: States can't be sued in another country's courts without consent. ; It must regulate safety, labour and pollution on its ships.
 Why: Indonesia and the Philippines qualify. Others retain passage rights.
 
 Type: recall
 Q: How are maritime boundaries between neighbours set?
 A: By agreement or equidistance, adjusted for fairness.
-Choices: States can't be sued in another country's courts without consent. ; Japan, China and Taiwan claim islands in the East China Sea.
+Choices: They set catch limits for shared fish stocks. ; States can't be sued in another country's courts without consent.
 Why: Courts use equitable principles. Disputes drag on.
 
 Type: recall
 Q: What does ITLOS do?
 A: The International Tribunal for the Law of the Sea settles disputes under UNCLOS.
-Choices: It must regulate safety, labour and pollution on its ships. ; A ship's right to cross another state's territorial sea if not harmful.
+Choices: A ship's right to cross another state's territorial sea if not harmful. ; Handing a suspect to another state for trial.
 Why: It can order provisional measures. Compliance is voluntary.
 
 Type: recall
 Q: What duties does a flag state have?
 A: It must regulate safety, labour and pollution on its ships.
-Choices: UNCLOS lets states lay cables but protection is weak. ; An area up to 24 nautical miles where a state can enforce customs and immigration laws.
+Choices: The International Tribunal for the Law of the Sea settles disputes under UNCLOS. ; A ship's right to cross another state's territorial sea if not harmful.
 Why: Open registries compete for fees. Weak enforcement allows abuse.
 
 Type: explain

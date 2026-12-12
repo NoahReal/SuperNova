@@ -56,19 +56,19 @@ Rendez-vous: Can imply romance in English.
 Type: short
 Q: How do you say I'll be right back in French?
 A: Je reviens tout de suite.
-Choices: Until we see again. ; A meeting or appointment.
+Choices: Until we see again. ; Ordered individually from a menu.
 Why: Reviens means come back. Informal: je reviens.
 
 Type: short
 Q: What does au revoir mean literally?
 A: Until we see again.
-Choices: Je reviens tout de suite. ; Ordered individually from a menu.
+Choices: Ordered individually from a menu. ; Before a meal, to wish enjoyment.
 Why: À bientôt is see you soon. Adieu is final.
 
 Type: short
 Q: When do you say bon appétit?
 A: Before a meal, to wish enjoyment.
-Choices: Je reviens tout de suite. ; Until we see again.
+Choices: Until we see again. ; Je reviens tout de suite.
 Why: Used across languages. Not said before drinks.
 
 Type: short
@@ -80,13 +80,13 @@ Why: The opposite is prix fixe. Prices add up.
 Type: recall
 Q: What does déjà vu mean?
 A: Already seen, the feeling of having experienced something before.
-Choices: Articles and adjectives must agree with it. ; Historic spelling kept letters no longer pronounced.
+Choices: Vowels pronounced through the nose, like in vin and bon. ; Articles and adjectives must agree with it.
 Why: English borrowed it. Often used loosely.
 
 Type: short
 Q: What does rendez-vous mean?
 A: A meeting or appointment.
-Choices: Until we see again. ; Ordered individually from a menu.
+Choices: Ordered individually from a menu. ; Before a meal, to wish enjoyment.
 Why: Literally present yourselves. Can imply romance in English.
 
 Type: explain

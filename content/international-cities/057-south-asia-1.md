@@ -44,53 +44,53 @@ Chennai: Anchor Chennai to India first, then to what it is known for.
 Type: recall
 Q: Where is Delhi, and what is it best known for?
 A: India. A capital of Mughal monuments, the Red Fort and India Gate.
-Choices: India. Goa's capital with Portuguese-era houses and beaches. ; India. The City of Joy, with colonial heritage and literature.
+Choices: India. The holy Ganges ghats and one of the oldest living cities. ; Afghanistan. A high-altitude capital in a valley ringed by mountains.
 Why: Delhi sits on open plains, with a historic old town and with a big skyline, at about 28.6°N, 77.2°E. Place it on the map before you recall the country. Technically New Delhi is the capital.
 
 Type: recall
 Q: Where is Mumbai, and what is it best known for?
 A: India. Bollywood, the Gateway of India and India's financial hub.
-Choices: Sri Lanka. A commercial port on the island's west coast. ; India. Goa's capital with Portuguese-era houses and beaches.
+Choices: India. Dal Lake houseboats in a Himalayan valley. ; Nepal. Temples in a Himalayan valley, the gateway to Everest treks.
 Why: Mumbai sits on a coast, with a big skyline and as a major port, at about 19.1°N, 72.9°E. Place it on the map before you recall the country. Not India's capital, which is New Delhi.
 
 Type: recall
 Q: Where is Kolkata, and what is it best known for?
 A: India. The City of Joy, with colonial heritage and literature.
-Choices: Pakistan. The Badshahi Mosque, food and Mughal gardens. ; India. A Tamil culture hub with the Marina Beach.
+Choices: India. The Pink City with Hawa Mahal and forts. ; India. A Tamil culture hub with the Marina Beach.
 Why: Kolkata sits on a river and with a historic old town, at about 22.6°N, 88.4°E. Place it on the map before you recall the country. Anchor Kolkata to India first, then to Victoria Memorial.
 
 Type: recall
 Q: Where is Chennai, and what is it best known for?
 A: India. A Tamil culture hub with the Marina Beach.
-Choices: Pakistan. The Badshahi Mosque, food and Mughal gardens. ; India. The Taj Mahal on the Yamuna.
+Choices: Nepal. Temples in a Himalayan valley, the gateway to Everest treks. ; Pakistan. The Badshahi Mosque, food and Mughal gardens.
 Why: Chennai sits on a coast, at about 13.1°N, 80.3°E. Place it on the map before you recall the country. Anchor Chennai to India first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a capital of Mughal monuments, the Red Fort and India Gate?
 A: Delhi, India.
 Also: Delhi
-Choices: Islamabad, Pakistan. ; Amritsar, India.
+Choices: Kandy, Sri Lanka. ; Malé, Maldives.
 Why: Delhi sits on open plains, with a historic old town and with a big skyline, at about 28.6°N, 77.2°E. Place it on the map before you recall the country. Technically New Delhi is the capital.
 
 Type: short
 Q: Which city is known for this: bollywood, the Gateway of India and India's financial hub?
 A: Mumbai, India.
 Also: Mumbai
-Choices: Udaipur, India. ; Kathmandu, Nepal.
+Choices: Kabul, Afghanistan. ; Islamabad, Pakistan.
 Why: Mumbai sits on a coast, with a big skyline and as a major port, at about 19.1°N, 72.9°E. Place it on the map before you recall the country. Not India's capital, which is New Delhi.
 
 Type: short
 Q: Which city is known for this: the City of Joy, with colonial heritage and literature?
 A: Kolkata, India.
 Also: Kolkata
-Choices: Kandy, Sri Lanka. ; Chittagong, Bangladesh.
+Choices: Colombo, Sri Lanka. ; Agra, India.
 Why: Kolkata sits on a river and with a historic old town, at about 22.6°N, 88.4°E. Place it on the map before you recall the country. Anchor Kolkata to India first, then to Victoria Memorial.
 
 Type: short
 Q: Which city is known for this: a Tamil culture hub with the Marina Beach?
 A: Chennai, India.
 Also: Chennai
-Choices: Agra, India. ; Kabul, Afghanistan.
+Choices: Amritsar, India. ; Mumbai, India.
 Why: Chennai sits on a coast, at about 13.1°N, 80.3°E. Place it on the map before you recall the country. Anchor Chennai to India first, then to what it is known for.
 
 Type: explain

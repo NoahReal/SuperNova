@@ -31,42 +31,42 @@ Meryl Streep: Record 21 Oscar nominations.
 Type: short
 Q: Which directors & star fits this description: Québécois, Arrival, Blade Runner 2049, Dune.
 A: Denis Villeneuve
-Choices: Christopher Nolan ; James Cameron
+Choices: Quentin Tarantino ; Akira Kurosawa
 
 Type: short
 Q: Which directors & star fits this description: Canadian body-horror pioneer.
 A: David Cronenberg
-Choices: Keanu Reeves ; James Cameron
+Choices: Steven Spielberg ; Stanley Kubrick
 
 Type: short
 Q: Which directors & star fits this description: Studio Ghibli, Spirited Away.
 A: Hayao Miyazaki
-Choices: Quentin Tarantino ; Akira Kurosawa
+Choices: Keanu Reeves ; Alfred Hitchcock
 
 Type: short
 Q: Which directors & star fits this description: Lady Bird, Little Women, Barbie.
 A: Greta Gerwig
-Choices: Hayao Miyazaki ; Marlon Brando
+Choices: Denzel Washington ; Leonardo DiCaprio
 
 Type: short
 Q: Which directors & star fits this description: Silent film icon.
 A: Charlie Chaplin
-Choices: Meryl Streep ; Katharine Hepburn
+Choices: Denis Villeneuve ; Leonardo DiCaprio
 
 Type: short
 Q: Which directors & star fits this description: 1950s icon.
 A: Marilyn Monroe
-Choices: Charlie Chaplin ; Steven Spielberg
+Choices: Quentin Tarantino ; Daniel Day-Lewis
 
 Type: short
 Q: Which directors & star fits this description: Method acting, The Godfather.
 A: Marlon Brando
-Choices: Michael B. Jordan ; Quentin Tarantino
+Choices: Keanu Reeves ; Meryl Streep
 
 Type: short
 Q: Which directors & star fits this description: Record 21 Oscar nominations.
 A: Meryl Streep
-Choices: Quentin Tarantino ; Christopher Nolan
+Choices: Akira Kurosawa ; Marlon Brando
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Denis Villeneuve, David Cronenberg, Hayao Miyazaki, Greta Gerwig).

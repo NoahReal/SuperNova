@@ -53,37 +53,37 @@ Public transit: Calling it ordinary buses.
 Type: short
 Q: What are phases of a construction project?
 A: Design, procurement, construction and handover.
-Choices: It has high strength and ductility. ; It resists bending between supports.
+Choices: Steel frames, elevators and fire protection. ; Set minimum safety and performance standards.
 Why: Planning reduces cost. Starting building first.
 
 Type: recall
 Q: What is the critical path?
 A: The longest sequence of tasks determining project duration.
-Choices: Land prices, construction costs and limited supply. ; It improves health, cooling and stormwater control.
+Choices: Not in my backyard, opposition to local development. ; Land prices, construction costs and limited supply.
 Why: Delays there delay everything. Using the shortest path.
 
 Type: short
 Q: Why do megaprojects exceed budgets?
 A: Optimism bias, scope changes and complexity.
-Choices: Set minimum safety and performance standards. ; Rising neighbourhood costs displacing lower-income residents.
+Choices: It has high strength and ductility. ; A green building certification.
 Why: Reference classes help. Blaming only contractors.
 
 Type: recall
 Q: What is BIM?
 A: Building information modelling, a shared digital model of a building.
-Choices: Requiring some affordable units in new developments. ; It improves health, cooling and stormwater control.
+Choices: The route forces take from a structure to the ground. ; Combining homes, shops and offices in one area.
 Why: It improves coordination. Calling it a drawing.
 
 Type: short
 Q: What is LEED?
 A: A green building certification.
-Choices: Optimism bias, scope changes and complexity. ; Rising neighbourhood costs displacing lower-income residents.
+Choices: Steel frames, elevators and fire protection. ; It has high strength and ductility.
 Why: It rates energy and materials. Equating it with zero energy.
 
 Type: recall
 Q: What is bus rapid transit?
 A: Bus service with dedicated lanes and stations for speed.
-Choices: Not in my backyard, opposition to local development. ; The longest sequence of tasks determining project duration.
+Choices: The route forces take from a structure to the ground. ; Not in my backyard, opposition to local development.
 Why: It is cheaper than rail. Calling it ordinary buses.
 
 Type: explain

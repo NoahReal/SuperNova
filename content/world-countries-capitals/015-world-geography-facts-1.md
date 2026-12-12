@@ -32,42 +32,37 @@ Smallest continent: Australia is the smallest continental landmass.
 Type: short
 Q: Which world geography fact fits this description: About 17.1 million km², more than 1.7 times the size of Canada.
 A: Largest country
-Choices: Highest mountain ; Number of countries
+Choices: Largest river by volume ; Smallest continent
 
 Type: short
 Q: Which world geography fact fits this description: About 9.98 million km², also has the longest coastline in the world.
 A: Second-largest country
-Choices: Countries with the most neighbours ; Polar circles
+Choices: Highest waterfall ; Number of continents
 
 Type: short
 Q: Which world geography fact fits this description: About 0.49 km², inside Rome.
 A: Smallest country
-Choices: Number of countries ; Longest international border
+Choices: Deepest point in the ocean ; Highest mountain
 
 Type: short
 Q: Which world geography fact fits this description: About 1.45 billion people, passing China in 2023.
 A: Most populous country
-Choices: Driest place ; World population
+Choices: Highest mountain ; Largest river by volume
 
 Type: short
 Q: Which world geography fact fits this description: Fewer than 1,000 residents.
 A: Least populous country
-Choices: Most densely populated country ; Equator
+Choices: Largest rainforest ; Lowest point on land
 
 Type: short
 Q: Which world geography fact fits this description: Over 18,000 people per km², Singapore is next among sizeable countries.
 A: Most densely populated country
-Choices: Number of continents ; Smallest country
+Choices: Highest mountain ; Polar circles
 
 Type: short
 Q: Which world geography fact fits this description: About 30% of Earth's land and about 60% of its people.
 A: Largest continent
-Choices: Least populous country ; Second-largest country
-
-Type: short
-Q: Which world geography fact fits this description: Australia is the smallest continental landmass.
-A: Smallest continent
-Choices: Lowest point on land ; Second-largest country
+Choices: Lowest point on land ; Hemispheres
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Largest country, Second-largest country, Smallest country, Most populous country).

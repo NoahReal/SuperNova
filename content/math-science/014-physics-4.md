@@ -31,42 +31,42 @@ Absolute zero: −273.15 °C (0 kelvin), the lowest possible temperature.
 Type: short
 Q: Which physic fits this description: Nucleus of protons and neutrons, surrounded by electrons.
 A: Atom structure
-Choices: Special relativity ; General relativity
+Choices: General relativity ; Standard Model
 
 Type: short
 Q: Which physic fits this description: Splitting heavy atoms (uranium) to release energy, power plants and atomic bombs.
 A: Nuclear fission
-Choices: Waves ; Entropy
+Choices: Nuclear fusion ; Conservation of energy
 
 Type: short
 Q: Which physic fits this description: Joining light atoms (hydrogen) into heavier ones, powers the Sun.
 A: Nuclear fusion
-Choices: Magnetism ; Waves
+Choices: Black holes ; Quantum entanglement
 
 Type: short
 Q: Which physic fits this description: Unstable atoms decaying, emitting alpha, beta or gamma radiation, half-life.
 A: Radioactivity
-Choices: Atom structure ; Newton's 2nd law
+Choices: Higgs boson ; Electricity
 
 Type: short
 Q: Which physic fits this description: Universe began about 13.8 billion years ago from an extremely hot, dense state.
 A: Big Bang
-Choices: Special relativity ; Speed of light
+Choices: Wave-particle duality ; Schrödinger's cat
 
 Type: short
 Q: Which physic fits this description: Regions where gravity is so strong not even light escapes, first imaged in 2019.
 A: Black holes
-Choices: Momentum ; Absolute zero
+Choices: Heisenberg uncertainty principle ; Quantum mechanics
 
 Type: short
 Q: Which physic fits this description: Unseen matter (about 27%) and energy driving expansion (about 68%), ordinary matter is about 5%.
 A: Dark matter and dark energy
-Choices: Momentum ; Special relativity
+Choices: Wave-particle duality ; Schrödinger's cat
 
 Type: short
 Q: Which physic fits this description: −273.15 °C (0 kelvin), the lowest possible temperature.
 A: Absolute zero
-Choices: Laws of thermodynamics ; Radioactivity
+Choices: Heisenberg uncertainty principle ; Atom structure
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atom structure, Nuclear fission, Nuclear fusion, Radioactivity).

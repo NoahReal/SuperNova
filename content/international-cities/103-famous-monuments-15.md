@@ -161,61 +161,61 @@ Novosibirsk Opera and Ballet Theatre: what it is: Link Novosibirsk Opera and Bal
 Type: short
 Q: In which city would you find Parliament House?
 A: Canberra, Australia.
-Choices: Philadelphia, United States. ; Kraków, Poland.
+Choices: Hanoi, Vietnam. ; Alice Springs, Australia.
 Why: A parliament building with a flagpole on top. It stands in Canberra, Australia (35.3°S, 149.1°E). Link Parliament House to Canberra and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Uluru?
 A: Alice Springs, Australia.
-Choices: Timbuktu, Mali. ; Mexico City, Mexico.
+Choices: Sydney, Australia. ; Dublin, Ireland.
 Why: A huge sandstone monolith sacred to Anangu people. It stands in Alice Springs, Australia (23.7°S, 133.9°E). Link Uluru to Alice Springs and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Sky Tower?
 A: Auckland, New Zealand.
-Choices: Dubrovnik, Croatia. ; Macau, China.
+Choices: Oslo, Norway. ; Xi'an, China.
 Why: A 328-metre tower, the tallest structure in the Southern Hemisphere. It stands in Auckland, New Zealand (36.85°S, 174.75°E). Link Sky Tower to Auckland and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Te Papa, and why is it famous?
 A: New Zealand's national museum on the waterfront. It is in Wellington.
-Choices: A 98-foot statue atop Corcovado. It is in Rio de Janeiro. ; A red sandstone Mughal fortress. It is in Agra.
+Choices: One of the largest mosques, partly built over the sea. It is in Casablanca. ; A Gothic Revival church in Old Montreal. It is in Montreal.
 Why: Picture it in Wellington, New Zealand. Link Te Papa to Wellington and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Registan, and why is it famous?
 A: A square with three grand madrasas. It is in Samarkand.
-Choices: A 17th-century church facade that remains. It is in Macau. ; A domed theatre, the largest in Russia. It is in Novosibirsk.
+Choices: A palace once the tallest building in East Africa. It is in Zanzibar City. ; Hillside letters that began as a 1923 real-estate ad. It is in Los Angeles.
 Why: Picture it in Samarkand, Uzbekistan. Link Registan to Samarkand and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Hast Imam Complex?
 A: Tashkent, Uzbekistan.
-Choices: Istanbul, Turkey. ; Cusco, Peru.
+Choices: Lima, Peru. ; Dublin, Ireland.
 Why: A religious complex that holds an ancient Quran. It stands in Tashkent, Uzbekistan (41.3°N, 69.25°E). Link Hast Imam Complex to Tashkent and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Bayterek Tower?
 A: Astana, Kazakhstan.
-Choices: Dakar, Senegal. ; Tbilisi, Georgia.
+Choices: Zanzibar City, Tanzania. ; Chongqing, China.
 Why: A tower shaped like a tree holding a golden egg. It stands in Astana, Kazakhstan (51.15°N, 71.45°E). Link Bayterek Tower to Astana and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Narikala Fortress?
 A: Tbilisi, Georgia.
-Choices: Medina, Saudi Arabia. ; Porto, Portugal.
+Choices: Yerevan, Armenia. ; Stockholm, Sweden.
 Why: A 4th-century fortress above the old town. It stands in Tbilisi, Georgia (41.7°N, 44.8°E). Link Narikala Fortress to Tbilisi and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Cascade Complex, and why is it famous?
 A: A giant stairway of fountains and sculptures. It is in Yerevan.
-Choices: A 40-metre stainless steel statue on the steppe. It is in Ulaanbaatar. ; A fortress on an extinct volcano. It is in Edinburgh.
+Choices: A royal residence with a silver-floored pagoda. It is in Phnom Penh. ; A cross-shaped church carved from a single rock. It is in Lalibela.
 Why: Picture it in Yerevan, Armenia. Link Cascade Complex to Yerevan and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Russky Island Bridge, and why is it famous?
 A: The world's longest cable-stayed bridge span. It is in Vladivostok.
-Choices: A basalt arch built in 1924 on the waterfront. It is in Mumbai. ; A giant museum with the Rosetta Stone. It is in London.
+Choices: A cliffside stilt-house complex above the river. It is in Chongqing. ; A fortress on an extinct volcano. It is in Edinburgh.
 Why: Picture it in Vladivostok, Russia. Link Russky Island Bridge to Vladivostok and to what it looks like, not just its name.
 
 Type: explain

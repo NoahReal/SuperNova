@@ -29,37 +29,37 @@ Fortress of Louisbourg: Reconstructed 18th-century French fortified town.
 Type: short
 Q: Which world landmark fits this description: Railway hotel said to be the world's most photographed hotel.
 A: Château Frontenac
-Choices: Parliament Hill ; Halifax Citadel
+Choices: Peggy's Cove Lighthouse ; Great Wall of China
 
 Type: short
 Q: Which world landmark fits this description: Site of the 1864 Charlottetown Conference, "Birthplace of Confederation."
 A: Province House
-Choices: Petra ; Eiffel Tower
+Choices: Golden Gate Bridge ; Fortress of Louisbourg
 
 Type: short
 Q: Which world landmark fits this description: 12.9 km, longest bridge over ice-covered water.
 A: Confederation Bridge
-Choices: Burj Khalifa ; Statue of Liberty
+Choices: Neuschwanstein Castle ; Great Pyramid of Giza
 
 Type: short
 Q: Which world landmark fits this description: One of Canada's most photographed lighthouses.
 A: Peggy's Cove Lighthouse
-Choices: Notre-Dame de Paris ; Pantheon
+Choices: Statue of Liberty ; St. Basil's Cathedral
 
 Type: short
 Q: Which world landmark fits this description: Star-shaped fort above Halifax.
 A: Halifax Citadel
-Choices: Empire State Building ; Great Wall of China
+Choices: Petra ; Hagia Sophia
 
 Type: short
 Q: Which world landmark fits this description: Only confirmed Norse site in North America, UNESCO site.
 A: L'Anse aux Meadows
-Choices: CN Tower ; Sydney Opera House
+Choices: Great Wall of China ; CN Tower
 
 Type: short
 Q: Which world landmark fits this description: Reconstructed 18th-century French fortified town.
 A: Fortress of Louisbourg
-Choices: Petra ; Notre-Dame de Paris
+Choices: Petra ; Château Frontenac
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Château Frontenac, Province House, Confederation Bridge, Peggy's Cove Lighthouse).

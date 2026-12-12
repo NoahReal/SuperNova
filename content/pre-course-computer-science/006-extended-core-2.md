@@ -69,49 +69,49 @@ Variables: Calling it a variable.
 Type: recall
 Q: What does a compiler do?
 A: Translates source code into machine code before running.
-Choices: Runs when the if condition is false. ; A second proof stops attacks from stolen passwords.
+Choices: Using remote servers over the internet for storage and computing. ; Putting items in order so searching is faster.
 Why: It catches many errors early. Mixing with an interpreter.
 
 Type: short
 Q: What does an interpreter do?
 A: Runs code line by line.
-Choices: Executes instructions. ; Code that breaks the language's rules.
+Choices: A unique identifier for each row. ; Fast temporary memory for running programs.
 Why: Python is commonly interpreted. Saying it creates a separate file always.
 
 Type: short
 Q: What is debugging?
 A: Finding and fixing errors in code.
-Choices: Adds interactivity and logic to pages. ; A blueprint for creating objects.
+Choices: A last-in, first-out collection. ; A blueprint for creating objects.
 Why: It is a core skill. Guessing randomly.
 
 Type: short
 Q: What is a syntax error?
 A: Code that breaks the language's rules.
-Choices: Encryption of traffic. ; A blueprint for creating objects.
+Choices: Encryption of traffic. ; A last-in, first-out collection.
 Why: The program will not run. Mixing with logic error.
 
 Type: recall
 Q: What is a logic error?
 A: Code that runs but gives wrong results.
-Choices: The steps and decisions of a process. ; For repeats a set number of times, while repeats as long as a condition holds.
+Choices: Runs when the if condition is false. ; Storage keeps data persistently, RAM is fast but temporary.
 Why: It is harder to find. Assuming no error message means correct.
 
 Type: short
 Q: What is pseudocode?
 A: Plain-language outline of an algorithm.
-Choices: Manages hardware and runs programs. ; A class reusing and extending another.
+Choices: A blueprint for creating objects. ; A class reusing and extending another.
 Why: It plans logic. Treating it as runnable.
 
 Type: recall
 Q: What does a flowchart show?
 A: The steps and decisions of a process.
-Choices: Turning data into a fixed-size fingerprint, one way. ; Sends a value back from a function and ends it.
+Choices: Code that runs but gives wrong results. ; Takes input, processes it by instructions and produces output.
 Why: It clarifies logic. Using it as code.
 
 Type: short
 Q: What is a constant?
 A: A value that does not change.
-Choices: Where a variable can be used. ; A text format for structured data.
+Choices: Runs code line by line. ; A sequence of characters.
 Why: It prevents mistakes. Calling it a variable.
 
 Type: explain

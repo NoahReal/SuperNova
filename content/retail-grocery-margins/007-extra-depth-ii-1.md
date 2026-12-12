@@ -68,49 +68,49 @@ Slotting fees: Rebates.
 Type: short
 Q: What are typical grocery net margins?
 A: About 1 to 3 percent.
-Choices: Integrating online and in-store shopping. ; Revenue divided by selling area.
+Choices: Data and repeat business. ; Delivery cost and thin margins.
 Why: Thin. 20.
 
 Type: recall
 Q: What is gross margin?
 A: Revenue minus cost of goods sold, as a share of revenue.
-Choices: Reduce labour costs, but shrink can rise. ; Markup is on cost, margin is on price.
+Choices: Inventory loss from theft, damage and error. ; A product sold at a loss to attract customers.
 Why: Before overhead. Net.
 
 Type: recall
 Q: What is markup vs margin?
 A: Markup is on cost, margin is on price.
-Choices: A few chains hold most market share. ; Sales growth at stores open over a year.
+Choices: Inventory loss from theft, damage and error. ; A major Canadian grocer owned by Empire Company.
 Why: 50% markup is 33% margin. Same.
 
 Type: recall
 Q: What is inventory turnover?
 A: How often stock is sold and replaced.
-Choices: A large store offering wide selection at low prices. ; Inventory loss from theft, damage and error.
+Choices: A diagram of product placement on shelves. ; A product sold at a loss to attract customers.
 Why: High is efficient. Low.
 
 Type: recall
 Q: What is shrink?
 A: Inventory loss from theft, damage and error.
-Choices: A large store offering wide selection at low prices. ; Revenue minus cost of goods sold, as a share of revenue.
+Choices: A product sold at a loss to attract customers. ; Small boxes, low prices and high volume.
 Why: Margin hit. Sales.
 
 Type: short
 Q: Why do grocers sell private label?
 A: Higher margins and loyalty.
-Choices: Training customers to wait for sales. ; Premium shelf space that boosts sales.
+Choices: To enter grocery with physical stores. ; It drives customer traffic.
 Why: Store brand. Lower.
 
 Type: recall
 Q: What is a loss leader?
 A: A product sold at a loss to attract customers.
-Choices: Revenue minus cost of goods sold, as a share of revenue. ; A large store offering wide selection at low prices.
+Choices: A few chains hold most market share. ; Small boxes, low prices and high volume.
 Why: Traffic. Profit.
 
 Type: short
 Q: What are slotting fees?
 A: Payments from suppliers for shelf space.
-Choices: Prices like 9.99 to seem lower. ; Delivery cost and thin margins.
+Choices: About 1 to 3 percent. ; A Quebec-based grocery and pharmacy company.
 Why: Retail income. Rebates.
 
 Type: explain

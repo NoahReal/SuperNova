@@ -53,31 +53,31 @@ Reefer containers: Failures spoil cargo.
 Type: recall
 Q: What happens when ships avoid the Suez Canal?
 A: They sail around Africa, adding about 10 to 14 days.
-Choices: Ship sizes that fit the Panama and Suez Canals. ; A route along Russia's Arctic coast cutting Asia-Europe distances.
+Choices: The St. Lawrence Seaway lets ships carry bulk goods deep inland. ; Oil tanker size classes, with VLCCs carrying about 2 million barrels.
 Why: Extra fuel and time raise costs. Rates and delays rise.
 
 Type: recall
 Q: Why are the Great Lakes important for shipping?
 A: The St. Lawrence Seaway lets ships carry bulk goods deep inland.
-Choices: Gas is cooled to minus 162 C to cut its volume by about 600 times. ; Long contracts at sea and registry under flags with weak enforcement.
+Choices: Premiums spike in conflict zones and some routes become uneconomic. ; To share vessels and cut costs on routes.
 Why: It carries iron ore and grain. Ice closes the system for months.
 
 Type: recall
 Q: What is the Northern Sea Route?
 A: A route along Russia's Arctic coast cutting Asia-Europe distances.
-Choices: The cost of shipping raw materials like iron ore and grain. ; Off Somalia, the Gulf of Guinea and parts of Southeast Asia.
+Choices: Time charter hires a ship for a period, voyage charter hires it for a trip. ; Beaching yards offer low costs for steel recovery.
 Why: Melting ice has opened it seasonally. Ice and regulation limit use.
 
 Type: recall
 Q: How does port automation affect jobs?
 A: Automated cranes and trucks raise productivity but cut labour demand.
-Choices: A route along Russia's Arctic coast cutting Asia-Europe distances. ; Time charter hires a ship for a period, voyage charter hires it for a trip.
+Choices: Oil tanker size classes, with VLCCs carrying about 2 million barrels. ; Off Somalia, the Gulf of Guinea and parts of Southeast Asia.
 Why: Ports are strategic bottlenecks. Strikes aim to resist automation.
 
 Type: recall
 Q: What share of global emissions does shipping cause?
 A: About 2 to 3 percent of global CO2.
-Choices: Ship sizes that fit the Panama and Suez Canals. ; Automated cranes and trucks raise productivity but cut labour demand.
+Choices: They sail around Africa, adding about 10 to 14 days. ; Gas is cooled to minus 162 C to cut its volume by about 600 times.
 Why: Targets aim for net zero around 2050. Alternative fuels are costly.
 
 Type: short

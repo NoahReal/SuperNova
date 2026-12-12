@@ -64,37 +64,37 @@ Why: They guide hard cases. Principles can conflict.
 Type: recall
 Q: What is stakeholder theory?
 A: Firms should consider employees, customers and communities, not only shareholders.
-Choices: The right act produces the greatest good for the greatest number, from Bentham and Mill. ; Equal consideration of interests means animal suffering counts.
+Choices: Morality is about duties and rules, such as Kant's categorical imperative. ; Distributive concerns fair allocation of goods, retributive concerns fair punishment.
 Why: Long-term value depends on relationships. Hard to balance competing claims.
 
 Type: recall
 Q: What is Peter Singer's argument?
 A: Equal consideration of interests means animal suffering counts.
-Choices: Judging people by outcomes beyond their control, such as a drunk driver who hits someone. ; Choosing principles of justice without knowing your place in society.
+Choices: Morality centers on relationships and responsibility to those who depend on us. ; Choosing principles of justice without knowing your place in society.
 Why: Capacity to suffer matters morally. Critics dispute equal weight.
 
 Type: recall
 Q: When is whistleblowing justified?
 A: When serious harm is revealed after internal channels fail.
-Choices: Judging people by outcomes beyond their control, such as a drunk driver who hits someone. ; Distributive concerns fair allocation of goods, retributive concerns fair punishment.
+Choices: The idea that people accept government authority in exchange for protection, from Hobbes, Locke and Rousseau. ; Equal consideration of interests means animal suffering counts.
 Why: Weighs loyalty against public interest. Whistleblowers face retaliation.
 
 Type: recall
 Q: What are distributive and retributive justice?
 A: Distributive concerns fair allocation of goods, retributive concerns fair punishment.
-Choices: Judging people by outcomes beyond their control, such as a drunk driver who hits someone. ; Whether people accept sacrificing one to save five, and how action versus inaction matters.
+Choices: Choosing principles of justice without knowing your place in society. ; Firms should consider employees, customers and communities, not only shareholders.
 Why: Different questions of fairness. Systems blend aims.
 
 Type: recall
 Q: What is moral luck?
 A: Judging people by outcomes beyond their control, such as a drunk driver who hits someone.
-Choices: Morality is about duties and rules, such as Kant's categorical imperative. ; Firms should consider employees, customers and communities, not only shareholders.
+Choices: Whether people accept sacrificing one to save five, and how action versus inaction matters. ; Equal consideration of interests means animal suffering counts.
 Why: Outcomes affect blame despite equal intent. Philosophers debate whether this is fair.
 
 Type: recall
 Q: What is care ethics?
 A: Morality centers on relationships and responsibility to those who depend on us.
-Choices: Rights people have by nature, such as life and liberty, per Locke. ; Judging people by outcomes beyond their control, such as a drunk driver who hits someone.
+Choices: Distributive concerns fair allocation of goods, retributive concerns fair punishment. ; Choosing principles of justice without knowing your place in society.
 Why: Context matters more than abstract rules. Risk of favoring those close to us.
 
 Type: explain

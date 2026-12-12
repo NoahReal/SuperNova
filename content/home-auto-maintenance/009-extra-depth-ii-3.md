@@ -65,49 +65,49 @@ Mould: Paint.
 Type: short
 Q: How often change furnace filters?
 A: Every one to three months.
-Choices: Reduces heat and moisture buildup. ; About 49 to 60 degrees Celsius.
+Choices: Missing, curled or cracked shingles. ; A plunger or drain snake.
 Why: It improves airflow. Yearly.
 
 Type: short
 Q: What is a typical water heater setting?
 A: About 49 to 60 degrees Celsius.
-Choices: Prevents overheating and freezing. ; Lint is a fire hazard.
+Choices: A worn washer or cartridge. ; A measure of thermal resistance.
 Why: Scald risk rises with heat. 90.
 
 Type: short
 Q: Why know the main water shutoff?
 A: To stop floods quickly.
-Choices: Trips to stop overload current. ; At least yearly and test monthly.
+Choices: A plunger or drain snake. ; Typically three to five years.
 Why: Find it before emergencies. Not needed.
 
 Type: short
 Q: What is a safe first fix for a clog?
 A: A plunger or drain snake.
-Choices: Reduces heat and moisture buildup. ; Typically three to five years.
+Choices: Prevents overheating and freezing. ; It lowers heating when away.
 Why: Avoid harsh chemicals. Bleach.
 
 Type: short
 Q: What often causes a dripping faucet?
 A: A worn washer or cartridge.
-Choices: A plunger or drain snake. ; Every one to three months.
+Choices: With a tread gauge or coin. ; Creosote buildup causes fires.
 Why: Easy fix. Pipes.
 
 Type: short
 Q: What causes a running toilet?
 A: A faulty flapper or fill valve.
-Choices: Protects circuits by breaking on overload. ; Missing, curled or cracked shingles.
+Choices: A measure of thermal resistance. ; About 49 to 60 degrees Celsius.
 Why: Cheap parts. New toilet.
 
 Type: short
 Q: Why caulk around tubs?
 A: It keeps water out of walls.
-Choices: Typically three to five years. ; The system detected a fault.
+Choices: A plunger or drain snake. ; Control moisture and ventilate.
 Why: Mould prevention. Decoration.
 
 Type: short
 Q: How do you prevent mould?
 A: Control moisture and ventilate.
-Choices: Every one to three months. ; Lint is a fire hazard.
+Choices: To stop floods quickly. ; Reduces heat and moisture buildup.
 Why: Fix leaks quickly. Paint.
 
 Type: explain

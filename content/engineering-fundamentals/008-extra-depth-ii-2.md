@@ -65,7 +65,7 @@ Thermodynamics: Entropy.
 Type: short
 Q: What does a beam resist?
 A: Bending from loads.
-Choices: Computer-aided design. ; Compression but weak in tension.
+Choices: Allows current in one direction. ; Switches or amplifies signals.
 Why: Depth increases stiffness. Heat.
 
 Type: recall
@@ -77,38 +77,38 @@ Why: Efficient. Squares.
 Type: short
 Q: How does an arch carry load?
 A: Mainly through compression.
-Choices: Permanent change after yielding. ; Allows current in one direction.
+Choices: Stores electric charge. ; Adds energy to move fluid.
 Why: Stone. Tension.
 
 Type: short
 Q: How does a suspension bridge carry load?
 A: Cables in tension hold the deck.
-Choices: Permanent change after yielding. ; Allowable variation in a dimension.
+Choices: Mainly through compression. ; Adds energy to move fluid.
 Why: Towers. Arches.
 
 Type: short
 Q: What is concrete strong in?
 A: Compression but weak in tension.
-Choices: Limits current flow. ; Stress at which permanent deformation begins.
+Choices: Adjusting output based on measured error. ; Switches or amplifies signals.
 Why: Rebar helps. Tension.
 
 Type: short
 Q: Why add carbon to iron?
 A: It makes steel harder and stronger.
 Also: Steel
-Choices: Deformation relative to original length. ; Allowable variation in a dimension.
+Choices: Resistance to motion through a fluid. ; Permanent change after yielding.
 Why: Too much brittle. Rust.
 
 Type: short
 Q: How do engineers prevent corrosion?
 A: Coatings, galvanizing and cathodic protection.
-Choices: It makes steel harder and stronger. ; Changes AC voltage levels.
+Choices: Adjusting output based on measured error. ; Compression but weak in tension.
 Why: Rust. Water.
 
 Type: short
 Q: What is the first law?
 A: Energy is conserved.
-Choices: It makes steel harder and stronger. ; Changes AC voltage levels.
+Choices: Adds energy to move fluid. ; Resistance to motion through a fluid.
 Why: Heat and work. Entropy.
 
 Type: explain

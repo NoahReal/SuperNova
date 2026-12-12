@@ -29,37 +29,37 @@ The 1983 crash: North American market collapsed until Nintendo's NES revived it.
 Type: short
 Q: Which gaming industry fits this description: South Korean League of Legends legend with multiple world titles.
 A: Faker
-Choices: Game genres ; Microsoft Xbox
+Choices: Nintendo ; Game genres
 
 Type: short
 Q: Which gaming industry fits this description: Live game streaming, YouTube Gaming and Kick compete.
 A: Twitch and streaming
-Choices: Microsoft Xbox ; Sony PlayStation
+Choices: Esports ; Tencent
 
 Type: short
 Q: Which gaming industry fits this description: Valve's PC game store.
 A: Steam
-Choices: Microsoft Xbox ; Microtransactions and loot boxes
+Choices: Nintendo ; Faker
 
 Type: short
 Q: Which gaming industry fits this description: RPG, FPS, MOBA, battle royale, platformer, roguelike, sandbox.
 A: Game genres
-Choices: BioWare ; Ubisoft Montreal
+Choices: Rockstar Toronto / Vancouver studios ; Esports
 
 Type: short
 Q: Which gaming industry fits this description: In-game purchases, loot boxes compared to gambling.
 A: Microtransactions and loot boxes
-Choices: Microsoft Xbox ; Nintendo
+Choices: Faker ; Nintendo
 
 Type: short
 Q: Which gaming industry fits this description: Unreal Engine (Epic) and Unity power most games.
 A: Game engines
-Choices: Sony PlayStation ; Game genres
+Choices: Microsoft Xbox ; Nintendo
 
 Type: short
 Q: Which gaming industry fits this description: North American market collapsed until Nintendo's NES revived it.
 A: The 1983 crash
-Choices: Twitch and streaming ; Sony PlayStation
+Choices: Game engines ; Game genres
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Faker, Twitch and streaming, Steam, Game genres).

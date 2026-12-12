@@ -29,37 +29,37 @@ Centrism: Balancing left and right ideas pragmatically.
 Type: short
 Q: Which ideologie fits this description: Abolishing the state and coercive hierarchy.
 A: Anarchism
-Choices: Green politics ; Communism
+Choices: Feminism ; Populism
 
 Type: short
 Q: Which ideologie fits this description: "The people" vs a corrupt elite, strong leader appeals.
 A: Populism
-Choices: Social democracy ; Communism
+Choices: Fascism ; Feminism
 
 Type: short
 Q: Which ideologie fits this description: Loyalty to the nation, self-rule for national groups.
 A: Nationalism
-Choices: Modern liberalism / social liberalism ; Democratic socialism
+Choices: Feminism ; Libertarianism
 
 Type: short
 Q: Which ideologie fits this description: Authoritarian ultranationalism, suppression of opposition, cult of the leader.
 A: Fascism
-Choices: Libertarianism ; Green politics
+Choices: Conservatism ; Liberalism (classical)
 
 Type: short
 Q: Which ideologie fits this description: Environmental protection, sustainability, social justice.
 A: Green politics
-Choices: Socialism ; Fascism
+Choices: Conservatism ; Social democracy
 
 Type: short
 Q: Which ideologie fits this description: Equal rights and opportunities for women.
 A: Feminism
-Choices: Centrism ; Socialism
+Choices: Libertarianism ; Anarchism
 
 Type: short
 Q: Which ideologie fits this description: Balancing left and right ideas pragmatically.
 A: Centrism
-Choices: Feminism ; Populism
+Choices: Modern liberalism / social liberalism ; Anarchism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anarchism, Populism, Nationalism, Fascism).

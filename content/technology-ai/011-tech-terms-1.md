@@ -30,37 +30,37 @@ Framework: Pre-built code structure (React, Django, Flask).
 Type: short
 Q: Which tech term fits this description: A bit is a 0 or 1, a byte is 8 bits. KB, MB, GB, TB scale by about 1,000 each.
 A: Bit / byte
-Choices: Bandwidth ; Open source
+Choices: VR / AR ; SaaS
 
 Type: short
 Q: Which tech term fits this description: How much data a connection can carry per second (Mbps).
 A: Bandwidth
-Choices: Big data ; Silicon Valley
+Choices: Front end / back end ; Edge computing
 
 Type: short
 Q: Which tech term fits this description: Delay before data arrives (ms).
 A: Latency
-Choices: SaaS ; Bug / debugging
+Choices: Silicon Valley ; Front end / back end
 
 Type: short
 Q: Which tech term fits this description: Code anyone can view, use and modify (Linux, Python).
 A: Open source
-Choices: Full stack ; VR / AR
+Choices: IoT ; SaaS
 
 Type: short
 Q: Which tech term fits this description: What users see (HTML, CSS, JavaScript) vs servers and databases (Python, Node.js).
 A: Front end / back end
-Choices: Zero-day ; SaaS
+Choices: Zero-day ; Latency
 
 Type: short
 Q: Which tech term fits this description: Working on both front and back end.
 A: Full stack
-Choices: Front end / back end ; VR / AR
+Choices: Edge computing ; Version control / Git
 
 Type: short
 Q: Which tech term fits this description: Pre-built code structure (React, Django, Flask).
 A: Framework
-Choices: Zero-day ; Bug / debugging
+Choices: IoT ; VPN
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bit / byte, Bandwidth, Latency, Open source).

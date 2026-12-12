@@ -43,52 +43,52 @@ Lake Como: Famous Italian lake at the foot of the Alps.
 Type: short
 Q: Which nature & landmark fits this description: Narrow strait connecting the Mediterranean and Atlantic.
 A: Strait of Gibraltar
-Choices: Meseta Central ; Aegean Sea
+Choices: Wallonia ; Alps
 
 Type: short
 Q: Which nature & landmark fits this description: Strait through Istanbul linking the Black Sea to the Mediterranean.
 A: Bosphorus
-Choices: Benelux ; Elbe
+Choices: Baltic states ; Seine
 
 Type: short
 Q: Which nature & landmark fits this description: Southwestern peninsula of Spain and Portugal.
 A: Iberian Peninsula
-Choices: Jutland ; Ireland (island)
+Choices: Crimea ; Jungfrau-Aletsch
 
 Type: short
 Q: Which nature & landmark fits this description: Boot-shaped peninsula.
 A: Italian Peninsula
-Choices: Santorini ; Brittany
+Choices: European Union ; Ben Nevis
 
 Type: short
 Q: Which nature & landmark fits this description: Southeastern peninsula, see Balkans.
 A: Balkan Peninsula
-Choices: White Cliffs of Dover ; Adriatic Sea
+Choices: Steppe ; Corsica
 
 Type: short
 Q: Which nature & landmark fits this description: Large Italian island with beaches.
 A: Sardinia
-Choices: North Sea ; Danube
+Choices: Balearic Islands ; Lake Ladoga
 
 Type: short
 Q: Which nature & landmark fits this description: French Mediterranean island, Napoleon's birthplace.
 A: Corsica
-Choices: Thames ; Vistula
+Choices: Volga ; Svalbard
 
 Type: short
 Q: Which nature & landmark fits this description: Largest Greek island, home of the Minoan civilization.
 A: Crete
-Choices: Hagia Sophia ; Aegean Sea
+Choices: Mount Vesuvius ; Ionian Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Deep glacier-carved inlets along Norway's coast.
 A: Norwegian fjords
-Choices: Pontic-Caspian Steppe ; Cantabrian Mountains
+Choices: Po Valley ; Benelux
 
 Type: short
 Q: Which nature & landmark fits this description: Large Alpine lake shared by Switzerland and France.
 A: Lake Geneva
-Choices: Italian Peninsula ; White Cliffs of Dover
+Choices: Orkney and Shetland ; Leaning Tower of Pisa
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strait of Gibraltar, Bosphorus, Iberian Peninsula, Scandinavian Peninsula).

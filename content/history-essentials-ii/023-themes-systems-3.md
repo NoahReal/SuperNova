@@ -53,37 +53,37 @@ Oil and Gulf Wars: Saddam stayed in power, affecting later conflict.
 Type: recall
 Q: Why did Japan modernize faster than China?
 A: Meiji leaders centralized quickly, while Qing reform was blocked by court politics.
-Choices: Both sought control of central Europe and the Danube. ; Irrigation farming in the Tigris and Euphrates valley produced surpluses.
+Choices: Sea trade networks and an alphabet that spread to Greece. ; Individuals, including leaders, can be held accountable for crimes against humanity.
 Why: Elite unity enabled state-led change. Speed came at the cost of militarism.
 
 Type: recall
 Q: What was the Spanish Civil War?
 A: A 1936-39 conflict between Republicans and Franco's Nationalists, backed by Italy and Germany.
-Choices: Both sought control of central Europe and the Danube. ; Individuals, including leaders, can be held accountable for crimes against humanity.
+Choices: Irrigation farming in the Tigris and Euphrates valley produced surpluses. ; A showcase of industrial progress in London's Crystal Palace.
 Why: Foreign intervention turned it into a rehearsal for WWII. Franco ruled until 1975.
 
 Type: recall
 Q: What did the Nuremberg Trials establish?
 A: Individuals, including leaders, can be held accountable for crimes against humanity.
-Choices: Male citizens voted directly in an assembly and held offices chosen by lot. ; Roughly two centuries of stability under Augustus and successors.
+Choices: Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved. ; Both sought control of central Europe and the Danube.
 Why: Superior orders were not a defense. Critics called it victors' justice.
 
 Type: recall
 Q: How did the Korean and Vietnam wars differ?
 A: Korea ended in a stalemate with clear fronts, Vietnam was a guerrilla conflict ending in a communist victory.
-Choices: Individuals, including leaders, can be held accountable for crimes against humanity. ; Iraq invaded Kuwait in 1990, and a US-led coalition expelled it.
+Choices: Meiji leaders centralized quickly, while Qing reform was blocked by court politics. ; A Babylonian law code (c. 1754 BCE) with penalties scaled by social class.
 Why: Terrain and political goals differed. Both left lasting divisions.
 
 Type: recall
 Q: What was the Space Race?
 A: A Cold War contest in rockets and spaceflight, from Sputnik in 1957 to the 1969 Moon landing.
-Choices: A 1936-39 conflict between Republicans and Franco's Nationalists, backed by Italy and Germany. ; They ran a banking network and used wealth to dominate Florence.
+Choices: They ran a banking network and used wealth to dominate Florence. ; A Frankish king crowned emperor in 800, unifying much of Western Europe.
 Why: Missiles and prestige drove funding. It spurred technology but also arms development.
 
 Type: recall
 Q: Why did the Gulf War of 1991 occur?
 A: Iraq invaded Kuwait in 1990, and a US-led coalition expelled it.
-Choices: A Cold War contest in rockets and spaceflight, from Sputnik in 1957 to the 1969 Moon landing. ; A showcase of industrial progress in London's Crystal Palace.
+Choices: Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved. ; A Babylonian law code (c. 1754 BCE) with penalties scaled by social class.
 Why: Control of oil and a precedent against annexation mattered. Saddam stayed in power, affecting later conflict.
 
 Type: explain

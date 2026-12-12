@@ -37,52 +37,52 @@ MLB MVP 2021: AL: Shohei Ohtani; NL: Bryce Harper.
 Type: short
 Q: Who was the winner of Olympic baseball 2000?
 A: USA
-Choices: World Series (MLB) 1994 ; AL: Aaron Judge, NL: Shohei Ohtani
+Choices: World Series (MLB) 1904 ; Cuba
 
 Type: short
 Q: Who was the winner of Olympic baseball 2004?
 A: Cuba
-Choices: New York Yankees ; World Baseball Classic 2013
+Choices: Minnesota Twins ; Washington Senators
 
 Type: short
 Q: Which championship fits this description: South Korea
 A: Olympic baseball 2008
-Choices: World Series (MLB) 2025 ; MLB MVP 2018
+Choices: Boston Red Sox ; World Series (MLB) 1994
 
 Type: short
 Q: Which championship fits this description: Held in 2021 in Tokyo
 A: Olympic baseball 2020
-Choices: Kansas City Royals ; World Series (MLB) 2017
+Choices: San Francisco Giants ; Minnesota Twins
 
 Type: short
 Q: Which championship fits this description: AL: Josh Donaldson (Toronto), NL: Bryce Harper
 A: MLB MVP 2015
-Choices: MLB MVP 2018 ; Washington Senators
+Choices: World Series (MLB) 1994 ; AL: Aaron Judge, NL: Shohei Ohtani
 
 Type: short
 Q: Which championship fits this description: AL: Mike Trout, NL: Kris Bryant
 A: MLB MVP 2016
-Choices: World Series (MLB) 1904 ; College World Series 2021
+Choices: New York Yankees ; World Baseball Classic 2013
 
 Type: short
 Q: Which championship fits this description: AL: Jose Altuve, NL: Giancarlo Stanton
 A: MLB MVP 2017
-Choices: MLB MVP 2018 ; Baltimore Orioles
+Choices: World Series (MLB) 2025 ; MLB MVP 2018
 
 Type: short
 Q: Which championship fits this description: AL: Mookie Betts, NL: Christian Yelich
 A: MLB MVP 2018
-Choices: MLB MVP 2016 ; World Series (MLB) 1916
+Choices: Kansas City Royals ; World Series (MLB) 2017
 
 Type: short
 Q: Which championship fits this description: AL: Mike Trout, NL: Cody Bellinger
 A: MLB MVP 2019
-Choices: MLB MVP 2021 ; College World Series 2021
+Choices: MLB MVP 2017 ; Washington Senators
 
 Type: short
 Q: Which championship fits this description: AL: José Abreu, NL: Freddie Freeman
 A: MLB MVP 2020
-Choices: Los Angeles Dodgers ; Washington Senators
+Choices: World Series (MLB) 1904 ; College World Series 2021
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olympic baseball 2000, Olympic baseball 2004, Olympic baseball 2008, Olympic baseball 2020).

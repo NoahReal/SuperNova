@@ -28,32 +28,32 @@ Swinging Sixties: Miniskirts (Mary Quant), mod style, Twiggy.
 Type: short
 Q: Which fashion era fits this description: Corsets, crinolines, bustles.
 A: Victorian
-Choices: Roaring Twenties ; New Look
+Choices: Edwardian ; Y2K
 
 Type: short
 Q: Which fashion era fits this description: S-bend corset, large hats.
 A: Edwardian
-Choices: Power dressing ; Grunge and minimalism
+Choices: Quiet luxury and resale ; Swinging Sixties
 
 Type: short
 Q: Which fashion era fits this description: Flapper dresses, bobbed hair, dropped waists.
 A: Roaring Twenties
-Choices: Victorian ; Edwardian
+Choices: Swinging Sixties ; Grunge and minimalism
 
 Type: short
 Q: Which fashion era fits this description: Bias-cut gowns, wartime rationing and utility clothing.
 A: 1930s–40s
-Choices: Y2K ; Roaring Twenties
+Choices: Hippie and disco ; Swinging Sixties
 
 Type: short
 Q: Which fashion era fits this description: Dior's full skirts, poodle skirts and greasers.
 A: New Look
-Choices: Power dressing ; Grunge and minimalism
+Choices: Hippie and disco ; Victorian
 
 Type: short
 Q: Which fashion era fits this description: Miniskirts (Mary Quant), mod style, Twiggy.
 A: Swinging Sixties
-Choices: Y2K ; Edwardian
+Choices: 1930s–40s ; Grunge and minimalism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Victorian, Edwardian, Roaring Twenties, 1930s–40s).

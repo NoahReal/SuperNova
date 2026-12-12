@@ -56,37 +56,37 @@ Marcus Aurelius: Calling him Greek.
 Type: recall
 Q: What is central to Confucian ethics?
 A: Ren (humaneness), li (ritual propriety) and filial piety.
-Choices: Rulers should be effective, even ruthless, to maintain power. ; Legitimate authority rests on the general will.
+Choices: Meaning comes from use in language games. ; The good life is pleasure as freedom from pain and disturbance.
 Why: It shaped East Asian society. Calling it a religion only.
 
 Type: recall
 Q: What is the Dao in Daoism?
 A: The underlying natural way of the universe.
-Choices: Traditional religious foundations of morality have lost credibility. ; Legitimate authority rests on the general will.
+Choices: Legitimate authority rests on the general will. ; The good life is pleasure as freedom from pain and disturbance.
 Why: It values harmony and wu wei. Saying it is a god.
 
 Type: short
 Q: What does wu wei mean?
 A: Effortless action in accord with nature.
-Choices: God is identical with nature. ; Reconcile Aristotle with Christian faith.
+Choices: It is basically good. ; Committing to belief beyond rational proof.
 Why: It avoids forcing outcomes. Reading it as doing nothing.
 
 Type: short
 Q: What did Mencius believe about human nature?
 A: It is basically good.
-Choices: Committing to belief beyond rational proof. ; Effortless action in accord with nature.
+Choices: God is identical with nature. ; Reconcile Aristotle with Christian faith.
 Why: Education cultivates it. Mixing with Xunzi.
 
 Type: recall
 Q: What did Epicurus teach?
 A: The good life is pleasure as freedom from pain and disturbance.
-Choices: This is the best of all possible worlds. ; Meaning comes from use in language games.
+Choices: Legitimate authority rests on the general will. ; Society may limit liberty only to prevent harm to others.
 Why: Simple pleasures matter. Equating it with indulgence.
 
 Type: recall
 Q: What is Marcus Aurelius known for?
 A: Stoic Meditations written as a Roman emperor.
-Choices: The underlying natural way of the universe. ; Meaning comes from use in language games.
+Choices: Meaning comes from use in language games. ; The good life is pleasure as freedom from pain and disturbance.
 Why: It teaches self-discipline. Calling him Greek.
 
 Type: explain

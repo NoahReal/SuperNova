@@ -31,42 +31,42 @@ Dallas Wings: Drafted Paige Bueckers first overall in 2025.
 Type: short
 Q: Which team fits this description: Four-time champions in the 2010s with Maya Moore and Lindsay Whalen, now led by Napheesa Collier.
 A: Minnesota Lynx
-Choices: Fenerbahçe Beko ; Atlanta Hawks
+Choices: Dallas Wings ; San Antonio Spurs
 
 Type: short
 Q: Which team fits this description: Four-time champions with Sue Bird and Breanna Stewart.
 A: Seattle Storm
-Choices: Portland Trail Blazers ; Vancouver Grizzlies
+Choices: Milwaukee Bucks ; Los Angeles Lakers
 
 Type: short
 Q: Which team fits this description: Diana Taurasi's team, three-time champions.
 A: Phoenix Mercury
-Choices: Vancouver Bandits ; Minneapolis Lakers
+Choices: Guangdong Southern Tigers ; Toronto Tempo
 
 Type: short
 Q: Which team fits this description: Caitlin Clark's team, which turned into the league's biggest draw.
 A: Indiana Fever
-Choices: Jugoplastika Split (KK Split) ; Monaco Basket
+Choices: Toronto Tempo ; Georgetown Hoyas
 
 Type: short
 Q: Which team fits this description: Won the 2021 title with Candace Parker, Angel Reese's team.
 A: Chicago Sky
-Choices: Beijing Ducks ; Michigan State Spartans
+Choices: Portland Fire ; Harlem Globetrotters
 
 Type: short
 Q: Which team fits this description: Consistent contender that has reached multiple Finals without winning.
 A: Connecticut Sun
-Choices: North Carolina Tar Heels ; Seattle Storm
+Choices: Tennessee Lady Vols ; Sydney Kings
 
 Type: short
 Q: Which team fits this description: Eastern contender, three-time Finals participants.
 A: Atlanta Dream
-Choices: Real Madrid Baloncesto ; Connecticut Sun
+Choices: Detroit Pistons ; Seattle Storm
 
 Type: short
 Q: Which team fits this description: Drafted Paige Bueckers first overall in 2025.
 A: Dallas Wings
-Choices: Žalgiris Kaunas ; Boston Celtics
+Choices: Connecticut Sun ; Gonzaga Bulldogs
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Minnesota Lynx, Seattle Storm, Phoenix Mercury, Indiana Fever).

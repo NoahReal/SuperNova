@@ -31,42 +31,42 @@ Marco Polo: His account of China fascinated Europe.
 Type: short
 Q: Which historical figure fits this description: First Christian emperor, founded Constantinople.
 A: Constantine the Great
-Choices: Siddhartha Gautama (the Buddha) ; Genghis Khan
+Choices: Genghis Khan ; Martin Luther
 
 Type: short
 Q: Which historical figure fits this description: Codified Roman law, built the Hagia Sophia.
 A: Justinian I
-Choices: Queen Elizabeth II ; Galileo Galilei
+Choices: Constantine the Great ; Genghis Khan
 
 Type: short
 Q: Which historical figure fits this description: Founded Islam and united Arabia.
 A: Muhammad
-Choices: Galileo Galilei ; Saladin
+Choices: George Washington ; Mikhail Gorbachev
 
 Type: short
 Q: Which historical figure fits this description: United Western Europe, "Father of Europe."
 A: Charlemagne
-Choices: Abraham Lincoln ; Winston Churchill
+Choices: Ashoka ; Leonardo da Vinci
 
 Type: short
 Q: Which historical figure fits this description: Founded the Mongol Empire.
 A: Genghis Khan
-Choices: Indira Gandhi ; Nelson Mandela
+Choices: Hannibal ; Mansa Musa
 
 Type: short
 Q: Which historical figure fits this description: Retook Jerusalem from the Crusaders in 1187.
 A: Saladin
-Choices: Napoleon Bonaparte ; Terry Fox
+Choices: Golda Meir ; Ronald Reagan
 
 Type: short
 Q: Which historical figure fits this description: Famous gold-laden pilgrimage to Mecca (1324).
 A: Mansa Musa
-Choices: Peter the Great ; Lester B. Pearson
+Choices: Muhammad ; Kwame Nkrumah
 
 Type: short
 Q: Which historical figure fits this description: His account of China fascinated Europe.
 A: Marco Polo
-Choices: Pericles ; Lester B. Pearson
+Choices: Samuel de Champlain ; Wilfrid Laurier
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constantine the Great, Justinian I, Muhammad, Charlemagne).

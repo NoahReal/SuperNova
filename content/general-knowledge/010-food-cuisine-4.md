@@ -29,37 +29,37 @@ Injera: Spongy fermented teff flatbread.
 Type: short
 Q: Which food & cuisine fits this description: Red soil grows about a quarter of Canada's potatoes.
 A: PEI potatoes
-Choices: Montreal smoked meat ; Fish cakes and Jiggs dinner
+Choices: Butter tart ; Fish cakes and Jiggs dinner
 
 Type: short
 Q: Which food & cuisine fits this description: World-famous oysters from Malpeque Bay.
 A: Malpeque oysters
-Choices: Pad thai ; Fish cakes and Jiggs dinner
+Choices: Nanaimo bar ; Feijoada
 
 Type: short
 Q: Which food & cuisine fits this description: Spiced beef in pita with sweet garlic sauce, Halifax's official food.
 A: Donair
-Choices: Barbecue ; Injera
+Choices: Tea ; Jollof rice
 
 Type: short
 Q: Which food & cuisine fits this description: Salt-cod cakes, boiled salt beef with vegetables.
 A: Fish cakes and Jiggs dinner
-Choices: Injera ; Pho
+Choices: Feijoada ; Ceviche
 
 Type: short
 Q: Which food & cuisine fits this description: Quebec produces about 70% of the world's supply.
 A: Maple syrup
-Choices: Fish and chips ; Barbecue
+Choices: Kimchi ; Pizza
 
 Type: short
 Q: Which food & cuisine fits this description: Tomato rice, friendly rivalry between Nigeria and Ghana.
 A: Jollof rice
-Choices: Tagine ; Croissant
+Choices: Dim sum ; Croissant
 
 Type: short
 Q: Which food & cuisine fits this description: Spongy fermented teff flatbread.
 A: Injera
-Choices: Tacos ; Barbecue
+Choices: Jollof rice ; Maple syrup
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (PEI potatoes, Malpeque oysters, Donair, Fish cakes and Jiggs dinner).

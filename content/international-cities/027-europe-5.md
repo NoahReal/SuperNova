@@ -66,65 +66,65 @@ Type: short
 Q: Which city is known for this: romeo and Juliet's setting and an ancient arena?
 A: Verona, Italy.
 Also: Verona
-Choices: Geneva, Switzerland. ; Vilnius, Lithuania.
+Choices: Helsinki, Finland. ; Santiago de Compostela, Spain.
 Why: Verona sits on a river and with a historic old town, at about 45.4°N, 11°E. Place it on the map before you recall the country. Anchor Verona to Italy first, then to what it is known for.
 
 Type: recall
 Q: Where is Madrid, and what is it best known for?
 A: Spain. The royal capital in the centre with the Prado museum.
-Choices: Estonia. A medieval walled old town and a digital society. ; United Kingdom. The oldest university in the English-speaking world.
+Choices: United Kingdom. The Beatles and a famous waterfront. ; France. The gastronomic capital at the Rhône and Saône.
 Why: Madrid sits on open plains, with a big skyline and as a national capital, at about 40.4°N, 3.7°W. Place it on the map before you recall the country. Anchor Madrid to Spain first, then to Royal Palace of Madrid.
 
 Type: recall
 Q: Where is Seville, and what is it best known for?
 A: Spain. Flamenco, orange trees and the Alcázar.
-Choices: Germany. Bach's city and a centre of the 1989 peaceful revolution. ; Albania. Colourfully painted buildings, the capital of Albania.
+Choices: Italy. The Colosseum, the Vatican next door and the Eternal City. ; Monaco. A tiny city-state famous for a Grand Prix and a casino.
 Why: Seville sits on a river and with a historic old town, at about 37.4°N, 6°W. Place it on the map before you recall the country. Anchor Seville to Spain first, then to Giralda.
 
 Type: recall
 Q: Where is Valencia, and what is it best known for?
 A: Spain. Paella's birthplace and the City of Arts and Sciences.
-Choices: Denmark. Cycling culture, Nyhavn and the Little Mermaid. ; Ireland. Guinness, literary heritage and Georgian doors.
+Choices: Germany. Bach's city and a centre of the 1989 peaceful revolution. ; Poland. The Solidarity movement's birthplace on the Baltic.
 Why: Valencia sits on a coast, at about 39.5°N, 0.4°W. Place it on the map before you recall the country. Anchor Valencia to Spain first, then to what it is known for.
 
 Type: recall
 Q: Where is Bilbao, and what is it best known for?
 A: Spain. The Guggenheim Museum and a rebuilt industrial port.
-Choices: France. The gastronomic capital at the Rhône and Saône. ; Luxembourg. A fortress-capital and a banking centre.
+Choices: Italy. A city built on canals in a lagoon. ; Turkey. Straddles Europe and Asia with Hagia Sophia and the Bosphorus.
 Why: Bilbao sits on a river and on a coast, at about 43.3°N, 2.9°W. Place it on the map before you recall the country. Anchor Bilbao to Spain first, then to what it is known for.
 
 Type: recall
 Q: Where is Málaga, and what is it best known for?
 A: Spain. Picasso's birthplace on the Costa del Sol.
-Choices: Austria. Imperial palaces, classical music and coffeehouses. ; Bulgaria. An old capital below Mount Vitosha.
+Choices: Germany. Oktoberfest, beer halls and the Bavarian Alps. ; Italy. Porticoes, the oldest university and rich cuisine.
 Why: Málaga sits on a coast, at about 36.7°N, 4.4°W. Place it on the map before you recall the country. Anchor Málaga to Spain first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: gaudí's Sagrada Família, beaches and Catalan culture?
 A: Barcelona, Spain.
 Also: Barcelona
-Choices: Palermo, Italy. ; Liverpool, United Kingdom.
+Choices: Málaga, Spain. ; Pisa, Italy.
 Why: Barcelona sits on a coast and with a historic old town, at about 41.4°N, 2.2°E. Place it on the map before you recall the country. Not Spain's capital, which is Madrid.
 
 Type: short
 Q: Which city is known for this: flamenco, orange trees and the Alcázar?
 A: Seville, Spain.
 Also: Seville
-Choices: Vilnius, Lithuania. ; The Hague, Netherlands.
+Choices: Marseille, France. ; The Hague, Netherlands.
 Why: Seville sits on a river and with a historic old town, at about 37.4°N, 6°W. Place it on the map before you recall the country. Anchor Seville to Spain first, then to Giralda.
 
 Type: short
 Q: Which city is known for this: the Alhambra under the Sierra Nevada?
 A: Granada, Spain.
 Also: Granada
-Choices: Tirana, Albania. ; Dubrovnik, Croatia.
+Choices: Manchester, United Kingdom. ; Ankara, Turkey.
 Why: Granada sits near mountains and with a historic old town, at about 37.2°N, 3.6°W. Place it on the map before you recall the country. Anchor Granada to Spain first, then to Alhambra.
 
 Type: short
 Q: Which city is known for this: the Guggenheim Museum and a rebuilt industrial port?
 A: Bilbao, Spain.
 Also: Bilbao
-Choices: Nuremberg, Germany. ; Italy. Fashion, finance and the Duomo.
+Choices: The Hague, Netherlands. ; Turin, Italy.
 Why: Bilbao sits on a river and on a coast, at about 43.3°N, 2.9°W. Place it on the map before you recall the country. Anchor Bilbao to Spain first, then to what it is known for.
 
 Type: explain

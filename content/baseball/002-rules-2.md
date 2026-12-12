@@ -29,37 +29,37 @@ Tagging up: On a caught fly ball, runners must return to their base before advan
 Type: short
 Q: Which rule fits this description: A batter hit by a pitch goes to first base.
 A: Hit by pitch
-Choices: Balk ; Double play
+Choices: Cycle ; Save
 
 Type: short
 Q: Which rule fits this description: Single (1 base), double (2), triple (3), home run (4).
 A: Hits
-Choices: Designated hitter ; Cycle
+Choices: Leagues ; Ball and walk
 
 Type: short
 Q: Which rule fits this description: Strikeout, fly ball caught, tagged out, forced out at a base, and more.
 A: Ways to get out
-Choices: Batting average ; The aim
+Choices: Hit by pitch ; ERA
 
 Type: short
 Q: Which rule fits this description: When a runner must advance because the batter became a runner, fielders only need to touch the base.
 A: Force play
-Choices: Ways to get out ; No-hitter / perfect game
+Choices: Extra innings ; Pitch clock
 
 Type: short
 Q: Which rule fits this description: Two outs on one play, like a ground ball turned at second and first.
 A: Double play
-Choices: Pitch clock ; Save
+Choices: Hit by pitch ; No-hitter / perfect game
 
 Type: short
 Q: Which rule fits this description: With runners on first and second (or bases loaded) and fewer than two outs, an easy infield pop-up is an automatic out to stop fielders dropping it on purpose.
 A: Infield fly rule
-Choices: Hit by pitch ; Cycle
+Choices: Triple Crown ; Home run
 
 Type: short
 Q: Which rule fits this description: On a caught fly ball, runners must return to their base before advancing (a sacrifice fly scores a runner this way).
 A: Tagging up
-Choices: Hits ; Walk-off
+Choices: Ways to get out ; Leagues
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hit by pitch, Hits, Ways to get out, Force play).

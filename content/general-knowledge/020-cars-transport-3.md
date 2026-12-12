@@ -29,37 +29,37 @@ Best transit systems: Tokyo, Hong Kong, Singapore, Seoul, Paris and London are o
 Type: short
 Q: Which cars & transport fits this description: Supersonic airliner (1976–2003).
 A: Concorde
-Choices: Best transit systems ; Volkswagen Beetle
+Choices: Titanic ; Avro Arrow
 
 Type: short
 Q: Which cars & transport fits this description: Canadian supersonic jet interceptor, cancelled in 1959.
 A: Avro Arrow
-Choices: Ferrari, Lamborghini, Porsche ; Ford F-Series
+Choices: Container ship ; Silver Dart
 
 Type: short
 Q: Which cars & transport fits this description: George Stephenson's Rocket (1829).
 A: Steam locomotive
-Choices: Best transit systems ; Bullet train (Shinkansen)
+Choices: Silver Dart ; Tesla Model 3 / Y
 
 Type: short
 Q: Which cars & transport fits this description: Japan's high-speed rail since 1964.
 A: Bullet train (Shinkansen)
-Choices: Ferrari, Lamborghini, Porsche ; Canadian Pacific Railway
+Choices: Rolls-Royce and Bentley ; Toyota Corolla
 
 Type: short
 Q: Which cars & transport fits this description: Completed 1885, united Canada.
 A: Canadian Pacific Railway
-Choices: London Underground ; Container ship
+Choices: Steam locomotive ; BYD
 
 Type: short
 Q: Which cars & transport fits this description: World's first subway (1863).
 A: London Underground
-Choices: Silver Dart ; Panama and Suez canals
+Choices: Volkswagen Beetle ; Avro Arrow
 
 Type: short
 Q: Which cars & transport fits this description: Tokyo, Hong Kong, Singapore, Seoul, Paris and London are often ranked top.
 A: Best transit systems
-Choices: Bullet train (Shinkansen) ; Internal combustion engine
+Choices: Hybrid vs EV ; Titanic
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Concorde, Avro Arrow, Steam locomotive, Bullet train (Shinkansen)).

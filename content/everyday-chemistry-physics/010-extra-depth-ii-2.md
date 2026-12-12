@@ -65,49 +65,49 @@ pH: Using temperature.
 Type: short
 Q: What are the three ways heat transfers?
 A: Conduction, convection and radiation.
-Choices: It ferments sugar, producing carbon dioxide. ; Chemical reactions move electrons between terminals.
+Choices: They extend stopping time, reducing force. ; It releases carbon dioxide.
 Why: Each acts differently. Counting two.
 
 Type: short
 Q: Why do thermos flasks keep drinks hot?
 A: A vacuum limits conduction and convection.
-Choices: It ferments sugar, producing carbon dioxide. ; Chemical reactions move electrons between terminals.
+Choices: Chemical reactions move electrons between terminals. ; Voltage is shared among them.
 Why: Reflective walls limit radiation. Saying cold escapes.
 
 Type: short
 Q: Why does metal feel colder than wood?
 A: It conducts heat away faster.
-Choices: They produce toxic gas. ; Iron reacting with oxygen and water.
+Choices: It ferments sugar, producing carbon dioxide. ; It releases carbon dioxide.
 Why: Same temperature objects feel different. Saying it is colder.
 
 Type: recall
 Q: How do microwaves heat food?
 A: They make water molecules rotate, producing heat.
-Choices: It lowers the freezing point of water. ; You get two smaller magnets with both poles.
+Choices: The acidity or alkalinity of a solution. ; Raindrops refract and reflect sunlight into colours.
 Why: They target water. Saying radiation stays.
 
 Type: short
 Q: What causes rust?
 A: Iron reacting with oxygen and water.
-Choices: It expands about 9 percent. ; Trades force for distance.
+Choices: It conducts heat away faster. ; It reverses front to back.
 Why: Salt speeds it. Saying only water.
 
 Type: short
 Q: What happens when baking soda meets acid?
 A: It releases carbon dioxide.
-Choices: Conduction, convection and radiation. ; They extend stopping time, reducing force.
+Choices: It reverses front to back. ; It conducts heat away faster.
 Why: It makes bubbles. Saying it makes oxygen.
 
 Type: short
 Q: How does yeast make bread rise?
 A: It ferments sugar, producing carbon dioxide.
-Choices: Higher pressure raises the boiling point. ; Mass times velocity.
+Choices: Voltage is shared among them. ; Conduction, convection and radiation.
 Why: Gas expands dough. Saying it is chemical.
 
 Type: recall
 Q: What does pH measure?
 A: The acidity or alkalinity of a solution.
-Choices: No, all fall at the same rate. ; It lowers the freezing point of water.
+Choices: Reduces the force needed by increasing rope length. ; An object's resistance to changes in motion.
 Why: 7 is neutral. Using temperature.
 
 Type: explain

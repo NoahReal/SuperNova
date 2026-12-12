@@ -65,49 +65,49 @@ Step down: Formal and polite.
 Type: short
 Q: What does the phrasal verb “opt out” mean?
 A: To choose not to take part.
-Choices: To compensate for something. ; To investigate something.
+Choices: To resign from a position. ; To fail to happen.
 Why: Example: You can opt out of marketing emails. Opposite is opt in.
 
 Type: short
 Q: What does the phrasal verb “phase out” mean?
 A: To stop using something gradually.
-Choices: To resign from a position. ; To consider the pros and cons.
+Choices: To gradually disappear. ; To fail to happen.
 Why: Example: Coal will be phased out by 2030. Formal and policy language.
 
 Type: short
 Q: What does the phrasal verb “play down” mean?
 A: To make something seem less important.
-Choices: To stop using something gradually. ; To take further action about something.
+Choices: To decide something is not possible. ; To fail to happen.
 Why: Example: She played down her role in the project. Can sound modest or evasive.
 
 Type: short
 Q: What does the phrasal verb “rule out” mean?
 A: To decide something is not possible.
-Choices: To begin an event or activity. ; To tolerate something annoying.
+Choices: To begin an event or activity. ; To resign from a position.
 Why: Example: Police have ruled out foul play. Formal-neutral.
 
 Type: recall
 Q: What does the phrasal verb “scale back” mean?
 A: To reduce the size or extent of something.
-Choices: To reject an offer, or lower volume. ; To resolve a problem or organise something.
+Choices: To stop dealing with something and proceed. ; To meet someone unexpectedly, or to encounter a problem.
 Why: Example: The company scaled back its plans. Business language.
 
 Type: recall
 Q: What does the phrasal verb “sort out” mean?
 A: To resolve a problem or organise something.
-Choices: To think or talk too long about something unpleasant. ; To reduce the size or extent of something.
+Choices: To reduce the size or extent of something. ; To become popular, or to understand eventually.
 Why: Example: I'll sort it out. Informal.
 
 Type: recall
 Q: What does the phrasal verb “stand out” mean?
 A: To be clearly better or more noticeable.
-Choices: To understand or solve something after thinking. ; To mention a topic, or to raise a child.
+Choices: To improve a skill you've partly forgotten. ; To dismiss workers because there is no work.
 Why: Example: Her résumé stood out. Positive.
 
 Type: short
 Q: What does the phrasal verb “step down” mean?
 A: To resign from a position.
-Choices: To take further action about something. ; To gradually disappear.
+Choices: To succeed in doing something difficult. ; To focus attention precisely on something.
 Why: Example: The CEO stepped down after the scandal. Formal and polite.
 
 Type: explain

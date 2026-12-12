@@ -62,44 +62,44 @@ Spinal injury: Support the head and neck.
 Type: short
 Q: What does the ABC approach check?
 A: Airway, breathing and circulation.
-Choices: It reverses opioid overdose effects temporarily. ; Movement could worsen damage.
+Choices: Rest, ice, compression, elevation. ; Movement could worsen damage.
 Why: Fix life threats first. Call emergency services early.
 
 Type: recall
 Q: What does FAST stand for?
 A: Face drooping, arm weakness, speech difficulty, time to call.
-Choices: Pull steadily with tweezers close to the skin. ; Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating.
+Choices: Remove the stinger, wash and apply cold. ; Protect the head, time it and don't restrain or put anything in the mouth.
 Why: Minutes matter. Not all strokes show all signs.
 
 Type: recall
 Q: What are common heart attack signs?
 A: Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating.
-Choices: Protect the head, time it and don't restrain or put anything in the mouth. ; Thirst, dark urine, dizziness and dry mouth.
+Choices: Lean forward and pinch the soft part of the nose for ten minutes. ; Seek a building or hard-topped vehicle and avoid open areas.
 Why: Women may have subtle symptoms. Call emergency services.
 
 Type: recall
 Q: What should you do during a seizure?
 A: Protect the head, time it and don't restrain or put anything in the mouth.
-Choices: Leave early and have a go-bag ready. ; Gasping and rapid breathing in the first minutes in cold water.
+Choices: Gasping and rapid breathing in the first minutes in cold water. ; Remove the stinger, wash and apply cold.
 Why: Call if it lasts over five minutes. Roll to the side after.
 
 Type: recall
 Q: When is an EpiPen used?
 A: For severe allergic reactions with trouble breathing or swelling.
-Choices: Shelter, water, fire, food in that order. ; Thirst, dark urine, dizziness and dry mouth.
+Choices: Seek a building or hard-topped vehicle and avoid open areas. ; Face drooping, arm weakness, speech difficulty, time to call.
 Why: Inject into the outer thigh. Call emergency services anyway.
 
 Type: short
 Q: What does naloxone do?
 A: It reverses opioid overdose effects temporarily.
 Also: Opioid overdose
-Choices: Airway, breathing and circulation. ; Rest, ice, compression, elevation.
+Choices: Airway, breathing and circulation. ; Headache, dizziness, nausea and confusion.
 Why: Available as a nasal spray. Call for help, effects can wear off.
 
 Type: short
 Q: Why avoid moving someone with a suspected spinal injury?
 A: Movement could worsen damage.
-Choices: Headache, dizziness, nausea and confusion. ; Rest, ice, compression, elevation.
+Choices: Airway, breathing and circulation. ; Stay dry, insulate and eat.
 Why: Keep still unless in danger. Support the head and neck.
 
 Type: explain

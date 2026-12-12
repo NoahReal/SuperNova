@@ -68,49 +68,49 @@ Marathon: Dating it to 480 BC.
 Type: short
 Q: What is Sun Tzu's central idea?
 A: Win without fighting where possible.
-Choices: Hiroshima and Nagasaki. ; Supply failure, distance and winter attrition.
+Choices: Supply failure, distance and winter attrition. ; Defensive firepower beat offensive mobility.
 Why: The Art of War stresses deception and preparation. Saying fight always.
 
 Type: recall
 Q: What did Clausewitz say war is?
 A: A continuation of politics by other means.
-Choices: Costly attrition in 1916 with huge casualties. ; Integrating infantry, armour, artillery and air for mutual support.
+Choices: Combined arms of phalanx and cavalry with tactical flexibility. ; Speed, concentration of force and corps system.
 Why: He wrote On War. Calling it pure violence.
 
 Type: short
 Q: What is the fog of war?
 A: Uncertainty in military operations.
-Choices: British naval supremacy. ; The source of an enemy's strength.
+Choices: William of Normandy defeated Harold. ; Securing and winning over the population.
 Why: It limits decisions. Calling it weather.
 
 Type: recall
 Q: What is friction in Clausewitz's sense?
 A: The many small difficulties that make simple things hard in war.
-Choices: Irregular tactics by small mobile forces against a stronger enemy. ; It ended Lee's invasion of the North in July 1863.
+Choices: Armies cannot fight without supplies and transport. ; It destroyed four Japanese carriers in 1942.
 Why: It separates plans from reality. Ignoring it.
 
 Type: short
 Q: What is a center of gravity?
 A: The source of an enemy's strength.
-Choices: Mutually assured destruction. ; Mobility, horse archers and discipline.
+Choices: Uncertainty in military operations. ; Mutually assured destruction.
 Why: Attack it to win. Saying the capital only.
 
 Type: recall
 Q: What is blitzkrieg?
 A: Fast combined arms offensives using armour and air power.
-Choices: Conflict between very unequal forces using unconventional methods. ; Armies cannot fight without supplies and transport.
+Choices: The German Sixth Army was lost in 1943. ; It destroyed four Japanese carriers in 1942.
 Why: Germany used it in 1939 and 1940. Calling it trench war.
 
 Type: short
 Q: Why did trench warfare dominate World War I?
 A: Defensive firepower beat offensive mobility.
-Choices: Mutually assured destruction. ; Securing and winning over the population.
+Choices: Preventing attack by threatening unacceptable retaliation. ; Mutually assured destruction.
 Why: Machine guns and artillery mattered. Saying poor generals only.
 
 Type: recall
 Q: What was the Battle of Marathon?
 A: A 490 BC Athenian victory over Persia.
-Choices: A continuation of politics by other means. ; It made castles vulnerable and favoured centralised states.
+Choices: Hannibal's double envelopment destroyed a larger Roman army in 216 BC. ; Integrating infantry, armour, artillery and air for mutual support.
 Why: It ended the first Persian invasion. Dating it to 480 BC.
 
 Type: explain

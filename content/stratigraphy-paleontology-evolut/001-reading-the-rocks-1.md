@@ -62,43 +62,43 @@ Carbon-14 limit: Older material needs isotopes with longer half-lives like urani
 Type: recall
 Q: What does the law of superposition state?
 A: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top.
-Choices: An asteroid impact at Chicxulub, with Deccan volcanism contributing. ; It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life.
+Choices: It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life. ; The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species.
 Why: Deposition adds layers on top of existing ones. Folding, faulting and overturning can invert the order.
 
 Type: recall
 Q: What is the principle of original horizontality?
 A: Sediments are deposited in roughly horizontal layers, so tilted strata were deformed later.
-Choices: A fault or intrusion is younger than the rocks it cuts. ; Rapid burial of hard parts in low-oxygen sediment away from scavengers and decay.
+Choices: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. ; Its half-life is about 5,730 years, so too little remains after about nine half-lives.
 Why: Gravity settles sediment flat. Some deposits like dunes and deltas form inclined beds naturally.
 
 Type: recall
 Q: How do cross-cutting relationships help date rocks?
 A: A fault or intrusion is younger than the rocks it cuts.
-Choices: Rapid burial of hard parts in low-oxygen sediment away from scavengers and decay. ; An asteroid impact at Chicxulub, with Deccan volcanism contributing.
+Choices: It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life. ; The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species.
 Why: The cut must exist before it can be cut. Needs a clear contact, metamorphism can obscure it.
 
 Type: recall
 Q: What is an unconformity?
 A: A buried surface of erosion or non-deposition representing a gap in the rock record.
-Choices: Rapid burial of hard parts in low-oxygen sediment away from scavengers and decay. ; A fault or intrusion is younger than the rocks it cuts.
+Choices: Five: Ordovician, Late Devonian, Permian, Triassic and Cretaceous. ; It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life.
 Why: Uplift and erosion remove time from the record. Gaps can hide millions of years, so layer counts are not time.
 
 Type: recall
 Q: What makes a good index fossil?
 A: A species that was widespread, abundant, easy to identify and existed for a short geological time.
-Choices: Its half-life is about 5,730 years, so too little remains after about nine half-lives. ; A buried surface of erosion or non-deposition representing a gap in the rock record.
+Choices: In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. ; A fault or intrusion is younger than the rocks it cuts.
 Why: Short range plus wide spread lets distant rocks be correlated. Facies-limited species mislead correlation.
 
 Type: recall
 Q: How does radiometric dating work?
 A: It measures the ratio of a radioactive parent isotope to its decay product, using a known half-life.
-Choices: A fault or intrusion is younger than the rocks it cuts. ; A fossil site with exceptional preservation, often including soft tissue.
+Choices: The worst mass extinction, about 252 million years ago, killing roughly 90 percent of marine species. ; A buried surface of erosion or non-deposition representing a gap in the rock record.
 Why: Decay rates are constant and unaffected by heat or chemistry. Needs a closed system, metamorphic heating can reset clocks.
 
 Type: recall
 Q: Why is carbon-14 dating limited to roughly 50,000 years?
 A: Its half-life is about 5,730 years, so too little remains after about nine half-lives.
-Choices: A buried surface of erosion or non-deposition representing a gap in the rock record. ; A fossil site with exceptional preservation, often including soft tissue.
+Choices: A fossil site with exceptional preservation, often including soft tissue. ; An asteroid impact at Chicxulub, with Deccan volcanism contributing.
 Why: Living things stop taking up C-14 at death. Older material needs isotopes with longer half-lives like uranium-lead.
 
 Type: explain

@@ -62,43 +62,43 @@ Working capital: Assuming more is always better.
 Type: recall
 Q: What does a trial balance check, and what can it miss?
 A: It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account.
-Choices: Cumulative profits kept in the business rather than paid as dividends. ; A flexible budget adjusts to the actual activity level, a static budget stays fixed at the planned level.
+Choices: Revenue minus cost of goods sold, often shown as a percentage of revenue. ; A high proportion of fixed costs, so profit swings more than sales when volume changes.
 Why: Catches posting errors before statements are built. Believing a balanced trial balance means the books are right.
 
 Type: recall
 Q: When a company sells on credit, which account rises and what is not yet received?
 A: Accounts receivable rises and revenue is recognised, but no cash has arrived.
-Choices: The difference between actual and standard price multiplied by actual quantity purchased. ; When many identical units are produced in continuous flow, so costs are averaged per unit.
+Choices: Variable costing treats fixed manufacturing overhead as a period cost, absorption puts it into inventory. ; Estimated total overhead divided by estimated total allocation base such as direct labour hours.
 Why: Explains why profit and cash differ. Counting a credit sale as cash collected.
 
 Type: recall
 Q: Wages are earned in December but paid in January. What is the December entry?
 A: Debit wage expense and credit wages payable in December.
-Choices: It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. ; Expenses are recorded in the same period as the revenues they helped earn.
+Choices: When many identical units are produced in continuous flow, so costs are averaged per unit. ; The project earns more than the required rate of return, so it adds value.
 Why: The core accrual idea behind adjusting entries. Waiting to record the expense until cash is paid.
 
 Type: recall
 Q: A firm pays a year of insurance upfront. Is it an expense immediately?
 A: No. It is an asset (prepaid insurance) expensed month by month as coverage is used.
-Choices: The amount by which actual or budgeted sales exceed break-even sales. ; The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
+Choices: The difference between actual and standard price multiplied by actual quantity purchased. ; Operating income divided by average invested assets.
 Why: Matching principle in practice. Expensing the whole payment on day one.
 
 Type: recall
 Q: What does the matching principle require?
 A: Expenses are recorded in the same period as the revenues they helped earn.
-Choices: The price one division charges another for goods or services within the same company. ; Operating income divided by average invested assets.
+Choices: It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. ; The difference between actual cost and the planned standard cost.
 Why: Drives accruals, depreciation and COGS. Matching to cash payment dates.
 
 Type: recall
 Q: How is gross margin calculated?
 A: Revenue minus cost of goods sold, often shown as a percentage of revenue.
-Choices: Expenses are recorded in the same period as the revenues they helped earn. ; Direct materials, direct labour and manufacturing overhead.
+Choices: Operating income divided by average invested assets. ; Direct materials, direct labour and manufacturing overhead.
 Why: First profitability line on the income statement. Including operating expenses in it.
 
 Type: short
 Q: What is working capital?
 A: Current assets minus current liabilities.
-Choices: Planning, coordinating, communicating and controlling performance. ; 350: 100 + 400 minus 150.
+Choices: Future costs that differ between alternatives. ; Planning, coordinating, communicating and controlling performance.
 Why: Links accounting to liquidity and cash management. Assuming more is always better.
 
 Type: explain

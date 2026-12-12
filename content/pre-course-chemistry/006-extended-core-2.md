@@ -69,49 +69,49 @@ Covalent compounds: Calling them all gases.
 Type: short
 Q: How do electrons fill shells?
 A: Lower energy shells fill first.
-Choices: Hydrocarbons with single bonds only. ; Heat change at constant pressure.
+Choices: Heat change at constant pressure. ; The study of carbon compounds.
 Why: It sets bonding. Ignoring capacity.
 
 Type: short
 Q: Why do valence electrons matter?
 A: They determine bonding behaviour.
-Choices: Lower energy shells fill first. ; C1V1 equals C2V2.
+Choices: Oxidation. ; Solid, liquid and gas.
 Why: Group numbers hint at them. Using inner electrons.
 
 Type: recall
 Q: What do elements in the same group share?
 A: Similar chemical properties from the same valence count.
-Choices: High melting points and conduct when dissolved or molten. ; Actual yield divided by theoretical yield times 100.
+Choices: Formation of new substances, such as gas, colour change or precipitate. ; High melting points and conduct when dissolved or molten.
 Why: Alkali metals react vigorously. Grouping by period.
 
 Type: short
 Q: Why are noble gases unreactive?
 A: Their valence shells are full.
-Choices: Atoms gain or lose electrons. ; One that absorbs heat.
+Choices: Oxidation. ; One that absorbs heat.
 Why: They seldom bond. Calling them rare.
 
 Type: short
 Q: What are typical metal properties?
 A: Conductive, malleable and shiny.
-Choices: Concentration, temperature, surface area and catalysts. ; The study of carbon compounds.
+Choices: Loss of electrons. ; The study of carbon compounds.
 Why: They lose electrons. Calling mercury non-metal.
 
 Type: short
 Q: How do ions form?
 A: Atoms gain or lose electrons.
-Choices: The study of carbon compounds. ; Loss of electrons.
+Choices: Lower melting points and poor conductivity. ; Lower energy shells fill first.
 Why: Metals form cations, non-metals anions. Changing protons.
 
 Type: recall
 Q: What are properties of ionic compounds?
 A: High melting points and conduct when dissolved or molten.
-Choices: A substance that releases hydrogen ions in water. ; Splitting a heavy nucleus into smaller ones releasing energy.
+Choices: A lattice of ions in a sea of delocalized electrons. ; A large molecule made of repeating units.
 Why: They form lattices. Saying they conduct as solids.
 
 Type: short
 Q: What are properties of covalent compounds?
 A: Lower melting points and poor conductivity.
-Choices: Their valence shells are full. ; Conductive, malleable and shiny.
+Choices: Loss of electrons. ; The number of protons.
 Why: They form molecules. Calling them all gases.
 
 Type: explain

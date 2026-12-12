@@ -68,49 +68,49 @@ Loyalty programs: Discounts cost margin and rivals copy them.
 Type: recall
 Q: Why are grocery margins so thin?
 A: Net margins are about 1-3% because food is a competitive, low-differentiation product.
-Choices: A product sold at or below cost to attract customers who buy higher-margin items. ; Perishable foods need refrigeration from farm to store.
+Choices: Small stores with limited items reach places larger chains avoid. ; Fees for referral, fulfillment and ads, often a third of seller revenue.
 Why: Volume and fast inventory turnover make up for margins. Waste and price wars can erase profit.
 
 Type: recall
 Q: What is EDLP?
 A: A strategy of steady low prices instead of frequent promotions, used by Walmart.
-Choices: Data on shopping habits and repeat purchases. ; Fees for referral, fulfillment and ads, often a third of seller revenue.
+Choices: Perishable foods need refrigeration from farm to store. ; Data on shopping habits and repeat purchases.
 Why: Predictable prices reduce promotion cost. Needs scale and tight supplier negotiation.
 
 Type: recall
 Q: What is a loss leader?
 A: A product sold at or below cost to attract customers who buy higher-margin items.
-Choices: Small stores with limited items reach places larger chains avoid. ; Net margins are about 1-3% because food is a competitive, low-differentiation product.
+Choices: Space is a major cost, so productivity per area shows efficiency. ; Fees for referral, fulfillment and ads, often a third of seller revenue.
 Why: Basket size makes up for the loss. Shoppers can cherry-pick deals and skip the rest.
 
 Type: recall
 Q: Why is the cold chain costly?
 A: Perishable foods need refrigeration from farm to store.
-Choices: Fees for referral, fulfillment and ads, often a third of seller revenue. ; A strategy of steady low prices instead of frequent promotions, used by Walmart.
+Choices: A strategy of steady low prices instead of frequent promotions, used by Walmart. ; Fees for referral, fulfillment and ads, often a third of seller revenue.
 Why: Energy and equipment add cost throughout. A break in the chain spoils goods.
 
 Type: recall
 Q: Why do retailers track sales per square foot?
 A: Space is a major cost, so productivity per area shows efficiency.
-Choices: Fees for referral, fulfillment and ads, often a third of seller revenue. ; A strategy of steady low prices instead of frequent promotions, used by Walmart.
+Choices: Fees for referral, fulfillment and ads, often a third of seller revenue. ; Small stores with limited items reach places larger chains avoid.
 Why: Rent is fixed per area. It ignores margin differences between products.
 
 Type: recall
 Q: How does Amazon make money from third-party sellers?
 A: Fees for referral, fulfillment and ads, often a third of seller revenue.
-Choices: A product sold at or below cost to attract customers who buy higher-margin items. ; Space is a major cost, so productivity per area shows efficiency.
+Choices: Perishable foods need refrigeration from farm to store. ; Space is a major cost, so productivity per area shows efficiency.
 Why: Marketplace has no inventory risk for Amazon. Sellers depend on a platform that competes with them.
 
 Type: recall
 Q: Why do dollar stores succeed in rural areas?
 A: Small stores with limited items reach places larger chains avoid.
-Choices: Space is a major cost, so productivity per area shows efficiency. ; Fees for referral, fulfillment and ads, often a third of seller revenue.
+Choices: Perishable foods need refrigeration from farm to store. ; Space is a major cost, so productivity per area shows efficiency.
 Why: Low rent and simple operations. Poor customers' limited budgets limit pricing.
 
 Type: recall
 Q: What do loyalty programs give retailers?
 A: Data on shopping habits and repeat purchases.
-Choices: Space is a major cost, so productivity per area shows efficiency. ; A strategy of steady low prices instead of frequent promotions, used by Walmart.
+Choices: Space is a major cost, so productivity per area shows efficiency. ; Net margins are about 1-3% because food is a competitive, low-differentiation product.
 Why: Rewards tie customers to the store. Discounts cost margin and rivals copy them.
 
 Type: explain

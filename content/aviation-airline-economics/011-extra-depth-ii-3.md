@@ -65,49 +65,49 @@ Turnaround: Slowing.
 Type: short
 Q: What is ancillary revenue?
 A: Income from bags, seats and extras.
-Choices: They generate high-margin revenue from partners. ; Revenue per passenger kilometre.
+Choices: Adjusting prices by demand over time. ; Treaties liberalizing international air service.
 Why: It boosts profit. Ticket sales.
 
 Type: recall
 Q: What are airline alliances?
 A: Groups like Star Alliance sharing routes and loyalty.
-Choices: Freed airlines to set routes and fares. ; Carrying passengers between two foreign countries on a route to your own.
+Choices: Routes funnel through central airports to connect many cities. ; Freed airlines to set routes and fares.
 Why: They extend networks. Mergers.
 
 Type: recall
 Q: What is a codeshare?
 A: One airline sells seats on another's flight.
-Choices: A single-aisle plane like the 737 or A320. ; It adds revenue using spare capacity on passenger flights.
+Choices: High fixed costs, volatility and thin margins. ; Sustainable aviation fuel made from non-fossil sources.
 Why: It expands reach. Joint ownership.
 
 Type: recall
 Q: What are airport slots?
 A: Rights to land or take off at set times.
-Choices: A heavy maintenance inspection done every couple of years. ; Fees airlines pay for landing and facilities.
+Choices: A heavy maintenance inspection done every couple of years. ; Sustainable aviation fuel made from non-fossil sources.
 Why: They limit congested airports. Tickets.
 
 Type: short
 Q: What are open skies agreements?
 A: Treaties liberalizing international air service.
-Choices: Roughly 20 to 30 percent. ; Airbus and Boeing.
+Choices: Revenue per passenger kilometre. ; Revenue per available seat kilometre.
 Why: They increase competition. Closing routes.
 
 Type: recall
 Q: What is the fifth freedom?
 A: Carrying passengers between two foreign countries on a route to your own.
-Choices: It adds revenue using spare capacity on passenger flights. ; To lock in prices and cut volatility.
+Choices: Pilots, crew and ground staff are numerous and skilled. ; Groups like Star Alliance sharing routes and loyalty.
 Why: It is a traffic right. First freedom.
 
 Type: short
 Q: What is cabotage?
 A: Domestic transport reserved for national carriers.
-Choices: No-shows would otherwise leave empty seats. ; Planes earn only when flying.
+Choices: Airbus and Boeing. ; They generate high-margin revenue from partners.
 Why: It protects local airlines. International flying.
 
 Type: short
 Q: Why are fast turnarounds valuable?
 A: Planes earn only when flying.
-Choices: No-shows would otherwise leave empty seats. ; They generate high-margin revenue from partners.
+Choices: Income from bags, seats and extras. ; Revenue per available seat kilometre.
 Why: Utilization rises. Slowing.
 
 Type: explain

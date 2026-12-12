@@ -47,31 +47,31 @@ Gauge differences: Retrofitting standard gauge is costly.
 Type: recall
 Q: Why is trucking driver turnover so high?
 A: Long hours away from home and pay by the mile lead many to quit within a year.
-Choices: Between large cities 200-800 km apart with high density and steady demand. ; They own their track, have scale and face few competitors on many routes.
+Choices: Between large cities 200-800 km apart with high density and steady demand. ; Different track widths force transshipment or bogie changes at borders, as between Spain and France.
 Why: Fragmented small carriers compete on rate, not conditions. High turnover keeps training costs and rates up.
 
 Type: recall
 Q: Why is last-mile delivery expensive?
 A: Delivering to individual addresses requires many stops per route.
-Choices: Between large cities 200-800 km apart with high density and steady demand. ; Long hours away from home and pay by the mile lead many to quit within a year.
+Choices: Different track widths force transshipment or bogie changes at borders, as between Spain and France. ; Operating expenses divided by revenue, showing how much of each dollar is spent running the railway.
 Why: Low density means more distance per parcel. Free shipping promises compress margins.
 
 Type: recall
 Q: What is cabotage?
 A: Rules reserving domestic transport, such as the Jones Act, for local operators.
-Choices: Stacking containers two high doubles capacity per train. ; Delivering to individual addresses requires many stops per route.
+Choices: Different track widths force transshipment or bogie changes at borders, as between Spain and France. ; They cap driving time at 11 hours a day to reduce fatigue.
 Why: They protect local operators from foreign competitors. Protection raises costs, such as expensive US coastal shipping.
 
 Type: recall
 Q: When does high-speed rail pay off?
 A: Between large cities 200-800 km apart with high density and steady demand.
-Choices: They own their track, have scale and face few competitors on many routes. ; Operating expenses divided by revenue, showing how much of each dollar is spent running the railway.
+Choices: Long hours away from home and pay by the mile lead many to quit within a year. ; Containers moved by rail and truck without unloading cargo.
 Why: Fast trips beat air once airport time is counted. Huge capital cost means low-traffic lines lose money.
 
 Type: recall
 Q: Why does rail gauge matter?
 A: Different track widths force transshipment or bogie changes at borders, as between Spain and France.
-Choices: Delivering to individual addresses requires many stops per route. ; Operating expenses divided by revenue, showing how much of each dollar is spent running the railway.
+Choices: Between large cities 200-800 km apart with high density and steady demand. ; Rules reserving domestic transport, such as the Jones Act, for local operators.
 Why: Gauge was chosen locally before networks linked. Retrofitting standard gauge is costly.
 
 Type: explain

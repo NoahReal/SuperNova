@@ -27,32 +27,32 @@ Belt colours (BJJ): White, blue, purple, brown, black; a black belt usually take
 Type: short
 Q: Which rules & term fits this description: Bringing an opponent to the ground.
 A: Takedown
-Choices: Knockout (KO) ; Rounds (boxing)
+Choices: Illegal strikes in MMA ; Rounds (boxing)
 
 Type: short
 Q: Which rules & term fits this description: Holding the opponent at close range.
 A: Clinch
-Choices: Pound-for-pound ; 10-point must system
+Choices: Belt colours (BJJ) ; Takedown
 
 Type: short
 Q: Which rules & term fits this description: No headbutts, eye pokes, groin strikes, strikes to the back of the head, or kicks/knees to the head of a grounded opponent.
 A: Illegal strikes in MMA
-Choices: Rounds (MMA) ; Decision
+Choices: Technical knockout (TKO) ; Clinch
 
 Type: short
 Q: Which rules & term fits this description: Fighters must make weight a day before, missing weight brings fines or forfeits.
 A: Weigh-in
-Choices: Decision ; Ground and pound
+Choices: Ground and pound ; Illegal strikes in MMA
 
 Type: short
 Q: Which rules & term fits this description: Big fights sold to viewers individually, McGregor and Mayweather broke records.
 A: Pay-per-view (PPV)
-Choices: Southpaw ; Weigh-in
+Choices: Submission ; 10-point must system
 
 Type: short
 Q: Which rules & term fits this description: White, blue, purple, brown, black, a black belt usually takes about 10 years.
 A: Belt colours (BJJ)
-Choices: 10-point must system ; Weigh-in
+Choices: Illegal strikes in MMA ; Weigh-in
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Takedown, Clinch, Illegal strikes in MMA, Weigh-in).

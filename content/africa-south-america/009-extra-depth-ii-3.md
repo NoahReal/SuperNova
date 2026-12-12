@@ -65,49 +65,49 @@ African Union: Nairobi.
 Type: short
 Q: When did Nelson Mandela become president?
 A: 1994.
-Choices: The world's second-largest rainforest. ; Cote d'Ivoire.
+Choices: Nigeria. ; The Nile.
 Why: After 27 years of imprisonment. 1980.
 
 Type: recall
 Q: How were many African borders drawn?
 A: By European powers at the Berlin Conference.
-Choices: It resisted colonization, defeating Italy at Adwa in 1896. ; A medieval stone city of southern Africa.
+Choices: The longest continental mountain range, along western South America. ; A trading and learning centre in Mali.
 Why: Ignored ethnic lines. By locals.
 
 Type: short
 Q: When was the Berlin Conference?
 A: 1884 to 1885.
-Choices: Tanzania, Africa's highest peak. ; Cusco.
+Choices: Copper. ; A 15th-century Inca site in Peru.
 Why: Scramble for Africa. 1914.
 
 Type: recall
 Q: What is special about Ethiopia's history?
 A: It resisted colonization, defeating Italy at Adwa in 1896.
-Choices: By European powers at the Berlin Conference. ; The longest continental mountain range, along western South America.
+Choices: A medieval stone city of southern Africa. ; A tectonic zone where Africa is splitting.
 Why: Independent. Colonized.
 
 Type: short
 Q: Which country is the top cocoa producer?
 A: Cote d'Ivoire.
-Choices: Chile, Argentina and Bolivia. ; Cobalt, copper and coltan.
+Choices: The capital of Kenya. ; 1994.
 Why: Ghana second. Brazil.
 
 Type: short
 Q: What is the DRC rich in?
 A: Cobalt, copper and coltan.
-Choices: Copper. ; Portuguese.
+Choices: Copper. ; The capital of Kenya.
 Why: Battery metals. Oil only.
 
 Type: short
 Q: What does Nigeria export most?
 A: Crude oil.
-Choices: Peru's capital on the Pacific coast. ; The Amazon.
+Choices: 1994. ; A 15th-century Inca site in Peru.
 Why: Niger Delta. Cocoa.
 
 Type: short
 Q: Where is the African Union headquartered?
 A: Addis Ababa, Ethiopia.
-Choices: Brazil. ; Peru's capital on the Pacific coast.
+Choices: Brazil. ; Cusco.
 Why: 55 members. Nairobi.
 
 Type: explain

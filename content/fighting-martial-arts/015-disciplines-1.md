@@ -28,32 +28,32 @@ Kickboxing: Punches and kicks; Dutch style is famous.
 Type: short
 Q: Which discipline fits this description: Punches only with gloves, Olympic sport.
 A: Boxing
-Choices: Brazilian jiu-jitsu (BJJ) ; Karate
+Choices: Jeet Kune Do ; Karate
 
 Type: short
 Q: Which discipline fits this description: Combines striking, wrestling and submissions in a cage.
 A: Mixed martial arts (MMA)
-Choices: Sumo ; Judo
+Choices: Taekwondo ; Wrestling (freestyle, Greco-Roman, folkstyle)
 
 Type: short
 Q: Which discipline fits this description: Ground fighting and submissions like chokes and joint locks, belts from white to black.
 A: Brazilian jiu-jitsu (BJJ)
-Choices: Wrestling (freestyle, Greco-Roman, folkstyle) ; Capoeira
+Choices: Mixed martial arts (MMA) ; Krav Maga
 
 Type: short
 Q: Which discipline fits this description: Takedowns and pins, Greco-Roman bans holds below the waist.
 A: Wrestling (freestyle, Greco-Roman, folkstyle)
-Choices: Karate ; Pro wrestling
+Choices: Sambo ; Capoeira
 
 Type: short
 Q: Which discipline fits this description: "Art of eight limbs": punches, kicks, elbows and knees.
 A: Muay Thai
-Choices: Pro wrestling ; Mixed martial arts (MMA)
+Choices: Kickboxing ; Capoeira
 
 Type: short
 Q: Which discipline fits this description: Punches and kicks, Dutch style is famous.
 A: Kickboxing
-Choices: Sambo ; Mixed martial arts (MMA)
+Choices: Pro wrestling ; Sumo
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boxing, Mixed martial arts (MMA), Brazilian jiu-jitsu (BJJ), Wrestling (freestyle, Greco-Roman, folks).

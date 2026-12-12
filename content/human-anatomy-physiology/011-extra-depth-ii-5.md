@@ -59,44 +59,44 @@ Reproductive: Mitosis.
 Type: short
 Q: What are skin's functions?
 A: Protection, temperature control and sensation.
-Choices: Alveoli. ; The gap where neurons communicate.
+Choices: Four. ; Contracts to draw air into lungs.
 Why: Largest organ. Digestion.
 
 Type: short
 Q: What do hormones do?
 A: Chemical messengers regulating body functions.
-Choices: Skeletal, smooth and cardiac. ; Contracts to draw air into lungs.
+Choices: Forms new memories. ; Defend against infection.
 Why: Blood-borne. Nerves.
 
 Type: short
 Q: What does the thyroid regulate?
 A: Metabolism.
-Choices: Triggers fight or flight. ; Four.
+Choices: Chemical messengers regulating body functions. ; Oxygen using hemoglobin.
 Why: Neck. Sleep.
 
 Type: short
 Q: What do adrenal glands release?
 A: Adrenaline and cortisol.
 Also: Adrenal
-Choices: Four. ; Alveoli.
+Choices: Coordinates movement and balance. ; Four.
 Why: Stress. Insulin.
 
 Type: recall
 Q: What is the role of antibodies?
 A: They bind specific antigens to mark them for destruction.
-Choices: Cell division making gametes with half the chromosomes. ; Exchange of gases and nutrients with tissue.
+Choices: Arteries carry blood away from the heart under higher pressure. ; Filter blood and regulate water and salts.
 Why: B cells. Carry O2.
 
 Type: short
 Q: What does the lymphatic system do?
 A: Drains fluid and supports immunity.
-Choices: Coordinates movement and balance. ; Defend against infection.
+Choices: An automatic response bypassing the brain. ; A nerve cell transmitting signals.
 Why: Nodes. Pump.
 
 Type: recall
 Q: What is meiosis?
 A: Cell division making gametes with half the chromosomes.
-Choices: Arteries carry blood away from the heart under higher pressure. ; Filter blood and regulate water and salts.
+Choices: Blood flow from the heart to the body and back. ; Filter blood and regulate water and salts.
 Why: Sperm and egg. Mitosis.
 
 Type: explain

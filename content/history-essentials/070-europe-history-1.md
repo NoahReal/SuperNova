@@ -32,42 +32,42 @@ Holy Roman Empire: Central European union of states; dissolved by Napoleon.
 Type: short
 Q: Which europe history fits this description: Europe's first advanced Bronze Age cultures.
 A: Minoan and Mycenaean Greece
-Choices: Black Death ; Fall of Constantinople
+Choices: Napoleonic Empire ; Brexit
 
 Type: short
 Q: Which europe history fits this description: City-states, democracy, philosophy, Olympics.
 A: Ancient Greece
-Choices: Thirty Years' War ; Migration Period
+Choices: Brexit ; World War I
 
 Type: short
 Q: Which europe history fits this description: United the Mediterranean, legal and linguistic foundation of Europe.
 A: Rome (Republic and Empire)
-Choices: Crusades ; Revolutions of 1989
+Choices: Revolutions of 1989 ; European Union created
 
 Type: short
 Q: Which europe history fits this description: Eastern Roman Empire, Orthodox Christianity.
 A: Byzantine Empire
-Choices: Habsburg Monarchy (Austria) ; Migration Period
+Choices: Magna Carta ; EU's big eastern enlargement
 
 Type: short
 Q: Which europe history fits this description: Goths, Vandals, Huns, Franks, Angles and Saxons moved across Europe.
 A: Migration Period
-Choices: Revolutions of 1989 ; World War I
+Choices: Viking Age ; Revolutions of 1848
 
 Type: short
 Q: Which europe history fits this description: Clovis and Charlemagne, split by the Treaty of Verdun into France and Germany's ancestors.
 A: Frankish Empire
-Choices: Berlin Airlift ; Italian and German unification
+Choices: Habsburg Monarchy (Austria) ; Russian Empire
 
 Type: short
 Q: Which europe history fits this description: Norse raids and settlement from Russia to Newfoundland.
 A: Viking Age
-Choices: Russian Empire ; Italian and German unification
+Choices: Protestant Reformation ; Fascist Italy
 
 Type: short
 Q: Which europe history fits this description: Central European union of states, dissolved by Napoleon.
 A: Holy Roman Empire
-Choices: Cold War division ; Renaissance
+Choices: Napoleonic Empire ; Frankish Empire
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Minoan and Mycenaean Greece, Ancient Greece, Rome (Republic and Empire), Byzantine Empire).

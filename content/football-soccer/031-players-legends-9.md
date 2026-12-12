@@ -81,52 +81,52 @@ Lindsey Horan: US midfielder and captain, a World Cup and Olympic champion.
 Type: short
 Q: Which players & legend fits this description: Spanish left-back from Barcelona's golden era who retired after winning the 2025 MLS Cup with Inter Miami.
 A: Jordi Alba
-Choices: Weston McKennie ; Hidetoshi Nakata
+Choices: Nicolò Barella ; Scott McTominay
 
 Type: short
 Q: Which players & legend fits this description: France's all-time top scorer and 2018 World Cup winner.
 A: Olivier Giroud
-Choices: Mohamed Aboutrika ; Ademola Lookman
+Choices: Destiny Udogie ; Kevin Keegan
 
 Type: short
 Q: Which players & legend fits this description: Costa Rican goalkeeper who won three straight Champions Leagues with Real Madrid.
 A: Keylor Navas
-Choices: Gabriel Magalhães ; Phil Foden
+Choices: Defender ; Giulia Gwinn
 
 Type: short
 Q: Which players & legend fits this description: Argentine centre-back and World Cup winner, long-time Benfica captain.
 A: Nicolás Otamendi
-Choices: Keira Walsh ; Federico Dimarco
+Choices: Alfredo Di Stéfano ; Yassine Bounou
 
 Type: short
 Q: Which players & legend fits this description: English attacker at Chelsea known for dribbling and flair.
 A: Lauren James
-Choices: Sarina Wiegman ; Nuno Mendes
+Choices: Iker Casillas ; Alistair Johnston
 
 Type: short
 Q: Which players & legend fits this description: Zambian striker known for explosive goals, who won the 2024 NWSL Championship with Orlando Pride.
 A: Barbra Banda
-Choices: Désiré Doué ; Kingsley Coman
+Choices: Scott McTominay ; Romário
 
 Type: short
 Q: Which players & legend fits this description: English right-back and one of the most decorated players ever, with multiple Champions League titles.
 A: Lucy Bronze
-Choices: Kailen Sheridan ; Vinícius Júnior
+Choices: Robin van Persie ; Achraf Hakimi
 
 Type: short
 Q: Which players & legend fits this description: English goalkeeper and hero of England's Euro 2025 win.
 A: Hannah Hampton
-Choices: Ronaldinho ; Phil Foden
+Choices: Alphonso Davies ; Jordi Alba
 
 Type: short
 Q: Which players & legend fits this description: English midfielder known for long-range shooting.
 A: Georgia Stanway
-Choices: Rafael Márquez ; Evan Ferguson
+Choices: Rúben Dias ; Marc Guéhi
 
 Type: short
 Q: Which players & legend fits this description: English winger with speed at Man City.
 A: Lauren Hemp
-Choices: Jordan Pickford ; Sergio Busquets
+Choices: Pau Torres ; Bobby Moore
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jordi Alba, Marco Reus, Edin Džeko, Olivier Giroud).

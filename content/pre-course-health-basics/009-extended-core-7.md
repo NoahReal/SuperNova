@@ -69,49 +69,49 @@ Hydration: Waiting for severe signs.
 Type: recall
 Q: What is mindfulness?
 A: Paying attention to the present moment without judgement.
-Choices: Vitamins and minerals needed in small amounts. ; The type linked to plaque in arteries, often called bad cholesterol.
+Choices: It causes cancer, heart disease and lung disease. ; Limit sun exposure, wear sunscreen and protective clothing.
 Why: It can reduce stress. Calling it a cure-all.
 
 Type: recall
 Q: How does social connection affect health?
 A: Strong ties are linked to longer, healthier lives.
-Choices: Persistent worry with physical signs like a racing heart. ; It aids digestion, lowers cholesterol and supports gut health.
+Choices: Immunity can wane or pathogens can change. ; It detects problems early and tracks risk factors.
 Why: Loneliness harms health. Treating it as a luxury.
 
 Type: recall
 Q: What does public health do?
 A: Protects and improves population health through prevention, policy and monitoring.
-Choices: A state of complete physical, mental and social wellbeing, not merely absence of disease. ; Check that the scene is safe, then call for help.
+Choices: Strong ties are linked to longer, healthier lives. ; Limit sun exposure, wear sunscreen and protective clothing.
 Why: It works at community scale. Confusing it with individual treatment.
 
 Type: recall
 Q: What is health literacy?
 A: The ability to find, understand and use health information.
-Choices: No, they are serious mental health conditions needing professional care. ; Lower risk means limiting weekly and daily drinks.
+Choices: A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts. ; Through contact, droplets, contaminated food or water, or vectors.
 Why: It improves decisions. Assuming everyone reads labels equally.
 
 Type: recall
 Q: What happens in an allergic reaction?
 A: The immune system overreacts to a harmless substance.
-Choices: A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts. ; It raises blood flow and reduces injury risk.
+Choices: They add energy without nutrients and raise risk of obesity and diabetes. ; Paying attention to the present moment without judgement.
 Why: Severe reactions need emergency care. Calling it infection.
 
 Type: short
 Q: What treats anaphylaxis?
 A: Epinephrine and emergency care.
-Choices: Stop activity and seek medical assessment. ; Carbohydrates, proteins and fats.
+Choices: Stop activity and seek medical assessment. ; About 7 to 9 hours.
 Why: It can be fatal quickly. Waiting to see.
 
 Type: short
 Q: What should you do after a suspected concussion?
 A: Stop activity and seek medical assessment.
-Choices: About 7 to 9 hours. ; Good setup reduces strain and injury.
+Choices: Thirst, dark urine, dizziness and fatigue. ; Light and stimulation can delay sleep.
 Why: Return must be gradual. Playing through it.
 
 Type: short
 Q: What are signs of dehydration?
 A: Thirst, dark urine, dizziness and fatigue.
-Choices: Epinephrine and emergency care. ; Stop activity and seek medical assessment.
+Choices: Epinephrine and emergency care. ; Good setup reduces strain and injury.
 Why: Fluids restore balance. Waiting for severe signs.
 
 Type: explain

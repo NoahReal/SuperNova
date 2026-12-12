@@ -59,31 +59,31 @@ Why: Gives research funding and question period time. The NDP fell below it in 2
 Type: recall
 Q: Who organizes federal leaders' debates?
 A: The independent Leaders' Debates Commission since 2019.
-Choices: An election to fill a vacant seat between general elections. ; Yes, because of first past the post.
+Choices: An election to fill a vacant seat between general elections. ; Runs federal elections and referendums as an independent agency.
 Why: Created to make debates predictable. Parties can still decline.
 
 Type: recall
 Q: Who can donate federally?
 A: Only Canadian citizens and permanent residents, with annual limits.
-Choices: The independent Leaders' Debates Commission since 2019. ; An election to fill a vacant seat between general elections.
+Choices: An election to fill a vacant seat between general elections. ; On the third Monday in October four years after the last, but PMs can still call earlier.
 Why: Corporations and unions are banned. Limits differ from provincial rules.
 
 Type: recall
 Q: What is a by-election?
 A: An election to fill a vacant seat between general elections.
-Choices: Yes, because of first past the post. ; On the third Monday in October four years after the last, but PMs can still call earlier.
+Choices: Only Canadian citizens and permanent residents, with annual limits. ; Yes, because of first past the post.
 Why: Held within a set time of the vacancy. They do not change the government unless margins are thin.
 
 Type: recall
 Q: What is crossing the floor?
 A: An MP leaves their party to sit with another.
-Choices: Only Canadian citizens and permanent residents, with annual limits. ; A formal order from the Governor General to hold an election.
+Choices: Yes, because of first past the post. ; By first past the post in single-member ridings.
 Why: Can shift the balance in a minority. MPs can change parties without a by-election.
 
 Type: recall
 Q: Can a party win the most votes but fewer seats?
 A: Yes, because of first past the post.
-Choices: A formal order from the Governor General to hold an election. ; The independent Leaders' Debates Commission since 2019.
+Choices: On the third Monday in October four years after the last, but PMs can still call earlier. ; The independent Leaders' Debates Commission since 2019.
 Why: Votes are concentrated unevenly. This happened in 1979 and 2019.
 
 Type: explain

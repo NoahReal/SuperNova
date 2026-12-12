@@ -65,49 +65,49 @@ Sustainable fuel: Hydrogen.
 Type: short
 Q: What does MRO stand for?
 A: Maintenance, repair and overhaul.
-Choices: Airbus and Boeing. ; No-shows would otherwise leave empty seats.
+Choices: Revenue per passenger kilometre. ; Airbus and Boeing.
 Why: It is a large industry. Management.
 
 Type: recall
 Q: Why is belly cargo useful?
 A: It adds revenue using spare capacity on passenger flights.
-Choices: A twin-aisle plane used for long routes. ; The share of available seats filled by passengers.
+Choices: Routes funnel through central airports to connect many cities. ; Fees airlines pay for landing and facilities.
 Why: It lowers costs. Separate fleets.
 
 Type: recall
 Q: Why do airlines often go bankrupt?
 A: High fixed costs, volatility and thin margins.
-Choices: Pilots, crew and ground staff are numerous and skilled. ; Sustainable aviation fuel made from non-fossil sources.
+Choices: A single-aisle plane like the 737 or A320. ; Groups like Star Alliance sharing routes and loyalty.
 Why: Many restructure. Poor planes.
 
 Type: short
 Q: What is a typical airline margin?
 A: Low single digits.
-Choices: Keeping safe separation and orderly flow. ; Revenue per available seat kilometre.
+Choices: Airbus and Boeing. ; Planes earn only when flying.
 Why: The industry is cyclical. Twenty percent.
 
 Type: short
 Q: Why do loyalty programs matter?
 A: They generate high-margin revenue from partners.
-Choices: No-shows would otherwise leave empty seats. ; Revenue per available seat kilometre.
+Choices: Low single digits. ; Airbus and Boeing.
 Why: They retain customers. Free gifts.
 
 Type: recall
 Q: What did the 1978 US Airline Deregulation Act do?
 A: Freed airlines to set routes and fares.
-Choices: To lock in prices and cut volatility. ; The fill rate at which revenue equals cost.
+Choices: A heavy maintenance inspection done every couple of years. ; Sustainable aviation fuel made from non-fossil sources.
 Why: Competition rose. Regulated fares.
 
 Type: short
 Q: What is the role of ATC?
 A: Keeping safe separation and orderly flow.
-Choices: Airbus and Boeing. ; Maintenance, repair and overhaul.
+Choices: Cost per available seat kilometre. ; Treaties liberalizing international air service.
 Why: It limits capacity. Selling tickets.
 
 Type: recall
 Q: What is SAF?
 A: Sustainable aviation fuel made from non-fossil sources.
-Choices: Direct flights between city pairs without a hub. ; Rules allowing twin-engine planes to fly far from diversion airports.
+Choices: Pilots, crew and ground staff are numerous and skilled. ; Routes funnel through central airports to connect many cities.
 Why: It cuts lifecycle emissions. Hydrogen.
 
 Type: explain

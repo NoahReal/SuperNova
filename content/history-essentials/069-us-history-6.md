@@ -27,32 +27,32 @@ US 250th anniversary: Semiquincentennial of the Declaration of Independence; US 
 Type: short
 Q: Which us history fits this description: Federal abortion right, overturned by Dobbs (2022).
 A: Roe v. Wade
-Choices: Financial crisis and Obama elected ; Lexington and Concord
+Choices: Wounded Knee Massacre ; Jamestown founded
 
 Type: short
 Q: Which us history fits this description: About 3,000 killed, War on Terror began.
 A: 9/11 attacks
-Choices: Prohibition ; Spanish-American War
+Choices: Louisiana Purchase ; Obergefell v. Hodges
 
 Type: short
 Q: Which us history fits this description: Great Recession, first Black president.
 A: Financial crisis and Obama elected
-Choices: California Gold Rush ; Apollo 11
+Choices: Louisiana Purchase ; Spanish-American War
 
 Type: short
 Q: Which us history fits this description: Nationwide same-sex marriage.
 A: Obergefell v. Hodges
-Choices: Mexican-American War ; 19th Amendment
+Choices: Civil War ; Mayflower and Plymouth
 
 Type: short
 Q: Which us history fits this description: Riot at the Capitol during certification of the 2020 election.
 A: January 6 Capitol attack
-Choices: Civil Rights Act ; Wounded Knee Massacre
+Choices: Reconstruction ; Financial crisis and Obama elected
 
 Type: short
 Q: Which us history fits this description: Semiquincentennial of the Declaration of Independence, US co-hosted the FIFA World Cup.
 A: US 250th anniversary
-Choices: Declaration of Independence ; Montgomery Bus Boycott
+Choices: Louisiana Purchase ; Prohibition
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Roe v. Wade, 9/11 attacks, Financial crisis and Obama elected, Obergefell v. Hodges).

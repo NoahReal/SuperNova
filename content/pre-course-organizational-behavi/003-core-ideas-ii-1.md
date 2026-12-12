@@ -67,37 +67,37 @@ Why: Problems at one level often have causes at another. Fixing a team problem b
 Type: recall
 Q: What are the three components of an attitude?
 A: Cognitive (beliefs), affective (feelings) and behavioural (intentions).
-Choices: Positive adds a desired consequence, negative removes an unpleasant one, both raise the behaviour. ; Needs ascend from physiological to safety, belonging, esteem and self-actualization.
+Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
 Why: It helps explain why attitudes do not always predict behaviour. Treating attitude and behaviour as the same thing.
 
 Type: recall
 Q: What is the link between job satisfaction and performance?
 A: Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
-Choices: Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction. ; Needs ascend from physiological to safety, belonging, esteem and self-actualization.
+Choices: Forming, storming, norming, performing, and later adjourning. ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
 Why: Happy workers are not automatically the most productive. Assuming satisfaction causes high performance.
 
 Type: recall
 Q: What are the Big Five traits?
 A: Openness, conscientiousness, extraversion, agreeableness and neuroticism (emotional stability).
-Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; Transactional uses rewards and corrections, transformational inspires followers around a vision.
+Choices: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). ; Transactional uses rewards and corrections, transformational inspires followers around a vision.
 Why: Conscientiousness is the strongest predictor of job performance across roles. Treating the MBTI as the main scientific model.
 
 Type: recall
 Q: What is the fundamental attribution error?
 A: Over-attributing others' behaviour to personality and under-attributing it to the situation.
-Choices: People compare their input-to-outcome ratio with others and act to restore balance if it feels unfair. ; Crediting your own successes to ability and blaming failures on circumstances.
+Choices: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
 Why: It distorts how managers judge employees. Applying the same bias to your own behaviour, the self-serving bias is different.
 
 Type: recall
 Q: What is the self-serving bias?
 A: Crediting your own successes to ability and blaming failures on circumstances.
-Choices: Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction. ; Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
+Choices: Forming, storming, norming, performing, and later adjourning. ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
 Why: It harms honest feedback and learning. Confusing it with the fundamental attribution error.
 
 Type: recall
 Q: What is the halo effect?
 A: Letting one favourable trait colour your overall judgement of a person.
-Choices: Transactional uses rewards and corrections, transformational inspires followers around a vision. ; Crediting your own successes to ability and blaming failures on circumstances.
+Choices: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). ; Cognitive (beliefs), affective (feelings) and behavioural (intentions).
 Why: It undermines fair performance appraisal. Thinking it only works in positive directions, the opposite is the horn effect.
 
 Type: explain

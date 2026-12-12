@@ -50,25 +50,25 @@ Antibiotic resistance: New antibiotics are costly to develop and have low profit
 Type: recall
 Q: How does the heart keep blood flowing one way?
 A: Four valves open and close with pressure changes between chambers.
-Choices: During sleep the brain consolidates memories and clears metabolic waste. ; It signals cells to take up glucose, lowering blood sugar after meals.
+Choices: Antibiotics kill susceptible bacteria and leave resistant ones to multiply. ; It signals cells to take up glucose, lowering blood sugar after meals.
 Why: Contraction raises pressure and valves prevent backflow. Valve disease causes leaks or narrowing and strain.
 
 Type: recall
 Q: How does insulin regulate blood sugar?
 A: It signals cells to take up glucose, lowering blood sugar after meals.
-Choices: Antibiotics kill susceptible bacteria and leave resistant ones to multiply. ; Four valves open and close with pressure changes between chambers.
+Choices: During sleep the brain consolidates memories and clears metabolic waste. ; Antibiotics kill susceptible bacteria and leave resistant ones to multiply.
 Why: A hormone feedback loop keeps glucose in a narrow range. Insulin resistance or lack causes diabetes with chronic high glucose.
 
 Type: recall
 Q: Why do vaccines protect you?
 A: They train the immune system with a harmless form of a germ so memory cells respond quickly later.
-Choices: Four valves open and close with pressure changes between chambers. ; Antibiotics kill susceptible bacteria and leave resistant ones to multiply.
+Choices: During sleep the brain consolidates memories and clears metabolic waste. ; It signals cells to take up glucose, lowering blood sugar after meals.
 Why: Memory B and T cells persist and recognise the antigen. Pathogens that mutate fast (flu) can escape memory.
 
 Type: recall
 Q: Why does sleep matter for learning?
 A: During sleep the brain consolidates memories and clears metabolic waste.
-Choices: Four valves open and close with pressure changes between chambers. ; They train the immune system with a harmless form of a germ so memory cells respond quickly later.
+Choices: Antibiotics kill susceptible bacteria and leave resistant ones to multiply. ; It signals cells to take up glucose, lowering blood sugar after meals.
 Why: Replay of neural patterns strengthens connections. Sleep loss impairs attention and consolidation.
 
 Type: recall

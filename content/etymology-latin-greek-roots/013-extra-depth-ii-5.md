@@ -65,49 +65,49 @@ hyper: Using under.
 Type: short
 Q: What does intra mean?
 A: Within.
-Choices: Large. ; Time.
+Choices: To pull. ; Two.
 Why: Intranet is within an organisation. Using between.
 
 Type: short
 Q: What does sub mean?
 A: Under.
-Choices: Large. ; Earth.
+Choices: Water. ; Under or below.
 Why: Submarine is under sea. Using over.
 
 Type: short
 Q: What does super mean?
 A: Above or beyond.
-Choices: Foot. ; To write.
+Choices: To look or see. ; After.
 Why: Supervise oversees. Using under.
 
 Type: short
 Q: What does anti mean?
 A: Against.
-Choices: Sound. ; Wrongly.
+Choices: Far. ; Water.
 Why: Antibiotic fights life. Using before.
 
 Type: short
 Q: What does pre mean?
 A: Before.
-Choices: Foot. ; To look or see.
+Choices: Water. ; Human.
 Why: Preview sees before. Using again.
 
 Type: short
 Q: What does re mean?
 A: Again or back.
-Choices: Earth. ; Many.
+Choices: Child. ; Against.
 Why: Rebuild means build again. Using against.
 
 Type: short
 Q: What does mis mean?
 A: Wrongly.
-Choices: To send. ; Above or beyond.
+Choices: Large. ; After.
 Why: Misread reads wrongly. Using again.
 
 Type: short
 Q: What does hyper mean?
 A: Over or excessive.
-Choices: Above or beyond. ; Self.
+Choices: To look or see. ; To break.
 Why: Hyperactive is overactive. Using under.
 
 Type: explain

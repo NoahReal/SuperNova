@@ -59,43 +59,43 @@ Corruption: Using proven cases only.
 Type: recall
 Q: What is the Commonwealth?
 A: A voluntary association of mostly former British territories.
-Choices: Provides financial stability support and policy advice. ; A regional group of Southeast Asian nations.
+Choices: The US, UK, France, Russia and China. ; A parliamentary constitutional monarchy with an emperor as symbol.
 Why: Members are equal. Calling it an empire.
 
 Type: recall
 Q: What is ASEAN?
 A: A regional group of Southeast Asian nations.
-Choices: One with central government holding main power. ; A parliamentary constitutional monarchy with an emperor as symbol.
+Choices: By a federal council with strong direct democracy through referendums. ; Provides financial stability support and policy advice.
 Why: It promotes cooperation. Naming a military bloc.
 
 Type: short
 Q: What is the African Union?
 A: A continental union of African states.
-Choices: A parliamentary republic. ; The UN health agency.
+Choices: A federation with a strong presidency. ; A parliamentary republic.
 Why: It promotes unity. Saying it is a single state.
 
 Type: recall
 Q: What is OPEC?
 A: A group of oil-producing countries coordinating production.
-Choices: By a federal council with strong direct democracy through referendums. ; Prosecutes individuals for genocide and war crimes.
+Choices: The US, UK, France, Russia and China. ; A transatlantic military alliance founded in 1949.
 Why: It influences prices. Calling it a government.
 
 Type: recall
 Q: What is a unitary state?
 A: One with central government holding main power.
-Choices: Provides financial stability support and policy advice. ; By a federal council with strong direct democracy through referendums.
+Choices: Prosecutes individuals for genocide and war crimes. ; A system combining local seats with party list seats for proportionality.
 Why: Regions are subordinate. Calling it federal.
 
 Type: recall
 Q: What is mixed-member proportional?
 A: A system combining local seats with party list seats for proportionality.
-Choices: One with central government holding main power. ; A forum of major economies including emerging ones.
+Choices: A group of seven large advanced economies. ; One with central government holding main power.
 Why: Germany and New Zealand use it. Calling it first past the post.
 
 Type: short
 Q: How is corruption measured?
 A: By perception indices like Transparency International's.
-Choices: The Chancellor. ; A federal parliamentary republic.
+Choices: A federal presidential republic. ; A federation with a strong presidency.
 Why: It guides policy. Using proven cases only.
 
 Type: explain

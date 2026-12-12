@@ -23,22 +23,22 @@ Most-watched sport: Football (soccer); the World Cup final draws over a billion 
 Type: short
 Q: Which world record fits this description: The Bible, best-selling novel often cited as Don Quixote.
 A: Best-selling book
-Choices: Longest wall ; Fastest land animal
+Choices: Highest tides ; Oldest verified person
 
 Type: short
 Q: Which world record fits this description: Michael Jackson's Thriller.
 A: Best-selling album
-Choices: Tallest mountain ; Longest river
+Choices: Longest river ; Tallest tree
 
 Type: short
 Q: Which world record fits this description: Michael Phelps, 28 (23 gold).
 A: Most Olympic medals
-Choices: Hottest planet ; Oldest individual tree
+Choices: Longest wall ; Smallest country
 
 Type: short
 Q: Which world record fits this description: Football (soccer), the World Cup final draws over a billion viewers.
 A: Most-watched sport
-Choices: Highest tides ; Fastest land animal
+Choices: Tallest mountain ; Longest wall
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Best-selling book, Best-selling album, Most Olympic medals, Most-watched sport).

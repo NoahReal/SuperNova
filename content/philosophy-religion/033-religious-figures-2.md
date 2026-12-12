@@ -31,42 +31,42 @@ Francis of Assisi: Lived in poverty; patron saint of animals and ecology.
 Type: short
 Q: Which religious figure fits this description: Final prophet of Islam.
 A: Muhammad
-Choices: Dalai Lama (14th, Tenzin Gyatso) ; Mary
+Choices: Guru Nanak ; Pope Francis
 
 Type: short
 Q: Which religious figure fits this description: Muhammad's cousin and son-in-law, fourth caliph, first Shia Imam.
 A: Ali ibn Abi Talib
-Choices: Siddhartha Gautama (Buddha) ; Dalai Lama (14th, Tenzin Gyatso)
+Choices: Siddhartha Gautama (Buddha) ; Isaiah, Jeremiah, Ezekiel
 
 Type: short
 Q: Which religious figure fits this description: Prince who found enlightenment under the Bodhi tree.
 A: Siddhartha Gautama (Buddha)
-Choices: Bahá'u'lláh ; Francis of Assisi
+Choices: Ali ibn Abi Talib ; John Calvin
 
 Type: short
 Q: Which religious figure fits this description: 24th tirthankara (teacher) of Jainism.
 A: Mahavira
-Choices: Guru Nanak ; Muhammad
+Choices: Francis of Assisi ; Pope Leo XIV
 
 Type: short
 Q: Which religious figure fits this description: Founder of Sikhism.
 A: Guru Nanak
-Choices: Bahá'u'lláh ; Martin Luther
+Choices: Jesus of Nazareth ; Francis of Assisi
 
 Type: short
 Q: Which religious figure fits this description: c. 1500–1000 BCE (debated)
 A: Zoroaster (Zarathustra)
-Choices: Abraham ; Mother Teresa
+Choices: Joseph Smith ; Rumi
 
 Type: short
 Q: Which religious figure fits this description: Persian mystic poet, one of the best-selling poets in the US.
 A: Rumi
-Choices: Mary ; Moses
+Choices: Mary ; Zoroaster (Zarathustra)
 
 Type: short
 Q: Which religious figure fits this description: Lived in poverty, patron saint of animals and ecology.
 A: Francis of Assisi
-Choices: Mary ; Peter
+Choices: David and Solomon ; Muhammad
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Muhammad, Ali ibn Abi Talib, Siddhartha Gautama (Buddha), Mahavira).

@@ -65,49 +65,49 @@ Congestion pricing: Equity concerns and politics.
 Type: recall
 Q: What is the Shinkansen?
 A: Japan's high-speed rail, opened in 1964, with an excellent safety record.
-Choices: A dense network with stations every few hundred metres, opened in 1900. ; One of the largest systems, open 24 hours, opened in 1904.
+Choices: Dense network, precise schedules and private lines with real estate income. ; Deep markets, trust and use in trade and commodities.
 Why: Dedicated tracks and automatic control. Huge capital cost.
 
 Type: recall
 Q: What defines the New York subway?
 A: One of the largest systems, open 24 hours, opened in 1904.
-Choices: Red, gold and green, from Ethiopia's flag, adopted by many African states. ; Dedicated lanes, flat land and policy since the 1970s.
+Choices: The world's first metro, opened in 1863. ; An off-center cross used on the flags of Denmark, Sweden, Norway, Finland and Iceland.
 Why: Dense city riders. Aging infrastructure and delays.
 
 Type: recall
 Q: What defines the Paris Metro?
 A: A dense network with stations every few hundred metres, opened in 1900.
-Choices: A red maple leaf on a white square between two red bands, adopted in 1965. ; The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick).
+Choices: Interest rates, inflation, trade balances and investor sentiment. ; Dense network, precise schedules and private lines with real estate income.
 Why: Compact city. Grand Paris Express expands it.
 
 Type: recall
 Q: Which are the busiest airports?
 A: Atlanta traditionally top by passengers, with Dubai leading on international traffic.
-Choices: Twenty EU members, including Germany, France and Italy, with Croatia joining in 2023. ; Deep markets, trust and use in trade and commodities.
+Choices: El Salvador in 2021, later scaled back. ; Red, gold and green, from Ethiopia's flag, adopted by many African states.
 Why: Hubs feed connections. Capacity limits slow growth.
 
 Type: recall
 Q: Which canals shorten major sea routes?
 A: Suez links the Mediterranean and Red Sea, Panama links the Atlantic and Pacific.
-Choices: Atlanta traditionally top by passengers, with Dubai leading on international traffic. ; Islands and fjords rely on them for people and cars.
+Choices: Interest rates, inflation, trade balances and investor sentiment. ; El Salvador in 2021, later scaled back.
 Why: Saves thousands of miles. Droughts and blockages disrupt.
 
 Type: recall
 Q: Why are ferries vital in some places?
 A: Islands and fjords rely on them for people and cars.
-Choices: The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick). ; Interest rates, inflation, trade balances and investor sentiment.
+Choices: El Salvador in 2021, later scaled back. ; The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick).
 Why: Link regions without bridges. Weather and costs limit service.
 
 Type: recall
 Q: Why is Amsterdam bike-friendly?
 A: Dedicated lanes, flat land and policy since the 1970s.
-Choices: A red maple leaf on a white square between two red bands, adopted in 1965. ; Drivers pay to enter a city center, cutting traffic and funding transit, as in London and Stockholm.
+Choices: An off-center cross used on the flags of Denmark, Sweden, Norway, Finland and Iceland. ; Twenty EU members, including Germany, France and Italy, with Croatia joining in 2023.
 Why: Infrastructure shapes behavior. Needs continued investment.
 
 Type: recall
 Q: How does congestion pricing work?
 A: Drivers pay to enter a city center, cutting traffic and funding transit, as in London and Stockholm.
-Choices: Dedicated lanes, flat land and policy since the 1970s. ; El Salvador in 2021, later scaled back.
+Choices: Dense network, precise schedules and private lines with real estate income. ; Political stability, strong institutions and low inflation.
 Why: Price rations road space. Equity concerns and politics.
 
 Type: explain

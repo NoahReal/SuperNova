@@ -29,37 +29,37 @@ Euphemism: Replacing a harsh term with a milder one.
 Type: short
 Q: Which rhetorical device fits this description: A question asked for effect, not for an answer
 A: Rhetorical question
-Choices: Synecdoche ; Tricolon
+Choices: Hyperbole ; Kairos
 
 Type: short
 Q: Which rhetorical device fits this description: Using the same grammatical structure for related ideas
 A: Parallelism
-Choices: Alliteration ; Ethos
+Choices: Pleonasm ; Synecdoche
 
 Type: short
 Q: Which rhetorical device fits this description: Repeating the same starting consonant sound in nearby words
 A: Alliteration
-Choices: Anaphora ; Ethos
+Choices: Apostrophe ; Metaphor
 
 Type: short
 Q: Which rhetorical device fits this description: Omitting conjunctions between clauses for speed and punch
 A: Asyndeton
-Choices: Rule of three ; Euphemism
+Choices: Logos ; Aposiopesis
 
 Type: short
 Q: Which rhetorical device fits this description: Using many conjunctions to slow down and build the rhythm
 A: Polysyndeton
-Choices: Kairos ; Anaphora
+Choices: Simile ; Litotes
 
 Type: short
 Q: Which rhetorical device fits this description: Addressing an absent person or an abstract thing directly
 A: Apostrophe
-Choices: Understatement (meiosis) ; Epistrophe
+Choices: Logos ; Chiasmus
 
 Type: short
 Q: Which rhetorical device fits this description: Replacing a harsh term with a milder one
 A: Euphemism
-Choices: Irony ; Aposiopesis
+Choices: Alliteration ; Parallelism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rhetorical question, Parallelism, Alliteration, Asyndeton).

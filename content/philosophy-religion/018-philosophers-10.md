@@ -33,47 +33,47 @@ Marshall McLuhan: "The medium is the message"; "global village.".
 Type: short
 Q: Which philosopher fits this description: Falsifiability: a theory is scientific if it can be proven false.
 A: Karl Popper
-Choices: John Rawls ; Michel de Montaigne
+Choices: Epicurus ; Augustine of Hippo
 
 Type: short
 Q: Which philosopher fits this description: Scientific revolutions and "paradigm shifts."
 A: Thomas Kuhn
-Choices: Augustine of Hippo ; Democritus
+Choices: Parmenides ; Albert Camus
 
 Type: short
 Q: Which philosopher fits this description: A Theory of Justice: the "veil of ignorance."
 A: John Rawls
-Choices: Friedrich Nietzsche ; Baruch Spinoza
+Choices: Mary Wollstonecraft ; Marshall McLuhan
 
 Type: short
 Q: Which philosopher fits this description: Anarchy, State, and Utopia, the experience machine.
 A: Robert Nozick
-Choices: Plotinus ; Averroes (Ibn Rushd)
+Choices: Bertrand Russell ; Arthur Schopenhauer
 
 Type: short
 Q: Which philosopher fits this description: Power and knowledge, Discipline and Punish.
 A: Michel Foucault
-Choices: Parmenides ; Marshall McLuhan
+Choices: Arthur Schopenhauer ; Thales
 
 Type: short
 Q: Which philosopher fits this description: Texts have unstable meanings.
 A: Jacques Derrida
-Choices: René Descartes ; Boethius
+Choices: Pythagoras ; Voltaire
 
 Type: short
 Q: Which philosopher fits this description: Animal Liberation, effective altruism.
 A: Peter Singer
-Choices: John Stuart Mill ; Friedrich Nietzsche
+Choices: Albert Camus ; Blaise Pascal
 
 Type: short
 Q: Which philosopher fits this description: A Secular Age, identity and multiculturalism.
 A: Charles Taylor
-Choices: Xunzi ; Plato
+Choices: Edmund Husserl ; Gottfried Leibniz
 
 Type: short
 Q: Which philosopher fits this description: "The medium is the message", "global village."
 A: Marshall McLuhan
-Choices: Adi Shankara ; Friedrich Nietzsche
+Choices: Adi Shankara ; Erasmus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Karl Popper, Thomas Kuhn, John Rawls, Robert Nozick).

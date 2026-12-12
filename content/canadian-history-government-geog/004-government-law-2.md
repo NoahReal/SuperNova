@@ -52,25 +52,25 @@ Why: Three must come from Quebec. Appointments are made by the prime minister wi
 Type: recall
 Q: What are Canada's two official languages and the key law?
 A: English and French, established by the Official Languages Act of 1969.
-Choices: Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No). ; Both failed: Meech lapsed in 1990 and Charlottetown was rejected in a 1992 referendum.
+Choices: Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No). ; They lead the party that can command the confidence of the House of Commons.
 Why: Federal services must be offered in both. New Brunswick is the only officially bilingual province.
 
 Type: recall
 Q: How did Canadian medicare begin?
 A: Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
-Choices: The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. ; Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No).
+Choices: The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. ; They lead the party that can command the confidence of the House of Commons.
 Why: Provinces deliver it with federal funding. Wait times are a persistent criticism.
 
 Type: recall
 Q: What were the outcomes of Quebec's sovereignty referendums?
 A: Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No).
-Choices: The notwithstanding clause lets legislatures override some Charter rights for five years, renewable. ; Tommy Douglas's Saskatchewan government introduced public medical insurance in 1962, and the Canada Health Act of 1984 set national standards.
+Choices: Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights. ; English and French, established by the Official Languages Act of 1969.
 Why: The 1995 result was extremely close. The Clarity Act of 2000 set rules for future referendums.
 
 Type: recall
 Q: What happened to the Meech Lake and Charlottetown Accords?
 A: Both failed: Meech lapsed in 1990 and Charlottetown was rejected in a 1992 referendum.
-Choices: The notwithstanding clause lets legislatures override some Charter rights for five years, renewable. ; Voters rejected sovereignty in 1980 (about 60 percent No) and 1995 (about 50.6 percent No).
+Choices: English and French, established by the Official Languages Act of 1969. ; The notwithstanding clause lets legislatures override some Charter rights for five years, renewable.
 Why: They tried to bring Quebec into the constitution. Failure fed Quebec separatism and western alienation.
 
 Type: explain

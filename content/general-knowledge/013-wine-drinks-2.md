@@ -29,37 +29,37 @@ Wine terms: Terroir (place), tannin (dryness), vintage (year), sommelier (wine e
 Type: short
 Q: Which wine & drink fits this description: Aromatic white from dry to sweet.
 A: Riesling
-Choices: Chardonnay ; Icewine
+Choices: Prosecco ; Sake
 
 Type: short
 Q: Which wine & drink fits this description: Sparkling wine made by second fermentation in the bottle.
 A: Champagne
-Choices: Nova Scotia Tidal Bay ; Wine terms
+Choices: Rum ; Gin
 
 Type: short
 Q: Which wine & drink fits this description: Sparkling wine made in tanks.
 A: Prosecco
-Choices: Gin ; Icewine
+Choices: Merlot ; Syrah / Shiraz
 
 Type: short
 Q: Which wine & drink fits this description: Sweet wine from grapes frozen on the vine, Canada is the world's largest producer.
 A: Icewine
-Choices: Rum ; Merlot
+Choices: Gin ; Malbec
 
 Type: short
 Q: Which wine & drink fits this description: Crisp white wine appellation.
 A: Nova Scotia Tidal Bay
-Choices: Beer styles ; Gin
+Choices: Chardonnay ; Champagne
 
 Type: short
 Q: Which wine & drink fits this description: Fortified wines.
 A: Port and sherry
-Choices: Sake ; Cabernet Sauvignon
+Choices: Malbec ; Icewine
 
 Type: short
 Q: Which wine & drink fits this description: Terroir (place), tannin (dryness), vintage (year), sommelier (wine expert).
 A: Wine terms
-Choices: Malbec ; Gin
+Choices: Sauvignon Blanc ; Rum
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Riesling, Champagne, Prosecco, Icewine).

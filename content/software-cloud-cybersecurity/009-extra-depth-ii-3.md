@@ -65,49 +65,49 @@ Phishing: Hardware.
 Type: short
 Q: What is symmetric encryption?
 A: One shared key encrypts and decrypts.
-Choices: Three copies, two media, one offsite. ; Encrypted, authenticated connections.
+Choices: Inserting malicious queries through input. ; A geographic area with data centres.
 Why: Fast. Two keys.
 
 Type: recall
 Q: What is asymmetric encryption?
 A: A public key encrypts and a private key decrypts.
-Choices: Encoding data so only authorized parties read it. ; Infrastructure, platform and software as a service.
+Choices: That a public key belongs to an entity. ; Infrastructure, platform and software as a service.
 Why: Used for key exchange. One key.
 
 Type: short
 Q: What is a hash?
 A: A fixed-length fingerprint of data.
-Choices: Attackers exploit known vulnerabilities. ; Confidentiality, integrity and availability.
+Choices: Orchestrates containers at scale. ; Iterative delivery with feedback.
 Why: One-way. Reversible.
 
 Type: short
 Q: What does TLS provide?
 A: Encrypted, authenticated connections.
-Choices: Giving only the access needed. ; Automated build, test and deployment pipelines.
+Choices: A geographic area with data centres. ; Using two or more proof types.
 Why: HTTPS uses it. Speed.
 
 Type: recall
 Q: What does a digital certificate prove?
 A: That a public key belongs to an entity.
-Choices: Infrastructure, platform and software as a service. ; A defined interface for software to communicate.
+Choices: Encoding data so only authorized parties read it. ; An isolated data centre within a region.
 Why: CA signs it. Password.
 
 Type: short
 Q: What is multi-factor authentication?
 A: Using two or more proof types.
-Choices: Confidentiality, integrity and availability. ; Encrypted, authenticated connections.
+Choices: Three copies, two media, one offsite. ; Giving only the access needed.
 Why: Blocks stolen passwords. Longer password.
 
 Type: short
 Q: Why use a password manager?
 A: Unique strong passwords for every site.
-Choices: Orchestrates containers at scale. ; Deceptive messages stealing credentials.
+Choices: Small independent services forming an app. ; Encrypts traffic through a secure tunnel.
 Why: Reduces reuse. Memory.
 
 Type: short
 Q: What is phishing?
 A: Deceptive messages stealing credentials.
-Choices: Using two or more proof types. ; A lightweight packaged app environment.
+Choices: Inserting malicious queries through input. ; Filters network traffic by rules.
 Why: Check senders and links. Hardware.
 
 Type: explain

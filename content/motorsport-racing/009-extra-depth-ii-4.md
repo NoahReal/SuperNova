@@ -65,49 +65,49 @@ Safety: Seat.
 Type: short
 Q: What is the 24 Hours of Le Mans?
 A: An endurance race in France.
-Choices: Silverstone. ; The premier motorcycle road racing class.
+Choices: A US stock car racing series. ; Let a faster car pass.
 Why: Teams of drivers. Sprint.
 
 Type: recall
 Q: What is the Triple Crown of Motorsport?
 A: Winning Monaco, Indy 500 and Le Mans.
-Choices: A long off-road endurance event now held in Saudi Arabia. ; Top ten finishers score, with 25 for the winner.
+Choices: A limit on team spending introduced in 2021. ; A Brazilian three-time champion killed in 1994.
 Why: Graham Hill only. Easy.
 
 Type: recall
 Q: What is rallying?
 A: Racing on closed public roads against the clock.
-Choices: Pitting earlier to gain track position on fresh tyres. ; Winning Monaco, Indy 500 and Le Mans.
+Choices: The oldest and most successful F1 team. ; Turbulence reduces downforce for the car behind.
 Why: WRC. Circuit.
 
 Type: recall
 Q: What is the Dakar Rally?
 A: A long off-road endurance event now held in Saudi Arabia.
-Choices: A Brazilian three-time champion killed in 1994. ; A famed Canadian F1 driver of the 1970s and early 1980s.
+Choices: Michael Schumacher and Lewis Hamilton, with seven each. ; Top ten finishers score, with 25 for the winner.
 Why: Cross-country. Circuit.
 
 Type: short
 Q: What is MotoGP?
 A: The premier motorcycle road racing class.
-Choices: Using underbody airflow to create downforce. ; Disqualification of a driver.
+Choices: NASCAR's season-opening premier race. ; Recovering braking energy as electricity.
 Why: Prototype bikes. Superbike.
 
 Type: short
 Q: What is Formula E?
 A: An electric single-seater championship.
-Choices: The race is stopped. ; An endurance race in France.
+Choices: High-tech engineering and logistics. ; Slows the field after an incident.
 Why: City circuits. Petrol.
 
 Type: short
 Q: Why is karting a starting point?
 A: Cheap training for many top drivers.
-Choices: A US stock car racing series. ; An endurance race in France.
+Choices: An endurance race in France. ; Using underbody airflow to create downforce.
 Why: Skills. Rare.
 
 Type: recall
 Q: What is the halo?
 A: A protective structure over the F1 cockpit.
-Choices: Racing on closed public roads against the clock. ; Awards for teams based on combined driver points.
+Choices: A tight street circuit where qualifying is vital. ; A limit on team spending introduced in 2021.
 Why: Since 2018. Seat.
 
 Type: explain

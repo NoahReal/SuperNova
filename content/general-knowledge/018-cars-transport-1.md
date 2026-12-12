@@ -30,37 +30,37 @@ Ferrari, Lamborghini, Porsche: Iconic Italian and German sports car brands.
 Type: short
 Q: Which cars & transport fits this description: Built the first practical car (1885–86).
 A: Karl Benz
-Choices: Ford F-Series ; Toyota Corolla
+Choices: London Underground ; Ford F-Series
 
 Type: short
 Q: Which cars & transport fits this description: 1908 car that put America on wheels, 15 million sold.
 A: Ford Model T
-Choices: Karl Benz ; Internal combustion engine
+Choices: Steam locomotive ; Bullet train (Shinkansen)
 
 Type: short
 Q: Which cars & transport fits this description: Best-selling single design for decades (21 million+).
 A: Volkswagen Beetle
-Choices: Rolls-Royce and Bentley ; Toyota Corolla
+Choices: Container ship ; Ford Model T
 
 Type: short
 Q: Which cars & transport fits this description: Best-selling car nameplate of all time (50 million+).
 A: Toyota Corolla
-Choices: Ford Model T ; Bullet train (Shinkansen)
+Choices: Steam locomotive ; Hyperloop
 
 Type: short
 Q: Which cars & transport fits this description: Best-selling vehicle in North America for decades.
 A: Ford F-Series
-Choices: Panama and Suez canals ; Avro Arrow
+Choices: Steam locomotive ; Internal combustion engine
 
 Type: short
 Q: Which cars & transport fits this description: Popular electric cars, Model Y became the world's best-selling car in 2023.
 A: Tesla Model 3 / Y
-Choices: Bullet train (Shinkansen) ; Hybrid vs EV
+Choices: Internal combustion engine ; Toyota Corolla
 
 Type: short
 Q: Which cars & transport fits this description: Iconic Italian and German sports car brands.
 A: Ferrari, Lamborghini, Porsche
-Choices: London Underground ; Toyota Corolla
+Choices: Steam locomotive ; Best transit systems
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Karl Benz, Ford Model T, Volkswagen Beetle, Toyota Corolla).

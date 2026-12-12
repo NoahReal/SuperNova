@@ -32,42 +32,42 @@ Going concern: Assume the business will keep operating.
 Type: short
 Q: Which accounting fits this description: Assets = Liabilities + Equity, every transaction keeps it balanced.
 A: Accounting equation
-Choices: ROE / ROA ; Inventory methods
+Choices: Accrual vs cash basis ; GAAP / IFRS / ASPE
 
 Type: short
 Q: Which accounting fits this description: Every transaction is recorded as a debit in one account and a credit in another, formalised by Luca Pacioli (1494).
 A: Double-entry bookkeeping
-Choices: Activity-based costing (ABC) ; EBITDA
+Choices: Gross margin ; Net margin
 
 Type: short
 Q: Which accounting fits this description: Debits increase assets and expenses, credits increase liabilities, equity and revenue.
 A: Debits and credits
-Choices: Revenue recognition ; Going concern
+Choices: ROE / ROA ; Accounting equation
 
 Type: short
 Q: Which accounting fits this description: Accounting rulebooks: US GAAP, IFRS (used by Canadian public companies), ASPE for Canadian private companies.
 A: GAAP / IFRS / ASPE
-Choices: Break-even point ; EBITDA
+Choices: Depreciation ; Accrual vs cash basis
 
 Type: short
 Q: Which accounting fits this description: Record revenue when earned and expenses when incurred vs when cash moves.
 A: Accrual vs cash basis
-Choices: EBITDA ; Amortization
+Choices: Enron scandal (2001) ; Matching principle
 
 Type: short
 Q: Which accounting fits this description: Revenue is recorded when the performance obligation is satisfied (IFRS 15).
 A: Revenue recognition
-Choices: Debt-to-equity ; Double-entry bookkeeping
+Choices: CVP analysis ; Retained earnings
 
 Type: short
 Q: Which accounting fits this description: Expenses are recorded in the same period as the revenue they help produce.
 A: Matching principle
-Choices: ROE / ROA ; Activity-based costing (ABC)
+Choices: Enron scandal (2001) ; Inventory methods
 
 Type: short
 Q: Which accounting fits this description: Assume the business will keep operating.
 A: Going concern
-Choices: Depreciation ; EBITDA
+Choices: Conservatism / prudence ; Contribution margin
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Accounting equation, Double-entry bookkeeping, Debits and credits, GAAP / IFRS / ASPE).

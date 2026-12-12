@@ -69,49 +69,49 @@ Reinforcement schedule: Saying continuous.
 Type: short
 Q: What is the amygdala known for?
 A: Processing fear and emotional salience.
-Choices: Forms new long-term memories. ; Emotions follow bodily reactions.
+Choices: Planning, decision making and impulse control. ; Emotions follow bodily reactions.
 Why: It prepares the body to react. Calling it the fear centre only.
 
 Type: short
 Q: What does the hippocampus do?
 A: Forms new long-term memories.
-Choices: Processing fear and emotional salience. ; Planning, decision making and impulse control.
+Choices: The outcome that is measured. ; Meaningful processing and elaboration.
 Why: Damage impairs new learning. Saying it stores all memories.
 
 Type: short
 Q: What is the difference between sensation and perception?
 A: Sensation detects stimuli, perception interprets them.
-Choices: Informed consent, confidentiality and minimizing harm. ; Meaningful processing and elaboration.
+Choices: Planning, decision making and impulse control. ; Sensory, short-term (working) and long-term.
 Why: Illusions show interpretation. Using them interchangeably.
 
 Type: recall
 Q: What is selective attention?
 A: Focusing on one stimulus while filtering others.
-Choices: Overestimating personality and underestimating situation in others' behaviour. ; Many people obey authority even when harming others.
+Choices: The gap where neurons communicate via neurotransmitters. ; Certain cognitive abilities, not all of intelligence.
 Why: Limits explain multitasking costs. Believing people multitask well.
 
 Type: recall
 Q: What happens in REM sleep?
 A: Vivid dreaming and brain activity similar to waking.
-Choices: Neither participants nor researchers know who gets the treatment. ; It tests ideas against evidence to reduce bias.
+Choices: Many studies fail to reproduce when repeated. ; Doing something for its own interest or enjoyment.
 Why: It supports memory and emotion. Saying dreams happen only in REM.
 
 Type: recall
 Q: What is classical conditioning?
 A: Learning to link a neutral stimulus with a meaningful one.
-Choices: It tests ideas against evidence to reduce bias. ; It provides a baseline to compare with the treatment.
+Choices: The discomfort of holding conflicting beliefs or actions. ; People are less likely to help when others are present.
 Why: Pavlov showed it. Mixing with operant conditioning.
 
 Type: short
 Q: What is operant conditioning?
 A: Behaviour is shaped by its consequences.
-Choices: The outcome that is measured. ; The body's rapid arousal to threat.
+Choices: Roughly four to seven chunks briefly. ; Favouring information that supports existing beliefs.
 Why: Reinforcement increases behaviour. Thinking punishment teaches what to do.
 
 Type: short
 Q: Which reinforcement schedule is most resistant to extinction?
 A: Variable ratio.
-Choices: Processing fear and emotional salience. ; Favouring information that supports existing beliefs.
+Choices: Planning, decision making and impulse control. ; Both shape traits in combination.
 Why: Slot machines use it. Saying continuous.
 
 Type: explain

@@ -55,7 +55,7 @@ Why: Periodic table logic. Confusing mass number with atomic number.
 Type: recall
 Q: How does atomic radius change across a period and down a group?
 A: It decreases across a period and increases down a group.
-Choices: 6.022 x 10^23 particles, a bridge between mass and counting. ; Fixed in place, close but moving, and far apart and fast.
+Choices: Fixed in place, close but moving, and far apart and fast. ; 6.022 x 10^23 particles, a bridge between mass and counting.
 Why: Predicting reactivity. Reversing the trends.
 
 Type: short

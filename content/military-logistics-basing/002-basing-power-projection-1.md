@@ -50,31 +50,31 @@ Logistics of nuclear deterrence: Subs are costly and crew endurance limits patro
 Type: recall
 Q: Why do carriers matter for projecting power?
 A: They are mobile airbases that do not need permission from host nations.
-Choices: Submarines are hard to find, guaranteeing a retaliatory strike. ; Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific.
+Choices: Submarines are hard to find, guaranteeing a retaliatory strike. ; It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.
 Why: Sovereign deck space lets aircraft operate far from home. Carriers are expensive and vulnerable to long-range missiles.
 
 Type: recall
 Q: Why does a global power want foreign bases?
 A: Bases shorten distances for aircraft and ships and signal commitment to allies.
-Choices: They are mobile airbases that do not need permission from host nations. ; Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific.
+Choices: It uses missiles, sensors and mines to make it dangerous for enemy forces to approach. ; Submarines are hard to find, guaranteeing a retaliatory strike.
 Why: Forward presence cuts transit time and reaction time. Host-nation politics can restrict use or force closure.
 
 Type: recall
 Q: What are the first and second island chains?
 A: Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific.
-Choices: Submarines are hard to find, guaranteeing a retaliatory strike. ; Bases shorten distances for aircraft and ships and signal commitment to allies.
+Choices: It uses missiles, sensors and mines to make it dangerous for enemy forces to approach. ; Submarines are hard to find, guaranteeing a retaliatory strike.
 Why: They act as natural barriers and basing points restricting or enabling fleet movement. Anti-ship missiles and bases there make passage contested.
 
 Type: recall
 Q: What does anti-access/area-denial mean?
 A: It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.
-Choices: They are mobile airbases that do not need permission from host nations. ; Submarines are hard to find, guaranteeing a retaliatory strike.
+Choices: Submarines are hard to find, guaranteeing a retaliatory strike. ; Bases shorten distances for aircraft and ships and signal commitment to allies.
 Why: Cheap long-range weapons threaten expensive platforms. Defenders must invest in resilience and distribution of forces.
 
 Type: recall
 Q: Why do nuclear powers keep submarines at sea?
 A: Submarines are hard to find, guaranteeing a retaliatory strike.
-Choices: Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific. ; It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.
+Choices: Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific. ; Bases shorten distances for aircraft and ships and signal commitment to allies.
 Why: Survivable second strike deters first strike. Subs are costly and crew endurance limits patrols.
 
 Type: explain

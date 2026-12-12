@@ -31,42 +31,42 @@ Super Bowl LVI (2022): Beat Cincinnati Bengals; MVP: Cooper Kupp.
 Type: short
 Q: Which championship fits this description: Beat Seattle Seahawks, MVP: Tom Brady, Malcolm Butler's goal-line interception
 A: Super Bowl XLIX (2015)
-Choices: Super Bowl XXV (1991) ; Super Bowl XXXVIII (2004)
+Choices: Super Bowl XVII (1983) ; Super Bowl XXXI (1997)
 
 Type: short
 Q: Which championship fits this description: Beat Carolina Panthers, MVP: Von Miller
 A: Super Bowl 50 (2016)
-Choices: Clemson ; Super Bowl XX (1986)
+Choices: Super Bowl XLV (2011) ; Heisman Trophy 2024
 
 Type: short
 Q: Which championship fits this description: Beat Atlanta Falcons, MVP: Tom Brady, Patriots came back from 28-3
 A: Super Bowl LI (2017)
-Choices: Super Bowl XI (1977) ; Super Bowl XXXVIII (2004)
+Choices: Super Bowl LVI (2022) ; Calgary Stampeders
 
 Type: short
 Q: Which championship fits this description: Beat New England Patriots, MVP: Nick Foles
 A: Super Bowl LII (2018)
-Choices: Super Bowl XLI (2007) ; Patrick Mahomes
+Choices: Lamar Jackson ; Calgary Stampeders
 
 Type: short
 Q: Which championship fits this description: Beat Los Angeles Rams, MVP: Julian Edelman
 A: Super Bowl LIII (2019)
-Choices: Alabama ; Grey Cup (CFL) 2021
+Choices: Super Bowl II (1968) ; Super Bowl VII (1973)
 
 Type: short
 Q: Who was the winner of Super Bowl LIV (2020)?
 A: Kansas City Chiefs
-Choices: Super Bowl LX (2026) ; Grey Cup (CFL) 2015
+Choices: Grey Cup (CFL) 2019 ; Super Bowl XXI (1987)
 
 Type: short
 Q: Which championship fits this description: Beat Kansas City Chiefs, MVP: Tom Brady
 A: Super Bowl LV (2021)
-Choices: Grey Cup (CFL) 2020 ; Heisman Trophy 2019
+Choices: Super Bowl XII (1978) ; Heisman Trophy 2020
 
 Type: short
 Q: Which championship fits this description: Beat Cincinnati Bengals, MVP: Cooper Kupp
 A: Super Bowl LVI (2022)
-Choices: Grey Cup (CFL) 2011 ; Super Bowl XLV (2011)
+Choices: Heisman Trophy 2022 ; Grey Cup (CFL) 2025
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl XLIX (2015), Super Bowl 50 (2016), Super Bowl LI (2017), Super Bowl LII (2018)).

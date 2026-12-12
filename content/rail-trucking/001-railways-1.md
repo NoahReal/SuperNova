@@ -50,25 +50,25 @@ Precision scheduled railroading: Longer trains block crossings, reduce service f
 Type: recall
 Q: Why is rail far more fuel-efficient than trucking for heavy freight?
 A: Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads.
-Choices: Tunnels and bridges are tall enough and well cars are lowered to carry two layers. ; PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains.
+Choices: Different rail widths force cargo transfers or wheel changes at borders. ; PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains.
 Why: Contact area is tiny, so friction is low, long trains also spread aerodynamic drag over many cars. Rail is inflexible, tied to fixed tracks and schedules, and needs terminals that add handling steps.
 
 Type: recall
 Q: Why does track gauge matter for international rail?
 A: Different rail widths force cargo transfers or wheel changes at borders.
-Choices: PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains. ; Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
+Choices: Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside. ; Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads.
 Why: A wheelset has to fit the gauge exactly, standard gauge is 1,435 mm while Russia and Spain use wider gauges. Gauge changes cost time and money, but changing national gauge costs billions.
 
 Type: recall
 Q: How do containers ride trains and trucks seamlessly?
 A: Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
-Choices: PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains. ; Tunnels and bridges are tall enough and well cars are lowered to carry two layers.
+Choices: PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains. ; Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads.
 Why: Standard corner castings allow locking and stacking on any compatible vehicle. Transfer yards need land and cranes, and delays at terminals erase rail's time advantage.
 
 Type: recall
 Q: Why are North American freight trains able to stack containers two high?
 A: Tunnels and bridges are tall enough and well cars are lowered to carry two layers.
-Choices: PSR lowers cost per ton by using fewer locomotives and crews, with fewer, longer trains. ; Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
+Choices: Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside. ; Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads.
 Why: Doubling the boxes per train nearly halves cost per container. Double-stacking requires high clearances, so older infrastructure in Europe cannot adopt it easily.
 
 Type: recall

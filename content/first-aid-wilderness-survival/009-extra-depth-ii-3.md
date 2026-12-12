@@ -65,49 +65,49 @@ Anaphylaxis: Antihistamine only.
 Type: recall
 Q: What does an AED do?
 A: It delivers a shock to restore a heart rhythm.
-Choices: Stay calm, back away slowly and make yourself large. ; Freezing of body tissue, often fingers and toes.
+Choices: Chest pressure, arm or jaw pain and sweating. ; Freezing of body tissue, often fingers and toes.
 Why: Follow voice prompts. Measures sugar.
 
 Type: short
 Q: When is the recovery position used?
 A: For unconscious breathing casualties.
-Choices: Apply firm direct pressure. ; Dangerously low body temperature.
+Choices: Epinephrine and emergency care. ; Principles for minimizing outdoor impact.
 Why: It keeps the airway clear. Not breathing.
 
 Type: short
 Q: How do you treat a suspected fracture?
 A: Immobilize the limb and seek care.
-Choices: Searchers find stationary people more easily. ; Beacon, probe and shovel.
+Choices: Principles for minimizing outdoor impact. ; Navigating without electronics.
 Why: Do not straighten. Walk on.
 
 Type: short
 Q: What does RICE stand for?
 A: Rest, ice, compression and elevation.
-Choices: Immobilize the limb and seek care. ; Apply firm direct pressure.
+Choices: Heat, fuel and oxygen. ; Beacon, probe and shovel.
 Why: It treats sprains. Run.
 
 Type: recall
 Q: What are signs of shock?
 A: Pale clammy skin, fast pulse and weakness.
-Choices: Chest pressure, arm or jaw pain and sweating. ; Dressings, tape, gloves, antiseptic and a CPR mask.
+Choices: Exposure kills fastest in cold or wet conditions. ; Under isolated trees or in open ground.
 Why: Lay flat and keep warm. Sit up.
 
 Type: short
 Q: What does FAST stand for?
 A: Face, arms, speech, time.
-Choices: Apply firm direct pressure. ; Rest, ice, compression and elevation.
+Choices: Back blows then abdominal thrusts. ; At least one minute.
 Why: Signs of stroke. Fast food.
 
 Type: recall
 Q: What are heart attack signs?
 A: Chest pressure, arm or jaw pain and sweating.
-Choices: Face upstream, unbuckle pack and use poles. ; Stay calm, back away slowly and make yourself large.
+Choices: Heavy sweating, weakness, nausea and a fast pulse. ; The angle between true and magnetic north.
 Why: Call emergency services. Wait.
 
 Type: short
 Q: What treats severe allergic reaction?
 A: Epinephrine and emergency care.
-Choices: Apply firm direct pressure. ; At least one minute.
+Choices: 100 to 120 per minute. ; Heat, fuel and oxygen.
 Why: Act quickly. Antihistamine only.
 
 Type: explain

@@ -60,49 +60,49 @@ Type: short
 Q: How do you ask how are you formally?
 A: Comment allez-vous?
 Also: Comment allez-vous
-Choices: Love at first sight. ; Merci.
+Choices: Combien ca coute? ; L'addition, s'il vous plait.
 Why: Informal is ca va. Using the informal form with elders.
 
 Type: short
 Q: How do you say excuse me in French?
 A: Excusez-moi.
 Also: Excusez-moi
-Choices: Hello or good day. ; Ou est...?
+Choices: Good evening. ; To feel down.
 Why: Use pardon for a quick apology. Using desole to get attention.
 
 Type: short
 Q: How do you say I do not understand?
 A: Je ne comprends pas.
 Also: Je ne comprends pas
-Choices: Le, la, l' and les. ; Parlez-vous anglais?
+Choices: Love at first sight. ; Parlez-vous anglais?
 Why: Useful for learners. Dropping ne in formal writing.
 
 Type: short
 Q: How do you ask if someone speaks English?
 A: Parlez-vous anglais?
 Also: Parlez-vous anglais
-Choices: Yes, masculine or feminine. ; Quatre-vingts.
+Choices: To feel down. ; L'addition, s'il vous plait.
 Why: A polite way to start. Assuming everyone does.
 
 Type: short
 Q: How do you ask where is?
 A: Ou est...?
 Also: Ou est
-Choices: Je ne comprends pas. ; It is not that difficult.
+Choices: Au revoir. ; Hello or good day.
 Why: Useful for directions. Mixing with ou meaning or.
 
 Type: short
 Q: How do you ask how much?
 A: Combien ca coute?
 Also: Combien
-Choices: Quatre-vingts. ; It is not that difficult.
+Choices: Comment allez-vous? ; To stand someone up.
 Why: Useful in shops. Using quand.
 
 Type: short
 Q: How do you ask for the bill?
 A: L'addition, s'il vous plait.
 Also: L'addition
-Choices: Je ne comprends pas. ; Je m'appelle.
+Choices: S'il vous plait. ; Yes, masculine or feminine.
 Why: Used in restaurants. Asking for the check in English.
 
 Type: explain

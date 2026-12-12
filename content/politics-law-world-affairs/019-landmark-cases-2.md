@@ -29,37 +29,37 @@ Citizens United v. FEC: Allowed unlimited independent political spending by corp
 Type: short
 Q: Which landmark case fits this description: Recognised a constitutional right to abortion, overturned in 2022.
 A: Roe v. Wade
-Choices: Obergefell v. Hodges ; Marbury v. Madison
+Choices: Plessy v. Ferguson ; Brown v. Board of Education
 
 Type: short
 Q: Which landmark case fits this description: Created the test for when Charter rights can be reasonably limited (section 1).
 A: R. v. Oakes
-Choices: Obergefell v. Hodges ; R. v. Morgentaler
+Choices: Trump v. United States ; Citizens United v. FEC
 
 Type: short
 Q: Which landmark case fits this description: Struck down Canada's abortion law.
 A: R. v. Morgentaler
-Choices: Brown v. Board of Education ; Tsilhqot'in Nation v. BC
+Choices: Citizens United v. FEC ; Obergefell v. Hodges
 
 Type: short
 Q: Which landmark case fits this description: Defined Aboriginal title and allowed oral history as evidence.
 A: Delgamuukw v. British Columbia
-Choices: Tsilhqot'in Nation v. BC ; Dred Scott v. Sandford
+Choices: Dred Scott v. Sandford ; Dobbs v. Jackson
 
 Type: short
 Q: Which landmark case fits this description: Quebec cannot secede unilaterally, but a clear vote would require negotiation.
 A: Reference re Secession of Quebec
-Choices: R. v. Oakes ; Citizens United v. FEC
+Choices: Edwards v. Canada (Persons Case) ; Tsilhqot'in Nation v. BC
 
 Type: short
 Q: Which landmark case fits this description: Ended the Florida recount, deciding the 2000 election.
 A: Bush v. Gore
-Choices: Tsilhqot'in Nation v. BC ; Brown v. Board of Education
+Choices: Dred Scott v. Sandford ; Roe v. Wade
 
 Type: short
 Q: Which landmark case fits this description: Allowed unlimited independent political spending by corporations and unions.
 A: Citizens United v. FEC
-Choices: Plessy v. Ferguson ; Dobbs v. Jackson
+Choices: Dobbs v. Jackson ; Obergefell v. Hodges
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Roe v. Wade, R. v. Oakes, R. v. Morgentaler, Delgamuukw v. British Columbia).

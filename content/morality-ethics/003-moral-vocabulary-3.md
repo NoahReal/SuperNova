@@ -29,37 +29,37 @@ Conscience: One's inner sense of right and wrong.
 Type: short
 Q: Which moral vocabulary fits this description: A being capable of acting morally and being held responsible
 A: Moral agent
-Choices: Altruism ; Justice (biomedical)
+Choices: Moral luck ; Vice
 
 Type: short
 Q: Which moral vocabulary fits this description: A being whose interests matter morally, even if it can't act morally
 A: Moral patient
-Choices: Conscience ; Moral injury
+Choices: Non-maleficence ; Theological virtues
 
 Type: short
 Q: Which moral vocabulary fits this description: Acting to benefit others at some cost to oneself
 A: Altruism
-Choices: Complicity ; Felicific calculus
+Choices: Maxim ; Metaethics
 
 Type: short
 Q: Which moral vocabulary fits this description: A situation where someone takes more risk because others bear the cost
 A: Moral hazard
-Choices: Applied ethics ; Phronesis
+Choices: Naturalistic fallacy ; Non-maleficence
 
 Type: short
 Q: Which moral vocabulary fits this description: A situation where personal interests could compromise professional judgment
 A: Conflict of interest
-Choices: Felicific calculus ; Fiduciary duty
+Choices: Akrasia ; Felicific calculus
 
 Type: short
 Q: Which moral vocabulary fits this description: A legal and ethical duty to act in another's best interest
 A: Fiduciary duty
-Choices: Cardinal virtues ; Telos
+Choices: Moral agent ; Cardinal virtues
 
 Type: short
 Q: Which moral vocabulary fits this description: One's inner sense of right and wrong
 A: Conscience
-Choices: Vice ; Moral agent
+Choices: Moral patient ; Supererogation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moral agent, Moral patient, Altruism, Moral hazard).

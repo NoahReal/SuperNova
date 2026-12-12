@@ -29,37 +29,37 @@ Watergate: Nixon resigned.
 Type: short
 Q: Which us history fits this description: Built the atomic bomb.
 A: Manhattan Project
-Choices: Apollo 11 ; Mayflower and Plymouth
+Choices: 9/11 attacks ; Obergefell v. Hodges
 
 Type: short
 Q: Which us history fits this description: Ended legal school segregation.
 A: Brown v. Board of Education
-Choices: Wounded Knee Massacre ; March on Washington
+Choices: Civil Rights Act ; Pearl Harbor
 
 Type: short
 Q: Which us history fits this description: Sparked by Rosa Parks.
 A: Montgomery Bus Boycott
-Choices: Ellis Island ; Salem witch trials
+Choices: Mexican-American War ; Civil War
 
 Type: short
 Q: Which us history fits this description: "I Have a Dream."
 A: March on Washington
-Choices: Salem witch trials ; Battle of the Little Bighorn
+Choices: Manhattan Project ; Apollo 11
 
 Type: short
 Q: Which us history fits this description: Banned discrimination.
 A: Civil Rights Act
-Choices: March on Washington ; Battle of the Little Bighorn
+Choices: Yorktown ; US Constitution written
 
 Type: short
 Q: Which us history fits this description: First Moon landing.
 A: Apollo 11
-Choices: Lewis and Clark Expedition ; Montgomery Bus Boycott
+Choices: California Gold Rush ; Transcontinental Railroad
 
 Type: short
 Q: Which us history fits this description: Nixon resigned.
 A: Watergate
-Choices: 19th Amendment ; Dred Scott decision
+Choices: Mexican-American War ; Brown v. Board of Education
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Manhattan Project, Brown v. Board of Education, Montgomery Bus Boycott, March on Washington).

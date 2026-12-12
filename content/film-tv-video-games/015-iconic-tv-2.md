@@ -29,37 +29,37 @@ Stranger Things: 1980s kids versus the Upside Down; Netflix's biggest English se
 Type: short
 Q: Which iconic tv fits this description: Mob boss in therapy, started TV's golden age.
 A: The Sopranos
-Choices: Stranger Things ; The Simpsons
+Choices: The Simpsons ; Squid Game
 
 Type: short
 Q: Which iconic tv fits this description: Baltimore institutions, acclaimed realism.
 A: The Wire
-Choices: Lost ; Squid Game
+Choices: Breaking Bad ; The Simpsons
 
 Type: short
 Q: Which iconic tv fits this description: Plane-crash survivors on a strange island.
 A: Lost
-Choices: Breaking Bad ; Mad Men
+Choices: Breaking Bad ; The X-Files
 
 Type: short
 Q: Which iconic tv fits this description: 1960s advertising.
 A: Mad Men
-Choices: Hockey Night in Canada ; Squid Game
+Choices: The Simpsons ; The Wire
 
 Type: short
 Q: Which iconic tv fits this description: Chemistry teacher becomes a drug kingpin.
 A: Breaking Bad
-Choices: Anne with an E ; The Last of Us
+Choices: The Twilight Zone ; Schitt's Creek
 
 Type: short
 Q: Which iconic tv fits this description: Global phenomenon about the Iron Throne.
 A: Game of Thrones
-Choices: Squid Game ; Sesame Street
+Choices: Breaking Bad ; Succession
 
 Type: short
 Q: Which iconic tv fits this description: 1980s kids versus the Upside Down, Netflix's biggest English series.
 A: Stranger Things
-Choices: Schitt's Creek ; Game of Thrones
+Choices: Hockey Night in Canada ; The Crown
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Sopranos, The Wire, Lost, Mad Men).

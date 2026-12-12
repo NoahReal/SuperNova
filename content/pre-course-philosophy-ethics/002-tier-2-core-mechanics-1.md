@@ -62,43 +62,43 @@ Social contract: Believing it was a historical event.
 Type: recall
 Q: What does utilitarianism say makes an act right?
 A: It produces the greatest overall good or happiness.
-Choices: An agreement by which people accept authority in return for protection and order. ; Right action is defined by duties and rules, not just outcomes.
+Choices: It focuses on the character of the agent rather than rules or results. ; Right action is defined by duties and rules, not just outcomes.
 Why: Contrasts with duty-based ethics. Ignoring individual rights.
 
 Type: recall
 Q: What is deontological ethics?
 A: Right action is defined by duties and rules, not just outcomes.
-Choices: Act only on principles you could will as universal law. ; The view that every event is caused by prior events.
+Choices: It focuses on the character of the agent rather than rules or results. ; The view that every event is caused by prior events.
 Why: Kant is the standard example. Thinking it ignores consequences entirely.
 
 Type: recall
 Q: What is virtue ethics?
 A: It focuses on the character of the agent rather than rules or results.
-Choices: The view that every event is caused by prior events. ; Right action is defined by duties and rules, not just outcomes.
+Choices: Act only on principles you could will as universal law. ; The view that mind and body are distinct substances.
 Why: Aristotle anchors it. Assuming it gives no guidance.
 
 Type: recall
 Q: What is Kant's categorical imperative?
 A: Act only on principles you could will as universal law.
-Choices: An agreement by which people accept authority in return for protection and order. ; The view that every event is caused by prior events.
+Choices: The view that mind and body are distinct substances. ; An agreement by which people accept authority in return for protection and order.
 Why: Used in moral duty arguments. Treating it as a rule of thumb about outcomes.
 
 Type: recall
 Q: What is determinism?
 A: The view that every event is caused by prior events.
-Choices: Right action is defined by duties and rules, not just outcomes. ; An agreement by which people accept authority in return for protection and order.
+Choices: An agreement by which people accept authority in return for protection and order. ; It focuses on the character of the agent rather than rules or results.
 Why: Frames responsibility debates. Thinking it excludes compatibilism.
 
 Type: recall
 Q: What is dualism?
 A: The view that mind and body are distinct substances.
-Choices: The view that every event is caused by prior events. ; An agreement by which people accept authority in return for protection and order.
+Choices: Act only on principles you could will as universal law. ; Right action is defined by duties and rules, not just outcomes.
 Why: Leads to debates on consciousness. Equating mind with brain without argument.
 
 Type: recall
 Q: What is a social contract?
 A: An agreement by which people accept authority in return for protection and order.
-Choices: It produces the greatest overall good or happiness. ; Act only on principles you could will as universal law.
+Choices: Right action is defined by duties and rules, not just outcomes. ; The view that mind and body are distinct substances.
 Why: Hobbes, Locke and Rousseau. Believing it was a historical event.
 
 Type: explain

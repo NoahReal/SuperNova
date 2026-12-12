@@ -65,49 +65,49 @@ Wilfrid Laurier: elections won: Winning after taking over midterm does not count
 Type: recall
 Q: Did John Thompson win a federal election as leader?
 A: No. First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-Choices: Governed through the worst of the Great Depression and was defeated in 1935. ; No. Held two very short terms, losing both elections to Mackenzie King.
+Choices: First Catholic PM, he died suddenly at Windsor Castle in December 1894. ; No. Served 79 days and lost the 1984 election.
 Why: The short terms are the clue. People assume every PM won at least once.
 
 Type: recall
 Q: What is the key election note on John Thompson?
 A: First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; William Lyon Mackenzie King at 21 years and 154 days.
+Choices: The Liberals under Mark Carney, with a minority of 169 seats. ; Her party fell from a majority to two seats in the 1993 election.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: recall
 Q: Did Mackenzie Bowell win a federal election as leader?
 A: No. Replaced by Charles Tupper after a cabinet revolt.
-Choices: First French-Canadian PM, and he lost in 1911 on the reciprocity issue. ; No. Never led his party to an election win, he resigned in 1892 due to ill health.
+Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; Won 211 of 282 seats in 1984, the largest majority in Canadian history, Meech Lake and Charlottetown both failed.
 Why: The short terms are the clue. People assume every PM won at least once.
 
 Type: recall
 Q: What is the key election note on Mackenzie Bowell?
 A: Replaced by Charles Tupper after a cabinet revolt.
-Choices: First French-Canadian PM, and he lost in 1911 on the reciprocity issue. ; Won three straight majorities and balanced the budget with Paul Martin as finance minister.
+Choices: Governed through the worst of the Great Depression and was defeated in 1935. ; Known as Uncle Louis, the Pipeline Debate helped end his government.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: recall
 Q: Did Charles Tupper win a federal election as leader?
 A: No. Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
-Choices: No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. ; First Catholic PM, he died suddenly at Windsor Castle in December 1894.
+Choices: Brian Mulroney in 1984 with 211 of 282 seats. ; First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal.
 Why: The short terms are the clue. People assume every PM won at least once.
 
 Type: short
 Q: In which election did Charles Tupper lose power or lose as leader?
 A: 1896.
-Choices: 1935. ; 1963.
+Choices: 1993. ; 1878.
 Why: Pair each loss with the winner who replaced them. Meighen and Tupper lost both times they stood.
 
 Type: recall
 Q: What is the key election note on Charles Tupper?
 A: Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
-Choices: Led a minority government weakened by the Sponsorship Scandal. ; Replaced by Charles Tupper after a cabinet revolt.
+Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; Held two very short terms, losing both elections to Mackenzie King.
 Why: Link the number of terms to minorities or majorities. Do not assume every win was a majority.
 
 Type: short
 Q: In which federal elections did Wilfrid Laurier win government as leader?
 A: 1896, 1900, 1904, 1908.
-Choices: 2011. ; 1921, 1925, 1926, 1935, 1940, 1945.
+Choices: 1911. ; 1993.
 Why: Count them to check you have the right number. Winning after taking over midterm does not count as a win until an election.
 
 Type: explain

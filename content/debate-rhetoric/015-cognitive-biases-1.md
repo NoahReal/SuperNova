@@ -32,42 +32,42 @@ Halo effect: Letting one positive trait colour your whole impression of a person
 Type: short
 Q: Which cognitive biase fits this description: Seeking and favouring information that confirms what you already believe
 A: Confirmation bias
-Choices: In-group bias ; Representativeness heuristic
+Choices: Self-serving bias ; Conjunction fallacy
 
 Type: short
 Q: Which cognitive biase fits this description: Relying too heavily on the first piece of information encountered
 A: Anchoring bias
-Choices: Representativeness heuristic ; IKEA effect
+Choices: Survivorship bias ; Optimism bias
 
 Type: short
 Q: Which cognitive biase fits this description: Judging likelihood by how easily examples come to mind
 A: Availability heuristic
-Choices: False consensus effect ; Recency bias
+Choices: Representativeness heuristic ; Primacy effect
 
 Type: short
 Q: Which cognitive biase fits this description: People with low skill overestimate their ability while experts may underestimate theirs
 A: Dunning-Kruger effect
-Choices: Bias blind spot ; Peak-end rule
+Choices: Fundamental attribution error ; Anchoring bias
 
 Type: short
 Q: Which cognitive biase fits this description: Believing after the fact that you knew it all along
 A: Hindsight bias
-Choices: Planning fallacy ; Fundamental attribution error
+Choices: Groupthink ; Bystander effect
 
 Type: short
 Q: Which cognitive biase fits this description: Focusing on those who succeeded and ignoring those who did not
 A: Survivorship bias
-Choices: Recency bias ; Representativeness heuristic
+Choices: Availability heuristic ; Bystander effect
 
 Type: short
 Q: Which cognitive biase fits this description: Reacting differently to the same information depending on how it is presented
 A: Framing effect
-Choices: Anchoring bias ; Illusion of control
+Choices: Representativeness heuristic ; Halo effect
 
 Type: short
 Q: Which cognitive biase fits this description: Letting one positive trait colour your whole impression of a person
 A: Halo effect
-Choices: Curse of knowledge ; Spotlight effect
+Choices: Recency bias ; Optimism bias
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confirmation bias, Anchoring bias, Availability heuristic, Dunning-Kruger effect).

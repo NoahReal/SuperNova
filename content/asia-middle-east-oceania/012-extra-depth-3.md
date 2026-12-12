@@ -65,49 +65,49 @@ Strait of Hormuz: Placing it near Suez.
 Type: short
 Q: Where is the Great Barrier Reef?
 A: Off the coast of Queensland, Australia.
-Choices: Manila. ; Hanoi.
+Choices: Manila. ; New Delhi.
 Why: It is the world's largest coral reef system. Placing it off Western Australia.
 
 Type: recall
 Q: What is Uluru?
 A: A giant sandstone monolith in central Australia, sacred to Anangu people.
-Choices: A sacred river flowing from the Himalayas across northern India and Bangladesh. ; A major river flowing through Southeast Asia to the South China Sea.
+Choices: The longest river in Asia, flowing across China. ; A large share of the world's oil exports pass through it.
 Why: It is a major landmark. Calling it a volcano.
 
 Type: recall
 Q: What is the Mekong?
 A: A major river flowing through Southeast Asia to the South China Sea.
-Choices: It is a key shipping lane between the Indian and Pacific oceans. ; Jerusalem, though its status is disputed internationally.
+Choices: Jerusalem, though its status is disputed internationally. ; Jakarta, with Nusantara being developed as the new capital.
 Why: It supports millions. Placing it in India.
 
 Type: recall
 Q: What is the Ganges?
 A: A sacred river flowing from the Himalayas across northern India and Bangladesh.
-Choices: Jerusalem, though its status is disputed internationally. ; It is a key shipping lane between the Indian and Pacific oceans.
+Choices: A major river flowing through Southeast Asia to the South China Sea. ; The longest river in Asia, flowing across China.
 Why: It sustains a huge population. Calling it the Indus.
 
 Type: recall
 Q: What is the Yangtze?
 A: The longest river in Asia, flowing across China.
-Choices: It is a key shipping lane between the Indian and Pacific oceans. ; A large share of the world's oil exports pass through it.
+Choices: A Pacific zone of intense volcanic and earthquake activity. ; A giant sandstone monolith in central Australia, sacred to Anangu people.
 Why: It carries trade and hosts the Three Gorges Dam. Naming the Yellow River.
 
 Type: short
 Q: Where is the Gobi Desert?
 A: In northern China and southern Mongolia.
-Choices: Riyadh. ; Wellington.
+Choices: Tehran. ; Bangkok.
 Why: It is a cold desert. Placing it in Arabia.
 
 Type: recall
 Q: Why is the Strait of Malacca important?
 A: It is a key shipping lane between the Indian and Pacific oceans.
-Choices: A large share of the world's oil exports pass through it. ; Jakarta, with Nusantara being developed as the new capital.
+Choices: A major river flowing through Southeast Asia to the South China Sea. ; Jerusalem, though its status is disputed internationally.
 Why: A large share of trade passes through. Calling it a canal.
 
 Type: recall
 Q: Why is the Strait of Hormuz important?
 A: A large share of the world's oil exports pass through it.
-Choices: The longest river in Asia, flowing across China. ; A Pacific zone of intense volcanic and earthquake activity.
+Choices: A sacred river flowing from the Himalayas across northern India and Bangladesh. ; It is a key shipping lane between the Indian and Pacific oceans.
 Why: It is a global chokepoint. Placing it near Suez.
 
 Type: explain

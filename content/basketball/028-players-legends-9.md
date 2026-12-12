@@ -39,52 +39,52 @@ Dirk Nowitzki: German forward with the unblockable fadeaway who won the 2011 tit
 Type: short
 Q: Which players & legend fits this description: Canadian forward who has played for Minnesota.
 A: Bridget Carleton
-Choices: Dražen Petrović ; Chelsea Gray
+Choices: James Harden ; Paul George
 
 Type: short
 Q: Which players & legend fits this description: Widely considered the greatest ever: six titles, six Finals MVPs, five MVPs with the Chicago Bulls.
 A: Michael Jordan
-Choices: Tim Duncan ; Tyrese Haliburton
+Choices: Dražen Petrović ; Chelsea Gray
 
 Type: short
 Q: Which players & legend fits this description: Lakers icon with five titles and an 81-point game, died in a 2020 helicopter crash.
 A: Kobe Bryant
-Choices: Toni Kukoč ; Jalen Williams
+Choices: Tim Duncan ; Tyrese Haliburton
 
 Type: short
 Q: Which players & legend fits this description: 6-foot-9 point guard who won five titles with the "Showtime" Lakers.
 A: Magic Johnson
-Choices: Sheryl Swoopes ; Allen Iverson
+Choices: Toni Kukoč ; Jalen Williams
 
 Type: short
 Q: Which players & legend fits this description: Celtics forward with three titles and three straight MVPs, Magic's great rival.
 A: Larry Bird
-Choices: Vassilis Spanoulis ; Chris Paul
+Choices: Sheryl Swoopes ; Allen Iverson
 
 Type: short
 Q: Which players & legend fits this description: Won 11 titles in 13 seasons with Boston, the greatest winner in team sports history.
 A: Bill Russell
-Choices: Nikola Jokić ; Anthony Davis
+Choices: Vassilis Spanoulis ; Chris Paul
 
 Type: short
 Q: Which players & legend fits this description: Scored 100 points in a game and averaged over 50 in a season.
 A: Wilt Chamberlain
-Choices: LeBron James ; Nick Nurse
+Choices: Nikola Jokić ; Anthony Davis
 
 Type: short
 Q: Which players & legend fits this description: Dominant center who won four titles and became a beloved TV personality.
 A: Shaquille O'Neal
-Choices: Šarūnas Jasikevičius ; Zach Edey
+Choices: LeBron James ; Nick Nurse
 
 Type: short
 Q: Which players & legend fits this description: "The Big Fundamental," five-time champion with San Antonio.
 A: Tim Duncan
-Choices: Andrew Wiggins ; Allen Iverson
+Choices: Šarūnas Jasikevičius ; Zach Edey
 
 Type: short
 Q: Which players & legend fits this description: Nigerian-born center famous for the "Dream Shake," back-to-back champion with Houston.
 A: Hakeem Olajuwon
-Choices: Kahleah Copper ; Nick Nurse
+Choices: Andrew Wiggins ; Allen Iverson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bridget Carleton, Michael Jordan, Kobe Bryant, Magic Johnson).

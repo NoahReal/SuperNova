@@ -30,37 +30,37 @@ Defensive line (DE, DT): Rush the quarterback and stop runs. Edge rushers are th
 Type: short
 Q: Which position fits this description: Leads the offence, takes the snap, throws passes and hands off.
 A: Quarterback (QB)
-Choices: Kicker (K) ; Punter (P)
+Choices: Defensive line (DE, DT) ; Fullback (FB)
 
 Type: short
 Q: Which position fits this description: Carries the ball on runs and catches short passes.
 A: Running back (RB)
-Choices: Punter (P) ; Fullback (FB)
+Choices: Tight end (TE) ; Defensive line (DE, DT)
 
 Type: short
 Q: Which position fits this description: Blocking back who clears space for the running back.
 A: Fullback (FB)
-Choices: Wide receiver (WR) ; Defensive line (DE, DT)
+Choices: Defensive line (DE, DT) ; Kicker (K)
 
 Type: short
 Q: Which position fits this description: Runs routes and catches passes.
 A: Wide receiver (WR)
-Choices: Running back (RB) ; Offensive line (C, G, T)
+Choices: Safety (S) ; Quarterback (QB)
 
 Type: short
 Q: Which position fits this description: Hybrid blocker and receiver lined up next to the tackles.
 A: Tight end (TE)
-Choices: Wide receiver (WR) ; Fullback (FB)
+Choices: Safety (S) ; Returner (KR/PR)
 
 Type: short
 Q: Which position fits this description: Centre snaps the ball, guards and tackles block to protect the QB and open running lanes. The left tackle protects a right-handed QB's blind side.
 A: Offensive line (C, G, T)
-Choices: Quarterback (QB) ; Safety (S)
+Choices: Running back (RB) ; Defensive line (DE, DT)
 
 Type: short
 Q: Which position fits this description: Rush the quarterback and stop runs. Edge rushers are the top sack-getters.
 A: Defensive line (DE, DT)
-Choices: Returner (KR/PR) ; Linebacker (LB)
+Choices: Quarterback (QB) ; Safety (S)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Quarterback (QB), Running back (RB), Fullback (FB), Wide receiver (WR)).

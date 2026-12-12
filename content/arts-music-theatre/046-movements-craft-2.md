@@ -65,19 +65,19 @@ Broadway: Most shows lose money.
 Type: recall
 Q: What are features of the blues?
 A: The 12-bar form and blue notes with themes of hardship.
-Choices: A drama sung throughout with orchestra, from 1600s Italy. ; It took over realism, pushing painters toward impression and abstraction.
+Choices: Moog and others made new sounds, leading to electronic and dance genres. ; Bach, Handel and Vivaldi, known for counterpoint and ornament.
 Why: Call and response roots from African American work songs. Fed rock and roll.
 
 Type: recall
 Q: How did rock and roll emerge?
 A: 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry.
-Choices: A drama sung throughout with orchestra, from 1600s Italy. ; How many beats per measure and which note gets a beat.
+Choices: New Orleans in the early 1900s, blending blues, ragtime and brass bands. ; It took over realism, pushing painters toward impression and abstraction.
 Why: Electric guitars and radio spread it. Black originators were often under-credited.
 
 Type: recall
 Q: What are the pillars of hip hop?
 A: MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s.
-Choices: The 12-bar form and blue notes with themes of hardship. ; Public art outside galleries, such as graffiti and murals, like Banksy's.
+Choices: A wax model is coated in mold, melted out and replaced by molten metal. ; The New York theatre district known for large commercial musicals.
 Why: Block parties used looped breaks. It grew from marginalized communities into a global industry.
 
 Type: short
@@ -88,7 +88,7 @@ Why: Each has distinct timbres. Seating is arranged for balance.
 Type: recall
 Q: What is opera?
 A: A drama sung throughout with orchestra, from 1600s Italy.
-Choices: Rhythm is timing, melody is the tune and harmony is chords supporting it. ; Bold color and swirling brushwork, as in The Starry Night, with little success in his lifetime.
+Choices: Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise. ; Tragedy and comedy performed in open amphitheaters with a chorus and masks.
 Why: Music carries the emotion of the plot. Costly to stage, relying on subsidies.
 
 Type: short
@@ -99,13 +99,13 @@ Why: Flawed protagonists fall through choices. Staging and language demand skill
 Type: recall
 Q: What did Greek theatre introduce?
 A: Tragedy and comedy performed in open amphitheaters with a chorus and masks.
-Choices: How many beats per measure and which note gets a beat. ; Major sounds bright and minor sounds darker due to the third note.
+Choices: David, the Pieta and the Sistine Chapel ceiling. ; The Mona Lisa and The Last Supper.
 Why: Festival competitions funded it. Only a fraction of plays survive.
 
 Type: recall
 Q: What is Broadway?
 A: The New York theatre district known for large commercial musicals.
-Choices: Major sounds bright and minor sounds darker due to the third note. ; David, the Pieta and the Sistine Chapel ceiling.
+Choices: Postwar New York style using gesture and color, as in Pollock and Rothko. ; Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
 Why: Long runs and touring recoup huge costs. Most shows lose money.
 
 Type: explain

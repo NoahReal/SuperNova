@@ -62,43 +62,43 @@ Pawn structure: Pawn breaks can change structure fast.
 Type: recall
 Q: What are the three core opening principles?
 A: Control the center, develop pieces quickly and castle early for king safety.
-Choices: No enemy pawns can stop them, so they threaten to promote. ; A position where any legal move worsens your position, so passing would be better.
+Choices: One piece attacks two or more enemy pieces at once, knights are famous for it. ; Pawns shape open lines and weak squares, and cannot move backward.
 Why: Central pieces reach more squares, and a safe king lets you attack. Moving the same piece repeatedly or grabbing pawns early loses time.
 
 Type: recall
 Q: What is a fork?
 A: One piece attacks two or more enemy pieces at once, knights are famous for it.
-Choices: A square in enemy territory that cannot be attacked by pawns, ideal for a knight. ; A winning rook endgame technique using a bridge to shelter the king.
+Choices: Rooks gain power on files without pawns and can invade the seventh rank. ; Control the center, develop pieces quickly and castle early for king safety.
 Why: The opponent can save only one. Beware of forking squares protected by pieces.
 
 Type: recall
 Q: What is zugzwang?
 A: A position where any legal move worsens your position, so passing would be better.
-Choices: No enemy pawns can stop them, so they threaten to promote. ; If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between.
+Choices: Preventing the opponent's plan before it begins. ; One piece attacks two or more enemy pieces at once, knights are famous for it.
 Why: Common in endgames with few pieces. Impossible in games where passing is allowed.
 
 Type: recall
 Q: Why are passed pawns dangerous?
 A: No enemy pawns can stop them, so they threaten to promote.
-Choices: If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between. ; Preventing the opponent's plan before it begins.
+Choices: If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between. ; Control the center, develop pieces quickly and castle early for king safety.
 Why: Pieces must blockade them. A passed pawn can become a target if poorly supported.
 
 Type: recall
 Q: What is the Lucena position?
 A: A winning rook endgame technique using a bridge to shelter the king.
-Choices: One move of development or time, gaining tempo means forcing the opponent to waste moves. ; If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between.
+Choices: Rooks gain power on files without pawns and can invade the seventh rank. ; If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between.
 Why: Build a bridge with the rook to shield checks. Without the technique, the win slips to a draw.
 
 Type: recall
 Q: When can you not castle?
 A: If the king or rook has moved, the king is in check, passes through check or lands in check, or pieces stand between.
-Choices: A position where any legal move worsens your position, so passing would be better. ; Preventing the opponent's plan before it begins.
+Choices: No enemy pawns can stop them, so they threaten to promote. ; One piece attacks two or more enemy pieces at once, knights are famous for it.
 Why: Castling is a special move combining king and rook. Many players forget the through-check rule.
 
 Type: recall
 Q: Why does pawn structure matter?
 A: Pawns shape open lines and weak squares, and cannot move backward.
-Choices: A square in enemy territory that cannot be attacked by pawns, ideal for a knight. ; A winning rook endgame technique using a bridge to shelter the king.
+Choices: A winning rook endgame technique using a bridge to shelter the king. ; A square in enemy territory that cannot be attacked by pawns, ideal for a knight.
 Why: Isolated and doubled pawns create weaknesses. Pawn breaks can change structure fast.
 
 Type: explain

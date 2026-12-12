@@ -68,49 +68,49 @@ Tides: Coastline shape modifies range.
 Type: recall
 Q: What is the Big Bang theory?
 A: The universe expanded from a hot dense state about 13.8 billion years ago.
-Choices: The orbit range where liquid water could exist on a planet's surface. ; An asteroid impact about 66 million years ago, plus volcanic activity.
+Choices: The orbit range where liquid water could exist on a planet's surface. ; Using the Sun, stars, magnetic fields and smell.
 Why: Redshift and microwave background support it. It does not explain what came before.
 
 Type: recall
 Q: What is a black hole?
 A: A region where gravity is so strong that not even light escapes.
-Choices: Earth's 23.5-degree axial tilt, not its distance from the Sun. ; Likely from debris after a Mars-sized body hit early Earth.
+Choices: A region with many endemic species under threat, such as Madagascar. ; Small stars become white dwarfs, massive ones explode as supernovae leaving neutron stars or black holes.
 Why: Mass is compressed beyond an event horizon. Hard to observe directly.
 
 Type: recall
 Q: How do stars die?
 A: Small stars become white dwarfs, massive ones explode as supernovae leaving neutron stars or black holes.
-Choices: It once had water and may have hosted life, and is the nearest plausible human destination. ; Earth's 23.5-degree axial tilt, not its distance from the Sun.
+Choices: Using the Sun, stars, magnetic fields and smell. ; By watching stars dim as planets pass in front (transit) or wobble from gravitational pull.
 Why: Mass sets fate. Supernovae spread heavy elements.
 
 Type: recall
 Q: How do we find exoplanets?
 A: By watching stars dim as planets pass in front (transit) or wobble from gravitational pull.
-Choices: A position in a food chain from producers to top predators. ; An asteroid impact about 66 million years ago, plus volcanic activity.
+Choices: A trait that improves survival and reproduction in an environment. ; Small stars become white dwarfs, massive ones explode as supernovae leaving neutron stars or black holes.
 Why: Kepler found thousands. Small planets are harder to detect.
 
 Type: recall
 Q: What is the habitable zone?
 A: The orbit range where liquid water could exist on a planet's surface.
-Choices: The universe expanded from a hot dense state about 13.8 billion years ago. ; One with outsized influence on its ecosystem, like sea otters controlling urchins.
+Choices: Small stars become white dwarfs, massive ones explode as supernovae leaving neutron stars or black holes. ; They host about a quarter of marine species and protect coasts.
 Why: Temperature allows water. Atmosphere and magnetic field matter too.
 
 Type: recall
 Q: How did the Moon form?
 A: Likely from debris after a Mars-sized body hit early Earth.
-Choices: A trait that improves survival and reproduction in an environment. ; Using the Sun, stars, magnetic fields and smell.
+Choices: Earth's 23.5-degree axial tilt, not its distance from the Sun. ; The universe expanded from a hot dense state about 13.8 billion years ago.
 Why: Giant impact hypothesis fits isotopes. Details remain debated.
 
 Type: recall
 Q: Why is Mars a target?
 A: It once had water and may have hosted life, and is the nearest plausible human destination.
-Choices: The Moon's gravity pulls ocean water, with the Sun adding effect. ; Earth's 23.5-degree axial tilt, not its distance from the Sun.
+Choices: An asteroid impact about 66 million years ago, plus volcanic activity. ; Likely from debris after a Mars-sized body hit early Earth.
 Why: Rovers study rocks. Radiation and distance challenge crews.
 
 Type: recall
 Q: What causes tides?
 A: The Moon's gravity pulls ocean water, with the Sun adding effect.
-Choices: Likely from debris after a Mars-sized body hit early Earth. ; They host about a quarter of marine species and protect coasts.
+Choices: It once had water and may have hosted life, and is the nearest plausible human destination. ; By watching stars dim as planets pass in front (transit) or wobble from gravitational pull.
 Why: Spring tides occur at new and full moon. Coastline shape modifies range.
 
 Type: explain

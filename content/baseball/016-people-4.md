@@ -31,42 +31,42 @@ Will Smith: Hit the 11th-inning homer that won Game 7 of the 2025 World Series.
 Type: short
 Q: Which people fits this description: Cleveland's long-time star.
 A: José Ramírez
-Choices: Vladimir Guerrero ; José Bautista
+Choices: Francisco Lindor ; Greg Maddux
 
 Type: short
 Q: Which people fits this description: Powerful hitter traded from Boston to San Francisco in 2025.
 A: Rafael Devers
-Choices: Pedro Martínez ; Nolan Ryan
+Choices: Greg Maddux ; Aaron Judge
 
 Type: short
 Q: Which people fits this description: Mets captain, Puerto Rico's star.
 A: Francisco Lindor
-Choices: Pete Alonso ; Ty Cobb
+Choices: Mookie Betts ; Barry Bonds
 
 Type: short
 Q: Which people fits this description: Two-time World Series MVP with two teams.
 A: Corey Seager
-Choices: Dave Stieb ; Dave Roberts
+Choices: Vladimir Guerrero ; José Bautista
 
 Type: short
 Q: Which people fits this description: Power-speed outfielder.
 A: Kyle Tucker
-Choices: Vladimir Guerrero Jr. ; Mickey Mantle
+Choices: Pedro Martínez ; Nolan Ryan
 
 Type: short
 Q: Which people fits this description: Mets' all-time home-run leader.
 A: Pete Alonso
-Choices: Willie Mays ; Shohei Ohtani
+Choices: Kyle Tucker ; Ty Cobb
 
 Type: short
 Q: Which people fits this description: "Big Dumper" broke the catcher home-run record in 2025.
 A: Cal Raleigh
-Choices: Manny Machado ; Justin Morneau
+Choices: Dave Stieb ; Dave Roberts
 
 Type: short
 Q: Which people fits this description: Hit the 11th-inning homer that won Game 7 of the 2025 World Series.
 A: Will Smith
-Choices: Mickey Mantle ; Roger Clemens
+Choices: Vladimir Guerrero Jr. ; Mickey Mantle
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (José Ramírez, Rafael Devers, Francisco Lindor, Corey Seager).

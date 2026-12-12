@@ -31,42 +31,42 @@ Super Bowl XXXII (1998): Beat Green Bay Packers; MVP: Terrell Davis.
 Type: short
 Q: Which championship fits this description: Beat Buffalo Bills, MVP: Ottis Anderson
 A: Super Bowl XXV (1991)
-Choices: Super Bowl XXXIX (2005) ; Heisman Trophy 2015
+Choices: Grey Cup (CFL) 2026 ; Super Bowl LVII (2023)
 
 Type: short
 Q: Which championship fits this description: Beat Buffalo Bills, MVP: Mark Rypien
 A: Super Bowl XXVI (1992)
-Choices: NFL MVP (AP) 2012 season ; Super Bowl VI (1972)
+Choices: Heisman Trophy 2024 ; Super Bowl XXIII (1989)
 
 Type: short
 Q: Which championship fits this description: Beat Buffalo Bills, MVP: Troy Aikman
 A: Super Bowl XXVII (1993)
-Choices: NFL MVP (AP) 2017 season ; Super Bowl XXI (1987)
+Choices: Grey Cup (CFL) 2026 ; NFL MVP (AP) 2017 season
 
 Type: short
 Q: Which championship fits this description: Beat Buffalo Bills, MVP: Emmitt Smith
 A: Super Bowl XXVIII (1994)
-Choices: Montreal Alouettes ; Super Bowl XXXV (2001)
+Choices: Super Bowl XLVI (2012) ; NFL MVP (AP) 2012 season
 
 Type: short
 Q: Which championship fits this description: Beat San Diego Chargers, MVP: Steve Young
 A: Super Bowl XXIX (1995)
-Choices: Grey Cup (CFL) 2021 ; Super Bowl XLIV (2010)
+Choices: Super Bowl XIX (1985) ; Heisman Trophy 2019
 
 Type: short
 Q: Which championship fits this description: Beat Pittsburgh Steelers, MVP: Larry Brown
 A: Super Bowl XXX (1996)
-Choices: Grey Cup (CFL) 2013 ; NFL MVP (AP) 2012 season
+Choices: Super Bowl XXXVI (2002) ; Super Bowl XLII (2008)
 
 Type: short
 Q: Which championship fits this description: Beat New England Patriots, MVP: Desmond Howard
 A: Super Bowl XXXI (1997)
-Choices: Super Bowl I (1967) ; Super Bowl IV (1970)
+Choices: Grey Cup (CFL) 2011 ; Super Bowl XXXIX (2005)
 
 Type: short
 Q: Which championship fits this description: Beat Green Bay Packers, MVP: Terrell Davis
 A: Super Bowl XXXII (1998)
-Choices: Super Bowl XXVI (1992) ; Heisman Trophy 2020
+Choices: Super Bowl XXV (1991) ; Super Bowl XV (1981)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl XXV (1991), Super Bowl XXVI (1992), Super Bowl XXVII (1993), Super Bowl XXVIII (1994)).

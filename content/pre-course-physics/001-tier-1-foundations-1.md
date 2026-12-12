@@ -61,7 +61,7 @@ Why: All motion topics. Saying it means speeding up only.
 Type: recall
 Q: Why does an object keep moving without a force?
 A: Inertia: no net force means no change in motion.
-Choices: Speed has magnitude only, velocity includes direction. ; Mass is amount of matter, weight is gravitational force on it.
+Choices: Mass is amount of matter, weight is gravitational force on it. ; Speed has magnitude only, velocity includes direction.
 Why: Dynamics. Thinking force is needed to maintain motion.
 
 Type: short

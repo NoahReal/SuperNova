@@ -29,37 +29,37 @@ Boeing 747: The "Jumbo Jet" (1970).
 Type: short
 Q: Which cars & transport fits this description: British luxury brands now owned by BMW and Volkswagen.
 A: Rolls-Royce and Bentley
-Choices: Canadian Pacific Railway ; Ford F-Series
+Choices: Volkswagen Beetle ; Canadian Pacific Railway
 
 Type: short
 Q: Which cars & transport fits this description: Chinese automaker, world's largest EV seller.
 A: BYD
-Choices: Titanic ; Wright brothers
+Choices: Concorde ; Ford Model T
 
 Type: short
 Q: Which cars & transport fits this description: Fuel burns in cylinders to push pistons that turn a crankshaft.
 A: Internal combustion engine
-Choices: Wright brothers ; Karl Benz
+Choices: Hyperloop ; Rolls-Royce and Bentley
 
 Type: short
 Q: Which cars & transport fits this description: Hybrids combine an engine and battery, EVs run on batteries alone.
 A: Hybrid vs EV
-Choices: Container ship ; Internal combustion engine
+Choices: Tesla Model 3 / Y ; Ford Model T
 
 Type: short
 Q: Which cars & transport fits this description: First powered, controlled flight in 1903 at Kitty Hawk.
 A: Wright brothers
-Choices: Panama and Suez canals ; Ford F-Series
+Choices: Best transit systems ; Steam locomotive
 
 Type: short
 Q: Which cars & transport fits this description: First powered flight in Canada (1909) at Baddeck, Nova Scotia, backed by Alexander Graham Bell.
 A: Silver Dart
-Choices: Hybrid vs EV ; Bullet train (Shinkansen)
+Choices: Karl Benz ; Internal combustion engine
 
 Type: short
 Q: Which cars & transport fits this description: The "Jumbo Jet" (1970).
 A: Boeing 747
-Choices: Volkswagen Beetle ; Panama and Suez canals
+Choices: Steam locomotive ; Toyota Corolla
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rolls-Royce and Bentley, BYD, Internal combustion engine, Hybrid vs EV).

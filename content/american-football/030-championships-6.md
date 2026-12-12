@@ -31,42 +31,42 @@ Super Bowl XLVIII (2014): Beat Denver Broncos; MVP: Malcolm Smith.
 Type: short
 Q: Which championship fits this description: Beat Chicago Bears, MVP: Peyton Manning
 A: Super Bowl XLI (2007)
-Choices: Super Bowl XXXI (1997) ; Super Bowl XI (1977)
+Choices: Super Bowl XV (1981) ; Super Bowl LVII (2023)
 
 Type: short
 Q: Which championship fits this description: Beat New England Patriots, MVP: Eli Manning, Ended the Patriots' perfect-season bid
 A: Super Bowl XLII (2008)
-Choices: Super Bowl XIV (1980) ; Alabama
+Choices: Alabama ; Super Bowl XXV (1991)
 
 Type: short
 Q: Which championship fits this description: Beat Arizona Cardinals, MVP: Santonio Holmes
 A: Super Bowl XLIII (2009)
-Choices: Super Bowl LX (2026) ; Super Bowl XXXIX (2005)
+Choices: Super Bowl I (1967) ; Super Bowl XVI (1982)
 
 Type: short
 Q: Which championship fits this description: Beat Indianapolis Colts, MVP: Drew Brees
 A: Super Bowl XLIV (2010)
-Choices: Grey Cup (CFL) 2026 ; College football national champion 2025 season
+Choices: Super Bowl LVI (2022) ; Super Bowl XXXIV (2000)
 
 Type: short
 Q: Which championship fits this description: Beat Pittsburgh Steelers, MVP: Aaron Rodgers
 A: Super Bowl XLV (2011)
-Choices: NFL MVP (AP) 2025 season ; Super Bowl XX (1986)
+Choices: Super Bowl XVI (1982) ; Super Bowl XVIII (1984)
 
 Type: short
 Q: Which championship fits this description: Beat New England Patriots, MVP: Eli Manning
 A: Super Bowl XLVI (2012)
-Choices: Super Bowl XXXIV (2000) ; Heisman Trophy 2023
+Choices: Super Bowl XXIV (1990) ; College football national champion 2024 season
 
 Type: short
 Q: Which championship fits this description: Beat San Francisco 49ers, MVP: Joe Flacco
 A: Super Bowl XLVII (2013)
-Choices: NFL MVP (AP) 2017 season ; Calgary Stampeders
+Choices: Super Bowl LIX (2025) ; Grey Cup (CFL) 2021
 
 Type: short
 Q: Which championship fits this description: Beat Denver Broncos, MVP: Malcolm Smith
 A: Super Bowl XLVIII (2014)
-Choices: Super Bowl XL (2006) ; Grey Cup (CFL) 2024
+Choices: Alabama ; Super Bowl XXXVI (2002)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl XLI (2007), Super Bowl XLII (2008), Super Bowl XLIII (2009), Super Bowl XLIV (2010)).

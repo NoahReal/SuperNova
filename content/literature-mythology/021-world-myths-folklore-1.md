@@ -32,42 +32,42 @@ Glooscap (Kluskap): Culture hero who shaped the land of the Maritimes and taught
 Type: short
 Q: Which world myths & folklore fits this description: Creator, preserver and destroyer.
 A: Brahma, Vishnu, Shiva
-Choices: The Wendigo ; Vampires and werewolves
+Choices: Sky Woman ; Golem
 
 Type: short
 Q: Which world myths & folklore fits this description: Elephant-headed remover of obstacles.
 A: Ganesha
-Choices: Anansi ; Sun Wukong (Monkey King)
+Choices: Nanabozho ; Beowulf
 
 Type: short
 Q: Which world myths & folklore fits this description: Prince Rama rescues Sita from the demon king Ravana with the monkey god Hanuman.
 A: Ramayana
-Choices: Brahma, Vishnu, Shiva ; Ganesha
+Choices: King Arthur ; Sun Wukong (Monkey King)
 
 Type: short
 Q: Which world myths & folklore fits this description: Rebellious monkey hero of Journey to the West.
 A: Sun Wukong (Monkey King)
-Choices: Loch Ness Monster ; Brahma, Vishnu, Shiva
+Choices: Sky Woman ; Raven
 
 Type: short
 Q: Which world myths & folklore fits this description: Sun goddess, ancestor of the imperial family.
 A: Amaterasu
-Choices: Bigfoot / Sasquatch ; Cú Chulainn
+Choices: Loch Ness Monster ; Popol Vuh
 
 Type: short
 Q: Which world myths & folklore fits this description: Feathered serpent god of wind and learning.
 A: Quetzalcoatl
-Choices: Popol Vuh ; Golem
+Choices: Cú Chulainn ; Robin Hood
 
 Type: short
 Q: Which world myths & folklore fits this description: Creation story of the Hero Twins.
 A: Popol Vuh
-Choices: Anansi ; Quetzalcoatl
+Choices: Golem ; Loch Ness Monster
 
 Type: short
 Q: Which world myths & folklore fits this description: Culture hero who shaped the land of the Maritimes and taught people, linked to Cape Blomidon and the Bay of Fundy.
 A: Glooscap (Kluskap)
-Choices: King Arthur ; Cú Chulainn
+Choices: Vampires and werewolves ; Golem
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brahma, Vishnu, Shiva, Ganesha, Ramayana, Sun Wukong (Monkey King)).

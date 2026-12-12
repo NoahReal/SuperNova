@@ -50,31 +50,31 @@ Greetings: Culture values greetings.
 Type: recall
 Q: How is Arabic written?
 A: From right to left in a cursive script where letters connect.
-Choices: Eastern Arabic numerals in some places and Western digits in others. ; Nouns, adjectives and verbs agree in gender and number.
+Choices: Nouns, adjectives and verbs agree in gender and number. ; Throat sounds like ayn and ha, and emphatic consonants.
 Why: Letters change shape by position. Short vowels are usually omitted.
 
 Type: recall
 Q: What is the Arabic root system?
 A: Most words come from a three-consonant root with patterns.
-Choices: Throat sounds like ayn and ha, and emphatic consonants. ; From right to left in a cursive script where letters connect.
+Choices: Sentences without a verb, such as the house big. ; Nouns, adjectives and verbs agree in gender and number.
 Why: K-T-B relates to writing: kitab, katib, maktab. Spotting roots helps vocabulary.
 
 Type: recall
 Q: What is the difference between Modern Standard Arabic and dialects?
 A: MSA is the formal written standard, spoken dialects differ widely by region.
-Choices: Sentences without a verb, such as the house big. ; As-salamu alaykum, answered by wa alaykum as-salam.
+Choices: Eastern Arabic numerals in some places and Western digits in others. ; Most words come from a three-consonant root with patterns.
 Why: Speakers use both. Learners must choose a focus.
 
 Type: recall
 Q: What sounds are hard for English speakers in Arabic?
 A: Throat sounds like ayn and ha, and emphatic consonants.
-Choices: From right to left in a cursive script where letters connect. ; Eastern Arabic numerals in some places and Western digits in others.
+Choices: MSA is the formal written standard, spoken dialects differ widely by region. ; Eastern Arabic numerals in some places and Western digits in others.
 Why: Practice listening. Meaning changes with them.
 
 Type: recall
 Q: How do you say hello in Arabic?
 A: As-salamu alaykum, answered by wa alaykum as-salam.
-Choices: Sentences without a verb, such as the house big. ; From right to left in a cursive script where letters connect.
+Choices: Throat sounds like ayn and ha, and emphatic consonants. ; Sentences without a verb, such as the house big.
 Why: Marhaba is informal. Culture values greetings.
 
 Type: explain

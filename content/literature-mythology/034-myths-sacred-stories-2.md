@@ -31,42 +31,42 @@ Which story is this: Prince Siddhartha sees an old man, a sick man, a corpse and
 Type: short
 Q: Which story is this: A fleeing prophet is swallowed by a great fish.
 A: Jonah and the whale
-Choices: Ragnarök ; Pandora's box
+Choices: The Prodigal Son ; The Nativity
 
 Type: short
 Q: Which story is this: Daniel prays despite a ban and survives the lions.
 A: Daniel in the lions' den
-Choices: Creation in Genesis ; The Twelve Labours of Heracles
+Choices: The Good Samaritan ; Pandora's box
 
 Type: short
 Q: Which story is this: Jesus is born in Bethlehem, shepherds and magi visit.
 A: The Nativity
-Choices: The Twelve Labours of Heracles ; The Trojan Horse
+Choices: Narcissus ; Jonah and the whale
 
 Type: short
 Q: Which story is this: A father welcomes home a son who wasted his inheritance.
 A: The Prodigal Son
-Choices: The Nativity ; Prometheus
+Choices: Rama and Sita ; Icarus
 
 Type: short
 Q: Which story is this: A despised foreigner helps a wounded man whom religious leaders passed by.
 A: The Good Samaritan
-Choices: The Four Sights of the Buddha ; The Exodus
+Choices: The Prodigal Son ; Joseph and his brothers
 
 Type: short
 Q: Which story is this: Last Supper, betrayal, trial, crucifixion and empty tomb.
 A: The Passion and Resurrection
-Choices: Ragnarök ; The Prodigal Son
+Choices: Jonah and the whale ; Romulus and Remus
 
 Type: short
 Q: Which story is this: Muhammad travels by night to Jerusalem and ascends through the heavens.
 A: The Night Journey (Isra and Mi'raj)
-Choices: The Trojan Horse ; The Nativity
+Choices: Joseph and his brothers ; Noah's Ark
 
 Type: short
 Q: Which story is this: Prince Siddhartha sees an old man, a sick man, a corpse and an ascetic, and leaves home.
 A: The Four Sights of the Buddha
-Choices: Binding of Isaac ; Narcissus
+Choices: Joseph and his brothers ; Creation in Genesis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jonah and the whale, Daniel in the lions' den, The Nativity, The Prodigal Son).

@@ -31,42 +31,42 @@ Sisyphus: Condemned to roll a boulder uphill forever.
 Type: short
 Q: Which greek & roman myth fits this description: Invulnerable except his heel.
 A: Achilles
-Choices: Heracles ; Perseus
+Choices: Oedipus ; Odysseus
 
 Type: short
 Q: Which greek & roman myth fits this description: Devised the Trojan Horse, 10-year voyage home.
 A: Odysseus
-Choices: Poseidon ; Ares
+Choices: Hera ; Orpheus
 
 Type: short
 Q: Which greek & roman myth fits this description: Unknowingly killed his father and married his mother.
 A: Oedipus
-Choices: Pandora ; Hera
+Choices: Narcissus ; Aphrodite
 
 Type: short
 Q: Which greek & roman myth fits this description: Flew too close to the sun on wax wings and fell.
 A: Icarus
-Choices: Hades ; Midas
+Choices: Aphrodite ; Odysseus
 
 Type: short
 Q: Which greek & roman myth fits this description: Fell in love with his own reflection.
 A: Narcissus
-Choices: Perseus ; Heracles
+Choices: Theseus ; Ares
 
 Type: short
 Q: Which greek & roman myth fits this description: Everything he touched turned to gold.
 A: Midas
-Choices: Hades ; Heracles
+Choices: Hermes ; Theseus
 
 Type: short
 Q: Which greek & roman myth fits this description: Nearly rescued Eurydice from the underworld but looked back.
 A: Orpheus
-Choices: Pandora ; Poseidon
+Choices: Theseus ; Icarus
 
 Type: short
 Q: Which greek & roman myth fits this description: Condemned to roll a boulder uphill forever.
 A: Sisyphus
-Choices: Midas ; Hermes
+Choices: Athena ; Theseus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Achilles, Odysseus, Oedipus, Icarus).

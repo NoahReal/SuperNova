@@ -27,32 +27,32 @@ Krav Maga: Military self-defence system.
 Type: short
 Q: Which discipline fits this description: Kicks, punches and blocks, Olympic only in 2020.
 A: Karate
-Choices: Judo ; Fencing
+Choices: Pro wrestling ; Brazilian jiu-jitsu (BJJ)
 
 Type: short
 Q: Which discipline fits this description: Known for high, spinning kicks, Olympic sport.
 A: Taekwondo
-Choices: Mixed martial arts (MMA) ; Krav Maga
+Choices: Fencing ; Mixed martial arts (MMA)
 
 Type: short
 Q: Which discipline fits this description: Throws and pins, "the gentle way", Olympic sport since 1964.
 A: Judo
-Choices: Brazilian jiu-jitsu (BJJ) ; Wrestling (freestyle, Greco-Roman, folkstyle)
+Choices: Brazilian jiu-jitsu (BJJ) ; Sambo
 
 Type: short
 Q: Which discipline fits this description: Many Chinese martial arts styles, including Shaolin and Wing Chun.
 A: Kung fu / Wushu
-Choices: Krav Maga ; Brazilian jiu-jitsu (BJJ)
+Choices: Muay Thai ; Fencing
 
 Type: short
 Q: Which discipline fits this description: Russian mix of judo and wrestling, trained Khabib and Fedor.
 A: Sambo
-Choices: Muay Thai ; Wrestling (freestyle, Greco-Roman, folkstyle)
+Choices: Muay Thai ; Kung fu / Wushu
 
 Type: short
 Q: Which discipline fits this description: Military self-defence system.
 A: Krav Maga
-Choices: Brazilian jiu-jitsu (BJJ) ; Pro wrestling
+Choices: Capoeira ; Mixed martial arts (MMA)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Karate, Taekwondo, Judo, Kung fu / Wushu).

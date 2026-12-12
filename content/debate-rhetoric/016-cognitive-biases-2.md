@@ -31,42 +31,42 @@ Loss aversion: Feeling losses about twice as strongly as equivalent gains (Kahne
 Type: short
 Q: Which cognitive biase fits this description: Letting one negative trait colour your whole impression of a person
 A: Horn effect
-Choices: Negativity bias ; Overconfidence effect
+Choices: Optimism bias ; Illusory correlation
 
 Type: short
 Q: Which cognitive biase fits this description: Seeking harmony in a group at the expense of critical thinking
 A: Groupthink
-Choices: Loss aversion ; Hindsight bias
+Choices: Peak-end rule ; Planning fallacy
 
 Type: short
 Q: Which cognitive biase fits this description: Overestimating personality and underestimating circumstance when explaining others' behaviour
 A: Fundamental attribution error
-Choices: Dunning-Kruger effect ; Base rate neglect
+Choices: Peak-end rule ; Horn effect
 
 Type: short
 Q: Which cognitive biase fits this description: "I aced it because I'm smart, I failed because the test was unfair."
 A: Self-serving bias
-Choices: Groupthink ; Endowment effect
+Choices: Zero-risk bias ; IKEA effect
 
 Type: short
 Q: Which cognitive biase fits this description: Believing you are less likely than others to suffer misfortune
 A: Optimism bias
-Choices: In-group bias ; Mere-exposure effect
+Choices: Bias blind spot ; Curse of knowledge
 
 Type: short
 Q: Which cognitive biase fits this description: Giving more weight to negative events than to positive ones
 A: Negativity bias
-Choices: Curse of knowledge ; Overconfidence effect
+Choices: Conjunction fallacy ; Dunning-Kruger effect
 
 Type: short
 Q: Which cognitive biase fits this description: Never switching phone plans even when cheaper ones exist
 A: Status quo bias
-Choices: Fundamental attribution error ; Conjunction fallacy
+Choices: Spotlight effect ; Zero-risk bias
 
 Type: short
 Q: Which cognitive biase fits this description: Feeling losses about twice as strongly as equivalent gains (Kahneman and Tversky)
 A: Loss aversion
-Choices: Survivorship bias ; Optimism bias
+Choices: Illusory correlation ; Representativeness heuristic
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Horn effect, Groupthink, Fundamental attribution error, Self-serving bias).

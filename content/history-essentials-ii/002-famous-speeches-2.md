@@ -31,42 +31,37 @@ Vive le Québec libre: Caused a diplomatic storm during Expo 67.
 Type: short
 Q: Which famous speeche fits this description: Freedom of speech and worship, freedom from want and fear.
 A: The Four Freedoms
-Choices: Just Watch Me ; Apology for residential schools
+Choices: Apology for residential schools ; Ain't I a Woman?
 
 Type: short
 Q: Which famous speeche fits this description: Marked India's independence at midnight.
 A: Tryst with Destiny
-Choices: Funeral Oration ; Sermon on the Mount
-
-Type: short
-Q: Which famous speeche fits this description: "Ask not what your country can do for you."
-A: Ask Not
-Choices: Terry Fox's Marathon of Hope remarks ; Tear Down This Wall
+Choices: Apology for residential schools ; The Four Freedoms
 
 Type: short
 Q: Which famous speeche fits this description: Vision of racial equality at the March on Washington.
 A: I Have a Dream
-Choices: Gettysburg Address ; Tryst with Destiny
+Choices: Vive le Québec libre ; Ain't I a Woman?
 
 Type: short
 Q: Which famous speeche fits this description: Solidarity with West Berlin.
 A: Ich bin ein Berliner
-Choices: Day of Infamy ; I Have a Dream
+Choices: The Four Freedoms ; Vive le Québec libre
 
 Type: short
 Q: Which famous speeche fits this description: Speech from the dock at the Rivonia Trial.
 A: I Am Prepared to Die
-Choices: Speech to the troops at Tilbury ; Vive le Québec libre
+Choices: Ich bin ein Berliner ; I Have a Dream
 
 Type: recall
 Q: Which famous speeche fits this description: Committed the US to the Moon within the decade.
 A: We Choose to Go to the Moon
-Choices: Give Me Liberty or Give Me Death ; Blood, Toil, Tears and Sweat / We Shall Fight on the Beaches
+Choices: Blood, Toil, Tears and Sweat / We Shall Fight on the Beaches ; Give Me Liberty or Give Me Death
 
 Type: short
 Q: Which famous speeche fits this description: Caused a diplomatic storm during Expo 67.
 A: Vive le Québec libre
-Choices: Tear Down This Wall ; Ich bin ein Berliner
+Choices: Day of Infamy ; Ain't I a Woman?
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Four Freedoms, Tryst with Destiny, Ask Not, I Have a Dream).

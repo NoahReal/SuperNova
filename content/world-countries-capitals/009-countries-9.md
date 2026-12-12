@@ -43,52 +43,52 @@ North Korea: Blue, red and blue stripes with a white circle and red star.
 Type: short
 Q: Which countrie fits this description: Least densely populated country, Ulaanbaatar is the coldest capital.
 A: Mongolia
-Choices: Costa Rica ; Iraq
+Choices: Marshall Islands ; China
 
 Type: short
 Q: Which countrie fits this description: Name means "black mountain", independent since 2006.
 A: Montenegro
-Choices: Nicaragua ; Bahrain
+Choices: Lithuania ; Bangladesh
 
 Type: short
 Q: Which countrie fits this description: Has Atlantic and Mediterranean coasts and the Atlas Mountains, reached the 2022 World Cup semi-finals.
 A: Morocco
-Choices: Taiwan ; Azerbaijan
+Choices: Portugal ; Azerbaijan
 
 Type: short
 Q: Which countrie fits this description: Formerly Burma, known for the golden pagodas of Yangon and Bagan.
 A: Myanmar
-Choices: El Salvador ; Niger
+Choices: Honduras ; Guyana
 
 Type: short
 Q: Which countrie fits this description: Home of the Namib, possibly the world's oldest desert, and huge red dunes.
 A: Namibia
-Choices: Paraguay ; Hungary
+Choices: South Africa ; Panama
 
 Type: short
 Q: Which countrie fits this description: Only non-rectangular national flag, has eight of the world's ten highest peaks, including Everest.
 A: Nepal
-Choices: Oman ; Malawi
+Choices: Montenegro ; Egypt
 
 Type: short
 Q: Which countrie fits this description: About a quarter lies below sea level, protected by dikes.
 A: Netherlands
-Choices: Kuwait ; Oman
+Choices: Tonga ; Sri Lanka
 
 Type: short
 Q: Which countrie fits this description: Two main islands, first country to give women the vote (1893).
 A: New Zealand
-Choices: Benin ; Saint Kitts and Nevis
+Choices: Djibouti ; Chad
 
 Type: short
 Q: Which countrie fits this description: Mostly Sahara, with one of the world's fastest-growing populations.
 A: Niger
-Choices: Mexico ; Micronesia
+Choices: Oman ; Panama
 
 Type: short
 Q: Which countrie fits this description: Africa's most populous country and a top oil producer, Lagos is one of Africa's biggest cities.
 A: Nigeria
-Choices: Malta ; Laos
+Choices: Vanuatu ; Algeria
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mongolia, Montenegro, Morocco, Mozambique).

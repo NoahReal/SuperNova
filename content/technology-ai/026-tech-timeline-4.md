@@ -27,32 +27,32 @@ AI agents and data-centre boom: AI systems that act on computers; huge investmen
 Type: short
 Q: Which tech timeline fits this description: "Attention Is All You Need."
 A: Transformer paper
-Choices: Microprocessor ; IBM PC
+Choices: Apple founded ; Integrated circuit
 
 Type: short
 Q: Which tech timeline fits this description: Solved protein-structure prediction.
 A: AlphaFold 2
-Choices: Android and App Store ; ENIAC
+Choices: ARPANET and Moon landing ; iPhone
 
 Type: short
 Q: Which tech timeline fits this description: Generative AI goes mainstream.
 A: ChatGPT
-Choices: ENIAC ; Apple founded
+Choices: AlphaFold 2 ; Google founded
 
 Type: short
 Q: Which tech timeline fits this description: Frontier model race.
 A: GPT-4, Claude, Gemini
-Choices: AlexNet ; Radio
+Choices: Macintosh ; AI agents and data-centre boom
 
 Type: short
 Q: Which tech timeline fits this description: Hinton/Hopfield (Physics) and Hassabis/Jumper/Baker (Chemistry).
 A: AI Nobels
-Choices: YouTube ; AlexNet
+Choices: Integrated circuit ; AlphaGo
 
 Type: short
 Q: Which tech timeline fits this description: AI systems that act on computers, huge investment in AI infrastructure.
 A: AI agents and data-centre boom
-Choices: Radio ; Windows 95, Amazon, eBay
+Choices: World Wide Web ; Android and App Store
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transformer paper, AlphaFold 2, ChatGPT, GPT-4, Claude, Gemini).

@@ -30,37 +30,37 @@ Declaration of Independence: Adopted July 4.
 Type: short
 Q: Which us history fits this description: First permanent English colony in America.
 A: Jamestown founded
-Choices: Battle of the Little Bighorn ; Reconstruction
+Choices: California Gold Rush ; Mexican-American War
 
 Type: short
 Q: Which us history fits this description: Pilgrims' colony, Mayflower Compact.
 A: Mayflower and Plymouth
-Choices: Civil War ; Louisiana Purchase
+Choices: Manhattan Project ; Spanish-American War
 
 Type: short
 Q: Which us history fits this description: 20 people executed in Massachusetts.
 A: Salem witch trials
-Choices: Declaration of Independence ; Civil Rights Act
+Choices: January 6 Capitol attack ; US in WWI
 
 Type: short
 Q: Which us history fits this description: American theatre of the Seven Years' War.
 A: French and Indian War
-Choices: Spanish-American War ; Civil War
+Choices: Civil Rights Act ; Watergate
 
 Type: short
 Q: Which us history fits this description: Protest of British tea taxes ("no taxation without representation").
 A: Boston Tea Party
-Choices: California Gold Rush ; Civil Rights Act
+Choices: Lexington and Concord ; Apollo 11
 
 Type: short
 Q: Which us history fits this description: "Shot heard round the world" began the Revolutionary War.
 A: Lexington and Concord
-Choices: Lewis and Clark Expedition ; Apollo 11
+Choices: Brown v. Board of Education ; 13th Amendment
 
 Type: short
 Q: Which us history fits this description: Adopted July 4.
 A: Declaration of Independence
-Choices: Mayflower and Plymouth ; Salem witch trials
+Choices: Montgomery Bus Boycott ; Jamestown founded
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jamestown founded, Mayflower and Plymouth, Salem witch trials, French and Indian War).

@@ -39,52 +39,52 @@ Moses Malone: Three-time MVP who led the 1983 76ers ("Fo', fo', fo'").
 Type: short
 Q: Which players & legend fits this description: NBA's all-time leader in assists and steals.
 A: John Stockton
-Choices: Jayson Tatum ; Jalen Brunson
+Choices: Napheesa Collier ; Kevin McHale
 
 Type: short
 Q: Which players & legend fits this description: Jordan's partner in all six Bulls titles.
 A: Scottie Pippen
-Choices: Rudy Gobert ; Charles Barkley
+Choices: Jayson Tatum ; Jalen Brunson
 
 Type: short
 Q: Which players & legend fits this description: Colourful rebounding and defensive specialist.
 A: Dennis Rodman
-Choices: Paolo Banchero ; Draymond Green
+Choices: Rudy Gobert ; Charles Barkley
 
 Type: short
 Q: Which players & legend fits this description: Knicks icon of the 1990s and Georgetown legend.
 A: Patrick Ewing
-Choices: Cade Cunningham ; Devin Booker
+Choices: Paolo Banchero ; Draymond Green
 
 Type: short
 Q: Which players & legend fits this description: "The Admiral," Spurs center and 1995 MVP.
 A: David Robinson
-Choices: Kevin Garnett ; Dillon Brooks
+Choices: Cade Cunningham ; Devin Booker
 
 Type: short
 Q: Which players & legend fits this description: "Dr. J," the high-flying star who popularized the dunk.
 A: Julius Erving
-Choices: Peja Stojaković ; Diana Taurasi
+Choices: Kevin Garnett ; Dillon Brooks
 
 Type: short
 Q: Which players & legend fits this description: "The Big O," averaged a triple-double for a whole season in 1962.
 A: Oscar Robertson
-Choices: Josh Hart ; David Robinson
+Choices: Peja Stojaković ; Diana Taurasi
 
 Type: short
 Q: Which players & legend fits this description: "Mr. Clutch," the player whose silhouette is the NBA logo.
 A: Jerry West
-Choices: Vassilis Spanoulis ; Toni Kukoč
+Choices: Josh Hart ; David Robinson
 
 Type: short
 Q: Which players & legend fits this description: Acrobatic Lakers forward who pioneered above-the-rim play.
 A: Elgin Baylor
-Choices: Dwyane Wade ; Cade Cunningham
+Choices: Vassilis Spanoulis ; Toni Kukoč
 
 Type: short
 Q: Which players & legend fits this description: The NBA's first dominant big man.
 A: George Mikan
-Choices: Dennis Rodman ; Cooper Flagg
+Choices: Dwyane Wade ; Cade Cunningham
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John Stockton, Scottie Pippen, Dennis Rodman, Patrick Ewing).

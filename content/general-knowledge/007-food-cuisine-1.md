@@ -30,37 +30,37 @@ Dim sum: Small dishes like dumplings served with tea.
 Type: short
 Q: Which food & cuisine fits this description: Flatbread with tomato and cheese, Margherita named for Queen Margherita (1889).
 A: Pizza
-Choices: Kimchi ; Malpeque oysters
+Choices: Montreal smoked meat ; Poutine
 
 Type: short
 Q: Which food & cuisine fits this description: Hundreds of shapes, carbonara, bolognese, lasagna.
 A: Pasta
-Choices: Malpeque oysters ; Feijoada
+Choices: Fish and chips ; Maple syrup
 
 Type: short
 Q: Which food & cuisine fits this description: Vinegared rice with fish or vegetables, started as a way to preserve fish.
 A: Sushi
-Choices: Curry ; Fish cakes and Jiggs dinner
+Choices: Jollof rice ; Ceviche
 
 Type: short
 Q: Which food & cuisine fits this description: Wheat noodles in broth: shoyu, miso, shio, tonkotsu.
 A: Ramen
-Choices: Malpeque oysters ; Tacos
+Choices: Tacos ; Ceviche
 
 Type: short
 Q: Which food & cuisine fits this description: Corn tortillas with fillings, al pastor shows Lebanese influence.
 A: Tacos
-Choices: Injera ; Pizza
+Choices: Malpeque oysters ; Croissant
 
 Type: short
 Q: Which food & cuisine fits this description: Spiced sauces, chicken tikka masala popularised in Britain.
 A: Curry
-Choices: Kimchi ; Tea
+Choices: Poutine ; Malpeque oysters
 
 Type: short
 Q: Which food & cuisine fits this description: Small dishes like dumplings served with tea.
 A: Dim sum
-Choices: Montreal smoked meat ; Peking duck
+Choices: Barbecue ; Hamburger
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pizza, Pasta, Sushi, Ramen).

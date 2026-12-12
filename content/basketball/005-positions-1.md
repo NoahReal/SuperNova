@@ -26,27 +26,27 @@ Center (C / 5): Usually the tallest player; protects the rim, rebounds and score
 Type: short
 Q: Which position fits this description: The floor general who brings the ball up and runs the offence. Examples: Stephen Curry, Magic Johnson.
 A: Point guard (PG / 1)
-Choices: Combo guard ; Wing
+Choices: Stretch big ; Combo guard
 
 Type: short
 Q: Which position fits this description: A scorer and outside shooter. Examples: Michael Jordan, Kobe Bryant.
 A: Shooting guard (SG / 2)
-Choices: Point guard (PG / 1) ; Wing
+Choices: Sixth man ; Wing
 
 Type: short
 Q: Which position fits this description: Versatile wing who scores, defends and rebounds. Examples: LeBron James, Larry Bird.
 A: Small forward (SF / 3)
-Choices: Center (C / 5) ; Point guard (PG / 1)
+Choices: Shooting guard (SG / 2) ; Sixth man
 
 Type: short
 Q: Which position fits this description: Strong inside player who rebounds and scores near the basket, many now shoot threes. Examples: Tim Duncan, Giannis.
 A: Power forward (PF / 4)
-Choices: Combo guard ; Point guard (PG / 1)
+Choices: Sixth man ; Center (C / 5)
 
 Type: short
 Q: Which position fits this description: Usually the tallest player, protects the rim, rebounds and scores inside. Examples: Shaquille O'Neal, Nikola Jokić.
 A: Center (C / 5)
-Choices: Point guard (PG / 1) ; Shooting guard (SG / 2)
+Choices: Point guard (PG / 1) ; Small forward (SF / 3)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Point guard (PG / 1), Shooting guard (SG / 2), Small forward (SF / 3), Power forward (PF / 4)).

@@ -59,43 +59,43 @@ Going concern: Closing.
 Type: recall
 Q: What are internal controls?
 A: Processes ensuring reliable reporting and asset protection.
-Choices: EPS accretion or dilution after a deal. ; Buying securities from issuers to resell to investors.
+Choices: EPS accretion or dilution after a deal. ; A presentation banks use to win mandates.
 Why: Segregation of duties. Marketing.
 
 Type: recall
 Q: Why segregate duties?
 A: To prevent one person controlling a transaction.
-Choices: To give an opinion on whether financials are fairly presented. ; Helps buyers or sellers structure and negotiate deals.
+Choices: An option to sell extra shares to stabilize IPO prices. ; Strengthened corporate governance and auditing after Enron.
 Why: Reduces fraud. Efficiency.
 
 Type: short
 Q: What is the fraud triangle?
 A: Pressure, opportunity and rationalization.
-Choices: A loan shared among several lenders. ; Assumption the entity will continue operating.
+Choices: Advises on deals and raises capital. ; A deal raising acquirer EPS.
 Why: Explains why fraud occurs. Cost.
 
 Type: short
 Q: What are substantive tests?
 A: Procedures verifying balances and transactions.
-Choices: Testing everything is impractical. ; Investigating financial records for fraud.
+Choices: Procedures checking controls operate effectively. ; Advises on deals and raises capital.
 Why: Direct evidence. Control tests.
 
 Type: short
 Q: What are tests of controls?
 A: Procedures checking controls operate effectively.
-Choices: To keep opinions objective. ; Testing everything is impractical.
+Choices: Investigating a target before a deal. ; A loan shared among several lenders.
 Why: Reliance decision. Balances.
 
 Type: short
 Q: Why do auditors sample?
 A: Testing everything is impractical.
-Choices: Procedures verifying balances and transactions. ; Investigating financial records for fraud.
+Choices: Investigating a target before a deal. ; Short-term financing until long-term funds arrive.
 Why: Select representative items. Never.
 
 Type: short
 Q: What is going concern?
 A: Assumption the entity will continue operating.
-Choices: Pressure, opportunity and rationalization. ; Testing everything is impractical.
+Choices: Presentations to investors before pricing. ; Investigating financial records for fraud.
 Why: Auditors assess it. Closing.
 
 Type: explain

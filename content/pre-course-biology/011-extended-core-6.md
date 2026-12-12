@@ -63,43 +63,43 @@ Biodiversity: Valuing only individual species.
 Type: short
 Q: What does the heart do?
 A: Pumps blood around the body.
-Choices: A position in a food chain. ; Defend the body against infection.
+Choices: Sends rapid signals to coordinate responses. ; A position in a food chain.
 Why: It delivers oxygen. Saying it makes blood.
 
 Type: short
 Q: What happens in alveoli?
 A: Gas exchange between air and blood.
-Choices: The cell's DNA. ; A position in a food chain.
+Choices: In the small intestine. ; Making and transporting proteins and lipids.
 Why: They have thin walls. Calling them airways.
 
 Type: short
 Q: Where does most nutrient absorption occur?
 A: In the small intestine.
-Choices: Pumps blood around the body. ; A change in DNA sequence.
+Choices: A relationship benefiting both species. ; Making ATP without oxygen.
 Why: Villi increase surface area. Naming the stomach.
 
 Type: short
 Q: What is a trophic level?
 A: A position in a food chain.
-Choices: By binary fission. ; In the small intestine.
+Choices: In the cytoplasm. ; Making and transporting proteins and lipids.
 Why: Energy drops at each. Mixing with habitat.
 
 Type: short
 Q: What limits population growth?
 A: Resources, predators, disease and space.
-Choices: A position in a food chain. ; Heterozygotes show a blend of traits.
+Choices: A relationship benefiting both species. ; Probabilities of offspring genotypes.
 Why: It creates carrying capacity. Saying growth is unlimited.
 
 Type: short
 Q: What is mutualism?
 A: A relationship benefiting both species.
-Choices: Build proteins. ; In the cytoplasm.
+Choices: Heterozygotes show a blend of traits. ; A change in DNA sequence.
 Why: Bees and flowers show it. Calling it parasitism.
 
 Type: short
 Q: Why does biodiversity matter?
 A: It supports ecosystem stability and services.
-Choices: The scientific study of living things. ; In the small intestine.
+Choices: Gas exchange between air and blood. ; By binary fission.
 Why: Loss reduces resilience. Valuing only individual species.
 
 Type: explain

@@ -65,49 +65,49 @@ Bismarck: Tax.
 Type: recall
 Q: What is an orphan drug?
 A: A drug for a rare disease with incentives.
-Choices: The study of disease patterns in populations. ; Public administration, comprehensiveness, universality, portability and accessibility.
+Choices: Approves drugs and devices in the US. ; Federal insurance for people 65 and over.
 Why: Small market. Common.
 
 Type: recall
 Q: Why are drug prices high?
 A: R and D risk, failures and monopoly periods.
-Choices: A copy with the same active ingredient after patent expiry. ; A quality-adjusted life year used to evaluate treatments.
+Choices: A drug for a rare disease with incentives. ; The study of disease patterns in populations.
 Why: Debate. Free.
 
 Type: short
 Q: What is pharmacare?
 A: Public coverage of prescription drugs.
-Choices: Drugs made from living cells. ; Government funds and provides care.
+Choices: Paying a fixed amount per patient. ; Personal health information in Ontario.
 Why: Canada debate. Dental.
 
 Type: recall
 Q: What are the Canada Health Act principles?
 A: Public administration, comprehensiveness, universality, portability and accessibility.
-Choices: The study of disease patterns in populations. ; A drug for a rare disease with incentives.
+Choices: R and D risk, failures and monopoly periods. ; A quality-adjusted life year used to evaluate treatments.
 Why: Five. Three.
 
 Type: short
 Q: How is Canadian healthcare delivered?
 A: Provinces run publicly funded insurance.
-Choices: Paying a fixed amount per patient. ; Government funds and provides care.
+Choices: Insurance funded by employers and employees. ; Drugs made from living cells.
 Why: Federal transfers. Private.
 
 Type: short
 Q: What is a single-payer system?
 A: One public entity pays for care.
-Choices: Population-level prevention. ; A list of covered drugs.
+Choices: Bias and errors in models. ; Provinces run publicly funded insurance.
 Why: Canada. US.
 
 Type: short
 Q: What is the Beveridge model?
 A: Government funds and provides care.
-Choices: One public entity pays for care. ; About 10 to 15 years.
+Choices: Evaluating the value of treatments. ; Disability-adjusted life year measuring disease burden.
 Why: UK NHS. Insurance.
 
 Type: short
 Q: What is the Bismarck model?
 A: Insurance funded by employers and employees.
-Choices: Evaluating the value of treatments. ; Regulates drugs and devices in Canada.
+Choices: Public coverage of prescription drugs. ; Regulates drugs and devices in Canada.
 Why: Germany. Tax.
 
 Type: explain

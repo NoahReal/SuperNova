@@ -65,49 +65,49 @@ Kelly criterion: Betting all-in.
 Type: recall
 Q: What is the certainty effect?
 A: Overweighting outcomes that are certain relative to probable ones.
-Choices: A strategy that is best regardless of what others do. ; A solution people choose by default without communication.
+Choices: An outcome where no one can be better off without making someone worse off. ; People violate expected utility in certain choices.
 Why: It affects choices. Treating probabilities linearly.
 
 Type: recall
 Q: What does the Allais paradox show?
 A: People violate expected utility in certain choices.
-Choices: An outcome where no one can be better off without making someone worse off. ; A gamble with infinite expected value that people value modestly.
+Choices: The loss not exceeded with a given probability over a period. ; The highest bidder wins but pays the second-highest bid.
 Why: It reveals inconsistency. Calling it error only.
 
 Type: recall
 Q: What does the Ellsberg paradox show?
 A: People prefer known risks to unknown ambiguity.
-Choices: A strategy that is best regardless of what others do. ; Using random sampling to estimate outcome distributions.
+Choices: An outcome where no one can be better off without making someone worse off. ; The loss not exceeded with a given probability over a period.
 Why: Ambiguity aversion exists. Mixing risk and uncertainty.
 
 Type: recall
 Q: What is value at risk?
 A: The loss not exceeded with a given probability over a period.
-Choices: An outcome where no one can be better off without making someone worse off. ; How much people give when the receiver cannot respond.
+Choices: People prefer known risks to unknown ambiguity. ; Shared resources get overused when individuals act in self-interest.
 Why: Banks use it. Treating it as the worst case.
 
 Type: short
 Q: What is tail risk?
 A: The chance of rare extreme outcomes.
-Choices: Sizes bets to maximize long-run growth. ; The winning bidder tends to overpay.
+Choices: The winning bidder tends to overpay. ; It makes threats and promises credible.
 Why: Normal models can understate it. Ignoring black swans.
 
 Type: recall
 Q: What is a black swan event?
 A: A rare, high-impact event that seems predictable only afterwards.
-Choices: Less correlated assets reduce portfolio volatility more. ; A strategy that is best regardless of what others do.
+Choices: They revise probabilities using new evidence by Bayes rule. ; Using random sampling to estimate outcome distributions.
 Why: Taleb popularized it. Calling any surprise one.
 
 Type: recall
 Q: Why does correlation matter for diversification?
 A: Less correlated assets reduce portfolio volatility more.
-Choices: An action showing hidden quality, like a degree. ; The flexibility to expand, delay or abandon an investment.
+Choices: A conflict where each prefers the other to back down, but mutual stubbornness is worst. ; People violate expected utility in certain choices.
 Why: It improves risk-adjusted return. Assuming any mix works.
 
 Type: short
 Q: What does the Kelly criterion do?
 A: Sizes bets to maximize long-run growth.
-Choices: Randomizing among actions with set probabilities. ; Responders often reject very unfair offers.
+Choices: Tit for tat. ; Randomizing among actions with set probabilities.
 Why: Overbetting risks ruin. Betting all-in.
 
 Type: explain

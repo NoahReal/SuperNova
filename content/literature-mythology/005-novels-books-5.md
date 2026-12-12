@@ -31,42 +31,42 @@ Beloved: A formerly enslaved woman haunted by her past.
 Type: short
 Q: Which novels & book fits this description: Farm animals' revolution becomes a dictatorship, allegory of Soviet communism.
 A: Animal Farm
-Choices: Life of Pi ; Wuthering Heights
+Choices: To Kill a Mockingbird ; Crime and Punishment
 
 Type: short
 Q: Which novels & book fits this description: Teenager Holden Caulfield wanders New York, rejecting "phonies."
 A: The Catcher in the Rye
-Choices: One Hundred Years of Solitude ; War and Peace
+Choices: The Iliad ; Jane Eyre
 
 Type: short
 Q: Which novels & book fits this description: Frodo journeys to destroy the One Ring, defined modern fantasy.
 A: The Lord of the Rings
-Choices: The Catcher in the Rye ; Robinson Crusoe
+Choices: The Iliad ; Adventures of Huckleberry Finn
 
 Type: short
 Q: Which novels & book fits this description: Stranded schoolboys descend into savagery.
 A: Lord of the Flies
-Choices: Beloved ; Nineteen Eighty-Four
+Choices: Moby-Dick ; Dracula
 
 Type: short
 Q: Which novels & book fits this description: An Igbo leader's world collapses under colonialism, most-read African novel.
 A: Things Fall Apart
-Choices: Wuthering Heights ; The Divine Comedy
+Choices: Pride and Prejudice ; Adventures of Huckleberry Finn
 
 Type: short
 Q: Which novels & book fits this description: Lawyer Atticus Finch defends a Black man falsely accused in Alabama.
 A: To Kill a Mockingbird
-Choices: The Lord of the Rings ; Harry Potter series
+Choices: Paradise Lost ; Lord of the Flies
 
 Type: short
 Q: Which novels & book fits this description: Generations of the Buendía family in Macondo, magical realism.
 A: One Hundred Years of Solitude
-Choices: Nineteen Eighty-Four ; Frankenstein
+Choices: Harry Potter series ; The Stranger
 
 Type: short
 Q: Which novels & book fits this description: A formerly enslaved woman haunted by her past.
 A: Beloved
-Choices: The Great Gatsby ; Anna Karenina
+Choices: Wuthering Heights ; The Handmaid's Tale
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Animal Farm, The Catcher in the Rye, The Lord of the Rings, Lord of the Flies).

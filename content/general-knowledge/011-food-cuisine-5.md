@@ -29,37 +29,37 @@ Tea: Most consumed drink after water.
 Type: short
 Q: Which food & cuisine fits this description: Slow-cooked stew named after its cone-shaped pot.
 A: Tagine
-Choices: Lobster supper ; Maple syrup
+Choices: Feijoada ; Tea
 
 Type: short
 Q: Which food & cuisine fits this description: Chickpea dip and fried chickpea balls.
 A: Hummus and falafel
-Choices: Curry ; Montreal smoked meat
+Choices: Tacos ; Pad thai
 
 Type: short
 Q: Which food & cuisine fits this description: Black bean and pork stew.
 A: Feijoada
-Choices: Maple syrup ; Curry
+Choices: Ceviche ; Pasta
 
 Type: short
 Q: Which food & cuisine fits this description: Raw fish cured in citrus.
 A: Ceviche
-Choices: Malpeque oysters ; Feijoada
+Choices: Croissant ; Barbecue
 
 Type: short
 Q: Which food & cuisine fits this description: Cacao was used by the Maya and Aztecs, sweetened in Europe.
 A: Chocolate
-Choices: Ceviche ; Donair
+Choices: Hummus and falafel ; Nanaimo bar
 
 Type: short
 Q: Which food & cuisine fits this description: Discovered in Ethiopia, spread via Yemen and the Ottoman Empire.
 A: Coffee
-Choices: Fish and chips ; PEI potatoes
+Choices: Ceviche ; Lobster supper
 
 Type: short
 Q: Which food & cuisine fits this description: Most consumed drink after water.
 A: Tea
-Choices: Tagine ; Malpeque oysters
+Choices: Pho ; Dim sum
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tagine, Hummus and falafel, Feijoada, Ceviche).

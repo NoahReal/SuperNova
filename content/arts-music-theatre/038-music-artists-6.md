@@ -31,42 +31,42 @@ Jay-Z: Rapper and billionaire businessman.
 Type: short
 Q: Which music artist fits this description: Kurt Cobain, "Smells Like Teen Spirit."
 A: Nirvana
-Choices: Bad Bunny ; Leonard Cohen
+Choices: Whitney Houston ; Joni Mitchell
 
 Type: short
 Q: Which music artist fits this description: "Summer of '69."
 A: Bryan Adams
-Choices: Bruce Springsteen ; Alanis Morissette
+Choices: Ed Sheeran ; Joni Mitchell
 
 Type: short
 Q: Which music artist fits this description: "My Heart Will Go On", one of the best-selling female artists.
 A: Celine Dion
-Choices: Pink Floyd ; Radiohead
+Choices: Led Zeppelin ; Miles Davis
 
 Type: short
 Q: Which music artist fits this description: Come On Over, best-selling country album by a woman.
 A: Shania Twain
-Choices: Nirvana ; Bruce Springsteen
+Choices: The Rolling Stones ; Rihanna
 
 Type: short
 Q: Which music artist fits this description: Jagged Little Pill.
 A: Alanis Morissette
-Choices: The Weeknd ; Duke Ellington
+Choices: Bob Dylan ; Jay-Z
 
 Type: short
 Q: Which music artist fits this description: Influential rapper killed in 1996.
 A: Tupac Shakur
-Choices: Billie Eilish ; The Tragically Hip
+Choices: The Beatles ; Stan Rogers
 
 Type: short
 Q: Which music artist fits this description: East Coast rap legend.
 A: The Notorious B.I.G.
-Choices: U2 ; Shania Twain
+Choices: Jay-Z ; Justin Bieber
 
 Type: short
 Q: Which music artist fits this description: Rapper and billionaire businessman.
 A: Jay-Z
-Choices: Eminem ; Louis Armstrong
+Choices: Metallica ; Adele
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nirvana, Bryan Adams, Celine Dion, Shania Twain).

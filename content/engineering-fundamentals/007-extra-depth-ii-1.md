@@ -68,49 +68,49 @@ Tension compression: Pulling.
 Type: short
 Q: What is stress in materials?
 A: Force per unit area.
-Choices: Designing whole systems and interfaces. ; Deformation relative to original length.
+Choices: Designing whole systems and interfaces. ; Coatings, galvanizing and cathodic protection.
 Why: Pascals. Deformation.
 
 Type: short
 Q: What is strain?
 A: Deformation relative to original length.
-Choices: Adds energy to move fluid. ; Eliminate, substitute, engineer, administrate, protect.
+Choices: Energy is conserved. ; Computer-aided design.
 Why: Unitless. Force.
 
 Type: recall
 Q: What is elastic deformation?
 A: Reversible change that recovers when load is removed.
-Choices: To test and learn before full production. ; Triangles distribute load through tension and compression.
+Choices: Failure rate high early, low in service life, rising at wear-out. ; To test and learn before full production.
 Why: Spring. Permanent.
 
 Type: short
 Q: What is plastic deformation?
 A: Permanent change after yielding.
-Choices: Stress at which permanent deformation begins. ; Transfers heat between fluids.
+Choices: Limits current flow. ; Switches or amplifies signals.
 Why: Bending. Elastic.
 
 Type: short
 Q: What is yield strength?
 A: Stress at which permanent deformation begins.
-Choices: Cables in tension hold the deck. ; Compression but weak in tension.
+Choices: Deformation relative to original length. ; Compression but weak in tension.
 Why: Design limit. Break.
 
 Type: recall
 Q: What is fatigue failure?
 A: Failure from repeated cyclic loading below ultimate strength.
-Choices: To test and learn before full production. ; Reversible change that recovers when load is removed.
+Choices: Corrects error using proportional, integral and derivative terms. ; Reversible change that recovers when load is removed.
 Why: Aircraft. One load.
 
 Type: short
 Q: What is a factor of safety?
 A: Ratio of strength to expected load.
-Choices: Deformation relative to original length. ; Adds energy to move fluid.
+Choices: Public safety, health and welfare. ; Faster fluid flow means lower pressure.
 Why: Margin. Cost.
 
 Type: short
 Q: What is compression?
 A: A pushing force shortening a member.
-Choices: Energy is conserved. ; Limits current flow.
+Choices: Cables in tension hold the deck. ; Computer-aided design.
 Why: Columns. Pulling.
 
 Type: explain

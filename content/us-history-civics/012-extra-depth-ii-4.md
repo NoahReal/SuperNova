@@ -65,49 +65,49 @@ Vietnam: 1960.
 Type: short
 Q: What was the Progressive Era?
 A: Reform of industry, politics and society.
-Choices: Religion, speech, press, assembly and petition. ; The first ten amendments.
+Choices: The post-war rebuilding and integration era. ; December 7, 1941.
 Why: Early 1900s. 1800s.
 
 Type: short
 Q: When was the Great Depression?
 A: 1929 through the 1930s.
-Choices: December 7, 1941. ; The post-war rebuilding and integration era.
+Choices: The first ten amendments. ; 1787.
 Why: Stock crash 1929. 1950.
 
 Type: short
 Q: What was the New Deal?
 A: Roosevelt's relief, recovery and reform programs.
-Choices: 1787. ; Voting rights regardless of race.
+Choices: Religion, speech, press, assembly and petition. ; Outlawed discriminatory voting practices.
 Why: Social Security. War.
 
 Type: short
 Q: When was Pearl Harbor attacked?
 A: December 7, 1941.
-Choices: Due process and protection against self-incrimination. ; Nine.
+Choices: 1861 to 1865. ; Citizenship and equal protection.
 Why: US entered WWII. 1939.
 
 Type: recall
 Q: What was the Cold War?
 A: Rivalry between the US and USSR without direct war.
-Choices: Declared enslaved people in rebel states free. ; A weak central government without taxing power.
+Choices: The right to keep and bear arms. ; European colonization in the Americas was unwelcome.
 Why: 1947 to 1991. Hot war.
 
 Type: recall
 Q: What did the 1964 Civil Rights Act do?
 A: Banned discrimination in public places and employment.
-Choices: A weak central government without taxing power. ; A scandal leading to Nixon's 1974 resignation.
+Choices: The 1803 acquisition from France doubling US size. ; A weak central government without taxing power.
 Why: LBJ signed it. Vote.
 
 Type: short
 Q: What did the 1965 act do?
 A: Outlawed discriminatory voting practices.
-Choices: Judicial review. ; Segregated schools were unconstitutional.
+Choices: 1973 withdrawal, 1975 fall of Saigon. ; 1920 with the 19th Amendment.
 Why: Selma. Housing.
 
 Type: short
 Q: When did US involvement in Vietnam end?
 A: 1973 withdrawal, 1975 fall of Saigon.
-Choices: Nine. ; 1861 to 1865.
+Choices: Each branch limits the others. ; Against unreasonable searches and seizures.
 Why: Controversial. 1960.
 
 Type: explain

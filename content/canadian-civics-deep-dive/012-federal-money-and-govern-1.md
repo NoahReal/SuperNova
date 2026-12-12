@@ -56,31 +56,31 @@ Access to information: Cabinet confidences are exempt.
 Type: recall
 Q: What is the federal budget?
 A: The government's annual plan for taxes and spending.
-Choices: Audits federal government spending and reports to Parliament. ; Special temporary powers in a national emergency, with a Parliament review.
+Choices: Executive powers like declaring war and signing treaties held by the Crown and used by ministers. ; Audits federal government spending and reports to Parliament.
 Why: Tabled by the finance minister. Parliament must vote supply bills.
 
 Type: recall
 Q: What does the Auditor General do?
 A: Audits federal government spending and reports to Parliament.
-Choices: A federal business owned by the government but run at arm's length. ; Special temporary powers in a national emergency, with a Parliament review.
+Choices: The government's annual plan for taxes and spending. ; Deficit is one year's shortfall, debt is the accumulated total.
 Why: Independent officer of Parliament. Does not set policy.
 
 Type: recall
 Q: What is the PBO?
 A: An independent officer who provides economic and financial analysis to Parliament.
-Choices: Audits federal government spending and reports to Parliament. ; A federal business owned by the government but run at arm's length.
+Choices: Audits federal government spending and reports to Parliament. ; Deficit is one year's shortfall, debt is the accumulated total.
 Why: Created in 2006. PBO does not approve budgets.
 
 Type: recall
 Q: What is a Crown corporation?
 A: A federal business owned by the government but run at arm's length.
-Choices: An independent officer who provides economic and financial analysis to Parliament. ; Executive powers like declaring war and signing treaties held by the Crown and used by ministers.
+Choices: Deficit is one year's shortfall, debt is the accumulated total. ; Audits federal government spending and reports to Parliament.
 Why: Examples include CBC and Canada Post. They are not departments.
 
 Type: recall
 Q: What is the public service?
 A: Non-partisan employees who carry out government policy.
-Choices: The government's annual plan for taxes and spending. ; Personal income tax, corporate tax and GST.
+Choices: Personal income tax, corporate tax and GST. ; An independent officer who provides economic and financial analysis to Parliament.
 Why: They serve all governments. Ministers set policy, not officials.
 
 Type: short

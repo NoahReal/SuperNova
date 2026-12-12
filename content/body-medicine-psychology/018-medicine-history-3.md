@@ -29,37 +29,32 @@ CT and MRI: Hounsfield; Damadian, Lauterbur, Mansfield.
 Type: short
 Q: Which medicine history fits this description: Banting, Best, Collip, Macleod (Toronto)
 A: Insulin
-Choices: Heart transplant ; Nursing reform
+Choices: Polio vaccine ; Norman Bethune
 
 Type: short
 Q: Which medicine history fits this description: Alexander Fleming
 A: Penicillin
-Choices: GLP-1 drugs ; Antiseptic surgery
+Choices: Heart transplant ; Insulin
 
 Type: short
 Q: Which medicine history fits this description: Mobile blood transfusion units, hero in China.
 A: Norman Bethune
-Choices: CT and MRI ; GLP-1 drugs
+Choices: Blood circulation ; Antiseptic surgery
 
 Type: short
 Q: Which medicine history fits this description: Ended epidemics.
 A: Polio vaccine
-Choices: Medicare in Canada ; Germ theory
+Choices: Antiseptic surgery ; Penicillin
 
 Type: short
 Q: Which medicine history fits this description: Universal public health insurance, "Father of Medicare."
 A: Medicare in Canada
-Choices: Antiseptic surgery ; Canon of Medicine
-
-Type: short
-Q: Which medicine history fits this description: First human heart transplant.
-A: Heart transplant
-Choices: Handwashing ; Smallpox vaccine
+Choices: Human Genome Project ; Hippocratic Oath
 
 Type: short
 Q: Which medicine history fits this description: Hounsfield, Damadian, Lauterbur, Mansfield
 A: CT and MRI
-Choices: Anesthesia ; Heart transplant
+Choices: GLP-1 drugs ; Penicillin
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insulin, Penicillin, Norman Bethune, Polio vaccine).

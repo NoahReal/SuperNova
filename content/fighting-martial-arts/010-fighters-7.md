@@ -31,42 +31,42 @@ Gordon Ryan: Top submission grappler of his era.
 Type: short
 Q: Which fighter fits this description: Early UFC dominator.
 A: Matt Hughes
-Choices: Tyson Fury ; Teddy Riner
+Choices: Rico Verhoeven ; Floyd Mayweather Jr.
 
 Type: short
 Q: Which fighter fits this description: Mohawked knockout artist, one of the UFC's first stars.
 A: Chuck Liddell
-Choices: Anderson Silva ; Khabib Nurmagomedov
+Choices: Joe Frazier ; Jon Jones
 
 Type: short
 Q: Which fighter fits this description: "The Natural."
 A: Randy Couture
-Choices: Tyson Fury ; Helio Gracie
+Choices: Gordon Ryan ; Alexander Volkanovski
 
 Type: short
 Q: Which fighter fits this description: Fan favourite.
 A: Dustin Poirier
-Choices: Amanda Nunes ; Bernard Hopkins
+Choices: Jon Jones ; Israel Adesanya
 
 Type: short
 Q: Which fighter fits this description: Influencer whose fights drew huge audiences.
 A: Jake Paul
-Choices: Joe Frazier ; Matt Hughes
+Choices: Anderson Silva ; Floyd Mayweather Jr.
 
 Type: short
 Q: Which fighter fits this description: Brought martial arts to Western audiences, seen as a father of MMA philosophy.
 A: Bruce Lee
-Choices: Roberto Durán ; Royce Gracie
+Choices: Georges St-Pierre ; Jake Paul
 
 Type: short
 Q: Which fighter fits this description: Co-founded BJJ with his brothers.
 A: Helio Gracie
-Choices: Sugar Ray Leonard ; Joe Louis
+Choices: Angelo Dundee ; Anderson Silva
 
 Type: short
 Q: Which fighter fits this description: Top submission grappler of his era.
 A: Gordon Ryan
-Choices: Manny Pacquiao ; Buakaw Banchamek
+Choices: Bruce Lee ; Anderson Silva
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Matt Hughes, Chuck Liddell, Randy Couture, Dustin Poirier).

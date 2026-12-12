@@ -59,43 +59,43 @@ Training: Running.
 Type: recall
 Q: How do QR codes work?
 A: They encode data in a 2D pattern read by cameras.
-Choices: A small unit of data sent across a network. ; A numeric label identifying a device on a network.
+Choices: It produces opposite sound waves to cancel noise. ; A step-by-step procedure to solve a problem.
 Why: Scanning. Barcode only.
 
 Type: short
 Q: What is NFC?
 A: Short-range wireless used for tap payments.
-Choices: Magnetic induction between coils. ; Fast temporary memory for active tasks.
+Choices: Faster speeds and lower latency. ; Chemical degradation over charge cycles.
 Why: Cards. Wi-Fi.
 
 Type: recall
 Q: What is an algorithm?
 A: A step-by-step procedure to solve a problem.
-Choices: A sensor converts light into electrical signals. ; Many parallel calculations, like graphics and AI.
+Choices: Small files that sites store to remember you. ; A model trained on text to predict and generate language.
 Why: Recipes. Hardware.
 
 Type: short
 Q: What is machine learning?
 A: Systems that learn patterns from data.
-Choices: Faster speeds and lower latency. ; By timing signals from several satellites.
+Choices: Faster speeds and lower latency. ; Only endpoints hold the keys.
 Why: Training. Hard-coded.
 
 Type: recall
 Q: What is a neural network?
 A: A model of connected layers that learns weights.
-Choices: Using a trained model to make predictions. ; They encode data in a 2D pattern read by cameras.
+Choices: They encode data in a 2D pattern read by cameras. ; A step-by-step procedure to solve a problem.
 Why: Deep learning. Brain copy.
 
 Type: recall
 Q: What is a large language model?
 A: A model trained on text to predict and generate language.
-Choices: A sensor converts light into electrical signals. ; Small files that sites store to remember you.
+Choices: Using a trained model to make predictions. ; A small unit of data sent across a network.
 Why: Transformers. Database.
 
 Type: recall
 Q: What is training in AI?
 A: Adjusting model parameters using data to reduce error.
-Choices: It produces opposite sound waves to cancel noise. ; Small files that sites store to remember you.
+Choices: A sensor converts light into electrical signals. ; It fabricates many of the world's advanced chips.
 Why: Learning. Running.
 
 Type: explain

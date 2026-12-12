@@ -45,25 +45,25 @@ Okun's law: Saying they move together.
 Type: short
 Q: What does kinked demand explain?
 A: Price rigidity in oligopoly.
-Choices: Economic profit also subtracts opportunity costs. ; Supply and demand for labour.
+Choices: Expansion, peak, contraction and trough. ; Limited resources against unlimited wants.
 Why: Rivals match cuts but not rises. Applying it to monopoly.
 
 Type: recall
 Q: What does the Phillips curve suggest?
 A: A short-run trade-off between inflation and unemployment.
-Choices: Goods one can replace with another, like tea and coffee. ; Both buyers and sellers, depending on elasticity.
+Choices: A deficit is a one-year shortfall, debt is accumulated deficits. ; Changes in income, tastes, related goods or expectations.
 Why: It breaks down in the long run. Treating it as permanent.
 
 Type: recall
 Q: What is M2?
 A: A broad measure of money including cash and deposits.
-Choices: By tools such as the Gini coefficient. ; The idea that an initial spending change creates larger total changes in output.
+Choices: The gap between what buyers would pay and what they pay. ; The value of the next best alternative given up.
 Why: It tracks liquidity. Using cash only.
 
 Type: recall
 Q: What does Okun's law relate?
 A: Changes in unemployment to changes in output growth.
-Choices: A cost imposed on others not reflected in the price, like pollution. ; Changes in income, tastes, related goods or expectations.
+Choices: The idea that an initial spending change creates larger total changes in output. ; The cost of producing one more unit.
 Why: It links labour and GDP. Saying they move together.
 
 Type: explain

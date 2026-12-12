@@ -29,37 +29,32 @@ ERA: Earned runs a pitcher allows per nine innings; under 3.00 is excellent.
 Type: short
 Q: Which rule fits this description: A runner can advance while the pitcher delivers the ball.
 A: Stolen base
-Choices: Walk-off ; Innings
+Choices: Triple Crown ; The aim
 
 Type: short
 Q: Which rule fits this description: An illegal motion by the pitcher, runners advance one base.
 A: Balk
-Choices: Run ; Hit by pitch
+Choices: Designated hitter ; MLB season
 
 Type: short
 Q: Which rule fits this description: Since 2023 MLB pitchers have 15 seconds (18 with runners on) to throw, which shortened games.
 A: Pitch clock
-Choices: OPS and WAR ; Strike
+Choices: Stolen base ; Force play
 
 Type: short
 Q: Which rule fits this description: A player who bats instead of the pitcher, universal in MLB since 2022 (the 'Ohtani rule' lets a two-way player stay as DH after leaving the mound).
 A: Designated hitter
-Choices: Home run ; Stolen base
-
-Type: short
-Q: Which rule fits this description: A relief pitcher earns a save by finishing a close win.
-A: Save
-Choices: Force play ; Ball and walk
+Choices: Pitch clock ; Cycle
 
 Type: short
 Q: Which rule fits this description: Hits divided by at-bats, .300 is excellent.
 A: Batting average
-Choices: The aim ; Triple Crown
+Choices: Save ; The aim
 
 Type: short
 Q: Which rule fits this description: Earned runs a pitcher allows per nine innings, under 3.00 is excellent.
 A: ERA
-Choices: Innings ; Hits
+Choices: Ways to get out ; No-hitter / perfect game
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stolen base, Balk, Pitch clock, Designated hitter).

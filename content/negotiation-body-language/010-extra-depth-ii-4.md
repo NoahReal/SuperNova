@@ -65,49 +65,49 @@ Lie detection: Perfect.
 Type: recall
 Q: What is a high-context culture?
 A: Meaning relies on context and implicit cues.
-Choices: Presenting as gain or loss changes choices. ; It pressures the other side to fill the gap.
+Choices: Open how or what questions that invite problem solving. ; It applied only to feelings in ambiguous messages.
 Why: Japan. Direct.
 
 Type: short
 Q: What does steady eye contact generally signal?
 A: Confidence and attention, varying by culture.
-Choices: Paraphrasing and probing to understand. ; Confidence in many cultures.
+Choices: Expanding value through trade-offs. ; Best alternative to a negotiated agreement.
 Why: Norms. Lying.
 
 Type: short
 Q: What does open posture signal?
 A: Receptiveness.
-Choices: Trust eases agreement. ; In directness, time and relationships.
+Choices: Underlying needs rather than stated positions. ; Trading concessions on issues valued differently.
 Why: Non-verbal. Hostility.
 
 Type: short
 Q: What can crossed arms mean?
 A: Defensiveness or just comfort.
-Choices: Contrasting tones to extract concessions. ; Paraphrasing and probing to understand.
+Choices: The overlap between parties' acceptable ranges. ; Confidence and attention, varying by culture.
 Why: Context. Always anger.
 
 Type: short
 Q: Why establish a baseline?
 A: Deviations from normal behaviour are informative.
-Choices: Slowly and reciprocally. ; Underlying needs rather than stated positions.
+Choices: Repeating key words to encourage elaboration. ; The first number influences the outcome.
 Why: Reading. Fixed.
 
 Type: short
 Q: Why read gesture clusters?
 A: One cue alone is unreliable.
-Choices: Calm, slower speech signals authority. ; Feeling obliged to return favours.
+Choices: Preparation. ; Use of personal space.
 Why: Several. Single.
 
 Type: short
 Q: What are microexpressions?
 A: Brief involuntary facial expressions.
-Choices: The worst deal you would accept. ; Naming the other party's emotions.
+Choices: The worst deal you would accept. ; Understanding perspective to influence.
 Why: Debated reliability. Long.
 
 Type: short
 Q: How accurate are people at spotting lies?
 A: Barely better than chance.
-Choices: It creates more trade-off opportunities. ; Slowly and reciprocally.
+Choices: Best alternative to a negotiated agreement. ; Use of personal space.
 Why: Myths. Perfect.
 
 Type: explain

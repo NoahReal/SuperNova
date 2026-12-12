@@ -65,7 +65,7 @@ Paramountcy: Provincial law remains valid otherwise.
 Type: recall
 Q: What does section 15 protect?
 A: Equality before and under the law without discrimination.
-Choices: A 1987 deal to bring Quebec in that failed in 1990. ; A test of whether a Charter limit is a reasonable limit.
+Choices: Life, liberty and security of the person. ; Created the Dominion and set up its federal structure.
 Why: Includes enumerated and analogous grounds. Affirmative action programs are allowed under 15(2).
 
 Type: short
@@ -77,37 +77,37 @@ Why: Official Languages Act 1969 and Charter sections 16 to 23. Quebec has its o
 Type: recall
 Q: What is the Oakes test?
 A: A test of whether a Charter limit is a reasonable limit.
-Choices: Reasonable limits that can be demonstrably justified in a free society. ; The government asks a court for an advisory opinion on a legal question.
+Choices: Reasonable limits that can be demonstrably justified in a free society. ; Conscience and religion, thought and expression, peaceful assembly and association.
 Why: Pressing objective, rational connection, minimal impairment, proportionality. It comes from R v Oakes 1986.
 
 Type: recall
 Q: What is a reference case?
 A: The government asks a court for an advisory opinion on a legal question.
-Choices: A test of whether a Charter limit is a reasonable limit. ; Seven provinces with 50 percent of the population plus Parliament.
+Choices: Reasonable limits that can be demonstrably justified in a free society. ; A clear question and a clear majority before Ottawa negotiates secession.
 Why: Used for Quebec secession and same-sex marriage. It is not an appeal from a real dispute.
 
 Type: recall
 Q: How does Canada divide legislative powers?
 A: Sections 91 and 92 split federal and provincial powers.
-Choices: Life, liberty and security of the person. ; Section 33 lets Parliament or legislatures override certain Charter rights for five years.
+Choices: Equality before and under the law without discrimination. ; Bringing the constitution home from Britain in 1982.
 Why: Federal: defence, criminal law, banking, provincial: health, education. Residual power goes to the federal government.
 
 Type: recall
 Q: Name core federal powers.
 A: Defence, criminal law, currency, trade and commerce, foreign affairs, immigration.
-Choices: Seven provinces with 50 percent of the population plus Parliament. ; A test of whether a Charter limit is a reasonable limit.
+Choices: Created the Dominion and set up its federal structure. ; Reasonable limits that can be demonstrably justified in a free society.
 Why: Section 91. Many powers overlap in practice.
 
 Type: recall
 Q: Name core provincial powers.
 A: Health care, education, property and civil rights, municipalities.
-Choices: Life, liberty and security of the person. ; Sections 91 and 92 split federal and provincial powers.
+Choices: When federal and provincial laws conflict, the federal one prevails. ; A 1987 deal to bring Quebec in that failed in 1990.
 Why: Section 92. Municipalities are created by provinces.
 
 Type: recall
 Q: What is the paramountcy doctrine?
 A: When federal and provincial laws conflict, the federal one prevails.
-Choices: The government asks a court for an advisory opinion on a legal question. ; Bringing the constitution home from Britain in 1982.
+Choices: Reasonable limits that can be demonstrably justified in a free society. ; Sections 91 and 92 split federal and provincial powers.
 Why: Applies only where conflict is real. Provincial law remains valid otherwise.
 
 Type: explain

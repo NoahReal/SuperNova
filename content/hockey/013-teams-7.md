@@ -31,42 +31,42 @@ Eisbären Berlin: Germany's most successful modern club.
 Type: short
 Q: Which team fits this description: Stockholm club with many Swedish titles.
 A: Djurgårdens IF
-Choices: Vegas Golden Knights ; Los Angeles Kings
+Choices: SKA Saint Petersburg ; Sudbury Wolves
 
 Type: short
 Q: Which team fits this description: Helsinki club with a passionate fanbase.
 A: HIFK
-Choices: Saginaw Spirit ; Boston Fleet
+Choices: Los Angeles Kings ; Ottawa Charge
 
 Type: short
 Q: Which team fits this description: Tampere club that won back-to-back Champions Hockey League titles.
 A: Tappara
-Choices: Washington Capitals ; ZSC Lions
+Choices: Färjestad BK ; Vegas Golden Knights
 
 Type: short
 Q: Which team fits this description: Oulu club that dominated Finnish hockey in the 2000s.
 A: Kärpät
-Choices: HIFK ; Boston College Eagles
+Choices: Quebec Nordiques ; Shawinigan Cataractes
 
 Type: short
 Q: Which team fits this description: Swiss club and host of the Spengler Cup, the oldest invitational tournament.
 A: HC Davos
-Choices: Abbotsford Canucks ; Erie Otters
+Choices: Moncton Wildcats ; HC Sparta Prague
 
 Type: short
 Q: Which team fits this description: Zurich club that won the 2025 Champions Hockey League.
 A: ZSC Lions
-Choices: HIFK ; Dallas Stars
+Choices: Buffalo Sabres ; Team Canada (women)
 
 Type: short
 Q: Which team fits this description: Prague club, one of Czechia's most successful.
 A: HC Sparta Prague
-Choices: Winnipeg Jets ; New York Sirens
+Choices: Vegas Golden Knights ; Tampa Bay Lightning
 
 Type: short
 Q: Which team fits this description: Germany's most successful modern club.
 A: Eisbären Berlin
-Choices: Montréal Victoire ; Red Bull Munich
+Choices: Anaheim Ducks ; Saginaw Spirit
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Djurgårdens IF, HIFK, Tappara, Kärpät).

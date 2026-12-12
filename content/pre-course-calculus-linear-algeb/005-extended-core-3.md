@@ -69,49 +69,49 @@ Product rule: Writing f'g'.
 Type: recall
 Q: What does a vertical asymptote mean?
 A: The function grows without bound near that input.
-Choices: Replacing an inner function with u to simplify an integral. ; The sum of products of components, showing how aligned two vectors are.
+Choices: For limits of the form 0/0 or infinity/infinity, differentiating top and bottom. ; Integrate the upper function minus the lower.
 Why: It marks where a function blows up. Calling it a point on the graph.
 
 Type: short
 Q: What does the limit as x goes to infinity describe?
 A: The end behaviour, or horizontal asymptote.
-Choices: e^x. ; All combinations of them.
+Choices: A function whose derivative is f. ; 1/x.
 Why: It shows long-run behaviour of models. Treating infinity as a number.
 
 Type: recall
 Q: What does the secant slope measure?
 A: The average rate of change between two points.
-Choices: When the left and right limits agree. ; A quantity with magnitude and direction, often written as a list of numbers.
+Choices: Integral of u dv = uv minus integral of v du. ; The value a function approaches as the input approaches a point.
 Why: Shrinking the gap gives the derivative. Calling it the instant rate.
 
 Type: recall
 Q: What do f prime and dy/dx mean?
 A: Both denote the derivative, the instant rate of change.
-Choices: Replacing an inner function with u to simplify an integral. ; Integrate the upper function minus the lower.
+Choices: Apply g first, then apply f to the result. ; The integral from a to b of f equals F(b) minus F(a).
 Why: You will see both notations everywhere. Reading dy/dx as a fraction of numbers.
 
 Type: recall
 Q: What is the tangent line at a point?
 A: The line touching the curve there with slope equal to the derivative.
-Choices: When the left and right limits agree. ; The function grows without bound near that input.
+Choices: Change in y divided by change in x. ; When y is defined implicitly, differentiating both sides and applying the chain rule to y.
 Why: It gives linear approximations. Thinking it touches only once.
 
 Type: short
 Q: What is the derivative of a constant?
 A: Zero.
-Choices: (fg)' = f'g + fg'. ; Differentiate each and add.
+Choices: The function is increasing. ; e^x.
 Why: A constant does not change. Saying the derivative is the constant.
 
 Type: short
 Q: How do you differentiate f + g?
 A: Differentiate each and add.
-Choices: (fg)' = f'g + fg'. ; 1/x.
+Choices: 1/x. ; (f(g(x)))' = f'(g(x)) times g'(x).
 Why: It lets you split terms. Multiplying instead of adding.
 
 Type: short
 Q: What is the product rule?
 A: (fg)' = f'g + fg'.
-Choices: cos x and negative sin x. ; Differentiate each and add.
+Choices: It always equals 1. ; When its determinant is nonzero.
 Why: It handles products of functions. Writing f'g'.
 
 Type: explain

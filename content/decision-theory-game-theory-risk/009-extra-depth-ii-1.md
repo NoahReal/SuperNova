@@ -68,49 +68,49 @@ Winner's curse: Calling it bad luck.
 Type: recall
 Q: What is a dominant strategy?
 A: A strategy that is best regardless of what others do.
-Choices: A solution people choose by default without communication. ; The flexibility to expand, delay or abandon an investment.
+Choices: A solution people choose by default without communication. ; People violate expected utility in certain choices.
 Why: It simplifies a game. Assuming every game has one.
 
 Type: short
 Q: What is a mixed strategy?
 A: Randomizing among actions with set probabilities.
-Choices: Sizes bets to maximize long-run growth. ; The winning bidder tends to overpay.
+Choices: The winning bidder tends to overpay. ; Tit for tat.
 Why: It prevents exploitation. Calling it indecision.
 
 Type: recall
 Q: What is the game of chicken?
 A: A conflict where each prefers the other to back down, but mutual stubbornness is worst.
-Choices: Uninformed parties designing tests to reveal information. ; The flexibility to expand, delay or abandon an investment.
+Choices: Shared resources get overused when individuals act in self-interest. ; Using random sampling to estimate outcome distributions.
 Why: It models brinkmanship. Treating it as cooperative.
 
 Type: recall
 Q: What does the stag hunt show?
 A: Cooperation yields the best result but needs trust.
-Choices: People prefer known risks to unknown ambiguity. ; The flexibility to expand, delay or abandon an investment.
+Choices: Using random sampling to estimate outcome distributions. ; A conflict where each prefers the other to back down, but mutual stubbornness is worst.
 Why: It models coordination. Treating defection as dominant.
 
 Type: short
 Q: What happens in the ultimatum game?
 A: Responders often reject very unfair offers.
-Choices: The chance of rare extreme outcomes. ; The winning bidder tends to overpay.
+Choices: Randomizing among actions with set probabilities. ; The winning bidder tends to overpay.
 Why: It shows fairness concerns. Predicting acceptance of any amount.
 
 Type: recall
 Q: What does the dictator game test?
 A: How much people give when the receiver cannot respond.
-Choices: Using random sampling to estimate outcome distributions. ; An outcome where no one can be better off without making someone worse off.
+Choices: The flexibility to expand, delay or abandon an investment. ; People value gains and losses relative to a reference point and weigh losses more.
 Why: It measures generosity. Mixing with the ultimatum game.
 
 Type: recall
 Q: What is a second-price auction?
 A: The highest bidder wins but pays the second-highest bid.
-Choices: A solution people choose by default without communication. ; Shared resources get overused when individuals act in self-interest.
+Choices: A rare, high-impact event that seems predictable only afterwards. ; Overweighting outcomes that are certain relative to probable ones.
 Why: It encourages honest bidding. Saying winner pays own bid.
 
 Type: short
 Q: What is the winner's curse?
 A: The winning bidder tends to overpay.
-Choices: The chance of rare extreme outcomes. ; It makes threats and promises credible.
+Choices: Tit for tat. ; Randomizing among actions with set probabilities.
 Why: It follows from noisy estimates. Calling it bad luck.
 
 Type: explain

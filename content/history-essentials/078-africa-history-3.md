@@ -31,42 +31,42 @@ Apartheid in South Africa: Legal racial segregation.
 Type: short
 Q: Which africa history fits this description: Powerful southern African state.
 A: Zulu Kingdom under Shaka
-Choices: Ghana independence ; Cape Colony founded
+Choices: Second Boer War ; Sudan civil war
 
 Type: short
 Q: Which africa history fits this description: Linked the Mediterranean and Red Sea.
 A: Suez Canal opens
-Choices: Congo Free State ; Arab conquest of North Africa
+Choices: Kingdom of Kongo ; Second Congo War
 
 Type: short
 Q: Which africa history fits this description: European powers divided Africa, by 1914 only Ethiopia and Liberia were independent.
 A: Berlin Conference
-Choices: Mali Empire ; Arab conquest of North Africa
+Choices: Battle of Adwa ; Angola and Mozambique independent
 
 Type: short
 Q: Which africa history fits this description: Leopold II's brutal private colony, millions died.
 A: Congo Free State
-Choices: Second Congo War ; Ashanti Empire
+Choices: Second Boer War ; Transatlantic slave trade
 
 Type: short
 Q: Which africa history fits this description: Ethiopia defeated Italy, keeping its independence.
 A: Battle of Adwa
-Choices: Cape Colony founded ; Aksum
+Choices: Zulu Kingdom under Shaka ; Cape Colony founded
 
 Type: short
 Q: Which africa history fits this description: Britain vs the Boer republics.
 A: Second Boer War
-Choices: Congo Free State ; Year of Africa
+Choices: Algerian War of Independence ; Battle of Adwa
 
 Type: short
 Q: Which africa history fits this description: German atrocities in Namibia.
 A: Herero and Nama genocide
-Choices: Arab Spring and South Sudan ; Kingdom of Kongo
+Choices: Zulu Kingdom under Shaka ; Aksum
 
 Type: short
 Q: Which africa history fits this description: Legal racial segregation.
 A: Apartheid in South Africa
-Choices: Bantu migrations ; Ancient Egypt
+Choices: Songhai Empire ; Nigerian Civil War (Biafra)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Zulu Kingdom under Shaka, Suez Canal opens, Berlin Conference, Congo Free State).

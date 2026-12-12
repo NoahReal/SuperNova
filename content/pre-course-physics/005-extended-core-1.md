@@ -68,50 +68,50 @@ Inertia: Equating it with weight.
 Type: short
 Q: What does physics study?
 A: Matter, energy, motion and forces.
-Choices: Opposes motion between surfaces. ; Force per unit area.
+Choices: Changing magnetic flux induces voltage. ; The flow of charge, in amperes.
 Why: It explains natural laws. Reducing it to formulas.
 
 Type: short
 Q: What are SI base units for length, mass and time?
 A: Metre, kilogram and second.
-Choices: Energy transferred due to temperature difference. ; Matter, energy, motion and forces.
+Choices: It stays constant, ignoring air resistance. ; Faster fluid has lower pressure.
 Why: They standardize measurement. Using miles in formulas.
 
 Type: short
 Q: How is speed calculated?
 A: Distance divided by time.
-Choices: No acceleration, so constant velocity. ; Atoms have a small dense nucleus.
+Choices: Atoms have a small dense nucleus. ; Opposes current flow.
 Why: It describes how fast. Using time over distance.
 
 Type: short
 Q: How does velocity differ from speed?
 A: Velocity includes direction.
 Also: Velocity
-Choices: Opposes current flow. ; Distance divided by time.
+Choices: Energy transferred due to temperature difference. ; Moving electric charge.
 Why: Direction matters for motion. Treating them as equal.
 
 Type: short
 Q: What is acceleration?
 A: The rate of change of velocity.
-Choices: Energy of position, mgh. ; Voltage times current.
+Choices: Cycles per second, in hertz. ; Moving electric charge.
 Why: It causes motion changes. Saying it is speed.
 
 Type: short
 Q: What is the equation for distance under constant acceleration from rest?
 A: d = 1/2 a t^2.
-Choices: Changing magnetic flux induces voltage. ; Energy of position, mgh.
+Choices: Helium nuclei, electrons and high-energy photons. ; Energy of position, mgh.
 Why: It models falling objects. Using d = a t.
 
 Type: short
 Q: How does horizontal motion behave in a projectile?
 A: It stays constant, ignoring air resistance.
-Choices: Opposes current flow. ; Velocity includes direction.
+Choices: Metre, kilogram and second. ; Atoms have a small dense nucleus.
 Why: Components are independent. Saying gravity changes it.
 
 Type: recall
 Q: What is inertia?
 A: The tendency of an object to resist changes in motion.
-Choices: Change in observed frequency due to relative motion. ; Energy breaks bonds rather than raising kinetic energy.
+Choices: Force times time, equal to change in momentum. ; The pulling force through a rope or string.
 Why: Mass measures it. Equating it with weight.
 
 Type: explain

@@ -59,19 +59,19 @@ Supply and confidence: It is not a coalition, so no cabinet seats.
 Type: recall
 Q: What does a party whip do?
 A: Keeps party discipline and organizes attendance and voting.
-Choices: MPs study a bill clause by clause and may amend it. ; The cabinet must keep the confidence of the House of Commons to govern.
+Choices: Presides over debates, enforces rules and is chosen by secret ballot of MPs. ; 105 senators, appointed by the Governor General on the PM's advice.
 Why: Whips count votes before key divisions. Whips are not elected speakers.
 
 Type: recall
 Q: What is a private member's bill?
 A: A bill introduced by an MP who is not a cabinet minister.
-Choices: The final step that turns a bill passed by both houses into law. ; Two or more parties share cabinet seats.
+Choices: Two or more parties share cabinet seats. ; The PM and ministers who direct government policy.
 Why: Chosen by lottery in a draw. Most never pass.
 
 Type: recall
 Q: What happens at committee stage?
 A: MPs study a bill clause by clause and may amend it.
-Choices: Ontario 24, Quebec 24, Maritimes 24, West 24, plus Newfoundland and Labrador 6 and the territories 3. ; Ending a Parliament so an election can be held.
+Choices: Ending a Parliament so an election can be held. ; A smaller party agrees to support the government on key votes in exchange for policy commitments.
 Why: Between second and third reading. The bill is not passed at this stage.
 
 Type: short
@@ -83,19 +83,19 @@ Why: First introduces, second debates principle, third final vote. Committee sta
 Type: recall
 Q: What is a minority government?
 A: The governing party has the most seats but not a majority.
-Choices: The PM and ministers who direct government policy. ; 105 senators, appointed by the Governor General on the PM's advice.
+Choices: MPs study a bill clause by clause and may amend it. ; A smaller party agrees to support the government on key votes in exchange for policy commitments.
 Why: Needs support from other parties. Not the same as a coalition government.
 
 Type: recall
 Q: What is a coalition government?
 A: Two or more parties share cabinet seats.
-Choices: MPs study a bill clause by clause and may amend it. ; A bill introduced by an MP who is not a cabinet minister.
+Choices: Presides over debates, enforces rules and is chosen by secret ballot of MPs. ; Keeps party discipline and organizes attendance and voting.
 Why: Rare federally, the 1917 Unionist government was one. Support-and-confidence deals are not coalitions.
 
 Type: recall
 Q: What is a confidence-and-supply agreement?
 A: A smaller party agrees to support the government on key votes in exchange for policy commitments.
-Choices: The Governor General reads the government's plan at the start of a session. ; Ontario 24, Quebec 24, Maritimes 24, West 24, plus Newfoundland and Labrador 6 and the territories 3.
+Choices: The cabinet must keep the confidence of the House of Commons to govern. ; 105 senators, appointed by the Governor General on the PM's advice.
 Why: Used in 2022 between Liberals and NDP. It is not a coalition, so no cabinet seats.
 
 Type: explain

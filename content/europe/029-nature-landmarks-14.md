@@ -41,54 +41,49 @@ Pompeii: Roman city preserved by Vesuvius's eruption.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: British territory on Spain's southern tip, with the Rock of Gibraltar.
-A: Gibraltar
-Choices: Mont-Saint-Michel ; NATO
-
-Type: short
 Q: Which nature & landmark fits this description: Russian exclave between Poland and Lithuania.
 A: Kaliningrad
-Choices: Big Ben ; Wallachian Plain
+Choices: Taiga (Europe) ; Madeira
 
 Type: short
 Q: Which nature & landmark fits this description: Land reclaimed from the sea using dikes and pumps.
 A: Zuiderzee and Dutch polders
-Choices: Vatnajökull ; Elbe
+Choices: Wallonia ; Wadden Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Dramatic Atlantic sea cliffs.
 A: Cliffs of Moher
-Choices: Giant's Causeway ; Neva
+Choices: Moselle ; Crimea
 
 Type: short
 Q: Which nature & landmark fits this description: Basalt column coastline in Northern Ireland.
 A: Giant's Causeway
-Choices: Lake Ladoga ; Auschwitz-Birkenau
+Choices: Apennines ; Po
 
 Type: short
 Q: Which nature & landmark fits this description: Chain of turquoise lakes and waterfalls.
 A: Plitvice Lakes
-Choices: Arno ; Dardanelles
+Choices: Great Hungarian Plain ; Crimea
 
 Type: short
 Q: Which nature & landmark fits this description: Largest glacier in the Alps.
 A: Jungfrau-Aletsch
-Choices: Mount Olympus ; Big Ben
+Choices: Douro ; North Atlantic Drift
 
 Type: short
 Q: Which nature & landmark fits this description: Largest glacier in Europe by volume.
 A: Vatnajökull
-Choices: Zuiderzee and Dutch polders ; Danube
+Choices: Scandinavian Peninsula ; Scandinavian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Limestone rock guarding the Strait of Gibraltar.
 A: Rock of Gibraltar
-Choices: Gulf of Finland ; Wallachian Plain
+Choices: Channel Tunnel ; Mediterranean climate
 
 Type: short
 Q: Which nature & landmark fits this description: Island abbey cut off by tides.
 A: Mont-Saint-Michel
-Choices: Aegean Sea ; Santorini
+Choices: Italian Peninsula ; North Atlantic Drift
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gibraltar, Kaliningrad, Zuiderzee and Dutch polders, Wadden Sea).

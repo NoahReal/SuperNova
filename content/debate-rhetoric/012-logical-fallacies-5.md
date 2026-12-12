@@ -31,42 +31,42 @@ Non sequitur: A conclusion that does not follow from its premises.
 Type: short
 Q: Which logical fallacie fits this description: Inferring something about individuals from group-level data
 A: Ecological fallacy
-Choices: Appeal to ignorance ; Appeal to tradition
+Choices: Special pleading ; Non sequitur
 
 Type: short
 Q: Which logical fallacie fits this description: "My grandfather smoked and lived to 95."
 A: Anecdotal fallacy
-Choices: Appeal to consequences ; Post hoc ergo propter hoc
+Choices: Single cause fallacy ; False cause
 
 Type: short
 Q: Which logical fallacie fits this description: Concluding a claim is false because an argument for it was fallacious
 A: Argument from fallacy
-Choices: Texas sharpshooter ; Equivocation
+Choices: Bandwagon (appeal to popularity) ; Red tape of authority: ipse dixit
 
 Type: short
 Q: Which logical fallacie fits this description: Exempting your own claim from a standard you apply to others without justification
 A: Special pleading
-Choices: Correlation implies causation ; Appeal to authority
+Choices: Appeal to consequences ; Argument to moderation (middle ground)
 
 Type: short
 Q: Which logical fallacie fits this description: Discrediting a source in advance so anything they say is dismissed
 A: Poisoning the well
-Choices: Appeal to consequences ; Slothful induction
+Choices: Appeal to tradition ; Appeal to novelty
 
 Type: short
 Q: Which logical fallacie fits this description: "That policy was praised by a villain, so it must be bad."
 A: Guilt by association
-Choices: Burden of the hasty cure ; Red tape of authority: ipse dixit
+Choices: Appeal to tradition ; Appeal to novelty
 
 Type: short
 Q: Which logical fallacie fits this description: Deflecting criticism by raising a different wrong
 A: Whataboutism
-Choices: Bulverism ; No true Scotsman
+Choices: Non sequitur ; Straw man
 
 Type: short
 Q: Which logical fallacie fits this description: A conclusion that does not follow from its premises
 A: Non sequitur
-Choices: False dilemma (false dichotomy) ; Fallacy of division
+Choices: Guilt by association ; Appeal to nature
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ecological fallacy, Anecdotal fallacy, Argument from fallacy, Special pleading).

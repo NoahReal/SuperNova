@@ -245,61 +245,61 @@ Palm Jumeirah: what it is: Link Palm Jumeirah to Dubai and to what it looks like
 Type: short
 Q: In which city would you find Saint Sophia Cathedral?
 A: Kyiv, Ukraine.
-Choices: Warsaw, Poland. ; Astana, Kazakhstan.
+Choices: Seattle, United States. ; New York City, United States.
 Why: An 11th-century cathedral with golden domes. It stands in Kyiv, Ukraine (50.45°N, 30.5°E). Link Saint Sophia Cathedral to Kyiv and to what it looks like, not just its name.
 
 Type: recall
 Q: What is City Walls, and why is it famous?
 A: Ramparts that circle the old town. It is in Dubrovnik.
-Choices: A 15th-century Inca citadel high in the Andes. It is in Cusco. ; A glass pyramid entrance to the world's most visited museum. It is in Paris.
+Choices: A 1973 skyscraper once the world's tallest. It is in Chicago. ; A white basilica on Montmartre. It is in Paris.
 Why: Picture it in Dubrovnik, Croatia. Link City Walls to Dubrovnik and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Palace of Culture and Science, and why is it famous?
 A: A Soviet-era skyscraper gift. It is in Warsaw.
-Choices: The national museum, home of Rembrandt's Night Watch. It is in Amsterdam. ; A surviving Portuguese fortress gate from 1511. It is in Malacca.
+Choices: A huge sandstone monolith sacred to Anangu people. It is in Alice Springs. ; A temple holding a relic of the Buddha's tooth. It is in Kandy.
 Why: Picture it in Warsaw, Poland. Link Palace of Culture and Science to Warsaw and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Great Pyramid of Giza, and why is it famous?
 A: The last surviving wonder of the ancient world. It is in Cairo.
-Choices: A medieval clock that has run since 1410. It is in Prague. ; A glass pyramid entrance to the world's most visited museum. It is in Paris.
+Choices: A giant rock outcrop behind the presidential complex. It is in Abuja. ; A Victorian Gothic railway station. It is in Mumbai.
 Why: Picture it in Cairo, Egypt. Link Great Pyramid of Giza to Cairo and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Egyptian Museum, and why is it famous?
 A: Treasures including artifacts of Tutankhamun. It is in Cairo.
-Choices: A Gothic Revival church in Old Montreal. It is in Montreal. ; A royal residence with a silver-floored pagoda. It is in Phnom Penh.
+Choices: One of Europe's largest medieval castles. It is in Salzburg. ; A Mughal fortress from which India's PM addresses the nation. It is in Delhi.
 Why: Picture it in Cairo, Egypt. Link Egyptian Museum to Cairo and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Valley of the Kings, and why is it famous?
 A: A burial valley of pharaohs, including Tutankhamun. It is in Luxor.
-Choices: A 555-foot marble obelisk on the National Mall. It is in Washington, D.C.. ; A shipping canal linking the Atlantic and Pacific. It is in Panama City.
+Choices: A mosque with a green dome over the Prophet's tomb. It is in Medina. ; A well-preserved 17th-century warship. It is in Stockholm.
 Why: Picture it in Luxor, Egypt. Link Valley of the Kings to Luxor and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Qaitbay Citadel?
 A: Alexandria, Egypt.
-Choices: Nara, Japan. ; Lisbon, Portugal.
+Choices: Mombasa, Kenya. ; Abu Dhabi, United Arab Emirates.
 Why: A fort on the site of the ancient Pharos lighthouse. It stands in Alexandria, Egypt (31.2°N, 29.9°E). Link Qaitbay Citadel to Alexandria and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Jemaa el-Fnaa?
 A: Marrakesh, Morocco.
-Choices: Mandalay, Myanmar. ; Milan, Italy.
+Choices: St. Louis, United States. ; Ulaanbaatar, Mongolia.
 Why: A square of storytellers and food stalls. It stands in Marrakesh, Morocco (31.6°N, 8°W). Link Jemaa el-Fnaa to Marrakesh and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Al-Qarawiyyin?
 A: Fez, Morocco.
-Choices: Montreal, Canada. ; Aswan, Egypt.
+Choices: Florence, Italy. ; Pretoria, South Africa.
 Why: One of the world's oldest continuously operating universities. It stands in Fez, Morocco (34°N, 5°W). Link Al-Qarawiyyin to Fez and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Burj Al Arab?
 A: Dubai, United Arab Emirates.
-Choices: Kyiv, Ukraine. ; Buenos Aires, Argentina.
+Choices: Brasília, Brazil. ; Zanzibar City, Tanzania.
 Why: A sail-shaped luxury hotel on an island. It stands in Dubai, United Arab Emirates (25.2°N, 55.3°E). Link Burj Al Arab to Dubai and to what it looks like, not just its name.
 
 Type: explain

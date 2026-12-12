@@ -31,42 +31,42 @@ Jeff Bezos: Amazon founder; owns The Washington Post.
 Type: short
 Q: Which tech people fits this description: Co-founded Microsoft, now a philanthropist.
 A: Bill Gates
-Choices: Fei-Fei Li ; Satya Nadella
+Choices: John von Neumann ; Dario Amodei
 
 Type: short
 Q: Which tech people fits this description: Mac, iPod, iPhone, died 2011.
 A: Steve Jobs
-Choices: Grace Hopper ; Bill Gates
+Choices: Tobias Lütke ; Linus Torvalds
 
 Type: short
 Q: Which tech people fits this description: Engineered the Apple I and II.
 A: Steve Wozniak
-Choices: Linus Torvalds ; Demis Hassabis
+Choices: Yann LeCun ; Alan Turing
 
 Type: short
 Q: Which tech people fits this description: CEO since 2011.
 A: Tim Cook
-Choices: Andrew Ng ; Tobias Lütke
+Choices: Mark Zuckerberg ; Larry Page and Sergey Brin
 
 Type: short
 Q: Which tech people fits this description: CEO since 2014, shifted Microsoft to cloud and AI.
 A: Satya Nadella
-Choices: Dario Amodei ; Demis Hassabis
+Choices: Elon Musk ; Sundar Pichai
 
 Type: short
 Q: Which tech people fits this description: Co-founders, PageRank search algorithm.
 A: Larry Page and Sergey Brin
-Choices: Tobias Lütke ; Jeff Bezos
+Choices: Mike Lazaridis ; Linus Torvalds
 
 Type: short
 Q: Which tech people fits this description: Google/Alphabet
 A: Sundar Pichai
-Choices: Linus Torvalds ; Steve Jobs
+Choices: Jensen Huang ; Linus Torvalds
 
 Type: short
 Q: Which tech people fits this description: Amazon founder, owns The Washington Post.
 A: Jeff Bezos
-Choices: Dario Amodei ; Linus Torvalds
+Choices: Larry Page and Sergey Brin ; Tim Cook
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bill Gates, Steve Jobs, Steve Wozniak, Tim Cook).

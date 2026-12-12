@@ -65,49 +65,49 @@ Ro-ro: Bulk.
 Type: short
 Q: What is the Strait of Gibraltar?
 A: The Atlantic-Mediterranean entrance.
-Choices: Roll-on roll-off for vehicles. ; Water levels and lock size.
+Choices: A major Danish container carrier. ; Over a million.
 Why: Narrow. Pacific.
 
 Type: recall
 Q: Why are Danish straits important?
 A: They link the Baltic to the North Sea.
-Choices: A strait linking the Red Sea and Gulf of Aden. ; Time a container stays in a terminal.
+Choices: A vessel sized for the expanded locks opened in 2016. ; Time a container stays in a terminal.
 Why: Russia. Black.
 
 Type: short
 Q: Why did ships reroute around the Cape of Good Hope in 2024?
 A: Red Sea attacks.
-Choices: Grain, ore and coal. ; Water levels and lock size.
+Choices: Running ships slower to save fuel. ; Supply, demand and congestion.
 Why: Longer. Canal.
 
 Type: short
 Q: What is the largest container ship class?
 A: About 24,000 TEU.
-Choices: Carriers sharing vessels to cut costs. ; Water levels and lock size.
+Choices: Shanghai. ; Pandemic border restrictions.
 Why: Ultra large. 5,000.
 
 Type: short
 Q: What do bulk carriers carry?
 A: Grain, ore and coal.
-Choices: LNG, methanol and ammonia. ; Carriers sharing vessels to cut costs.
+Choices: Over a million. ; Lower costs and fewer rules.
 Why: Dry bulk. Cars.
 
 Type: short
 Q: What do VLCCs carry?
 A: Crude oil.
-Choices: Pandemic border restrictions. ; Roll-on roll-off for vehicles.
+Choices: Over a million. ; Strategic location and efficiency.
 Why: Very large crude carriers. Gas.
 
 Type: recall
 Q: What do LNG carriers carry?
 A: Liquefied natural gas at minus 162 C.
-Choices: Gulf of Aden and Gulf of Guinea. ; A strait linking the Red Sea and Gulf of Aden.
+Choices: They link the Baltic to the North Sea. ; Gulf of Aden and Gulf of Guinea.
 Why: Cryogenic. Oil.
 
 Type: short
 Q: What is a ro-ro ship?
 A: Roll-on roll-off for vehicles.
-Choices: Supply, demand and congestion. ; Lower costs and fewer rules.
+Choices: Small demand changes amplify upstream. ; About a fifth of global oil.
 Why: Cars. Bulk.
 
 Type: explain

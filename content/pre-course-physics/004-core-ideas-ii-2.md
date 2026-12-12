@@ -57,37 +57,37 @@ Heat transfer: Saying heat flows from cold to hot spontaneously.
 Type: recall
 Q: How does kinetic energy depend on speed?
 A: It is proportional to the square of speed.
-Choices: Forces come in equal and opposite pairs acting on different objects. ; A vector has magnitude and direction, a scalar has magnitude only.
+Choices: A vector has magnitude and direction, a scalar has magnitude only. ; Energy cannot be created or destroyed, only transformed or transferred.
 Why: Doubling speed quadruples the energy and stopping distance. Treating it as proportional to speed.
 
 Type: recall
 Q: What is momentum and when is it conserved?
 A: Mass times velocity, it is conserved in a system with no external net force.
-Choices: About 9.8 m/s squared downward, regardless of mass if air resistance is ignored. ; The rate of doing work or transferring energy.
+Choices: The rate of doing work or transferring energy. ; An object keeps its state of motion unless a net force acts on it.
 Why: It governs collisions. Mixing momentum with kinetic energy.
 
 Type: recall
 Q: What is power?
 A: The rate of doing work or transferring energy.
-Choices: Energy cannot be created or destroyed, only transformed or transferred. ; Forces come in equal and opposite pairs acting on different objects.
+Choices: A vector has magnitude and direction, a scalar has magnitude only. ; Force times distance moved in the direction of the force.
 Why: It decides how fast machines work. Confusing it with energy.
 
 Type: short
 Q: What does Ohm's law state?
 A: Voltage equals current times resistance.
-Choices: Net force equals mass times acceleration. ; Conduction, convection and radiation.
+Choices: Conduction, convection and radiation. ; Net force equals mass times acceleration.
 Why: It is the base of circuit analysis. Mixing up the quantities.
 
 Type: short
 Q: What is the relationship between wave speed, frequency and wavelength?
 A: Speed equals frequency times wavelength.
-Choices: Conduction, convection and radiation. ; Net force equals mass times acceleration.
+Choices: Net force equals mass times acceleration. ; Voltage equals current times resistance.
 Why: It applies to sound, light and water waves. Thinking a higher frequency means a faster wave in the same medium.
 
 Type: short
 Q: What are the three modes of heat transfer?
 A: Conduction, convection and radiation.
-Choices: Voltage equals current times resistance. ; Speed equals frequency times wavelength.
+Choices: Speed equals frequency times wavelength. ; Voltage equals current times resistance.
 Why: They explain insulation and climate. Saying heat flows from cold to hot spontaneously.
 
 Type: explain

@@ -53,52 +53,52 @@ Club Brugge: Belgium's most consistent modern club, a Champions League regular a
 Type: short
 Q: Which club fits this description: Brittany port club that shocked France by qualifying for the 2024-25 Champions League.
 A: Brest
-Choices: Viktoria Plzeň ; Olympiacos
+Choices: New York City FC ; Legia Warsaw
 
 Type: short
 Q: Which club fits this description: Lisbon giant and Portugal's most supported club, two-time European champions in the Eusébio era. Famous for selling academy talent for huge fees.
 A: Benfica
-Choices: Sturm Graz ; Paris Saint-Germain
+Choices: Pyramids FC ; Sheffield United
 
 Type: short
 Q: Which club fits this description: Lisbon club whose academy produced Cristiano Ronaldo, Luís Figo and Nani. Won back-to-back league titles in 2024 and 2025.
 A: Sporting CP
-Choices: Barcelona SC ; Slavia Prague
+Choices: New York City FC ; Parma
 
 Type: short
 Q: Which club fits this description: Club from the "birthplace of Portugal" with one of the country's most passionate fanbases.
 A: Vitória Guimarães
-Choices: West Bromwich Albion ; Portsmouth
+Choices: Rangers ; FCSB (Steaua Bucharest)
 
 Type: short
 Q: Which club fits this description: Amsterdam club famous for "Total Football," Johan Cruyff and a world-class academy. Four-time European champions, the last in 1995.
 A: Ajax
-Choices: Ludogorets ; Liverpool
+Choices: Sporting CP ; Nice
 
 Type: short
 Q: Which club fits this description: Rotterdam club that became the first Dutch winner of the European Cup in 1970. Known for a fierce, working-class fanbase.
 A: Feyenoord
-Choices: São Paulo ; Barcelona
+Choices: Santos Laguna ; Leicester City
 
 Type: short
 Q: Which club fits this description: Enschede club that won the 2010 Eredivisie under Steve McClaren.
 A: Twente
-Choices: New York Red Bulls ; AEK Athens
+Choices: Brest ; Pacific FC
 
 Type: short
 Q: Which club fits this description: Glasgow giant that became the first British club to win the European Cup in 1967 with the "Lisbon Lions." Dominant in Scottish football.
 A: Celtic
-Choices: Ludogorets ; Blackburn Rovers
+Choices: Queens Park Rangers ; Nantes
 
 Type: short
 Q: Which club fits this description: Won the 1983 Cup Winners' Cup by beating Real Madrid, under a young Alex Ferguson.
 A: Aberdeen
-Choices: Jeonbuk Hyundai Motors ; Malmö FF
+Choices: Sturm Graz ; Sparta Prague
 
 Type: short
 Q: Which club fits this description: Edinburgh rivals of Hearts and the first British club to play in the European Cup (1955).
 A: Hibernian
-Choices: Dinamo Bucharest ; LDU Quito
+Choices: Santos Laguna ; Partizan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brest, Benfica, Porto, Sporting CP).

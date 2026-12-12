@@ -65,49 +65,49 @@ Hard power: Culture.
 Type: short
 Q: What is diplomacy?
 A: Managing relations between states by negotiation.
-Choices: To prevent abuse and ensure accountability. ; Influence through attraction rather than coercion.
+Choices: Intelligence from human sources. ; Influence through force or economic pressure.
 Why: Peaceful. War.
 
 Type: recall
 Q: What is an embassy?
 A: A state's main diplomatic mission in another country.
-Choices: An agency supplying news to many outlets. ; An opinion piece reflecting a publication's view.
+Choices: An agency supplying news to many outlets. ; Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
 Why: Ambassador. Consulate.
 
 Type: short
 Q: What does a consulate do?
 A: Serves citizens and handles visas.
-Choices: Influence through attraction rather than coercion. ; Intelligence from human sources.
+Choices: Planning, collection, processing, analysis and dissemination. ; To avoid ambiguity in judgments.
 Why: Smaller. Politics.
 
 Type: short
 Q: What does the Vienna Convention on Diplomatic Relations protect?
 A: Diplomatic immunity and embassy inviolability.
-Choices: Planning, collection, processing, analysis and dissemination. ; Serves citizens and handles visas.
+Choices: Who, what, when, where and why. ; Disinformation is spread deliberately.
 Why: 1961. Trade.
 
 Type: short
 Q: What is persona non grata?
 A: A diplomat declared unwelcome and expelled.
-Choices: A meeting of heads of state. ; Most important facts first, details later.
+Choices: To avoid ambiguity in judgments. ; Most important facts first, details later.
 Why: Tool. Welcome.
 
 Type: short
 Q: What is a treaty?
 A: A binding agreement between states.
-Choices: Penalties imposed to change behaviour. ; Intelligence from intercepted signals.
+Choices: To avoid ambiguity in judgments. ; Intelligence from intercepted signals.
 Why: Ratification. Opinion.
 
 Type: short
 Q: What is soft power?
 A: Influence through attraction rather than coercion.
-Choices: It holds power to account. ; Statements can be quoted and attributed.
+Choices: Information used without naming the source. ; Planning, collection, processing, analysis and dissemination.
 Why: Joseph Nye. Military.
 
 Type: short
 Q: What is hard power?
 A: Influence through force or economic pressure.
-Choices: Helps parties reach agreement. ; Intelligence from human sources.
+Choices: Information used without naming the source. ; Penalties imposed to change behaviour.
 Why: Military. Culture.
 
 Type: explain

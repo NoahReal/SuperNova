@@ -65,49 +65,49 @@ Vatican I (1869-70): Interrupted by the capture of Rome; some Catholics broke aw
 Type: recall
 Q: What did the Council of Trent decide?
 A: It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries.
-Choices: An 18th-century revival movement in the American colonies led by Edwards and Whitefield. ; Papal primacy and infallibility when the pope speaks ex cathedra on faith and morals.
+Choices: Henry IV granted French Huguenots limited toleration. ; It allowed vernacular Mass, affirmed the laity's role, religious freedom and dialogue with other faiths.
 Why: It defined Catholic identity against Protestantism. Its reforms shaped Catholicism until Vatican II.
 
 Type: recall
 Q: What were the Wars of Religion?
 A: Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48).
-Choices: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. ; Efforts for Christian unity, such as the World Council of Churches (1948).
+Choices: Reason, science and religious toleration reduced church authority in public life. ; Luther refused to recant before Charles V and was outlawed.
 Why: Religion tangled with power politics. The Peace of Westphalia in 1648 settled borders and toleration.
 
 Type: recall
 Q: What was the Edict of Nantes (1598)?
 A: Henry IV granted French Huguenots limited toleration.
-Choices: Efforts for Christian unity, such as the World Council of Churches (1948). ; It allowed vernacular Mass, affirmed the laity's role, religious freedom and dialogue with other faiths.
+Choices: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. ; An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
 Why: Ended France's religious wars. Louis XIV revoked it in 1685.
 
 Type: recall
 Q: Who were the Puritans?
 A: English Protestants who wanted to purify the Church of England and founded colonies in New England.
-Choices: In Africa, Asia and Latin America, while declining in much of Europe. ; A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach.
+Choices: Radical reformers who practiced adult baptism and separation of church and state. ; Luther refused to recant before Charles V and was outlawed.
 Why: Religious freedom for themselves. They were often intolerant of dissent.
 
 Type: recall
 Q: What was the Great Awakening?
 A: An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
-Choices: It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio). ; Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva.
+Choices: It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio). ; An order approved in 1540 under Ignatius Loyola, devoted to education, mission and papal obedience.
 Why: Personal conversion over formality. Split churches into New Lights and Old Lights.
 
 Type: recall
 Q: What was Methodism?
 A: A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach.
-Choices: Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054. ; In Africa, Asia and Latin America, while declining in much of Europe.
+Choices: English Protestants who wanted to purify the Church of England and founded colonies in New England. ; An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
 Why: Small groups built discipline. It became a separate church after his death.
 
 Type: recall
 Q: How did the Enlightenment challenge the church?
 A: Reason, science and religious toleration reduced church authority in public life.
-Choices: Radical reformers who practiced adult baptism and separation of church and state. ; Efforts for Christian unity, such as the World Council of Churches (1948).
+Choices: In Africa, Asia and Latin America, while declining in much of Europe. ; Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
 Why: Deism and criticism spread. French Revolution confiscated church property.
 
 Type: recall
 Q: What did the First Vatican Council define?
 A: Papal primacy and infallibility when the pope speaks ex cathedra on faith and morals.
-Choices: Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment. ; It allowed vernacular Mass, affirmed the laity's role, religious freedom and dialogue with other faiths.
+Choices: A challenge to the sale of indulgences, launching the Reformation in Wittenberg. ; Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48).
 Why: Answered liberalism and nationalism. Interrupted by the capture of Rome, some Catholics broke away as Old Catholics.
 
 Type: explain

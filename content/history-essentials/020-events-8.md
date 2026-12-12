@@ -31,42 +31,42 @@ People's Republic of China founded: Mao Zedong's communists won the civil war.
 Type: short
 Q: Which event fits this description: Deadliest war in history (70-85 million dead), including the Holocaust.
 A: World War II
-Choices: PEI joins Canada ; Meiji Restoration
+Choices: Universal Declaration of Human Rights ; Napoleonic Wars
 
 Type: short
 Q: Which event fits this description: Nazi Germany murdered six million Jews and millions of others.
 A: The Holocaust
-Choices: Berlin Conference ; Charlemagne crowned emperor
+Choices: Athenian democracy founded ; Conquests of Alexander the Great
 
 Type: short
 Q: Which event fits this description: Allied landings in Normandy, Canada took Juno Beach.
 A: D-Day
-Choices: Canadian Confederation ; Moon landing
+Choices: Peace of Westphalia ; American Civil War
 
 Type: short
 Q: Which event fits this description: Ended WWII in the Pacific.
 A: Atomic bombings of Hiroshima and Nagasaki
-Choices: People's Republic of China founded ; First recorded Olympic Games
+Choices: Peace of Westphalia ; Code of Hammurabi
 
 Type: short
 Q: Which event fits this description: Replaced the League of Nations.
 A: United Nations founded
-Choices: Universal Declaration of Human Rights ; Fall of the Berlin Wall
+Choices: End of apartheid ; Vikings reach North America
 
 Type: short
 Q: Which event fits this description: Independence of India and Pakistan, mass migration and violence.
 A: Partition of India
-Choices: Conquests of Alexander the Great ; Atomic bombings of Hiroshima and Nagasaki
+Choices: Universal Declaration of Human Rights ; Vietnam War
 
 Type: short
 Q: Which event fits this description: Co-drafted by Canadian John Humphrey.
 A: Universal Declaration of Human Rights
-Choices: Korean War ; Russian Revolution
+Choices: Eruption of Vesuvius ; End of apartheid
 
 Type: short
 Q: Which event fits this description: Mao Zedong's communists won the civil war.
 A: People's Republic of China founded
-Choices: Wall Street Crash ; China unified by Qin Shi Huang
+Choices: Napoleonic Wars ; Defeat of the Spanish Armada
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World War II, The Holocaust, D-Day, Atomic bombings of Hiroshima and Nagasak).

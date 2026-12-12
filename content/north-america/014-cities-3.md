@@ -31,42 +31,42 @@ Philadelphia: Birthplace of American independence, with the Liberty Bell.
 Type: short
 Q: Which citie fits this description: Industrial "Steeltown" on Lake Ontario.
 A: Hamilton
-Choices: Boston ; Austin
+Choices: Regina ; Winnipeg
 
 Type: short
 Q: Which citie fits this description: Ontario tech hub around the University of Waterloo.
 A: Kitchener-Waterloo
-Choices: Calgary ; Detroit
+Choices: Miami ; Fredericton
 
 Type: short
 Q: Which citie fits this description: America's largest city and global capital of finance, media and culture.
 A: New York City
-Choices: Monterrey ; San Diego
+Choices: San Diego ; Tijuana
 
 Type: short
 Q: Which citie fits this description: Sprawling Southern California city, the home of Hollywood.
 A: Los Angeles
-Choices: Quebec City ; Phoenix
+Choices: Austin ; Honolulu
 
 Type: short
 Q: Which citie fits this description: Third-largest US city on Lake Michigan, famous for architecture.
 A: Chicago
-Choices: Panama City ; Fredericton
+Choices: Philadelphia ; St. John's
 
 Type: short
 Q: Which citie fits this description: Energy capital of the US and home of NASA's Mission Control.
 A: Houston
-Choices: Phoenix ; Minneapolis
+Choices: Halifax ; Ottawa
 
 Type: short
 Q: Which citie fits this description: Fast-growing desert city, Arizona's capital.
 A: Phoenix
-Choices: Quebec City ; Kitchener-Waterloo
+Choices: Cancún ; Vancouver
 
 Type: short
 Q: Which citie fits this description: Birthplace of American independence, with the Liberty Bell.
 A: Philadelphia
-Choices: Austin ; Honolulu
+Choices: Victoria ; Denver
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hamilton, Kitchener-Waterloo, New York City, Los Angeles).

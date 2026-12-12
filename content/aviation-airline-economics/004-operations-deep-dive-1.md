@@ -50,31 +50,31 @@ Slot controls: Slots become valuable assets that block new entrants and sell for
 Type: recall
 Q: Why do low-cost carriers favor point-to-point flying?
 A: Direct flights avoid connection costs and keep aircraft turning quickly at secondary airports.
-Choices: Leasing preserves capital and gives fleet flexibility, lessors own about half of the world's fleet. ; Low pay and training cost, plus the 1,500-hour rule in the US, limit new pilots.
+Choices: A plane earns money only when flying, so shorter gate time raises daily utilization. ; Rights to land or take off at a specific time at congested airports such as Heathrow.
 Why: Fewer transfers mean simpler operations and faster turnaround. Thin routes can't fill planes if demand is small, so route choice is a gamble.
 
 Type: recall
 Q: What is CASM?
 A: Airline operating cost divided by available seat miles flown.
-Choices: Rights to land or take off at a specific time at congested airports such as Heathrow. ; Leasing preserves capital and gives fleet flexibility, lessors own about half of the world's fleet.
+Choices: Shared pilots, parts and training cut costs and allow flexible crewing. ; A plane earns money only when flying, so shorter gate time raises daily utilization.
 Why: It normalizes cost across stage lengths and fleet sizes. Long flights have lower CASM than short ones, so comparisons need stage-length adjustment.
 
 Type: recall
 Q: How do RASM and yield differ?
 A: RASM is revenue per available seat mile, yield is revenue per passenger mile actually flown.
-Choices: Rights to land or take off at a specific time at congested airports such as Heathrow. ; Low pay and training cost, plus the 1,500-hour rule in the US, limit new pilots.
+Choices: Shared pilots, parts and training cut costs and allow flexible crewing. ; Low pay and training cost, plus the 1,500-hour rule in the US, limit new pilots.
 Why: RASM includes load factor, yield does not. High yield with low load can produce poor RASM.
 
 Type: recall
 Q: Why does aircraft turnaround time matter?
 A: A plane earns money only when flying, so shorter gate time raises daily utilization.
-Choices: Rights to land or take off at a specific time at congested airports such as Heathrow. ; Airline operating cost divided by available seat miles flown.
+Choices: Low pay and training cost, plus the 1,500-hour rule in the US, limit new pilots. ; Direct flights avoid connection costs and keep aircraft turning quickly at secondary airports.
 Why: More flights per day spread fixed ownership cost. Rushing turns causes delays and safety risk if checks are skipped.
 
 Type: recall
 Q: What are airport slots?
 A: Rights to land or take off at a specific time at congested airports such as Heathrow.
-Choices: Direct flights avoid connection costs and keep aircraft turning quickly at secondary airports. ; Airline operating cost divided by available seat miles flown.
+Choices: Leasing preserves capital and gives fleet flexibility, lessors own about half of the world's fleet. ; RASM is revenue per available seat mile, yield is revenue per passenger mile actually flown.
 Why: Scarce capacity is rationed by use-it-or-lose-it rules. Slots become valuable assets that block new entrants and sell for tens of millions.
 
 Type: explain

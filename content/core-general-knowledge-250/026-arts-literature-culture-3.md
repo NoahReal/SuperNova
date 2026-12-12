@@ -31,42 +31,42 @@ Explain: Seasonal eating. Produce in peak local season usually tastes better and
 Type: recall
 Q: Explain: Project scope & deadlines.
 A: Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them.
-Choices: Showing up moderately most days beats sporadic bursts of extreme effort followed by burnout. ; The protagonist drives or experiences the central arc, the antagonist creates major opposition (not always a villain).
+Choices: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings. ; A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.
 
 Type: recall
 Q: Explain: Basic sewing & mending.
 A: Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
-Choices: Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows. ; Instead of asking only how to succeed, ask what reliably causes failure—and avoid those traps.
+Choices: Compare price per 100 g or per unit rather than sticker price alone to spot real value. ; Check total cost, renewal/termination terms, hidden fees, and liability before signing anything.
 
 Type: recall
 Q: Explain: Laundry care basics.
 A: Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates.
-Choices: Beat is the steady pulse, tempo is speed, time signature groups beats (e.g., 4/4 common time vs. 3/4 waltz). ; Major scales often sound brighter or more resolved, minor scales often sound somber, tense, or expressive.
+Choices: Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate. ; Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows.
 
 Type: recall
 Q: Explain: Knife safety in the kitchen.
 A: A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.
-Choices: Foreground, midground, and background—plus relative scale—create depth on a flat surface. ; Major scales often sound brighter or more resolved, minor scales often sound somber, tense, or expressive.
+Choices: People usually respond to how they are measured and rewarded—check incentives when behavior seems odd. ; Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
 
 Type: recall
 Q: Explain: Seasoning & balancing food.
 A: Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth.
-Choices: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. ; Reading a paper map, orienting with landmarks/north, and estimating distance/time keep you grounded if your phone dies.
+Choices: Major scales often sound brighter or more resolved, minor scales often sound somber, tense, or expressive. ; Ask "And then what?" after the immediate effect so you don't solve a short-term problem by creating a bigger one.
 
 Type: recall
 Q: Explain: Basic cooking methods.
 A: Boiling/simmering (water), sautéing/pan-frying (oil + moderate-high heat), roasting/baking (dry oven heat), steaming.
-Choices: Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights. ; Recurring story patterns (the mentor, the trickster, the threshold crossing) appear across world cultures.
+Choices: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. ; Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs.
 
 Type: recall
 Q: Explain: Grocery unit pricing.
 A: Compare price per 100 g or per unit rather than sticker price alone to spot real value.
-Choices: Foreground, midground, and background—plus relative scale—create depth on a flat surface. ; Rule of thirds, contrast, balance, negative space, and focal point guide where the viewer's eye lands.
+Choices: Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates. ; Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
 
 Type: recall
 Q: Explain: Seasonal eating.
 A: Produce in peak local season usually tastes better and costs less than out-of-season shipped equivalents.
-Choices: Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone. ; Instead of asking only how to succeed, ask what reliably causes failure—and avoid those traps.
+Choices: A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board. ; Compare price per 100 g or per unit rather than sticker price alone to spot real value.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Project scope & deadlines, Basic sewing & mending, Laundry care basics, Knife safety in the kitchen).

@@ -29,37 +29,37 @@ Famous generals: Alexander, Hannibal, Caesar, Genghis Khan, Napoleon, Wellington
 Type: short
 Q: Which military history fits this description: Mutually assured destruction (MAD) kept the peace between superpowers.
 A: Nuclear deterrence
-Choices: Trench warfare ; Napoleonic warfare
+Choices: Canadian Armed Forces ; Battle of Stalingrad
 
 Type: short
 Q: Which military history fits this description: Small mobile forces using hit-and-run tactics (Vietnam, Afghanistan).
 A: Guerrilla warfare
-Choices: Battle of Britain ; Battle of Stalingrad
+Choices: Phalanx ; Roman legion
 
 Type: short
 Q: Which military history fits this description: Remote and autonomous drones dominate modern battlefields, especially in Ukraine.
 A: Drone warfare
-Choices: Vimy Ridge ; Battle of the Somme
+Choices: Phalanx ; Military ranks
 
 Type: short
 Q: Which military history fits this description: UN forces separating combatants, Lester Pearson's idea.
 A: Peacekeeping
-Choices: Nuclear deterrence ; Canadian Armed Forces
+Choices: Drone warfare ; Famous generals
 
 Type: short
 Q: Which military history fits this description: Royal Canadian Navy, Canadian Army, Royal Canadian Air Force.
 A: Canadian Armed Forces
-Choices: Blitzkrieg ; Famous generals
+Choices: Mongol cavalry ; Trench warfare
 
 Type: short
 Q: Which military history fits this description: Private → corporal → sergeant → lieutenant → captain → major → colonel → general.
 A: Military ranks
-Choices: Nuclear deterrence ; Roman legion
+Choices: Sun Tzu's Art of War ; Canadian Armed Forces
 
 Type: short
 Q: Which military history fits this description: Alexander, Hannibal, Caesar, Genghis Khan, Napoleon, Wellington, Grant, Lee, Patton, Rommel, Eisenhower, Zhukov, Arthur Currie (Canada).
 A: Famous generals
-Choices: Blitzkrieg ; Napoleonic warfare
+Choices: Nuclear deterrence ; Peacekeeping
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuclear deterrence, Guerrilla warfare, Drone warfare, Peacekeeping).

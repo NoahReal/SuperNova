@@ -62,43 +62,43 @@ Tanker types: Bigger ships need deeper ports.
 Type: recall
 Q: What do Panamax and Suezmax mean?
 A: Ship sizes that fit the Panama and Suez Canals.
-Choices: Off Somalia, the Gulf of Guinea and parts of Southeast Asia. ; Premiums spike in conflict zones and some routes become uneconomic.
+Choices: Oil tanker size classes, with VLCCs carrying about 2 million barrels. ; Gas is cooled to minus 162 C to cut its volume by about 600 times.
 Why: Locks and depth set the limits. Larger ships can't use the canals.
 
 Type: recall
 Q: What causes port congestion?
 A: Too many ships, limited berths, labour or truck shortages.
-Choices: The St. Lawrence Seaway lets ships carry bulk goods deep inland. ; Beaching yards offer low costs for steel recovery.
+Choices: Automated cranes and trucks raise productivity but cut labour demand. ; Ship sizes that fit the Panama and Suez Canals.
 Why: Delays raise freight rates. Expansions take years.
 
 Type: recall
 Q: Why are old ships scrapped in South Asia?
 A: Beaching yards offer low costs for steel recovery.
-Choices: They sail around Africa, adding about 10 to 14 days. ; Time charter hires a ship for a period, voyage charter hires it for a trip.
+Choices: Too many ships, limited berths, labour or truck shortages. ; Gas is cooled to minus 162 C to cut its volume by about 600 times.
 Why: Ships are recycled for metal. Safety and pollution concerns are severe.
 
 Type: recall
 Q: What does IMO 2020 require?
 A: A cap on sulphur in marine fuel at 0.5 percent.
-Choices: Oil tanker size classes, with VLCCs carrying about 2 million barrels. ; About 2 to 3 percent of global CO2.
+Choices: Automated cranes and trucks raise productivity but cut labour demand. ; A route along Russia's Arctic coast cutting Asia-Europe distances.
 Why: Ships switched fuels or fit scrubbers. Costs rose for operators.
 
 Type: recall
 Q: What is a time charter versus voyage charter?
 A: Time charter hires a ship for a period, voyage charter hires it for a trip.
-Choices: Automated cranes and trucks raise productivity but cut labour demand. ; To share vessels and cut costs on routes.
+Choices: They sail around Africa, adding about 10 to 14 days. ; To share vessels and cut costs on routes.
 Why: Owners pay fuel in voyage charters. Rates swing with markets.
 
 Type: recall
 Q: What does the Baltic Dry Index measure?
 A: The cost of shipping raw materials like iron ore and grain.
-Choices: A route along Russia's Arctic coast cutting Asia-Europe distances. ; Premiums spike in conflict zones and some routes become uneconomic.
+Choices: Too many ships, limited berths, labour or truck shortages. ; Off Somalia, the Gulf of Guinea and parts of Southeast Asia.
 Why: It reflects global demand. It is volatile and only covers bulk.
 
 Type: recall
 Q: What are VLCC and Aframax?
 A: Oil tanker size classes, with VLCCs carrying about 2 million barrels.
-Choices: Beaching yards offer low costs for steel recovery. ; Gas is cooled to minus 162 C to cut its volume by about 600 times.
+Choices: The St. Lawrence Seaway lets ships carry bulk goods deep inland. ; Time charter hires a ship for a period, voyage charter hires it for a trip.
 Why: Sizes match port limits. Bigger ships need deeper ports.
 
 Type: explain

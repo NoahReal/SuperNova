@@ -29,37 +29,37 @@ Statue of Liberty: Gift from France.
 Type: short
 Q: Which world landmark fits this description: Gothic cathedral, restored and reopened in 2024 after the 2019 fire.
 A: Notre-Dame de Paris
-Choices: St. Basil's Cathedral ; Neuschwanstein Castle
+Choices: Taj Mahal ; Parliament Hill
 
 Type: short
 Q: Which world landmark fits this description: Island abbey cut off by tides.
 A: Mont-Saint-Michel
-Choices: Great Wall of China ; Neuschwanstein Castle
+Choices: Great Pyramid of Giza ; Christ the Redeemer
 
 Type: short
 Q: Which world landmark fits this description: Louis XIV's palace with the Hall of Mirrors.
 A: Versailles
-Choices: Golden Gate Bridge ; Taj Mahal
+Choices: Golden Gate Bridge ; Neuschwanstein Castle
 
 Type: short
 Q: Which world landmark fits this description: Colourful onion domes.
 A: St. Basil's Cathedral
-Choices: Versailles ; Burj Khalifa
+Choices: L'Anse aux Meadows ; Hagia Sophia
 
 Type: short
 Q: Which world landmark fits this description: Fairytale castle that inspired Disney.
 A: Neuschwanstein Castle
-Choices: Notre-Dame de Paris ; Peggy's Cove Lighthouse
+Choices: L'Anse aux Meadows ; Mont-Saint-Michel
 
 Type: short
 Q: Which world landmark fits this description: Built for the World's Fair, once hated, now iconic.
 A: Eiffel Tower
-Choices: Machu Picchu ; Hagia Sophia
+Choices: Stonehenge ; Forbidden City
 
 Type: short
 Q: Which world landmark fits this description: Gift from France.
 A: Statue of Liberty
-Choices: Great Pyramid of Giza ; Burj Khalifa
+Choices: Pantheon ; Christ the Redeemer
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Notre-Dame de Paris, Mont-Saint-Michel, Versailles, St. Basil's Cathedral).

@@ -31,42 +31,42 @@ Disadvantage: An argument that the plan causes a harm worse than its benefits.
 Type: short
 Q: Which item fits this description: The core moral value the case upholds, such as justice
 A: Value premise
-Choices: Cross-examination ; Proposition (Government)
+Choices: Lincoln-Douglas debates (1858) ; Dropped argument
 
 Type: short
 Q: Which item fits this description: The standard used to measure whether the value is achieved
 A: Value criterion
-Choices: Point of information (POI) ; Signposting
+Choices: Prep time ; Warrant
 
 Type: short
 Q: Which item fits this description: A case that is sufficient on its face until it is rebutted
 A: Prima facie
-Choices: Crossfire ; Clash
+Choices: Weighing ; Rebuttal
 
 Type: short
 Q: Which item fits this description: The way things are now
 A: Status quo
-Choices: Concession ; Solvency
+Choices: Kritik ; Point of information (POI)
 
 Type: short
 Q: Which item fits this description: The specific policy action the Affirmative proposes
 A: Plan
-Choices: Inherency ; Point of information (POI)
+Choices: Whip speech ; Weighing
 
 Type: short
 Q: Which item fits this description: The reason the problem will persist without the Affirmative plan
 A: Inherency
-Choices: Counterplan ; Resolution
+Choices: Whip speech ; Clash
 
 Type: short
 Q: Which item fits this description: Whether the plan would actually solve the problem
 A: Solvency
-Choices: Disadvantage ; Negative
+Choices: Disadvantage ; Clash
 
 Type: short
 Q: Which item fits this description: An argument that the plan causes a harm worse than its benefits
 A: Disadvantage
-Choices: Plan ; Cross-examination
+Choices: Rebuttal ; Framework
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Value premise, Value criterion, Prima facie, Status quo).

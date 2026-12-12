@@ -43,52 +43,52 @@ Guyana: Only English-speaking country in South America, with a new oil boom.
 Type: short
 Q: Which countrie fits this description: Never colonized (apart from a brief Italian occupation), Africa's second most populous country and home of coffee.
 A: Ethiopia
-Choices: North Korea ; Israel
+Choices: Egypt ; Gabon
 
 Type: short
 Q: Which countrie fits this description: Light blue with the Union Jack and a shield
 A: Fiji
-Choices: Cyprus ; Mexico
+Choices: Argentina ; Greece
 
 Type: short
 Q: Which countrie fits this description: "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys.
 A: Finland
-Choices: Chad ; Egypt
+Choices: Romania ; Eswatini
 
 Type: short
 Q: Which countrie fits this description: Nearly 90% covered by rainforest.
 A: Gabon
-Choices: Mexico ; Tuvalu
+Choices: Bahamas ; Bhutan
 
 Type: short
 Q: Which countrie fits this description: Caucasus country often called the birthplace of wine.
 A: Georgia
-Choices: Armenia ; Slovakia
+Choices: Côte d'Ivoire (Ivory Coast) ; Saudi Arabia
 
 Type: short
 Q: Which countrie fits this description: First sub-Saharan colony to gain independence (1957), Lake Volta is one of the largest reservoirs.
 A: Ghana
-Choices: Indonesia ; Australia
+Choices: Egypt ; Cyprus
 
 Type: short
 Q: Which countrie fits this description: About 6,000 islands, birthplace of democracy and the Olympics.
 A: Greece
-Choices: Czechia ; Ghana
+Choices: Kuwait ; Bahrain
 
 Type: short
 Q: Which countrie fits this description: Red border with yellow and green triangles and a nutmeg
 A: Grenada
-Choices: Zambia ; Sudan
+Choices: Paraguay ; Uruguay
 
 Type: short
 Q: Which countrie fits this description: Source of the Niger, Senegal and Gambia rivers, major bauxite producer.
 A: Guinea
-Choices: Egypt ; South Africa
+Choices: Jordan ; Andorra
 
 Type: short
 Q: Which countrie fits this description: Small West African country with the Bijagós island archipelago.
 A: Guinea-Bissau
-Choices: Venezuela ; Grenada
+Choices: Mexico ; Costa Rica
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethiopia, Fiji, Finland, France).

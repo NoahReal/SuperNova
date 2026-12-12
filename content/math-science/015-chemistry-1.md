@@ -32,42 +32,42 @@ Covalent bond: Electrons shared between atoms (water).
 Type: short
 Q: Which chemistry fits this description: A substance made of one kind of atom, 118 known.
 A: Element
-Choices: Noble gases ; Ion
+Choices: Chemical reaction ; Oxidation and reduction (redox)
 
 Type: short
 Q: Which chemistry fits this description: Elements arranged by atomic number, rows are periods, columns are groups with similar properties, by Mendeleev (1869).
 A: Periodic table
-Choices: Mole ; Ionic bond
+Choices: Isotope ; Noble gases
 
 Type: short
 Q: Which chemistry fits this description: Number of protons, defines the element.
 A: Atomic number
-Choices: Acids and bases ; Halogens
+Choices: Element ; Polymers
 
 Type: short
 Q: Which chemistry fits this description: Same element with different neutron counts (e.g., carbon-12, carbon-14).
 A: Isotope
-Choices: Covalent bond ; Organic chemistry
+Choices: Ionic bond ; Transition metals
 
 Type: short
 Q: Which chemistry fits this description: Atom with a charge from gaining or losing electrons.
 A: Ion
-Choices: Polymers ; Metallic bond
+Choices: Oxidation and reduction (redox) ; Halogens
 
 Type: short
 Q: Which chemistry fits this description: Atoms bonded together, a compound has different elements (H₂O).
 A: Molecule / compound
-Choices: Combustion ; Periodic table
+Choices: Ion ; Chemical reaction
 
 Type: short
 Q: Which chemistry fits this description: Electrons transferred between atoms (table salt, NaCl).
 A: Ionic bond
-Choices: Alkali metals ; Combustion
+Choices: Chemical reaction ; Covalent bond
 
 Type: short
 Q: Which chemistry fits this description: Electrons shared between atoms (water).
 A: Covalent bond
-Choices: Organic chemistry ; Acids and bases
+Choices: Exothermic vs endothermic ; Halogens
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Element, Periodic table, Atomic number, Isotope).

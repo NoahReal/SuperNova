@@ -45,25 +45,25 @@ Spatial thinking: Assuming patterns hold at every scale.
 Type: short
 Q: What is the capital of Turkey?
 A: Ankara.
-Choices: Canberra. ; Alberta, Saskatchewan and Manitoba.
+Choices: A country with no coastline. ; Lake Michigan.
 Why: Istanbul is larger but not the capital. Naming Istanbul.
 
 Type: recall
 Q: What is the EU?
 A: A political and economic union of European member states.
-Choices: The line at 0 degrees latitude dividing Earth into northern and southern hemispheres. ; A sphere cannot be flattened without stretching or cutting.
+Choices: Geographic information systems, software for storing and analyzing spatial data. ; A map showing a single theme such as population or rainfall.
 Why: It shapes trade and borders. Treating it as all of Europe.
 
 Type: recall
 Q: What is GMT?
 A: Time at the prime meridian, the basis for world time zones.
-Choices: Explains the symbols and colours on the map. ; Patterns can look different from local to global.
+Choices: Northward through northeastern Africa to the Mediterranean. ; In tropical regions, especially rainforests and reefs.
 Why: It anchors timekeeping. Thinking it follows daylight saving.
 
 Type: recall
 Q: Why do geographers study scale?
 A: Patterns can look different from local to global.
-Choices: Northward through northeastern Africa to the Mediterranean. ; A huge area of ancient exposed rock covering much of eastern and central Canada.
+Choices: A sphere cannot be flattened without stretching or cutting. ; A narrow waterway joining two larger bodies of water.
 Why: Conclusions depend on scale. Assuming patterns hold at every scale.
 
 Type: explain

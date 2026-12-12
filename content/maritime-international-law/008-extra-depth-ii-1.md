@@ -62,7 +62,7 @@ Innocent passage: Entry.
 Type: recall
 Q: What is UNCLOS?
 A: The UN Convention on the Law of the Sea.
-Choices: Any state may arrest pirates on the high seas. ; Canada and Denmark settled their dispute in 2022.
+Choices: The country whose flag a ship flies. ; Any state may arrest pirates on the high seas.
 Why: 1982. Trade.
 
 Type: short
@@ -74,31 +74,31 @@ Why: Sovereignty. 200.
 Type: recall
 Q: What is the contiguous zone?
 A: Waters out to 24 nautical miles for limited enforcement.
-Choices: The right of ships to pass through territorial seas peacefully. ; Free on board, risk passes when goods are loaded.
+Choices: Canada and Denmark settled their dispute in 2022. ; A disputed island between Canada and the US.
 Why: Customs. Sovereign.
 
 Type: recall
 Q: What does the EEZ give a coastal state?
 A: Rights to resources out to 200 nautical miles.
-Choices: Standard trade terms allocating cost and risk. ; Inspection of foreign ships in a port.
+Choices: Canada claims internal waters, others say international strait. ; The country whose flag a ship flies.
 Why: Fishing. Sovereignty.
 
 Type: short
 Q: What are continental shelf rights?
 A: Rights to seabed resources.
-Choices: Operations asserting navigation rights. ; Shipowners can cap claims by tonnage.
+Choices: Regulates deep-sea mining. ; A convention preventing pollution from ships.
 Why: Extend up to 350 nm. None.
 
 Type: short
 Q: What are the high seas?
 A: Waters beyond national jurisdiction.
-Choices: Overlapping claims, resources and shipping lanes. ; A contract to hire a ship.
+Choices: Overlapping claims, resources and shipping lanes. ; Practice accepted as law by states.
 Why: Freedom. Owned.
 
 Type: recall
 Q: What is innocent passage?
 A: The right of ships to pass through territorial seas peacefully.
-Choices: A document acknowledging cargo receipt and its terms. ; Any state may arrest pirates on the high seas.
+Choices: A disputed island between Canada and the US. ; Warships may board suspect vessels on the high seas.
 Why: Transit. Entry.
 
 Type: explain

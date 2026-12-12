@@ -53,37 +53,37 @@ Tool and material: Picking thread, a supply rather than the material.
 Type: short
 Q: Warm is to hot as cool is to ?
 A: Cold
-Choices: Fabric ; Bird
+Choices: Hive ; Down
 Why: The relationship is mild to extreme on the same scale. Choosing the opposite instead of the stronger degree.
 
 Type: short
 Q: Oak is to tree as rose is to ?
 A: Flower
-Choices: Foot ; School
+Choices: Cut ; Pack
 Why: The relationship is member to category. Picking petal.
 
 Type: short
 Q: Fish is to school as wolf is to ?
 A: Pack
-Choices: Bird ; Cold
+Choices: Sprint ; Foot
 Why: The relationship is individual to group name. Picking herd, which belongs to other animals.
 
 Type: short
 Q: Library is to books as museum is to ?
 A: Exhibits
-Choices: Cold ; Hive
+Choices: Bird ; Flower
 Why: The relationship is a place to the items it collects. Choosing visitors, which are people not contents.
 
 Type: short
 Q: Whisper is to shout as stroll is to ?
 A: Sprint
-Choices: Hive ; Fabric
+Choices: Cut ; Fabric
 Why: The relationship is a low to high intensity version of the same action. Choosing walk, which is the same intensity.
 
 Type: short
 Q: Chisel is to stone as needle is to ?
 A: Fabric
-Choices: Down ; School
+Choices: Cold ; Pack
 Why: The relationship is a tool to the material it works. Picking thread, a supply rather than the material.
 
 Type: explain

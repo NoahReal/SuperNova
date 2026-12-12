@@ -29,37 +29,37 @@ Quantum computer: Uses qubits that can be 0 and 1 at once; could break some encr
 Type: short
 Q: Which how tech work fits this description: Millions of light-sensitive pixels turn light into electrical signals.
 A: Digital camera sensor
-Choices: Blockchain ; Computer
+Choices: Electric car ; GPS
 
 Type: short
 Q: Which how tech work fits this description: Microwaves make water molecules vibrate, heating food.
 A: Microwave oven
-Choices: GPS ; Cloud computing
+Choices: Bitcoin ; Wi-Fi
 
 Type: short
 Q: Which how tech work fits this description: Battery powers an electric motor, regenerative braking recharges it.
 A: Electric car
-Choices: Storage (SSD/HDD) ; Fibre optics
+Choices: Malware, phishing and ransomware ; Semiconductor fab
 
 Type: short
 Q: Which how tech work fits this description: Builds objects layer by layer from plastic, resin or metal.
 A: 3D printing
-Choices: Programming language ; GPU
+Choices: Semiconductor fab ; Touchscreen
 
 Type: short
 Q: Which how tech work fits this description: Chips are etched on silicon wafers with light (lithography), TSMC makes most advanced chips, ASML builds the machines.
 A: Semiconductor fab
-Choices: Programming language ; Malware, phishing and ransomware
+Choices: DNS ; Password hashing
 
 Type: short
 Q: Which how tech work fits this description: Gordon Moore's 1965 observation that transistor counts double about every two years.
 A: Moore's law
-Choices: Fibre optics ; Algorithm
+Choices: Cloud computing ; Digital camera sensor
 
 Type: short
 Q: Which how tech work fits this description: Uses qubits that can be 0 and 1 at once, could break some encryption and simulate molecules.
 A: Quantum computer
-Choices: Operating system ; Algorithm
+Choices: Bitcoin ; Digital camera sensor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Digital camera sensor, Microwave oven, Electric car, 3D printing).

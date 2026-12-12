@@ -30,37 +30,37 @@ SCTV: Fictional TV station; Candy, O'Hara, Levy, Short, Moranis.
 Type: short
 Q: Which comedy show fits this description: Lucy's schemes to break into show business, invented many sitcom techniques.
 A: I Love Lucy
-Choices: Seinfeld ; Letterkenny
+Choices: Curb Your Enthusiasm ; Saturday Night Live
 
 Type: short
 Q: Which comedy show fits this description: Bus driver Ralph Kramden's get-rich schemes.
 A: The Honeymooners
-Choices: Friends ; Fleabag
+Choices: Brooklyn Nine-Nine ; What We Do in the Shadows
 
 Type: short
 Q: Which comedy show fits this description: Surreal sketches like the Dead Parrot and the Ministry of Silly Walks.
 A: Monty Python's Flying Circus
-Choices: Arrested Development ; Kids in the Hall
+Choices: Seinfeld ; This Hour Has 22 Minutes
 
 Type: short
 Q: Which comedy show fits this description: Bigoted Archie Bunker clashes with his liberal family, tackled social issues.
 A: All in the Family
-Choices: Key & Peele ; Fleabag
+Choices: Kim's Convenience ; M*A*S*H
 
 Type: short
 Q: Which comedy show fits this description: Army surgeons in the Korean War, finale was the most-watched US TV episode for decades.
 A: M*A*S*H
-Choices: Parks and Recreation ; The Office (UK / US)
+Choices: Veep ; Abbott Elementary
 
 Type: short
 Q: Which comedy show fits this description: Live sketch show that launched dozens of stars, created by Canadian Lorne Michaels.
 A: Saturday Night Live
-Choices: Brooklyn Nine-Nine ; Parks and Recreation
+Choices: All in the Family ; Brooklyn Nine-Nine
 
 Type: short
 Q: Which comedy show fits this description: Fictional TV station, Candy, O'Hara, Levy, Short, Moranis.
 A: SCTV
-Choices: What We Do in the Shadows ; Monty Python's Flying Circus
+Choices: Schitt's Creek ; Kim's Convenience
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (I Love Lucy, The Honeymooners, Monty Python's Flying Circus, All in the Family).

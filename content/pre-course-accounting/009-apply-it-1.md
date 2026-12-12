@@ -49,13 +49,13 @@ Why: Contribution margin is 8 per unit, and 4,000 divided by 8 is 500. Using the
 Type: recall
 Q: A firm with spare capacity can sell 100 units for 15 each. Variable cost is 12, fixed costs are already covered. Should it accept?
 A: Yes, each unit adds 3 of contribution, so profit rises by 300.
-Choices: It is a 2,000 unfavourable variance, check whether price paid or quantity used caused it. ; Make it, because the relevant cost is 8 against 10.
+Choices: Make it, because the relevant cost is 8 against 10. ; It is a 2,000 unfavourable variance, check whether price paid or quantity used caused it.
 Why: Relevant cost is the incremental variable cost, not the full cost. Rejecting because 15 is below the full average cost.
 
 Type: recall
 Q: Actual direct materials cost 52,000 against a flexible budget of 50,000. What does this variance tell you and what must you check?
 A: It is a 2,000 unfavourable variance, check whether price paid or quantity used caused it.
-Choices: Make it, because the relevant cost is 8 against 10. ; Yes, each unit adds 3 of contribution, so profit rises by 300.
+Choices: Yes, each unit adds 3 of contribution, so profit rises by 300. ; Make it, because the relevant cost is 8 against 10.
 Why: Splitting into price and quantity variances points to the cause. Assuming the whole variance is the purchasing manager's fault.
 
 Type: recall

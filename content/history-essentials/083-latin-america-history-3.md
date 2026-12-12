@@ -29,37 +29,37 @@ Cuban independence from Spain: After the Spanish-American War.
 Type: short
 Q: Which latin america history fits this description: Bolívar, San Martín, Hidalgo and O'Higgins.
 A: Spanish American wars of independence
-Choices: Nicaraguan Revolution and Contra War ; Argentina's "Dirty War"
+Choices: Nicaraguan Revolution and Contra War ; Aztec Empire
 
 Type: short
 Q: Which latin america history fits this description: Peacefully, as an empire under Pedro I.
 A: Brazil independence
-Choices: Nicaraguan Revolution and Contra War ; Panama Canal opens
+Choices: Columbus arrives ; Potosí silver discovered
 
 Type: short
 Q: Which latin america history fits this description: Mexico lost about half its territory.
 A: Mexican-American War
-Choices: Conquest of the Aztecs ; Potosí silver discovered
+Choices: Cuban independence from Spain ; Perón era in Argentina
 
 Type: short
 Q: Which latin america history fits this description: Paraguay vs Brazil, Argentina and Uruguay, Paraguay lost a large share of its population.
 A: Paraguayan War
-Choices: Aztec Empire ; Moche and Nazca
+Choices: Potosí silver discovered ; Spanish American wars of independence
 
 Type: short
 Q: Which latin america history fits this description: Chile defeated Peru and Bolivia, Bolivia lost its coastline.
 A: War of the Pacific
-Choices: Potosí silver discovered ; Falklands War
+Choices: Conquest of the Aztecs ; Paraguayan War
 
 Type: short
 Q: Which latin america history fits this description: Last country in the Americas to do so.
 A: Brazil abolishes slavery
-Choices: Portugal reaches Brazil ; Mexican Revolution
+Choices: NAFTA and the Zapatista uprising ; Moche and Nazca
 
 Type: short
 Q: Which latin america history fits this description: After the Spanish-American War.
 A: Cuban independence from Spain
-Choices: Treaty of Tordesillas ; Spanish American wars of independence
+Choices: Aztec Empire ; Columbus arrives
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Spanish American wars of independence, Brazil independence, Mexican-American War, Paraguayan War).

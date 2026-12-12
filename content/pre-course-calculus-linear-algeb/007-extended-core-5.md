@@ -69,49 +69,49 @@ Antiderivative: Forgetting the constant.
 Type: recall
 Q: What is a critical point?
 A: A point where the derivative is zero or undefined.
-Choices: Finding how fast one quantity changes given the rate of another connected one. ; Derivative formulas for sine and cosine are simplest in radians.
+Choices: Output multiplies by a constant factor each equal step. ; The value a function approaches as the input approaches a point.
 Why: Maxima and minima occur there. Assuming every critical point is a max or min.
 
 Type: recall
 Q: How does the first derivative test work?
 A: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
-Choices: When the left and right limits agree. ; Derivative formulas for sine and cosine are simplest in radians.
+Choices: Output multiplies by a constant factor each equal step. ; The limit exists, the function is defined there, and they are equal.
 Why: It classifies critical points. Skipping the sign check.
 
 Type: short
 Q: What does a positive second derivative mean?
 A: The graph is concave up.
-Choices: 1/x. ; (f(g(x)))' = f'(g(x)) times g'(x).
+Choices: A function whose derivative is f. ; 1/x.
 Why: It reveals curvature and minima. Confusing concave up with increasing.
 
 Type: short
 Q: What is an inflection point?
 A: Where concavity changes.
-Choices: A function whose derivative is f. ; e^x.
+Choices: When its determinant is nonzero. ; 1/x.
 Why: It marks a change in the rate's trend. Assuming f''=0 guarantees one.
 
 Type: recall
 Q: What does the mean value theorem say?
 A: Somewhere between a and b, the instantaneous rate equals the average rate.
-Choices: The line touching the curve there with slope equal to the derivative. ; The sum of the terms of a sequence.
+Choices: A point where the derivative is zero or undefined. ; The tangent line to estimate values near a point.
 Why: It underpins many proofs. Ignoring the continuity condition.
 
 Type: recall
 Q: When can you use L'Hopital's rule?
 A: For limits of the form 0/0 or infinity/infinity, differentiating top and bottom.
-Choices: An independent set of vectors that spans a space. ; Somewhere between a and b, the instantaneous rate equals the average rate.
+Choices: A vector whose direction does not change under a transformation, only its length. ; m is the slope and b is the y-intercept.
 Why: It resolves indeterminate forms. Using it on forms that are not indeterminate.
 
 Type: recall
 Q: What does linear approximation use?
 A: The tangent line to estimate values near a point.
-Choices: m is the slope and b is the y-intercept. ; Domain is the set of allowed inputs, range is the set of outputs produced.
+Choices: Output multiplies by a constant factor each equal step. ; The function grows without bound near that input.
 Why: It gives quick estimates. Using it far from the point.
 
 Type: short
 Q: What is an antiderivative of f?
 A: A function whose derivative is f.
-Choices: (fg)' = f'g + fg'. ; All combinations of them.
+Choices: cos x and negative sin x. ; It always equals 1.
 Why: Integration reverses differentiation. Forgetting the constant.
 
 Type: explain

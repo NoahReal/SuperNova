@@ -43,52 +43,52 @@ Lithuania: First Soviet republic to declare independence (1990).
 Type: short
 Q: Which countrie fits this description: World's largest landlocked country, home of the Baikonur Cosmodrome.
 A: Kazakhstan
-Choices: Albania ; Côte d'Ivoire (Ivory Coast)
+Choices: Uganda ; United States
 
 Type: short
 Q: Which countrie fits this description: Known for safaris, the Great Rift Valley and elite distance runners.
 A: Kenya
-Choices: Slovenia ; Sweden
+Choices: Tajikistan ; Timor-Leste
 
 Type: short
 Q: Which countrie fits this description: Spans all four hemispheres, first country to see each new year.
 A: Kiribati
-Choices: Algeria ; Hungary
+Choices: Dominica ; Bolivia
 
 Type: short
 Q: Which countrie fits this description: Small oil-rich state invaded by Iraq in 1990, triggering the Gulf War.
 A: Kuwait
-Choices: China ; Uruguay
+Choices: Burkina Faso ; Kyrgyzstan
 
 Type: short
 Q: Which countrie fits this description: Mountainous country, over 90% covered by the Tian Shan range.
 A: Kyrgyzstan
-Choices: Cameroon ; Benin
+Choices: Germany ; Libya
 
 Type: short
 Q: Which countrie fits this description: Half covered by forest, with a long Baltic coastline.
 A: Latvia
-Choices: Cameroon ; Central African Republic
+Choices: Sweden ; Australia
 
 Type: short
 Q: Which countrie fits this description: Small Mediterranean country famous for its cedars and diverse religions.
 A: Lebanon
-Choices: Liberia ; Moldova
+Choices: Tonga ; Indonesia
 
 Type: short
 Q: Which countrie fits this description: Entirely surrounded by South Africa, the lowest point is over 1,400 m above sea level.
 A: Lesotho
-Choices: Sri Lanka ; The Gambia
+Choices: Trinidad and Tobago ; Taiwan
 
 Type: short
 Q: Which countrie fits this description: Red, black and green stripes with a white crescent and star
 A: Libya
-Choices: Slovakia ; Sudan
+Choices: Malawi ; Haiti
 
 Type: short
 Q: Which countrie fits this description: Double-landlocked Alpine principality.
 A: Liechtenstein
-Choices: New Zealand ; Dominican Republic
+Choices: Lebanon ; Albania
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kazakhstan, Kenya, Kiribati, Kosovo).

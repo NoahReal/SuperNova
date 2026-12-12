@@ -56,37 +56,37 @@ Transcription vs translation: Swapping the two terms.
 Type: recall
 Q: What are the three tenets of cell theory?
 A: All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells.
-Choices: Roughly 10% of energy passes to the next level, so energy runs out. ; Variation, heritability and differential survival or reproduction.
+Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
 Why: It is the foundation of modern biology and medicine. Thinking viruses are cells.
 
 Type: recall
 Q: What is the key structural difference between prokaryotic and eukaryotic cells?
 A: Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
-Choices: To release energy from glucose and store it as ATP. ; They lower the activation energy without being consumed.
+Choices: Transcription in the nucleus, translation at ribosomes in the cytoplasm. ; DNA is double-stranded with deoxyribose and thymine, RNA is usually single-stranded with ribose and uracil.
 Why: It underlies how antibiotics and cell processes are classified. Saying prokaryotes have no DNA.
 
 Type: recall
 Q: What is the main role of mitochondria?
 A: They produce most of the cell's ATP through cellular respiration.
-Choices: Maintaining a stable internal environment through feedback. ; It determines the phenotype, masking the recessive allele.
+Choices: Light, carbon dioxide and water produce glucose and oxygen. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
 Why: Energy supply links metabolism, muscle function and disease. Calling them the cell's only energy source, glycolysis happens outside.
 
 Type: recall
 Q: What are two differences between DNA and RNA?
 A: DNA is double-stranded with deoxyribose and thymine, RNA is usually single-stranded with ribose and uracil.
-Choices: To release energy from glucose and store it as ATP. ; Roughly 10% of energy passes to the next level, so energy runs out.
+Choices: Roughly 10% of energy passes to the next level, so energy runs out. ; All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells.
 Why: The differences let RNA act as a messenger and DNA as stable storage. Believing RNA contains thymine.
 
 Type: recall
 Q: What is the central dogma of molecular biology?
 A: DNA is transcribed into RNA, which is translated into protein.
-Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells.
+Choices: DNA is double-stranded with deoxyribose and thymine, RNA is usually single-stranded with ribose and uracil. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
 Why: It shows how genes become traits. Thinking translation happens in the nucleus.
 
 Type: recall
 Q: Where do transcription and translation occur in a eukaryotic cell?
 A: Transcription in the nucleus, translation at ribosomes in the cytoplasm.
-Choices: They produce most of the cell's ATP through cellular respiration. ; Light, carbon dioxide and water produce glucose and oxygen.
+Choices: DNA is transcribed into RNA, which is translated into protein. ; To release energy from glucose and store it as ATP.
 Why: Location explains how gene expression is regulated. Swapping the two terms.
 
 Type: explain

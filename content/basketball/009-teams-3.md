@@ -31,42 +31,42 @@ Memphis Grizzlies: Known for the gritty "Grit and Grind" era; formerly the Vanco
 Type: short
 Q: Which team fits this description: Former ABA power that reached the 2025 Finals with Tyrese Haliburton. Reggie Miller's team.
 A: Indiana Pacers
-Choices: Seattle SuperSonics ; Washington Mystics
+Choices: New York Liberty ; Indiana Hoosiers
 
 Type: short
 Q: Which team fits this description: Known for Steve Nash's fast-paced "Seven Seconds or Less" teams, never won a title.
 A: Phoenix Suns
-Choices: Monaco Basket ; Minnesota Timberwolves
+Choices: Perth Wildcats ; Crvena Zvezda (Red Star)
 
 Type: short
 Q: Which team fits this description: LA's second team, long overshadowed by the Lakers, now in their own Intuit Dome.
 A: Los Angeles Clippers
-Choices: Monaco Basket ; Los Angeles Lakers
+Choices: Tennessee Lady Vols ; Indiana Fever
 
 Type: short
 Q: Which team fits this description: Won the 1977 title with Bill Walton, known for loyal "Rip City" fans and Damian Lillard.
 A: Portland Trail Blazers
-Choices: North Carolina Tar Heels ; Denver Nuggets
+Choices: San Antonio Spurs ; Las Vegas Aces
 
 Type: short
 Q: Which team fits this description: Reached back-to-back Finals in 1997-98 with John Stockton and Karl Malone.
 A: Utah Jazz
-Choices: Louisville Cardinals ; Flamengo Basketball
+Choices: Michigan State Spartans ; Washington Mystics
 
 Type: short
 Q: Which team fits this description: One of the oldest franchises, with exciting 2000s teams and the NBA's longest playoff drought for years.
 A: Sacramento Kings
-Choices: Edmonton Stingers ; Los Angeles Lakers
+Choices: Washington Mystics ; Golden State Warriors
 
 Type: short
 Q: Which team fits this description: Kevin Garnett's franchise, now led by Anthony Edwards, with back-to-back conference finals in 2024 and 2025.
 A: Minnesota Timberwolves
-Choices: Cleveland Cavaliers ; UCLA Bruins
+Choices: Los Angeles Lakers ; Portland Fire
 
 Type: short
 Q: Which team fits this description: Known for the gritty "Grit and Grind" era, formerly the Vancouver Grizzlies.
 A: Memphis Grizzlies
-Choices: Oklahoma City Thunder ; New York Liberty
+Choices: Edmonton Stingers ; Minnesota Timberwolves
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indiana Pacers, Phoenix Suns, Los Angeles Clippers, Portland Trail Blazers).

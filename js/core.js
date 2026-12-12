@@ -10,7 +10,17 @@ function load() {
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2) return { ...blank(), ...s }; } catch (e) {}
   return blank();
 }
-export function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+export function save() { try { const j = JSON.stringify(S); localStorage.setItem(KEY, j); autoBackup(j); } catch (e) {} }
+// Automatic backups: one snapshot per day, the last 7 days kept, so a bad day can always be undone.
+const BKEY = 'supernova-backups';
+function autoBackup(j) {
+  try { const b = JSON.parse(localStorage.getItem(BKEY) || '{}'), d = new Date().toLocaleDateString('en-CA');
+    if (b[d] && Date.now() - (b[d].t || 0) < 10 * 60e3) return;             // at most every 10 minutes
+    b[d] = { t: Date.now(), s: j }; Object.keys(b).sort().slice(0, -7).forEach(k => delete b[k]);
+    localStorage.setItem(BKEY, JSON.stringify(b)); } catch (e) {}
+}
+export function backups() { try { const b = JSON.parse(localStorage.getItem(BKEY) || '{}'); return Object.keys(b).sort().reverse().map(d => ({ d, t: b[d].t })); } catch (e) { return []; } }
+export function restoreBackup(d) { const b = JSON.parse(localStorage.getItem(BKEY) || '{}'); if (!b[d]) return false; replaceState(JSON.parse(b[d].s)); return true; }
 export function resetAll() { S = blank(); save(); }
 export function replaceState(obj) { S = { ...blank(), ...obj }; save(); }
 export const today = () => new Date().toLocaleDateString('en-CA');

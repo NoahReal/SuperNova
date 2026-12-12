@@ -32,42 +32,42 @@ Treaty of Utrecht: France ceded mainland Nova Scotia (Acadia) and Newfoundland t
 Type: short
 Q: Which canada history fits this description: Ancestors of First Nations and Inuit peoples settle across what is now Canada.
 A: First Peoples arrive
-Choices: Alexander Mackenzie reaches the Pacific ; Treaty of Paris and Royal Proclamation
+Choices: Statute of Westminster ; Constitution Act
 
 Type: short
 Q: Which canada history fits this description: Norse settlement in Newfoundland, first known Europeans in North America.
 A: L'Anse aux Meadows
-Choices: Great Depression ; Numbered Treaties 1-11
+Choices: Official Languages Act ; Rebellions in Upper and Lower Canada
 
 Type: short
 Q: Which canada history fits this description: Sailing for England, opened the rich Grand Banks fishery.
 A: John Cabot reaches Newfoundland
-Choices: Residential schools apology ; Statute of Westminster
+Choices: Island renamed Prince Edward Island ; PEI becomes a separate colony
 
 Type: short
 Q: Which canada history fits this description: Name "Canada" comes from the Iroquoian word kanata (village).
 A: Jacques Cartier claims Gaspé for France
-Choices: Nunavut created ; Plains of Abraham
+Choices: Official Languages Act ; War of 1812
 
 Type: short
 Q: Which canada history fits this description: Early French settlements in Acadia (Nova Scotia/New Brunswick).
 A: Île Sainte-Croix and Port-Royal (1605)
-Choices: Afghanistan mission ; Responsible government
+Choices: Quebec referendum ; Centennial and Expo 67
 
 Type: short
 Q: Which canada history fits this description: By Samuel de Champlain, heart of New France.
 A: Quebec City founded
-Choices: Confederation ; Korean War
+Choices: Plains of Abraham ; Loyalist migration
 
 Type: short
 Q: Which canada history fits this description: Given trading rights over Rupert's Land, fur trade dominated for 200 years.
 A: Hudson's Bay Company chartered
-Choices: World War II ; Halifax founded
+Choices: World War I ; Persons Case
 
 Type: short
 Q: Which canada history fits this description: France ceded mainland Nova Scotia (Acadia) and Newfoundland to Britain, kept Île Saint-Jean (PEI) and Cape Breton.
 A: Treaty of Utrecht
-Choices: US tariffs and "51st state" tensions ; Nova Scotia mass shooting
+Choices: Halifax Explosion ; Nova Scotia mass shooting
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (First Peoples arrive, L'Anse aux Meadows, John Cabot reaches Newfoundland, Jacques Cartier claims Gaspé for France).

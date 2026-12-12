@@ -32,42 +32,37 @@ Vienna: Imperial capital of music and coffee houses.
 Type: short
 Q: Which citie fits this description: UK capital and global financial centre on the Thames.
 A: London
-Choices: The Hague ; Madrid
+Choices: Dublin ; Luxembourg City
 
 Type: short
 Q: Which citie fits this description: "City of Light," with the Eiffel Tower and Louvre.
 A: Paris
-Choices: Amsterdam ; Liverpool
-
-Type: short
-Q: Which citie fits this description: German capital, once divided by the Berlin Wall.
-A: Berlin
-Choices: Seville ; Paris
+Choices: Bucharest ; Moscow
 
 Type: short
 Q: Which citie fits this description: Spain's capital and home of the Prado museum.
 A: Madrid
-Choices: Cologne ; Bucharest
+Choices: Porto ; Kyiv
 
 Type: short
 Q: Which citie fits this description: "Eternal City" of the Colosseum and Vatican.
 A: Rome
-Choices: Cologne ; Amsterdam
+Choices: Frankfurt ; Vilnius
 
 Type: short
 Q: Which citie fits this description: Canal city known for bikes and the Anne Frank House.
 A: Amsterdam
-Choices: Saint Petersburg ; Naples
+Choices: Geneva ; Madrid
 
 Type: short
 Q: Which citie fits this description: Home of the EU institutions and NATO headquarters.
 A: Brussels
-Choices: Cologne ; Copenhagen
+Choices: Dublin ; Moscow
 
 Type: short
 Q: Which citie fits this description: Imperial capital of music and coffee houses.
 A: Vienna
-Choices: Cologne ; Belgrade
+Choices: Tallinn ; Warsaw
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (London, Paris, Berlin, Madrid).

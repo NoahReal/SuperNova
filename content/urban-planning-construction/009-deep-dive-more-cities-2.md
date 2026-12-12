@@ -53,37 +53,37 @@ Rent control: Politics.
 Type: recall
 Q: What is the urban heat island?
 A: Cities are warmer due to heat-absorbing surfaces.
-Choices: Uses data and sensors to manage services. ; More riders per stop make transit viable.
+Choices: Daily needs within a short walk or bike. ; Wealthier residents move into poorer areas, raising costs.
 Why: Trees help. Energy demand.
 
 Type: short
 Q: How can cities manage floods?
 A: Permeable surfaces and retention areas.
-Choices: Labour, materials and regulation. ; Building parts in a factory.
+Choices: Protects tenants but may reduce supply. ; Zoning, costs and approval delays.
 Why: Reduce runoff. Cost.
 
 Type: short
 Q: What is mixed-use development?
 A: Combines homes, shops and offices.
-Choices: Previously used, often contaminated land. ; Regulates land use.
+Choices: Permeable surfaces and retention areas. ; Zoning, costs and approval delays.
 Why: Walkable. Noise.
 
 Type: recall
 Q: What is the 15-minute city idea?
 A: Daily needs within a short walk or bike.
-Choices: More riders per stop make transit viable. ; Wealthier residents move into poorer areas, raising costs.
+Choices: Uses data and sensors to manage services. ; Cities are warmer due to heat-absorbing surfaces.
 Why: Paris. Controversial.
 
 Type: short
 Q: What are barriers to housing supply?
 A: Zoning, costs and approval delays.
-Choices: Building parts in a factory. ; Regulates land use.
+Choices: Regulates land use. ; Health, cooling and community.
 Why: Missing middle. NIMBY.
 
 Type: short
 Q: What is a trade-off of rent control?
 A: Protects tenants but may reduce supply.
-Choices: Widening roads attracts more traffic. ; Zoning, costs and approval delays.
+Choices: Previously used, often contaminated land. ; Combines homes, shops and offices.
 Why: Mixed evidence. Politics.
 
 Type: explain

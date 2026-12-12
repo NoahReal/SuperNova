@@ -59,43 +59,43 @@ Stoic: Admiring.
 Type: recall
 Q: What does “diffident” (DIF-ih-dent) mean?
 A: Modest or shy because of a lack of confidence.
-Choices: Very attentive to accuracy and cleanliness, hard to please. ; Mental calmness, especially in a difficult situation.
+Choices: Generous and forgiving, especially towards a rival. ; A person who flatters important people to gain advantage.
 Why: Example: A diffident speaker. Not the same as indifferent.
 
 Type: short
 Q: What does “ebullient” (ih-BUL-yent) mean?
 A: Cheerful and full of energy.
-Choices: Fond of company and sociable. ; Persistent and determined.
+Choices: Calm and unemotional. ; Appearing calm and unconcerned.
 Why: Example: The ebullient crowd cheered. Positive, slightly formal.
 
 Type: short
 Q: What does “vindictive” (vin-DIK-tiv) mean?
 A: Having a strong desire for revenge.
-Choices: Bad-tempered and argumentative. ; Reserved and saying little.
+Choices: Sluggish and lacking energy. ; Calm and unemotional.
 Why: Example: A vindictive boss. Strongly negative.
 
 Type: recall
 Q: What does “fastidious” (fa-STID-ee-us) mean?
 A: Very attentive to accuracy and cleanliness, hard to please.
-Choices: Generous and forgiving, especially towards a rival. ; Mental calmness, especially in a difficult situation.
+Choices: A person who flatters important people to gain advantage. ; Mental calmness, especially in a difficult situation.
 Why: Example: He is fastidious about his appearance. Can be mildly critical.
 
 Type: recall
 Q: What does “equanimity” (ek-wuh-NIM-ih-tee) mean?
 A: Mental calmness, especially in a difficult situation.
-Choices: Showing a willingness to take bold risks. ; Modest or shy because of a lack of confidence.
+Choices: A person who flatters important people to gain advantage. ; Very attentive to accuracy and cleanliness, hard to please.
 Why: Example: She faced the news with equanimity. Admirable, formal.
 
 Type: short
 Q: What does “lethargic” (luh-THAR-jik) mean?
 A: Sluggish and lacking energy.
-Choices: Having a strong desire for revenge. ; Enduring pain or hardship without complaint.
+Choices: Cheerful and full of energy. ; Feeling or expressing great joy.
 Why: Example: The heat made everyone lethargic. Describes tiredness, not laziness by choice.
 
 Type: short
 Q: What does “stoic” (STOH-ik) mean?
 A: Enduring pain or hardship without complaint.
-Choices: Stubbornly refusing to change one's mind. ; Optimistic, especially in a difficult situation.
+Choices: Cheerful and full of energy. ; Persistent and determined.
 Why: Example: A stoic response to bad news. Admiring.
 
 Type: explain

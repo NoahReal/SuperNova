@@ -30,37 +30,37 @@ Habeas corpus: Right to challenge unlawful detention.
 Type: short
 Q: Which legal concept fits this description: Everyone, including government, is subject to the law.
 A: Rule of law
-Choices: Stare decisis ; Jurisdiction
+Choices: Common law vs civil law ; Agency
 
 Type: short
 Q: Which legal concept fits this description: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe).
 A: Common law vs civil law
-Choices: Burden of proof ; International law
+Choices: Habeas corpus ; Tort
 
 Type: short
 Q: Which legal concept fits this description: Courts follow precedent from higher courts.
 A: Stare decisis
-Choices: Negligence ; Common law vs civil law
+Choices: Jurisdiction ; International law
 
 Type: short
 Q: Which legal concept fits this description: Crimes prosecuted by the state vs disputes between private parties.
 A: Criminal vs civil law
-Choices: Contract ; Rule of law
+Choices: Habeas corpus ; Stare decisis
 
 Type: short
 Q: Which legal concept fits this description: "Beyond a reasonable doubt" in criminal cases, "balance of probabilities" in civil cases.
 A: Burden of proof
-Choices: Contract ; Negligence
+Choices: Habeas corpus ; Stare decisis
 
 Type: short
 Q: Which legal concept fits this description: Accused are innocent until proven guilty.
 A: Presumption of innocence
-Choices: Intellectual property ; Contract
+Choices: Stare decisis ; Rule of law
 
 Type: short
 Q: Which legal concept fits this description: Right to challenge unlawful detention.
 A: Habeas corpus
-Choices: Jurisdiction ; Appeal
+Choices: Stare decisis ; Presumption of innocence
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of law, Common law vs civil law, Stare decisis, Criminal vs civil law).

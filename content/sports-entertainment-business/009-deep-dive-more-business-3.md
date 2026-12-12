@@ -47,31 +47,31 @@ Player unions: Owners bargaining.
 Type: short
 Q: Why do leagues have antitrust exemptions?
 A: Baseball has a unique exemption.
-Choices: Franchises generate sequels and merchandise. ; Prices change by demand.
+Choices: New revenue and partnerships. ; Engaged fans with individual players.
 Why: Debated. Others limited.
 
 Type: short
 Q: Why do cities subsidise stadiums?
 A: Hoping for economic growth.
-Choices: New revenue and partnerships. ; Studios, investors and presales.
+Choices: New revenue and partnerships. ; Negotiate contracts and promote clients.
 Why: Studies show little benefit. Politics.
 
 Type: short
 Q: How did fantasy sports change fandom?
 A: Engaged fans with individual players.
-Choices: Selling apparel and licensed goods. ; Broadcasting deals provide major revenue.
+Choices: New revenue and partnerships. ; Studios, investors and presales.
 Why: Betting links. Growth.
 
 Type: short
 Q: What did legalisation of sports betting change?
 A: New revenue and partnerships.
-Choices: Media rights and scarcity drive prices. ; Broadcasting deals provide major revenue.
+Choices: Engaged fans with individual players. ; Selling apparel and licensed goods.
 Why: Addiction concerns. Integrity risks.
 
 Type: short
 Q: What do player unions negotiate?
 A: Pay, benefits and rules.
-Choices: Hoping for economic growth. ; Broadcasting deals provide major revenue.
+Choices: Broadcasting deals provide major revenue. ; Studios, investors and presales.
 Why: Strikes. Owners bargaining.
 
 Type: explain

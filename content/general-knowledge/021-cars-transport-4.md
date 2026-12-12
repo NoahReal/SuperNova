@@ -25,27 +25,27 @@ Hyperloop: Proposed high-speed pod transport; no commercial system yet.
 Type: short
 Q: Which cars & transport fits this description: Sank in 1912 after hitting an iceberg, recovery ships and burials based in Halifax.
 A: Titanic
-Choices: Avro Arrow ; Silver Dart
+Choices: Canadian Pacific Railway ; Toyota Corolla
 
 Type: short
 Q: Which cars & transport fits this description: Undefeated Nova Scotia racing schooner on the Canadian dime.
 A: Bluenose
-Choices: Steam locomotive ; Bullet train (Shinkansen)
+Choices: Panama and Suez canals ; Hyperloop
 
 Type: short
 Q: Which cars & transport fits this description: Major shortcuts for global trade.
 A: Panama and Suez canals
-Choices: BYD ; Internal combustion engine
+Choices: Volkswagen Beetle ; Ford Model T
 
 Type: short
 Q: Which cars & transport fits this description: Standard containers (1956) revolutionised trade.
 A: Container ship
-Choices: Ferrari, Lamborghini, Porsche ; Tesla Model 3 / Y
+Choices: Hyperloop ; Wright brothers
 
 Type: short
 Q: Which cars & transport fits this description: Proposed high-speed pod transport, no commercial system yet.
 A: Hyperloop
-Choices: Ford F-Series ; Titanic
+Choices: Panama and Suez canals ; Steam locomotive
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Titanic, Bluenose, Panama and Suez canals, Container ship).

@@ -65,49 +65,49 @@ GAAP vs IFRS: Convergence is incomplete.
 Type: recall
 Q: How is goodwill treated?
 A: Recorded at acquisition and tested annually for impairment.
-Choices: Straight-line spreads cost evenly, declining balance takes more early. ; Current assets over current liabilities, quick excludes inventory.
+Choices: Revenue minus cost of goods sold, divided by revenue. ; Revenue minus expenses over a period, giving net income.
 Why: Not amortized under US GAAP. Impairments reveal overpayment.
 
 Type: recall
 Q: What changed with IFRS 16?
 A: Leases now appear on the balance sheet as assets and liabilities.
-Choices: Assets expected to be turned into cash or used within one year or operating cycle. ; Current assets over current liabilities, quick excludes inventory.
+Choices: Balance sheet, income statement, cash flow statement and statement of equity. ; The excess of an acquisition price over the fair value of identifiable net assets.
 Why: Increases reported debt. Improves comparability.
 
 Type: recall
 Q: Why do deferred taxes exist?
 A: Differences between book and tax accounting create future tax payments or savings.
-Choices: Leases now appear on the balance sheet as assets and liabilities. ; Firms estimate uncollectible receivables and record an allowance.
+Choices: A snapshot of assets, liabilities and equity at a point in time. ; How well reported profit reflects sustainable cash-generating performance.
 Why: Timing differences reverse. Complex to forecast.
 
 Type: recall
 Q: What does the statement of changes in equity show?
 A: Movements in share capital, retained earnings and other reserves.
-Choices: Return on assets and return on equity. ; To show performance by business line or region.
+Choices: An estimate of receivables that won't be collected. ; It shows actual cash movement from operating, investing and financing activities.
 Why: Links income to the balance sheet. Buybacks reduce equity.
 
 Type: recall
 Q: What are the current and quick ratios?
 A: Current assets over current liabilities, quick excludes inventory.
-Choices: Writing an asset down when its carrying value exceeds recoverable value. ; Revenue minus cost of goods sold, divided by revenue.
+Choices: A snapshot of assets, liabilities and equity at a point in time. ; An estimate of receivables that won't be collected.
 Why: Measures short-term solvency. Seasonal swings distort.
 
 Type: recall
 Q: What are ROA and ROE?
 A: Return on assets and return on equity.
-Choices: Differences between book and tax accounting create future tax payments or savings. ; Recorded at acquisition and tested annually for impairment.
+Choices: Current assets divided by current liabilities, a liquidity measure. ; Customers have not paid yet (receivables) and cash went into inventory or equipment.
 Why: DuPont breaks ROE into margin, turnover and leverage. Leverage inflates ROE.
 
 Type: recall
 Q: What signals poor earnings quality?
 A: Profits rising while cash flow lags, aggressive recognition or frequent one-offs.
-Choices: Recognize revenue when control of goods or services transfers to the customer. ; Cash received before goods or services are delivered, recorded as a liability.
+Choices: Assets expected to be turned into cash or used within one year or operating cycle. ; Changes in owners' equity from income, dividends and share issues.
 Why: Accruals reverse. Hard to spot without cash data.
 
 Type: recall
 Q: How do GAAP and IFRS differ?
 A: GAAP is rules-based and US, IFRS is principles-based and global.
-Choices: FIFO uses oldest costs for goods sold, LIFO uses newest. ; Differences between book and tax accounting create future tax payments or savings.
+Choices: Current assets over current liabilities, quick excludes inventory. ; A possible obligation depending on future events, disclosed or accrued by likelihood.
 Why: Different treatments of LIFO and development costs. Convergence is incomplete.
 
 Type: explain

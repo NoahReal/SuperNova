@@ -41,53 +41,53 @@ Fez: Anchor Fez to Morocco first, then to Al-Qarawiyyin.
 Type: recall
 Q: Where is Marrakesh, and what is it best known for?
 A: Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains.
-Choices: Oman. A white-walled port capital between mountains and sea. ; Tunisia. Near ancient Carthage, with a historic medina.
+Choices: Egypt. The Valley of the Kings and Karnak Temple on the Nile. ; Algeria. The white city rising from the Mediterranean to the Casbah.
 Why: Marrakesh sits in or beside a desert, with a historic old town and near mountains, at about 31.6°N, 8°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
 
 Type: recall
 Q: Where is Casablanca, and what is it best known for?
 A: Morocco. Morocco's largest city with the huge Hassan II Mosque.
-Choices: Egypt. The Nile capital beside the Giza pyramids and Sphinx. ; Kuwait. The Kuwait Towers on the Gulf.
+Choices: Saudi Arabia. The second holiest city in Islam, with the Prophet's Mosque. ; United Arab Emirates. The Burj Khalifa, the world's tallest building, and artificial islands.
 Why: Casablanca sits on a coast and as a major port, at about 33.6°N, 7.6°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
 
 Type: recall
 Q: Where is Rabat, and what is it best known for?
 A: Morocco. The Moroccan capital on the Atlantic.
-Choices: Syria. One of the world's oldest continuously inhabited cities. ; Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
+Choices: United Arab Emirates. The Burj Khalifa, the world's tallest building, and artificial islands. ; Bahrain. A pearl-diving past and the capital of an island nation.
 Why: Rabat sits on a coast and as a national capital, at about 34°N, 6.85°W. Place it on the map before you recall the country. Anchor Rabat to Morocco first, then to what it is known for.
 
 Type: recall
 Q: Where is Fez, and what is it best known for?
 A: Morocco. The world's largest car-free medieval medina.
-Choices: Syria. One of the world's oldest continuously inhabited cities. ; Egypt. A Nile city near the High Dam and Abu Simbel.
+Choices: United Arab Emirates. The UAE capital with Sheikh Zayed Grand Mosque. ; Saudi Arabia. Islam's holiest city and the Kaaba.
 Why: Fez sits with a historic old town, at about 34°N, 5°W. Place it on the map before you recall the country. Anchor Fez to Morocco first, then to Al-Qarawiyyin.
 
 Type: short
 Q: Which city is known for this: jemaa el-Fnaa square, souks and red walls under the Atlas Mountains?
 A: Marrakesh, Morocco.
 Also: Marrakesh
-Choices: Luxor, Egypt. ; Tangier, Morocco.
+Choices: Riyadh, Saudi Arabia. ; Alexandria, Egypt.
 Why: Marrakesh sits in or beside a desert, with a historic old town and near mountains, at about 31.6°N, 8°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
 
 Type: short
 Q: Which city is known for this: morocco's largest city with the huge Hassan II Mosque?
 A: Casablanca, Morocco.
 Also: Casablanca
-Choices: Riyadh, Saudi Arabia. ; Jerusalem, Israel.
+Choices: Abu Dhabi, United Arab Emirates. ; Baku, Azerbaijan.
 Why: Casablanca sits on a coast and as a major port, at about 33.6°N, 7.6°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
 
 Type: short
 Q: Which city is known for this: the Moroccan capital on the Atlantic?
 A: Rabat, Morocco.
 Also: Rabat
-Choices: Khartoum, Sudan. ; Mecca, Saudi Arabia.
+Choices: Kuwait City, Kuwait. ; Isfahan, Iran.
 Why: Rabat sits on a coast and as a national capital, at about 34°N, 6.85°W. Place it on the map before you recall the country. Anchor Rabat to Morocco first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the world's largest car-free medieval medina?
 A: Fez, Morocco.
 Also: Fez
-Choices: Luxor, Egypt. ; Algiers, Algeria.
+Choices: Sana'a, Yemen. ; Aswan, Egypt.
 Why: Fez sits with a historic old town, at about 34°N, 5°W. Place it on the map before you recall the country. Anchor Fez to Morocco first, then to Al-Qarawiyyin.
 
 Type: explain

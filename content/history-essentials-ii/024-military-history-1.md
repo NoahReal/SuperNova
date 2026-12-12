@@ -32,42 +32,42 @@ Trench warfare: Stalemate on the Western Front; machine guns, gas, tanks introdu
 Type: short
 Q: Which military history fits this description: Tight block of spearmen with overlapping shields.
 A: Phalanx
-Choices: Battle of the Somme ; Peacekeeping
+Choices: Trench warfare ; Battle of Stalingrad
 
 Type: short
 Q: Which military history fits this description: Disciplined, flexible infantry units, key to Rome's empire.
 A: Roman legion
-Choices: Battle of Britain ; Napoleonic warfare
+Choices: Trench warfare ; Drone warfare
 
 Type: short
 Q: Which military history fits this description: Classic strategy text: deception and winning without fighting.
 A: Sun Tzu's Art of War
-Choices: Famous generals ; D-Day (Operation Overlord)
+Choices: Guerrilla warfare ; Phalanx
 
 Type: short
 Q: Which military history fits this description: Mounted archers using speed and feigned retreats.
 A: Mongol cavalry
-Choices: Phalanx ; Peacekeeping
+Choices: Blitzkrieg ; Phalanx
 
 Type: short
 Q: Which military history fits this description: English archers defeated larger French army.
 A: Longbow at Agincourt
-Choices: Nuclear deterrence ; Vimy Ridge
+Choices: Trench warfare ; Battle of Stalingrad
 
 Type: short
 Q: Which military history fits this description: Cannons ended the age of castles.
 A: Gunpowder revolution
-Choices: Roman legion ; Trench warfare
+Choices: D-Day (Operation Overlord) ; Sun Tzu's Art of War
 
 Type: short
 Q: Which military history fits this description: Mass conscript armies and fast manoeuvre.
 A: Napoleonic warfare
-Choices: Blitzkrieg ; Nuclear deterrence
+Choices: Peacekeeping ; Guerrilla warfare
 
 Type: short
 Q: Which military history fits this description: Stalemate on the Western Front, machine guns, gas, tanks introduced.
 A: Trench warfare
-Choices: Battle of Britain ; Drone warfare
+Choices: Sun Tzu's Art of War ; Military ranks
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Phalanx, Roman legion, Sun Tzu's Art of War, Mongol cavalry).

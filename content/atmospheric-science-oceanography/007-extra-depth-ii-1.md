@@ -68,49 +68,49 @@ Humidity: Total water.
 Type: recall
 Q: What is the troposphere?
 A: The lowest atmospheric layer where weather occurs.
-Choices: A cold current flowing south off eastern Canada. ; Ocean circulation driven by temperature and salinity.
+Choices: A cold current flowing south off eastern Canada. ; A boundary where cold air replaces warm air.
 Why: Temperature falls with height. Highest.
 
 Type: short
 Q: What is in the stratosphere?
 A: The ozone layer.
-Choices: Limiting warming well below 2 C. ; It releases stored carbon and methane.
+Choices: A threshold causing abrupt, hard-to-reverse change. ; Sudden seafloor displacement from quakes.
 Why: Temperature rises. Weather.
 
 Type: recall
 Q: What is the Coriolis effect?
 A: Deflection of moving air or water due to Earth's rotation.
-Choices: Rising air cools and water vapour condenses on particles. ; Cold nutrient-rich water rising to the surface.
+Choices: A rotating column of air touching the ground. ; Ocean circulation driven by temperature and salinity.
 Why: Right in the north. Left.
 
 Type: recall
 Q: What is a Hadley cell?
 A: Tropical circulation of rising and sinking air.
-Choices: A seasonal wind reversal bringing heavy rain. ; Moisture as a share of the maximum the air can hold.
+Choices: A seasonal wind reversal bringing heavy rain. ; A warm Atlantic current warming Western Europe.
 Why: Trade winds. Polar.
 
 Type: short
 Q: Which way do trade winds blow?
 A: Toward the equator from the east.
-Choices: Seawater absorbing carbon dioxide. ; Hurricane wind intensity.
+Choices: Seawater absorbing carbon dioxide. ; Warm Pacific waters affecting global weather.
 Why: Sailing. West.
 
 Type: short
 Q: What is the jet stream?
 A: Fast high-altitude winds steering weather.
-Choices: The Atlantic overturning circulation. ; A threshold causing abrupt, hard-to-reverse change.
+Choices: Wind blowing over water. ; Trapped air bubbles record past gases.
 Why: Westerly. Ocean.
 
 Type: recall
 Q: What is a cold front?
 A: A boundary where cold air replaces warm air.
-Choices: A cold current flowing south off eastern Canada. ; The bay's shape resonates with tidal timing.
+Choices: The bay's shape resonates with tidal timing. ; Deflection of moving air or water due to Earth's rotation.
 Why: Storms. Calm.
 
 Type: recall
 Q: What is relative humidity?
 A: Moisture as a share of the maximum the air can hold.
-Choices: Cold nutrient-rich water rising to the surface. ; It traps far more heat per molecule than CO2.
+Choices: Cold nutrient-rich water rising to the surface. ; A rotating column of air touching the ground.
 Why: Temperature dependent. Total water.
 
 Type: explain

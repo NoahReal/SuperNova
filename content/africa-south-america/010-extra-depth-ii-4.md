@@ -65,49 +65,49 @@ Pampas: Jungle.
 Type: short
 Q: Who was Mansa Musa?
 A: The wealthy 14th-century ruler of Mali.
-Choices: Brazil's largest city and economic hub. ; Crude oil.
+Choices: Egypt's capital on the Nile. ; The world's second-largest rainforest.
 Why: Pilgrimage to Mecca. Egypt.
 
 Type: recall
 Q: Why was Timbuktu famous?
 A: A trading and learning centre in Mali.
-Choices: By European powers at the Berlin Conference. ; Britain and Argentina fought over the Falkland Islands.
+Choices: Nigeria's largest city and a major port. ; South Africa's system of racial segregation until the 1990s.
 Why: Manuscripts. Port.
 
 Type: recall
 Q: What was Great Zimbabwe?
 A: A medieval stone city of southern Africa.
-Choices: One of the driest deserts, in Chile. ; The semi-arid belt south of the Sahara.
+Choices: The longest continental mountain range, along western South America. ; A trading and learning centre in Mali.
 Why: Trade hub. Egypt.
 
 Type: recall
 Q: What are the Andes?
 A: The longest continental mountain range, along western South America.
-Choices: A medieval stone city of southern Africa. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
+Choices: South Africa's system of racial segregation until the 1990s. ; The world's largest hot desert, across North Africa.
 Why: 7,000 km. Rockies.
 
 Type: recall
 Q: What is Aconcagua?
 A: The highest peak in the Americas, in Argentina.
-Choices: Britain and Argentina fought over the Falkland Islands. ; South Africa's system of racial segregation until the 1990s.
+Choices: A medieval stone city of southern Africa. ; It resisted colonization, defeating Italy at Adwa in 1896.
 Why: About 6,960 m. Everest.
 
 Type: recall
 Q: What is the Atacama?
 A: One of the driest deserts, in Chile.
-Choices: The semi-arid belt south of the Sahara. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
+Choices: South Africa's system of racial segregation until the 1990s. ; A medieval stone city of southern Africa.
 Why: Mines. Wet.
 
 Type: recall
 Q: Where is Patagonia?
 A: The southern tip of Argentina and Chile.
-Choices: One of the driest deserts, in Chile. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
+Choices: A tectonic zone where Africa is splitting. ; The semi-arid belt south of the Sahara.
 Why: Wind and glaciers. North.
 
 Type: short
 Q: What are the Pampas?
 A: Fertile grasslands of Argentina.
-Choices: Copper. ; Cobalt, copper and coltan.
+Choices: The world's second-largest rainforest. ; Brazil's largest city and economic hub.
 Why: Beef and grain. Jungle.
 
 Type: explain

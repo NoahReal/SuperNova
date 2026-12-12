@@ -31,42 +31,42 @@ Sign languages: ASL and LSQ in Canada; not universal.
 Type: short
 Q: Which language fits this description: Switched from Arabic to Latin script in 1928.
 A: Turkish
-Choices: Russian ; English
+Choices: Hindi ; Urdu
 
 Type: short
 Q: Which language fits this description: Ancestor of Romance languages, Vatican's official language.
 A: Latin
-Choices: Indonesian ; Sign languages
+Choices: Sign languages ; Swahili
 
 Type: short
 Q: Which language fits this description: Indigenous language of the Maritimes, including PEI.
 A: Mi'kmaw
-Choices: Korean ; Japanese
+Choices: Esperanto ; Korean
 
 Type: short
 Q: Which language fits this description: Most-spoken Indigenous language in Canada.
 A: Cree
-Choices: Turkish ; Latin
+Choices: Korean ; Russian
 
 Type: short
 Q: Which language fits this description: Official in Nunavut, written in syllabics.
 A: Inuktitut
-Choices: Swahili ; Spanish
+Choices: Bengali ; Cree
 
 Type: short
 Q: Which language fits this description: Brought to Nova Scotia by Highland settlers.
 A: Gaelic (Scottish)
-Choices: Urdu ; Swahili
+Choices: Mi'kmaw ; Sign languages
 
 Type: short
 Q: Which language fits this description: Invented 1887 as a universal second language.
 A: Esperanto
-Choices: Mandarin Chinese ; French
+Choices: German ; Cree
 
 Type: short
 Q: Which language fits this description: ASL and LSQ in Canada, not universal.
 A: Sign languages
-Choices: Inuktitut ; Mandarin Chinese
+Choices: Italian ; Turkish
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Turkish, Latin, Mi'kmaw, Cree).

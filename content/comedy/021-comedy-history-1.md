@@ -28,32 +28,32 @@ Vaudeville and music hall: Variety shows mixing comedy, song and acrobatics; tra
 Type: short
 Q: Which comedy history fits this description: Aristophanes mocked politicians and philosophers in plays like The Clouds and Lysistrata.
 A: Ancient Greek comedy
-Choices: Internet comedy ; Vaudeville and music hall
+Choices: Stand-up boom ; Commedia dell'arte
 
 Type: short
 Q: Which comedy history fits this description: Plautus and Terence wrote stock-character farces that shaped later sitcoms.
 A: Roman comedy
-Choices: Commedia dell'arte ; Counterculture stand-up
+Choices: Silent film comedy ; Shakespearean comedy
 
 Type: short
 Q: Which comedy history fits this description: Italian improvised street theatre with masked stock characters like Harlequin.
 A: Commedia dell'arte
-Choices: Canadian comedy pipeline ; Molière
+Choices: Sketch boom ; Sitcom golden age
 
 Type: short
 Q: Which comedy history fits this description: Mistaken identities and wordplay, fools like Feste speak truth.
 A: Shakespearean comedy
-Choices: Sketch boom ; Golden age of TV
+Choices: Sitcom golden age ; Commedia dell'arte
 
 Type: short
 Q: Which comedy history fits this description: French satire of hypocrisy (Tartuffe).
 A: Molière
-Choices: Radio comedy ; Cringe and mockumentary
+Choices: Stand-up boom ; Sketch boom
 
 Type: short
 Q: Which comedy history fits this description: Variety shows mixing comedy, song and acrobatics, training ground for early stars.
 A: Vaudeville and music hall
-Choices: Sitcom golden age ; Shakespearean comedy
+Choices: Commedia dell'arte ; Shakespearean comedy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancient Greek comedy, Roman comedy, Commedia dell'arte, Shakespearean comedy).

@@ -39,52 +39,52 @@ Natalie Achonwa: Long-time Canadian national team captain.
 Type: short
 Q: Which players & legend fits this description: Prolific scorer and two-time champion with Las Vegas.
 A: Kelsey Plum
-Choices: Jewell Loyd ; Franz Wagner
+Choices: Chet Holmgren ; Jonquel Jones
 
 Type: short
 Q: Which players & legend fits this description: Two-time champion with Seattle.
 A: Jewell Loyd
-Choices: Aliyah Boston ; Kia Nurse
+Choices: Kelsey Plum ; Franz Wagner
 
 Type: short
 Q: Which players & legend fits this description: High-scoring Dallas guard who hit two famous Final Four game-winners at Notre Dame.
 A: Arike Ogunbowale
-Choices: Patrick Ewing ; Chet Holmgren
+Choices: Aliyah Boston ; Kia Nurse
 
 Type: short
 Q: Which players & legend fits this description: Two-way guard for Las Vegas.
 A: Jackie Young
-Choices: Wilt Chamberlain ; Bob Cousy
+Choices: Patrick Ewing ; Chet Holmgren
 
 Type: short
 Q: Which players & legend fits this description: Triple-double machine known for toughness.
 A: Alyssa Thomas
-Choices: Mark Daigneault ; Zion Williamson
+Choices: Wilt Chamberlain ; Bob Cousy
 
 Type: short
 Q: Which players & legend fits this description: 2021 Finals MVP with Chicago.
 A: Kahleah Copper
-Choices: Vassilis Spanoulis ; David Robinson
+Choices: Mark Daigneault ; Zion Williamson
 
 Type: short
 Q: Which players & legend fits this description: 2021 MVP and 2024 Finals MVP with New York.
 A: Jonquel Jones
-Choices: Franz Wagner ; Dylan Harper
+Choices: Vassilis Spanoulis ; David Robinson
 
 Type: short
 Q: Which players & legend fits this description: "Point Gawd," a clutch passer with titles in LA and Las Vegas.
 A: Chelsea Gray
-Choices: Derrick White ; Ann Meyers
+Choices: Franz Wagner ; Dylan Harper
 
 Type: short
 Q: Which players & legend fits this description: USC scoring star seen as the next face of women's college basketball.
 A: Juju Watkins
-Choices: Steve Nash ; Gregg Popovich
+Choices: Derrick White ; Ann Meyers
 
 Type: short
 Q: Which players & legend fits this description: Canadian guard from Hamilton, a two-time NCAA champion at UConn.
 A: Kia Nurse
-Choices: James Harden ; Paul George
+Choices: Steve Nash ; Gregg Popovich
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kelsey Plum, Jewell Loyd, Arike Ogunbowale, Jackie Young).

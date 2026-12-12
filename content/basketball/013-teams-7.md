@@ -31,42 +31,42 @@ Crvena Zvezda (Red Star): Belgrade club with famously intense fans, rivals of Pa
 Type: short
 Q: Which team fits this description: Piraeus giant and three-time European champions, Panathinaikos's arch-rivals.
 A: Olympiacos
-Choices: Tennessee Lady Vols ; Seattle SuperSonics
+Choices: Charlotte Hornets ; Phoenix Suns
 
 Type: short
 Q: Which team fits this description: Eight-time European champions, currently banned from European competition.
 A: CSKA Moscow
-Choices: Las Vegas Aces ; Portland Fire
+Choices: Tennessee Lady Vols ; Detroit Pistons
 
 Type: short
 Q: Which team fits this description: Istanbul club that won the EuroLeague in 2017 and 2025.
 A: Fenerbahçe Beko
-Choices: Baskonia ; Brooklyn Nets
+Choices: Virtus Bologna ; Houston Cougars
 
 Type: short
 Q: Which team fits this description: Istanbul club that won back-to-back EuroLeagues in 2021 and 2022.
 A: Anadolu Efes
-Choices: UConn Huskies (women) ; Los Angeles Lakers
+Choices: Oklahoma City Thunder ; CSKA Moscow
 
 Type: short
 Q: Which team fits this description: Israel's iconic club with six European titles.
 A: Maccabi Tel Aviv
-Choices: Perth Wildcats ; Toronto Raptors
+Choices: Flamengo Basketball ; UConn Huskies (men)
 
 Type: short
 Q: Which team fits this description: Lithuania's pride, which won the 1999 EuroLeague with fanatical support.
 A: Žalgiris Kaunas
-Choices: Minnesota Lynx ; Gonzaga Bulldogs
+Choices: UConn Huskies (men) ; Guangdong Southern Tigers
 
 Type: short
 Q: Which team fits this description: Serbian club that won the 1992 European title and produced many NBA players.
 A: Partizan Belgrade
-Choices: Philadelphia 76ers ; Olympiacos
+Choices: Golden State Valkyries ; North Carolina Tar Heels
 
 Type: short
 Q: Which team fits this description: Belgrade club with famously intense fans, rivals of Partizan.
 A: Crvena Zvezda (Red Star)
-Choices: Phoenix Suns ; Sacramento Kings
+Choices: LSU Tigers (women) ; Seattle Storm
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olympiacos, CSKA Moscow, Fenerbahçe Beko, Anadolu Efes).

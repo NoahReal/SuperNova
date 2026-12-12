@@ -28,32 +28,32 @@ Mile vs kilometre: 1 mile ≈ 1.609 km.
 Type: short
 Q: Which units & measure fits this description: Base unit of length, originally one ten-millionth of the distance from the North Pole to the equator.
 A: Metre
-Choices: Kelvin ; Light-year
+Choices: Mile vs kilometre ; Pound vs kilogram
 
 Type: short
 Q: Which units & measure fits this description: Base unit of mass, redefined in 2019 by Planck's constant.
 A: Kilogram
-Choices: Second ; Mile vs kilometre
+Choices: Second ; Nautical mile and knot
 
 Type: short
 Q: Which units & measure fits this description: Defined by caesium atom vibrations.
 A: Second
-Choices: Litre vs gallon ; Mile vs kilometre
+Choices: Celsius vs Fahrenheit ; Pound vs kilogram
 
 Type: short
 Q: Which units & measure fits this description: Water freezes at 0 °C / 32 °F and boils at 100 °C / 212 °F, −40 is the same in both.
 A: Celsius vs Fahrenheit
-Choices: Second ; Metrication in Canada
+Choices: Metre ; Metrication in Canada
 
 Type: short
 Q: Which units & measure fits this description: Absolute scale, 0 K = −273.15 °C.
 A: Kelvin
-Choices: Mile vs kilometre ; Light-year
+Choices: Second ; Metrication in Canada
 
 Type: short
 Q: Which units & measure fits this description: 1 mile ≈ 1.609 km.
 A: Mile vs kilometre
-Choices: Litre vs gallon ; Light-year
+Choices: Light-year ; Kilogram
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Metre, Kilogram, Second, Celsius vs Fahrenheit).

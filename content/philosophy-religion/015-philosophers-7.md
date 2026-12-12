@@ -31,42 +31,42 @@ Jeremy Bentham: Greatest happiness for the greatest number.
 Type: short
 Q: Which philosopher fits this description: Candide, champion of free speech and religious tolerance.
 A: Voltaire
-Choices: Gottfried Leibniz ; Socrates
+Choices: Anselm of Canterbury ; Jean-Paul Sartre
 
 Type: short
 Q: Which philosopher fits this description: "Man is born free, and everywhere he is in chains", general will.
 A: Jean-Jacques Rousseau
-Choices: Arthur Schopenhauer ; Zhuangzi
+Choices: John Stuart Mill ; George Berkeley
 
 Type: short
 Q: Which philosopher fits this description: Separation of powers (The Spirit of the Laws).
 A: Montesquieu
-Choices: Plotinus ; Karl Marx
+Choices: Peter Singer ; Boethius
 
 Type: short
 Q: Which philosopher fits this description: The Wealth of Nations, the "invisible hand."
 A: Adam Smith
-Choices: Jean-Jacques Rousseau ; Adi Shankara
+Choices: Zeno of Elea ; Edmund Husserl
 
 Type: short
 Q: Which philosopher fits this description: Critique of Pure Reason, categorical imperative: act only on rules you'd make universal.
 A: Immanuel Kant
-Choices: Gottfried Leibniz ; Confucius
+Choices: Plotinus ; Epicurus
 
 Type: short
 Q: Which philosopher fits this description: A Vindication of the Rights of Woman.
 A: Mary Wollstonecraft
-Choices: Epicurus ; Martin Heidegger
+Choices: Robert Nozick ; John Stuart Mill
 
 Type: short
 Q: Which philosopher fits this description: Reflections on the Revolution in France, father of modern conservatism.
 A: Edmund Burke
-Choices: Augustine of Hippo ; Thomas Kuhn
+Choices: William James ; David Hume
 
 Type: short
 Q: Which philosopher fits this description: Greatest happiness for the greatest number.
 A: Jeremy Bentham
-Choices: Michel de Montaigne ; Al-Kindi
+Choices: William James ; Bertrand Russell
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Voltaire, Jean-Jacques Rousseau, Montesquieu, Adam Smith).

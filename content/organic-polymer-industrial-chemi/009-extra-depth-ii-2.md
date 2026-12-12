@@ -59,43 +59,43 @@ Polymerization: Breaking.
 Type: short
 Q: What is a carboxylic acid group?
 A: COOH.
-Choices: Breaking large hydrocarbons into smaller ones. ; Separating liquids by boiling point.
+Choices: Drink bottles and fibres. ; A synthetic polyamide used in fibres.
 Why: Acetic acid. OH.
 
 Type: recall
 Q: What are esters?
 A: Compounds from acids and alcohols, often fruity.
-Choices: A compound of hydrogen and carbon only. ; A system shifts to counteract imposed change.
+Choices: A ring of six carbons with delocalized electrons. ; It is an oxidizer that can explode.
 Why: Flavours. Salts.
 
 Type: recall
 Q: What is an amine?
 A: A compound with a nitrogen group derived from ammonia.
-Choices: The structure of molecules via hydrogen environments. ; Compounds with the same formula but different structure.
+Choices: Compounds with the same formula but different structure. ; A ring of six carbons with delocalized electrons.
 Why: Proteins. Alcohol.
 
 Type: recall
 Q: What are isomers?
 A: Compounds with the same formula but different structure.
-Choices: Compounds from acids and alcohols, often fruity. ; A compound of hydrogen and carbon only.
+Choices: An atom group giving a molecule characteristic reactions. ; Compounds from acids and alcohols, often fruity.
 Why: Butane. Isotopes.
 
 Type: short
 Q: What is chirality?
 A: Molecules that are non-superimposable mirror images.
-Choices: One enantiomer was harmful. ; Plastic particles under 5 mm.
+Choices: One microbes can break down. ; Heating rubber with sulphur for strength.
 Why: Hands. Same.
 
 Type: short
 Q: Why did thalidomide teach chirality's importance?
 A: One enantiomer was harmful.
-Choices: Mass-to-charge ratio of ions. ; A hydroxyl, OH.
+Choices: Ethylene monomers by addition. ; One microbes can break down.
 Why: Drug safety. None.
 
 Type: short
 Q: What is polymerization?
 A: Linking small monomers into long chains.
-Choices: Drink bottles and fibres. ; Chemicals derived from oil and gas.
+Choices: Breaking large hydrocarbons into smaller ones. ; One microbes can break down.
 Why: Plastics. Breaking.
 
 Type: explain

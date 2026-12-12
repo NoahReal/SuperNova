@@ -68,49 +68,49 @@ Niche: Address.
 Type: recall
 Q: What is an ecosystem?
 A: Living things and their physical environment interacting.
-Choices: About 10 percent of energy passes to the next trophic level. ; The maximum population an environment can sustain.
+Choices: The maximum population an environment can sustain. ; One that replenishes naturally on human timescales.
 Why: Energy flows. Species.
 
 Type: short
 Q: What is a trophic level?
 A: A position in the food chain.
-Choices: Genetic, species and ecosystem diversity. ; Phased out ozone-depleting substances.
+Choices: Phased out ozone-depleting substances. ; Benefits nature gives people.
 Why: Producers to consumers. Habitat.
 
 Type: recall
 Q: What is the 10 percent rule?
 A: About 10 percent of energy passes to the next trophic level.
-Choices: Living things and their physical environment interacting. ; Climate is long-term average, weather is short-term.
+Choices: Colonization of bare rock with no soil. ; One that replenishes naturally on human timescales.
 Why: Limits chain length. Half.
 
 Type: recall
 Q: What is a producer?
 A: An organism making food from sunlight or chemicals.
-Choices: Movement of carbon through air, life, oceans and rocks. ; Effects of predators rippling down food webs.
+Choices: Filter water, absorb floods and store carbon. ; Two species cannot occupy the same niche indefinitely.
 Why: Plants. Predator.
 
 Type: short
 Q: What do decomposers do?
 A: Break down dead matter, recycling nutrients.
-Choices: Benefits nature gives people. ; Overuse of shared resources by individuals.
+Choices: Overuse of shared resources by individuals. ; Preserving habitats and species.
 Why: Fungi. Eat living.
 
 Type: recall
 Q: What is a keystone species?
 A: One with outsized effect on its ecosystem.
-Choices: Colonization of bare rock with no soil. ; One that replenishes naturally on human timescales.
+Choices: A region with many endemic species under threat. ; Coasts from storms and nurseries for fish.
 Why: Sea otters. Largest.
 
 Type: recall
 Q: What is a trophic cascade?
 A: Effects of predators rippling down food webs.
-Choices: Filter water, absorb floods and store carbon. ; Convert ammonia into nitrates plants can use.
+Choices: Two species cannot occupy the same niche indefinitely. ; Colonization of bare rock with no soil.
 Why: Wolves in Yellowstone. Linear.
 
 Type: recall
 Q: What is an ecological niche?
 A: A species' role and conditions it needs.
-Choices: Climate is long-term average, weather is short-term. ; Sulfur and nitrogen oxides from burning fuel.
+Choices: Living things and their physical environment interacting. ; Sulfur and nitrogen oxides from burning fuel.
 Why: Competition. Address.
 
 Type: explain

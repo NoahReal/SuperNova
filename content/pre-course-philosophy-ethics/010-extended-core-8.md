@@ -57,37 +57,37 @@ Intuition: Treating them as infallible.
 Type: short
 Q: What does informed consent require?
 A: Information, understanding and voluntariness.
-Choices: Asking probing questions to expose assumptions. ; Rights to be free from interference.
+Choices: Justified true belief. ; Bias, accountability and transparency.
 Why: It protects autonomy. Treating a signature as enough.
 
 Type: recall
 Q: What is a conflict of interest?
 A: A situation where personal gain could affect professional judgement.
-Choices: Perfect abstract realities of which things are imperfect copies. ; The view that every event is caused by earlier events and laws.
+Choices: Misrepresenting a view to make it easier to attack. ; The view that every event is caused by earlier events and laws.
 Why: It must be disclosed. Meaning an actual wrong act.
 
 Type: short
 Q: What is moral courage?
 A: Acting on your values despite risk.
-Choices: Prefer the simplest adequate explanation. ; They test ideas in imagined cases.
+Choices: Information, understanding and voluntariness. ; Judging actions by their consequences.
 Why: It underlies ethical workplaces. Confusing it with recklessness.
 
 Type: recall
 Q: What is a counterexample in ethics?
 A: A case showing a moral principle gives a result we reject.
-Choices: A harmful side effect may be permissible if not intended and outweighed by the good. ; If the premises were true, the conclusion would have to be true.
+Choices: The mind structures experience, so we know appearances, not things in themselves. ; We observe patterns but never perceive necessary connection.
 Why: It tests principles. Treating it as a rebuttal of facts.
 
 Type: recall
 Q: What does metaethics ask?
 A: What moral claims mean and whether they can be true.
-Choices: They serve as data points that theories must explain. ; Choosing principles of justice without knowing your place in society.
+Choices: Some acts are right or wrong by duty or rule regardless of outcome. ; The view that moral truth depends on culture or perspective.
 Why: It is about the nature of ethics. Treating it as applied ethics.
 
 Type: recall
 Q: What role do intuitions play in ethics?
 A: They serve as data points that theories must explain.
-Choices: How benefits and burdens should be shared. ; The right action produces the greatest overall happiness.
+Choices: The view that every event is caused by earlier events and laws. ; Past patterns do not logically guarantee future ones.
 Why: They can be wrong. Treating them as infallible.
 
 Type: explain

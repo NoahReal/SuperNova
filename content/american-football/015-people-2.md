@@ -31,42 +31,42 @@ Saquon Barkley: Rushed for 2,005 yards in 2024 and won Super Bowl LIX.
 Type: short
 Q: Which people fits this description: 2023 Offensive Rookie of the Year.
 A: C.J. Stroud
-Choices: Joe Burrow ; Jim Brown
+Choices: Sean McVay ; Jim Brown
 
 Type: short
 Q: Which people fits this description: Led Washington to the 2024 NFC Championship as a rookie.
 A: Jayden Daniels
-Choices: Andy Reid ; Nick Saban
+Choices: Adam Vinatieri ; Nathan Rourke
 
 Type: short
 Q: Which people fits this description: Chargers' big-armed star.
 A: Justin Herbert
-Choices: Chuba Hubbard ; Nick Bosa
+Choices: Jaxon Smith-Njigba ; Drew Brees
 
 Type: short
 Q: Which people fits this description: Four-time MVP with elite accuracy, joined Pittsburgh in 2025.
 A: Aaron Rodgers
-Choices: Joe Burrow ; Vince Lombardi
+Choices: Tyreek Hill ; Trevor Harris
 
 Type: short
 Q: Which people fits this description: First overall pick 2024.
 A: Caleb Williams
-Choices: George Kittle ; Patrick Mahomes
+Choices: Joe Namath ; John Elway
 
 Type: short
 Q: Which people fits this description: "Mr. Irrelevant" (last pick) who became the 49ers' starter.
 A: Brock Purdy
-Choices: T.J. Watt ; Calvin Johnson
+Choices: Derrick Henry ; Calvin Johnson
 
 Type: short
 Q: Which people fits this description: Versatile back and 2023 Offensive Player of the Year.
 A: Christian McCaffrey
-Choices: Micah Parsons ; Tom Brady
+Choices: C.J. Stroud ; Brock Purdy
 
 Type: short
 Q: Which people fits this description: Rushed for 2,005 yards in 2024 and won Super Bowl LIX.
 A: Saquon Barkley
-Choices: Jim Brown ; Mike Macdonald
+Choices: Lamar Jackson ; T.J. Watt
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (C.J. Stroud, Jayden Daniels, Justin Herbert, Aaron Rodgers).

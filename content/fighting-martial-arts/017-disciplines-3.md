@@ -27,32 +27,32 @@ Pro wrestling: Choreographed matches with storylines (WWE, AEW, lucha libre).
 Type: short
 Q: Which discipline fits this description: Developed by enslaved Africans, blends dance, acrobatics and music.
 A: Capoeira
-Choices: Jeet Kune Do ; Taekwondo
+Choices: Fencing ; Kickboxing
 
 Type: short
 Q: Which discipline fits this description: Uses an attacker's force against them.
 A: Aikido
-Choices: Muay Thai ; Kung fu / Wushu
+Choices: Karate ; Wrestling (freestyle, Greco-Roman, folkstyle)
 
 Type: short
 Q: Which discipline fits this description: Push an opponent out of the ring or make them touch the ground, ranks up to Yokozuna.
 A: Sumo
-Choices: Sambo ; Mixed martial arts (MMA)
+Choices: Sambo ; Kickboxing
 
 Type: short
 Q: Which discipline fits this description: "Way of the intercepting fist," a flexible philosophy.
 A: Jeet Kune Do
-Choices: Brazilian jiu-jitsu (BJJ) ; Taekwondo
+Choices: Boxing ; Aikido
 
 Type: short
 Q: Which discipline fits this description: Swordfighting with foil, épée and sabre, Olympic sport.
 A: Fencing
-Choices: Sambo ; Mixed martial arts (MMA)
+Choices: Jeet Kune Do ; Karate
 
 Type: short
 Q: Which discipline fits this description: Choreographed matches with storylines (WWE, AEW, lucha libre).
 A: Pro wrestling
-Choices: Aikido ; Capoeira
+Choices: Muay Thai ; Judo
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Capoeira, Aikido, Sumo, Jeet Kune Do).

@@ -65,49 +65,49 @@ Singapore: Remote.
 Type: short
 Q: What is slow steaming?
 A: Running ships slower to save fuel.
-Choices: Small demand changes amplify upstream. ; A deep ice-free Atlantic container port.
+Choices: A major Danish container carrier. ; A deep ice-free Atlantic container port.
 Why: Emissions. Fast.
 
 Type: short
 Q: What share of world trade goes by sea?
 A: About 80 percent by volume.
-Choices: Running ships slower to save fuel. ; Supply, demand and congestion.
+Choices: Crude oil. ; About a fifth of global oil.
 Why: Dominant. 10.
 
 Type: short
 Q: What drives container freight rates?
 A: Supply, demand and congestion.
-Choices: Crude oil. ; About a fifth of global oil.
+Choices: A deep ice-free Atlantic container port. ; Over a million.
 Why: Volatile. Fixed.
 
 Type: short
 Q: What are shipping alliances?
 A: Carriers sharing vessels to cut costs.
-Choices: Crude oil. ; About 80 percent by volume.
+Choices: Grain, ore and coal. ; Extra cover for conflict zones.
 Why: Cooperation. Merger.
 
 Type: short
 Q: What is Maersk?
 A: A major Danish container carrier.
-Choices: Red Sea attacks. ; Carriers sharing vessels to cut costs.
+Choices: Shorter Asia-Europe distance. ; Strategic location and efficiency.
 Why: Largest group. Port.
 
 Type: recall
 Q: What causes port congestion?
 A: Demand surges and labour or equipment shortages.
-Choices: It links Asia and Europe, saving a trip around Africa. ; A major route between the Indian and Pacific Oceans.
+Choices: They link the Baltic to the North Sea. ; A strait through Istanbul linking the Black Sea and Mediterranean.
 Why: Delays. Fine.
 
 Type: recall
 Q: What is transshipment?
 A: Transferring cargo between ships at a hub.
-Choices: A major route between the Indian and Pacific Oceans. ; A strait linking the Red Sea and Gulf of Aden.
+Choices: A strait linking the Red Sea and Gulf of Aden. ; A major route between the Indian and Pacific Oceans.
 Why: Singapore. Direct.
 
 Type: short
 Q: Why is Singapore a top port?
 A: Strategic location and efficiency.
-Choices: Over a million. ; Crude oil.
+Choices: Running ships slower to save fuel. ; Extra cover for conflict zones.
 Why: Hub. Remote.
 
 Type: explain

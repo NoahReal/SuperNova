@@ -68,49 +68,49 @@ Investment bank roles: Conflicts arise between advice and trading.
 Type: recall
 Q: What does an external audit provide?
 A: Independent assurance that financial statements are fairly presented.
-Choices: A buyer's investigation of a target's finances, legal and operations before closing. ; Information barriers between bank divisions to avoid conflicts and insider trading.
+Choices: Procedures that prevent or detect errors and fraud, like separation of duties. ; A price adjustment so the buyer gets a normal level of working capital.
 Why: Reduces investor information risk. It is not a guarantee against fraud.
 
 Type: recall
 Q: What is materiality?
 A: The size of misstatement that would influence a reader's decisions.
-Choices: Pooled private funds using varied strategies and leverage for absolute returns. ; Sell-side banks create and sell products, buy-side funds invest.
+Choices: Equity value plus debt minus cash, the value of the operating business. ; Procedures that prevent or detect errors and fraud, like separation of duties.
 Why: Sets audit scope. Qualitative factors can make small items material.
 
 Type: recall
 Q: What makes audit evidence reliable?
 A: It comes from independent external sources and is obtained directly by the auditor.
-Choices: A buyer's investigation of a target's finances, legal and operations before closing. ; Auditor independence and off-balance-sheet structures can hide risk.
+Choices: The size of misstatement that would influence a reader's decisions. ; A price adjustment so the buyer gets a normal level of working capital.
 Why: Third-party confirmations beat internal records. Cost limits how much is tested.
 
 Type: recall
 Q: What are internal controls?
 A: Procedures that prevent or detect errors and fraud, like separation of duties.
-Choices: Advise on mergers, underwrite securities and trade markets. ; Value equals the present value of forecast free cash flows.
+Choices: A buyer acquires a company mostly with debt, repaying it from the target's cash flow. ; Information barriers between bank divisions to avoid conflicts and insider trading.
 Why: Dual approval reduces theft. Collusion defeats them.
 
 Type: recall
 Q: What is the fraud triangle?
 A: Pressure, opportunity and rationalization combine to drive fraud.
-Choices: Pooled private funds using varied strategies and leverage for absolute returns. ; Selling borrowed shares to profit from a price fall.
+Choices: The size of misstatement that would influence a reader's decisions. ; A buyer acquires a company mostly with debt, repaying it from the target's cash flow.
 Why: Removing opportunity helps. Rationalization is hard to observe.
 
 Type: recall
 Q: What did Enron show about auditing?
 A: Auditor independence and off-balance-sheet structures can hide risk.
-Choices: A price adjustment so the buyer gets a normal level of working capital. ; A buyer's investigation of a target's finances, legal and operations before closing.
+Choices: Equity value plus debt minus cash, the value of the operating business. ; Overpaying and failing to realize promised synergies and integration.
 Why: Consulting fees compromised independence. Led to Sarbanes-Oxley in 2002.
 
 Type: recall
 Q: What is a going concern opinion?
 A: Auditors warn there is substantial doubt a company can continue.
-Choices: A bank buys the issue and resells it, bearing price risk. ; Information barriers between bank divisions to avoid conflicts and insider trading.
+Choices: Independent assurance that financial statements are fairly presented. ; Information barriers between bank divisions to avoid conflicts and insider trading.
 Why: Signals insolvency risk. It can itself trigger collapse.
 
 Type: recall
 Q: What do investment banks do?
 A: Advise on mergers, underwrite securities and trade markets.
-Choices: Overpaying and failing to realize promised synergies and integration. ; The size of misstatement that would influence a reader's decisions.
+Choices: Pressure, opportunity and rationalization combine to drive fraud. ; Selling borrowed shares to profit from a price fall.
 Why: Fees come from deals. Conflicts arise between advice and trading.
 
 Type: explain

@@ -245,61 +245,61 @@ Atomium: what it is: Link Atomium to Brussels and to what it looks like, not jus
 Type: short
 Q: In which city would you find Belém Tower?
 A: Lisbon, Portugal.
-Choices: Seattle, United States. ; New York City, United States.
+Choices: Kyoto, Japan. ; Shanghai, China.
 Why: A 16th-century fortress tower on the Tagus. It stands in Lisbon, Portugal (38.7°N, 9.1°W). Link Belém Tower to Lisbon and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Jerónimos Monastery, and why is it famous?
 A: A Manueline masterpiece celebrating the Age of Discovery. It is in Lisbon.
-Choices: A 1973 skyscraper once the world's tallest. It is in Chicago. ; A white basilica on Montmartre. It is in Paris.
+Choices: A temple to Athena on the Acropolis. It is in Athens. ; A limestone lion with a human head. It is in Cairo.
 Why: Picture it in Lisbon, Portugal. Link Jerónimos Monastery to Lisbon and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Brandenburg Gate, and why is it famous?
 A: An 18th-century gate that symbolised division and reunification. It is in Berlin.
-Choices: A huge sandstone monolith sacred to Anangu people. It is in Alice Springs. ; A temple holding a relic of the Buddha's tooth. It is in Kandy.
+Choices: The Palace of Winds with 953 windows. It is in Jaipur. ; A parliament building with a flagpole on top. It is in Canberra.
 Why: Picture it in Berlin, Germany. Link Brandenburg Gate to Berlin and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Berlin Wall (East Side Gallery), and why is it famous?
 A: A surviving wall section covered in murals. It is in Berlin.
-Choices: A giant rock outcrop behind the presidential complex. It is in Abuja. ; A Victorian Gothic railway station. It is in Mumbai.
+Choices: A temple with a gigantic reclining Buddha. It is in Bangkok. ; The monarch's London residence. It is in London.
 Why: Picture it in Berlin, Germany. Link Berlin Wall (East Side Gallery) to Berlin and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Cologne Cathedral, and why is it famous?
 A: A Gothic cathedral that took more than 600 years to complete. It is in Cologne.
-Choices: A 14th-century stone bridge lined with statues. It is in Prague. ; A Mughal fortress from which India's PM addresses the nation. It is in Delhi.
+Choices: A bell tower that was once a minaret. It is in Seville. ; A 49-metre bronze statue, one of the tallest in the world. It is in Dakar.
 Why: Picture it in Cologne, Germany. Link Cologne Cathedral to Cologne and to what it looks like, not just its name.
 
 Type: recall
 Q: What is St. Stephen's Cathedral, and why is it famous?
 A: A Gothic cathedral with a patterned roof. It is in Vienna.
-Choices: A mosque with a green dome over the Prophet's tomb. It is in Medina. ; A park of more than 200 granite and bronze sculptures. It is in Oslo.
+Choices: The monarch's London residence. It is in London. ; A medieval clock that has run since 1410. It is in Prague.
 Why: Picture it in Vienna, Austria. Link St. Stephen's Cathedral to Vienna and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Charles Bridge?
 A: Prague, Czechia.
-Choices: Mombasa, Kenya. ; Abu Dhabi, United Arab Emirates.
+Choices: San Francisco, United States. ; Samarkand, Uzbekistan.
 Why: A 14th-century stone bridge lined with statues. It stands in Prague, Czechia (50.1°N, 14.4°E). Link Charles Bridge to Prague and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Astronomical Clock?
 A: Prague, Czechia.
-Choices: St. Louis, United States. ; Ulaanbaatar, Mongolia.
+Choices: Dubrovnik, Croatia. ; Agra, India.
 Why: A medieval clock that has run since 1410. It stands in Prague, Czechia (50.1°N, 14.4°E). Link Astronomical Clock to Prague and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Széchenyi Chain Bridge?
 A: Budapest, Hungary.
-Choices: Florence, Italy. ; Pretoria, South Africa.
+Choices: Jerusalem, Israel. ; Nanjing, China.
 Why: The first permanent bridge across the Danube in Budapest. It stands in Budapest, Hungary (47.5°N, 19.05°E). Link Széchenyi Chain Bridge to Budapest and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Anne Frank House?
 A: Amsterdam, Netherlands.
-Choices: Brasília, Brazil. ; Zanzibar City, Tanzania.
+Choices: Islamabad, Pakistan. ; Seattle, United States.
 Why: The canal house where a famous diary was written. It stands in Amsterdam, Netherlands (52.4°N, 4.9°E). Link Anne Frank House to Amsterdam and to what it looks like, not just its name.
 
 Type: explain

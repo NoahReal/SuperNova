@@ -31,42 +31,42 @@ Leveraged buyout: Buying a company using lots of borrowed money.
 Type: short
 Q: Which finance fits this description: Rising (20%+) vs falling (20%+) markets.
 A: Bull and bear markets
-Choices: Interest rates and the yield curve ; Derivatives
+Choices: Stocks (equities) ; Time value of money
 
 Type: short
 Q: Which finance fits this description: Prices reflect all available information, so beating the market is hard (Eugene Fama).
 A: Efficient market hypothesis
-Choices: Dividends and buybacks ; Mutual funds and ETFs
+Choices: NPV and IRR ; Bonds (fixed income)
 
 Type: short
 Q: Which finance fits this description: Expected return depends on market risk (beta).
 A: CAPM and beta
-Choices: Investment banking ; Credit rating
+Choices: Present / future value ; Risk and return
 
 Type: short
 Q: Which finance fits this description: Mix of debt and equity a company uses.
 A: Capital structure
-Choices: Derivatives ; Cryptocurrency
+Choices: Interest rates and the yield curve ; Bonds (fixed income)
 
 Type: short
 Q: Which finance fits this description: Weighted average cost of capital, the hurdle rate for projects.
 A: WACC
-Choices: Capital structure ; Investment banking
+Choices: Investment banking ; Interest rates and the yield curve
 
 Type: short
 Q: Which finance fits this description: Ways to return cash to shareholders.
 A: Dividends and buybacks
-Choices: Stocks (equities) ; Wealth management
+Choices: Interest rates and the yield curve ; Stock exchanges
 
 Type: short
 Q: Which finance fits this description: Companies combining or buying each other.
 A: Mergers and acquisitions
-Choices: IPO ; Interest rates and the yield curve
+Choices: Stock exchanges ; Derivatives
 
 Type: short
 Q: Which finance fits this description: Buying a company using lots of borrowed money.
 A: Leveraged buyout
-Choices: Credit rating ; Present / future value
+Choices: Interest rates and the yield curve ; Stock exchanges
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bull and bear markets, Efficient market hypothesis, CAPM and beta, Capital structure).

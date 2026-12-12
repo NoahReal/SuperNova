@@ -63,43 +63,43 @@ Bullwhip effect: Blaming one supplier rather than the system.
 Type: recall
 Q: What is brand equity?
 A: The added value a brand name gives a product beyond its functional features.
-Choices: Primary data are collected for the current question, secondary data already exist from other sources. ; Variability makes queues and delays explode as utilization approaches 100%.
+Choices: Skimming starts high and lowers later, penetration starts low to win share quickly. ; One consistent message across all channels and touchpoints.
 Why: It lets firms charge more and weather crises. Equating it with awareness only.
 
 Type: recall
 Q: In operations, what does the bottleneck determine?
 A: The maximum output of the whole process, because the slowest step limits flow.
-Choices: The added value a brand name gives a product beyond its functional features. ; Dividing a market into groups of customers with similar needs or behaviours.
+Choices: Design quality is how well the specification meets customer needs, conformance is how closely the product matches that specification. ; They cut the number of transactions and bring reach, storage and service the maker lacks.
 Why: Improving non-bottleneck steps does not raise output. Speeding up a step that is not the constraint.
 
 Type: recall
 Q: What does Little's Law say?
 A: Average inventory in a process equals throughput times average flow time.
-Choices: Segmentation divides the market, targeting chooses which segments to serve. ; They cut the number of transactions and bring reach, storage and service the maker lacks.
+Choices: When exploring why customers behave as they do, before measuring with a survey. ; Skimming starts high and lowers later, penetration starts low to win share quickly.
 Why: It links stock, speed and waiting without needing the details. Mixing up units of time.
 
 Type: recall
 Q: Why is 100% utilization usually a bad target?
 A: Variability makes queues and delays explode as utilization approaches 100%.
-Choices: Small changes in consumer demand create larger and larger swings in orders up the supply chain. ; Segmentation divides the market, targeting chooses which segments to serve.
+Choices: Quantity demanded falls by a larger percentage than price rises, so raising prices lowers revenue. ; One consistent message across all channels and touchpoints.
 Why: A buffer keeps service fast. Believing idle capacity is always waste.
 
 Type: recall
 Q: What is the difference between quality of design and quality of conformance?
 A: Design quality is how well the specification meets customer needs, conformance is how closely the product matches that specification.
-Choices: The maximum output of the whole process, because the slowest step limits flow. ; When exploring why customers behave as they do, before measuring with a survey.
+Choices: Need recognition, information search, evaluation of alternatives, purchase and post-purchase evaluation. ; Holding costs rise with stock, while stock-out and ordering costs fall.
 Why: A product can conform perfectly to a poor design. Treating defect rates as the whole of quality.
 
 Type: recall
 Q: What is the trade-off in setting inventory levels?
 A: Holding costs rise with stock, while stock-out and ordering costs fall.
-Choices: Segmentation divides the market, targeting chooses which segments to serve. ; Average inventory in a process equals throughput times average flow time.
+Choices: Small changes in consumer demand create larger and larger swings in orders up the supply chain. ; The maximum output of the whole process, because the slowest step limits flow.
 Why: Economic order quantity balances the two. Minimizing inventory at any cost.
 
 Type: recall
 Q: What is the bullwhip effect?
 A: Small changes in consumer demand create larger and larger swings in orders up the supply chain.
-Choices: Need recognition, information search, evaluation of alternatives, purchase and post-purchase evaluation. ; The total profit a customer is expected to generate over the relationship.
+Choices: One consistent message across all channels and touchpoints. ; The place a brand occupies in customers' minds relative to competitors.
 Why: Sharing demand data reduces it. Blaming one supplier rather than the system.
 
 Type: explain

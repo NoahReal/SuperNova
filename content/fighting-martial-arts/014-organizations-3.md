@@ -27,32 +27,32 @@ WWE: Scripted "sports entertainment," not a real competition; owned by TKO along
 Type: short
 Q: Which organization fits this description: Japanese promotion that made kickboxing huge in the 1990s-2000s.
 A: K-1
-Choices: World Boxing ; Bellator MMA
+Choices: The Ring magazine ; World Boxing
 
 Type: short
 Q: Which organization fits this description: The most prestigious submission grappling tournament.
 A: ADCC
-Choices: WBO (World Boxing Organization) ; WWE
+Choices: Bellator MMA ; WBC (World Boxing Council)
 
 Type: short
 Q: Which organization fits this description: Runs the BJJ World Championships ("Mundials").
 A: IBJJF
-Choices: International Judo Federation ; WBA (World Boxing Association)
+Choices: IBF (International Boxing Federation) ; International Judo Federation
 
 Type: short
 Q: Which organization fits this description: Governs Olympic judo.
 A: International Judo Federation
-Choices: World Boxing ; WBO (World Boxing Organization)
+Choices: Glory ; K-1
 
 Type: short
 Q: Which organization fits this description: Governs Olympic taekwondo.
 A: World Taekwondo
-Choices: The Ring magazine ; UFC (Ultimate Fighting Championship)
+Choices: K-1 ; Glory
 
 Type: short
 Q: Which organization fits this description: Scripted "sports entertainment," not a real competition, owned by TKO alongside the UFC.
 A: WWE
-Choices: UFC (Ultimate Fighting Championship) ; PFL (Professional Fighters League)
+Choices: Bellator MMA ; IBF (International Boxing Federation)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (K-1, ADCC, IBJJF, International Judo Federation).

@@ -32,42 +32,27 @@ Othello: Iago tricks the general Othello into believing his wife Desdemona is un
 Type: short
 Q: Which theatre & musical fits this description: King Oedipus learns he killed his father and married his mother, fulfilling a prophecy he tried to escape.
 A: Oedipus Rex
-Choices: Hamlet ; The Producers
-
-Type: short
-Q: Which theatre & musical fits this description: Abandoned by Jason, Medea takes terrible revenge, including on her own children.
-A: Medea
-Choices: The Tempest ; Six
-
-Type: short
-Q: Which theatre & musical fits this description: Antigone buries her brother against the king's law and pays with her life.
-A: Antigone
-Choices: The Crucible ; Hadestown
+Choices: King Lear ; Romeo and Juliet
 
 Type: short
 Q: Which theatre & musical fits this description: Young lovers from feuding Verona families marry in secret, a chain of mistakes leads to both their deaths.
 A: Romeo and Juliet
-Choices: Miss Saigon ; Evita
+Choices: Mamma Mia! ; Waiting for Godot
 
 Type: short
 Q: Which theatre & musical fits this description: Lovers, fairies and amateur actors get tangled in a magical night in the woods.
 A: A Midsummer Night's Dream
-Choices: Miss Saigon ; The Importance of Being Earnest
+Choices: Rent ; The Seagull / The Cherry Orchard
 
 Type: short
 Q: Which theatre & musical fits this description: Brutus joins the plot to kill Caesar and then loses the civil war that follows.
 A: Julius Caesar
-Choices: Oklahoma! ; Hadestown
+Choices: The Producers ; Mamma Mia!
 
 Type: short
 Q: Which theatre & musical fits this description: Danish prince seeks revenge on his uncle, who murdered his father and married his mother, nearly everyone dies.
 A: Hamlet
-Choices: Tartuffe ; Hamilton
-
-Type: short
-Q: Which theatre & musical fits this description: Iago tricks the general Othello into believing his wife Desdemona is unfaithful.
-A: Othello
-Choices: Mamma Mia! ; Oklahoma!
+Choices: A Midsummer Night's Dream ; Oklahoma!
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Oedipus Rex, Medea, Antigone, Romeo and Juliet).

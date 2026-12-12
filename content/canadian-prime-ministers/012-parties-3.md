@@ -59,31 +59,31 @@ Paul Martin: party: Parties changed names; Borden's 1917 coalition was Unionist.
 Type: short
 Q: Which party did Pierre Trudeau lead as prime minister?
 A: Liberal.
-Choices: Conservative, later Unionist. ; Liberal-Conservative.
+Choices: Conservative. ; Conservative, later Unionist.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Joe Clark lead as prime minister?
 A: Progressive Conservative.
-Choices: Conservative. ; Liberal-Conservative.
+Choices: Liberal. ; Liberal-Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did John Turner lead as prime minister?
 A: Liberal.
-Choices: Liberal-Conservative. ; Conservative.
+Choices: The Liberal-Conservative Party. ; Conservative, later Unionist.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Brian Mulroney lead as prime minister?
 A: Progressive Conservative.
-Choices: Conservative, later Unionist. ; Liberal-Conservative.
+Choices: The Liberal-Conservative Party. ; Liberal.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Kim Campbell lead as prime minister?
 A: Progressive Conservative.
-Choices: Liberal-Conservative. ; The Liberal-Conservative Party.
+Choices: Liberal-Conservative. ; Conservative, later Unionist.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
@@ -95,7 +95,7 @@ Why: Liberal, Conservative and Progressive Conservative are the three big labels
 Type: short
 Q: Which party did Paul Martin lead as prime minister?
 A: Liberal.
-Choices: Conservative, later Unionist. ; Liberal-Conservative.
+Choices: Liberal-Conservative. ; Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: explain

@@ -69,49 +69,49 @@ Industrial Revolution: Calling it only technology.
 Type: recall
 Q: Why did the printing press matter?
 A: It made books cheaper and spread ideas faster.
-Choices: A policy valuing cultural diversity within a shared society. ; Growing connection of economies, cultures and people worldwide.
+Choices: That even the king was subject to law. ; The forced transport of millions of Africans to the Americas.
 Why: It fuelled the Reformation and science. Crediting Gutenberg with inventing printing anywhere.
 
 Type: recall
 Q: What began the Protestant Reformation?
 A: Martin Luther's challenge to church practices in 1517.
-Choices: The transfer of plants, animals, people and diseases between hemispheres. ; A severe worldwide economic downturn beginning in 1929.
+Choices: The transfer of plants, animals, people and diseases between hemispheres. ; Deep conditions and immediate triggers play different roles.
 Why: It split Western Christianity. Dating it to the 1400s.
 
 Type: recall
 Q: What did European contact with the Americas cause?
 A: Trade, conquest, disease and the Columbian Exchange.
-Choices: The forced transport of millions of Africans to the Americas. ; Organize candidates and policies and mobilize voters.
+Choices: The overthrow of the monarchy beginning in 1789 in the name of liberty and equality. ; The executive comes from the legislature and needs its confidence.
 Why: It reshaped the world. Calling it a peaceful meeting.
 
 Type: recall
 Q: What was the Columbian Exchange?
 A: The transfer of plants, animals, people and diseases between hemispheres.
-Choices: Try to influence policy without running for office. ; That even the king was subject to law.
+Choices: An account written later that interprets primary sources. ; Deep conditions and immediate triggers play different roles.
 Why: It changed diets and populations. Counting only goods.
 
 Type: short
 Q: What did Enlightenment thinkers emphasize?
 A: Reason, rights and limits on authority.
-Choices: Allocates seats in proportion to votes. ; Basic rights belonging to every person.
+Choices: The Slavery Abolition Act of 1833. ; Basic rights belonging to every person.
 Why: It inspired revolutions. Treating it as only science.
 
 Type: recall
 Q: What sparked the American Revolution?
 A: Disputes over taxation without representation and colonial rights.
-Choices: Government-funded schools that removed Indigenous children from families to assimilate them. ; It informs citizens and holds power to account.
+Choices: Colonies in Africa and Asia gaining independence, mostly after 1945. ; Power divided between a central government and regional governments.
 Why: It led to independence in 1776. Saying it began with the Constitution.
 
 Type: recall
 Q: What was the French Revolution?
 A: The overthrow of the monarchy beginning in 1789 in the name of liberty and equality.
-Choices: Annual flooding enriched soil and supported agriculture and the state. ; Try to influence policy without running for office.
+Choices: A first-hand record from the time, such as a letter, diary or photograph. ; The transfer of plants, animals, people and diseases between hemispheres.
 Why: It spread ideas of citizenship. Mixing with the American one.
 
 Type: recall
 Q: What did the Industrial Revolution change?
 A: Production moved to factories, cities grew and living patterns shifted.
-Choices: It informs citizens and holds power to account. ; Try to influence policy without running for office.
+Choices: An account written later that interprets primary sources. ; Power divided between a central government and regional governments.
 Why: It began in Britain. Calling it only technology.
 
 Type: explain

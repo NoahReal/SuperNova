@@ -68,49 +68,49 @@ Yield management: Fixed.
 Type: short
 Q: What is RevPAR?
 A: Revenue per available room.
-Choices: It reduces loan size and risk. ; Pricing rooms dynamically with demand.
+Choices: Demand swings against fixed costs. ; Estimates a property's market value.
 Why: Occupancy times ADR. Profit.
 
 Type: short
 Q: What is ADR?
 A: Average daily rate per occupied room.
-Choices: Estimates a property's market value. ; Revenue per available room.
+Choices: It strongly drives value. ; Interest rates, credit and supply lags.
 Why: Pricing. Occupancy.
 
 Type: short
 Q: What is occupancy rate?
 A: Share of rooms sold.
-Choices: Amplifies gains and losses. ; Low pay and irregular hours.
+Choices: A tax on property purchases. ; Food plus labour.
 Why: Metric. Price.
 
 Type: recall
 Q: How do hotel brands often operate?
 A: Franchise or manage hotels owned by others.
-Choices: Qualifying at a higher rate than the offered one. ; Not in my backyard opposition to development.
+Choices: Paying a loan down via scheduled payments. ; Provides mortgage insurance and housing research in Canada.
 Why: Asset-light. Own.
 
 Type: short
 Q: What does a franchisee pay?
 A: Fees for brand and systems.
-Choices: Lower supply and quality over time. ; Food plus labour.
+Choices: Share of rooms sold. ; Recent sales of similar properties.
 Why: Royalty. Nothing.
 
 Type: recall
 Q: What is a management contract?
 A: An operator runs a hotel for a fee.
-Choices: A projection of a project's costs and returns. ; They form a large part of staff income.
+Choices: Paying a loan down via scheduled payments. ; A projection of a project's costs and returns.
 Why: Owner risk. Lease.
 
 Type: short
 Q: Why is seasonality hard for hospitality?
 A: Demand swings against fixed costs.
-Choices: A tax on property purchases. ; About 3 to 5 percent.
+Choices: Tight market and rising rents. ; Adds supply and competes on price.
 Why: Cycles. Easy.
 
 Type: short
 Q: What is yield management in hotels?
 A: Pricing rooms dynamically with demand.
-Choices: Designing menus to promote profitable items. ; Adds supply and competes on price.
+Choices: Demand swings against fixed costs. ; Tight market and rising rents.
 Why: Revenue. Fixed.
 
 Type: explain

@@ -65,25 +65,25 @@ Bite off more than you can chew: Gentle warning.
 Type: recall
 Q: What does the idiom “a red herring” mean?
 A: Something that distracts from the real issue.
-Choices: To accept the consequences of your actions. ; The final problem that makes you lose patience.
+Choices: To face a difficult situation with courage. ; A small visible part of a much larger problem.
 Why: Example: The statistic was a red herring. Used in debate and mysteries.
 
 Type: recall
 Q: What does the idiom “the last straw” mean?
 A: The final problem that makes you lose patience.
-Choices: To accept the consequences of your actions. ; To face a difficult situation with courage.
+Choices: To work or study late into the night. ; It's your turn to act or decide.
 Why: Example: His lateness again was the last straw. From the saying about the straw that broke the camel's back.
 
 Type: recall
 Q: What does the idiom “play devil's advocate” mean?
 A: To argue the opposing view to test an idea.
-Choices: An obvious problem that everyone avoids discussing. ; To do something cheaply or carelessly to save time or money.
+Choices: To accept the consequences of your actions. ; Back at the beginning after a failure.
 Why: Example: Let me play devil's advocate for a moment. A polite way to challenge without offending.
 
 Type: short
 Q: What does the idiom “in the loop” mean?
 A: Informed about what is happening.
-Choices: To deliberately ignore wrongdoing. ; To take on too much.
+Choices: Normal and expected. ; To attract the most attention.
 Why: Example: Keep me in the loop. Business-casual.
 
 Type: recall
@@ -95,19 +95,19 @@ Why: Example: He pulled strings to get her the job. Suggests unfairness.
 Type: recall
 Q: What does the idiom “go cold turkey” mean?
 A: To stop a habit suddenly and completely.
-Choices: It's your turn to act or decide. ; To use personal influence to get an advantage.
+Choices: To argue the opposing view to test an idea. ; To accept the consequences of your actions.
 Why: Example: He quit smoking cold turkey. Informal.
 
 Type: short
 Q: What does the idiom “par for the course” mean?
 A: Normal and expected.
-Choices: To reveal a secret. ; To act too soon.
+Choices: To act too soon. ; To attract the most attention.
 Why: Example: Delays are par for the course here. Golf origin, often resigned.
 
 Type: short
 Q: What does the idiom “bite off more than you can chew” mean?
 A: To take on too much.
-Choices: To lose an opportunity. ; Not yet decided.
+Choices: Not yet decided. ; To attract the most attention.
 Why: Example: I bit off more than I could chew with three jobs. Gentle warning.
 
 Type: explain

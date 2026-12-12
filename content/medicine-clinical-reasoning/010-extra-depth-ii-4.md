@@ -59,43 +59,43 @@ Premature closure: Gathering more data.
 Type: recall
 Q: Why does correlation not imply causation?
 A: Confounders or reverse causation may explain it.
-Choices: Sticking to an early impression despite new data. ; A list of possible causes ranked by likelihood and danger.
+Choices: It sets the prior probability of disease. ; Acute is sudden and short, chronic is long-lasting.
 Why: Studies need design. Assuming link.
 
 Type: recall
 Q: What is relative risk reduction?
 A: The proportional drop in risk with treatment.
-Choices: Acute is sudden and short, chronic is long-lasting. ; Temperature, pulse, respiratory rate, blood pressure and oxygen saturation.
+Choices: The proportion of sick people a test correctly identifies. ; Confounders or reverse causation may explain it.
 Why: Absolute risk may be small. Ignoring baseline.
 
 Type: short
 Q: What is number needed to treat?
 A: People treated for one to benefit.
-Choices: Prioritizing patients by urgency. ; Capacity, information and voluntariness.
+Choices: Bacterial infections, not viruses. ; Capacity, information and voluntariness.
 Why: Lower is better. Using percentages.
 
 Type: short
 Q: Which sits above an RCT?
 A: Systematic reviews and meta-analyses.
-Choices: Autonomy, beneficence, non-maleficence and justice. ; Capacity, information and voluntariness.
+Choices: 60 to 100 beats per minute. ; Overuse selects for resistant bacteria.
 Why: They pool evidence. Case reports.
 
 Type: short
 Q: What is a risk of overscreening?
 A: False positives and overdiagnosis.
-Choices: People treated for one to benefit. ; Bacterial infections, not viruses.
+Choices: About 120 over 80 mmHg. ; Overuse selects for resistant bacteria.
 Why: Not all detection helps. Saying none.
 
 Type: recall
 Q: What is anchoring bias in medicine?
 A: Sticking to an early impression despite new data.
-Choices: Confounders or reverse causation may explain it. ; Indirect protection when enough people are immune.
+Choices: They train the immune system to recognize a pathogen. ; The proportional drop in risk with treatment.
 Why: It causes misdiagnosis. Updating freely.
 
 Type: short
 Q: What is premature closure?
 A: Stopping the diagnostic search too early.
-Choices: Bacterial infections, not viruses. ; About 120 over 80 mmHg.
+Choices: Prioritizing patients by urgency. ; The cause of a disease.
 Why: It misses other causes. Gathering more data.
 
 Type: explain

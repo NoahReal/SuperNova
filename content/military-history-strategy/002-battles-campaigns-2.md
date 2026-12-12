@@ -59,43 +59,43 @@ Gulf War (deep dive): Saddam Hussein stayed in power.
 Type: recall
 Q: What is the Battle of the Somme known for?
 A: A 1916 World War I offensive with over a million casualties and little territorial gain.
-Choices: Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy. ; A coordinated North Vietnamese and Viet Cong attack across South Vietnam.
+Choices: Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy. ; At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
 Why: It showed the stalemate of trench warfare. It introduced tanks.
 
 Type: recall
 Q: Why was Stalingrad decisive?
 A: The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front.
-Choices: A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. ; Longbowmen cut down French knights stuck in mud on a narrow front.
+Choices: A US-led coalition expelled Iraq from Kuwait in a brief campaign built on air power. ; A 1916 World War I offensive with over a million casualties and little territorial gain.
 Why: Encirclement trapped the Sixth Army. Casualties were enormous on both sides.
 
 Type: recall
 Q: What happened at Midway in 1942?
 A: US forces sank four Japanese carriers, turning the Pacific War.
-Choices: The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front. ; At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
+Choices: Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy. ; A 1916 World War I offensive with over a million casualties and little territorial gain.
 Why: Codebreaking revealed Japanese plans. Japan could not replace the losses.
 
 Type: recall
 Q: What was D-Day?
 A: The June 6, 1944 Allied landing in Normandy, including Canadians at Juno Beach.
-Choices: The Union victory in July 1863 ended Lee's invasion of the North and began a Confederate decline. ; At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
+Choices: At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army. ; A coordinated North Vietnamese and Viet Cong attack across South Vietnam.
 Why: It opened a western front. Casualties were heavy but air and naval support helped.
 
 Type: recall
 Q: What was the Tet Offensive of 1968?
 A: A coordinated North Vietnamese and Viet Cong attack across South Vietnam.
-Choices: Israel quickly defeated Egypt, Jordan and Syria, seizing Sinai, the West Bank, Gaza and the Golan Heights. ; A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
+Choices: Israel quickly defeated Egypt, Jordan and Syria, seizing Sinai, the West Bank, Gaza and the Golan Heights. ; A US-led coalition expelled Iraq from Kuwait in a brief campaign built on air power.
 Why: It failed militarily but shook US public support. Perceptions mattered more than battlefield results.
 
 Type: recall
 Q: What happened in the Six-Day War of 1967?
 A: Israel quickly defeated Egypt, Jordan and Syria, seizing Sinai, the West Bank, Gaza and the Golan Heights.
-Choices: A US-led coalition expelled Iraq from Kuwait in a brief campaign built on air power. ; A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
+Choices: The Union victory in July 1863 ended Lee's invasion of the North and began a Confederate decline. ; Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy.
 Why: A pre-emptive air strike destroyed Egypt's air force. Territorial disputes remain central.
 
 Type: recall
 Q: How did the 1991 Gulf War go?
 A: A US-led coalition expelled Iraq from Kuwait in a brief campaign built on air power.
-Choices: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule. ; A 1916 World War I offensive with over a million casualties and little territorial gain.
+Choices: A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. ; The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front.
 Why: Overwhelming force and logistics dominated. Saddam Hussein stayed in power.
 
 Type: explain

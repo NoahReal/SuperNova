@@ -68,49 +68,49 @@ Correlation: Concluding that a high r means one variable causes the other.
 Type: recall
 Q: What is the difference between a population and a sample?
 A: A population is every member of the group you care about, a sample is the subset you actually measure.
-Choices: A sampling method that systematically over- or under-represents part of the population. ; The default claim of no effect or no difference, which the test tries to find evidence against.
+Choices: Standard deviation is the square root of variance. ; The method captures the true parameter in about 95% of repeated samples.
 Why: Nearly all statistics is about using a sample to say something about a population. Calling any group of data a population, even when it is only a subset.
 
 Type: recall
 Q: What is the difference between a parameter and a statistic?
 A: A parameter describes a population (such as mu), a statistic describes a sample (such as x-bar).
-Choices: A population is every member of the group you care about, a sample is the subset you actually measure. ; You will reject a true null about 5% of the time.
+Choices: Type I rejects a true null (false alarm), Type II fails to reject a false null (missed effect). ; Standard deviation is the square root of variance.
 Why: Inference moves from statistics you can compute to parameters you cannot see. Using the symbols interchangeably.
 
 Type: recall
 Q: When is the median a better measure of centre than the mean?
 A: When the data are skewed or have outliers, because the median is resistant to extreme values.
-Choices: The default claim of no effect or no difference, which the test tries to find evidence against. ; Standard deviation is the square root of variance.
+Choices: The standard deviation of the sample mean, equal to sigma divided by the square root of n. ; It spreads other factors evenly across groups on average, so differences can be attributed to the treatment.
 Why: Income and house prices are skewed, so reports usually quote medians. Assuming the mean is always the best summary.
 
 Type: recall
 Q: What does the standard deviation tell you?
 A: The typical distance of observations from the mean, in the data's own units.
-Choices: You will reject a true null about 5% of the time. ; A third variable or reverse direction could explain the link, only a well-designed experiment shows cause.
+Choices: Two events cannot both happen at the same time. ; It spreads other factors evenly across groups on average, so differences can be attributed to the treatment.
 Why: It turns spread into a number you can compare against the mean and use in z-scores. Thinking it is the average of the raw values or that it can be negative.
 
 Type: recall
 Q: How are variance and standard deviation related?
 A: Standard deviation is the square root of variance.
-Choices: The typical distance of observations from the mean, in the data's own units. ; For large enough samples, the distribution of the sample mean is approximately normal, whatever the population shape.
+Choices: A sampling method that systematically over- or under-represents part of the population. ; The distribution of a statistic, like the sample mean, across all possible samples of the same size.
 Why: Variance adds up across independent variables, standard deviation is easier to interpret. Forgetting that variance is in squared units.
 
 Type: recall
 Q: What does a z-score of 2 mean?
 A: The value is 2 standard deviations above the mean.
-Choices: When knowing one occurred does not change the probability of the other. ; The linear pattern may not hold outside the range of the data you observed.
+Choices: You will reject a true null about 5% of the time. ; With a large sample, tiny effects become significant even if they are too small to matter in practice.
 Why: Z-scores let you compare values from different scales and find probabilities from the normal table. Reading a negative z-score as an error instead of a value below the mean.
 
 Type: recall
 Q: What does the empirical rule say for a bell-shaped distribution?
 A: About 68% of values fall within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD.
-Choices: A third variable or reverse direction could explain the link, only a well-designed experiment shows cause. ; A sampling method that systematically over- or under-represents part of the population.
+Choices: The typical distance of observations from the mean, in the data's own units. ; A sampling method that systematically over- or under-represents part of the population.
 Why: It gives a fast sense of what is typical and what is unusual. Applying it to clearly skewed data.
 
 Type: recall
 Q: What does a correlation coefficient r measure?
 A: The strength and direction of a linear relationship, from -1 to +1.
-Choices: Type I rejects a true null (false alarm), Type II fails to reject a false null (missed effect). ; Two events cannot both happen at the same time.
+Choices: The distribution of a statistic, like the sample mean, across all possible samples of the same size. ; The default claim of no effect or no difference, which the test tries to find evidence against.
 Why: It is the first thing you check before fitting a regression line. Concluding that a high r means one variable causes the other.
 
 Type: explain

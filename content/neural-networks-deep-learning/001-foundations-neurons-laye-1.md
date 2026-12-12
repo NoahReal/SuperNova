@@ -56,37 +56,37 @@ Perceptron: Minsky and Papert showed in 1969 that it couldn't learn XOR, which h
 Type: recall
 Q: What does a single artificial neuron compute?
 A: A weighted sum of its inputs plus a bias, passed through an activation function.
-Choices: Loosely inspired by them, but far simpler: real neurons spike, rewire and use chemistry. ; Input data flows through the layers to produce a prediction.
+Choices: Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1. ; A network with even one wide enough hidden layer can approximate any continuous function to any accuracy.
 Why: Output = f(w1·x1 + w2·x2 + … + b). The weights say how much each input matters, the bias shifts the threshold. One neuron can only draw a straight-line (linear) boundary, so it can't solve problems like XOR on its own.
 
 Type: recall
 Q: What are a network's weights and biases?
 A: The adjustable numbers (parameters) the network learns during training.
-Choices: A network with even one wide enough hidden layer can approximate any continuous function to any accuracy. ; Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1.
+Choices: A weighted sum of its inputs plus a bias, passed through an activation function. ; They add non-linearity, so stacked layers can model curved, complex relationships.
 Why: Training nudges every weight and bias a little at a time so the network's outputs move closer to the right answers. Big models have billions of parameters, which take a lot of memory, data and compute to train.
 
 Type: recall
 Q: Why does a neural network need activation functions?
 A: They add non-linearity, so stacked layers can model curved, complex relationships.
-Choices: Rectified Linear Unit: output = max(0, x). ; Input data flows through the layers to produce a prediction.
+Choices: A weighted sum of its inputs plus a bias, passed through an activation function. ; A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
 Why: Without them, any stack of layers collapses into one linear function, no matter how deep it is. Some activations (sigmoid, tanh) saturate and squash gradients, which slows learning in deep networks.
 
 Type: recall
 Q: What is ReLU and why is it popular?
 A: Rectified Linear Unit: output = max(0, x).
-Choices: They add non-linearity, so stacked layers can model curved, complex relationships. ; Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
+Choices: The adjustable numbers (parameters) the network learns during training. ; A weighted sum of its inputs plus a bias, passed through an activation function.
 Why: It is cheap to compute and doesn't saturate for positive inputs, so gradients flow well in deep networks. 'Dying ReLU': neurons stuck below zero output 0 forever, variants like Leaky ReLU or GELU help.
 
 Type: recall
 Q: When do you use sigmoid versus softmax at the output?
 A: Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1.
-Choices: Input data flows through the layers to produce a prediction. ; Rectified Linear Unit: output = max(0, x).
+Choices: The adjustable numbers (parameters) the network learns during training. ; A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
 Why: Sigmoid squashes one number into 0–1. Softmax exponentiates each score and divides by the total. Softmax always picks something, it can't say 'none of these' unless you add that class.
 
 Type: recall
 Q: What was the perceptron?
 A: Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
-Choices: Input data flows through the layers to produce a prediction. ; They add non-linearity, so stacked layers can model curved, complex relationships.
+Choices: A network with even one wide enough hidden layer can approximate any continuous function to any accuracy. ; Sigmoid for a yes/no probability, softmax to turn scores into probabilities across several classes that sum to 1.
 Why: It adjusted its weights whenever it misclassified an example, learning a straight-line boundary. Minsky and Papert showed in 1969 that it couldn't learn XOR, which helped cause the first 'AI winter'.
 
 Type: explain

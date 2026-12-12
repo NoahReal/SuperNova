@@ -68,49 +68,49 @@ Hamiltonian path: Finding one is computationally hard.
 Type: short
 Q: How many ways can 4 distinct items be ordered?
 A: 24, which is 4 factorial.
-Choices: It visits each vertex exactly once. ; 12.
+Choices: It is reflexive, symmetric and transitive. ; One in 36.
 Why: Order matters in permutations. Grows extremely quickly.
 
 Type: short
 Q: How many ways can you choose 2 items from 5?
 A: 10.
-Choices: When every vertex has even degree. ; 12.
+Choices: One in 36. ; When every vertex has even degree.
 Why: Order does not matter, so divide by repeated arrangements. Confusing with permutations overcounts.
 
 Type: recall
 Q: What does the pigeonhole principle say?
 A: If more items than boxes, some box holds at least two.
-Choices: Logic operations on true and false values. ; Union has elements in either set, intersection has those in both.
+Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; A rule defining each term from earlier ones.
 Why: Guarantees but does not find which. Counterintuitive results, like shared birthdays.
 
 Type: recall
 Q: Why use inclusion-exclusion when counting a union?
 A: Adding sets double counts overlaps, so you subtract them.
-Choices: Logic operations on true and false values. ; Any planar map can be colored with four colors so neighbors differ.
+Choices: Any planar map can be colored with four colors so neighbors differ. ; Small changes give very different outputs and it is hard to reverse.
 Why: Alternates adding and subtracting. Gets messy with many sets.
 
 Type: recall
 Q: How does mathematical induction work?
 A: Prove a base case, then show that if it holds for n it holds for n plus 1.
-Choices: Union has elements in either set, intersection has those in both. ; Adding sets double counts overlaps, so you subtract them.
+Choices: If more items than boxes, some box holds at least two. ; Small changes give very different outputs and it is hard to reverse.
 Why: Like a row of falling dominoes. Failing the step breaks the chain.
 
 Type: recall
 Q: What is a graph in discrete math?
 A: A set of vertices joined by edges.
-Choices: Adding sets double counts overlaps, so you subtract them. ; A rule defining each term from earlier ones.
+Choices: Adding sets double counts overlaps, so you subtract them. ; Prove a base case, then show that if it holds for n it holds for n plus 1.
 Why: Models networks. Directed graphs add direction.
 
 Type: short
 Q: When does an Euler circuit exist in a connected graph?
 A: When every vertex has even degree.
-Choices: 12. ; It visits each vertex exactly once.
+Choices: It visits each vertex exactly once. ; One in 36.
 Why: Euler solved the Konigsberg bridges. Visits edges once, not vertices.
 
 Type: short
 Q: How does a Hamiltonian path differ from an Euler path?
 A: It visits each vertex exactly once.
-Choices: 24, which is 4 factorial. ; When every vertex has even degree.
+Choices: One in 36. ; 10.
 Why: No simple test exists. Finding one is computationally hard.
 
 Type: explain

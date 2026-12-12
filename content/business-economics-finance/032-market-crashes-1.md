@@ -28,32 +28,32 @@ Japan's bubble: Nikkei didn't regain its 1989 peak until 2024.
 Type: short
 Q: Which market crashe fits this description: Dutch tulip bulb prices soared then collapsed, early bubble.
 A: Tulip mania
-Choices: 2025 tariff shock ; Global financial crisis
+Choices: Black Monday ; Dot-com bust
 
 Type: short
 Q: Which market crashe fits this description: British company shares crashed, Newton lost a fortune.
 A: South Sea Bubble
-Choices: Wall Street Crash ; Japan's bubble
+Choices: Asian financial crisis ; Japan's bubble
 
 Type: short
 Q: Which market crashe fits this description: Bank runs stopped by J. P. Morgan, led to the US Federal Reserve.
 A: Panic of 1907
-Choices: Black Monday ; 2022 bear market
+Choices: Black Monday ; Wall Street Crash
 
 Type: short
 Q: Which market crashe fits this description: Market lost about 89% by 1932, Great Depression.
 A: Wall Street Crash
-Choices: Global financial crisis ; Panic of 1907
+Choices: COVID crash ; 2025 tariff shock
 
 Type: short
 Q: Which market crashe fits this description: Dow fell 22.6% in one day.
 A: Black Monday
-Choices: Japan's bubble ; Tulip mania
+Choices: Wall Street Crash ; Asian financial crisis
 
 Type: short
 Q: Which market crashe fits this description: Nikkei didn't regain its 1989 peak until 2024.
 A: Japan's bubble
-Choices: South Sea Bubble ; COVID crash
+Choices: Black Monday ; South Sea Bubble
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tulip mania, South Sea Bubble, Panic of 1907, Wall Street Crash).

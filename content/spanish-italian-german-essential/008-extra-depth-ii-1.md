@@ -68,49 +68,49 @@ Agua: Saying food.
 Type: short
 Q: What does hola mean?
 A: Hello in Spanish.
-Choices: At the end. ; Good morning.
+Choices: Where is. ; Like k.
 Why: It is the common greeting. Saying goodbye.
 
 Type: short
 Q: What does gracias mean?
 A: Thank you in Spanish.
-Choices: At the end. ; Like ts.
+Choices: Like a throaty h. ; Like ts.
 Why: Muchas gracias is thanks a lot. Saying please.
 
 Type: short
 Q: What does por favor mean?
 A: Please.
-Choices: Like k. ; Like English f.
+Choices: Hello or goodbye informally. ; Four: nominative, accusative, dative and genitive.
 Why: It softens requests. Saying sorry.
 
 Type: short
 Q: What does adios mean?
 A: Goodbye.
-Choices: Sie. ; Water.
+Choices: How much does it cost. ; For states, location and temporary conditions.
 Why: Used at leaving. Saying hello.
 
 Type: short
 Q: What does buenos dias mean?
 A: Good morning.
-Choices: Uno, dos, tres. ; Eins, zwei, drei.
+Choices: Uno, due, tre. ; Hello.
 Why: It is used until midday. Saying good night.
 
 Type: short
 Q: What does donde esta mean?
 A: Where is.
-Choices: Hello. ; Please or you are welcome.
+Choices: Four: nominative, accusative, dative and genitive. ; How much does it cost.
 Why: Used for directions. Saying who is.
 
 Type: short
 Q: What does cuanto cuesta mean?
 A: How much does it cost.
-Choices: Three, masculine, feminine and neuter. ; Like a throaty h.
+Choices: Hello. ; Good morning or good day.
 Why: Useful when shopping. Saying what time.
 
 Type: short
 Q: What does agua mean?
 A: Water.
-Choices: Like k. ; Eins, zwei, drei.
+Choices: Thank you in Spanish. ; Like a throaty h.
 Why: El agua is feminine but takes el. Saying food.
 
 Type: explain

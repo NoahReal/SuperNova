@@ -31,42 +31,42 @@ Longest river: About 6,650 km; some measurements make the Amazon slightly longer
 Type: short
 Q: Which world geography fact fits this description: Africa, Antarctica, Asia, Australia/Oceania, Europe, North America, South America.
 A: Number of continents
-Choices: Hemispheres ; Largest country with no coastline
+Choices: Largest archipelago country ; Largest island
 
 Type: short
 Q: Which world geography fact fits this description: Pacific (largest and deepest), Atlantic, Indian, Southern, Arctic (smallest).
 A: Number of oceans
-Choices: Number of continents ; Number of countries
+Choices: Second-highest mountain ; Largest lake
 
 Type: short
 Q: Which world geography fact fits this description: 8,849 m above sea level.
 A: Highest mountain
-Choices: Largest hot desert ; Largest continent
+Choices: Largest continent ; Highest waterfall
 
 Type: short
 Q: Which world geography fact fits this description: 8,611 m, much harder and deadlier to climb than Everest.
 A: Second-highest mountain
-Choices: Longest river ; Smallest continent
+Choices: Largest continent ; Country in the most time zones
 
 Type: short
 Q: Which world geography fact fits this description: Climbing all seven is a famous mountaineering challenge.
 A: Highest peaks by continent (Seven Summits)
-Choices: Longest mountain range ; Hemispheres
+Choices: Longest mountain range ; Lowest point on land
 
 Type: short
 Q: Which world geography fact fits this description: About 10,935 m below sea level in the western Pacific.
 A: Deepest point in the ocean
-Choices: Largest rainforest ; Largest waterfall (single sheet of water)
+Choices: Largest hot desert ; Largest river by volume
 
 Type: short
 Q: Which world geography fact fits this description: About 430 m below sea level.
 A: Lowest point on land
-Choices: Country in the most time zones ; Highest peaks by continent (Seven Summits)
+Choices: Second-highest mountain ; Least populous country
 
 Type: short
 Q: Which world geography fact fits this description: About 6,650 km, some measurements make the Amazon slightly longer.
 A: Longest river
-Choices: Most densely populated country ; Number of continents
+Choices: Number of continents ; Longest international border
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Number of continents, Number of oceans, Highest mountain, Second-highest mountain).

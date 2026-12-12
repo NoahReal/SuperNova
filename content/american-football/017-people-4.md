@@ -31,42 +31,42 @@ T.J. Watt: Tied the single-season sack record (22.5) in 2021 before Garrett brok
 Type: short
 Q: Which people fits this description: 2025 Offensive Player of the Year and Super Bowl LX champion.
 A: Jaxon Smith-Njigba
-Choices: Josh Allen ; Cody Fajardo
+Choices: Tyreek Hill ; Puka Nacua
 
 Type: short
 Q: Which people fits this description: Rams receiver who set rookie records in 2023.
 A: Puka Nacua
-Choices: Ed Reed ; Joe Montana
+Choices: Fred Warner ; Reggie White
 
 Type: short
 Q: Which people fits this description: Precise route runner.
 A: Davante Adams
-Choices: Michael Strahan ; Johnny Unitas
+Choices: Lane Johnson ; Travis Kelce
 
 Type: short
 Q: Which people fits this description: Chiefs tight end with record playoff receptions, public figure.
 A: Travis Kelce
-Choices: Jalen Hurts ; Brett Favre
+Choices: Myles Garrett ; Jayden Daniels
 
 Type: short
 Q: Which people fits this description: Fun-loving, physical tight end.
 A: George Kittle
-Choices: Tony Gonzalez ; Christian McCaffrey
+Choices: Walter Payton ; Kenneth Walker III
 
 Type: short
 Q: Which people fits this description: Dominant pass rusher traded to Green Bay in 2025.
 A: Micah Parsons
-Choices: J.J. Watt ; Joe Burrow
+Choices: Aaron Donald ; Rob Gronkowski
 
 Type: short
 Q: Which people fits this description: Set the single-season sack record (23) in 2025.
 A: Myles Garrett
-Choices: Troy Polamalu ; Bill Belichick
+Choices: Ja'Marr Chase ; Bill Belichick
 
 Type: short
 Q: Which people fits this description: Tied the single-season sack record (22.5) in 2021 before Garrett broke it.
 A: T.J. Watt
-Choices: Micah Parsons ; Myles Garrett
+Choices: Joe Montana ; Trevor Harris
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jaxon Smith-Njigba, Puka Nacua, Davante Adams, Travis Kelce).

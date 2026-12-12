@@ -47,31 +47,31 @@ Brand equity: Scandals can erase it quickly.
 Type: recall
 Q: What is disruptive innovation?
 A: A cheaper, simpler product that starts in low-end markets and improves until it displaces incumbents, per Christensen.
-Choices: By raising interest rates to cool borrowing and spending. ; When demand is inelastic, such as necessities or brands with loyalty.
+Choices: Bootstrapping, angels, venture capital and loans or grants. ; By the present value of expected future earnings or dividends.
 Why: Incumbents ignore low-margin segments. Term is often misused for any new tech.
 
 Type: recall
 Q: How do you compute break-even sales?
 A: Fixed costs divided by contribution margin per unit.
-Choices: The premium paid over fair value of assets in an acquisition. ; When demand is inelastic, such as necessities or brands with loyalty.
+Choices: When demand is inelastic, such as necessities or brands with loyalty. ; Every resource used on one project can't be used on another.
 Why: Shows the volume needed for zero profit. Assumes constant prices and costs.
 
 Type: recall
 Q: What are the trade-offs of debt versus equity?
 A: Debt is cheaper and keeps ownership but must be repaid, equity shares ownership but has no repayment.
-Choices: Average cost falls as output rises because fixed costs are spread. ; Converting future money to present value using a rate.
+Choices: The revenue and cost of one customer, including CAC and lifetime value. ; Converting future money to present value using a rate.
 Why: Interest is tax-deductible. Too much debt raises bankruptcy risk.
 
 Type: recall
 Q: What does CAGR measure?
 A: The steady yearly growth rate that links a start value to an end value over time.
-Choices: Without competitors they restrict output and charge above cost. ; Converting future money to present value using a rate.
+Choices: The added value a brand name gives a product. ; The premium paid over fair value of assets in an acquisition.
 Why: Smooths volatility into a single rate. Hides swings and path.
 
 Type: recall
 Q: What is brand equity?
 A: The added value a brand name gives a product.
-Choices: A corporation is a separate legal entity with limited liability, a sole proprietorship is not. ; Assets, liabilities and equity at a moment in time.
+Choices: Current assets minus current liabilities, showing short-term liquidity. ; Assets, liabilities and equity at a moment in time.
 Why: Trust lets firms charge premiums. Scandals can erase it quickly.
 
 Type: explain

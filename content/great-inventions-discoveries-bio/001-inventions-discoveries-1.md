@@ -62,31 +62,31 @@ Telephone (deep dive): Credit remains disputed.
 Type: recall
 Q: What did Gutenberg's press change?
 A: Movable-type printing around 1440 made books cheap and spread literacy and ideas.
-Choices: Henri Becquerel found radioactivity, Marie and Pierre Curie discovered polonium and radium. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
+Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; Special (1905) tied space and time to light speed, general (1915) described gravity as curved spacetime.
 Why: It enabled the Reformation and science. Authorities responded with censorship.
 
 Type: recall
 Q: What did Copernicus propose?
 A: The Earth and planets orbit the Sun, in a book of 1543.
-Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; Henri Becquerel found radioactivity, Marie and Pierre Curie discovered polonium and radium.
+Choices: The laws of motion and universal gravitation. ; Canadians Frederick Banting and Charles Best, with colleagues, in 1921 at Toronto.
 Why: It displaced Earth from the centre. Evidence only mounted later with Galileo and Kepler.
 
 Type: recall
 Q: What did Galileo observe with his telescope in 1609 and 1610?
 A: Jupiter's moons, Venus's phases and lunar mountains.
-Choices: The laws of motion and universal gravitation. ; He formalized computation in 1936 and helped break Enigma in WWII.
+Choices: Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others. ; December 17, 1903, at Kitty Hawk, North Carolina.
 Why: They supported heliocentrism. He was tried by the Inquisition.
 
 Type: recall
 Q: What was published in Newton's Principia of 1687?
 A: The laws of motion and universal gravitation.
-Choices: Edward Jenner in 1796, using cowpox against smallpox. ; Alexander Fleming noticed it in 1928, Florey and Chain later developed it as a drug.
+Choices: He formalized computation in 1936 and helped break Enigma in WWII. ; Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
 Why: It unified Earth and sky physics. Relativity later refined it at extremes.
 
 Type: recall
 Q: Who developed the first vaccine?
 A: Edward Jenner in 1796, using cowpox against smallpox.
-Choices: Special (1905) tied space and time to light speed, general (1915) described gravity as curved spacetime. ; Canadians Frederick Banting and Charles Best, with colleagues, in 1921 at Toronto.
+Choices: Movable-type printing around 1440 made books cheap and spread literacy and ideas. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
 Why: Exposure to a milder virus gave immunity. Smallpox was declared eradicated in 1980.
 
 Type: short

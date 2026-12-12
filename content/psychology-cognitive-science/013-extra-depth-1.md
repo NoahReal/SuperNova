@@ -50,7 +50,7 @@ Zeigarnik effect: Saying completed tasks stay in mind.
 Type: recall
 Q: What is the Dunning-Kruger effect?
 A: People with low skill tend to overestimate their ability.
-Choices: Believing after the fact that you knew it all along. ; Unfinished tasks are remembered better than finished ones.
+Choices: Unfinished tasks are remembered better than finished ones. ; Believing after the fact that you knew it all along.
 Why: Metacognition is limited. Calling it stupidity.
 
 Type: short
@@ -72,7 +72,7 @@ Why: It hinders learning from mistakes. Calling it intuition.
 Type: recall
 Q: What is the Zeigarnik effect?
 A: Unfinished tasks are remembered better than finished ones.
-Choices: Believing after the fact that you knew it all along. ; People with low skill tend to overestimate their ability.
+Choices: People with low skill tend to overestimate their ability. ; Believing after the fact that you knew it all along.
 Why: It explains nagging to-dos. Saying completed tasks stay in mind.
 
 Type: explain

@@ -50,19 +50,19 @@ Arctic opening: Harsh conditions, insurance costs and sovereignty disputes limit
 Type: recall
 Q: Why do upstream dams spark conflict?
 A: Upstream countries control flow that downstream neighbours need.
-Choices: Access to trade, water and fertile land lowers living cost. ; Fertile soil, flat land and suitable climate give high yields at low cost.
+Choices: Fertile soil, flat land and suitable climate give high yields at low cost. ; New shipping lanes and resources become accessible, shortening Asia-Europe routes.
 Why: Rivers cross borders, so use by one state reduces supply for another. Treaties help but enforcement is weak (Nile and the Ethiopian dam).
 
 Type: recall
 Q: Why does so much of South Asia depend on the monsoon?
 A: Seasonal winds bring most annual rainfall in a few months.
-Choices: Upstream countries control flow that downstream neighbours need. ; Fertile soil, flat land and suitable climate give high yields at low cost.
+Choices: Access to trade, water and fertile land lowers living cost. ; New shipping lanes and resources become accessible, shortening Asia-Europe routes.
 Why: Land heats faster than ocean, pulling moist air inland. Weak or late monsoons cause drought and food price spikes.
 
 Type: recall
 Q: Why are a few regions responsible for most grain exports?
 A: Fertile soil, flat land and suitable climate give high yields at low cost.
-Choices: Upstream countries control flow that downstream neighbours need. ; New shipping lanes and resources become accessible, shortening Asia-Europe routes.
+Choices: Access to trade, water and fertile land lowers living cost. ; New shipping lanes and resources become accessible, shortening Asia-Europe routes.
 Why: Comparative advantage concentrates production where conditions are best. Concentration creates shared risk from drought or war.
 
 Type: recall
@@ -74,7 +74,7 @@ Why: Agglomeration compounds as people and firms follow each other. Coastal crow
 Type: recall
 Q: Why does melting Arctic ice change geopolitics?
 A: New shipping lanes and resources become accessible, shortening Asia-Europe routes.
-Choices: Fertile soil, flat land and suitable climate give high yields at low cost. ; Seasonal winds bring most annual rainfall in a few months.
+Choices: Access to trade, water and fertile land lowers living cost. ; Seasonal winds bring most annual rainfall in a few months.
 Why: Less sea ice lengthens the navigable season. Harsh conditions, insurance costs and sovereignty disputes limit use.
 
 Type: explain

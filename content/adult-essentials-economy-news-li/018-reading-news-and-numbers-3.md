@@ -47,25 +47,25 @@ Revisions: Headlines rarely mention revisions.
 Type: recall
 Q: What is confirmation bias?
 A: Favouring information that agrees with your existing beliefs.
-Choices: News reports facts, opinion argues a view. ; To remove regular seasonal patterns like holiday hiring.
+Choices: Relative says how many times more, absolute says how many people. ; Bad samples, nonresponse, wording and late changes in opinion.
 Why: Seek disconfirming evidence. It affects everyone.
 
 Type: recall
 Q: How can you spot fake images or video?
 A: Check source, reverse-search images and look for oddities.
-Choices: A few very high incomes pull the mean up. ; Relative says how many times more, absolute says how many people.
+Choices: Relative says how many times more, absolute says how many people. ; Going from 4 to 5 percent is one percentage point and a 25 percent rise.
 Why: AI makes forgeries harder to see. Absence of flaws does not prove authenticity.
 
 Type: recall
 Q: Which indicators do news reports track?
 A: GDP, inflation, unemployment, interest rates and retail sales.
-Choices: Bad samples, nonresponse, wording and late changes in opinion. ; Original evidence like official data or direct records.
+Choices: Check source, reverse-search images and look for oddities. ; News reports facts, opinion argues a view.
 Why: Look at the trend, not one month. Initial figures get revised.
 
 Type: recall
 Q: Why are data seasonally adjusted?
 A: To remove regular seasonal patterns like holiday hiring.
-Choices: News reports facts, opinion argues a view. ; Check source, reverse-search images and look for oddities.
+Choices: Original evidence like official data or direct records. ; The range within which the true value likely lies, usually with 95 percent confidence.
 Why: Reveals the underlying trend. Adjusted and unadjusted numbers differ.
 
 Type: short

@@ -65,31 +65,31 @@ Fire starting: Wet wood fails; build on a dry base.
 Type: short
 Q: What are signs of hypothermia?
 A: Shivering, confusion, slurred speech and drowsiness.
-Choices: Cool rapidly and call emergency services. ; Stop, Think, Observe, Plan.
+Choices: Heat, fuel and oxygen. ; Cool rapidly and call emergency services.
 Why: Core temperature drops. Warm gradually, avoid rubbing limbs.
 
 Type: short
 Q: How is heat stroke treated?
 A: Cool rapidly and call emergency services.
-Choices: Heat, fuel and oxygen. ; Stop, Think, Observe, Plan.
+Choices: Beacon, probe and shovel, plus training. ; Heat, fuel and oxygen.
 Why: Body temperature above 40 C damages organs. Delay can be fatal.
 
 Type: recall
 Q: How do you treat frostbite?
 A: Warm affected area gently and avoid rubbing.
-Choices: Give back blows then abdominal thrusts until the object clears. ; Call emergency services, push hard and fast in the center of the chest at 100-120 per minute.
+Choices: Analyzes heart rhythm and delivers a shock if needed. ; Lying on the side to keep the airway open in an unconscious breathing person.
 Why: Tissue freezes. Refreezing causes worse damage.
 
 Type: recall
 Q: How do you make wild water safe?
 A: Boil for a minute, or filter and treat with chemicals.
-Choices: Pale cool clammy skin, rapid pulse and confusion. ; Warm affected area gently and avoid rubbing.
+Choices: Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop. ; Orient the map to north, take a bearing and follow it.
 Why: Kills pathogens. Clear water is not necessarily safe.
 
 Type: recall
 Q: How do you use a map and compass?
 A: Orient the map to north, take a bearing and follow it.
-Choices: Give back blows then abdominal thrusts until the object clears. ; Lying on the side to keep the airway open in an unconscious breathing person.
+Choices: Analyzes heart rhythm and delivers a shock if needed. ; About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food.
 Why: Magnetic declination matters. Never rely on a phone alone.
 
 Type: short
@@ -101,13 +101,13 @@ Why: Panic wastes energy. Moving randomly worsens search.
 Type: recall
 Q: What makes a good emergency shelter?
 A: Insulates from ground and wind and stays small to hold heat.
-Choices: Stay calm, back away slowly and use spray if it charges. ; Reach or throw a rescue aid rather than swimming out, start CPR when out.
+Choices: Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop. ; Lying on the side to keep the airway open in an unconscious breathing person.
 Why: Heat loss is the main threat. Large shelters are hard to warm.
 
 Type: short
 Q: What three things does fire need?
 A: Heat, fuel and oxygen.
-Choices: Beacon, probe and shovel, plus training. ; Cool rapidly and call emergency services.
+Choices: Beacon, probe and shovel, plus training. ; Shivering, confusion, slurred speech and drowsiness.
 Why: Tinder, kindling then logs. Wet wood fails, build on a dry base.
 
 Type: explain

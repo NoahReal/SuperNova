@@ -68,19 +68,19 @@ Why: Every marketing decision falls under one of them and they must fit together
 Type: recall
 Q: What is market segmentation?
 A: Dividing a market into groups of customers with similar needs or behaviours.
-Choices: When exploring why customers behave as they do, before measuring with a survey. ; Design quality is how well the specification meets customer needs, conformance is how closely the product matches that specification.
+Choices: The place a brand occupies in customers' minds relative to competitors. ; Holding costs rise with stock, while stock-out and ordering costs fall.
 Why: You cannot target or position well without it. Segmenting by what is easy to measure rather than what changes buying behaviour.
 
 Type: recall
 Q: What is the difference between segmentation and targeting?
 A: Segmentation divides the market, targeting chooses which segments to serve.
-Choices: The total profit a customer is expected to generate over the relationship. ; The maximum output of the whole process, because the slowest step limits flow.
+Choices: The maximum output of the whole process, because the slowest step limits flow. ; Skimming starts high and lowers later, penetration starts low to win share quickly.
 Why: The firm must focus resources where it can win. Trying to serve every segment equally.
 
 Type: recall
 Q: What is positioning?
 A: The place a brand occupies in customers' minds relative to competitors.
-Choices: Small changes in consumer demand create larger and larger swings in orders up the supply chain. ; Need recognition, information search, evaluation of alternatives, purchase and post-purchase evaluation.
+Choices: Primary data are collected for the current question, secondary data already exist from other sources. ; Average inventory in a process equals throughput times average flow time.
 Why: It guides messaging, pricing and product design. Confusing positioning with a slogan.
 
 Type: short
@@ -92,13 +92,13 @@ Why: It is the strategic base for the 4 Ps. Choosing the mix before choosing the
 Type: recall
 Q: What are the stages of the consumer decision process?
 A: Need recognition, information search, evaluation of alternatives, purchase and post-purchase evaluation.
-Choices: Small changes in consumer demand create larger and larger swings in orders up the supply chain. ; Dividing a market into groups of customers with similar needs or behaviours.
+Choices: The added value a brand name gives a product beyond its functional features. ; Primary data are collected for the current question, secondary data already exist from other sources.
 Why: Marketers can influence each stage. Assuming the sale is the end of the process.
 
 Type: recall
 Q: What is customer lifetime value?
 A: The total profit a customer is expected to generate over the relationship.
-Choices: The place a brand occupies in customers' minds relative to competitors. ; One consistent message across all channels and touchpoints.
+Choices: The place a brand occupies in customers' minds relative to competitors. ; The added value a brand name gives a product beyond its functional features.
 Why: It justifies spending to acquire and keep customers. Using revenue instead of profit.
 
 Type: explain

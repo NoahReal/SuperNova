@@ -31,42 +31,42 @@ Oprah Winfrey: Media mogul; first Black female billionaire in North America.
 Type: short
 Q: Which business leader fits this description: "Oracle of Omaha", value investing, stepped down as CEO at the end of 2025.
 A: Warren Buffett
-Choices: J. P. Morgan ; Akio Morita
+Choices: Galen Weston ; Jim Pattison
 
 Type: short
 Q: Which business leader fits this description: Buffett's partner, mental models.
 A: Charlie Munger
-Choices: Jack Welch ; Joseph-Armand Bombardier
+Choices: Ratan Tata ; Oprah Winfrey
 
 Type: short
 Q: Which business leader fits this description: Famous 1980s–90s CEO.
 A: Jack Welch
-Choices: Joseph-Armand Bombardier ; Bill Gates
+Choices: Lord Thomson of Fleet ; John Bragg
 
 Type: short
 Q: Which business leader fits this description: Turned Apple into the world's most valuable company.
 A: Steve Jobs
-Choices: Warren Buffett ; Galen Weston
+Choices: Mary Barra ; Bernard Arnault
 
 Type: short
 Q: Which business leader fits this description: Software monopoly builder turned philanthropist.
 A: Bill Gates
-Choices: Mary Barra ; Tobias Lütke
+Choices: Bernard Arnault ; Ratan Tata
 
 Type: short
 Q: Which business leader fits this description: "Customer obsession", built e-commerce and AWS.
 A: Jeff Bezos
-Choices: Andrew Carnegie ; Mary Barra
+Choices: Walt Disney ; Ron Joyce and Tim Horton
 
 Type: short
 Q: Which business leader fits this description: Electric cars and reusable rockets, attended Queen's University.
 A: Elon Musk
-Choices: Henry Ford ; Andrew Carnegie
+Choices: Charlie Munger ; Frank Stronach
 
 Type: short
 Q: Which business leader fits this description: Media mogul, first Black female billionaire in North America.
 A: Oprah Winfrey
-Choices: Ron Joyce and Tim Horton ; Bill Gates
+Choices: John D. Rockefeller ; Charlie Munger
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Warren Buffett, Charlie Munger, Jack Welch, Steve Jobs).

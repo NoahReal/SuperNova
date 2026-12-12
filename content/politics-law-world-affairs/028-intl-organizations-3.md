@@ -29,37 +29,37 @@ African Union: Pan-African cooperation.
 Type: short
 Q: Which intl organization fits this description: Single market, euro (20 members), free movement.
 A: European Union
-Choices: Red Cross / Red Crescent ; Arctic Council
+Choices: World Bank ; UNESCO
 
 Type: short
 Q: Which intl organization fits this description: Canada, France, Germany, Italy, Japan, UK, USA.
 A: G7
-Choices: African Union ; OECD
+Choices: IMF ; OECD
 
 Type: short
 Q: Which intl organization fits this description: 19 + EU + African Union
 A: G20
-Choices: European Union ; UNESCO
+Choices: OECD ; UN Security Council
 
 Type: short
 Q: Which intl organization fits this description: Mostly former British territories.
 A: Commonwealth of Nations
-Choices: G7 ; CUSMA / USMCA
+Choices: Arctic Council ; United Nations (UN)
 
 Type: short
 Q: Which intl organization fits this description: French-speaking world, Canada to host its 2028 summit.
 A: La Francophonie
-Choices: OPEC ; International Court of Justice
+Choices: WTO ; UN Security Council
 
 Type: short
 Q: Which intl organization fits this description: Oil-producing countries coordinating output.
 A: OPEC
-Choices: Arctic Council ; OECD
+Choices: La Francophonie ; European Union
 
 Type: short
 Q: Which intl organization fits this description: Pan-African cooperation.
 A: African Union
-Choices: WHO ; UNESCO
+Choices: NATO ; WTO
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (European Union, G7, G20, Commonwealth of Nations).

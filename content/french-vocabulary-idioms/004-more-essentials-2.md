@@ -53,37 +53,37 @@ Quebec French: It is mutually understood.
 Type: recall
 Q: How do savoir and connaître differ?
 A: Savoir is knowing facts or how to do, connaître is being familiar with people or places.
-Choices: It has different slang, accents and vocabulary. ; When both agree to be informal, often after the older proposes.
+Choices: When both agree to be informal, often after the older proposes. ; Vowels pronounced through the nose, like in vin and bon.
 Why: Je sais nager, je connais Paris. They are different verbs.
 
 Type: recall
 Q: When do French speakers switch from vous to tu?
 A: When both agree to be informal, often after the older proposes.
-Choices: Vowels pronounced through the nose, like in vin and bon. ; Savoir is knowing facts or how to do, connaître is being familiar with people or places.
+Choices: Articles and adjectives must agree with it. ; Already seen, the feeling of having experienced something before.
 Why: Offering is on tutoie? Mistakes can offend.
 
 Type: recall
 Q: What are nasal vowels?
 A: Vowels pronounced through the nose, like in vin and bon.
-Choices: Already seen, the feeling of having experienced something before. ; Savoir is knowing facts or how to do, connaître is being familiar with people or places.
+Choices: It has different slang, accents and vocabulary. ; Historic spelling kept letters no longer pronounced.
 Why: French has four. Hard for English speakers.
 
 Type: recall
 Q: Why are final consonants often silent in French?
 A: Historic spelling kept letters no longer pronounced.
-Choices: Vowels pronounced through the nose, like in vin and bon. ; Savoir is knowing facts or how to do, connaître is being familiar with people or places.
+Choices: Already seen, the feeling of having experienced something before. ; Savoir is knowing facts or how to do, connaître is being familiar with people or places.
 Why: CaReFuL consonants are pronounced. Liaison reveals them.
 
 Type: recall
 Q: Why does learning gender matter?
 A: Articles and adjectives must agree with it.
-Choices: Savoir is knowing facts or how to do, connaître is being familiar with people or places. ; When both agree to be informal, often after the older proposes.
+Choices: When both agree to be informal, often after the older proposes. ; Already seen, the feeling of having experienced something before.
 Why: Learn nouns with articles. Many endings hint at gender.
 
 Type: recall
 Q: How does Quebec French differ?
 A: It has different slang, accents and vocabulary.
-Choices: Already seen, the feeling of having experienced something before. ; Articles and adjectives must agree with it.
+Choices: Historic spelling kept letters no longer pronounced. ; Vowels pronounced through the nose, like in vin and bon.
 Why: Words like char for car are used. It is mutually understood.
 
 Type: explain

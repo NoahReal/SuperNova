@@ -65,49 +65,49 @@ PM number 8: Canada counts people, so Macdonald and King appear once.
 Type: short
 Q: Who was Canada's 1st prime minister?
 A: John A. Macdonald.
-Choices: 1993. ; Joe Clark.
+Choices: 1873-1878. ; Paul Martin.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 2nd prime minister?
 A: Alexander Mackenzie.
-Choices: Jean Chrétien. ; 1911-1920.
+Choices: John Abbott. ; Charles Tupper.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 3rd prime minister?
 A: John Abbott.
-Choices: Arthur Meighen. ; Joe Clark.
+Choices: Stephen Harper. ; Charles Tupper.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 4th prime minister?
 A: John Thompson.
-Choices: John Turner. ; Robert Borden.
+Choices: Robert Borden. ; 2003-2006.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 5th prime minister?
 A: Mackenzie Bowell.
-Choices: Alexander Mackenzie. ; Wilfrid Laurier.
+Choices: Mark Carney. ; Arthur Meighen.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 6th prime minister?
 A: Charles Tupper.
-Choices: Jean Chrétien. ; 1984-1993.
+Choices: Paul Martin. ; 1920-1921 and 1926.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 7th prime minister?
 A: Wilfrid Laurier.
-Choices: 2025 to present. ; Robert Borden.
+Choices: 1930-1935. ; Paul Martin.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: short
 Q: Who was Canada's 8th prime minister?
 A: Robert Borden.
-Choices: Mackenzie Bowell. ; 1873-1878.
+Choices: 1968-1979 and 1980-1984. ; John A. Macdonald.
 Why: Say the order aloud as a chain, each name leading to the next. Canada counts people, so Macdonald and King appear once.
 
 Type: explain

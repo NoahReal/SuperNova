@@ -65,49 +65,49 @@ Balance of power: It can fail, leading to arms races.
 Type: recall
 Q: How do common and civil law differ?
 A: Common law relies on precedent, civil law relies on codes.
-Choices: Influence through attraction, culture and values rather than force, coined by Joseph Nye. ; Drawing district lines to favor a party.
+Choices: Drawing district lines to favor a party. ; In parliamentary systems the executive comes from the legislature and can fall by confidence vote.
 Why: Judges make law in common systems. Hybrids exist, such as Quebec.
 
 Type: recall
 Q: What is a constitutional monarchy?
 A: A monarch with limited, largely ceremonial powers under a constitution.
-Choices: Limited competition and political freedom, concentrated power. ; Prosecutes individuals for genocide, war crimes and crimes against humanity.
+Choices: Efforts to influence lawmakers on behalf of interests. ; Influence through attraction, culture and values rather than force, coined by Joseph Nye.
 Why: Elected government holds real power. Debate over relevance continues.
 
 Type: recall
 Q: How does Canadian federalism divide power?
 A: The federal government handles defence and criminal law, provinces handle health and education.
-Choices: Prosecutes individuals for genocide, war crimes and crimes against humanity. ; China, France, Russia, the UK and the US.
+Choices: Drawing district lines to favor a party. ; Borrowing costs spike and access to markets is lost.
 Why: The Constitution Act, 1867 sets it out. Fiscal transfers cause friction.
 
 Type: recall
 Q: What is the Canadian Charter of Rights and Freedoms?
 A: Part of the 1982 Constitution protecting rights, with a notwithstanding clause.
-Choices: The president negotiates, the Senate ratifies by two-thirds vote. ; Limited competition and political freedom, concentrated power.
+Choices: Prosecutes individuals for genocide, war crimes and crimes against humanity. ; Everyone, including officials, is subject to publicly known law applied equally.
 Why: Courts can strike laws. Legislatures can override some rights temporarily.
 
 Type: recall
 Q: What is lobbying?
 A: Efforts to influence lawmakers on behalf of interests.
-Choices: Both sides can destroy each other, so neither attacks first. ; Elections Canada, an independent agency, runs federal elections.
+Choices: A monarch with limited, largely ceremonial powers under a constitution. ; Both sides can destroy each other, so neither attacks first.
 Why: Provides information and pressure. Money can distort policy.
 
 Type: recall
 Q: What is gerrymandering?
 A: Drawing district lines to favor a party.
-Choices: The federal government handles defence and criminal law, provinces handle health and education. ; States align to prevent any one from dominating.
+Choices: Both sides can destroy each other, so neither attacks first. ; Part of the 1982 Constitution protecting rights, with a notwithstanding clause.
 Why: Packing and cracking voters dilutes votes. Independent commissions can reduce it.
 
 Type: recall
 Q: What is soft power?
 A: Influence through attraction, culture and values rather than force, coined by Joseph Nye.
-Choices: Both sides can destroy each other, so neither attacks first. ; Seats are allocated by party vote share.
+Choices: Dividing government into legislative, executive and judicial branches to prevent tyranny. ; Common law relies on precedent, civil law relies on codes.
 Why: Appeal builds partnerships. Hard to measure and control.
 
 Type: recall
 Q: What is balance of power?
 A: States align to prevent any one from dominating.
-Choices: Seats are allocated by party vote share. ; Drawing district lines to favor a party.
+Choices: Seats are allocated by party vote share. ; Dividing government into legislative, executive and judicial branches to prevent tyranny.
 Why: Alliances shift to counter rising powers. It can fail, leading to arms races.
 
 Type: explain

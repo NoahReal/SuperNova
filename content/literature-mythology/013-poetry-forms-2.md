@@ -29,37 +29,37 @@ Tragic flaw (hamartia): A hero's weakness that causes their downfall.
 Type: short
 Q: Which poetry & form fits this description: Repeated starting consonant sounds.
 A: Alliteration
-Choices: Bildungsroman ; Protagonist / antagonist
+Choices: Protagonist / antagonist ; Allegory
 
 Type: short
 Q: Which poetry & form fits this description: Giving human traits to non-human things.
 A: Personification
-Choices: Dystopia vs utopia ; Unreliable narrator
+Choices: Dystopia vs utopia ; Irony
 
 Type: short
 Q: Which poetry & form fits this description: Gap between appearance and reality (verbal, situational, dramatic).
 A: Irony
-Choices: Epic ; Free verse
+Choices: Unreliable narrator ; Stream of consciousness
 
 Type: short
 Q: Which poetry & form fits this description: Hints of what will happen later.
 A: Foreshadowing
-Choices: Dystopia vs utopia ; Limerick
+Choices: Limerick ; Alliteration
 
 Type: short
 Q: Which poetry & form fits this description: Story with a hidden symbolic meaning (Animal Farm).
 A: Allegory
-Choices: Dystopia vs utopia ; Bildungsroman
+Choices: Magical realism ; Epic
 
 Type: short
 Q: Which poetry & form fits this description: Main character / their opponent.
 A: Protagonist / antagonist
-Choices: Epic ; Free verse
+Choices: Iambic pentameter ; Tragic flaw (hamartia)
 
 Type: short
 Q: Which poetry & form fits this description: A hero's weakness that causes their downfall.
 A: Tragic flaw (hamartia)
-Choices: Dystopia vs utopia ; Bildungsroman
+Choices: Bildungsroman ; Free verse
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alliteration, Personification, Irony, Foreshadowing).

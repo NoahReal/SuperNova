@@ -30,37 +30,37 @@ Printing press: Spread literacy and ideas.
 Type: short
 Q: Which item fits this description: Cooking, warmth and protection.
 A: Fire control
-Choices: Automobile ; Insulin
+Choices: Laser ; Computer (electronic)
 
 Type: short
 Q: Which item fits this description: Transport and pottery.
 A: Wheel
-Choices: mRNA vaccines ; Battery
+Choices: Computer (electronic) ; World Wide Web
 
 Type: short
 Q: Which item fits this description: Recorded history and law.
 A: Writing
-Choices: Wheel ; Printing press
+Choices: Wheel ; World Wide Web
 
 Type: short
 Q: Which item fits this description: Cheap writing material.
 A: Paper
-Choices: Telephone ; Computer (electronic)
+Choices: Pacemaker ; Microscope
 
 Type: short
 Q: Which item fits this description: Navigation at sea.
 A: Compass
-Choices: Steam engine ; Radio
+Choices: Internet ; Wheel
 
 Type: short
 Q: Which item fits this description: Changed warfare.
 A: Gunpowder
-Choices: Telescope ; Smartphone
+Choices: Laser ; Jet engine
 
 Type: short
 Q: Which item fits this description: Spread literacy and ideas.
 A: Printing press
-Choices: Automobile ; Fire control
+Choices: Steam engine ; Dynamite
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fire control, Wheel, Writing, Paper).

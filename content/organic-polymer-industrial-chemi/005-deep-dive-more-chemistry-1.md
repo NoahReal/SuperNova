@@ -62,19 +62,19 @@ Nylon: Strong but absorbs moisture.
 Type: recall
 Q: What is a functional group?
 A: A specific cluster of atoms that gives a molecule characteristic reactions.
-Choices: Lithium ions shuttle between electrodes through an electrolyte. ; Sulfur cross-links made it elastic and durable.
+Choices: Lithium ions shuttle between electrodes through an electrolyte. ; Thermoplastics soften when heated, thermosets harden permanently.
 Why: Alcohols have OH, acids have COOH. Same group, similar chemistry, but size changes properties.
 
 Type: recall
 Q: What are isomers?
 A: Molecules with the same formula but different structures.
-Choices: A specific cluster of atoms that gives a molecule characteristic reactions. ; Design processes that reduce waste and hazard.
+Choices: They cut fossil carbon but can compete with food and land. ; It fixes nitrogen from air into ammonia for fertiliser.
 Why: Structure changes properties. Some drugs have harmful mirror-image forms.
 
 Type: recall
 Q: What is chirality?
 A: A molecule that cannot be superimposed on its mirror image.
-Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; It is cheap, flexible and chemically resistant.
+Choices: By condensation polymerization of a diamine and a diacid. ; It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen.
 Why: Left and right hands are the classic analogy. Enantiomers can act very differently in the body.
 
 Type: short
@@ -86,19 +86,19 @@ Why: Esters often smell fruity. The reaction is reversible.
 Type: recall
 Q: What is polymerization?
 A: Joining many small monomers into a long chain.
-Choices: It fixes nitrogen from air into ammonia for fertiliser. ; Design processes that reduce waste and hazard.
+Choices: Thermoplastics soften when heated, thermosets harden permanently. ; By condensation polymerization of a diamine and a diacid.
 Why: Addition and condensation are the main types. Chain length changes strength.
 
 Type: recall
 Q: Why is polyethylene so widely used?
 A: It is cheap, flexible and chemically resistant.
-Choices: Lithium ions shuttle between electrodes through an electrolyte. ; Joining many small monomers into a long chain.
+Choices: Sulfur cross-links made it elastic and durable. ; Lithium ions shuttle between electrodes through an electrolyte.
 Why: Made from ethylene monomers. Persists in the environment.
 
 Type: recall
 Q: How is nylon made?
 A: By condensation polymerization of a diamine and a diacid.
-Choices: Design processes that reduce waste and hazard. ; Thermoplastics soften when heated, thermosets harden permanently.
+Choices: Its molecules have a water-loving head and a grease-loving tail that surround oil. ; It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen.
 Why: It releases water as chains form. Strong but absorbs moisture.
 
 Type: explain

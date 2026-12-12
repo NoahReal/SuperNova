@@ -69,49 +69,49 @@ Monarchy: Thinking the monarch rules directly.
 Type: recall
 Q: What is globalization?
 A: Growing connection of economies, cultures and people worldwide.
-Choices: Annual flooding enriched soil and supported agriculture and the state. ; The 1919 peace settlement that punished Germany.
+Choices: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s. ; Try to influence policy without running for office.
 Why: It has winners and losers. Equating it only with trade.
 
 Type: recall
 Q: What are core features of democracy?
 A: Free elections, rule of law and protected rights.
-Choices: Early cities, writing (cuneiform) and law codes between the Tigris and Euphrates. ; Annual flooding enriched soil and supported agriculture and the state.
+Choices: Organize candidates and policies and mobilize voters. ; The assassination of Archduke Franz Ferdinand in 1914 within a web of alliances.
 Why: They enable accountability. Defining it as majority rule alone.
 
 Type: recall
 Q: What is a constitution?
 A: The basic law setting how government works and what it cannot do.
-Choices: A Greek city-state with its own government. ; An account written later that interprets primary sources.
+Choices: Fundamental freedoms, democratic rights and equality, among others. ; A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly.
 Why: It limits power. Treating it as ordinary law.
 
 Type: recall
 Q: What does the rule of law mean?
 A: Everyone, including rulers, is subject to the same laws.
-Choices: By elected magistrates, a Senate and assemblies. ; Civil wars and the rise of Augustus as emperor.
+Choices: A first-hand record from the time, such as a letter, diary or photograph. ; A medieval system of land held in exchange for loyalty and service.
 Why: It prevents arbitrary power. Equating it with strict punishment.
 
 Type: recall
 Q: Why separate government powers?
 A: To prevent any group from holding unchecked power.
-Choices: Growing connection of economies, cultures and people worldwide. ; A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s.
+Choices: Colonies in Africa and Asia gaining independence, mostly after 1945. ; Annual flooding enriched soil and supported agriculture and the state.
 Why: It enables checks and balances. Thinking it prevents cooperation.
 
 Type: recall
 Q: What is federalism?
 A: Power divided between a central government and regional governments.
-Choices: The assassination of Archduke Franz Ferdinand in 1914 within a web of alliances. ; The decline of communist rule in Eastern Europe.
+Choices: The basic law setting how government works and what it cannot do. ; Everyone, including rulers, is subject to the same laws.
 Why: Canada and the US use it. Calling it a weak state.
 
 Type: recall
 Q: How does a parliamentary system differ from presidential?
 A: The executive comes from the legislature and needs its confidence.
-Choices: Organize candidates and policies and mobilize voters. ; A medieval system of land held in exchange for loyalty and service.
+Choices: A plague that killed a large share of Europe's population in the 1300s. ; The transfer of plants, animals, people and diseases between hemispheres.
 Why: Canada uses a parliamentary system. Thinking the leader is elected separately.
 
 Type: recall
 Q: What is a constitutional monarchy?
 A: A monarch whose powers are limited by a constitution.
-Choices: Free elections, rule of law and protected rights. ; Try to influence policy without running for office.
+Choices: Production moved to factories, cities grew and living patterns shifted. ; Civil wars and the rise of Augustus as emperor.
 Why: Canada is one. Thinking the monarch rules directly.
 
 Type: explain

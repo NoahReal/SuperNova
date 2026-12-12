@@ -31,42 +31,42 @@ New Orleans Saints: Won Super Bowl XLIV with Drew Brees after Hurricane Katrina.
 Type: short
 Q: Which team fits this description: Peyton Manning's team, two Super Bowls (one as the Baltimore Colts).
 A: Indianapolis Colts
-Choices: Houston Oilers ; Notre Dame Fighting Irish
+Choices: Penn State Nittany Lions ; New York Jets
 
 Type: short
 Q: Which team fits this description: Founding team with the most wins in history, 1985 Super Bowl champions.
 A: Chicago Bears
-Choices: Texas Longhorns ; Oklahoma Sooners
+Choices: New York Jets ; Toronto Argonauts
 
 Type: short
 Q: Which team fits this description: Four Super Bowl losses, no wins.
 A: Minnesota Vikings
-Choices: New York Jets ; Alabama Crimson Tide
+Choices: Houston Oilers ; BC Lions
 
 Type: short
 Q: Which team fits this description: Lost four straight Super Bowls (1990-93), Josh Allen's team.
 A: Buffalo Bills
-Choices: Saskatchewan Roughriders ; Miami Hurricanes
+Choices: New York Jets ; Saskatchewan Roughriders
 
 Type: short
 Q: Which team fits this description: Joe Burrow and Ja'Marr Chase's team, three Super Bowl losses.
 A: Cincinnati Bengals
-Choices: Penn State Nittany Lions ; New Orleans Saints
+Choices: Notre Dame Fighting Irish ; Cleveland Browns
 
 Type: short
 Q: Which team fits this description: Historic club with Jim Brown, never reached a Super Bowl.
 A: Cleveland Browns
-Choices: Miami Dolphins ; Chicago Bears
+Choices: Calgary Stampeders ; Las Vegas Raiders
 
 Type: short
 Q: Which team fits this description: One of only a few teams never to reach a Super Bowl, revived under Dan Campbell.
 A: Detroit Lions
-Choices: Houston Texans ; Indianapolis Colts
+Choices: Calgary Stampeders ; Arizona Cardinals
 
 Type: short
 Q: Which team fits this description: Won Super Bowl XLIV with Drew Brees after Hurricane Katrina.
 A: New Orleans Saints
-Choices: Minnesota Vikings ; Ohio State Buckeyes
+Choices: Houston Oilers ; Notre Dame Fighting Irish
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indianapolis Colts, Chicago Bears, Minnesota Vikings, Buffalo Bills).

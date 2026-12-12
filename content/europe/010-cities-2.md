@@ -31,42 +31,42 @@ Copenhagen: Bike-friendly Danish capital with the Little Mermaid statue.
 Type: short
 Q: Which citie fits this description: Fairy-tale "City of a Hundred Spires."
 A: Prague
-Choices: Berlin ; Strasbourg
+Choices: Venice ; Seville
 
 Type: short
 Q: Which citie fits this description: Capital split by the Danube into Buda and Pest.
 A: Budapest
-Choices: Berlin ; Vilnius
+Choices: Oslo ; The Hague
 
 Type: short
 Q: Which citie fits this description: Poland's capital, rebuilt after its destruction in WWII.
 A: Warsaw
-Choices: Istanbul ; Tallinn
+Choices: Vilnius ; Lyon
 
 Type: short
 Q: Which citie fits this description: Hilly Atlantic capital with trams and pastel de nata.
 A: Lisbon
-Choices: Brussels ; Reykjavík
+Choices: Brussels ; Munich
 
 Type: short
 Q: Which citie fits this description: Ancient city of the Acropolis and Parthenon.
 A: Athens
-Choices: Kraków ; Stockholm
+Choices: Liverpool ; Naples
 
 Type: short
 Q: Which citie fits this description: Irish capital, home of Guinness and many tech companies.
 A: Dublin
-Choices: Manchester ; Riga
+Choices: Frankfurt ; Warsaw
 
 Type: short
 Q: Which citie fits this description: Scotland's capital with its castle and summer festival.
 A: Edinburgh
-Choices: Prague ; Frankfurt
+Choices: Vilnius ; Paris
 
 Type: short
 Q: Which citie fits this description: Bike-friendly Danish capital with the Little Mermaid statue.
 A: Copenhagen
-Choices: Liverpool ; Frankfurt
+Choices: Florence ; Marseille
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prague, Budapest, Warsaw, Lisbon).

@@ -31,42 +31,42 @@ Stipe Miocic: Often called the best UFC heavyweight; retired 2024.
 Type: short
 Q: Which fighter fits this description: The UFC's biggest star and seller of pay-per-views.
 A: Conor McGregor
-Choices: Gordon Ryan ; Bernard Hopkins
+Choices: Rico Verhoeven ; Alexander Volkanovski
 
 Type: short
 Q: Which fighter fits this description: "The Spider."
 A: Anderson Silva
-Choices: Dustin Poirier ; Randy Couture
+Choices: Joe Frazier ; Fedor Emelianenko
 
 Type: short
 Q: Which fighter fits this description: One of the best pound-for-pound fighters.
 A: Alexander Volkanovski
-Choices: Dustin Poirier ; Khabib Nurmagomedov
+Choices: Amanda Nunes ; Daniel Cormier
 
 Type: short
 Q: Which fighter fits this description: Record for most significant strikes in UFC history.
 A: Max Holloway
-Choices: Sugar Ray Robinson ; Floyd Mayweather Jr.
+Choices: Georges St-Pierre ; Tyson Fury
 
 Type: short
 Q: Which fighter fits this description: "The Last Stylebender."
 A: Israel Adesanya
-Choices: Randy Couture ; Marvin Hagler
+Choices: Stipe Miocic ; Lennox Lewis
 
 Type: short
 Q: Which fighter fits this description: "Poatan," devastating striker.
 A: Alex Pereira
-Choices: Demetrious Johnson ; Roberto Durán
+Choices: Óscar De La Hoya ; Randy Couture
 
 Type: short
 Q: Which fighter fits this description: Now a top commentator.
 A: Daniel Cormier
-Choices: Floyd Mayweather Jr. ; Max Holloway
+Choices: Oleksandr Usyk ; Claressa Shields
 
 Type: short
 Q: Which fighter fits this description: Often called the best UFC heavyweight, retired 2024.
 A: Stipe Miocic
-Choices: Israel Adesanya ; Terence Crawford
+Choices: Helio Gracie ; Bruce Lee
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Conor McGregor, Anderson Silva, Alexander Volkanovski, Max Holloway).

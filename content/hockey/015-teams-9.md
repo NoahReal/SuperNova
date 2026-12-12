@@ -31,42 +31,42 @@ Medicine Hat Tigers: WHL club where Gavin McKenna starred, 2025 WHL champions.
 Type: short
 Q: Which team fits this description: Sidney Crosby's junior team, Vincent Lecavalier also played there.
 A: Rimouski Océanic
-Choices: Cape Breton Eagles ; London Knights
+Choices: Florida Panthers ; University of Denver Pioneers
 
 Type: short
 Q: Which team fits this description: Halifax's junior team, where Nathan MacKinnon and Nico Hischier starred.
 A: Halifax Mooseheads
-Choices: Laval Rocket ; Arizona Coyotes
+Choices: Colorado Avalanche ; Cape Breton Eagles
 
 Type: short
 Q: Which team fits this description: Junior club that won the 2025 QMJHL title.
 A: Moncton Wildcats
-Choices: Ak Bars Kazan ; Soviet Union (Red Army)
+Choices: Rimouski Océanic ; Arizona Coyotes
 
 Type: short
 Q: Which team fits this description: Two-time Memorial Cup winners (2011, 2022).
 A: Saint John Sea Dogs
-Choices: Boston College Eagles ; Vegas Golden Knights
+Choices: Saginaw Spirit ; HIFK
 
 Type: short
 Q: Which team fits this description: Sydney, Nova Scotia's junior team.
 A: Cape Breton Eagles
-Choices: Toronto Marlies ; Saint John Sea Dogs
+Choices: St. Louis Blues ; Boston Bruins
 
 Type: short
 Q: Which team fits this description: Guy Lafleur's junior team, 2023 Memorial Cup champions under Patrick Roy.
 A: Quebec Remparts
-Choices: Toronto Marlies ; Florida Panthers
+Choices: Dynamo Moscow ; Quebec Nordiques
 
 Type: short
 Q: Which team fits this description: Junior club that won the 2012 Memorial Cup.
 A: Shawinigan Cataractes
-Choices: San Jose Sharks ; Buffalo Sabres
+Choices: Oshawa Generals ; Ottawa Senators
 
 Type: short
 Q: Which team fits this description: WHL club where Gavin McKenna starred, 2025 WHL champions.
 A: Medicine Hat Tigers
-Choices: PWHL ; Quebec Nordiques
+Choices: Toronto Marlies ; Florida Panthers
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rimouski Océanic, Halifax Mooseheads, Moncton Wildcats, Saint John Sea Dogs).

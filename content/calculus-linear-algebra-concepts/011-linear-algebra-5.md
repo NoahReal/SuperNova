@@ -41,25 +41,25 @@ Solving a linear system: An inconsistent row means there is no solution.
 Type: recall
 Q: Why change basis?
 A: A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal.
-Choices: Write the augmented matrix, row reduce, check consistency, back-substitute. ; A nonzero vector whose direction is unchanged by A, only scaled, so Av = lambda v.
+Choices: They describe stretching along key directions, such as the stability of a system or principal axes of data. ; Factors any matrix into a rotation, a stretch and another rotation.
 Why: The same vector has different coordinates in different bases. Changing basis does not change the underlying transformation.
 
 Type: recall
 Q: What is the null space of A?
 A: The set of all vectors x with Ax = 0.
-Choices: No vector in the set can be built from the others. ; How aligned two vectors are, zero means perpendicular.
+Choices: Nonzero determinant, full rank, independent columns and trivial null space. ; A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal.
 Why: It records which directions the transformation crushes to zero. Rank plus nullity equals the number of columns.
 
 Type: recall
 Q: Which statements are equivalent to a square matrix being invertible?
 A: Nonzero determinant, full rank, independent columns and trivial null space.
-Choices: Their dot product is zero, so they are perpendicular. ; The orthogonal directions along which data varies most, which are eigenvectors of the covariance matrix.
+Choices: Applies a linear transformation, such as a rotation, stretch or projection. ; A square matrix with zero determinant that has no inverse.
 Why: These conditions all say the transformation does not collapse any direction. If any one fails, all of them fail.
 
 Type: recall
 Q: What is the usual order for solving Ax = b by elimination?
 A: Write the augmented matrix, row reduce, check consistency, back-substitute.
-Choices: A square matrix with zero determinant that has no inverse. ; A linear transformation or a table of numbers.
+Choices: An object with magnitude and direction, written as an ordered list of numbers. ; A direction that a transformation only stretches, not rotates.
 Why: Row operations do not change the solution set. An inconsistent row means there is no solution.
 
 Type: explain

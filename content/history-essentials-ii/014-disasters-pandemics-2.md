@@ -29,37 +29,37 @@ Chernobyl: Worst nuclear accident.
 Type: short
 Q: Which disasters & pandemic fits this description: About 1,500 died, many victims buried in Halifax.
 A: Titanic
-Choices: Lisbon earthquake ; Haiti earthquake
+Choices: Swissair Flight 111 ; Irish Great Famine
 
 Type: short
 Q: Which disasters & pandemic fits this description: About 2,000 killed in the largest accidental explosion before the atomic age.
 A: Halifax Explosion
-Choices: Great Chilean earthquake ; Ocean Ranger
+Choices: Turkey-Syria earthquake ; Ocean Ranger
 
 Type: short
 Q: Which disasters & pandemic fits this description: Killed perhaps 50 million.
 A: Spanish flu
-Choices: Bhopal gas leak ; Fukushima
+Choices: Hurricane Fiona ; Turkey-Syria earthquake
 
 Type: short
 Q: Which disasters & pandemic fits this description: Tens of millions died after the Great Leap Forward.
 A: Great Chinese famine
-Choices: Great Chilean earthquake ; Hurricane Fiona
+Choices: Chernobyl ; Swissair Flight 111
 
 Type: short
 Q: Which disasters & pandemic fits this description: Strongest ever recorded (9.5).
 A: Great Chilean earthquake
-Choices: Swissair Flight 111 ; Spanish flu
+Choices: Lisbon earthquake ; Irish Great Famine
 
 Type: short
 Q: Which disasters & pandemic fits this description: Worst industrial disaster, thousands killed.
 A: Bhopal gas leak
-Choices: Plague of Justinian ; HIV/AIDS pandemic
+Choices: Spanish flu ; Hurricane Katrina
 
 Type: short
 Q: Which disasters & pandemic fits this description: Worst nuclear accident.
 A: Chernobyl
-Choices: Eruption of Vesuvius ; Bhopal gas leak
+Choices: Irish Great Famine ; Indian Ocean tsunami
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Titanic, Halifax Explosion, Spanish flu, Great Chinese famine).

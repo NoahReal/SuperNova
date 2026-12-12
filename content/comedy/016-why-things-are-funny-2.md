@@ -29,37 +29,37 @@ Observational comedy: Finding the absurd in everyday life.
 Type: short
 Q: Which why things are funny fits this description: A beat before the punchline builds tension.
 A: Timing and the pause
-Choices: Callback ; Self-deprecation
+Choices: Punching up vs punching down ; Incongruity theory
 
 Type: short
 Q: Which why things are funny fits this description: Leading the audience to one assumption, then revealing another.
 A: Misdirection
-Choices: Irony and sarcasm ; Exaggeration (hyperbole)
+Choices: Exaggeration (hyperbole) ; Irony and sarcasm
 
 Type: short
 Q: Which why things are funny fits this description: Blowing something up beyond reason.
 A: Exaggeration (hyperbole)
-Choices: Bombing ; Deadpan
+Choices: Incongruity theory ; Bombing
 
 Type: short
 Q: Which why things are funny fits this description: Treating something huge as trivial, very British.
 A: Understatement
-Choices: Wordplay and puns ; Cringe comedy
+Choices: Dark comedy ; Timing and the pause
 
 Type: short
 Q: Which why things are funny fits this description: Saying the opposite of what is meant.
 A: Irony and sarcasm
-Choices: Rule of three ; Exaggeration (hyperbole)
+Choices: Punching up vs punching down ; Dark comedy
 
 Type: short
 Q: Which why things are funny fits this description: Double meanings of words.
 A: Wordplay and puns
-Choices: Deadpan ; Parody
+Choices: Irony and sarcasm ; Bombing
 
 Type: short
 Q: Which why things are funny fits this description: Finding the absurd in everyday life.
 A: Observational comedy
-Choices: Wordplay and puns ; Incongruity theory
+Choices: Punching up vs punching down ; Crowd work
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Timing and the pause, Misdirection, Exaggeration (hyperbole), Understatement).

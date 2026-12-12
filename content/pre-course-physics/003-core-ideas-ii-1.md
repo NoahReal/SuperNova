@@ -62,43 +62,43 @@ Energy conservation: Ignoring friction losses to heat.
 Type: recall
 Q: What is the difference between a vector and a scalar?
 A: A vector has magnitude and direction, a scalar has magnitude only.
-Choices: About 9.8 m/s squared downward, regardless of mass if air resistance is ignored. ; Forces come in equal and opposite pairs acting on different objects.
+Choices: About 9.8 m/s squared downward, regardless of mass if air resistance is ignored. ; Energy cannot be created or destroyed, only transformed or transferred.
 Why: Forces and velocities need direction. Treating speed and velocity as the same.
 
 Type: recall
 Q: What does Newton's first law say?
 A: An object keeps its state of motion unless a net force acts on it.
-Choices: It is proportional to the square of speed. ; Force times distance moved in the direction of the force.
+Choices: Energy cannot be created or destroyed, only transformed or transferred. ; Forces come in equal and opposite pairs acting on different objects.
 Why: It defines inertia. Thinking a force is needed to keep moving.
 
 Type: short
 Q: What is Newton's second law?
 A: Net force equals mass times acceleration.
-Choices: Voltage equals current times resistance. ; Conduction, convection and radiation.
+Choices: Speed equals frequency times wavelength. ; Conduction, convection and radiation.
 Why: It links forces to motion for all mechanics. Using any force instead of the net force.
 
 Type: recall
 Q: What does Newton's third law say?
 A: Forces come in equal and opposite pairs acting on different objects.
-Choices: A vector has magnitude and direction, a scalar has magnitude only. ; Mass times velocity, it is conserved in a system with no external net force.
+Choices: Mass times velocity, it is conserved in a system with no external net force. ; Energy cannot be created or destroyed, only transformed or transferred.
 Why: It explains propulsion and recoil. Believing the pair cancels because it is on the same object.
 
 Type: recall
 Q: What is the acceleration due to gravity near Earth's surface?
 A: About 9.8 m/s squared downward, regardless of mass if air resistance is ignored.
-Choices: It is proportional to the square of speed. ; The rate of doing work or transferring energy.
+Choices: Forces come in equal and opposite pairs acting on different objects. ; An object keeps its state of motion unless a net force acts on it.
 Why: It sets the scale for projectile problems. Thinking heavier objects fall faster in a vacuum.
 
 Type: recall
 Q: How is work defined?
 A: Force times distance moved in the direction of the force.
-Choices: It is proportional to the square of speed. ; The rate of doing work or transferring energy.
+Choices: About 9.8 m/s squared downward, regardless of mass if air resistance is ignored. ; It is proportional to the square of speed.
 Why: Work changes energy. Counting force with no displacement as work.
 
 Type: recall
 Q: What does conservation of energy say?
 A: Energy cannot be created or destroyed, only transformed or transferred.
-Choices: The rate of doing work or transferring energy. ; Mass times velocity, it is conserved in a system with no external net force.
+Choices: About 9.8 m/s squared downward, regardless of mass if air resistance is ignored. ; Force times distance moved in the direction of the force.
 Why: It solves problems without tracking every detail. Ignoring friction losses to heat.
 
 Type: explain

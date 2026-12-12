@@ -25,27 +25,27 @@ LSU Tigers baseball: Eight College World Series titles, including 2023 and 2025.
 Type: short
 Q: Which team fits this description: Pan American Games gold medallists (2011, 2015).
 A: Team Canada
-Choices: Chicago Cubs ; Colorado Rockies
+Choices: Oakland/Athletics ; Chicago Cubs
 
 Type: short
 Q: Which team fits this description: "Wait till next year" team that finally won in 1955 before moving to Los Angeles.
 A: Brooklyn Dodgers
-Choices: Kansas City Royals ; Colorado Rockies
+Choices: Team Canada ; Arizona Diamondbacks
 
 Type: short
 Q: Which team fits this description: Home of the "Shot Heard 'Round the World" (1951) before moving to San Francisco.
 A: New York Giants (baseball)
-Choices: Milwaukee Brewers ; Seattle Mariners
+Choices: St. Louis Cardinals ; Detroit Tigers
 
 Type: short
 Q: Which team fits this description: Leagues for Black players during segregation, their stats were added to MLB records in 2024.
 A: Negro Leagues
-Choices: Texas Rangers ; Dominican Republic
+Choices: Toronto Blue Jays ; Arizona Diamondbacks
 
 Type: short
 Q: Which team fits this description: Eight College World Series titles, including 2023 and 2025.
 A: LSU Tigers baseball
-Choices: Toronto Blue Jays ; Houston Astros
+Choices: Team Japan (Samurai Japan) ; Texas Rangers
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Team Canada, Brooklyn Dodgers, New York Giants (baseball), Negro Leagues).

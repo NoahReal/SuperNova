@@ -68,43 +68,43 @@ Sustainable forestry: Slower and costlier.
 Type: recall
 Q: Why rotate crops?
 A: It breaks pest cycles and restores nutrients, as legumes fix nitrogen.
-Choices: Combining monitoring, biological control and targeted pesticides. ; Fishers own shares of the total catch, tradable like property.
+Choices: Organic matter, microbes and structure that hold water and nutrients. ; To stabilize income and secure food supply.
 Why: Different crops use different nutrients. Monocultures need more inputs.
 
 Type: recall
 Q: What makes soil healthy?
 A: Organic matter, microbes and structure that hold water and nutrients.
-Choices: Planting without plowing, to keep soil structure and cut erosion. ; To stabilize income and secure food supply.
+Choices: Clearing for cattle, soy and palm oil. ; Growing trees with crops or livestock for shade, soil and income.
 Why: No-till and cover crops protect it. Erosion removes topsoil faster than it forms.
 
 Type: recall
 Q: What is no-till?
 A: Planting without plowing, to keep soil structure and cut erosion.
-Choices: Drought plus plowing of prairie grass left soil to blow away in the 1930s. ; Organic matter, microbes and structure that hold water and nutrients.
+Choices: Using GPS and sensors to apply seed, water and fertilizer exactly where needed. ; Organic matter, microbes and structure that hold water and nutrients.
 Why: Residue shades and feeds soil. Needs herbicides for weed control.
 
 Type: recall
 Q: What caused the Dust Bowl?
 A: Drought plus plowing of prairie grass left soil to blow away in the 1930s.
-Choices: To stabilize income and secure food supply. ; Hybrid seeds don't breed true and patents restrict reuse.
+Choices: Protected zones let fish stocks recover and spill over. ; Fishers own shares of the total catch, tradable like property.
 Why: Deep roots had held soil. Led to soil conservation policy.
 
 Type: recall
 Q: What is precision agriculture?
 A: Using GPS and sensors to apply seed, water and fertilizer exactly where needed.
-Choices: Growing trees with crops or livestock for shade, soil and income. ; Wild catch has plateaued, and farmed fish now supply about half of seafood.
+Choices: It avoids synthetic pesticides and fertilizers, using rotation and compost. ; Drought plus plowing of prairie grass left soil to blow away in the 1930s.
 Why: Cuts waste. High equipment cost favors big farms.
 
 Type: recall
 Q: Why do farms need pollinators?
 A: About a third of food crops depend on animal pollination.
-Choices: Catching fish faster than populations can replace them. ; Wild catch has plateaued, and farmed fish now supply about half of seafood.
+Choices: Wild catch has plateaued, and farmed fish now supply about half of seafood. ; Drip irrigation delivers water to roots with little loss.
 Why: Bees move pollen between flowers. Pesticides and disease harm hives.
 
 Type: recall
 Q: What is IPM?
 A: Combining monitoring, biological control and targeted pesticides.
-Choices: To stabilize income and secure food supply. ; Drip irrigation delivers water to roots with little loss.
+Choices: It breaks pest cycles and restores nutrients, as legumes fix nitrogen. ; To stabilize income and secure food supply.
 Why: Reduces resistance. Needs knowledge and monitoring time.
 
 Type: short

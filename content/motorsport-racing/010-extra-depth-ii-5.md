@@ -65,49 +65,49 @@ Aerodynamics: Helps.
 Type: short
 Q: What does the safety car do?
 A: Slows the field after an incident.
-Choices: A French four-time champion. ; High-speed racing and the Italian GP.
+Choices: The premier motorcycle road racing class. ; To change tyres and sometimes repair.
 Why: Bunches cars. Races.
 
 Type: short
 Q: What does a red flag mean?
 A: The race is stopped.
-Choices: An electric single-seater championship. ; Let a faster car pass.
+Choices: Using underbody airflow to create downforce. ; A US stock car racing series.
 Why: Safety. Start.
 
 Type: short
 Q: What does a black flag mean?
 A: Disqualification of a driver.
-Choices: An endurance race in France. ; A French four-time champion.
+Choices: Circuit Gilles Villeneuve in Montreal. ; Let a faster car pass.
 Why: Penalty. Start.
 
 Type: short
 Q: What does a blue flag mean?
 A: Let a faster car pass.
-Choices: Recovering braking energy as electricity. ; High-tech engineering and logistics.
+Choices: High-speed racing and the Italian GP. ; Cheap training for many top drivers.
 Why: Lapping. Danger.
 
 Type: recall
 Q: What is the F1 power unit?
 A: A turbo hybrid V6 with energy recovery.
-Choices: Awards for teams based on combined driver points. ; Pitting earlier to gain track position on fresh tyres.
+Choices: A famed Canadian F1 driver of the 1970s and early 1980s. ; A long off-road endurance event now held in Saudi Arabia.
 Why: 1.6 litre. V12.
 
 Type: short
 Q: What is regenerative braking?
 A: Recovering braking energy as electricity.
-Choices: The race is stopped. ; A US stock car racing series.
+Choices: High-tech engineering and logistics. ; Disqualification of a driver.
 Why: ERS. Waste.
 
 Type: short
 Q: Why is motorsport expensive?
 A: High-tech engineering and logistics.
-Choices: Using underbody airflow to create downforce. ; Faster but wearing quicker.
+Choices: An electric single-seater championship. ; Disqualification of a driver.
 Why: Budgets. Cheap.
 
 Type: recall
 Q: Why do cars follow in dirty air?
 A: Turbulence reduces downforce for the car behind.
-Choices: Winning Monaco, Indy 500 and Le Mans. ; A limit on team spending introduced in 2021.
+Choices: A drag reduction system letting a following car open its rear wing. ; A protective structure over the F1 cockpit.
 Why: Overtaking hard. Helps.
 
 Type: explain

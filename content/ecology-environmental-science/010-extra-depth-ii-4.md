@@ -65,49 +65,49 @@ Ecosystem services: Pet.
 Type: recall
 Q: What causes acid rain?
 A: Sulfur and nitrogen oxides from burning fuel.
-Choices: Convert ammonia into nitrates plants can use. ; Movement of carbon through air, life, oceans and rocks.
+Choices: Total greenhouse emissions from an activity or person. ; A species' role and conditions it needs.
 Why: Damages forests. CO2.
 
 Type: short
 Q: What does the ozone layer do?
 A: Absorbs harmful UV radiation.
-Choices: Overuse of shared resources by individuals. ; Gases trapping heat in the atmosphere.
+Choices: Benefits nature gives people. ; Many crops depend on them.
 Why: CFCs damaged it. Warms.
 
 Type: short
 Q: What did the Montreal Protocol do?
 A: Phased out ozone-depleting substances.
-Choices: Many offspring, little care, fast growth. ; Absorbs harmful UV radiation.
+Choices: They outcompete natives without natural predators. ; Habitat loss.
 Why: 1987 success. Carbon.
 
 Type: short
 Q: What is the greenhouse effect?
 A: Gases trapping heat in the atmosphere.
-Choices: Warming and acidification cause bleaching. ; Habitat loss.
+Choices: Genetic, species and ecosystem diversity. ; Preserving habitats and species.
 Why: Natural and enhanced. Hole.
 
 Type: recall
 Q: What is the difference between climate and weather?
 A: Climate is long-term average, weather is short-term.
-Choices: Excess nutrients causing algal blooms and oxygen loss. ; Convert ammonia into nitrates plants can use.
+Choices: Water with too little oxygen to support life. ; One with outsized effect on its ecosystem.
 Why: Time scale. Same.
 
 Type: recall
 Q: What is a carbon footprint?
 A: Total greenhouse emissions from an activity or person.
-Choices: About 10 percent of energy passes to the next trophic level. ; An organism making food from sunlight or chemicals.
+Choices: Effects of predators rippling down food webs. ; Water with too little oxygen to support life.
 Why: Measured in CO2e. Weight.
 
 Type: recall
 Q: What is a renewable resource?
 A: One that replenishes naturally on human timescales.
-Choices: Sulfur and nitrogen oxides from burning fuel. ; Coasts from storms and nurseries for fish.
+Choices: An organism making food from sunlight or chemicals. ; A region with many endemic species under threat.
 Why: Solar and wind. Coal.
 
 Type: short
 Q: What are ecosystem services?
 A: Benefits nature gives people.
-Choices: They outcompete natives without natural predators. ; A position in the food chain.
+Choices: Gases trapping heat in the atmosphere. ; Genetic, species and ecosystem diversity.
 Why: Pollination. Pet.
 
 Type: explain

@@ -51,31 +51,31 @@ Heat and temperature: Using them interchangeably.
 Type: recall
 Q: When does a force do no work?
 A: When it is perpendicular to the motion.
-Choices: Forces come in equal and opposite pairs acting on different objects. ; How many wave cycles pass a point per second.
+Choices: No, all fall with the same acceleration. ; Heat is energy transferred, temperature measures average particle energy.
 Why: Energy. Thinking any force does work.
 
 Type: recall
 Q: Do heavier objects fall faster in a vacuum?
 A: No, all fall with the same acceleration.
-Choices: When it is perpendicular to the motion. ; Energy changes form but the total remains constant in an isolated system.
+Choices: Forces come in equal and opposite pairs acting on different objects. ; Energy changes form but the total remains constant in an isolated system.
 Why: Free fall. Confusing air resistance with gravity.
 
 Type: short
 Q: What does Ohm's law relate?
 A: Voltage equals current times resistance.
-Choices: Force equals mass times acceleration. ; Velocity includes direction, speed does not.
+Choices: Mass times velocity. ; Force equals mass times acceleration.
 Why: Circuits. Applying it to all components.
 
 Type: recall
 Q: What does frequency measure?
 A: How many wave cycles pass a point per second.
-Choices: Heat is energy transferred, temperature measures average particle energy. ; Energy changes form but the total remains constant in an isolated system.
+Choices: When it is perpendicular to the motion. ; No, all fall with the same acceleration.
 Why: Sound and light. Mixing it with wavelength.
 
 Type: recall
 Q: How do heat and temperature differ?
 A: Heat is energy transferred, temperature measures average particle energy.
-Choices: How many wave cycles pass a point per second. ; Forces come in equal and opposite pairs acting on different objects.
+Choices: Energy changes form but the total remains constant in an isolated system. ; How many wave cycles pass a point per second.
 Why: Thermodynamics. Using them interchangeably.
 
 Type: explain

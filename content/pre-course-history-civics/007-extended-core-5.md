@@ -69,49 +69,49 @@ Soviet collapse: Saying 1989.
 Type: short
 Q: When did World War II begin and end?
 A: 1939 to 1945.
-Choices: Order shows cause and consequence. ; Economic crisis, nationalism and weak democracies.
+Choices: Order shows cause and consequence. ; Eligible citizens voted directly on laws.
 Why: It killed tens of millions. Starting it in 1941.
 
 Type: recall
 Q: What was the Holocaust?
 A: The Nazi genocide of six million Jews, plus other persecuted groups.
-Choices: The transfer of plants, animals, people and diseases between hemispheres. ; Contact representatives, join groups, volunteer and inform themselves.
+Choices: A monarch whose powers are limited by a constitution. ; Growing connection of economies, cultures and people worldwide.
 Why: It shaped human rights law. Calling it a side effect of war.
 
 Type: recall
 Q: Why was the UN created?
 A: To maintain peace and cooperation after WWII, in 1945.
-Choices: By elected magistrates, a Senate and assemblies. ; A first-hand record from the time, such as a letter, diary or photograph.
+Choices: Contact representatives, join groups, volunteer and inform themselves. ; A monarch whose powers are limited by a constitution.
 Why: It addresses security and rights. Confusing it with the League of Nations.
 
 Type: recall
 Q: What was the Cold War?
 A: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly.
-Choices: The overthrow of the monarchy beginning in 1789 in the name of liberty and equality. ; Fundamental freedoms, democratic rights and equality, among others.
+Choices: To maintain peace and cooperation after WWII, in 1945. ; Rights such as voting, and duties such as obeying laws.
 Why: It shaped global politics. Saying it was a direct war.
 
 Type: recall
 Q: What was decolonization?
 A: Colonies in Africa and Asia gaining independence, mostly after 1945.
-Choices: Rights such as voting, and duties such as obeying laws. ; The forced transport of millions of Africans to the Americas.
+Choices: The transfer of plants, animals, people and diseases between hemispheres. ; Everyone, including rulers, is subject to the same laws.
 Why: It created many new states. Saying it happened overnight.
 
 Type: recall
 Q: What was the US civil rights movement?
 A: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s.
-Choices: The executive comes from the legislature and needs its confidence. ; The transfer of plants, animals, people and diseases between hemispheres.
+Choices: By elected magistrates, a Senate and assemblies. ; Civil wars and the rise of Augustus as emperor.
 Why: It changed US law. Placing it in the 1930s.
 
 Type: recall
 Q: What did the fall of the Berlin Wall in 1989 signal?
 A: The decline of communist rule in Eastern Europe.
-Choices: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s. ; Fundamental freedoms, democratic rights and equality, among others.
+Choices: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly. ; A first-hand record from the time, such as a letter, diary or photograph.
 Why: It led to German reunification. Dating it to 1961.
 
 Type: short
 Q: When did the Soviet Union dissolve?
 A: In 1991.
-Choices: Eligible citizens voted directly on laws. ; Economic crisis, nationalism and weak democracies.
+Choices: Reason, rights and limits on authority. ; 1939 to 1945.
 Why: It ended the Cold War. Saying 1989.
 
 Type: explain

@@ -57,37 +57,37 @@ Wrongful dismissal: Saying employers need no reason.
 Type: recall
 Q: What does privity of contract mean?
 A: Only parties to a contract can sue or be sued on it.
-Choices: Transferring the benefit of a contract to another. ; One party abusing a position of trust to obtain consent.
+Choices: One party abusing a position of trust to obtain consent. ; Termination without just cause or reasonable notice.
 Why: Exceptions exist. Allowing third parties to enforce freely.
 
 Type: recall
 Q: What is assignment of a contract right?
 A: Transferring the benefit of a contract to another.
-Choices: Termination without just cause or reasonable notice. ; A contract so unfair that arises from unequal bargaining power may be set aside.
+Choices: The parties lack intention to create legal relations. ; An unforeseen event makes performance impossible or radically different.
 Why: Burdens usually cannot be assigned alone. Assuming duties pass freely.
 
 Type: short
 Q: What implied condition applies to goods sold by description?
 A: The goods must match the description.
-Choices: Courts cannot enforce vague agreements. ; Pressure or threats forcing agreement.
+Choices: Pressure or threats forcing agreement. ; Courts cannot enforce vague agreements.
 Why: It protects buyers. Assuming caveat emptor fully applies.
 
 Type: recall
 Q: Why do consumer laws exist?
 A: To correct unequal bargaining power and information.
-Choices: The parties lack intention to create legal relations. ; A contract so unfair that arises from unequal bargaining power may be set aside.
+Choices: An unforeseen event makes performance impossible or radically different. ; Termination without just cause or reasonable notice.
 Why: They override unfair terms. Applying to business-to-business.
 
 Type: recall
 Q: What is the key test for employee versus contractor?
 A: Control, tools, risk and integration into the business.
-Choices: Transferring the benefit of a contract to another. ; Termination without just cause or reasonable notice.
+Choices: Transferring the benefit of a contract to another. ; The parties lack intention to create legal relations.
 Why: Status affects rights. Relying on the contract label.
 
 Type: recall
 Q: What is wrongful dismissal?
 A: Termination without just cause or reasonable notice.
-Choices: Transferring the benefit of a contract to another. ; The parties lack intention to create legal relations.
+Choices: Control, tools, risk and integration into the business. ; An unforeseen event makes performance impossible or radically different.
 Why: Employees can claim damages. Saying employers need no reason.
 
 Type: explain

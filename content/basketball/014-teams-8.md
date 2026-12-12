@@ -31,42 +31,42 @@ Paris Basketball: Young club built in the 2020s, a EuroLeague newcomer.
 Type: short
 Q: Which team fits this description: Italy's most successful club, three-time European champions.
 A: Olimpia Milano
-Choices: Dallas Mavericks ; Chicago Bulls
+Choices: UConn Huskies (men) ; LSU Tigers (women)
 
 Type: short
 Q: Which team fits this description: Bologna club that won the EuroLeague in 1998 and 2001.
 A: Virtus Bologna
-Choices: Phoenix Suns ; CSKA Moscow
+Choices: Miami Heat ; Toronto Tempo
 
 Type: short
 Q: Which team fits this description: Basketball arm of the football giant, a German title regular.
 A: Bayern Munich Basketball
-Choices: ALBA Berlin ; Valencia Basket
+Choices: Indiana Hoosiers ; Las Vegas Aces
 
 Type: short
 Q: Which team fits this description: Berlin club known for developing young talent.
 A: ALBA Berlin
-Choices: Olympiacos ; Los Angeles Sparks
+Choices: Atlanta Dream ; Chicago Bulls
 
 Type: short
 Q: Which team fits this description: Basque club from Vitoria that developed many NBA players.
 A: Baskonia
-Choices: Niagara River Lions ; Los Angeles Sparks
+Choices: Phoenix Suns ; Villanova Wildcats
 
 Type: short
 Q: Which team fits this description: Spanish club that won the 2017 ACB title and multiple EuroCups.
 A: Valencia Basket
-Choices: Orlando Magic ; Maccabi Tel Aviv
+Choices: CSKA Moscow ; Utah Jazz
 
 Type: short
 Q: Which team fits this description: Rose quickly into a EuroLeague contender in the 2020s.
 A: Monaco Basket
-Choices: Detroit Pistons ; ALBA Berlin
+Choices: Niagara River Lions ; Indiana Fever
 
 Type: short
 Q: Which team fits this description: Young club built in the 2020s, a EuroLeague newcomer.
 A: Paris Basketball
-Choices: Harlem Globetrotters ; Edmonton Stingers
+Choices: Partizan Belgrade ; Utah Jazz
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olimpia Milano, Virtus Bologna, Bayern Munich Basketball, ALBA Berlin).

@@ -37,52 +37,52 @@ Olympic hockey (women) 2018: Shootout win over Canada.
 Type: short
 Q: Which championship fits this description: Crosby's 'Golden Goal' in Vancouver
 A: Olympic hockey (men) 2010
-Choices: Stanley Cup (NHL) 1999-00 ; Stanley Cup (NHL) 1997-98
+Choices: Pittsburgh Penguins ; Olympic hockey (women) 2018
 
 Type: short
 Q: Who was the winner of Olympic hockey (men) 2014?
 A: Canada
-Choices: Olympic hockey (men) 2026 ; Memorial Cup (CHL) 2017
+Choices: Olympic hockey (men) 2026 ; Hart Trophy (NHL MVP) 2025-26
 
 Type: short
 Q: Which championship fits this description: Olympic Athletes from Russia
 A: Olympic hockey (men) 2018
-Choices: Stanley Cup (NHL) 2005-06 ; Stanley Cup (NHL) 2019-20
+Choices: Stanley Cup (NHL) 1999-00 ; Stanley Cup (NHL) 1997-98
 
 Type: short
 Q: Which championship fits this description: No NHL players
 A: Olympic hockey (men) 2022
-Choices: Hart Trophy (NHL MVP) 2012-13 ; Memorial Cup (CHL) 2019
+Choices: Olympic hockey (men) 2026 ; Memorial Cup (CHL) 2017
 
 Type: short
 Q: Which championship fits this description: Beat Canada 2-1 in OT, Jack Hughes golden goal, NHL players returned
 A: Olympic hockey (men) 2026
-Choices: Finland ; Hart Trophy (NHL MVP) 2015-16
+Choices: Stanley Cup (NHL) 2005-06 ; Stanley Cup (NHL) 2019-20
 
 Type: short
 Q: Which championship fits this description: First women's Olympic tournament
 A: Olympic hockey (women) 1998
-Choices: Olympic hockey (men) 1992 ; Olympic hockey (women) 2026
+Choices: Hart Trophy (NHL MVP) 2012-13 ; Memorial Cup (CHL) 2019
 
 Type: short
 Q: Who was the winner of Olympic hockey (women) 2002?
 A: Canada
-Choices: Stanley Cup (NHL) 2006-07 ; Stanley Cup (NHL) 2012-13
+Choices: Finland ; Hart Trophy (NHL MVP) 2015-16
 
 Type: short
 Q: Who was the winner of Olympic hockey (women) 2006?
 A: Canada
-Choices: Olympic hockey (women) 2018 ; Stanley Cup (NHL) 2010-11
+Choices: Olympic hockey (men) 1992 ; Olympic hockey (women) 2026
 
 Type: short
 Q: Who was the winner of Olympic hockey (women) 2010?
 A: Canada
-Choices: Hart Trophy (NHL MVP) 2009-10 ; Stanley Cup (NHL) 1999-00
+Choices: Stanley Cup (NHL) 2006-07 ; Stanley Cup (NHL) 2012-13
 
 Type: short
 Q: Which championship fits this description: Comeback OT win over USA
 A: Olympic hockey (women) 2014
-Choices: Stanley Cup (NHL) 2023-24 ; Hart Trophy (NHL MVP) 2021-22
+Choices: Olympic hockey (women) 2018 ; Stanley Cup (NHL) 2010-11
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olympic hockey (men) 2010, Olympic hockey (men) 2014, Olympic hockey (men) 2018, Olympic hockey (men) 2022).

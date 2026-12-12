@@ -35,52 +35,52 @@ Which work is this: Seven generations of the Buendía family in Macondo. One Hun
 Type: short
 Q: Which work is this: Anna's affair with Vronsky and Levin's search for meaning.
 A: Anna Karenina
-Choices: One Thousand and One Nights ; Antigone
+Choices: The Aeneid ; Journey to the West
 
 Type: short
 Q: Which work is this: Emma Bovary's affairs and debts destroy her.
 A: Madame Bovary
-Choices: The Metamorphosis ; Robinson Crusoe
+Choices: Don Quixote ; The Tale of Genji
 
 Type: short
 Q: Which work is this: Huck and the escaped slave Jim raft down the Mississippi.
 A: Adventures of Huckleberry Finn
-Choices: Jane Eyre ; Metamorphoses
+Choices: Romeo and Juliet ; King Lear
 
 Type: short
 Q: Which work is this: Alice falls down a rabbit hole.
 A: Alice's Adventures in Wonderland
-Choices: Things Fall Apart ; Don Quixote
+Choices: The Brothers Karamazov ; The Iliad
 
 Type: short
 Q: Which work is this: Gregor Samsa wakes as a giant insect.
 A: The Metamorphosis
-Choices: Things Fall Apart ; Shahnameh
+Choices: Nineteen Eighty-Four ; Beowulf
 
 Type: short
 Q: Which work is this: Jay Gatsby's doomed pursuit of Daisy Buchanan.
 A: The Great Gatsby
-Choices: The Tale of Genji ; The Metamorphosis
+Choices: Moby-Dick ; Pride and Prejudice
 
 Type: short
 Q: Which work is this: Winston Smith rebels against Big Brother and the Party.
 A: Nineteen Eighty-Four
-Choices: Things Fall Apart ; Wuthering Heights
+Choices: Animal Farm ; Alice's Adventures in Wonderland
 
 Type: short
 Q: Which work is this: The farm animals' revolution turns into tyranny: "some animals are more equal than others".
 A: Animal Farm
-Choices: Journey to the West ; The Brothers Karamazov
+Choices: The Metamorphosis ; Robinson Crusoe
 
 Type: short
 Q: Which work is this: Okonkwo's Igbo world collapses with the arrival of missionaries and colonial rule.
 A: Things Fall Apart
-Choices: Song of Roland ; Oedipus Rex
+Choices: King Lear ; The Metamorphosis
 
 Type: short
 Q: Which work is this: Seven generations of the Buendía family in Macondo.
 A: One Hundred Years of Solitude
-Choices: Wuthering Heights ; Robinson Crusoe
+Choices: Paradise Lost ; One Thousand and One Nights
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anna Karenina, Madame Bovary, Adventures of Huckleberry Finn, Alice's Adventures in Wonderland).

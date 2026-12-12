@@ -31,42 +31,42 @@ Iran: Mojtaba succeeded his father Ali Khamenei, who was killed in US-Israeli st
 Type: short
 Q: Which world leader fits this description: Won a fourth term in October 2026 over Flávio Bolsonaro.
 A: Brazil
-Choices: United States ; Egypt
+Choices: Russia ; Pakistan
 
 Type: short
 Q: Which world leader fits this description: First female president (2024).
 A: Mexico
-Choices: North Korea ; South Korea
+Choices: Canada ; Brazil
 
 Type: short
 Q: Which world leader fits this description: Libertarian economist, elected 2023.
 A: Argentina
-Choices: Saudi Arabia ; Iran
+Choices: Egypt ; Brazil
 
 Type: short
 Q: Which world leader fits this description: Right-wing outsider, took office August 2026.
 A: Colombia
-Choices: Australia ; Germany
+Choices: Italy ; United Nations
 
 Type: short
 Q: Which world leader fits this description: President José Antonio Kast
 A: Chile
-Choices: Egypt ; China
+Choices: Syria ; Brazil
 
 Type: short
 Q: Which world leader fits this description: Took over after US forces captured Nicolás Maduro in January 2026.
 A: Venezuela
-Choices: Canada ; European Union
+Choices: Saudi Arabia ; NATO
 
 Type: short
 Q: Which world leader fits this description: October 2026 election gave no bloc a majority, coalition talks ongoing.
 A: Israel
-Choices: France ; Colombia
+Choices: United Nations ; Syria
 
 Type: short
 Q: Which world leader fits this description: Mojtaba succeeded his father Ali Khamenei, who was killed in US-Israeli strikes in February 2026.
 A: Iran
-Choices: Israel ; Italy
+Choices: United Nations ; Saudi Arabia
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brazil, Mexico, Argentina, Colombia).

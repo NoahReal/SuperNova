@@ -62,13 +62,13 @@ Pricing strategies: Using penetration pricing without cost advantage.
 Type: recall
 Q: What is the marketing concept?
 A: Achieving organizational goals by understanding and satisfying customer needs better than competitors.
-Choices: Actual output as a percentage of maximum possible output. ; Market penetration, market development, product development and diversification.
+Choices: Moves products from producer to consumer through intermediaries. ; Actual output as a percentage of maximum possible output.
 Why: It puts the customer at the centre. Equating marketing with selling.
 
 Type: recall
 Q: What do segmentation, targeting and positioning involve?
 A: Divide the market into groups, choose which to serve and define a distinctive place in customers' minds.
-Choices: Doubt after a purchase about whether it was the right choice. ; Moves products from producer to consumer through intermediaries.
+Choices: Primary data is collected for the current purpose, secondary data already exists. ; A concise description of how a brand serves a target market and how it differs from competitors.
 Why: It guides the whole marketing mix. Trying to appeal to everyone.
 
 Type: short
@@ -80,13 +80,13 @@ Why: Good segments are measurable, accessible and substantial. Using segments to
 Type: recall
 Q: What is a positioning statement?
 A: A concise description of how a brand serves a target market and how it differs from competitors.
-Choices: Moves products from producer to consumer through intermediaries. ; Attention, interest, desire and action stages of persuasion.
+Choices: Advertising, sales promotion, personal selling, public relations and direct marketing. ; The present value of profit expected from a customer relationship.
 Why: It aligns the team on what to say and do. Claiming to be best at everything.
 
 Type: recall
 Q: What are the levels of a product?
 A: Core benefit, actual product and augmented product.
-Choices: The added value a brand name gives a product beyond its functional benefits. ; Doubt after a purchase about whether it was the right choice.
+Choices: The step with the lowest capacity, limiting total output. ; Holding costs and obsolescence versus ordering costs and stockouts.
 Why: Competition often occurs at the augmented level. Describing only features and ignoring the core benefit.
 
 Type: short
@@ -98,7 +98,7 @@ Why: Strategy changes at each stage. Assuming all products follow the same curve
 Type: recall
 Q: What is the difference between skimming and penetration pricing?
 A: Skimming sets a high initial price, penetration sets a low price to gain share.
-Choices: Advertising, sales promotion, personal selling, public relations and direct marketing. ; Core benefit, actual product and augmented product.
+Choices: Continuous improvement involving everyone to meet customer requirements. ; Attention, interest, desire and action stages of persuasion.
 Why: Choice depends on demand and competition. Using penetration pricing without cost advantage.
 
 Type: explain

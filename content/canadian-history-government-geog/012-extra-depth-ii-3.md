@@ -65,49 +65,49 @@ Northwest Passage: Calling it a canal.
 Type: recall
 Q: When did national medicare begin?
 A: The Medical Care Act of 1966 led to nationwide coverage by 1972.
-Choices: It gave dominions legislative independence from Britain. ; Responsible government and unification of the Canadas.
+Choices: It allowed French civil law and Catholic religion. ; The French colony in North America from 1534 to 1763.
 Why: Tommy Douglas pioneered it in Saskatchewan. Crediting Trudeau.
 
 Type: recall
 Q: What was the Quiet Revolution?
 A: Rapid secularization and modernization of Quebec in the 1960s.
-Choices: A failed 1987 constitutional accord to bring Quebec into the constitution. ; A Metis leader who led the Red River and North-West resistance.
+Choices: The 1970 FLQ kidnappings, leading to the War Measures Act. ; Canadian forces captured it in 1917, a symbol of national unity.
 Why: It raised Quebec nationalism. Calling it violent.
 
 Type: recall
 Q: What was the October Crisis?
 A: The 1970 FLQ kidnappings, leading to the War Measures Act.
-Choices: Britain won the 1759 battle that led to the conquest of New France. ; Explored the St Lawrence for France in the 1530s.
+Choices: A failed 1987 constitutional accord to bring Quebec into the constitution. ; British North America remained separate from the US.
 Why: It tested civil liberties. Saying it was a war.
 
 Type: short
 Q: When were the Quebec sovereignty referendums?
 A: 1980 and 1995.
-Choices: John A. Macdonald. ; Six.
+Choices: France ceded New France to Britain. ; John A. Macdonald.
 Why: Both rejected sovereignty. Counting three.
 
 Type: recall
 Q: What was Meech Lake?
 A: A failed 1987 constitutional accord to bring Quebec into the constitution.
-Choices: Rapid secularization and modernization of Quebec in the 1960s. ; The Medical Care Act of 1966 led to nationwide coverage by 1972.
+Choices: A sea route through Arctic waters linking Atlantic and Pacific. ; It gave dominions legislative independence from Britain.
 Why: It strained unity. Saying it passed.
 
 Type: short
 Q: When was Nunavut created?
 A: 1999.
-Choices: France ceded New France to Britain. ; 1905.
+Choices: France ceded New France to Britain. ; Samuel de Champlain in 1608.
 Why: It is a territory governed largely by Inuit. Dating it to 1949.
 
 Type: short
 Q: How many time zones does Canada have?
 A: Six.
-Choices: 1905. ; 1999.
+Choices: 1905. ; France ceded New France to Britain.
 Why: It spans a vast area. Counting four.
 
 Type: recall
 Q: What is the Northwest Passage?
 A: A sea route through Arctic waters linking Atlantic and Pacific.
-Choices: It gave dominions legislative independence from Britain. ; To link British Columbia and bind the country together.
+Choices: The 1970 FLQ kidnappings, leading to the War Measures Act. ; Uprisings in Upper and Lower Canada demanding responsible government.
 Why: Warming makes it more accessible. Calling it a canal.
 
 Type: explain

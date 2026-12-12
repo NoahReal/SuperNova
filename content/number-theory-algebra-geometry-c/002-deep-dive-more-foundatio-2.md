@@ -53,37 +53,37 @@ Euclid's parallel postulate: Reality may follow curved geometry, as in general r
 Type: recall
 Q: How does a field differ from a ring?
 A: A field lets you divide by every nonzero element, a ring need not.
-Choices: The square of the hypotenuse equals the sum of the squares of the other two sides. ; a to the power p minus 1 is congruent to 1 mod p.
+Choices: Sine squared plus cosine squared equals one. ; It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
 Why: Integers form a ring, rationals form a field. Fields enable linear algebra, rings are more general.
 
 Type: recall
 Q: What does the discriminant of a quadratic tell you?
 A: Its sign shows whether there are two, one or no real roots.
-Choices: To give solutions to equations like x squared plus 1 equals zero. ; 2, it describes remainders, where numbers wrap around like a clock.
+Choices: It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero. ; Assume the opposite of the claim and show it leads to an impossibility.
 Why: B squared minus 4ac sits under the square root. It says nothing about complex roots' values.
 
 Type: recall
 Q: Why were complex numbers introduced?
 A: To give solutions to equations like x squared plus 1 equals zero.
-Choices: Every integer above 1 factors into primes in exactly one way, ignoring order. ; How much two vectors point in the same direction.
+Choices: A set with an operation that is closed, associative, has an identity and has inverses. ; Rise over run, the rate of change in y per unit x.
 Why: I squared equals minus one. They make polynomial equations fully solvable.
 
 Type: recall
 Q: What does the Pythagorean theorem say for a right triangle?
 A: The square of the hypotenuse equals the sum of the squares of the other two sides.
-Choices: Sine squared plus cosine squared equals one. ; It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
+Choices: A set with an operation that is closed, associative, has an identity and has inverses. ; Equal angles force the same shape, so lengths scale by one factor.
 Why: Area on the sides balances on the hypotenuse. Only works in flat Euclidean geometry.
 
 Type: recall
 Q: Why are corresponding sides of similar triangles in proportion?
 A: Equal angles force the same shape, so lengths scale by one factor.
-Choices: Assume the opposite of the claim and show it leads to an impossibility. ; 2, it describes remainders, where numbers wrap around like a clock.
+Choices: Assume the opposite of the claim and show it leads to an impossibility. ; a to the power p minus 1 is congruent to 1 mod p.
 Why: Scaling keeps angles but changes size. Area scales by the square of the factor.
 
 Type: recall
 Q: What happened when mathematicians dropped the parallel postulate?
 A: Non-Euclidean geometries appeared, such as spherical and hyperbolic.
-Choices: To give solutions to equations like x squared plus 1 equals zero. ; Sine squared plus cosine squared equals one.
+Choices: A field lets you divide by every nonzero element, a ring need not. ; Rise over run, the rate of change in y per unit x.
 Why: Parallel lines can meet or diverge. Reality may follow curved geometry, as in general relativity.
 
 Type: explain

@@ -59,43 +59,43 @@ Catalytic converter: Needs hot operation and unleaded fuel.
 Type: recall
 Q: What did vulcanization do to rubber?
 A: Sulfur cross-links made it elastic and durable.
-Choices: Joining many small monomers into a long chain. ; It fixes nitrogen from air into ammonia for fertiliser.
+Choices: Lithium ions shuttle between electrodes through an electrolyte. ; Molecules with the same formula but different structures.
 Why: Charles Goodyear developed it. Cross-linked rubber is hard to recycle.
 
 Type: recall
 Q: How do thermoplastics and thermosets differ?
 A: Thermoplastics soften when heated, thermosets harden permanently.
-Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; A specific cluster of atoms that gives a molecule characteristic reactions.
+Choices: A specific cluster of atoms that gives a molecule characteristic reactions. ; Design processes that reduce waste and hazard.
 Why: Cross-links in thermosets prevent remelting. Thermoplastics recycle more easily.
 
 Type: recall
 Q: Why was the Haber-Bosch process transformative?
 A: It fixes nitrogen from air into ammonia for fertiliser.
-Choices: Its molecules have a water-loving head and a grease-loving tail that surround oil. ; Molecules with the same formula but different structures.
+Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; Joining many small monomers into a long chain.
 Why: Needs high pressure and temperature. It uses lots of energy, mostly from natural gas.
 
 Type: recall
 Q: What does petroleum cracking do?
 A: Breaks large hydrocarbons into smaller, more valuable ones like gasoline.
-Choices: It fixes nitrogen from air into ammonia for fertiliser. ; A specific cluster of atoms that gives a molecule characteristic reactions.
+Choices: Design processes that reduce waste and hazard. ; They cut fossil carbon but can compete with food and land.
 Why: Heat and catalysts drive it. Produces byproducts that need handling.
 
 Type: recall
 Q: How does fractional distillation separate crude oil?
 A: By boiling point, as vapours condense at different heights in a column.
-Choices: It fixes nitrogen from air into ammonia for fertiliser. ; A specific cluster of atoms that gives a molecule characteristic reactions.
+Choices: They cut fossil carbon but can compete with food and land. ; Its molecules have a water-loving head and a grease-loving tail that surround oil.
 Why: Lighter fractions rise higher. Energy intensive.
 
 Type: recall
 Q: Why does soap remove grease?
 A: Its molecules have a water-loving head and a grease-loving tail that surround oil.
-Choices: A molecule that cannot be superimposed on its mirror image. ; Molecules with the same formula but different structures.
+Choices: It is cheap, flexible and chemically resistant. ; By boiling point, as vapours condense at different heights in a column.
 Why: Forms micelles. Hard water reduces effectiveness.
 
 Type: recall
 Q: What does a catalytic converter do?
 A: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen.
-Choices: Molecules with the same formula but different structures. ; Joining many small monomers into a long chain.
+Choices: Design processes that reduce waste and hazard. ; A specific cluster of atoms that gives a molecule characteristic reactions.
 Why: Platinum-group metals act as catalysts. Needs hot operation and unleaded fuel.
 
 Type: explain

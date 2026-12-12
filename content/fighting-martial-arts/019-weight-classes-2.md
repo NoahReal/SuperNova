@@ -25,27 +25,27 @@ Heavyweight: No limit in boxing; 265 lb in MMA.
 Type: short
 Q: Which weight classe fits this description: 160 lb boxing, 185 lb MMA
 A: Middleweight
-Choices: Welterweight ; Bantamweight
+Choices: Super middleweight ; Light heavyweight
 
 Type: short
 Q: Which weight classe fits this description: Canelo's main division.
 A: Super middleweight
-Choices: Featherweight ; Heavyweight
+Choices: Light heavyweight ; Featherweight
 
 Type: short
 Q: Which weight classe fits this description: 175 lb boxing, 205 lb MMA
 A: Light heavyweight
-Choices: Flyweight ; Bantamweight
+Choices: Bantamweight ; Heavyweight
 
 Type: short
 Q: Which weight classe fits this description: 200 lb (WBC "bridgerweight" sits above it)
 A: Cruiserweight
-Choices: Strawweight ; Featherweight
+Choices: Strawweight ; Heavyweight
 
 Type: short
 Q: Which weight classe fits this description: No limit in boxing, 265 lb in MMA
 A: Heavyweight
-Choices: Middleweight ; Light heavyweight
+Choices: Cruiserweight ; Welterweight
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Middleweight, Super middleweight, Light heavyweight, Cruiserweight).

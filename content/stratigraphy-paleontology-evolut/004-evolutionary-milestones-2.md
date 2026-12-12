@@ -53,19 +53,19 @@ Punctuated equilibrium: Debated versus gradualism; both patterns appear.
 Type: recall
 Q: Why was the amniotic egg a milestone?
 A: It let vertebrates reproduce away from water.
-Choices: Around 3.5 billion years ago, as microbial mats and stromatolites. ; About 2.4 billion years ago cyanobacteria raised atmospheric oxygen.
+Choices: About 2.4 billion years ago cyanobacteria raised atmospheric oxygen. ; Around 470 million years ago in the Ordovician.
 Why: A shell and membranes protect the embryo. It costs more energy per offspring.
 
 Type: recall
 Q: What links birds to dinosaurs?
 A: Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods.
-Choices: After the Cretaceous extinction, in the Paleocene and Eocene. ; Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells.
+Choices: It is a fish with limb-like fins and a neck, showing the transition to land vertebrates. ; It let vertebrates reproduce away from water.
 Why: Shared skeletal features and feathers. Which traits came first is still debated.
 
 Type: recall
 Q: When did mammals diversify?
 A: After the Cretaceous extinction, in the Paleocene and Eocene.
-Choices: Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods. ; About 2.4 billion years ago cyanobacteria raised atmospheric oxygen.
+Choices: Species stay stable for long periods, with change concentrated in short bursts around speciation. ; Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods.
 Why: Empty ecological niches opened. Early mammals existed alongside dinosaurs but stayed small.
 
 Type: short
@@ -81,7 +81,7 @@ Why: Traits that aid survival spread. It acts on populations, not individuals.
 Type: recall
 Q: What is punctuated equilibrium?
 A: Species stay stable for long periods, with change concentrated in short bursts around speciation.
-Choices: It is a fish with limb-like fins and a neck, showing the transition to land vertebrates. ; A rapid diversification of animal body plans about 540 million years ago.
+Choices: Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods. ; It let vertebrates reproduce away from water.
 Why: Proposed by Eldredge and Gould. Debated versus gradualism, both patterns appear.
 
 Type: explain

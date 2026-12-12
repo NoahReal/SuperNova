@@ -25,27 +25,27 @@ Trump v. United States: Presidents have broad immunity for official acts.
 Type: short
 Q: Which landmark case fits this description: First declaration of Aboriginal title to specific land.
 A: Tsilhqot'in Nation v. BC
-Choices: Dobbs v. Jackson ; Plessy v. Ferguson
+Choices: Obergefell v. Hodges ; Reference re Secession of Quebec
 
 Type: short
 Q: Which landmark case fits this description: Struck down the ban on assisted dying.
 A: Carter v. Canada
-Choices: Dred Scott v. Sandford ; Citizens United v. FEC
+Choices: Dobbs v. Jackson ; Bush v. Gore
 
 Type: short
 Q: Which landmark case fits this description: Nationwide same-sex marriage.
 A: Obergefell v. Hodges
-Choices: Dobbs v. Jackson ; R. v. Morgentaler
+Choices: Marbury v. Madison ; Roe v. Wade
 
 Type: short
 Q: Which landmark case fits this description: Overturned Roe, abortion law returned to the states.
 A: Dobbs v. Jackson
-Choices: Carter v. Canada ; Miranda v. Arizona
+Choices: Miranda v. Arizona ; Tsilhqot'in Nation v. BC
 
 Type: short
 Q: Which landmark case fits this description: Presidents have broad immunity for official acts.
 A: Trump v. United States
-Choices: R. v. Morgentaler ; Tsilhqot'in Nation v. BC
+Choices: Miranda v. Arizona ; Tsilhqot'in Nation v. BC
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tsilhqot'in Nation v. BC, Carter v. Canada, Obergefell v. Hodges, Dobbs v. Jackson).

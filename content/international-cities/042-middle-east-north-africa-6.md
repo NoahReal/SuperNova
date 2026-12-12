@@ -41,53 +41,53 @@ Baghdad: Anchor Baghdad to Iraq first, then to what it is known for.
 Type: recall
 Q: Where is Kuwait City, and what is it best known for?
 A: Kuwait. The Kuwait Towers on the Gulf.
-Choices: Iran. Half the world, with grand squares and blue-tiled mosques. ; Libya. A Mediterranean capital with a Roman-era past.
+Choices: Morocco. Morocco's largest city with the huge Hassan II Mosque. ; Israel. Bauhaus White City and a beach-front tech hub.
 Why: Kuwait City sits in or beside a desert, on a coast and as a national capital, at about 29.4°N, 48°E. Place it on the map before you recall the country. Anchor Kuwait City to Kuwait first, then to what it is known for.
 
 Type: recall
 Q: Where is Manama, and what is it best known for?
 A: Bahrain. A pearl-diving past and the capital of an island nation.
-Choices: Jordan. Built on hills with a Roman theatre, near Petra. ; Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains.
+Choices: Jordan. Built on hills with a Roman theatre, near Petra. ; Morocco. The Moroccan capital on the Atlantic.
 Why: Manama sits on an island, on a coast and as a national capital, at about 26.2°N, 50.6°E. Place it on the map before you recall the country. Anchor Manama to Bahrain first, then to what it is known for.
 
 Type: recall
 Q: Where is Muscat, and what is it best known for?
 A: Oman. A white-walled port capital between mountains and sea.
-Choices: Saudi Arabia. Islam's holiest city and the Kaaba. ; Iraq. The Tigris capital of the Abbasid golden age.
+Choices: Kuwait. The Kuwait Towers on the Gulf. ; Saudi Arabia. The Red Sea gateway to Mecca.
 Why: Muscat sits on a coast, near mountains, in or beside a desert and as a national capital, at about 23.6°N, 58.6°E. Place it on the map before you recall the country. Anchor Muscat to Oman first, then to what it is known for.
 
 Type: recall
 Q: Where is Baghdad, and what is it best known for?
 A: Iraq. The Tigris capital of the Abbasid golden age.
-Choices: Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library. ; Morocco. The world's largest car-free medieval medina.
+Choices: Israel. Bauhaus White City and a beach-front tech hub. ; Iran. The city of poets, gardens and nearby Persepolis.
 Why: Baghdad sits on a river, with a historic old town and as a national capital, at about 33.3°N, 44.4°E. Place it on the map before you recall the country. Anchor Baghdad to Iraq first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the Kuwait Towers on the Gulf?
 A: Kuwait City, Kuwait.
 Also: Kuwait City
-Choices: Algiers, Algeria. ; Cairo, Egypt.
+Choices: Tunis, Tunisia. ; Rabat, Morocco.
 Why: Kuwait City sits in or beside a desert, on a coast and as a national capital, at about 29.4°N, 48°E. Place it on the map before you recall the country. Anchor Kuwait City to Kuwait first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a pearl-diving past and the capital of an island nation?
 A: Manama, Bahrain.
 Also: Manama
-Choices: Amman, Jordan. ; Sana'a, Yemen.
+Choices: Cairo, Egypt. ; Luxor, Egypt.
 Why: Manama sits on an island, on a coast and as a national capital, at about 26.2°N, 50.6°E. Place it on the map before you recall the country. Anchor Manama to Bahrain first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a white-walled port capital between mountains and sea?
 A: Muscat, Oman.
 Also: Muscat
-Choices: Fez, Morocco. ; Medina, Saudi Arabia.
+Choices: Jeddah, Saudi Arabia. ; Tunis, Tunisia.
 Why: Muscat sits on a coast, near mountains, in or beside a desert and as a national capital, at about 23.6°N, 58.6°E. Place it on the map before you recall the country. Anchor Muscat to Oman first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the Tigris capital of the Abbasid golden age?
 A: Baghdad, Iraq.
 Also: Baghdad
-Choices: Tehran, Iran. ; Tripoli, Libya.
+Choices: Tangier, Morocco. ; Rabat, Morocco.
 Why: Baghdad sits on a river, with a historic old town and as a national capital, at about 33.3°N, 44.4°E. Place it on the map before you recall the country. Anchor Baghdad to Iraq first, then to what it is known for.
 
 Type: explain

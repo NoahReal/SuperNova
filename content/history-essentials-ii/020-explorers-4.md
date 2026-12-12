@@ -25,27 +25,27 @@ Chris Hadfield: First Canadian to command the International Space Station.
 Type: short
 Q: Which explorer fits this description: First to summit Everest.
 A: Edmund Hillary and Tenzing Norgay
-Choices: Chris Hadfield ; Samuel de Champlain
+Choices: Leif Erikson ; James Cook
 
 Type: short
 Q: Which explorer fits this description: First human in space.
 A: Yuri Gagarin
-Choices: Jacques Cartier ; Chris Hadfield
+Choices: Leif Erikson ; Roald Amundsen
 
 Type: short
 Q: Which explorer fits this description: First humans on the Moon.
 A: Neil Armstrong and Buzz Aldrin
-Choices: Jacques Piccard and Don Walsh ; James Cook
+Choices: Edmund Hillary and Tenzing Norgay ; Henry Hudson
 
 Type: short
 Q: Which explorer fits this description: First to the bottom of the Mariana Trench.
 A: Jacques Piccard and Don Walsh
-Choices: David Livingstone ; Neil Armstrong and Buzz Aldrin
+Choices: Robert Peary and Matthew Henson ; Christopher Columbus
 
 Type: short
 Q: Which explorer fits this description: First Canadian to command the International Space Station.
 A: Chris Hadfield
-Choices: Ibn Battuta ; Yuri Gagarin
+Choices: Edmund Hillary and Tenzing Norgay ; Henry Hudson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Edmund Hillary and Tenzing Norgay, Yuri Gagarin, Neil Armstrong and Buzz Aldrin, Jacques Piccard and Don Walsh).

@@ -32,42 +32,42 @@ Conquests of Alexander the Great: Created an empire across three continents in 1
 Type: short
 Q: Which event fits this description: Cuneiform and hieroglyphs mark the start of recorded history.
 A: Invention of writing
-Choices: Battle of the Plains of Abraham ; Traditional founding of Rome
+Choices: Canada's Constitution patriated ; Atomic bombings of Hiroshima and Nagasaki
 
 Type: short
 Q: Which event fits this description: Tomb of Pharaoh Khufu, tallest human-made structure for 3,800 years.
 A: Great Pyramid of Giza built
-Choices: Champlain founds Quebec City ; Napoleonic Wars
+Choices: Universal Declaration of Human Rights ; Battles of Marathon, Thermopylae and Salamis
 
 Type: short
 Q: Which event fits this description: One of the earliest written law codes ("an eye for an eye").
 A: Code of Hammurabi
-Choices: Athenian democracy founded ; Martin Luther's 95 Theses
+Choices: Canada's Constitution patriated ; Atomic bombings of Hiroshima and Nagasaki
 
 Type: short
 Q: Which event fits this description: Held at Olympia in honour of Zeus.
 A: First recorded Olympic Games
-Choices: Charlemagne crowned emperor ; Martin Luther's 95 Theses
+Choices: Fall of the Berlin Wall ; Athenian democracy founded
 
 Type: short
 Q: Which event fits this description: Legend of Romulus and Remus.
 A: Traditional founding of Rome
-Choices: Dissolution of the Soviet Union ; Charlemagne crowned emperor
+Choices: Fall of the Berlin Wall ; Magellan expedition circles the globe
 
 Type: short
 Q: Which event fits this description: Cleisthenes' reforms gave citizens a vote.
 A: Athenian democracy founded
-Choices: Martin Luther's 95 Theses ; COVID-19 pandemic
+Choices: Rwandan genocide ; Russian Revolution
 
 Type: short
 Q: Which event fits this description: Greeks repelled Persian invasions, 300 Spartans at Thermopylae.
 A: Battles of Marathon, Thermopylae and Salamis
-Choices: John Cabot reaches Newfoundland ; Battle of the Plains of Abraham
+Choices: Magna Carta ; Hijra of Muhammad
 
 Type: short
 Q: Which event fits this description: Created an empire across three continents in 13 years.
 A: Conquests of Alexander the Great
-Choices: Vietnam War ; World War II
+Choices: Moon landing ; Hitler becomes German chancellor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Invention of writing, Great Pyramid of Giza built, Code of Hammurabi, First recorded Olympic Games).

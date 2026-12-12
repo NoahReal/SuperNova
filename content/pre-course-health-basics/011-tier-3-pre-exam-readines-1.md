@@ -62,7 +62,7 @@ Why: Epidemiology. Treating it as a cause.
 Type: recall
 Q: What are primary, secondary and tertiary prevention?
 A: Prevent disease, detect early and reduce harm from existing disease.
-Choices: Something that raises the chance of a disease. ; It affects function, relationships and physical health.
+Choices: It affects function, relationships and physical health. ; Something that raises the chance of a disease.
 Why: Public health. Mixing screening with prevention.
 
 Type: short
@@ -73,19 +73,19 @@ Why: Reading health news. Trusting testimonials.
 Type: recall
 Q: Why is mental health part of health?
 A: It affects function, relationships and physical health.
-Choices: Prevent disease, detect early and reduce harm from existing disease. ; Something that raises the chance of a disease.
+Choices: Most lack evidence and are hard to maintain. ; Prevent disease, detect early and reduce harm from existing disease.
 Why: Whole-person health. Treating it as separate.
 
 Type: recall
 Q: Why distrust miracle diets?
 A: Most lack evidence and are hard to maintain.
-Choices: Prevent disease, detect early and reduce harm from existing disease. ; It affects function, relationships and physical health.
+Choices: Prevent disease, detect early and reduce harm from existing disease. ; Something that raises the chance of a disease.
 Why: Critical thinking. Believing before-and-after claims.
 
 Type: recall
 Q: When should you seek professional medical advice?
 A: When symptoms are severe, persistent or worrying.
-Choices: Something that raises the chance of a disease. ; It affects function, relationships and physical health.
+Choices: Something that raises the chance of a disease. ; Most lack evidence and are hard to maintain.
 Why: Safe practice. Relying on search results.
 
 Type: explain

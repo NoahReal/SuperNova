@@ -65,50 +65,50 @@ Stock: Boiling hard.
 Type: short
 Q: What is umami?
 A: The savoury fifth taste.
-Choices: Sharp knives are safer and cleaner. ; Sweet, sour, salty, bitter and umami.
+Choices: Sweet, sour, salty, bitter and umami. ; Having ingredients prepared before cooking.
 Why: Glutamate. Sour.
 
 Type: short
 Q: What are the five basic tastes?
 A: Sweet, sour, salty, bitter and umami.
-Choices: Salt helps retain moisture and season. ; The savoury fifth taste.
+Choices: Having ingredients prepared before cooking. ; 74 degrees Celsius.
 Why: Receptors. Spicy.
 
 Type: short
 Q: What causes chilli heat?
 A: Capsaicin triggering pain receptors.
 Also: Capsaicin
-Choices: Briefly boiling then chilling vegetables. ; Slow cooking in liquid after searing.
+Choices: Browning of sugar from heat. ; Collagen converts to gelatin.
 Why: Fat dissolves it. Water.
 
 Type: short
 Q: Why add acid to dishes?
 A: Brightens and balances flavour.
-Choices: Baking soda plus acid and starch. ; Having ingredients prepared before cooking.
+Choices: Salt helps retain moisture and season. ; Juices redistribute.
 Why: Lemon. Dulls.
 
 Type: short
 Q: What is mirepoix?
 A: Onion, carrot and celery base.
-Choices: Gives astringency and structure. ; Microbial growth and shelf life.
+Choices: Browning of sugar from heat. ; Collagen converts to gelatin.
 Why: French. Dessert.
 
 Type: recall
 Q: What is a roux?
 A: Flour cooked in fat to thicken sauces.
-Choices: Acts as an emulsifier from egg yolk. ; Cooking vacuum-sealed food in precise water baths.
+Choices: Microbes converting sugars into acids, gas or alcohol. ; Separate raw and cooked foods and clean tools.
 Why: Base. Stock.
 
 Type: short
 Q: How many French mother sauces are there?
 A: Five.
-Choices: Juices redistribute. ; 74 degrees Celsius.
+Choices: It suppresses bitterness and boosts taste. ; Milk is curdled, drained and aged.
 Why: Bechamel, veloute, espagnole, hollandaise, tomate. Three.
 
 Type: short
 Q: What makes a good stock?
 A: Simmering bones and aromatics slowly.
-Choices: Slow cooking in liquid after searing. ; Collagen converts to gelatin.
+Choices: Grind size, temperature and time. ; Slow cooking in liquid after searing.
 Why: Gelatin. Boiling hard.
 
 Type: explain

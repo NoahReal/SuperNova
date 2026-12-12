@@ -31,42 +31,42 @@ Hijra of Muhammad: Muhammad's move to Medina; start of the Islamic calendar.
 Type: short
 Q: Which event fits this description: First emperor, standardised writing and weights, terracotta army.
 A: China unified by Qin Shi Huang
-Choices: Great Pyramid of Giza built ; Atomic bombings of Hiroshima and Nagasaki
+Choices: Fall of Constantinople ; Moon landing
 
 Type: short
 Q: Which event fits this description: Carthaginian general invaded Italy with elephants.
 A: Hannibal crosses the Alps
-Choices: John Cabot reaches Newfoundland ; Eruption of Vesuvius
+Choices: Battle of Tours ; Fall of the Berlin Wall
 
 Type: short
 Q: Which event fits this description: Stabbed on the Ides of March, led to the end of the Republic.
 A: Assassination of Julius Caesar
-Choices: Magna Carta ; Charlottetown Conference
+Choices: The Holocaust ; British abolition of slavery
 
 Type: short
 Q: Which event fits this description: Founding figure of Christianity.
 A: Life of Jesus of Nazareth
-Choices: Traditional founding of Rome ; Invention of writing
+Choices: First recorded Olympic Games ; Vietnam War
 
 Type: short
 Q: Which event fits this description: Buried Pompeii and Herculaneum.
 A: Eruption of Vesuvius
-Choices: Conquests of Alexander the Great ; War of 1812
+Choices: American Civil War ; Spanish flu pandemic
 
 Type: short
 Q: Which event fits this description: Constantine legalised Christianity.
 A: Edict of Milan
-Choices: COVID-19 pandemic ; Fall of the Western Roman Empire
+Choices: British abolition of slavery ; Glorious Revolution
 
 Type: short
 Q: Which event fits this description: Romulus Augustulus deposed by Odoacer.
 A: Fall of the Western Roman Empire
-Choices: Universal Declaration of Human Rights ; War of 1812
+Choices: Columbus reaches the Americas ; Assassination of Julius Caesar
 
 Type: short
 Q: Which event fits this description: Muhammad's move to Medina, start of the Islamic calendar.
 A: Hijra of Muhammad
-Choices: Athenian democracy founded ; Conquests of Alexander the Great
+Choices: Traditional founding of Rome ; Napoleonic Wars
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (China unified by Qin Shi Huang, Hannibal crosses the Alps, Assassination of Julius Caesar, Life of Jesus of Nazareth).

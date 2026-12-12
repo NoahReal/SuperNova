@@ -73,43 +73,43 @@ Why: Foundation of market analysis. Confusing a shift in demand with a move alon
 Type: recall
 Q: What does a price elasticity above one mean?
 A: Demand is elastic: quantity changes proportionally more than price.
-Choices: They cannot be recovered whatever you choose. ; They are non-excludable and non-rival, so free riding occurs.
+Choices: The market value of final goods and services produced in a country in a period. ; A cost imposed on third parties that the market price ignores.
 Why: Predicts revenue effects of price changes. Thinking steep curves mean high elasticity.
 
 Type: recall
 Q: When should a firm produce another unit?
 A: When marginal revenue is at least marginal cost.
-Choices: They are non-excludable and non-rival, so free riding occurs. ; It tends to help borrowers with fixed rates and hurt savers.
+Choices: A cost imposed on third parties that the market price ignores. ; Demand is elastic: quantity changes proportionally more than price.
 Why: Core decision rule. Using average cost to decide.
 
 Type: recall
 Q: Why should sunk costs be ignored in decisions?
 A: They cannot be recovered whatever you choose.
-Choices: A cost imposed on third parties that the market price ignores. ; Demand is elastic: quantity changes proportionally more than price.
+Choices: They are non-excludable and non-rival, so free riding occurs. ; When marginal revenue is at least marginal cost.
 Why: Common behavioural trap. Continuing a project because of past spending.
 
 Type: recall
 Q: What is a negative externality?
 A: A cost imposed on third parties that the market price ignores.
-Choices: Demand is elastic: quantity changes proportionally more than price. ; The market value of final goods and services produced in a country in a period.
+Choices: It tends to help borrowers with fixed rates and hurt savers. ; They are non-excludable and non-rival, so free riding occurs.
 Why: Rationale for taxes and regulation. Assuming markets always price all costs.
 
 Type: recall
 Q: Why are public goods under-provided by markets?
 A: They are non-excludable and non-rival, so free riding occurs.
-Choices: They cannot be recovered whatever you choose. ; It tends to help borrowers with fixed rates and hurt savers.
+Choices: When marginal revenue is at least marginal cost. ; The market value of final goods and services produced in a country in a period.
 Why: Explains public funding. Calling any government service a public good.
 
 Type: recall
 Q: What does GDP measure?
 A: The market value of final goods and services produced in a country in a period.
-Choices: They cannot be recovered whatever you choose. ; It tends to help borrowers with fixed rates and hurt savers.
+Choices: They cannot be recovered whatever you choose. ; Demand is elastic: quantity changes proportionally more than price.
 Why: Headline macro indicator. Treating it as a measure of well-being.
 
 Type: recall
 Q: How does inflation affect borrowers and savers?
 A: It tends to help borrowers with fixed rates and hurt savers.
-Choices: They cannot be recovered whatever you choose. ; Demand is elastic: quantity changes proportionally more than price.
+Choices: A cost imposed on third parties that the market price ignores. ; When marginal revenue is at least marginal cost.
 Why: Frames monetary policy. Ignoring real versus nominal rates.
 
 Type: explain

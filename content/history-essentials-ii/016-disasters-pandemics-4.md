@@ -25,27 +25,27 @@ Canada's 2023 wildfires: Worst season on record.
 Type: short
 Q: Which disasters & pandemic fits this description: Runaway oil train exploded, killing 47.
 A: Lac-Mégantic
-Choices: Turkey-Syria earthquake ; HIV/AIDS pandemic
+Choices: Bhopal gas leak ; Irish Great Famine
 
 Type: short
 Q: Which disasters & pandemic fits this description: About 7 million confirmed deaths (estimates much higher).
 A: COVID-19
-Choices: Tambora eruption ; Lisbon earthquake
+Choices: Swissair Flight 111 ; Hurricane Fiona
 
 Type: short
 Q: Which disasters & pandemic fits this description: Most costly storm in the region, severe damage on PEI.
 A: Hurricane Fiona
-Choices: Titanic ; Plague of Justinian
+Choices: Lac-Mégantic ; Eruption of Vesuvius
 
 Type: short
 Q: Which disasters & pandemic fits this description: Over 50,000 killed.
 A: Turkey-Syria earthquake
-Choices: Krakatoa ; Swissair Flight 111
+Choices: Plague of Justinian ; Indian Ocean tsunami
 
 Type: short
 Q: Which disasters & pandemic fits this description: Worst season on record.
 A: Canada's 2023 wildfires
-Choices: Chernobyl ; Fukushima
+Choices: COVID-19 ; Bhopal gas leak
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lac-Mégantic, COVID-19, Hurricane Fiona, Turkey-Syria earthquake).

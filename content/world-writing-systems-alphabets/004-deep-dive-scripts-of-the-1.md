@@ -62,43 +62,43 @@ Thai script: Reading needs context.
 Type: recall
 Q: Why is the Phoenician alphabet important?
 A: It's the ancestor of Greek, Latin and Arabic scripts.
-Choices: The alphabet used by early Germanic peoples. ; An early Irish script made of lines on a stem.
+Choices: Components that hint at meaning and organise dictionaries. ; An early Irish script made of lines on a stem.
 Why: It had only consonants. It spread by trade.
 
 Type: short
 Q: What did Greeks add to the alphabet?
 A: Vowel letters.
-Choices: Jean-François Champollion, in the 1820s. ; Mesrop Mashtots around 405 CE.
+Choices: It combined logograms and syllable signs. ; Jean-François Champollion, in the 1820s.
 Why: They adapted unused Phoenician letters. It made reading easier.
 
 Type: recall
 Q: What are runes?
 A: The alphabet used by early Germanic peoples.
-Choices: Letters connect and take different forms by position. ; No, but they work as pictographic symbols.
+Choices: It's the ancestor of Greek, Latin and Arabic scripts. ; It has a unique script with 33 letters.
 Why: Futhark is the earliest. Mostly carved in wood or stone.
 
 Type: recall
 Q: What is Ogham?
 A: An early Irish script made of lines on a stem.
-Choices: No, but they work as pictographic symbols. ; Components that hint at meaning and organise dictionaries.
+Choices: It has 44 consonants and tone marks and no spaces between words. ; The alphabet used by early Germanic peoples.
 Why: Used on standing stones. Read from the bottom up.
 
 Type: recall
 Q: What is special about Georgian?
 A: It has a unique script with 33 letters.
-Choices: No, but they work as pictographic symbols. ; An early Greek script found on Crete and mainland tablets.
+Choices: Saint Cyril, who with Methodius created a script for the Slavs. ; An early Irish script made of lines on a stem.
 Why: It's unrelated to other alphabets. Georgian is a Kartvelian language.
 
 Type: short
 Q: Who created the Armenian alphabet?
 A: Mesrop Mashtots around 405 CE.
-Choices: It combined logograms and syllable signs. ; Vowel letters.
+Choices: Sequoyah in the 1820s. ; Jean-François Champollion, in the 1820s.
 Why: Created to translate scripture. It remains in use.
 
 Type: recall
 Q: What is notable about Thai script?
 A: It has 44 consonants and tone marks and no spaces between words.
-Choices: Components that hint at meaning and organise dictionaries. ; An early Irish script made of lines on a stem.
+Choices: No, but they work as pictographic symbols. ; Wedge-shaped writing on clay used in Mesopotamia.
 Why: It's an abugida. Reading needs context.
 
 Type: explain

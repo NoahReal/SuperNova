@@ -38,52 +38,52 @@ Who was the winner of World Series (MLB) 1913? Philadelphia Athletics.
 Type: short
 Q: Which championship fits this description: First modern World Series
 A: World Series (MLB) 1903
-Choices: MLB MVP 2016 ; San Francisco Giants
+Choices: World Series (MLB) 2020 ; Cleveland Indians
 
 Type: short
 Q: Which championship fits this description: Giants refused to play
 A: World Series (MLB) 1904
-Choices: Boston Red Sox ; World Series (MLB) 1955
+Choices: New York Mets ; Cuba
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1905?
 A: New York Giants
-Choices: World Baseball Classic 2026 ; Kansas City Royals
+Choices: World Series (MLB) 1919 ; Japan
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1906?
 A: Chicago White Sox
-Choices: World Series (MLB) 2015 ; College World Series 2023
+Choices: World Series (MLB) 1981 ; World Series (MLB) 2004
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1907?
 A: Chicago Cubs
-Choices: World Baseball Classic 2023 ; World Series (MLB) 2004
+Choices: MLB MVP 2016 ; San Francisco Giants
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1908?
 A: Chicago Cubs
-Choices: World Series (MLB) 1994 ; Houston Astros
+Choices: Boston Red Sox ; World Series (MLB) 1955
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1909?
 A: Pittsburgh Pirates
-Choices: World Series (MLB) 2007 ; College World Series 2025
+Choices: World Baseball Classic 2026 ; Kansas City Royals
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1910?
 A: Philadelphia Athletics
-Choices: MLB MVP 2019 ; MLB MVP 2022
+Choices: World Series (MLB) 2015 ; College World Series 2023
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1911?
 A: Philadelphia Athletics
-Choices: World Series (MLB) 1981 ; World Series (MLB) 2007
+Choices: World Baseball Classic 2023 ; World Series (MLB) 2004
 
 Type: short
 Q: Which championship fits this description: New York Giants
 A: World Series (MLB) 1912
-Choices: Boston Braves ; Olympic baseball 2008
+Choices: World Series (MLB) 1994 ; Houston Astros
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1903, World Series (MLB) 1904, World Series (MLB) 1905, World Series (MLB) 1906).

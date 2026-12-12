@@ -33,47 +33,47 @@ Denis Potvin: Islanders captain during four straight Cups.
 Type: short
 Q: Which players & legend fits this description: Soviet goalie star of the 1972 Summit Series.
 A: Vladislav Tretiak
-Choices: Sidney Crosby ; Henrik Sedin
+Choices: Ken Dryden ; Guy Lafleur
 
 Type: short
 Q: Which players & legend fits this description: Soviet captain who helped open the NHL to Russian players.
 A: Viacheslav Fetisov
-Choices: Patrick Kane ; Wayne Gretzky
+Choices: Pavel Bure ; Patrick Roy
 
 Type: short
 Q: Which players & legend fits this description: Scored 86 goals in one season, scored a famous 1999 Cup winner.
 A: Brett Hull
-Choices: Quinn Hughes ; Bobby Orr
+Choices: Bobby Orr ; Chris Pronger
 
 Type: short
 Q: Which players & legend fits this description: "The Golden Jet," with a famously powerful slapshot.
 A: Bobby Hull
-Choices: Andrei Vasilevskiy ; Joe Thornton
+Choices: Jack Eichel ; Bobby Orr
 
 Type: short
 Q: Which players & legend fits this description: Record-breaking scorer and hero of the 1972 Summit Series.
 A: Phil Esposito
-Choices: Marcel Dionne ; Teemu Selänne
+Choices: Jarome Iginla ; Igor Shesterkin
 
 Type: short
 Q: Which players & legend fits this description: Scored "the goal of the century" to win the 1972 Summit Series.
 A: Paul Henderson
-Choices: Cale Makar ; Roman Josi
+Choices: Toe Blake ; Roman Josi
 
 Type: short
 Q: Which players & legend fits this description: Islanders sniper with nine straight 50-goal seasons.
 A: Mike Bossy
-Choices: Cole Caufield ; Leon Draisaitl
+Choices: Aerin Frankel ; Roman Josi
 
 Type: short
 Q: Which players & legend fits this description: Islanders centre who won six Cups.
 A: Bryan Trottier
-Choices: Joe Thornton ; Brett Hull
+Choices: Adam Fox ; Auston Matthews
 
 Type: short
 Q: Which players & legend fits this description: Islanders captain during four straight Cups.
 A: Denis Potvin
-Choices: Connor McDavid ; Marc-André Fleury
+Choices: Mike Babcock ; Vladislav Tretiak
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vladislav Tretiak, Viacheslav Fetisov, Brett Hull, Bobby Hull).

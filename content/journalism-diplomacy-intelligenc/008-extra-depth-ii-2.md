@@ -65,49 +65,49 @@ Shield law: Libel.
 Type: short
 Q: Why does press freedom matter?
 A: It holds power to account.
-Choices: Disinformation is spread deliberately. ; Managing relations between states by negotiation.
+Choices: Information not to be published. ; Who, what, when, where and why.
 Why: Democracy. Marketing.
 
 Type: recall
 Q: What is an editorial?
 A: An opinion piece reflecting a publication's view.
-Choices: Efforts to detect and stop enemy spying. ; An agency supplying news to many outlets.
+Choices: A state's main diplomatic mission in another country. ; Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
 Why: Distinct from news. Fact.
 
 Type: short
 Q: What does fact-checking do?
 A: Verifies claims before or after publication.
-Choices: Influence through force or economic pressure. ; A meeting of heads of state.
+Choices: A diplomat declared unwelcome and expelled. ; Information used without naming the source.
 Why: Trust. Persuades.
 
 Type: short
 Q: What is the difference between misinformation and disinformation?
 A: Disinformation is spread deliberately.
-Choices: Helps parties reach agreement. ; Information used without naming the source.
+Choices: To prevent abuse and ensure accountability. ; It corroborates facts.
 Why: Intent. Same.
 
 Type: short
 Q: How can readers evaluate bias?
 A: Compare sources and check evidence.
-Choices: A meeting of heads of state. ; Intelligence from open sources.
+Choices: It corroborates facts. ; Written defamation.
 Why: Lateral reading. Trust one.
 
 Type: recall
 Q: What is a wire service?
 A: An agency supplying news to many outlets.
-Choices: Efforts to detect and stop enemy spying. ; Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
+Choices: Efforts to detect and stop enemy spying. ; A state's main diplomatic mission in another country.
 Why: AP, Reuters. Newspaper.
 
 Type: recall
 Q: What is a press embargo?
 A: A hold on publishing until a set time.
-Choices: Efforts to detect and stop enemy spying. ; An opinion piece reflecting a publication's view.
+Choices: A state's main diplomatic mission in another country. ; Efforts to detect and stop enemy spying.
 Why: Coordination. Ban.
 
 Type: short
 Q: What does a shield law protect?
 A: Reporters' confidential sources.
-Choices: Unofficial dialogue between non-government actors. ; Who, what, when, where and why.
+Choices: A binding agreement between states. ; Unofficial dialogue between non-government actors.
 Why: Varies. Libel.
 
 Type: explain

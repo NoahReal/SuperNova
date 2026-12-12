@@ -65,49 +65,49 @@ Watergate (deep dive): It reduced trust in government.
 Type: recall
 Q: What problem did the Constitution solve?
 A: The weak Articles of Confederation lacked taxing power and central authority.
-Choices: A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. ; Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
+Choices: A 1642-51 conflict between king and Parliament that ended with Charles I executed. ; Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front.
 Why: Federalism and checks and balances divided power. Slavery compromises left a lasting flaw.
 
 Type: recall
 Q: What caused the American Civil War?
 A: Slavery and its expansion into new territories led southern states to secede in 1860-61.
-Choices: It imposed war guilt, reparations, territorial losses and military limits. ; The weak Articles of Confederation lacked taxing power and central authority.
+Choices: Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front. ; The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970.
 Why: The election of Lincoln triggered secession. Reconstruction failed to secure equality for decades.
 
 Type: recall
 Q: What was Reconstruction?
 A: The post-Civil War period (1865-77) to rebuild the South and grant rights to freed people.
-Choices: It gave about 13 billion dollars to rebuild Western Europe after 1947. ; Experiment and mathematical description replaced reliance on ancient authority.
+Choices: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873. ; Eastern Bloc reforms, mass protest and a confused announcement opened the border.
 Why: Federal troops enforced new rights. It ended with the 1877 compromise and Jim Crow followed.
 
 Type: recall
 Q: What was the Great Migration?
 A: The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970.
-Choices: A system where lords gave land to vassals in exchange for military service and loyalty. ; Strong capital walls, trade wealth and Greek fire, lasting until 1453.
+Choices: The Nazi genocide of about six million Jews, along with Roma, disabled people and others. ; The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
 Why: Jobs and escaping Jim Crow pulled them. Northern discrimination and segregation persisted.
 
 Type: recall
 Q: What was the New Deal?
 A: Roosevelt's programs of relief, recovery and reform in the 1930s, including Social Security.
-Choices: Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent. ; Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem.
+Choices: The 1951 European Coal and Steel Community tied French and German industry to prevent future war. ; The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor.
 Why: Government spending and regulation stabilized banks and jobs. Full recovery came with wartime spending.
 
 Type: recall
 Q: What was containment?
 A: US policy to stop the spread of communism without direct war, outlined by George Kennan.
-Choices: The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970. ; Trade wealth in cities like Florence, patronage by families like the Medici and rediscovery of classical texts.
+Choices: Slavery and its expansion into new territories led southern states to secede in 1860-61. ; The principle that even the king is subject to law, limiting arbitrary power.
 Why: Alliances and aid limited Soviet influence. It led to proxy wars like Korea and Vietnam.
 
 Type: recall
 Q: Why did opposition to the Vietnam War grow?
 A: Mounting casualties, the draft and televised coverage eroded support.
-Choices: Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles. ; Reason, individual rights and limited government, from thinkers like Locke and Voltaire.
+Choices: He conquered the Persian Empire by 323 BCE, spreading Greek culture. ; Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front.
 Why: The Tet Offensive of 1968 contradicted official optimism. It deepened political polarization.
 
 Type: recall
 Q: What was Watergate?
 A: A scandal over a 1972 break-in and cover-up leading to Nixon's resignation in 1974.
-Choices: An influenza outbreak killing an estimated 50 million people worldwide. ; He conquered the Persian Empire by 323 BCE, spreading Greek culture.
+Choices: Coal, capital, colonial markets, stable institutions and inventions like the steam engine. ; Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles.
 Why: Taped conversations revealed obstruction. It reduced trust in government.
 
 Type: explain

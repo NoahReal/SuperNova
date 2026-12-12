@@ -65,25 +65,25 @@ Rule of law (deep dive): Selective enforcement undermines it.
 Type: recall
 Q: What is mutually assured destruction?
 A: Both sides can destroy each other, so neither attacks first.
-Choices: Seats are allocated by party vote share. ; The candidate with the most votes in a district wins.
+Choices: Limited competition and political freedom, concentrated power. ; The president negotiates, the Senate ratifies by two-thirds vote.
 Why: Second-strike capability keeps stability. Accidents or miscalculation remain risks.
 
 Type: recall
 Q: What is a refugee?
 A: Someone fleeing persecution or conflict, protected under the 1951 Refugee Convention.
-Choices: Dividing government into legislative, executive and judicial branches to prevent tyranny. ; States align to prevent any one from dominating.
+Choices: Prosecutes individuals for genocide, war crimes and crimes against humanity. ; China, France, Russia, the UK and the US.
 Why: Non-refoulement bars forced return. Definitions exclude climate displacement.
 
 Type: recall
 Q: What happens when a country defaults?
 A: Borrowing costs spike and access to markets is lost.
-Choices: A monarch with limited, largely ceremonial powers under a constitution. ; States align to prevent any one from dominating.
+Choices: Influence through attraction, culture and values rather than force, coined by Joseph Nye. ; Someone fleeing persecution or conflict, protected under the 1951 Refugee Convention.
 Why: Restructuring negotiates haircuts. Austerity often follows.
 
 Type: recall
 Q: How does the US make treaties?
 A: The president negotiates, the Senate ratifies by two-thirds vote.
-Choices: Common law relies on precedent, civil law relies on codes. ; Efforts to influence lawmakers on behalf of interests.
+Choices: The candidate with the most votes in a district wins. ; Elections Canada, an independent agency, runs federal elections.
 Why: Executive agreements avoid the Senate. Different durability.
 
 Type: short
@@ -94,19 +94,19 @@ Why: Independent media expose abuses. Concentrated ownership and disinformation 
 Type: recall
 Q: Who runs elections in Canada?
 A: Elections Canada, an independent agency, runs federal elections.
-Choices: Everyone, including officials, is subject to publicly known law applied equally. ; Courts can strike down laws that violate the constitution, established in Marbury v. Madison (1803).
+Choices: Drawing district lines to favor a party. ; Everyone, including officials, is subject to publicly known law applied equally.
 Why: Independence protects fairness. Provinces run their own.
 
 Type: recall
 Q: What distinguishes authoritarian regimes?
 A: Limited competition and political freedom, concentrated power.
-Choices: Courts can strike down laws that violate the constitution, established in Marbury v. Madison (1803). ; Efforts to influence lawmakers on behalf of interests.
+Choices: China, France, Russia, the UK and the US. ; Part of the 1982 Constitution protecting rights, with a notwithstanding clause.
 Why: Control of media and security forces. Some hold sham elections.
 
 Type: recall
 Q: What is the rule of law?
 A: Everyone, including officials, is subject to publicly known law applied equally.
-Choices: An attack on one member is an attack on all. ; Both sides can destroy each other, so neither attacks first.
+Choices: An attack on one member is an attack on all. ; Prosecutes individuals for genocide, war crimes and crimes against humanity.
 Why: Predictable law enables business and rights. Selective enforcement undermines it.
 
 Type: explain

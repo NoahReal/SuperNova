@@ -32,42 +32,42 @@ Joe Frazier: "Smokin' Joe," famous left hook.
 Type: short
 Q: Which fighter fits this description: "The Greatest", also famous for refusing the Vietnam draft and for his poetry and showmanship.
 A: Muhammad Ali
-Choices: Gordon Ryan ; Bernard Hopkins
+Choices: Jon Jones ; Demetrious Johnson
 
 Type: short
 Q: Which fighter fits this description: "Iron Mike," feared for explosive knockouts.
 A: Mike Tyson
-Choices: George Chuvalo ; Royce Gracie
+Choices: George Chuvalo ; Anderson Silva
 
 Type: short
 Q: Which fighter fits this description: "Money," the best defensive boxer of his era and one of the highest-paid athletes ever.
 A: Floyd Mayweather Jr.
-Choices: Joe Louis ; Randy Couture
+Choices: Manny Pacquiao ; Óscar De La Hoya
 
 Type: short
 Q: Which fighter fits this description: "Pac-Man," also a Philippine senator.
 A: Manny Pacquiao
-Choices: Ronda Rousey ; Lennox Lewis
+Choices: Ronda Rousey ; Max Holloway
 
 Type: short
 Q: Which fighter fits this description: Often called the greatest pound-for-pound boxer ever.
 A: Sugar Ray Robinson
-Choices: Marvin Hagler ; Bernard Hopkins
+Choices: Fedor Emelianenko ; Royce Gracie
 
 Type: short
 Q: Which fighter fits this description: "The Brown Bomber."
 A: Joe Louis
-Choices: Bruce Lee ; Terence Crawford
+Choices: Fedor Emelianenko ; Ernesto Hoost
 
 Type: short
 Q: Which fighter fits this description: Only heavyweight champion to retire unbeaten.
 A: Rocky Marciano
-Choices: Bruce Lee ; Óscar De La Hoya
+Choices: Óscar De La Hoya ; Dana White
 
 Type: short
 Q: Which fighter fits this description: "Smokin' Joe," famous left hook.
 A: Joe Frazier
-Choices: Angelo Dundee ; Daniel Cormier
+Choices: Angelo Dundee ; Bernard Hopkins
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Muhammad Ali, Mike Tyson, Floyd Mayweather Jr., Manny Pacquiao).

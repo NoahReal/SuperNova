@@ -29,37 +29,37 @@ Transition metals: Iron, copper, gold: middle block of the table.
 Type: short
 Q: Which chemistry fits this description: Fuel + oxygen → carbon dioxide + water + heat.
 A: Combustion
-Choices: Ionic bond ; Acids and bases
+Choices: Noble gases ; Mole
 
 Type: short
 Q: Which chemistry fits this description: Chemistry of carbon compounds, basis of life, plastics and fuels.
 A: Organic chemistry
-Choices: Acids and bases ; Mole
+Choices: Oxidation and reduction (redox) ; Combustion
 
 Type: short
 Q: Which chemistry fits this description: Long chains of repeating units: plastics, DNA, proteins.
 A: Polymers
-Choices: States of matter ; Acids and bases
+Choices: Oxidation and reduction (redox) ; Halogens
 
 Type: short
 Q: Which chemistry fits this description: Helium, neon, argon and others: very unreactive.
 A: Noble gases
-Choices: Ionic bond ; Atomic number
+Choices: Combustion ; Element
 
 Type: short
 Q: Which chemistry fits this description: Lithium, sodium, potassium: react violently with water.
 A: Alkali metals
-Choices: Exothermic vs endothermic ; States of matter
+Choices: Ionic bond ; Periodic table
 
 Type: short
 Q: Which chemistry fits this description: Fluorine, chlorine, bromine, iodine: highly reactive.
 A: Halogens
-Choices: Exothermic vs endothermic ; Mole
+Choices: Metallic bond ; Catalyst
 
 Type: short
 Q: Which chemistry fits this description: Iron, copper, gold: middle block of the table.
 A: Transition metals
-Choices: Isotope ; Molecule / compound
+Choices: Element ; Polymers
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Combustion, Organic chemistry, Polymers, Noble gases).

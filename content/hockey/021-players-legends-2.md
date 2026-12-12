@@ -33,47 +33,47 @@ William Nylander: Smooth-skating Maple Leafs scorer.
 Type: short
 Q: Which players & legend fits this description: Agitating star who won back-to-back Cups with Florida.
 A: Matthew Tkachuk
-Choices: Joe Sakic ; Quinn Hughes
+Choices: Sergei Fedorov ; Don Cherry
 
 Type: short
 Q: Which players & legend fits this description: Florida captain and elite two-way centre, back-to-back Cup winner.
 A: Aleksander Barkov
-Choices: Connor Bedard ; Duncan Keith
+Choices: Herb Brooks ; Jarome Iginla
 
 Type: short
 Q: Which players & legend fits this description: Florida goal scorer who scored four in the 2025 Cup-clinching game.
 A: Sam Reinhart
-Choices: Herb Brooks ; Cole Caufield
+Choices: Lane Hutson ; Gerard Gallant
 
 Type: short
 Q: Which players & legend fits this description: Ottawa captain, Matthew's brother.
 A: Brady Tkachuk
-Choices: Connor Hellebuyck ; Tim Stützle
+Choices: Carey Price ; Jon Cooper
 
 Type: short
 Q: Which players & legend fits this description: Dynamic Minnesota Wild star.
 A: Kirill Kaprizov
-Choices: Gavin McKenna ; Taylor Heise
+Choices: Lucas Raymond ; Connor Bedard
 
 Type: short
 Q: Which players & legend fits this description: Boston's sniper, known for flashy style.
 A: David Pastrňák
-Choices: Igor Shesterkin ; Quinn Hughes
+Choices: Roman Josi ; Cale Makar
 
 Type: short
 Q: Which players & legend fits this description: Won the 2023 Cup with Vegas.
 A: Jack Eichel
-Choices: Brady Tkachuk ; Jordan Binnington
+Choices: Guy Lafleur ; Henrik Sedin
 
 Type: short
 Q: Which players & legend fits this description: Playmaking winger who left Toronto for Vegas in 2025.
 A: Mitch Marner
-Choices: Jack Hughes ; Don Cherry
+Choices: Jack Eichel ; Jon Cooper
 
 Type: short
 Q: Which players & legend fits this description: Smooth-skating Maple Leafs scorer.
 A: William Nylander
-Choices: Juuse Saros ; Igor Shesterkin
+Choices: Cale Makar ; Mikko Rantanen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Matthew Tkachuk, Aleksander Barkov, Sam Reinhart, Brady Tkachuk).

@@ -53,37 +53,37 @@ Sunk cost fallacy: Only future costs and benefits should matter.
 Type: recall
 Q: What are Kahneman's two thinking systems?
 A: System 1 is fast and intuitive, System 2 is slow and deliberate.
-Choices: Feeling after the fact that an outcome was predictable. ; Favouring evidence that supports what you already believe.
+Choices: Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise. ; Low skill can come with overestimating one's ability because the skill to judge is missing.
 Why: Most errors come from System 1 shortcuts. System 2 is lazy and tires.
 
 Type: recall
 Q: What is cognitive dissonance?
 A: Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise.
-Choices: They weigh past unrecoverable investment in current decisions. ; Overemphasizing personality and underestimating situation when explaining others' behaviour.
+Choices: Judging how common something is by how easily examples come to mind. ; Judging one's own accuracy as higher than it is.
 Why: Festinger studied it. People often change beliefs, not behaviour.
 
 Type: recall
 Q: What is hindsight bias?
 A: Feeling after the fact that an outcome was predictable.
-Choices: Judgments are pulled toward an initial number or idea, even if irrelevant. ; The belief that abilities can be developed through effort and strategy.
+Choices: System 1 is fast and intuitive, System 2 is slow and deliberate. ; Losses feel about twice as painful as equal gains feel good.
 Why: Distorts learning from events. Record predictions beforehand.
 
 Type: recall
 Q: What is the framing effect?
 A: The same facts lead to different choices depending on how they are presented.
-Choices: Judgments are pulled toward an initial number or idea, even if irrelevant. ; Losses feel about twice as painful as equal gains feel good.
+Choices: Judgments are pulled toward an initial number or idea, even if irrelevant. ; System 1 is fast and intuitive, System 2 is slow and deliberate.
 Why: Gains versus losses wording matters. Reframe the question to test consistency.
 
 Type: recall
 Q: What are System 1 and System 2 thinking?
 A: System 1 is fast and automatic, System 2 is slow and deliberate.
-Choices: Overemphasizing personality and underestimating situation when explaining others' behaviour. ; People with low skill tend to overestimate their ability because they lack the skill to judge it.
+Choices: Judging one's own accuracy as higher than it is. ; System 1 is fast and intuitive, System 2 is slow and deliberate.
 Why: Heuristics from System 1 save effort. System 1 is prone to systematic biases when the situation is unusual.
 
 Type: recall
 Q: Why do people continue failing projects?
 A: They weigh past unrecoverable investment in current decisions.
-Choices: Overemphasizing personality and underestimating situation when explaining others' behaviour. ; Judging one's own accuracy as higher than it is.
+Choices: Low skill can come with overestimating one's ability because the skill to judge is missing. ; People with low skill tend to overestimate their ability because they lack the skill to judge it.
 Why: Abandoning feels like admitting loss. Only future costs and benefits should matter.
 
 Type: explain

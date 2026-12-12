@@ -59,44 +59,44 @@ Omnichannel: One.
 Type: short
 Q: Why is rent a big retail cost?
 A: Location drives sales.
-Choices: Limited assortment and mostly private label. ; Scale and logistics.
+Choices: It drives customer traffic. ; Labour.
 Why: Lease. Small.
 
 Type: short
 Q: What is retail's biggest operating expense?
 A: Labour.
 Also: Labour
-Choices: Delivery cost and thin margins. ; Higher margins and loyalty.
+Choices: Revenue divided by selling area. ; Location drives sales.
 Why: Wages. Fuel.
 
 Type: recall
 Q: Why use self-checkout?
 A: Reduce labour costs, but shrink can rise.
-Choices: A diagram of product placement on shelves. ; Costs rise and they pass them on partly.
+Choices: A large store offering wide selection at low prices. ; Costs rise and they pass them on partly.
 Why: Trade-off. Always.
 
 Type: short
 Q: How can retailers reduce food waste?
 A: Better forecasting and markdowns.
-Choices: Data and repeat business. ; A Quebec-based grocery and pharmacy company.
+Choices: Labour. ; Location drives sales.
 Why: Margins. Landfill.
 
 Type: recall
 Q: How does inflation affect grocers?
 A: Costs rise and they pass them on partly.
-Choices: A product sold at a loss to attract customers. ; How often stock is sold and replaced.
+Choices: Revenue minus cost of goods sold, as a share of revenue. ; How often stock is sold and replaced.
 Why: Margin pressure. None.
 
 Type: short
 Q: What is the retail apocalypse?
 A: Store closures driven by online shopping.
-Choices: Higher margins and loyalty. ; It drives customer traffic.
+Choices: Delivery cost and thin margins. ; Revenue divided by selling area.
 Why: E-commerce. Growth.
 
 Type: short
 Q: What is omnichannel retail?
 A: Integrating online and in-store shopping.
-Choices: Store closures driven by online shopping. ; Location drives sales.
+Choices: Prices like 9.99 to seem lower. ; They sell before paying suppliers.
 Why: Seamless. One.
 
 Type: explain

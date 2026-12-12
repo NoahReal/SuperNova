@@ -62,43 +62,43 @@ Red flag: Ignoring them.
 Type: recall
 Q: What is sensitivity?
 A: The proportion of sick people a test correctly identifies.
-Choices: They train the immune system to recognize a pathogen. ; Signs suggesting serious conditions needing urgent attention.
+Choices: It sets the prior probability of disease. ; Improvement from belief in treatment rather than active ingredient.
 Why: It avoids false negatives. Mixing with specificity.
 
 Type: recall
 Q: What is specificity?
 A: The proportion of healthy people correctly identified as negative.
-Choices: A study randomly assigning participants to treatment or control. ; Signs suggesting serious conditions needing urgent attention.
+Choices: A life-threatening response to infection causing organ dysfunction. ; Indirect protection when enough people are immune.
 Why: It avoids false positives. Mixing with sensitivity.
 
 Type: short
 Q: What affects positive predictive value?
 A: Disease prevalence along with test accuracy.
-Choices: Autonomy, beneficence, non-maleficence and justice. ; About 120 over 80 mmHg.
+Choices: Autonomy, beneficence, non-maleficence and justice. ; Airway, breathing, circulation, disability and exposure.
 Why: Rare disease lowers PPV. Ignoring prevalence.
 
 Type: recall
 Q: Why does base rate matter in diagnosis?
 A: It sets the prior probability of disease.
-Choices: A study randomly assigning participants to treatment or control. ; They train the immune system to recognize a pathogen.
+Choices: Sticking to an early impression despite new data. ; A list of possible causes ranked by likelihood and danger.
 Why: Rare diseases are rarely the answer. Ignoring it.
 
 Type: recall
 Q: What is a differential diagnosis?
 A: A list of possible causes ranked by likelihood and danger.
-Choices: A patient can have several diseases at once. ; Temperature, pulse, respiratory rate, blood pressure and oxygen saturation.
+Choices: Temperature, pulse, respiratory rate, blood pressure and oxygen saturation. ; Care focusing on symptom relief and quality of life.
 Why: It guides testing. Picking one.
 
 Type: recall
 Q: What is Hickam's dictum?
 A: A patient can have several diseases at once.
-Choices: Care focusing on symptom relief and quality of life. ; A study randomly assigning participants to treatment or control.
+Choices: A life-threatening response to infection causing organ dysfunction. ; It sets the prior probability of disease.
 Why: It counters Occam's razor. Assuming one cause.
 
 Type: recall
 Q: What are red flag symptoms?
 A: Signs suggesting serious conditions needing urgent attention.
-Choices: Care focusing on symptom relief and quality of life. ; They train the immune system to recognize a pathogen.
+Choices: They train the immune system to recognize a pathogen. ; The proportion of sick people a test correctly identifies.
 Why: They change triage. Ignoring them.
 
 Type: explain

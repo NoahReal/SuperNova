@@ -65,37 +65,37 @@ Milky Way: Placing us at the centre.
 Type: recall
 Q: What is the event horizon?
 A: The boundary beyond which nothing can return.
-Choices: A hypothesized shell of icy bodies far beyond the planets. ; The region from which light has had time to reach us.
+Choices: The stage when stars fuse hydrogen into helium. ; The orbit range where liquid water could exist.
 Why: It is not a surface. Calling it the singularity.
 
 Type: recall
 Q: What is Hawking radiation?
 A: Predicted faint radiation from black holes due to quantum effects.
-Choices: By the apparent shift of a star as Earth orbits the Sun. ; The galaxy cluster including the Milky Way and Andromeda.
+Choices: A region where gravity prevents light from escaping. ; By the transit method, detecting dips in starlight.
 Why: It implies evaporation. Calling it observed.
 
 Type: recall
 Q: How are exoplanets often found?
 A: By the transit method, detecting dips in starlight.
-Choices: Small stars, because massive ones burn fuel fast. ; The orbit range where liquid water could exist.
+Choices: An expanded cooler star after core hydrogen runs out. ; The orbit range where liquid water could exist.
 Why: Kepler used it. Seeing them directly.
 
 Type: recall
 Q: What is the habitable zone?
 A: The orbit range where liquid water could exist.
-Choices: Predicted faint radiation from black holes due to quantum effects. ; About 3.26 light-years, the distance at which a star shows one arcsecond of parallax.
+Choices: A region where gravity prevents light from escaping. ; Its axial tilt of about 23.5 degrees.
 Why: It depends on the star. Guaranteeing life.
 
 Type: short
 Q: What does the Hertzsprung-Russell diagram plot?
 A: Stellar luminosity against temperature.
-Choices: Spiral, elliptical and irregular. ; Unseen matter detected by gravitational effects.
+Choices: A mysterious component driving accelerating expansion. ; Spiral, elliptical and irregular.
 Why: It shows stellar types. Plotting distance.
 
 Type: recall
 Q: What is the spectral class order?
 A: O, B, A, F, G, K, M from hot to cool.
-Choices: By the transit method, detecting dips in starlight. ; The orbit range where liquid water could exist.
+Choices: By the apparent shift of a star as Earth orbits the Sun. ; An expanded cooler star after core hydrogen runs out.
 Why: The Sun is G. Reversing it.
 
 Type: short
@@ -107,7 +107,7 @@ Why: The Milky Way is spiral. Calling it elliptical.
 Type: recall
 Q: What is the Milky Way?
 A: Our barred spiral galaxy with hundreds of billions of stars.
-Choices: By the apparent shift of a star as Earth orbits the Sun. ; Predicted faint radiation from black holes due to quantum effects.
+Choices: A region of icy bodies beyond Neptune including Pluto. ; The region from which light has had time to reach us.
 Why: The Sun lies in an arm. Placing us at the centre.
 
 Type: explain

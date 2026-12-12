@@ -69,49 +69,49 @@ Speciation: Saying it is sudden.
 Type: short
 Q: How many chromosomes do humans have?
 A: 46 in 23 pairs.
-Choices: Modifies, sorts and packages proteins. ; Movement from high to low concentration.
+Choices: Resources, predators, disease and space. ; Defend the body against infection.
 Why: Gametes have 23. Saying 23 in body cells.
 
 Type: short
 Q: What does a karyotype show?
 A: The chromosomes of a cell.
-Choices: Plants, fungi and many bacteria. ; In the small intestine.
+Choices: Resources, predators, disease and space. ; Build proteins.
 Why: It detects abnormalities. Showing genes.
 
 Type: short
 Q: What does a Punnett square predict?
 A: Probabilities of offspring genotypes.
-Choices: Carry out photosynthesis in plant cells. ; By binary fission.
+Choices: Making and transporting proteins and lipids. ; Heterozygotes show a blend of traits.
 Why: It models inheritance. Predicting certainty.
 
 Type: short
 Q: What is incomplete dominance?
 A: Heterozygotes show a blend of traits.
-Choices: ATP, NADPH and oxygen. ; Sends rapid signals to coordinate responses.
+Choices: In the small intestine. ; In the cytoplasm.
 Why: Red and white give pink. Mixing with codominance.
 
 Type: recall
 Q: Why are X-linked traits more common in males?
 A: Males have one X chromosome, so one recessive allele shows.
-Choices: Moving substances against a gradient using energy. ; They lack cell structure and need hosts to replicate.
+Choices: Hormones travel in blood and act more slowly and longer. ; A DNA segment coding for a product like a protein.
 Why: Colour blindness is an example. Saying Y carries it.
 
 Type: recall
 Q: What evidence supports evolution?
 A: Fossils, comparative anatomy, DNA and observed change.
-Choices: Bind specific antigens to mark pathogens for destruction. ; Domain, kingdom, phylum, class, order, family, genus, species.
+Choices: They lack cell structure and need hosts to replicate. ; Cells, metabolism, growth, reproduction, response and homeostasis.
 Why: Many lines agree. Citing one source.
 
 Type: recall
 Q: What is an adaptation?
 A: A trait that improves survival or reproduction in an environment.
-Choices: Cells, metabolism, growth, reproduction, response and homeostasis. ; A with T and G with C.
+Choices: A DNA segment coding for a product like a protein. ; Populations become isolated and diverge until they cannot interbreed.
 Why: Selection shapes it. Saying organisms choose them.
 
 Type: recall
 Q: How does speciation occur?
 A: Populations become isolated and diverge until they cannot interbreed.
-Choices: A with T and G with C. ; Cells, metabolism, growth, reproduction, response and homeostasis.
+Choices: Moving substances against a gradient using energy. ; Cells, metabolism, growth, reproduction, response and homeostasis.
 Why: It creates new species. Saying it is sudden.
 
 Type: explain

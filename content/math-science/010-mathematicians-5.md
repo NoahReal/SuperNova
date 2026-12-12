@@ -29,37 +29,37 @@ Robert Langlands: Langlands program linking number theory and geometry; Abel Pri
 Type: short
 Q: Which mathematician fits this description: Game theory, computer architecture, quantum maths.
 A: John von Neumann
-Choices: Georg Cantor ; Archimedes
+Choices: Leonhard Euler ; Terence Tao
 
 Type: short
 Q: Which mathematician fits this description: Nash equilibrium, Nobel in Economics, subject of A Beautiful Mind.
 A: John Nash
-Choices: Maryam Mirzakhani ; Terence Tao
+Choices: Maryam Mirzakhani ; Gottfried Leibniz
 
 Type: short
 Q: Which mathematician fits this description: Poland/France/USA
 A: Benoit Mandelbrot
-Choices: Eratosthenes ; John Nash
+Choices: Fibonacci ; Srinivasa Ramanujan
 
 Type: short
 Q: Which mathematician fits this description: Proved Fermat's Last Theorem.
 A: Andrew Wiles
-Choices: Gottfried Leibniz ; Bernhard Riemann
+Choices: Pierre de Fermat ; Isaac Newton
 
 Type: short
 Q: Which mathematician fits this description: Fields Medal winner, often called the greatest living mathematician.
 A: Terence Tao
-Choices: Aryabhata ; Kurt Gödel
+Choices: Brahmagupta ; David Hilbert
 
 Type: short
 Q: Which mathematician fits this description: First woman to win the Fields Medal (2014).
 A: Maryam Mirzakhani
-Choices: Archimedes ; Bernhard Riemann
+Choices: John Nash ; Emmy Noether
 
 Type: short
 Q: Which mathematician fits this description: Langlands program linking number theory and geometry, Abel Prize.
 A: Robert Langlands
-Choices: Pierre de Fermat ; Gottfried Leibniz
+Choices: Al-Khwarizmi ; John von Neumann
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John von Neumann, John Nash, Benoit Mandelbrot, Andrew Wiles).

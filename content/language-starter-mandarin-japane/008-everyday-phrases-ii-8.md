@@ -29,31 +29,31 @@ Culture: Treating them as optional.
 Type: recall
 Q: How can you learn a new script faster?
 A: Practise reading and writing in short daily sessions.
-Choices: Min fadlak (to a man) or min fadlik (to a woman). ; Usually omitted except in learning texts and Quran.
+Choices: Greetings often include enquiries about health and family. ; Different tones give words like mother, hemp, horse and scold.
 Why: Spaced practice sticks. Memorizing all at once.
 
 Type: recall
 Q: Why do tones matter in Mandarin?
 A: A wrong tone can change the meaning of a word.
-Choices: Practise reading and writing in short daily sessions. ; Regional dialects vary widely and differ from Modern Standard Arabic.
+Choices: Sayonara (さようなら) or ja ne (じゃあね) for friends. ; Practise reading and writing in short daily sessions.
 Why: Listening practice helps. Treating them as optional.
 
 Type: recall
 Q: Why learn greetings first?
 A: They give quick social wins and motivation.
-Choices: Ma ismuk (to a man) or ma ismuki (to a woman). ; Arabic uses its own digits, while Western numerals came from them.
+Choices: Min fadlak (to a man) or min fadlik (to a woman). ; Wo jiao (我叫) followed by your name.
 Why: Real conversation starts there. Starting with grammar only.
 
 Type: short
 Q: Why does Japanese use honorifics?
 A: They reflect relationships and respect.
-Choices: Four, plus a neutral tone. ; Hiragana, katakana and kanji.
+Choices: Semitic, shared with Hebrew. ; Social relationships shape speech levels.
 Why: They shape word choice. Ignoring status.
 
 Type: recall
 Q: What is an Arabic greeting custom?
 A: Greetings often include enquiries about health and family.
-Choices: A wrong tone can change the meaning of a word. ; Usually omitted except in learning texts and Quran.
+Choices: Bu (不) is the common negation, shi (是) means yes, to be. ; Yes, nouns and verbs are masculine or feminine.
 Why: They build rapport. Rushing to business.
 
 Type: explain

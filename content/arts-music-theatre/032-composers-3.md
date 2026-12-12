@@ -27,32 +27,32 @@ Hans Zimmer: The Lion King, Gladiator, Inception and Dune scores.
 Type: short
 Q: Which composer fits this description: Clair de lune.
 A: Claude Debussy
-Choices: Hans Zimmer ; Giacomo Puccini
+Choices: Franz Schubert ; Johannes Brahms
 
 Type: short
 Q: Which composer fits this description: The Rite of Spring, The Firebird.
 A: Igor Stravinsky
-Choices: John Williams ; Joseph Haydn
+Choices: Hans Zimmer ; Pyotr Ilyich Tchaikovsky
 
 Type: short
 Q: Which composer fits this description: Rhapsody in Blue, Porgy and Bess.
 A: George Gershwin
-Choices: George Frideric Handel ; Frédéric Chopin
+Choices: Franz Schubert ; Joseph Haydn
 
 Type: short
 Q: Which composer fits this description: Pianist famed for his Bach Goldberg Variations recordings.
 A: Glenn Gould
-Choices: Igor Stravinsky ; Frédéric Chopin
+Choices: George Frideric Handel ; Pyotr Ilyich Tchaikovsky
 
 Type: short
 Q: Which composer fits this description: Star Wars, Jaws, Harry Potter and Indiana Jones scores.
 A: John Williams
-Choices: Igor Stravinsky ; Giuseppe Verdi
+Choices: Giuseppe Verdi ; Giacomo Puccini
 
 Type: short
 Q: Which composer fits this description: The Lion King, Gladiator, Inception and Dune scores.
 A: Hans Zimmer
-Choices: Joseph Haydn ; Johann Sebastian Bach
+Choices: Joseph Haydn ; Igor Stravinsky
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Claude Debussy, Igor Stravinsky, George Gershwin, Glenn Gould).

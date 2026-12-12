@@ -29,37 +29,37 @@ Unaffiliated / Atheism / Agnosticism: No religion; atheists reject belief in god
 Type: short
 Q: Which religions overview fits this description: Diverse beliefs, often see land, ancestors and nature as sacred (e.g., Mi'kmaw and other First Nations traditions).
 A: Indigenous spiritualities
-Choices: Unaffiliated / Atheism / Agnosticism ; Sikhism
+Choices: Druze ; Islam
 
 Type: short
 Q: Which religions overview fits this description: Supreme creator, ancestor spirits and deities, such as Yoruba orisha.
 A: Traditional African religions
-Choices: Judaism ; Islam
+Choices: Hinduism ; Wicca / Neopaganism
 
 Type: short
 Q: Which religions overview fits this description: Ancestor veneration and local gods, mixed with Taoism and Buddhism.
 A: Chinese folk religion
-Choices: Unaffiliated / Atheism / Agnosticism ; Hinduism
+Choices: Confucianism ; Zoroastrianism
 
 Type: short
 Q: Which religions overview fits this description: Nature-based, revives pre-Christian traditions.
 A: Wicca / Neopaganism
-Choices: Taoism (Daoism) ; Traditional African religions
+Choices: Sikhism ; Rastafari
 
 Type: short
 Q: Which religions overview fits this description: Haile Selassie as divine, Africa (Zion) as homeland.
 A: Rastafari
-Choices: Christianity ; Hinduism
+Choices: Islam ; Christianity
 
 Type: short
 Q: Which religions overview fits this description: Founded by Joseph Smith, Book of Mormon.
 A: Mormonism (LDS)
-Choices: Taoism (Daoism) ; Confucianism
+Choices: Islam ; Chinese folk religion
 
 Type: short
 Q: Which religions overview fits this description: No religion, atheists reject belief in gods, agnostics say it is unknowable.
 A: Unaffiliated / Atheism / Agnosticism
-Choices: Samaritanism ; Taoism (Daoism)
+Choices: Samaritanism ; Sikhism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indigenous spiritualities, Traditional African religions, Chinese folk religion, Wicca / Neopaganism).

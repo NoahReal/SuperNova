@@ -59,43 +59,43 @@ Memory consolidation: Sleep loss impairs it.
 Type: recall
 Q: What is the testing effect?
 A: Recalling information from memory strengthens it more than re-reading.
-Choices: Learning conditions that slow initial performance but improve long-term retention. ; Deeper, meaning-based processing produces better memory than shallow processing.
+Choices: Memory is reconstructed, so suggestion and imagination can add events that never happened. ; Retrieving after some forgetting strengthens memory more than repeating while it is fresh.
 Why: Retrieval itself reconsolidates the memory. It works best with feedback and when retrieval is challenging but possible.
 
 Type: recall
 Q: What is interleaving?
 A: Mixing different problem types in practice instead of blocking one type.
-Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; A short-term workspace for manipulating information, holding about four chunks at once.
+Choices: Encoding takes information in, storage keeps it, and retrieval brings it back. ; Explaining new ideas in your own words and linking them to what you know improves recall.
 Why: It forces learners to choose strategies, not just apply the last one. It feels less fluent but improves later transfer.
 
 Type: recall
 Q: What are desirable difficulties?
 A: Learning conditions that slow initial performance but improve long-term retention.
-Choices: Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. ; A short-term workspace for manipulating information, holding about four chunks at once.
+Choices: Later misleading information alters the memory of an earlier event. ; Memory declines rapidly at first and then levels off unless reviewed.
 Why: Effort during encoding strengthens memory. Too much difficulty without the necessary background becomes unhelpful.
 
 Type: recall
 Q: What is chunking?
 A: Grouping items into meaningful units to fit more into working memory.
-Choices: Learning conditions that slow initial performance but improve long-term retention. ; It builds familiarity, which feels like understanding but does not test recall.
+Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; Retrieval after a delay strengthens memory more than massed repetition.
 Why: Experts see patterns as single chunks. Chunks depend on prior knowledge.
 
 Type: recall
 Q: What do levels of processing say about memory?
 A: Deeper, meaning-based processing produces better memory than shallow processing.
-Choices: Mixing different problem types in practice instead of blocking one type. ; Spaced practice, retrieval practice, interleaving and elaboration.
+Choices: Mixing different problem types in practice instead of blocking one type. ; Retrieving after some forgetting strengthens memory more than repeating while it is fresh.
 Why: Thinking about meaning links information to existing knowledge. Depth is hard to measure independently.
 
 Type: recall
 Q: How does elaborative encoding help?
 A: Explaining new ideas in your own words and linking them to what you know improves recall.
-Choices: It consolidates new learning, replaying and stabilising it. ; Encoding takes information in, storage keeps it, and retrieval brings it back.
+Choices: A limited system that holds and manipulates information for a few seconds. ; It builds familiarity, which feels like understanding but does not test recall.
 Why: It builds more retrieval routes. Incorrect elaborations can embed misconceptions.
 
 Type: recall
 Q: What is memory consolidation?
 A: The process of stabilizing new memories, especially during sleep.
-Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; Retrieval after a delay strengthens memory more than massed repetition.
+Choices: It builds familiarity, which feels like understanding but does not test recall. ; Memory for new material drops steeply at first, then levels off.
 Why: Neural replay strengthens connections overnight. Sleep loss impairs it.
 
 Type: explain

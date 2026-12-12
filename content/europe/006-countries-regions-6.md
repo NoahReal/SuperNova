@@ -31,42 +31,42 @@ Georgia: Caucasus country at the edge of Europe, known for wine. Capital is Tbil
 Type: short
 Q: Which countries & region fits this description: Black Sea country, origin of the Cyrillic alphabet. Capital is Sofia.
 A: Bulgaria
-Choices: Armenia ; Provence
+Choices: Balkans ; Czechia
 
 Type: short
 Q: Which countries & region fits this description: Country with the Carpathians and Transylvania. Capital is Bucharest.
 A: Romania
-Choices: England ; Iceland
+Choices: Armenia ; Andorra
 
 Type: short
 Q: Which countries & region fits this description: Small country between Romania and Ukraine, an EU candidate. Capital is Chișinău.
 A: Moldova
-Choices: Bulgaria ; Spain
+Choices: Malta ; Italy
 
 Type: short
 Q: Which countries & region fits this description: Europe's largest country entirely in Europe, fighting Russia's full-scale invasion since 2022. Capital is Kyiv.
 A: Ukraine
-Choices: Northern Ireland ; Azerbaijan
+Choices: Armenia ; Hungary
 
 Type: short
 Q: Which countries & region fits this description: Authoritarian state closely allied with Russia. Capital is Minsk.
 A: Belarus
-Choices: Georgia ; Czechia
+Choices: Sweden ; Switzerland
 
 Type: short
 Q: Which countries & region fits this description: The world's largest country, spanning Europe and Asia. Capital is Moscow.
 A: Russia
-Choices: Estonia ; Finland
+Choices: Poland ; Bosnia and Herzegovina
 
 Type: short
 Q: Which countries & region fits this description: Transcontinental country, Istanbul straddles Europe and Asia. Capital is Ankara.
 A: Turkey
-Choices: Belarus ; United Kingdom
+Choices: Transylvania ; Moldova
 
 Type: short
 Q: Which countries & region fits this description: Caucasus country at the edge of Europe, known for wine. Capital is Tbilisi.
 A: Georgia
-Choices: Provence ; Poland
+Choices: Wales ; Luxembourg
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bulgaria, Romania, Moldova, Ukraine).

@@ -56,7 +56,7 @@ Frustration: Using it for higher cost.
 Type: recall
 Q: Why are social agreements usually not contracts?
 A: The parties lack intention to create legal relations.
-Choices: An unforeseen event makes performance impossible or radically different. ; Termination without just cause or reasonable notice.
+Choices: A contract so unfair that arises from unequal bargaining power may be set aside. ; To correct unequal bargaining power and information.
 Why: Courts enforce commercial bargains. Treating every promise as legal.
 
 Type: short
@@ -68,25 +68,25 @@ Why: Clear terms prevent disputes. Allowing agreements to agree.
 Type: recall
 Q: What is unconscionability?
 A: A contract so unfair that arises from unequal bargaining power may be set aside.
-Choices: Control, tools, risk and integration into the business. ; Termination without just cause or reasonable notice.
+Choices: To correct unequal bargaining power and information. ; The parties lack intention to create legal relations.
 Why: It protects the weak. Applying it to any bad deal.
 
 Type: short
 Q: What is duress?
 A: Pressure or threats forcing agreement.
-Choices: Courts cannot enforce vague agreements. ; The goods must match the description.
+Choices: The goods must match the description. ; Courts cannot enforce vague agreements.
 Why: It makes a contract voidable. Equating it with hard bargaining.
 
 Type: recall
 Q: What is undue influence?
 A: One party abusing a position of trust to obtain consent.
-Choices: Termination without just cause or reasonable notice. ; The parties lack intention to create legal relations.
+Choices: The parties lack intention to create legal relations. ; An unforeseen event makes performance impossible or radically different.
 Why: It makes a contract voidable. Mixing with misrepresentation.
 
 Type: recall
 Q: What is frustration of contract?
 A: An unforeseen event makes performance impossible or radically different.
-Choices: Control, tools, risk and integration into the business. ; A contract so unfair that arises from unequal bargaining power may be set aside.
+Choices: A contract so unfair that arises from unequal bargaining power may be set aside. ; Only parties to a contract can sue or be sued on it.
 Why: It discharges the parties. Using it for higher cost.
 
 Type: explain

@@ -31,42 +31,42 @@ Effective altruism: Use evidence and reason to do as much good as possible.
 Type: short
 Q: Which ethical theorie fits this description: Moral statements are universal commands or recommendations
 A: Prescriptivism
-Choices: Natural law theory ; Prima facie duties
+Choices: Moral relativism ; Error theory
 
 Type: short
 Q: Which ethical theorie fits this description: We are free and must create our own values, taking full responsibility
 A: Existentialist ethics
-Choices: Particularism ; Moral realism
+Choices: Speciesism ; Deontology
 
 Type: short
 Q: Which ethical theorie fits this description: Virtue is the only good, live according to reason and accept what you cannot control
 A: Stoic ethics
-Choices: Existentialist ethics ; Communitarianism
+Choices: Libertarian ethics ; Prescriptivism
 
 Type: short
 Q: Which ethical theorie fits this description: Moral life is built on ren (benevolence), li (ritual propriety) and filial piety
 A: Confucian ethics
-Choices: Capabilities approach ; Justice as fairness
+Choices: Ethics of care ; Prima facie duties
 
 Type: short
 Q: Which ethical theorie fits this description: Reduce suffering through the Eightfold Path, compassion and non-harm
 A: Buddhist ethics
-Choices: Doctrine of double effect ; Ethics of care
+Choices: Error theory ; Categorical imperative
 
 Type: short
 Q: Which ethical theorie fits this description: Pleasure is the only intrinsic good
 A: Hedonism
-Choices: Natural law theory ; Land ethic
+Choices: Preference utilitarianism ; Justice as fairness
 
 Type: short
 Q: Which ethical theorie fits this description: Justice means ensuring people have real freedom to do and be what they value
 A: Capabilities approach
-Choices: Contractualism ; Effective altruism
+Choices: Moral nihilism ; Stoic ethics
 
 Type: short
 Q: Which ethical theorie fits this description: Use evidence and reason to do as much good as possible
 A: Effective altruism
-Choices: Prima facie duties ; Communitarianism
+Choices: Consequentialism ; Moral relativism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prescriptivism, Existentialist ethics, Stoic ethics, Confucian ethics).

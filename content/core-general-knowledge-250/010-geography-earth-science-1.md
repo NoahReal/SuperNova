@@ -32,7 +32,7 @@ Explain: Atmosphere composition. About 78% nitrogen, 21% oxygen, and ~1% argon, 
 Type: recall
 Q: Explain: Seven continents.
 A: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.
-Choices: Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically). ; Roughly 97% of Earth's water is saline, only ~3% is fresh, and most of that is locked in ice/glaciers or groundwater.
+Choices: Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building. ; The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude.
 
 Type: short
 Q: Explain: Five oceans.
@@ -41,32 +41,32 @@ A: Pacific, Atlantic, Indian, Southern, and Arctic.
 Type: recall
 Q: Explain: Largest ocean and continent.
 A: The Pacific is the largest ocean, Asia is the largest continent by both area and population.
-Choices: The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude. ; The Nile and Amazon compete for longest depending on measurement, the Amazon carries by far the most water.
+Choices: The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union. ; About 24 hours per rotation (day/night) and ~365.25 days per orbit around the Sun (accounting for leap years).
 
 Type: recall
 Q: Explain: Equator vs. Prime Meridian.
 A: The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude.
-Choices: Crucial maritime chokepoints—Suez links the Mediterranean and Red Seas, Panama links the Atlantic and Pacific. ; Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian.
+Choices: N, NE, E, SE, S, SW, W, NW (every 45° on a compass). ; Roughly 97% of Earth's water is saline, only ~3% is fresh, and most of that is locked in ice/glaciers or groundwater.
 
 Type: recall
 Q: Explain: Hemispheres.
 A: Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian.
-Choices: Higher altitude means lower air pressure and lower boiling point of water. ; Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building.
+Choices: Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). ; N, NE, E, SE, S, SW, W, NW (every 45° on a compass).
 
 Type: recall
 Q: Explain: Earth's axial tilt.
 A: Roughly 23.5°, which causes the seasons—not distance from the Sun.
-Choices: Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building. ; Weather is short-term atmospheric conditions, climate is long-term regional patterns (typically 30+ years).
+Choices: The EU is a political and economic union of European member states, not the whole continent. ; The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union.
 
 Type: recall
 Q: Explain: Earth's rotation and revolution.
 A: About 24 hours per rotation (day/night) and ~365.25 days per orbit around the Sun (accounting for leap years).
-Choices: Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). ; Sits roughly along 180° longitude where calendar dates shift by a day.
+Choices: The Pacific is the largest ocean, Asia is the largest continent by both area and population. ; Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian.
 
 Type: recall
 Q: Explain: Atmosphere composition.
 A: About 78% nitrogen, 21% oxygen, and ~1% argon, carbon dioxide, and trace gases.
-Choices: A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions. ; The Sahara in North Africa, largest cold desert is Antarctica.
+Choices: Earth is divided into 24 main time zones roughly 15° of longitude apart, though political borders adjust them. ; Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel).
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Seven continents, Five oceans, Largest ocean and continent, Equator vs. Prime Meridian).

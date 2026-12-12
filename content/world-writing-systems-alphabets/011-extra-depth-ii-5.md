@@ -65,49 +65,49 @@ Unicode: Font.
 Type: short
 Q: What is the Ge'ez script?
 A: An abugida for Amharic and Tigrinya.
-Choices: The conventions for spelling a language. ; Latin.
+Choices: Ancient Egyptian pictorial writing. ; Japanese syllabaries.
 Why: Ethiopia. Arabic.
 
 Type: short
 Q: What is Tifinagh?
 A: A script used for Berber languages.
-Choices: It standardized spelling and spread literacy. ; Chinese characters used in Japanese.
+Choices: A script writing consonants only. ; Early Germanic alphabet characters.
 Why: North Africa. Greek.
 
 Type: short
 Q: What is boustrophedon?
 A: Alternating direction by line.
-Choices: It standardized spelling and spread literacy. ; The conventions for spelling a language.
+Choices: A romanization system for Mandarin. ; It allowed decipherment of hieroglyphs.
 Why: Ancient Greek. Always right.
 
 Type: short
 Q: What is orthography?
 A: The conventions for spelling a language.
-Choices: Latin. ; In syllabics or Latin letters.
+Choices: It has no spaces between words. ; Reduced-stroke forms used in mainland China.
 Why: Rules. Grammar.
 
 Type: short
 Q: What is a digraph?
 A: Two letters representing one sound.
-Choices: An early Irish alphabet of notches. ; It standardized spelling and spread literacy.
+Choices: It standardized spelling and spread literacy. ; Mesrop Mashtots around 405.
 Why: Th. Single.
 
 Type: recall
 Q: What are diacritics?
 A: Marks added to letters to change sound.
-Choices: A script where each symbol represents a syllable. ; A writing system for Cree, Inuktitut and others.
+Choices: A writing system with letters for consonants and vowels. ; A script where consonants carry an inherent vowel.
 Why: Accents. Spaces.
 
 Type: short
 Q: How did the printing press affect writing?
 A: It standardized spelling and spread literacy.
-Choices: The conventions for spelling a language. ; An early script for Mycenaean Greek.
+Choices: A script used for Berber languages. ; Chinese characters used in Japanese.
 Why: Gutenberg. Reduced.
 
 Type: recall
 Q: What is Unicode?
 A: A standard assigning code points to characters of most scripts.
-Choices: One of the earliest writing systems, from Mesopotamia. ; A writing system for Cree, Inuktitut and others.
+Choices: Marks added to letters to change sound. ; A script where consonants carry an inherent vowel.
 Why: Computing. Font.
 
 Type: explain

@@ -32,42 +32,42 @@ COVID-19: Coronavirus pandemic from 2020.
 Type: short
 Q: Which disease fits this description: Leading cause of death worldwide, risks include smoking, high blood pressure and inactivity.
 A: Cardiovascular disease
-Choices: Stroke ; Antibiotic resistance
+Choices: Diabetes ; Cholera
 
 Type: short
 Q: Which disease fits this description: Uncontrolled cell growth, second leading cause of death in many countries, leading cause in Canada.
 A: Cancer
-Choices: Asthma ; Antibiotic resistance
+Choices: Polio ; Measles
 
 Type: short
 Q: Which disease fits this description: Blocked or burst blood vessel in the brain, FAST signs: face, arms, speech, time.
 A: Stroke
-Choices: Influenza ; Polio
+Choices: Antibiotic resistance ; Cancer
 
 Type: short
 Q: Which disease fits this description: Type 1 (no insulin made) and type 2 (insulin resistance).
 A: Diabetes
-Choices: Stroke ; Alzheimer's disease
+Choices: Measles ; COVID-19
 
 Type: short
 Q: Which disease fits this description: Most common cause of dementia.
 A: Alzheimer's disease
-Choices: Ebola ; Polio
+Choices: Cholera ; Measles
 
 Type: short
 Q: Which disease fits this description: Inflamed airways.
 A: Asthma
-Choices: COVID-19 ; Cholera
+Choices: Cancer ; Antibiotic resistance
 
 Type: short
 Q: Which disease fits this description: Seasonal flu, vaccines updated yearly.
 A: Influenza
-Choices: Cholera ; Malaria
+Choices: HIV/AIDS ; Stroke
 
 Type: short
 Q: Which disease fits this description: Coronavirus pandemic from 2020.
 A: COVID-19
-Choices: Stroke ; Measles
+Choices: Cardiovascular disease ; Tuberculosis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cardiovascular disease, Cancer, Stroke, Diabetes).

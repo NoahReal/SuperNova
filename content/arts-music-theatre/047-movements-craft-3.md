@@ -65,49 +65,49 @@ Expressionism (deep dive): Hard to interpret consistently.
 Type: recall
 Q: What is a major versus minor scale?
 A: Major sounds bright and minor sounds darker due to the third note.
-Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; An 1800-1850 movement valuing emotion, nature and the individual over reason.
+Choices: Music steers emotion, signals themes and ties scenes together, as with leitmotifs. ; He joined Classical form with Romantic emotion, composing even as he went deaf.
 Why: Intervals set the mood. Cultural associations vary.
 
 Type: recall
 Q: What are rhythm, melody and harmony?
 A: Rhythm is timing, melody is the tune and harmony is chords supporting it.
-Choices: Wealthy families and the Church commissioned works and paid for materials. ; Postwar New York style using gesture and color, as in Pollock and Rothko.
+Choices: Per-stream payments are tiny, so artists rely more on touring. ; Traditional songs passed down orally, often telling community stories.
 Why: Together they form music. Different traditions emphasize different elements.
 
 Type: recall
 Q: What is Pop Art?
 A: 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
-Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; The New York theatre district known for large commercial musicals.
+Choices: Public art outside galleries, such as graffiti and murals, like Banksy's. ; Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise.
 Why: Consumer culture became subject matter. Critics debated whether it was art or advertising.
 
 Type: recall
 Q: How did photography change painting?
 A: It took over realism, pushing painters toward impression and abstraction.
-Choices: To express the unconscious through dreamlike imagery, as with Dali and Magritte. ; Bach, Handel and Vivaldi, known for counterpoint and ornament.
+Choices: The New York theatre district known for large commercial musicals. ; From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943.
 Why: A machine could record accurately. Photography itself became an art form.
 
 Type: recall
 Q: What is street art?
 A: Public art outside galleries, such as graffiti and murals, like Banksy's.
-Choices: The 12-bar form and blue notes with themes of hardship. ; Rhythm is timing, melody is the tune and harmony is chords supporting it.
+Choices: Music steers emotion, signals themes and ties scenes together, as with leitmotifs. ; Rhythm is timing, melody is the tune and harmony is chords supporting it.
 Why: Walls provide free audiences. Legality varies, and removal erases it.
 
 Type: recall
 Q: What defined Romanticism?
 A: An 1800-1850 movement valuing emotion, nature and the individual over reason.
-Choices: Bach, Handel and Vivaldi, known for counterpoint and ornament. ; How many beats per measure and which note gets a beat.
+Choices: New Orleans in the early 1900s, blending blues, ragtime and brass bands. ; Moog and others made new sounds, leading to electronic and dance genres.
 Why: Reaction against the Enlightenment and industrialization. Idealized nationalism sometimes followed.
 
 Type: recall
 Q: What is Realism?
 A: Mid-1800s art depicting ordinary life without idealization, as with Courbet.
-Choices: The 12-bar form and blue notes with themes of hardship. ; Over 600 works including operas, symphonies and concertos by age 35.
+Choices: It took over realism, pushing painters toward impression and abstraction. ; Art using distorted forms and color to convey inner feeling, as in Munch's The Scream.
 Why: Everyday subjects replaced myths. Critics found it vulgar.
 
 Type: recall
 Q: What is Expressionism?
 A: Art using distorted forms and color to convey inner feeling, as in Munch's The Scream.
-Choices: Traditional songs passed down orally, often telling community stories. ; 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry.
+Choices: The Mona Lisa and The Last Supper. ; 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
 Why: Emotion outweighs accuracy. Hard to interpret consistently.
 
 Type: explain

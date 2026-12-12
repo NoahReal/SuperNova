@@ -56,37 +56,37 @@ Columbian Exchange: Gains in calories came with catastrophic population loss.
 Type: recall
 Q: Why was Mansa Musa so famous?
 A: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth.
-Choices: The transfer of crops, animals and diseases between the Old and New Worlds after 1492. ; European plantation economies needed cheap labour and African polities sold captives within existing networks.
+Choices: The transfer of crops, animals and diseases between the Old and New Worlds after 1492. ; A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
 Why: Controlling trans-Saharan trade and gold mines funded the empire. His spending reportedly depressed gold prices in Cairo for years.
 
 Type: recall
 Q: What was Great Zimbabwe?
 A: A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
-Choices: European plantation economies needed cheap labour and African polities sold captives within existing networks. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
+Choices: An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands. ; Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
 Why: It linked interior gold fields to Swahili ports and Arab traders. Environmental stress and shifting trade routes contributed to its decline.
 
 Type: recall
 Q: Why did the Atlantic slave trade grow so large?
 A: European plantation economies needed cheap labour and African polities sold captives within existing networks.
-Choices: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
+Choices: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. ; Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
 Why: Profit across the triangular trade drove supply and demand. It caused enormous human suffering and depopulated regions and distorted African development.
 
 Type: recall
 Q: How did the Inca govern without writing or wheels?
 A: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
-Choices: A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
+Choices: The transfer of crops, animals and diseases between the Old and New Worlds after 1492. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
 Why: Mit'a labour tax built infrastructure and fed the state. The Inca fell quickly when civil war and smallpox weakened them before Pizarro.
 
 Type: recall
 Q: Why was Tenochtitlan so remarkable?
 A: An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
-Choices: European plantation economies needed cheap labour and African polities sold captives within existing networks. ; Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
+Choices: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together. ; A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
 Why: Chinampas gave intensive year-round yields of food. Tribute resentment let Cortés ally with subject peoples against it.
 
 Type: recall
 Q: What was the Columbian Exchange?
 A: The transfer of crops, animals and diseases between the Old and New Worlds after 1492.
-Choices: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. ; European plantation economies needed cheap labour and African polities sold captives within existing networks.
+Choices: European plantation economies needed cheap labour and African polities sold captives within existing networks. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
 Why: Potatoes and maize fed Europe and Asia while Old World diseases killed many Indigenous Americans. Gains in calories came with catastrophic population loss.
 
 Type: explain

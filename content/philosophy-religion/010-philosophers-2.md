@@ -31,42 +31,42 @@ Laozi: Tao Te Ching: live in harmony with the Tao (the Way); wu wei (effortless 
 Type: short
 Q: Which philosopher fits this description: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics.
 A: Aristotle
-Choices: Marcus Aurelius ; Pythagoras
+Choices: Jean-Paul Sartre ; Parmenides
 
 Type: short
 Q: Which philosopher fits this description: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight.
 A: Diogenes
-Choices: Plotinus ; Gottfried Leibniz
+Choices: Edmund Husserl ; Xunzi
 
 Type: short
 Q: Which philosopher fits this description: Happiness through simple pleasures, friendship and freedom from fear of death.
 A: Epicurus
-Choices: Mary Wollstonecraft ; Confucius
+Choices: Xunzi ; George Berkeley
 
 Type: short
 Q: Which philosopher fits this description: Founded Stoicism: virtue is the only good, accept what you cannot control.
 A: Zeno of Citium
-Choices: Peter Singer ; Jacques Derrida
+Choices: Marcus Aurelius ; Ludwig Wittgenstein
 
 Type: short
 Q: Which philosopher fits this description: Letters on living well, adviser to Nero.
 A: Seneca
-Choices: Averroes (Ibn Rushd) ; Laozi
+Choices: Marshall McLuhan ; Socrates
 
 Type: short
 Q: Which philosopher fits this description: Former slave, Enchiridion: focus only on what is in your control.
 A: Epictetus
-Choices: Boethius ; Marshall McLuhan
+Choices: Parmenides ; G. W. F. Hegel
 
 Type: short
 Q: Which philosopher fits this description: Roman emperor whose private Meditations became a Stoic classic.
 A: Marcus Aurelius
-Choices: Pythagoras ; Zhuangzi
+Choices: Zhuangzi ; G. W. F. Hegel
 
 Type: short
 Q: Which philosopher fits this description: Tao Te Ching: live in harmony with the Tao (the Way), wu wei (effortless action).
 A: Laozi
-Choices: John Locke ; Boethius
+Choices: Erasmus ; Jeremy Bentham
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aristotle, Diogenes, Epicurus, Zeno of Citium).

@@ -61,19 +61,19 @@ Why: It feeds the cost of equity in CAPM. Treating beta as total volatility.
 Type: recall
 Q: What happens to a bond's price when interest rates rise?
 A: The price falls, because new bonds pay more.
-Choices: It is expected to earn more than the required return, adding value. ; The discount rate that makes a project's NPV zero.
+Choices: Future cash flow divided by (1 plus the rate) raised to the number of periods. ; Earning returns on both the original principal and past returns.
 Why: It is the key interest-rate risk. Thinking prices and yields move together.
 
 Type: recall
 Q: What is the difference between real and nominal return?
 A: Real return adjusts the nominal return for inflation.
-Choices: The price falls, because new bonds pay more. ; Prices already reflect available information, so consistent excess returns are hard.
+Choices: The price falls, because new bonds pay more. ; The discount rate that makes a project's NPV zero.
 Why: It shows actual purchasing power growth. Quoting nominal returns as real gains.
 
 Type: recall
 Q: What does the efficient market hypothesis claim?
 A: Prices already reflect available information, so consistent excess returns are hard.
-Choices: It is expected to earn more than the required return, adding value. ; Higher expected return generally requires accepting higher risk.
+Choices: The price falls, because new bonds pay more. ; Real return adjusts the nominal return for inflation.
 Why: It supports low-cost index investing. Saying prices are always correct.
 
 Type: explain

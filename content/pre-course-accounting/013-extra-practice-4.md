@@ -63,43 +63,43 @@ Residual income: Treating it as the same as ROI.
 Type: recall
 Q: What does a direct materials price variance measure?
 A: The difference between actual and standard price multiplied by actual quantity purchased.
-Choices: Customer, internal process and learning and growth perspectives. ; No. It is an asset (prepaid insurance) expensed month by month as coverage is used.
+Choices: A flexible budget adjusts to the actual activity level, a static budget stays fixed at the planned level. ; The time needed to recover the initial investment from cash inflows.
 Why: It separates paying more from using more. Mixing up price variance with quantity variance.
 
 Type: recall
 Q: What does a favourable variance mean?
 A: Actual results improved operating income compared with the standard or budget.
-Choices: Direct materials, direct labour and manufacturing overhead. ; When the price exceeds the relevant incremental cost and there is spare capacity.
+Choices: When many identical units are produced in continuous flow, so costs are averaged per unit. ; Overhead is assigned using several cost drivers linked to activities, not one broad base.
 Why: It flags where performance beat expectations. Assuming favourable always means good, cutting quality may produce it.
 
 Type: short
 Q: Which costs are relevant to a decision?
 A: Future costs that differ between alternatives.
-Choices: Current assets minus current liabilities. ; Planning, coordinating, communicating and controlling performance.
+Choices: 350: 100 + 400 minus 150. ; Planning, coordinating, communicating and controlling performance.
 Why: Ignoring sunk and common costs avoids bad decisions. Including sunk costs because they feel real.
 
 Type: recall
 Q: What should a make-or-buy decision compare?
 A: The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
-Choices: The project earns more than the required rate of return, so it adds value. ; When the price exceeds the relevant incremental cost and there is spare capacity.
+Choices: Customer, internal process and learning and growth perspectives. ; The price one division charges another for goods or services within the same company.
 Why: Focus on costs that actually change. Allocating fixed overhead that will not disappear if the item is bought.
 
 Type: recall
 Q: When should a firm accept a special order below normal price?
 A: When the price exceeds the relevant incremental cost and there is spare capacity.
-Choices: The time needed to recover the initial investment from cash inflows. ; A fixed cost stays the same in total as activity changes within a relevant range, a variable cost changes in total in proportion to activity.
+Choices: A direct cost can be traced to a product or job, an indirect cost is shared and must be allocated. ; The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
 Why: Contribution margin guides marginal decisions. Rejecting because the price is below full cost.
 
 Type: recall
 Q: How is ROI calculated for a division?
 A: Operating income divided by average invested assets.
-Choices: A high proportion of fixed costs, so profit swings more than sales when volume changes. ; Overhead is assigned using several cost drivers linked to activities, not one broad base.
+Choices: A high proportion of fixed costs, so profit swings more than sales when volume changes. ; Revenue minus cost of goods sold, often shown as a percentage of revenue.
 Why: It compares performance across units of different sizes. Ignoring that ROI can discourage worthwhile projects.
 
 Type: recall
 Q: What is residual income?
 A: Operating income minus a required return on invested assets.
-Choices: A flexible budget adjusts to the actual activity level, a static budget stays fixed at the planned level. ; Selling price per unit minus variable cost per unit.
+Choices: Fixed costs divided by contribution margin per unit. ; Selling price per unit minus variable cost per unit.
 Why: It rewards investments above the cost of capital. Treating it as the same as ROI.
 
 Type: explain

@@ -29,37 +29,37 @@ Moral luck: The role of factors outside one's control in moral judgment.
 Type: short
 Q: Which moral vocabulary fits this description: Consistency between values and actions
 A: Integrity
-Choices: Beneficence ; Maxim
+Choices: Cardinal virtues ; Metaethics
 
 Type: short
 Q: Which moral vocabulary fits this description: Distress from acting against or witnessing violations of one's moral beliefs
 A: Moral injury
-Choices: Autonomy ; Naturalistic fallacy
+Choices: Complicity ; Moral agent
 
 Type: short
 Q: Which moral vocabulary fits this description: Participation in or support of wrongdoing by others
 A: Complicity
-Choices: Akrasia ; Autonomy
+Choices: Naturalistic fallacy ; Moral agent
 
 Type: short
 Q: Which moral vocabulary fits this description: Bentham's method of adding up pleasures and pains to judge actions
 A: Felicific calculus
-Choices: Moral injury ; Obligation
+Choices: Moral luck ; Conscience
 
 Type: short
 Q: Which moral vocabulary fits this description: A rule of action that applies only if you have a certain goal
 A: Hypothetical imperative
-Choices: Maxim ; Autonomy
+Choices: Whistleblower ; Cardinal virtues
 
 Type: short
 Q: Which moral vocabulary fits this description: The personal principle or rule behind an action
 A: Maxim
-Choices: Cardinal virtues ; Moral hazard
+Choices: Cardinal virtues ; Phronesis
 
 Type: short
 Q: Which moral vocabulary fits this description: The role of factors outside one's control in moral judgment
 A: Moral luck
-Choices: Cardinal virtues ; Vice
+Choices: Akrasia ; Felicific calculus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Integrity, Moral injury, Complicity, Felicific calculus).

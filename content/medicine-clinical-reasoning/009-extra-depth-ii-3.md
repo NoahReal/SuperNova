@@ -59,43 +59,43 @@ Blinding: Single blind.
 Type: short
 Q: What do antibiotics treat?
 A: Bacterial infections, not viruses.
-Choices: About 120 over 80 mmHg. ; About 38 degrees Celsius or above.
+Choices: Autonomy, beneficence, non-maleficence and justice. ; Systematic reviews and meta-analyses.
 Why: Misuse drives resistance. Using for colds.
 
 Type: short
 Q: Why does antibiotic resistance rise?
 A: Overuse selects for resistant bacteria.
-Choices: The cause of a disease. ; People treated for one to benefit.
+Choices: Prioritizing patients by urgency. ; Disease prevalence along with test accuracy.
 Why: Finish courses as directed. Blaming people's bodies.
 
 Type: recall
 Q: How do vaccines work?
 A: They train the immune system to recognize a pathogen.
-Choices: The proportional drop in risk with treatment. ; A list of possible causes ranked by likelihood and danger.
+Choices: The proportion of healthy people correctly identified as negative. ; A list of possible causes ranked by likelihood and danger.
 Why: They prevent illness. Saying they cure.
 
 Type: recall
 Q: What is herd immunity?
 A: Indirect protection when enough people are immune.
-Choices: Confounders or reverse causation may explain it. ; The proportion of sick people a test correctly identifies.
+Choices: The proportional drop in risk with treatment. ; A study randomly assigning participants to treatment or control.
 Why: It protects vulnerable people. Calling it individual.
 
 Type: recall
 Q: What is a randomized controlled trial?
 A: A study randomly assigning participants to treatment or control.
-Choices: Confounders or reverse causation may explain it. ; The likely course and outcome of a disease.
+Choices: Signs suggesting serious conditions needing urgent attention. ; Improvement from belief in treatment rather than active ingredient.
 Why: It reduces bias. Using observation only.
 
 Type: recall
 Q: What is the placebo effect?
 A: Improvement from belief in treatment rather than active ingredient.
-Choices: A patient can have several diseases at once. ; Care focusing on symptom relief and quality of life.
+Choices: Sticking to an early impression despite new data. ; It sets the prior probability of disease.
 Why: Controls account for it. Calling it fake.
 
 Type: recall
 Q: What is double blinding?
 A: Neither participants nor researchers know who gets treatment.
-Choices: Temperature, pulse, respiratory rate, blood pressure and oxygen saturation. ; Sticking to an early impression despite new data.
+Choices: A list of possible causes ranked by likelihood and danger. ; Temperature, pulse, respiratory rate, blood pressure and oxygen saturation.
 Why: It prevents bias. Single blind.
 
 Type: explain

@@ -31,42 +31,42 @@ New York Liberty: Original WNBA franchise that won its first title in 2024 with 
 Type: short
 Q: Which team fits this description: Drafted Zion Williamson and Anthony Davis first overall.
 A: New Orleans Pelicans
-Choices: Duke Blue Devils ; Portland Fire
+Choices: Toronto Tempo ; Baskonia
 
 Type: short
 Q: Which team fits this description: Franchise of Dominique Wilkins and Trae Young, reached the 2021 conference finals.
 A: Atlanta Hawks
-Choices: Tennessee Lady Vols ; UConn Huskies (men)
+Choices: Toronto Raptors ; New York Knicks
 
 Type: short
 Q: Which team fits this description: Former New Jersey Nets who had Julius Erving in the ABA and Jason Kidd's 2000s Finals teams.
 A: Brooklyn Nets
-Choices: Detroit Pistons ; New York Liberty
+Choices: North Carolina Tar Heels ; Indiana Pacers
 
 Type: short
 Q: Which team fits this description: Drafted Shaquille O'Neal and Dwight Howard, reaching Finals in 1995 and 2009.
 A: Orlando Magic
-Choices: Vancouver Bandits ; Oklahoma City Thunder
+Choices: Indiana Hoosiers ; San Antonio Spurs
 
 Type: short
 Q: Which team fits this description: Franchise owned for years by Michael Jordan, now built around LaMelo Ball.
 A: Charlotte Hornets
-Choices: Vancouver Grizzlies ; Boston Celtics
+Choices: New York Liberty ; Milwaukee Bucks
 
 Type: short
 Q: Which team fits this description: Won the 1978 title as the Washington Bullets.
 A: Washington Wizards
-Choices: Gonzaga Bulldogs ; Houston Rockets
+Choices: Arizona Wildcats ; Minnesota Timberwolves
 
 Type: short
 Q: Which team fits this description: WNBA dynasty with titles in 2022, 2023 and 2025, led by A'ja Wilson.
 A: Las Vegas Aces
-Choices: Florida Gators ; Minnesota Lynx
+Choices: Cleveland Cavaliers ; Kansas Jayhawks
 
 Type: short
 Q: Which team fits this description: Original WNBA franchise that won its first title in 2024 with Breanna Stewart and Sabrina Ionescu.
 A: New York Liberty
-Choices: Edmonton Stingers ; Florida Gators
+Choices: Minnesota Lynx ; New York Knicks
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (New Orleans Pelicans, Atlanta Hawks, Brooklyn Nets, Orlando Magic).

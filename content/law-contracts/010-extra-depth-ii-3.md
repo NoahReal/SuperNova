@@ -65,7 +65,7 @@ Trust: Calling it a gift.
 Type: short
 Q: What is strict liability?
 A: Liability without proof of fault.
-Choices: Unreasonable interference with enjoying your land. ; They punish rather than compensate.
+Choices: Unreasonable interference with enjoying your land. ; The plaintiff's own fault reduces damages.
 Why: Product defects can trigger it. Requiring negligence.
 
 Type: short
@@ -77,37 +77,37 @@ Why: Truth is a defence. Calling opinion defamation.
 Type: short
 Q: What is private nuisance?
 A: Unreasonable interference with enjoying your land.
-Choices: They punish rather than compensate. ; It is void and unenforceable.
+Choices: It is void and unenforceable. ; Foreseeability and proximity.
 Why: Noise and smells count. Calling it trespass.
 
 Type: short
 Q: What is trespass to land?
 A: Unauthorized entry onto land.
-Choices: Brand identifiers that distinguish goods. ; Original expression, not ideas.
+Choices: Original expression, not ideas. ; A pre-agreed sum payable on breach.
 Why: It needs no harm. Requiring damage.
 
 Type: recall
 Q: What is a fee simple?
 A: The strongest form of ownership of land.
-Choices: A right to use another's land for a purpose. ; Would the harm have occurred but for the defendant's act?
+Choices: An offer shows willingness to be bound once accepted. ; Resolving a dispute by a private neutral decision maker.
 Why: It is inheritable. Calling it a lease.
 
 Type: recall
 Q: What is an easement?
 A: A right to use another's land for a purpose.
-Choices: A promise to keep an offer open in exchange for consideration. ; The strongest form of ownership of land.
+Choices: The strongest form of ownership of land. ; Terms not written but included by law, custom or necessity.
 Why: It runs with the land. Giving ownership.
 
 Type: recall
 Q: What is a lease?
 A: A contract giving exclusive possession for a term.
-Choices: When it is fundamental and shared or known to the other party. ; The strongest form of ownership of land.
+Choices: A promise to keep an offer open in exchange for consideration. ; You owe a duty to those foreseeably affected by your actions.
 Why: It differs from a licence. Calling it a sale.
 
 Type: recall
 Q: What is a trust?
 A: A holding of property by one person for another's benefit.
-Choices: The strongest form of ownership of land. ; Only foreseeable kinds of harm are recoverable.
+Choices: A contract giving exclusive possession for a term. ; Resolving a dispute by a private neutral decision maker.
 Why: Trustees owe fiduciary duties. Calling it a gift.
 
 Type: explain

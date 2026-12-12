@@ -56,37 +56,37 @@ Binary search: Using it on unsorted data.
 Type: recall
 Q: What is an algorithm?
 A: A finite, step-by-step procedure for solving a problem.
-Choices: They determine what values a variable can hold and which operations are valid. ; Conditionals choose which code runs, loops repeat code.
+Choices: They determine what values a variable can hold and which operations are valid. ; How an algorithm's work grows as the input grows.
 Why: Every program implements algorithms. Confusing it with the code itself.
 
 Type: recall
 Q: Why do data types matter?
 A: They determine what values a variable can hold and which operations are valid.
-Choices: A hash function maps a key directly to a location, giving near constant time on average. ; Conditionals choose which code runs, loops repeat code.
+Choices: They package reusable logic, hide detail and make code easier to test. ; The client sends requests and the server returns responses.
 Why: Type errors are a common source of bugs. Mixing strings and numbers without conversion.
 
 Type: recall
 Q: What do conditionals and loops do?
 A: Conditionals choose which code runs, loops repeat code.
-Choices: A hash function maps a key directly to a location, giving near constant time on average. ; How an algorithm's work grows as the input grows.
+Choices: A finite, step-by-step procedure for solving a problem. ; They package reusable logic, hide detail and make code easier to test.
 Why: They make programs respond and scale. Writing a loop that never ends.
 
 Type: recall
 Q: Why use functions?
 A: They package reusable logic, hide detail and make code easier to test.
-Choices: They determine what values a variable can hold and which operations are valid. ; When you need fast access by index, linked lists make insertion easier.
+Choices: A hash function maps a key directly to a location, giving near constant time on average. ; A finite, step-by-step procedure for solving a problem.
 Why: Large programs depend on them. Copying code instead of reusing it.
 
 Type: recall
 Q: What does Big-O notation describe?
 A: How an algorithm's work grows as the input grows.
-Choices: They package reusable logic, hide detail and make code easier to test. ; A hash function maps a key directly to a location, giving near constant time on average.
+Choices: Conditionals choose which code runs, loops repeat code. ; A base case that stops it and a step that moves toward it.
 Why: It shows which approach will scale. Thinking it gives exact running time.
 
 Type: recall
 Q: Why is binary search fast?
 A: It halves the search range each step, so it takes about log n steps on sorted data.
-Choices: It uniquely identifies each row in a table. ; Conditionals choose which code runs, loops repeat code.
+Choices: They determine what values a variable can hold and which operations are valid. ; It uniquely identifies each row in a table.
 Why: It shows how structure beats brute force. Using it on unsorted data.
 
 Type: explain

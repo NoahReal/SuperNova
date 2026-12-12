@@ -50,31 +50,31 @@ Separable verbs: In subordinate clauses they recombine.
 Type: recall
 Q: What makes German noun grammar hard?
 A: Nouns are masculine, feminine or neuter and decline in four cases: nominative, accusative, dative, genitive.
-Choices: It glues nouns together: Handschuh (hand shoe) means glove. ; Sie for strangers and formal settings, du for friends, family, children and peers.
+Choices: It glues nouns together: Handschuh (hand shoe) means glove. ; Verbs with a prefix that splits off to the end of the sentence, such as anrufen: ich rufe dich an.
 Why: Case endings on articles show a noun's role. Gender must be learned noun by noun (das Mädchen is neuter).
 
 Type: recall
 Q: Where does the verb go in a German main clause?
 A: In second position, even if another element comes first.
-Choices: Sie for strangers and formal settings, du for friends, family, children and peers. ; Nouns are masculine, feminine or neuter and decline in four cases: nominative, accusative, dative, genitive.
+Choices: Sie for strangers and formal settings, du for friends, family, children and peers. ; It glues nouns together: Handschuh (hand shoe) means glove.
 Why: The first slot can be any element, but the finite verb is second. Subordinate clauses send the verb to the end.
 
 Type: recall
 Q: How does German make long words?
 A: It glues nouns together: Handschuh (hand shoe) means glove.
-Choices: Verbs with a prefix that splits off to the end of the sentence, such as anrufen: ich rufe dich an. ; In second position, even if another element comes first.
+Choices: Sie for strangers and formal settings, du for friends, family, children and peers. ; Nouns are masculine, feminine or neuter and decline in four cases: nominative, accusative, dative, genitive.
 Why: Compounding builds new meaning from known parts. Very long compounds can be hard to parse.
 
 Type: recall
 Q: When do you use Sie rather than du?
 A: Sie for strangers and formal settings, du for friends, family, children and peers.
-Choices: Verbs with a prefix that splits off to the end of the sentence, such as anrufen: ich rufe dich an. ; It glues nouns together: Handschuh (hand shoe) means glove.
+Choices: Verbs with a prefix that splits off to the end of the sentence, such as anrufen: ich rufe dich an. ; Nouns are masculine, feminine or neuter and decline in four cases: nominative, accusative, dative, genitive.
 Why: The formal address marks social distance. Switching to du is usually offered by the older or higher-status person.
 
 Type: recall
 Q: What are separable verbs in German?
 A: Verbs with a prefix that splits off to the end of the sentence, such as anrufen: ich rufe dich an.
-Choices: It glues nouns together: Handschuh (hand shoe) means glove. ; In second position, even if another element comes first.
+Choices: In second position, even if another element comes first. ; Sie for strangers and formal settings, du for friends, family, children and peers.
 Why: The prefix carries part of the meaning and moves to the end. In subordinate clauses they recombine.
 
 Type: explain

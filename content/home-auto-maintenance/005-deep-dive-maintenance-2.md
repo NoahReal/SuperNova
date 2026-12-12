@@ -59,7 +59,7 @@ Caulking: Dry surfaces first.
 Type: recall
 Q: Why replace brake fluid?
 A: It absorbs moisture, which lowers boiling point.
-Choices: When they streak or squeak, about once a year. ; They ignite the fuel mix in a petrol engine.
+Choices: They ignite the fuel mix in a petrol engine. ; It cuts power when it detects a ground fault.
 Why: Changed every two years. Soft pedal signals problems.
 
 Type: recall
@@ -71,31 +71,31 @@ Why: Do it every 8,000 to 10,000 km. Skipping causes uneven wear.
 Type: recall
 Q: What does a red dashboard light mean?
 A: Stop safely, it signals a serious problem.
-Choices: Hammer, screwdrivers, pliers, tape measure, level and utility knife. ; Clogged gutters cause overflow and water damage.
+Choices: Flush sediment yearly and check the anode. ; Clogged gutters cause overflow and water damage.
 Why: Amber is a warning. Ignoring red lights risks damage.
 
 Type: short
 Q: How often should a furnace be serviced?
 A: Once a year before winter.
-Choices: Seals gaps against water and air. ; Weatherstrip doors and windows.
+Choices: About 30 to 50 percent. ; Weatherstrip doors and windows.
 Why: Change filters often. Neglect risks failure and carbon monoxide.
 
 Type: recall
 Q: How do you extend water heater life?
 A: Flush sediment yearly and check the anode.
-Choices: It absorbs moisture, which lowers boiling point. ; The engine can stop or be damaged.
+Choices: Clogged gutters cause overflow and water damage. ; It cuts power when it detects a ground fault.
 Why: Lowering temperature saves energy. Replace at about ten years.
 
 Type: recall
 Q: Why clean gutters?
 A: Clogged gutters cause overflow and water damage.
-Choices: The engine can stop or be damaged. ; They ignite the fuel mix in a petrol engine.
+Choices: It stops dirt from entering the engine. ; When they streak or squeak, about once a year.
 Why: Do it each autumn. Ladders are dangerous.
 
 Type: short
 Q: What does caulking do?
 A: Seals gaps against water and air.
-Choices: Weatherstrip doors and windows. ; Once a year before winter.
+Choices: About 30 to 50 percent. ; Weatherstrip doors and windows.
 Why: Replace cracked caulk. Dry surfaces first.
 
 Type: explain

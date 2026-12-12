@@ -68,49 +68,49 @@ Integrative: Fixed.
 Type: short
 Q: What is BATNA?
 A: Best alternative to a negotiated agreement.
-Choices: The worst deal you would accept. ; Understanding perspective to influence.
+Choices: Expanding value through trade-offs. ; Trading concessions on issues valued differently.
 Why: Walk-away power. Opening.
 
 Type: short
 Q: What is ZOPA?
 A: The overlap between parties' acceptable ranges.
-Choices: Confidence in many cultures. ; One cue alone is unreliable.
+Choices: Barely better than chance. ; Brief involuntary facial expressions.
 Why: Deal zone. Price.
 
 Type: short
 Q: What is a reservation point?
 A: The worst deal you would accept.
-Choices: They pressure parties toward concessions. ; Paraphrasing and probing to understand.
+Choices: Preparation. ; Deviations from normal behaviour are informative.
 Why: Limit. Target.
 
 Type: short
 Q: What is anchoring in negotiation?
 A: The first number influences the outcome.
-Choices: Feeling obliged to return favours. ; Brief involuntary facial expressions.
+Choices: Dividing a fixed pie. ; Brief involuntary facial expressions.
 Why: Opening offers. Ignore.
 
 Type: short
 Q: What do interests-based negotiators focus on?
 A: Underlying needs rather than stated positions.
-Choices: It protects against bad deals. ; The first number influences the outcome.
+Choices: Repeating key words to encourage elaboration. ; Lost trust and reputation.
 Why: Win-win. Positions.
 
 Type: recall
 Q: What is principled negotiation?
 A: Separate people from problem, focus on interests, options and criteria.
-Choices: It applied only to feelings in ambiguous messages. ; Presenting as gain or loss changes choices.
+Choices: It pressures the other side to fill the gap. ; Asking for small extras at the end.
 Why: Fisher and Ury. Haggling.
 
 Type: short
 Q: What is distributive bargaining?
 A: Dividing a fixed pie.
-Choices: They pressure parties toward concessions. ; Defensiveness or just comfort.
+Choices: One cue alone is unreliable. ; Paraphrasing and probing to understand.
 Why: Win-lose. Integrative.
 
 Type: short
 Q: What is integrative bargaining?
 A: Expanding value through trade-offs.
-Choices: The overlap between parties' acceptable ranges. ; They pressure parties toward concessions.
+Choices: In directness, time and relationships. ; They pressure parties toward concessions.
 Why: Win-win. Fixed.
 
 Type: explain

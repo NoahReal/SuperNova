@@ -31,42 +31,42 @@ Dave Chappelle: Chappelle's Show; controversial specials.
 Type: short
 Q: Which comedian fits this description: SCTV, Schitt's Creek swept the 2020 Emmys.
 A: Catherine O'Hara and Eugene Levy
-Choices: Joan Rivers ; Russell Peters
+Choices: Rowan Atkinson ; Mel Brooks
 
 Type: short
 Q: Which comedian fits this description: This Hour Has 22 Minutes, the "rant."
 A: Rick Mercer
-Choices: Shane Gillis ; Steve Martin
+Choices: Chris Rock ; Hannah Gadsby
 
 Type: short
 Q: Which comedian fits this description: Among the first stand-ups to blow up on YouTube.
 A: Russell Peters
-Choices: Chris Rock ; Bill Burr
+Choices: Catherine O'Hara and Eugene Levy ; Steve Martin
 
 Type: short
 Q: Which comedian fits this description: SNL "Weekend Update", the moth joke.
 A: Norm Macdonald
-Choices: Laurel and Hardy ; Shane Gillis
+Choices: Russell Peters ; Ricky Gervais
 
 Type: short
 Q: Which comedian fits this description: Superbad, Pineapple Express.
 A: Seth Rogen
-Choices: Russell Peters ; Tina Fey and Amy Poehler
+Choices: Dan Aykroyd ; Ricky Gervais
 
 Type: short
 Q: Which comedian fits this description: The Office (UK), Golden Globes host.
 A: Ricky Gervais
-Choices: Bill Burr ; Richard Pryor
+Choices: Laurel and Hardy ; Eddie Murphy
 
 Type: short
 Q: Which comedian fits this description: Bring the Pain, Everybody Hates Chris.
 A: Chris Rock
-Choices: George Carlin ; Ali Wong
+Choices: Rick Mercer ; The Marx Brothers
 
 Type: short
 Q: Which comedian fits this description: Chappelle's Show, controversial specials.
 A: Dave Chappelle
-Choices: Woody Allen ; Mel Brooks
+Choices: Steve Martin ; Jim Carrey
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Catherine O'Hara and Eugene Levy, Rick Mercer, Russell Peters, Norm Macdonald).

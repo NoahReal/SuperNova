@@ -29,32 +29,32 @@ Which thought experiment fits this description: Whether collective good can just
 Type: short
 Q: Which thought experiment fits this description: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel)
 A: Moral luck
-Choices: Kantian murderer at the door ; Pascal's wager
+Choices: Veil of ignorance ; Gyges versus the just man
 
 Type: short
 Q: Which thought experiment fits this description: Is something good because the gods approve it, or do they approve it because it is good?
 A: Euthyphro dilemma
-Choices: Ring of Gyges ; Ticking time bomb
+Choices: Repugnant conclusion ; Transplant surgeon
 
 Type: short
 Q: Which thought experiment fits this description: You cannot derive what ought to be from statements about what is
 A: Is-ought problem
-Choices: The nonidentity problem ; Footbridge case
+Choices: Prisoner's dilemma ; Survival lottery
 
 Type: short
 Q: Which thought experiment fits this description: For any definition of "good", you can still ask "but is that good?"
 A: Open question argument
-Choices: Euthyphro dilemma ; Moral luck
+Choices: Transplant surgeon ; The nonidentity problem
 
 Type: short
 Q: Which thought experiment fits this description: A system chooses by lot who will be killed to supply organs for others
 A: Survival lottery
-Choices: Open question argument ; Footbridge case
+Choices: Lifeboat ethics ; Footbridge case
 
 Type: short
 Q: Which thought experiment fits this description: A surgeon could kill one healthy patient to save five who need organs
 A: Transplant surgeon
-Choices: Heinz dilemma ; Footbridge case
+Choices: The violinist ; Dirty hands
 
 Type: recall
 Q: Which thought experiment fits this description: Whether collective good can justify individual suffering (Ursula K. Le Guin)

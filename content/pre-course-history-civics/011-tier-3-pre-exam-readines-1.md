@@ -56,7 +56,7 @@ Imperialism: Ignoring local agency.
 Type: recall
 Q: What is historiography?
 A: The study of how history is written and interpreted.
-Choices: Use specific evidence and explain how it supports the claim. ; Extending a state's power over other territories.
+Choices: Extending a state's power over other territories. ; Loyalty to a nation and belief in its self-rule.
 Why: Useful for essay depth. Thinking history is only facts.
 
 Type: short
@@ -67,25 +67,25 @@ Why: Careful analysis. Refusing to evaluate at all.
 Type: recall
 Q: What is a counterfactual?
 A: A what-if used to test the importance of a cause.
-Choices: Loyalty to a nation and belief in its self-rule. ; The study of how history is written and interpreted.
+Choices: The study of how history is written and interpreted. ; Extending a state's power over other territories.
 Why: Teaches causation. Treating it as prediction.
 
 Type: recall
 Q: How do you support a historical claim?
 A: Use specific evidence and explain how it supports the claim.
-Choices: Loyalty to a nation and belief in its self-rule. ; Extending a state's power over other territories.
+Choices: A what-if used to test the importance of a cause. ; Extending a state's power over other territories.
 Why: Essay structure. Listing facts without explanation.
 
 Type: recall
 Q: What is nationalism?
 A: Loyalty to a nation and belief in its self-rule.
-Choices: Extending a state's power over other territories. ; The study of how history is written and interpreted.
+Choices: The study of how history is written and interpreted. ; Use specific evidence and explain how it supports the claim.
 Why: Drives modern history. Seeing it as only negative.
 
 Type: recall
 Q: What is imperialism?
 A: Extending a state's power over other territories.
-Choices: Use specific evidence and explain how it supports the claim. ; The study of how history is written and interpreted.
+Choices: The study of how history is written and interpreted. ; Loyalty to a nation and belief in its self-rule.
 Why: World history link. Ignoring local agency.
 
 Type: explain

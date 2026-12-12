@@ -63,43 +63,43 @@ Standard deviation: Reading it as expected loss.
 Type: recall
 Q: What is a market index?
 A: A measure of a group of securities, like the S&P 500.
-Choices: It funds daily operations and shows liquidity. ; Risk affecting the whole market that cannot be diversified away.
+Choices: A pooled investment managed for many investors. ; Assets do not move together perfectly, so losses offset.
 Why: It shows market performance. Calling it an investment itself.
 
 Type: recall
 Q: What is liquidity?
 A: How easily an asset can be sold without moving its price.
-Choices: Net income divided by shareholders' equity, showing profit on owners' funds. ; The mix of debt and equity a firm uses.
+Choices: Present value of future cash flows divided by initial cost. ; The value of cash flows beyond the forecast period.
 Why: It affects risk. Calling any asset liquid.
 
 Type: recall
 Q: Why does diversification reduce risk?
 A: Assets do not move together perfectly, so losses offset.
-Choices: Expected return equals the risk-free rate plus beta times the market premium. ; Using borrowed money to amplify returns and risk.
+Choices: How people and firms raise, invest and manage money over time under risk. ; Days to turn inventory into cash, net of payables.
 Why: It lowers firm-specific risk. Thinking it removes market risk.
 
 Type: recall
 Q: What is systematic risk?
 A: Risk affecting the whole market that cannot be diversified away.
-Choices: The value of cash flows beyond the forecast period. ; The mix of debt and equity a firm uses.
+Choices: Valuing an asset as the present value of expected cash flows. ; Expected return equals the risk-free rate plus beta times the market premium.
 Why: It earns a premium. Mixing with company risk.
 
 Type: recall
 Q: What is unsystematic risk?
 A: Risk specific to a firm or industry.
-Choices: How people and firms raise, invest and manage money over time under risk. ; A company's first sale of shares to the public.
+Choices: Early-stage companies with high growth and risk. ; A share of ownership in a company.
 Why: Diversification can reduce it. Believing it is rewarded.
 
 Type: short
 Q: What is a risk premium?
 A: Extra return demanded for bearing risk.
-Choices: How psychology affects financial decisions. ; APY includes compounding, APR does not.
+Choices: Operating profit divided by interest expense. ; Fixed payments buy less over time.
 Why: It compensates investors. Thinking all risk pays.
 
 Type: short
 Q: What does standard deviation show in investing?
 A: The volatility of returns.
-Choices: Extra return demanded for bearing risk. ; A firm repurchasing its own shares.
+Choices: A payment that continues forever. ; Market cap plus debt minus cash.
 Why: Higher means more uncertain. Reading it as expected loss.
 
 Type: explain

@@ -31,42 +31,42 @@ I Have a Dream: Defining speech of the Civil Rights March on Washington.
 Type: short
 Q: Which famous speeche fits this description: Defended militant tactics in the British women's suffrage movement
 A: Freedom or Death
-Choices: We Shall Fight on the Beaches ; Tryst with Destiny
+Choices: Gettysburg Address ; I Am Prepared to Die
 
 Type: short
 Q: Which famous speeche fits this description: His first speech as British Prime Minister at the start of WWII
 A: Blood, Toil, Tears and Sweat
-Choices: Ain't I a Woman? ; Just Watch Me
+Choices: Keynote Address to the Democratic Convention ; Cicero's Catilinarian Orations
 
 Type: short
 Q: Which famous speeche fits this description: Vowed Britain would never surrender after the Dunkirk evacuation
 A: We Shall Fight on the Beaches
-Choices: Lou Gehrig's Farewell ; Just Watch Me
+Choices: Just Watch Me ; Ain't I a Woman?
 
 Type: short
 Q: Which famous speeche fits this description: Asked Congress to declare war on Japan after Pearl Harbor
 A: Day of Infamy Speech
-Choices: Just Watch Me ; Demosthenes' Philippics
+Choices: Keynote Address to the Democratic Convention ; Just Watch Me
 
 Type: short
 Q: Which famous speeche fits this description: Called for immediate independence with the phrase "Do or die"
 A: Quit India Speech
-Choices: Gettysburg Address ; Ain't I a Woman?
+Choices: Truth and Reconciliation Apology (residential schools) ; Ain't I a Woman?
 
 Type: short
 Q: Which famous speeche fits this description: Midnight speech marking India's independence
 A: Tryst with Destiny
-Choices: Keynote Address to the Democratic Convention ; Freedom or Death
+Choices: Blood, Toil, Tears and Sweat ; I Am Prepared to Die
 
 Type: short
 Q: Which famous speeche fits this description: Called on Americans to serve their country
 A: Ask Not Inaugural Address
-Choices: I Have a Dream ; Keynote Address to the Democratic Convention
+Choices: Tear Down This Wall ; The Ballot or the Bullet
 
 Type: short
 Q: Which famous speeche fits this description: Defining speech of the Civil Rights March on Washington
 A: I Have a Dream
-Choices: Quit India Speech ; Tryst with Destiny
+Choices: Ask Not Inaugural Address ; Truth and Reconciliation Apology (residential schools)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Freedom or Death, Blood, Toil, Tears and Sweat, We Shall Fight on the Beaches, Day of Infamy Speech).

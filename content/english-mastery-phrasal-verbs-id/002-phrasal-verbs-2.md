@@ -65,49 +65,49 @@ Take after: Used for family only.
 Type: short
 Q: What does the phrasal verb “look into” mean?
 A: To investigate something.
-Choices: To compensate for something. ; To begin an event or activity.
+Choices: To make something seem less important. ; To resolve small problems or differences.
 Why: Example: The council will look into the complaint. Neutral, a polite way to say you will check.
 
 Type: short
 Q: What does the phrasal verb “make up for” mean?
 A: To compensate for something.
-Choices: To fail to happen. ; To reduce the amount of something.
+Choices: To accept responsibility, or to hire. ; To meet expectations.
 Why: Example: Her enthusiasm makes up for her lack of experience. Used with mistakes, losses and shortcomings.
 
 Type: short
 Q: What does the phrasal verb “pass away” mean?
 A: To die, said gently.
-Choices: To accept responsibility, or to hire. ; To review or examine something carefully.
+Choices: To surrender or yield. ; To gradually disappear.
 Why: Example: His grandfather passed away last spring. A softer, polite euphemism.
 
 Type: short
 Q: What does the phrasal verb “pull off” mean?
 A: To succeed in doing something difficult.
-Choices: To establish or arrange something. ; To decide something is not possible.
+Choices: To resign from a position. ; To accept responsibility, or to hire.
 Why: Example: They pulled off a surprise victory. Informal, implies doubt it would work.
 
 Type: short
 Q: What does the phrasal verb “put up with” mean?
 A: To tolerate something annoying.
-Choices: To focus attention precisely on something. ; To begin an event or activity.
+Choices: To meet expectations. ; To focus attention precisely on something.
 Why: Example: I can't put up with this noise any longer. Often negative.
 
 Type: recall
 Q: What does the phrasal verb “run into” mean?
 A: To meet someone unexpectedly, or to encounter a problem.
-Choices: To stop dealing with something and proceed. ; To resemble a parent or relative in looks or character.
+Choices: To find or meet by chance, or to give a certain impression. ; To reduce the size or extent of something.
 Why: Example: We ran into difficulties with funding. Informal.
 
 Type: short
 Q: What does the phrasal verb “set up” mean?
 A: To establish or arrange something.
-Choices: To accept responsibility, or to hire. ; To compensate for something.
+Choices: To consider the pros and cons. ; To stop using something gradually.
 Why: Example: They set up a charity in 2015. Neutral, can mean to frame someone.
 
 Type: recall
 Q: What does the phrasal verb “take after” mean?
 A: To resemble a parent or relative in looks or character.
-Choices: To understand or solve something after thinking. ; To perform or complete a task, plan or investigation.
+Choices: To reject an offer, or lower volume. ; To be clearly better or more noticeable.
 Why: Example: She takes after her mother. Used for family only.
 
 Type: explain

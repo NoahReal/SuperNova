@@ -31,42 +31,42 @@ Correlation vs causation: Two things moving together doesn't mean one causes the
 Type: short
 Q: Which math concept fits this description: Maths of change: derivatives (rates) and integrals (areas), invented by Newton and Leibniz.
 A: Calculus
-Choices: Irrational numbers ; Infinity
+Choices: Euler's number (e) ; Natural, integer, rational, real numbers
 
 Type: short
 Q: Which math concept fits this description: The value a function approaches, foundation of calculus.
 A: Limits
-Choices: Set theory ; Calculus
+Choices: Gödel's incompleteness theorems ; Pi (π)
 
 Type: short
 Q: Which math concept fits this description: Some infinities are bigger than others (Cantor): there are more real numbers than integers.
 A: Infinity
-Choices: Pythagorean theorem ; Fermat's Last Theorem
+Choices: Euler's number (e) ; Prime numbers
 
 Type: short
 Q: Which math concept fits this description: Mathematics of collections, foundation of modern maths.
 A: Set theory
-Choices: Limits ; Functions
+Choices: Non-Euclidean geometry ; Correlation vs causation
 
 Type: short
 Q: Which math concept fits this description: Measuring how likely events are, from 0 to 1.
 A: Probability
-Choices: Logarithms ; Statistics
+Choices: Fibonacci sequence ; Game theory
 
 Type: short
 Q: Which math concept fits this description: Collecting and interpreting data: mean, median, mode, standard deviation.
 A: Statistics
-Choices: Pi (π) ; Non-Euclidean geometry
+Choices: Euler's identity ; Probability
 
 Type: short
 Q: Which math concept fits this description: The bell curve, many natural measurements follow it.
 A: Normal distribution
-Choices: Pi (π) ; Set theory
+Choices: Prime numbers ; Irrational numbers
 
 Type: short
 Q: Which math concept fits this description: Two things moving together doesn't mean one causes the other.
 A: Correlation vs causation
-Choices: Non-Euclidean geometry ; Binary
+Choices: Riemann Hypothesis ; Bayes' theorem
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Calculus, Limits, Infinity, Set theory).

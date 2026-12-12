@@ -29,37 +29,37 @@ Rule of three: The idea that groups of three are more memorable and satisfying.
 Type: short
 Q: Which rhetorical device fits this description: Using a part to stand for the whole, or the reverse
 A: Synecdoche
-Choices: Metaphor ; Understatement (meiosis)
+Choices: Paradox ; Irony
 
 Type: short
 Q: Which rhetorical device fits this description: Asking a question and immediately answering it
 A: Hypophora
-Choices: Epistrophe ; Apostrophe
+Choices: Analogy ; Parallelism
 
 Type: short
 Q: Which rhetorical device fits this description: Breaking off mid-sentence for dramatic effect
 A: Aposiopesis
-Choices: Apostrophe ; Paradox
+Choices: Litotes ; Understatement (meiosis)
 
 Type: short
 Q: Which rhetorical device fits this description: One word governing two others in different senses
 A: Zeugma
-Choices: Logos ; Aposiopesis
+Choices: Hyperbole ; Ethos
 
 Type: short
 Q: Which rhetorical device fits this description: Using more words than necessary for emphasis
 A: Pleonasm
-Choices: Alliteration ; Anecdote
+Choices: Antithesis ; Rhetorical question
 
 Type: short
 Q: Which rhetorical device fits this description: Political slogans repeated endlessly
 A: Ad nauseam
-Choices: Pathos ; Zeugma
+Choices: Antithesis ; Alliteration
 
 Type: short
 Q: Which rhetorical device fits this description: The idea that groups of three are more memorable and satisfying
 A: Rule of three
-Choices: Ethos ; Oxymoron
+Choices: Euphemism ; Understatement (meiosis)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Synecdoche, Hypophora, Aposiopesis, Zeugma).

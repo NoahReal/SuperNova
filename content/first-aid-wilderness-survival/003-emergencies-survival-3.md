@@ -65,49 +65,49 @@ Signaling for rescue: Visible signals need open sky.
 Type: recall
 Q: What should you do if you see a bear?
 A: Stay calm, back away slowly and use spray if it charges.
-Choices: Cool with running water for at least 10 minutes and cover loosely. ; Immobilize the limb and avoid moving it, then seek care.
+Choices: Call poison control or emergency services and follow instructions. ; Lying on the side to keep the airway open in an unconscious breathing person.
 Why: Running triggers chase. Black bears and grizzlies differ in response.
 
 Type: recall
 Q: How should you treat a snake bite?
 A: Keep still, immobilize the limb and get medical care fast.
-Choices: Three of anything: whistle blasts, fires or flashes. ; Stay calm, back away slowly and use spray if it charges.
+Choices: Insulates from ground and wind and stays small to hold heat. ; Cool with running water for at least 10 minutes and cover loosely.
 Why: Slows venom spread. Don't cut or suck the wound.
 
 Type: recall
 Q: What should you do for a suspected poisoning?
 A: Call poison control or emergency services and follow instructions.
-Choices: Give back blows then abdominal thrusts until the object clears. ; Analyzes heart rhythm and delivers a shock if needed.
+Choices: Boil for a minute, or filter and treat with chemicals. ; Keep still, immobilize the limb and get medical care fast.
 Why: Identify the substance. Don't induce vomiting unless told.
 
 Type: recall
 Q: How do you help a drowning person?
 A: Reach or throw a rescue aid rather than swimming out, start CPR when out.
-Choices: About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food. ; Stay calm, back away slowly and use spray if it charges.
+Choices: Analyzes heart rhythm and delivers a shock if needed. ; Insulates from ground and wind and stays small to hold heat.
 Why: Panicked swimmers drag rescuers down. Delay in air costs brain function.
 
 Type: recall
 Q: What is the recovery position?
 A: Lying on the side to keep the airway open in an unconscious breathing person.
-Choices: Warm affected area gently and avoid rubbing. ; Cool with running water for at least 10 minutes and cover loosely.
+Choices: Call emergency services, push hard and fast in the center of the chest at 100-120 per minute. ; Apply firm direct pressure, then a tourniquet for limb bleeds that won't stop.
 Why: Prevents choking on vomit. Don't use with spinal injury.
 
 Type: recall
 Q: What are concussion signs?
 A: Headache, confusion, nausea and memory loss after a blow.
-Choices: Cool with running water for at least 10 minutes and cover loosely. ; Give back blows then abdominal thrusts until the object clears.
+Choices: Warm affected area gently and avoid rubbing. ; Stay calm, back away slowly and use spray if it charges.
 Why: Brain jolts inside the skull. Rest and avoid returning to play too soon.
 
 Type: short
 Q: What should you carry in avalanche terrain?
 A: Beacon, probe and shovel, plus training.
-Choices: Heat, fuel and oxygen. ; Cool rapidly and call emergency services.
+Choices: Cool rapidly and call emergency services. ; Stop, Think, Observe, Plan.
 Why: Speed of rescue decides survival. Gear alone doesn't prevent avalanches.
 
 Type: recall
 Q: How do you signal for help?
 A: Three of anything: whistle blasts, fires or flashes.
-Choices: Immobilize the limb and avoid moving it, then seek care. ; About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food.
+Choices: Reach or throw a rescue aid rather than swimming out, start CPR when out. ; About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food.
 Why: Universal distress signal. Visible signals need open sky.
 
 Type: explain

@@ -65,49 +65,49 @@ Japanese numbers: Mixing with native counting.
 Type: short
 Q: How do you say yes and no in Japanese?
 A: Hai (はい) and iie (いいえ).
-Choices: They reflect relationships and respect. ; Ma' (ماء).
+Choices: Native words and grammar endings. ; Hiragana, katakana and kanji.
 Why: Basic answers. Using hai to mean agreement always.
 
 Type: short
 Q: How do you say please when asking in Japanese?
 A: Onegaishimasu (お願いします).
-Choices: Subject, object, verb. ; Four, plus a neutral tone.
+Choices: Shukran (شكرا). ; Sino-Tibetan.
 Why: Used to request. Using kudasai everywhere.
 
 Type: short
 Q: How do you say water in Japanese?
 A: Mizu (水).
-Choices: Konnichiwa (こんにちは). ; Shui (水).
+Choices: Semitic, shared with Hebrew. ; Sino-Tibetan.
 Why: Common vocabulary. Mixing with oyu for hot water.
 
 Type: short
 Q: How do you say I in Japanese?
 A: Watashi (私).
-Choices: Native words and grammar endings. ; Watashi wa (name) desu.
+Choices: Zai jian (再见). ; Right to left.
 Why: A neutral pronoun. Using ore with strangers.
 
 Type: short
 Q: How do you introduce yourself in Japanese?
 A: Watashi wa (name) desu.
-Choices: Foreign loanwords and emphasis. ; Xie xie (谢谢).
+Choices: Marhaba (مرحبا). ; Oishii (おいしい).
 Why: Basic sentence pattern. Forgetting desu.
 
 Type: short
 Q: What is Japanese word order?
 A: Subject, object, verb.
-Choices: Onegaishimasu (お願いします). ; Sumimasen (すみません).
+Choices: Yi, er, san (一, 二, 三). ; Xie xie (谢谢).
 Why: Verbs go last. Using English order.
 
 Type: short
 Q: What does the particle wa do?
 A: Marks the topic of the sentence.
-Choices: Shui (水). ; Subject, object, verb.
+Choices: Twenty-eight. ; Four, plus a neutral tone.
 Why: Particles show roles. Pronouncing it as ha.
 
 Type: short
 Q: How do you count to three in Japanese?
 A: Ichi, ni, san (一, 二, 三).
-Choices: Ni hao ma (你好吗). ; Four, plus a neutral tone.
+Choices: Social relationships shape speech levels. ; Watashi (私).
 Why: Core numbers. Mixing with native counting.
 
 Type: explain

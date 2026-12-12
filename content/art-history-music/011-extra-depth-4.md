@@ -47,31 +47,31 @@ Instruments: Calling it woodwind.
 Type: short
 Q: Where did jazz originate?
 A: New Orleans, among African American communities.
-Choices: Prehistoric cave paintings in France. ; Art not depicting recognizable subjects.
+Choices: Art exploring dreams and the unconscious. ; Baroque counterpoint, like the Brandenburg Concertos.
 Why: It features improvisation. Placing it in Chicago.
 
 Type: recall
 Q: What are blues known for?
 A: Expressive songs rooted in African American experience.
-Choices: Imagery from mass media and consumer culture. ; Capturing light and fleeting moments with loose brushwork.
+Choices: Operas, symphonies and concertos in the Classical style. ; Capturing light and fleeting moments with loose brushwork.
 Why: It shaped rock and jazz. Calling it classical.
 
 Type: short
 Q: Who is called the king of rock and roll?
 A: Elvis Presley.
-Choices: Expressive brushwork like Starry Night. ; Water Lilies and Impression, Sunrise.
+Choices: Idealized proportion and balance. ; Expressive brushwork like Starry Night.
 Why: He popularized the genre. Crediting Chuck Berry alone.
 
 Type: recall
 Q: Where did hip hop emerge?
 A: The Bronx, New York, in the 1970s.
-Choices: It bridges Classical and Romantic, and he composed after losing hearing. ; Operas, symphonies and concertos in the Classical style.
+Choices: Medieval, Renaissance, Baroque, Classical, Romantic, then modern. ; Operas, symphonies and concertos in the Classical style.
 Why: It includes rapping and DJing. Placing it in Los Angeles.
 
 Type: short
 Q: Which instrument family does the violin belong to?
 A: Strings.
-Choices: The Sistine Chapel ceiling. ; New Orleans, among African American communities.
+Choices: Prehistoric cave paintings in France. ; Art exploring dreams and the unconscious.
 Why: Orchestras group by family. Calling it woodwind.
 
 Type: explain

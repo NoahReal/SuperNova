@@ -53,37 +53,37 @@ Granted: Debate language.
 Type: short
 Q: What does I take your point signal?
 A: You acknowledge their argument before disagreeing.
-Choices: A result or consequence. ; Distances you from a claim.
+Choices: A polite disagreement. ; A concession before a contrast.
 Why: Example: I take your point, but consider the cost. Polite disagreement.
 
 Type: short
 Q: What does with respect often introduce?
 A: A polite disagreement.
-Choices: You acknowledge their argument before disagreeing. ; A concession before a contrast.
+Choices: You accept a point. ; A concession.
 Why: Example: With respect, I think that's unrealistic. Can sound sharp if overused.
 
 Type: short
 Q: Which phrase politely challenges an idea: I'd push back on that or That's wrong?
 A: I'd push back on that.
-Choices: A result or consequence. ; Distances you from a claim.
+Choices: In spite of. ; Introduces a result by that means.
 Why: Example: I'd push back on that assumption. Collegial rather than blunt.
 
 Type: short
 Q: What does in a nutshell mean?
 A: Briefly.
-Choices: You acknowledge their argument before disagreeing. ; A softening concession before criticism.
+Choices: Partial agreement. ; Distances you from a claim.
 Why: Example: In a nutshell, we're over budget. Informal-neutral summary.
 
 Type: short
 Q: What does admittedly signal?
 A: A concession.
-Choices: A concession before a contrast. ; Although.
+Choices: You acknowledge their argument before disagreeing. ; A contrast between two facts.
 Why: Example: Admittedly, it's expensive. Common in balanced arguments.
 
 Type: short
 Q: What does granted signal?
 A: You accept a point.
-Choices: Although. ; Adds a further, usually stronger point.
+Choices: I'd push back on that. ; A softening concession before criticism.
 Why: Example: Granted, it's cheaper, but it's slower. Debate language.
 
 Type: explain

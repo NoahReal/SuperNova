@@ -69,49 +69,49 @@ Himalayas: Placing them in Europe.
 Type: recall
 Q: Where do the Rocky Mountains run?
 A: From British Columbia and Alberta south into the United States.
-Choices: Distance east or west of the prime meridian, in degrees. ; The world's largest rainforest and river basin, in South America.
+Choices: Push factors drive people out, pull factors attract them elsewhere. ; About 15 degrees of longitude, one hour.
 Why: They split watersheds. Placing them in the east.
 
 Type: recall
 Q: What is the Canadian Shield?
 A: A huge area of ancient exposed rock covering much of eastern and central Canada.
-Choices: Land formed where a river deposits sediment at its mouth. ; The world's largest rainforest and river basin, in South America.
+Choices: Through Greenwich, England, at 0 degrees longitude. ; In tropical regions, especially rainforests and reefs.
 Why: It holds mineral wealth. Calling it farmland.
 
 Type: short
 Q: Which provinces are the Prairie provinces?
 A: Alberta, Saskatchewan and Manitoba.
-Choices: It receives very little precipitation. ; The Atlantic and Pacific oceans.
+Choices: The Mediterranean. ; A country with no coastline.
 Why: They produce grain and energy. Adding Ontario.
 
 Type: recall
 Q: What is the Amazon?
 A: The world's largest rainforest and river basin, in South America.
-Choices: A political and economic union of European member states. ; A dry area on the leeward side of mountains.
+Choices: About 15 degrees of longitude, one hour. ; An imaginary line near 180 degrees longitude where the calendar day changes.
 Why: It affects global climate. Placing it in Africa.
 
 Type: recall
 Q: Where does the Nile flow?
 A: Northward through northeastern Africa to the Mediterranean.
-Choices: Explains the symbols and colours on the map. ; The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
+Choices: No, many follow rivers or mountains but many are drawn by agreement. ; About 15 degrees of longitude, one hour.
 Why: It supported ancient Egypt. Saying it flows south to the sea.
 
 Type: recall
 Q: Where is the Sahara?
 A: Across northern Africa, the largest hot desert.
-Choices: An imaginary line near 180 degrees longitude where the calendar day changes. ; The growing share of people living in cities.
+Choices: Northward through northeastern Africa to the Mediterranean. ; A sphere cannot be flattened without stretching or cutting.
 Why: It shapes trade routes. Calling it the biggest desert overall.
 
 Type: short
 Q: Why is Antarctica considered a desert?
 A: It receives very little precipitation.
-Choices: The Mediterranean. ; A country with no coastline.
+Choices: Northern and Western. ; A country with no coastline.
 Why: Size does not define a desert. Equating desert with heat.
 
 Type: recall
 Q: Where are the Himalayas?
 A: Between the Indian subcontinent and the Tibetan Plateau.
-Choices: The growing share of people living in cities. ; A huge area of ancient exposed rock covering much of eastern and central Canada.
+Choices: The ratio between distance on the map and real distance. ; In tropical regions, especially rainforests and reefs.
 Why: They contain Everest. Placing them in Europe.
 
 Type: explain

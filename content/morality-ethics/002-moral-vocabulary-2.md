@@ -29,37 +29,37 @@ Obligation: Something one is morally bound to do.
 Type: short
 Q: Which moral vocabulary fits this description: Faith, hope and charity
 A: Theological virtues
-Choices: Vice ; Akrasia
+Choices: Moral hazard ; Beneficence
 
 Type: short
 Q: Which moral vocabulary fits this description: Practical wisdom: knowing how to act well in particular situations
 A: Phronesis
-Choices: Fiduciary duty ; Moral agent
+Choices: Non-maleficence ; Conscience
 
 Type: short
 Q: Which moral vocabulary fits this description: Weakness of will: knowing what is best but doing otherwise
 A: Akrasia
-Choices: Virtue ; Hypothetical imperative
+Choices: Conflict of interest ; Metaethics
 
 Type: short
 Q: Which moral vocabulary fits this description: The end or purpose toward which something naturally aims
 A: Telos
-Choices: Autonomy ; Whistleblower
+Choices: Moral luck ; Applied ethics
 
 Type: short
 Q: Which moral vocabulary fits this description: A moral requirement to act or refrain from acting
 A: Duty
-Choices: Supererogation ; Akrasia
+Choices: Moral luck ; Moral injury
 
 Type: short
 Q: Which moral vocabulary fits this description: Going beyond the call of duty, praiseworthy but not required
 A: Supererogation
-Choices: Complicity ; Justice (biomedical)
+Choices: Moral hazard ; Theological virtues
 
 Type: short
 Q: Which moral vocabulary fits this description: Something one is morally bound to do
 A: Obligation
-Choices: Whistleblower ; Altruism
+Choices: Moral patient ; Metaethics
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Theological virtues, Phronesis, Akrasia, Telos).

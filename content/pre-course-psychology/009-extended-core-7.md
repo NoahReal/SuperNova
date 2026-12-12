@@ -69,49 +69,49 @@ Growth mindset: Equating it with effort alone.
 Type: recall
 Q: What is the bystander effect?
 A: People are less likely to help when others are present.
-Choices: The gap where neurons communicate via neurotransmitters. ; Certain cognitive abilities, not all of intelligence.
+Choices: Learning to link a neutral stimulus with a meaningful one. ; Judging likelihood by how easily examples come to mind.
 Why: Responsibility diffuses. Saying people do not care.
 
 Type: recall
 Q: What is the fundamental attribution error?
 A: Overestimating personality and underestimating situation in others' behaviour.
-Choices: Later information can distort memory of an event. ; Vivid dreaming and brain activity similar to waking.
+Choices: The scientific study of behaviour and mental processes. ; People often agree with a group even when it is clearly wrong.
 Why: It shapes judgements. Applying it to ourselves.
 
 Type: recall
 Q: How do stereotypes form?
 A: The mind categorizes groups to save effort, creating generalizations.
-Choices: It provides a baseline to compare with the treatment. ; Results generalize only to groups the sample represents.
+Choices: Deep absorption in a challenging task matching your skill. ; The scientific study of behaviour and mental processes.
 Why: Contact and awareness reduce bias. Thinking only bad people hold them.
 
 Type: recall
 Q: What is cognitive dissonance?
 A: The discomfort of holding conflicting beliefs or actions.
-Choices: Vivid dreaming and brain activity similar to waking. ; A nerve cell that sends signals through electrical and chemical activity.
+Choices: The mental effort required by working memory. ; How early bonds with caregivers shape development.
 Why: People change beliefs to reduce it. Calling it hypocrisy.
 
 Type: recall
 Q: How are disorders diagnosed?
 A: By symptoms, duration and distress using standard criteria.
-Choices: Relying too heavily on the first number seen. ; A therapy changing unhelpful thoughts and behaviours.
+Choices: Judging likelihood by how easily examples come to mind. ; Results generalize only to groups the sample represents.
 Why: Professionals assess. Self diagnosing from lists.
 
 Type: recall
 Q: What is cognitive behavioural therapy?
 A: A therapy changing unhelpful thoughts and behaviours.
-Choices: Deep absorption in a challenging task matching your skill. ; Certain cognitive abilities, not all of intelligence.
+Choices: Many people obey authority even when harming others. ; The gap where neurons communicate via neurotransmitters.
 Why: It has strong evidence for many conditions. Calling it just talking.
 
 Type: recall
 Q: What supports resilience?
 A: Social support, coping skills and a sense of control.
-Choices: A nerve cell that sends signals through electrical and chemical activity. ; By symptoms, duration and distress using standard criteria.
+Choices: Learning to link a neutral stimulus with a meaningful one. ; Results generalize only to groups the sample represents.
 Why: Skills can be built. Treating it as innate.
 
 Type: recall
 Q: What is a growth mindset?
 A: The belief that abilities can be developed.
-Choices: Spaced practice beats massed cramming for long-term retention. ; People are less likely to help when others are present.
+Choices: Learning to link a neutral stimulus with a meaningful one. ; Many people obey authority even when harming others.
 Why: It supports persistence. Equating it with effort alone.
 
 Type: explain

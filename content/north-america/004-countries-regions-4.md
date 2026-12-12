@@ -31,42 +31,42 @@ Northwest Territories: Northern territory with diamond mines and the Mackenzie R
 Type: short
 Q: Which countries & region fits this description: Central prairie province with thousands of lakes. Capital is Winnipeg.
 A: Manitoba
-Choices: Nova Scotia ; Dominican Republic
+Choices: Delaware ; Panama
 
 Type: short
 Q: Which countries & region fits this description: Flat prairie province, a major grain producer. Capital is Regina, largest city is Saskatoon.
 A: Saskatchewan
-Choices: Delaware ; Arizona
+Choices: Nevada ; Wyoming
 
 Type: short
 Q: Which countries & region fits this description: Maritime peninsula province surrounded almost entirely by sea. Capital is Halifax.
 A: Nova Scotia
-Choices: Barbados ; Mississippi
+Choices: Tennessee ; Alaska
 
 Type: short
 Q: Which countries & region fits this description: Canada's only officially bilingual province. Capital is Fredericton, largest city is Moncton.
 A: New Brunswick
-Choices: Oklahoma ; Mexico
+Choices: Jamaica ; Nicaragua
 
 Type: short
 Q: Which countries & region fits this description: Canada's smallest province, known for red soil, potatoes and Anne of Green Gables. Capital is Charlottetown.
 A: Prince Edward Island
-Choices: North Carolina ; Maryland
+Choices: Northwest Territories ; Pennsylvania
 
 Type: short
 Q: Which countries & region fits this description: Easternmost province, the last to join Canada (1949). Capital is St. John's.
 A: Newfoundland and Labrador
-Choices: Michigan ; Saskatchewan
+Choices: Nebraska ; Oregon
 
 Type: short
 Q: Which countries & region fits this description: Northwestern territory of the Klondike Gold Rush. Capital is Whitehorse.
 A: Yukon
-Choices: Puerto Rico ; Nevada
+Choices: Louisiana ; Great Plains
 
 Type: short
 Q: Which countries & region fits this description: Northern territory with diamond mines and the Mackenzie River. Capital is Yellowknife.
 A: Northwest Territories
-Choices: Trinidad and Tobago ; Alberta
+Choices: Puerto Rico ; Nicaragua
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Manitoba, Saskatchewan, Nova Scotia, New Brunswick).

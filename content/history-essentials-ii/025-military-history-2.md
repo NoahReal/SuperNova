@@ -31,42 +31,42 @@ Battle of the Somme: Over a million casualties; Newfoundland Regiment devastated
 Type: short
 Q: Which military history fits this description: German "lightning war" combining tanks, aircraft and speed.
 A: Blitzkrieg
-Choices: Drone warfare ; Battle of the Somme
+Choices: Sun Tzu's Art of War ; Famous generals
 
 Type: short
 Q: Which military history fits this description: RAF defeated the Luftwaffe, first major air campaign.
 A: Battle of Britain
-Choices: Guerrilla warfare ; Famous generals
+Choices: Guerrilla warfare ; Canadian Armed Forces
 
 Type: short
 Q: Which military history fits this description: Turning point on the Eastern Front, among the bloodiest battles ever.
 A: Battle of Stalingrad
-Choices: Peacekeeping ; Sun Tzu's Art of War
+Choices: Canadian Armed Forces ; Famous generals
 
 Type: short
 Q: Which military history fits this description: US navy turned the tide in the Pacific.
 A: Battle of Midway
-Choices: Phalanx ; Mongol cavalry
+Choices: Military ranks ; Roman legion
 
 Type: short
 Q: Which military history fits this description: Largest seaborne invasion, Canada at Juno Beach.
 A: D-Day (Operation Overlord)
-Choices: Battle of Stalingrad ; Nuclear deterrence
+Choices: Phalanx ; Nuclear deterrence
 
 Type: short
 Q: Which military history fits this description: U-boat war, Halifax was the key convoy port.
 A: Battle of the Atlantic
-Choices: Blitzkrieg ; Phalanx
+Choices: Battle of the Somme ; Guerrilla warfare
 
 Type: short
 Q: Which military history fits this description: Canadian Corps captured the ridge together, birth of national identity.
 A: Vimy Ridge
-Choices: Guerrilla warfare ; Roman legion
+Choices: Roman legion ; Gunpowder revolution
 
 Type: short
 Q: Which military history fits this description: Over a million casualties, Newfoundland Regiment devastated at Beaumont-Hamel on July 1.
 A: Battle of the Somme
-Choices: Phalanx ; Famous generals
+Choices: Battle of the Atlantic ; Drone warfare
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blitzkrieg, Battle of Britain, Battle of Stalingrad, Battle of Midway).

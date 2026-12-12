@@ -51,7 +51,7 @@ Efficient markets: Treating it as a claim that prices are always right.
 Type: short
 Q: What does diversification reduce?
 A: Company-specific risk, but not market-wide risk.
-Choices: It magnifies both gains and losses. ; Investors need compensation for bearing uncertainty.
+Choices: Its price falls. ; Investors need compensation for bearing uncertainty.
 Why: Explains portfolio construction. Believing it removes all risk.
 
 Type: short
@@ -63,19 +63,19 @@ Why: Central to fixed income and rate risk. Thinking price and yield move togeth
 Type: recall
 Q: What is the weighted average cost of capital?
 A: The blended required return on debt and equity, weighted by their share of financing.
-Choices: It converts it to today's dollars using a required rate of return. ; It can be invested to earn a return, and inflation erodes future money.
+Choices: When net present value is positive at the cost of capital. ; It can be invested to earn a return, and inflation erodes future money.
 Why: Hurdle rate for projects. Using the coupon rate as the cost of debt.
 
 Type: short
 Q: What does debt do to equity returns and risk?
 A: It magnifies both gains and losses.
-Choices: Investors need compensation for bearing uncertainty. ; Its price falls.
+Choices: Its price falls. ; Investors need compensation for bearing uncertainty.
 Why: Capital structure decisions. Seeing debt as free because interest is deductible.
 
 Type: recall
 Q: What does the efficient market hypothesis claim?
 A: Prices already reflect available information, so consistent excess returns are hard.
-Choices: Returns earn returns, so growth accelerates over time. ; It can be invested to earn a return, and inflation erodes future money.
+Choices: It can be invested to earn a return, and inflation erodes future money. ; The blended required return on debt and equity, weighted by their share of financing.
 Why: Frames the active versus passive debate. Treating it as a claim that prices are always right.
 
 Type: explain

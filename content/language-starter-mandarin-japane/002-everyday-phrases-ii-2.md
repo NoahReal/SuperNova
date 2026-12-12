@@ -66,49 +66,49 @@ Type: short
 Q: What are Chinese characters called?
 A: Hanzi.
 Also: Hanzi
-Choices: Ichi, ni, san (一, 二, 三). ; Sino-Tibetan.
+Choices: Social relationships shape speech levels. ; They reflect relationships and respect.
 Why: Each represents a syllable or morpheme. Calling them an alphabet.
 
 Type: recall
 Q: How do you say my name is in Mandarin?
 A: Wo jiao (我叫) followed by your name.
-Choices: Ana (أنا) and anta or anti (you, masculine or feminine). ; They give quick social wins and motivation.
+Choices: Regional dialects vary widely and differ from Modern Standard Arabic. ; A system that writes Mandarin sounds with the Latin alphabet.
 Why: Used for introductions. Using wo shi for names only.
 
 Type: short
 Q: How do you count to three in Mandarin?
 A: Yi, er, san (一, 二, 三).
-Choices: Semitic, shared with Hebrew. ; Onegaishimasu (お願いします).
+Choices: Characters borrowed from Chinese for meaning. ; Ni hao (你好).
 Why: Numbers are simple. Mixing er with liang for counting objects.
 
 Type: short
 Q: How do you ask how are you in Mandarin?
 A: Ni hao ma (你好吗).
-Choices: Konnichiwa (こんにちは). ; Hai (はい) and iie (いいえ).
+Choices: Wo (我) and ni (你). ; Four, plus a neutral tone.
 Why: Ma makes it a question. Using it as a plain hello.
 
 Type: short
 Q: How do you say please in Mandarin?
 A: Qing (请).
-Choices: Foreign loanwords and emphasis. ; Characters borrowed from Chinese for meaning.
+Choices: Marks the topic of the sentence. ; Onegaishimasu (お願いします).
 Why: Used to invite or ask. Adding it as a sentence ending.
 
 Type: short
 Q: How do you say water in Mandarin?
 A: Shui (水).
-Choices: Qing (请). ; Onegaishimasu (お願いします).
+Choices: Hai (はい) and iie (いいえ). ; Zai jian (再见).
 Why: Common vocabulary. Mixing with the tone of four.
 
 Type: short
 Q: What are I and you in Mandarin?
 A: Wo (我) and ni (你).
-Choices: Shui (水). ; Ohayo gozaimasu (おはようございます).
+Choices: Marhaba (مرحبا). ; Social relationships shape speech levels.
 Why: Basic pronouns. Mixing the two.
 
 Type: short
 Q: How do you say hello in Japanese?
 A: Konnichiwa (こんにちは).
-Choices: Ni hao ma (你好吗). ; Marks the topic of the sentence.
+Choices: Social relationships shape speech levels. ; Ni hao (你好).
 Why: A daytime greeting. Using it at night.
 
 Type: explain

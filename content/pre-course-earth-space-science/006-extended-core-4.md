@@ -69,49 +69,49 @@ Stars: Sorting by size alone.
 Type: recall
 Q: Which planets are gas giants?
 A: Jupiter and Saturn, with Uranus and Neptune as ice giants.
-Choices: Weather is short-term conditions, climate is the long-term average. ; Earth's axial tilt of about 23.5 degrees.
+Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; A region where gravity is so strong that nothing, including light, escapes.
 Why: Composition varies with distance. Treating all outer planets alike.
 
 Type: recall
 Q: What powers the Sun?
 A: Nuclear fusion of hydrogen into helium in its core.
-Choices: A meteor is the streak of light, a meteorite is a piece that reaches the ground. ; The Moon's gravitational pull, with help from the Sun.
+Choices: A short period when a large share of species disappear. ; Gravity pulls them while their sideways motion keeps them moving around it.
 Why: It releases enormous energy. Calling it burning.
 
 Type: recall
 Q: What causes Moon phases?
 A: The changing angle from which we see its sunlit half.
-Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Heat from the interior moves the mantle, and plates slide on it.
+Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Alfred Wegener in the early twentieth century.
 Why: It repeats about every 29.5 days. Blaming Earth's shadow.
 
 Type: recall
 Q: What is a solar eclipse?
 A: The Moon passes between the Sun and Earth, blocking sunlight.
-Choices: Weathering breaks rock down, erosion moves the pieces. ; A supercontinent that began breaking up about 200 million years ago.
+Choices: A short period when a large share of species disappear. ; About 10 times larger wave amplitude and roughly 32 times more energy.
 Why: It shows orbital geometry. Confusing with a lunar eclipse.
 
 Type: recall
 Q: Why do planets orbit the Sun?
 A: Gravity pulls them while their sideways motion keeps them moving around it.
-Choices: Weather is short-term conditions, climate is the long-term average. ; Weathering breaks rock down, erosion moves the pieces.
+Choices: Carbon moves among atmosphere, oceans, land and living things. ; New crust forms as plates move apart.
 Why: It is balanced falling. Saying gravity is absent in space.
 
 Type: short
 Q: What does gravity depend on?
 A: Mass and the distance between objects.
-Choices: About 66 million years ago. ; Wind and Earth's rotation.
+Choices: Warm ocean water. ; Evaporation, condensation, precipitation and runoff.
 Why: It explains weight and orbits. Saying astronauts have no gravity.
 
 Type: short
 Q: What does a light-year measure?
 A: Distance light travels in a year.
-Choices: By temperature and luminosity. ; About 4.5 billion years.
+Choices: Mass and the distance between objects. ; By compaction and cementing of sediments.
 Why: Space scales are enormous. Treating it as time.
 
 Type: short
 Q: How are stars classified?
 A: By temperature and luminosity.
-Choices: Absorbs most harmful ultraviolet radiation. ; Mercury, Venus, Earth and Mars.
+Choices: Wind and Earth's rotation. ; Igneous, sedimentary and metamorphic.
 Why: It shows their life stage. Sorting by size alone.
 
 Type: explain

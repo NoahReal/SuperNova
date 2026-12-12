@@ -29,37 +29,37 @@ Lobster supper: Community lobster dinners; PEI is famous for lobster, mussels, o
 Type: short
 Q: Which food & cuisine fits this description: Ground beef patty in a bun.
 A: Hamburger
-Choices: Fish cakes and Jiggs dinner ; Nanaimo bar
+Choices: Chocolate ; Pasta
 
 Type: short
 Q: Which food & cuisine fits this description: Slow-smoked meats: Texas brisket, Carolina pork.
 A: Barbecue
-Choices: Peking duck ; Tagine
+Choices: Montreal smoked meat ; Sushi
 
 Type: short
 Q: Which food & cuisine fits this description: Fries, cheese curds and gravy.
 A: Poutine
-Choices: Pizza ; Tea
+Choices: Montreal smoked meat ; Tacos
 
 Type: short
 Q: Which food & cuisine fits this description: Sweet pastry with a gooey filling.
 A: Butter tart
-Choices: Jollof rice ; Ceviche
+Choices: Curry ; Tacos
 
 Type: short
 Q: Which food & cuisine fits this description: No-bake layered chocolate and custard bar.
 A: Nanaimo bar
-Choices: Peking duck ; Tacos
+Choices: Lobster supper ; Fish and chips
 
 Type: short
 Q: Which food & cuisine fits this description: Brined, spiced, smoked beef brisket.
 A: Montreal smoked meat
-Choices: Malpeque oysters ; Injera
+Choices: Jollof rice ; PEI potatoes
 
 Type: short
 Q: Which food & cuisine fits this description: Community lobster dinners, PEI is famous for lobster, mussels, oysters and potatoes.
 A: Lobster supper
-Choices: Pad thai ; Tagine
+Choices: Ramen ; Injera
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hamburger, Barbecue, Poutine, Butter tart).

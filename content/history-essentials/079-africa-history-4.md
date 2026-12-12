@@ -31,42 +31,42 @@ Rwandan genocide: About 800,000 killed in 100 days.
 Type: short
 Q: Which africa history fits this description: Kenyan revolt against British rule.
 A: Mau Mau Uprising
-Choices: Ancient Egypt ; Kingdom of Kongo
+Choices: Swahili Coast city-states ; Second Boer War
 
 Type: short
 Q: Which africa history fits this description: Algeria won independence from France.
 A: Algerian War of Independence
-Choices: Mau Mau Uprising ; Congo Free State
+Choices: Herero and Nama genocide ; Great Zimbabwe
 
 Type: short
 Q: Which africa history fits this description: First sub-Saharan colony to win independence, under Kwame Nkrumah.
 A: Ghana independence
-Choices: Bantu migrations ; Mali Empire
+Choices: Angola and Mozambique independent ; Second Congo War
 
 Type: short
 Q: Which africa history fits this description: 17 countries became independent.
 A: Year of Africa
-Choices: Homo sapiens emerges ; Arab Spring and South Sudan
+Choices: Mali Empire ; Transatlantic slave trade
 
 Type: short
 Q: Which africa history fits this description: Became the African Union in 2002.
 A: Organisation of African Unity
-Choices: Rwandan genocide ; Battle of Adwa
+Choices: Apartheid in South Africa ; Bantu migrations
 
 Type: short
 Q: Which africa history fits this description: Famine and up to a million or more dead.
 A: Nigerian Civil War (Biafra)
-Choices: Second Congo War ; Bantu migrations
+Choices: Battle of Adwa ; Algerian War of Independence
 
 Type: short
 Q: Which africa history fits this description: From Portugal, followed by long civil wars.
 A: Angola and Mozambique independent
-Choices: Herero and Nama genocide ; Second Boer War
+Choices: Transatlantic slave trade ; Apartheid in South Africa
 
 Type: short
 Q: Which africa history fits this description: About 800,000 killed in 100 days.
 A: Rwandan genocide
-Choices: Great Zimbabwe ; Arab conquest of North Africa
+Choices: Ancient Egypt ; Songhai Empire
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mau Mau Uprising, Algerian War of Independence, Ghana independence, Year of Africa).

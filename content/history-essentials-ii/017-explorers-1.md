@@ -30,37 +30,37 @@ Vasco da Gama: First sea route from Europe to India.
 Type: short
 Q: Which explorer fits this description: Reached Newfoundland (Vinland).
 A: Leif Erikson
-Choices: Abel Tasman ; Neil Armstrong and Buzz Aldrin
+Choices: John Franklin ; Vasco da Gama
 
 Type: short
 Q: Which explorer fits this description: Travelled to Kublai Khan's China.
 A: Marco Polo
-Choices: Ibn Battuta ; Jacques Piccard and Don Walsh
+Choices: Jacques Piccard and Don Walsh ; Yuri Gagarin
 
 Type: short
 Q: Which explorer fits this description: Travelled about 120,000 km across the Islamic world.
 A: Ibn Battuta
-Choices: Roald Amundsen ; Edmund Hillary and Tenzing Norgay
+Choices: James Cook ; David Livingstone
 
 Type: short
 Q: Which explorer fits this description: Treasure fleets reached East Africa.
 A: Zheng He
-Choices: Vasco da Gama ; Ibn Battuta
+Choices: Jacques Piccard and Don Walsh ; Robert Peary and Matthew Henson
 
 Type: short
 Q: Which explorer fits this description: Reached the Caribbean.
 A: Christopher Columbus
-Choices: Roald Amundsen ; Jacques Piccard and Don Walsh
+Choices: James Cook ; Vasco da Gama
 
 Type: short
 Q: Which explorer fits this description: Reached Newfoundland.
 A: John Cabot
-Choices: Samuel de Champlain ; Marco Polo
+Choices: Alexander Mackenzie ; Henry Hudson
 
 Type: short
 Q: Which explorer fits this description: First sea route from Europe to India.
 A: Vasco da Gama
-Choices: Samuel de Champlain ; Alexander Mackenzie
+Choices: Chris Hadfield ; Ferdinand Magellan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Leif Erikson, Marco Polo, Ibn Battuta, Zheng He).

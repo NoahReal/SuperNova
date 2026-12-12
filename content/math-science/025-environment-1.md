@@ -30,37 +30,37 @@ Kyoto Protocol (1997): First treaty with binding emissions targets.
 Type: short
 Q: Which environment fits this description: Long-term warming driven mostly by greenhouse gases from burning fossil fuels, about 1.3–1.5 °C above pre-industrial levels.
 A: Climate change
-Choices: Endangered species ; Carbon cycle
+Choices: Ocean acidification ; Post-tropical storms (Fiona 2022)
 
 Type: short
 Q: Which environment fits this description: Gases like CO₂, methane and water vapour trap heat, natural effect makes Earth habitable.
 A: Greenhouse effect
-Choices: Nitrogen cycle ; Deforestation
+Choices: Wildfires ; Paris Agreement (2015)
 
 Type: short
 Q: Which environment fits this description: Movement of carbon among air, oceans, rocks and life.
 A: Carbon cycle
-Choices: Ozone layer ; Ocean acidification
+Choices: Sea level rise ; Air pollution
 
 Type: short
 Q: Which environment fits this description: Evaporation, condensation, precipitation and runoff.
 A: Water cycle
-Choices: Carbon footprint ; Fossil fuels
+Choices: Renewable energy ; Air pollution
 
 Type: short
 Q: Which environment fits this description: Bacteria convert nitrogen into forms plants can use.
 A: Nitrogen cycle
-Choices: Climate change ; Carbon footprint
+Choices: Extinction and the sixth mass extinction ; Kyoto Protocol (1997)
 
 Type: short
 Q: Which environment fits this description: Goal to keep warming well below 2 °C, ideally 1.5 °C.
 A: Paris Agreement (2015)
-Choices: Carbon pricing ; Sea level rise
+Choices: Sustainability ; Coral bleaching
 
 Type: short
 Q: Which environment fits this description: First treaty with binding emissions targets.
 A: Kyoto Protocol (1997)
-Choices: Extinction and the sixth mass extinction ; Sea level rise
+Choices: Nitrogen cycle ; Ozone layer
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Climate change, Greenhouse effect, Carbon cycle, Water cycle).

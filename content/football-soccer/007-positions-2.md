@@ -27,32 +27,32 @@ Second striker / Shadow striker: Plays just off the main striker, between midfie
 Type: short
 Q: Which position fits this description: Creative playmaker behind the strikers. Examples: Zidane, Ødegaard.
 A: Attacking midfielder (CAM, 'the 10')
-Choices: Central midfielder (CM, 'the 8') ; Winger (RW/LW)
+Choices: Winger (RW/LW) ; Full-back (RB/LB)
 
 Type: short
 Q: Which position fits this description: Midfielder on the flanks in a 4-4-2, who tracks back and crosses.
 A: Wide midfielder (RM/LM)
-Choices: Defensive midfielder (CDM, 'the 6') ; Winger (RW/LW)
+Choices: Full-back (RB/LB) ; Sweeper / Libero
 
 Type: short
 Q: Which position fits this description: Fast wide attacker who dribbles and crosses or cuts inside to shoot. An 'inverted winger' plays on the side opposite their strong foot.
 A: Winger (RW/LW)
-Choices: Wide midfielder (RM/LM) ; Full-back (RB/LB)
+Choices: False 9 ; Wing-back (RWB/LWB)
 
 Type: short
 Q: Which position fits this description: Main goal scorer. Examples: Haaland, Kane.
 A: Striker / Centre-forward (ST/CF, 'the 9')
-Choices: Goalkeeper (GK) ; Winger (RW/LW)
+Choices: Centre-back (CB) ; Attacking midfielder (CAM, 'the 10')
 
 Type: short
 Q: Which position fits this description: A centre-forward who drops into midfield to create space, popularised by Messi under Guardiola.
 A: False 9
-Choices: Full-back (RB/LB) ; Wide midfielder (RM/LM)
+Choices: Winger (RW/LW) ; Full-back (RB/LB)
 
 Type: short
 Q: Which position fits this description: Plays just off the main striker, between midfield and attack.
 A: Second striker / Shadow striker
-Choices: Striker / Centre-forward (ST/CF, 'the 9') ; Goalkeeper (GK)
+Choices: Centre-back (CB) ; Goalkeeper (GK)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Attacking midfielder (CAM, 'the 10'), Wide midfielder (RM/LM), Winger (RW/LW), Striker / Centre-forward (ST/CF, 'the 9').

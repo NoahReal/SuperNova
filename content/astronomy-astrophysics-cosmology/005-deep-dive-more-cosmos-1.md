@@ -68,50 +68,50 @@ Exoplanets: Biased toward big close-in planets.
 Type: short
 Q: What determines a star's fate?
 A: Its mass.
-Choices: They forge and scatter heavy elements. ; It swells into a red giant.
+Choices: It swells into a red giant. ; They forge and scatter heavy elements.
 Why: Heavier stars burn faster and end as supernovae. Small stars last trillions of years.
 
 Type: short
 Q: What happens when a Sun-like star exhausts core hydrogen?
 A: It swells into a red giant.
 Also: Red giant
-Choices: They forge and scatter heavy elements. ; Its mass.
+Choices: Its mass. ; They forge and scatter heavy elements.
 Why: Shell fusion expands the outer layers. Inner planets may be engulfed.
 
 Type: recall
 Q: What is a white dwarf?
 A: The dense core left after a Sun-like star sheds its layers.
-Choices: A planet's orbital period squared is proportional to its orbit's size cubed. ; Ripples in spacetime from accelerating massive objects.
+Choices: By the transit method, detecting dips in starlight as a planet crosses. ; The unknown cause of the accelerating expansion of the universe.
 Why: Supported by electron degeneracy pressure. Cools slowly over billions of years.
 
 Type: recall
 Q: What defines a black hole?
 A: A region where gravity is so strong that not even light can escape.
-Choices: By fusing light nuclei into heavier ones, releasing energy. ; The orbital range where liquid water could exist on a surface.
+Choices: A planet's orbital period squared is proportional to its orbit's size cubed. ; By fusing light nuclei into heavier ones, releasing energy.
 Why: The event horizon marks the point of no return. We detect them by effects on surroundings.
 
 Type: recall
 Q: What does Hubble's law say?
 A: Distant galaxies recede faster in proportion to their distance.
-Choices: By the transit method, detecting dips in starlight as a planet crosses. ; A region where gravity is so strong that not even light can escape.
+Choices: The stretching of light to longer wavelengths as a source recedes. ; A region where gravity is so strong that not even light can escape.
 Why: It indicates the universe is expanding. Different measurements give slightly different rates.
 
 Type: recall
 Q: What is redshift?
 A: The stretching of light to longer wavelengths as a source recedes.
-Choices: Ripples in spacetime from accelerating massive objects. ; A planet's orbital period squared is proportional to its orbit's size cubed.
+Choices: Distant galaxies recede faster in proportion to their distance. ; The orbital range where liquid water could exist on a surface.
 Why: Cosmic expansion stretches light too. Not all redshift is from motion.
 
 Type: recall
 Q: What is dark energy?
 A: The unknown cause of the accelerating expansion of the universe.
-Choices: The orbital range where liquid water could exist on a surface. ; The dense core left after a Sun-like star sheds its layers.
+Choices: By the transit method, detecting dips in starlight as a planet crosses. ; The distance light travels in one year, about 9.5 trillion km.
 Why: Makes up about 68 percent of the cosmos. Its nature is a major mystery.
 
 Type: recall
 Q: How are most exoplanets found?
 A: By the transit method, detecting dips in starlight as a planet crosses.
-Choices: From a collapsing cloud of gas and dust that flattened into a disk. ; A planet's orbital period squared is proportional to its orbit's size cubed.
+Choices: The unknown cause of the accelerating expansion of the universe. ; From a collapsing cloud of gas and dust that flattened into a disk.
 Why: Radial velocity also helps. Biased toward big close-in planets.
 
 Type: explain

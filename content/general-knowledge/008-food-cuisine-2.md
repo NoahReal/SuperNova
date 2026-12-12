@@ -29,37 +29,37 @@ Fish and chips: Battered fish with fries.
 Type: short
 Q: Which food & cuisine fits this description: Roast duck with crispy skin, served with pancakes.
 A: Peking duck
-Choices: Maple syrup ; Ramen
+Choices: Hummus and falafel ; Maple syrup
 
 Type: short
 Q: Which food & cuisine fits this description: Beef or chicken noodle soup with herbs.
 A: Pho
-Choices: Malpeque oysters ; Kimchi
+Choices: Tacos ; Croissant
 
 Type: short
 Q: Which food & cuisine fits this description: Stir-fried rice noodles promoted as a national dish in the 1930s–40s.
 A: Pad thai
-Choices: Fish and chips ; Butter tart
+Choices: Montreal smoked meat ; Hamburger
 
 Type: short
 Q: Which food & cuisine fits this description: Fermented spicy cabbage.
 A: Kimchi
-Choices: Pasta ; Tagine
+Choices: Hummus and falafel ; Peking duck
 
 Type: short
 Q: Which food & cuisine fits this description: Saffron rice with seafood or meat, cooked in a wide pan.
 A: Paella
-Choices: Tacos ; Tea
+Choices: Hamburger ; Ramen
 
 Type: short
 Q: Which food & cuisine fits this description: Laminated buttery pastry.
 A: Croissant
-Choices: Pizza ; Lobster supper
+Choices: Tacos ; Coffee
 
 Type: short
 Q: Which food & cuisine fits this description: Battered fish with fries.
 A: Fish and chips
-Choices: Peking duck ; Curry
+Choices: Chocolate ; Tacos
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Peking duck, Pho, Pad thai, Kimchi).

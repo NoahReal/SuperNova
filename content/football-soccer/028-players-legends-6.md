@@ -81,52 +81,52 @@ Abdukodir Khusanov: Uzbek centre-back who joined Man City in 2025.
 Type: short
 Q: Which players & legend fits this description: Portuguese left-back at PSG known for pace and defensive skill.
 A: Nuno Mendes
-Choices: Nicolò Barella ; Granit Xhaka
+Choices: Gabriel Magalhães ; Gerd Müller
 
 Type: short
 Q: Which players & legend fits this description: Spanish left-back known for his curly hair and grit, a Euro 2024 winner.
 A: Marc Cucurella
-Choices: Massimiliano Allegri ; Pedri
+Choices: Kaká ; Yoane Wissa
 
 Type: short
 Q: Which players & legend fits this description: Croatian defender who became the most expensive defender ever when joining Man City.
 A: Joško Gvardiol
-Choices: Myles Lewis-Skelly ; Bukayo Saka
+Choices: Kevin De Bruyne ; Alexander Isak
 
 Type: short
 Q: Which players & legend fits this description: French defender at Barcelona, usually a right-back.
 A: Jules Koundé
-Choices: Jessie Fleming ; Fabián Ruiz
+Choices: Romelu Lukaku ; Paolo Maldini
 
 Type: short
 Q: Which players & legend fits this description: Canadian left-back with explosive speed, a Champions League winner with Bayern Munich and Canada's captain.
 A: Alphonso Davies
-Choices: Declan Rice ; Dominic Solanke
+Choices: Franck Ribéry ; Marcus Thuram
 
 Type: short
 Q: Which players & legend fits this description: Spanish left-back from Barcelona's academy.
 A: Alejandro Balde
-Choices: Lamine Yamal ; John Terry
+Choices: Mariona Caldentey ; Warren Zaïre-Emery
 
 Type: short
 Q: Which players & legend fits this description: French attacking left-back who starred at AC Milan before moving to Saudi Arabia.
 A: Theo Hernández
-Choices: Luka Modrić ; William Saliba
+Choices: Javier Zanetti ; Emiliano Martínez
 
 Type: short
 Q: Which players & legend fits this description: Arsenal academy left-back who broke through as a teenager and scored on his England debut.
 A: Myles Lewis-Skelly
-Choices: Lev Yashin ; Khéphren Thuram
+Choices: Andy Robertson ; Luis Suárez
 
 Type: short
 Q: Which players & legend fits this description: Dutch wing-back with speed who starred for Leverkusen and joined Liverpool.
 A: Jeremie Frimpong
-Choices: Jude Bellingham ; Stanislav Lobotka
+Choices: Emma Hayes ; Sergio Agüero
 
 Type: short
 Q: Which players & legend fits this description: English ball-playing centre-back at Man City.
 A: John Stones
-Choices: Loïs Openda ; Mike Maignan
+Choices: Claude Makélélé ; Gianluigi Donnarumma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuno Mendes, Trent Alexander-Arnold, Pau Cubarsí, Marc Cucurella).

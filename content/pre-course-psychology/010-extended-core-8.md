@@ -51,31 +51,31 @@ Cognitive load: Treating it as intelligence.
 Type: recall
 Q: How do habits form?
 A: Repetition in a stable context links cue to action.
-Choices: Judging likelihood by how easily examples come to mind. ; It makes a specific prediction that could be shown false.
+Choices: Brain, identity and social relationships develop rapidly. ; Judging likelihood by how easily examples come to mind.
 Why: Small cues help. Relying on willpower alone.
 
 Type: recall
 Q: What is flow?
 A: Deep absorption in a challenging task matching your skill.
-Choices: The mental effort required by working memory. ; A nerve cell that sends signals through electrical and chemical activity.
+Choices: A nerve cell that sends signals through electrical and chemical activity. ; The scientific study of behaviour and mental processes.
 Why: It aids performance. Equating it with relaxation.
 
 Type: recall
 Q: Why is Phineas Gage famous?
 A: His frontal lobe injury changed his personality, showing brain areas shape behaviour.
-Choices: It provides a baseline to compare with the treatment. ; A third variable or reverse direction may explain the link.
+Choices: Relying too heavily on the first number seen. ; Judging likelihood by how easily examples come to mind.
 Why: It supported localization. Saying his intelligence vanished.
 
 Type: recall
 Q: What are mirror neurons?
 A: Cells that fire when performing and when observing an action.
-Choices: His frontal lobe injury changed his personality, showing brain areas shape behaviour. ; Relying too heavily on the first number seen.
+Choices: Later information can distort memory of an event. ; A third variable or reverse direction may explain the link.
 Why: They may aid imitation. Claiming they explain all empathy.
 
 Type: recall
 Q: What is cognitive load?
 A: The mental effort required by working memory.
-Choices: Brain, identity and social relationships develop rapidly. ; Certain cognitive abilities, not all of intelligence.
+Choices: A nerve cell that sends signals through electrical and chemical activity. ; The mind categorizes groups to save effort, creating generalizations.
 Why: Too much hampers learning. Treating it as intelligence.
 
 Type: explain

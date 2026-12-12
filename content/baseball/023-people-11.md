@@ -33,47 +33,47 @@ Cito Gaston: First Black manager to win a World Series (Toronto 1992).
 Type: short
 Q: Which people fits this description: Blue Jays' first great ace, no-hitter in 1990.
 A: Dave Stieb
-Choices: Derek Jeter ; Mookie Betts
+Choices: Manny Machado ; Gunnar Henderson
 
 Type: short
 Q: Which people fits this description: Three titles in five years, now Giants president.
 A: Buster Posey
-Choices: Julio Rodríguez ; Justin Verlander
+Choices: Gerrit Cole ; Tony Gwynn
 
 Type: short
 Q: Which people fits this description: Legendary 2014 postseason, 0.25 World Series ERA.
 A: Madison Bumgarner
-Choices: Alex Rodriguez ; Gunnar Henderson
+Choices: Cal Ripken Jr. ; Pete Alonso
 
 Type: short
 Q: Which people fits this description: Dodgers manager, his 2004 stolen base sparked Boston's comeback.
 A: Dave Roberts
-Choices: Clayton Kershaw ; Greg Maddux
+Choices: Derek Jeter ; Mookie Betts
 
 Type: short
 Q: Which people fits this description: Blue Jays manager who led them to the 2025 World Series.
 A: John Schneider
-Choices: Miguel Cabrera ; Justin Morneau
+Choices: Julio Rodríguez ; Justin Verlander
 
 Type: short
 Q: Which people fits this description: Led Milwaukee to its first title in 2026.
 A: Pat Murphy
-Choices: Yoshinobu Yamamoto ; Vladimir Guerrero Jr.
+Choices: Alex Rodriguez ; Gunnar Henderson
 
 Type: short
 Q: Which people fits this description: Yankees manager of four titles, MVP as a player.
 A: Joe Torre
-Choices: Max Scherzer ; Derek Jeter
+Choices: Clayton Kershaw ; Greg Maddux
 
 Type: short
 Q: Which people fits this description: Three titles with two teams.
 A: Tony La Russa
-Choices: Yogi Berra ; Juan Soto
+Choices: Miguel Cabrera ; Justin Morneau
 
 Type: short
 Q: Which people fits this description: First Black manager to win a World Series (Toronto 1992).
 A: Cito Gaston
-Choices: Juan Soto ; Justin Morneau
+Choices: Yoshinobu Yamamoto ; Vladimir Guerrero Jr.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dave Stieb, Buster Posey, Madison Bumgarner, Dave Roberts).

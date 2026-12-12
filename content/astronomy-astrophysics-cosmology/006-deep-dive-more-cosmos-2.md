@@ -59,43 +59,43 @@ Solar system formation: Details like migration are debated.
 Type: recall
 Q: What is the habitable zone?
 A: The orbital range where liquid water could exist on a surface.
-Choices: The unknown cause of the accelerating expansion of the universe. ; The distance light travels in one year, about 9.5 trillion km.
+Choices: From a collapsing cloud of gas and dust that flattened into a disk. ; Distant galaxies recede faster in proportion to their distance.
 Why: Depends on star's brightness. Being inside does not guarantee habitability.
 
 Type: recall
 Q: What is a light year?
 A: The distance light travels in one year, about 9.5 trillion km.
-Choices: By fusing light nuclei into heavier ones, releasing energy. ; From a collapsing cloud of gas and dust that flattened into a disk.
+Choices: The dense core left after a Sun-like star sheds its layers. ; Ripples in spacetime from accelerating massive objects.
 Why: It measures distance, not time. Even the nearest star is over four light years away.
 
 Type: recall
 Q: How do stars produce energy?
 A: By fusing light nuclei into heavier ones, releasing energy.
-Choices: By the transit method, detecting dips in starlight as a planet crosses. ; Ripples in spacetime from accelerating massive objects.
+Choices: A region where gravity is so strong that not even light can escape. ; The distance light travels in one year, about 9.5 trillion km.
 Why: Mass converts to energy per E equals mc squared. Iron fusion consumes energy.
 
 Type: short
 Q: Why do supernovae matter for life?
 A: They forge and scatter heavy elements.
-Choices: It swells into a red giant. ; Its mass.
+Choices: Its mass. ; It swells into a red giant.
 Why: Iron, oxygen and carbon came from stars. Nearby ones could be dangerous.
 
 Type: recall
 Q: What are gravitational waves?
 A: Ripples in spacetime from accelerating massive objects.
-Choices: A planet's orbital period squared is proportional to its orbit's size cubed. ; The orbital range where liquid water could exist on a surface.
+Choices: The dense core left after a Sun-like star sheds its layers. ; A region where gravity is so strong that not even light can escape.
 Why: LIGO detected them in 2015. Signals are incredibly tiny.
 
 Type: recall
 Q: What does Kepler's third law relate?
 A: A planet's orbital period squared is proportional to its orbit's size cubed.
-Choices: Ripples in spacetime from accelerating massive objects. ; From a collapsing cloud of gas and dust that flattened into a disk.
+Choices: The unknown cause of the accelerating expansion of the universe. ; The orbital range where liquid water could exist on a surface.
 Why: Planets farther out move slower. Newton explained it with gravity.
 
 Type: recall
 Q: How did the solar system form?
 A: From a collapsing cloud of gas and dust that flattened into a disk.
-Choices: A planet's orbital period squared is proportional to its orbit's size cubed. ; The stretching of light to longer wavelengths as a source recedes.
+Choices: The dense core left after a Sun-like star sheds its layers. ; A region where gravity is so strong that not even light can escape.
 Why: Planets accreted from the disk. Details like migration are debated.
 
 Type: explain

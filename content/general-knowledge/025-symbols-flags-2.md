@@ -29,37 +29,37 @@ Red Cross / Crescent / Crystal: Protective emblems under the Geneva Conventions.
 Type: short
 Q: Which symbols & flag fits this description: National bird.
 A: Bald eagle
-Choices: Red star and hammer and sickle ; Rising sun
+Choices: Rising sun ; Medicine wheel
 
 Type: short
 Q: Which symbols & flag fits this description: Crosses of St George (England), St Andrew (Scotland) and St Patrick (Ireland).
 A: Union Jack
-Choices: Lady's slipper ; Bald eagle
+Choices: Rising sun ; Canadian flag colours
 
 Type: short
 Q: Which symbols & flag fits this description: Blue, white and red from the Revolution, "Liberty, Equality, Fraternity."
 A: Tricolore
-Choices: Beaver ; Lady's slipper
+Choices: Om ; Canadian flag colours
 
 Type: short
 Q: Which symbols & flag fits this description: Red disc on white (Hinomaru).
 A: Rising sun
-Choices: Olympic rings ; Canadian flag colours
+Choices: Union Jack ; Red star and hammer and sickle
 
 Type: short
 Q: Which symbols & flag fits this description: Workers and peasants.
 A: Red star and hammer and sickle
-Choices: Red Cross / Crescent / Crystal ; Union Jack
+Choices: Red Cross / Crescent / Crystal ; Tricolore
 
 Type: short
 Q: Which symbols & flag fits this description: Five interlocking rings for five inhabited continents.
 A: Olympic rings
-Choices: Medicine wheel ; Red Cross / Crescent / Crystal
+Choices: Caduceus vs Rod of Asclepius ; Blue jay
 
 Type: short
 Q: Which symbols & flag fits this description: Protective emblems under the Geneva Conventions.
 A: Red Cross / Crescent / Crystal
-Choices: Caduceus vs Rod of Asclepius ; Red star and hammer and sickle
+Choices: Rising sun ; Blue jay
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bald eagle, Union Jack, Tricolore, Rising sun).

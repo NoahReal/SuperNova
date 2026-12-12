@@ -37,52 +37,52 @@ Who was the winner of World Series (MLB) 1979? Pittsburgh Pirates.
 Type: short
 Q: Who was the winner of World Series (MLB) 1969?
 A: New York Mets
-Choices: World Series (MLB) 2001 ; Anaheim Angels
+Choices: Detroit Tigers ; World Series (MLB) 2025
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1970?
 A: Baltimore Orioles
-Choices: Philadelphia Phillies ; College World Series 2024
+Choices: World Series (MLB) 1916 ; World Series (MLB) 2004
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1971?
 A: Pittsburgh Pirates
-Choices: World Baseball Classic 2023 ; Philadelphia Athletics
+Choices: New York Mets ; MLB MVP 2018
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1972?
 A: Oakland Athletics
-Choices: MLB MVP 2018 ; New York Giants
+Choices: Olympic baseball 2020 ; World Series (MLB) 2019
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1973?
 A: Oakland Athletics
-Choices: Washington Senators ; College World Series 2023
+Choices: World Series (MLB) 2001 ; Anaheim Angels
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1974?
 A: Oakland Athletics
-Choices: Los Angeles Dodgers ; Boston Red Sox
+Choices: Philadelphia Phillies ; College World Series 2024
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1975?
 A: Cincinnati Reds
-Choices: Florida Marlins ; MLB MVP 2020
+Choices: World Baseball Classic 2023 ; Pittsburgh Pirates
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1976?
 A: Cincinnati Reds
-Choices: World Series (MLB) 1916 ; Florida Marlins
+Choices: MLB MVP 2018 ; New York Giants
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1977?
 A: New York Yankees
-Choices: College World Series 2022 ; World Series (MLB) 1904
+Choices: St. Louis Cardinals ; College World Series 2023
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1978?
 A: New York Yankees
-Choices: Cuba ; Baltimore Orioles
+Choices: World Series (MLB) 1960 ; Boston Red Sox
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1969, World Series (MLB) 1970, World Series (MLB) 1971, World Series (MLB) 1972).

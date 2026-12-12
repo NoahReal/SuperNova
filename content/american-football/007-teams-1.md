@@ -32,42 +32,42 @@ Philadelphia Eagles: Won Super Bowls LII and LIX (beating the Chiefs 40-22).
 Type: short
 Q: Which team fits this description: Patrick Mahomes's team, won Super Bowls after the 2019, 2022 and 2023 seasons and reached five of six.
 A: Kansas City Chiefs
-Choices: Winnipeg Blue Bombers ; Cleveland Browns
+Choices: Hamilton Tiger-Cats ; Detroit Lions
 
 Type: short
 Q: Which team fits this description: Six Super Bowls with Tom Brady and Bill Belichick, reached Super Bowl LX under Mike Vrabel and Drake Maye.
 A: New England Patriots
-Choices: Montreal Alouettes ; Arizona Cardinals
+Choices: Minnesota Vikings ; Toronto Argonauts
 
 Type: short
 Q: Which team fits this description: Six Super Bowls, including the 1970s "Steel Curtain" dynasty.
 A: Pittsburgh Steelers
-Choices: Indianapolis Colts ; BC Lions
+Choices: Michigan Wolverines ; Ohio State Buckeyes
 
 Type: short
 Q: Which team fits this description: Five Super Bowls with Joe Montana, Jerry Rice and Steve Young.
 A: San Francisco 49ers
-Choices: Tampa Bay Buccaneers ; Ohio State Buckeyes
+Choices: Indiana Hoosiers ; Penn State Nittany Lions
 
 Type: short
 Q: Which team fits this description: "America's Team," five Super Bowls, the world's most valuable sports franchise.
 A: Dallas Cowboys
-Choices: Michigan Wolverines ; Notre Dame Fighting Irish
+Choices: Saskatchewan Roughriders ; Calgary Stampeders
 
 Type: short
 Q: Which team fits this description: Community-owned club from a small city, won the first two Super Bowls under Vince Lombardi.
 A: Green Bay Packers
-Choices: Houston Texans ; Los Angeles Chargers
+Choices: Saskatchewan Roughriders ; Ottawa Redblacks
 
 Type: short
 Q: Which team fits this description: Four Super Bowls, including two upsets of Brady's Patriots.
 A: New York Giants
-Choices: Washington Commanders ; Baltimore Ravens
+Choices: Carolina Panthers ; Houston Oilers
 
 Type: short
 Q: Which team fits this description: Won Super Bowls LII and LIX (beating the Chiefs 40-22).
 A: Philadelphia Eagles
-Choices: Chicago Bears ; Seattle Seahawks
+Choices: Alabama Crimson Tide ; Oklahoma Sooners
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kansas City Chiefs, New England Patriots, Pittsburgh Steelers, San Francisco 49ers).

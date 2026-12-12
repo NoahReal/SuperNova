@@ -27,32 +27,32 @@ Cogito ergo sum: "I think, therefore I am": the one certainty (Descartes).
 Type: short
 Q: Which branches & concept fits this description: How do you know your experiences are real?
 A: Brain in a vat
-Choices: Aesthetics ; Deontology
+Choices: Dualism ; Logic
 
 Type: short
 Q: Which branches & concept fits this description: Plato: prisoners mistake shadows for reality.
 A: Allegory of the Cave
-Choices: Hard problem of consciousness ; Epistemology
+Choices: Nihilism ; Categorical imperative
 
 Type: short
 Q: Which branches & concept fits this description: Design a just society without knowing your place in it (Rawls).
 A: Veil of ignorance
-Choices: Materialism / physicalism ; Stoicism
+Choices: Categorical imperative ; Existentialism
 
 Type: short
 Q: Which branches & concept fits this description: Why physical processes produce subjective experience (David Chalmers).
 A: Hard problem of consciousness
-Choices: Allegory of the Cave ; Utilitarianism
+Choices: Stoicism ; Trolley problem
 
 Type: short
 Q: Which branches & concept fits this description: How can an all-good, all-powerful God allow suffering?
 A: Problem of evil
-Choices: Ethics ; Categorical imperative
+Choices: Metaphysics ; Absurdism
 
 Type: short
 Q: Which branches & concept fits this description: "I think, therefore I am": the one certainty (Descartes).
 A: Cogito ergo sum
-Choices: Deontology ; Dualism
+Choices: Ship of Theseus ; Logic
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brain in a vat, Allegory of the Cave, Veil of ignorance, Hard problem of consciousness).

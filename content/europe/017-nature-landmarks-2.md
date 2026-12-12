@@ -43,52 +43,52 @@ English Channel: Strait between England and France, crossed by the Channel Tunne
 Type: short
 Q: Which nature & landmark fits this description: Europe's longest river.
 A: Volga
-Choices: Giant's Causeway ; Adriatic Sea
+Choices: Plitvice Lakes ; Strait of Dover
 
 Type: short
 Q: Which nature & landmark fits this description: River flowing through London.
 A: Thames
-Choices: Mediterranean climate ; Alps
+Choices: Caspian Sea ; Iberia
 
 Type: short
 Q: Which nature & landmark fits this description: River flowing through Paris.
 A: Seine
-Choices: Snowdonia (Eryri) ; Lake Balaton
+Choices: Harz Mountains ; Auschwitz-Birkenau
 
 Type: short
 Q: Which nature & landmark fits this description: Major river through Kyiv to the Black Sea.
 A: Dnipro
-Choices: Don ; Ben Nevis
+Choices: Geirangerfjord ; Europe-Asia boundary
 
 Type: short
 Q: Which nature & landmark fits this description: Italy's longest river, across the northern plains.
 A: Po
-Choices: Tundra (Europe) ; Norwegian Sea
+Choices: Tyrrhenian Sea ; Apennines
 
 Type: short
 Q: Which nature & landmark fits this description: Sea between Britain and Scandinavia, rich in oil and gas.
 A: North Sea
-Choices: Loire ; Alps
+Choices: Bosphorus ; Mont Blanc
 
 Type: short
 Q: Which nature & landmark fits this description: Brackish sea surrounded by Nordic, Baltic, German, Polish and Russian coasts.
 A: Baltic Sea
-Choices: Leaning Tower of Pisa ; Vistula
+Choices: Arno ; Italian Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Inland sea bordered by Ukraine, Russia, Turkey, Romania, Bulgaria and Georgia.
 A: Black Sea
-Choices: Canary Islands ; Cantabrian Mountains
+Choices: Lake Vänern ; Paris Basin
 
 Type: short
 Q: Which nature & landmark fits this description: Sea dotted with Greek islands.
 A: Aegean Sea
-Choices: NATO ; Strait of Gibraltar
+Choices: Lake Bled ; Eyjafjallajökull
 
 Type: short
 Q: Which nature & landmark fits this description: World's largest inland body of water.
 A: Caspian Sea
-Choices: Mistral ; Zuiderzee and Dutch polders
+Choices: Lake Saimaa ; Great Hungarian Plain
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Volga, Thames, Seine, Elbe).

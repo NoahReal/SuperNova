@@ -65,49 +65,49 @@ Distance formula: Adding differences.
 Type: recall
 Q: What is completing the square?
 A: Rewriting a quadratic as a perfect square plus a constant.
-Choices: Square root of the sum of squared differences in x and y. ; Two sides and the included angle equal makes triangles congruent.
+Choices: Any side is less than the sum of the other two. ; A number with more than two factors.
 Why: It derives the quadratic formula. Taking roots of both sides only.
 
 Type: recall
 Q: What is a^m times a^n?
 A: a to the power m plus n.
-Choices: Arithmetic where values wrap around a modulus. ; Two sides and the included angle equal makes triangles congruent.
+Choices: The average of x values and the average of y values. ; A number greater than 1 with only two factors, 1 and itself.
 Why: Add exponents when multiplying. Multiplying exponents.
 
 Type: short
 Q: What is a to the negative n?
 A: 1 divided by a^n.
-Choices: 1 and 0. ; Pi times radius squared.
+Choices: Four-thirds pi r cubed. ; 1 and 0.
 Why: It flips the base. Making it negative.
 
 Type: short
 Q: What is log of ab?
 A: log a plus log b.
-Choices: y equals mx plus b. ; Opposite over hypotenuse.
+Choices: 1 and 0. ; 180 degrees.
 Why: Logs turn products into sums. Multiplying logs.
 
 Type: recall
 Q: How do you compute slope?
 A: Rise over run, change in y over change in x.
-Choices: Use prime factors or the Euclidean algorithm. ; By showing a product of primes plus one has a new prime factor.
+Choices: Use prime factors or the Euclidean algorithm. ; A number greater than 1 with only two factors, 1 and itself.
 Why: It measures steepness. Run over rise.
 
 Type: short
 Q: What is slope-intercept form?
 A: y equals mx plus b.
-Choices: They are equal. ; 1 and 0.
+Choices: The number and type of roots. ; 1 divided by a^n.
 Why: M is slope, b is the y-intercept. Swapping them.
 
 Type: short
 Q: What is true of parallel lines' slopes?
 A: They are equal.
-Choices: (n minus 2) times 180 degrees. ; 180 degrees.
+Choices: 2 pi times radius. ; Opposite over hypotenuse.
 Why: Perpendicular slopes are negative reciprocals. Saying opposite.
 
 Type: recall
 Q: What is the distance between two points?
 A: Square root of the sum of squared differences in x and y.
-Choices: If p is prime and a not divisible by p, a^(p-1) is 1 mod p. ; Corresponding angles are equal and sides proportional.
+Choices: Every integer above 1 factors uniquely into primes. ; Rise over run, change in y over change in x.
 Why: It comes from Pythagoras. Adding differences.
 
 Type: explain

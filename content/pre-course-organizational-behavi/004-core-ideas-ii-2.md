@@ -63,43 +63,43 @@ Group stages: Expecting teams to skip storming.
 Type: recall
 Q: What does Maslow's hierarchy claim?
 A: Needs ascend from physiological to safety, belonging, esteem and self-actualization.
-Choices: Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts. ; Positive adds a desired consequence, negative removes an unpleasant one, both raise the behaviour.
+Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; The tendency to put in less effort in a group than alone.
 Why: It popularized the idea that motivators differ by need. Presenting it as strongly supported by research as a rigid ladder.
 
 Type: recall
 Q: What is Herzberg's two-factor theory?
 A: Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
-Choices: Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts. ; Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
+Choices: The shared assumptions and values that shape how members behave. ; A group's drive for harmony overrides realistic appraisal of alternatives.
 Why: Removing dissatisfaction does not create motivation. Treating pay as a strong motivator in this theory.
 
 Type: recall
 Q: What are the three links in expectancy theory?
 A: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
-Choices: Only a modest positive link, satisfaction relates more strongly to commitment and turnover. ; Specific, difficult but achievable goals, with feedback.
+Choices: The shared assumptions and values that shape how members behave. ; Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
 Why: Motivation fails if any link is weak. Adding the links instead of multiplying them, a zero anywhere gives zero motivation.
 
 Type: recall
 Q: What does equity theory predict?
 A: People compare their input-to-outcome ratio with others and act to restore balance if it feels unfair.
-Choices: Cognitive (beliefs), affective (feelings) and behavioural (intentions). ; Needs ascend from physiological to safety, belonging, esteem and self-actualization.
+Choices: The shared assumptions and values that shape how members behave. ; Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
 Why: It explains reactions to pay differences. Assuming only underpayment causes tension.
 
 Type: recall
 Q: What kind of goals raise performance most?
 A: Specific, difficult but achievable goals, with feedback.
-Choices: Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). ; A group's drive for harmony overrides realistic appraisal of alternatives.
+Choices: Forming, storming, norming, performing, and later adjourning. ; Positive adds a desired consequence, negative removes an unpleasant one, both raise the behaviour.
 Why: It is among the best supported theories in OB. Believing "do your best" works as well.
 
 Type: recall
 Q: What is the difference between positive and negative reinforcement?
 A: Positive adds a desired consequence, negative removes an unpleasant one, both raise the behaviour.
-Choices: Cognitive (beliefs), affective (feelings) and behavioural (intentions). ; Needs ascend from physiological to safety, belonging, esteem and self-actualization.
+Choices: Needs ascend from physiological to safety, belonging, esteem and self-actualization. ; A group's drive for harmony overrides realistic appraisal of alternatives.
 Why: Punishment reduces behaviour instead. Treating negative reinforcement as punishment.
 
 Type: recall
 Q: What are Tuckman's stages of group development?
 A: Forming, storming, norming, performing, and later adjourning.
-Choices: Openness, conscientiousness, extraversion, agreeableness and neuroticism (emotional stability). ; Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
+Choices: A group's drive for harmony overrides realistic appraisal of alternatives. ; Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
 Why: Conflict in storming is normal, not a sign of failure. Expecting teams to skip storming.
 
 Type: explain

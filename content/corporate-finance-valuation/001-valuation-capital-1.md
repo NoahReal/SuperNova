@@ -68,31 +68,31 @@ Free cash flow: Accounting choices change earnings, not cash.
 Type: recall
 Q: When should a firm accept a project under NPV?
 A: When net present value is positive, since it adds value above the cost of capital.
-Choices: The cost of equity: risk-free rate plus beta times the market premium. ; Conflicts between managers and shareholders, such as empire building.
+Choices: European option values from price, strike, time, volatility and rates. ; To return cash when there are no better investments.
 Why: Discounting future cash flows. Forecast errors drive results.
 
 Type: recall
 Q: When can IRR mislead?
 A: With non-conventional cash flows or when ranking mutually exclusive projects of different scale.
-Choices: Operating cash flow minus capital expenditure, cash available to investors. ; In a world without taxes or frictions, capital structure doesn't change firm value.
+Choices: Price to earnings and enterprise value to EBITDA, quick comparisons across firms. ; When net present value is positive, since it adds value above the cost of capital.
 Why: Multiple IRRs may exist. NPV is safer.
 
 Type: recall
 Q: What is payback period?
 A: The time needed to recover the initial investment.
-Choices: The weighted average of debt and equity costs, the firm's hurdle rate. ; When net present value is positive, since it adds value above the cost of capital.
+Choices: When net present value is positive, since it adds value above the cost of capital. ; The right to buy an asset at a set price before expiry.
 Why: Simple measure of liquidity. Ignores time value and later cash flows.
 
 Type: recall
 Q: What is WACC?
 A: The weighted average of debt and equity costs, the firm's hurdle rate.
-Choices: Sensitivity of a bond's price to interest rate changes. ; When net present value is positive, since it adds value above the cost of capital.
+Choices: With non-conventional cash flows or when ranking mutually exclusive projects of different scale. ; European option values from price, strike, time, volatility and rates.
 Why: Debt gets a tax shield. Market weights change over time.
 
 Type: recall
 Q: What does CAPM estimate?
 A: The cost of equity: risk-free rate plus beta times the market premium.
-Choices: Faster collection and slower payment free cash. ; Simulating many random scenarios to see a range of outcomes.
+Choices: Firms balance the tax benefit of debt against bankruptcy costs. ; European option values from price, strike, time, volatility and rates.
 Why: Only systematic risk is priced. Beta is unstable and the premium debated.
 
 Type: short
@@ -103,13 +103,13 @@ Why: Above 1 amplifies the market. Estimates vary by window.
 Type: recall
 Q: What is terminal value?
 A: The value of cash flows beyond the forecast period, often over half of DCF value.
-Choices: European option values from price, strike, time, volatility and rates. ; Conflicts between managers and shareholders, such as empire building.
+Choices: To return cash when there are no better investments. ; Conflicts between managers and shareholders, such as empire building.
 Why: Gordon growth or exit multiple. Small changes in growth swing value.
 
 Type: recall
 Q: What is free cash flow?
 A: Operating cash flow minus capital expenditure, cash available to investors.
-Choices: European option values from price, strike, time, volatility and rates. ; The value of flexibility to expand, delay or abandon a project.
+Choices: Estimate extra cash flows from the combination and discount them. ; In a world without taxes or frictions, capital structure doesn't change firm value.
 Why: Cash, not earnings, funds growth. Accounting choices change earnings, not cash.
 
 Type: explain

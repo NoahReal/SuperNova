@@ -27,32 +27,32 @@ Somalia: Government and AU forces vs al-Shabaab.
 Type: short
 Q: Which global conflict fits this description: Peace deals signed in 2025 but fighting persists.
 A: DR Congo (eastern)
-Choices: Yemen ; Somalia
+Choices: Russia-Ukraine war ; Venezuela crisis
 
 Type: short
 Q: Which global conflict fits this description: Spreading violence, Russian mercenaries replaced Western forces.
 A: Sahel insurgency
-Choices: Yemen ; Venezuela crisis
+Choices: DR Congo (eastern) ; Korean Peninsula
 
 Type: short
 Q: Which global conflict fits this description: Houthis vs government and Saudi-led coalition
 A: Yemen
-Choices: Korean Peninsula ; DR Congo (eastern)
+Choices: Armenia-Azerbaijan ; Haiti gang crisis
 
 Type: short
 Q: Which global conflict fits this description: Gangs control most of Port-au-Prince, international security mission.
 A: Haiti gang crisis
-Choices: Ethiopia (Amhara, Tigray tensions) ; Myanmar civil war
+Choices: Sahel insurgency ; Venezuela crisis
 
 Type: short
 Q: Which global conflict fits this description: Tigray war ended in 2022, tensions remain.
 A: Ethiopia (Amhara, Tigray tensions)
-Choices: Sahel insurgency ; China-Taiwan tensions
+Choices: Venezuela crisis ; Haiti gang crisis
 
 Type: short
 Q: Which global conflict fits this description: Government and AU forces vs al-Shabaab
 A: Somalia
-Choices: China-Taiwan tensions ; Israel-Gaza war
+Choices: Armenia-Azerbaijan ; Russia-Ukraine war
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (DR Congo (eastern), Sahel insurgency, Yemen, Haiti gang crisis).

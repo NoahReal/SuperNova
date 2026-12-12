@@ -47,31 +47,31 @@ Fiber optics: Cables on the seabed can be cut by anchors.
 Type: recall
 Q: Why is TSMC so important?
 A: It makes most of the world's most advanced chips for other companies.
-Choices: A finger changes the electric field at a point on the grid, which sensors detect. ; A public key encrypts messages that only the matching private key can decrypt.
+Choices: It is split into packets that take independent routes and are reassembled. ; A tiny switch that controls current and forms the basis of chips.
 Why: The foundry model lets design firms skip building fabs. Concentration in Taiwan creates geopolitical risk.
 
 Type: recall
 Q: How does public-key encryption work?
 A: A public key encrypts messages that only the matching private key can decrypt.
-Choices: It makes most of the world's most advanced chips for other companies. ; Higher frequencies and more cells allow higher speed and lower latency.
+Choices: It learns patterns from data rather than following hand-written rules. ; It is split into packets that take independent routes and are reassembled.
 Why: Math problems easy one way and hard to reverse secure it. Quantum computers could break current schemes.
 
 Type: recall
 Q: How does machine learning differ from traditional programming?
 A: It learns patterns from data rather than following hand-written rules.
-Choices: It makes most of the world's most advanced chips for other companies. ; A public key encrypts messages that only the matching private key can decrypt.
+Choices: A public key encrypts messages that only the matching private key can decrypt. ; A finger changes the electric field at a point on the grid, which sensors detect.
 Why: Training adjusts parameters to reduce error. Models inherit biases and fail on data unlike training.
 
 Type: recall
 Q: What makes 5G different?
 A: Higher frequencies and more cells allow higher speed and lower latency.
-Choices: A receiver measures signal travel time from at least four satellites to calculate location. ; Lithium ions move between anode and cathode through electrolyte during charge and discharge.
+Choices: Lithium ions move between anode and cathode through electrolyte during charge and discharge. ; It makes most of the world's most advanced chips for other companies.
 Why: Millimeter waves carry more data over short range. Short range requires dense towers and cost.
 
 Type: recall
 Q: How does fiber carry data?
 A: Light pulses reflect inside glass strands, carrying huge bandwidth over long distances.
-Choices: A tiny switch that controls current and forms the basis of chips. ; A finger changes the electric field at a point on the grid, which sensors detect.
+Choices: It learns patterns from data rather than following hand-written rules. ; It is split into packets that take independent routes and are reassembled.
 Why: Total internal reflection traps light. Cables on the seabed can be cut by anchors.
 
 Type: explain

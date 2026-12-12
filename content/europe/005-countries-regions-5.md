@@ -31,42 +31,42 @@ Albania: Adriatic country that was a closed communist state until 1991. Capital 
 Type: short
 Q: Which countries & region fits this description: Small Alpine-Adriatic country, the first to leave Yugoslavia. Capital is Ljubljana.
 A: Slovenia
-Choices: Finland ; Denmark
+Choices: Kosovo ; Bosnia and Herzegovina
 
 Type: short
 Q: Which countries & region fits this description: Adriatic coast country with Dubrovnik and many islands. Capital is Zagreb.
 A: Croatia
-Choices: Transylvania ; Hungary
+Choices: Kosovo ; Luxembourg
 
 Type: short
 Q: Which countries & region fits this description: Balkan country scarred by the 1990s war. Capital is Sarajevo.
 A: Bosnia and Herzegovina
-Choices: Croatia ; Latvia
+Choices: Czechia ; Switzerland
 
 Type: short
 Q: Which countries & region fits this description: Largest successor of Yugoslavia. Capital is Belgrade.
 A: Serbia
-Choices: North Macedonia ; Malta
+Choices: Liechtenstein ; Belgium
 
 Type: short
 Q: Which countries & region fits this description: Small Adriatic country with dramatic mountains. Capital is Podgorica.
 A: Montenegro
-Choices: Italy ; Hungary
+Choices: Croatia ; Armenia
 
 Type: short
 Q: Which countries & region fits this description: Declared independence from Serbia in 2008, not recognized by all countries. Capital is Pristina.
 A: Kosovo
-Choices: Transylvania ; United Kingdom
+Choices: Denmark ; Transylvania
 
 Type: short
 Q: Which countries & region fits this description: Renamed in 2019 to settle a dispute with Greece. Capital is Skopje.
 A: North Macedonia
-Choices: Denmark ; Albania
+Choices: Armenia ; Vatican City
 
 Type: short
 Q: Which countries & region fits this description: Adriatic country that was a closed communist state until 1991. Capital is Tirana.
 A: Albania
-Choices: Moldova ; Czechia
+Choices: Denmark ; Turkey
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Slovenia, Croatia, Bosnia and Herzegovina, Serbia).

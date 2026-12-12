@@ -30,44 +30,39 @@ Peter: Leader of the apostles; considered the first Pope by Catholics.
 ## Questions
 
 Type: short
-Q: Which religious figure fits this description: Patriarch of all three Abrahamic faiths.
-A: Abraham
-Choices: Bahá'u'lláh ; Ali ibn Abi Talib
-
-Type: short
 Q: Which religious figure fits this description: Received the Ten Commandments, led the Exodus.
 A: Moses
-Choices: Muhammad ; Pope Francis
+Choices: Rumi ; Mother Teresa
 
 Type: short
 Q: Which religious figure fits this description: Kings of Israel, David wrote Psalms, Solomon built the First Temple.
 A: David and Solomon
-Choices: Ali ibn Abi Talib ; Isaiah, Jeremiah, Ezekiel
+Choices: Dalai Lama (14th, Tenzin Gyatso) ; Bahá'u'lláh
 
 Type: short
 Q: Which religious figure fits this description: Major Hebrew prophets.
 A: Isaiah, Jeremiah, Ezekiel
-Choices: Paul the Apostle ; Zoroaster (Zarathustra)
+Choices: Dalai Lama (14th, Tenzin Gyatso) ; Mary
 
 Type: short
 Q: Which religious figure fits this description: Christianity (also a prophet in Islam)
 A: Jesus of Nazareth
-Choices: Isaiah, Jeremiah, Ezekiel ; Rumi
+Choices: Joseph Smith ; Moses
 
 Type: short
 Q: Which religious figure fits this description: Mother of Jesus, honoured in both faiths.
 A: Mary
-Choices: Siddhartha Gautama (Buddha) ; Muhammad
+Choices: Guru Nanak ; Pope Francis
 
 Type: short
 Q: Which religious figure fits this description: Spread Christianity to non-Jews, wrote much of the New Testament.
 A: Paul the Apostle
-Choices: Francis of Assisi ; Isaiah, Jeremiah, Ezekiel
+Choices: Siddhartha Gautama (Buddha) ; Ali ibn Abi Talib
 
 Type: short
 Q: Which religious figure fits this description: Leader of the apostles, considered the first Pope by Catholics.
 A: Peter
-Choices: Rumi ; Paul the Apostle
+Choices: Mother Teresa ; Ali ibn Abi Talib
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abraham, Moses, David and Solomon, Isaiah, Jeremiah, Ezekiel).

@@ -37,52 +37,52 @@ Who was the winner of Olympic hockey (men) 2006? Sweden.
 Type: short
 Q: Which championship fits this description: Nathan MacKinnon
 A: Hart Trophy (NHL MVP) 2023-24
-Choices: Finland ; Stanley Cup (NHL) 2009-10
+Choices: Stanley Cup (NHL) 1977-78 ; Memorial Cup (CHL) 2018
 
 Type: short
 Q: Which championship fits this description: First goalie MVP since Price
 A: Hart Trophy (NHL MVP) 2024-25
-Choices: Sweden ; World Junior Championship (U20) 2023
+Choices: Memorial Cup (CHL) 2019 ; PWHL Walter Cup 2024
 
 Type: short
 Q: Which championship fits this description: Edged McDavid by 10 voting points
 A: Hart Trophy (NHL MVP) 2025-26
-Choices: Olympic hockey (men) 2002 ; Stanley Cup (NHL) 2002-03
+Choices: Finland ; Stanley Cup (NHL) 2009-10
 
 Type: short
 Q: Which championship fits this description: 'Miracle on Ice' over the Soviet Union
 A: Olympic hockey (men) 1980
-Choices: Stanley Cup (NHL) 1994-95 ; Canada
+Choices: Sweden ; World Junior Championship (U20) 2023
 
 Type: short
 Q: Who was the winner of Olympic hockey (men) 1984?
 A: Soviet Union
-Choices: Stanley Cup (NHL) 2009-10 ; Stanley Cup (NHL) 2024-25
+Choices: Olympic hockey (men) 2002 ; Stanley Cup (NHL) 2002-03
 
 Type: short
 Q: Who was the winner of Olympic hockey (men) 1988?
 A: Soviet Union
-Choices: Memorial Cup (CHL) 2017 ; Hart Trophy (NHL MVP) 2019-20
+Choices: Stanley Cup (NHL) 1994-95 ; Canada
 
 Type: short
 Q: Which championship fits this description: Former Soviet republics
 A: Olympic hockey (men) 1992
-Choices: Stanley Cup (NHL) 2022-23 ; Stanley Cup (NHL) 2020-21
+Choices: Stanley Cup (NHL) 2009-10 ; Stanley Cup (NHL) 2024-25
 
 Type: short
 Q: Which championship fits this description: Forsberg's famous shootout goal
 A: Olympic hockey (men) 1994
-Choices: Olympic hockey (men) 2018 ; Stanley Cup (NHL) 1965-66
+Choices: Memorial Cup (CHL) 2017 ; Hart Trophy (NHL MVP) 2019-20
 
 Type: short
 Q: Which championship fits this description: First Olympics with NHL players, Hašek in goal
 A: Olympic hockey (men) 1998
-Choices: Pittsburgh Penguins ; Olympic hockey (women) 2018
+Choices: Stanley Cup (NHL) 2022-23 ; Stanley Cup (NHL) 2020-21
 
 Type: short
 Q: Which championship fits this description: First gold in 50 years
 A: Olympic hockey (men) 2002
-Choices: Olympic hockey (men) 2026 ; Hart Trophy (NHL MVP) 2025-26
+Choices: Olympic hockey (men) 2018 ; Stanley Cup (NHL) 1965-66
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hart Trophy (NHL MVP) 2023-24, Hart Trophy (NHL MVP) 2024-25, Hart Trophy (NHL MVP) 2025-26, Olympic hockey (men) 1980).

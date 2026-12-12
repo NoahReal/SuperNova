@@ -62,43 +62,43 @@ Hegemony: Political; can be critical.
 Type: short
 Q: What does “paramount” (PAIR-uh-mount) mean?
 A: More important than anything else.
-Choices: Well meaning and kind. ; Mercy shown in punishing.
+Choices: Having a great deal of money. ; Producing a great deal of profit.
 Why: Example: Safety is paramount. Formal.
 
 Type: short
 Q: What does “scrutiny” (SKROO-tih-nee) mean?
 A: Critical, careful examination.
-Choices: Unreasonably high, especially of a price. ; A temporary ban on an activity.
+Choices: Unreasonably high, especially of a price. ; Conforming to law or accepted standards.
 Why: Example: The policy came under scrutiny. Often with under or close.
 
 Type: recall
 Q: What does “autonomy” (aw-TON-uh-mee) mean?
 A: The right or ability to govern oneself.
-Choices: An earlier event used as a guide for later decisions. ; An official order or authority to carry out a policy.
+Choices: Having more assets than liabilities and able to pay debts. ; The official power to make legal decisions in an area.
 Why: Example: Employees want autonomy. Positive.
 
 Type: short
 Q: What does “legitimate” (lih-JIT-ih-mit) mean?
 A: Conforming to law or accepted standards.
-Choices: Careful about spending money. ; Unreasonably high, especially of a price.
+Choices: Having no moral principles. ; To exclude someone from a group.
 Why: Example: A legitimate concern. Also used for rightful authority.
 
 Type: short
 Q: What does “ostracize” (OS-truh-syz) mean?
 A: To exclude someone from a group.
-Choices: Having a great deal of money. ; Careful about spending money.
+Choices: Money paid for work or services. ; Critical, careful examination.
 Why: Example: He was ostracized by colleagues. Social exclusion.
 
 Type: recall
 Q: What does “egalitarian” (ih-gal-ih-TAIR-ee-un) mean?
 A: Believing everyone should have equal rights and opportunities.
-Choices: An official order or authority to carry out a policy. ; Favouring relatives in giving jobs or advantages.
+Choices: Dominance of one group or state over others. ; An earlier event used as a guide for later decisions.
 Why: Example: An egalitarian society. Positive.
 
 Type: recall
 Q: What does “hegemony” (hih-JEM-uh-nee) mean?
 A: Dominance of one group or state over others.
-Choices: Having more assets than liabilities and able to pay debts. ; The right or ability to govern oneself.
+Choices: An earlier event used as a guide for later decisions. ; Favouring relatives in giving jobs or advantages.
 Why: Example: American cultural hegemony. Political, can be critical.
 
 Type: explain

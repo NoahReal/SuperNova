@@ -30,37 +30,32 @@ Offside: An attacking player can't enter the offensive zone (cross the blue line
 Type: short
 Q: Which rule fits this description: Two teams of 6 (usually 3 forwards, 2 defencemen, 1 goalie) use sticks to shoot a rubber puck into the other net.
 A: The aim
-Choices: Icing ; Officials
+Choices: Plus-minus ; Power play
 
 Type: short
 Q: Which rule fits this description: Three 20-minute periods of stop-time play with intermissions between them.
 A: Game length
-Choices: Body checking ; Regular season OT
-
-Type: short
-Q: Which rule fits this description: NHL rinks are 200 ft by 85 ft (61 m x 26 m), international rinks are a bit wider. The ice is divided by two blue lines and a centre red line.
-A: Rink
-Choices: Gordie Howe hat trick ; Plus-minus
+Choices: Rink ; Minor penalty
 
 Type: short
 Q: Which rule fits this description: Players change on the fly, usually after shifts of about 40-60 seconds.
 A: Line changes
-Choices: Points ; The aim
+Choices: Icing ; Misconduct and game misconduct
 
 Type: short
 Q: Which rule fits this description: NHL: tied games go to 5 minutes of 3-on-3 sudden-death overtime, then a shootout. Winners get 2 points, OT/shootout losers 1.
 A: Regular season OT
-Choices: Shutout ; Double minor
+Choices: The aim ; Major penalty
 
 Type: short
 Q: Which rule fits this description: Playoff games use full 20-minute 5-on-5 sudden-death periods until someone scores.
 A: Playoff OT
-Choices: Shutout ; Penalty kill
+Choices: Offside ; Plus-minus
 
 Type: short
 Q: Which rule fits this description: An attacking player can't enter the offensive zone (cross the blue line) before the puck does.
 A: Offside
-Choices: Officials ; Minor penalty
+Choices: Game length ; Line changes
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The aim, Game length, Rink, Line changes).

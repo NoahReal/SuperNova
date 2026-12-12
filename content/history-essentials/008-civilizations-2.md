@@ -29,37 +29,37 @@ Persian (Achaemenid) Empire: Founded by Cyrus the Great; road networks and toler
 Type: short
 Q: Which civilization fits this description: Early iron-working empire, fought Egypt at Kadesh.
 A: Hittites
-Choices: Holy Roman Empire ; Spanish Empire
+Choices: Qin and Han China ; Roman Republic
 
 Type: short
 Q: Which civilization fits this description: Oracle bones, early Chinese writing and the "Mandate of Heaven."
 A: Shang and Zhou China
-Choices: Kingdom of Aksum ; Holy Roman Empire
+Choices: Phoenicians ; Olmec
 
 Type: short
 Q: Which civilization fits this description: "Mother culture" of Mesoamerica, famous for giant stone heads.
 A: Olmec
-Choices: Indus Valley Civilization ; Mughal Empire
+Choices: Mycenaean Greece ; Persian (Achaemenid) Empire
 
 Type: short
 Q: Which civilization fits this description: Sea traders who created an alphabet ancestral to Greek and Latin.
 A: Phoenicians
-Choices: Gupta Empire ; British Empire
+Choices: Inca Empire ; Maya
 
 Type: short
 Q: Which civilization fits this description: Feared military empire with capital Nineveh.
 A: Assyria
-Choices: Aztec Empire ; Khmer Empire
+Choices: Akkadian Empire ; Olmec
 
 Type: short
 Q: Which civilization fits this description: Kingdoms of David and Solomon in tradition, origin of Judaism's texts.
 A: Ancient Israel and Judah
-Choices: Phoenicians ; Persian (Achaemenid) Empire
+Choices: Vikings ; Hittites
 
 Type: short
 Q: Which civilization fits this description: Founded by Cyrus the Great, road networks and tolerant rule, conquered by Alexander.
 A: Persian (Achaemenid) Empire
-Choices: Spanish Empire ; Hittites
+Choices: Ottoman Empire ; Roman Republic
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hittites, Shang and Zhou China, Olmec, Phoenicians).

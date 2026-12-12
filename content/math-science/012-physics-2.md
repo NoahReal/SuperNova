@@ -31,42 +31,37 @@ General relativity: Gravity is the curving of spacetime by mass; predicts black 
 Type: short
 Q: Which physic fits this description: Measure of disorder, why heat flows hot to cold and time has a direction.
 A: Entropy
-Choices: Higgs boson ; Nuclear fission
+Choices: Radioactivity ; Electricity
 
 Type: short
 Q: Which physic fits this description: Transfer energy: wavelength, frequency, amplitude, sound (mechanical) vs light (electromagnetic).
 A: Waves
-Choices: Nuclear fusion ; Four fundamental forces
+Choices: Schrödinger's cat ; Newton's 2nd law
 
 Type: short
 Q: Which physic fits this description: Radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays.
 A: Electromagnetic spectrum
-Choices: Laws of thermodynamics ; Atom structure
+Choices: Energy ; Dark matter and dark energy
 
 Type: short
 Q: Which physic fits this description: About 300,000 km/s, nothing with mass can reach it.
 A: Speed of light
-Choices: Schrödinger's cat ; Heisenberg uncertainty principle
+Choices: Universal gravitation ; Dark matter and dark energy
 
 Type: short
 Q: Which physic fits this description: Flow of electrons, voltage (push), current (flow, amps), resistance (ohms), Ohm's law V = IR.
 A: Electricity
-Choices: Quantum mechanics ; Speed of light
-
-Type: short
-Q: Which physic fits this description: Moving charges create magnetic fields, electricity and magnetism are one force (Maxwell).
-A: Magnetism
-Choices: Newton's 3rd law ; Quantum mechanics
+Choices: Schrödinger's cat ; Big Bang
 
 Type: short
 Q: Which physic fits this description: Time slows and length shrinks at high speeds, E = mc² (mass is energy).
 A: Special relativity
-Choices: Electromagnetic spectrum ; Nuclear fusion
+Choices: Black holes ; Schrödinger's cat
 
 Type: short
 Q: Which physic fits this description: Gravity is the curving of spacetime by mass, predicts black holes and gravitational waves.
 A: General relativity
-Choices: Energy ; Radioactivity
+Choices: Absolute zero ; Quantum mechanics
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Entropy, Waves, Electromagnetic spectrum, Speed of light).

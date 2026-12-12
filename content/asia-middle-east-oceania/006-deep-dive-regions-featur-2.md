@@ -47,13 +47,13 @@ Mekong delta: Sea level rise threatens it.
 Type: recall
 Q: What is Sri Lanka known for geographically?
 A: An island south of India known for tea and spices.
-Choices: It's the lowest land point on Earth, about 430 metres below sea level. ; It's the shortest sea route between the Indian and Pacific Oceans.
+Choices: It's the shortest sea route between the Indian and Pacific Oceans. ; It is a major rice-growing region in southern Vietnam.
 Why: It lies on Indian Ocean shipping routes. It has faced ethnic conflict and debt crisis.
 
 Type: recall
 Q: What is Uluru?
 A: A giant sandstone monolith in central Australia sacred to the Anangu.
-Choices: It's the shortest sea route between the Indian and Pacific Oceans. ; It is a major rice-growing region in southern Vietnam.
+Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; It averages over 4,500 metres, the highest large plateau.
 Why: Climbing was banned in 2019. Tourism and heritage clash.
 
 Type: short
@@ -71,7 +71,7 @@ Why: It sits on the Nepal-Tibet border. Overcrowding causes deaths.
 Type: recall
 Q: Why is the Mekong delta important?
 A: It is a major rice-growing region in southern Vietnam.
-Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; It averages over 4,500 metres, the highest large plateau.
+Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; India, Pakistan and China each control parts and claim all.
 Why: Dams upstream reduce sediment. Sea level rise threatens it.
 
 Type: explain

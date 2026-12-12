@@ -65,49 +65,49 @@ Byzantine Empire (deep dive): Wars with Persians and Arabs drained it.
 Type: recall
 Q: What followed the 11 September 2001 attacks?
 A: The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security.
-Choices: It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom. ; They exploited war weariness and an unstable provisional government to seize Petrograd in October.
+Choices: A system where monarchs held total power, exemplified by Louis XIV. ; A US program supplying Allies with war materiel from 1941.
 Why: Al-Qaeda's attacks changed security policy. Long wars cost trillions and thousands of lives.
 
 Type: recall
 Q: How did the EU begin?
 A: The 1951 European Coal and Steel Community tied French and German industry to prevent future war.
-Choices: Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem. ; Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey.
+Choices: The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970. ; It imposed war guilt, reparations, territorial losses and military limits.
 Why: Shared control of resources made war costly. Integration has met resistance, as with Brexit.
 
 Type: recall
 Q: What was Brexit?
 A: The UK voted in 2016 to leave the EU and left in 2020.
-Choices: It spread books quickly, boosting literacy and ideas. ; The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy.
+Choices: Mounting casualties, the draft and televised coverage eroded support. ; In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
 Why: Sovereignty and immigration concerns drove the vote. Trade frictions and Northern Ireland issues followed.
 
 Type: recall
 Q: How did the Roman Republic become an empire?
 A: Civil wars and ambitious generals like Caesar ended republican norms, and Augustus created the principate in 27 BCE.
-Choices: Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem. ; New Zealand in 1893, Britain partly in 1918 and the US in 1920.
+Choices: Sustained contact between the Americas and Europe, including the Columbian Exchange. ; Roosevelt's programs of relief, recovery and reform in the 1930s, including Social Security.
 Why: Armies loyal to generals replaced loyalty to the state. Rome kept republican forms while power was concentrated.
 
 Type: recall
 Q: What did Alexander the Great accomplish?
 A: He conquered the Persian Empire by 323 BCE, spreading Greek culture.
-Choices: It imposed war guilt, reparations, territorial losses and military limits. ; The US sought to end the war without invasion of Japan.
+Choices: Experiment and mathematical description replaced reliance on ancient authority. ; US policy to stop the spread of communism without direct war, outlined by George Kennan.
 Why: Phalanx and cavalry tactics won key battles. His empire split among generals after his death.
 
 Type: recall
 Q: How did Athens and Sparta differ?
 A: Athens developed democracy and trade, Sparta built a militarized society with helot labor.
-Choices: New Zealand in 1893, Britain partly in 1918 and the US in 1920. ; The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
+Choices: Strong capital walls, trade wealth and Greek fire, lasting until 1453. ; The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970.
 Why: Different geography and economies shaped their systems. Their rivalry led to the Peloponnesian War.
 
 Type: recall
 Q: Why did Roman law matter?
 A: It set principles such as written codes and legal equality that shaped European law.
-Choices: Population pressure, ships and wealth targets like monasteries drove raids from about 793. ; Printing money to pay war debts and reparations collapsed the mark in 1923.
+Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; Mounting casualties, the draft and televised coverage eroded support.
 Why: The Twelve Tables and Justinian's Code preserved them. Slavery and class limits coexisted.
 
 Type: recall
 Q: Why did the Byzantine Empire survive so long?
 A: Strong capital walls, trade wealth and Greek fire, lasting until 1453.
-Choices: A scandal over a 1972 break-in and cover-up leading to Nixon's resignation in 1974. ; Dozens of colonies became independent, tripling the number of states.
+Choices: Most in 1918, with Indigenous people gaining it unconditionally in 1960. ; Economic stagnation, nationalism, reforms under Gorbachev and a failed coup.
 Why: Constantinople controlled the Bosporus trade. Wars with Persians and Arabs drained it.
 
 Type: explain

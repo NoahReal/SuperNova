@@ -31,42 +31,42 @@ Adolf Hitler: Led Nazi Germany, started WWII and the Holocaust.
 Type: short
 Q: Which historical figure fits this description: First francophone PM.
 A: Wilfrid Laurier
-Choices: Peter the Great ; Nelson Mandela
+Choices: Franklin D. Roosevelt ; Joseph Stalin
 
 Type: short
 Q: Which historical figure fits this description: Led the fight for women's votes.
 A: Emmeline Pankhurst
-Choices: George Washington ; George-Étienne Cartier
+Choices: Terry Fox ; Tutankhamun
 
 Type: short
 Q: Which historical figure fits this description: Non-violent resistance against British rule.
 A: Mahatma Gandhi
-Choices: Tutankhamun ; Queen Elizabeth II
+Choices: Pierre Elliott Trudeau ; Queen Victoria
 
 Type: short
 Q: Which historical figure fits this description: Led the Bolshevik Revolution, founded the USSR.
 A: Vladimir Lenin
-Choices: Mikhail Gorbachev ; Golda Meir
+Choices: Alexander the Great ; Tutankhamun
 
 Type: short
 Q: Which historical figure fits this description: Led Britain through WWII.
 A: Winston Churchill
-Choices: Adolf Hitler ; Napoleon Bonaparte
+Choices: Alexander the Great ; Karl Marx
 
 Type: short
 Q: Which historical figure fits this description: New Deal, led the US in WWII, elected four times.
 A: Franklin D. Roosevelt
-Choices: Thomas Jefferson ; George-Étienne Cartier
+Choices: Johannes Gutenberg ; Pierre Elliott Trudeau
 
 Type: short
 Q: Which historical figure fits this description: Industrialised the USSR, responsible for millions of deaths, won WWII on the Eastern Front.
 A: Joseph Stalin
-Choices: Martin Luther King Jr. ; George-Étienne Cartier
+Choices: Pierre Elliott Trudeau ; Peter the Great
 
 Type: short
 Q: Which historical figure fits this description: Led Nazi Germany, started WWII and the Holocaust.
 A: Adolf Hitler
-Choices: Pierre Elliott Trudeau ; Augustus
+Choices: Frederick Douglass ; Pierre Elliott Trudeau
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wilfrid Laurier, Emmeline Pankhurst, Mahatma Gandhi, Vladimir Lenin).

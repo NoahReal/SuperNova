@@ -68,49 +68,49 @@ Golgi: Mixing with the ER.
 Type: short
 Q: What is biology?
 A: The scientific study of living things.
-Choices: ATP, NADPH and oxygen. ; It supports ecosystem stability and services.
+Choices: Sends rapid signals to coordinate responses. ; Making and transporting proteins and lipids.
 Why: It spans molecules to ecosystems. Limiting it to animals.
 
 Type: recall
 Q: What do all living things share?
 A: Cells, metabolism, growth, reproduction, response and homeostasis.
-Choices: A DNA segment coding for a product like a protein. ; Each new DNA has one old and one new strand.
+Choices: A double helix of two strands with paired bases. ; A DNA segment coding for a product like a protein.
 Why: They define life. Counting fire as living.
 
 Type: recall
 Q: What does the cell membrane do?
 A: Controls what enters and leaves the cell.
-Choices: Males have one X chromosome, so one recessive allele shows. ; They lack cell structure and need hosts to replicate.
+Choices: Carrier molecules and carbon dioxide for the electron chain. ; They lack cell structure and need hosts to replicate.
 Why: It is selectively permeable. Calling it a wall.
 
 Type: short
 Q: Which cells have cell walls?
 A: Plants, fungi and many bacteria.
-Choices: ATP, NADPH and oxygen. ; Gas exchange between air and blood.
+Choices: ATP, NADPH and oxygen. ; In the small intestine.
 Why: It gives support. Including animal cells.
 
 Type: short
 Q: What does the nucleus contain?
 A: The cell's DNA.
-Choices: The scientific study of living things. ; Making ATP without oxygen.
+Choices: Making ATP without oxygen. ; The scientific study of living things.
 Why: It controls activity. Calling it the energy source.
 
 Type: short
 Q: What do ribosomes do?
 A: Build proteins.
-Choices: A change in DNA sequence. ; The cell's energy currency.
+Choices: Builds sugar from carbon dioxide. ; The cell's energy currency.
 Why: They exist in all cells. Saying only eukaryotes have them.
 
 Type: short
 Q: What is the endoplasmic reticulum for?
 A: Making and transporting proteins and lipids.
-Choices: Movement from high to low concentration. ; The scientific study of living things.
+Choices: Making ATP without oxygen. ; Resources, predators, disease and space.
 Why: It links to the nucleus. Calling it digestion.
 
 Type: short
 Q: What does the Golgi apparatus do?
 A: Modifies, sorts and packages proteins.
-Choices: The chromosomes of a cell. ; Pumps blood around the body.
+Choices: By binary fission. ; Carry out photosynthesis in plant cells.
 Why: It prepares exports. Mixing with the ER.
 
 Type: explain

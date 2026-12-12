@@ -57,38 +57,38 @@ Lab safety: Wearing them on the head.
 Type: short
 Q: What defines organic chemistry?
 A: The study of carbon compounds.
-Choices: C1V1 equals C2V2. ; They determine bonding behaviour.
+Choices: One that absorbs heat. ; Solid, liquid and gas.
 Why: Life is carbon based. Excluding CO2 for no reason.
 
 Type: short
 Q: What are alkanes?
 A: Hydrocarbons with single bonds only.
 Also: Hydrocarbons
-Choices: Conductive, malleable and shiny. ; PV = nRT.
+Choices: Lower energy shells fill first. ; They determine bonding behaviour.
 Why: Methane is the simplest. Calling them unsaturated.
 
 Type: recall
 Q: What is a functional group?
 A: A group of atoms that gives a molecule characteristic reactions.
-Choices: A strong attraction involving hydrogen bonded to N, O or F. ; An acid and base reacting to form salt and water.
+Choices: High melting points and conduct when dissolved or molten. ; A large molecule made of repeating units.
 Why: It predicts behaviour. Using carbon count.
 
 Type: recall
 Q: What is a polymer?
 A: A large molecule made of repeating units.
-Choices: A lattice of ions in a sea of delocalized electrons. ; To protect eyes from splashes and fragments.
+Choices: Components are not chemically bonded and can be separated physically. ; Pressure and volume are inversely proportional at constant temperature.
 Why: Plastics are polymers. Calling it a single molecule type.
 
 Type: recall
 Q: What is nuclear fission?
 A: Splitting a heavy nucleus into smaller ones releasing energy.
-Choices: Pressure and volume are inversely proportional at constant temperature. ; The concentration of an unknown by reaction with a known solution.
+Choices: A group of atoms that gives a molecule characteristic reactions. ; Moles of solute per litre of solution.
 Why: Reactors use it. Mixing with fusion.
 
 Type: recall
 Q: Why wear goggles in a lab?
 A: To protect eyes from splashes and fragments.
-Choices: The ratio of coefficients in a balanced equation. ; An acid and base reacting to form salt and water.
+Choices: Polar substances dissolve polar ones, nonpolar dissolve nonpolar. ; Moles of solute per litre of solution.
 Why: Safety is paramount. Wearing them on the head.
 
 Type: explain

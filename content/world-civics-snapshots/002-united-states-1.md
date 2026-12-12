@@ -50,19 +50,19 @@ Federal vs state: Concurrent powers like taxation exist.
 Type: short
 Q: How is US power divided?
 A: Between legislative, executive and judicial branches.
-Choices: A two-thirds vote in both houses. ; Two elected terms.
+Choices: Two elected terms. ; A two-thirds vote in both houses.
 Why: Checks and balances. Not a parliamentary system.
 
 Type: recall
 Q: What are the two houses of Congress?
 A: The Senate and the House of Representatives.
-Choices: The first ten amendments to the US Constitution. ; Nominated by the president and confirmed by the Senate.
+Choices: Through the Electoral College of 538 electors. ; Elections two years into a presidential term for Congress.
 Why: Senate has 100, House has 435 voting seats. Both need to pass bills.
 
 Type: recall
 Q: How is the US president chosen?
 A: Through the Electoral College of 538 electors.
-Choices: Federal powers are listed and the rest go to states. ; Elections two years into a presidential term for Congress.
+Choices: Nominated by the president and confirmed by the Senate. ; Federal powers are listed and the rest go to states.
 Why: 270 votes wins. A candidate can win the popular vote but lose.
 
 Type: short
@@ -74,7 +74,7 @@ Why: 22nd Amendment. A person can serve at most ten years if they first take ove
 Type: recall
 Q: How are powers split in the US?
 A: Federal powers are listed and the rest go to states.
-Choices: Elections two years into a presidential term for Congress. ; The Senate and the House of Representatives.
+Choices: Through the Electoral College of 538 electors. ; Elections two years into a presidential term for Congress.
 Why: 10th Amendment. Concurrent powers like taxation exist.
 
 Type: explain

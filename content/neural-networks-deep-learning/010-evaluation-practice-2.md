@@ -47,31 +47,31 @@ Interpretability: Explanations can be partial or misleading, which matters for m
 Type: recall
 Q: What is data augmentation?
 A: Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images.
-Choices: Train to learn the weights, validation to tune settings, and test for one final honest score. ; Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
+Choices: Reusing a model trained on one big task as the starting point for another. ; Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
 Why: The model sees more variety, which improves robustness and reduces overfitting. The wrong transformations can change the meaning (a flipped '6' becomes a '9').
 
 Type: recall
 Q: Why do neural networks run on GPUs?
 A: Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
-Choices: With rare classes, a model can score high accuracy by always guessing the common class. ; A table counting true positives, false positives, true negatives and false negatives.
+Choices: It heavily penalises confident wrong answers and rewards giving high probability to the right class. ; They learn the patterns in their data, including skewed or unfair ones.
 Why: Batches, layers and models can also be split across many GPUs. Hardware and electricity are the main costs of modern AI.
 
 Type: recall
 Q: What is the difference between training and inference?
 A: Training updates the weights from data, inference uses the frozen weights to make predictions.
-Choices: Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images. ; Their decisions are spread across millions of weights, with no readable rules.
+Choices: With rare classes, a model can score high accuracy by always guessing the common class. ; Train to learn the weights, validation to tune settings, and test for one final honest score.
 Why: Training needs forward and backward passes plus optimiser memory, inference is forward-only. Inference cost adds up with every use, so serving at scale can cost more than training.
 
 Type: recall
 Q: How do neural networks end up biased?
 A: They learn the patterns in their data, including skewed or unfair ones.
-Choices: Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores. ; With rare classes, a model can score high accuracy by always guessing the common class.
+Choices: Training updates the weights from data, inference uses the frozen weights to make predictions. ; Reusing a model trained on one big task as the starting point for another.
 Why: Under-represented groups or historical prejudices in the data become the model's defaults. Mitigations include better data, audits and fairness constraints, but none of them are perfect.
 
 Type: recall
 Q: Why are neural networks called 'black boxes'?
 A: Their decisions are spread across millions of weights, with no readable rules.
-Choices: A table counting true positives, false positives, true negatives and false negatives. ; They learn the patterns in their data, including skewed or unfair ones.
+Choices: Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images. ; Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
 Why: Tools like saliency maps, probing and mechanistic interpretability try to reveal what features the network uses. Explanations can be partial or misleading, which matters for medical, legal and safety uses.
 
 Type: explain

@@ -33,47 +33,47 @@ Scotty Bowman: Winningest coach in NHL history with nine Cups.
 Type: short
 Q: Which players & legend fits this description: Three-time Cup winner with Pittsburgh, beloved for his personality.
 A: Marc-André Fleury
-Choices: Jason Robertson ; Jake Guentzel
+Choices: Adam Fox ; Ann-Renée Desbiens
 
 Type: short
 Q: Which players & legend fits this description: Vancouver's twin playmaker and 2010 MVP.
 A: Henrik Sedin
-Choices: Sebastian Aho ; Patrick Kane
+Choices: Chris Chelios ; Lane Hutson
 
 Type: short
 Q: Which players & legend fits this description: Henrik's twin and 2011 scoring champion.
 A: Daniel Sedin
-Choices: David Pastrňák ; Steven Stamkos
+Choices: Mike Bossy ; Kendall Coyne Schofield
 
 Type: short
 Q: Which players & legend fits this description: 6-foot-9 Boston captain who won the 2011 Cup.
 A: Zdeno Chára
-Choices: Scott Niedermayer ; Kirill Kaprizov
+Choices: J.T. Miller ; Juuse Saros
 
 Type: short
 Q: Which players & legend fits this description: Three-time Cup winner and 2015 Conn Smythe.
 A: Duncan Keith
-Choices: Viacheslav Fetisov ; Jean Béliveau
+Choices: Patrick Roy ; Jason Robertson
 
 Type: short
 Q: Which players & legend fits this description: Nova Scotia-born defenceman famous for a booming slapshot.
 A: Al MacInnis
-Choices: Chris Pronger ; Zach Werenski
+Choices: Jack Hughes ; Rasmus Dahlin
 
 Type: short
 Q: Which players & legend fits this description: PEI-born player and coach who led Vegas to the 2018 Final.
 A: Gerard Gallant
-Choices: Logan Stankoven ; Ann-Renée Desbiens
+Choices: Macklin Celebrini ; Carey Price
 
 Type: short
 Q: Which players & legend fits this description: PEI native who won the 2004 Cup and Conn Smythe with Tampa Bay.
 A: Brad Richards
-Choices: Guy Lafleur ; Connor McDavid
+Choices: Teemu Selänne ; Denis Potvin
 
 Type: short
 Q: Which players & legend fits this description: Winningest coach in NHL history with nine Cups.
 A: Scotty Bowman
-Choices: Ken Dryden ; Tim Stützle
+Choices: Hilary Knight ; Terry Sawchuk
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marc-André Fleury, Henrik Sedin, Daniel Sedin, Zdeno Chára).

@@ -25,27 +25,27 @@ Bjarke Ingels: Playful sustainable designs (CopenHill).
 Type: short
 Q: Which architect fits this description: Toronto-born, Guggenheim Bilbao, Walt Disney Concert Hall.
 A: Frank Gehry
-Choices: Walter Gropius ; Zaha Hadid
+Choices: Le Corbusier ; Vitruvius
 
 Type: short
 Q: Which architect fits this description: First woman to win the Pritzker, flowing futuristic forms.
 A: Zaha Hadid
-Choices: Louis Sullivan ; Andrea Palladio
+Choices: Imhotep ; Vitruvius
 
 Type: short
 Q: Which architect fits this description: The Gherkin, Reichstag dome, Apple Park.
 A: Norman Foster
-Choices: Moshe Safdie ; Louis Sullivan
+Choices: Walter Gropius ; Imhotep
 
 Type: short
 Q: Which architect fits this description: Centre Pompidou (with Rogers), The Shard.
 A: Renzo Piano
-Choices: Le Corbusier ; Andrea Palladio
+Choices: I. M. Pei ; Andrea Palladio
 
 Type: short
 Q: Which architect fits this description: Playful sustainable designs (CopenHill).
 A: Bjarke Ingels
-Choices: Arthur Erickson ; Norman Foster
+Choices: Antoni Gaudí ; Arthur Erickson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Frank Gehry, Zaha Hadid, Norman Foster, Renzo Piano).

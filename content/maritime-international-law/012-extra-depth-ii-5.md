@@ -59,43 +59,43 @@ Hans Island: Ongoing.
 Type: short
 Q: Why is the South China Sea disputed?
 A: Overlapping claims, resources and shipping lanes.
-Choices: Mutual insurers covering shipowners' liabilities. ; Shipowners can cap claims by tonnage.
+Choices: A convention preventing pollution from ships. ; Mutual insurers covering shipowners' liabilities.
 Why: Islands. Settled.
 
 Type: recall
 Q: What did the 2016 tribunal find?
 A: China's nine-dash line claims had no legal basis.
-Choices: Canada and Denmark settled their dispute in 2022. ; The UN agency for shipping safety and pollution.
+Choices: Free on board, risk passes when goods are loaded. ; Passage through straits used for international navigation.
 Why: Philippines. Upheld.
 
 Type: recall
 Q: Why is the Northwest Passage disputed?
 A: Canada claims internal waters, others say international strait.
-Choices: Rewards those who save ships or cargo at sea. ; Canada and Denmark settled their dispute in 2022.
+Choices: A convention on safety of life at sea. ; Free on board, risk passes when goods are loaded.
 Why: Arctic. Agreed.
 
 Type: recall
 Q: How are maritime boundaries settled?
 A: By agreement or courts using equidistance and equity.
-Choices: The seabed beyond national jurisdiction managed by the ISA. ; Cost, insurance and freight to destination port.
+Choices: The International Tribunal for the Law of the Sea. ; Any state may arrest pirates on the high seas.
 Why: ICJ. Force.
 
 Type: recall
 Q: What was the Gulf of Maine case?
 A: A 1984 ICJ decision on a Canada-US maritime boundary.
-Choices: The International Tribunal for the Law of the Sea. ; A disputed island between Canada and the US.
+Choices: Canada claims internal waters, others say international strait. ; Inspection of foreign ships in a port.
 Why: Georges Bank. Arctic.
 
 Type: recall
 Q: What is Machias Seal Island?
 A: A disputed island between Canada and the US.
-Choices: Cost, insurance and freight to destination port. ; Inspection of foreign ships in a port.
+Choices: The International Tribunal for the Law of the Sea. ; The right of ships to pass through territorial seas peacefully.
 Why: Grey zone. Agreed.
 
 Type: recall
 Q: What happened with Hans Island?
 A: Canada and Denmark settled their dispute in 2022.
-Choices: Cost, insurance and freight to destination port. ; The seabed beyond national jurisdiction managed by the ISA.
+Choices: The International Tribunal for the Law of the Sea. ; A 1984 ICJ decision on a Canada-US maritime boundary.
 Why: Split. Ongoing.
 
 Type: explain

@@ -56,37 +56,37 @@ Language death: Revival efforts like Hebrew and Welsh show it can reverse.
 Type: recall
 Q: What is the Indo-European family?
 A: A family including English, Spanish, Hindi and Russian descended from a common ancestor.
-Choices: Speakers without a shared language develop a pidgin, children raise it into a full creole. ; Historical classification systems persisted, French and Spanish use two genders, German three.
+Choices: A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant. ; Historical classification systems persisted, French and Spanish use two genders, German three.
 Why: Shared roots show in cognates. Mapping the homeland remains debated.
 
 Type: recall
 Q: What are cognates?
 A: Words in different languages with common origin, like English night and German Nacht.
-Choices: Speakers shift to dominant languages, so about half may vanish by 2100. ; Speakers without a shared language develop a pidgin, children raise it into a full creole.
+Choices: One where pitch changes the meaning of a syllable, such as Mandarin. ; A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
 Why: Regular sound changes link them. False friends look similar but differ in meaning.
 
 Type: recall
 Q: What is a false friend?
 A: A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
-Choices: English is subject-verb-object, Japanese and Korean put the verb last. ; A shared language between speakers of different native tongues, like English today.
+Choices: A shared language between speakers of different native tongues, like English today. ; Historical classification systems persisted, French and Spanish use two genders, German three.
 Why: Similar form hides different meaning. Learners should check before assuming.
 
 Type: recall
 Q: What is a tonal language?
 A: One where pitch changes the meaning of a syllable, such as Mandarin.
-Choices: Speakers without a shared language develop a pidgin, children raise it into a full creole. ; Speakers shift to dominant languages, so about half may vanish by 2100.
+Choices: Historical classification systems persisted, French and Spanish use two genders, German three. ; Speakers without a shared language develop a pidgin, children raise it into a full creole.
 Why: Four tones in Mandarin distinguish words. Learners often miss tones, causing confusion.
 
 Type: recall
 Q: What is a phoneme?
 A: The smallest unit of sound that distinguishes meaning.
-Choices: Historical classification systems persisted, French and Spanish use two genders, German three. ; Words in different languages with common origin, like English night and German Nacht.
+Choices: English is subject-verb-object, Japanese and Korean put the verb last. ; Speakers shift to dominant languages, so about half may vanish by 2100.
 Why: Changing one phoneme changes the word, such as pat and bat. Different languages group sounds differently.
 
 Type: recall
 Q: Why are languages dying?
 A: Speakers shift to dominant languages, so about half may vanish by 2100.
-Choices: A shared language between speakers of different native tongues, like English today. ; Historical classification systems persisted, French and Spanish use two genders, German three.
+Choices: Historical classification systems persisted, French and Spanish use two genders, German three. ; Words in different languages with common origin, like English night and German Nacht.
 Why: Economic and social pressure favors big languages. Revival efforts like Hebrew and Welsh show it can reverse.
 
 Type: explain

@@ -62,25 +62,25 @@ Chronic vs acute: Assuming acute is worse.
 Type: recall
 Q: What is the difference between bacteria and viruses?
 A: Bacteria are living cells, viruses need host cells to reproduce.
-Choices: They train the immune system to recognise a pathogen before real exposure. ; The force of blood against artery walls.
+Choices: The body's release of hormones that prepare it to react. ; They train the immune system to recognise a pathogen before real exposure.
 Why: Infection basics. Using antibiotics for viruses.
 
 Type: recall
 Q: How do vaccines work?
 A: They train the immune system to recognise a pathogen before real exposure.
-Choices: The force of blood against artery walls. ; The body's release of hormones that prepare it to react.
+Choices: The body's release of hormones that prepare it to react. ; Bacteria are living cells, viruses need host cells to reproduce.
 Why: Public health. Thinking vaccines cause the disease.
 
 Type: recall
 Q: What does blood pressure measure?
 A: The force of blood against artery walls.
-Choices: Bacteria are living cells, viruses need host cells to reproduce. ; The body's release of hormones that prepare it to react.
+Choices: Bacteria are living cells, viruses need host cells to reproduce. ; They train the immune system to recognise a pathogen before real exposure.
 Why: Cardiovascular health. Ignoring the second number.
 
 Type: short
 Q: What is the role of the small intestine?
 A: Absorbing most nutrients.
-Choices: Chronic lasts long, acute begins suddenly. ; Calories in versus calories out.
+Choices: Calories in versus calories out. ; Chronic lasts long, acute begins suddenly.
 Why: Anatomy. Thinking the stomach absorbs most.
 
 Type: short
@@ -92,13 +92,13 @@ Why: Nutrition. Ignoring food quality.
 Type: recall
 Q: What is the stress response?
 A: The body's release of hormones that prepare it to react.
-Choices: The force of blood against artery walls. ; Bacteria are living cells, viruses need host cells to reproduce.
+Choices: They train the immune system to recognise a pathogen before real exposure. ; The force of blood against artery walls.
 Why: Mental and physical health. Seeing stress as always bad.
 
 Type: short
 Q: What is the difference between chronic and acute conditions?
 A: Chronic lasts long, acute begins suddenly.
-Choices: Calories in versus calories out. ; Absorbing most nutrients.
+Choices: Absorbing most nutrients. ; Calories in versus calories out.
 Why: Terminology. Assuming acute is worse.
 
 Type: explain

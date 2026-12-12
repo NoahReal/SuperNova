@@ -66,65 +66,65 @@ Type: short
 Q: Which city is known for this: germany's financial centre with a skyline?
 A: Frankfurt, Germany.
 Also: Frankfurt
-Choices: Bilbao, Spain. ; Saint Petersburg, Russia.
+Choices: Venice, Italy. ; Pisa, Italy.
 Why: Frankfurt sits on a river and with a big skyline, at about 50.1°N, 8.7°E. Place it on the map before you recall the country. Anchor Frankfurt to Germany first, then to what it is known for.
 
 Type: recall
 Q: Where is Cologne, and what is it best known for?
 A: Germany. A giant Gothic cathedral on the Rhine.
-Choices: Austria. Imperial palaces, classical music and coffeehouses. ; Norway. Colourful Bryggen wharf and fjord gateway.
+Choices: Spain. The Guggenheim Museum and a rebuilt industrial port. ; Croatia. Funiculars, cafés and a historic Upper Town.
 Why: Cologne sits on a river and with a historic old town, at about 50.9°N, 6.95°E. Place it on the map before you recall the country. Anchor Cologne to Germany first, then to Cologne Cathedral.
 
 Type: recall
 Q: Where is Dresden, and what is it best known for?
 A: Germany. Baroque Elbe city rebuilt after the war.
-Choices: Portugal. Yellow trams on seven hills above the Tagus. ; France. The gastronomic capital at the Rhône and Saône.
+Choices: Latvia. Art nouveau architecture on the Daugava. ; France. Seat of the European Parliament on the German border.
 Why: Dresden sits on a river and with a historic old town, at about 51.05°N, 13.7°E. Place it on the map before you recall the country. Anchor Dresden to Germany first, then to what it is known for.
 
 Type: recall
 Q: Where is Leipzig, and what is it best known for?
 A: Germany. Bach's city and a centre of the 1989 peaceful revolution.
-Choices: France. The Eiffel Tower, the Louvre and the Seine. ; Slovenia. A green, car-light capital with a castle.
+Choices: United Kingdom. A castle on an extinct volcano and the Scottish capital. ; Italy. Porticoes, the oldest university and rich cuisine.
 Why: Leipzig sits on open plains and with a historic old town, at about 51.3°N, 12.4°E. Place it on the map before you recall the country. Anchor Leipzig to Germany first, then to what it is known for.
 
 Type: recall
 Q: Where is Nuremberg, and what is it best known for?
 A: Germany. A medieval city and a Christmas market tradition.
-Choices: United Kingdom. Titanic Quarter and the capital of Northern Ireland. ; Italy. A city built on canals in a lagoon.
+Choices: Netherlands. Seat of government and the International Court of Justice. ; France. Seat of the European Parliament on the German border.
 Why: Nuremberg sits with a historic old town, at about 49.45°N, 11.1°E. Place it on the map before you recall the country. Anchor Nuremberg to Germany first, then to what it is known for.
 
 Type: recall
 Q: Where is Vienna, and what is it best known for?
 A: Austria. Imperial palaces, classical music and coffeehouses.
-Choices: Bosnia and Herzegovina. Where east meets west, and the 1914 assassination. ; Italy. The Leaning Tower in the Piazza dei Miracoli.
+Choices: North Macedonia. Statues and the birthplace of Mother Teresa. ; France. France's oldest city and a major Mediterranean port.
 Why: Vienna sits on a river, with a historic old town and as a national capital, at about 48.2°N, 16.4°E. Place it on the map before you recall the country. Anchor Vienna to Austria first, then to Schönbrunn Palace.
 
 Type: short
 Q: Which city is known for this: mercedes-Benz and Porsche?
 A: Stuttgart, Germany.
 Also: Stuttgart
-Choices: Oslo, Norway. ; Minsk, Belarus.
+Choices: Skopje, North Macedonia. ; Luxembourg City, Luxembourg.
 Why: Stuttgart sits near mountains, at about 48.8°N, 9.2°E. Place it on the map before you recall the country. Anchor Stuttgart to Germany first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: baroque Elbe city rebuilt after the war?
 A: Dresden, Germany.
 Also: Dresden
-Choices: Bucharest, Romania. ; Netherlands. Canals, bicycles and the Rijksmuseum.
+Choices: Porto, Portugal. ; Munich, Germany.
 Why: Dresden sits on a river and with a historic old town, at about 51.05°N, 13.7°E. Place it on the map before you recall the country. Anchor Dresden to Germany first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: fashion, trade fairs and the Rhine promenade?
 A: Düsseldorf, Germany.
 Also: Düsseldorf
-Choices: Stuttgart, Germany. ; The Hague, Netherlands.
+Choices: Gdańsk, Poland. ; Italy. Pizza's birthplace beneath Mount Vesuvius.
 Why: Düsseldorf sits on a river, at about 51.2°N, 6.8°E. Place it on the map before you recall the country. Anchor Düsseldorf to Germany first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a medieval city and a Christmas market tradition?
 A: Nuremberg, Germany.
 Also: Nuremberg
-Choices: Innsbruck, Austria. ; Santiago de Compostela, Spain.
+Choices: Palma, Spain. ; Venice, Italy.
 Why: Nuremberg sits with a historic old town, at about 49.45°N, 11.1°E. Place it on the map before you recall the country. Anchor Nuremberg to Germany first, then to what it is known for.
 
 Type: explain

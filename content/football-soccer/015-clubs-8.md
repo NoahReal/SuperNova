@@ -53,52 +53,52 @@ Dynamo Kyiv: Ukraine's most decorated club, won two Cup Winners' Cups under lege
 Type: short
 Q: Which club fits this description: Belgium's most successful club with a record number of titles. Known for a strong academy (Kompany, Lukaku, Tielemans).
 A: Anderlecht
-Choices: Cruz Azul ; Philadelphia Union
+Choices: Borussia Mönchengladbach ; Beşiktaş
 
 Type: short
 Q: Which club fits this description: Belgian club with an excellent academy that produced Kevin De Bruyne and Thibaut Courtois.
 A: Genk
-Choices: Seattle Sounders ; Hoffenheim
+Choices: Millonarios ; Bordeaux
 
 Type: short
 Q: Which club fits this description: Istanbul club with one of Turkey's largest fanbases and Galatasaray's arch-rivals in the Intercontinental Derby.
 A: Fenerbahçe
-Choices: FC Cincinnati ; Esteghlal
+Choices: Juventus ; Getafe
 
 Type: short
 Q: Which club fits this description: Black Sea club that is the main non-Istanbul power in Turkish football.
 A: Trabzonspor
-Choices: Real Madrid ; Bayer Leverkusen
+Choices: Utrecht ; Torino
 
 Type: short
 Q: Which club fits this description: Austria's most successful and supported club, famous for the "Rapid quarter of an hour" at the end of games.
 A: Rapid Vienna
-Choices: Norwich City ; Manchester United
+Choices: Djurgården ; Lille
 
 Type: short
 Q: Which club fits this description: Piraeus club and Greece's most successful, which won the 2024 Europa Conference League, Greece's first European trophy.
 A: Olympiacos
-Choices: Jeonbuk Hyundai Motors ; Sturm Graz
+Choices: CF Montréal ; LAFC
 
 Type: short
 Q: Which club fits this description: Thessaloniki club with an intense fanbase, the main power in northern Greece.
 A: PAOK
-Choices: Barcelona ; 1. FC Köln
+Choices: Ludogorets ; VfB Stuttgart
 
 Type: short
 Q: Which club fits this description: Serbian giant that won the 1991 European Cup with a golden Yugoslav generation.
 A: Red Star Belgrade
-Choices: Bayern Munich ; Fulham
+Choices: Benfica ; Leicester City
 
 Type: short
 Q: Which club fits this description: Croatia's dominant club, whose academy produced Luka Modrić and Joško Gvardiol.
 A: Dinamo Zagreb
-Choices: Bahia ; Independiente
+Choices: Schalke 04 ; Norwich City
 
 Type: short
 Q: Which club fits this description: Ukrainian powerhouse famous for signing Brazilians and winning the 2009 UEFA Cup. Displaced from Donetsk since 2014.
 A: Shakhtar Donetsk
-Choices: Girona ; Werder Bremen
+Choices: Arsenal ; Lech Poznań
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anderlecht, Genk, Galatasaray, Fenerbahçe).

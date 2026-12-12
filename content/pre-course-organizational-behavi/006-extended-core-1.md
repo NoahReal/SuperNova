@@ -62,43 +62,43 @@ Negotiation: Treating all talks as fixed pie.
 Type: recall
 Q: What is emotional intelligence?
 A: Perceiving, understanding and managing emotions in yourself and others.
-Choices: Interdependent work toward shared goals with mutual accountability. ; The number of subordinates a manager directs.
+Choices: The number of subordinates a manager directs. ; Noise, filtering or differing perceptions that distort a message.
 Why: It supports leadership. Equating it with niceness.
 
 Type: short
 Q: What is organizational citizenship behaviour?
 A: Voluntary helpful behaviour beyond formal duties.
-Choices: Uncertainty, loss of control and habit. ; Unfreeze, change, refreeze.
+Choices: Unfreeze, change, refreeze. ; Uncertainty, loss of control and habit.
 Why: It improves team functioning. Counting required tasks.
 
 Type: short
 Q: What does job enrichment do?
 A: Adds responsibility and autonomy to jobs.
-Choices: Unfreeze, change, refreeze. ; Voluntary helpful behaviour beyond formal duties.
+Choices: Voluntary helpful behaviour beyond formal duties. ; Uncertainty, loss of control and habit.
 Why: It raises motivation. Adding only more tasks.
 
 Type: recall
 Q: What distinguishes a team from a group?
 A: Interdependent work toward shared goals with mutual accountability.
-Choices: Negotiating over a fixed pie where one side's gain is the other's loss. ; The number of subordinates a manager directs.
+Choices: Nine roles such as plant, coordinator and implementer. ; Perceiving, understanding and managing emotions in yourself and others.
 Why: Teams outperform when well designed. Calling any group a team.
 
 Type: recall
 Q: What are Belbin's team roles?
 A: Nine roles such as plant, coordinator and implementer.
-Choices: Negotiating over a fixed pie where one side's gain is the other's loss. ; Different perspectives improve problem solving when well managed.
+Choices: Noise, filtering or differing perceptions that distort a message. ; Perceiving, understanding and managing emotions in yourself and others.
 Why: Balanced teams perform better. Assigning one role per person only.
 
 Type: recall
 Q: What is bounded rationality?
 A: Decisions are limited by information, time and cognition.
-Choices: Noise, filtering or differing perceptions that distort a message. ; Interdependent work toward shared goals with mutual accountability.
+Choices: Different perspectives improve problem solving when well managed. ; Nine roles such as plant, coordinator and implementer.
 Why: People satisfice. Assuming optimal choices.
 
 Type: recall
 Q: What is distributive bargaining?
 A: Negotiating over a fixed pie where one side's gain is the other's loss.
-Choices: Decisions are limited by information, time and cognition. ; Layers of artifacts, espoused values and basic assumptions.
+Choices: The number of subordinates a manager directs. ; Noise, filtering or differing perceptions that distort a message.
 Why: It contrasts with integrative bargaining. Treating all talks as fixed pie.
 
 Type: explain

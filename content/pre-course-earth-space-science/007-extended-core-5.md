@@ -69,49 +69,49 @@ Climate change: Blaming the Sun alone.
 Type: recall
 Q: What is a galaxy?
 A: A huge system of stars, gas and dust held by gravity.
-Choices: Weather is short-term conditions, climate is the long-term average. ; A short period when a large share of species disappear.
+Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Weathering breaks rock down, erosion moves the pieces.
 Why: Our galaxy is the Milky Way. Confusing it with the universe.
 
 Type: recall
 Q: What does the Big Bang theory describe?
 A: The expansion of the universe from a hot dense early state.
-Choices: One plate sinks beneath another into the mantle. ; They carve valleys and carry debris as they move.
+Choices: Earth's rotation deflects moving air and water. ; Human emissions of greenhouse gases such as carbon dioxide.
 Why: It explains cosmic evolution. Picturing an explosion in space.
 
 Type: short
 Q: What evidence shows the universe is expanding?
 A: Distant galaxies show redshift.
-Choices: Mass and the distance between objects. ; Wind and Earth's rotation.
+Choices: Warm ocean water. ; Nitrogen, about 78%.
 Why: Their light stretches as space expands. Thinking they move through static space.
 
 Type: recall
 Q: What is a black hole?
 A: A region where gravity is so strong that nothing, including light, escapes.
-Choices: Weathering breaks rock down, erosion moves the pieces. ; By measuring the decay of unstable isotopes at known half-lives.
+Choices: Human emissions of greenhouse gases such as carbon dioxide. ; A warming of the equatorial Pacific that changes weather worldwide.
 Why: They form from collapsed massive stars. Calling it a hole in space.
 
 Type: recall
 Q: What distinguishes comets from asteroids?
 A: Comets are icy and develop tails near the Sun, asteroids are mainly rocky.
-Choices: Heat from the interior moves the mantle, and plates slide on it. ; The Moon's gravitational pull, with help from the Sun.
+Choices: Gases trap heat in the atmosphere, keeping Earth warm. ; A broad volcano built by runny lava flows, like Hawaii.
 Why: They mark early solar system material. Mixing composition.
 
 Type: recall
 Q: What is the difference between meteor and meteorite?
 A: A meteor is the streak of light, a meteorite is a piece that reaches the ground.
-Choices: A region where gravity is so strong that nothing, including light, escapes. ; A naturally occurring, solid, inorganic substance with a crystal structure.
+Choices: Heat from the interior moves the mantle, and plates slide on it. ; The time for half of a radioactive sample to decay.
 Why: Terms describe stages. Using them interchangeably.
 
 Type: short
 Q: What keeps a satellite in orbit?
 A: Its speed balances gravity's pull.
-Choices: Distance light travels in a year. ; Igneous, sedimentary and metamorphic.
+Choices: Mass and the distance between objects. ; Warm ocean water.
 Why: Orbit means constantly falling around Earth. Saying it escapes gravity.
 
 Type: recall
 Q: What is the main driver of recent warming?
 A: Human emissions of greenhouse gases such as carbon dioxide.
-Choices: Weathering breaks rock down, erosion moves the pieces. ; Heat and pressure changing existing rock without melting it.
+Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; A huge system of stars, gas and dust held by gravity.
 Why: It guides energy policy. Blaming the Sun alone.
 
 Type: explain

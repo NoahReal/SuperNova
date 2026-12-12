@@ -53,37 +53,37 @@ Auteur theory: Collaborators are underplayed.
 Type: recall
 Q: What shaped the console business?
 A: Razor and blades: hardware sold cheaply, games make profit.
-Choices: Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form. ; Jaws in 1975 and Star Wars in 1977.
+Choices: Digital storefronts like Steam let small teams reach players without publishers. ; Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
 Why: Platform holders collect royalties. Exclusive titles drive hardware sales.
 
 Type: recall
 Q: What caused the 1983 video game crash?
 A: Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand.
-Choices: Wide shots establish setting, close-ups show emotion. ; It ignores inflation, marketing costs and theaters' share of revenue.
+Choices: Digital storefronts like Steam let small teams reach players without publishers. ; Razor and blades: hardware sold cheaply, games make profit.
 Why: Too many releases flooded retailers. Nintendo's NES revived the industry with quality control.
 
 Type: recall
 Q: What defines open world games?
 A: Large explorable maps with freedom to choose tasks.
-Choices: It ignores inflation, marketing costs and theaters' share of revenue. ; Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
+Choices: The 1927 film popularized synchronized sound, ending the silent era. ; Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
 Why: Player agency is the main appeal. Content can feel repetitive across vast spaces.
 
 Type: recall
 Q: How do free-to-play games earn money?
 A: Microtransactions, mostly from a small share of heavy spenders (whales).
-Choices: Digital storefronts like Steam let small teams reach players without publishers. ; Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
+Choices: Wide shots establish setting, close-ups show emotion. ; Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
 Why: Low entry removes barriers. Design can exploit players, drawing regulation.
 
 Type: recall
 Q: How did indie games rise?
 A: Digital storefronts like Steam let small teams reach players without publishers.
-Choices: Microtransactions, mostly from a small share of heavy spenders (whales). ; It ignores inflation, marketing costs and theaters' share of revenue.
+Choices: Wide shots establish setting, close-ups show emotion. ; Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
 Why: Low distribution cost opens niches. Discoverability is hard.
 
 Type: recall
 Q: What is auteur theory?
 A: The idea that a director is the primary author of a film, as with Hitchcock.
-Choices: It ignores inflation, marketing costs and theaters' share of revenue. ; Large explorable maps with freedom to choose tasks.
+Choices: Large explorable maps with freedom to choose tasks. ; Jaws in 1975 and Star Wars in 1977.
 Why: A recognizable personal style across works. Collaborators are underplayed.
 
 Type: explain

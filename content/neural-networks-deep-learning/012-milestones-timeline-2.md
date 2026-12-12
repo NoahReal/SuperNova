@@ -47,31 +47,31 @@ How did neural networks feature in the 2024 Nobel Prizes? Hopfield and Hinton wo
 Type: recall
 Q: What did AlphaGo achieve in 2016?
 A: It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play.
-Choices: Rosenblatt's perceptron, a machine that learned to classify simple images. ; At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning.
+Choices: The transformer architecture, built entirely on attention. ; Generative adversarial networks, by Ian Goodfellow and colleagues.
 Why: Policy and value networks guided the search toward promising moves. It was narrow: superhuman at Go and useless at anything else.
 
 Type: recall
 Q: What did the 2017 paper 'Attention Is All You Need' introduce?
 A: The transformer architecture, built entirely on attention.
-Choices: Rosenblatt's perceptron, a machine that learned to classify simple images. ; A chat interface on an RLHF-tuned model brought LLMs to the mass public.
+Choices: At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning. ; Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
 Why: Parallel processing let models train on far more data, which led to BERT, GPT and modern LLMs. Attention's cost grows quickly with sequence length.
 
 Type: recall
 Q: Why did GPT-3 (2020) matter?
 A: At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning.
-Choices: It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play. ; Hopfield and Hinton won the Physics prize, Hassabis and Jumper shared Chemistry for AlphaFold's protein-structure predictions.
+Choices: It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play. ; The transformer architecture, built entirely on attention.
 Why: A much bigger model trained on more text did new tasks just from examples in the prompt. Training cost millions of dollars, and it still hallucinated.
 
 Type: recall
 Q: What changed when ChatGPT launched in November 2022?
 A: A chat interface on an RLHF-tuned model brought LLMs to the mass public.
-Choices: Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks. ; Rosenblatt's perceptron, a machine that learned to classify simple images.
+Choices: Rosenblatt's perceptron, a machine that learned to classify simple images. ; Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
 Why: Instruction tuning and human feedback made the model helpful in conversation. It raised questions about accuracy, cheating, jobs and safety that are still being worked through.
 
 Type: recall
 Q: How did neural networks feature in the 2024 Nobel Prizes?
 A: Hopfield and Hinton won the Physics prize, Hassabis and Jumper shared Chemistry for AlphaFold's protein-structure predictions.
-Choices: A mathematical model of a neuron as a logic unit, the first formal artificial neuron. ; At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning.
+Choices: A chat interface on an RLHF-tuned model brought LLMs to the mass public. ; Generative adversarial networks, by Ian Goodfellow and colleagues.
 Why: It recognised neural networks as a foundation of modern science, not just of tech products. The laureates themselves have warned about risks from advanced AI.
 
 Type: explain

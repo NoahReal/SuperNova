@@ -29,37 +29,32 @@ One Battle After Another: A washed-up ex-revolutionary is forced back into actio
 Type: short
 Q: Which best picture winner fits this description: A poor Seoul family cons its way into working for a wealthy household, until a hidden secret in the house turns the scheme violent.
 A: Parasite
-Choices: Green Book ; American Beauty
+Choices: The Sound of Music ; Ben-Hur
 
 Type: short
 Q: Which best picture winner fits this description: After losing her job and husband, a widow lives in her van and travels the American West among modern-day nomads.
 A: Nomadland
-Choices: Forrest Gump ; Wings
+Choices: Argo ; The Godfather
 
 Type: short
 Q: Which best picture winner fits this description: The only hearing member of a deaf fishing family in Massachusetts must choose between helping the family business and pursuing singing.
 A: CODA
-Choices: Million Dollar Baby ; Slumdog Millionaire
+Choices: The Silence of the Lambs ; Green Book
 
 Type: short
 Q: Which best picture winner fits this description: A laundromat owner under a tax audit discovers she can tap into her parallel-universe selves to stop a threat to the multiverse.
 A: Everything Everywhere All at Once
-Choices: Argo ; The Shape of Water
-
-Type: short
-Q: Which best picture winner fits this description: J. Robert Oppenheimer leads the Manhattan Project to build the atomic bomb, then faces a political reckoning over his legacy.
-A: Oppenheimer
-Choices: The Godfather Part II ; A Beautiful Mind
+Choices: Forrest Gump ; The Godfather
 
 Type: short
 Q: Which best picture winner fits this description: A Brooklyn sex worker impulsively marries the son of a Russian oligarch, and his family sends enforcers to annul the marriage.
 A: Anora
-Choices: One Battle After Another ; Schindler's List
+Choices: Gladiator ; The Sound of Music
 
 Type: short
 Q: Which best picture winner fits this description: A washed-up ex-revolutionary is forced back into action when an old enemy resurfaces and his daughter goes missing.
 A: One Battle After Another
-Choices: CODA ; No Country for Old Men
+Choices: Argo ; Casablanca
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parasite, Nomadland, CODA, Everything Everywhere All at Once).

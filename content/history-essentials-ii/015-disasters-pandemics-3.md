@@ -29,37 +29,37 @@ Fukushima: Earthquake, tsunami and nuclear meltdown.
 Type: short
 Q: Which disasters & pandemic fits this description: Oil rig sank, killing all 84 crew.
 A: Ocean Ranger
-Choices: COVID-19 ; Spanish flu
+Choices: Titanic ; Krakatoa
 
 Type: short
 Q: Which disasters & pandemic fits this description: Off Peggy's Cove, Nova Scotia
 A: Swissair Flight 111
-Choices: Halifax Explosion ; Chernobyl
+Choices: Great Chilean earthquake ; Spanish flu
 
 Type: short
 Q: Which disasters & pandemic fits this description: About 40 million deaths.
 A: HIV/AIDS pandemic
-Choices: Swissair Flight 111 ; COVID-19
+Choices: Plague of Justinian ; Great Chinese famine
 
 Type: short
 Q: Which disasters & pandemic fits this description: About 230,000 killed.
 A: Indian Ocean tsunami
-Choices: Lisbon earthquake ; Titanic
+Choices: Krakatoa ; Spanish flu
 
 Type: short
 Q: Which disasters & pandemic fits this description: Flooded New Orleans.
 A: Hurricane Katrina
-Choices: Tambora eruption ; Great Chinese famine
+Choices: Irish Great Famine ; Krakatoa
 
 Type: short
 Q: Which disasters & pandemic fits this description: Over 100,000 killed.
 A: Haiti earthquake
-Choices: Indian Ocean tsunami ; Turkey-Syria earthquake
+Choices: Halifax Explosion ; COVID-19
 
 Type: short
 Q: Which disasters & pandemic fits this description: Earthquake, tsunami and nuclear meltdown.
 A: Fukushima
-Choices: Ocean Ranger ; Turkey-Syria earthquake
+Choices: HIV/AIDS pandemic ; Hurricane Fiona
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ocean Ranger, Swissair Flight 111, HIV/AIDS pandemic, Indian Ocean tsunami).

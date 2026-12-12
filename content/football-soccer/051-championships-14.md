@@ -71,52 +71,52 @@ Ballon d'Or (men) 2020: Not awarded (COVID-19).
 Type: short
 Q: Which championship fits this description: Roberto Baggio (Italy)
 A: Ballon d'Or (men) 1993
-Choices: FIFA World Cup 1958 ; MLS Cup 2025
+Choices: Ballon d'Or (men) 1994 ; UEFA European Championship (Euros) 2000
 
 Type: short
 Q: Which championship fits this description: George Weah (Liberia)
 A: Ballon d'Or (men) 1995
-Choices: Lionel Messi (Argentina) ; FIFA Women's World Cup 2007
+Choices: Johan Cruyff (Netherlands) ; Alexia Putellas (Spain)
 
 Type: short
 Q: Which championship fits this description: Zinedine Zidane (France)
 A: Ballon d'Or (men) 1998
-Choices: Serie A (Italy) 2019-20 ; Soviet Union
+Choices: Ballon d'Or (men) 1987 ; FIFA World Cup 2006
 
 Type: short
 Q: Which championship fits this description: Michael Owen (England)
 A: Ballon d'Or (men) 2001
-Choices: Ballon d'Or (men) 1962 ; Copa América 1995
+Choices: UEFA Europa League 2025 ; UEFA Women's Euro 2025
 
 Type: short
 Q: Which championship fits this description: Andriy Shevchenko (Ukraine)
 A: Ballon d'Or (men) 2004
-Choices: Africa Cup of Nations (AFCON) 2015 ; Ballon d'Or (men) 1964
+Choices: FIFA Club World Cup 2025 ; Ballon d'Or (men) 1962
 
 Type: short
 Q: Which championship fits this description: Kaká (Brazil)
 A: Ballon d'Or (men) 2007
-Choices: FIFA World Cup 1958 ; Lionel Messi (Argentina)
+Choices: Ballon d'Or (men) 2001 ; UEFA European Championship (Euros) 1996
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 2009?
 A: Lionel Messi (Argentina)
-Choices: Karl-Heinz Rummenigge (West Germany) ; Copa América 2015
+Choices: Premier League (England) 2011-12 ; Bundesliga (Germany) 2023-24
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 2012?
 A: Lionel Messi (Argentina)
-Choices: Copa Libertadores 2018 ; FIFA World Cup 1930
+Choices: Ballon d'Or (men) 1987 ; MLS Cup 2024
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 2015?
 A: Lionel Messi (Argentina)
-Choices: UEFA European Championship (Euros) 1984 ; Lyon
+Choices: Ballon d'Or (men) 2026 ; Ballon d'Or (men) 2003
 
 Type: short
 Q: Which championship fits this description: Luka Modrić (Croatia)
 A: Ballon d'Or (men) 2018
-Choices: Olympic football (women) 2020 ; Arsenal
+Choices: Alfredo Di Stéfano (Spain) ; FIFA World Cup 1970
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 1993, Ballon d'Or (men) 1994, Ballon d'Or (men) 1995, Ballon d'Or (men) 1996).

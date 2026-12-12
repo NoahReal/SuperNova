@@ -32,42 +32,42 @@ Externalities: Costs or benefits imposed on others (pollution is negative; educa
 Type: short
 Q: Which economic fits this description: Unlimited wants, limited resources, the core economic problem.
 A: Scarcity
-Choices: Deflation and stagflation ; Keynesian economics
+Choices: Creative destruction ; Exchange rates
 
 Type: short
 Q: Which economic fits this description: The value of the next-best alternative you give up.
 A: Opportunity cost
-Choices: Invisible hand ; Business cycle
+Choices: Business cycle ; Quantitative easing
 
 Type: short
 Q: Which economic fits this description: Price rises when demand exceeds supply and falls when supply exceeds demand, equilibrium is where they meet.
 A: Supply and demand
-Choices: Creative destruction ; Fiscal policy
+Choices: Marxian economics ; Unemployment
 
 Type: short
 Q: Which economic fits this description: How much quantity responds to price changes, necessities are inelastic.
 A: Elasticity
-Choices: Balance of trade ; Fiscal policy
+Choices: Recession ; Inflation
 
 Type: short
 Q: Which economic fits this description: Decisions made "at the margin": the extra benefit vs extra cost of one more unit.
 A: Marginal analysis
-Choices: Bretton Woods (1944) ; Public goods
+Choices: National debt vs deficit ; Business cycle
 
 Type: short
 Q: Which economic fits this description: Adding more of one input eventually yields less extra output.
 A: Diminishing returns
-Choices: Recession ; Game theory
+Choices: Inflation ; Externalities
 
 Type: short
 Q: Which economic fits this description: Many small sellers / one seller / a few dominant sellers.
 A: Perfect competition / monopoly / oligopoly
-Choices: Monetary policy ; Inflation
+Choices: Supply and demand ; Invisible hand
 
 Type: short
 Q: Which economic fits this description: Costs or benefits imposed on others (pollution is negative, education is positive).
 A: Externalities
-Choices: Unemployment ; Austrian school
+Choices: Elasticity ; Balance of trade
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scarcity, Opportunity cost, Supply and demand, Elasticity).

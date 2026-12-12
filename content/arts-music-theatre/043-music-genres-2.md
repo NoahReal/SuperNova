@@ -27,32 +27,32 @@ Punk: Fast, short, rebellious songs; Ramones, Sex Pistols.
 Type: short
 Q: Which music genre fits this description: Gospel-influenced emotional singing, Motown.
 A: Soul and R&B
-Choices: Hip hop ; Classical
+Choices: Blues ; Country
 
 Type: short
 Q: Which music genre fits this description: Acoustic, often political songwriting.
 A: Folk
-Choices: Reggaeton ; Gospel
+Choices: Punk ; Country
 
 Type: short
 Q: Which music genre fits this description: Fiddles, ceilidhs and step dancing, strong on PEI and Cape Breton.
 A: Celtic / Maritime folk
-Choices: Blues ; Jazz
+Choices: Soul and R&B ; Disco
 
 Type: short
 Q: Which music genre fits this description: Off-beat rhythm, Bob Marley.
 A: Reggae
-Choices: Folk ; Electronic / EDM
+Choices: Folk ; Punk
 
 Type: short
 Q: Which music genre fits this description: Loud distorted guitars.
 A: Hard rock and metal
-Choices: Jazz ; K-pop
+Choices: Hip hop ; Blues
 
 Type: short
 Q: Which music genre fits this description: Fast, short, rebellious songs, Ramones, Sex Pistols.
 A: Punk
-Choices: Disco ; Folk
+Choices: Gospel ; Soul and R&B
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Soul and R&B, Folk, Celtic / Maritime folk, Reggae).

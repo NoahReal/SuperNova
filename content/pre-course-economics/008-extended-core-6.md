@@ -69,49 +69,49 @@ Development: Blaming one cause.
 Type: recall
 Q: What does fiscal stimulus do?
 A: Raises spending or cuts taxes to lift demand.
-Choices: The substitution effect makes work more rewarding. ; Meeting present needs without compromising future generations.
+Choices: Medium of exchange, unit of account and store of value. ; Adding more of one input yields smaller extra output eventually.
 Why: It supports recoveries. Believing it never costs.
 
 Type: recall
 Q: What are automatic stabilizers?
 A: Programs like unemployment insurance that expand in downturns without new laws.
-Choices: The economy as a whole, including growth, inflation and unemployment. ; Choosing one thing means giving up another.
+Choices: It pushes prices down and quality up. ; People focus where they are most productive.
 Why: They cushion cycles. Calling them discretionary.
 
 Type: recall
 Q: What is crowding out?
 A: Government borrowing raising interest rates and reducing private investment.
-Choices: Households and firms exchanging goods, labour and money. ; Secure rights and rule of law encourage investment.
+Choices: The combinations of goods an economy can produce with given resources. ; Sets rules for trade and settles disputes.
 Why: It limits stimulus effects. Assuming it always happens.
 
 Type: short
 Q: Why do countries gain from trade?
 A: Specialization and larger markets raise efficiency.
-Choices: Revenue rises. ; Private ownership and decisions through prices.
+Choices: Central planning of production and prices. ; Resources are fully and efficiently used.
 Why: Both can gain. Saying one must lose.
 
 Type: short
 Q: What are arguments for protection?
 A: Infant industries, jobs and national security.
-Choices: Joblessness from economic downturns. ; Prices rise because input costs rise.
+Choices: Unpaid work, environmental harm and distribution. ; One combining markets with government involvement.
 Why: It has costs for consumers. Ignoring costs.
 
 Type: short
 Q: What happens when a currency depreciates?
 A: Exports become cheaper and imports pricier.
-Choices: They signal scarcity and coordinate decisions. ; One combining markets with government involvement.
+Choices: They signal scarcity and coordinate decisions. ; Central planning of production and prices.
 Why: It affects trade balances. Assuming it is always bad.
 
 Type: recall
 Q: What does the WTO do?
 A: Sets rules for trade and settles disputes.
-Choices: A shortage and upward pressure on price. ; The economy as a whole, including growth, inflation and unemployment.
+Choices: Taking more risk because someone else bears the cost. ; Government borrowing raising interest rates and reducing private investment.
 Why: It reduces barriers. Saying it sets prices.
 
 Type: recall
 Q: What are common obstacles to development?
 A: Weak institutions, poor infrastructure and limited access to capital.
-Choices: The price of borrowing and the reward for saving. ; They create incentives to invest and trade.
+Choices: A central bank buying assets to lower long-term rates and add liquidity. ; They create incentives to invest and trade.
 Why: Policy tries to fix them. Blaming one cause.
 
 Type: explain

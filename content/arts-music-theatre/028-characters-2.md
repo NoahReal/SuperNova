@@ -31,42 +31,42 @@ Alexander Hamilton: Ambitious immigrant founding father.
 Type: short
 Q: Which character fits this description: Wife who leaves her marriage, a feminist icon.
 A: Nora Helmer
-Choices: Puck ; Jean Valjean
+Choices: Hamlet ; Romeo and Juliet
 
 Type: short
 Q: Which character fits this description: Symbol of the failed American Dream.
 A: Willy Loman
-Choices: King Lear ; Figaro
+Choices: Maria von Trapp ; Figaro
 
 Type: short
 Q: Which character fits this description: Faded Southern belle who relies on "the kindness of strangers."
 A: Blanche DuBois
-Choices: Hamlet ; Aaron Burr
+Choices: Willy Loman ; Nora Helmer
 
 Type: short
 Q: Which character fits this description: Ex-convict who becomes a good man.
 A: Jean Valjean
-Choices: Lady Macbeth ; The Phantom
+Choices: Elphaba and Glinda ; Carmen
 
 Type: short
 Q: Which character fits this description: Relentless inspector bound by the law.
 A: Javert
-Choices: Nora Helmer ; Hamlet
+Choices: Hamlet ; Alexander Hamilton
 
 Type: short
 Q: Which character fits this description: Disfigured musical genius living under the Paris Opera.
 A: The Phantom
-Choices: Elphaba and Glinda ; Carmen
+Choices: Aaron Burr ; Maria von Trapp
 
 Type: short
 Q: Which character fits this description: Green-skinned outsider and popular blonde who become friends.
 A: Elphaba and Glinda
-Choices: King Lear ; Aaron Burr
+Choices: Jean Valjean ; Alexander Hamilton
 
 Type: short
 Q: Which character fits this description: Ambitious immigrant founding father.
 A: Alexander Hamilton
-Choices: Blanche DuBois ; Lady Macbeth
+Choices: Simba ; Blanche DuBois
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nora Helmer, Willy Loman, Blanche DuBois, Jean Valjean).

@@ -31,42 +31,42 @@ Explain: Documenting agreements. Put key terms, dates, and deliverables in writi
 Type: recall
 Q: Explain: Reading a lease or contract.
 A: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything.
-Choices: Know where your judgment is earned and reliable, and recognize when you're outside your depth. ; You don't have to agree with someone's conclusion to understand the premise they're starting from.
+Choices: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings. ; You don't have to agree with someone's conclusion to understand the premise they're starting from.
 
 Type: recall
 Q: Explain: Compound vs. simple personal habits.
 A: Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
-Choices: Asking "Why did that happen?" opens doors that quick judgment slams shut. ; Saying "no" clearly and politely protects your time and energy for what genuinely matters.
+Choices: Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth. ; Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates.
 
 Type: recall
 Q: Explain: Tire pressure & basic car awareness.
 A: Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights.
-Choices: Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events. ; Setup (characters, world, inciting incident), confrontation (rising stakes, obstacles), and resolution.
+Choices: Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events. ; Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth.
 
 Type: recall
 Q: Explain: Public transit etiquette.
 A: Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate.
-Choices: The protagonist drives or experiences the central arc, the antagonist creates major opposition (not always a villain). ; Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it.
+Choices: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings. ; Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them.
 
 Type: recall
 Q: Explain: Navigation without GPS.
 A: Reading a paper map, orienting with landmarks/north, and estimating distance/time keep you grounded if your phone dies.
-Choices: The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles. ; Saying "no" clearly and politely protects your time and energy for what genuinely matters.
+Choices: Boiling/simmering (water), sautéing/pan-frying (oil + moderate-high heat), roasting/baking (dry oven heat), steaming. ; Beat is the steady pulse, tempo is speed, time signature groups beats (e.g., 4/4 common time vs. 3/4 waltz).
 
 Type: recall
 Q: Explain: Packing light.
 A: Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs.
-Choices: Cue → craving/routine → reward, changing cues and friction makes new habits stick easier than willpower alone. ; The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles.
+Choices: Focused, uninterrupted blocks tackle hard thinking, shallow tasks (email, routine admin) belong in batches. ; Cue → craving/routine → reward, changing cues and friction makes new habits stick easier than willpower alone.
 
 Type: recall
 Q: Explain: Tipping & service norms.
 A: Customary tipping rates and service-charge rules vary widely by country—always check local norms before traveling.
-Choices: Produce in peak local season usually tastes better and costs less than out-of-season shipped equivalents. ; Showing up moderately most days beats sporadic bursts of extreme effort followed by burnout.
+Choices: Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows. ; A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.
 
 Type: recall
 Q: Explain: Documenting agreements.
 A: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings.
-Choices: Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it. ; Focused, uninterrupted blocks tackle hard thinking, shallow tasks (email, routine admin) belong in batches.
+Choices: Focused, uninterrupted blocks tackle hard thinking, shallow tasks (email, routine admin) belong in batches. ; Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Reading a lease or contract, Compound vs. simple personal habits, Tire pressure & basic car awareness, Public transit etiquette).

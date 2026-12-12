@@ -29,37 +29,32 @@ Just war: Just war theory: just cause, right authority, last resort, proportiona
 Type: short
 Q: Which applied ethic fits this description: Utilitarian harm minimizing versus rules against targeting individuals
 A: Autonomous vehicles
-Choices: Immigration and borders ; Cultural appropriation
+Choices: White lies ; Human cloning
 
 Type: short
 Q: Which applied ethic fits this description: How much surveillance is acceptable to prevent crime and terrorism?
 A: Privacy versus security
-Choices: Global poverty and aid ; Stakeholder versus shareholder capitalism
+Choices: Medical triage ; Social media and well-being
 
 Type: short
 Q: Which applied ethic fits this description: Duty to the public versus loyalty and confidentiality
 A: Whistleblowing
-Choices: Nuclear deterrence ; Insider trading
+Choices: Psychedelic therapy ; Social media and well-being
 
 Type: short
 Q: Which applied ethic fits this description: Kantians say no, consequentialists weigh harms and benefits
 A: White lies
-Choices: Affirmative action ; Autonomous vehicles
+Choices: Whistleblowing ; Cultural appropriation
 
 Type: short
 Q: Which applied ethic fits this description: Singer's demanding duty versus views stressing local ties, rights and property
 A: Global poverty and aid
-Choices: Affirmative action ; Surrogacy
+Choices: Gene editing (CRISPR) ; Torture
 
 Type: short
 Q: Which applied ethic fits this description: Arguments from national self-determination versus global equality of opportunity
 A: Immigration and borders
-Choices: Stakeholder versus shareholder capitalism ; Drug decriminalization
-
-Type: short
-Q: Which applied ethic fits this description: Just war theory: just cause, right authority, last resort, proportionality, discrimination
-A: Just war
-Choices: Sweatshop labour ; Affirmative action
+Choices: Climate justice ; Cultural appropriation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Autonomous vehicles, Privacy versus security, Whistleblowing, White lies).

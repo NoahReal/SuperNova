@@ -62,43 +62,43 @@ Carbon dating: Dating dinosaurs.
 Type: recall
 Q: What is the law of superposition?
 A: In undisturbed layers, the oldest are at the bottom.
-Choices: Very old rocks, millions to billions of years. ; A 3.2 million year old Australopithecus afarensis.
+Choices: A widespread, short-lived fossil used to date layers. ; A gap in the rock record from erosion or no deposition.
 Why: It orders strata. Reversing.
 
 Type: short
 Q: What is original horizontality?
 A: Sediment layers are deposited flat.
-Choices: About 300,000 years ago in Africa. ; An early bird-like dinosaur with feathers.
+Choices: A mass extinction tied to glaciation. ; Rapid burial in sediment.
 Why: Tilting came later. Saying always tilted.
 
 Type: recall
 Q: What is the cross-cutting principle?
 A: A feature that cuts another is younger.
-Choices: Upright walking, fire use and spread out of Africa. ; The worst, killing about 90 percent of marine species.
+Choices: About 6 to 7 million years ago. ; An extinct human relative in Europe and Asia.
 Why: Faults and intrusions apply. Saying older.
 
 Type: recall
 Q: What is an unconformity?
 A: A gap in the rock record from erosion or no deposition.
-Choices: The impact crater in Mexico tied to the dinosaur extinction. ; A supercontinent about 300 million years ago.
+Choices: With an asteroid impact extinction about 66 million years ago. ; A widespread, short-lived fossil used to date layers.
 Why: Time is missing. Saying continuous.
 
 Type: recall
 Q: What is an index fossil?
 A: A widespread, short-lived fossil used to date layers.
-Choices: With an asteroid impact extinction about 66 million years ago. ; An extinct human relative in Europe and Asia.
+Choices: In undisturbed layers, the oldest are at the bottom. ; A fish with limb-like fins, a transitional form.
 Why: Trilobites are examples. Using long-lived.
 
 Type: recall
 Q: How does radiometric dating work?
 A: It uses known decay rates of radioactive isotopes.
-Choices: A 3.2 million year old Australopithecus afarensis. ; A gap in the rock record from erosion or no deposition.
+Choices: The impact crater in Mexico tied to the dinosaur extinction. ; Upright walking, fire use and spread out of Africa.
 Why: Half-lives set clocks. Using colour.
 
 Type: short
 Q: What is carbon-14 dating limited to?
 A: About 50,000 years.
-Choices: Paleozoic, Mesozoic and Cenozoic. ; Vast coal forests.
+Choices: Rapid burial in sediment. ; An early bird-like dinosaur with feathers.
 Why: It dates organic material. Dating dinosaurs.
 
 Type: explain

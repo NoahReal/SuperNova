@@ -29,37 +29,32 @@ The Rite of Spring: Pagan ritual where a girl dances herself to death; caused a 
 Type: short
 Q: Which opera & ballet fits this description: Poor young artists in Paris, seamstress Mimì dies of illness.
 A: La Bohème
-Choices: Madama Butterfly ; Carmen
+Choices: The Sleeping Beauty ; The Barber of Seville
 
 Type: short
 Q: Which opera & ballet fits this description: Japanese bride abandoned by an American naval officer.
 A: Madama Butterfly
-Choices: Don Giovanni ; The Sleeping Beauty
-
-Type: short
-Q: Which opera & ballet fits this description: Singer Tosca, her painter lover and the cruel police chief Scarpia in Rome.
-A: Tosca
-Choices: The Sleeping Beauty ; Madama Butterfly
+Choices: Swan Lake ; The Barber of Seville
 
 Type: short
 Q: Which opera & ballet fits this description: Prince Siegfried loves Odette, a woman cursed to be a swan.
 A: Swan Lake
-Choices: The Nutcracker ; The Marriage of Figaro
+Choices: The Marriage of Figaro ; Aida
 
 Type: short
 Q: Which opera & ballet fits this description: Princess Aurora's curse broken by a prince.
 A: The Sleeping Beauty
-Choices: The Rite of Spring ; Swan Lake
+Choices: The Ring Cycle ; Swan Lake
 
 Type: short
 Q: Which opera & ballet fits this description: On Christmas Eve, Clara's nutcracker comes alive and takes her to the Land of Sweets.
 A: The Nutcracker
-Choices: Carmen ; The Rite of Spring
+Choices: The Marriage of Figaro ; Carmen
 
 Type: short
 Q: Which opera & ballet fits this description: Pagan ritual where a girl dances herself to death, caused a riot at its premiere.
 A: The Rite of Spring
-Choices: Don Giovanni ; The Barber of Seville
+Choices: Madama Butterfly ; Carmen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (La Bohème, Madama Butterfly, Tosca, Swan Lake).

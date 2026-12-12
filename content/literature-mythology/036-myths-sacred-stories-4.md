@@ -27,27 +27,27 @@ Which story is this: The boy Arthur draws the sword and becomes king. King Arthu
 Type: short
 Q: Which story is this: Heracles performs twelve impossible tasks as penance.
 A: The Twelve Labours of Heracles
-Choices: The Good Samaritan ; Krishna and Arjuna at Kurukshetra
+Choices: Joseph and his brothers ; David and Goliath
 
 Type: short
 Q: Which story is this: A youth falls in love with his own reflection.
 A: Narcissus
-Choices: Romulus and Remus ; Persephone and Hades
+Choices: Noah's Ark ; Jonah and the whale
 
 Type: short
 Q: Which story is this: Twins raised by a wolf, Romulus founds Rome.
 A: Romulus and Remus
-Choices: Joseph and his brothers ; Ragnarök
+Choices: The Fall ; The Twelve Labours of Heracles
 
 Type: short
 Q: Which story is this: Osiris is killed by Set and restored by Isis, Horus avenges him.
 A: Osiris and Isis
-Choices: The Passion and Resurrection ; Noah's Ark
+Choices: Krishna and Arjuna at Kurukshetra ; Daniel in the lions' den
 
 Type: short
 Q: Which story is this: The final battle in which the gods die and the world is reborn.
 A: Ragnarök
-Choices: The Good Samaritan ; Krishna and Arjuna at Kurukshetra
+Choices: Joseph and his brothers ; Romulus and Remus
 
 Type: recall
 Q: Which story is this: The boy Arthur draws the sword and becomes king.

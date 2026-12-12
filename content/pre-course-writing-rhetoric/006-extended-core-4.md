@@ -69,49 +69,49 @@ Paraphrase: Changing a few words.
 Type: short
 Q: What does agreement require?
 A: Verbs match their subjects in number.
-Choices: To join closely related independent clauses. ; It shapes tone, evidence and detail.
+Choices: Relevant, credible, current and sufficient. ; They feel complete and memorable.
 Why: It keeps grammar correct. Matching to the nearest noun.
 
 Type: recall
 Q: What is parallel structure?
 A: Using the same grammatical form for related items.
-Choices: Its is possessive, it's means it is. ; Restating ideas in your own words and structure, with a citation.
+Choices: Joining two independent clauses with only a comma. ; Writing readers can understand at first reading.
 Why: It improves rhythm and clarity. Mixing forms in lists.
 
 Type: short
 Q: What is an unclear pronoun reference?
 A: A pronoun whose noun is ambiguous.
-Choices: Summary, introduction, findings, analysis and recommendations. ; Check author, purpose, evidence and date.
+Choices: Verbs match their subjects in number. ; Check author, purpose, evidence and date.
 Why: Readers lose meaning. Using it or this without a clear noun.
 
 Type: short
 Q: When do you use a semicolon?
 A: To join closely related independent clauses.
-Choices: It is clearer and more direct. ; To inform, persuade, explain or entertain.
+Choices: They show relationships between ideas. ; An appeal to the speaker's credibility.
 Why: It links ideas. Using it before a list incorrectly.
 
 Type: recall
 Q: What are its and it's?
 A: Its is possessive, it's means it is.
-Choices: A group of words missing a subject or complete verb. ; Use concrete detail rather than stating conclusions.
+Choices: A clear claim that the whole piece argues for. ; It credits ideas and lets readers check evidence.
 Why: A common error. Adding an apostrophe to possessive its.
 
 Type: recall
 Q: Why cite sources?
 A: It credits ideas and lets readers check evidence.
-Choices: Hook the reader, give context and state the thesis. ; Synthesize the argument and show its significance.
+Choices: Using the same grammatical form for related items. ; Synthesize the argument and show its significance.
 Why: It avoids plagiarism. Citing only quotes.
 
 Type: recall
 Q: What is plagiarism?
 A: Presenting someone else's words or ideas as your own.
-Choices: It credits ideas and lets readers check evidence. ; Short internal communication about a decision or action.
+Choices: State a claim, give evidence, then explain its meaning. ; Clear purpose, concise structure and a stated action.
 Why: It carries serious penalties. Thinking paraphrase needs no citation.
 
 Type: recall
 Q: What makes a good paraphrase?
 A: Restating ideas in your own words and structure, with a citation.
-Choices: Presenting only two options when more exist. ; Words that tell readers where the argument is going.
+Choices: Condenses the key findings and recommendations at the start. ; The writer's attitude conveyed through word choice and style.
 Why: It shows understanding. Changing a few words.
 
 Type: explain

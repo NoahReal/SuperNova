@@ -50,25 +50,25 @@ Oil shocks: Policymakers lacked tools for both problems.
 Type: recall
 Q: What did farming change?
 A: Settled farming created surpluses, cities and specialization.
-Choices: It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments. ; Cheap shipping let factories move to low-wage countries.
+Choices: Subprime mortgage losses spread through leveraged banks holding securitized debt. ; It freed factories from rivers and powered railways and ships.
 Why: Stored grain supported non-farmers. Diets worsened and diseases spread.
 
 Type: recall
 Q: How did the steam engine change production?
 A: It freed factories from rivers and powered railways and ships.
-Choices: Internet stock valuations soared and crashed in 2000-02. ; Settled farming created surpluses, cities and specialization.
+Choices: Cheap shipping let factories move to low-wage countries. ; Bank failures, falling demand, gold standard rigidity and policy errors.
 Why: Coal turned heat into work anywhere. Pollution and harsh factory conditions followed.
 
 Type: recall
 Q: What was Britain's railway mania?
 A: A 1840s investment bubble in railways that built the network but ruined many investors.
-Choices: Cheap shipping let factories move to low-wage countries. ; Subprime mortgage losses spread through leveraged banks holding securitized debt.
+Choices: Cheap shipping let factories move to low-wage countries. ; It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments.
 Why: Easy speculation drove excess building. Bubbles can still leave useful infrastructure.
 
 Type: recall
 Q: What caused the Great Depression's depth?
 A: Bank failures, falling demand, gold standard rigidity and policy errors.
-Choices: A 1840s investment bubble in railways that built the network but ruined many investors. ; It freed factories from rivers and powered railways and ships.
+Choices: Cheap shipping let factories move to low-wage countries. ; Internet stock valuations soared and crashed in 2000-02.
 Why: Bank runs destroyed money supply. Recovery came after countries left gold and spent more.
 
 Type: short

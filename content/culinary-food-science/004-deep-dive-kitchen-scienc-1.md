@@ -62,31 +62,31 @@ Yeast fermentation: Too hot kills it.
 Type: recall
 Q: Why does a dry surface brown better?
 A: Water must evaporate before browning can occur above 140 C.
-Choices: Herbs are leaves, spices come from seeds, bark or roots. ; Soda needs an acid to react, powder already contains one.
+Choices: Briefly boiling food then plunging it into ice water. ; Soda needs an acid to react, powder already contains one.
 Why: Pat meat dry. Overcrowding steams food.
 
 Type: recall
 Q: Why does salt improve flavour?
 A: It suppresses bitterness and boosts other tastes.
-Choices: Dry browns and crisps, moist tenderises tough cuts. ; It removes surface starch for separate grains.
+Choices: It eats sugar and produces carbon dioxide that makes dough rise. ; Salt changes proteins so they hold more water.
 Why: Season in layers. Too much dulls the dish.
 
 Type: recall
 Q: What is deglazing?
 A: Adding liquid to a hot pan to lift browned bits into a sauce.
-Choices: It removes surface starch for separate grains. ; Dry browns and crisps, moist tenderises tough cuts.
+Choices: The temperature at which oil starts to smoke and degrade. ; It suppresses bitterness and boosts other tastes.
 Why: Fond holds concentrated flavour. Don't burn the bits.
 
 Type: recall
 Q: What is a roux?
 A: Equal parts fat and flour cooked together to thicken sauces.
-Choices: Lecithin in egg yolk binds oil and water. ; Water must evaporate before browning can occur above 140 C.
+Choices: Foods sharing aroma compounds often taste good together. ; The temperature at which oil starts to smoke and degrade.
 Why: Darker roux has more flavour, less thickening power. Add liquid slowly.
 
 Type: recall
 Q: What is blanching?
 A: Briefly boiling food then plunging it into ice water.
-Choices: Salt changes proteins so they hold more water. ; Herbs are leaves, spices come from seeds, bark or roots.
+Choices: Soda needs an acid to react, powder already contains one. ; Herbs are leaves, spices come from seeds, bark or roots.
 Why: It sets colour and stops cooking. Overcooking mutes flavour.
 
 Type: short
@@ -97,7 +97,7 @@ Why: It tenderises tough cuts. Needs time.
 Type: recall
 Q: What does yeast do in bread?
 A: It eats sugar and produces carbon dioxide that makes dough rise.
-Choices: The temperature at which oil starts to smoke and degrade. ; Salt changes proteins so they hold more water.
+Choices: It aligns gluten proteins to create elasticity. ; Soda needs an acid to react, powder already contains one.
 Why: Warmth speeds it. Too hot kills it.
 
 Type: explain

@@ -63,25 +63,25 @@ Product costs: Counting selling costs.
 Type: recall
 Q: How is cost of goods sold computed?
 A: Beginning inventory plus purchases minus ending inventory.
-Choices: A cost expensed in the period incurred, like selling expense. ; Cash received before the service is performed.
+Choices: A unit held responsible for costs only. ; A record of a transaction with equal debits and credits.
 Why: It drives gross profit. Using sales.
 
 Type: short
 Q: What is gross margin?
 A: Revenue minus cost of goods sold.
-Choices: The collection of all accounts. ; Assets minus liabilities.
+Choices: Debits increase assets and expenses. ; The collection of all accounts.
 Why: It shows product profitability. Using net income.
 
 Type: recall
 Q: What is straight-line depreciation?
 A: Equal annual expense over useful life after salvage.
-Choices: Cash received before the service is performed. ; Actual results better than budget, like lower cost.
+Choices: An expense incurred but not yet paid. ; A cost expensed in the period incurred, like selling expense.
 Why: It spreads cost. Using full cost.
 
 Type: short
 Q: What distinguishes current from long-term liabilities?
 A: Current are due within a year.
-Choices: Sales above break-even. ; Debits increase assets and expenses.
+Choices: Debits increase assets and expenses. ; Averaging cost across many identical units.
 Why: It shows liquidity. Using the earning period.
 
 Type: short
@@ -93,13 +93,13 @@ Why: It is residual claim. Calling it cash.
 Type: recall
 Q: What is a period cost?
 A: A cost expensed in the period incurred, like selling expense.
-Choices: To record accruals and deferrals so periods are correct. ; Actual results better than budget, like lower cost.
+Choices: Actual results better than budget, like lower cost. ; Beginning inventory plus purchases minus ending inventory.
 Why: It does not enter inventory. Treating it as product cost.
 
 Type: recall
 Q: What are direct materials, direct labour and overhead?
 A: The three components of manufacturing product cost.
-Choices: Equal annual expense over useful life after salvage. ; A payment made before benefit is received, recorded as an asset.
+Choices: A future cost that differs between alternatives. ; The overall plan combining operating and financial budgets.
 Why: They form COGM. Counting selling costs.
 
 Type: explain

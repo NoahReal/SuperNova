@@ -65,49 +65,49 @@ Bathos: Often unintentional.
 Type: short
 Q: What is personification?
 A: Giving human qualities to non-human things.
-Choices: A comparison using like or as. ; Repeating initial consonant sounds.
+Choices: A mild word replacing something harsh. ; Putting contrasting ideas in balanced phrases.
 Why: Example: The wind whispered. Vivid descriptions.
 
 Type: recall
 Q: What is a paradox?
 A: A statement that seems contradictory but may be true.
-Choices: A reversal of grammatical structure in successive phrases. ; Referring to something by an associated thing.
+Choices: Saying the opposite of what you mean. ; Aristotle's three appeals: credibility, emotion and logic.
 Why: Example: Less is more. Provokes thought.
 
 Type: recall
 Q: What are ethos, pathos and logos?
 A: Aristotle's three appeals: credibility, emotion and logic.
-Choices: A sudden drop from the elevated to the trivial. ; A reversal of grammatical structure in successive phrases.
+Choices: Referring to something by an associated thing. ; Presenting something as less important than it is.
 Why: Example: A doctor using data uses logos. Strong arguments combine all three.
 
 Type: recall
 Q: What is zeugma (ZOOG-muh)?
 A: One word applied to two others in different senses.
-Choices: Repeating a word at the start of successive clauses. ; Using a part to represent the whole.
+Choices: Saying the opposite of what you mean. ; Aristotle's three appeals: credibility, emotion and logic.
 Why: Example: She lost her keys and her temper. Witty effect.
 
 Type: short
 Q: What is asyndeton?
 A: Omitting conjunctions for speed or emphasis.
-Choices: A comparison using like or as. ; A mild word replacing something harsh.
+Choices: A series of three parallel items. ; Putting contrasting ideas in balanced phrases.
 Why: Example: I came, I saw, I conquered. Creates urgency.
 
 Type: recall
 Q: What is an allusion?
 A: An indirect reference to a person, event or work.
-Choices: A sudden drop from the elevated to the trivial. ; A joke exploiting a word with two meanings or sounds.
+Choices: A joke exploiting a word with two meanings or sounds. ; A question asked for effect, not an answer.
 Why: Example: He's a real Scrooge. Requires shared knowledge.
 
 Type: recall
 Q: What is a pun?
 A: A joke exploiting a word with two meanings or sounds.
-Choices: Using a part to represent the whole. ; An indirect reference to a person, event or work.
+Choices: Repeating a word at the start of successive clauses. ; An indirect reference to a person, event or work.
 Why: Example: Time flies like an arrow, fruit flies like a banana. Wordplay.
 
 Type: recall
 Q: What is bathos (BAY-thos)?
 A: A sudden drop from the elevated to the trivial.
-Choices: Aristotle's three appeals: credibility, emotion and logic. ; A statement that seems contradictory but may be true.
+Choices: A joke exploiting a word with two meanings or sounds. ; Saying the opposite of what you mean.
 Why: Example: A solemn speech ending with a joke about lunch. Often unintentional.
 
 Type: explain

@@ -31,42 +31,42 @@ Demetrious Johnson: "Mighty Mouse.".
 Type: short
 Q: Which fighter fits this description: Rose from homelessness to champion.
 A: Francis Ngannou
-Choices: Manny Pacquiao ; Roberto Durán
+Choices: Teddy Riner ; Demetrious Johnson
 
 Type: short
 Q: Which fighter fits this description: "The Last Emperor."
 A: Fedor Emelianenko
-Choices: Khabib Nurmagomedov ; Royce Gracie
+Choices: Naoya Inoue ; Ronda Rousey
 
 Type: short
 Q: Which fighter fits this description: Launched modern MMA.
 A: Royce Gracie
-Choices: Julio César Chávez ; Jake Paul
+Choices: Chuck Liddell ; Zhang Weili
 
 Type: short
 Q: Which fighter fits this description: Brought women's MMA into the mainstream.
 A: Ronda Rousey
-Choices: Israel Adesanya ; Joe Louis
+Choices: Teddy Riner ; Islam Makhachev
 
 Type: short
 Q: Which fighter fits this description: Greatest women's MMA fighter.
 A: Amanda Nunes
-Choices: Teddy Riner ; Sugar Ray Robinson
+Choices: Zhang Weili ; Daniel Cormier
 
 Type: short
 Q: Which fighter fits this description: "Bullet."
 A: Valentina Shevchenko
-Choices: Anderson Silva ; Max Holloway
+Choices: Canelo Álvarez ; Anthony Joshua
 
 Type: short
 Q: Which fighter fits this description: China's MMA star.
 A: Zhang Weili
-Choices: Dana White ; Rico Verhoeven
+Choices: Amanda Nunes ; Royce Gracie
 
 Type: short
 Q: Which fighter fits this description: "Mighty Mouse."
 A: Demetrious Johnson
-Choices: Vasyl Lomachenko ; Fedor Emelianenko
+Choices: Valentina Shevchenko ; Islam Makhachev
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Francis Ngannou, Fedor Emelianenko, Royce Gracie, Ronda Rousey).

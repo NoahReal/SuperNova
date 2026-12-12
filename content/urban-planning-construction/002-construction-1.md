@@ -50,31 +50,31 @@ Foundations and soil: Unexpected soil conditions are a classic source of overrun
 Type: recall
 Q: Why has construction productivity lagged other industries?
 A: Projects are bespoke, fragmented and heavily regulated, limiting standardisation.
-Choices: Concrete resists compression while steel resists tension. ; Loads travel through floors, beams and columns down to the foundation.
+Choices: Concrete resists compression while steel resists tension. ; The longest chain of dependent tasks sets the finish date, so delay on it delays everything.
 Why: Little repetition means few learning-curve gains. Modular and prefab building promise savings but need scale and code harmonisation.
 
 Type: recall
 Q: Why combine concrete with steel?
 A: Concrete resists compression while steel resists tension.
-Choices: Projects are bespoke, fragmented and heavily regulated, limiting standardisation. ; The longest chain of dependent tasks sets the finish date, so delay on it delays everything.
+Choices: Projects are bespoke, fragmented and heavily regulated, limiting standardisation. ; Loads travel through floors, beams and columns down to the foundation.
 Why: Together they form a composite strong in both. Corroding rebar cracks concrete over time.
 
 Type: recall
 Q: How does a building stay up?
 A: Loads travel through floors, beams and columns down to the foundation.
-Choices: Concrete resists compression while steel resists tension. ; The longest chain of dependent tasks sets the finish date, so delay on it delays everything.
+Choices: The longest chain of dependent tasks sets the finish date, so delay on it delays everything. ; Soft soil needs piles or large footings to spread load.
 Why: Every element passes force along a continuous path to the ground. Removing or weakening one element can cause progressive collapse.
 
 Type: recall
 Q: Why do projects slip even when most tasks are on time?
 A: The longest chain of dependent tasks sets the finish date, so delay on it delays everything.
-Choices: Concrete resists compression while steel resists tension. ; Loads travel through floors, beams and columns down to the foundation.
+Choices: Projects are bespoke, fragmented and heavily regulated, limiting standardisation. ; Concrete resists compression while steel resists tension.
 Why: Slack exists only off the critical path. Compressing the schedule costs money and quality.
 
 Type: recall
 Q: Why do soil conditions drive foundation cost?
 A: Soft soil needs piles or large footings to spread load.
-Choices: Concrete resists compression while steel resists tension. ; Projects are bespoke, fragmented and heavily regulated, limiting standardisation.
+Choices: Projects are bespoke, fragmented and heavily regulated, limiting standardisation. ; Concrete resists compression while steel resists tension.
 Why: Bearing capacity depends on soil type and water. Unexpected soil conditions are a classic source of overruns.
 
 Type: explain

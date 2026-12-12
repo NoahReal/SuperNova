@@ -56,37 +56,37 @@ Rembrandt: He went bankrupt despite his fame.
 Type: recall
 Q: What defined Renaissance art?
 A: A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries.
-Choices: They used colour and form more expressively or structurally rather than just recording light. ; Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
+Choices: The ceiling of the Sistine Chapel between 1508 and 1512. ; Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
 Why: Linear perspective gave depth. Patronage by wealthy families shaped output.
 
 Type: recall
 Q: Which famous works did Leonardo da Vinci paint?
 A: The Mona Lisa and The Last Supper.
-Choices: They used colour and form more expressively or structurally rather than just recording light. ; A 1950s and 60s movement using mass media and consumer imagery, led by Andy Warhol.
+Choices: Emotion, nature and the sublime over reason. ; Strong contrast between light and dark to create volume and drama.
 Why: He used sfumato to soften outlines. Few finished works survive.
 
 Type: recall
 Q: What did Michelangelo paint in the Vatican?
 A: The ceiling of the Sistine Chapel between 1508 and 1512.
-Choices: The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory. ; Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings.
+Choices: Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings. ; Drama, movement, rich colour and emotional intensity in the 17th century.
 Why: It depicts scenes from Genesis. He considered himself a sculptor first.
 
 Type: recall
 Q: What is chiaroscuro?
 A: Strong contrast between light and dark to create volume and drama.
-Choices: A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries. ; Fleeting light and atmosphere using visible brushstrokes, often painted outdoors.
+Choices: The woodblock print The Great Wave off Kanagawa. ; Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings.
 Why: Caravaggio used it heavily. It can flatten fine detail.
 
 Type: recall
 Q: What marks Baroque art?
 A: Drama, movement, rich colour and emotional intensity in the 17th century.
-Choices: Strong contrast between light and dark to create volume and drama. ; A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries.
+Choices: The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory. ; They used colour and form more expressively or structurally rather than just recording light.
 Why: It served church and court display. It can feel theatrical.
 
 Type: recall
 Q: What is Rembrandt known for?
 A: Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
-Choices: The Mona Lisa and The Last Supper. ; The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory.
+Choices: The ceiling of the Sistine Chapel between 1508 and 1512. ; A technique where parallel lines converge at a vanishing point to create depth.
 Why: He painted many self-portraits. He went bankrupt despite his fame.
 
 Type: explain

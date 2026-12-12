@@ -56,37 +56,37 @@ Balance sheet: Reading it as a period measure.
 Type: short
 Q: What is the accounting equation?
 A: Assets equal liabilities plus equity.
-Choices: Operating, investing and financing activities. ; Current assets minus current liabilities.
+Choices: Current assets minus current liabilities. ; Operating, investing and financing activities.
 Why: Every transaction keeps it in balance. Forgetting equity.
 
 Type: recall
 Q: What does accrual accounting do?
 A: Records revenue when earned and expenses when incurred, not when cash moves.
-Choices: Expenses are recorded in the same period as the revenues they helped earn. ; The difference between actual and budgeted or standard results.
+Choices: It adjusts the budget to actual activity so comparisons are fair. ; Assets, liabilities and equity at a point in time.
 Why: It matches performance to the period. Equating revenue with cash received.
 
 Type: recall
 Q: What is the matching principle?
 A: Expenses are recorded in the same period as the revenues they helped earn.
-Choices: Revenues and expenses over a period, ending in net income. ; It includes it in product cost, so it is deferred in inventory until sold.
+Choices: It spreads the cost of a long-lived asset over its useful life. ; Revenues and expenses over a period, ending in net income.
 Why: It gives a fair view of profit. Expensing costs when paid.
 
 Type: recall
 Q: What does depreciation do?
 A: It spreads the cost of a long-lived asset over its useful life.
-Choices: Revenues and expenses over a period, ending in net income. ; Assets, liabilities and equity at a point in time.
+Choices: The difference between actual and budgeted or standard results. ; It includes it in product cost, so it is deferred in inventory until sold.
 Why: It affects profit but not cash. Treating it as a cash outflow.
 
 Type: recall
 Q: What does the income statement show?
 A: Revenues and expenses over a period, ending in net income.
-Choices: It adjusts the budget to actual activity so comparisons are fair. ; Records revenue when earned and expenses when incurred, not when cash moves.
+Choices: It adjusts the budget to actual activity so comparisons are fair. ; Assets, liabilities and equity at a point in time.
 Why: It measures performance. Mixing it up with the balance sheet.
 
 Type: recall
 Q: What does the balance sheet show?
 A: Assets, liabilities and equity at a point in time.
-Choices: It spreads the cost of a long-lived asset over its useful life. ; Expenses are recorded in the same period as the revenues they helped earn.
+Choices: It adjusts the budget to actual activity so comparisons are fair. ; The difference between actual and budgeted or standard results.
 Why: It shows financial position. Reading it as a period measure.
 
 Type: explain

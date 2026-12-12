@@ -31,42 +31,42 @@ IKEA effect: Loving furniture you assembled yourself.
 Type: short
 Q: Which cognitive biase fits this description: Struggling to imagine not knowing what you know
 A: Curse of knowledge
-Choices: Loss aversion ; Optimism bias
+Choices: Availability heuristic ; Actor-observer bias
 
 Type: short
 Q: Which cognitive biase fits this description: Remembering your past choices as better than they were
 A: Choice-supportive bias
-Choices: Belief perseverance ; Base rate neglect
+Choices: Survivorship bias ; Zero-risk bias
 
 Type: short
 Q: Which cognitive biase fits this description: Preferring to eliminate one risk fully over reducing total risk more
 A: Zero-risk bias
-Choices: Planning fallacy ; Recency bias
+Choices: Framing effect ; Self-serving bias
 
 Type: short
 Q: Which cognitive biase fits this description: Judging an experience by its peak and its end rather than the average
 A: Peak-end rule
-Choices: Actor-observer bias ; Bias blind spot
+Choices: Halo effect ; Base rate neglect
 
 Type: short
 Q: Which cognitive biase fits this description: Liking things more simply because they're familiar
 A: Mere-exposure effect
-Choices: Anchoring bias ; Spotlight effect
+Choices: False consensus effect ; Status quo bias
 
 Type: short
 Q: Which cognitive biase fits this description: Linda is "a feminist bank teller" seen as likelier than "a bank teller"
 A: Conjunction fallacy
-Choices: False consensus effect ; Peak-end rule
+Choices: Confirmation bias ; Primacy effect
 
 Type: short
 Q: Which cognitive biase fits this description: Letting current emotions drive judgments of risk and benefit
 A: Affect heuristic
-Choices: Primacy effect ; False consensus effect
+Choices: Actor-observer bias ; Survivorship bias
 
 Type: short
 Q: Which cognitive biase fits this description: Loving furniture you assembled yourself
 A: IKEA effect
-Choices: Conjunction fallacy ; Anchoring bias
+Choices: Groupthink ; Representativeness heuristic
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Curse of knowledge, Choice-supportive bias, Zero-risk bias, Peak-end rule).

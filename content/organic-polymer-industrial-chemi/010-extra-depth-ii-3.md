@@ -59,43 +59,43 @@ Nylon: Natural.
 Type: short
 Q: What is polyethylene made from?
 A: Ethylene monomers by addition.
-Choices: Chlorine and sodium hydroxide from brine. ; Breaking large hydrocarbons into smaller ones.
+Choices: Molecules that are non-superimposable mirror images. ; Hydrocarbons with a carbon double bond.
 Why: Plastic. Condensation.
 
 Type: recall
 Q: What forms in condensation polymerization?
 A: A polymer plus small molecules like water.
-Choices: To shield a functional group during a reaction. ; A plastic that softens on heating and can be remoulded.
+Choices: An atom group giving a molecule characteristic reactions. ; The structure of molecules via hydrogen environments.
 Why: Nylon. Polyethylene.
 
 Type: recall
 Q: What is a thermoplastic?
 A: A plastic that softens on heating and can be remoulded.
-Choices: A plastic that sets permanently when cured. ; A polymer plus small molecules like water.
+Choices: The structure of molecules via hydrogen environments. ; Compounds from acids and alcohols, often fruity.
 Why: Recyclable. Thermoset.
 
 Type: recall
 Q: What is a thermoset?
 A: A plastic that sets permanently when cured.
-Choices: An atom group giving a molecule characteristic reactions. ; A compound with a nitrogen group derived from ammonia.
+Choices: An atom group giving a molecule characteristic reactions. ; It is an oxidizer that can explode.
 Why: Epoxy. Remold.
 
 Type: short
 Q: What is PET used for?
 A: Drink bottles and fibres.
-Choices: One microbes can break down. ; Hydrocarbons with a carbon double bond.
+Choices: Breaking large hydrocarbons into smaller ones. ; Hydrocarbons with a carbon double bond.
 Why: Recyclable. Pipes.
 
 Type: short
 Q: What is PVC used for?
 A: Pipes and building materials.
-Choices: Mass-to-charge ratio of ions. ; Hydration reactions with water.
+Choices: Speeds a reaction without being consumed. ; Drink bottles and fibres.
 Why: Chlorine. Bags.
 
 Type: short
 Q: What is nylon?
 A: A synthetic polyamide used in fibres.
-Choices: Plastic particles under 5 mm. ; Saponification of fats with a base.
+Choices: Hydrocarbons with a triple bond. ; Hydration reactions with water.
 Why: Condensation. Natural.
 
 Type: explain

@@ -31,42 +31,42 @@ Jesus of Nazareth: Central figure of Christianity.
 Type: short
 Q: Which historical figure fits this description: Led Athens' golden age, built the Parthenon.
 A: Pericles
-Choices: Frederick Douglass ; Harriet Tubman
+Choices: Tecumseh ; Ronald Reagan
 
 Type: short
 Q: Which historical figure fits this description: Conquered from Greece to India by age 32.
 A: Alexander the Great
-Choices: Nelson Mandela ; Johannes Gutenberg
+Choices: Peter the Great ; Louis Riel
 
 Type: short
 Q: Which historical figure fits this description: Turned to Buddhism and non-violence after a bloody war.
 A: Ashoka
-Choices: Kwame Nkrumah ; Alexander the Great
+Choices: Queen Victoria ; Suleiman the Magnificent
 
 Type: short
 Q: Which historical figure fits this description: First emperor of a unified China.
 A: Qin Shi Huang
-Choices: Terry Fox ; Cleopatra VII
+Choices: Genghis Khan ; Deng Xiaoping
 
 Type: short
 Q: Which historical figure fits this description: Crossed the Alps with elephants to fight Rome.
 A: Hannibal
-Choices: Qin Shi Huang ; Ronald Reagan
+Choices: Louis Riel ; Genghis Khan
 
 Type: short
 Q: Which historical figure fits this description: Conquered Gaul, his assassination ended the Republic.
 A: Julius Caesar
-Choices: Elizabeth I ; Winston Churchill
+Choices: Karl Marx ; Abraham Lincoln
 
 Type: short
 Q: Which historical figure fits this description: Began the 200-year Pax Romana.
 A: Augustus
-Choices: Winston Churchill ; Isaac Brock
+Choices: Abraham Lincoln ; Muhammad
 
 Type: short
 Q: Which historical figure fits this description: Central figure of Christianity.
 A: Jesus of Nazareth
-Choices: Qin Shi Huang ; Cleopatra VII
+Choices: Franklin D. Roosevelt ; John F. Kennedy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pericles, Alexander the Great, Ashoka, Qin Shi Huang).

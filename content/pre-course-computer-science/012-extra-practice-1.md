@@ -68,49 +68,49 @@ Abstraction: Hiding too much so it becomes unusable.
 Type: recall
 Q: What does O(n squared) say about running time?
 A: Time grows roughly with the square of input size.
-Choices: A unique identifier for each row in a table. ; A hash function maps keys to positions, giving average constant time.
+Choices: It hides detail behind simple interfaces to manage complexity. ; Clients request services and servers provide them.
 Why: Compares algorithm efficiency. Reading it as exact time.
 
 Type: recall
 Q: Why are hash tables fast for lookup?
 A: A hash function maps keys to positions, giving average constant time.
-Choices: Clients request services and servers provide them. ; A base case and a recursive step.
+Choices: Stack is last in, first out, queue is first in, first out. ; It hides detail behind simple interfaces to manage complexity.
 Why: Used in dictionaries. Ignoring collisions.
 
 Type: recall
 Q: What two parts does a recursive function need?
 A: A base case and a recursive step.
-Choices: Stack is last in, first out, queue is first in, first out. ; A unique identifier for each row in a table.
+Choices: A hash function maps keys to positions, giving average constant time. ; Stack is last in, first out, queue is first in, first out.
 Why: Fundamental technique. Missing the base case, causing infinite recursion.
 
 Type: recall
 Q: How do stacks and queues order items?
 A: Stack is last in, first out, queue is first in, first out.
-Choices: Time grows roughly with the square of input size. ; A unique identifier for each row in a table.
+Choices: Time grows roughly with the square of input size. ; Clients request services and servers provide them.
 Why: Basic data structures. Mixing up the orders.
 
 Type: recall
 Q: What is a primary key?
 A: A unique identifier for each row in a table.
-Choices: Clients request services and servers provide them. ; It hides detail behind simple interfaces to manage complexity.
+Choices: Clients request services and servers provide them. ; A hash function maps keys to positions, giving average constant time.
 Why: Relational design. Using a field that can repeat.
 
 Type: recall
 Q: What roles do clients and servers play?
 A: Clients request services and servers provide them.
-Choices: A unique identifier for each row in a table. ; Symmetric uses one shared key, asymmetric uses a public and private key pair.
+Choices: It hides detail behind simple interfaces to manage complexity. ; Stack is last in, first out, queue is first in, first out.
 Why: Web architecture. Assuming they are always separate machines.
 
 Type: recall
 Q: What is the difference between symmetric and asymmetric encryption?
 A: Symmetric uses one shared key, asymmetric uses a public and private key pair.
-Choices: A hash function maps keys to positions, giving average constant time. ; A base case and a recursive step.
+Choices: Stack is last in, first out, queue is first in, first out. ; A unique identifier for each row in a table.
 Why: Security basics. Thinking the public key can decrypt.
 
 Type: recall
 Q: Why is abstraction central to software?
 A: It hides detail behind simple interfaces to manage complexity.
-Choices: A base case and a recursive step. ; Clients request services and servers provide them.
+Choices: Symmetric uses one shared key, asymmetric uses a public and private key pair. ; A hash function maps keys to positions, giving average constant time.
 Why: Design principle. Hiding too much so it becomes unusable.
 
 Type: explain

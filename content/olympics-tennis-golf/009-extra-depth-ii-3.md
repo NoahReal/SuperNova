@@ -65,50 +65,50 @@ Scoring: 1,2,3.
 Type: short
 Q: What surface is the French Open?
 A: Clay.
-Choices: 1896 in Athens. ; It is unfair and harms health.
+Choices: Grass. ; One stroke under par.
 Why: Roland Garros. Grass.
 
 Type: short
 Q: How many French Opens did Nadal win?
 A: 14.
-Choices: A US-led boycott. ; Grass.
+Choices: 15. ; Montreal in 1976.
 Why: King of clay. 10.
 
 Type: short
 Q: How many Wimbledon titles did Federer win?
 A: Eight.
-Choices: Grass. ; 15.
+Choices: 15. ; Michael Phelps with 23.
 Why: Men's record. Four.
 
 Type: short
 Q: Who holds the men's record for Grand Slam singles titles?
 A: Novak Djokovic.
 Also: Djokovic
-Choices: Hard, clay, grass and hard. ; One stroke under par.
+Choices: Montreal in 1976. ; A US-led boycott.
 Why: He holds the record (24 as of 2023). Federer.
 
 Type: short
 Q: How many Grand Slam singles did Serena Williams win?
 A: 23.
-Choices: Every four years. ; Love, 15, 30, 40.
+Choices: Montreal in 1976. ; 14.
 Why: Open era record. 10.
 
 Type: short
 Q: How many Slams did Margaret Court win?
 A: 24.
-Choices: Love, 15, 30, 40. ; Two strokes under par.
+Choices: One stroke over par. ; The home of golf in Scotland.
 Why: All-time record. Saying 23.
 
 Type: recall
 Q: What is a tennis tiebreak?
 A: A game played at 6-6 to decide a set.
-Choices: Masters, PGA Championship, US Open and Open Championship. ; A measure letting players of different skill compete.
+Choices: A team golf contest between the US and Europe. ; Australian Open, French Open, Wimbledon and US Open.
 Why: First to seven. Deuce.
 
 Type: short
 Q: What are tennis points called?
 A: Love, 15, 30, 40.
-Choices: Eight. ; 1988.
+Choices: Men's international team tennis competition. ; 1988.
 Why: Deuce at 40-40. 1,2,3.
 
 Type: explain

@@ -35,32 +35,32 @@ Choices: Shia Islam ; Pentecostalism
 Type: short
 Q: Which abrahamic branche fits this description: Split from Rome in 1054, patriarchs, icons, Russia, Greece, Balkans.
 A: Eastern Orthodoxy
-Choices: Conservative (Masorti) Judaism ; Oriental Orthodoxy
+Choices: Methodism ; Protestantism
 
 Type: short
 Q: Which abrahamic branche fits this description: Began with Luther (1517): faith alone, scripture alone.
 A: Protestantism
-Choices: Catholicism ; Oriental Orthodoxy
+Choices: Catholicism ; Jehovah's Witnesses
 
 Type: short
 Q: Which abrahamic branche fits this description: Followers of Luther, Germany and Scandinavia.
 A: Lutheranism
-Choices: Baptists ; Jehovah's Witnesses
+Choices: Baptists ; Protestantism
 
 Type: short
 Q: Which abrahamic branche fits this description: Church of England and global communion, Anglican Church of Canada.
 A: Anglicanism
-Choices: Shia Islam ; Ashkenazi / Sephardi / Mizrahi
+Choices: Pentecostalism ; Sunni Islam
 
 Type: short
 Q: Which abrahamic branche fits this description: Predestination and God's sovereignty, Scotland, Netherlands.
 A: Calvinism / Reformed / Presbyterian
-Choices: Sufism ; Catholicism
+Choices: Methodism ; Sufism
 
 Type: short
 Q: Which abrahamic branche fits this description: Adult believer's baptism, large in the US South.
 A: Baptists
-Choices: Ahmadiyya ; Reform Judaism
+Choices: Hasidic Judaism ; Ahmadiyya
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Catholicism, Eastern Orthodoxy, Protestantism, Lutheranism).

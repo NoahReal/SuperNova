@@ -65,49 +65,49 @@ Synecdoche: A special kind of metonymy.
 Type: recall
 Q: What is anaphora (uh-NAF-uh-ruh)?
 A: Repeating a word at the start of successive clauses.
-Choices: A question asked for effect, not an answer. ; One word applied to two others in different senses.
+Choices: A statement that seems contradictory but may be true. ; Using a part to represent the whole.
 Why: Example: We shall fight on the beaches, we shall fight on the landing grounds. Powerful in speeches.
 
 Type: short
 Q: What is antithesis?
 A: Putting contrasting ideas in balanced phrases.
-Choices: Understatement by negating the opposite. ; Repeating initial consonant sounds.
+Choices: Giving human qualities to non-human things. ; Two contradictory terms combined.
 Why: Example: To err is human, to forgive, divine. Common in persuasion.
 
 Type: recall
 Q: What is chiasmus (ky-AZ-mus)?
 A: A reversal of grammatical structure in successive phrases.
-Choices: A figure of speech that describes something as being something else. ; A sudden drop from the elevated to the trivial.
+Choices: Aristotle's three appeals: credibility, emotion and logic. ; A figure of speech that describes something as being something else.
 Why: Example: Ask not what your country can do for you, ask what you can do for your country. Memorable and elegant.
 
 Type: short
 Q: What is a tricolon?
 A: A series of three parallel items.
-Choices: Understatement by negating the opposite. ; Giving human qualities to non-human things.
+Choices: Deliberate exaggeration for effect. ; Omitting conjunctions for speed or emphasis.
 Why: Example: I came, I saw, I conquered. The rule of three feels complete.
 
 Type: recall
 Q: What is a rhetorical question?
 A: A question asked for effect, not an answer.
-Choices: An indirect reference to a person, event or work. ; Repeating a word at the start of successive clauses.
+Choices: Using a part to represent the whole. ; Repeating a word at the start of successive clauses.
 Why: Example: Who doesn't want to be happy? Engages the audience.
 
 Type: short
 Q: What is a euphemism?
 A: A mild word replacing something harsh.
-Choices: Understatement by negating the opposite. ; Omitting conjunctions for speed or emphasis.
+Choices: A comparison using like or as. ; Deliberate exaggeration for effect.
 Why: Example: Passed away for died. Can obscure the truth.
 
 Type: recall
 Q: What is metonymy (muh-TON-uh-mee)?
 A: Referring to something by an associated thing.
-Choices: A reversal of grammatical structure in successive phrases. ; A joke exploiting a word with two meanings or sounds.
+Choices: A sudden drop from the elevated to the trivial. ; One word applied to two others in different senses.
 Why: Example: The Crown for the monarchy. Journalism staple.
 
 Type: recall
 Q: What is synecdoche (sih-NEK-duh-kee)?
 A: Using a part to represent the whole.
-Choices: One word applied to two others in different senses. ; An indirect reference to a person, event or work.
+Choices: Repeating a word at the start of successive clauses. ; A sudden drop from the elevated to the trivial.
 Why: Example: All hands on deck. A special kind of metonymy.
 
 Type: explain

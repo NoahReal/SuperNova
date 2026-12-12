@@ -60,43 +60,43 @@ Type: short
 Q: What is vulcanization?
 A: Heating rubber with sulphur for strength.
 Also: Rubber
-Choices: Sulphuric acid. ; Hydrocarbons with a carbon double bond.
+Choices: Sulphuric acid. ; Saponification of fats with a base.
 Why: Goodyear. Cooling.
 
 Type: short
 Q: What is a biodegradable plastic?
 A: One microbes can break down.
-Choices: It builds many plastics and chemicals. ; A hydroxyl, OH.
+Choices: Forward and reverse rates are equal. ; Drink bottles and fibres.
 Why: PLA. PET.
 
 Type: short
 Q: What are microplastics?
 A: Plastic particles under 5 mm.
-Choices: Separating liquids by boiling point. ; One microbes can break down.
+Choices: One microbes can break down. ; A synthetic polyamide used in fibres.
 Why: Pollution. Large.
 
 Type: short
 Q: What is cracking in refining?
 A: Breaking large hydrocarbons into smaller ones.
-Choices: COOH. ; Hydration reactions with water.
+Choices: Saponification of fats with a base. ; Ethylene monomers by addition.
 Why: Gasoline. Joining.
 
 Type: short
 Q: What is fractional distillation?
 A: Separating liquids by boiling point.
-Choices: Linking small monomers into long chains. ; Pipes and building materials.
+Choices: Heating rubber with sulphur for strength. ; Ethylene monomers by addition.
 Why: Refining. Filtering.
 
 Type: short
 Q: What is the Haber-Bosch process?
 A: Making ammonia from nitrogen and hydrogen.
-Choices: Mass-to-charge ratio of ions. ; Speeds a reaction without being consumed.
+Choices: Mass-to-charge ratio of ions. ; Hydration reactions with water.
 Why: Fertilizer. Oil.
 
 Type: short
 Q: What does the contact process make?
 A: Sulphuric acid.
-Choices: One enantiomer was harmful. ; Pipes and building materials.
+Choices: Separating liquids by boiling point. ; Saturated hydrocarbons with single bonds.
 Why: Industry. Ammonia.
 
 Type: explain

@@ -45,25 +45,25 @@ Opportunity framing: Evaluating options in isolation.
 Type: recall
 Q: What is base rate neglect?
 A: Ignoring how common something is when judging probability.
-Choices: Choices, uncertain events and payoffs in sequence. ; Sum of each outcome times its probability.
+Choices: Sum of each outcome times its probability. ; Defecting is each player's best response whatever the other does.
 Why: Bayesian reasoning. Focusing only on the test accuracy.
 
 Type: recall
 Q: What is the framing effect?
 A: Choices change with how identical options are described.
-Choices: Valid means the conclusion follows, sound also needs true premises. ; Attacking the person rather than their argument.
+Choices: Defecting is each player's best response whatever the other does. ; Attacking the person rather than their argument.
 Why: Behavioural decisions. Assuming consistent preferences.
 
 Type: recall
 Q: Why do rational players defect in a one-shot prisoner's dilemma?
 A: Defecting is each player's best response whatever the other does.
-Choices: Choices change with how identical options are described. ; If P then Q, P, therefore Q.
+Choices: Value depends on what you give up. ; Sum of each outcome times its probability.
 Why: Game theory. Assuming cooperation is rational.
 
 Type: recall
 Q: Why compare options to the best alternative?
 A: Value depends on what you give up.
-Choices: Choices, uncertain events and payoffs in sequence. ; Attacking the person rather than their argument.
+Choices: Sum of each outcome times its probability. ; Attacking the person rather than their argument.
 Why: Better choices. Evaluating options in isolation.
 
 Type: explain

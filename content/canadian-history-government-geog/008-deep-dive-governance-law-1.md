@@ -62,31 +62,31 @@ Senate: Assuming senators are elected.
 Type: recall
 Q: What is responsible government?
 A: The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote.
-Choices: Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North. ; Ontario, Quebec, Nova Scotia and New Brunswick.
+Choices: Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North. ; It lets Parliament or a legislature override certain Charter rights for up to five years, renewable.
 Why: It is the core of how Canada is governed and links voters to power. Thinking the Governor General runs the government day to day.
 
 Type: recall
 Q: What happens if a government loses a confidence vote in the House of Commons?
 A: It must resign or ask for an election.
-Choices: The Charlottetown Conference of 1864 began the talks that led to Confederation. ; Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75.
+Choices: Reasonable limits on rights that can be justified in a free and democratic society. ; The Official Languages Act, 1969, and section 16 of the Charter.
 Why: Budget bills and key motions are confidence matters, so the governing party needs a majority or partner support. Treating all lost votes as confidence votes.
 
 Type: recall
 Q: Which level of government handles education in Canada?
 A: The provinces, under section 93 of the Constitution Act, 1867.
-Choices: It lets Parliament or a legislature override certain Charter rights for up to five years, renewable. ; It patriated the constitution and added the Charter of Rights and Freedoms.
+Choices: It must resign or ask for an election. ; The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote.
 Why: Federalism splits jurisdiction between federal and provincial governments. Assuming Ottawa sets school curricula.
 
 Type: recall
 Q: What does section 1 of the Charter allow?
 A: Reasonable limits on rights that can be justified in a free and democratic society.
-Choices: When valid federal and provincial laws conflict, the federal law prevails. ; Ontario, Quebec, Nova Scotia and New Brunswick.
+Choices: When valid federal and provincial laws conflict, the federal law prevails. ; The Official Languages Act, 1969, and section 16 of the Charter.
 Why: Courts use it to balance rights against public goals. Thinking Charter rights are absolute.
 
 Type: recall
 Q: What does the notwithstanding clause (section 33) do?
 A: It lets Parliament or a legislature override certain Charter rights for up to five years, renewable.
-Choices: It must resign or ask for an election. ; It patriated the constitution and added the Charter of Rights and Freedoms.
+Choices: Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75. ; The Official Languages Act, 1969, and section 16 of the Charter.
 Why: It shapes the balance between courts and elected bodies. Believing it can override all Charter rights.
 
 Type: short
@@ -97,7 +97,7 @@ Why: Its decisions bind all lower courts. Confusing it with the US court's life 
 Type: recall
 Q: How are senators chosen?
 A: Appointed by the Governor General on the advice of the Prime Minister, and they serve until age 75.
-Choices: Reasonable limits on rights that can be justified in a free and democratic society. ; Ontario, Quebec, Nova Scotia and New Brunswick.
+Choices: The provinces, under section 93 of the Constitution Act, 1867. ; Ontario, Quebec, Nova Scotia and New Brunswick.
 Why: It is a chamber of sober second thought, not elected. Assuming senators are elected.
 
 Type: explain

@@ -32,42 +32,37 @@ Body temperature: Normal is about 37 °C.
 Type: short
 Q: Which body fact fits this description: A, B, AB and O, plus Rh +/−, O− is the universal donor, AB+ the universal recipient.
 A: Blood types
-Choices: Bones at birth ; DNA length
+Choices: DNA length ; Stomach acid
 
 Type: short
 Q: Which body fact fits this description: An adult has about 5 litres.
 A: Blood volume
-Choices: Liver ; Bones at birth
+Choices: Bones at birth ; Vitamins
 
 Type: short
 Q: Which body fact fits this description: DNA from one cell would stretch about 2 metres.
 A: DNA length
-Choices: Macronutrients ; Blood types
-
-Type: short
-Q: Which body fact fits this description: The body has about 30 trillion human cells and a similar number of bacteria.
-A: Cells
-Choices: Bones at birth ; Heart
+Choices: Heart ; Body temperature
 
 Type: short
 Q: Which body fact fits this description: The brain is about 2% of body weight but uses about 20% of its energy.
 A: Brain energy
-Choices: Body temperature ; Strongest muscle
+Choices: Sleep ; Body temperature
 
 Type: short
 Q: Which body fact fits this description: Babies have about 300 bones that fuse to 206.
 A: Bones at birth
-Choices: Water ; Cells
+Choices: Blood volume ; Heart
 
 Type: short
 Q: Which body fact fits this description: The masseter (jaw) by force for its size.
 A: Strongest muscle
-Choices: Cells ; Water
+Choices: Macronutrients ; DNA length
 
 Type: short
 Q: Which body fact fits this description: Normal is about 37 °C.
 A: Body temperature
-Choices: Strongest muscle ; Cells
+Choices: Vitamins ; Macronutrients
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blood types, Blood volume, DNA length, Cells).

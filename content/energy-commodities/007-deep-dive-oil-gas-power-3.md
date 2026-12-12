@@ -53,37 +53,37 @@ Energy transition minerals: Mining brings environmental costs.
 Type: recall
 Q: Why is cobalt supply controversial?
 A: Most comes from the Democratic Republic of the Congo, with labour concerns.
-Choices: Gas is costly to move, so regional markets price separately. ; Output varies with weather, so other supply or storage is needed.
+Choices: A long-term contract to buy electricity at a fixed price. ; Electrolysis needs cheap power and the gas is costly to store and move.
 Why: It is used in some batteries. Batteries are shifting to less cobalt.
 
 Type: recall
 Q: Why does a Black Sea disruption affect wheat prices?
 A: Ukraine and Russia export a large share of global wheat.
-Choices: A long-term contract to buy electricity at a fixed price. ; Output varies with weather, so other supply or storage is needed.
+Choices: It has no counterparty risk and has held value for millennia. ; Most comes from the Democratic Republic of the Congo, with labour concerns.
 Why: Supply shocks spread to importers. Stocks can buffer the shock.
 
 Type: recall
 Q: How do airlines hedge fuel?
 A: They buy futures or options to lock in future fuel prices.
-Choices: It is used in jewellery and also in solar panels and electronics. ; Most comes from the Democratic Republic of the Congo, with labour concerns.
+Choices: Exploration and production, transport and storage, then refining and sales. ; Ukraine and Russia export a large share of global wheat.
 Why: It reduces uncertainty. Wrong bets can hurt if prices fall.
 
 Type: recall
 Q: What is a carbon credit?
 A: A tradable certificate for reducing or removing one tonne of CO2.
-Choices: Production drops steeply in the first year, requiring constant drilling. ; It has no counterparty risk and has held value for millennia.
+Choices: Output varies with weather, so other supply or storage is needed. ; It has no counterparty risk and has held value for millennia.
 Why: Companies offset emissions with them. Quality and additionality are disputed.
 
 Type: recall
 Q: Why is green hydrogen hard to scale?
 A: Electrolysis needs cheap power and the gas is costly to store and move.
-Choices: They are used in magnets for motors, electronics and defence. ; The price at which production covers its costs.
+Choices: WTI is US crude priced at Cushing, Oklahoma, Brent is a North Sea benchmark used globally. ; High upfront capital, long construction and regulation.
 Why: It can decarbonise steel and shipping. Efficiency losses are large.
 
 Type: recall
 Q: Why does the energy transition depend on mining?
 A: Batteries, wind turbines and grids need large amounts of metals.
-Choices: Ukraine and Russia export a large share of global wheat. ; A long-term contract to buy electricity at a fixed price.
+Choices: Ukraine and Russia export a large share of global wheat. ; It has no counterparty risk and has held value for millennia.
 Why: Demand for lithium and copper rises. Mining brings environmental costs.
 
 Type: explain

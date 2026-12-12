@@ -31,42 +31,42 @@ Explain: Patience with slow curves. Learning languages, building strength, growi
 Type: recall
 Q: Explain: Redundancy in critical tasks.
 A: Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events.
-Choices: Ask "And then what?" after the immediate effect so you don't solve a short-term problem by creating a bigger one. ; You don't have to agree with someone's conclusion to understand the premise they're starting from.
+Choices: Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows. ; Rule of thirds, contrast, balance, negative space, and focal point guide where the viewer's eye lands.
 
 Type: recall
 Q: Explain: Boundary setting.
 A: Saying "no" clearly and politely protects your time and energy for what genuinely matters.
-Choices: You don't have to agree with someone's conclusion to understand the premise they're starting from. ; Every meeting should have a clear purpose, an agenda or decision goal, and owners for next steps.
+Choices: The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles. ; You don't have to agree with someone's conclusion to understand the premise they're starting from.
 
 Type: recall
 Q: Explain: Listening to disagree.
 A: You don't have to agree with someone's conclusion to understand the premise they're starting from.
-Choices: A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board. ; Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them.
+Choices: Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount. ; Asking "Why did that happen?" opens doors that quick judgment slams shut.
 
 Type: recall
 Q: Explain: Spotting bad incentives.
 A: People usually respond to how they are measured and rewarded—check incentives when behavior seems odd.
-Choices: Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices. ; Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth.
+Choices: Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights. ; Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them.
 
 Type: recall
 Q: Explain: Second-order thinking.
 A: Ask "And then what?" after the immediate effect so you don't solve a short-term problem by creating a bigger one.
-Choices: Noticing small wins and everyday stability counteracts the brain's natural negativity bias. ; Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone.
+Choices: Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates. ; Know where your judgment is earned and reliable, and recognize when you're outside your depth.
 
 Type: recall
 Q: Explain: Inversion.
 A: Instead of asking only how to succeed, ask what reliably causes failure—and avoid those traps.
-Choices: Separate tasks by urgent vs. important so urgent trivia doesn't crowd out high-impact work. ; Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it.
+Choices: Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth. ; Showing up moderately most days beats sporadic bursts of extreme effort followed by burnout.
 
 Type: recall
 Q: Explain: Circle of competence.
 A: Know where your judgment is earned and reliable, and recognize when you're outside your depth.
-Choices: Recurring story patterns (the mentor, the trickster, the threshold crossing) appear across world cultures. ; Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate.
+Choices: Instead of asking only how to succeed, ask what reliably causes failure—and avoid those traps. ; Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events.
 
 Type: recall
 Q: Explain: Patience with slow curves.
 A: Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows.
-Choices: Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it. ; Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
+Choices: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. ; Compare price per 100 g or per unit rather than sticker price alone to spot real value.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Redundancy in critical tasks, Boundary setting, Listening to disagree, Spotting bad incentives).

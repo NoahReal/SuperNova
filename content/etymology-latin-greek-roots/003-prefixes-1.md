@@ -50,19 +50,19 @@ Prefixes bene- male-: They appear in benevolent and malevolent.
 Type: short
 Q: What do anti- and contra- mean?
 A: Against or opposite (antibiotic, contradict).
-Choices: Before (prefix), after (postpone), before (antecedent). ; Good (benefit) and bad (malice).
+Choices: Good (benefit) and bad (malice). ; Before (prefix), after (postpone), before (antecedent).
 Why: Greek anti and Latin contra both mark opposition. Anti- can also mean preceding (anticipate shifts from ante-).
 
 Type: short
 Q: What do sub-, super- and trans- mean?
 A: Under (submarine), above (supervise), across (transport).
-Choices: Against or opposite (antibiotic, contradict). ; Good (benefit) and bad (malice).
+Choices: Good (benefit) and bad (malice). ; Before (prefix), after (postpone), before (antecedent).
 Why: They indicate spatial relationship in Latin. Context may blur meaning (superficial is surface).
 
 Type: short
 Q: How do pre-, post- and ante- differ?
 A: Before (prefix), after (postpone), before (antecedent).
-Choices: Under (submarine), above (supervise), across (transport). ; Good (benefit) and bad (malice).
+Choices: Good (benefit) and bad (malice). ; Under (submarine), above (supervise), across (transport).
 Why: They all express order in time or place. Pre- and ante- are near synonyms.
 
 Type: recall
@@ -73,7 +73,7 @@ Why: Context determines meaning, with assimilated forms like im-, il-, ir-. Flam
 Type: short
 Q: What do bene- and male- mean?
 A: Good (benefit) and bad (malice).
-Choices: Before (prefix), after (postpone), before (antecedent). ; Under (submarine), above (supervise), across (transport).
+Choices: Under (submarine), above (supervise), across (transport). ; Before (prefix), after (postpone), before (antecedent).
 Why: Latin bene means well and male badly. They appear in benevolent and malevolent.
 
 Type: explain

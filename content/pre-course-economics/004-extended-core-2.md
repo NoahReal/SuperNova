@@ -69,49 +69,49 @@ Efficiency: Calling any point efficient.
 Type: short
 Q: Who highlighted the division of labour?
 A: Adam Smith.
-Choices: They should be ignored. ; Infant industries, jobs and national security.
+Choices: Private ownership and decisions through prices. ; Prices rise because input costs rise.
 Why: It raises productivity. Crediting Marx.
 
 Type: recall
 Q: What is the invisible hand?
 A: Self-interest in competitive markets can promote broader benefit.
-Choices: Meeting present needs without compromising future generations. ; A shortage and upward pressure on price.
+Choices: It pushes prices down and quality up. ; The combinations of goods an economy can produce with given resources.
 Why: It is Smith's metaphor. Saying markets are always optimal.
 
 Type: short
 Q: What marks a market economy?
 A: Private ownership and decisions through prices.
-Choices: Prices rise because input costs rise. ; One combining markets with government involvement.
+Choices: Prevent abuse of market power. ; Resources are fully and efficiently used.
 Why: It differs from command systems. Assuming no government role.
 
 Type: short
 Q: What marks a command economy?
 A: Central planning of production and prices.
-Choices: They should be ignored. ; Prices rise because input costs rise.
+Choices: Unpaid work, environmental harm and distribution. ; Revenue rises.
 Why: It often struggles with information. Calling it purely theoretical.
 
 Type: short
 Q: What is a mixed economy?
 A: One combining markets with government involvement.
-Choices: Private ownership and decisions through prices. ; Specialization and larger markets raise efficiency.
+Choices: Infant industries, jobs and national security. ; Joblessness from economic downturns.
 Why: Most countries are mixed. Treating it as a compromise failing both.
 
 Type: recall
 Q: What does the circular flow model show?
 A: Households and firms exchanging goods, labour and money.
-Choices: Raises spending or cuts taxes to lift demand. ; Taking more risk because someone else bears the cost.
+Choices: A dollar today is worth more than later. ; Consumption, investment, government spending and net exports.
 Why: It shows interdependence. Ignoring government and trade.
 
 Type: recall
 Q: What does the PPF show?
 A: The combinations of goods an economy can produce with given resources.
-Choices: Self-interest in competitive markets can promote broader benefit. ; Medium of exchange, unit of account and store of value.
+Choices: Medium of exchange, unit of account and store of value. ; The substitution effect makes work more rewarding.
 Why: It shows trade-offs. Treating it as fixed forever.
 
 Type: short
 Q: What does it mean to be on the PPF?
 A: Resources are fully and efficiently used.
-Choices: Joblessness from economic downturns. ; Prevent abuse of market power.
+Choices: Prices rise because input costs rise. ; Central planning of production and prices.
 Why: Inside it is waste. Calling any point efficient.
 
 Type: explain

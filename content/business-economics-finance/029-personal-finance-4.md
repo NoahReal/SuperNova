@@ -29,37 +29,37 @@ Scams: Guaranteed high returns, pressure and crypto "opportunities" are warning 
 Type: short
 Q: Which personal finance fits this description: Buying stocks that pay regular dividends, Canadian dividends get a tax credit.
 A: Dividend investing
-Choices: Emergency fund ; MER / fees
+Choices: Credit cards ; Emergency fund
 
 Type: short
 Q: Which personal finance fits this description: Progressive federal plus provincial brackets, file by April 30.
 A: Taxes (Canada)
-Choices: Pay yourself first ; Dividend investing
+Choices: FIRE ; Insurance
 
 Type: short
 Q: Which personal finance fits this description: Rate on your next dollar vs total tax ÷ income.
 A: Marginal vs average tax rate
-Choices: Mortgages ; Insurance
+Choices: Net worth ; Student loans
 
 Type: short
 Q: Which personal finance fits this description: Life, disability, home/tenant, auto, protects against big losses.
 A: Insurance
-Choices: Credit cards ; CPP and OAS
+Choices: FIRE ; Marginal vs average tax rate
 
 Type: short
 Q: Which personal finance fits this description: Assets minus liabilities.
 A: Net worth
-Choices: Budgeting ; Dividend investing
+Choices: Scams ; Index investing
 
 Type: short
 Q: Which personal finance fits this description: Financial Independence, Retire Early: save a high share of income, "4% rule" for withdrawals.
 A: FIRE
-Choices: Pay yourself first ; Dividend investing
+Choices: RESP ; Credit score
 
 Type: short
 Q: Which personal finance fits this description: Guaranteed high returns, pressure and crypto "opportunities" are warning signs.
 A: Scams
-Choices: Inflation ; RESP
+Choices: CPP and OAS ; Student loans
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dividend investing, Taxes (Canada), Marginal vs average tax rate, Insurance).

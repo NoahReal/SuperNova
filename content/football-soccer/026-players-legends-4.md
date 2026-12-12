@@ -81,52 +81,52 @@ Scott McTominay: Scottish midfielder who left Man United for Napoli and was name
 Type: short
 Q: Which players & legend fits this description: German playmaker who led Leverkusen's unbeaten 2024 double, then joined Liverpool in a British-record deal in 2025.
 A: Florian Wirtz
-Choices: Franco Mastantuono ; Julian Nagelsmann
+Choices: Rivaldo ; Gianluigi Donnarumma
 
 Type: short
 Q: Which players & legend fits this description: Ecuadorian ball-winning midfielder who became Chelsea's key player after a record transfer.
 A: Moisés Caicedo
-Choices: Ashley Lawrence ; Christine Sinclair
+Choices: Giorgi Mamardashvili ; Keira Walsh
 
 Type: short
 Q: Which players & legend fits this description: Italian midfielder with energy and skill, central to Inter Milan's success.
 A: Nicolò Barella
-Choices: Karim Benzema ; Giorgi Mamardashvili
+Choices: Robert Sánchez ; Moise Kean
 
 Type: short
 Q: Which players & legend fits this description: English attacking midfielder with ice-cool finishing, who became Chelsea's talisman after leaving Man City and starred in the 2025 Club World Cup final.
 A: Cole Palmer
-Choices: Josip Stanišić ; Alessandro Buongiorno
+Choices: Frank Rijkaard ; Marc-André ter Stegen
 
 Type: short
 Q: Which players & legend fits this description: Turkish playmaker with a gifted left foot, signed by Real Madrid from Fenerbahçe.
 A: Arda Güler
-Choices: Jules Koundé ; Sadio Mané
+Choices: Yui Hasegawa ; Franco Baresi
 
 Type: short
 Q: Which players & legend fits this description: Spanish attacking midfielder and Euro 2024 joint top scorer, who returned to Barcelona from Leipzig.
 A: Dani Olmo
-Choices: Joško Gvardiol ; Romário
+Choices: Federico Valverde ; Pau Torres
 
 Type: short
 Q: Which players & legend fits this description: Brazilian midfielder and Newcastle captain, who lifted the 2025 League Cup.
 A: Bruno Guimarães
-Choices: José María Giménez ; Bukayo Saka
+Choices: Rafael Márquez ; Millie Bright
 
 Type: short
 Q: Which players & legend fits this description: Man United academy midfielder who scored in the 2024 FA Cup final and played for England at Euro 2024.
 A: Kobbie Mainoo
-Choices: Emiliano Martínez ; Alisson
+Choices: Simone Inzaghi ; Ivan Toney
 
 Type: short
 Q: Which players & legend fits this description: Uruguayan ball-winning midfielder at Man United.
 A: Manuel Ugarte
-Choices: David Villa ; Alessia Russo
+Choices: Fermín López ; Gheorghe Hagi
 
 Type: short
 Q: Which players & legend fits this description: Young Atlético Madrid academy midfielder seen as a future leader.
 A: Pablo Barrios
-Choices: Jonathan David ; Hugo Lloris
+Choices: Declan Rice ; Atiba Hutchinson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Florian Wirtz, Kevin De Bruyne, Bernardo Silva, Moisés Caicedo).

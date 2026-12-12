@@ -31,42 +31,42 @@ Joseph Smith: Founder of Mormonism.
 Type: short
 Q: Which religious figure fits this description: Started the Reformation.
 A: Martin Luther
-Choices: Joseph Smith ; Isaiah, Jeremiah, Ezekiel
+Choices: John Calvin ; Abraham
 
 Type: short
 Q: Which religious figure fits this description: Reformed theology.
 A: John Calvin
-Choices: Paul the Apostle ; Pope Leo XIV
+Choices: Paul the Apostle ; Mahavira
 
 Type: short
 Q: Which religious figure fits this description: Served the poor in Kolkata, Nobel Peace Prize, canonised 2016.
 A: Mother Teresa
-Choices: Francis of Assisi ; Dalai Lama (14th, Tenzin Gyatso)
+Choices: Joseph Smith ; Dalai Lama (14th, Tenzin Gyatso)
 
 Type: short
 Q: Which religious figure fits this description: First Latin American and first Jesuit pope (2013–2025).
 A: Pope Francis
-Choices: Mother Teresa ; Rumi
+Choices: Ali ibn Abi Talib ; Martin Luther
 
 Type: short
 Q: Which religious figure fits this description: Robert Prevost, first American-born pope, elected May 2025.
 A: Pope Leo XIV
-Choices: Muhammad ; Jesus of Nazareth
+Choices: Moses ; Rumi
 
 Type: short
 Q: Which religious figure fits this description: Tibetan spiritual leader in exile, Nobel Peace Prize 1989.
 A: Dalai Lama (14th, Tenzin Gyatso)
-Choices: Isaiah, Jeremiah, Ezekiel ; Peter
+Choices: Peter ; Ali ibn Abi Talib
 
 Type: short
 Q: Which religious figure fits this description: Founder of the Bahá'í Faith.
 A: Bahá'u'lláh
-Choices: Guru Nanak ; Zoroaster (Zarathustra)
+Choices: David and Solomon ; Ali ibn Abi Talib
 
 Type: short
 Q: Which religious figure fits this description: Founder of Mormonism.
 A: Joseph Smith
-Choices: Peter ; Mary
+Choices: Zoroaster (Zarathustra) ; Martin Luther
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Martin Luther, John Calvin, Mother Teresa, Pope Francis).

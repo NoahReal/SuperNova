@@ -71,52 +71,52 @@ Who was the winner of La Liga (Spain) 2015-16? Barcelona.
 Type: short
 Q: Who was the winner of Premier League (England) 2010-11?
 A: Manchester United
-Choices: Africa Cup of Nations (AFCON) 2023 ; Ballon d'Or (men) 1956
+Choices: Lyon ; FIFA Club World Cup 2025
 
 Type: short
 Q: Who was the winner of Premier League (England) 2012-13?
 A: Manchester United
-Choices: Ballon d'Or (men) 1993 ; Olympic football (women) 2020
+Choices: UEFA Europa League 2021 ; Ajax
 
 Type: short
 Q: Which championship fits this description: Leicester City
 A: Premier League (England) 2015-16
-Choices: Bayern Munich ; Atlético Madrid
+Choices: Cristiano Ronaldo (Portugal) ; Lionel Messi (Argentina)
 
 Type: short
 Q: Who was the winner of Premier League (England) 2018-19?
 A: Manchester City
-Choices: Ballon d'Or (men) 1966 ; Premier League (England) 2025-26
+Choices: Barcelona ; FIFA World Cup 2002
 
 Type: short
 Q: Who was the winner of Premier League (England) 2021-22?
 A: Manchester City
-Choices: Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1993
+Choices: Copa Libertadores 2018 ; Porto
 
 Type: short
 Q: Who was the winner of Premier League (England) 2024-25?
 A: Liverpool
-Choices: Arsenal ; Bundesliga (Germany) 2023-24
+Choices: UEFA Women's Euro 2025 ; Porto
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2004-05?
 A: Barcelona
-Choices: Borussia Dortmund ; Copa Libertadores 2018
+Choices: Ballon d'Or (men) 1991 ; Copa América 2015
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2007-08?
 A: Real Madrid
-Choices: Ballon d'Or (men) 1994 ; Manchester United
+Choices: Copa Libertadores 2024 ; Sevilla
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2010-11?
 A: Barcelona
-Choices: Michel Platini (France) ; Borussia Dortmund
+Choices: Atlético Madrid ; Cristiano Ronaldo (Portugal)
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2013-14?
 A: Atlético Madrid
-Choices: USA ; FIFA World Cup 1970
+Choices: Ballon d'Or (men) 1963 ; FIFA World Cup 2014
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Premier League (England) 2010-11, Premier League (England) 2011-12, Premier League (England) 2012-13, Premier League (England) 2013-14).

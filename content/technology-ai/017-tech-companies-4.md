@@ -31,42 +31,42 @@ Shopify: Canadian e-commerce platform; one of Canada's most valuable companies.
 Type: short
 Q: Which tech companie fits this description: Jack Dorsey, Biz Stone, Evan Williams, Noah Glass
 A: X (Twitter)
-Choices: Alphabet (Google) ; Cohere
+Choices: TSMC ; Nvidia
 
 Type: short
 Q: Which tech companie fits this description: TikTok and Douyin, short-video algorithm leader.
 A: ByteDance (TikTok)
-Choices: ASML ; Uber
+Choices: Samsung ; TSMC
 
 Type: short
 Q: Which tech companie fits this description: WeChat, world's largest video game company.
 A: Tencent
-Choices: Oracle ; Cohere
+Choices: Palantir ; BlackBerry (RIM)
 
 Type: short
 Q: Which tech companie fits this description: E-commerce and cloud in China.
 A: Alibaba
-Choices: Anthropic ; Nintendo
+Choices: Tencent ; Google DeepMind
 
 Type: short
 Q: Which tech companie fits this description: PlayStation, cameras, image sensors, music and films.
 A: Sony
-Choices: Salesforce ; Palantir
+Choices: Broadcom ; Google DeepMind
 
 Type: short
 Q: Which tech companie fits this description: Started making playing cards, Mario, Zelda, Switch.
 A: Nintendo
-Choices: Meta (Facebook) ; xAI
+Choices: SpaceX ; Cohere
 
 Type: short
 Q: Which tech companie fits this description: Music and podcast streaming.
 A: Spotify
-Choices: ASML ; AMD
+Choices: Google DeepMind ; Oracle
 
 Type: short
 Q: Which tech companie fits this description: Canadian e-commerce platform, one of Canada's most valuable companies.
 A: Shopify
-Choices: BlackBerry (RIM) ; Nvidia
+Choices: Amazon ; X (Twitter)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (X (Twitter), ByteDance (TikTok), Tencent, Alibaba).

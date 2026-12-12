@@ -30,37 +30,37 @@ Mycenaean Greece: Setting of the Trojan War legends.
 Type: short
 Q: Which civilization fits this description: Invented cuneiform writing, the wheel and the first cities like Uruk and Ur.
 A: Sumer
-Choices: Haudenosaunee (Iroquois) Confederacy ; Mycenaean Greece
+Choices: Islamic Caliphates ; Phoenicians
 
 Type: short
 Q: Which civilization fits this description: Pharaohs, pyramids, hieroglyphs, ended when Rome took over after Cleopatra.
 A: Ancient Egypt
-Choices: Maurya Empire ; Ancient Israel and Judah
+Choices: Shang and Zhou China ; Holy Roman Empire
 
 Type: short
 Q: Which civilization fits this description: Planned cities like Harappa and Mohenjo-daro with drainage systems, script still undeciphered.
 A: Indus Valley Civilization
-Choices: Soviet Union (USSR) ; Vikings
+Choices: Mughal Empire ; Ancient Egypt
 
 Type: short
 Q: Which civilization fits this description: Often called the first empire, under Sargon of Akkad.
 A: Akkadian Empire
-Choices: Aztec Empire ; Ming and Qing China
+Choices: Kingdom of Aksum ; Sumer
 
 Type: short
 Q: Which civilization fits this description: Hammurabi's law code, Nebuchadnezzar II, conquered by Persia.
 A: Babylon
-Choices: Roman Empire ; Soviet Union (USSR)
+Choices: Maurya Empire ; Haudenosaunee (Iroquois) Confederacy
 
 Type: short
 Q: Which civilization fits this description: Palace at Knossos, Europe's first advanced civilization.
 A: Minoans
-Choices: Ancient Egypt ; Ancient Greece
+Choices: Olmec ; Tang Dynasty
 
 Type: short
 Q: Which civilization fits this description: Setting of the Trojan War legends.
 A: Mycenaean Greece
-Choices: Islamic Caliphates ; Byzantine Empire
+Choices: Tang Dynasty ; Akkadian Empire
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sumer, Ancient Egypt, Indus Valley Civilization, Akkadian Empire).

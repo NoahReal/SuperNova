@@ -69,49 +69,49 @@ Stoicism: Equating it with suppressing emotion.
 Type: recall
 Q: What is moral luck?
 A: When we judge people for outcomes beyond their control.
-Choices: Act only on principles you could will as universal law. ; Choosing principles of justice without knowing your place in society.
+Choices: If the premises were true, the conclusion would have to be true. ; How benefits and burdens should be shared.
 Why: It challenges responsibility. Dismissing it as rare.
 
 Type: short
 Q: What are core principles of biomedical ethics?
 A: Autonomy, beneficence, non-maleficence and justice.
-Choices: That animal suffering deserves equal consideration. ; Assuming the conclusion in the premises.
+Choices: I think, therefore I am. ; The nature and limits of knowledge.
 Why: They guide clinicians. Reducing it to patient wishes.
 
 Type: recall
 Q: Why does ethics matter in business?
 A: Trust, reputation and legal exposure depend on it.
-Choices: The idea that legitimate government rests on agreement among people. ; Focus on what you can control and accept what you cannot.
+Choices: A set of premises offered to support a conclusion. ; Whether our choices are free or determined by prior causes.
 Why: It affects long-term value. Treating it as separate from profit.
 
 Type: short
 Q: What does Peter Singer argue?
 A: That animal suffering deserves equal consideration.
-Choices: They are distinct substances. ; Data use affects autonomy and trust.
+Choices: Virtue lies between excess and deficiency. ; They are distinct substances.
 Why: It informs debates on diet and research. Saying he denies human interests.
 
 Type: recall
 Q: What does environmental ethics ask?
 A: What we owe nature and future generations.
-Choices: Past patterns do not logically guarantee future ones. ; Perfect abstract realities of which things are imperfect copies.
+Choices: Attacking the person instead of the argument. ; When we judge people for outcomes beyond their control.
 Why: It shapes policy. Limiting it to human use.
 
 Type: recall
 Q: What is a central claim of existentialism?
 A: Existence precedes essence: we create meaning through choices.
-Choices: A situation where personal gain could affect professional judgement. ; We observe patterns but never perceive necessary connection.
+Choices: They serve as data points that theories must explain. ; A set of premises offered to support a conclusion.
 Why: Sartre is a key voice. Equating it with despair.
 
 Type: recall
 Q: What is nihilism?
 A: The view that life lacks inherent meaning or value.
-Choices: Trust, reputation and legal exposure depend on it. ; Misrepresenting a view to make it easier to attack.
+Choices: The right action produces the greatest overall happiness. ; They serve as data points that theories must explain.
 Why: Philosophers respond in many ways. Assuming it requires despair.
 
 Type: recall
 Q: What is the Stoic core idea?
 A: Focus on what you can control and accept what you cannot.
-Choices: What makes you the same person over time. ; When we judge people for outcomes beyond their control.
+Choices: Attacking the person instead of the argument. ; Choosing principles of justice without knowing your place in society.
 Why: It builds resilience. Equating it with suppressing emotion.
 
 Type: explain

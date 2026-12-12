@@ -65,50 +65,50 @@ Hugo: Placing it in the 20th century.
 Type: recall
 Q: What is Paradise Lost?
 A: An epic poem about the fall of Adam and Eve.
-Choices: A vast Indian epic including the Bhagavad Gita. ; A man arrested and prosecuted without knowing the charge.
+Choices: Tolstoy's epic of Russian society during the Napoleonic wars. ; Flaubert's realist novel about a woman's romantic delusions.
 Why: It reflects Satan's rebellion. Mixing with Dante.
 
 Type: short
 Q: What did Moliere write?
 A: French comedies such as Tartuffe.
-Choices: Harper Lee. ; Old English.
+Choices: Harper Lee. ; The Iliad and the Odyssey.
 Why: He satirized hypocrisy. Crediting Racine.
 
 Type: short
 Q: What is Candide?
 A: A satire of optimism by Voltaire.
 Also: Voltaire
-Choices: Psychologically complex plays like Medea. ; Old English.
+Choices: Bram Stoker. ; Sartre's novel about existential disgust.
 Why: It criticized society. Calling it a memoir.
 
 Type: recall
 Q: What is Goethe's Faust about?
 A: A scholar who makes a pact with the devil.
-Choices: Garcia Marquez's novel of the Buendia family. ; Chinua Achebe's novel of Igbo society and colonialism.
+Choices: A poem journeying through Hell, Purgatory and Paradise. ; Stories told by pilgrims on the way to Canterbury.
 Why: It is central to German literature. Crediting Schiller.
 
 Type: recall
 Q: What did Jane Austen write?
 A: Pride and Prejudice, Emma and Sense and Sensibility.
-Choices: A collection of tales told by people avoiding the plague. ; Toni Morrison's novel of slavery and memory.
+Choices: A collection of tales told by people avoiding the plague. ; Southern novels like The Sound and the Fury.
 Why: She examined class and marriage. Naming Charlotte Bronte.
 
 Type: recall
 Q: What is Wuthering Heights?
 A: Emily Bronte's novel of passion and revenge.
-Choices: Toni Morrison's novel of slavery and memory. ; Garcia Marquez's novel of the Buendia family.
+Choices: Toni Morrison's novel of slavery and memory. ; An epic poem about the fall of Adam and Eve.
 Why: It is a Gothic classic. Crediting Charlotte.
 
 Type: recall
 Q: What is Great Expectations?
 A: Dickens's novel about Pip's rise and moral growth.
-Choices: Comedies such as Lysistrata and The Frogs. ; A vast Indian epic including the Bhagavad Gita.
+Choices: Tolstoy's epic of Russian society during the Napoleonic wars. ; Toni Morrison's novel of slavery and memory.
 Why: It criticizes class. Naming Hardy.
 
 Type: recall
 Q: What is Les Miserables?
 A: Victor Hugo's novel of Jean Valjean and social injustice.
-Choices: Emily Bronte's novel of passion and revenge. ; Tolstoy's epic of Russian society during the Napoleonic wars.
+Choices: The wrath of Achilles during the Trojan War. ; An epic poem about the fall of Adam and Eve.
 Why: It portrays French society. Placing it in the 20th century.
 
 Type: explain

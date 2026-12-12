@@ -29,37 +29,37 @@ Which famous quote fits this description: Letter from Birmingham Jail. "Injustic
 Type: short
 Q: Which famous quote fits this description: Attributed to Marie Antoinette
 A: "Let them eat cake."
-Choices: "In Flanders fields the poppies blow" ; "Veni, vidi, vici."
+Choices: "The medium is the message." ; "Knowledge is power."
 
 Type: recall
 Q: Which famous quote fits this description: First inaugural, Great Depression.
 A: "The only thing we have to fear is fear itself."
-Choices: "The unexamined life is not worth living." ; "Injustice anywhere is a threat to justice everywhere."
+Choices: "Give me liberty, or give me death!" ; "An eye for an eye leaves the whole world blind."
 
 Type: short
 Q: Which famous quote fits this description: First step on the Moon, 1969.
 A: "That's one small step for man..."
-Choices: "Knowledge is power." ; "Let them eat cake."
+Choices: "Elementary, my dear Watson." ; "Et tu, Brute?"
 
 Type: short
 Q: Which famous quote fits this description: Popular paraphrase of his ideas.
 A: "Be the change..." (paraphrase)
-Choices: "Elementary, my dear Watson." ; "In Flanders fields the poppies blow"
+Choices: "Stay hungry, stay foolish." ; "In Flanders fields the poppies blow"
 
 Type: recall
 Q: Which famous quote fits this description: Attributed to Gandhi
 A: "An eye for an eye leaves the whole world blind."
-Choices: "The unexamined life is not worth living." ; "Float like a butterfly, sting like a bee."
+Choices: "Injustice anywhere is a threat to justice everywhere." ; "The unexamined life is not worth living."
 
 Type: recall
 Q: Which famous quote fits this description: Letter from Birmingham Jail.
 A: "Injustice anywhere is a threat to justice everywhere."
-Choices: "Float like a butterfly, sting like a bee." ; "The unexamined life is not worth living."
+Choices: "Float like a butterfly, sting like a bee." ; "An eye for an eye leaves the whole world blind."
 
 Type: short
 Q: Which famous quote fits this description: Canadian media theorist.
 A: "The medium is the message."
-Choices: "That's one small step for man..." ; "Peace, order and good government"
+Choices: "Et tu, Brute?" ; "To be, or not to be."
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson ("Let them eat cake.", "The only thing we have to fear is fear , "That's one small step for man...", "Be the change..." (paraphrase)).

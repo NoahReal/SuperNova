@@ -29,37 +29,37 @@ Aspirin: Pain and fever drug.
 Type: short
 Q: Which medicine history fits this description: Pain-free surgery.
 A: Anesthesia
-Choices: Human anatomy ; Heart transplant
+Choices: Handwashing ; Smallpox vaccine
 
 Type: short
 Q: Which medicine history fits this description: Cut deaths from childbed fever.
 A: Handwashing
-Choices: Blood circulation ; Polio vaccine
+Choices: GLP-1 drugs ; Insulin
 
 Type: short
 Q: Which medicine history fits this description: Sanitation and modern nursing.
 A: Nursing reform
-Choices: Human anatomy ; Canon of Medicine
+Choices: X-rays ; Human Genome Project
 
 Type: short
 Q: Which medicine history fits this description: Microbes cause disease.
 A: Germ theory
-Choices: Heart transplant ; Blood circulation
+Choices: Smallpox vaccine ; Norman Bethune
 
 Type: short
 Q: Which medicine history fits this description: Sterilisation saved countless lives.
 A: Antiseptic surgery
-Choices: Smallpox vaccine ; Medicare in Canada
+Choices: Anesthesia ; Hippocratic Oath
 
 Type: short
 Q: Which medicine history fits this description: Seeing inside the body.
 A: X-rays
-Choices: Nursing reform ; Stethoscope
+Choices: CT and MRI ; Hippocratic Oath
 
 Type: short
 Q: Which medicine history fits this description: Pain and fever drug.
 A: Aspirin
-Choices: mRNA vaccines ; Blood circulation
+Choices: Insulin ; Penicillin
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anesthesia, Handwashing, Nursing reform, Germ theory).

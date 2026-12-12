@@ -68,49 +68,49 @@ Rwanda: Rwanda has since rebuilt.
 Type: recall
 Q: Why is Lake Victoria important?
 A: Africa's largest lake feeds the White Nile and supports fisheries.
-Choices: On the Zambezi River between Zambia and Zimbabwe. ; A South American trade bloc including Brazil and Argentina.
+Choices: A 2018 drought nearly cut off the city's water. ; A genocide killed about 800,000 Tutsi and moderate Hutu.
 Why: Shared by Uganda, Kenya and Tanzania. Pollution and invasive fish are issues.
 
 Type: recall
 Q: Where is Victoria Falls?
 A: On the Zambezi River between Zambia and Zimbabwe.
-Choices: The largest pre-Columbian empire, centred in Cusco, Peru. ; Nigeria's largest city and a major commercial hub.
+Choices: A South American trade bloc including Brazil and Argentina. ; Nigeria's film industry, one of the world's largest by output.
 Why: One of the world's largest waterfalls. Spray forms a rainforest.
 
 Type: recall
 Q: What makes Madagascar's wildlife unique?
 A: Long isolation produced many species found nowhere else, such as lemurs.
-Choices: It earns billions in tolls and links Europe and Asia. ; Argentina claims islands Britain governs, leading to the 1982 war.
+Choices: Nigeria's film industry, one of the world's largest by output. ; South Africa's system of racial segregation from 1948 to the early 1990s.
 Why: It split from Africa millions of years ago. Deforestation threatens it.
 
 Type: recall
 Q: What is the Okavango Delta?
 A: An inland delta in Botswana that floods seasonally.
-Choices: On the Zambezi River between Zambia and Zimbabwe. ; Nigeria's largest city and a major commercial hub.
+Choices: Africa's largest lake feeds the White Nile and supports fisheries. ; A genocide killed about 800,000 Tutsi and moderate Hutu.
 Why: It supports large wildlife. Upstream use may affect flow.
 
 Type: recall
 Q: Why is the Suez Canal vital to Egypt?
 A: It earns billions in tolls and links Europe and Asia.
-Choices: An inland delta in Botswana that floods seasonally. ; South Africa's system of racial segregation from 1948 to the early 1990s.
+Choices: Nigeria's largest city and a major commercial hub. ; Agriculture, mining, oil and a large domestic market.
 Why: Egypt depends on the revenue. Blockages disrupt trade.
 
 Type: recall
 Q: Which European powers colonised much of Africa?
 A: Britain, France, Portugal, Belgium, Germany, Spain and Italy.
-Choices: It earns billions in tolls and links Europe and Asia. ; A South American trade bloc including Brazil and Argentina.
+Choices: Nigeria's largest city and a major commercial hub. ; Nigeria's film industry, one of the world's largest by output.
 Why: The Berlin Conference of 1884 to 1885 divided it. Borders ignored ethnic lines.
 
 Type: recall
 Q: What was apartheid?
 A: South Africa's system of racial segregation from 1948 to the early 1990s.
-Choices: A genocide killed about 800,000 Tutsi and moderate Hutu. ; Britain, France, Portugal, Belgium, Germany, Spain and Italy.
+Choices: A genocide killed about 800,000 Tutsi and moderate Hutu. ; A South American trade bloc including Brazil and Argentina.
 Why: It was dismantled after Mandela's release. Inequality persists.
 
 Type: recall
 Q: What happened in Rwanda in 1994?
 A: A genocide killed about 800,000 Tutsi and moderate Hutu.
-Choices: Long isolation produced many species found nowhere else, such as lemurs. ; Nigeria's largest city and a major commercial hub.
+Choices: Agriculture, mining, oil and a large domestic market. ; Argentina claims islands Britain governs, leading to the 1982 war.
 Why: The world largely failed to intervene. Rwanda has since rebuilt.
 
 Type: explain

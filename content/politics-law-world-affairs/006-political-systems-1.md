@@ -32,42 +32,42 @@ One-party state: China, Vietnam, Cuba, North Korea.
 Type: short
 Q: Which political system fits this description: Voters elect a legislature, the head of government (PM) comes from and answers to it.
 A: Parliamentary democracy
-Choices: Unitary system ; Direct democracy
+Choices: Federal system ; Electoral College
 
 Type: short
 Q: Which political system fits this description: A separately elected president leads government, separation of powers between branches.
 A: Presidential democracy
-Choices: Constitutional monarchy ; Ranked-choice voting
+Choices: Constitutional monarchy ; Semi-presidential
 
 Type: short
 Q: Which political system fits this description: An elected president shares power with a PM who answers to parliament.
 A: Semi-presidential
-Choices: Unitary system ; Constitutional monarchy
+Choices: Ranked-choice voting ; Direct democracy
 
 Type: short
 Q: Which political system fits this description: A monarch is head of state with mostly ceremonial power, elected government rules.
 A: Constitutional monarchy
-Choices: Federal system ; Theocracy
+Choices: First-past-the-post ; Military junta
 
 Type: short
 Q: Which political system fits this description: Saudi Arabia, Brunei, Eswatini, Vatican City
 A: Absolute monarchy
-Choices: Unitary system ; Electoral College
+Choices: Unitary system ; Constitutional monarchy
 
 Type: short
 Q: Which political system fits this description: Power divided between national and regional governments.
 A: Federal system
-Choices: Presidential democracy ; Unitary system
+Choices: Proportional representation ; Unitary system
 
 Type: short
 Q: Which political system fits this description: Power held mainly by the central government.
 A: Unitary system
-Choices: Federal system ; Constitutional monarchy
+Choices: Constitutional monarchy ; Federal system
 
 Type: short
 Q: Which political system fits this description: China, Vietnam, Cuba, North Korea
 A: One-party state
-Choices: Proportional representation ; Federal system
+Choices: Theocracy ; Federal system
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parliamentary democracy, Presidential democracy, Semi-presidential, Constitutional monarchy).

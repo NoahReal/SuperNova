@@ -41,25 +41,25 @@ Observability: Data volume is costly.
 Type: recall
 Q: What is the difference between at rest and in transit encryption?
 A: At rest protects stored data, in transit protects data moving over networks.
-Choices: Overwhelming a service with traffic from many sources. ; It encrypts files and demands payment for the key.
+Choices: Overwhelming a service with traffic from many sources. ; Never trust by network location, verify every request.
 Why: TLS covers transit. Keys must be managed well.
 
 Type: recall
 Q: What are incident response steps?
 A: Prepare, detect, contain, eradicate, recover and review.
-Choices: Never trust by network location, verify every request. ; Capping requests per client to prevent abuse.
+Choices: Catches bugs, spreads knowledge and keeps standards. ; A distributed system facing a partition must choose between consistency and availability.
 Why: Speed limits damage. Skipping lessons-learned repeats failures.
 
 Type: recall
 Q: What is rate limiting?
 A: Capping requests per client to prevent abuse.
-Choices: A distributed system facing a partition must choose between consistency and availability. ; Storing results near the user avoids repeated expensive work.
+Choices: Atomicity, consistency, isolation and durability for transactions. ; Storing results near the user avoids repeated expensive work.
 Why: Protects availability. Legitimate bursts can be blocked.
 
 Type: recall
 Q: What is observability?
 A: Understanding system state from logs, metrics and traces.
-Choices: Capping requests per client to prevent abuse. ; They let work proceed in parallel and merge later.
+Choices: Storing results near the user avoids repeated expensive work. ; It encrypts files and demands payment for the key.
 Why: Rich telemetry helps debugging. Data volume is costly.
 
 Type: explain

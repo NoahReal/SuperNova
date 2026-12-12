@@ -68,49 +68,49 @@ Canadian Wheat Board: Ongoing.
 Type: short
 Q: What is the food supply chain?
 A: Production, processing, distribution, retail and consumption.
-Choices: A marketing monopoly ended in 2012. ; Protects against weather and price loss.
+Choices: A few firms process most beef. ; To lock in prices before harvest.
 Why: Many steps. Short.
 
 Type: short
 Q: How much of the food dollar goes to farmers?
 A: Roughly 15 percent.
-Choices: Not necessarily, production methods matter. ; Natural gas and trade disruptions.
+Choices: About one third. ; Scale economies.
 Why: Small. Most.
 
 Type: short
 Q: Why are food processors concentrated?
 A: Scale economies.
-Choices: To lock in prices before harvest. ; Protects food and extends shelf life.
+Choices: They spike global prices. ; Many sellers of a similar product.
 Why: Few firms. Many.
 
 Type: short
 Q: What is meatpacking concentration?
 A: A few firms process most beef.
-Choices: Distributes food to restaurants and institutions. ; Production, processing, distribution, retail and consumption.
+Choices: Distance food travels to reach consumers. ; Contamination or mislabeling risks.
 Why: Market power. Many.
 
 Type: recall
 Q: What is the cold chain?
 A: A refrigerated supply chain keeping perishables safe.
-Choices: It speeds recalls and finds contamination sources. ; A system identifying and controlling food hazards.
+Choices: A system identifying and controlling food hazards. ; Ukraine and Russia export much of the world's wheat.
 Why: Cost. Ambient.
 
 Type: short
 Q: What is a reefer?
 A: A refrigerated container or truck.
-Choices: Supply varies with growing season. ; Many sellers of a similar product.
+Choices: About one third. ; A farmer-owned business pooling marketing.
 Why: Cold. Dry.
 
 Type: short
 Q: What is a grain elevator?
 A: A facility storing and loading grain.
-Choices: Raise import prices and shift flows. ; Supply varies with growing season.
+Choices: Contamination or mislabeling risks. ; Extreme weather disrupts yields and logistics.
 Why: Prairies. Lift.
 
 Type: short
 Q: What was the Canadian Wheat Board?
 A: A marketing monopoly ended in 2012.
-Choices: A few firms process most beef. ; Protects food and extends shelf life.
+Choices: Raise import prices and shift flows. ; Distributes food to restaurants and institutions.
 Why: Prairies. Ongoing.
 
 Type: explain

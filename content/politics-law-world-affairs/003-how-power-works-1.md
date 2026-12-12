@@ -68,49 +68,49 @@ International Criminal Court (deep dive): Major powers including the US are not 
 Type: recall
 Q: What is separation of powers?
 A: Dividing government into legislative, executive and judicial branches to prevent tyranny.
-Choices: Both sides can destroy each other, so neither attacks first. ; Prosecutes individuals for genocide, war crimes and crimes against humanity.
+Choices: An attack on one member is an attack on all. ; Efforts to influence lawmakers on behalf of interests.
 Why: Checks and balances limit each. Gridlock can result.
 
 Type: recall
 Q: How do parliamentary and presidential systems differ?
 A: In parliamentary systems the executive comes from the legislature and can fall by confidence vote.
-Choices: Efforts to influence lawmakers on behalf of interests. ; Someone fleeing persecution or conflict, protected under the 1951 Refugee Convention.
+Choices: A monarch with limited, largely ceremonial powers under a constitution. ; Influence through attraction, culture and values rather than force, coined by Joseph Nye.
 Why: Fusion of powers speeds action. Presidential systems give fixed terms but risk deadlock.
 
 Type: recall
 Q: What is judicial review?
 A: Courts can strike down laws that violate the constitution, established in Marbury v. Madison (1803).
-Choices: States align to prevent any one from dominating. ; Dividing government into legislative, executive and judicial branches to prevent tyranny.
+Choices: Seats are allocated by party vote share. ; A monarch with limited, largely ceremonial powers under a constitution.
 Why: Courts guard the constitution. Critics say it empowers unelected judges.
 
 Type: recall
 Q: What is first-past-the-post voting?
 A: The candidate with the most votes in a district wins.
-Choices: Someone fleeing persecution or conflict, protected under the 1951 Refugee Convention. ; Prosecutes individuals for genocide, war crimes and crimes against humanity.
+Choices: Influence through attraction, culture and values rather than force, coined by Joseph Nye. ; In parliamentary systems the executive comes from the legislature and can fall by confidence vote.
 Why: Simple and local. Tends toward two parties and wasted votes.
 
 Type: recall
 Q: How does proportional representation work?
 A: Seats are allocated by party vote share.
-Choices: The president negotiates, the Senate ratifies by two-thirds vote. ; States align to prevent any one from dominating.
+Choices: Common law relies on precedent, civil law relies on codes. ; An attack on one member is an attack on all.
 Why: Smaller parties gain seats. Coalitions can be unstable.
 
 Type: recall
 Q: What is NATO Article 5?
 A: An attack on one member is an attack on all.
-Choices: A monarch with limited, largely ceremonial powers under a constitution. ; The president negotiates, the Senate ratifies by two-thirds vote.
+Choices: States align to prevent any one from dominating. ; In parliamentary systems the executive comes from the legislature and can fall by confidence vote.
 Why: Collective defense deters aggression. It has been invoked once, after 9/11.
 
 Type: recall
 Q: Who holds a veto on the UN Security Council?
 A: China, France, Russia, the UK and the US.
-Choices: States align to prevent any one from dominating. ; The candidate with the most votes in a district wins.
+Choices: Limited competition and political freedom, concentrated power. ; A monarch with limited, largely ceremonial powers under a constitution.
 Why: Great powers hold privileges from 1945. Vetoes block action on conflicts.
 
 Type: recall
 Q: What does the ICC do?
 A: Prosecutes individuals for genocide, war crimes and crimes against humanity.
-Choices: Elections Canada, an independent agency, runs federal elections. ; A monarch with limited, largely ceremonial powers under a constitution.
+Choices: The candidate with the most votes in a district wins. ; The president negotiates, the Senate ratifies by two-thirds vote.
 Why: Complementary to national courts. Major powers including the US are not members.
 
 Type: explain

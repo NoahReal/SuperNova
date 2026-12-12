@@ -62,13 +62,13 @@ Time zones: Thinking they follow borders exactly.
 Type: recall
 Q: How do latitude and longitude work?
 A: Latitude measures north or south of the equator, longitude measures east or west of the prime meridian.
-Choices: Climate is long-term average, weather is short-term conditions. ; The relationship between map distance and real distance.
+Choices: The relationship between map distance and real distance. ; Climate is long-term average, weather is short-term conditions.
 Why: Basis of locating anything. Mixing them up.
 
 Type: recall
 Q: What does map scale tell you?
 A: The relationship between map distance and real distance.
-Choices: Latitude measures north or south of the equator, longitude measures east or west of the prime meridian. ; Earth's rotation makes noon occur at different times by longitude.
+Choices: Natural features versus people, cities and economies. ; Earth's rotation makes noon occur at different times by longitude.
 Why: Needed for every map question. Comparing distances on maps with different scales.
 
 Type: short
@@ -84,19 +84,19 @@ Why: Basics. Counting Europe and Asia as one without noting it.
 Type: recall
 Q: What is the difference between climate and weather?
 A: Climate is long-term average, weather is short-term conditions.
-Choices: Natural features versus people, cities and economies. ; The relationship between map distance and real distance.
+Choices: Earth's rotation makes noon occur at different times by longitude. ; Natural features versus people, cities and economies.
 Why: Common confusion. Using a cold day to deny climate change.
 
 Type: recall
 Q: What do physical and human geography study?
 A: Natural features versus people, cities and economies.
-Choices: Climate is long-term average, weather is short-term conditions. ; Latitude measures north or south of the equator, longitude measures east or west of the prime meridian.
+Choices: Latitude measures north or south of the equator, longitude measures east or west of the prime meridian. ; Earth's rotation makes noon occur at different times by longitude.
 Why: Course overview. Treating them as separate.
 
 Type: recall
 Q: Why do time zones exist?
 A: Earth's rotation makes noon occur at different times by longitude.
-Choices: Latitude measures north or south of the equator, longitude measures east or west of the prime meridian. ; Natural features versus people, cities and economies.
+Choices: Latitude measures north or south of the equator, longitude measures east or west of the prime meridian. ; Climate is long-term average, weather is short-term conditions.
 Why: Used in logistics. Thinking they follow borders exactly.
 
 Type: explain

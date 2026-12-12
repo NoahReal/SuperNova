@@ -81,52 +81,52 @@ Sergio Busquets: Spanish holding midfielder at the heart of Barcelona and Spain'
 Type: short
 Q: Which players & legend fits this description: German goalkeeper and Barcelona captain, known for footwork.
 A: Marc-André ter Stegen
-Choices: Michael Laudrup ; Adrien Rabiot
+Choices: Nico Schlotterbeck ; Mike Maignan
 
 Type: short
 Q: Which players & legend fits this description: Portuguese goalkeeper at Porto, famous for saving three penalties in a Euro 2024 shootout.
 A: Diogo Costa
-Choices: Bradley Barcola ; Manuel Locatelli
+Choices: Casemiro ; Pedri
 
 Type: short
 Q: Which players & legend fits this description: Swiss goalkeeper with great shot-stopping at Inter Milan.
 A: Yann Sommer
-Choices: Chloe Kelly ; Nathan Aké
+Choices: Dani Olmo ; Mariona Caldentey
 
 Type: short
 Q: Which players & legend fits this description: Dutch goalkeeper at Brighton and Netherlands number one.
 A: Bart Verbruggen
-Choices: Patrick Vieira ; Granit Xhaka
+Choices: Mohamed Aboutrika ; Ryan Giggs
 
 Type: short
 Q: Which players & legend fits this description: Spanish goalkeeper who joined Barcelona from Espanyol in 2025.
 A: Joan García
-Choices: Alejandro Garnacho ; Hristo Stoichkov
+Choices: Lieke Martens ; Bradley Barcola
 
 Type: short
 Q: Which players & legend fits this description: Georgian goalkeeper who starred at Euro 2024 and joined Liverpool.
 A: Giorgi Mamardashvili
-Choices: Paolo Maldini ; Ivan Toney
+Choices: Lucas Hernández ; Matheus Cunha
 
 Type: short
 Q: Which players & legend fits this description: Spanish goalkeeper at Real Sociedad.
 A: Álex Remiro
-Choices: Gianluigi Donnarumma ; Alexis Mac Allister
+Choices: Ada Hegerberg ; Keylor Navas
 
 Type: short
 Q: Which players & legend fits this description: Portuguese forward and the all-time top scorer in men's football, five-time Ballon d'Or winner. Starred at Man United, Real Madrid and Juventus before Al Nassr.
 A: Cristiano Ronaldo
-Choices: Cristian Romero ; Jurriën Timber
+Choices: Mohamed Aboutrika ; Javier Zanetti
 
 Type: short
 Q: Which players & legend fits this description: French striker and 2022 Ballon d'Or winner, Real Madrid's second-highest scorer, later with Al Ittihad.
 A: Karim Benzema
-Choices: Randal Kolo Muani ; Viktor Gyökeres
+Choices: Lucas Hernández ; Manuel Neuer
 
 Type: short
 Q: Which players & legend fits this description: Argentine winger who scored in the 2022 World Cup final and the 2021 Copa América final.
 A: Ángel Di María
-Choices: Diego Forlán ; Frank Rijkaard
+Choices: Sadio Mané ; Grace Geyoro
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marc-André ter Stegen, Mike Maignan, David Raya, Diogo Costa).

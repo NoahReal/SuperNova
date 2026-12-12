@@ -65,49 +65,49 @@ Bank reconciliation: Outstanding items cause timing differences.
 Type: recall
 Q: Why read the notes?
 A: They disclose accounting policies, contingencies and details behind numbers.
-Choices: Current assets over current liabilities, quick excludes inventory. ; Return on assets and return on equity.
+Choices: Customers have not paid yet (receivables) and cash went into inventory or equipment. ; Provides an independent opinion on whether financial statements are fairly presented.
 Why: Hidden risks live there. Dense and long.
 
 Type: recall
 Q: Why do firms report segments?
 A: To show performance by business line or region.
-Choices: It charges more expense early and less later. ; Revenue minus cost of goods sold, divided by revenue.
+Choices: Customers have not paid yet (receivables) and cash went into inventory or equipment. ; Recognize revenue when control of goods or services transfers to the customer.
 Why: Reveals where profits come from. Allocations can mislead.
 
 Type: recall
 Q: What is a contingent liability?
 A: A possible obligation depending on future events, disclosed or accrued by likelihood.
-Choices: GAAP is rules-based and US, IFRS is principles-based and global. ; Expenses are recorded in the same period as the revenues they help produce.
+Choices: They disclose accounting policies, contingencies and details behind numbers. ; Differences between book and tax accounting create future tax payments or savings.
 Why: Lawsuits are typical. Estimation is subjective.
 
 Type: recall
 Q: What is off-balance-sheet financing?
 A: Obligations kept off the balance sheet via structures like special purpose entities.
-Choices: Recording revenue and expenses when earned or incurred, not when cash moves. ; Debits increase assets and expenses, credits increase liabilities, equity and revenue.
+Choices: FIFO uses oldest costs for goods sold, LIFO uses newest. ; It explains differences between books and the bank statement.
 Why: Enron used it. Rules tightened afterward.
 
 Type: short
 Q: What are the types of audit opinion?
 A: Unqualified (clean), qualified, adverse and disclaimer.
-Choices: It excludes inventory from current assets. ; Net income divided by shareholders' equity.
+Choices: Assets equal liabilities plus equity. ; Cash, receivables, inventory and prepaid expenses.
 Why: Signals reliability. Clean doesn't mean no fraud.
 
 Type: recall
 Q: What are adjusting entries?
 A: Period-end entries for accruals and deferrals, such as accrued wages or prepaid expenses.
-Choices: Most leases are put on the balance sheet as a right-of-use asset and liability. ; Debits increase assets and expenses, credits increase liabilities, equity and revenue.
+Choices: The systematic allocation of an asset's cost over its useful life. ; Revenue minus expenses over a period, giving net income.
 Why: Ensure correct period matching. Missing them misstates profit.
 
 Type: recall
 Q: What is a trial balance?
 A: A list of all account balances to verify total debits equal credits.
-Choices: An estimate of receivables that won't be collected. ; Current assets divided by current liabilities, a liquidity measure.
+Choices: Debits increase assets and expenses, credits increase liabilities, equity and revenue. ; Revenue minus cost of goods sold, divided by revenue.
 Why: Detects some errors. Balanced doesn't mean right.
 
 Type: recall
 Q: Why reconcile the bank account?
 A: It explains differences between books and the bank statement.
-Choices: Balance sheet, income statement, cash flow statement and statement of equity. ; The excess of an acquisition price over the fair value of identifiable net assets.
+Choices: Balance sheet, income statement, cash flow statement and statement of equity. ; Current assets over current liabilities, quick excludes inventory.
 Why: Catches errors and fraud. Outstanding items cause timing differences.
 
 Type: explain

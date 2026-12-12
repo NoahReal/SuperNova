@@ -44,53 +44,53 @@ Pattaya: Anchor Pattaya to Thailand first, then to what it is known for.
 Type: recall
 Q: Where is Bangkok, and what is it best known for?
 A: Thailand. Temples, tuk-tuks and street food on the Chao Phraya.
-Choices: Singapore. A city-state with Marina Bay Sands and a major port. ; Myanmar. A royal city with a palace and U Bein Bridge.
+Choices: Brunei. The Omar Ali Saifuddien Mosque in a wealthy sultanate. ; Thailand. Andaman beaches and the largest island in the country.
 Why: Bangkok sits on a river, in a tropical climate, with a big skyline and as a national capital, at about 13.75°N, 100.5°E. Place it on the map before you recall the country. Anchor Bangkok to Thailand first, then to Grand Palace.
 
 Type: recall
 Q: Where is Chiang Mai, and what is it best known for?
 A: Thailand. Old city temples and northern hills.
-Choices: Vietnam. An Old Quarter and French-colonial boulevards. ; Myanmar. The Shwedagon Pagoda glowing in gold.
+Choices: Malaysia. Gateway to Mount Kinabalu in Borneo. ; Laos. A Buddhist town of monks collecting alms.
 Why: Chiang Mai sits near mountains, with a historic old town and in a tropical climate, at about 18.8°N, 99°E. Place it on the map before you recall the country. Anchor Chiang Mai to Thailand first, then to what it is known for.
 
 Type: recall
 Q: Where is Phuket, and what is it best known for?
 A: Thailand. Andaman beaches and the largest island in the country.
-Choices: Vietnam. The imperial citadel on the Perfume River. ; Malaysia. Penang's street art and heritage shophouses.
+Choices: Philippines. The oldest Spanish city in the Philippines. ; Myanmar. A royal city with a palace and U Bein Bridge.
 Why: Phuket sits on an island, on a coast and in a tropical climate, at about 7.9°N, 98.4°E. Place it on the map before you recall the country. Anchor Phuket to Thailand first, then to what it is known for.
 
 Type: recall
 Q: Where is Pattaya, and what is it best known for?
 A: Thailand. A beach resort south of Bangkok.
-Choices: Vietnam. Motorbikes and markets in the former Saigon. ; Thailand. Temples, tuk-tuks and street food on the Chao Phraya.
+Choices: Vietnam. The imperial citadel on the Perfume River. ; Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history.
 Why: Pattaya sits on a coast and in a tropical climate, at about 12.9°N, 100.9°E. Place it on the map before you recall the country. Anchor Pattaya to Thailand first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: temples, tuk-tuks and street food on the Chao Phraya?
 A: Bangkok, Thailand.
 Also: Bangkok
-Choices: Cebu City, Philippines. ; Siem Reap, Cambodia.
+Choices: Denpasar, Indonesia. ; Siem Reap, Cambodia.
 Why: Bangkok sits on a river, in a tropical climate, with a big skyline and as a national capital, at about 13.75°N, 100.5°E. Place it on the map before you recall the country. Anchor Bangkok to Thailand first, then to Grand Palace.
 
 Type: short
 Q: Which city is known for this: old city temples and northern hills?
 A: Chiang Mai, Thailand.
 Also: Chiang Mai
-Choices: Hue, Vietnam. ; Singapore, Singapore.
+Choices: Da Nang, Vietnam. ; Cebu City, Philippines.
 Why: Chiang Mai sits near mountains, with a historic old town and in a tropical climate, at about 18.8°N, 99°E. Place it on the map before you recall the country. Anchor Chiang Mai to Thailand first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: andaman beaches and the largest island in the country?
 A: Phuket, Thailand.
 Also: Phuket
-Choices: Vietnam. Beaches and the Dragon Bridge. ; Hanoi, Vietnam.
+Choices: Hue, Vietnam. ; Medan, Indonesia.
 Why: Phuket sits on an island, on a coast and in a tropical climate, at about 7.9°N, 98.4°E. Place it on the map before you recall the country. Anchor Phuket to Thailand first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a beach resort south of Bangkok?
 A: Pattaya, Thailand.
 Also: Pattaya
-Choices: Indonesia. Sumatra's largest city. ; Yogyakarta, Indonesia.
+Choices: Dili, Timor-Leste. ; Denpasar, Indonesia.
 Why: Pattaya sits on a coast and in a tropical climate, at about 12.9°N, 100.9°E. Place it on the map before you recall the country. Anchor Pattaya to Thailand first, then to what it is known for.
 
 Type: explain

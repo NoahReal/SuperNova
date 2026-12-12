@@ -68,31 +68,31 @@ Why: Everything else in an essay depends on it. Stating a topic instead of a cla
 Type: short
 Q: Why consider your audience?
 A: It shapes tone, evidence and structure.
-Choices: To inform, persuade, entertain or explain. ; A main point, evidence and explanation.
+Choices: A main point, evidence and explanation. ; To inform, persuade, entertain or explain.
 Why: Basis of rhetoric. Writing for yourself.
 
 Type: short
 Q: What are common writing purposes?
 A: To inform, persuade, entertain or explain.
-Choices: It shapes tone, evidence and structure. ; A main point, evidence and explanation.
+Choices: A main point, evidence and explanation. ; It shapes tone, evidence and structure.
 Why: Guides choices. Mixing without direction.
 
 Type: short
 Q: What does a strong paragraph contain?
 A: A main point, evidence and explanation.
-Choices: It shapes tone, evidence and structure. ; To inform, persuade, entertain or explain.
+Choices: To inform, persuade, entertain or explain. ; It shapes tone, evidence and structure.
 Why: Basic building block. Quotes without comment.
 
 Type: recall
 Q: What makes writing clear?
 A: Short sentences, concrete words and logical order.
-Choices: Using others' words or ideas without credit. ; A clear, arguable claim the whole piece supports.
+Choices: Revising changes ideas and structure, proofreading fixes surface errors. ; A clear, arguable claim the whole piece supports.
 Why: Core skill. Using long words to sound smart.
 
 Type: recall
 Q: How does revising differ from proofreading?
 A: Revising changes ideas and structure, proofreading fixes surface errors.
-Choices: Short sentences, concrete words and logical order. ; A clear, arguable claim the whole piece supports.
+Choices: Using others' words or ideas without credit. ; A clear, arguable claim the whole piece supports.
 Why: Draft improvement. Only proofreading.
 
 Type: recall

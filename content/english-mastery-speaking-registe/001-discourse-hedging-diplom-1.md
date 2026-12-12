@@ -67,37 +67,37 @@ Why: Example: It was costly. Nevertheless, we bought it. Use in writing and form
 Type: short
 Q: What does moreover do in a sentence?
 A: Adds a further, usually stronger point.
-Choices: A concession before a contrast. ; You acknowledge their argument before disagreeing.
+Choices: It introduces a topic. ; To generalise without sounding absolute.
 Why: Example: The plan is cheap, moreover, it works. Formal, furthermore is similar.
 
 Type: short
 Q: What does consequently signal?
 A: A result or consequence.
-Choices: It introduces a topic. ; I'd push back on that.
+Choices: A softening concession before criticism. ; Distances you from a claim.
 Why: Example: Sales fell, consequently, we cut costs. Formal, therefore is similar.
 
 Type: short
 Q: What does whereas express?
 A: A contrast between two facts.
-Choices: A result or consequence. ; A polite disagreement.
+Choices: Although. ; Distances you from a claim.
 Why: Example: Some prefer tea, whereas others prefer coffee. Formal, while is informal.
 
 Type: short
 Q: What does notwithstanding mean?
 A: In spite of.
-Choices: Introduces a result by that means. ; A result or consequence.
+Choices: You acknowledge their argument before disagreeing. ; Partial agreement.
 Why: Example: Notwithstanding the delay, we finished on time. Very formal, mainly legal.
 
 Type: short
 Q: What does albeit mean?
 A: Although.
-Choices: Distances you from a claim. ; A concession.
+Choices: A softening concession before criticism. ; To generalise without sounding absolute.
 Why: Example: A good result, albeit a narrow one. Formal, usually introduces a concession.
 
 Type: short
 Q: What does thereby do?
 A: Introduces a result by that means.
-Choices: A softening concession before criticism. ; A contrast between two facts.
+Choices: In spite of. ; A concession.
 Why: Example: He cut costs, thereby increasing profit. Formal.
 
 Type: explain

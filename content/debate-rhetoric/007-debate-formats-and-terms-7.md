@@ -31,42 +31,42 @@ Dialectic: Reasoning by exchanging opposing arguments to reach truth.
 Type: short
 Q: Which item fits this description: A two-on-two format arguing for or against a policy plan
 A: Policy debate
-Choices: Resolution ; British Parliamentary (BP)
+Choices: Plan ; Dropped argument
 
 Type: short
 Q: Which item fits this description: A four-team format used at most university tournaments
 A: British Parliamentary (BP)
-Choices: Contention ; Prep time
+Choices: Reason for decision (RFD) ; Impact
 
 Type: short
 Q: Which item fits this description: A three-person team format that mixes prepared and impromptu motions
 A: World Schools Debate
-Choices: Judge paradigm ; Contention
+Choices: Value premise ; Burden of rejoinder
 
 Type: short
 Q: Which item fits this description: A format where audience votes are compared before and after the debate
 A: Oxford-style debate
-Choices: Break ; Dropped argument
+Choices: World Schools Debate ; Dialectic
 
 Type: short
 Q: Which item fits this description: Seven Illinois Senate campaign debates between Abraham Lincoln and Stephen Douglas on slavery
 A: Lincoln-Douglas debates (1858)
-Choices: Value premise ; Spreading
+Choices: Cicero's rhetoric ; Resolution
 
 Type: short
 Q: Which item fits this description: Roman statesman whose speeches and treatises shaped Western oratory
 A: Cicero's rhetoric
-Choices: Status quo ; Cross-examination
+Choices: Signposting ; Dropped argument
 
 Type: short
 Q: Which item fits this description: Teaching and testing ideas by asking a series of questions
 A: Socratic method
-Choices: Lincoln-Douglas debates (1858) ; Clash
+Choices: Crossfire ; Constructive speech
 
 Type: short
 Q: Which item fits this description: Reasoning by exchanging opposing arguments to reach truth
 A: Dialectic
-Choices: Spreading ; Plan
+Choices: Reason for decision (RFD) ; Counterplan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Policy debate, British Parliamentary (BP), World Schools Debate, Oxford-style debate).

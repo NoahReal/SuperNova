@@ -68,49 +68,49 @@ Antibiotics vs viruses: Patients often expect them.
 Type: recall
 Q: What does sensitivity measure?
 A: The share of people with a disease the test correctly detects.
-Choices: Rare diseases produce many false positives even with good tests. ; A hidden factor linked to both exposure and outcome.
+Choices: Sticking to an early impression despite new data. ; Rare diseases produce many false positives even with good tests.
 Why: High sensitivity rules out disease when negative. Ignores false positives.
 
 Type: recall
 Q: What does specificity measure?
 A: The share of healthy people correctly identified as negative.
-Choices: Acute starts suddenly and is short, chronic lasts long. ; Rare diseases produce many false positives even with good tests.
+Choices: Finding disease that would never cause harm. ; A hidden factor linked to both exposure and outcome.
 Why: High specificity rules in disease when positive. Trade-off with sensitivity.
 
 Type: recall
 Q: Why does disease prevalence affect predictive value?
 A: Rare diseases produce many false positives even with good tests.
-Choices: The share of people with a disease the test correctly detects. ; Comfort and quality of life for serious illness.
+Choices: Sticking to an early impression despite new data. ; The share of people with a disease the test correctly detects.
 Why: Bayesian logic. Screening needs care.
 
 Type: short
 Q: Why randomise in a clinical trial?
 A: It balances unknown factors between groups.
-Choices: Autonomy, beneficence, non-maleficence and justice. ; At the top, pooling many studies.
+Choices: No, only against bacteria. ; Benefits must be weighed against harms.
 Why: Gold standard for treatment effects. Costly and may not generalise.
 
 Type: short
 Q: What is the placebo effect?
 A: Improvement from expectation, not the treatment.
-Choices: Autonomy, beneficence, non-maleficence and justice. ; It balances unknown factors between groups.
+Choices: No, only against bacteria. ; At the top, pooling many studies.
 Why: Blinding controls for it. Real effects on symptoms.
 
 Type: recall
 Q: Why can relative risk mislead?
 A: A big relative change may be tiny in absolute terms.
-Choices: A hidden factor linked to both exposure and outcome. ; Finding disease that would never cause harm.
+Choices: Sticking to an early impression despite new data. ; Acute starts suddenly and is short, chronic lasts long.
 Why: Always ask baseline risk. Headlines exaggerate.
 
 Type: short
 Q: Why do trials report adverse events?
 A: Benefits must be weighed against harms.
-Choices: Autonomy, beneficence, non-maleficence and justice. ; No, only against bacteria.
+Choices: Autonomy, beneficence, non-maleficence and justice. ; It balances unknown factors between groups.
 Why: Rare harms may need larger samples. Underreporting occurs.
 
 Type: short
 Q: Do antibiotics work against viruses?
 A: No, only against bacteria.
-Choices: Benefits must be weighed against harms. ; Improvement from expectation, not the treatment.
+Choices: It balances unknown factors between groups. ; At the top, pooling many studies.
 Why: Misuse drives resistance. Patients often expect them.
 
 Type: explain

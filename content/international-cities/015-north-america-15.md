@@ -41,53 +41,53 @@ Kelowna: Anchor Kelowna to Canada first, then to what it is known for.
 Type: recall
 Q: Where is Fredericton, and what is it best known for?
 A: Canada. The capital of New Brunswick on the Saint John River.
-Choices: United States. The Mile High City at the foot of the Rocky Mountains. ; United States. Motor City, the heart of the US auto industry.
+Choices: Jamaica. The birthplace of reggae and the home of Bob Marley's legacy. ; Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
 Why: Fredericton sits on a river, at about 45.9°N, 66.6°W. Place it on the map before you recall the country. Anchor Fredericton to Canada first, then to what it is known for.
 
 Type: recall
 Q: Where is Whitehorse, and what is it best known for?
 A: Canada. Yukon's capital on the Alaska Highway.
-Choices: Canada. The Stampede and an oil-industry hub near the Rockies. ; United States. Theme parks including Walt Disney World.
+Choices: Puerto Rico. Old San Juan fortresses and Caribbean colour. ; United States. Hot-air balloon fiesta and desert mountains.
 Why: Whitehorse sits in a cold climate and near mountains, at about 60.7°N, 135.1°W. Place it on the map before you recall the country. Anchor Whitehorse to Canada first, then to what it is known for.
 
 Type: recall
 Q: Where is Banff, and what is it best known for?
 A: Canada. Mountain resort town in the Rocky Mountain national park.
-Choices: Mexico. Colonial Yucatán capital known as the White City. ; Canada. French-speaking island city of festivals and Old Montreal.
+Choices: Bahamas. Pastel colonial streets and cruise-ship harbour. ; United States. Theme parks including Walt Disney World.
 Why: Banff sits near mountains and in a cold climate, at about 51.2°N, 115.6°W. Place it on the map before you recall the country. Anchor Banff to Canada first, then to what it is known for.
 
 Type: recall
 Q: Where is Kelowna, and what is it best known for?
 A: Canada. Lake Okanagan wine and orchard country.
-Choices: Mexico. Colonial Yucatán capital known as the White City. ; Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities.
+Choices: Mexico. Rich indigenous culture, mezcal and food. ; United States. A capital reachable only by sea or air, beside glaciers.
 Why: Kelowna sits near mountains, at about 49.9°N, 119.5°W. Place it on the map before you recall the country. Anchor Kelowna to Canada first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the capital of New Brunswick on the Saint John River?
 A: Fredericton, Canada.
 Also: Fredericton
-Choices: Dallas, United States. ; Kelowna, Canada.
+Choices: Monterrey, Mexico. ; New York City, United States.
 Why: Fredericton sits on a river, at about 45.9°N, 66.6°W. Place it on the map before you recall the country. Anchor Fredericton to Canada first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: yukon's capital on the Alaska Highway?
 A: Whitehorse, Canada.
 Also: Whitehorse
-Choices: Oaxaca, Mexico. ; St. John's, Canada.
+Choices: Havana, Cuba. ; Charlotte, United States.
 Why: Whitehorse sits in a cold climate and near mountains, at about 60.7°N, 135.1°W. Place it on the map before you recall the country. Anchor Whitehorse to Canada first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: mountain resort town in the Rocky Mountain national park?
 A: Banff, Canada.
 Also: Banff
-Choices: Quebec City, Canada. ; Seattle, United States.
+Choices: Chicago, United States. ; Nassau, Bahamas.
 Why: Banff sits near mountains and in a cold climate, at about 51.2°N, 115.6°W. Place it on the map before you recall the country. Anchor Banff to Canada first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: lake Okanagan wine and orchard country?
 A: Kelowna, Canada.
 Also: Kelowna
-Choices: Oaxaca, Mexico. ; Toronto, Canada.
+Choices: San Diego, United States. ; Anchorage, United States.
 Why: Kelowna sits near mountains, at about 49.9°N, 119.5°W. Place it on the map before you recall the country. Anchor Kelowna to Canada first, then to what it is known for.
 
 Type: explain

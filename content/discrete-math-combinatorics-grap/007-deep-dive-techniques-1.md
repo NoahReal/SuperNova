@@ -50,31 +50,31 @@ Graph: Confusing it with a chart.
 Type: short
 Q: How many ways can 5 distinct items be arranged in a line?
 A: 5 factorial, which is 120.
-Choices: When every vertex has even degree. ; 10, from 5 choose 2.
+Choices: 10, from 5 choose 2. ; When every vertex has even degree.
 Why: Counting arrangements underlies probability and algorithms. Using combinations when order matters.
 
 Type: short
 Q: How many ways can you choose 2 items from 5 when order does not matter?
 A: 10, from 5 choose 2.
-Choices: 5 factorial, which is 120. ; When every vertex has even degree.
+Choices: 5 factorial, which is 120. ; A connected graph with no cycles.
 Why: It counts groups, not sequences. Counting each group twice.
 
 Type: recall
 Q: What does the pigeonhole principle say?
 A: If more than n items go into n boxes, some box holds at least two.
-Choices: The shortest paths from a start vertex in a graph with non-negative edge weights. ; The number of edges attached to it.
+Choices: The number of edges attached to it. ; Prove the base case, then prove that if it holds for n it holds for n+1.
 Why: It proves existence without finding the item. Thinking it tells you which box.
 
 Type: recall
 Q: What are the two steps of mathematical induction?
 A: Prove the base case, then prove that if it holds for n it holds for n+1.
-Choices: The number of edges attached to it. ; A set of vertices joined by edges.
+Choices: A set of vertices joined by edges. ; If more than n items go into n boxes, some box holds at least two.
 Why: It proves statements for all whole numbers. Skipping the base case.
 
 Type: recall
 Q: What is a graph in graph theory?
 A: A set of vertices joined by edges.
-Choices: The number of edges attached to it. ; If more than n items go into n boxes, some box holds at least two.
+Choices: Prove the base case, then prove that if it holds for n it holds for n+1. ; The shortest paths from a start vertex in a graph with non-negative edge weights.
 Why: It models networks like roads, friendships and the web. Confusing it with a chart.
 
 Type: explain

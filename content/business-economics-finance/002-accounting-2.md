@@ -31,42 +31,42 @@ Amortization: Same idea for intangible assets like patents, or paying down a loa
 Type: short
 Q: Which accounting fits this description: When unsure, don't overstate assets or income.
 A: Conservatism / prudence
-Choices: Going concern ; Net margin
+Choices: Accounts receivable / payable ; Gross margin
 
 Type: short
 Q: Which accounting fits this description: Snapshot of assets, liabilities and equity at a point in time.
 A: Balance sheet
-Choices: CVP analysis ; Statement of changes in equity
+Choices: Debits and credits ; Variance analysis
 
 Type: short
 Q: Which accounting fits this description: Revenue minus expenses over a period = net income (profit).
 A: Income statement
-Choices: Cash flow statement ; Enron scandal (2001)
+Choices: ROE / ROA ; Double-entry bookkeeping
 
 Type: short
 Q: Which accounting fits this description: Cash from operating, investing and financing activities.
 A: Cash flow statement
-Choices: Double-entry bookkeeping ; Break-even point
+Choices: Contribution margin ; Job-order vs process costing
 
 Type: short
 Q: Which accounting fits this description: How owners' equity changed (net income, dividends, share issues).
 A: Statement of changes in equity
-Choices: CPA ; Current ratio
+Choices: Cash flow statement ; Contribution margin
 
 Type: short
 Q: Which accounting fits this description: Due or used within one year vs longer.
 A: Current vs non-current
-Choices: Balance sheet ; Activity-based costing (ABC)
+Choices: Income statement ; Depreciation
 
 Type: short
 Q: Which accounting fits this description: Spreading a long-lived asset's cost over its useful life (straight-line, declining balance).
 A: Depreciation
-Choices: GAAP / IFRS / ASPE ; Gross margin
+Choices: Managerial accounting ; Inventory methods
 
 Type: short
 Q: Which accounting fits this description: Same idea for intangible assets like patents, or paying down a loan.
 A: Amortization
-Choices: CVP analysis ; Income statement
+Choices: Break-even point ; Accrual vs cash basis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Conservatism / prudence, Balance sheet, Income statement, Cash flow statement).

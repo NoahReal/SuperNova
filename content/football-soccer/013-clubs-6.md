@@ -53,52 +53,52 @@ Auxerre: Small Burgundy club built by legendary coach Guy Roux, who managed it f
 Type: short
 Q: Which club fits this description: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture.
 A: St. Pauli
-Choices: Shanghai Port ; Grêmio
+Choices: Lech Poznań ; Portland Timbers
 
 Type: short
 Q: Which club fits this description: Bavarian club that has held a Bundesliga place since 2011 on a modest budget.
 A: FC Augsburg
-Choices: RB Leipzig ; Cavalry FC
+Choices: Toulouse ; Mallorca
 
 Type: short
 Q: Which club fits this description: Lower Saxony club, two-time German champions, that has spent recent years in the second tier.
 A: Hannover 96
-Choices: Parma ; FC Zürich
+Choices: Atlético Mineiro ; Nantes
 
 Type: short
 Q: Which club fits this description: France's most passionately supported club and the only French side to win the old European Cup (1993). Plays "Le Classique" against PSG.
 A: Marseille
-Choices: Queens Park Rangers ; Sturm Graz
+Choices: Young Boys ; Monterrey
 
 Type: short
 Q: Which club fits this description: Club from the tiny principality, famous for developing young talent like Mbappé, Henry and Bernardo Silva. Reached the 2004 Champions League final.
 A: Monaco
-Choices: Red Star Belgrade ; Pumas UNAM
+Choices: Bournemouth ; Villarreal
 
 Type: short
 Q: Which club fits this description: Riviera club owned by INEOS (also owners of a stake in Man United), four-time French champions from the 1950s.
 A: Nice
-Choices: Wydad Casablanca ; Werder Bremen
+Choices: Toluca ; Hibernian
 
 Type: short
 Q: Which club fits this description: Ten-time French champions, the joint record, and the "Green" giants of the 1970s.
 A: Saint-Étienne
-Choices: Shakhtar Donetsk ; Zenit Saint Petersburg
+Choices: Athletic Club ; Braga
 
 Type: short
 Q: Which club fits this description: Southern French club that won the 2023 Coupe de France.
 A: Toulouse
-Choices: Ipswich Town ; Sporting CP
+Choices: Brest ; Manchester United
 
 Type: short
 Q: Which club fits this description: Alsace club owned by BlueCo (Chelsea's owners), using it to develop young players.
 A: Strasbourg
-Choices: Torino ; Botafogo
+Choices: Al Ahly ; Real Sociedad
 
 Type: short
 Q: Which club fits this description: Won a shock Ligue 1 title in 2012 with Olivier Giroud.
 A: Montpellier
-Choices: Braga ; Toronto FC
+Choices: Wrexham ; Paris Saint-Germain
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (St. Pauli, FC Augsburg, 1. FC Kaiserslautern, Hannover 96).

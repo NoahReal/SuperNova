@@ -62,43 +62,43 @@ Epoch, batch and iteration: Too many epochs leads to memorising the training dat
 Type: recall
 Q: What is a loss function?
 A: A number measuring how wrong the network's predictions are, training tries to make it smaller.
-Choices: It rescales each layer's inputs to a steady mean and spread during training. ; The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
+Choices: The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus. ; It rescales each layer's inputs to a steady mean and spread during training.
 Why: Common choices are mean squared error for numbers and cross-entropy for categories. The network optimises exactly what the loss measures, so a badly chosen loss teaches the wrong goal.
 
 Type: recall
 Q: How does gradient descent work?
 A: It repeatedly moves each weight a small step in the direction that lowers the loss fastest.
-Choices: The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus. ; Each step uses a small random batch, which is much faster and adds helpful noise.
+Choices: Randomly switching off a share of neurons on each training step. ; It rescales each layer's inputs to a steady mean and spread during training.
 Why: The gradient points uphill, so you step the opposite way: w ← w − learning rate × gradient. It can get stuck on flat plateaus or in poor valleys, and its speed depends on the learning rate.
 
 Type: recall
 Q: What is backpropagation?
 A: The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
-Choices: Randomly switching off a share of neurons on each training step. ; How big a step the optimiser takes on each update.
+Choices: How big a step the optimiser takes on each update. ; It rescales each layer's inputs to a steady mean and spread during training.
 Why: The error is passed backwards layer by layer, giving every weight its gradient in one efficient sweep. In very deep or recurrent networks gradients can vanish or explode as they travel back.
 
 Type: recall
 Q: What does the learning rate control?
 A: How big a step the optimiser takes on each update.
-Choices: It adds a penalty for large weights, pushing the model toward simpler, smoother functions. ; A number measuring how wrong the network's predictions are, training tries to make it smaller.
+Choices: Gradients can shrink to near zero or blow up as they are multiplied back through many layers. ; Randomly switching off a share of neurons on each training step.
 Why: Too large and the loss bounces around or blows up, too small and training crawls. It's usually the most important setting to tune, schedules and warm-up change it during training.
 
 Type: recall
 Q: Why train on mini-batches instead of the whole dataset?
 A: Each step uses a small random batch, which is much faster and adds helpful noise.
-Choices: The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data. ; The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
+Choices: It adds a penalty for large weights, pushing the model toward simpler, smoother functions. ; Gradients can shrink to near zero or blow up as they are multiplied back through many layers.
 Why: The batch gradient is a cheap, noisy estimate of the full gradient, so the model takes many quick steps. Noisy steps need a tuned learning rate, very large batches can generalise slightly worse.
 
 Type: recall
 Q: What does the Adam optimizer add over plain SGD?
 A: Momentum plus a separate, adaptive learning rate for each parameter.
-Choices: The model memorises the training data, noise included, and does worse on new data. ; Randomly switching off a share of neurons on each training step.
+Choices: It rescales each layer's inputs to a steady mean and spread during training. ; Each step uses a small random batch, which is much faster and adds helpful noise.
 Why: It keeps running averages of recent gradients and of their squares, and scales each step by them. It's fast and forgiving, but it can generalise slightly worse than well-tuned SGD on some tasks.
 
 Type: recall
 Q: What is the difference between an epoch, a batch and an iteration?
 A: A batch is a chunk of examples, an iteration is one update on one batch, and an epoch is one full pass over the training data.
-Choices: It rescales each layer's inputs to a steady mean and spread during training. ; Momentum plus a separate, adaptive learning rate for each parameter.
+Choices: How big a step the optimiser takes on each update. ; The model memorises the training data, noise included, and does worse on new data.
 Why: With 10,000 examples and batches of 100, one epoch is 100 iterations. Too many epochs leads to memorising the training data (overfitting).
 
 Type: explain

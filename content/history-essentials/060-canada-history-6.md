@@ -31,42 +31,42 @@ World War II: About 1.1 million served and 45,000 died; Dieppe (1942), Italy, Ju
 Type: short
 Q: Which canada history fits this description: Munitions ship blast killed about 2,000, the largest man-made explosion before the atomic bomb.
 A: Halifax Explosion
-Choices: World War II ; US tariffs and "51st state" tensions
+Choices: Indian Act ; Quebec City founded
 
 Type: short
 Q: Which canada history fits this description: Split English and French Canada.
 A: Conscription Crisis
-Choices: Jacques Cartier claims Gaspé for France ; Quebec City founded
+Choices: Constitution Act ; Persons Case
 
 Type: short
 Q: Which canada history fits this description: Most women got the federal vote, Quebec women only provincially in 1940.
 A: Women win the federal vote
-Choices: Klondike Gold Rush ; American invasion of Quebec
+Choices: Cannabis legalised ; Plains of Abraham
 
 Type: short
 Q: Which canada history fits this description: Largest strike in Canadian history.
 A: Winnipeg General Strike
-Choices: Maple Leaf flag ; Numbered Treaties 1-11
+Choices: Oka Crisis ; Klondike Gold Rush
 
 Type: short
 Q: Which canada history fits this description: The Famous Five won recognition of women as "persons" eligible for the Senate.
 A: Persons Case
-Choices: Charlottetown and Quebec Conferences ; Rebellions in Upper and Lower Canada
+Choices: War of 1812 ; Maple Leaf flag
 
 Type: short
 Q: Which canada history fits this description: Canada gained legislative independence from Britain.
 A: Statute of Westminster
-Choices: St. Lawrence Seaway opens ; Hudson's Bay Company chartered
+Choices: Île Sainte-Croix and Port-Royal (1605) ; Meech Lake and Charlottetown Accords fail
 
 Type: short
 Q: Which canada history fits this description: Prairie drought, On-to-Ottawa Trek (1935).
 A: Great Depression
-Choices: Charlottetown and Quebec Conferences ; Persons Case
+Choices: Centennial and Expo 67 ; PEI joins Confederation
 
 Type: short
 Q: Which canada history fits this description: About 1.1 million served and 45,000 died, Dieppe (1942), Italy, Juno Beach on D-Day, liberation of the Netherlands, Japanese Canadians interned.
 A: World War II
-Choices: Treaty of Paris and Royal Proclamation ; Centennial and Expo 67
+Choices: Quebec City founded ; Cannabis legalised
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Halifax Explosion, Conscription Crisis, Women win the federal vote, Winnipeg General Strike).

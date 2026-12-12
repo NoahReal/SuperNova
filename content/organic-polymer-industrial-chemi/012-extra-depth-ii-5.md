@@ -59,43 +59,43 @@ Soap: Cracking.
 Type: short
 Q: What does the chlor-alkali process make?
 A: Chlorine and sodium hydroxide from brine.
-Choices: A hydroxyl, OH. ; Hydrocarbons with a carbon double bond.
+Choices: Hydrocarbons with a triple bond. ; Molecules that are non-superimposable mirror images.
 Why: Electrolysis. Gas.
 
 Type: short
 Q: What does a catalyst do?
 A: Speeds a reaction without being consumed.
-Choices: Saturated hydrocarbons with single bonds. ; Hydrocarbons with a carbon double bond.
+Choices: Ethylene monomers by addition. ; A hydroxyl, OH.
 Why: Lower activation. Changes.
 
 Type: recall
 Q: What does Le Chatelier's principle say?
 A: A system shifts to counteract imposed change.
-Choices: Actual product over theoretical product times 100. ; The structure of molecules via hydrogen environments.
+Choices: Actual product over theoretical product times 100. ; An atom group giving a molecule characteristic reactions.
 Why: Equilibrium. Rate.
 
 Type: short
 Q: What is chemical equilibrium?
 A: Forward and reverse rates are equal.
-Choices: Separating liquids by boiling point. ; Saponification of fats with a base.
+Choices: Hydrocarbons with a carbon double bond. ; COOH.
 Why: Dynamic. Stops.
 
 Type: recall
 Q: What is percent yield?
 A: Actual product over theoretical product times 100.
-Choices: A plastic that sets permanently when cured. ; A polymer plus small molecules like water.
+Choices: To shield a functional group during a reaction. ; A plastic that sets permanently when cured.
 Why: Efficiency. Mass.
 
 Type: short
 Q: What is green chemistry?
 A: Designing processes that reduce hazardous substances.
-Choices: Breaking large hydrocarbons into smaller ones. ; Separating liquids by boiling point.
+Choices: Pipes and building materials. ; Speeds a reaction without being consumed.
 Why: Sustainability. Cost.
 
 Type: short
 Q: How is soap made?
 A: Saponification of fats with a base.
-Choices: Mass-to-charge ratio of ions. ; Speeds a reaction without being consumed.
+Choices: Ethylene monomers by addition. ; Chlorine and sodium hydroxide from brine.
 Why: Hydrolysis. Cracking.
 
 Type: explain

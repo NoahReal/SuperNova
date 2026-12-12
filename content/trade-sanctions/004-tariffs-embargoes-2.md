@@ -41,13 +41,13 @@ Supply chain resilience: Higher cost than the cheapest supplier.
 Type: recall
 Q: Why does the dollar give the US sanctions power?
 A: Most trade and reserves are in dollars, clearing through US banks.
-Choices: Moving supply chains to allied countries to cut geopolitical risk. ; Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
+Choices: It cuts tariffs among members while each keeps its own external tariff. ; They specialize where opportunity cost is lowest and trade for the rest.
 Why: Foreign banks risk losing access if they defy sanctions. Overuse encourages other currencies.
 
 Type: recall
 Q: What does a free trade agreement do?
 A: It cuts tariffs among members while each keeps its own external tariff.
-Choices: Moving supply chains to allied countries to cut geopolitical risk. ; They specialize where opportunity cost is lowest and trade for the rest.
+Choices: A messaging network used by banks for cross-border payments. ; Moving supply chains to allied countries to cut geopolitical risk.
 Why: Rules of origin prevent third-country goods slipping through. Compliance paperwork can exceed tariff savings.
 
 Type: recall
@@ -59,7 +59,7 @@ Why: A deficit means a capital account surplus. Long deficits raise debt and vul
 Type: recall
 Q: What is friend-shoring?
 A: Moving supply chains to allied countries to cut geopolitical risk.
-Choices: A messaging network used by banks for cross-border payments. ; Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
+Choices: It raised US tariffs in 1930, prompting retaliation and shrinking world trade. ; It cuts tariffs among members while each keeps its own external tariff.
 Why: Trusted partners reduce disruption risk. Higher cost than the cheapest supplier.
 
 Type: explain

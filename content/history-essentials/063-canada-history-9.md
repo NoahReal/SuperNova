@@ -29,37 +29,37 @@ US tariffs and "51st state" tensions: Strained relations with the US shaped the 
 Type: short
 Q: Which canada history fits this description: Inuit-majority territory.
 A: Nunavut created
-Choices: Numbered Treaties 1-11 ; British Columbia joins
+Choices: Conscription Crisis ; Great Depression
 
 Type: short
 Q: Which canada history fits this description: 158 Canadian soldiers died, Canada's longest war.
 A: Afghanistan mission
-Choices: Red River Resistance ; Loyalist migration
+Choices: British Columbia joins ; US tariffs and "51st state" tensions
 
 Type: short
 Q: Which canada history fits this description: Fourth country in the world.
 A: Same-sex marriage legalised
-Choices: Responsible government ; Oka Crisis
+Choices: Residential school system ; Meech Lake and Charlottetown Accords fail
 
 Type: short
 Q: Which canada history fits this description: Followed by the Truth and Reconciliation Commission (2008-2015).
 A: Residential schools apology
-Choices: Rebellions in Upper and Lower Canada ; Numbered Treaties 1-11
+Choices: Quiet Revolution ; Treaty of Utrecht
 
 Type: short
 Q: Which canada history fits this description: Second country nationally after Uruguay.
 A: Cannabis legalised
-Choices: Universal medicare legislation ; Confederation Bridge opens
+Choices: Conscription Crisis ; Loyalist migration
 
 Type: short
 Q: Which canada history fits this description: Deadliest in Canadian history (22 killed).
 A: Nova Scotia mass shooting
-Choices: Meech Lake and Charlottetown Accords fail ; Maple Leaf flag
+Choices: Statute of Westminster ; Halifax Explosion
 
 Type: short
 Q: Which canada history fits this description: Strained relations with the US shaped the 2025 election won by Mark Carney.
 A: US tariffs and "51st state" tensions
-Choices: Residential schools apology ; Conscription Crisis
+Choices: Maple Leaf flag ; Women win the federal vote
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nunavut created, Afghanistan mission, Same-sex marriage legalised, Residential schools apology).

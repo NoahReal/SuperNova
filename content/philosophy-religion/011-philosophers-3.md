@@ -31,42 +31,42 @@ Plotinus: Everything flows from "the One.".
 Type: short
 Q: Which philosopher fits this description: Analects, virtue, ritual, family loyalty and good government.
 A: Confucius
-Choices: Edmund Burke ; Maimonides
+Choices: Hannah Arendt ; Gottfried Leibniz
 
 Type: short
 Q: Which philosopher fits this description: Human nature is basically good.
 A: Mencius
-Choices: Adi Shankara ; Michel Foucault
+Choices: William of Ockham ; Michel Foucault
 
 Type: short
 Q: Which philosopher fits this description: Butterfly dream: am I a man dreaming of a butterfly or the reverse?
 A: Zhuangzi
-Choices: Seneca ; Mary Wollstonecraft
+Choices: Baruch Spinoza ; Blaise Pascal
 
 Type: short
 Q: Which philosopher fits this description: Human nature is bad and must be shaped by education.
 A: Xunzi
-Choices: David Hume ; Augustine of Hippo
+Choices: Albert Camus ; Bertrand Russell
 
 Type: short
 Q: Which philosopher fits this description: The Art of War: win without fighting, know yourself and your enemy.
 A: Sun Tzu
-Choices: Marshall McLuhan ; Blaise Pascal
+Choices: Zeno of Citium ; David Hume
 
 Type: short
 Q: Which philosopher fits this description: Emptiness (sunyata): nothing has independent existence.
 A: Nagarjuna
-Choices: Marcus Aurelius ; Thomas Aquinas
+Choices: Peter Singer ; René Descartes
 
 Type: short
 Q: Which philosopher fits this description: Non-dualism: the self (atman) is identical to ultimate reality (Brahman).
 A: Adi Shankara
-Choices: Jean-Paul Sartre ; Augustine of Hippo
+Choices: Plotinus ; John Stuart Mill
 
 Type: short
 Q: Which philosopher fits this description: Everything flows from "the One."
 A: Plotinus
-Choices: Edmund Burke ; Al-Ghazali
+Choices: Michel Foucault ; Adam Smith
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confucius, Mencius, Zhuangzi, Xunzi).

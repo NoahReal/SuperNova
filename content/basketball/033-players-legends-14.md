@@ -39,52 +39,52 @@ Steve Kerr: Five-time champion as a player and four-time as Golden State's coach
 Type: short
 Q: Which players & legend fits this description: "Kill Bill," three-time EuroLeague champion and Final Four MVP.
 A: Vassilis Spanoulis
-Choices: Michael Jordan ; Gregg Popovich
+Choices: Carmelo Anthony ; Arike Ogunbowale
 
 Type: short
 Q: Which players & legend fits this description: Four-time EuroLeague champion as a player, then a top coach.
 A: Šarūnas Jasikevičius
-Choices: Kahleah Copper ; OG Anunoby
+Choices: Michael Jordan ; Gregg Popovich
 
 Type: short
 Q: Which players & legend fits this description: Barcelona legend famous for his "bomba" floater.
 A: Juan Carlos Navarro
-Choices: Bob Cousy ; Mike James
+Choices: Kahleah Copper ; OG Anunoby
 
 Type: short
 Q: Which players & legend fits this description: Real Madrid icon famous for long-range buzzer-beaters.
 A: Sergio Llull
-Choices: Josh Giddey ; Steve Kerr
+Choices: Bob Cousy ; Mike James
 
 Type: short
 Q: Which players & legend fits this description: Argentine point guard and Real Madrid star.
 A: Facundo Campazzo
-Choices: Šarūnas Jasikevičius ; Chauncey Billups
+Choices: Josh Giddey ; Steve Kerr
 
 Type: short
 Q: Which players & legend fits this description: The EuroLeague's all-time leading scorer.
 A: Mike James
-Choices: Jaylen Brown ; Sue Bird
+Choices: Šarūnas Jasikevičius ; Chauncey Billups
 
 Type: short
 Q: Which players & legend fits this description: Spurs coach with five titles and the most regular-season wins in NBA history, stepped down in 2025.
 A: Gregg Popovich
-Choices: Maya Moore ; Patrick Ewing
+Choices: Jaylen Brown ; Sue Bird
 
 Type: short
 Q: Which players & legend fits this description: "The Zen Master," won a record 11 titles coaching the Bulls and Lakers.
 A: Phil Jackson
-Choices: Zion Williamson ; Sergio Llull
+Choices: Maya Moore ; Patrick Ewing
 
 Type: short
 Q: Which players & legend fits this description: Architect of the Celtics dynasty, famous for lighting victory cigars.
 A: Red Auerbach
-Choices: Jalen Brunson ; Natalie Achonwa
+Choices: Zion Williamson ; Sergio Llull
 
 Type: short
 Q: Which players & legend fits this description: Coached "Showtime" Lakers and built Miami's titles as president.
 A: Pat Riley
-Choices: Cooper Flagg ; David Robinson
+Choices: Jalen Brunson ; Natalie Achonwa
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vassilis Spanoulis, Šarūnas Jasikevičius, Juan Carlos Navarro, Sergio Llull).

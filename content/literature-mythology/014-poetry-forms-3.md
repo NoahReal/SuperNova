@@ -27,27 +27,27 @@ Which poetry & form fits this description: Emotion and nature; ordinary life; ex
 Type: short
 Q: Which poetry & form fits this description: A narrator whose account can't be trusted.
 A: Unreliable narrator
-Choices: Alliteration ; Stream of consciousness
+Choices: Limerick ; Personification
 
 Type: short
 Q: Which poetry & form fits this description: Writing that follows a character's flow of thoughts.
 A: Stream of consciousness
-Choices: Iambic pentameter ; Haiku
+Choices: Iambic pentameter ; Allegory
 
 Type: short
 Q: Which poetry & form fits this description: Realistic world with matter-of-fact magical elements.
 A: Magical realism
-Choices: Epic ; Metaphor vs simile
+Choices: Epic ; Personification
 
 Type: short
 Q: Which poetry & form fits this description: Nightmarish society vs ideal society.
 A: Dystopia vs utopia
-Choices: Bildungsroman ; Limerick
+Choices: Protagonist / antagonist ; Sonnet
 
 Type: short
 Q: Which poetry & form fits this description: Coming-of-age novel.
 A: Bildungsroman
-Choices: Epic ; Dystopia vs utopia
+Choices: Epic ; Tragic flaw (hamartia)
 
 Type: recall
 Q: Which poetry & form fits this description: Emotion and nature, ordinary life, experimental breaks, playful self-awareness.

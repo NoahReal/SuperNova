@@ -68,49 +68,49 @@ Hub and spoke: Point-to-point.
 Type: recall
 Q: What is load factor?
 A: The share of available seats filled by passengers.
-Choices: To lock in prices and cut volatility. ; Rules allowing twin-engine planes to fly far from diversion airports.
+Choices: Routes funnel through central airports to connect many cities. ; Groups like Star Alliance sharing routes and loyalty.
 Why: It drives airline profit. Using total passengers.
 
 Type: recall
 Q: What is available seat kilometres?
 A: Seats times distance flown, a capacity measure.
-Choices: To lock in prices and cut volatility. ; It adds revenue using spare capacity on passenger flights.
+Choices: Routes funnel through central airports to connect many cities. ; To lock in prices and cut volatility.
 Why: It is the unit cost base. Counting passengers.
 
 Type: short
 Q: What is revenue passenger kilometres?
 A: Paying passengers times distance flown.
-Choices: Feed hubs from smaller cities. ; It preserves capital and adds flexibility.
+Choices: Revenue per available seat kilometre. ; Keeping safe separation and orderly flow.
 Why: It measures demand. Using seats.
 
 Type: short
 Q: What is CASK?
 A: Cost per available seat kilometre.
-Choices: Domestic transport reserved for national carriers. ; They generate high-margin revenue from partners.
+Choices: Maintenance, repair and overhaul. ; Feed hubs from smaller cities.
 Why: Low-cost carriers minimize it. Using revenue.
 
 Type: short
 Q: What is RASK?
 A: Revenue per available seat kilometre.
-Choices: Domestic transport reserved for national carriers. ; They generate high-margin revenue from partners.
+Choices: Airbus and Boeing. ; Revenue per passenger kilometre.
 Why: It must exceed CASK to profit. Using cost.
 
 Type: short
 Q: What is airline yield?
 A: Revenue per passenger kilometre.
-Choices: Treaties liberalizing international air service. ; Low single digits.
+Choices: No-shows would otherwise leave empty seats. ; Airbus and Boeing.
 Why: It reflects pricing power. Using load factor.
 
 Type: recall
 Q: What is a breakeven load factor?
 A: The fill rate at which revenue equals cost.
-Choices: Fees airlines pay for landing and facilities. ; One airline sells seats on another's flight.
+Choices: Pilots, crew and ground staff are numerous and skilled. ; Seats times distance flown, a capacity measure.
 Why: Typically 75 to 85 percent. Saying 50.
 
 Type: recall
 Q: What is a hub-and-spoke network?
 A: Routes funnel through central airports to connect many cities.
-Choices: The share of available seats filled by passengers. ; Single aircraft type, quick turns, no frills and secondary airports.
+Choices: A twin-aisle plane used for long routes. ; Seats times distance flown, a capacity measure.
 Why: It boosts connections. Point-to-point.
 
 Type: explain

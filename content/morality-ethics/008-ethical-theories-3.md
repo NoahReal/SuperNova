@@ -31,42 +31,42 @@ Emotivism: Moral statements express feelings and attitudes rather than facts.
 Type: short
 Q: Which ethical theorie fits this description: Cultures' moral codes should be understood on their own terms
 A: Cultural relativism
-Choices: Preference utilitarianism ; Stoic ethics
+Choices: Moral realism ; Natural law theory
 
 Type: short
 Q: Which ethical theorie fits this description: There are objective moral facts independent of what anyone believes
 A: Moral realism
-Choices: Contractualism ; Ethical egoism
+Choices: Land ethic ; Ethics of care
 
 Type: short
 Q: Which ethical theorie fits this description: Right and wrong are determined by God's commands
 A: Divine command theory
-Choices: Error theory ; Ethics of care
+Choices: Error theory ; Animal rights theory
 
 Type: short
 Q: Which ethical theorie fits this description: Morality derives from human nature and reason, aimed at the human good
 A: Natural law theory
-Choices: Moral realism ; Act utilitarianism
+Choices: Emotivism ; Deontology
 
 Type: short
 Q: Which ethical theorie fits this description: Moral life centres on relationships, empathy and responsibility to those who depend on us
 A: Ethics of care
-Choices: Preference utilitarianism ; Virtue ethics
+Choices: Natural law theory ; Preference utilitarianism
 
 Type: short
 Q: Which ethical theorie fits this description: There are no moral facts, nothing is truly right or wrong
 A: Moral nihilism
-Choices: Ethical egoism ; Social contract theory
+Choices: Particularism ; Moral realism
 
 Type: short
 Q: Which ethical theorie fits this description: Moral claims aim at truth but are all false because no moral facts exist
 A: Error theory
-Choices: Divine command theory ; Particularism
+Choices: Rule utilitarianism ; Golden mean
 
 Type: short
 Q: Which ethical theorie fits this description: Moral statements express feelings and attitudes rather than facts
 A: Emotivism
-Choices: Stoic ethics ; Ethical egoism
+Choices: Speciesism ; Moral relativism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cultural relativism, Moral realism, Divine command theory, Natural law theory).

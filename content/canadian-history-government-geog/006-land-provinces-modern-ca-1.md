@@ -61,25 +61,25 @@ Why: Territories have powers delegated from Parliament. Nunavut was created in 1
 Type: recall
 Q: Which province is smallest and which is largest by area?
 A: Prince Edward Island is smallest, Quebec is the largest province by area.
-Choices: A huge region of ancient Precambrian rock covering much of eastern and central Canada. ; The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
+Choices: It carries ships and trade from the Atlantic deep into North America and holds a fifth of the world's fresh surface water. ; The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
 Why: Nunavut is the largest territory. Ontario has the most people.
 
 Type: recall
 Q: What is the Canadian Shield?
 A: A huge region of ancient Precambrian rock covering much of eastern and central Canada.
-Choices: The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians. ; It has the highest tides in the world.
+Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
 Why: It holds minerals, lakes and thin soil. Thin soils limit farming.
 
 Type: recall
 Q: What is special about the Bay of Fundy?
 A: It has the highest tides in the world.
-Choices: A huge region of ancient Precambrian rock covering much of eastern and central Canada. ; In April 1917 the four Canadian divisions fought together and captured the ridge in World War I.
+Choices: Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. ; The Canada-United States-Mexico Agreement, effective 2020, replacing NAFTA.
 Why: Its funnel shape amplifies the tide. Tidal energy has proven hard to harness.
 
 Type: recall
 Q: Why does the Great Lakes-St. Lawrence system matter?
 A: It carries ships and trade from the Atlantic deep into North America and holds a fifth of the world's fresh surface water.
-Choices: The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians. ; Prince Edward Island is smallest, Quebec is the largest province by area.
+Choices: The FLQ kidnapped a British diplomat and a Quebec minister, and Ottawa invoked the War Measures Act. ; Prince Edward Island is smallest, Quebec is the largest province by area.
 Why: It supports ports and industry. Pollution and invasive species have harmed it.
 
 Type: short

@@ -65,49 +65,49 @@ Tips: None.
 Type: short
 Q: What is an OTA?
 A: An online travel agency like Booking.com.
-Choices: Demand swings against fixed costs. ; Average daily rate per occupied room.
+Choices: A tax on property purchases. ; It reduces loan size and risk.
 Why: Commission. Hotel.
 
 Type: short
 Q: How does Airbnb affect hotels?
 A: Adds supply and competes on price.
-Choices: Fees for brand and systems. ; It strongly drives value.
+Choices: Tenants pay taxes, insurance and maintenance. ; It reduces loan size and risk.
 Why: Short-term rental. None.
 
 Type: recall
 Q: What is a typical restaurant food cost?
 A: About 28 to 35 percent of sales.
-Choices: Paying a loan down via scheduled payments. ; Provides mortgage insurance and housing research in Canada.
+Choices: An operator runs a hotel for a fee. ; How many times a table is used per service.
 Why: Control. 70.
 
 Type: short
 Q: What is prime cost?
 A: Food plus labour.
-Choices: Low pay and irregular hours. ; Average daily rate per occupied room.
+Choices: Lower supply and quality over time. ; Recent sales of similar properties.
 Why: 60 percent guide. Rent.
 
 Type: short
 Q: What is a typical restaurant profit margin?
 A: About 3 to 5 percent.
-Choices: Food plus labour. ; Low pay and irregular hours.
+Choices: Estimates a property's market value. ; Amplifies gains and losses.
 Why: Thin. 30.
 
 Type: recall
 Q: What is table turnover?
 A: How many times a table is used per service.
-Choices: Paying a loan down via scheduled payments. ; A company owning income-producing real estate listed for investors.
+Choices: A company owning income-producing real estate listed for investors. ; Paying a loan down via scheduled payments.
 Why: Efficiency. Seats.
 
 Type: short
 Q: What is menu engineering?
 A: Designing menus to promote profitable items.
-Choices: It strongly drives value. ; Amplifies gains and losses.
+Choices: Interest rates, credit and supply lags. ; Net operating income before debt service.
 Why: Stars. Cooking.
 
 Type: recall
 Q: Why do tips matter in hospitality?
 A: They form a large part of staff income.
-Choices: Qualifying at a higher rate than the offered one. ; How many times a table is used per service.
+Choices: Qualifying at a higher rate than the offered one. ; Franchise or manage hotels owned by others.
 Why: Wages. None.
 
 Type: explain

@@ -59,43 +59,43 @@ Romantic: Calling it restrained.
 Type: short
 Q: What is abstract art?
 A: Art not depicting recognizable subjects.
-Choices: Prehistoric cave paintings in France. ; Strings.
+Choices: Idealized proportion and balance. ; Strings.
 Why: Kandinsky and Pollock explored it. Calling it unskilled.
 
 Type: recall
 Q: What did Pop art use?
 A: Imagery from mass media and consumer culture.
-Choices: The Mona Lisa and The Last Supper. ; Medieval, Renaissance, Baroque, Classical, Romantic, then modern.
+Choices: Medieval, Renaissance, Baroque, Classical, Romantic, then modern. ; The Mona Lisa and The Last Supper.
 Why: Warhol is the icon. Calling it fine art tradition.
 
 Type: recall
 Q: What is the order of Western music eras?
 A: Medieval, Renaissance, Baroque, Classical, Romantic, then modern.
-Choices: The Mona Lisa and The Last Supper. ; The Bronx, New York, in the 1970s.
+Choices: Capturing light and fleeting moments with loose brushwork. ; Imagery from mass media and consumer culture.
 Why: Styles evolve. Placing Classical before Baroque.
 
 Type: short
 Q: What is Bach known for?
 A: Baroque counterpoint, like the Brandenburg Concertos.
-Choices: Water Lilies and Impression, Sunrise. ; Expressive brushwork like Starry Night.
+Choices: Cubism. ; Drama, movement and strong contrast.
 Why: He shaped Western music. Calling him Classical.
 
 Type: recall
 Q: What did Mozart compose?
 A: Operas, symphonies and concertos in the Classical style.
-Choices: Imagery from mass media and consumer culture. ; It bridges Classical and Romantic, and he composed after losing hearing.
+Choices: Capturing light and fleeting moments with loose brushwork. ; The Bronx, New York, in the 1970s.
 Why: He was a prodigy. Calling him Romantic.
 
 Type: recall
 Q: What is notable about Beethoven's music?
 A: It bridges Classical and Romantic, and he composed after losing hearing.
-Choices: Imagery from mass media and consumer culture. ; The Mona Lisa and The Last Supper.
+Choices: The Mona Lisa and The Last Supper. ; Capturing light and fleeting moments with loose brushwork.
 Why: His Ninth includes Ode to Joy. Saying he was deaf from birth.
 
 Type: short
 Q: What does Romantic music emphasize?
 A: Emotion and expression.
-Choices: The Sistine Chapel ceiling. ; Idealized proportion and balance.
+Choices: Linear perspective and realism. ; Stylized figures and symbolic conventions.
 Why: Chopin and Brahms wrote it. Calling it restrained.
 
 Type: explain

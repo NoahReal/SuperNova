@@ -31,42 +31,42 @@ Louis Riel: Founded Manitoba; executed after the North-West Resistance.
 Type: short
 Q: Which historical figure fits this description: Led the Union in the Civil War, Emancipation Proclamation, assassinated.
 A: Abraham Lincoln
-Choices: Leonardo da Vinci ; Queen Elizabeth II
+Choices: Vladimir Lenin ; Qin Shi Huang
 
 Type: short
 Q: Which historical figure fits this description: Led enslaved people to freedom, some to Canada, on the Underground Railroad.
 A: Harriet Tubman
-Choices: Nelson Mandela ; Julius Caesar
+Choices: Joan of Arc ; John F. Kennedy
 
 Type: short
 Q: Which historical figure fits this description: Escaped slavery to become a great orator and writer.
 A: Frederick Douglass
-Choices: Lester B. Pearson ; Moses
+Choices: Otto von Bismarck ; Isaac Brock
 
 Type: short
 Q: Which historical figure fits this description: Wrote The Communist Manifesto and Das Kapital.
 A: Karl Marx
-Choices: Tutankhamun ; Samuel de Champlain
+Choices: Cyrus the Great ; Pierre Elliott Trudeau
 
 Type: short
 Q: Which historical figure fits this description: Unified Germany in 1871.
 A: Otto von Bismarck
-Choices: Isaac Brock ; Henry VIII
+Choices: Martin Luther King Jr. ; Ramesses II
 
 Type: short
 Q: Which historical figure fits this description: First PM, built the railway, responsible for harsh policies toward Indigenous peoples.
 A: John A. Macdonald
-Choices: Ashoka ; Samuel de Champlain
+Choices: Benito Mussolini ; Akbar the Great
 
 Type: short
 Q: Which historical figure fits this description: Brought Quebec into Confederation.
 A: George-Étienne Cartier
-Choices: Thomas Jefferson ; Constantine the Great
+Choices: Wilfrid Laurier ; Louis XIV
 
 Type: short
 Q: Which historical figure fits this description: Founded Manitoba, executed after the North-West Resistance.
 A: Louis Riel
-Choices: Otto von Bismarck ; George Washington
+Choices: Lester B. Pearson ; Simón Bolívar
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abraham Lincoln, Harriet Tubman, Frederick Douglass, Karl Marx).

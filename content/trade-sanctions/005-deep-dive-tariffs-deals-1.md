@@ -62,7 +62,7 @@ WTO dispute settlement: Enforcement is weak.
 Type: recall
 Q: Who pays a tariff?
 A: Mostly domestic consumers and importers, through higher prices.
-Choices: Rules like standards and licences that limit imports. ; Individuals responsible for human rights abuses and corruption.
+Choices: Using trade or finance pressure to force political change. ; Panels rule on complaints and can authorise retaliation.
 Why: Exporters may cut prices a little. Targeted industries gain.
 
 Type: short
@@ -74,31 +74,31 @@ Why: Quotas create scarcity rents. Both raise domestic prices.
 Type: recall
 Q: What are rules of origin?
 A: Requirements deciding where a product counts as made.
-Choices: Mostly domestic consumers and importers, through higher prices. ; A 1947 trade agreement that lowered tariffs and became the WTO in 1995.
+Choices: Blocking a person's or state's access to funds in a jurisdiction. ; Rules like standards and licences that limit imports.
 Why: They stop tariff dodging. Compliance is costly.
 
 Type: short
 Q: What is a customs union?
 A: Members share a common external tariff.
-Choices: CUSMA, effective in 2020. ; Tariffs that offset foreign subsidies.
+Choices: CUSMA, effective in 2020. ; To limit military and AI capabilities.
 Why: The EU is one. Members lose tariff independence.
 
 Type: recall
 Q: What are non-tariff barriers?
 A: Rules like standards and licences that limit imports.
-Choices: Using shell companies, third countries and crypto. ; Using trade or finance pressure to force political change.
+Choices: Panels rule on complaints and can authorise retaliation. ; Blocking a person's or state's access to funds in a jurisdiction.
 Why: They're harder to measure than tariffs. Used to protect domestic industries.
 
 Type: short
 Q: What are countervailing duties?
 A: Tariffs that offset foreign subsidies.
-Choices: Quotas cap quantity, tariffs tax price. ; Members share a common external tariff.
+Choices: To limit military and AI capabilities. ; Quotas cap quantity, tariffs tax price.
 Why: They respond to unfair aid. Disputes are common.
 
 Type: recall
 Q: How does the WTO settle disputes?
 A: Panels rule on complaints and can authorise retaliation.
-Choices: Tariffs were raised on hundreds of billions of goods starting in 2018. ; Mostly domestic consumers and importers, through higher prices.
+Choices: An area with special rules to attract investment. ; Rules like standards and licences that limit imports.
 Why: The appellate body has been stalled. Enforcement is weak.
 
 Type: explain

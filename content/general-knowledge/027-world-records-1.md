@@ -32,42 +32,42 @@ Longest coastline: Canada (about 243,000 km).
 Type: short
 Q: Which world record fits this description: Mount Everest, 8,849 m (Nepal/China).
 A: Tallest mountain
-Choices: Fastest land animal ; Tallest building
+Choices: Most Olympic medals ; Longest coastline
 
 Type: short
 Q: Which world record fits this description: Nile (about 6,650 km), with the Amazon a close rival by some measurements.
 A: Longest river
-Choices: Largest desert ; Longest bridge over ice-covered water
+Choices: Hottest planet ; Smallest country
 
 Type: short
 Q: Which world record fits this description: Pacific, covering about a third of Earth.
 A: Largest ocean
-Choices: Most valuable companies ; Fastest land animal
+Choices: Best-selling album ; Smallest country
 
 Type: short
 Q: Which world record fits this description: Antarctica (cold desert), Sahara is the largest hot desert.
 A: Largest desert
-Choices: Largest animal ever ; Most Olympic medals
+Choices: Tallest building ; Oldest verified person
 
 Type: short
 Q: Which world record fits this description: Russia (17.1 million km²), Canada is second.
 A: Largest country
-Choices: Tallest building ; Longest river
+Choices: Most Olympic medals ; Best-selling book
 
 Type: short
 Q: Which world record fits this description: Vatican City (0.49 km²).
 A: Smallest country
-Choices: Highest waterfall ; Most populous country
+Choices: Tallest animal ; Most valuable companies
 
 Type: short
 Q: Which world record fits this description: India (passed China in 2023).
 A: Most populous country
-Choices: Longest bridge over ice-covered water ; Most-watched sport
+Choices: Highest tides ; Deepest point
 
 Type: short
 Q: Which world record fits this description: Canada (about 243,000 km).
 A: Longest coastline
-Choices: Hottest planet ; Largest planet
+Choices: Longest railway ; Busiest airport
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tallest mountain, Longest river, Largest ocean, Largest desert).

@@ -43,52 +43,52 @@ Mount Teide: Volcano on Tenerife, the highest point in Spain.
 Type: short
 Q: Which nature & landmark fits this description: Low range in eastern France facing the Black Forest.
 A: Vosges
-Choices: Black Sea ; Lake Constance (Bodensee)
+Choices: Thames ; Central European Time
 
 Type: short
 Q: Which nature & landmark fits this description: Highest range in northern Germany, tied to witch legends.
 A: Harz Mountains
-Choices: Benelux ; Mont Blanc
+Choices: Loch Ness ; Tatra Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Range along the Czech-Polish border.
 A: Sudetes
-Choices: Vistula ; Schengen Area
+Choices: Celtic Sea ; Svalbard
 
 Type: short
 Q: Which nature & landmark fits this description: Dramatic pale limestone peaks in northern Italy, a UNESCO site.
 A: Dolomites
-Choices: Massif Central ; European Union
+Choices: Peloponnese ; Mount Teide
 
 Type: short
 Q: Which nature & landmark fits this description: Mountainous region of northern Scotland with Ben Nevis.
 A: Scottish Highlands
-Choices: Madeira ; Azores
+Choices: Paris Basin ; Baltic states
 
 Type: short
 Q: Which nature & landmark fits this description: Mountainous national park in north Wales.
 A: Snowdonia (Eryri)
-Choices: Europe-Asia boundary ; Riviera
+Choices: Kaliningrad ; Balkan Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Another name for the Scandinavian Mountains.
 A: Kjölen
-Choices: Lake Como ; Cornwall
+Choices: Gibraltar ; Ruhr
 
 Type: short
 Q: Which nature & landmark fits this description: Highest mountain in the UK at 1,345 m.
 A: Ben Nevis
-Choices: Azores ; Tyrrhenian Sea
+Choices: Eurozone ; Carpathian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Greece's highest peak, mythical home of the gods.
 A: Mount Olympus
-Choices: Po ; Ionian Sea
+Choices: Scandinavian Mountains ; Great Hungarian Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Highest peak in mainland Spain.
 A: Mulhacén
-Choices: Sagrada Família ; Dniester
+Choices: Main ; Louvre
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vosges, Harz Mountains, Sudetes, Tatra Mountains).

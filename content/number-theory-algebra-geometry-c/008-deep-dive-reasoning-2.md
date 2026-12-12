@@ -41,7 +41,7 @@ Area and perimeter: Doubling the area.
 Type: recall
 Q: What does the Pythagorean theorem say?
 A: In a right triangle, a^2 + b^2 = c^2 where c is the hypotenuse.
-Choices: Use the Euclidean algorithm, repeatedly taking remainders. ; The exponent to which a base must be raised to get a number.
+Choices: Every integer greater than 1 factors uniquely into primes. ; Use the Euclidean algorithm, repeatedly taking remainders.
 Why: It underlies distance and trigonometry. Using it for non-right triangles.
 
 Type: short

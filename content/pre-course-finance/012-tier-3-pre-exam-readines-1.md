@@ -44,25 +44,25 @@ Efficient markets: Confusing efficient with always correct.
 Type: recall
 Q: Why do NPV analyses use cash flows rather than accounting profit?
 A: Cash is what can be reinvested, accounting profit includes non-cash and allocated items.
-Choices: It magnifies returns up and down, raising equity risk and required return. ; Past prices cannot be used to earn abnormal returns.
+Choices: Past prices cannot be used to earn abnormal returns. ; It magnifies returns up and down, raising equity risk and required return.
 Why: Capital budgeting exam questions hinge on correct cash flows. Including depreciation as a cash outflow or ignoring working capital.
 
 Type: recall
 Q: Should money already spent on a project affect the decision to continue?
 A: No, only future incremental cash flows matter.
-Choices: Past prices cannot be used to earn abnormal returns. ; It magnifies returns up and down, raising equity risk and required return.
+Choices: Cash is what can be reinvested, accounting profit includes non-cash and allocated items. ; Past prices cannot be used to earn abnormal returns.
 Why: Appears in capital budgeting and behavioural questions. Letting past spending justify continuing.
 
 Type: recall
 Q: How does debt affect risk to shareholders?
 A: It magnifies returns up and down, raising equity risk and required return.
-Choices: Cash is what can be reinvested, accounting profit includes non-cash and allocated items. ; No, only future incremental cash flows matter.
+Choices: Past prices cannot be used to earn abnormal returns. ; No, only future incremental cash flows matter.
 Why: Capital structure theory builds from this. Thinking debt always lowers the cost of capital.
 
 Type: recall
 Q: What does the weak-form efficient market hypothesis claim?
 A: Past prices cannot be used to earn abnormal returns.
-Choices: It magnifies returns up and down, raising equity risk and required return. ; No, only future incremental cash flows matter.
+Choices: It magnifies returns up and down, raising equity risk and required return. ; Cash is what can be reinvested, accounting profit includes non-cash and allocated items.
 Why: Informs investing strategy questions. Confusing efficient with always correct.
 
 Type: explain

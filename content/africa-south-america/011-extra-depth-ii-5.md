@@ -65,49 +65,49 @@ Inca: Lima.
 Type: short
 Q: Which country holds most of the Amazon?
 A: Brazil.
-Choices: Algeria. ; A 15th-century Inca site in Peru.
+Choices: Tanzania, Africa's highest peak. ; Crude oil.
 Why: About 60 percent. Peru.
 
 Type: short
 Q: What language is spoken in Brazil?
 A: Portuguese.
-Choices: A leader of independence from Spain. ; Many endemic species like lemurs.
+Choices: Chile, Argentina and Bolivia. ; 1994.
 Why: Colonized by Portugal. Spanish.
 
 Type: short
 Q: What is Brasilia?
 A: Brazil's planned capital.
-Choices: A leader of independence from Spain. ; The Amazon.
+Choices: 1994. ; A leader of independence from Spain.
 Why: Built in 1960. Rio.
 
 Type: short
 Q: What is Sao Paulo?
 A: Brazil's largest city and economic hub.
-Choices: Brazil's planned capital. ; The wealthy 14th-century ruler of Mali.
+Choices: 1994. ; The wealthy 14th-century ruler of Mali.
 Why: Southern hemisphere's largest. Capital.
 
 Type: short
 Q: What is Buenos Aires?
 A: Argentina's capital and largest city.
-Choices: Chile, Argentina and Bolivia. ; Egypt's capital on the Nile.
+Choices: Tanzania, Africa's highest peak. ; Pretoria, Cape Town and Bloemfontein.
 Why: Tango. Chile.
 
 Type: short
 Q: What is Lima?
 A: Peru's capital on the Pacific coast.
-Choices: The Amazon. ; Brazil's planned capital.
+Choices: The world's largest proven oil reserves. ; Brazil.
 Why: Gastronomy. Bolivia.
 
 Type: short
 Q: What is Machu Picchu?
 A: A 15th-century Inca site in Peru.
-Choices: The Nile. ; Brazil.
+Choices: Peru's capital on the Pacific coast. ; 1884 to 1885.
 Why: Cusco region. Aztec.
 
 Type: short
 Q: What was the Inca capital?
 A: Cusco.
-Choices: The Amazon. ; Portuguese.
+Choices: A 15th-century Inca site in Peru. ; Nigeria.
 Why: Empire fell to Pizarro. Lima.
 
 Type: explain

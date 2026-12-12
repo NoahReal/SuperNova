@@ -68,49 +68,49 @@ Dark matter: Calling it black holes.
 Type: recall
 Q: What is a light-year?
 A: The distance light travels in one year, about 9.46 trillion km.
-Choices: The orbit range where liquid water could exist. ; The region from which light has had time to reach us.
+Choices: Its axial tilt of about 23.5 degrees. ; About 3.26 light-years, the distance at which a star shows one arcsecond of parallax.
 Why: It is a unit of distance. Calling it time.
 
 Type: recall
 Q: What is a parsec?
 A: About 3.26 light-years, the distance at which a star shows one arcsecond of parallax.
-Choices: The stage when stars fuse hydrogen into helium. ; When the Moon passes between the Sun and Earth.
+Choices: A region of icy bodies beyond Neptune including Pluto. ; Galaxies recede at speeds proportional to their distance.
 Why: Astronomers use it. Calling it time.
 
 Type: recall
 Q: How does parallax measure distance?
 A: By the apparent shift of a star as Earth orbits the Sun.
-Choices: The stage when stars fuse hydrogen into helium. ; The explosive death of a massive star or a white dwarf accretion.
+Choices: About 3.26 light-years, the distance at which a star shows one arcsecond of parallax. ; The gravity of the Moon and Sun.
 Why: It works for nearby stars. Using it for galaxies.
 
 Type: recall
 Q: What does redshift indicate?
 A: An object moving away, stretching its light to longer wavelengths.
-Choices: The nearest large spiral galaxy, about 2.5 million light-years away. ; By the apparent shift of a star as Earth orbits the Sun.
+Choices: The speed needed to break free of gravity without further thrust. ; The explosive death of a massive star or a white dwarf accretion.
 Why: It shows cosmic expansion. Saying it is red in colour.
 
 Type: recall
 Q: What does Hubble's law say?
 A: Galaxies recede at speeds proportional to their distance.
-Choices: Its axial tilt of about 23.5 degrees. ; The stage when stars fuse hydrogen into helium.
+Choices: Jupiter and Saturn, with Uranus and Neptune as ice giants. ; Predicted faint radiation from black holes due to quantum effects.
 Why: It shows an expanding universe. Saying all move toward us.
 
 Type: recall
 Q: What is the Big Bang theory?
 A: The universe expanded from a hot, dense state about 13.8 billion years ago.
-Choices: The boundary beyond which nothing can return. ; Predicted faint radiation from black holes due to quantum effects.
+Choices: An object moving away, stretching its light to longer wavelengths. ; Relic radiation from about 380,000 years after the Big Bang.
 Why: It is not an explosion into space. Placing it at a point in space.
 
 Type: recall
 Q: What is the cosmic microwave background?
 A: Relic radiation from about 380,000 years after the Big Bang.
-Choices: The universe expanded from a hot, dense state about 13.8 billion years ago. ; The gravity of the Moon and Sun.
+Choices: The orbit range where liquid water could exist. ; An extremely dense remnant left by a supernova.
 Why: It supports the Big Bang. Calling it starlight.
 
 Type: short
 Q: What is dark matter?
 A: Unseen matter detected by gravitational effects.
-Choices: Between Mars and Jupiter. ; Stellar luminosity against temperature.
+Choices: Between Mars and Jupiter. ; Spiral, elliptical and irregular.
 Why: It explains galaxy rotation. Calling it black holes.
 
 Type: explain

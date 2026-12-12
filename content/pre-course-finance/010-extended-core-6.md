@@ -63,43 +63,43 @@ Venture capital: Calling it a loan.
 Type: short
 Q: Which statement shows profit?
 A: The income statement.
-Choices: Market cap plus debt minus cash. ; Fixed payments buy less over time.
+Choices: Fixed payments buy less over time. ; The volatility of returns.
 Why: It summarizes performance. Using the balance sheet.
 
 Type: recall
 Q: What does the current ratio show?
 A: Current assets divided by current liabilities, showing short-term liquidity.
-Choices: How easily an asset can be sold without moving its price. ; A company's first sale of shares to the public.
+Choices: A share of ownership in a company. ; Reducing risk by taking an offsetting position.
 Why: Above one is usually safe. Assuming higher is always better.
 
 Type: recall
 Q: What does return on equity show?
 A: Net income divided by shareholders' equity, showing profit on owners' funds.
-Choices: Assets do not move together perfectly, so losses offset. ; How people and firms raise, invest and manage money over time under risk.
+Choices: Assets do not move together perfectly, so losses offset. ; Days to turn inventory into cash, net of payables.
 Why: It gauges profitability. Ignoring leverage.
 
 Type: short
 Q: What does the debt ratio show?
 A: Total debt relative to assets.
-Choices: Fixed payments buy less over time. ; APY includes compounding, APR does not.
+Choices: Operating profit divided by interest expense. ; Extra return demanded for bearing risk.
 Why: It measures leverage. Using equity only.
 
 Type: short
 Q: What is interest coverage?
 A: Operating profit divided by interest expense.
-Choices: The income statement. ; Extra return demanded for bearing risk.
+Choices: Time to recover the initial investment. ; Total debt relative to assets.
 Why: It shows ability to pay interest. Confusing with profit margin.
 
 Type: recall
 Q: What is an IPO?
 A: A company's first sale of shares to the public.
-Choices: Buys and improves private companies, often using leverage. ; An exchange-traded fund that trades like a stock and holds a basket of assets.
+Choices: How easily an asset can be sold without moving its price. ; Paying a loan down through scheduled payments of interest and principal.
 Why: It raises capital. Calling it a merger.
 
 Type: recall
 Q: What does venture capital fund?
 A: Early-stage companies with high growth and risk.
-Choices: Reducing risk by taking an offsetting position. ; The value of cash flows beyond the forecast period.
+Choices: Risk affecting the whole market that cannot be diversified away. ; Assets do not move together perfectly, so losses offset.
 Why: It offers high potential returns. Calling it a loan.
 
 Type: explain

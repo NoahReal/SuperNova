@@ -47,66 +47,66 @@ Baltimore: Anchor Baltimore to United States first, then to what it is known for
 Type: recall
 Q: Where is Savannah, and what is it best known for?
 A: United States. Spanish-moss squares and Southern charm.
-Choices: Canada. French-speaking island city of festivals and Old Montreal. ; United States. The Alamo and the River Walk.
+Choices: United States. Motor City, the heart of the US auto industry. ; United States. Theme parks including Walt Disney World.
 Why: Savannah sits with a historic old town and on a coast, at about 32.1°N, 81.1°W. Place it on the map before you recall the country. Anchor Savannah to United States first, then to what it is known for.
 
 Type: recall
 Q: Where is Charleston, and what is it best known for?
 A: United States. Antebellum houses and harbour forts.
-Choices: United States. The Alamo and the River Walk. ; United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley.
+Choices: Canada. French-speaking island city of festivals and Old Montreal. ; Canada. Canada's largest city, the CN Tower and a very diverse population.
 Why: Charleston sits with a historic old town and on a coast, at about 32.8°N, 79.9°W. Place it on the map before you recall the country. Anchor Charleston to United States first, then to what it is known for.
 
 Type: recall
 Q: Where is Santa Fe, and what is it best known for?
 A: United States. Adobe architecture and the oldest US state capital.
-Choices: Canada. The city of bridges over the South Saskatchewan River. ; Canada. The capital of New Brunswick on the Saint John River.
+Choices: Guatemala. Cobbled colonial town beneath three volcanoes. ; Mexico. Industrial powerhouse ringed by the Sierra Madre mountains.
 Why: Santa Fe sits in or beside a desert, with a historic old town and near mountains, at about 35.7°N, 106°W. Place it on the map before you recall the country. Anchor Santa Fe to United States first, then to what it is known for.
 
 Type: recall
 Q: Where is Cleveland, and what is it best known for?
 A: United States. Rock and Roll Hall of Fame on Lake Erie.
-Choices: United States. Art deco South Beach and the gateway to Latin America. ; United States. Independence Hall and the Liberty Bell.
+Choices: Canada. Yukon's capital on the Alaska Highway. ; United States. Rose city of food carts, bridges and Mount Hood views.
 Why: Cleveland sits on a river, at about 41.5°N, 81.7°W. Place it on the map before you recall the country. Anchor Cleveland to United States first, then to what it is known for.
 
 Type: recall
 Q: Where is Baltimore, and what is it best known for?
 A: United States. Inner Harbor, Fort McHenry and the Star-Spangled Banner.
-Choices: United States. Independence Hall and the Liberty Bell. ; Costa Rica. Gateway to rainforests and volcanoes in a green country.
+Choices: Canada. Saskatchewan's capital on the open prairie. ; Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
 Why: Baltimore sits on a coast and as a major port, at about 39.3°N, 76.6°W. Place it on the map before you recall the country. Anchor Baltimore to United States first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: spanish-moss squares and Southern charm?
 A: Savannah, United States.
 Also: Savannah
-Choices: Port-au-Prince, Haiti. ; Philadelphia, United States.
+Choices: San Francisco, United States. ; Austin, United States.
 Why: Savannah sits with a historic old town and on a coast, at about 32.1°N, 81.1°W. Place it on the map before you recall the country. Anchor Savannah to United States first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: antebellum houses and harbour forts?
 A: Charleston, United States.
 Also: Charleston
-Choices: Phoenix, United States. ; Guatemala City, Guatemala.
+Choices: Denver, United States. ; Boston, United States.
 Why: Charleston sits with a historic old town and on a coast, at about 32.8°N, 79.9°W. Place it on the map before you recall the country. Anchor Charleston to United States first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: adobe architecture and the oldest US state capital?
 A: Santa Fe, United States.
 Also: Santa Fe
-Choices: Phoenix, United States. ; San José, Costa Rica.
+Choices: Winnipeg, Canada. ; Panama City, Panama.
 Why: Santa Fe sits in or beside a desert, with a historic old town and near mountains, at about 35.7°N, 106°W. Place it on the map before you recall the country. Anchor Santa Fe to United States first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: rock and Roll Hall of Fame on Lake Erie?
 A: Cleveland, United States.
 Also: Cleveland
-Choices: Kelowna, Canada. ; Port-au-Prince, Haiti.
+Choices: Regina, Canada. ; Austin, United States.
 Why: Cleveland sits on a river, at about 41.5°N, 81.7°W. Place it on the map before you recall the country. Anchor Cleveland to United States first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: inner Harbor, Fort McHenry and the Star-Spangled Banner?
 A: Baltimore, United States.
 Also: Baltimore
-Choices: Vancouver, Canada. ; Monterrey, Mexico.
+Choices: Halifax, Canada. ; Minneapolis, United States.
 Why: Baltimore sits on a coast and as a major port, at about 39.3°N, 76.6°W. Place it on the map before you recall the country. Anchor Baltimore to United States first, then to what it is known for.
 
 Type: explain

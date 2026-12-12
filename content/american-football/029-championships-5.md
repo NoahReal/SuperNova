@@ -31,42 +31,42 @@ Super Bowl XL (2006): Beat Seattle Seahawks; MVP: Hines Ward.
 Type: short
 Q: Which championship fits this description: Beat Atlanta Falcons, MVP: John Elway
 A: Super Bowl XXXIII (1999)
-Choices: Kansas City Chiefs ; Super Bowl XXV (1991)
+Choices: Super Bowl XIII (1979) ; Super Bowl XXII (1988)
 
 Type: short
 Q: Which championship fits this description: Beat Tennessee Titans, MVP: Kurt Warner
 A: Super Bowl XXXIV (2000)
-Choices: Super Bowl XVIII (1984) ; Heisman Trophy 2017
+Choices: College football national champion 2019 season ; Grey Cup (CFL) 2015
 
 Type: short
 Q: Which championship fits this description: Beat New York Giants, MVP: Ray Lewis
 A: Super Bowl XXXV (2001)
-Choices: College football national champion 2014 season ; Super Bowl XLVI (2012)
+Choices: Toronto Argonauts ; Super Bowl IV (1970)
 
 Type: short
 Q: Which championship fits this description: Beat St. Louis Rams, MVP: Tom Brady
 A: Super Bowl XXXVI (2002)
-Choices: Super Bowl IV (1970) ; Alabama
+Choices: Heisman Trophy 2018 ; Super Bowl XLV (2011)
 
 Type: short
 Q: Which championship fits this description: Beat Oakland Raiders, MVP: Dexter Jackson
 A: Super Bowl XXXVII (2003)
-Choices: NFL MVP (AP) 2024 season ; Super Bowl V (1971)
+Choices: Super Bowl LIX (2025) ; Heisman Trophy 2015
 
 Type: short
 Q: Which championship fits this description: Beat Carolina Panthers, MVP: Tom Brady
 A: Super Bowl XXXVIII (2004)
-Choices: Super Bowl II (1968) ; Grey Cup (CFL) 2015
+Choices: Super Bowl XXXIV (2000) ; Grey Cup (CFL) 2026
 
 Type: short
 Q: Which championship fits this description: Beat Philadelphia Eagles, MVP: Deion Branch
 A: Super Bowl XXXIX (2005)
-Choices: Patrick Mahomes ; Aaron Rodgers
+Choices: Super Bowl LII (2018) ; Super Bowl XLIII (2009)
 
 Type: short
 Q: Which championship fits this description: Beat Seattle Seahawks, MVP: Hines Ward
 A: Super Bowl XL (2006)
-Choices: Super Bowl XIII (1979) ; Lamar Jackson
+Choices: Heisman Trophy 2018 ; Super Bowl LVI (2022)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl XXXIII (1999), Super Bowl XXXIV (2000), Super Bowl XXXV (2001), Super Bowl XXXVI (2002)).

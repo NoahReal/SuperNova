@@ -50,31 +50,31 @@ Salvage and general average: Ever Given led to large claims against cargo owners
 Type: recall
 Q: What is UNCLOS?
 A: The UN Convention on the Law of the Sea, setting territorial seas, EEZs and navigation rights.
-Choices: The flag state has primary jurisdiction over the ship. ; It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ.
+Choices: A shared-loss rule where all cargo owners pay proportionally for a sacrifice made to save the voyage. ; It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ.
 Why: It balances coastal state rights with freedom of navigation. The US has not ratified it though it follows most of it.
 
 Type: recall
 Q: How far does an EEZ extend?
 A: Up to 200 nautical miles from the coast.
-Choices: It reserves Antarctica for peaceful science, bans military use and freezes territorial claims. ; Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land.
+Choices: Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land. ; It reserves Antarctica for peaceful science, bans military use and freezes territorial claims.
 Why: The coastal state controls fishing and resources, but ships can pass. Overlapping claims cause disputes.
 
 Type: recall
 Q: What did the 2016 Hague tribunal decide?
 A: It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ.
-Choices: Piracy on the high seas is a universal crime, so any state may seize and try pirates. ; Up to 200 nautical miles from the coast.
+Choices: Up to 200 nautical miles from the coast. ; The UN Convention on the Law of the Sea, setting territorial seas, EEZs and navigation rights.
 Why: Natural features must support habitation to claim EEZs. China rejected the ruling.
 
 Type: recall
 Q: Can any state prosecute pirates?
 A: Piracy on the high seas is a universal crime, so any state may seize and try pirates.
-Choices: Up to 200 nautical miles from the coast. ; The flag state has primary jurisdiction over the ship.
+Choices: The flag state has primary jurisdiction over the ship. ; The International Seabed Authority manages them as the common heritage of humankind.
 Why: Universal jurisdiction stops pirates from finding safe havens. Many nations avoid trials due to cost and asylum worries.
 
 Type: recall
 Q: What is general average?
 A: A shared-loss rule where all cargo owners pay proportionally for a sacrifice made to save the voyage.
-Choices: It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ. ; Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land.
+Choices: Piracy on the high seas is a universal crime, so any state may seize and try pirates. ; The UN Convention on the Law of the Sea, setting territorial seas, EEZs and navigation rights.
 Why: Ancient law ensures nobody gains by sacrificing others' goods. Ever Given led to large claims against cargo owners.
 
 Type: explain

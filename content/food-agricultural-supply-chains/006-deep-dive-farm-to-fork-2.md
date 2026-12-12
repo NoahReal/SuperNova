@@ -59,37 +59,37 @@ Fishing industry subsidies: Small fishers also rely on aid.
 Type: recall
 Q: Does lower food miles always mean lower emissions?
 A: No, production methods often matter more than transport.
-Choices: They control climate, boosting yields per hectare. ; It is high-yield but linked to deforestation.
+Choices: Weather, energy, fertiliser costs and supply shocks. ; Production quotas and set prices keep farm incomes stable.
 Why: Transport is a small share for many foods. Local can still mean heated greenhouses.
 
 Type: recall
 Q: Why does farming depend on seasonal workers?
 A: Harvests need many hands for short periods.
-Choices: Meat grown from animal cells without raising animals. ; It is a staple for billions, especially in Asia.
+Choices: Soy is a major feed and oil source, led by Brazil, the US and China. ; Companies own breeding, feed, processing and contract growers.
 Why: Migrant labour fills gaps. Pay and conditions raise concerns.
 
 Type: recall
 Q: Why are greenhouses efficient?
 A: They control climate, boosting yields per hectare.
-Choices: It is high-yield but linked to deforestation. ; Soy is a major feed and oil source, led by Brazil, the US and China.
+Choices: It is a staple for billions, especially in Asia. ; Weather, energy, fertiliser costs and supply shocks.
 Why: Hydroponics can cut water use. Energy costs are high.
 
 Type: recall
 Q: What is vertical farming?
 A: Growing crops in stacked indoor layers under artificial light.
-Choices: They control climate, boosting yields per hectare. ; It is high-yield but linked to deforestation.
+Choices: Harvests need many hands for short periods. ; It is high-yield but linked to deforestation.
 Why: It uses little land and water. Energy costs make it expensive.
 
 Type: recall
 Q: Why is the soybean trade important?
 A: Soy is a major feed and oil source, led by Brazil, the US and China.
-Choices: It is a staple for billions, especially in Asia. ; Harvests need many hands for short periods.
+Choices: It is a staple for billions, especially in Asia. ; Production quotas and set prices keep farm incomes stable.
 Why: China is the biggest buyer. Trade disputes shift flows quickly.
 
 Type: recall
 Q: Why does rice matter for food security?
 A: It is a staple for billions, especially in Asia.
-Choices: Companies own breeding, feed, processing and contract growers. ; Harvests need many hands for short periods.
+Choices: Companies own breeding, feed, processing and contract growers. ; The price farmers receive before processing and transport.
 Why: Export bans can spike prices. Paddy farming emits methane.
 
 Type: short

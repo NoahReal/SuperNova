@@ -62,43 +62,43 @@ Trucking deregulation: Wages and margins fell.
 Type: recall
 Q: When is rail cheaper than trucking?
 A: For heavy bulk goods over long distances.
-Choices: A line linking Moscow and the Russian Far East, about 9,200 km. ; A train carrying one commodity from one origin to one destination.
+Choices: They could run longer hours and cut labour costs. ; Reefers burn extra fuel and need constant monitoring.
 Why: Trains move a tonne far on little fuel. Trucks win on door-to-door flexibility.
 
 Type: recall
 Q: What is a unit train?
 A: A train carrying one commodity from one origin to one destination.
-Choices: Railways must offer service to shippers at reasonable rates. ; For heavy bulk goods over long distances.
+Choices: It deregulated US trucking, cutting rates and increasing competition. ; Time spent waiting at docks, often unpaid or underpaid.
 Why: Coal and grain move this way. Needs high volume to pay off.
 
 Type: recall
 Q: Why do gauge differences hinder rail trade?
 A: Cargo must be transferred or wheels changed at borders.
-Choices: They cap driving time to reduce fatigue crashes. ; A line linking Moscow and the Russian Far East, about 9,200 km.
+Choices: A runaway oil train derailed and exploded in 2013, killing 47 people. ; Match shippers with carriers for a fee.
 Why: Russia and China have different gauges. Changing adds delay.
 
 Type: short
 Q: What does a classification yard do?
 A: It sorts railcars into new trains.
-Choices: Electric trains are efficient and cleaner. ; Independent drivers who own their trucks.
+Choices: Independent drivers who own their trucks. ; Electric trains are efficient and cleaner.
 Why: Hump yards use gravity. Yards can be bottlenecks.
 
 Type: recall
 Q: What is the common carrier obligation for railways?
 A: Railways must offer service to shippers at reasonable rates.
-Choices: It deregulated US trucking, cutting rates and increasing competition. ; Cargo must be transferred or wheels changed at borders.
+Choices: It deregulated US trucking, cutting rates and increasing competition. ; A runaway oil train derailed and exploded in 2013, killing 47 people.
 Why: It prevents refusing customers. It limits flexibility.
 
 Type: recall
 Q: Why do freight trains delay Amtrak in the US?
 A: Freight owns most tracks and prioritises its own trains.
-Choices: Between large cities 300 to 800 km apart with high demand. ; They united the country and moved grain, lumber and minerals.
+Choices: Railways must offer service to shippers at reasonable rates. ; They could run longer hours and cut labour costs.
 Why: Law requires passenger priority. Enforcement is weak.
 
 Type: recall
 Q: What did the 1980 Motor Carrier Act do?
 A: It deregulated US trucking, cutting rates and increasing competition.
-Choices: They could run longer hours and cut labour costs. ; They united the country and moved grain, lumber and minerals.
+Choices: Railways must offer service to shippers at reasonable rates. ; Reefers burn extra fuel and need constant monitoring.
 Why: Entry became easy. Wages and margins fell.
 
 Type: explain

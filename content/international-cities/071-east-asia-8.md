@@ -41,53 +41,53 @@ Wuhan: Anchor Wuhan to China first, then to what it is known for.
 Type: short
 Q: Where is Harbin, and what is it best known for?
 A: China. Ice Festival with giant sculptures.
-Choices: Chengdu, China. ; Hiroshima, Japan.
+Choices: Seoul, South Korea. ; Shenzhen, China.
 Why: Harbin sits in a cold climate and on a river, at about 45.8°N, 126.55°E. Place it on the map before you recall the country. Anchor Harbin to China first, then to what it is known for.
 
 Type: short
 Q: Where is Suzhou, and what is it best known for?
 A: China. Classical gardens and canals.
-Choices: Guilin, China. ; Qingdao, China.
+Choices: Suzhou, China. ; Nanjing, China.
 Why: Suzhou sits with a historic old town and on a river, at about 31.3°N, 120.6°E. Place it on the map before you recall the country. Anchor Suzhou to China first, then to what it is known for.
 
 Type: recall
 Q: Where is Nanjing, and what is it best known for?
 A: China. A former capital with a Ming wall.
-Choices: Japan. A major port, Japan's second largest city by population. ; South Korea. A textile and apple city in a basin.
+Choices: Taiwan. Taipei 101, night markets and hot springs. ; Japan. The City of Trees in northern Japan.
 Why: Nanjing sits on a river and with a historic old town, at about 32.05°N, 118.8°E. Place it on the map before you recall the country. Anchor Nanjing to China first, then to Sun Yat-sen Mausoleum.
 
 Type: recall
 Q: Where is Wuhan, and what is it best known for?
 A: China. A Yangtze and Han River hub.
-Choices: China. Terracotta Army and the Silk Road start. ; Japan. Street food and the Castle, a merchant city.
+Choices: Japan. The City of Trees in northern Japan. ; Japan. Thousands of temples and shrines, and the former imperial capital.
 Why: Wuhan sits on a river and with a big skyline, at about 30.6°N, 114.3°E. Place it on the map before you recall the country. Anchor Wuhan to China first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: ice Festival with giant sculptures?
 A: Harbin, China.
 Also: Harbin
-Choices: China. Casinos and Portuguese-influenced streets. ; Hong Kong, China.
+Choices: Shanghai, China. ; Qingdao, China.
 Why: Harbin sits in a cold climate and on a river, at about 45.8°N, 126.55°E. Place it on the map before you recall the country. Anchor Harbin to China first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: classical gardens and canals?
 A: Suzhou, China.
 Also: Suzhou
-Choices: Ulaanbaatar, Mongolia. ; Naha, Japan.
+Choices: Sendai, Japan. ; Kaohsiung, Taiwan.
 Why: Suzhou sits with a historic old town and on a river, at about 31.3°N, 120.6°E. Place it on the map before you recall the country. Anchor Suzhou to China first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a former capital with a Ming wall?
 A: Nanjing, China.
 Also: Nanjing
-Choices: Suzhou, China. ; Lhasa, China.
+Choices: Incheon, South Korea. ; Guangzhou, China.
 Why: Nanjing sits on a river and with a historic old town, at about 32.05°N, 118.8°E. Place it on the map before you recall the country. Anchor Nanjing to China first, then to Sun Yat-sen Mausoleum.
 
 Type: short
 Q: Which city is known for this: a Yangtze and Han River hub?
 A: Wuhan, China.
 Also: Wuhan
-Choices: Incheon, South Korea. ; Nanjing, China.
+Choices: Beijing, China. ; Nara, Japan.
 Why: Wuhan sits on a river and with a big skyline, at about 30.6°N, 114.3°E. Place it on the map before you recall the country. Anchor Wuhan to China first, then to what it is known for.
 
 Type: explain

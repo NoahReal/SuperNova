@@ -63,43 +63,43 @@ Rates: Thinking a catalyst shifts the equilibrium.
 Type: recall
 Q: Why must chemical equations be balanced?
 A: Atoms are conserved, so each element must have the same count on both sides.
-Choices: Forward and reverse rates are equal, so concentrations stay constant. ; Divide the mass by the molar mass.
+Choices: Atoms of the same element with different numbers of neutrons. ; It releases heat to the surroundings, so the enthalpy change is negative.
 Why: Quantities in reactions depend on the ratios. Changing subscripts instead of coefficients.
 
 Type: recall
 Q: What is the limiting reagent?
 A: The reactant that runs out first and caps the amount of product.
-Choices: Divide the mass by the molar mass. ; A system at equilibrium shifts to partly counteract any imposed change.
+Choices: A system at equilibrium shifts to partly counteract any imposed change. ; It releases heat to the surroundings, so the enthalpy change is negative.
 Why: It determines yield in real processes. Choosing the reactant with the smaller mass.
 
 Type: recall
 Q: What does pH measure?
 A: The concentration of hydrogen ions on a logarithmic scale.
-Choices: Atoms are conserved, so each element must have the same count on both sides. ; Divide the mass by the molar mass.
+Choices: Forward and reverse rates are equal, so concentrations stay constant. ; Protons are positive, neutrons are neutral and electrons are negative.
 Why: Each pH unit is a tenfold change in acidity. Treating pH as linear.
 
 Type: recall
 Q: What does it mean when a reaction is at equilibrium?
 A: Forward and reverse rates are equal, so concentrations stay constant.
-Choices: A system at equilibrium shifts to partly counteract any imposed change. ; Atoms of the same element with different numbers of neutrons.
+Choices: The reactant that runs out first and caps the amount of product. ; It lowers the activation energy and speeds the rate without being consumed or changing equilibrium.
 Why: Industry shifts equilibrium to raise yields. Thinking the reaction has stopped.
 
 Type: recall
 Q: What does Le Chatelier's principle say?
 A: A system at equilibrium shifts to partly counteract any imposed change.
-Choices: It lowers the activation energy and speeds the rate without being consumed or changing equilibrium. ; It releases heat to the surroundings, so the enthalpy change is negative.
+Choices: Forward and reverse rates are equal, so concentrations stay constant. ; Atoms of the same element with different numbers of neutrons.
 Why: It predicts effects of heat, pressure and concentration. Predicting a shift that amplifies the change.
 
 Type: recall
 Q: What distinguishes an exothermic reaction?
 A: It releases heat to the surroundings, so the enthalpy change is negative.
-Choices: The concentration of hydrogen ions on a logarithmic scale. ; Protons are positive, neutrons are neutral and electrons are negative.
+Choices: Protons are positive, neutrons are neutral and electrons are negative. ; It lowers the activation energy and speeds the rate without being consumed or changing equilibrium.
 Why: Energy changes govern whether reactions are useful. Calling it exothermic because the container feels hot without checking the sign.
 
 Type: recall
 Q: How does a catalyst change a reaction?
 A: It lowers the activation energy and speeds the rate without being consumed or changing equilibrium.
-Choices: The concentration of hydrogen ions on a logarithmic scale. ; Atoms of the same element with different numbers of neutrons.
+Choices: Protons are positive, neutrons are neutral and electrons are negative. ; Divide the mass by the molar mass.
 Why: It makes industrial chemistry affordable. Thinking a catalyst shifts the equilibrium.
 
 Type: explain

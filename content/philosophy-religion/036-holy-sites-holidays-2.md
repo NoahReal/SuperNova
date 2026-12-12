@@ -31,42 +31,42 @@ Hanukkah: Eight-day festival of lights.
 Type: short
 Q: Which holy sites & holiday fits this description: Birth of Jesus, December 25 (January 7 for many Orthodox).
 A: Christmas
-Choices: Medina ; Holi
+Choices: Varanasi ; Medina
 
 Type: short
 Q: Which holy sites & holiday fits this description: Resurrection of Jesus, preceded by Lent and Good Friday.
 A: Easter
-Choices: Lunar New Year ; Amritsar (Golden Temple)
+Choices: Diwali ; Vaisakhi
 
 Type: short
 Q: Which holy sites & holiday fits this description: Daytime fasting, ends with Eid al-Fitr.
 A: Ramadan
-Choices: Holi ; Amritsar (Golden Temple)
+Choices: Rosh Hashanah ; Passover (Pesach)
 
 Type: short
 Q: Which holy sites & holiday fits this description: Feast of Sacrifice at the end of the hajj.
 A: Eid al-Adha
-Choices: Holi ; Nowruz
+Choices: Holi ; Yom Kippur
 
 Type: short
 Q: Which holy sites & holiday fits this description: Exodus from Egypt, Seder meal.
 A: Passover (Pesach)
-Choices: Medina ; Vaisakhi
+Choices: Vesak ; Mecca
 
 Type: short
 Q: Which holy sites & holiday fits this description: Day of Atonement, holiest day.
 A: Yom Kippur
-Choices: Diwali ; Ramadan
+Choices: Bodh Gaya ; Hanukkah
 
 Type: short
 Q: Which holy sites & holiday fits this description: Jewish New Year.
 A: Rosh Hashanah
-Choices: Passover (Pesach) ; Easter
+Choices: Vaisakhi ; Hanukkah
 
 Type: short
 Q: Which holy sites & holiday fits this description: Eight-day festival of lights.
 A: Hanukkah
-Choices: Diwali ; Ramadan
+Choices: Diwali ; Bodh Gaya
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Christmas, Easter, Ramadan, Eid al-Adha).

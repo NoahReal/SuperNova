@@ -59,43 +59,43 @@ Bookrunner: Reputation matters.
 Type: recall
 Q: What does an investment bank do in an IPO?
 A: Underwrites, prices and sells new shares to investors.
-Choices: Investigates financial records for fraud and disputes. ; The size of an error that could influence users' decisions.
+Choices: Leads the offering and manages investor demand. ; Investigates financial records for fraud and disputes.
 Why: Earns fees from the spread. Underpricing is common.
 
 Type: recall
 Q: What do M&A bankers do?
 A: Advise on buying, selling or merging companies.
-Choices: The firm will continue operating for the foreseeable future. ; Statements fairly present the company's position in all material respects.
+Choices: A loan provided by a group of lenders. ; They prevent and detect errors and fraud.
 Why: Value targets and negotiate. Fees depend on closing deals.
 
 Type: recall
 Q: What is an EV to EBITDA multiple?
 A: Enterprise value divided by earnings before interest, tax, depreciation and amortisation.
-Choices: Statements fairly present the company's position in all material respects. ; The size of an error that could influence users' decisions.
+Choices: Statements fairly present the company's position in all material respects. ; A bank's opinion that deal terms are financially fair.
 Why: Compares companies with different debt. Ignores capex needs.
 
 Type: recall
 Q: How does a DCF value a firm?
 A: It discounts projected cash flows to present value.
-Choices: Advise on buying, selling or merging companies. ; Leads the offering and manages investor demand.
+Choices: A bank's opinion that deal terms are financially fair. ; Executives certify financial statements and companies assess internal controls.
 Why: Terminal value is a large part. Sensitive to assumptions.
 
 Type: recall
 Q: What is a leveraged buyout?
 A: Buying a company mostly with borrowed money secured on its assets.
-Choices: The size of an error that could influence users' decisions. ; Enterprise value divided by earnings before interest, tax, depreciation and amortisation.
+Choices: They prevent and detect errors and fraud. ; Statements fairly present the company's position in all material respects.
 Why: Returns amplified by debt. Heavy debt raises failure risk.
 
 Type: recall
 Q: What is a syndicated loan?
 A: A loan provided by a group of lenders.
-Choices: The firm will continue operating for the foreseeable future. ; Buying a company mostly with borrowed money secured on its assets.
+Choices: Leads the offering and manages investor demand. ; A bank's opinion that deal terms are financially fair.
 Why: Spreads risk. Needs coordination.
 
 Type: recall
 Q: What does a bookrunner do?
 A: Leads the offering and manages investor demand.
-Choices: They prevent and detect errors and fraud. ; Underwrites, prices and sells new shares to investors.
+Choices: Underwrites, prices and sells new shares to investors. ; The size of an error that could influence users' decisions.
 Why: Allocates shares. Reputation matters.
 
 Type: explain

@@ -68,49 +68,49 @@ Specialization: Thinking self-sufficiency is efficient.
 Type: recall
 Q: What is economics?
 A: The study of how people allocate scarce resources.
-Choices: The combinations of goods an economy can produce with given resources. ; It pushes prices down and quality up.
+Choices: Government borrowing raising interest rates and reducing private investment. ; The policy rate, open market operations and reserve rules.
 Why: It guides choices at every scale. Equating it with money only.
 
 Type: recall
 Q: What does microeconomics study?
 A: Decisions of individuals, households and firms and their markets.
-Choices: The combinations of goods an economy can produce with given resources. ; Many substitutes and a larger share of income.
+Choices: It pushes prices down and quality up. ; Raises spending or cuts taxes to lift demand.
 Why: It explains prices. Mixing with macroeconomics.
 
 Type: recall
 Q: What does macroeconomics study?
 A: The economy as a whole, including growth, inflation and unemployment.
-Choices: It pushes prices down and quality up. ; The policy rate, open market operations and reserve rules.
+Choices: Meeting present needs without compromising future generations. ; The combinations of goods an economy can produce with given resources.
 Why: It guides policy. Assuming it is a sum of firms.
 
 Type: recall
 Q: Why do trade-offs matter?
 A: Choosing one thing means giving up another.
-Choices: Shape behaviour by changing costs and benefits. ; It makes polluters pay the social cost.
+Choices: Self-interest in competitive markets can promote broader benefit. ; Sets rules for trade and settles disputes.
 Why: They drive opportunity cost. Thinking choices are free.
 
 Type: recall
 Q: What do incentives do?
 A: Shape behaviour by changing costs and benefits.
-Choices: Secure rights and rule of law encourage investment. ; Households and firms exchanging goods, labour and money.
+Choices: They create incentives to invest and trade. ; Duplicate infrastructure is wasteful but unregulated prices would be high.
 Why: Policy relies on them. Assuming people ignore them.
 
 Type: recall
 Q: What does rational choice assume?
 A: People weigh costs and benefits to meet their goals.
-Choices: Weak institutions, poor infrastructure and limited access to capital. ; Falling prices can delay spending and increase real debt burdens.
+Choices: Many substitutes and a larger share of income. ; Comparing total expected costs and benefits of a decision.
 Why: It simplifies models. Saying people never err.
 
 Type: short
 Q: How should sunk costs affect a decision?
 A: They should be ignored.
-Choices: One combining markets with government involvement. ; Infant industries, jobs and national security.
+Choices: New ideas raise productivity. ; Prevent abuse of market power.
 Why: Only future costs matter. Throwing good money after bad.
 
 Type: recall
 Q: Why does specialization raise output?
 A: People focus where they are most productive.
-Choices: A central bank buying assets to lower long-term rates and add liquidity. ; Adding more of one input yields smaller extra output eventually.
+Choices: Households and firms exchanging goods, labour and money. ; The substitution effect makes work more rewarding.
 Why: It drives trade. Thinking self-sufficiency is efficient.
 
 Type: explain

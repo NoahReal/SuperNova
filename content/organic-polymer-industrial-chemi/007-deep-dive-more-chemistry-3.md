@@ -53,7 +53,7 @@ Why: Acetylation reduced stomach irritation. Still can cause bleeding.
 Type: recall
 Q: What is the aim of green chemistry?
 A: Design processes that reduce waste and hazard.
-Choices: Its molecules have a water-loving head and a grease-loving tail that surround oil. ; They cut fossil carbon but can compete with food and land.
+Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; Sulfur cross-links made it elastic and durable.
 Why: Atom economy measures efficiency. Greener routes may cost more.
 
 Type: short
@@ -65,13 +65,13 @@ Why: Resin codes help sorting. Downcycling is common.
 Type: recall
 Q: What is the main trade-off of biofuels?
 A: They cut fossil carbon but can compete with food and land.
-Choices: It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen. ; By condensation polymerization of a diamine and a diacid.
+Choices: It fixes nitrogen from air into ammonia for fertiliser. ; A specific cluster of atoms that gives a molecule characteristic reactions.
 Why: Second generation uses waste. Net benefit depends on production.
 
 Type: recall
 Q: How does a lithium-ion battery store energy?
 A: Lithium ions shuttle between electrodes through an electrolyte.
-Choices: Joining many small monomers into a long chain. ; By boiling point, as vapours condense at different heights in a column.
+Choices: Joining many small monomers into a long chain. ; It converts harmful exhaust gases into less harmful ones like carbon dioxide and nitrogen.
 Why: Charging pushes ions back. Heat can cause failure.
 
 Type: explain

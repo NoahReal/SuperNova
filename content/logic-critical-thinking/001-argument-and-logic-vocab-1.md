@@ -32,42 +32,42 @@ Sound argument: A valid argument with true premises.
 Type: short
 Q: Which item fits this description: All humans are mortal, Socrates is human, so Socrates is mortal
 A: Argument
-Choices: Sufficient condition ; Occam's razor
+Choices: Hitchens's razor ; Soundness versus validity
 
 Type: short
 Q: Which item fits this description: A statement offered as a reason for accepting a conclusion
 A: Premise
-Choices: Modus tollens ; Burden of proof
+Choices: Inductive generalization ; Dilemma
 
 Type: short
 Q: Which item fits this description: The statement an argument is trying to establish
 A: Conclusion
-Choices: Law of non-contradiction ; Argument from analogy
+Choices: Inference to the best explanation ; Argument from analogy
 
 Type: short
 Q: Which item fits this description: An argument whose conclusion follows with necessity if the premises are true
 A: Deductive argument
-Choices: Dilemma ; Sufficient condition
+Choices: Existential quantifier ; Law of non-contradiction
 
 Type: short
 Q: Which item fits this description: An argument whose premises make the conclusion probable, not certain
 A: Inductive argument
-Choices: Inductive generalization ; Hanlon's razor
+Choices: Modus tollens ; Inductive generalization
 
 Type: short
 Q: Which item fits this description: Inferring the best explanation for the evidence
 A: Abductive reasoning
-Choices: Law of identity ; Denying the antecedent
+Choices: Biconditional ; Falsifiability
 
 Type: short
 Q: Which item fits this description: An argument whose conclusion must be true if the premises are
 A: Valid argument
-Choices: Abductive reasoning ; Law of identity
+Choices: Sagan standard ; Affirming the consequent
 
 Type: short
 Q: Which item fits this description: A valid argument with true premises
 A: Sound argument
-Choices: Inductive generalization ; Conclusion
+Choices: Valid argument ; Conditional
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Argument, Premise, Conclusion, Deductive argument).

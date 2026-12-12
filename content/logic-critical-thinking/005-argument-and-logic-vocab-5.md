@@ -31,42 +31,42 @@ Inference to the best explanation: Choosing the hypothesis that best explains th
 Type: short
 Q: Which item fits this description: One black swan refutes "all swans are white"
 A: Counterexample
-Choices: Sound argument ; Sufficient condition
+Choices: Modus tollens ; Universal quantifier
 
 Type: short
 Q: Which item fits this description: Prefer the explanation that makes the fewest assumptions
 A: Occam's razor
-Choices: Dilemma ; Modus ponens
+Choices: Premise ; Sound argument
 
 Type: short
 Q: Which item fits this description: Never attribute to malice what can be explained by stupidity
 A: Hanlon's razor
-Choices: Premise ; Inference to the best explanation
+Choices: Sound argument ; Argument from analogy
 
 Type: short
 Q: Which item fits this description: What can be asserted without evidence can be dismissed without evidence
 A: Hitchens's razor
-Choices: Falsifiability ; Cogent argument
+Choices: Abductive reasoning ; Law of non-contradiction
 
 Type: short
 Q: Which item fits this description: Extraordinary claims require extraordinary evidence
 A: Sagan standard
-Choices: Premise ; Valid argument
+Choices: Argument from analogy ; Existential quantifier
 
 Type: short
 Q: Which item fits this description: A claim is scientific only if it could in principle be proven wrong
 A: Falsifiability
-Choices: Universal quantifier ; Sagan standard
+Choices: Law of identity ; Reductio ad absurdum
 
 Type: short
 Q: Which item fits this description: Reasoning that two things alike in some ways are alike in another
 A: Argument from analogy
-Choices: Cogent argument ; Counterexample
+Choices: Valid argument ; Sufficient condition
 
 Type: short
 Q: Which item fits this description: Choosing the hypothesis that best explains the evidence
 A: Inference to the best explanation
-Choices: Hanlon's razor ; Affirming the consequent
+Choices: Modus ponens ; Abductive reasoning
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Counterexample, Occam's razor, Hanlon's razor, Hitchens's razor).

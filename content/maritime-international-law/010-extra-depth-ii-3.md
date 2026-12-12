@@ -59,43 +59,43 @@ FOB: Buyer.
 Type: recall
 Q: What does the law say about piracy?
 A: Any state may arrest pirates on the high seas.
-Choices: The International Tribunal for the Law of the Sea. ; Canada claims internal waters, others say international strait.
+Choices: Losses from sacrifice for the common safety are shared. ; Canada claims internal waters, others say international strait.
 Why: Universal jurisdiction. None.
 
 Type: recall
 Q: What is salvage law?
 A: Rewards those who save ships or cargo at sea.
-Choices: A convention on safety of life at sea. ; A 1984 ICJ decision on a Canada-US maritime boundary.
+Choices: The right of ships to pass through territorial seas peacefully. ; Any state may arrest pirates on the high seas.
 Why: No cure no pay. Fee.
 
 Type: recall
 Q: What is general average?
 A: Losses from sacrifice for the common safety are shared.
-Choices: China's nine-dash line claims had no legal basis. ; The UN agency for shipping safety and pollution.
+Choices: Warships may board suspect vessels on the high seas. ; Rights to resources out to 200 nautical miles.
 Why: Ancient. Insurance.
 
 Type: recall
 Q: What is a bill of lading?
 A: A document acknowledging cargo receipt and its terms.
-Choices: A 1984 ICJ decision on a Canada-US maritime boundary. ; Free on board, risk passes when goods are loaded.
+Choices: Preventing ships from entering or leaving ports. ; Canada and Denmark settled their dispute in 2022.
 Why: Title. Invoice.
 
 Type: short
 Q: What is a charter party?
 A: A contract to hire a ship.
-Choices: Waters beyond national jurisdiction. ; Operations asserting navigation rights.
+Choices: Overlapping claims, resources and shipping lanes. ; Illegal, unreported and unregulated fishing.
 Why: Voyage or time. Sale.
 
 Type: recall
 Q: What are Incoterms?
 A: Standard trade terms allocating cost and risk.
-Choices: The UN Convention on the Law of the Sea. ; Losses from sacrifice for the common safety are shared.
+Choices: Canada and Denmark settled their dispute in 2022. ; The seabed beyond national jurisdiction managed by the ISA.
 Why: ICC. Laws.
 
 Type: recall
 Q: What does FOB mean?
 A: Free on board, risk passes when goods are loaded.
-Choices: The right of ships to pass through territorial seas peacefully. ; A document acknowledging cargo receipt and its terms.
+Choices: Any state may arrest pirates on the high seas. ; A convention on safety of life at sea.
 Why: Seller. Buyer.
 
 Type: explain

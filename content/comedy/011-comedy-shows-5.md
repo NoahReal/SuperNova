@@ -29,37 +29,37 @@ The Bear: Stressful restaurant kitchen (often debated as comedy).
 Type: short
 Q: Which comedy show fits this description: Sketches about race and pop culture.
 A: Key & Peele
-Choices: Ted Lasso ; Schitt's Creek
+Choices: Schitt's Creek ; All in the Family
 
 Type: short
 Q: Which comedy show fits this description: Profane, incompetent US vice-president's staff.
 A: Veep
-Choices: Schitt's Creek ; The Office (UK / US)
+Choices: It's Always Sunny in Philadelphia ; Corner Gas
 
 Type: short
 Q: Which comedy show fits this description: Fourth-wall-breaking woman in grief.
 A: Fleabag
-Choices: Cheers ; 30 Rock
+Choices: Kids in the Hall ; Monty Python's Flying Circus
 
 Type: short
 Q: Which comedy show fits this description: Vampire roommates.
 A: What We Do in the Shadows
-Choices: Parks and Recreation ; Kids in the Hall
+Choices: Brooklyn Nine-Nine ; Corner Gas
 
 Type: short
 Q: Which comedy show fits this description: Relentlessly kind American coaching English football.
 A: Ted Lasso
-Choices: The Simpsons ; Kids in the Hall
+Choices: The Bear ; Saturday Night Live
 
 Type: short
 Q: Which comedy show fits this description: Underfunded Philadelphia public school teachers.
 A: Abbott Elementary
-Choices: Ted Lasso ; All in the Family
+Choices: Key & Peele ; Schitt's Creek
 
 Type: short
 Q: Which comedy show fits this description: Stressful restaurant kitchen (often debated as comedy).
 A: The Bear
-Choices: Blackadder ; What We Do in the Shadows
+Choices: What We Do in the Shadows ; It's Always Sunny in Philadelphia
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Key & Peele, Veep, Fleabag, What We Do in the Shadows).

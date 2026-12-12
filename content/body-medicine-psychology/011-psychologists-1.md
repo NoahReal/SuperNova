@@ -32,42 +32,42 @@ Abraham Maslow: Hierarchy of needs.
 Type: short
 Q: Which psychologist fits this description: Founded the first psychology lab (1879).
 A: Wilhelm Wundt
-Choices: Ivan Pavlov ; Carl Jung
+Choices: Stanley Milgram ; Jordan Peterson
 
 Type: short
 Q: Which psychologist fits this description: Father of American psychology.
 A: William James
-Choices: Carl Rogers ; Sigmund Freud
+Choices: Elizabeth Loftus ; Carl Jung
 
 Type: short
 Q: Which psychologist fits this description: Psychoanalysis, the unconscious.
 A: Sigmund Freud
-Choices: Carl Rogers ; Daniel Kahneman
+Choices: B. F. Skinner ; Albert Bandura
 
 Type: short
 Q: Which psychologist fits this description: Archetypes, collective unconscious, introvert/extrovert.
 A: Carl Jung
-Choices: Stanley Milgram ; Ivan Pavlov
+Choices: Albert Bandura ; Jean Piaget
 
 Type: short
 Q: Which psychologist fits this description: Classical conditioning.
 A: Ivan Pavlov
-Choices: Stanley Milgram ; Albert Bandura
+Choices: Daniel Kahneman ; B. F. Skinner
 
 Type: short
 Q: Which psychologist fits this description: Operant conditioning.
 A: B. F. Skinner
-Choices: Ivan Pavlov ; Abraham Maslow
+Choices: Sigmund Freud ; Stanley Milgram
 
 Type: short
 Q: Which psychologist fits this description: Child cognitive development.
 A: Jean Piaget
-Choices: William James ; B. F. Skinner
+Choices: Ivan Pavlov ; Stanley Milgram
 
 Type: short
 Q: Which psychologist fits this description: Hierarchy of needs.
 A: Abraham Maslow
-Choices: Sigmund Freud ; Albert Bandura
+Choices: Albert Bandura ; Jean Piaget
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wilhelm Wundt, William James, Sigmund Freud, Carl Jung).

@@ -53,19 +53,19 @@ Portmanteau: Many are informal.
 Type: recall
 Q: What does cogn mean?
 A: To know, as in recognise and cognition.
-Choices: To hear, as in audience and audible. ; To send, as in submit and mission.
+Choices: The Norman Conquest of 1066 made French the language of power. ; Feeling or suffering, as in sympathy and pathology.
 Why: Incognito means unknown. Cognizant means aware.
 
 Type: recall
 Q: How do negative prefixes differ?
 A: Un attaches to Germanic words, in to Latin ones.
-Choices: To see, as in video and vision. ; To send, as in submit and mission.
+Choices: Feeling or suffering, as in sympathy and pathology. ; A word blending two others, like brunch.
 Why: Unhappy versus inactive. Exceptions exist.
 
 Type: recall
 Q: Why does English have so many French words?
 A: The Norman Conquest of 1066 made French the language of power.
-Choices: To believe, as in credit and incredible. ; To throw, as in project and reject.
+Choices: To know, as in recognise and cognition. ; To break, as in rupture and interrupt.
 Why: Law and food words are French. English kept Germanic basics.
 
 Type: short
@@ -77,13 +77,13 @@ Why: Latin plurals persist in science. Many now use data as singular.
 Type: recall
 Q: What is an eponym?
 A: A word named after a person, like sandwich from the Earl of Sandwich.
-Choices: Un attaches to Germanic words, in to Latin ones. ; To build, as in structure and construct.
+Choices: To know, as in recognise and cognition. ; The Norman Conquest of 1066 made French the language of power.
 Why: Boycott comes from Captain Boycott. Many scientific units are eponyms.
 
 Type: recall
 Q: What is a portmanteau?
 A: A word blending two others, like brunch.
-Choices: To send, as in submit and mission. ; To know, as in recognise and cognition.
+Choices: The Norman Conquest of 1066 made French the language of power. ; To break, as in rupture and interrupt.
 Why: Smog is smoke and fog. Many are informal.
 
 Type: explain

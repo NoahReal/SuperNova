@@ -37,52 +37,52 @@ Who was the winner of World Series (MLB) 1924? Washington Senators.
 Type: short
 Q: Who was the winner of World Series (MLB) 1914?
 A: Boston Braves
-Choices: World Series (MLB) 2020 ; World Series (MLB) 2007
+Choices: World Series (MLB) 2007 ; College World Series 2025
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1915?
 A: Boston Red Sox
-Choices: Detroit Tigers ; Cincinnati Reds
+Choices: MLB MVP 2019 ; MLB MVP 2022
 
 Type: short
 Q: Which championship fits this description: Brooklyn Robins
 A: World Series (MLB) 1916
-Choices: World Series (MLB) 2024 ; Boston Red Sox
+Choices: World Series (MLB) 1981 ; World Series (MLB) 2007
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1917?
 A: Chicago White Sox
-Choices: World Series (MLB) 1912 ; MLB MVP 2021
+Choices: Boston Braves ; Olympic baseball 2008
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1918?
 A: Boston Red Sox
-Choices: Pittsburgh Pirates ; Los Angeles Dodgers
+Choices: World Series (MLB) 2020 ; World Series (MLB) 2007
 
 Type: short
 Q: Which championship fits this description: 'Black Sox' scandal: White Sox players fixed the series
 A: World Series (MLB) 1919
-Choices: World Series (MLB) 1992 ; Olympic baseball 2020
+Choices: Detroit Tigers ; Cincinnati Reds
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1920?
 A: Cleveland Indians
-Choices: World Series (MLB) 1919 ; San Francisco Giants
+Choices: World Series (MLB) 2024 ; Boston Red Sox
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1921?
 A: New York Giants
-Choices: World Series (MLB) 2019 ; Detroit Tigers
+Choices: World Series (MLB) 1912 ; MLB MVP 2021
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1922?
 A: New York Giants
-Choices: College World Series 2023 ; Pittsburgh Pirates
+Choices: Philadelphia Athletics ; Los Angeles Dodgers
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1923?
 A: New York Yankees
-Choices: San Francisco Giants ; Anaheim Angels
+Choices: World Series (MLB) 1992 ; Olympic baseball 2020
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1914, World Series (MLB) 1915, World Series (MLB) 1916, World Series (MLB) 1917).

@@ -69,49 +69,49 @@ Mitigation: Assuming you may let losses grow.
 Type: short
 Q: What are the types of misrepresentation?
 A: Innocent, negligent and fraudulent.
-Choices: It is generally void and unenforceable. ; Shareholders' personal assets beyond their investment.
+Choices: An offer and its acceptance. ; Shareholders' personal assets beyond their investment.
 Why: The type affects the remedies available. Assuming only fraud has remedies.
 
 Type: recall
 Q: How do duress and undue influence differ?
 A: Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust.
-Choices: When the employee acts in the course of employment. ; To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
+Choices: Patents protect inventions, copyright protects expression of ideas. ; The injured party must take reasonable steps to reduce its loss.
 Why: Both undermine genuine consent. Thinking hard bargaining alone is duress.
 
 Type: recall
 Q: What is an unconscionable contract?
 A: One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
-Choices: A person authorized to act for a principal and bind them in contracts with third parties. ; Duty of care, breach, causation and damage.
+Choices: Patents protect inventions, copyright protects expression of ideas. ; When the employee acts in the course of employment.
 Why: Courts can set it aside. Assuming any unfair deal qualifies.
 
 Type: recall
 Q: What is the difference between express and implied terms?
 A: Express terms are stated by the parties, implied terms arise from law, custom or necessity.
-Choices: Breach of a condition goes to the root and allows termination, breach of a warranty allows damages only. ; One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
+Choices: What a reasonable person would do in the circumstances. ; Duty of care, breach, causation and damage.
 Why: Implied terms fill gaps. Ignoring terms implied by statute.
 
 Type: recall
 Q: What is the difference between a condition and a warranty?
 A: Breach of a condition goes to the root and allows termination, breach of a warranty allows damages only.
-Choices: Minors, people with mental incapacity and intoxicated persons in some cases. ; The injured party must take reasonable steps to reduce its loss.
+Choices: Minors, people with mental incapacity and intoxicated persons in some cases. ; It was given before the promise, so it was not exchanged for it.
 Why: Classification decides the remedy. Treating all terms as equally important.
 
 Type: recall
 Q: When will an exclusion clause be enforced?
 A: When it was properly brought to the party's attention, is not unconscionable and covers the breach.
-Choices: To put the innocent party in the position as if performed. ; A duty to act in the best interests of another, avoiding conflicts.
+Choices: A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree. ; Something of value exchanged by each party.
 Why: Courts read such clauses strictly. Assuming signing always binds you.
 
 Type: recall
 Q: What is the usual remedy for breach of contract?
 A: Damages meant to place the innocent party in the position it would have been in if performed.
-Choices: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression. ; The law protects those lacking capacity to contract.
+Choices: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression. ; The injured party must take reasonable steps to reduce its loss.
 Why: Specific performance is exceptional. Expecting punitive damages in ordinary cases.
 
 Type: recall
 Q: What does the duty to mitigate require?
 A: The injured party must take reasonable steps to reduce its loss.
-Choices: Damages meant to place the innocent party in the position it would have been in if performed. ; A person authorized to act for a principal and bind them in contracts with third parties.
+Choices: A duty to act in the best interests of another, avoiding conflicts. ; It was given before the promise, so it was not exchanged for it.
 Why: Damages are reduced for losses that could have been avoided. Assuming you may let losses grow.
 
 Type: explain

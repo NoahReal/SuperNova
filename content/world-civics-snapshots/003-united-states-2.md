@@ -41,13 +41,13 @@ Veto: Pocket vetoes exist at the end of a session.
 Type: recall
 Q: How are US Supreme Court justices chosen?
 A: Nominated by the president and confirmed by the Senate.
-Choices: Elections two years into a presidential term for Congress. ; Through the Electoral College of 538 electors.
+Choices: Federal powers are listed and the rest go to states. ; The first ten amendments to the US Constitution.
 Why: Serve for life. Congress sets the court's size, currently nine.
 
 Type: recall
 Q: What is the Bill of Rights?
 A: The first ten amendments to the US Constitution.
-Choices: Nominated by the president and confirmed by the Senate. ; Federal powers are listed and the rest go to states.
+Choices: Elections two years into a presidential term for Congress. ; Nominated by the president and confirmed by the Senate.
 Why: Ratified in 1791. It limits government, not private actors.
 
 Type: recall
@@ -59,7 +59,7 @@ Why: All House seats and a third of the Senate. The presidency is not on the bal
 Type: short
 Q: How can Congress override a veto?
 A: A two-thirds vote in both houses.
-Choices: Two elected terms. ; Between legislative, executive and judicial branches.
+Choices: Between legislative, executive and judicial branches. ; Two elected terms.
 Why: Strong check on presidents. Pocket vetoes exist at the end of a session.
 
 Type: explain

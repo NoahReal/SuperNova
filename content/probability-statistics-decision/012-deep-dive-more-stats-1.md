@@ -68,37 +68,37 @@ Effect size: Practical relevance.
 Type: recall
 Q: What is sampling bias?
 A: A sample that doesn't represent the population.
-Choices: The average squared deviation from the mean. ; Believing past random outcomes affect future independent ones.
+Choices: Switching wins two thirds of the time. ; Believing past random outcomes affect future independent ones.
 Why: 1936 Literary Digest poll failed. Random sampling helps.
 
 Type: short
 Q: Why can a positive test be mostly false positives?
 A: Low prevalence swamps true cases.
-Choices: Natural experiments, instruments and careful controls. ; Many tests make false positives likely.
+Choices: No linear relationship. ; It reduces random error.
 Why: Use base rates. Intuition fails.
 
 Type: recall
 Q: How do outliers affect the mean and median?
 A: They pull the mean but barely move the median.
-Choices: Events given 70 percent happen about 70 percent of the time. ; Evidence is insufficient, not that the null is true.
+Choices: Events given 70 percent happen about 70 percent of the time. ; For counts of rare events in fixed time.
 Why: Report both. Don't drop without cause.
 
 Type: recall
 Q: What is variance?
 A: The average squared deviation from the mean.
-Choices: Believing past random outcomes affect future independent ones. ; They pull the mean but barely move the median.
+Choices: For counts of rare events in fixed time. ; Risk and ruin matter, not just averages.
 Why: Standard deviation is its square root. Units are squared.
 
 Type: short
 Q: Why does larger sample size help?
 A: It reduces random error.
-Choices: No linear relationship. ; Natural experiments, instruments and careful controls.
+Choices: Natural experiments, instruments and careful controls. ; No linear relationship.
 Why: Doesn't fix bias. Diminishing returns.
 
 Type: recall
 Q: What does failing to reject the null mean?
 A: Evidence is insufficient, not that the null is true.
-Choices: Switching wins two thirds of the time. ; A sample that doesn't represent the population.
+Choices: Switching wins two thirds of the time. ; Risk and ruin matter, not just averages.
 Why: Absence of evidence isn't evidence of absence. Low power misleads.
 
 Type: short
@@ -110,7 +110,7 @@ Why: Adjust thresholds. P-hacking.
 Type: recall
 Q: Why report effect size?
 A: Significance doesn't show how big an effect is.
-Choices: Evidence is insufficient, not that the null is true. ; Believing past random outcomes affect future independent ones.
+Choices: Events given 70 percent happen about 70 percent of the time. ; A sample that doesn't represent the population.
 Why: Large samples make tiny effects significant. Practical relevance.
 
 Type: explain

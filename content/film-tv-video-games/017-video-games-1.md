@@ -30,37 +30,37 @@ Street Fighter II: Fighting game boom.
 Type: short
 Q: Which video game fits this description: First commercially successful arcade game.
 A: Pong
-Choices: Super Mario Bros. ; Halo
+Choices: Fortnite ; Baldur's Gate 3
 
 Type: short
 Q: Which video game fits this description: Arcade boom.
 A: Space Invaders
-Choices: Pac-Man ; Wii Sports
+Choices: Super Mario Bros. ; Wii Sports
 
 Type: short
 Q: Which video game fits this description: Most famous arcade game.
 A: Pac-Man
-Choices: Space Invaders ; The Witcher 3
+Choices: The Sims ; Grand Theft Auto III / V
 
 Type: short
 Q: Which video game fits this description: Falling-block puzzle, one of the best-selling games ever.
 A: Tetris
-Choices: Minecraft ; World of Warcraft
+Choices: Astro Bot ; Pac-Man
 
 Type: short
 Q: Which video game fits this description: Saved the console industry after the 1983 crash.
 A: Super Mario Bros.
-Choices: League of Legends ; Fortnite
+Choices: The Elder Scrolls V: Skyrim ; Space Invaders
 
 Type: short
 Q: Which video game fits this description: Open-ended adventure.
 A: The Legend of Zelda
-Choices: Minecraft ; Space Invaders
+Choices: Street Fighter II ; Super Mario Bros.
 
 Type: short
 Q: Which video game fits this description: Fighting game boom.
 A: Street Fighter II
-Choices: Super Mario 64 ; Grand Theft Auto VI
+Choices: Grand Theft Auto VI ; Minecraft
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pong, Space Invaders, Pac-Man, Tetris).

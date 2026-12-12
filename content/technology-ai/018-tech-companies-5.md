@@ -23,22 +23,22 @@ Broadcom: Networking chips and custom AI chips.
 Type: short
 Q: Which tech companie fits this description: Iconic Canadian smartphone maker, now security software.
 A: BlackBerry (RIM)
-Choices: Microsoft ; Anthropic
+Choices: ByteDance (TikTok) ; Airbnb
 
 Type: short
 Q: Which tech companie fits this description: Aidan Gomez, Ivan Zhang, Nick Frosst
 A: Cohere
-Choices: TSMC ; Amazon
+Choices: Nvidia ; Spotify
 
 Type: short
 Q: Which tech companie fits this description: Data analytics for governments and companies.
 A: Palantir
-Choices: Spotify ; ByteDance (TikTok)
+Choices: Broadcom ; Meta (Facebook)
 
 Type: short
 Q: Which tech companie fits this description: Networking chips and custom AI chips.
 A: Broadcom
-Choices: ByteDance (TikTok) ; Oracle
+Choices: Palantir ; ByteDance (TikTok)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (BlackBerry (RIM), Cohere, Palantir, Broadcom).

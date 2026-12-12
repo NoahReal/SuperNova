@@ -27,32 +27,32 @@ Anne with an E: Anne of Green Gables adaptation partly set on PEI.
 Type: short
 Q: Which iconic tv fits this description: Reign of Elizabeth II.
 A: The Crown
-Choices: Lost ; Stranger Things
+Choices: The Last of Us ; Lost
 
 Type: short
 Q: Which iconic tv fits this description: Most-watched Netflix series, Korean deadly games.
 A: Squid Game
-Choices: Sesame Street ; Succession
+Choices: The Last of Us ; Sesame Street
 
 Type: short
 Q: Which iconic tv fits this description: Media dynasty power struggle.
 A: Succession
-Choices: The Simpsons ; Lost
+Choices: The Sopranos ; Star Trek
 
 Type: short
 Q: Which iconic tv fits this description: Hit game adaptation, filmed in Alberta.
 A: The Last of Us
-Choices: Schitt's Creek ; The Twilight Zone
+Choices: Mad Men ; The Twilight Zone
 
 Type: short
 Q: Which iconic tv fits this description: Canadian Emmy sweep.
 A: Schitt's Creek
-Choices: The Twilight Zone ; The Crown
+Choices: The Twilight Zone ; Lost
 
 Type: short
 Q: Which iconic tv fits this description: Anne of Green Gables adaptation partly set on PEI.
 A: Anne with an E
-Choices: The X-Files ; The Sopranos
+Choices: The Twilight Zone ; Twin Peaks
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Crown, Squid Game, Succession, The Last of Us).

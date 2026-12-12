@@ -62,43 +62,43 @@ South Africa economy: Inequality and power shortages hold it back.
 Type: recall
 Q: How large is the Sahara?
 A: About the size of the United States, the largest hot desert.
-Choices: It lies next to Bab el-Mandeb and the Red Sea route. ; The southern region of Argentina and Chile with glaciers, steppe and wind.
+Choices: A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique. ; Mining, finance and manufacturing, the continent's most industrialized economy.
 Why: Spread across 11 countries. Expanding desert threatens the Sahel.
 
 Type: recall
 Q: Why does the Congo Basin matter?
 A: It holds the world's second-largest rainforest and vast mineral wealth, including cobalt.
-Choices: North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming). ; Larger lung capacity and more red blood cells in long-resident populations.
+Choices: A high plateau, never colonized, with the source of the Blue Nile and coffee origin. ; Over a million wildebeest and zebra circle the Serengeti-Mara following rain.
 Why: Carbon storage and biodiversity. Conflict and logging threaten it.
 
 Type: recall
 Q: Which countries share the Nile?
 A: Eleven, including Egypt, Sudan, Ethiopia and Uganda.
-Choices: Chile, Argentina and Bolivia hold much of the world's lithium in salt flats. ; The longest continental mountain range, running 7,000 km along South America's west coast.
+Choices: The southern region of Argentina and Chile with glaciers, steppe and wind. ; It lies next to Bab el-Mandeb and the Red Sea route.
 Why: Upstream use affects downstream. The GERD dam raised tensions.
 
 Type: recall
 Q: What is the East African Rift?
 A: A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique.
-Choices: Copper exports and market reforms made it among Latin America's richest. ; Fertile grasslands of Argentina and Uruguay producing grain and beef.
+Choices: It holds the world's second-largest rainforest and vast mineral wealth, including cobalt. ; A 55-member continental body formed in 2002, succeeding the OAU.
 Why: Africa is slowly dividing. Fertile soil and fossils like Lucy are found there.
 
 Type: recall
 Q: What is the Great Migration?
 A: Over a million wildebeest and zebra circle the Serengeti-Mara following rain.
-Choices: A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique. ; Eleven, including Egypt, Sudan, Ethiopia and Uganda.
+Choices: A high plateau, never colonized, with the source of the Blue Nile and coffee origin. ; A 55-member continental body formed in 2002, succeeding the OAU.
 Why: Grass growth drives timing. Fences and farms block routes.
 
 Type: recall
 Q: What is notable about Kilimanjaro?
 A: Africa's highest peak at 5,895 m in Tanzania, a volcano with shrinking glaciers.
-Choices: North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming). ; The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m.
+Choices: A high plateau, never colonized, with the source of the Blue Nile and coffee origin. ; Mining, finance and manufacturing, the continent's most industrialized economy.
 Why: Snow near the equator. Glaciers may vanish soon.
 
 Type: recall
 Q: What drives South Africa's economy?
 A: Mining, finance and manufacturing, the continent's most industrialized economy.
-Choices: The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m. ; It holds the largest tropical rainforest, huge biodiversity and major carbon storage.
+Choices: The longest continental mountain range, running 7,000 km along South America's west coast. ; Eleven, including Egypt, Sudan, Ethiopia and Uganda.
 Why: Gold and platinum built it. Inequality and power shortages hold it back.
 
 Type: explain

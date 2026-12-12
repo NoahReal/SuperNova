@@ -50,31 +50,31 @@ Knight: A knight on the rim controls few squares, hence the saying a knight on t
 Type: recall
 Q: How does the king move and why is it the most important piece?
 A: One square in any direction, if it is checkmated you lose.
-Choices: Any number of squares along a rank or file, worth about 5 points. ; Any number of squares along a rank, file or diagonal, worth about 9 points.
+Choices: Forward one square (two from its start), but captures one square diagonally forward, worth 1 point. ; Any number of squares along a rank, file or diagonal, worth about 9 points.
 Why: The game ends when the king is attacked with no legal escape, so every other piece exists to attack or protect it. The king cannot move into attack, so in the middlegame it is a target and must be sheltered (castling).
 
 Type: recall
 Q: How does the queen move?
 A: Any number of squares along a rank, file or diagonal, worth about 9 points.
-Choices: An L-shape: two squares one way and one square at right angles, it is the only piece that jumps, worth about 3 points. ; Pawn 1, knight 3, bishop 3, rook 5, queen 9, the king is priceless.
+Choices: Pieces use letters K, Q, R, B, N and pawns none, followed by the destination square, x marks captures, + check, # checkmate, O-O castling. ; Pawn 1, knight 3, bishop 3, rook 5, queen 9, the king is priceless.
 Why: It combines rook and bishop movement, so it controls the most squares of any piece. Bringing the queen out too early lets the opponent gain tempo by attacking it with smaller pieces.
 
 Type: recall
 Q: How does a rook move?
 A: Any number of squares along a rank or file, worth about 5 points.
-Choices: Any number of squares along a rank, file or diagonal, worth about 9 points. ; One square in any direction, if it is checkmated you lose.
+Choices: Pieces use letters K, Q, R, B, N and pawns none, followed by the destination square, x marks captures, + check, # checkmate, O-O castling. ; Eight by eight squares, each player has 16 pieces, white on the right-hand corner is a light square, and each queen starts on her own colour.
 Why: Rooks gain power on open files and the seventh rank, where there are no pawns to block them. Rooks are clumsy early, they need pawns exchanged to open lines.
 
 Type: recall
 Q: How does a bishop move?
 A: Any number of squares diagonally, stays on its starting colour, worth about 3 points.
-Choices: Forward one square (two from its start), but captures one square diagonally forward, worth 1 point. ; Any number of squares along a rank or file, worth about 5 points.
+Choices: Any number of squares along a rank, file or diagonal, worth about 9 points. ; Pawn 1, knight 3, bishop 3, rook 5, queen 9, the king is priceless.
 Why: Each bishop covers only 32 squares, so a pair of bishops together covers the whole board. A bishop is useless against pawns fixed on its own colour (a bad bishop).
 
 Type: recall
 Q: How does a knight move?
 A: An L-shape: two squares one way and one square at right angles, it is the only piece that jumps, worth about 3 points.
-Choices: Any number of squares diagonally, stays on its starting colour, worth about 3 points. ; One square in any direction, if it is checkmated you lose.
+Choices: Any number of squares along a rank or file, worth about 5 points. ; Forward one square (two from its start), but captures one square diagonally forward, worth 1 point.
 Why: Jumping lets it work in closed positions where other pieces are blocked. A knight on the rim controls few squares, hence the saying a knight on the rim is dim.
 
 Type: explain

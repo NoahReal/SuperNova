@@ -53,38 +53,38 @@ Sugar: Only sweet.
 Type: short
 Q: What affects coffee extraction?
 A: Grind size, temperature and time.
-Choices: No, it creates flavour through browning. ; It suppresses bitterness and boosts taste.
+Choices: 4 to 60 degrees Celsius. ; Collagen converts to gelatin.
 Why: Balance. Colour.
 
 Type: short
 Q: What does tannin do in wine?
 A: Gives astringency and structure.
-Choices: Lactic acid bacteria in the starter. ; Briefly boiling then chilling vegetables.
+Choices: It suppresses bitterness and boosts taste. ; Simmering bones and aromatics slowly.
 Why: Red wine. Sweetness.
 
 Type: recall
 Q: What are spices vs herbs?
 A: Spices come from seeds, bark or roots, herbs from leaves.
-Choices: Flour cooked in fat to thicken sauces. ; Browning from amino acids reacting with sugars under heat.
+Choices: A protein network formed from wheat flour and water. ; Cooking vacuum-sealed food in precise water baths.
 Why: Distinction. Same.
 
 Type: recall
 Q: How does salting preserve food?
 A: It draws out water and inhibits microbes.
-Choices: Microbes converting sugars into acids, gas or alcohol. ; Cooking vacuum-sealed food in precise water baths.
+Choices: Spices come from seeds, bark or roots, herbs from leaves. ; Acts as an emulsifier from egg yolk.
 Why: Curing. Heats.
 
 Type: short
 Q: What does water activity affect?
 A: Microbial growth and shelf life.
 Also: Shelf life
-Choices: Browning of sugar from heat. ; Sweet, sour, salty, bitter and umami.
+Choices: Milk is curdled, drained and aged. ; Briefly boiling then chilling vegetables.
 Why: Lower is safer. Colour.
 
 Type: short
 Q: What does sugar do in baking beyond sweetness?
 A: Tenderizes, browns and retains moisture.
-Choices: It suppresses bitterness and boosts taste. ; Gives astringency and structure.
+Choices: Baking soda plus acid and starch. ; The savoury fifth taste.
 Why: Function. Only sweet.
 
 Type: explain

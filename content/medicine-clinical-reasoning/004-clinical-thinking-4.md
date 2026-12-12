@@ -47,13 +47,13 @@ Antibiotic resistance: New drugs are scarce.
 Type: recall
 Q: Why screen for cancer?
 A: Early detection improves treatment for some cancers, like colon and cervical.
-Choices: Weigh each intervention's risks against benefits, avoiding unnecessary treatment. ; Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
+Choices: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency. ; Timing matches when immunity is needed and responds best.
 Why: Catches disease before symptoms. Overdiagnosis leads to treating harmless tumors.
 
 Type: recall
 Q: Why are childhood vaccines given in a schedule?
 A: Timing matches when immunity is needed and responds best.
-Choices: Weigh each intervention's risks against benefits, avoiding unnecessary treatment. ; Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears.
+Choices: Heart rate, blood pressure, respiratory rate, temperature and oxygen saturation. ; Random assignment balances hidden factors so differences reflect the treatment.
 Why: Boosters strengthen memory. Delays leave gaps in protection.
 
 Type: short
@@ -64,13 +64,13 @@ Why: Pooled studies guide choices. Patients with several conditions may not fit 
 Type: recall
 Q: Why do medical errors happen?
 A: System failures like handoffs, fatigue and unclear labels, not just individual blame.
-Choices: Airway, breathing and circulation, checked in that order. ; Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
+Choices: Random assignment balances hidden factors so differences reflect the treatment. ; Airway, breathing and circulation, checked in that order.
 Why: Checklists reduce lapses. Blame cultures hide reporting.
 
 Type: recall
 Q: How does resistance spread?
 A: Resistant bacteria survive treatment and share genes.
-Choices: Sorting patients by urgency so the sickest are treated first. ; Airway, breathing and circulation, checked in that order.
+Choices: For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies. ; It yields the diagnosis in most cases before any test is ordered.
 Why: Selection pressure plus gene transfer. New drugs are scarce.
 
 Type: explain

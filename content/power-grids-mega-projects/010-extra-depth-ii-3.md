@@ -65,49 +65,49 @@ Capacity factor: Price.
 Type: recall
 Q: What is the Bruce Power station?
 A: One of the world's largest nuclear plants, in Ontario.
-Choices: The world's longest railway tunnel, in Switzerland. ; A concrete arch dam on the Colorado River finished in 1936.
+Choices: A rail tunnel between England and France opened in 1994. ; A plant run only at high demand.
 Why: CANDU. Quebec.
 
 Type: short
 Q: What was Chernobyl?
 A: The 1986 nuclear disaster in Ukraine.
-Choices: Complexity, optimism bias and scope change. ; Intermittency and storage needs.
+Choices: Mostly hydroelectricity. ; Artificial islands in Dubai.
 Why: Worst accident. Japan.
 
 Type: recall
 Q: What caused Fukushima?
 A: A 2011 earthquake and tsunami damaging reactors.
-Choices: A plant run only at high demand. ; A huge hydroelectric development in northern Quebec.
+Choices: A cascading failure affecting Ontario and the US. ; A rail tunnel between England and France opened in 1994.
 Why: Japan. Fire.
 
 Type: short
 Q: What limits solar power?
 A: Intermittency and storage needs.
-Choices: Complexity, optimism bias and scope change. ; It reduces losses over distance.
+Choices: Mostly hydroelectricity. ; Complexity, optimism bias and scope change.
 Why: Night. Fuel.
 
 Type: short
 Q: Why is wind variable?
 A: It depends on weather.
-Choices: A highway across all ten provinces. ; A large hydro station in Labrador.
+Choices: Intermittency and storage needs. ; Complexity, optimism bias and scope change.
 Why: Intermittent. Constant.
 
 Type: short
 Q: What helps balance renewables?
 A: Batteries and pumped hydro.
-Choices: The 1986 nuclear disaster in Ukraine. ; Low-carbon steady power.
+Choices: Levelized cost of electricity. ; It depends on weather.
 Why: Flexibility. None.
 
 Type: recall
 Q: What is pumped hydro?
 A: Pumping water uphill to store energy for later.
-Choices: Imbalance changes frequency and can cause blackouts. ; The world's largest hydropower station, in China.
+Choices: A system of locks letting ships reach the Great Lakes. ; A huge hydro dam on the Brazil-Paraguay border.
 Why: Large scale. Battery.
 
 Type: short
 Q: What is a capacity factor?
 A: Actual output relative to maximum possible.
-Choices: Levelized cost of electricity. ; It reduces losses over distance.
+Choices: Complexity, optimism bias and scope change. ; The 1986 nuclear disaster in Ukraine.
 Why: Utilization. Price.
 
 Type: explain

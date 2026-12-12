@@ -56,7 +56,7 @@ Why: It comes from actuel (present), not from act or fact. English speakers keep
 Type: recall
 Q: Is a librairie a library?
 A: No, it is a bookshop, a library is une bibliothèque.
-Choices: Currently, not actually (which is en fait). ; To stay, not to rest (se reposer).
+Choices: To stay, not to rest (se reposer). ; Currently, not actually (which is en fait).
 Why: Libr- comes from liber (book) but the meaning shifted. Asking for une librairie to borrow books sends you to a shop.
 
 Type: recall

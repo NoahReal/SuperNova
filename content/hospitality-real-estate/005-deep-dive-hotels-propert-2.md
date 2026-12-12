@@ -65,31 +65,31 @@ Tourism seasonality: Deep discounts can damage the brand.
 Type: recall
 Q: What is the debt service coverage ratio?
 A: NOI divided by annual debt payments, lenders want above about 1.25.
-Choices: Rental income minus operating expenses, before debt and taxes. ; High upfront cost, rising fees and poor resale value.
+Choices: High upfront cost, rising fees and poor resale value. ; The mortgage amount as a share of the property's value.
 Why: It shows how comfortably income covers the loan. It depends on stable rents.
 
 Type: recall
 Q: What is a triple net lease?
 A: The tenant pays property taxes, insurance and maintenance on top of rent.
-Choices: Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue. ; Service is people-intensive and hard to automate.
+Choices: Many investors pool small amounts to buy property online. ; The mortgage amount as a share of the property's value.
 Why: The landlord's income is stable. Tenant failure leaves the landlord with a vacant building.
 
 Type: recall
 Q: What is gentrification?
 A: Wealthier residents move into a poorer area, raising prices and changing its character.
-Choices: Scarce well-located land is bid up by many users. ; Fixed costs remain, so any revenue above variable cost helps.
+Choices: Many investors pool small amounts to buy property online. ; Commercial leases are longer and valued on income, residential is valued on comparable sales.
 Why: It can bring investment. It can displace long-time residents.
 
 Type: recall
 Q: What is the main criticism of rent control?
 A: It can reduce supply and maintenance over time.
-Choices: NOI divided by annual debt payments, lenders want above about 1.25. ; Commercial leases are longer and valued on income, residential is valued on comparable sales.
+Choices: They offer a distinctive experience at premium prices. ; Scarce well-located land is bid up by many users.
 Why: It protects current tenants. It may also cut mobility.
 
 Type: recall
 Q: Why do higher interest rates cool housing?
 A: Monthly payments rise, lowering what buyers can afford.
-Choices: Commercial leases are longer and valued on income, residential is valued on comparable sales. ; The mortgage amount as a share of the property's value.
+Choices: High upfront cost, rising fees and poor resale value. ; Scarce well-located land is bid up by many users.
 Why: A one-point rise can cut buying power sharply. Locked-in owners may refuse to sell.
 
 Type: short
@@ -100,13 +100,13 @@ Why: Low rates mean strong rents. Zero vacancy can signal a shortage.
 Type: recall
 Q: How does commercial property differ from residential?
 A: Commercial leases are longer and valued on income, residential is valued on comparable sales.
-Choices: Scarce well-located land is bid up by many users. ; RevPAR equals average daily rate multiplied by occupancy rate.
+Choices: Adjusting prices and availability to maximise revenue per room. ; Service is people-intensive and hard to automate.
 Why: Commercial tenants are businesses. Commercial is more sensitive to the economy.
 
 Type: recall
 Q: Why do ski and beach hotels discount off-season?
 A: Fixed costs remain, so any revenue above variable cost helps.
-Choices: Commercial leases are longer and valued on income, residential is valued on comparable sales. ; It can reduce supply and maintenance over time.
+Choices: They charge commissions of 15 to 25 percent. ; They can reduce housing supply and raise rents.
 Why: Occupancy matters more than rate. Deep discounts can damage the brand.
 
 Type: explain

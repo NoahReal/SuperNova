@@ -86,7 +86,7 @@ Why: Environmental topics. Treating it as no growth.
 Type: short
 Q: What is a spatial pattern?
 A: The arrangement of features across space.
-Choices: Data by region using colour intensity. ; Borders, chokepoints and resources affect power.
+Choices: Borders, chokepoints and resources affect power. ; Data by region using colour intensity.
 Why: Core skill. Describing without explaining.
 
 Type: explain

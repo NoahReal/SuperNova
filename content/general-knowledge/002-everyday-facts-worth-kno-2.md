@@ -65,49 +65,49 @@ World religions: Many people hold mixed practices.
 Type: short
 Q: What currencies do Japan, UK and China use?
 A: Yen, pound sterling and yuan (renminbi).
-Choices: The Great Pyramid of Giza. ; Roald Amundsen in 1911, beating Scott.
+Choices: Pacific, Atlantic, Indian, Southern and Arctic. ; Demand surges while supply stays fixed.
 Why: Reserve currencies include dollar and euro. Exchange rates change daily.
 
 Type: recall
 Q: What other calendars are used?
 A: Islamic lunar, Hebrew lunisolar and Chinese lunisolar calendars.
-Choices: Everest above sea level, Mauna Kea from base, Chimborazo farthest from Earth's center. ; It preserves angles for navigation but inflates areas near the poles.
+Choices: The Nile and the Amazon compete, measurements vary, with the Nile traditionally first. ; Railways needed standard times, and Earth's rotation makes noon vary by longitude.
 Why: Moon cycles shape months. Festival dates move relative to Gregorian dates.
 
 Type: recall
 Q: Who invented the telephone and light bulb?
 A: Bell patented the telephone in 1876, Edison commercialized the practical bulb.
-Choices: The Nile and the Amazon compete, measurements vary, with the Nile traditionally first. ; The 1965 flag adopted the maple leaf, long a Canadian emblem.
+Choices: The Nile and the Amazon compete, measurements vary, with the Nile traditionally first. ; About 343 meters per second at 20 C.
 Why: Many inventors contributed. Credit often goes to those who patent first.
 
 Type: recall
 Q: Which are the longest rivers?
 A: The Nile and the Amazon compete, measurements vary, with the Nile traditionally first.
-Choices: Earth's orbit takes about 365.24 days, so an extra day every four years keeps calendars aligned. ; Everest above sea level, Mauna Kea from base, Chimborazo farthest from Earth's center.
+Choices: Christianity, Islam, Hinduism and Buddhism, plus the nonreligious. ; English, Mandarin, Hindi and Spanish lead worldwide.
 Why: Source definitions change length. Amazon carries far more water.
 
 Type: recall
 Q: What are the tallest mountains?
 A: Everest above sea level, Mauna Kea from base, Chimborazo farthest from Earth's center.
-Choices: The Akashi Kaikyo in Japan, about 1,991 meters. ; A 1948 UN document listing basic rights of all people.
+Choices: The Akashi Kaikyo in Japan, about 1,991 meters. ; About 343 meters per second at 20 C.
 Why: Different measures give different answers. Climbing risk is rising with crowds.
 
 Type: recall
 Q: How fast is sound in air?
 A: About 343 meters per second at 20 C.
-Choices: The Akashi Kaikyo in Japan, about 1,991 meters. ; Islamic lunar, Hebrew lunisolar and Chinese lunisolar calendars.
+Choices: Physics, chemistry, medicine, literature, peace and economics (added 1968). ; The US, Liberia and Myanmar are commonly cited.
 Why: Faster in water and solids. Varies with temperature.
 
 Type: recall
 Q: Which languages have the most speakers?
 A: English, Mandarin, Hindi and Spanish lead worldwide.
-Choices: The 1965 flag adopted the maple leaf, long a Canadian emblem. ; Islamic lunar, Hebrew lunisolar and Chinese lunisolar calendars.
+Choices: Christianity, Islam, Hinduism and Buddhism, plus the nonreligious. ; The Nile and the Amazon compete, measurements vary, with the Nile traditionally first.
 Why: Native and total speakers differ. Counting varies.
 
 Type: recall
 Q: What are the largest religions?
 A: Christianity, Islam, Hinduism and Buddhism, plus the nonreligious.
-Choices: The Akashi Kaikyo in Japan, about 1,991 meters. ; It preserves angles for navigation but inflates areas near the poles.
+Choices: A 1948 UN document listing basic rights of all people. ; Bell patented the telephone in 1876, Edison commercialized the practical bulb.
 Why: Numbers change with demographics. Many people hold mixed practices.
 
 Type: explain

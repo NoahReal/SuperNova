@@ -23,22 +23,22 @@ Sack: Tackling the quarterback behind the line before he throws.
 Type: short
 Q: Which rule fits this description: A long, desperate pass at the end of a half.
 A: Hail Mary
-Choices: Canadian rules ; Red zone
+Choices: The aim ; Touchdown
 
 Type: short
 Q: Which rule fits this description: An automatic timeout with two minutes left in each half.
 A: Two-minute warning
-Choices: NFL Draft ; Downs
+Choices: College overtime ; NFL Draft
 
 Type: short
 Q: Which rule fits this description: The area inside the opponent's 20-yard line.
 A: Red zone
-Choices: NFL season ; Holding
+Choices: Extra point / two-point conversion ; NFL Draft
 
 Type: short
 Q: Which rule fits this description: Tackling the quarterback behind the line before he throws.
 A: Sack
-Choices: Red zone ; Canadian rules
+Choices: Two-minute warning ; Salary cap
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hail Mary, Two-minute warning, Red zone, Sack).

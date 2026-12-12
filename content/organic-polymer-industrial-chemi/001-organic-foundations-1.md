@@ -50,31 +50,31 @@ SN2 reaction: Bulky substrates block it.
 Type: recall
 Q: Why do functional groups matter?
 A: They determine how an organic molecule reacts.
-Choices: A one-step backside attack by a nucleophile, inverting stereochemistry. ; The number of carbons: meth 1, eth 2, prop 3, but 4.
+Choices: An acid and alcohol react to form an ester and water. ; The number of carbons: meth 1, eth 2, prop 3, but 4.
 Why: Reactive atoms cluster in predictable patterns like -OH and -COOH. Molecules with several groups can behave unpredictably.
 
 Type: recall
 Q: What does the prefix in alkane names show?
 A: The number of carbons: meth 1, eth 2, prop 3, but 4.
-Choices: A one-step backside attack by a nucleophile, inverting stereochemistry. ; Molecules with the same formula but different connectivity.
+Choices: An acid and alcohol react to form an ester and water. ; It breaks large hydrocarbons into smaller, more valuable ones such as gasoline.
 Why: Longest chain sets the root name. Branches shift the numbering.
 
 Type: recall
 Q: What are structural isomers?
 A: Molecules with the same formula but different connectivity.
-Choices: A one-step backside attack by a nucleophile, inverting stereochemistry. ; It breaks large hydrocarbons into smaller, more valuable ones such as gasoline.
+Choices: Delocalized pi electrons form a ring with 4n+2 electrons. ; It heats oil and separates fractions by boiling point up a column.
 Why: Different bonding gives different properties. Stereoisomers share connectivity but differ in space.
 
 Type: recall
 Q: What makes a molecule chiral?
 A: A carbon with four different groups produces non-superimposable mirror images.
-Choices: They determine how an organic molecule reacts. ; A fuel's resistance to knocking in engines.
+Choices: They determine how an organic molecule reacts. ; Molecules with the same formula but different connectivity.
 Why: Enantiomers rotate light opposite ways. Drugs often act through only one enantiomer.
 
 Type: recall
 Q: What defines an SN2 reaction?
 A: A one-step backside attack by a nucleophile, inverting stereochemistry.
-Choices: The number of carbons: meth 1, eth 2, prop 3, but 4. ; A carbon with four different groups produces non-superimposable mirror images.
+Choices: Delocalized pi electrons form a ring with 4n+2 electrons. ; An acid and alcohol react to form an ester and water.
 Why: Rate depends on both reactants. Bulky substrates block it.
 
 Type: explain

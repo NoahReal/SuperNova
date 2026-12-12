@@ -65,49 +65,49 @@ Debt-to-equity: Leverage raises bankruptcy risk.
 Type: recall
 Q: What is the matching principle?
 A: Expenses are recorded in the same period as the revenues they help produce.
-Choices: Revenues and expenses over a period, ending in net income. ; Recognize revenue when control of goods or services transfers to the customer.
+Choices: How well reported profit reflects sustainable cash-generating performance. ; A snapshot of assets, liabilities and equity at a point in time.
 Why: It gives a truer measure of profit per period. Allocating costs like depreciation involves estimates.
 
 Type: recall
 Q: What is depreciation?
 A: The systematic allocation of an asset's cost over its useful life.
-Choices: Provides an independent opinion on whether financial statements are fairly presented. ; The excess of an acquisition price over the fair value of identifiable net assets.
+Choices: Current assets divided by current liabilities, a liquidity measure. ; A possible obligation depending on future events, disclosed or accrued by likelihood.
 Why: Straight-line spreads equal amounts each year. It is not a measure of market value decline and is a non-cash expense.
 
 Type: recall
 Q: How does declining balance depreciation differ from straight-line?
 A: It charges more expense early and less later.
-Choices: Return on assets and return on equity. ; Provides an independent opinion on whether financial statements are fairly presented.
+Choices: A possible obligation depending on future events, disclosed or accrued by likelihood. ; Profits rising while cash flow lags, aggressive recognition or frequent one-offs.
 Why: A fixed percentage applies to the remaining book value. Early profits are lower, though taxes may be deferred.
 
 Type: recall
 Q: What are current assets?
 A: Assets expected to be turned into cash or used within one year or operating cycle.
-Choices: Recognize revenue when control of goods or services transfers to the customer. ; The excess of an acquisition price over the fair value of identifiable net assets.
+Choices: Changes in owners' equity from income, dividends and share issues. ; Every transaction is recorded with equal debits and credits.
 Why: Cash, receivables and inventory are examples. Classification depends on intent and timing.
 
 Type: short
 Q: What is working capital?
 A: Current assets minus current liabilities.
-Choices: It excludes inventory from current assets. ; Operating, investing and financing activities.
+Choices: Operating, investing and financing activities. ; Assets equal liabilities plus equity.
 Why: It measures short-term liquidity. Too much tied up in inventory or receivables is inefficient.
 
 Type: recall
 Q: What does the current ratio measure?
 A: Current assets divided by current liabilities, a liquidity measure.
-Choices: The excess of an acquisition price over the fair value of identifiable net assets. ; It explains differences between books and the bank statement.
+Choices: Differences between book and tax accounting create future tax payments or savings. ; It shows actual cash movement from operating, investing and financing activities.
 Why: It shows ability to cover short-term obligations. A high ratio may hide slow-moving inventory.
 
 Type: short
 Q: How does the quick ratio differ from the current ratio?
 A: It excludes inventory from current assets.
-Choices: Operating, investing and financing activities. ; Net income divided by revenue.
+Choices: Unqualified (clean), qualified, adverse and disclaimer. ; Operating, investing and financing activities.
 Why: Inventory is the least liquid current asset. Industries differ in what is normal.
 
 Type: recall
 Q: What does debt-to-equity show?
 A: The proportion of financing from creditors versus owners.
-Choices: Revenues and expenses over a period, ending in net income. ; Cash received before goods or services are delivered, recorded as a liability.
+Choices: Record transactions, post to ledger, trial balance, adjust, statements, close. ; To show performance by business line or region.
 Why: Higher leverage magnifies returns and risk. Leverage raises bankruptcy risk.
 
 Type: explain

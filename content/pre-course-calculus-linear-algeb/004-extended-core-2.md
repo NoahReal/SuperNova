@@ -69,49 +69,49 @@ Continuity: Thinking a hole is fine.
 Type: recall
 Q: What is log base b of x?
 A: The power you raise b to in order to get x.
-Choices: The integral from a to b of f equals F(b) minus F(a). ; If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
+Choices: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. ; Finding how fast one quantity changes given the rate of another connected one.
 Why: It undoes exponentials. Thinking log of a sum is a sum of logs.
 
 Type: short
 Q: What does log(ab) equal?
 A: log a plus log b.
-Choices: It preserves addition and scaling. ; cos x and negative sin x.
+Choices: It always equals 1. ; (f(g(x)))' = f'(g(x)) times g'(x).
 Why: It turns multiplication into addition. Writing log(a) times log(b).
 
 Type: recall
 Q: What are sin and cos on the unit circle?
 A: The y and x coordinates of a point at a given angle.
-Choices: Replacing an inner function with u to simplify an integral. ; The function grows without bound near that input.
+Choices: The power you raise b to in order to get x. ; Apply g first, then apply f to the result.
 Why: They model cycles and waves. Using degrees in calculus formulas that need radians.
 
 Type: recall
 Q: Why does calculus use radians?
 A: Derivative formulas for sine and cosine are simplest in radians.
-Choices: The y and x coordinates of a point at a given angle. ; A parabola opening upward with its vertex at the origin.
+Choices: Integrate the upper function minus the lower. ; The matrix is not invertible and squashes space.
 Why: Using degrees changes the formulas. Leaving a calculator in degree mode.
 
 Type: short
 Q: What is sin^2 x + cos^2 x?
 A: It always equals 1.
-Choices: log a plus log b. ; e^x.
+Choices: When its determinant is nonzero. ; (f(g(x)))' = f'(g(x)) times g'(x).
 Why: It simplifies many integrals and proofs. Forgetting the squares.
 
 Type: recall
 Q: What does a limit describe?
 A: The value a function approaches as the input approaches a point.
-Choices: A parabola opening upward with its vertex at the origin. ; The net signed area under the curve.
+Choices: The partial sums approach a finite limit. ; When the columns of the first equal the rows of the second.
 Why: Derivatives and integrals are defined by limits. Assuming the limit equals the function value there.
 
 Type: recall
 Q: When does a limit exist at a point?
 A: When the left and right limits agree.
-Choices: A rectangular array of numbers that can represent a linear transformation. ; The y and x coordinates of a point at a given angle.
+Choices: A parabola opening upward with its vertex at the origin. ; An independent set of vectors that spans a space.
 Why: Jumps break limits. Checking only one side.
 
 Type: recall
 Q: What makes a function continuous at a point?
 A: The limit exists, the function is defined there, and they are equal.
-Choices: No vector can be built from the others. ; The partial sums approach a finite limit.
+Choices: Apply g first, then apply f to the result. ; An independent set of vectors that spans a space.
 Why: Many theorems need continuity. Thinking a hole is fine.
 
 Type: explain

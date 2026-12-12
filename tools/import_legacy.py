@@ -101,6 +101,8 @@ def title_for(cards):
 def question(card, pool, rng):
     a = field(card.get('answer'))
     if not a or not card.get('question'): return None
+    qn = field(untrunc(card['question'])).lower()
+    if len(a) > 3 and len(a.split()) <= 6 and a.lower() in qn: return None     # the question gives its answer away
     short = len(a.split()) <= 6
     others = [x for x in pool if x != a and (len(x.split()) <= 6) == short]
     rng.shuffle(others)
@@ -145,7 +147,9 @@ def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, poo
     if len(qcards) > MAX_Q:
         step = len(qcards) / MAX_Q
         qcards = [qcards[int(i * step)] for i in range(MAX_Q)]
-    qs = [x for x in (question(c, pool, rng) for c in qcards) if x]
+    qs, seenq = [], set()
+    for x in (question(c, pool, rng) for c in qcards):                       # no repeated questions in a lesson
+        if x and x.split('\n')[1] not in seenq: seenq.add(x.split('\n')[1]); qs.append(x)
     names = ', '.join(topics[:4])
     qs.append(f'Type: explain\nQ: In two to four sentences of your own, explain the main ideas of this lesson ({field(names)}).\n'
               f'Model: {field(" ".join(basic[:3]))[:600]}')

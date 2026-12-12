@@ -57,37 +57,37 @@ Civic engagement: Thinking voting is the only way.
 Type: short
 Q: Who are the Indigenous peoples of Canada?
 A: First Nations, Inuit and Metis.
-Choices: Economic crisis, nationalism and weak democracies. ; Resources, markets, strategic rivalry and ideology.
+Choices: Resources, markets, strategic rivalry and ideology. ; Reason, rights and limits on authority.
 Why: Their rights and treaties matter today. Treating them as one group.
 
 Type: recall
 Q: What were Canadian residential schools?
 A: Government-funded schools that removed Indigenous children from families to assimilate them.
-Choices: A medieval system of land held in exchange for loyalty and service. ; It informs citizens and holds power to account.
+Choices: A cultural revival of art, learning and humanism beginning in Italy. ; To maintain peace and cooperation after WWII, in 1945.
 Why: The Truth and Reconciliation Commission documented the harm. Treating them as ordinary schools.
 
 Type: recall
 Q: What is a treaty?
 A: A formal agreement between governments or nations.
-Choices: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s. ; A medieval system of land held in exchange for loyalty and service.
+Choices: Power divided between a central government and regional governments. ; A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s.
 Why: Treaty rights are legally significant. Treating them as expired.
 
 Type: recall
 Q: How has immigration shaped Canada?
 A: It has driven population growth, culture and the economy.
-Choices: Power divided between a central government and regional governments. ; A policy valuing cultural diversity within a shared society.
+Choices: The forced transport of millions of Africans to the Americas. ; Rights such as voting, and duties such as obeying laws.
 Why: Policy has changed over time. Describing it as uniform.
 
 Type: recall
 Q: What is multiculturalism in Canada?
 A: A policy valuing cultural diversity within a shared society.
-Choices: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s. ; By elected magistrates, a Senate and assemblies.
+Choices: Government-funded schools that removed Indigenous children from families to assimilate them. ; Organize candidates and policies and mobilize voters.
 Why: It is part of national identity. Saying it means no common values.
 
 Type: recall
 Q: How can citizens take part between elections?
 A: Contact representatives, join groups, volunteer and inform themselves.
-Choices: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly. ; The Nazi genocide of six million Jews, plus other persecuted groups.
+Choices: Martin Luther's challenge to church practices in 1517. ; Production moved to factories, cities grew and living patterns shifted.
 Why: Democracy needs participation. Thinking voting is the only way.
 
 Type: explain

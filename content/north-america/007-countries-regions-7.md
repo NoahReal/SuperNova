@@ -31,42 +31,37 @@ Minnesota: "Land of 10,000 Lakes." Capital is Saint Paul.
 Type: short
 Q: Which countries & region fits this description: Great Plains wheat state. Capital is Topeka.
 A: Kansas
-Choices: Pennsylvania ; Nova Scotia
-
-Type: short
-Q: Which countries & region fits this description: Known for bourbon, horse racing and the Kentucky Derby. Capital is Frankfort.
-A: Kentucky
-Choices: Nunavut ; Nova Scotia
+Choices: Wyoming ; Virginia
 
 Type: short
 Q: Which countries & region fits this description: French-influenced state with New Orleans, jazz and Cajun food. Capital is Baton Rouge.
 A: Louisiana
-Choices: New York ; Washington
+Choices: Missouri ; Jamaica
 
 Type: short
 Q: Which countries & region fits this description: Northeasternmost state, known for lobster and lighthouses. Capital is Augusta.
 A: Maine
-Choices: Illinois ; Canada
+Choices: Puerto Rico ; Tornado Alley
 
 Type: short
 Q: Which countries & region fits this description: Mid-Atlantic state around Chesapeake Bay. Capital is Annapolis.
 A: Maryland
-Choices: Nebraska ; Newfoundland and Labrador
+Choices: Northwest Territories ; North Carolina
 
 Type: short
 Q: Which countries & region fits this description: Historic New England state with Boston, Harvard and MIT. Capital is Boston.
 A: Massachusetts
-Choices: Mexico ; Costa Rica
+Choices: Nevada ; Bahamas
 
 Type: short
 Q: Which countries & region fits this description: Two-peninsula Great Lakes state, home of the auto industry in Detroit. Capital is Lansing.
 A: Michigan
-Choices: Panama ; Montana
+Choices: Alabama ; New York
 
 Type: short
 Q: Which countries & region fits this description: "Land of 10,000 Lakes." Capital is Saint Paul.
 A: Minnesota
-Choices: Indiana ; Colorado
+Choices: Indiana ; Ontario
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kansas, Kentucky, Louisiana, Maine).

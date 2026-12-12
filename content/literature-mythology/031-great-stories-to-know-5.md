@@ -35,52 +35,52 @@ Which work is this: Seven generations of the Buendía family in Macondo. One Hun
 Type: short
 Q: Which work is this: Anna's affair with Vronsky and Levin's search for meaning.
 A: Anna Karenina
-Choices: Hamlet ; The Iliad
+Choices: The Aeneid ; Song of Roland
 
 Type: short
 Q: Which work is this: Emma Bovary's affairs and debts destroy her.
 A: Madame Bovary
-Choices: Don Quixote ; The Aeneid
+Choices: King Lear ; Medea
 
 Type: short
 Q: Which work is this: Huck and the escaped slave Jim raft down the Mississippi.
 A: Adventures of Huckleberry Finn
-Choices: Epic of Gilgamesh ; Gulliver's Travels
+Choices: King Lear ; Epic of Gilgamesh
 
 Type: short
 Q: Which work is this: Alice falls down a rabbit hole.
 A: Alice's Adventures in Wonderland
-Choices: Pride and Prejudice ; Les Misérables
+Choices: Paradise Lost ; The Great Gatsby
 
 Type: short
 Q: Which work is this: Gregor Samsa wakes as a giant insect.
 A: The Metamorphosis
-Choices: Anna Karenina ; Moby-Dick
+Choices: Epic of Gilgamesh ; A Christmas Carol
 
 Type: short
 Q: Which work is this: Jay Gatsby's doomed pursuit of Daisy Buchanan.
 A: The Great Gatsby
-Choices: The Brothers Karamazov ; Antigone
+Choices: Metamorphoses ; Things Fall Apart
 
 Type: short
 Q: Which work is this: Winston Smith rebels against Big Brother and the Party.
 A: Nineteen Eighty-Four
-Choices: Antigone ; Epic of Gilgamesh
+Choices: Paradise Lost ; The Great Gatsby
 
 Type: short
 Q: Which work is this: The farm animals' revolution turns into tyranny: "some animals are more equal than others".
 A: Animal Farm
-Choices: Hamlet ; Things Fall Apart
+Choices: Anna Karenina ; Don Quixote
 
 Type: short
 Q: Which work is this: Okonkwo's Igbo world collapses with the arrival of missionaries and colonial rule.
 A: Things Fall Apart
-Choices: Macbeth ; Animal Farm
+Choices: Frankenstein ; The Pilgrim's Progress
 
 Type: short
 Q: Which work is this: Seven generations of the Buendía family in Macondo.
 A: One Hundred Years of Solitude
-Choices: The Canterbury Tales ; Les Misérables
+Choices: Divine Comedy ; The Decameron
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anna Karenina, Madame Bovary, Adventures of Huckleberry Finn, Alice's Adventures in Wonderland).

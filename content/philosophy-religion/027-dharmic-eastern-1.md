@@ -30,12 +30,12 @@ Shaivism: Devotion to Shiva.
 Type: short
 Q: Which dharmic & eastern fits this description: "Teaching of the Elders", oldest school, Sri Lanka, Thailand, Myanmar.
 A: Theravada
-Choices: Smartism ; Trimurti
+Choices: Digambara and Svetambara ; Trimurti
 
 Type: short
 Q: Which dharmic & eastern fits this description: "Great Vehicle", bodhisattvas help all beings, China, Japan, Korea, Vietnam.
 A: Mahayana
-Choices: Pure Land ; Shaivism
+Choices: Shaivism ; Zen
 
 Type: short
 Q: Which dharmic & eastern fits this description: Rituals and mantras, the Dalai Lama.
@@ -45,22 +45,22 @@ Choices: Mahayana ; Digambara and Svetambara
 Type: short
 Q: Which dharmic & eastern fits this description: Meditation and sudden insight, koans, Japan.
 A: Zen
-Choices: Smartism ; Varanasi and the Ganges
+Choices: Shaivism ; Digambara and Svetambara
 
 Type: short
 Q: Which dharmic & eastern fits this description: Rebirth in Amitabha Buddha's paradise through devotion.
 A: Pure Land
-Choices: Golden Temple (Harmandir Sahib) ; Digambara and Svetambara
+Choices: Shaivism ; Theravada
 
 Type: short
 Q: Which dharmic & eastern fits this description: Devotion to Vishnu and his avatars Rama and Krishna (includes ISKCON/Hare Krishna).
 A: Vaishnavism
-Choices: Shaktism ; Trimurti
+Choices: Trimurti ; Vajrayana (Tibetan)
 
 Type: short
 Q: Which dharmic & eastern fits this description: Devotion to Shiva.
 A: Shaivism
-Choices: Five Ks ; Mahayana
+Choices: Golden Temple (Harmandir Sahib) ; Varanasi and the Ganges
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Theravada, Mahayana, Vajrayana (Tibetan), Zen).

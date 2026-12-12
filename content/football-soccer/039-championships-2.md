@@ -71,52 +71,52 @@ Who was the winner of Copa América 1997? Brazil.
 Type: short
 Q: Which championship fits this description: Beat USA on penalties
 A: FIFA Women's World Cup 2011
-Choices: Africa Cup of Nations (AFCON) 2013 ; Ballon d'Or (men) 2024
+Choices: Juventus ; FIFA World Cup 2026
 
 Type: short
 Q: Who was the winner of FIFA Women's World Cup 2019?
 A: USA
-Choices: Ballon d'Or (men) 1990 ; Ballon d'Or (men) 1993
+Choices: UEFA European Championship (Euros) 1996 ; AC Milan
 
 Type: short
 Q: Who was the winner of UEFA European Championship (Euros) 1964?
 A: Spain
-Choices: Lionel Messi (Argentina) ; MLS Cup 2018
+Choices: Ballon d'Or (men) 1970 ; Bundesliga (Germany) 2008-09
 
 Type: short
 Q: Which championship fits this description: Panenka's famous chipped penalty
 A: UEFA European Championship (Euros) 1976
-Choices: Copa América 2016 ; FIFA World Cup 1950
+Choices: FIFA Women's World Cup 2003 ; Serie A (Italy) 2024-25
 
 Type: short
 Q: Which championship fits this description: Van Basten's famous volley in the final
 A: UEFA European Championship (Euros) 1988
-Choices: FIFA World Cup 2022 ; FIFA Women's World Cup 1991
+Choices: Brazil ; Ballon d'Or (men) 1993
 
 Type: short
 Q: Which championship fits this description: Golden goal winner vs Italy
 A: UEFA European Championship (Euros) 2000
-Choices: Palmeiras ; Ligue 1 (France) 2008-09
+Choices: CONCACAF Gold Cup 2000 ; UEFA European Championship (Euros) 1976
 
 Type: short
 Q: Which championship fits this description: Start of Spain's golden era
 A: UEFA European Championship (Euros) 2008
-Choices: Franz Beckenbauer (West Germany) ; Ballon d'Or (men) 2001
+Choices: Ballon d'Or (men) 1970 ; Ballon d'Or (men) 2007
 
 Type: short
 Q: Which championship fits this description: Played in 2021, beat England on penalties
 A: UEFA European Championship (Euros) 2020
-Choices: Palmeiras ; Arsenal
+Choices: Olympic football (women) 2020 ; Argentina
 
 Type: short
 Q: Which championship fits this description: Beat Germany at Wembley
 A: UEFA Women's Euro 2022
-Choices: UEFA European Championship (Euros) 2020 ; Ballon d'Or (men) 1998
+Choices: FIFA World Cup 1990 ; Premier League (England) 1992-93
 
 Type: short
 Q: Who was the winner of Copa América 1993?
 A: Argentina
-Choices: Africa Cup of Nations (AFCON) 2015 ; MLS Cup 2018
+Choices: Olympic football (men) 2020 ; West Germany
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (FIFA Women's World Cup 2011, FIFA Women's World Cup 2015, FIFA Women's World Cup 2019, FIFA Women's World Cup 2023).

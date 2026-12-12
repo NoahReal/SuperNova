@@ -29,37 +29,37 @@ Alhambra: Moorish palace with intricate tilework.
 Type: short
 Q: Which world landmark fits this description: Church, then mosque, museum and mosque again.
 A: Hagia Sophia
-Choices: Fortress of Louisbourg ; Colosseum
+Choices: Golden Gate Bridge ; Pantheon
 
 Type: short
 Q: Which world landmark fits this description: Inca citadel in the Andes.
 A: Machu Picchu
-Choices: Golden Gate Bridge ; Petra
+Choices: Notre-Dame de Paris ; Statue of Liberty
 
 Type: short
 Q: Which world landmark fits this description: Maya pyramid El Castillo.
 A: Chichén Itzá
-Choices: Christ the Redeemer ; Hagia Sophia
+Choices: Château Frontenac ; Golden Gate Bridge
 
 Type: short
 Q: Which world landmark fits this description: Largest religious monument.
 A: Angkor Wat
-Choices: Château Frontenac ; Empire State Building
+Choices: Colosseum ; Stonehenge
 
 Type: short
 Q: Which world landmark fits this description: Shah Jahan's marble tomb for his wife Mumtaz Mahal.
 A: Taj Mahal
-Choices: Confederation Bridge ; Angkor Wat
+Choices: Empire State Building ; St. Basil's Cathedral
 
 Type: short
 Q: Which world landmark fits this description: Imperial palace of the Ming and Qing.
 A: Forbidden City
-Choices: Mont-Saint-Michel ; Chichén Itzá
+Choices: Angkor Wat ; Taj Mahal
 
 Type: short
 Q: Which world landmark fits this description: Moorish palace with intricate tilework.
 A: Alhambra
-Choices: CN Tower ; Forbidden City
+Choices: Christ the Redeemer ; Great Pyramid of Giza
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hagia Sophia, Machu Picchu, Chichén Itzá, Angkor Wat).

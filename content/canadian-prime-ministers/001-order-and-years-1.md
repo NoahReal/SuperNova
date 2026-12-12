@@ -68,49 +68,49 @@ Robert Borden: Do not mix up non-consecutive terms; count people, not terms.
 Type: short
 Q: When did John A. Macdonald serve as prime minister?
 A: 1867-1873 and 1878-1891.
-Choices: R. B. Bennett. ; Arthur Meighen.
+Choices: John Thompson. ; 1957-1963.
 Why: Number 1 on the list, so anchor it between Confederation and Alexander Mackenzie. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Alexander Mackenzie serve as prime minister?
 A: 1873-1878.
-Choices: 1948-1957. ; Mark Carney.
+Choices: 1867-1873 and 1878-1891. ; Lester B. Pearson.
 Why: Number 2 on the list, so anchor it between John A. Macdonald and John Abbott. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did John Abbott serve as prime minister?
 A: 1891-1892.
-Choices: 1867-1873 and 1878-1891. ; 2015-2025.
+Choices: Kim Campbell. ; 1873-1878.
 Why: Number 3 on the list, so anchor it between Alexander Mackenzie and John Thompson. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did John Thompson serve as prime minister?
 A: 1892-1894.
-Choices: 2006-2015. ; Jean Chrétien.
+Choices: Alexander Mackenzie. ; Jean Chrétien.
 Why: Number 4 on the list, so anchor it between John Abbott and Mackenzie Bowell. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Mackenzie Bowell serve as prime minister?
 A: 1894-1896.
-Choices: 1911-1920. ; 2025 to present.
+Choices: John Diefenbaker. ; Mark Carney.
 Why: Number 5 on the list, so anchor it between John Thompson and Charles Tupper. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Charles Tupper serve as prime minister?
 A: 1896.
-Choices: 1892-1894. ; Jean Chrétien.
+Choices: John Diefenbaker. ; Brian Mulroney.
 Why: Number 6 on the list, so anchor it between Mackenzie Bowell and Wilfrid Laurier. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Wilfrid Laurier serve as prime minister?
 A: 1896-1911.
-Choices: John Thompson. ; Brian Mulroney.
+Choices: Stephen Harper. ; Jean Chrétien.
 Why: Number 7 on the list, so anchor it between Charles Tupper and Robert Borden. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: short
 Q: When did Robert Borden serve as prime minister?
 A: 1911-1920.
-Choices: 1891-1892. ; 1930-1935.
+Choices: John Abbott. ; R. B. Bennett.
 Why: Number 8 on the list, so anchor it between Wilfrid Laurier and Arthur Meighen. Do not mix up non-consecutive terms, count people, not terms.
 
 Type: explain

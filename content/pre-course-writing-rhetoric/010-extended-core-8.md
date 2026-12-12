@@ -57,37 +57,37 @@ Editing: Skimming silently.
 Type: recall
 Q: What is reverse outlining?
 A: Listing each paragraph's main point after drafting to check structure.
-Choices: It credits ideas and lets readers check evidence. ; The distinctive personality conveyed through word choice and rhythm.
+Choices: Joining two independent clauses with only a comma. ; Revising changes ideas and structure, editing fixes sentences and errors.
 Why: It exposes gaps. Skipping it.
 
 Type: recall
 Q: What is a writer's voice?
 A: The distinctive personality conveyed through word choice and rhythm.
-Choices: Condenses the key findings and recommendations at the start. ; When the audience shares it and it adds precision.
+Choices: A figure of speech comparing two things as the same. ; Writing readers can understand at first reading.
 Why: It makes writing memorable. Mixing with tone.
 
 Type: recall
 Q: What does show, don't tell mean?
 A: Use concrete detail rather than stating conclusions.
-Choices: Cut filler words and use strong verbs. ; Joining two independent clauses with only a comma.
+Choices: A fact can be checked, an opinion reflects a view. ; Specific, timely and focused on behaviour or work.
 Why: It makes writing vivid. Applying it to all writing.
 
 Type: short
 Q: What is a hook?
 A: An opening that grabs the reader.
-Choices: It is clearer and more direct. ; Last, after content is settled.
+Choices: Through stereotypes or loaded terms. ; States the paragraph's main point.
 Why: It invites reading. Using clichés.
 
 Type: recall
 Q: What is signposting?
 A: Words that tell readers where the argument is going.
-Choices: A clear claim that the whole piece argues for. ; Specific, timely and focused on behaviour or work.
+Choices: By showing similarity between a familiar and unfamiliar idea. ; Listing each paragraph's main point after drafting to check structure.
 Why: It aids navigation. Over-explaining.
 
 Type: short
 Q: What is a good editing technique?
 A: Read the piece aloud.
-Choices: Summary, introduction, findings, analysis and recommendations. ; Getting ideas down without perfecting them.
+Choices: They show relationships between ideas. ; It makes ideas concrete and memorable.
 Why: It exposes clumsy phrasing. Skimming silently.
 
 Type: explain

@@ -62,43 +62,43 @@ Operating system: App.
 Type: recall
 Q: Why do computers use binary?
 A: Two states are easy to represent electronically.
-Choices: Small files that sites store to remember you. ; A model trained on text to predict and generate language.
+Choices: A shared ledger of linked, tamper-resistant records. ; A material that conducts under certain conditions.
 Why: Bits. Decimal.
 
 Type: short
 Q: How many bits are in a byte?
 A: Eight.
-Choices: A global network of networks. ; Executes program instructions.
+Choices: Only endpoints hold the keys. ; Short-range wireless connections.
 Why: Storage unit. Four.
 
 Type: short
 Q: What does a CPU do?
 A: Executes program instructions.
-Choices: Wireless local networking using radio waves. ; A global network of networks.
+Choices: Flash storage with no moving parts. ; Only endpoints hold the keys.
 Why: Brain. Stores.
 
 Type: recall
 Q: What are GPUs good at?
 A: Many parallel calculations, like graphics and AI.
-Choices: They encode data in a 2D pattern read by cameras. ; The smallest unit of a digital image.
+Choices: A model of connected layers that learns weights. ; A numeric label identifying a device on a network.
 Why: Cores. Single.
 
 Type: short
 Q: What is RAM?
 A: Fast temporary memory for active tasks.
-Choices: Flash storage with no moving parts. ; Using remote servers over the internet.
+Choices: Short-range wireless connections. ; They sense the finger's electrical charge.
 Why: Volatile. Permanent.
 
 Type: short
 Q: What is an SSD?
 A: Flash storage with no moving parts.
-Choices: Systems that learn patterns from data. ; Translates names to IP addresses.
+Choices: Executes program instructions. ; Short-range wireless used for tap payments.
 Why: Fast. Spinning.
 
 Type: short
 Q: What does an OS do?
 A: Manages hardware and runs applications.
-Choices: Magnetic induction between coils. ; Using remote servers over the internet.
+Choices: Short-range wireless connections. ; Magnetic induction between coils.
 Why: Windows, macOS. App.
 
 Type: explain

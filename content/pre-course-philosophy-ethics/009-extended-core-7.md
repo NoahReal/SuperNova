@@ -69,49 +69,49 @@ AI ethics: Assuming algorithms are neutral.
 Type: short
 Q: What does Occam's razor say?
 A: Prefer the simplest adequate explanation.
-Choices: Judging actions by their consequences. ; Data use affects autonomy and trust.
+Choices: Justified true belief. ; Assuming the conclusion in the premises.
 Why: It guides theory choice. Saying simpler is always true.
 
 Type: short
 Q: Why use thought experiments?
 A: They test ideas in imagined cases.
-Choices: Prefer the simplest adequate explanation. ; Rights to be free from interference.
+Choices: Rights to be free from interference. ; Justified true belief.
 Why: They isolate variables. Dismissing them as unrealistic.
 
 Type: short
 Q: What is applied ethics?
 A: Using ethical theory on real problems.
-Choices: They test ideas in imagined cases. ; The nature and limits of knowledge.
+Choices: Virtue lies between excess and deficiency. ; Prefer the simplest adequate explanation.
 Why: It informs professions and policy. Treating it as pure theory.
 
 Type: short
 Q: What is consequentialism?
 A: Judging actions by their consequences.
-Choices: Virtue lies between excess and deficiency. ; I think, therefore I am.
+Choices: Asking probing questions to expose assumptions. ; The nature and limits of knowledge.
 Why: Utilitarianism is one form. Equating it with selfishness.
 
 Type: recall
 Q: What is the doctrine of double effect?
 A: A harmful side effect may be permissible if not intended and outweighed by the good.
-Choices: We observe patterns but never perceive necessary connection. ; Intuitions about harming one to save many.
+Choices: How mental states relate to physical states. ; Whether our choices are free or determined by prior causes.
 Why: It is used in medical ethics. Treating intent as irrelevant.
 
 Type: recall
 Q: When is whistleblowing justified?
 A: When it exposes serious wrongdoing after other routes fail.
-Choices: They serve as data points that theories must explain. ; The mind structures experience, so we know appearances, not things in themselves.
+Choices: Some acts are right or wrong by duty or rule regardless of outcome. ; The view that moral truth depends on culture or perspective.
 Why: It balances loyalty and public good. Calling it always disloyal.
 
 Type: short
 Q: Why do privacy debates matter?
 A: Data use affects autonomy and trust.
-Choices: He placed forms in things themselves. ; They are distinct substances.
+Choices: Rights to be free from interference. ; Bias, accountability and transparency.
 Why: They shape tech regulation. Believing nothing to hide ends the debate.
 
 Type: short
 Q: What is a key concern in AI ethics?
 A: Bias, accountability and transparency.
-Choices: Rights to be free from interference. ; He placed forms in things themselves.
+Choices: Information, understanding and voluntariness. ; Rights to be free from interference.
 Why: Decisions affect people. Assuming algorithms are neutral.
 
 Type: explain

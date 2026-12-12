@@ -58,31 +58,31 @@ Why: Familiar brands travel globally. Fatigue and sameness can follow.
 Type: recall
 Q: How did streaming change TV?
 A: Netflix and others offered on-demand content, shifting from channels to subscriptions.
-Choices: Digital storefronts like Steam let small teams reach players without publishers. ; The 1927 film popularized synchronized sound, ending the silent era.
+Choices: It allowed realistic impossible scenes, from Jurassic Park in 1993. ; Digital storefronts like Steam let small teams reach players without publishers.
 Why: Algorithms and binge releases changed storytelling. Content costs and churn pressure profits.
 
 Type: recall
 Q: What is the new golden age of television?
 A: Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
-Choices: Large explorable maps with freedom to choose tasks. ; It allowed realistic impossible scenes, from Jurassic Park in 1993.
+Choices: Digital storefronts like Steam let small teams reach players without publishers. ; It ignores inflation, marketing costs and theaters' share of revenue.
 Why: Cable freedom allowed complex stories. Long runs can outstay their ideas.
 
 Type: recall
 Q: Why is box office gross misleading?
 A: It ignores inflation, marketing costs and theaters' share of revenue.
-Choices: Major studios owned production, distribution and theaters until the 1948 Paramount decision. ; The 1927 film popularized synchronized sound, ending the silent era.
+Choices: The 1927 film popularized synchronized sound, ending the silent era. ; Digital storefronts like Steam let small teams reach players without publishers.
 Why: Studios receive only a part of ticket sales. Break-even is often about double the production budget.
 
 Type: recall
 Q: What is Foley?
 A: Recreating everyday sounds in a studio for film.
-Choices: The idea that a director is the primary author of a film, as with Hitchcock. ; Large explorable maps with freedom to choose tasks.
+Choices: It allowed realistic impossible scenes, from Jurassic Park in 1993. ; Major studios owned production, distribution and theaters until the 1948 Paramount decision.
 Why: Practical sounds sell realism. Overdone effects pull attention.
 
 Type: recall
 Q: What did CGI change?
 A: It allowed realistic impossible scenes, from Jurassic Park in 1993.
-Choices: Microtransactions, mostly from a small share of heavy spenders (whales). ; Digital storefronts like Steam let small teams reach players without publishers.
+Choices: The idea that a director is the primary author of a film, as with Hitchcock. ; Large explorable maps with freedom to choose tasks.
 Why: Digital creatures replaced puppets. Overreliance can look artificial.
 
 Type: explain

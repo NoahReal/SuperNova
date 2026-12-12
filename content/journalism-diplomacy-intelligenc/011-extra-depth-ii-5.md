@@ -59,43 +59,43 @@ Oversight: Secrecy.
 Type: short
 Q: What is IMINT?
 A: Intelligence from imagery.
-Choices: Serves citizens and handles visas. ; Intelligence from open sources.
+Choices: A meeting of heads of state. ; Intelligence from intercepted signals.
 Why: Satellites. Signals.
 
 Type: recall
 Q: What is counterintelligence?
 A: Efforts to detect and stop enemy spying.
-Choices: A hold on publishing until a set time. ; Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
+Choices: Intelligence alliance of the US, UK, Canada, Australia and New Zealand. ; The opening sentence or paragraph of a news story.
 Why: Defence. Offence.
 
 Type: recall
 Q: What is Five Eyes?
 A: Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
-Choices: The opening sentence or paragraph of a news story. ; An agency supplying news to many outlets.
+Choices: An opinion piece reflecting a publication's view. ; Efforts to detect and stop enemy spying.
 Why: Sharing. NATO.
 
 Type: short
 Q: What is CSIS?
 A: Canada's civilian security intelligence agency.
-Choices: Helps parties reach agreement. ; Influence through attraction rather than coercion.
+Choices: Unofficial dialogue between non-government actors. ; A diplomat declared unwelcome and expelled.
 Why: Domestic. Police.
 
 Type: short
 Q: What is confirmation bias in analysis?
 A: Favouring evidence that fits prior beliefs.
-Choices: Written defamation. ; A binding agreement between states.
+Choices: Who, what, when, where and why. ; Helps parties reach agreement.
 Why: Danger. Objective.
 
 Type: short
 Q: Why use calibrated probability words?
 A: To avoid ambiguity in judgments.
-Choices: Serves citizens and handles visas. ; Planning, collection, processing, analysis and dissemination.
+Choices: A binding agreement between states. ; Compare sources and check evidence.
 Why: Clarity. Vague.
 
 Type: short
 Q: Why do intelligence agencies need oversight?
 A: To prevent abuse and ensure accountability.
-Choices: Compare sources and check evidence. ; Information not to be published.
+Choices: Intelligence from human sources. ; Influence through attraction rather than coercion.
 Why: Democracy. Secrecy.
 
 Type: explain

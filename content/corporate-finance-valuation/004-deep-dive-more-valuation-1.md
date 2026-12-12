@@ -56,13 +56,13 @@ Payback period: Can reject valuable projects.
 Type: recall
 Q: What is the trade-off between debt and equity?
 A: Debt is cheaper and tax-deductible but raises distress risk.
-Choices: Expected return equals the risk-free rate plus beta times the market premium. ; The minimum return a project must earn.
+Choices: They return surplus cash and signal confidence. ; Days to turn inventory and receivables into cash less payables period.
 Why: Optimal mix balances them. Too much debt can sink a firm.
 
 Type: recall
 Q: What does Modigliani-Miller say in perfect markets?
 A: Capital structure does not affect firm value.
-Choices: They return surplus cash and signal confidence. ; Debt is cheaper and tax-deductible but raises distress risk.
+Choices: How results change when key assumptions change. ; The discount rate that makes NPV zero.
 Why: Taxes and distress costs break it. Frames real-world trade-offs.
 
 Type: short
@@ -74,19 +74,19 @@ Why: Beta above one means more volatile. Historical beta may not hold.
 Type: recall
 Q: What does the CAPM say?
 A: Expected return equals the risk-free rate plus beta times the market premium.
-Choices: How results change when key assumptions change. ; The discount rate that makes NPV zero.
+Choices: It ignores cash flows after payback and time value. ; They limit borrower actions to protect lenders.
 Why: Only systematic risk is rewarded. Assumptions are unrealistic.
 
 Type: recall
 Q: What is the internal rate of return?
 A: The discount rate that makes NPV zero.
-Choices: They limit borrower actions to protect lenders. ; Capital structure does not affect firm value.
+Choices: They limit borrower actions to protect lenders. ; Expected return equals the risk-free rate plus beta times the market premium.
 Why: Compare with the hurdle rate. Multiple IRRs possible with changing signs.
 
 Type: recall
 Q: What is a weakness of the payback period?
 A: It ignores cash flows after payback and time value.
-Choices: Debt is cheaper and tax-deductible but raises distress risk. ; Days to turn inventory and receivables into cash less payables period.
+Choices: A bond that can convert into shares. ; Reduces shares outstanding, raising earnings per share.
 Why: Simple liquidity measure. Can reject valuable projects.
 
 Type: explain

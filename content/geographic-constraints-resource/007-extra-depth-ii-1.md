@@ -68,49 +68,49 @@ Port access: Irrelevant.
 Type: short
 Q: What is scarcity?
 A: Limited resources against unlimited wants.
-Choices: It cuts transport costs. ; About 10 percent.
+Choices: A deep ice-free natural harbour. ; Cheap transport inland.
 Why: Core economics. Rare.
 
 Type: recall
 Q: What is comparative advantage?
 A: Producing at lower opportunity cost than others.
-Choices: They are vital for magnets and electronics. ; When humanity has used a year's worth of resources.
+Choices: When humanity has used a year's worth of resources. ; Trade rises with size and falls with distance.
 Why: Ricardo. Absolute.
 
 Type: short
 Q: What is the resource curse?
 A: Resource-rich countries often grow slowly.
-Choices: The point of maximum extraction. ; They prevent overuse.
+Choices: It cuts transport costs. ; Essential and unevenly distributed.
 Why: Dutch disease. Blessing.
 
 Type: recall
 Q: What is Dutch disease?
 A: A resource boom strengthens currency and hurts other exports.
-Choices: The harvest rate a resource can sustain. ; When humanity has used a year's worth of resources.
+Choices: Trade rises with size and falls with distance. ; The harvest rate a resource can sustain.
 Why: Manufacturing. Helps.
 
 Type: recall
 Q: What is economic rent?
 A: Income above what is needed to supply a resource.
-Choices: Trade rises with size and falls with distance. ; When humanity has used a year's worth of resources.
+Choices: The harvest rate a resource can sustain. ; Trade rises with size and falls with distance.
 Why: Oil. Lease.
 
 Type: short
 Q: Why do chokepoints matter?
 A: Narrow passages concentrate trade risk.
-Choices: A deep ice-free natural harbour. ; Disease and soil issues.
+Choices: It cuts transport costs. ; Fertile land and trade access.
 Why: Hormuz. Open.
 
 Type: recall
 Q: Why are landlocked countries disadvantaged?
 A: Higher trade costs and reliance on neighbours.
-Choices: Trade rises with size and falls with distance. ; When humanity has used a year's worth of resources.
+Choices: A resource boom strengthens currency and hurts other exports. ; When humanity has used a year's worth of resources.
 Why: Access. Richer.
 
 Type: short
 Q: Why is port access valuable?
 A: It cuts transport costs.
-Choices: Venezuela, then Saudi Arabia. ; Water scarcity.
+Choices: Transport cost and cultural links. ; Reliable access to affordable energy.
 Why: Trade. Irrelevant.
 
 Type: explain

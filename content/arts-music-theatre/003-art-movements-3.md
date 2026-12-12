@@ -31,42 +31,42 @@ Fauvism: "Wild beasts": pure, unnatural colour.
 Type: short
 Q: Which art movement fits this description: Delacroix, Géricault, Turner, Friedrich, Goya
 A: Romanticism
-Choices: Conceptual art ; Group of Seven
+Choices: Surrealism ; Romanesque
 
 Type: short
 Q: Which art movement fits this description: Ordinary people and work shown honestly.
 A: Realism
-Choices: Minimalism ; Surrealism
+Choices: Baroque ; Islamic art
 
 Type: short
 Q: Which art movement fits this description: Bright colour and detail inspired by medieval art.
 A: Pre-Raphaelites
-Choices: Realism ; Mexican Muralism
+Choices: Baroque ; Northern Renaissance
 
 Type: short
 Q: Which art movement fits this description: Quick brushstrokes capturing light and moments, often outdoors.
 A: Impressionism
-Choices: Rococo ; Romanticism
+Choices: Street art ; Dutch Golden Age
 
 Type: short
 Q: Which art movement fits this description: Bolder colour, structure and personal expression.
 A: Post-Impressionism
-Choices: Abstract Expressionism ; Roman art
+Choices: Minimalism ; Art Deco
 
 Type: short
 Q: Which art movement fits this description: Flowing organic lines in design, posters and buildings.
 A: Art Nouveau
-Choices: Abstract Expressionism ; Roman art
+Choices: Street art ; Futurism
 
 Type: short
 Q: Which art movement fits this description: Distorted forms and colours to show inner feeling.
 A: Expressionism
-Choices: Group of Seven ; Roman art
+Choices: Dada ; Early Renaissance
 
 Type: short
 Q: Which art movement fits this description: "Wild beasts": pure, unnatural colour.
 A: Fauvism
-Choices: Islamic art ; Prehistoric art
+Choices: Roman art ; Byzantine art
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Romanticism, Realism, Pre-Raphaelites, Impressionism).

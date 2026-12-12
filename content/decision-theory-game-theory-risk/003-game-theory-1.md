@@ -56,37 +56,37 @@ Chicken game: Brinkmanship risks disaster.
 Type: recall
 Q: What is the prisoner's dilemma?
 A: Each player's best choice is to defect, though mutual cooperation gives a better outcome.
-Choices: Randomizing makes you unpredictable when no pure equilibrium exists. ; Individuals overuse a shared resource, harming everyone.
+Choices: Two players each prefer the other to swerve, but mutual non-swerving is worst. ; Cooperate first, then copy the opponent's previous move.
 Why: Defection is a dominant strategy. Repeated play can sustain cooperation.
 
 Type: recall
 Q: What is a Nash equilibrium?
 A: A set of strategies where no player gains by changing alone.
-Choices: Solve sequential games by reasoning from the last move back to the first. ; Each player's best choice is to defect, though mutual cooperation gives a better outcome.
+Choices: Each player's best choice is to defect, though mutual cooperation gives a better outcome. ; Randomizing makes you unpredictable when no pure equilibrium exists.
 Why: No unilateral improvement. May not be socially optimal.
 
 Type: recall
 Q: What is a dominant strategy?
 A: One that is best regardless of what opponents do.
-Choices: Costly actions that credibly reveal private information, like education. ; Individuals overuse a shared resource, harming everyone.
+Choices: Costly actions that credibly reveal private information, like education. ; A set of strategies where no player gains by changing alone.
 Why: Removes guesswork. Not every game has one.
 
 Type: recall
 Q: What is a zero-sum game?
 A: One where gains for one player equal losses for others.
-Choices: Randomizing makes you unpredictable when no pure equilibrium exists. ; One that is best regardless of what opponents do.
+Choices: Each player's best choice is to defect, though mutual cooperation gives a better outcome. ; A set of strategies where no player gains by changing alone.
 Why: Chess and poker are examples. Most real-life interactions are not zero-sum.
 
 Type: recall
 Q: What is tit for tat?
 A: Cooperate first, then copy the opponent's previous move.
-Choices: Individuals overuse a shared resource, harming everyone. ; Solve sequential games by reasoning from the last move back to the first.
+Choices: Costly actions that credibly reveal private information, like education. ; One where gains for one player equal losses for others.
 Why: Axelrod's tournaments favored it. Noise can cause endless retaliation.
 
 Type: recall
 Q: What is the game of chicken?
 A: Two players each prefer the other to swerve, but mutual non-swerving is worst.
-Choices: Solve sequential games by reasoning from the last move back to the first. ; One where gains for one player equal losses for others.
+Choices: Costly actions that credibly reveal private information, like education. ; One where gains for one player equal losses for others.
 Why: Commitment and credibility matter. Brinkmanship risks disaster.
 
 Type: explain

@@ -31,42 +31,42 @@ Saginaw Spirit: Won the 2024 Memorial Cup as hosts.
 Type: short
 Q: Which team fits this description: Red Bull-backed German contender.
 A: Red Bull Munich
-Choices: Arizona Coyotes ; Edmonton Oilers
+Choices: Metallurg Magnitogorsk ; Quebec Remparts
 
 Type: short
 Q: Which team fits this description: PEI's major junior team, playing at the Eastlink Centre in Charlottetown.
 A: Charlottetown Islanders
-Choices: Buffalo Sabres ; Winnipeg Jets
+Choices: Anaheim Ducks ; Florida Panthers
 
 Type: short
 Q: Which team fits this description: OHL power run by the Hunter brothers, produced Patrick Kane and Mitch Marner.
 A: London Knights
-Choices: Saginaw Spirit ; Färjestad BK
+Choices: Laval Rocket ; Atlanta Thrashers
 
 Type: short
 Q: Which team fits this description: Record Memorial Cup winners and Bobby Orr and Eric Lindros's junior club.
 A: Oshawa Generals
-Choices: Tappara ; Lokomotiv Yaroslavl
+Choices: Boston Fleet ; Edmonton Oilers
 
 Type: short
 Q: Which team fits this description: Historic Ontario junior club.
 A: Kitchener Rangers
-Choices: Calgary Flames ; Djurgårdens IF
+Choices: Vegas Golden Knights ; Calgary Flames
 
 Type: short
 Q: Which team fits this description: Where Connor McDavid starred as a junior.
 A: Erie Otters
-Choices: Tampa Bay Lightning ; Quebec Nordiques
+Choices: Vancouver Canucks ; Edmonton Oilers
 
 Type: short
 Q: Which team fits this description: Long-running northern Ontario junior club.
 A: Sudbury Wolves
-Choices: Halifax Mooseheads ; Ottawa Charge
+Choices: Seattle Kraken ; PWHL
 
 Type: short
 Q: Which team fits this description: Won the 2024 Memorial Cup as hosts.
 A: Saginaw Spirit
-Choices: Ak Bars Kazan ; Laval Rocket
+Choices: Atlanta Thrashers ; PWHL
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Red Bull Munich, Charlottetown Islanders, London Knights, Oshawa Generals).

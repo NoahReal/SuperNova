@@ -68,49 +68,49 @@ Triangle count: Counting only the 3 small triangles.
 Type: short
 Q: How many faces, edges and vertices does a cube have?
 A: 6 faces, 12 edges, 8 vertices
-Choices: 6 ; Right
+Choices: 1 ; 8
 Why: Count from the shape: 6 square faces, 4 edges each shared by 2 faces gives 12, and 8 corners. Mixing up edges and vertices.
 
 Type: short
 Q: A 3 x 3 x 3 cube is painted and cut into 27 small cubes. How many have exactly two painted faces?
 A: 12
-Choices: Triangle ; 6 faces, 12 edges, 8 vertices
+Choices: 5 km ; Right
 Why: They sit on the 12 edges, one in the middle of each edge. Counting corners.
 
 Type: short
 Q: In the painted 3 x 3 x 3 cube, how many small cubes have three painted faces?
 A: 8
-Choices: 14 ; 5 km
+Choices: Right ; 30
 Why: Only the corner cubes have three painted faces and a cube has 8 corners. Counting edges.
 
 Type: short
 Q: In the painted 3 x 3 x 3 cube, how many small cubes have exactly one painted face?
 A: 6
-Choices: Triangle ; 30
+Choices: 30 ; Triangle
 Why: One in the centre of each of the 6 faces. Counting 9 per face.
 
 Type: short
 Q: In the painted 3 x 3 x 3 cube, how many small cubes have no painted face?
 A: 1
-Choices: d ; 6 faces, 12 edges, 8 vertices
+Choices: d ; Triangle
 Why: Only the single centre cube is fully inside. Forgetting the hidden centre.
 
 Type: short
 Q: How many squares of any size are in a 3 x 3 grid of small squares?
 A: 14
-Choices: 6 ; 8
+Choices: 6 ; 1
 Why: There are 9 of size 1, 4 of size 2 and 1 of size 3. Counting only the small squares.
 
 Type: short
 Q: How many squares of any size are in a 4 x 4 grid of small squares?
 A: 30
-Choices: 6 faces, 12 edges, 8 vertices ; 8
+Choices: 8 ; Right
 Why: 16 + 9 + 4 + 1 = 30. Counting only 16.
 
 Type: short
 Q: A triangle has two lines drawn from one vertex to the opposite side. How many triangles are there in total?
 A: 6
-Choices: 5 km ; 1
+Choices: 5 km ; 12
 Why: The base has 4 points and each pair makes a triangle with the apex: 4 choose 2 = 6. Counting only the 3 small triangles.
 
 Type: explain

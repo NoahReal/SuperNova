@@ -50,19 +50,19 @@ Why: Shows operator performance. Saying net income.
 Type: recall
 Q: What is break-even occupancy in a hotel?
 A: The occupancy at which revenue covers costs.
-Choices: Revenue minus departmental and undistributed operating expenses before fixed charges. ; The pace at which available units are sold or leased.
+Choices: Revenue minus departmental and undistributed operating expenses before fixed charges. ; Purchase price against annual rent for similar homes.
 Why: High fixed costs raise it. Saying zero.
 
 Type: recall
 Q: What is the absorption rate in real estate?
 A: The pace at which available units are sold or leased.
-Choices: The occupancy at which revenue covers costs. ; Revenue minus departmental and undistributed operating expenses before fixed charges.
+Choices: Revenue minus departmental and undistributed operating expenses before fixed charges. ; Purchase price against annual rent for similar homes.
 Why: Shows demand relative to supply. Saying the price.
 
 Type: recall
 Q: What does the price-to-rent ratio compare?
 A: Purchase price against annual rent for similar homes.
-Choices: The occupancy at which revenue covers costs. ; Revenue minus departmental and undistributed operating expenses before fixed charges.
+Choices: Revenue minus departmental and undistributed operating expenses before fixed charges. ; The pace at which available units are sold or leased.
 Why: High values favour renting. Saying mortgage rate.
 
 Type: explain

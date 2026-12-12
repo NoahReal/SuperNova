@@ -37,52 +37,52 @@ Who was the winner of Olympic baseball 1996? Cuba.
 Type: short
 Q: Which championship fits this description: Freeman's walk-off grand slam in Game 1, MVP Freddie Freeman
 A: World Series (MLB) 2024
-Choices: Minnesota Twins ; MLB MVP 2022
+Choices: Boston Red Sox ; World Series (MLB) 2025
 
 Type: short
 Q: Which championship fits this description: Beat Toronto in 7, Will Smith's 11th-inning homer, MVP Yoshinobu Yamamoto
 A: World Series (MLB) 2025
-Choices: College World Series 2023 ; World Baseball Classic 2023
+Choices: Chicago Cubs ; World Series (MLB) 1957
 
 Type: short
 Q: Which championship fits this description: Beat Tampa Bay 4-1, franchise's first title, MVP William Contreras
 A: World Series (MLB) 2026
-Choices: Cuba ; World Series (MLB) 1957
+Choices: Oakland Athletics ; World Series (MLB) 1984
 
 Type: short
 Q: Who was the winner of World Baseball Classic 2006?
 A: Japan
-Choices: Boston Braves ; Cleveland Indians
+Choices: Los Angeles Dodgers ; World Series (MLB) 1988
 
 Type: short
 Q: Who was the winner of World Baseball Classic 2009?
 A: Japan
-Choices: Los Angeles Dodgers ; AL: Aaron Judge, NL: Shohei Ohtani
+Choices: Minnesota Twins ; MLB MVP 2022
 
 Type: short
 Q: Which championship fits this description: Dominican Republic
 A: World Baseball Classic 2013
-Choices: World Series (MLB) 2026 ; Olympic baseball 2008
+Choices: College World Series 2023 ; World Baseball Classic 2023
 
 Type: short
 Q: Who was the winner of World Baseball Classic 2017?
 A: USA
-Choices: World Series (MLB) 1904 ; Cuba
+Choices: Cuba ; World Series (MLB) 1957
 
 Type: short
 Q: Which championship fits this description: Ohtani struck out Trout for the final out
 A: World Baseball Classic 2023
-Choices: Minnesota Twins ; Washington Senators
+Choices: Boston Braves ; Cleveland Indians
 
 Type: short
 Q: Which championship fits this description: Beat USA 3-2 in Miami, MVP Maikel Garcia
 A: World Baseball Classic 2026
-Choices: Boston Red Sox ; World Series (MLB) 1994
+Choices: Los Angeles Dodgers ; AL: Aaron Judge, NL: Shohei Ohtani
 
 Type: short
 Q: Who was the winner of Olympic baseball 1992?
 A: Cuba
-Choices: San Francisco Giants ; Minnesota Twins
+Choices: World Series (MLB) 2026 ; Olympic baseball 2008
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 2024, World Series (MLB) 2025, World Series (MLB) 2026, World Baseball Classic 2006).

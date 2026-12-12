@@ -53,31 +53,31 @@ Smart cities: Privacy.
 Type: short
 Q: Why are construction costs rising?
 A: Labour, materials and regulation.
-Choices: Permeable surfaces and retention areas. ; Building parts in a factory.
+Choices: Widening roads attracts more traffic. ; Zoning, costs and approval delays.
 Why: Productivity lags. Delays.
 
 Type: short
 Q: What is modular construction?
 A: Building parts in a factory.
-Choices: Labour, materials and regulation. ; Combines homes, shops and offices.
+Choices: Protects tenants but may reduce supply. ; Labour, materials and regulation.
 Why: Faster. Transport.
 
 Type: short
 Q: What is a brownfield site?
 A: Previously used, often contaminated land.
-Choices: Building parts in a factory. ; Labour, materials and regulation.
+Choices: Permeable surfaces and retention areas. ; Labour, materials and regulation.
 Why: Redevelopment saves greenfield. Cleanup cost.
 
 Type: short
 Q: What is urban sprawl?
 A: Low-density outward growth.
-Choices: Permeable surfaces and retention areas. ; Widening roads attracts more traffic.
+Choices: Zoning, costs and approval delays. ; Protects tenants but may reduce supply.
 Why: Car dependent. Cheap land.
 
 Type: short
 Q: Why are public spaces important?
 A: They foster community.
-Choices: Labour, materials and regulation. ; Permeable surfaces and retention areas.
+Choices: Zoning, costs and approval delays. ; Dense mixed-use development near transit.
 Why: Activity. Maintenance.
 
 Type: recall

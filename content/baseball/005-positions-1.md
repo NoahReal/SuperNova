@@ -28,32 +28,32 @@ Shortstop (SS / 6): Most demanding infield spot, between second and third.
 Type: short
 Q: Which position fits this description: Throws the ball to the batter. Starters pitch the first ~5-7 innings, relievers and closers finish.
 A: Pitcher (P / 1)
-Choices: Second base (2B / 4) ; Centre field (CF / 8)
+Choices: Third base (3B / 5) ; Shortstop (SS / 6)
 
 Type: short
 Q: Which position fits this description: Crouches behind home plate, calls pitches and throws out base stealers.
 A: Catcher (C / 2)
-Choices: Pitcher (P / 1) ; Closer
+Choices: Pitcher (P / 1) ; Left field (LF / 7)
 
 Type: short
 Q: Which position fits this description: Catches throws to get batters out, often a big power hitter.
 A: First base (1B / 3)
-Choices: Shortstop (SS / 6) ; Second base (2B / 4)
+Choices: Right field (RF / 9) ; Second base (2B / 4)
 
 Type: short
 Q: Which position fits this description: Covers between first and second, turns double plays.
 A: Second base (2B / 4)
-Choices: Designated hitter (DH) ; Shortstop (SS / 6)
+Choices: Designated hitter (DH) ; Pitcher (P / 1)
 
 Type: short
 Q: Which position fits this description: 'The hot corner', needs quick reactions and a strong arm.
 A: Third base (3B / 5)
-Choices: Second base (2B / 4) ; Shortstop (SS / 6)
+Choices: Pitcher (P / 1) ; Shortstop (SS / 6)
 
 Type: short
 Q: Which position fits this description: Most demanding infield spot, between second and third.
 A: Shortstop (SS / 6)
-Choices: Closer ; Utility player
+Choices: Left field (LF / 7) ; First base (1B / 3)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pitcher (P / 1), Catcher (C / 2), First base (1B / 3), Second base (2B / 4)).

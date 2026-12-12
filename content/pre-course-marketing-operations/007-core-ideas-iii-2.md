@@ -57,37 +57,37 @@ Ethics: Treating it as harmless.
 Type: recall
 Q: What is cost-plus pricing?
 A: Setting price by adding a markup to cost.
-Choices: Answers that do not reflect true views, like social desirability. ; Managing customer interactions and data to build relationships.
+Choices: A job shop makes custom items in small volume, mass production makes standard items in large volume. ; Managing customer interactions and data to build relationships.
 Why: It is simple but ignores demand. Assuming it maximizes profit.
 
 Type: short
 Q: What is value-based pricing?
 A: Setting price from perceived customer value.
-Choices: Reducing defects through data-driven process control. ; Cost, quality, speed and flexibility.
+Choices: Reducing defects through data-driven process control. ; It guides capacity, staffing and inventory.
 Why: It captures willingness to pay. Using cost.
 
 Type: recall
 Q: What is the promotional mix?
 A: Advertising, sales promotion, PR, personal selling and direct marketing.
-Choices: A guided discussion with a small group to explore attitudes. ; A job shop makes custom items in small volume, mass production makes standard items in large volume.
+Choices: Setting price by adding a markup to cost. ; Managing customer interactions and data to build relationships.
 Why: It communicates value. Using one tool.
 
 Type: recall
 Q: What is SEO?
 A: Optimizing content to rank in search results.
-Choices: Managing customer interactions and data to build relationships. ; Answers that do not reflect true views, like social desirability.
+Choices: Managing customer interactions and data to build relationships. ; A job shop makes custom items in small volume, mass production makes standard items in large volume.
 Why: It builds organic traffic. Calling it paid ads.
 
 Type: recall
 Q: What is CRM?
 A: Managing customer interactions and data to build relationships.
-Choices: A job shop makes custom items in small volume, mass production makes standard items in large volume. ; Advertising, sales promotion, PR, personal selling and direct marketing.
+Choices: Advertising, sales promotion, PR, personal selling and direct marketing. ; Optimizing content to rank in search results.
 Why: It aids retention. Treating it as only software.
 
 Type: short
 Q: What is greenwashing?
 A: Misleading claims of environmental benefit.
-Choices: Cost, quality, speed and flexibility. ; It guides capacity, staffing and inventory.
+Choices: It guides capacity, staffing and inventory. ; Setting price from perceived customer value.
 Why: It harms trust. Treating it as harmless.
 
 Type: explain

@@ -59,43 +59,43 @@ Tennis scoring: Love means zero.
 Type: recall
 Q: Why is doping a persistent problem?
 A: High rewards and hard detection, Russia's state-run program was exposed in 2014 Sochi.
-Choices: The IOC decides based on popularity and fit, adding skateboarding, surfing and climbing in 2020. ; The elite games for athletes with disabilities, first held in 1960 in Rome.
+Choices: One under par, two under par and the standard strokes for a hole. ; The United States by a wide margin.
 Why: Retesting stored samples catches cheats. Sanctions leave clean athletes affected.
 
 Type: recall
 Q: What are the four Grand Slams?
 A: Australian Open, French Open, Wimbledon and US Open.
-Choices: The home of golf, with the Old Course dating to the 15th century. ; The IOC decides based on popularity and fit, adding skateboarding, surfing and climbing in 2020.
+Choices: Pierre de Coubertin, with the first Games in Athens in 1896. ; The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
 Why: Different surfaces. Winning all in one year is a calendar Grand Slam.
 
 Type: recall
 Q: How do tennis surfaces differ?
 A: Clay is slow, grass is fast and hard courts are in between.
-Choices: The Masters, PGA Championship, US Open and the Open Championship. ; The United States by a wide margin.
+Choices: Held at Augusta National each April, with the green jacket for the winner. ; The elite games for athletes with disabilities, first held in 1960 in Rome.
 Why: Bounce changes strategy. Players specialize.
 
 Type: recall
 Q: What is special about Wimbledon?
 A: The oldest tournament, played on grass since 1877, with an all-white dress code.
-Choices: The United States by a wide margin. ; High rewards and hard detection, Russia's state-run program was exposed in 2014 Sochi.
+Choices: The IOC decides based on popularity and fit, adding skateboarding, surfing and climbing in 2020. ; The elite games for athletes with disabilities, first held in 1960 in Rome.
 Why: Tradition emphasized. Weather brings rain delays.
 
 Type: recall
 Q: Who dominated men's tennis for two decades?
 A: Federer, Nadal and Djokovic won most Grand Slams from 2003 on.
-Choices: A biennial team match between the US and Europe. ; Olympia, Greece, in 776 BCE, in honor of Zeus.
+Choices: Clay is slow, grass is fast and hard courts are in between. ; Nazi propaganda was challenged by Jesse Owens's four gold medals.
 Why: Rivalries drove improvement. Djokovic holds the most men's major titles.
 
 Type: recall
 Q: What did Serena Williams achieve?
 A: Twenty-three Grand Slam singles titles in the Open Era.
-Choices: A biennial team match between the US and Europe. ; High rewards and hard detection, Russia's state-run program was exposed in 2014 Sochi.
+Choices: Australian Open, French Open, Wimbledon and US Open. ; Fifteen majors and global popularity, including the Tiger Slam in 2000-01.
 Why: Power and longevity. Rivalry with sister Venus.
 
 Type: recall
 Q: How does tennis scoring work?
 A: Points go 15, 30, 40, game, six games win a set, usually with a tiebreak.
-Choices: Olympia, Greece, in 776 BCE, in honor of Zeus. ; London, with 1908, 1948 and 2012, Paris joined in 2024.
+Choices: A number allowing players of different skill to compete fairly. ; Australian Open, French Open, Wimbledon and US Open.
 Why: Need to win by two. Love means zero.
 
 Type: explain

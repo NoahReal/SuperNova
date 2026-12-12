@@ -31,42 +31,37 @@ Finland: Land of lakes and forests that joined NATO in 2023. Capital is Helsinki
 Type: short
 Q: Which countries & region fits this description: Tiny, ultra-rich city-state on the French Riviera, ruled by the Grimaldi family.
 A: Monaco
-Choices: Wales ; Ukraine
+Choices: Italy ; Kosovo
 
 Type: short
 Q: Which countries & region fits this description: One of the world's oldest republics, surrounded by Italy.
 A: San Marino
-Choices: Norway ; England
+Choices: Belarus ; Vatican City
 
 Type: short
 Q: Which countries & region fits this description: World's smallest country, seat of the Pope and the Catholic Church, inside Rome.
 A: Vatican City
-Choices: Tuscany ; England
-
-Type: short
-Q: Which countries & region fits this description: Small Pyrenees principality between France and Spain. Capital is Andorra la Vella.
-A: Andorra
-Choices: Ireland ; Norway
+Choices: Serbia ; Finland
 
 Type: short
 Q: Which countries & region fits this description: Scandinavian country of the Jutland peninsula and islands, Greenland and the Faroes are part of its kingdom. Capital is Copenhagen.
 A: Denmark
-Choices: Netherlands ; Hungary
+Choices: Provence ; Portugal
 
 Type: short
 Q: Which countries & region fits this description: Fjord-filled country made rich by oil, outside the EU. Capital is Oslo.
 A: Norway
-Choices: Russia ; Estonia
+Choices: Catalonia ; Iceland
 
 Type: short
 Q: Which countries & region fits this description: Largest Nordic country by population, joined NATO in 2024. Capital is Stockholm.
 A: Sweden
-Choices: Hungary ; France
+Choices: Germany ; Wales
 
 Type: short
 Q: Which countries & region fits this description: Land of lakes and forests that joined NATO in 2023. Capital is Helsinki.
 A: Finland
-Choices: Czechia ; Bulgaria
+Choices: Montenegro ; Northern Ireland
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Monaco, San Marino, Vatican City, Andorra).

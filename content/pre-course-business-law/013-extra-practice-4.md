@@ -69,49 +69,49 @@ Intellectual property: Believing an idea itself is protected by copyright.
 Type: recall
 Q: What are the elements of negligence?
 A: Duty of care, breach of the standard of care, causation and damage.
-Choices: When it was properly brought to the party's attention, is not unconscionable and covers the breach. ; To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
+Choices: One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power. ; What a reasonable person would do in the circumstances.
 Why: All four must be proven. Forgetting that foreseeable damage is also required.
 
 Type: recall
 Q: What is the standard of care in negligence?
 A: What a reasonable person would do in the circumstances.
-Choices: Minors, people with mental incapacity and intoxicated persons in some cases. ; The injured party must take reasonable steps to reduce its loss.
+Choices: When the employee acts in the course of employment. ; A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
 Why: Professionals are held to the standard of their profession. Judging by hindsight.
 
 Type: recall
 Q: What is vicarious liability?
 A: An employer is liable for torts of an employee committed in the course of employment.
-Choices: When the employee acts in the course of employment. ; The law protects those lacking capacity to contract.
+Choices: To put the innocent party in the position as if performed. ; To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
 Why: It places risk on the party who benefits. Assuming it covers independent contractors.
 
 Type: recall
 Q: What is an agent?
 A: A person authorized to act for a principal and bind them in contracts with third parties.
-Choices: Duty of care, breach, causation and damage. ; To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
+Choices: The law protects those lacking capacity to contract. ; Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
 Why: Authority can be actual or apparent. Believing the agent is always personally liable.
 
 Type: recall
 Q: How does a corporation differ from a sole proprietorship?
 A: A corporation is a separate legal person with limited liability, a sole proprietor is personally liable.
-Choices: A false statement of fact that induces a contract. ; To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
+Choices: The injured party must take reasonable steps to reduce its loss. ; Breach of a condition goes to the root and allows termination, breach of a warranty allows damages only.
 Why: It affects risk, tax and raising capital. Assuming limited liability is absolute.
 
 Type: recall
 Q: What is the liability of partners in a general partnership?
 A: Joint and several unlimited liability for partnership debts.
-Choices: A false statement of fact that induces a contract. ; Breach of a condition goes to the root and allows termination, breach of a warranty allows damages only.
+Choices: To put the innocent party in the position as if performed. ; A false statement of fact that induces a contract.
 Why: Each partner can bind the firm. Assuming partners are shielded by the business.
 
 Type: recall
 Q: What are directors' fiduciary duties?
 A: To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
-Choices: The injured party must take reasonable steps to reduce its loss. ; To put the innocent party in the position as if performed.
+Choices: When it was properly brought to the party's attention, is not unconscionable and covers the breach. ; A corporation is a separate legal person with limited liability, a sole proprietor is personally liable.
 Why: The business judgment rule protects reasonable decisions. Assuming directors owe duties to shareholders individually.
 
 Type: recall
 Q: What do patents, trademarks and copyright protect?
 A: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
-Choices: Breach of a condition goes to the root and allows termination, breach of a warranty allows damages only. ; Damages meant to place the innocent party in the position it would have been in if performed.
+Choices: A false statement of fact that induces a contract. ; When it was properly brought to the party's attention, is not unconscionable and covers the breach.
 Why: Each has different registration and duration rules. Believing an idea itself is protected by copyright.
 
 Type: explain

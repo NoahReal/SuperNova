@@ -59,43 +59,43 @@ After Trudeau: Short reigns like Abbott to Tupper blur together.
 Type: short
 Q: Who became prime minister immediately after John Turner?
 A: Brian Mulroney.
-Choices: Charles Tupper. ; William Lyon Mackenzie King.
+Choices: 1911-1920. ; 1891-1892.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Brian Mulroney?
 A: Kim Campbell.
-Choices: Jean Chrétien. ; John Diefenbaker.
+Choices: 2006-2015. ; Brian Mulroney.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Kim Campbell?
 A: Jean Chrétien.
-Choices: John Diefenbaker. ; Arthur Meighen.
+Choices: 1911-1920. ; Stephen Harper.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Jean Chrétien?
 A: Paul Martin.
-Choices: 1891-1892. ; R. B. Bennett.
+Choices: 2006-2015. ; 1911-1920.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Paul Martin?
 A: Stephen Harper.
-Choices: Lester B. Pearson. ; Mark Carney.
+Choices: 1911-1920. ; Joe Clark.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Stephen Harper?
 A: Justin Trudeau.
-Choices: 1984. ; Robert Borden.
+Choices: 1896. ; 2006-2015.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Justin Trudeau?
 A: Mark Carney.
-Choices: Joe Clark. ; 1873-1878.
+Choices: Pierre Trudeau. ; 1892-1894.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: explain

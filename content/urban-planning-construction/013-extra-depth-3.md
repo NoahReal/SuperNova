@@ -59,43 +59,43 @@ Building codes: Treating them as optional.
 Type: short
 Q: Why is steel used in construction?
 A: It has high strength and ductility.
-Choices: Dense development around transit stations. ; Cement, water, sand and gravel.
+Choices: Rising neighbourhood costs displacing lower-income residents. ; Cement, water, sand and gravel.
 Why: It frames tall buildings. Saying it never corrodes.
 
 Type: recall
 Q: Why do buildings need foundations?
 A: They spread loads into the ground safely.
-Choices: Streets designed for all users, including walking, cycling and transit. ; More riders per stop make service viable.
+Choices: The longest sequence of tasks determining project duration. ; Rules dividing land by permitted uses and density.
 Why: Soil dictates type. Ignoring soil.
 
 Type: recall
 Q: What is a load path?
 A: The route forces take from a structure to the ground.
-Choices: Rules dividing land by permitted uses and density. ; It improves health, cooling and stormwater control.
+Choices: They let rain soak in, reducing flooding. ; Streets designed for all users, including walking, cycling and transit.
 Why: It guides design. Looking at beams alone.
 
 Type: short
 Q: How does a beam carry load?
 A: It resists bending between supports.
-Choices: Rising neighbourhood costs displacing lower-income residents. ; Cement, water, sand and gravel.
+Choices: Low-density development spreading outward. ; Optimism bias, scope changes and complexity.
 Why: Depth increases stiffness. Using flat bars.
 
 Type: recall
 Q: How does an arch carry load?
 A: By channelling forces into compression to its supports.
-Choices: It improves health, cooling and stormwater control. ; Combining homes, shops and offices in one area.
+Choices: The route forces take from a structure to the ground. ; Bus service with dedicated lanes and stations for speed.
 Why: Stone relies on it. Calling it tension.
 
 Type: short
 Q: What made skyscrapers possible?
 A: Steel frames, elevators and fire protection.
-Choices: A green building certification. ; Rising neighbourhood costs displacing lower-income residents.
+Choices: Low-density development spreading outward. ; It has high strength and ductility.
 Why: Land costs also drove height. Crediting concrete alone.
 
 Type: short
 Q: What do building codes do?
 A: Set minimum safety and performance standards.
-Choices: Cement, water, sand and gravel. ; Optimism bias, scope changes and complexity.
+Choices: Cement, water, sand and gravel. ; Rising neighbourhood costs displacing lower-income residents.
 Why: They protect occupants. Treating them as optional.
 
 Type: explain

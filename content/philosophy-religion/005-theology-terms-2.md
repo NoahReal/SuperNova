@@ -29,37 +29,37 @@ Sharia: Islamic law derived from the Quran and Hadith.
 Type: short
 Q: Which theology term fits this description: Jesus rose from the dead, celebrated at Easter.
 A: Resurrection
-Choices: Apologetics ; Kami
+Choices: Samsara ; Trinity
 
 Type: short
 Q: Which theology term fits this description: Being saved from sin through God's unearned favour.
 A: Salvation / grace
-Choices: Atman and Brahman ; Messiah
+Choices: Atman and Brahman ; Incarnation
 
 Type: short
 Q: Which theology term fits this description: Rites like baptism and communion (the Eucharist).
 A: Sacraments
-Choices: Four Noble Truths ; Resurrection
+Choices: Incarnation ; Trinity
 
 Type: short
 Q: Which theology term fits this description: Humanity's fallen state from Adam and Eve.
 A: Original sin
-Choices: Jihad ; Tawhid
+Choices: Polytheism ; Sharia
 
 Type: short
 Q: Which theology term fits this description: The absolute oneness of God.
 A: Tawhid
-Choices: Resurrection ; Messiah
+Choices: Samsara ; Sharia
 
 Type: short
 Q: Which theology term fits this description: Shahada (faith), salat (prayer 5x daily), zakat (charity), sawm (Ramadan fasting), hajj (pilgrimage to Mecca).
 A: Five Pillars
-Choices: Salvation / grace ; Resurrection
+Choices: Eschatology ; Sacraments
 
 Type: short
 Q: Which theology term fits this description: Islamic law derived from the Quran and Hadith.
 A: Sharia
-Choices: Apologetics ; Jihad
+Choices: Polytheism ; Karma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Resurrection, Salvation / grace, Sacraments, Original sin).

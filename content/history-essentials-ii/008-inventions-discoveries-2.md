@@ -29,37 +29,37 @@ Telegraph and Morse code: Instant long-distance communication.
 Type: short
 Q: Which item fits this description: Hans Lippershey, improved by Galileo
 A: Telescope
-Choices: World Wide Web ; CRISPR gene editing
+Choices: Penicillin ; Photography
 
 Type: short
 Q: Which item fits this description: Discovered cells and microbes.
 A: Microscope
-Choices: Polio vaccine ; Telephone
+Choices: Anesthesia ; World Wide Web
 
 Type: short
 Q: Which item fits this description: Powered the Industrial Revolution.
 A: Steam engine
-Choices: Canadian inventions ; Computer (electronic)
+Choices: Theory of relativity ; Printing press
 
 Type: short
 Q: Which item fits this description: Smallpox prevention, smallpox eradicated in 1980.
 A: Vaccine
-Choices: Telegraph and Morse code ; Microscope
+Choices: Penicillin ; Dynamite
 
 Type: short
 Q: Which item fits this description: First steady electric current.
 A: Battery
-Choices: Polio vaccine ; Gunpowder
+Choices: Insulin ; Penicillin
 
 Type: short
 Q: Which item fits this description: Captured images permanently.
 A: Photography
-Choices: Telephone ; Radio
+Choices: Theory of relativity ; Nuclear fission
 
 Type: short
 Q: Which item fits this description: Instant long-distance communication.
 A: Telegraph and Morse code
-Choices: Wheel ; DNA structure
+Choices: Automobile ; Dynamite
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Telescope, Microscope, Steam engine, Vaccine).

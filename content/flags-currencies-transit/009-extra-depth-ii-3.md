@@ -59,47 +59,47 @@ Toonie: One dollar.
 Type: short
 Q: Which countries use rupees?
 A: India, Pakistan, Sri Lanka and others.
-Choices: Atlanta Hartsfield-Jackson. ; London's smart travel card.
+Choices: Fares rarely cover costs. ; The distance between rails.
 Why: South Asia. China.
 
 Type: short
 Q: Which currency does Switzerland use?
 A: The Swiss franc.
 Also: Franc
-Choices: The yen. ; Oil sales priced in US dollars.
+Choices: Red, black, white and green. ; Oil sales priced in US dollars.
 Why: Safe haven. Euro.
 
 Type: recall
 Q: Which countries use pesos?
 A: Mexico, Argentina and others in Latin America.
-Choices: Italy is green, white, red, Ireland is green, white, orange. ; Share of operating costs covered by fares.
+Choices: Renminbi, with the yuan as its unit. ; Japan's high-speed bullet train network, opened 1964.
 Why: Name. Brazil.
 
 Type: short
 Q: What is Brazil's currency?
 A: The real.
 Also: Real
-Choices: 24-hour service and many stations. ; Fares rarely cover costs.
+Choices: Extreme punctuality and very high ridership. ; 24-hour service and many stations.
 Why: Plural reais. Peso.
 
 Type: short
 Q: What is South Africa's currency?
 A: The rand.
 Also: Rand
-Choices: The distance between rails. ; Dense mixed-use development near stations.
+Choices: Charging drivers to enter busy zones. ; Blue, white and red vertical stripes.
 Why: Named for gold. Pound.
 
 Type: short
 Q: What is the Canadian one-dollar coin nickname?
 A: The loonie.
 Also: Loonie
-Choices: Blue, white and red vertical stripes. ; The yen.
+Choices: It erodes purchasing power. ; Dense mixed-use development near stations.
 Why: Bears a loon. Toonie.
 
 Type: short
 Q: What is the toonie?
 A: The Canadian two-dollar coin.
-Choices: Red, black, white and green. ; Blue, white and red vertical stripes.
+Choices: Oil sales priced in US dollars. ; London's smart travel card.
 Why: Bi-metallic. One dollar.
 
 Type: explain

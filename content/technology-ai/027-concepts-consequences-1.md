@@ -68,49 +68,49 @@ Blockchain (deep dive): Slow and energy-heavy in some designs.
 Type: recall
 Q: What is Moore's law?
 A: The number of transistors on a chip doubled about every two years.
-Choices: Open weights can be run and modified, closed models are accessed only by API. ; A second proof, like a code or key, stops attackers who stole a password.
+Choices: A quantum bit that can be in a superposition of 0 and 1. ; Processing data near where it is generated rather than in a distant cloud.
 Why: Shrinking transistors raised performance. Physical limits slow it.
 
 Type: recall
 Q: How can AI systems become biased?
 A: They learn patterns from historical data that may reflect past discrimination.
-Choices: They predict the next token using patterns learned from vast text. ; Deceptive messages tricking people into revealing credentials.
+Choices: Layers of simple units whose weights are adjusted to map inputs to outputs. ; Self-attention lets models weigh relationships across a whole sequence in parallel.
 Why: Training data sets behavior. Fixing bias needs careful audits.
 
 Type: recall
 Q: What is a neural network?
 A: Layers of simple units whose weights are adjusted to map inputs to outputs.
-Choices: Collecting only the data needed for a purpose. ; The number of transistors on a chip doubled about every two years.
+Choices: Python is common for back end, data and AI, JavaScript runs in browsers and front ends. ; A defined way for software to talk to other software.
 Why: Backpropagation trains weights. Large models need huge data and compute.
 
 Type: recall
 Q: How do large language models generate text?
 A: They predict the next token using patterns learned from vast text.
-Choices: Python is common for back end, data and AI, JavaScript runs in browsers and front ends. ; They do many parallel calculations quickly, suiting matrix math.
+Choices: A second proof, like a code or key, stops attackers who stole a password. ; Open weights can be run and modified, closed models are accessed only by API.
 Why: Transformers use attention. They can produce confident errors.
 
 Type: recall
 Q: What innovation did the transformer introduce?
 A: Self-attention lets models weigh relationships across a whole sequence in parallel.
-Choices: The number of transistors on a chip doubled about every two years. ; Cloud scales fast with pay-as-you-go, on-premise gives control but needs capital.
+Choices: They do many parallel calculations quickly, suiting matrix math. ; Cloud scales fast with pay-as-you-go, on-premise gives control but needs capital.
 Why: 2017 paper Attention Is All You Need. Attention cost grows with sequence length.
 
 Type: recall
 Q: Why are GPUs used for AI?
 A: They do many parallel calculations quickly, suiting matrix math.
-Choices: They predict what you like from your history and similar users. ; A shared ledger of linked blocks, secured by cryptography and consensus.
+Choices: It replaces some tasks, creates new roles and raises productivity unevenly. ; Open weights can be run and modified, closed models are accessed only by API.
 Why: Thousands of cores process tensors. Supply limits and energy cost.
 
 Type: recall
 Q: What is open source?
 A: Software whose code is freely available to use and modify.
-Choices: Cloud scales fast with pay-as-you-go, on-premise gives control but needs capital. ; AI-generated or altered media that imitate real people.
+Choices: A shared ledger of linked blocks, secured by cryptography and consensus. ; A second proof, like a code or key, stops attackers who stole a password.
 Why: Community contributions improve quality. Funding maintainers is hard.
 
 Type: recall
 Q: What is a blockchain?
 A: A shared ledger of linked blocks, secured by cryptography and consensus.
-Choices: Processing data near where it is generated rather than in a distant cloud. ; Software whose code is freely available to use and modify.
+Choices: Self-attention lets models weigh relationships across a whole sequence in parallel. ; The number of transistors on a chip doubled about every two years.
 Why: Altering history requires redoing work. Slow and energy-heavy in some designs.
 
 Type: explain

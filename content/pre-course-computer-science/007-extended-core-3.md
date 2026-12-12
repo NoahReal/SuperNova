@@ -69,49 +69,49 @@ Return value: Printing instead of returning.
 Type: short
 Q: What is a string?
 A: A sequence of characters.
-Choices: Fast temporary memory for running programs. ; A last-in, first-out collection.
+Choices: A first-in, first-out collection. ; A class reusing and extending another.
 Why: It holds text. Treating it as a number.
 
 Type: recall
 Q: What is a boolean?
 A: A value that is true or false.
-Choices: A language for querying and managing relational databases. ; Storage keeps data persistently, RAM is fast but temporary.
+Choices: A number identifying a device on a network. ; A defined way for programs to talk to each other.
 Why: Conditions use it. Storing it as text.
 
 Type: short
 Q: What is an array or list?
 A: An ordered collection of items.
-Choices: Fast temporary memory for running programs. ; At zero.
+Choices: A blueprint for creating objects. ; Plain-language outline of an algorithm.
 Why: It stores sequences. Using one name per item.
 
 Type: short
 Q: How do array indexes start in most languages?
 A: At zero.
-Choices: Encryption of traffic. ; A last-in, first-out collection.
+Choices: Tricking people into revealing information. ; Code that breaks the language's rules.
 Why: The first item is index 0. Starting at one.
 
 Type: recall
 Q: What is the difference between for and while loops?
 A: For repeats a set number of times, while repeats as long as a condition holds.
-Choices: Storage keeps data persistently, RAM is fast but temporary. ; A defined way for programs to talk to each other.
+Choices: Computers learning patterns from data to make predictions. ; They check code works and catch regressions.
 Why: Choose by need. Making infinite loops.
 
 Type: recall
 Q: What does an else branch do?
 A: Runs when the if condition is false.
-Choices: Human-readable instructions written in a programming language. ; A value that is true or false.
+Choices: Computers learning patterns from data to make predictions. ; A defined way for programs to talk to each other.
 Why: It handles alternatives. Forgetting edge cases.
 
 Type: recall
 Q: What are parameters and arguments?
 A: Parameters are names in the definition, arguments are the values passed.
-Choices: Translates source code into machine code before running. ; Using remote servers over the internet for storage and computing.
+Choices: Organizing code into objects that combine data and behaviour. ; Frontend is what users see, backend is the server logic and data.
 Why: They connect callers and code. Using them interchangeably.
 
 Type: recall
 Q: What does return do?
 A: Sends a value back from a function and ends it.
-Choices: A language for querying and managing relational databases. ; The steps and decisions of a process.
+Choices: Human-readable instructions written in a programming language. ; Storage keeps data persistently, RAM is fast but temporary.
 Why: It delivers results. Printing instead of returning.
 
 Type: explain

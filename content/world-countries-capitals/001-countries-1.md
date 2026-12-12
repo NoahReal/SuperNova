@@ -44,52 +44,52 @@ Bangladesh: One of the most densely populated countries; formed by the Ganges-Br
 Type: short
 Q: Which countrie fits this description: Black, red and green stripes with an emblem (Taliban use a white flag with the Shahada)
 A: Afghanistan
-Choices: Portugal ; Paraguay
+Choices: Australia ; Burundi
 
 Type: short
 Q: Which countrie fits this description: Adriatic country that was one of Europe's most closed communist states.
 A: Albania
-Choices: United Arab Emirates ; Guyana
+Choices: El Salvador ; Kyrgyzstan
 
 Type: short
 Q: Which countrie fits this description: Africa's largest country by area, over 80% is Sahara Desert.
 A: Algeria
-Choices: Benin ; Vanuatu
+Choices: Gabon ; Qatar
 
 Type: short
 Q: Which countrie fits this description: Major oil producer on the Atlantic coast, a former Portuguese colony.
 A: Angola
-Choices: Ireland ; Guinea-Bissau
+Choices: Venezuela ; Antigua and Barbuda
 
 Type: short
 Q: Which countrie fits this description: Red with a black, blue and white V-shape and a rising sun
 A: Antigua and Barbuda
-Choices: Oman ; Costa Rica
+Choices: South Korea ; Timor-Leste
 
 Type: short
 Q: Which countrie fits this description: First country to adopt Christianity as state religion (301 AD).
 A: Armenia
-Choices: Slovakia ; Kiribati
+Choices: Micronesia ; Netherlands
 
 Type: short
 Q: Which countrie fits this description: Sixth-largest country and a continent of its own, Great Barrier Reef.
 A: Australia
-Choices: Yemen ; Cuba
+Choices: Tajikistan ; Vatican City
 
 Type: short
 Q: Which countrie fits this description: Alpine country, one of the world's oldest flag designs.
 A: Austria
-Choices: Denmark ; Timor-Leste
+Choices: Canada ; Slovakia
 
 Type: short
 Q: Which countrie fits this description: Aquamarine, gold and aquamarine stripes with a black triangle
 A: Bahamas
-Choices: Vatican City ; Sierra Leone
+Choices: North Korea ; Namibia
 
 Type: short
 Q: Which countrie fits this description: Island kingdom in the Persian Gulf linked to Saudi Arabia by a causeway.
 A: Bahrain
-Choices: Belarus ; Belgium
+Choices: Jamaica ; Greece
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Afghanistan, Albania, Algeria, Andorra).

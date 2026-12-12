@@ -53,25 +53,25 @@ Exam plan: Choosing cramming because it feels productive.
 Type: recall
 Q: What is the misinformation effect?
 A: Later misleading information alters the memory of an earlier event.
-Choices: Memory for skills and habits, such as riding a bike. ; The process of stabilizing new memories, especially during sleep.
+Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; Recall is best when retrieval cues match the conditions during learning.
 Why: Memories are reconstructed at recall. It undermines eyewitness reliability.
 
 Type: recall
 Q: What is the difference between procedural and declarative memory?
 A: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
-Choices: Explaining new ideas in your own words and linking them to what you know improves recall. ; The process of stabilizing new memories, especially during sleep.
+Choices: Memory for skills and habits, such as riding a bike. ; Grouping items into meaningful units to fit more into working memory.
 Why: Procedural memory is acquired through practice and is often unconscious. Skills can be hard to verbalize.
 
 Type: recall
 Q: Why is re-reading a poor study strategy?
 A: It builds familiarity, which feels like understanding but does not test recall.
-Choices: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts. ; Old learning disrupts new learning in proactive, new learning disrupts old in retroactive.
+Choices: It consolidates new learning, replaying and stabilising it. ; The process of stabilizing new memories, especially during sleep.
 Why: Fluency is mistaken for mastery. Self-testing exposes gaps.
 
 Type: recall
 Q: Which study strategies are strongly supported by research?
 A: Spaced practice, retrieval practice, interleaving and elaboration.
-Choices: It consolidates new learning, replaying and stabilising it. ; Recalling information from memory strengthens it more than re-reading.
+Choices: A short-term workspace for manipulating information, holding about four chunks at once. ; It builds familiarity, which feels like understanding but does not test recall.
 Why: They create effortful processing that strengthens memory. They feel harder than re-reading.
 
 Type: short

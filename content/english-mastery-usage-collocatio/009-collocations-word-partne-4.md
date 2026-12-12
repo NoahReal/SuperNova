@@ -53,37 +53,37 @@ Catch a cold: Also come down with.
 Type: short
 Q: Which adjective collocates with “competition”: fierce or hard?
 A: Fierce.
-Choices: Heavy. ; Strike.
+Choices: Do. ; Raise.
 Why: Example: Fierce competition for jobs. Also stiff competition.
 
 Type: short
 Q: Which adjective collocates with “interest” to mean a personal stake: vested or paid?
 A: Vested.
-Choices: Burning. ; Bitter.
+Choices: Hold. ; Raise.
 Why: Example: She has a vested interest in the outcome. Often suggests bias.
 
 Type: short
 Q: Which adjective collocates with “issue” to mean urgent: burning or hot?
 A: Burning.
-Choices: Run. ; Foster.
+Choices: Make. ; Run.
 Why: Example: Housing is a burning issue. Also pressing issue.
 
 Type: short
 Q: Which adjective collocates with “disappointment”: bitter or sour?
 A: Bitter.
-Choices: Reach. ; Draw.
+Choices: Catch. ; Pay.
 Why: Example: A bitter disappointment. Also bitter rivalry.
 
 Type: short
 Q: Which verb collocates with “a meeting”: hold or do?
 A: Hold.
-Choices: Vested. ; Commit.
+Choices: Fierce. ; Take.
 Why: Example: The board held a meeting. Also attend or chair a meeting.
 
 Type: short
 Q: Which verb collocates with “a cold”: catch or take?
 A: Catch.
-Choices: Pose. ; Vested.
+Choices: Reach. ; Launch.
 Why: Example: I caught a cold. Also come down with.
 
 Type: explain

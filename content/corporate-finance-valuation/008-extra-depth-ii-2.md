@@ -65,49 +65,49 @@ Terminal value: Initial value.
 Type: recall
 Q: What does capital structure mean?
 A: The mix of debt and equity financing.
-Choices: Firms prefer internal funds, then debt, then equity. ; The weighted average cost of debt and equity.
+Choices: Firms balance debt's tax benefit against distress costs. ; The minimum required return on a project.
 Why: It affects risk and cost. Number of owners.
 
 Type: recall
 Q: What does MM say without taxes?
 A: Capital structure does not affect firm value.
-Choices: To return cash and raise per-share metrics. ; Firms balance debt's tax benefit against distress costs.
+Choices: Next cash flow divided by discount rate minus growth. ; To reduce the effect of exchange rate swings.
 Why: Taxes break it. Debt is always better.
 
 Type: short
 Q: What does leverage do?
 A: Amplifies gains and losses.
-Choices: Extra paid for controlling stake. ; Operating cash flow less capital expenditure.
+Choices: Tax savings from deductible interest. ; Prices and sells new securities.
 Why: Raises risk. Reduces risk.
 
 Type: recall
 Q: What is the trade-off theory?
 A: Firms balance debt's tax benefit against distress costs.
-Choices: Next cash flow divided by discount rate minus growth. ; To return cash and raise per-share metrics.
+Choices: To return cash and raise per-share metrics. ; First sale of shares to the public.
 Why: It gives an optimal mix. All debt.
 
 Type: recall
 Q: What is the pecking order theory?
 A: Firms prefer internal funds, then debt, then equity.
-Choices: To reduce the effect of exchange rate swings. ; Capital structure does not affect firm value.
+Choices: Value of cash flows beyond the forecast period. ; Acquiring a firm using mostly debt secured by its assets.
 Why: Information costs drive it. Equity first.
 
 Type: short
 Q: What is free cash flow?
 A: Operating cash flow less capital expenditure.
-Choices: Dividends as a share of earnings. ; Price relative to earnings per share.
+Choices: A defence making hostile takeovers costly. ; Testing how outputs change with inputs.
 Why: It is available to investors. Net income.
 
 Type: recall
 Q: What is a DCF valuation?
 A: Discounting forecast free cash flows to present value.
-Choices: Firms prefer internal funds, then debt, then equity. ; Lenders have priority and interest is tax deductible.
+Choices: To return cash and raise per-share metrics. ; New shares issued by a listed company.
 Why: It values intrinsic worth. Comparing multiples.
 
 Type: recall
 Q: What is terminal value?
 A: Value of cash flows beyond the forecast period.
-Choices: Firms balance debt's tax benefit against distress costs. ; Capital structure does not affect firm value.
+Choices: Discounting forecast free cash flows to present value. ; Capital structure does not affect firm value.
 Why: It is often most of value. Initial value.
 
 Type: explain

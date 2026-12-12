@@ -29,37 +29,32 @@ Isaac Newton: Calculus; binomial theorem.
 Type: short
 Q: Which mathematician fits this description: "Father of algebra", the word "algorithm" comes from his name.
 A: Al-Khwarizmi
-Choices: Maryam Mirzakhani ; Andrew Wiles
+Choices: Gottfried Leibniz ; Ada Lovelace
 
 Type: short
 Q: Which mathematician fits this description: Cubic equations, also famous poet (Rubaiyat).
 A: Omar Khayyam
-Choices: Emmy Noether ; Isaac Newton
-
-Type: short
-Q: Which mathematician fits this description: Brought Hindu-Arabic numerals to Europe, Fibonacci sequence.
-A: Fibonacci
-Choices: Hypatia ; Maryam Mirzakhani
+Choices: Pierre de Fermat ; Robert Langlands
 
 Type: short
 Q: Which mathematician fits this description: Cartesian coordinates (x, y graphs).
 A: René Descartes
-Choices: Benoit Mandelbrot ; Andrew Wiles
+Choices: Hypatia ; Archimedes
 
 Type: short
 Q: Which mathematician fits this description: Number theory, Fermat's Last Theorem, probability with Pascal.
 A: Pierre de Fermat
-Choices: Leonhard Euler ; Brahmagupta
+Choices: John von Neumann ; Andrew Wiles
 
 Type: short
 Q: Which mathematician fits this description: Pascal's triangle, probability, early calculator.
 A: Blaise Pascal
-Choices: Évariste Galois ; Gottfried Leibniz
+Choices: Alan Turing ; Robert Langlands
 
 Type: short
 Q: Which mathematician fits this description: Calculus, binomial theorem.
 A: Isaac Newton
-Choices: Aryabhata ; Georg Cantor
+Choices: Emmy Noether ; Terence Tao
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Al-Khwarizmi, Omar Khayyam, Fibonacci, René Descartes).

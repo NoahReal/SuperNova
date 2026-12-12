@@ -50,7 +50,7 @@ Natural selection: Thinking individuals evolve in their lifetime.
 Type: recall
 Q: What is the main role of the cell membrane?
 A: It controls what enters and leaves the cell.
-Choices: Heritable variation that affects survival and reproduction. ; Most energy is lost as heat at each level.
+Choices: Most energy is lost as heat at each level. ; Each new molecule has one old strand and one new strand.
 Why: Cell function. Thinking it is a solid wall.
 
 Type: short
@@ -62,7 +62,7 @@ Why: Metabolism. Calling them the only energy source.
 Type: recall
 Q: Why is DNA replication called semi-conservative?
 A: Each new molecule has one old strand and one new strand.
-Choices: It controls what enters and leaves the cell. ; Most energy is lost as heat at each level.
+Choices: Toward the region with higher solute concentration. ; Heritable variation that affects survival and reproduction.
 Why: Genetics basics. Thinking the old molecule stays intact.
 
 Type: short
@@ -74,7 +74,7 @@ Why: Gene expression. Confusing it with translation.
 Type: recall
 Q: What drives natural selection?
 A: Heritable variation that affects survival and reproduction.
-Choices: Most energy is lost as heat at each level. ; Toward the region with higher solute concentration.
+Choices: Toward the region with higher solute concentration. ; It shows in the phenotype when present.
 Why: Evolution core. Thinking individuals evolve in their lifetime.
 
 Type: explain

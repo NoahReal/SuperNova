@@ -44,53 +44,53 @@ Dakar: Anchor Dakar to Senegal first, then to African Renaissance Monument.
 Type: recall
 Q: Where is Lagos, and what is it best known for?
 A: Nigeria. Nigeria's biggest city and a huge commercial and cultural engine.
-Choices: Mali. A legendary Saharan trading and scholarly centre. ; Somalia. A long-standing Indian Ocean port and capital.
+Choices: Ethiopia. The African Union capital and coffee culture at high altitude. ; Ghana. A coastal capital with independence landmarks.
 Why: Lagos sits on a coast, as a major port and with a big skyline, at about 6.5°N, 3.4°E. Place it on the map before you recall the country. Not Nigeria's capital, which is Abuja.
 
 Type: recall
 Q: Where is Abuja, and what is it best known for?
 A: Nigeria. A planned capital moved from Lagos in 1991.
-Choices: Ghana. A coastal capital with independence landmarks. ; Botswana. A fast-growing capital near the Kalahari.
+Choices: Djibouti. A strategic Red Sea port at the Horn of Africa. ; Mauritius. A harbour capital in an island nation.
 Why: Abuja sits on open plains and as a national capital, at about 9.1°N, 7.5°E. Place it on the map before you recall the country. Anchor Abuja to Nigeria first, then to Aso Rock.
 
 Type: recall
 Q: Where is Accra, and what is it best known for?
 A: Ghana. A coastal capital with independence landmarks.
-Choices: Ethiopia. Rock-hewn churches carved from the ground. ; Kenya. A capital beside a national park with wild giraffes.
+Choices: Sierra Leone. A natural harbour founded for freed slaves. ; Botswana. A fast-growing capital near the Kalahari.
 Why: Accra sits on a coast and as a national capital, at about 5.6°N, 0.2°W. Place it on the map before you recall the country. Anchor Accra to Ghana first, then to Independence Arch.
 
 Type: recall
 Q: Where is Dakar, and what is it best known for?
 A: Senegal. The westernmost city of mainland Africa.
-Choices: Gabon. A rainforest-edged capital on the Gulf of Guinea. ; Kenya. A historic Indian Ocean port with Fort Jesus.
+Choices: Côte d'Ivoire. West Africa's lagoon metropolis and main port. ; Ghana. A coastal capital with independence landmarks.
 Why: Dakar sits on a coast and as a national capital, at about 14.7°N, 17.45°W. Place it on the map before you recall the country. Anchor Dakar to Senegal first, then to African Renaissance Monument.
 
 Type: short
 Q: Which city is known for this: nigeria's biggest city and a huge commercial and cultural engine?
 A: Lagos, Nigeria.
 Also: Lagos
-Choices: Lalibela, Ethiopia. ; Douala, Cameroon.
+Choices: Libreville, Gabon. ; Johannesburg, South Africa.
 Why: Lagos sits on a coast, as a major port and with a big skyline, at about 6.5°N, 3.4°E. Place it on the map before you recall the country. Not Nigeria's capital, which is Abuja.
 
 Type: short
 Q: Which city is known for this: a planned capital moved from Lagos in 1991?
 A: Abuja, Nigeria.
 Also: Abuja
-Choices: Dakar, Senegal. ; Lalibela, Ethiopia.
+Choices: Cotonou, Benin. ; Timbuktu, Mali.
 Why: Abuja sits on open plains and as a national capital, at about 9.1°N, 7.5°E. Place it on the map before you recall the country. Anchor Abuja to Nigeria first, then to Aso Rock.
 
 Type: short
 Q: Which city is known for this: a coastal capital with independence landmarks?
 A: Accra, Ghana.
 Also: Accra
-Choices: Durban, South Africa. ; Angola. An oil-rich Atlantic capital.
+Choices: Port Louis, Mauritius. ; Lalibela, Ethiopia.
 Why: Accra sits on a coast and as a national capital, at about 5.6°N, 0.2°W. Place it on the map before you recall the country. Anchor Accra to Ghana first, then to Independence Arch.
 
 Type: short
 Q: Which city is known for this: the westernmost city of mainland Africa?
 A: Dakar, Senegal.
 Also: Dakar
-Choices: Johannesburg, South Africa. ; Nairobi, Kenya.
+Choices: Gaborone, Botswana. ; Luanda, Angola.
 Why: Dakar sits on a coast and as a national capital, at about 14.7°N, 17.45°W. Place it on the map before you recall the country. Anchor Dakar to Senegal first, then to African Renaissance Monument.
 
 Type: explain

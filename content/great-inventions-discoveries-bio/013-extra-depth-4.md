@@ -47,31 +47,31 @@ Zipper and more: Crediting American firms.
 Type: recall
 Q: What did Henry Ford do?
 A: Popularized the moving assembly line for cars.
-Choices: Watson and Crick, with key data from Rosalind Franklin. ; The theory of computation and codebreaking in WWII.
+Choices: John Hopps developed an early one in 1950. ; Watson and Crick, with key data from Rosalind Franklin.
 Why: It cut costs. Saying he made the first car.
 
 Type: short
 Q: What is Tesla known for?
 A: Developing alternating current systems.
-Choices: Tim Berners-Lee. ; Albert Einstein.
+Choices: Edward Jenner. ; Louis Pasteur and Robert Koch.
 Why: It powers the grid. Crediting Edison.
 
 Type: recall
 Q: Who discovered insulin?
 A: Banting and Best at the University of Toronto in 1921.
-Choices: Watson and Crick, with key data from Rosalind Franklin. ; John Hopps developed an early one in 1950.
+Choices: The theory of computation and codebreaking in WWII. ; Watson and Crick, with key data from Rosalind Franklin.
 Why: It treats diabetes. Crediting Fleming.
 
 Type: short
 Q: Who invented basketball?
 A: James Naismith, a Canadian, in 1891.
-Choices: Charles Babbage, with Ada Lovelace's programs. ; Tim Berners-Lee.
+Choices: Newton and Leibniz. ; Edward Jenner.
 Why: It began as a gym game. Crediting an American.
 
 Type: recall
 Q: Which Canadians invented the pacemaker?
 A: John Hopps developed an early one in 1950.
-Choices: Watson and Crick, with key data from Rosalind Franklin. ; The theory of computation and codebreaking in WWII.
+Choices: Popularized the moving assembly line for cars. ; Watson and Crick, with key data from Rosalind Franklin.
 Why: Canada has many inventors. Crediting American firms.
 
 Type: explain

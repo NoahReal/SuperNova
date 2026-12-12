@@ -31,42 +31,42 @@ Yoshua Bengio: Deep learning pioneer; Turing Award 2018.
 Type: short
 Q: Which tech people fits this description: Founded Facebook at Harvard in 2004.
 A: Mark Zuckerberg
-Choices: Steve Wozniak ; Grace Hopper
+Choices: Yoshua Bengio ; Tim Cook
 
 Type: short
 Q: Which tech people fits this description: World's richest person for much of the 2020s, bought Twitter.
 A: Elon Musk
-Choices: Tobias Lütke ; Satya Nadella
+Choices: Linus Torvalds ; Alan Turing
 
 Type: short
 Q: Which tech people fits this description: Co-founder and CEO, leather-jacketed face of the AI chip boom.
 A: Jensen Huang
-Choices: John von Neumann ; Tim Cook
+Choices: Grace Hopper ; Sundar Pichai
 
 Type: short
 Q: Which tech people fits this description: CEO, briefly fired and rehired in 2023.
 A: Sam Altman
-Choices: Charles Babbage ; Demis Hassabis
+Choices: Fei-Fei Li ; Satya Nadella
 
 Type: short
 Q: Which tech people fits this description: CEO and co-founder.
 A: Dario Amodei
-Choices: Bill Gates ; Vint Cerf and Bob Kahn
+Choices: Elon Musk ; Sundar Pichai
 
 Type: short
 Q: Which tech people fits this description: CEO, Nobel Prize in Chemistry 2024 for AlphaFold.
 A: Demis Hassabis
-Choices: Tobias Lütke ; Claude Shannon
+Choices: Alan Turing ; Jeff Bezos
 
 Type: short
 Q: Which tech people fits this description: "Godfather of AI", Nobel Physics 2024, now warns about AI risks.
 A: Geoffrey Hinton
-Choices: Satoshi Nakamoto ; Yann LeCun
+Choices: Elon Musk ; Jeff Bezos
 
 Type: short
 Q: Which tech people fits this description: Deep learning pioneer, Turing Award 2018.
 A: Yoshua Bengio
-Choices: Charles Babbage ; Tim Berners-Lee
+Choices: John von Neumann ; Linus Torvalds
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mark Zuckerberg, Elon Musk, Jensen Huang, Sam Altman).

@@ -31,42 +31,42 @@ Syria: Former rebel leader who took power after Assad fell in December 2024.
 Type: short
 Q: Which world leader fits this description: Crown Prince and PM Mohammed bin Salman
 A: Saudi Arabia
-Choices: Colombia ; Iran
+Choices: Russia ; Ukraine
 
 Type: short
 Q: Which world leader fits this description: In power since 2003 (as PM, then president).
 A: Turkey
-Choices: European Union ; Syria
+Choices: Germany ; Nigeria
 
 Type: short
 Q: Which world leader fits this description: President Abdel Fattah el-Sisi
 A: Egypt
-Choices: Iran ; United Nations
+Choices: NATO ; North Korea
 
 Type: short
 Q: Which world leader fits this description: ANC-led unity government since 2024.
 A: South Africa
-Choices: Israel ; Turkey
+Choices: Syria ; NATO
 
 Type: short
 Q: Which world leader fits this description: President Bola Tinubu
 A: Nigeria
-Choices: Vatican City ; Israel
+Choices: Canada ; Hungary
 
 Type: short
 Q: Which world leader fits this description: President Prabowo Subianto
 A: Indonesia
-Choices: United Nations ; United States
+Choices: Australia ; Ukraine
 
 Type: short
 Q: Which world leader fits this description: Military remains highly influential.
 A: Pakistan
-Choices: Poland ; Canada
+Choices: South Africa ; Colombia
 
 Type: short
 Q: Which world leader fits this description: Former rebel leader who took power after Assad fell in December 2024.
 A: Syria
-Choices: Venezuela ; Turkey
+Choices: France ; Poland
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Saudi Arabia, Turkey, Egypt, South Africa).

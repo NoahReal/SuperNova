@@ -29,37 +29,37 @@ Ottoman Empire: Took Constantinople in 1453; dissolved after WWI.
 Type: short
 Q: Which civilization fits this description: Loose union of German states, "neither holy, nor Roman, nor an empire" (Voltaire).
 A: Holy Roman Empire
-Choices: Shang and Zhou China ; Spanish Empire
+Choices: Olmec ; Ghana, Mali and Songhai empires
 
 Type: short
 Q: Which civilization fits this description: Raiders, traders and settlers who reached Iceland, Greenland and Newfoundland.
 A: Vikings
-Choices: Qin and Han China ; Hittites
+Choices: Olmec ; Ancient Egypt
 
 Type: short
 Q: Which civilization fits this description: Built Angkor Wat.
 A: Khmer Empire
-Choices: Ming and Qing China ; Mycenaean Greece
+Choices: Ancient Greece ; Spanish Empire
 
 Type: short
 Q: Which civilization fits this description: Founded by Genghis Khan, largest contiguous land empire ever.
 A: Mongol Empire
-Choices: Qin and Han China ; Maurya Empire
+Choices: Ottoman Empire ; Maurya Empire
 
 Type: short
 Q: Which civilization fits this description: Capital Tenochtitlan, conquered by Hernán Cortés.
 A: Aztec Empire
-Choices: Persian (Achaemenid) Empire ; Spanish Empire
+Choices: Roman Republic ; Mongol Empire
 
 Type: short
 Q: Which civilization fits this description: Largest empire in pre-Columbian America, Machu Picchu, conquered by Pizarro.
 A: Inca Empire
-Choices: Tang Dynasty ; Ancient Israel and Judah
+Choices: Mi'kmaq nation ; Ottoman Empire
 
 Type: short
 Q: Which civilization fits this description: Took Constantinople in 1453, dissolved after WWI.
 A: Ottoman Empire
-Choices: Akkadian Empire ; Mughal Empire
+Choices: Mongol Empire ; Indus Valley Civilization
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Holy Roman Empire, Vikings, Khmer Empire, Mongol Empire).

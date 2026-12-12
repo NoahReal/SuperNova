@@ -29,37 +29,37 @@ Russian invasion of Ukraine: Largest war in Europe since WWII.
 Type: short
 Q: Which event fits this description: End of the Cold War.
 A: Dissolution of the Soviet Union
-Choices: Moon landing ; Russian Revolution
+Choices: Athenian democracy founded ; COVID-19 pandemic
 
 Type: short
 Q: Which event fits this description: About 800,000 Tutsi and moderate Hutu killed in 100 days.
 A: Rwandan genocide
-Choices: Conquests of Alexander the Great ; September 11 attacks
+Choices: Eruption of Vesuvius ; Peace of Westphalia
 
 Type: short
 Q: Which event fits this description: Nelson Mandela elected president.
 A: End of apartheid
-Choices: Glorious Revolution ; Columbus reaches the Americas
+Choices: Rwandan genocide ; Assassination of Julius Caesar
 
 Type: short
 Q: Which event fits this description: Led to the wars in Afghanistan and Iraq.
 A: September 11 attacks
-Choices: Vikings reach North America ; Black Death
+Choices: Eruption of Vesuvius ; Assassination of Julius Caesar
 
 Type: short
 Q: Which event fits this description: Worst downturn since the Great Depression.
 A: Global financial crisis
-Choices: Rwandan genocide ; Partition of India
+Choices: Vietnam War ; Battles of Marathon, Thermopylae and Salamis
 
 Type: short
 Q: Which event fits this description: Millions dead and major social and economic change.
 A: COVID-19 pandemic
-Choices: Glorious Revolution ; Eruption of Vesuvius
+Choices: Code of Hammurabi ; Conquests of Alexander the Great
 
 Type: short
 Q: Which event fits this description: Largest war in Europe since WWII.
 A: Russian invasion of Ukraine
-Choices: Napoleonic Wars ; Hitler becomes German chancellor
+Choices: Berlin Conference ; Vietnam War
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dissolution of the Soviet Union, Rwandan genocide, End of apartheid, September 11 attacks).

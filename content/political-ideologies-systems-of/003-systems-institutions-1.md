@@ -62,7 +62,7 @@ Duverger's law: It is a tendency, not a rule.
 Type: recall
 Q: What is the social contract?
 A: The idea that people give up some freedom to the state in return for order and protection.
-Choices: Voters choose electors who formally elect the president, with each state getting votes by representation. ; The candidate with the most votes in a district wins, even without a majority.
+Choices: Seats are allocated roughly in line with parties' vote shares. ; A monarch is head of state with powers limited by a constitution, while elected officials govern.
 Why: Hobbes, Locke and Rousseau offered different versions. Few people explicitly consent.
 
 Type: short
@@ -79,25 +79,25 @@ Why: Parliamentary governments can fall on a no-confidence vote. Presidential sy
 Type: recall
 Q: What is the difference between federal and unitary states?
 A: Federal states divide power constitutionally between levels, unitary states concentrate it centrally.
-Choices: Seats are allocated roughly in line with parties' vote shares. ; The candidate with the most votes in a district wins, even without a majority.
+Choices: Single-member plurality systems tend to produce two-party systems. ; Totalitarian regimes try to control all aspects of life and ideology, authoritarian ones mainly restrict politics.
 Why: Canada and the US are federal, France is unitary. Federalism can create inconsistent policy.
 
 Type: recall
 Q: How does first-past-the-post work?
 A: The candidate with the most votes in a district wins, even without a majority.
-Choices: The idea that people give up some freedom to the state in return for order and protection. ; Drawing district lines to favour a party or group.
+Choices: Totalitarian regimes try to control all aspects of life and ideology, authoritarian ones mainly restrict politics. ; Voters choose electors who formally elect the president, with each state getting votes by representation.
 Why: It tends to produce two main parties. It can leave many votes unrepresented.
 
 Type: recall
 Q: What is proportional representation?
 A: Seats are allocated roughly in line with parties' vote shares.
-Choices: Drawing district lines to favour a party or group. ; Voters choose electors who formally elect the president, with each state getting votes by representation.
+Choices: Drawing district lines to favour a party or group. ; Totalitarian regimes try to control all aspects of life and ideology, authoritarian ones mainly restrict politics.
 Why: It gives smaller parties a voice. It often produces coalitions.
 
 Type: recall
 Q: What does Duverger's law say?
 A: Single-member plurality systems tend to produce two-party systems.
-Choices: Courts can strike down laws that violate the constitution, established in the US by Marbury v. Madison in 1803. ; In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature.
+Choices: Courts can strike down laws that violate the constitution, established in the US by Marbury v. Madison in 1803. ; A monarch is head of state with powers limited by a constitution, while elected officials govern.
 Why: Voters avoid wasting votes on small parties. It is a tendency, not a rule.
 
 Type: explain

@@ -69,31 +69,31 @@ Leadership vs management: Assuming one person must be both.
 Type: recall
 Q: What is emotional intelligence?
 A: The ability to perceive, understand and manage emotions in oneself and others.
-Choices: By comparing their input-to-outcome ratio with others. ; Forming, storming, norming and performing, with adjourning later.
+Choices: Task conflict concerns work content, relationship conflict concerns personal incompatibility. ; Inspiring followers through vision and individual attention.
 Why: It supports leadership and teamwork. Assuming it replaces technical skill.
 
 Type: recall
 Q: What are Tuckman's stages of group development?
 A: Forming, storming, norming and performing, with adjourning later.
-Choices: Legitimate, reward, coercive, expert and referent power. ; Inspire followers through vision, stimulation and individual attention to exceed expectations.
+Choices: Inspiring followers through vision and individual attention. ; Leadership sets direction and inspires, management plans, organizes and controls.
 Why: Teams need time to reach performing. Assuming every team moves smoothly through the stages.
 
 Type: recall
 Q: What is social loafing?
 A: Individuals exerting less effort in a group than alone.
-Choices: Interest and satisfaction in the work itself. ; The forces that direct, energize and sustain effort toward goals.
+Choices: The forces that direct, energize and sustain effort toward goals. ; Forming, storming, norming and performing, with adjourning later.
 Why: Clear roles and individual accountability reduce it. Assuming larger teams always do more.
 
 Type: recall
 Q: What causes groupthink?
 A: High cohesion and pressure for agreement that suppress dissent.
-Choices: Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it. ; Letting one positive trait influence overall judgement of a person.
+Choices: Mechanistic is formal and centralized, organic is flexible and decentralized. ; Noticing information that fits expectations and ignoring the rest.
 Why: Leaders can prevent it by encouraging debate. Believing cohesion is always good.
 
 Type: recall
 Q: What is the difference between task conflict and relationship conflict?
 A: Task conflict concerns work content, relationship conflict concerns personal incompatibility.
-Choices: Hygiene factors prevent dissatisfaction while motivators create satisfaction. ; Specific, challenging goals with feedback and commitment.
+Choices: Specific, challenging goals with feedback and commitment. ; Noticing information that fits expectations and ignoring the rest.
 Why: Moderate task conflict can improve decisions. Treating all conflict as harmful.
 
 Type: short
@@ -104,13 +104,13 @@ Why: The best style depends on the situation. Assuming collaboration is always b
 Type: recall
 Q: What are French and Raven's bases of power?
 A: Legitimate, reward, coercive, expert and referent power.
-Choices: Shared assumptions, values and norms that guide behaviour in a firm. ; Giving employees more autonomy, responsibility and meaningful tasks.
+Choices: Inspiring followers through vision and individual attention. ; The forces that direct, energize and sustain effort toward goals.
 Why: Expert and referent power tend to produce commitment. Confusing position with influence.
 
 Type: recall
 Q: How does leadership differ from management?
 A: Leadership sets direction and inspires, management plans, organizes and controls.
-Choices: Inspiring followers through vision and individual attention. ; Effort leads to performance (expectancy), performance to outcomes (instrumentality), and outcomes are valued (valence).
+Choices: Hygiene factors prevent dissatisfaction while motivators create satisfaction. ; Effort leads to performance (expectancy), performance to outcomes (instrumentality), and outcomes are valued (valence).
 Why: Organizations need both. Assuming one person must be both.
 
 Type: explain

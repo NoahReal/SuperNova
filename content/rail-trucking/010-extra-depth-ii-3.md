@@ -65,49 +65,49 @@ Last mile: First.
 Type: recall
 Q: What is cost per mile in trucking?
 A: Total operating cost divided by miles driven.
-Choices: A system that prevents certain train collisions and overspeed. ; Long hours, low pay and an aging workforce.
+Choices: A twenty-foot equivalent unit, a container measure. ; Canada's largest railway, running coast to coast.
 Why: Key metric. Fuel.
 
 Type: short
 Q: What is deadheading?
 A: Driving empty without cargo.
-Choices: Cost advantages on long hauls. ; It links regions for goods.
+Choices: The largest freight railroads by revenue. ; Matches shippers with carriers.
 Why: Waste. Loaded.
 
 Type: short
 Q: What is LTL shipping?
 A: Less-than-truckload, sharing trailer space.
-Choices: To move containers inland efficiently. ; Cost advantages on long hauls.
+Choices: Feed traffic to larger railroads. ; Battery weight, range and charging time.
 Why: Small. Full.
 
 Type: recall
 Q: What is FTL?
 A: Full truckload moving a whole trailer for one shipper.
-Choices: Moving cargo in containers across multiple modes. ; An electronic logging device recording driver hours.
+Choices: A key trade crossing between Windsor and Detroit. ; Transferring goods directly from inbound to outbound without storage.
 Why: Direct. Shared.
 
 Type: short
 Q: What does a freight broker do?
 A: Matches shippers with carriers.
-Choices: To move containers inland efficiently. ; Less-than-truckload, sharing trailer space.
+Choices: They cut handling costs and time. ; Limits on driving time for safety.
 Why: Intermediary. Drives.
 
 Type: short
 Q: What are spot rates?
 A: One-time prices for immediate freight.
-Choices: The largest freight railroads by revenue. ; Limits on driving time for safety.
+Choices: They cut handling costs and time. ; It links regions for goods.
 Why: Volatile. Contract.
 
 Type: short
 Q: What are contract rates?
 A: Pre-agreed prices over a period.
-Choices: Battery weight, range and charging time. ; The largest freight railroads by revenue.
+Choices: Feed traffic to larger railroads. ; One-time prices for immediate freight.
 Why: Stable. Spot.
 
 Type: recall
 Q: What is the last mile?
 A: The final delivery leg to the customer.
-Choices: A twenty-foot equivalent unit, a container measure. ; Full truckload moving a whole trailer for one shipper.
+Choices: Linked trucks driving closely to save fuel. ; The Canadian Pacific Kansas City railway linking Canada, the US and Mexico.
 Why: Costly. First.
 
 Type: explain

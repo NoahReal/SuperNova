@@ -23,22 +23,22 @@ Terry Fox: Ran across Canada on one leg for cancer research (Marathon of Hope).
 Type: short
 Q: Which historical figure fits this description: Led Ghana to independence (1957).
 A: Kwame Nkrumah
-Choices: Ronald Reagan ; Peter the Great
+Choices: Napoleon Bonaparte ; Ashoka
 
 Type: short
 Q: Which historical figure fits this description: Longest-reigning British monarch (70 years), Canada's head of state.
 A: Queen Elizabeth II
-Choices: Cyrus the Great ; Simón Bolívar
+Choices: Leonardo da Vinci ; Kwame Nkrumah
 
 Type: short
 Q: Which historical figure fits this description: Her diary is one of the most-read accounts of the Holocaust.
 A: Anne Frank
-Choices: Cleopatra VII ; Akbar the Great
+Choices: Martin Luther King Jr. ; Julius Caesar
 
 Type: short
 Q: Which historical figure fits this description: Ran across Canada on one leg for cancer research (Marathon of Hope).
 A: Terry Fox
-Choices: Saladin ; Karl Marx
+Choices: William Lyon Mackenzie King ; Moses
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kwame Nkrumah, Queen Elizabeth II, Anne Frank, Terry Fox).

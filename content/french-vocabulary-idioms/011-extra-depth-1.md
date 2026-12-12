@@ -62,34 +62,34 @@ Je m'appelle: Using je suis for names.
 Type: short
 Q: What does bonjour mean?
 A: Hello or good day.
-Choices: Spelling reflects older pronunciation. ; Yes, masculine or feminine.
+Choices: Au revoir. ; Merci.
 Why: It is the standard daytime greeting. Using it at night.
 
 Type: short
 Q: What does bonsoir mean?
 A: Good evening.
-Choices: To have. ; Merci.
+Choices: Yes, masculine or feminine. ; Spelling reflects older pronunciation.
 Why: Used after late afternoon. Using it for morning.
 
 Type: short
 Q: How do you say thank you in French?
 A: Merci.
 Also: Merci
-Choices: Ou est...? ; Combien ca coute?
+Choices: Excusez-moi. ; S'il vous plait.
 Why: Add beaucoup for thank you very much. Forgetting politeness.
 
 Type: short
 Q: How do you say please in French?
 A: S'il vous plait.
 Also: S'il vous plait
-Choices: It is not that difficult. ; Parlez-vous anglais?
+Choices: Comment allez-vous? ; Spelling reflects older pronunciation.
 Why: Use s'il te plait with friends. Using tu with strangers.
 
 Type: short
 Q: How do you say goodbye in French?
 A: Au revoir.
 Also: Au revoir
-Choices: To have. ; To be.
+Choices: Je ne comprends pas. ; Merci.
 Why: Literally until we see again. Using bonjour.
 
 Type: recall
@@ -102,7 +102,7 @@ Type: short
 Q: How do you say my name is in French?
 A: Je m'appelle.
 Also: Je m'appelle
-Choices: S'il vous plait. ; To be.
+Choices: To faint. ; Excusez-moi.
 Why: Literally I call myself. Using je suis for names.
 
 Type: explain

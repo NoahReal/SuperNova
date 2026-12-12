@@ -50,7 +50,7 @@ Le Chatelier: Thinking it cancels the disturbance fully.
 Type: recall
 Q: What does the atomic number tell you?
 A: The number of protons, which defines the element.
-Choices: One that releases heat to the surroundings. ; It generally increases from left to right.
+Choices: It generally increases from left to right. ; One that releases heat to the surroundings.
 Why: Basis of the periodic table. Confusing it with mass number.
 
 Type: recall
@@ -62,19 +62,19 @@ Why: Explains salts. Thinking electrons are shared.
 Type: short
 Q: How does a covalent bond form?
 A: Atoms share electrons.
-Choices: Seven. ; Loss of electrons.
+Choices: It shifts to oppose the change. ; Lowers activation energy without being consumed.
 Why: Explains molecules. Assuming sharing is always equal.
 
 Type: short
 Q: What is the pH of a neutral solution at 25 C?
 A: Seven.
-Choices: Lowers activation energy without being consumed. ; Atoms share electrons.
+Choices: Atoms share electrons. ; Loss of electrons.
 Why: Acid and base chemistry. Thinking pH 7 means no ions.
 
 Type: short
 Q: What does a system at equilibrium do when disturbed?
 A: It shifts to oppose the change.
-Choices: Atoms share electrons. ; Seven.
+Choices: Loss of electrons. ; Seven.
 Why: Predicts reaction shifts. Thinking it cancels the disturbance fully.
 
 Type: explain

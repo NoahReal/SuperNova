@@ -29,37 +29,37 @@ Sufism: Mystical path to direct experience of God; whirling dervishes; Rumi.
 Type: short
 Q: Which abrahamic branche fits this description: Founded by John Wesley, merged into the United Church of Canada in 1925.
 A: Methodism
-Choices: Baptists ; Protestantism
+Choices: Conservative (Masorti) Judaism ; Lutheranism
 
 Type: short
 Q: Which abrahamic branche fits this description: Gifts of the Holy Spirit like speaking in tongues, fastest-growing.
 A: Pentecostalism
-Choices: Ashkenazi / Sephardi / Mizrahi ; Jehovah's Witnesses
+Choices: Conservative (Masorti) Judaism ; Sufism
 
 Type: short
 Q: Which abrahamic branche fits this description: Coptic, Ethiopian, Armenian churches, split in 451.
 A: Oriental Orthodoxy
-Choices: Ahmadiyya ; Anglicanism
+Choices: Conservative (Masorti) Judaism ; Lutheranism
 
 Type: short
 Q: Which abrahamic branche fits this description: Door-to-door preaching, reject the Trinity.
 A: Jehovah's Witnesses
-Choices: Sunni Islam ; Oriental Orthodoxy
+Choices: Sunni Islam ; Orthodox Judaism
 
 Type: short
 Q: Which abrahamic branche fits this description: Follows the Sunnah, leadership by community choice after Muhammad.
 A: Sunni Islam
-Choices: Pentecostalism ; Catholicism
+Choices: Shia Islam ; Protestantism
 
 Type: short
 Q: Which abrahamic branche fits this description: Leadership belongs to Ali and his descendants (Imams), Iran, Iraq.
 A: Shia Islam
-Choices: Ahmadiyya ; Reform Judaism
+Choices: Ashkenazi / Sephardi / Mizrahi ; Sunni Islam
 
 Type: short
 Q: Which abrahamic branche fits this description: Mystical path to direct experience of God, whirling dervishes, Rumi.
 A: Sufism
-Choices: Hasidic Judaism ; Shia Islam
+Choices: Baptists ; Anglicanism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Methodism, Pentecostalism, Oriental Orthodoxy, Jehovah's Witnesses).

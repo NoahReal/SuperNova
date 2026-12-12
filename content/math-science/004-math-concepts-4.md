@@ -31,42 +31,42 @@ Binary: Base-2 numbers (0 and 1) used by all computers.
 Type: short
 Q: Which math concept fits this description: Updating the probability of a belief given new evidence.
 A: Bayes' theorem
-Choices: Poincaré conjecture ; Probability
+Choices: Chaos theory ; Normal distribution
 
 Type: short
 Q: Which math concept fits this description: Vectors and matrices, core of computer graphics and AI.
 A: Linear algebra
-Choices: Fermat's Last Theorem ; Poincaré conjecture
+Choices: Boolean logic ; Fibonacci sequence
 
 Type: short
 Q: Which math concept fits this description: Networks of nodes and edges, started by Euler's Königsberg bridges.
 A: Graph theory
-Choices: Prime numbers ; Functions
+Choices: Linear algebra ; Gödel's incompleteness theorems
 
 Type: short
 Q: Which math concept fits this description: Strategic decisions, prisoner's dilemma, Nash equilibrium.
 A: Game theory
-Choices: Limits ; Natural, integer, rational, real numbers
+Choices: Set theory ; Calculus
 
 Type: short
 Q: Which math concept fits this description: Properties kept under stretching, a coffee mug equals a donut (one hole).
 A: Topology
-Choices: Game theory ; Calculus
+Choices: Zero ; Binary
 
 Type: short
 Q: Which math concept fits this description: Self-similar shapes at every scale, like the Mandelbrot set and coastlines.
 A: Fractals
-Choices: Algebra ; Probability
+Choices: Golden ratio (φ) ; Euclidean geometry
 
 Type: short
 Q: Which math concept fits this description: Tiny changes cause huge effects (the "butterfly effect").
 A: Chaos theory
-Choices: Limits ; Linear algebra
+Choices: Irrational numbers ; Logarithms
 
 Type: short
 Q: Which math concept fits this description: Base-2 numbers (0 and 1) used by all computers.
 A: Binary
-Choices: Zero ; Chaos theory
+Choices: Linear algebra ; Statistics
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bayes' theorem, Linear algebra, Graph theory, Game theory).

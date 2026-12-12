@@ -41,53 +41,53 @@ Leh: Anchor Leh to India first, then to what it is known for.
 Type: recall
 Q: Where is Kochi, and what is it best known for?
 A: India. Chinese fishing nets and spice-trade heritage.
-Choices: India. The Blue City below Mehrangarh Fort. ; India. A capital of Mughal monuments, the Red Fort and India Gate.
+Choices: India. India's technology capital, a Silicon Valley of India. ; India. The Taj Mahal on the Yamuna.
 Why: Kochi sits on a coast, in a tropical climate and with a historic old town, at about 9.95°N, 76.25°E. Place it on the map before you recall the country. Anchor Kochi to India first, then to Chinese Fishing Nets.
 
 Type: recall
 Q: Where is Panaji, and what is it best known for?
 A: India. Goa's capital with Portuguese-era houses and beaches.
-Choices: India. The Blue City below Mehrangarh Fort. ; India. The Charminar, biryani and tech parks.
+Choices: Bangladesh. One of the densest cities, a river capital known for rickshaws. ; India. A high-altitude Ladakh town of Buddhist monasteries.
 Why: Panaji sits on a coast and in a tropical climate, at about 15.5°N, 73.85°E. Place it on the map before you recall the country. Anchor Panaji to India first, then to what it is known for.
 
 Type: recall
 Q: Where is Srinagar, and what is it best known for?
 A: India. Dal Lake houseboats in a Himalayan valley.
-Choices: India. A high-altitude Ladakh town of Buddhist monasteries. ; Afghanistan. A high-altitude capital in a valley ringed by mountains.
+Choices: Pakistan. Pakistan's largest city and main port. ; India. The Golden Temple, the holiest Sikh shrine.
 Why: Srinagar sits near mountains and in a cold climate, at about 34.1°N, 74.8°E. Place it on the map before you recall the country. Anchor Srinagar to India first, then to what it is known for.
 
 Type: recall
 Q: Where is Leh, and what is it best known for?
 A: India. A high-altitude Ladakh town of Buddhist monasteries.
-Choices: Nepal. Temples in a Himalayan valley, the gateway to Everest treks. ; India. The Charminar, biryani and tech parks.
+Choices: Pakistan. The Badshahi Mosque, food and Mughal gardens. ; India. The Taj Mahal on the Yamuna.
 Why: Leh sits near mountains, in a cold climate and in or beside a desert, at about 34.15°N, 77.6°E. Place it on the map before you recall the country. Anchor Leh to India first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: chinese fishing nets and spice-trade heritage?
 A: Kochi, India.
 Also: Kochi
-Choices: Kabul, Afghanistan. ; Lahore, Pakistan.
+Choices: Srinagar, India. ; Delhi, India.
 Why: Kochi sits on a coast, in a tropical climate and with a historic old town, at about 9.95°N, 76.25°E. Place it on the map before you recall the country. Anchor Kochi to India first, then to Chinese Fishing Nets.
 
 Type: short
 Q: Which city is known for this: goa's capital with Portuguese-era houses and beaches?
 A: Panaji, India.
 Also: Panaji
-Choices: Malé, Maldives. ; Jodhpur, India.
+Choices: Chennai, India. ; Colombo, Sri Lanka.
 Why: Panaji sits on a coast and in a tropical climate, at about 15.5°N, 73.85°E. Place it on the map before you recall the country. Anchor Panaji to India first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: dal Lake houseboats in a Himalayan valley?
 A: Srinagar, India.
 Also: Srinagar
-Choices: Jodhpur, India. ; Islamabad, Pakistan.
+Choices: Lahore, Pakistan. ; Malé, Maldives.
 Why: Srinagar sits near mountains and in a cold climate, at about 34.1°N, 74.8°E. Place it on the map before you recall the country. Anchor Srinagar to India first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a high-altitude Ladakh town of Buddhist monasteries?
 A: Leh, India.
 Also: Leh
-Choices: Chennai, India. ; Islamabad, Pakistan.
+Choices: Chittagong, Bangladesh. ; Colombo, Sri Lanka.
 Why: Leh sits near mountains, in a cold climate and in or beside a desert, at about 34.15°N, 77.6°E. Place it on the map before you recall the country. Anchor Leh to India first, then to what it is known for.
 
 Type: explain

@@ -45,7 +45,7 @@ Food web: Thinking energy is recycled.
 Type: recall
 Q: Which way does water move in osmosis?
 A: Toward the region with higher solute concentration.
-Choices: It controls what enters and leaves the cell. ; It shows in the phenotype when present.
+Choices: Heritable variation that affects survival and reproduction. ; Most energy is lost as heat at each level.
 Why: Cell homeostasis. Thinking solutes always move.
 
 Type: short
@@ -63,7 +63,7 @@ Why: Genetics problems. Thinking dominant means common.
 Type: recall
 Q: Why do energy levels fall up a food chain?
 A: Most energy is lost as heat at each level.
-Choices: Toward the region with higher solute concentration. ; Heritable variation that affects survival and reproduction.
+Choices: It controls what enters and leaves the cell. ; Toward the region with higher solute concentration.
 Why: Ecology. Thinking energy is recycled.
 
 Type: explain

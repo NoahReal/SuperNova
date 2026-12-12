@@ -69,49 +69,49 @@ CSS: Putting content in it.
 Type: short
 Q: What is variable scope?
 A: Where a variable can be used.
-Choices: A unique identifier for each row. ; A sequence of characters.
+Choices: Structures content on web pages. ; Fast temporary memory for running programs.
 Why: It prevents clashes. Using locals elsewhere.
 
 Type: recall
 Q: What is object-oriented programming?
 A: Organizing code into objects that combine data and behaviour.
-Choices: Turning data into a fixed-size fingerprint, one way. ; Putting items in order so searching is faster.
+Choices: For repeats a set number of times, while repeats as long as a condition holds. ; Putting items in order so searching is faster.
 Why: It models real things. Treating it as the only way.
 
 Type: short
 Q: What is a class?
 A: A blueprint for creating objects.
-Choices: A text format for structured data. ; Runs code line by line.
+Choices: Structures content on web pages. ; Manages hardware and runs programs.
 Why: Objects are instances. Mixing class and object.
 
 Type: short
 Q: What is inheritance?
 A: A class reusing and extending another.
-Choices: Eight. ; A text format for structured data.
+Choices: A sequence of characters. ; Hardware can reliably represent two states.
 Why: It shares code. Overusing it.
 
 Type: recall
 Q: What is an API?
 A: A defined way for programs to talk to each other.
-Choices: Putting items in order so searching is faster. ; Takes input, processes it by instructions and produces output.
+Choices: Storage keeps data persistently, RAM is fast but temporary. ; Takes input, processes it by instructions and produces output.
 Why: It enables integration. Confusing it with a website.
 
 Type: short
 Q: What is JSON?
 A: A text format for structured data.
-Choices: Manages hardware and runs programs. ; A last-in, first-out collection.
+Choices: An ordered collection of items. ; Controls the appearance of web pages.
 Why: APIs often use it. Calling it a language.
 
 Type: short
 Q: What does HTML do?
 A: Structures content on web pages.
-Choices: A unique identifier for each row. ; A sequence of characters.
+Choices: Where a variable can be used. ; Adds interactivity and logic to pages.
 Why: It is the base of the web. Calling it a programming language.
 
 Type: short
 Q: What does CSS do?
 A: Controls the appearance of web pages.
-Choices: A unique identifier for each row. ; A blueprint for creating objects.
+Choices: Runs code line by line. ; An ordered collection of items.
 Why: It separates style from structure. Putting content in it.
 
 Type: explain

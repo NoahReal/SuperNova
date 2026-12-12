@@ -41,25 +41,25 @@ Carbon pricing: Carbon leakage moves production to places without a price.
 Type: recall
 Q: Why did US coal decline?
 A: Cheap shale gas undercut coal power, plus environmental rules.
-Choices: They are essential to batteries, and supply is concentrated in a few countries. ; It charges emitters per ton of CO2, via a tax or cap-and-trade, to reflect damage.
+Choices: Supply responds slowly to price, so high prices trigger overinvestment and later gluts. ; Emergency crude stockpile held in salt caverns on the Gulf Coast.
 Why: Gas plants are cheaper and cleaner to run. Gas price spikes can bring coal back briefly.
 
 Type: recall
 Q: Why do commodity prices boom and bust?
 A: Supply responds slowly to price, so high prices trigger overinvestment and later gluts.
-Choices: Emergency crude stockpile held in salt caverns on the Gulf Coast. ; Resource-rich countries often grow slowly due to dependence, corruption and currency effects.
+Choices: They are essential to batteries, and supply is concentrated in a few countries. ; Members agree production quotas, and cuts tighten supply.
 Why: Mines and wells take years to build. Producers keep pumping in a glut to cover fixed costs.
 
 Type: recall
 Q: Why are lithium, cobalt and nickel strategic?
 A: They are essential to batteries, and supply is concentrated in a few countries.
-Choices: Members agree production quotas, and cuts tighten supply. ; Cooling gas to liquid allows shipping across oceans, linking regional gas markets.
+Choices: Resource-rich countries often grow slowly due to dependence, corruption and currency effects. ; Benchmark crude oil prices: Brent from the North Sea, WTI from the US inland.
 Why: Chile, Australia, DRC and Indonesia dominate key minerals. China's refining dominance leaves buyers exposed.
 
 Type: recall
 Q: How does a carbon price work?
 A: It charges emitters per ton of CO2, via a tax or cap-and-trade, to reflect damage.
-Choices: Cheap shale gas undercut coal power, plus environmental rules. ; Cooling gas to liquid allows shipping across oceans, linking regional gas markets.
+Choices: Cheap shale gas undercut coal power, plus environmental rules. ; Resource-rich countries often grow slowly due to dependence, corruption and currency effects.
 Why: Higher costs shift choices toward cleaner options. Carbon leakage moves production to places without a price.
 
 Type: explain

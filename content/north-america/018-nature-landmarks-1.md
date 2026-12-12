@@ -44,52 +44,52 @@ Mackenzie River: Canada's longest river, flowing to the Arctic Ocean.
 Type: short
 Q: Which nature & landmark fits this description: Major mountain range running from northern BC to New Mexico.
 A: Rocky Mountains
-Choices: Great Salt Lake ; Greater Antilles
+Choices: Lake Superior ; Snake River
 
 Type: short
 Q: Which nature & landmark fits this description: Ancient, worn-down range running from Newfoundland to Alabama.
 A: Appalachian Mountains
-Choices: Snake River ; Ottawa River
+Choices: Strait of Georgia ; Lesser Antilles
 
 Type: short
 Q: Which nature & landmark fits this description: California range with Yosemite and Lake Tahoe.
 A: Sierra Nevada
-Choices: Chihuahuan Desert ; Churchill River
+Choices: Potomac River ; Saskatchewan River
 
 Type: short
 Q: Which nature & landmark fits this description: North America's highest peak at 6,190 m, in Alaska.
 A: Denali
-Choices: Kīlauea ; Colorado Plateau
+Choices: Great Bear Lake ; Banff National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Canada's highest mountain in Yukon, at 5,959 m.
 A: Mount Logan
-Choices: Lake Athabasca ; Golden Gate Bridge
+Choices: Teotihuacan ; Gulf Coastal Plain
 
 Type: short
 Q: Which nature & landmark fits this description: Largest freshwater lake in the world by area.
 A: Lake Superior
-Choices: Delmarva Peninsula ; Great Slave Lake
+Choices: Algonquin Provincial Park ; Hudson Bay
 
 Type: short
 Q: Which nature & landmark fits this description: Largest lake entirely within Canada, in the Northwest Territories.
 A: Great Bear Lake
-Choices: PEI National Park ; Hudson Bay
+Choices: Potomac River ; Labrador Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Huge Manitoba lake.
 A: Lake Winnipeg
-Choices: Glacier National Park ; Blue Ridge Mountains
+Choices: Anticosti Island ; Monument Valley
 
 Type: short
 Q: Which nature & landmark fits this description: Longest river in North America, a Mississippi tributary.
 A: Missouri River
-Choices: Baja California ; Cordillera
+Choices: Baffin Island ; Blue Ridge Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Links the Great Lakes to the Atlantic, heart of early New France.
 A: St. Lawrence River
-Choices: San Andreas Fault ; Labrador Sea
+Choices: Beaufort Sea ; Tallgrass prairie
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rocky Mountains, Appalachian Mountains, Sierra Nevada, Sierra Madre).

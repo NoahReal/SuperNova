@@ -31,42 +31,42 @@ Tornado Alley: Central US area with the world's most frequent tornadoes.
 Type: short
 Q: Which countries & region fits this description: Appalachian mountain state with coal-mining heritage. Capital is Charleston.
 A: West Virginia
-Choices: Tornado Alley ; Louisiana
+Choices: Pennsylvania ; Missouri
 
 Type: short
 Q: Which countries & region fits this description: Dairy state known for cheese and the Green Bay Packers. Capital is Madison.
 A: Wisconsin
-Choices: Utah ; Minnesota
+Choices: Panama ; Jamaica
 
 Type: short
 Q: Which countries & region fits this description: Least populous state, with Yellowstone National Park. Capital is Cheyenne.
 A: Wyoming
-Choices: British Columbia ; Nebraska
+Choices: Nevada ; Honduras
 
 Type: short
 Q: Which countries & region fits this description: US capital, home of the White House, Congress and Supreme Court, not part of any state.
 A: Washington, D.C.
-Choices: Quebec ; Arkansas
+Choices: Minnesota ; Kansas
 
 Type: short
 Q: Which countries & region fits this description: Huge area of ancient rock, lakes and forest covering about half of Canada.
 A: Canadian Shield
-Choices: Alabama ; Newfoundland and Labrador
+Choices: Bahamas ; Nunavut
 
 Type: short
 Q: Which countries & region fits this description: Flat grassland stretching from the Prairies to Texas, major farming region.
 A: Great Plains
-Choices: West Virginia ; Arizona
+Choices: Indiana ; Delaware
 
 Type: short
 Q: Which countries & region fits this description: Thousands of Arctic islands in northern Canada, including Baffin and Ellesmere islands.
 A: Arctic Archipelago
-Choices: Michigan ; Utah
+Choices: Montana ; Dominican Republic
 
 Type: short
 Q: Which countries & region fits this description: Central US area with the world's most frequent tornadoes.
 A: Tornado Alley
-Choices: British Columbia ; Oregon
+Choices: North Dakota ; Jamaica
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (West Virginia, Wisconsin, Wyoming, Washington, D.C.).

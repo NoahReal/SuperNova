@@ -68,49 +68,49 @@ WTO: Lends.
 Type: short
 Q: What is a tariff?
 A: A tax on imported goods.
-Choices: Restrictions imposed to pressure a state. ; Limits on exporting sensitive technology.
+Choices: 1994. ; Measures aimed at individuals or sectors.
 Why: Protects. Subsidy.
 
 Type: short
 Q: What is an import quota?
 A: A limit on quantity imported.
-Choices: Evasion and workarounds. ; Members share a common external tariff.
+Choices: Tariffs offsetting foreign subsidies. ; Relocating supply chains to allies.
 Why: Restriction. Tax.
 
 Type: short
 Q: What is a free trade agreement?
 A: A deal reducing barriers among members.
-Choices: Restrictions imposed to pressure a state. ; Blocking access to funds.
+Choices: Rules and standards restricting trade. ; Measures aimed at individuals or sectors.
 Why: CUSMA. Customs union.
 
 Type: recall
 Q: What is CUSMA?
 A: The 2020 trade deal between Canada, the US and Mexico.
-Choices: Banks, energy and elites after the invasion. ; Raised US tariffs in 1930 and worsened trade collapse.
+Choices: A trade pact among Pacific Rim countries. ; Raised US tariffs in 1930 and worsened trade collapse.
 Why: USMCA. NAFTA.
 
 Type: short
 Q: When did NAFTA take effect?
 A: 1994.
-Choices: Rules and standards restricting trade. ; Limits on exporting sensitive technology.
+Choices: Evasion and workarounds. ; One with civilian and military applications.
 Why: Replaced 2020. 1980.
 
 Type: short
 Q: What is CETA?
 A: The Canada-EU trade agreement.
-Choices: Escalating tariffs between countries. ; Tariffs offsetting foreign subsidies.
+Choices: A limit on quantity imported. ; Shielding domestic industry from imports.
 Why: 2017. Asia.
 
 Type: recall
 Q: What is CPTPP?
 A: A trade pact among Pacific Rim countries.
-Choices: A long-running trade embargo since the 1960s. ; Free movement of goods, services, capital and people.
+Choices: Raised US tariffs in 1930 and worsened trade collapse. ; Penalties on third parties dealing with a target.
 Why: Canada. EU.
 
 Type: short
 Q: What does the WTO do?
 A: Sets trade rules and settles disputes.
-Choices: A tax on imported goods. ; Collect duties and enforce import rules.
+Choices: Restrictions imposed to pressure a state. ; Trade, income and transfers.
 Why: Geneva. Lends.
 
 Type: explain

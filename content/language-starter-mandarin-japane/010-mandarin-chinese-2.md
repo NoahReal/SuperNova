@@ -46,19 +46,19 @@ Why: Add bu ke qi for you are welcome. Tones change the sound.
 Type: recall
 Q: What does the particle le often show?
 A: A completed action or change of state.
-Choices: Written symbols representing morphemes, often combining a meaning part and a sound part. ; Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong.
+Choices: They are regular: eleven is ten-one, twenty is two-ten. ; Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong.
 Why: Not simply past tense. Overused by learners.
 
 Type: recall
 Q: What is Pinyin?
 A: The system that writes Mandarin sounds in Latin letters.
-Choices: A completed action or change of state. ; Four, plus a neutral tone, pitch changes the meaning of a syllable.
+Choices: A completed action or change of state. ; Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong.
 Why: Used for typing. Some letters sound unlike English.
 
 Type: recall
 Q: How do Chinese numbers work?
 A: They are regular: eleven is ten-one, twenty is two-ten.
-Choices: Words used between a number and a noun, like ge or ben. ; Four, plus a neutral tone, pitch changes the meaning of a syllable.
+Choices: A completed action or change of state. ; Written symbols representing morphemes, often combining a meaning part and a sound part.
 Why: Easy to learn. Large numbers group by ten thousand.
 
 Type: explain

@@ -31,42 +31,37 @@ Diffusion models: Generate images by starting from noise and removing it step by
 Type: short
 Q: Which ai basic fits this description: First stage: learn language and knowledge by predicting text across the internet and books.
 A: Pre-training
-Choices: Training ; AI winters
+Choices: Prompt and prompt engineering ; Reinforcement learning
 
 Type: short
 Q: Which ai basic fits this description: Further training on curated examples and human feedback so the model is helpful and safe.
 A: Fine-tuning and RLHF
-Choices: Alignment and AI safety ; Reinforcement learning
+Choices: Training vs inference ; Bias
 
 Type: short
 Q: Which ai basic fits this description: How much text a model can consider at once.
 A: Context window
-Choices: Supervised learning ; Hallucination
+Choices: AI agents ; Bias
 
 Type: short
 Q: Which ai basic fits this description: The instructions you give, clear context and examples get better results.
 A: Prompt and prompt engineering
-Choices: Recommendation systems ; RAG (retrieval-augmented generation)
+Choices: Embeddings ; Canada's AI role
 
 Type: short
 Q: Which ai basic fits this description: When AI confidently states something false, always verify important facts.
 A: Hallucination
-Choices: Computer vision ; Diffusion models
-
-Type: short
-Q: Which ai basic fits this description: Models can reflect biases in their training data.
-A: Bias
-Choices: Unsupervised learning ; Machine learning (ML)
+Choices: Attention ; Turing test
 
 Type: short
 Q: Which ai basic fits this description: Handles text, images, audio and video together.
 A: Multimodal AI
-Choices: Parameters / weights ; Natural language processing (NLP)
+Choices: Attention ; RAG (retrieval-augmented generation)
 
 Type: short
 Q: Which ai basic fits this description: Generate images by starting from noise and removing it step by step (Midjourney, DALL-E, Stable Diffusion).
 A: Diffusion models
-Choices: Turing test ; Gradient descent
+Choices: ImageNet moment (2012) ; Bias
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pre-training, Fine-tuning and RLHF, Context window, Prompt and prompt engineering).

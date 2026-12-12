@@ -65,49 +65,49 @@ Arabic thanks: Mispronouncing the first letter.
 Type: short
 Q: Why does Japanese have formal and casual forms?
 A: Social relationships shape speech levels.
-Choices: Sino-Tibetan. ; Itadakimasu (いただきます).
+Choices: Shukran (شكرا). ; Ichi, ni, san (一, 二, 三).
 Why: Politeness matters. Using casual speech with strangers.
 
 Type: recall
 Q: How do you say goodbye in Japanese?
 A: Sayonara (さようなら) or ja ne (じゃあね) for friends.
-Choices: Arabic uses its own digits, while Western numerals came from them. ; A wrong tone can change the meaning of a word.
+Choices: Regional dialects vary widely and differ from Modern Standard Arabic. ; No, they are unrelated languages, though Japanese borrowed characters.
 Why: Sayonara feels final. Using it daily.
 
 Type: short
 Q: How do you say delicious in Japanese?
 A: Oishii (おいしい).
-Choices: Subject, object, verb. ; Onegaishimasu (お願いします).
+Choices: Ma' (ماء). ; Itadakimasu (いただきます).
 Why: Useful at meals. Using it for tasty drinks only.
 
 Type: short
 Q: What do people say before eating in Japan?
 A: Itadakimasu (いただきます).
-Choices: Shukran (شكرا). ; Oyasumi nasai (おやすみなさい).
+Choices: Wa alaykum as-salam (وعليكم السلام). ; Qing (请).
 Why: It expresses gratitude. Skipping it.
 
 Type: short
 Q: How do you say hello in Arabic?
 A: Marhaba (مرحبا).
-Choices: Twenty-eight. ; Sumimasen (すみません).
+Choices: Characters borrowed from Chinese for meaning. ; Ohayo gozaimasu (おはようございます).
 Why: A common greeting. Using only formal forms.
 
 Type: recall
 Q: What is the formal Arabic greeting?
 A: As-salamu alaykum (السلام عليكم), meaning peace be upon you.
-Choices: A system that writes Mandarin sounds with the Latin alphabet. ; They give quick social wins and motivation.
+Choices: Wo jiao (我叫) followed by your name. ; Sayonara (さようなら) or ja ne (じゃあね) for friends.
 Why: Widely used. Treating it as only religious.
 
 Type: short
 Q: How do you reply to as-salamu alaykum?
 A: Wa alaykum as-salam (وعليكم السلام).
-Choices: Arigato (ありがとう). ; Zai jian (再见).
+Choices: Ni hao ma (你好吗). ; Marhaba (مرحبا).
 Why: Standard reply. Repeating the same phrase.
 
 Type: short
 Q: How do you say thank you in Arabic?
 A: Shukran (شكرا).
-Choices: Arigato (ありがとう). ; Foreign loanwords and emphasis.
+Choices: Social relationships shape speech levels. ; Arigato (ありがとう).
 Why: Basic politeness. Mispronouncing the first letter.
 
 Type: explain

@@ -31,42 +31,42 @@ Istanbul: Former Constantinople, straddling Europe and Asia on the Bosphorus.
 Type: short
 Q: Which citie fits this description: Southern Italian city near Pompeii, the birthplace of pizza.
 A: Naples
-Choices: Munich ; Barcelona
+Choices: Seville ; Marseille
 
 Type: short
 Q: Which citie fits this description: Bavarian capital, home of Oktoberfest and BMW.
 A: Munich
-Choices: Cologne ; Amsterdam
+Choices: Cologne ; Milan
 
 Type: short
 Q: Which citie fits this description: Germany's second city and biggest port.
 A: Hamburg
-Choices: London ; Warsaw
+Choices: Berlin ; Cologne
 
 Type: short
 Q: Which citie fits this description: Financial centre and seat of the European Central Bank.
 A: Frankfurt
-Choices: Lisbon ; Rome
+Choices: Naples ; Madrid
 
 Type: short
 Q: Which citie fits this description: Rhine city with a giant Gothic cathedral.
 A: Cologne
-Choices: Bucharest ; Vienna
+Choices: Vilnius ; Madrid
 
 Type: short
 Q: Which citie fits this description: Switzerland's largest city and banking centre.
 A: Zurich
-Choices: Milan ; Barcelona
+Choices: Strasbourg ; Frankfurt
 
 Type: short
 Q: Which citie fits this description: Home of the UN's European office and the Red Cross.
 A: Geneva
-Choices: Cologne ; Madrid
+Choices: Manchester ; Moscow
 
 Type: short
 Q: Which citie fits this description: Former Constantinople, straddling Europe and Asia on the Bosphorus.
 A: Istanbul
-Choices: Lisbon ; Moscow
+Choices: London ; Strasbourg
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Naples, Munich, Hamburg, Frankfurt).

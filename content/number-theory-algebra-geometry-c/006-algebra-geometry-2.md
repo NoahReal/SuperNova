@@ -47,19 +47,19 @@ Area and scale: Volume scales by eight.
 Type: recall
 Q: What does non-Euclidean geometry change?
 A: It replaces the parallel postulate, allowing curved spaces.
-Choices: The exponent needed to reach a number, so log base b of x equals y when b to the y equals x. ; Positive gives two real roots, zero gives one, negative gives complex roots.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; The exponent needed to reach a number, so log base b of x equals y when b to the y equals x.
 Why: Spherical geometry has no parallels. It underlies general relativity.
 
 Type: recall
 Q: What is pi?
 A: The ratio of a circle's circumference to its diameter, about 3.14159.
-Choices: Every nonconstant polynomial has a complex root, so degree n has n roots. ; Positive gives two real roots, zero gives one, negative gives complex roots.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; x equals negative b plus or minus the square root of b squared minus 4ac, all over 2a.
 Why: It is irrational and transcendental. Squaring the circle is impossible because of this.
 
 Type: recall
 Q: What is Euler's identity?
 A: e to the i pi plus 1 equals 0.
-Choices: It replaces the parallel postulate, allowing curved spaces. ; x equals negative b plus or minus the square root of b squared minus 4ac, all over 2a.
+Choices: Every nonconstant polynomial has a complex root, so degree n has n roots. ; No vector in a set can be built from the others.
 Why: It links five fundamental constants. Follows from Euler's formula.
 
 Type: short

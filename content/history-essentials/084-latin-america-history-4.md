@@ -29,37 +29,37 @@ Argentina's "Dirty War": Up to 30,000 "disappeared.".
 Type: short
 Q: Which latin america history fits this description: Pancho Villa and Emiliano Zapata, 1917 constitution.
 A: Mexican Revolution
-Choices: Nicaraguan Revolution and Contra War ; Moche and Nazca
+Choices: Classic Maya ; Falklands War
 
 Type: short
 Q: Which latin america history fits this description: US-built, returned to Panama in 1999.
 A: Panama Canal opens
-Choices: Potosí silver discovered ; Brazil independence
+Choices: Cuban independence from Spain ; Nicaraguan Revolution and Contra War
 
 Type: short
 Q: Which latin america history fits this description: Juan and Eva Perón, Peronism still shapes Argentina.
 A: Perón era in Argentina
-Choices: Potosí silver discovered ; Conquest of the Incas
+Choices: Paraguayan War ; Teotihuacan
 
 Type: short
 Q: Which latin america history fits this description: Fidel Castro and Che Guevara took power.
 A: Cuban Revolution
-Choices: Perón era in Argentina ; NAFTA and the Zapatista uprising
+Choices: Treaty of Tordesillas ; NAFTA and the Zapatista uprising
 
 Type: short
 Q: Which latin america history fits this description: Part of a wave of dictatorships.
 A: Military rule in Brazil
-Choices: Nicaraguan Revolution and Contra War ; Brazil independence
+Choices: Haiti independence ; Teotihuacan
 
 Type: short
 Q: Which latin america history fits this description: Pinochet overthrew Salvador Allende.
 A: Chilean coup
-Choices: Panama Canal opens ; Venezuela crisis
+Choices: Military rule in Brazil ; Inca Empire
 
 Type: short
 Q: Which latin america history fits this description: Up to 30,000 "disappeared."
 A: Argentina's "Dirty War"
-Choices: Potosí silver discovered ; Military rule in Brazil
+Choices: Classic Maya ; Falklands War
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mexican Revolution, Panama Canal opens, Perón era in Argentina, Cuban Revolution).

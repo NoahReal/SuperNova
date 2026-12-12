@@ -31,42 +31,42 @@ Team fouls / bonus: After a set number of team fouls in a period, every further 
 Type: short
 Q: Which rule fits this description: Dribbling with two hands, or dribbling again after stopping.
 A: Double dribble
-Choices: Triple-double ; Personal foul
+Choices: Salary cap ; Jump ball
 
 Type: short
 Q: Which rule fits this description: Once the ball crosses half court, the offence can't bring it back.
 A: Backcourt violation
-Choices: Goaltending ; Overtime
+Choices: Foul out ; Assist
 
 Type: short
 Q: Which rule fits this description: An offensive player can't stay in the painted key for more than 3 seconds. The NBA also has a defensive 3-second rule.
 A: Three-second rule
-Choices: Alley-oop ; 8-second rule
+Choices: Technical foul ; Points
 
 Type: short
 Q: Which rule fits this description: Blocking a shot that is on its way down toward the hoop, or touching the ball while it's on the rim (in the NBA). The basket counts.
 A: Goaltending
-Choices: Team fouls / bonus ; Double dribble
+Choices: Double dribble ; Triple-double
 
 Type: short
 Q: Which rule fits this description: The team that didn't touch the ball last gets an inbound pass.
 A: Out of bounds
-Choices: Shot clock ; Points
+Choices: Goaltending ; Three-second rule
 
 Type: short
 Q: Which rule fits this description: Illegal contact like pushing, holding or hacking.
 A: Personal foul
-Choices: Salary cap ; Out of bounds
+Choices: Triple-double ; Out of bounds
 
 Type: short
 Q: Which rule fits this description: Players are removed after 6 personal fouls in the NBA and WNBA, 5 in FIBA and NCAA.
 A: Foul out
-Choices: Out of bounds ; Jump ball
+Choices: Three-second rule ; Overtime
 
 Type: short
 Q: Which rule fits this description: After a set number of team fouls in a period, every further foul gives the other team free throws.
 A: Team fouls / bonus
-Choices: Goaltending ; Three-point line
+Choices: Alley-oop ; 8-second rule
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Double dribble, Backcourt violation, Three-second rule, Goaltending).

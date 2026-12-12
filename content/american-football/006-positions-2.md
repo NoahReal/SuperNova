@@ -29,37 +29,37 @@ Returner (KR/PR): Returns kickoffs and punts.
 Type: short
 Q: Which position fits this description: Stop runs, cover short passes and blitz.
 A: Linebacker (LB)
-Choices: Tight end (TE) ; Running back (RB)
+Choices: Returner (KR/PR) ; Cornerback (CB)
 
 Type: short
 Q: Which position fits this description: Cover wide receivers one-on-one.
 A: Cornerback (CB)
-Choices: Safety (S) ; Wide receiver (WR)
+Choices: Fullback (FB) ; Safety (S)
 
 Type: short
 Q: Which position fits this description: Last line of defence, covering deep passes.
 A: Safety (S)
-Choices: Offensive line (C, G, T) ; Cornerback (CB)
+Choices: Running back (RB) ; Wide receiver (WR)
 
 Type: short
 Q: Which position fits this description: Kicks field goals, extra points and kickoffs.
 A: Kicker (K)
-Choices: Linebacker (LB) ; Defensive line (DE, DT)
+Choices: Tight end (TE) ; Long snapper (LS)
 
 Type: short
 Q: Which position fits this description: Punts on fourth down.
 A: Punter (P)
-Choices: Linebacker (LB) ; Wide receiver (WR)
+Choices: Wide receiver (WR) ; Running back (RB)
 
 Type: short
 Q: Which position fits this description: Snaps for punts and field goals.
 A: Long snapper (LS)
-Choices: Cornerback (CB) ; Wide receiver (WR)
+Choices: Returner (KR/PR) ; Safety (S)
 
 Type: short
 Q: Which position fits this description: Returns kickoffs and punts.
 A: Returner (KR/PR)
-Choices: Linebacker (LB) ; Safety (S)
+Choices: Offensive line (C, G, T) ; Kicker (K)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Linebacker (LB), Cornerback (CB), Safety (S), Kicker (K)).

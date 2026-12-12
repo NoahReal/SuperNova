@@ -29,37 +29,32 @@ Repugnant conclusion: A huge population with lives barely worth living could bea
 Type: short
 Q: Which thought experiment fits this description: Limits of compassion and resource sharing (Garrett Hardin)
 A: Lifeboat ethics
-Choices: Prisoner's dilemma ; Tragedy of the commons
+Choices: Ship of Theseus ; Open question argument
 
 Type: short
 Q: Which thought experiment fits this description: A terrorist knows where a bomb is, would torture be justified to find it?
 A: Ticking time bomb
-Choices: Kantian murderer at the door ; Lifeboat ethics
-
-Type: short
-Q: Which thought experiment fits this description: You can save a drowning child at the cost of ruining your shoes
-A: Drowning child
-Choices: Transplant surgeon ; Repugnant conclusion
+Choices: Prisoner's dilemma ; The violinist
 
 Type: short
 Q: Which thought experiment fits this description: A man considers stealing a drug he cannot afford to save his dying wife
 A: Heinz dilemma
-Choices: Veil of ignorance ; Survival lottery
+Choices: Veil of ignorance ; Pascal's wager
 
 Type: short
 Q: Which thought experiment fits this description: You wake up connected to a famous violinist who needs you for nine months
 A: The violinist
-Choices: Ticking time bomb ; Transplant surgeon
+Choices: Prisoner's dilemma ; Open question argument
 
 Type: short
 Q: Which thought experiment fits this description: A being gets vastly more pleasure from resources than anyone else
 A: Utility monster
-Choices: Plank of Carneades ; Kantian murderer at the door
+Choices: Lifeboat ethics ; Ring of Gyges
 
 Type: short
 Q: Which thought experiment fits this description: A huge population with lives barely worth living could beat a smaller happy one
 A: Repugnant conclusion
-Choices: Moral luck ; Dirty hands
+Choices: Heinz dilemma ; Tragedy of the commons
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lifeboat ethics, Ticking time bomb, Drowning child, Heinz dilemma).

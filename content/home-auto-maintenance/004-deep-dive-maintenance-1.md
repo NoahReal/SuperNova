@@ -62,43 +62,43 @@ Jump start: Let it run before disconnecting.
 Type: recall
 Q: Why use winter tires?
 A: Soft rubber grips in cold temperatures below about 7 C.
-Choices: They ignite the fuel mix in a petrol engine. ; Cold slows chemical reactions and thickens oil.
+Choices: Hammer, screwdrivers, pliers, tape measure, level and utility knife. ; Stop safely, it signals a serious problem.
 Why: They shorten braking distance. All-seasons harden in cold.
 
 Type: recall
 Q: When replace wiper blades?
 A: When they streak or squeak, about once a year.
-Choices: The engine can stop or be damaged. ; A pump that removes water from a basement pit.
+Choices: It absorbs moisture, which lowers boiling point. ; It stops dirt from entering the engine.
 Why: Poor visibility is dangerous. Replace in pairs.
 
 Type: recall
 Q: What does an air filter do?
 A: It stops dirt from entering the engine.
-Choices: Connect red to positive on both, black to the dead car's metal ground. ; Flush sediment yearly and check the anode.
+Choices: They ignite the fuel mix in a petrol engine. ; Stop safely, it signals a serious problem.
 Why: A clogged one reduces efficiency. Easy to replace.
 
 Type: recall
 Q: What do spark plugs do?
 A: They ignite the fuel mix in a petrol engine.
-Choices: It absorbs moisture, which lowers boiling point. ; Heat escaping melts snow that refreezes at the eaves.
+Choices: It stops dirt from entering the engine. ; Clogged gutters cause overflow and water damage.
 Why: Worn plugs reduce efficiency. Replace per manufacturer schedule.
 
 Type: recall
 Q: What happens if a timing belt breaks?
 A: The engine can stop or be damaged.
-Choices: Flush sediment yearly and check the anode. ; Cold slows chemical reactions and thickens oil.
+Choices: Soft rubber grips in cold temperatures below about 7 C. ; Connect red to positive on both, black to the dead car's metal ground.
 Why: Replace by schedule. Cost rises if ignored.
 
 Type: recall
 Q: Why do batteries fail in cold weather?
 A: Cold slows chemical reactions and thickens oil.
-Choices: Connect red to positive on both, black to the dead car's metal ground. ; A pump that removes water from a basement pit.
+Choices: Hammer, screwdrivers, pliers, tape measure, level and utility knife. ; Wear evens out so tires last longer.
 Why: Test before winter. Replace at about five years.
 
 Type: recall
 Q: How do you jump start a car safely?
 A: Connect red to positive on both, black to the dead car's metal ground.
-Choices: Stop safely, it signals a serious problem. ; Flush sediment yearly and check the anode.
+Choices: Cold slows chemical reactions and thickens oil. ; The engine can stop or be damaged.
 Why: Avoid sparks near the battery. Let it run before disconnecting.
 
 Type: explain

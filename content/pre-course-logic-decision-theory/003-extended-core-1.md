@@ -68,49 +68,49 @@ De Morgan: Distributing negation wrongly.
 Type: recall
 Q: What is a proposition?
 A: A statement that is either true or false.
-Choices: Only when both A and B are true. ; That success makes further success more likely.
+Choices: Work backward from outcomes, choosing the best at each decision node. ; The value of the best alternative should be counted.
 Why: Logic works on them. Counting questions as propositions.
 
 Type: recall
 Q: When is A and B true?
 A: Only when both A and B are true.
-Choices: Work backward from outcomes, choosing the best at each decision node. ; A table listing outputs for every input combination.
+Choices: Studying only the successes and missing the failures. ; A statement that is either true or false.
 Why: It combines conditions. Treating it like or.
 
 Type: short
 Q: When is A or B true?
 A: When at least one is true.
-Choices: Preferring simpler explanations with similar power. ; Something required for an outcome.
+Choices: Something that guarantees an outcome. ; Something required for an outcome.
 Why: It is inclusive in logic. Treating it as exclusive.
 
 Type: short
 Q: What does not A do?
 A: Flips the truth value of A.
-Choices: All other things being equal. ; Future rewards and punishments change incentives.
+Choices: Something that guarantees an outcome. ; A statement always true.
 Why: It builds counterexamples. Negating only part of a statement.
 
 Type: recall
 Q: When is if A then B false?
 A: Only when A is true and B is false.
-Choices: When it fits the evidence, is simple and explains more than rivals. ; A table listing outputs for every input combination.
+Choices: Moving from general rules to certain conclusions. ; Imagining a project has failed and listing causes before it starts.
 Why: It models rules. Thinking false A makes it false.
 
 Type: short
 Q: What is the converse of if A then B?
 A: If B then A.
-Choices: Something required for an outcome. ; One player's gain is another's loss.
+Choices: Something that guarantees an outcome. ; A statement always true.
 Why: It is not equivalent. Assuming it holds.
 
 Type: short
 Q: What is the contrapositive?
 A: If not B then not A.
-Choices: Something required for an outcome. ; A statement always true.
+Choices: Multiply their probabilities. ; Flips the truth value of A.
 Why: It is equivalent to the original. Mixing with the converse.
 
 Type: recall
 Q: What does De Morgan say about not (A and B)?
 A: It equals not A or not B.
-Choices: When it claims a chain of consequences without evidence. ; That success makes further success more likely.
+Choices: If A then B, not B, therefore not A. ; Testing how results change when assumptions change.
 Why: It simplifies conditions. Distributing negation wrongly.
 
 Type: explain

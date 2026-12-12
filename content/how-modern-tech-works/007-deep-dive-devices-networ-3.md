@@ -47,25 +47,25 @@ Data centres: Demand from AI is rising.
 Type: recall
 Q: What is a blockchain?
 A: A shared ledger of records linked in tamper-evident blocks.
-Choices: They gather more light per pixel, lowering noise. ; A small file a site stores in your browser to remember you.
+Choices: Short-range, low-power wireless links between nearby devices. ; They gather more light per pixel, lowering noise.
 Why: Consensus rules agree what's added. Slow and energy-heavy in some designs.
 
 Type: recall
 Q: Why does two-factor authentication improve security?
 A: A stolen password alone is not enough to log in.
-Choices: Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas. ; Small fast memory near the core avoids slow trips to RAM.
+Choices: Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas. ; Short-range, low-power wireless links between nearby devices.
 Why: The second factor is something you have. SMS codes can be intercepted.
 
 Type: recall
 Q: What is a qubit?
 A: A quantum bit that can be in a mix of 0 and 1 until measured.
-Choices: Several tasks run in parallel on separate cores. ; RAM is fast temporary working memory, storage keeps data when powered off.
+Choices: They use flash chips with no moving parts. ; It manages hardware and provides services so programs can run.
 Why: Superposition and entanglement enable some speedups. Qubits are fragile and error-prone.
 
 Type: recall
 Q: Why do companies use open-source software?
 A: It's free, inspectable and improved by many contributors.
-Choices: OLED pixels emit their own light, LCDs use a backlight. ; Analogue varies continuously, digital uses discrete values.
+Choices: A shared ledger of records linked in tamper-evident blocks. ; A quantum bit that can be in a mix of 0 and 1 until measured.
 Why: Linux powers most servers. Maintenance can depend on a few volunteers.
 
 Type: short

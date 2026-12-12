@@ -69,49 +69,49 @@ Ideal gas: Using Celsius.
 Type: recall
 Q: What is metallic bonding?
 A: A lattice of ions in a sea of delocalized electrons.
-Choices: A pure substance of one type of atom. ; A substance of two or more elements chemically bonded.
+Choices: High melting points and conduct when dissolved or molten. ; An acid and base reacting to form salt and water.
 Why: It explains conductivity. Calling it ionic.
 
 Type: recall
 Q: What is hydrogen bonding?
 A: A strong attraction involving hydrogen bonded to N, O or F.
-Choices: A substance that accepts protons or releases hydroxide ions. ; Moles of solute per litre of solution.
+Choices: A substance of two or more elements chemically bonded. ; It starts at absolute zero, so ratios work.
 Why: It explains water's properties. Calling it a covalent bond.
 
 Type: recall
 Q: Why is water polar?
 A: Oxygen pulls electrons more, creating partial charges.
-Choices: The ratio of products to reactants at equilibrium. ; A change in form without a new substance.
+Choices: A lattice of ions in a sea of delocalized electrons. ; Components are not chemically bonded and can be separated physically.
 Why: It dissolves many substances. Saying it has no charge.
 
 Type: recall
 Q: What does like dissolves like mean?
 A: Polar substances dissolve polar ones, nonpolar dissolve nonpolar.
-Choices: The minimum energy needed for a reaction. ; Splitting a heavy nucleus into smaller ones releasing energy.
+Choices: A substance that accepts protons or releases hydroxide ions. ; A strong attraction involving hydrogen bonded to N, O or F.
 Why: It predicts mixing. Believing oil dissolves in water.
 
 Type: recall
 Q: What is molarity?
 A: Moles of solute per litre of solution.
-Choices: Formation of new substances, such as gas, colour change or precipitate. ; Pressure and volume are inversely proportional at constant temperature.
+Choices: Actual yield divided by theoretical yield times 100. ; The minimum energy needed for a reaction.
 Why: It measures concentration. Using mass percent.
 
 Type: short
 Q: How do you calculate dilution?
 A: C1V1 equals C2V2.
-Choices: Solid, liquid and gas. ; They determine bonding behaviour.
+Choices: Heat change at constant pressure. ; Lower melting points and poor conductivity.
 Why: It prepares solutions. Adding concentrations.
 
 Type: recall
 Q: What does Boyle's law state?
 A: Pressure and volume are inversely proportional at constant temperature.
-Choices: Formation of new substances, such as gas, colour change or precipitate. ; A large molecule made of repeating units.
+Choices: Components are not chemically bonded and can be separated physically. ; Moles of solute per litre of solution.
 Why: It explains breathing. Saying directly proportional.
 
 Type: short
 Q: What is the ideal gas law?
 A: PV = nRT.
-Choices: Their valence shells are full. ; Atoms gain or lose electrons.
+Choices: The number of protons. ; Lower energy shells fill first.
 Why: It links gas properties. Using Celsius.
 
 Type: explain

@@ -31,42 +31,42 @@ Super Bowl XVI (1982): Beat Cincinnati Bengals; MVP: Joe Montana.
 Type: short
 Q: Which championship fits this description: Beat Minnesota Vikings, MVP: Franco Harris
 A: Super Bowl IX (1975)
-Choices: Super Bowl 50 (2016) ; Super Bowl LVI (2022)
+Choices: Clemson ; Super Bowl VI (1972)
 
 Type: short
 Q: Which championship fits this description: Beat Dallas Cowboys, MVP: Lynn Swann
 A: Super Bowl X (1976)
-Choices: Super Bowl XXVI (1992) ; Super Bowl XIV (1980)
+Choices: NFL MVP (AP) 2024 season ; Super Bowl XLI (2007)
 
 Type: short
 Q: Which championship fits this description: Beat Minnesota Vikings, MVP: Fred Biletnikoff
 A: Super Bowl XI (1977)
-Choices: Aaron Rodgers ; Super Bowl XLVII (2013)
+Choices: Heisman Trophy 2022 ; Super Bowl XVIII (1984)
 
 Type: short
 Q: Which championship fits this description: Beat Denver Broncos, MVP: Harvey Martin & Randy White
 A: Super Bowl XII (1978)
-Choices: Super Bowl XVII (1983) ; Super Bowl XIII (1979)
+Choices: College football national champion 2023 season ; Super Bowl XXXI (1997)
 
 Type: short
 Q: Which championship fits this description: Beat Dallas Cowboys, MVP: Terry Bradshaw
 A: Super Bowl XIII (1979)
-Choices: Super Bowl XLIX (2015) ; Super Bowl XLIII (2009)
+Choices: Grey Cup (CFL) 2021 ; Super Bowl XXXI (1997)
 
 Type: short
 Q: Which championship fits this description: Beat Los Angeles Rams, MVP: Terry Bradshaw
 A: Super Bowl XIV (1980)
-Choices: Heisman Trophy 2019 ; Super Bowl V (1971)
+Choices: Super Bowl XXXI (1997) ; Super Bowl XVIII (1984)
 
 Type: short
 Q: Which championship fits this description: Beat Philadelphia Eagles, MVP: Jim Plunkett
 A: Super Bowl XV (1981)
-Choices: Grey Cup (CFL) 2024 ; Heisman Trophy 2020
+Choices: Heisman Trophy 2015 ; Super Bowl XXIII (1989)
 
 Type: short
 Q: Which championship fits this description: Beat Cincinnati Bengals, MVP: Joe Montana
 A: Super Bowl XVI (1982)
-Choices: Super Bowl XXI (1987) ; Patrick Mahomes
+Choices: Super Bowl XXVIII (1994) ; Aaron Rodgers
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl IX (1975), Super Bowl X (1976), Super Bowl XI (1977), Super Bowl XII (1978)).

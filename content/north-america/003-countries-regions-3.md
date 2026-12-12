@@ -31,42 +31,37 @@ Alberta: Prairie and Rocky Mountain province with Canada's oil sands. Capital is
 Type: short
 Q: Which countries & region fits this description: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown.
 A: Barbados
-Choices: Washington, D.C. ; Tornado Alley
+Choices: Hawaii ; Tornado Alley
 
 Type: short
 Q: Which countries & region fits this description: Self-governing US territory whose residents are US citizens. Capital is San Juan.
 A: Puerto Rico
-Choices: New York ; Jamaica
+Choices: Delaware ; Panama
 
 Type: short
 Q: Which countries & region fits this description: World's largest island, an autonomous territory of Denmark. Capital is Nuuk.
 A: Greenland
-Choices: Alberta ; Nebraska
+Choices: Mississippi ; Wisconsin
 
 Type: short
 Q: Which countries & region fits this description: Tiny French islands off the coast of Newfoundland, the last piece of New France.
 A: Saint Pierre and Miquelon
-Choices: Guatemala ; Nunavut
+Choices: Northwest Territories ; British Columbia
 
 Type: short
 Q: Which countries & region fits this description: Canada's most populous province, home to Toronto and Ottawa.
 A: Ontario
-Choices: New Mexico ; West Virginia
-
-Type: short
-Q: Which countries & region fits this description: Largest province by area and the heart of French Canada. Capital is Quebec City, largest city is Montreal.
-A: Quebec
-Choices: Greenland ; Oklahoma
+Choices: Oklahoma ; California
 
 Type: short
 Q: Which countries & region fits this description: Pacific province with mountains and rainforest. Capital is Victoria, largest city is Vancouver.
 A: British Columbia
-Choices: Vermont ; Mexico
+Choices: Ohio ; Canadian Shield
 
 Type: short
 Q: Which countries & region fits this description: Prairie and Rocky Mountain province with Canada's oil sands. Capital is Edmonton, largest city is Calgary.
 A: Alberta
-Choices: Illinois ; Canadian Shield
+Choices: Georgia ; Northwest Territories
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Barbados, Puerto Rico, Greenland, Saint Pierre and Miquelon).

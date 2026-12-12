@@ -59,31 +59,31 @@ Tourism and exchange rates: Locals travelling abroad pay more.
 Type: recall
 Q: What is a floating exchange rate?
 A: A rate set by market supply and demand, not fixed by government.
-Choices: Because oil and other commodity prices strongly influence its value. ; You need more Canadian dollars to get the same US dollars.
+Choices: Because oil and other commodity prices strongly influence its value. ; Locking in an exchange rate to reduce risk.
 Why: Canada floats since 1970. Central banks can still intervene.
 
 Type: recall
 Q: What is a currency peg?
 A: A government fixes its currency to another currency or gold.
-Choices: Because oil and other commodity prices strongly influence its value. ; The price of one currency in terms of another.
+Choices: Investors pulling money out because of fear, debt or political risk. ; The price of one currency in terms of another.
 Why: Hong Kong pegs to the USD. Pegs can break under pressure.
 
 Type: recall
 Q: What causes currency crashes?
 A: Investors pulling money out because of fear, debt or political risk.
-Choices: It makes the country cheaper for foreign visitors so tourism often rises. ; They get more expensive in Canadian dollars.
+Choices: Exporters, since their goods become cheaper abroad and USD revenue converts into more CAD. ; The price of one currency in terms of another.
 Why: Selling the currency drives it down. Governments may raise rates to defend it.
 
 Type: recall
 Q: What are remittances?
 A: Money migrants send to families in other countries.
-Choices: You need more Canadian dollars to get the same US dollars. ; A rate set by market supply and demand, not fixed by government.
+Choices: Oil is priced in USD so it becomes costlier for other countries. ; How much a unit of money can buy.
 Why: Large flows in many developing economies. Fees reduce what reaches the family.
 
 Type: recall
 Q: Why does a stronger USD usually push oil prices down?
 A: Oil is priced in USD so it becomes costlier for other countries.
-Choices: Higher rates attract foreign capital and tend to strengthen the currency. ; A government fixes its currency to another currency or gold.
+Choices: Investors pulling money out because of fear, debt or political risk. ; The price of one currency in terms of another.
 Why: Demand drops outside the US. Other forces like OPEC supply also matter.
 
 Type: recall
@@ -95,7 +95,7 @@ Why: Firms use forwards and options. Hedging costs money and can miss favourable
 Type: recall
 Q: How does a weak local currency affect tourism?
 A: It makes the country cheaper for foreign visitors so tourism often rises.
-Choices: You need more Canadian dollars to get the same US dollars. ; Because oil and other commodity prices strongly influence its value.
+Choices: Exporters, since their goods become cheaper abroad and USD revenue converts into more CAD. ; A government fixes its currency to another currency or gold.
 Why: Visitors get more for their money. Locals travelling abroad pay more.
 
 Type: explain

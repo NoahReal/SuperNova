@@ -62,43 +62,43 @@ Vicarious liability: Thinking the employer is liable for anything an employee do
 Type: recall
 Q: What are the main sources of Canadian law?
 A: Statutes, regulations and judicial decisions (common law), plus the Constitution.
-Choices: An employer is liable for torts employees commit in the course of employment. ; The innocent party may rescind the contract and sometimes claim damages.
+Choices: Shareholders lose at most what they invested, the corporation is a separate legal person. ; Duty of care, breach of the standard, causation and damage.
 Why: You must know which source governs your problem. Ignoring court decisions as a source.
 
 Type: recall
 Q: What is the difference between public and private law?
 A: Public law governs the state and individuals (criminal, constitutional), private law governs relations among individuals.
-Choices: An employer is liable for torts employees commit in the course of employment. ; Courts follow earlier decisions from higher courts in the same jurisdiction.
+Choices: An invitation to make offers, such as a store display or advertisement, not an offer itself. ; Something of value exchanged by each party.
 Why: Business law is mostly private law. Treating contracts as public law.
 
 Type: recall
 Q: What does stare decisis mean?
 A: Courts follow earlier decisions from higher courts in the same jurisdiction.
-Choices: When it is posted, under the postal rule, though instantaneous communication differs. ; Give reasonable notice before or at contract formation and have the clause cover the loss.
+Choices: Minors, those with serious mental incapacity and intoxicated persons. ; Offer, acceptance, consideration, intention to create legal relations and capacity.
 Why: It makes the law predictable. Treating every court as bound by every other.
 
 Type: recall
 Q: What is the standard of proof in a civil case?
 A: Balance of probabilities, more likely than not.
-Choices: Courts follow earlier decisions from higher courts in the same jurisdiction. ; The injured party must take reasonable steps to limit losses.
+Choices: Courts follow earlier decisions from higher courts in the same jurisdiction. ; Minors, those with serious mental incapacity and intoxicated persons.
 Why: It is lower than the criminal standard of beyond a reasonable doubt. Using the criminal standard in civil cases.
 
 Type: recall
 Q: What is a tort?
 A: A civil wrong, other than breach of contract, that causes harm and gives rise to damages.
-Choices: To place the innocent party in the position they would have been in had the contract been performed. ; An invitation to make offers, such as a store display or advertisement, not an offer itself.
+Choices: The injured party must take reasonable steps to limit losses. ; A condition goes to the root of the contract, a warranty is a lesser term.
 Why: Business liability often arises in tort. Confusing a tort with a crime.
 
 Type: recall
 Q: What are the elements of negligence?
 A: Duty of care, breach of the standard, causation and damage.
-Choices: Minors, those with serious mental incapacity and intoxicated persons. ; An invitation to make offers, such as a store display or advertisement, not an offer itself.
+Choices: The innocent party may rescind the contract and sometimes claim damages. ; Offer, acceptance, consideration, intention to create legal relations and capacity.
 Why: The plaintiff must prove all four. Skipping causation.
 
 Type: recall
 Q: What is vicarious liability?
 A: An employer is liable for torts employees commit in the course of employment.
-Choices: Give reasonable notice before or at contract formation and have the clause cover the loss. ; Minors, those with serious mental incapacity and intoxicated persons.
+Choices: A condition goes to the root of the contract, a warranty is a lesser term. ; Give reasonable notice before or at contract formation and have the clause cover the loss.
 Why: It shapes how businesses manage risk. Thinking the employer is liable for anything an employee does.
 
 Type: explain

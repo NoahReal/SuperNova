@@ -65,49 +65,49 @@ Grapple with: Formal and literary.
 Type: short
 Q: Which verb collocates with “collaboration”: foster or grow?
 A: Foster.
-Choices: With. ; Pose.
+Choices: Bear. ; Hold.
 Why: Example: The programme fosters collaboration. Formal and positive.
 
 Type: short
 Q: Which verb collocates with “debate”: spark or fire?
 A: Spark.
-Choices: Bitter. ; Fierce.
+Choices: Reach. ; Foster.
 Why: Example: The ruling sparked fierce debate. Also ignite or fuel.
 
 Type: short
 Q: Which verb collocates with “a threat”: pose or place?
 A: Pose.
-Choices: Commit. ; Give.
+Choices: Fierce. ; Draw.
 Why: Example: Climate change poses a threat. Also pose a question.
 
 Type: short
 Q: Which verb completes the expression ___ light on: shed or put?
 A: Shed.
-Choices: Fierce. ; Bitter.
+Choices: Gain. ; Bear.
 Why: Example: The study sheds light on sleep. Throw light on is also possible.
 
 Type: short
 Q: Which verb collocates with “a balance”: strike or hit?
 A: Strike.
-Choices: Tackle. ; Take.
+Choices: Tackle. ; Gain.
 Why: Example: Leaders must strike a balance between cost and quality. Idiomatic.
 
 Type: short
 Q: Which verb collocates with “momentum”: gain or win?
 A: Gain.
-Choices: Tackle. ; Commit.
+Choices: Bear. ; Draw.
 Why: Example: The campaign is gaining momentum. Also lose momentum.
 
 Type: short
 Q: Which verb collocates with “doubts”: harbour or hold?
 A: Harbour.
-Choices: Hold. ; Draw.
+Choices: Spark. ; Foster.
 Why: Example: He harboured doubts about the plan. Formal, American spelling is harbor.
 
 Type: short
 Q: Which preposition follows grapple: with or on?
 A: With.
-Choices: Heavy. ; Launch.
+Choices: Harbour. ; Meet.
 Why: Example: Scientists grapple with complex questions. Formal and literary.
 
 Type: explain

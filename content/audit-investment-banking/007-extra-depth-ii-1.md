@@ -62,43 +62,43 @@ Audit risk: Business risk.
 Type: recall
 Q: What is the purpose of an external audit?
 A: To give an opinion on whether financials are fairly presented.
-Choices: The auditor could not obtain enough evidence. ; Collecting investor orders to set an IPO price.
+Choices: The size of error that would influence users' decisions. ; A clean opinion that statements are fairly presented.
 Why: It adds credibility. Detecting all fraud.
 
 Type: recall
 Q: What is an unqualified opinion?
 A: A clean opinion that statements are fairly presented.
-Choices: Processes ensuring reliable reporting and asset protection. ; A bank's view that deal price is fair financially.
+Choices: Strengthened corporate governance and auditing after Enron. ; Processes ensuring reliable reporting and asset protection.
 Why: Best outcome. Disagreement.
 
 Type: short
 Q: What is a qualified opinion?
 A: Fair except for a specific issue.
-Choices: Procedures verifying balances and transactions. ; Testing everything is impractical.
+Choices: Commercial and investment banking. ; Advises on deals and raises capital.
 Why: Limited exception. Adverse.
 
 Type: short
 Q: What is an adverse opinion?
 A: Statements are materially misstated.
-Choices: Fair except for a specific issue. ; An information barrier between departments.
+Choices: A loan shared among several lenders. ; Pressure, opportunity and rationalization.
 Why: Serious. Clean.
 
 Type: recall
 Q: What is a disclaimer of opinion?
 A: The auditor could not obtain enough evidence.
-Choices: To give an opinion on whether financials are fairly presented. ; The size of error that would influence users' decisions.
+Choices: To prevent one person controlling a transaction. ; Creating a new company by distributing shares to owners.
 Why: Scope limit. Fraud.
 
 Type: recall
 Q: What is materiality?
 A: The size of error that would influence users' decisions.
-Choices: Processes ensuring reliable reporting and asset protection. ; To prevent one person controlling a transaction.
+Choices: To give an opinion on whether financials are fairly presented. ; To prevent one person controlling a transaction.
 Why: Sets audit focus. All errors.
 
 Type: recall
 Q: What is audit risk?
 A: The risk of issuing a wrong opinion.
-Choices: Buying securities from issuers to resell to investors. ; Helps buyers or sellers structure and negotiate deals.
+Choices: A clean opinion that statements are fairly presented. ; Collecting investor orders to set an IPO price.
 Why: Inherent, control and detection. Business risk.
 
 Type: explain

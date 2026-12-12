@@ -63,43 +63,43 @@ Directors' duties: Mixing duties to shareholders with duties to the corporation.
 Type: recall
 Q: What must a business do for an exclusion clause to bind?
 A: Give reasonable notice before or at contract formation and have the clause cover the loss.
-Choices: The injured party must take reasonable steps to limit losses. ; Duty of care, breach of the standard, causation and damage.
+Choices: Act honestly and in good faith in the corporation's best interests and with care, diligence and skill. ; The power to bind a principal, which may be actual or apparent.
 Why: Courts read such clauses narrowly. Assuming signed means no limits.
 
 Type: recall
 Q: What is the usual goal of contract damages?
 A: To place the innocent party in the position they would have been in had the contract been performed.
-Choices: Act honestly and in good faith in the corporation's best interests and with care, diligence and skill. ; Statutes, regulations and judicial decisions (common law), plus the Constitution.
+Choices: Shareholders lose at most what they invested, the corporation is a separate legal person. ; Give reasonable notice before or at contract formation and have the clause cover the loss.
 Why: It protects expectations. Confusing it with punishing the breaching party.
 
 Type: recall
 Q: What is the duty to mitigate?
 A: The injured party must take reasonable steps to limit losses.
-Choices: Offer, acceptance, consideration, intention to create legal relations and capacity. ; An invitation to make offers, such as a store display or advertisement, not an offer itself.
+Choices: Minors, those with serious mental incapacity and intoxicated persons. ; Shareholders lose at most what they invested, the corporation is a separate legal person.
 Why: Failing to mitigate reduces damages. Thinking it applies only to tort.
 
 Type: recall
 Q: What is an agent's authority?
 A: The power to bind a principal, which may be actual or apparent.
-Choices: Shareholders lose at most what they invested, the corporation is a separate legal person. ; Minors, those with serious mental incapacity and intoxicated persons.
+Choices: Something of value exchanged by each party. ; Public law governs the state and individuals (criminal, constitutional), private law governs relations among individuals.
 Why: Third parties rely on apparent authority. Believing the agent alone is always bound.
 
 Type: recall
 Q: What is the liability of general partners?
 A: Joint and several, so each can be personally liable for the firm's debts.
-Choices: Offer, acceptance, consideration, intention to create legal relations and capacity. ; Courts follow earlier decisions from higher courts in the same jurisdiction.
+Choices: Statutes, regulations and judicial decisions (common law), plus the Constitution. ; Courts follow earlier decisions from higher courts in the same jurisdiction.
 Why: Choice of business form decides personal risk. Assuming a partnership shields personal assets.
 
 Type: recall
 Q: What is limited liability?
 A: Shareholders lose at most what they invested, the corporation is a separate legal person.
-Choices: When it is posted, under the postal rule, though instantaneous communication differs. ; Give reasonable notice before or at contract formation and have the clause cover the loss.
+Choices: The injured party must take reasonable steps to limit losses. ; Minors, those with serious mental incapacity and intoxicated persons.
 Why: It encourages investment. Believing directors are never personally liable.
 
 Type: recall
 Q: What are directors' fiduciary duties?
 A: Act honestly and in good faith in the corporation's best interests and with care, diligence and skill.
-Choices: Balance of probabilities, more likely than not. ; Minors, those with serious mental incapacity and intoxicated persons.
+Choices: An employer is liable for torts employees commit in the course of employment. ; Courts follow earlier decisions from higher courts in the same jurisdiction.
 Why: Breach can lead to personal liability. Mixing duties to shareholders with duties to the corporation.
 
 Type: explain

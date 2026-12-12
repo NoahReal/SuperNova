@@ -31,42 +31,42 @@ Nineteen Eighty-Four: Winston Smith rebels against Big Brother's totalitarian su
 Type: short
 Q: Which novels & book fits this description: Gregor Samsa wakes up as a giant insect.
 A: The Metamorphosis
-Choices: The Grapes of Wrath ; To Kill a Mockingbird
+Choices: Ulysses ; One Hundred Years of Solitude
 
 Type: short
 Q: Which novels & book fits this description: One day in Dublin told in experimental stream of consciousness.
 A: Ulysses
-Choices: Pride and Prejudice ; Mrs Dalloway
+Choices: The Stranger ; Life of Pi
 
 Type: short
 Q: Which novels & book fits this description: Mysterious millionaire Jay Gatsby chases his lost love Daisy in the Jazz Age.
 A: The Great Gatsby
-Choices: The Odyssey ; Wuthering Heights
+Choices: The Stranger ; Harry Potter series
 
 Type: short
 Q: Which novels & book fits this description: One day in a London woman's life, told through inner thoughts.
 A: Mrs Dalloway
-Choices: Les Misérables ; The Tale of Genji
+Choices: War and Peace ; The Hunger Games
 
 Type: short
 Q: Which novels & book fits this description: A dystopia controlled through pleasure and engineering.
 A: Brave New World
-Choices: The Aeneid ; Animal Farm
+Choices: The Catcher in the Rye ; Gulliver's Travels
 
 Type: short
 Q: Which novels & book fits this description: A family flees the Dust Bowl for California.
 A: The Grapes of Wrath
-Choices: Don Quixote ; Animal Farm
+Choices: Anna Karenina ; Pride and Prejudice
 
 Type: short
 Q: Which novels & book fits this description: Emotionally detached man commits a murder, absurdism.
 A: The Stranger
-Choices: Frankenstein ; Harry Potter series
+Choices: Life of Pi ; Lord of the Flies
 
 Type: short
 Q: Which novels & book fits this description: Winston Smith rebels against Big Brother's totalitarian surveillance state.
 A: Nineteen Eighty-Four
-Choices: The Canterbury Tales ; Anna Karenina
+Choices: The Odyssey ; The Iliad
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Metamorphosis, Ulysses, The Great Gatsby, Mrs Dalloway).

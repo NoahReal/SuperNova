@@ -56,13 +56,13 @@ Black hole: Hawking radiation lets them slowly evaporate.
 Type: recall
 Q: What powers the Sun?
 A: Hydrogen fusing into helium in its core.
-Choices: The boundary beyond which not even light can escape a black hole. ; Their pulsation period relates to luminosity, so they act as standard candles.
+Choices: It uses a star's apparent shift as Earth orbits the Sun. ; The boundary beyond which not even light can escape a black hole.
 Why: Pressure and heat overcome proton repulsion. The core runs out in about 5 billion years.
 
 Type: recall
 Q: What is the main sequence?
 A: The stage when stars fuse hydrogen, with mass setting their position.
-Choices: The collapsed core of a massive star, extremely dense and made mostly of neutrons. ; Hydrogen fusing into helium in its core.
+Choices: It uses a star's apparent shift as Earth orbits the Sun. ; Hydrogen fusing into helium in its core.
 Why: Heavier stars burn hotter and shorter. Our Sun spends about 10 billion years there.
 
 Type: short
@@ -73,19 +73,19 @@ Why: It shows main sequence, giants and white dwarfs. Distance must be known for
 Type: recall
 Q: How does a star's mass decide its end?
 A: Low mass becomes a white dwarf, high mass explodes as a supernova, leaving a neutron star or black hole.
-Choices: The collapsed core of a massive star, extremely dense and made mostly of neutrons. ; It uses a star's apparent shift as Earth orbits the Sun.
+Choices: The stage when stars fuse hydrogen, with mass setting their position. ; It uses a star's apparent shift as Earth orbits the Sun.
 Why: Fusion stops when fuel runs out. The Chandrasekhar limit near 1.4 solar masses separates fates.
 
 Type: recall
 Q: What is a neutron star?
 A: The collapsed core of a massive star, extremely dense and made mostly of neutrons.
-Choices: The boundary beyond which not even light can escape a black hole. ; It uses a star's apparent shift as Earth orbits the Sun.
+Choices: The stage when stars fuse hydrogen, with mass setting their position. ; Hydrogen fusing into helium in its core.
 Why: Neutron degeneracy resists gravity. Pulsars are rotating neutron stars.
 
 Type: recall
 Q: What is the event horizon?
 A: The boundary beyond which not even light can escape a black hole.
-Choices: The collapsed core of a massive star, extremely dense and made mostly of neutrons. ; Their pulsation period relates to luminosity, so they act as standard candles.
+Choices: They explode at nearly the same mass, so they have similar peak brightness. ; It detects a dip in starlight when a planet passes in front.
 Why: Escape velocity exceeds light speed. Hawking radiation lets them slowly evaporate.
 
 Type: explain

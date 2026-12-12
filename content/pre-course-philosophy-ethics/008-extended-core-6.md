@@ -69,49 +69,49 @@ Falsifiability: Saying theories can be proven.
 Type: short
 Q: What is the Socratic method?
 A: Asking probing questions to expose assumptions.
-Choices: Acting on your values despite risk. ; A valid argument with true premises.
+Choices: Judging actions by their consequences. ; Whether we can have certain knowledge.
 Why: It sharpens thinking. Treating it as giving answers.
 
 Type: recall
 Q: What are Plato's Forms?
 A: Perfect abstract realities of which things are imperfect copies.
-Choices: A situation where personal gain could affect professional judgement. ; Some acts are right or wrong by duty or rule regardless of outcome.
+Choices: Focus on what you can control and accept what you cannot. ; The idea that legitimate government rests on agreement among people.
 Why: They explain knowledge. Saying they are physical.
 
 Type: short
 Q: How did Aristotle differ from Plato on forms?
 A: He placed forms in things themselves.
-Choices: Judging actions by their consequences. ; Prefer the simplest adequate explanation.
+Choices: Justified true belief. ; Whether we can have certain knowledge.
 Why: He favoured observation. Saying he rejected forms.
 
 Type: short
 Q: What does cogito ergo sum mean?
 A: I think, therefore I am.
-Choices: Asking probing questions to expose assumptions. ; Assuming the conclusion in the premises.
+Choices: Acting on your values despite risk. ; Autonomy, beneficence, non-maleficence and justice.
 Why: It offers a certain starting point. Reading it as proof of everything.
 
 Type: recall
 Q: What did Hume say about causation?
 A: We observe patterns but never perceive necessary connection.
-Choices: How mental states relate to physical states. ; When we judge people for outcomes beyond their control.
+Choices: How benefits and burdens should be shared. ; The idea that legitimate government rests on agreement among people.
 Why: It challenges induction. Saying he denied cause.
 
 Type: recall
 Q: What is the problem of induction?
 A: Past patterns do not logically guarantee future ones.
-Choices: A set of premises offered to support a conclusion. ; How mental states relate to physical states.
+Choices: The view that every event is caused by earlier events and laws. ; How benefits and burdens should be shared.
 Why: It affects science. Assuming it makes science useless.
 
 Type: recall
 Q: What is Kant's main epistemic claim?
 A: The mind structures experience, so we know appearances, not things in themselves.
-Choices: Trust, reputation and legal exposure depend on it. ; People have rights to life, liberty and property that governments must respect.
+Choices: When it exposes serious wrongdoing after other routes fail. ; Past patterns do not logically guarantee future ones.
 Why: He bridged empiricism and rationalism. Saying he rejected experience.
 
 Type: short
 Q: What did Popper say distinguishes science?
 A: Claims must be falsifiable.
-Choices: A valid argument with true premises. ; Data use affects autonomy and trust.
+Choices: Data use affects autonomy and trust. ; A valid argument with true premises.
 Why: It separates science from pseudoscience. Saying theories can be proven.
 
 Type: explain

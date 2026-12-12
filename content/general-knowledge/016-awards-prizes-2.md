@@ -29,37 +29,37 @@ Palme d'Or: Top prize at the Cannes Film Festival.
 Type: short
 Q: Which awards & prize fits this description: Canadian awards in English and French.
 A: Governor General's Literary Awards
-Choices: Palme d'Or ; Victoria Cross
+Choices: Order of Canada ; Emmy Awards
 
 Type: short
 Q: Which awards & prize fits this description: Since 1929, Best Picture is the top award.
 A: Academy Awards (Oscars)
-Choices: Michelin stars ; Palme d'Or
+Choices: Tony Awards ; Emmy Awards
 
 Type: short
 Q: Which awards & prize fits this description: US TV awards.
 A: Emmy Awards
-Choices: Order of Canada ; Grammy Awards
+Choices: Victoria Cross ; Turing Award
 
 Type: short
 Q: Which awards & prize fits this description: US music awards, Beyoncé holds the record for most wins.
 A: Grammy Awards
-Choices: Turing Award ; Fields Medal
+Choices: Abel Prize ; Order of Canada
 
 Type: short
 Q: Which awards & prize fits this description: Broadway awards.
 A: Tony Awards
-Choices: Time Person of the Year ; Grammy Awards
+Choices: Governor General's Literary Awards ; Grammy Awards
 
 Type: short
 Q: Which awards & prize fits this description: Canada's music awards.
 A: Juno Awards
-Choices: Giller Prize ; Time Person of the Year
+Choices: Pritzker Prize ; Nobel Prizes
 
 Type: short
 Q: Which awards & prize fits this description: Top prize at the Cannes Film Festival.
 A: Palme d'Or
-Choices: Governor General's Literary Awards ; Tony Awards
+Choices: Pulitzer Prize ; Juno Awards
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Governor General's Literary Awards, Academy Awards (Oscars), Emmy Awards, Grammy Awards).

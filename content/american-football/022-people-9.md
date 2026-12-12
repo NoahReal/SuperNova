@@ -31,42 +31,42 @@ Michael Strahan: Record 22.5 sacks (2001), now a TV host.
 Type: short
 Q: Which people fits this description: Fun-loving tight end with four rings.
 A: Rob Gronkowski
-Choices: T.J. Watt ; Drake Maye
+Choices: Aaron Rodgers ; Randy Moss
 
 Type: short
 Q: Which people fits this description: Most receptions by a tight end.
 A: Tony Gonzalez
-Choices: J.J. Watt ; Rob Gronkowski
+Choices: Chuba Hubbard ; Caleb Williams
 
 Type: short
 Q: Which people fits this description: Three-time DPOY with two 20-sack seasons.
 A: J.J. Watt
-Choices: Derrick Henry ; Puka Nacua
+Choices: CeeDee Lamb ; Micah Parsons
 
 Type: short
 Q: Which people fits this description: Long-haired Steelers playmaker.
 A: Troy Polamalu
-Choices: Christian McCaffrey ; Nathan Rourke
+Choices: C.J. Stroud ; Trevor Harris
 
 Type: short
 Q: Which people fits this description: Ball-hawking safety.
 A: Ed Reed
-Choices: Bill Belichick ; Larry Fitzgerald
+Choices: Reggie White ; Randy Moss
 
 Type: short
 Q: Which people fits this description: Clutch kicker who won two Super Bowls with last-second field goals, Hall of Fame 2026.
 A: Adam Vinatieri
-Choices: Matthew Stafford ; Andy Reid
+Choices: Matthew Stafford ; Ed Reed
 
 Type: short
 Q: Which people fits this description: Instinctive linebacker, Hall of Fame 2026.
 A: Luke Kuechly
-Choices: Lane Johnson ; Larry Fitzgerald
+Choices: Patrick Mahomes ; Puka Nacua
 
 Type: short
 Q: Which people fits this description: Record 22.5 sacks (2001), now a TV host.
 A: Michael Strahan
-Choices: Saquon Barkley ; Walter Payton
+Choices: J.J. Watt ; Christian McCaffrey
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rob Gronkowski, Tony Gonzalez, J.J. Watt, Troy Polamalu).

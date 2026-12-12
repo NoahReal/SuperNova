@@ -53,37 +53,37 @@ Perspective: It assumes one fixed viewpoint.
 Type: recall
 Q: What did Surrealists explore?
 A: The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory.
-Choices: A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries. ; Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
+Choices: The Mona Lisa and The Last Supper. ; The ceiling of the Sistine Chapel between 1508 and 1512.
 Why: It drew on Freud. It was often shocking by design.
 
 Type: recall
 Q: What is Abstract Expressionism?
 A: Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings.
-Choices: They used colour and form more expressively or structurally rather than just recording light. ; Vivid self-portraits drawing on pain, identity and Mexican culture.
+Choices: Strong contrast between light and dark to create volume and drama. ; A 1937 anti-war painting responding to the bombing of a Basque town.
 Why: New York became the centre of the art world. Critics asked whether it needed skill.
 
 Type: recall
 Q: What was Pop Art?
 A: A 1950s and 60s movement using mass media and consumer imagery, led by Andy Warhol.
-Choices: The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory. ; A technique where parallel lines converge at a vanishing point to create depth.
+Choices: Emotion, nature and the sublime over reason. ; Fleeting light and atmosphere using visible brushstrokes, often painted outdoors.
 Why: It blurred high art and commerce. Critics found it shallow.
 
 Type: recall
 Q: What is Hokusai's best-known work?
 A: The woodblock print The Great Wave off Kanagawa.
-Choices: A technique where parallel lines converge at a vanishing point to create depth. ; Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light.
+Choices: A 1937 anti-war painting responding to the bombing of a Basque town. ; Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings.
 Why: Ukiyo-e prints were mass-produced. It influenced European Impressionists.
 
 Type: recall
 Q: What defined Frida Kahlo's painting?
 A: Vivid self-portraits drawing on pain, identity and Mexican culture.
-Choices: A technique where parallel lines converge at a vanishing point to create depth. ; Strong contrast between light and dark to create volume and drama.
+Choices: Strong contrast between light and dark to create volume and drama. ; They used colour and form more expressively or structurally rather than just recording light.
 Why: She often painted her own face. She is often labelled a surrealist, though she rejected it.
 
 Type: recall
 Q: What is linear perspective?
 A: A technique where parallel lines converge at a vanishing point to create depth.
-Choices: Drama, movement, rich colour and emotional intensity in the 17th century. ; Fleeting light and atmosphere using visible brushstrokes, often painted outdoors.
+Choices: Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings. ; Dutch Golden Age portraits and The Night Watch, with masterly light and psychological depth.
 Why: Brunelleschi developed it in the early 1400s. It assumes one fixed viewpoint.
 
 Type: explain

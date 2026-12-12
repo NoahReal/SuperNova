@@ -65,49 +65,49 @@ Berlin Airlift: Naval.
 Type: short
 Q: What is pre-positioning?
 A: Storing equipment near likely theatres.
-Choices: Dispersal, redundancy and stockpiles. ; They supply flexible support services.
+Choices: Collective defence in Europe. ; A US Pacific territory hosting bases.
 Why: Speed. None.
 
 Type: short
 Q: Why is fuel a major logistical burden?
 A: Modern forces consume huge amounts.
-Choices: Disruption can halt operations. ; Sovereignty and surveillance.
+Choices: Disruption can halt operations. ; Extends range of aircraft.
 Why: Convoys. Small.
 
 Type: short
 Q: What is the ammunition challenge?
 A: Heavy, bulky and quickly consumed.
-Choices: They supply flexible support services. ; Storing equipment near likely theatres.
+Choices: Supply could not sustain the army. ; Forward presence and rapid response.
 Why: Stockpiles. Light.
 
 Type: short
 Q: Why does maintenance matter?
 A: Readiness depends on spares and repair.
-Choices: Forward presence and rapid response. ; Combat troops relative to support troops.
+Choices: Most heavy equipment moves by sea. ; They can be cut or stretched.
 Why: Availability. Minor.
 
 Type: recall
 Q: What is the golden hour?
 A: The critical period after trauma for treatment.
-Choices: They threaten depots and can deliver supplies. ; Ability to deploy force far from home.
+Choices: It hosts several foreign bases near Bab-el-Mandeb. ; The local government provides facilities and services.
 Why: Evacuation. Day.
 
 Type: short
 Q: Why use contractors in logistics?
 A: They supply flexible support services.
-Choices: Efficient distribution. ; A small base near the front.
+Choices: Sovereignty and surveillance. ; The Royal Canadian Navy's Pacific base.
 Why: Cost. Combat.
 
 Type: recall
 Q: What was the Red Ball Express?
 A: A truck convoy system supplying Allied forces in 1944.
-Choices: It hosts several foreign bases near Bab-el-Mandeb. ; A status of forces agreement defining legal status of troops.
+Choices: Supplying West Berlin by air 1948 to 1949. ; Air route supplying China over the Himalayas in WWII.
 Why: WWII. Rail.
 
 Type: recall
 Q: What was the Berlin Airlift?
 A: Supplying West Berlin by air 1948 to 1949.
-Choices: A truck convoy system supplying Allied forces in 1944. ; Air route supplying China over the Himalayas in WWII.
+Choices: It hosts major US forces in Japan. ; Air route supplying China over the Himalayas in WWII.
 Why: Soviet blockade. Naval.
 
 Type: explain

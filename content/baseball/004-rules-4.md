@@ -29,37 +29,37 @@ Walk-off: A hit that ends the game in the bottom of the final inning.
 Type: short
 Q: Which rule fits this description: On-base plus slugging measures hitting, Wins Above Replacement estimates a player's total value.
 A: OPS and WAR
-Choices: Walk-off ; Double play
+Choices: Balk ; Designated hitter
 
 Type: short
 Q: Which rule fits this description: 162 games, then a 12-team postseason: Wild Card Series, Division Series, League Championship Series and the best-of-seven World Series.
 A: MLB season
-Choices: Save ; Batting average
+Choices: Hit by pitch ; Cycle
 
 Type: short
 Q: Which rule fits this description: American League and National League, each with East, Central and West divisions.
 A: Leagues
-Choices: Batting average ; Hits
+Choices: Hits ; Walk-off
 
 Type: short
 Q: Which rule fits this description: A no-hitter allows no hits, a perfect game allows no baserunners at all (only 24 in MLB history).
 A: No-hitter / perfect game
-Choices: Force play ; Stolen base
+Choices: Walk-off ; Innings
 
 Type: short
 Q: Which rule fits this description: Leading the league in batting average, home runs and RBIs (or for pitchers: wins, strikeouts, ERA).
 A: Triple Crown
-Choices: Tagging up ; Leagues
+Choices: Run ; Hit by pitch
 
 Type: short
 Q: Which rule fits this description: A single, double, triple and home run in one game.
 A: Cycle
-Choices: Hits ; Leagues
+Choices: ERA ; Strike
 
 Type: short
 Q: Which rule fits this description: A hit that ends the game in the bottom of the final inning.
 A: Walk-off
-Choices: Designated hitter ; Home run
+Choices: Home run ; Stolen base
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (OPS and WAR, MLB season, Leagues, No-hitter / perfect game).

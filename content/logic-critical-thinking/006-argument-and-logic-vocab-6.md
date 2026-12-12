@@ -23,22 +23,22 @@ Inductive generalization: Concluding a general rule from specific cases.
 Type: short
 Q: Which item fits this description: Validity concerns form, soundness also requires true premises
 A: Soundness versus validity
-Choices: Occam's razor ; Modus ponens
+Choices: Truth table ; Reductio ad absurdum
 
 Type: short
 Q: Which item fits this description: The duty to support one's claim with evidence
 A: Burden of proof
-Choices: Soundness versus validity ; Deductive argument
+Choices: Dilemma ; Reductio ad absurdum
 
 Type: short
 Q: Which item fits this description: An argument forcing a choice between two unwelcome options
 A: Dilemma
-Choices: Argument ; Occam's razor
+Choices: Sagan standard ; Truth table
 
 Type: short
 Q: Which item fits this description: Concluding a general rule from specific cases
 A: Inductive generalization
-Choices: Valid argument ; Contradiction
+Choices: Converse ; Deductive argument
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Soundness versus validity, Burden of proof, Dilemma, Inductive generalization).

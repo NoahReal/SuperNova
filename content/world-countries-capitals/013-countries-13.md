@@ -45,52 +45,52 @@ Zimbabwe: Green, gold, red and black stripes with a white triangle and Zimbabwe 
 Type: short
 Q: Which countrie fits this description: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain.
 A: Tuvalu
-Choices: Bosnia and Herzegovina ; Uzbekistan
+Choices: Benin ; Niger
 
 Type: short
 Q: Which countrie fits this description: Black, yellow and red stripes with a grey crowned crane
 A: Uganda
-Choices: Fiji ; Afghanistan
+Choices: Portugal ; Yemen
 
 Type: short
 Q: Which countrie fits this description: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.
 A: United Arab Emirates
-Choices: Tanzania ; Zambia
+Choices: Niger ; Armenia
 
 Type: short
 Q: Which countrie fits this description: The Union Jack, combining the crosses of England, Scotland and Ireland
 A: United Kingdom
-Choices: South Korea ; Bosnia and Herzegovina
+Choices: Mozambique ; Bolivia
 
 Type: short
 Q: Which countrie fits this description: Won the first World Cup (1930), one of the most stable democracies in Latin America.
 A: Uruguay
-Choices: Bosnia and Herzegovina ; Equatorial Guinea
+Choices: Tajikistan ; Burkina Faso
 
 Type: short
 Q: Which countrie fits this description: Silk Road cities Samarkand and Bukhara, one of two double-landlocked countries.
 A: Uzbekistan
-Choices: Qatar ; Hungary
+Choices: Russia ; Liberia
 
 Type: short
 Q: Which countrie fits this description: World's smallest country, run by the Pope, inside Rome, one of two square flags.
 A: Vatican City
-Choices: Malta ; Sweden
+Choices: North Macedonia ; Suriname
 
 Type: short
 Q: Which countrie fits this description: Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
 A: Venezuela
-Choices: Japan ; Malta
+Choices: Namibia ; Côte d'Ivoire (Ivory Coast)
 
 Type: short
 Q: Which countrie fits this description: At the southern tip of Arabia, in a long civil war.
 A: Yemen
-Choices: Chad ; Ecuador
+Choices: Kiribati ; Nigeria
 
 Type: short
 Q: Which countrie fits this description: Green with an orange eagle and red, black and orange bars
 A: Zambia
-Choices: Timor-Leste ; Brazil
+Choices: Vietnam ; Nigeria
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tuvalu, Uganda, Ukraine, United Arab Emirates).

@@ -47,31 +47,31 @@ Value at risk: Says nothing about losses beyond the threshold.
 Type: recall
 Q: What does a decision tree show?
 A: Choices, chance events and payoffs, with expected values at each branch.
-Choices: Imperfectly correlated assets offset each other's swings. ; The loss not exceeded with given probability over a period.
+Choices: Imperfectly correlated assets offset each other's swings. ; Posterior is proportional to prior times likelihood.
 Why: Fold back from the end. Probabilities are often estimates.
 
 Type: recall
 Q: What does the Kelly criterion do?
 A: It sizes bets to maximize long-run growth based on edge and odds.
-Choices: People weigh losses more heavily than equal gains. ; A rare, high-impact event that seems predictable only in hindsight.
+Choices: Imperfectly correlated assets offset each other's swings. ; A rare, high-impact event that seems predictable only in hindsight.
 Why: Bet fraction equals edge divided by odds. Full Kelly is volatile, so many bet half.
 
 Type: recall
 Q: Why does diversification reduce risk?
 A: Imperfectly correlated assets offset each other's swings.
-Choices: It sizes bets to maximize long-run growth based on edge and odds. ; Preferring a certain outcome over a gamble with equal expected value.
+Choices: Posterior is proportional to prior times likelihood. ; Choices, chance events and payoffs, with expected values at each branch.
 Why: Idiosyncratic risk averages out. Systematic risk cannot be diversified away.
 
 Type: recall
 Q: What is a black swan event?
 A: A rare, high-impact event that seems predictable only in hindsight.
-Choices: Posterior is proportional to prior times likelihood. ; People weigh losses more heavily than equal gains.
+Choices: Preferring a certain outcome over a gamble with equal expected value. ; Continuing something because of past investment rather than future value.
 Why: Popularized by Nassim Taleb. Models underestimate tail risk.
 
 Type: recall
 Q: What does value at risk estimate?
 A: The loss not exceeded with given probability over a period.
-Choices: Choices, chance events and payoffs, with expected values at each branch. ; Posterior is proportional to prior times likelihood.
+Choices: People weigh losses more heavily than equal gains. ; Continuing something because of past investment rather than future value.
 Why: Ninety-five percent VaR is common. Says nothing about losses beyond the threshold.
 
 Type: explain

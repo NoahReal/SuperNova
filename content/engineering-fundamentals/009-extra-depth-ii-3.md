@@ -65,49 +65,49 @@ Ohm's law: P=IV.
 Type: recall
 Q: What does the second law say?
 A: Entropy of an isolated system tends to increase.
-Choices: Triangles distribute load through tension and compression. ; To test and learn before full production.
+Choices: By deflecting air and creating pressure differences. ; Failure rate high early, low in service life, rising at wear-out.
 Why: Heat flows hot to cold. Perpetual motion.
 
 Type: recall
 Q: What limits heat engine efficiency?
 A: The temperatures of hot and cold reservoirs.
-Choices: Entropy of an isolated system tends to increase. ; Triangles distribute load through tension and compression.
+Choices: Failure from repeated cyclic loading below ultimate strength. ; By deflecting air and creating pressure differences.
 Why: Carnot. Design only.
 
 Type: short
 Q: What does a heat exchanger do?
 A: Transfers heat between fluids.
-Choices: Force per unit area. ; Deformation relative to original length.
+Choices: Allowable variation in a dimension. ; Resistance to motion through a fluid.
 Why: Radiator. Creates.
 
 Type: short
 Q: What does Bernoulli's principle say?
 A: Faster fluid flow means lower pressure.
-Choices: Voltage times current. ; Mainly through compression.
+Choices: Force per unit area. ; Allowable variation in a dimension.
 Why: Lift. Higher.
 
 Type: recall
 Q: How do wings generate lift?
 A: By deflecting air and creating pressure differences.
-Choices: The temperatures of hot and cold reservoirs. ; Reversible change that recovers when load is removed.
+Choices: Reversible change that recovers when load is removed. ; To test and learn before full production.
 Why: Angle of attack. Heat.
 
 Type: short
 Q: What is drag?
 A: Resistance to motion through a fluid.
-Choices: Designing whole systems and interfaces. ; Changes AC voltage levels.
+Choices: Adds energy to move fluid. ; Voltage equals current times resistance.
 Why: Reduces with streamlining. Thrust.
 
 Type: short
 Q: What does a pump do?
 A: Adds energy to move fluid.
-Choices: Faster fluid flow means lower pressure. ; Deformation relative to original length.
+Choices: Ratio of strength to expected load. ; Cables in tension hold the deck.
 Why: Pressure. Removes.
 
 Type: short
 Q: What is Ohm's law?
 A: Voltage equals current times resistance.
-Choices: Cables in tension hold the deck. ; Stores electric charge.
+Choices: Allowable variation in a dimension. ; Allows current in one direction.
 Why: V=IR. P=IV.
 
 Type: explain

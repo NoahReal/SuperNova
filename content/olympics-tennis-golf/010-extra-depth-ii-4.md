@@ -65,49 +65,49 @@ Bogey: Under.
 Type: short
 Q: What is an ace?
 A: A serve the opponent cannot touch.
-Choices: Grass. ; Nadia Comaneci in 1976.
+Choices: Montreal in 1976. ; 23.
 Why: Winner. Fault.
 
 Type: short
 Q: What is the Davis Cup?
 A: Men's international team tennis competition.
-Choices: 1988. ; A serve the opponent cannot touch.
+Choices: Every four years. ; Montreal in 1976.
 Why: Nations. Individual.
 
 Type: recall
 Q: What are men's golf majors?
 A: Masters, PGA Championship, US Open and Open Championship.
-Choices: A team golf contest between the US and Europe. ; A measure letting players of different skill compete.
+Choices: A measure letting players of different skill compete. ; Australian Open, French Open, Wimbledon and US Open.
 Why: Four. Ryder.
 
 Type: short
 Q: Where is the Masters played?
 A: Augusta National in Georgia.
-Choices: Michael Phelps with 23. ; Novak Djokovic.
+Choices: Montreal in 1976. ; Faster, Higher, Stronger, Together.
 Why: Green jacket. Scotland.
 
 Type: short
 Q: Why is St Andrews famous?
 A: The home of golf in Scotland.
-Choices: Clay. ; Augusta National in Georgia.
+Choices: Bianca Andreescu. ; Men's international team tennis competition.
 Why: Old Course. US.
 
 Type: recall
 Q: What is par?
 A: The expected number of strokes for a hole.
-Choices: Masters, PGA Championship, US Open and Open Championship. ; A game played at 6-6 to decide a set.
+Choices: A measure letting players of different skill compete. ; A team golf contest between the US and Europe.
 Why: Standard. Under.
 
 Type: short
 Q: What is a birdie?
 A: One stroke under par.
-Choices: Novak Djokovic. ; 24.
+Choices: Hard, clay, grass and hard. ; 18.
 Why: Eagle is two. Over.
 
 Type: short
 Q: What is a bogey?
 A: One stroke over par.
-Choices: Brooke Henderson. ; 23.
+Choices: 1896 in Athens. ; 2010.
 Why: Mistake. Under.
 
 Type: explain

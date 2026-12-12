@@ -31,42 +31,42 @@ Marie Curie: Radioactivity; first woman to win a Nobel; only person to win Nobel
 Type: short
 Q: Which scientist fits this description: Laws of heredity from pea plants.
 A: Gregor Mendel
-Choices: Galileo Galilei ; Ibn al-Haytham
+Choices: Aristotle ; Rosalind Franklin
 
 Type: short
 Q: Which scientist fits this description: Germ theory, pasteurisation, rabies vaccine.
 A: Louis Pasteur
-Choices: Werner Heisenberg ; Erwin Schrödinger
+Choices: Ptolemy ; Niels Bohr
 
 Type: short
 Q: Which scientist fits this description: Equations unifying electricity, magnetism and light.
 A: James Clerk Maxwell
-Choices: Jane Goodall ; Enrico Fermi
+Choices: Ptolemy ; Ernest Rutherford
 
 Type: short
 Q: Which scientist fits this description: Periodic table, predicting undiscovered elements.
 A: Dmitri Mendeleev
-Choices: Marie Curie ; Nicolaus Copernicus
+Choices: Marie Curie ; Frederick Banting and Charles Best
 
 Type: short
 Q: Which scientist fits this description: Telephone, did much work in Brantford and Baddeck, Nova Scotia.
 A: Alexander Graham Bell
-Choices: Nikola Tesla ; Rosalind Franklin
+Choices: Werner Heisenberg ; Dmitri Mendeleev
 
 Type: short
 Q: Which scientist fits this description: Alternating current (AC) power.
 A: Nikola Tesla
-Choices: Ibn al-Haytham ; Jane Goodall
+Choices: Rosalind Franklin ; Charles Darwin
 
 Type: short
 Q: Which scientist fits this description: Light bulb, phonograph, over 1,000 patents.
 A: Thomas Edison
-Choices: Edward Jenner ; Stephen Hawking
+Choices: Gregor Mendel ; Albert Einstein
 
 Type: short
 Q: Which scientist fits this description: Radioactivity, first woman to win a Nobel, only person to win Nobels in two sciences.
 A: Marie Curie
-Choices: Jane Goodall ; Enrico Fermi
+Choices: Frederick Banting and Charles Best ; Ernest Rutherford
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gregor Mendel, Louis Pasteur, James Clerk Maxwell, Dmitri Mendeleev).

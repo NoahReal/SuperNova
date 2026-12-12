@@ -65,49 +65,49 @@ Grocery oligopoly: Many.
 Type: short
 Q: Why is Walmart cost-competitive?
 A: Scale and logistics.
-Choices: Canada's largest food retailer. ; Premium shelf space that boosts sales.
+Choices: Prices like 9.99 to seem lower. ; Higher margins and loyalty.
 Why: Purchasing power. Luxury.
 
 Type: short
 Q: How does Costco make money?
 A: Membership fees with low markups.
-Choices: Labour. ; Prices like 9.99 to seem lower.
+Choices: They sell before paying suppliers. ; Training customers to wait for sales.
 Why: Fee income. High markup.
 
 Type: short
 Q: What is Aldi's model?
 A: Limited assortment and mostly private label.
-Choices: Average amount spent per transaction. ; Receiving goods only as needed.
+Choices: Location drives sales. ; Canada's largest food retailer.
 Why: Cost. Variety.
 
 Type: recall
 Q: What drives dollar store economics?
 A: Small boxes, low prices and high volume.
-Choices: How often stock is sold and replaced. ; Revenue minus cost of goods sold, as a share of revenue.
+Choices: A few chains hold most market share. ; A product sold at a loss to attract customers.
 Why: Rural. Online.
 
 Type: short
 Q: What is Loblaw?
 A: Canada's largest food retailer.
-Choices: Data and repeat business. ; High waste but they drive visits.
+Choices: Average amount spent per transaction. ; It drives customer traffic.
 Why: Shoppers. US.
 
 Type: recall
 Q: What is Sobeys?
 A: A major Canadian grocer owned by Empire Company.
-Choices: Reduce labour costs, but shrink can rise. ; A product sold at a loss to attract customers.
+Choices: Small boxes, low prices and high volume. ; Reduce labour costs, but shrink can rise.
 Why: Nova Scotia. Quebec.
 
 Type: short
 Q: What is Metro Inc?
 A: A Quebec-based grocery and pharmacy company.
-Choices: Integrating online and in-store shopping. ; Membership fees with low markups.
+Choices: Membership fees with low markups. ; Payments from suppliers for shelf space.
 Why: Canadian. US.
 
 Type: recall
 Q: Why is Canadian grocery concentrated?
 A: A few chains hold most market share.
-Choices: Inventory loss from theft, damage and error. ; Revenue minus cost of goods sold, as a share of revenue.
+Choices: A hub that stores and ships goods to stores. ; A major Canadian grocer owned by Empire Company.
 Why: Scrutiny. Many.
 
 Type: explain

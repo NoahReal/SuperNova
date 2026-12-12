@@ -68,49 +68,49 @@ Start codon: UAA.
 Type: short
 Q: What does DNA store?
 A: Genetic instructions.
-Choices: They enable faster responses on re-exposure. ; X and Y.
+Choices: A change in DNA sequence. ; About 3 billion.
 Why: Double helix. Energy.
 
 Type: recall
 Q: Which bases pair in DNA?
 A: A with T and C with G.
-Choices: One that shows in the phenotype with one copy. ; Basic laws of inheritance using pea plants.
+Choices: Three bases coding for an amino acid. ; Basic laws of inheritance using pea plants.
 Why: Complementary. A with G.
 
 Type: short
 Q: How does RNA differ from DNA?
 A: Single-stranded with uracil and ribose.
-Choices: A change in DNA sequence. ; Make antibodies.
+Choices: Genetic instructions. ; Control which genes are turned on.
 Why: Messenger. Double.
 
 Type: short
 Q: What is the central dogma?
 A: DNA to RNA to protein.
-Choices: Amplifies DNA. ; Copying DNA before cell division.
+Choices: A molecule triggering an immune response. ; Builds new DNA strands.
 Why: Flow. Reverse.
 
 Type: short
 Q: What is transcription?
 A: Making RNA from a DNA template.
-Choices: Control which genes are turned on. ; Genetic makeup versus observable traits.
+Choices: Make antibodies. ; A version of a gene.
 Why: Nucleus. Protein.
 
 Type: short
 Q: What is translation?
 A: Building protein from mRNA at ribosomes.
-Choices: Genetic makeup versus observable traits. ; AUG.
+Choices: X and Y. ; Making RNA from a DNA template.
 Why: Codons. DNA copy.
 
 Type: recall
 Q: What is a codon?
 A: Three bases coding for an amino acid.
-Choices: Basic laws of inheritance using pea plants. ; One that shows in the phenotype with one copy.
+Choices: One that shows in the phenotype with one copy. ; A with T and C with G.
 Why: Triplet. One.
 
 Type: short
 Q: What is the start codon?
 A: AUG.
-Choices: A change of a single base. ; Probabilities of offspring genotypes.
+Choices: Genetic makeup versus observable traits. ; Separates DNA fragments by size.
 Why: Methionine. UAA.
 
 Type: explain

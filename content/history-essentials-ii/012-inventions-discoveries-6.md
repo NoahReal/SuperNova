@@ -27,32 +27,32 @@ Canadian inventions: Basketball (Naismith), snowmobile, IMAX, Wonderbra, insulin
 Type: short
 Q: Which item fits this description: ARPANET, Cerf and Kahn
 A: Internet
-Choices: Battery ; mRNA vaccines
+Choices: Photography ; Wheel
 
 Type: short
 Q: Which item fits this description: Tim Berners-Lee
 A: World Wide Web
-Choices: Airplane ; Fire control
+Choices: Television ; Fire control
 
 Type: short
 Q: Which item fits this description: Computers in every pocket.
 A: Smartphone
-Choices: Battery ; Fire control
+Choices: Nuclear fission ; Television
 
 Type: short
 Q: Which item fits this description: Doudna and Charpentier
 A: CRISPR gene editing
-Choices: Canadian inventions ; Wheel
+Choices: Jet engine ; Microscope
 
 Type: short
 Q: Which item fits this description: Fast COVID-19 vaccines, Nobel 2023.
 A: mRNA vaccines
-Choices: Nuclear fission ; Vaccine
+Choices: Writing ; Dynamite
 
 Type: short
 Q: Which item fits this description: Basketball (Naismith), snowmobile, IMAX, Wonderbra, insulin, the paint roller, Java (James Gosling), Canadarm.
 A: Canadian inventions
-Choices: Computer (electronic) ; Nuclear fission
+Choices: Paper ; Compass
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Internet, World Wide Web, Smartphone, CRISPR gene editing).

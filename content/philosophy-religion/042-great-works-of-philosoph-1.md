@@ -30,12 +30,12 @@ Which work is this: Better to be feared than loved if you cannot be both. The Pr
 Type: short
 Q: Which work is this: The ideal city, philosopher-kings, the allegory of the cave.
 A: The Republic
-Choices: The Wealth of Nations ; Consolation of Philosophy
+Choices: Pensées ; Consolation of Philosophy
 
 Type: short
 Q: Which work is this: Socrates' defence at his trial: "the unexamined life is not worth living".
 A: Apology
-Choices: Thus Spoke Zarathustra ; A Treatise of Human Nature
+Choices: The Communist Manifesto ; The Social Contract
 
 Type: short
 Q: Which work is this: Virtue as the mean between extremes, friendship.
@@ -45,22 +45,22 @@ Choices: Beyond Good and Evil ; Two Treatises of Government
 Type: short
 Q: Which work is this: Types of constitution.
 A: Politics
-Choices: Beyond Good and Evil ; The Social Contract
+Choices: Ethics ; Essays
 
 Type: short
 Q: Which work is this: Duty, impermanence, control what you can.
 A: Meditations
-Choices: Two Treatises of Government ; Fear and Trembling
+Choices: The Prince ; Utopia
 
 Type: short
 Q: Which work is this: Lady Philosophy and the wheel of Fortune.
 A: Consolation of Philosophy
-Choices: A Treatise of Human Nature ; The Social Contract
+Choices: Candide ; Utopia
 
 Type: short
 Q: Which work is this: Better to be feared than loved if you cannot be both.
 A: The Prince
-Choices: The Wealth of Nations ; Utopia
+Choices: Politics ; Groundwork of the Metaphysics of Morals
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Republic, Apology, Nicomachean Ethics, Politics).

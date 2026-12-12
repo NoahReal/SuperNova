@@ -68,49 +68,49 @@ Fifth Amendment: Jury.
 Type: short
 Q: When was the Declaration of Independence adopted?
 A: July 4, 1776.
-Choices: Religion, speech, press, assembly and petition. ; 1861 to 1865.
+Choices: Outlawed discriminatory voting practices. ; Balanced slave and free states.
 Why: Jefferson drafted it. 1789.
 
 Type: recall
 Q: What was weak about the Articles of Confederation?
 A: A weak central government without taxing power.
-Choices: Banned discrimination in public places and employment. ; Declared enslaved people in rebel states free.
+Choices: Declared enslaved people in rebel states free. ; The system electing the president by state electors.
 Why: Led to the Constitution. Strong.
 
 Type: short
 Q: When was the Constitution written?
 A: 1787.
-Choices: Two-thirds vote of both houses. ; Reform of industry, politics and society.
+Choices: Outlawed discriminatory voting practices. ; Two.
 Why: Ratified 1788. 1776.
 
 Type: short
 Q: What is the Bill of Rights?
 A: The first ten amendments.
-Choices: Citizenship and equal protection. ; Judicial review.
+Choices: December 7, 1941. ; Essays supporting ratification of the Constitution.
 Why: Ratified 1791. Preamble.
 
 Type: short
 Q: What does the First Amendment protect?
 A: Religion, speech, press, assembly and petition.
-Choices: The post-war rebuilding and integration era. ; Balanced slave and free states.
+Choices: Two. ; Each branch limits the others.
 Why: Core liberties. Arms.
 
 Type: recall
 Q: What does the Second Amendment concern?
 A: The right to keep and bear arms.
-Choices: European colonization in the Americas was unwelcome. ; A scandal leading to Nixon's 1974 resignation.
+Choices: The belief in US expansion across the continent. ; A scandal leading to Nixon's 1974 resignation.
 Why: Debated scope. Speech.
 
 Type: short
 Q: What does the Fourth Amendment protect?
 A: Against unreasonable searches and seizures.
-Choices: Segregation laws in the South. ; The post-war rebuilding and integration era.
+Choices: Two-thirds vote of both houses. ; Voting rights regardless of race.
 Why: Warrants. Speech.
 
 Type: short
 Q: What does the Fifth Amendment include?
 A: Due process and protection against self-incrimination.
-Choices: Each branch limits the others. ; 1929 through the 1930s.
+Choices: Essays supporting ratification of the Constitution. ; Segregated schools were unconstitutional.
 Why: Grand juries. Jury.
 
 Type: explain

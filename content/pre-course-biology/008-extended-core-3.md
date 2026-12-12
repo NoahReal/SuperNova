@@ -69,49 +69,49 @@ Genes: Equating it with chromosome.
 Type: short
 Q: What is fermentation?
 A: Making ATP without oxygen.
-Choices: A change in DNA sequence. ; Sends rapid signals to coordinate responses.
+Choices: ATP, NADPH and oxygen. ; In the cytoplasm.
 Why: Yeast makes ethanol, muscles make lactate. Calling it aerobic.
 
 Type: short
 Q: What do the light reactions of photosynthesis produce?
 A: ATP, NADPH and oxygen.
-Choices: The cell's DNA. ; Modifies, sorts and packages proteins.
+Choices: In the cytoplasm. ; Defend the body against infection.
 Why: They power sugar building. Saying they make glucose.
 
 Type: short
 Q: What does the Calvin cycle do?
 A: Builds sugar from carbon dioxide.
-Choices: ATP, NADPH and oxygen. ; Plants, fungi and many bacteria.
+Choices: The chromosomes of a cell. ; Heterozygotes show a blend of traits.
 Why: It uses ATP and NADPH. Saying it needs light directly.
 
 Type: recall
 Q: How is DNA structured?
 A: A double helix of two strands with paired bases.
-Choices: Moving substances against a gradient using energy. ; A with T and G with C.
+Choices: A trait that improves survival or reproduction in an environment. ; A DNA segment coding for a product like a protein.
 Why: Pairing allows copying. Calling it single stranded.
 
 Type: recall
 Q: Which bases pair in DNA?
 A: A with T and G with C.
-Choices: Each new DNA has one old and one new strand. ; Carrier molecules and carbon dioxide for the electron chain.
+Choices: A trait that improves survival or reproduction in an environment. ; Fossils, comparative anatomy, DNA and observed change.
 Why: Pairing preserves information. Pairing A with G.
 
 Type: recall
 Q: What is semiconservative replication?
 A: Each new DNA has one old and one new strand.
-Choices: Cells, metabolism, growth, reproduction, response and homeostasis. ; Fossils, comparative anatomy, DNA and observed change.
+Choices: Males have one X chromosome, so one recessive allele shows. ; A trait that improves survival or reproduction in an environment.
 Why: It preserves accuracy. Saying both are new.
 
 Type: short
 Q: What is a mutation?
 A: A change in DNA sequence.
-Choices: Sends rapid signals to coordinate responses. ; Builds sugar from carbon dioxide.
+Choices: Plants, fungi and many bacteria. ; Resources, predators, disease and space.
 Why: It creates variation. Saying all are harmful.
 
 Type: recall
 Q: What is a gene?
 A: A DNA segment coding for a product like a protein.
-Choices: Carrier molecules and carbon dioxide for the electron chain. ; Domain, kingdom, phylum, class, order, family, genus, species.
+Choices: They lack cell structure and need hosts to replicate. ; Moving substances against a gradient using energy.
 Why: Genes influence traits. Equating it with chromosome.
 
 Type: explain

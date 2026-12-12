@@ -27,32 +27,32 @@ Indigenous self-government: Treaties, the Indian Act, and self-government agreem
 Type: short
 Q: Which canadian government fits this description: Fixed date every four years unless government falls, first-past-the-post, 172 seats for a majority.
 A: Elections
-Choices: Responsible government ; Indigenous self-government
+Choices: Minority government ; PEI government
 
 Type: short
 Q: Which canadian government fits this description: Government without a majority must win support from other parties.
 A: Minority government
-Choices: Political parties ; PEI government
+Choices: Constitution Act, 1982 ; Federalism
 
 Type: short
 Q: Which canadian government fits this description: 10 provinces and 3 territories, premiers lead provincial governments.
 A: Provinces and territories
-Choices: Constitution Act, 1982 ; Prime Minister
+Choices: Responsible government ; Political parties
 
 Type: short
 Q: Which canadian government fits this description: 27-seat Legislative Assembly in Province House, Charlottetown, the "Birthplace of Confederation."
 A: PEI government
-Choices: Constitutional monarchy ; Constitution Act, 1982
+Choices: Parliament ; Responsible government
 
 Type: short
 Q: Which canadian government fits this description: Created by provinces, mayors and councils.
 A: Municipal government
-Choices: Supreme Court of Canada ; Charter of Rights and Freedoms
+Choices: Constitutional monarchy ; Political parties
 
 Type: short
 Q: Which canadian government fits this description: Treaties, the Indian Act, and self-government agreements like Nunavut.
 A: Indigenous self-government
-Choices: Charter of Rights and Freedoms ; Minority government
+Choices: Constitutional monarchy ; Prime Minister
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Elections, Minority government, Provinces and territories, PEI government).

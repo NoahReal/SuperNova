@@ -27,32 +27,27 @@ Dinosaurs: Ruled for about 165 million years; non-bird dinosaurs died out 66 mil
 Type: short
 Q: Which notable animal fits this description: "Water bear" that can survive space.
 A: Tardigrade
-Choices: Dodo ; Beaver
+Choices: Giraffe ; Blue whale
 
 Type: short
 Q: Which notable animal fits this description: Three hearts, blue blood, can change colour.
 A: Octopus
-Choices: Great white shark ; Caribou
+Choices: Cheetah ; Atlantic salmon
 
 Type: short
 Q: Which notable animal fits this description: Critically endangered, fewer than 400 left, Gulf of St. Lawrence closures protect them.
 A: North Atlantic right whale
-Choices: Great white shark ; Saltwater crocodile
+Choices: Common loon ; Atlantic cod
 
 Type: short
 Q: Which notable animal fits this description: Wiped out on Mauritius by 1681, symbol of extinction.
 A: Dodo
-Choices: Dinosaurs ; Passenger pigeon
+Choices: Peregrine falcon ; Saltwater crocodile
 
 Type: short
 Q: Which notable animal fits this description: Once billions, last one died in 1914.
 A: Passenger pigeon
-Choices: Atlantic cod ; Atlantic salmon
-
-Type: short
-Q: Which notable animal fits this description: Ruled for about 165 million years, non-bird dinosaurs died out 66 million years ago after an asteroid impact.
-A: Dinosaurs
-Choices: Emperor penguin ; Platypus
+Choices: African elephant ; Peregrine falcon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tardigrade, Octopus, North Atlantic right whale, Dodo).

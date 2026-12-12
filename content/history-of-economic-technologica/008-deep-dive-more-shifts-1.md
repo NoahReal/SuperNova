@@ -62,43 +62,43 @@ Computing revolution: Jobs.
 Type: short
 Q: How did railways change economies?
 A: Cut transport costs and unified markets.
-Choices: Cut port costs and spurred globalisation. ; Bringing production home.
+Choices: Displaces some, creates others. ; Connects users and providers.
 Why: Standard time. Financial bubbles.
 
 Type: short
 Q: How did the telegraph change business?
 A: Instant long-distance communication.
-Choices: Bringing production home. ; Applies across industries.
+Choices: Currencies were backed by gold. ; Lower trade barriers and transport costs.
 Why: Markets linked. Information.
 
 Type: short
 Q: What was the gold standard?
 A: Currencies were backed by gold.
-Choices: Climate policy and falling costs. ; Lower trade barriers and transport costs.
+Choices: App ecosystems and mobile. ; Applies across industries.
 Why: Fixed exchange rates. Limited flexibility in crises.
 
 Type: short
 Q: What caused the Great Depression's spread?
 A: Bank failures and falling demand.
-Choices: Currencies were backed by gold. ; App ecosystems and mobile.
+Choices: Cut port costs and spurred globalisation. ; Currencies were backed by gold.
 Why: Gold standard rigidity. New Deal.
 
 Type: short
 Q: Why did containers matter?
 A: Cut port costs and spurred globalisation.
-Choices: App ecosystems and mobile. ; Connects users and providers.
+Choices: Bringing production home. ; Stagflation.
 Why: Malcom McLean. Job losses.
 
 Type: short
 Q: What did the 1973 oil shock cause?
 A: Stagflation.
-Choices: Climate policy and falling costs. ; Bringing production home.
+Choices: Automated tasks. ; Displaces some, creates others.
 Why: Energy policy shifts. OPEC.
 
 Type: short
 Q: How did microchips change work?
 A: Automated tasks.
-Choices: Currencies were backed by gold. ; App ecosystems and mobile.
+Choices: Displaces some, creates others. ; Instant long-distance communication.
 Why: Productivity. Jobs.
 
 Type: explain

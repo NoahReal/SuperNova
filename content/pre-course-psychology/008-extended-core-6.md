@@ -69,49 +69,49 @@ Obedience: Attributing it to evil people.
 Type: short
 Q: What is problem-focused coping?
 A: Acting to change the stressor.
-Choices: Autonomy, competence and relatedness. ; Sensory, short-term (working) and long-term.
+Choices: Sensory, short-term (working) and long-term. ; Autonomy, competence and relatedness.
 Why: It suits controllable situations. Using it on uncontrollable ones.
 
 Type: recall
 Q: What did Piaget propose?
 A: Children pass through stages of cognitive development.
-Choices: Focusing on one stimulus while filtering others. ; His frontal lobe injury changed his personality, showing brain areas shape behaviour.
+Choices: The belief that abilities can be developed. ; Judging likelihood by how easily examples come to mind.
 Why: It shaped education. Saying all children progress identically.
 
 Type: recall
 Q: What did Bowlby and Ainsworth study?
 A: How early bonds with caregivers shape development.
-Choices: The gap where neurons communicate via neurotransmitters. ; People often agree with a group even when it is clearly wrong.
+Choices: Doing something for its own interest or enjoyment. ; Vivid dreaming and brain activity similar to waking.
 Why: Secure attachment supports later wellbeing. Treating it as destiny.
 
 Type: recall
 Q: What changes in adolescence?
 A: Brain, identity and social relationships develop rapidly.
-Choices: The gap where neurons communicate via neurotransmitters. ; The mind categorizes groups to save effort, creating generalizations.
+Choices: A third variable or reverse direction may explain the link. ; How early bonds with caregivers shape development.
 Why: It explains risk taking. Blaming hormones alone.
 
 Type: short
 Q: What is the Big Five model?
 A: Openness, conscientiousness, extraversion, agreeableness and neuroticism.
-Choices: The outcome that is measured. ; Both shape traits in combination.
+Choices: Children imitate observed aggression. ; Planning, decision making and impulse control.
 Why: It is widely used in research. Treating traits as fixed boxes.
 
 Type: short
 Q: How do genes and environment interact?
 A: Both shape traits in combination.
-Choices: The factor the researcher manipulates. ; Forms new long-term memories.
+Choices: Variable ratio. ; Autonomy, competence and relatedness.
 Why: The split is not simple. Choosing one side.
 
 Type: recall
 Q: What did Asch's conformity studies show?
 A: People often agree with a group even when it is clearly wrong.
-Choices: Deep absorption in a challenging task matching your skill. ; The mind categorizes groups to save effort, creating generalizations.
+Choices: Improvement due to belief in a treatment rather than the treatment itself. ; The mind categorizes groups to save effort, creating generalizations.
 Why: Social pressure is strong. Assuming only the weak conform.
 
 Type: recall
 Q: What did Milgram's study show?
 A: Many people obey authority even when harming others.
-Choices: Later information can distort memory of an event. ; The discomfort of holding conflicting beliefs or actions.
+Choices: A therapy changing unhelpful thoughts and behaviours. ; Certain cognitive abilities, not all of intelligence.
 Why: Situations shape behaviour. Attributing it to evil people.
 
 Type: explain

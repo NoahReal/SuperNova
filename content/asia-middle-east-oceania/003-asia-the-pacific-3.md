@@ -59,43 +59,43 @@ Australia geography: Droughts and bushfires are frequent.
 Type: recall
 Q: What shapes Saudi Arabia's economy?
 A: Oil reserves and the holy cities of Mecca and Medina.
-Choices: A federal union of 28 states and 8 union territories. ; A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water.
+Choices: Rugged terrain isolated groups, giving over 800 languages. ; Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people.
 Why: Hajj brings millions yearly. Vision 2030 seeks diversification.
 
 Type: recall
 Q: What is notable about Iran's geography?
 A: A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
-Choices: Fertile plains and rivers in the east, deserts and plateaus dominate the west. ; Oil reserves and the holy cities of Mecca and Medina.
+Choices: Irrigation from the Indus basin supports most of its agriculture. ; Huge oil, gas and mineral reserves but harsh cold and distance.
 Why: Mountains protected it historically. Water scarcity affects cities.
 
 Type: recall
 Q: Why are the Tigris and Euphrates crucial?
 A: They created Mesopotamian farming and still supply Iraq and Syria.
-Choices: Fertile alluvial soil and monsoon rain support intensive farming. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
+Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; Oil reserves and the holy cities of Mecca and Medina.
 Why: Turkish dams cut flow. Water disputes rise.
 
 Type: recall
 Q: What are the main geographic features of the dispute?
 A: A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water.
-Choices: About 95% of the population lives on the Nile's banks within the desert. ; Huge oil, gas and mineral reserves but harsh cold and distance.
+Choices: The world's largest coral system off Queensland, about 2,300 km long. ; A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
 Why: Holy sites and borders overlap. Settlements and security shape talks.
 
 Type: recall
 Q: Why is Turkey strategically located?
 A: It spans Europe and Asia, controlling the Bosporus and Dardanelles.
-Choices: The Demilitarized Zone near the 38th parallel set by the 1953 armistice. ; A low-lying delta prone to floods and cyclones, with huge population density.
+Choices: Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes. ; Fertile alluvial soil and monsoon rain support intensive farming.
 Why: Montreux Convention governs warships. Straits are chokepoints.
 
 Type: recall
 Q: Why does Egypt depend on the Nile?
 A: About 95% of the population lives on the Nile's banks within the desert.
-Choices: Oil reserves and the holy cities of Mecca and Medina. ; An archipelago of more than 7,000 islands in a typhoon belt.
+Choices: Oil reserves and the holy cities of Mecca and Medina. ; Irrigation from the Indus basin supports most of its agriculture.
 Why: Aswan Dam regulates flow. Ethiopian upstream dams worry Cairo.
 
 Type: recall
 Q: Where do most Australians live?
 A: On the coast, mainly the southeast, because the interior is arid.
-Choices: A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water. ; Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
+Choices: A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz. ; It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
 Why: Water and climate set settlement. Droughts and bushfires are frequent.
 
 Type: explain

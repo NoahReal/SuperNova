@@ -65,49 +65,49 @@ Jean Chrétien: Clarity Act: Many policies span governments; this is the leader 
 Type: short
 Q: Which prime minister is linked to GST (goods and services tax began in 1991)?
 A: Brian Mulroney.
-Choices: Kim Campbell. ; Paul Martin.
+Choices: John Diefenbaker. ; Bank of Canada, CBC precursor
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Acid Rain Treaty (signed with the US in 1991)?
 A: Brian Mulroney.
-Choices: Winnipeg General Strike, King-Byng affair ; John A. Macdonald.
+Choices: Residential schools apology, GST cut ; Alexander Mackenzie.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to NAFTA (negotiated and signed in 1992)?
 A: Brian Mulroney.
-Choices: Old age pensions, Unemployment insurance ; Supreme Court of Canada, Secret ballot
+Choices: Robert Borden. ; Old age pensions, Unemployment insurance
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Brian Mulroney is remembered for.
 A: Canada-US Free Trade Agreement, GST
-Choices: Justin Trudeau. ; Brian Mulroney.
+Choices: Petro-Canada plan, Budget defeat ; Patronage appointments, Free trade debate
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to First woman PM (took office in June 1993)?
 A: Kim Campbell.
-Choices: Shortest term, Nova Scotia premier ; Stephen Harper.
+Choices: Bank of Canada, CBC precursor ; Steadying the party, Senate PM
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Gun control (earlier legislated firearms controls as justice minister)?
 A: Kim Campbell.
-Choices: John A. Macdonald. ; First World War leadership, Conscription
+Choices: Paul Martin. ; Patronage appointments, Free trade debate
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Kim Campbell is remembered for.
 A: First woman PM, Gun control
-Choices: Canada-US Free Trade Agreement, GST ; Pierre Trudeau.
+Choices: William Lyon Mackenzie King. ; Winnipeg General Strike, King-Byng affair
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Clarity Act (set terms for any future Quebec referendum in 2000)?
 A: Jean Chrétien.
-Choices: Residential schools apology, GST cut ; Winnipeg General Strike, King-Byng affair
+Choices: Shortest term, Nova Scotia premier ; Brian Mulroney.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

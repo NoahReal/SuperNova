@@ -39,52 +39,52 @@ Karl Malone: "The Mailman," second-highest scorer ever when he retired.
 Type: short
 Q: Which players & legend fits this description: Canada's greatest player, a two-time MVP point guard from Victoria, BC.
 A: Steve Nash
-Choices: Dawn Staley ; Zach Edey
+Choices: Kahleah Copper ; Nick Nurse
 
 Type: short
 Q: Which players & legend fits this description: Six-foot "The Answer," a cultural icon who won the 2001 MVP.
 A: Allen Iverson
-Choices: Alperen Şengün ; Tyrese Haliburton
+Choices: Dawn Staley ; Zach Edey
 
 Type: short
 Q: Which players & legend fits this description: Miami Heat legend with three titles.
 A: Dwyane Wade
-Choices: Angel Reese ; Josh Giddey
+Choices: Alperen Şengün ; Tyrese Haliburton
 
 Type: short
 Q: Which players & legend fits this description: "Point God," one of the greatest passers and floor generals ever.
 A: Chris Paul
-Choices: Tyrese Haliburton ; OG Anunoby
+Choices: Angel Reese ; Josh Giddey
 
 Type: short
 Q: Which players & legend fits this description: Elite scorer and three-time Olympic gold medalist.
 A: Carmelo Anthony
-Choices: Moses Malone ; Kobe Bryant
+Choices: Tyrese Haliburton ; OG Anunoby
 
 Type: short
 Q: Which players & legend fits this description: Celtics captain and 2008 Finals MVP.
 A: Paul Pierce
-Choices: Isiah Thomas ; Joel Embiid
+Choices: Moses Malone ; Kobe Bryant
 
 Type: short
 Q: Which players & legend fits this description: Elite shooter who hit the famous corner three in the 2013 Finals.
 A: Ray Allen
-Choices: Karl-Anthony Towns ; Moses Malone
+Choices: Isiah Thomas ; Joel Embiid
 
 Type: short
 Q: Which players & legend fits this description: "Vinsanity," the Raptors dunker whose 2000 Slam Dunk Contest made basketball explode in Canada.
 A: Vince Carter
-Choices: Larry Bird ; Andrew Wiggins
+Choices: Karl-Anthony Towns ; Moses Malone
 
 Type: short
 Q: Which players & legend fits this description: Smooth scorer who scored 13 points in 35 seconds.
 A: Tracy McGrady
-Choices: Desmond Bane ; Rasheed Wallace
+Choices: Larry Bird ; Andrew Wiggins
 
 Type: short
 Q: Which players & legend fits this description: Undersized power forward and 1993 MVP, now a famously blunt TV analyst.
 A: Charles Barkley
-Choices: Napheesa Collier ; Kevin McHale
+Choices: Desmond Bane ; Rasheed Wallace
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Steve Nash, Allen Iverson, Dwyane Wade, Chris Paul).

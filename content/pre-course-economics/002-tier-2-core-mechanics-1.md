@@ -56,7 +56,7 @@ Inflation: Confusing price level with inflation rate.
 Type: recall
 Q: If demand is elastic, what happens to revenue when price rises?
 A: Revenue falls, since quantity drops proportionally more.
-Choices: The market value of final goods and services produced within a country in a period. ; They specialise where opportunity cost is lowest.
+Choices: They specialise where opportunity cost is lowest. ; The market value of final goods and services produced within a country in a period.
 Why: Pricing and tax incidence rely on it. Confusing elastic with steep or flat slopes.
 
 Type: short
@@ -67,25 +67,25 @@ Why: Rent control examples recur. Predicting a surplus.
 Type: recall
 Q: Why do countries gain from trade even if one is better at everything?
 A: They specialise where opportunity cost is lowest.
-Choices: The market value of final goods and services produced within a country in a period. ; Revenue falls, since quantity drops proportionally more.
+Choices: Private costs are less than social costs, so price is too low. ; The market value of final goods and services produced within a country in a period.
 Why: Trade policy questions rely on it. Using absolute advantage instead.
 
 Type: recall
 Q: Why does a market overproduce goods with negative externalities?
 A: Private costs are less than social costs, so price is too low.
-Choices: The market value of final goods and services produced within a country in a period. ; They specialise where opportunity cost is lowest.
+Choices: They specialise where opportunity cost is lowest. ; The market value of final goods and services produced within a country in a period.
 Why: Taxes and regulation justify themselves here. Ignoring third-party costs.
 
 Type: recall
 Q: What counts in GDP?
 A: The market value of final goods and services produced within a country in a period.
-Choices: Private costs are less than social costs, so price is too low. ; It reduces the amount a unit of money can buy.
+Choices: Revenue falls, since quantity drops proportionally more. ; They specialise where opportunity cost is lowest.
 Why: Macro measures build on it. Counting intermediate goods or financial transfers.
 
 Type: recall
 Q: What does inflation do to purchasing power?
 A: It reduces the amount a unit of money can buy.
-Choices: The market value of final goods and services produced within a country in a period. ; Private costs are less than social costs, so price is too low.
+Choices: They specialise where opportunity cost is lowest. ; Revenue falls, since quantity drops proportionally more.
 Why: Real versus nominal questions recur. Confusing price level with inflation rate.
 
 Type: explain

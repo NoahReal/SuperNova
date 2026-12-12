@@ -62,43 +62,43 @@ Fixed vs variable mortgage: Prepayment penalties differ.
 Type: recall
 Q: What is the 50/30/20 budgeting rule?
 A: Fifty percent needs, thirty wants, twenty savings and debt.
-Choices: Half of the gain is taxable at your marginal rate. ; A deduction lowers taxable income, a credit lowers tax directly.
+Choices: The share of your credit limit you use. ; A Canadian account combining deductible contributions and tax-free withdrawal for a first home.
 Why: A rough guide. High-cost cities may not fit.
 
 Type: short
 Q: What does pay yourself first mean?
 A: Save automatically before spending the rest.
-Choices: Pay smallest debts first for motivation. ; It lowers the loan and interest.
+Choices: Inflation erodes purchasing power. ; It lowers the loan and interest.
 Why: It builds habit. Needs a realistic income plan.
 
 Type: recall
 Q: Why pay off high-interest debt first?
 A: It costs more than most investments earn.
-Choices: The share of your credit limit you use. ; Half of the gain is taxable at your marginal rate.
+Choices: Half of the gain is taxable at your marginal rate. ; Fixed gives certainty, variable can be cheaper but risks rate rises.
 Why: The avalanche method targets highest rates. Small wins matter too.
 
 Type: short
 Q: What is the debt snowball method?
 A: Pay smallest debts first for motivation.
-Choices: It's free money that boosts savings. ; It lowers the loan and interest.
+Choices: It lowers the loan and interest. ; It's free money that boosts savings.
 Why: Cost more than avalanche. Psychology matters.
 
 Type: recall
 Q: What is credit utilisation?
 A: The share of your credit limit you use.
-Choices: A lender's check when you apply, which can lower your score slightly. ; Fifty percent needs, thirty wants, twenty savings and debt.
+Choices: Pressure to act fast and guaranteed returns. ; A deduction lowers taxable income, a credit lowers tax directly.
 Why: Keep it under about 30 percent. High use lowers scores.
 
 Type: recall
 Q: What is a hard credit inquiry?
 A: A lender's check when you apply, which can lower your score slightly.
-Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; A Canadian plan with government grants for education savings.
+Choices: It decides who inherits and avoids disputes. ; Bad returns early in retirement hurt more.
 Why: Soft checks don't. Many hard inquiries hurt.
 
 Type: recall
 Q: What is the trade-off between fixed and variable mortgages?
 A: Fixed gives certainty, variable can be cheaper but risks rate rises.
-Choices: Small fees compound into large costs over decades. ; How much loss you can accept without panic.
+Choices: It decides who inherits and avoids disputes. ; Half of the gain is taxable at your marginal rate.
 Why: Rates change at renewal. Prepayment penalties differ.
 
 Type: explain

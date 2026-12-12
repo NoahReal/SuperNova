@@ -62,43 +62,43 @@ Jim Crow: Overturned by Brown and civil rights laws.
 Type: recall
 Q: What did the Missouri Compromise do?
 A: It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line.
-Choices: Black Americans could not be citizens and Congress could not ban slavery in territories. ; Union victory in 1863 ended Lee's invasion of the North.
+Choices: Black Americans could not be citizens and Congress could not ban slavery in territories. ; State laws enforcing racial segregation and disenfranchisement.
 Why: Balanced Senate power. Collapsed in later decades.
 
 Type: recall
 Q: What did Dred Scott v. Sandford decide?
 A: Black Americans could not be citizens and Congress could not ban slavery in territories.
-Choices: It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line. ; It declared enslaved people in rebel states free in 1863.
+Choices: Abolished slavery, granted citizenship and equal protection, and protected voting rights. ; It declared enslaved people in rebel states free in 1863.
 Why: 1857 ruling. Inflamed the North.
 
 Type: recall
 Q: What did the Emancipation Proclamation do?
 A: It declared enslaved people in rebel states free in 1863.
-Choices: State laws enforcing racial segregation and disenfranchisement. ; Union victory in 1863 ended Lee's invasion of the North.
+Choices: State laws enforcing racial segregation and disenfranchisement. ; Northern support waned and the 1877 compromise withdrew federal troops.
 Why: Made abolition a war aim. Did not free all enslaved people immediately.
 
 Type: recall
 Q: Why was Gettysburg a turning point?
 A: Union victory in 1863 ended Lee's invasion of the North.
-Choices: It declared enslaved people in rebel states free in 1863. ; Abolished slavery, granted citizenship and equal protection, and protected voting rights.
+Choices: It declared enslaved people in rebel states free in 1863. ; State laws enforcing racial segregation and disenfranchisement.
 Why: Followed by Vicksburg. Huge casualties.
 
 Type: recall
 Q: What did the Reconstruction amendments do?
 A: Abolished slavery, granted citizenship and equal protection, and protected voting rights.
-Choices: Black Americans could not be citizens and Congress could not ban slavery in territories. ; State laws enforcing racial segregation and disenfranchisement.
+Choices: Union victory in 1863 ended Lee's invasion of the North. ; It declared enslaved people in rebel states free in 1863.
 Why: Passed after the Civil War. Enforcement faded.
 
 Type: recall
 Q: Why did Reconstruction end?
 A: Northern support waned and the 1877 compromise withdrew federal troops.
-Choices: It declared enslaved people in rebel states free in 1863. ; Black Americans could not be citizens and Congress could not ban slavery in territories.
+Choices: Black Americans could not be citizens and Congress could not ban slavery in territories. ; It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line.
 Why: Southern whites regained control. Led to Jim Crow.
 
 Type: recall
 Q: What were Jim Crow laws?
 A: State laws enforcing racial segregation and disenfranchisement.
-Choices: Northern support waned and the 1877 compromise withdrew federal troops. ; It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line.
+Choices: It declared enslaved people in rebel states free in 1863. ; It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line.
 Why: Plessy v. Ferguson allowed separate but equal. Overturned by Brown and civil rights laws.
 
 Type: explain

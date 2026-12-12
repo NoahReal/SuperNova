@@ -28,32 +28,32 @@ WBC (World Boxing Council): Known for its green belt; one of boxing's four major
 Type: short
 Q: Which organization fits this description: The largest MMA promotion, founded in 1993, owned by TKO Group, which also owns WWE.
 A: UFC (Ultimate Fighting Championship)
-Choices: PFL (Professional Fighters League) ; IBJJF
+Choices: WWE ; World Taekwondo
 
 Type: short
 Q: Which organization fits this description: Season-and-playoff MMA league that bought Bellator in 2023.
 A: PFL (Professional Fighters League)
-Choices: UFC (Ultimate Fighting Championship) ; World Taekwondo
+Choices: ONE Championship ; UFC (Ultimate Fighting Championship)
 
 Type: short
 Q: Which organization fits this description: Former second-largest US promotion, now part of the PFL.
 A: Bellator MMA
-Choices: World Taekwondo ; Pride Fighting Championships
+Choices: International Judo Federation ; WWE
 
 Type: short
 Q: Which organization fits this description: Asia's largest combat sports promotion, based in Singapore.
 A: ONE Championship
-Choices: Bellator MMA ; International Judo Federation
+Choices: WBO (World Boxing Organization) ; The Ring magazine
 
 Type: short
 Q: Which organization fits this description: Japanese promotion (1997-2007) with legends like Fedor, bought by the UFC.
 A: Pride Fighting Championships
-Choices: The Ring magazine ; ADCC
+Choices: IBF (International Boxing Federation) ; K-1
 
 Type: short
 Q: Which organization fits this description: Known for its green belt, one of boxing's four major belts.
 A: WBC (World Boxing Council)
-Choices: WWE ; IBF (International Boxing Federation)
+Choices: Pride Fighting Championships ; World Taekwondo
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (UFC (Ultimate Fighting Championship), PFL (Professional Fighters League), Bellator MMA, ONE Championship).

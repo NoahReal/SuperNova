@@ -68,49 +68,49 @@ Euripides: Saying he wrote comedies.
 Type: short
 Q: What are the two epics attributed to Homer?
 A: The Iliad and the Odyssey.
-Choices: Charles Dickens. ; Old English.
+Choices: Lewis Carroll. ; The Aeneid, Rome's epic about Aeneas.
 Why: They shaped Western literature. Mixing them with Virgil.
 
 Type: recall
 Q: What is the Iliad about?
 A: The wrath of Achilles during the Trojan War.
-Choices: A collection of tales told by people avoiding the plague. ; Dickens's novel about Pip's rise and moral growth.
+Choices: An early Japanese novel by Murasaki Shikibu. ; A student who murders and struggles with guilt.
 Why: It explores glory and fate. Saying it covers the whole war.
 
 Type: short
 Q: What is the Odyssey about?
 A: Odysseus's ten-year journey home after Troy.
-Choices: Old English. ; Sophocles.
+Choices: Lord Byron. ; Animal Farm and Nineteen Eighty-Four.
 Why: It explores cunning and homecoming. Confusing it with the Aeneid.
 
 Type: short
 Q: What did Virgil write?
 A: The Aeneid, Rome's epic about Aeneas.
-Choices: Bram Stoker. ; Sophocles.
+Choices: The Iliad and the Odyssey. ; Bram Stoker.
 Why: It linked Rome to Troy. Crediting Ovid.
 
 Type: short
 Q: What is Ovid's best known work?
 A: Metamorphoses.
-Choices: Short stories like Labyrinths. ; Harper Lee.
+Choices: Spare, direct prose. ; Mark Twain.
 Why: It retells myths of transformation. Mixing with Virgil.
 
 Type: short
 Q: Who wrote Oedipus Rex?
 A: Sophocles.
-Choices: Harper Lee. ; Old English.
+Choices: Old English. ; Lewis Carroll.
 Why: It is a model of tragedy. Crediting Euripides.
 
 Type: short
 Q: What is Aeschylus known for?
 A: The Oresteia trilogy.
-Choices: A dystopia of engineered conformity. ; Sophocles.
+Choices: Old English. ; Lord Byron.
 Why: He is the earliest great tragedian. Naming Sophocles.
 
 Type: short
 Q: What marks Euripides?
 A: Psychologically complex plays like Medea.
-Choices: Sophocles. ; Haiku in Edo-period Japan.
+Choices: Haiku in Edo-period Japan. ; Justice and the ideal state.
 Why: He questioned conventions. Saying he wrote comedies.
 
 Type: explain

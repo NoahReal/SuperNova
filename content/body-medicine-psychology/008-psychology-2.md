@@ -31,42 +31,42 @@ Obedience (Milgram): Many people obeyed orders to give apparently dangerous shoc
 Type: short
 Q: Which psychology fits this description: Genes versus environment in shaping who we are.
 A: Nature vs nurture
-Choices: Behaviourism ; Psychoanalysis
+Choices: Organisational behaviour ; Placebo effect
 
 Type: short
 Q: Which psychology fits this description: Sensorimotor, preoperational, concrete operational, formal operational.
 A: Piaget's stages
-Choices: Fundamental attribution error ; Dunning-Kruger effect
+Choices: Cognitive psychology ; Emotional intelligence
 
 Type: short
 Q: Which psychology fits this description: Bowlby and Ainsworth: early bonds shape relationships (secure, anxious, avoidant).
 A: Attachment theory
-Choices: Cognitive dissonance ; System 1 vs System 2
+Choices: Flow ; Big Five personality traits
 
 Type: short
 Q: Which psychology fits this description: Openness, conscientiousness, extraversion, agreeableness, neuroticism (OCEAN).
 A: Big Five personality traits
-Choices: Growth mindset ; Flow
+Choices: Cognitive dissonance ; Operant conditioning
 
 Type: short
 Q: Which psychology fits this description: Popular 16-type test, considered weak by most psychologists.
 A: Myers-Briggs (MBTI)
-Choices: Operant conditioning ; Bystander effect
+Choices: Psychoanalysis ; Memory types
 
 Type: short
 Q: Which psychology fits this description: Discomfort from holding conflicting beliefs (Festinger).
 A: Cognitive dissonance
-Choices: Emotional intelligence ; Bystander effect
+Choices: Psychoanalysis ; Attachment theory
 
 Type: short
 Q: Which psychology fits this description: People agreed with obviously wrong answers to fit in with a group.
 A: Conformity (Asch)
-Choices: Myers-Briggs (MBTI) ; Cognitive dissonance
+Choices: Organisational behaviour ; Obedience (Milgram)
 
 Type: short
 Q: Which psychology fits this description: Many people obeyed orders to give apparently dangerous shocks.
 A: Obedience (Milgram)
-Choices: Conformity (Asch) ; Cognitive dissonance
+Choices: Cognitive dissonance ; Attachment theory
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nature vs nurture, Piaget's stages, Attachment theory, Big Five personality traits).

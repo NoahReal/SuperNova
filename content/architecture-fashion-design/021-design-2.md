@@ -35,37 +35,37 @@ A: Expo 67 and the CBC "exploding pizza"
 Type: short
 Q: Which design fits this description: Designing mass-produced products.
 A: Industrial design
-Choices: Colour theory ; Typography
+Choices: Typography ; Eames chair
 
 Type: short
 Q: Which design fits this description: Braun designer, "less, but better", inspired Apple.
 A: Dieter Rams
-Choices: Accessibility ; Design thinking
+Choices: Typography ; Jony Ive
 
 Type: short
 Q: Which design fits this description: Designed the iMac, iPod and iPhone.
 A: Jony Ive
-Choices: Canada's 1965 flag design ; Graphic design
+Choices: Industrial design ; Grid systems
 
 Type: short
 Q: Which design fits this description: Mid-century modern icon by Charles and Ray Eames.
 A: Eames chair
-Choices: Colour theory ; Helvetica
+Choices: Dieter Rams ; Jony Ive
 
 Type: short
 Q: Which design fits this description: User experience (how it works) and user interface (how it looks).
 A: UX / UI design
-Choices: Colour theory ; Swiss / International Style
+Choices: Graphic design ; Swiss / International Style
 
 Type: short
 Q: Which design fits this description: Empathise, define, ideate, prototype, test.
 A: Design thinking
-Choices: Swiss / International Style ; Industrial design
+Choices: Logos ; Swiss / International Style
 
 Type: short
 Q: Which design fits this description: Designing so everyone, including people with disabilities, can use it.
 A: Accessibility
-Choices: Colour theory ; Helvetica
+Choices: Logos ; Helvetica
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Expo 67 and the CBC "exploding pizza", Industrial design, Dieter Rams, Jony Ive).

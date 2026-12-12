@@ -69,49 +69,49 @@ Torque: Using force only.
 Type: recall
 Q: How do mass and weight differ?
 A: Mass is amount of matter, weight is the gravitational force on it.
-Choices: Net work equals change in kinetic energy. ; Net force and net torque both zero.
+Choices: Force is proportional to the masses and inversely to distance squared. ; Net work equals change in kinetic energy.
 Why: Weight changes by location. Treating them as the same.
 
 Type: short
 Q: What does friction do?
 A: Opposes motion between surfaces.
-Choices: The flow of charge, in amperes. ; Faster fluid has lower pressure.
+Choices: Mass and energy are equivalent. ; Voltage times current.
 Why: It enables walking. Calling it always bad.
 
 Type: recall
 Q: What is the normal force?
 A: The support force perpendicular to a surface.
-Choices: Energy is conserved, change equals heat added minus work done. ; Force between charges falls with distance squared.
+Choices: The force per unit charge at a point. ; Entropy of an isolated system tends to increase.
 Why: It balances weight on flat ground. Thinking it equals weight always.
 
 Type: recall
 Q: What is tension?
 A: The pulling force through a rope or string.
-Choices: The tendency of an object to resist changes in motion. ; Energy to raise one kilogram by one degree.
+Choices: Energy breaks bonds rather than raising kinetic energy. ; Any force pointing toward the centre, like gravity or tension.
 Why: It transmits force. Calling it a push.
 
 Type: short
 Q: What does zero net force imply?
 A: No acceleration, so constant velocity.
-Choices: Mass and energy are equivalent. ; Helium nuclei, electrons and high-energy photons.
+Choices: Its speed changes between media. ; Energy of position, mgh.
 Why: Balanced forces keep motion unchanged. Saying the object stops.
 
 Type: recall
 Q: What provides centripetal force?
 A: Any force pointing toward the centre, like gravity or tension.
-Choices: The tendency of an object to resist changes in motion. ; The buoyant force equals the weight of fluid displaced.
+Choices: The turning effect of a force, force times lever arm. ; Net work equals change in kinetic energy.
 Why: It keeps objects on a curve. Calling it a separate force.
 
 Type: recall
 Q: What does Newton's law of gravitation say?
 A: Force is proportional to the masses and inversely to distance squared.
-Choices: Entropy of an isolated system tends to increase. ; Net work equals change in kinetic energy.
+Choices: Energy to raise one kilogram by one degree. ; Entropy of an isolated system tends to increase.
 Why: It governs orbits. Using distance not squared.
 
 Type: recall
 Q: What is torque?
 A: The turning effect of a force, force times lever arm.
-Choices: Net work equals change in kinetic energy. ; The pulling force through a rope or string.
+Choices: Energy breaks bonds rather than raising kinetic energy. ; Transverse oscillate perpendicular to travel, longitudinal oscillate along it.
 Why: It explains levers. Using force only.
 
 Type: explain

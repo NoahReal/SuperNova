@@ -31,42 +31,42 @@ Longest wall: Great Wall of China (about 21,000 km including branches).
 Type: short
 Q: Which world record fits this description: Peregrine falcon diving (over 320 km/h).
 A: Fastest animal
-Choices: Longest river ; Largest desert
+Choices: Longest river ; Longest wall
 
 Type: short
 Q: Which world record fits this description: Hyperion, a coast redwood in California (about 116 m).
 A: Tallest tree
-Choices: Largest island ; Most Olympic medals
+Choices: Longest railway ; Tallest mountain
 
 Type: short
 Q: Which world record fits this description: Bristlecone pines in California, over 4,800 years.
 A: Oldest individual tree
-Choices: Most valuable companies ; Fastest human
+Choices: Highest waterfall ; Tallest tree
 
 Type: short
 Q: Which world record fits this description: Robert Wadlow, 2.72 m (1918–1940).
 A: Tallest person
-Choices: Most populous country ; Largest planet
+Choices: Longest river ; Most valuable companies
 
 Type: short
 Q: Which world record fits this description: Jeanne Calment of France, 122 years.
 A: Oldest verified person
-Choices: Fastest human ; Deepest point
+Choices: Smallest country ; Most valuable companies
 
 Type: short
 Q: Which world record fits this description: Usain Bolt, 9.58 s in the 100 m (2009).
 A: Fastest human
-Choices: Largest island ; Fastest animal
+Choices: Largest planet ; Fastest animal
 
 Type: short
 Q: Which world record fits this description: Burj Khalifa, Dubai (828 m).
 A: Tallest building
-Choices: Oldest individual tree ; Longest wall
+Choices: Longest bridge over ice-covered water ; Closest star
 
 Type: short
 Q: Which world record fits this description: Great Wall of China (about 21,000 km including branches).
 A: Longest wall
-Choices: Largest country ; Fastest animal
+Choices: Tallest building ; Best-selling book
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fastest animal, Tallest tree, Oldest individual tree, Tallest person).

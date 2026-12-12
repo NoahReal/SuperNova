@@ -56,37 +56,37 @@ Punnett squares: Mixing phenotype and genotype ratios.
 Type: recall
 Q: How do mitosis and meiosis differ?
 A: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Choices: 3:1 dominant to recessive phenotypes, 1:2:1 genotypes. ; Genotype is the genetic makeup, phenotype is the observable trait.
+Choices: Osmosis is diffusion of water across a membrane, diffusion is movement of any particle down a gradient. ; They lower activation energy without being used up.
 Why: Genetics and inheritance. Mixing outcomes.
 
 Type: recall
 Q: How do enzymes speed reactions?
 A: They lower activation energy without being used up.
-Choices: Osmosis is diffusion of water across a membrane, diffusion is movement of any particle down a gradient. ; Heritable traits that improve survival and reproduction become more common.
+Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; 3:1 dominant to recessive phenotypes, 1:2:1 genotypes.
 Why: Metabolic pathways. Saying enzymes add energy.
 
 Type: recall
 Q: What is natural selection?
 A: Heritable traits that improve survival and reproduction become more common.
-Choices: 3:1 dominant to recessive phenotypes, 1:2:1 genotypes. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
+Choices: Osmosis is diffusion of water across a membrane, diffusion is movement of any particle down a gradient. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
 Why: Evolution module. Thinking individuals evolve during their lifetime.
 
 Type: recall
 Q: What is the difference between genotype and phenotype?
 A: Genotype is the genetic makeup, phenotype is the observable trait.
-Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; Heritable traits that improve survival and reproduction become more common.
+Choices: Osmosis is diffusion of water across a membrane, diffusion is movement of any particle down a gradient. ; They lower activation energy without being used up.
 Why: Punnett squares. Confusing the two.
 
 Type: recall
 Q: How do osmosis and diffusion differ?
 A: Osmosis is diffusion of water across a membrane, diffusion is movement of any particle down a gradient.
-Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; They lower activation energy without being used up.
+Choices: They lower activation energy without being used up. ; 3:1 dominant to recessive phenotypes, 1:2:1 genotypes.
 Why: Cell transport. Saying solutes move in osmosis.
 
 Type: recall
 Q: If two heterozygous parents cross, what ratio is expected?
 A: 3:1 dominant to recessive phenotypes, 1:2:1 genotypes.
-Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; Heritable traits that improve survival and reproduction become more common.
+Choices: Genotype is the genetic makeup, phenotype is the observable trait. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
 Why: Genetics problems. Mixing phenotype and genotype ratios.
 
 Type: explain

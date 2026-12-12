@@ -53,37 +53,37 @@ Iceland geology: Eruptions can disrupt air travel.
 Type: recall
 Q: Why is the central Mediterranean a migration route?
 A: Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people.
-Choices: Its population lives mostly west of the Urals but it spans to the Pacific. ; They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.
+Choices: Reunification restored it as capital after Cold War division. ; The group of EU countries that use the euro, with monetary policy set by the ECB.
 Why: Smuggling networks exploit instability. Deaths at sea and disputes over responsibility continue.
 
 Type: recall
 Q: Why did Berlin become the capital again in 1990?
 A: Reunification restored it as capital after Cold War division.
-Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires.
+Choices: A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists. ; High taxes funding universal welfare, with flexible labor markets and strong unions.
 Why: The Bundestag moved there in 1999. Bonn kept some ministries.
 
 Type: recall
 Q: How does Norway use its oil wealth?
 A: A sovereign wealth fund invests abroad and spends only about 3% a year.
-Choices: Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear. ; Hot, dry summers and mild, wet winters.
+Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers.
 Why: It shields the economy from oil swings. Political pressure to spend more is constant.
 
 Type: recall
 Q: Why is Cyprus divided?
 A: A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone.
-Choices: High taxes funding universal welfare, with flexible labor markets and strong unions. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
+Choices: High taxes funding universal welfare, with flexible labor markets and strong unions. ; Its population lives mostly west of the Urals but it spans to the Pacific.
 Why: Ethnic tension fed partition. The north is recognized only by Turkey.
 
 Type: recall
 Q: What was the Good Friday Agreement?
 A: A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists.
-Choices: Low corporate taxes, English-speaking workers and EU access drew multinationals. ; Norway has deep fjords and mountains, Denmark is flat and low.
+Choices: Small and medium family firms, often global leaders in niche manufacturing. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
 Why: Compromise on identity and governance. Brexit reopened border tensions.
 
 Type: recall
 Q: Why is Iceland geologically active?
 A: It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy.
-Choices: It hosts the European Commission, Council and NATO headquarters. ; Small and medium family firms, often global leaders in niche manufacturing.
+Choices: Its population lives mostly west of the Urals but it spans to the Pacific. ; It flows through ten countries, more than any river, from Germany to the Black Sea.
 Why: Heat from magma supplies power. Eruptions can disrupt air travel.
 
 Type: explain

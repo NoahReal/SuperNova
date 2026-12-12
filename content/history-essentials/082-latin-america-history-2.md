@@ -29,37 +29,37 @@ Haiti independence: First independent Latin American nation.
 Type: short
 Q: Which latin america history fits this description: Split new lands between Spain and Portugal, why Brazil speaks Portuguese.
 A: Treaty of Tordesillas
-Choices: Cuban Revolution ; Portugal reaches Brazil
+Choices: NAFTA and the Zapatista uprising ; Salvadoran Civil War
 
 Type: short
 Q: Which latin america history fits this description: Cortés with Indigenous allies, smallpox devastated the population.
 A: Conquest of the Aztecs
-Choices: Panama Canal opens ; Haiti independence
+Choices: Chilean coup ; Spanish American wars of independence
 
 Type: short
 Q: Which latin america history fits this description: Pizarro captured Atahualpa.
 A: Conquest of the Incas
-Choices: Inca Empire ; Perón era in Argentina
+Choices: Panama Canal opens ; Argentina's "Dirty War"
 
 Type: short
 Q: Which latin america history fits this description: Pedro Álvares Cabral.
 A: Portugal reaches Brazil
-Choices: Mexican-American War ; Military rule in Brazil
+Choices: Chilean coup ; Conquest of the Incas
 
 Type: short
 Q: Which latin america history fits this description: Bolivian silver funded the Spanish Empire.
 A: Potosí silver discovered
-Choices: Olmec ; Salvadoran Civil War
+Choices: Argentina's "Dirty War" ; Cuban independence from Spain
 
 Type: short
 Q: Which latin america history fits this description: Major Indigenous uprising in Peru.
 A: Túpac Amaru II rebellion
-Choices: Nicaraguan Revolution and Contra War ; Conquest of the Incas
+Choices: Potosí silver discovered ; Brazil abolishes slavery
 
 Type: short
 Q: Which latin america history fits this description: First independent Latin American nation.
 A: Haiti independence
-Choices: Columbus arrives ; Conquest of the Incas
+Choices: Colombia peace deal with FARC ; Salvadoran Civil War
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Treaty of Tordesillas, Conquest of the Aztecs, Conquest of the Incas, Portugal reaches Brazil).

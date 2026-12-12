@@ -47,31 +47,31 @@ Proliferate: Neutral; suggests uncontrolled spread.
 Type: recall
 Q: What does “preclude” (prih-KLOOD) mean?
 A: To prevent something from happening or make it impossible.
-Choices: To cause a feeling or situation to exist. ; Essentially different and not able to be compared.
+Choices: To make a problem or bad situation worse. ; Essentially different and not able to be compared.
 Why: Example: Injury precluded him from competing. Formal, stronger than discourage.
 
 Type: recall
 Q: What does “engender” (en-JEN-der) mean?
 A: To cause a feeling or situation to exist.
-Choices: To make something deliberately unclear or confusing. ; Having a harmful effect, especially in a gradual or subtle way.
+Choices: To place two things side by side to highlight a contrast. ; To make something less severe or harmful.
 Why: Example: Secrecy engenders mistrust. Formal, usually for abstract things.
 
 Type: recall
 Q: What does “perpetuate” (per-PECH-oo-ayt) mean?
 A: To cause something, often bad, to continue.
-Choices: Open to more than one interpretation, often deliberately vague. ; Understood by only a small, specialized group.
+Choices: To make a problem or bad situation worse. ; To prevent something from happening or make it impossible.
 Why: Example: Such jokes perpetuate stereotypes. Usually used for harmful things.
 
 Type: short
 Q: What does “abate” (uh-BAYT) mean?
 A: To become less intense or widespread.
-Choices: To describe or outline something precisely. ; Clear, logical and convincing.
+Choices: Most noticeable or important. ; Showing great attention to detail.
 Why: Example: The storm abated by morning. Intransitive, often with storms, anger or fear.
 
 Type: short
 Q: What does “proliferate” (pruh-LIF-uh-rayt) mean?
 A: To increase rapidly in number.
-Choices: Clear, logical and convincing. ; To become less intense or widespread.
+Choices: Lasting a very short time. ; Using very few words.
 Why: Example: Coffee shops have proliferated in the city. Neutral, suggests uncontrolled spread.
 
 Type: explain

@@ -56,19 +56,19 @@ Shortest path: Fails with negative edges.
 Type: recall
 Q: What are vertices and edges?
 A: Vertices are nodes and edges are connections between them.
-Choices: A graph whose vertices split into two sets with edges only between sets. ; When it is connected and every vertex has even degree.
+Choices: The sum of vertex degrees equals twice the number of edges. ; When it is connected and every vertex has even degree.
 Why: Graphs model networks. Directed edges add direction.
 
 Type: recall
 Q: What is the handshake lemma?
 A: The sum of vertex degrees equals twice the number of edges.
-Choices: A tree connecting all vertices with the smallest total edge weight. ; Vertices are nodes and edges are connections between them.
+Choices: The shortest paths from a source to all nodes with non-negative weights. ; Two inputs mapping to the same hash value.
 Why: Each edge touches two vertices. So the count of odd-degree vertices is even.
 
 Type: recall
 Q: When does a graph have an Euler circuit?
 A: When it is connected and every vertex has even degree.
-Choices: A tree connecting all vertices with the smallest total edge weight. ; The maximum flow equals the capacity of the minimum cut.
+Choices: BFS explores level by level, DFS goes deep before backtracking. ; The shortest paths from a source to all nodes with non-negative weights.
 Why: Euler solved the Konigsberg bridges. Hamiltonian paths have no simple test.
 
 Type: short
@@ -79,13 +79,13 @@ Why: It has n minus 1 edges. Adding any edge creates a cycle.
 Type: recall
 Q: What is a minimum spanning tree?
 A: A tree connecting all vertices with the smallest total edge weight.
-Choices: Vertices are nodes and edges are connections between them. ; A graph whose vertices split into two sets with edges only between sets.
+Choices: The sum of vertex degrees equals twice the number of edges. ; The shortest paths from a source to all nodes with non-negative weights.
 Why: Kruskal and Prim find it. It may not give shortest paths.
 
 Type: recall
 Q: What does Dijkstra's algorithm find?
 A: The shortest paths from a source to all nodes with non-negative weights.
-Choices: When it is connected and every vertex has even degree. ; Any planar map can be colored with four colors so neighbors differ.
+Choices: A tree connecting all vertices with the smallest total edge weight. ; BFS explores level by level, DFS goes deep before backtracking.
 Why: It greedily expands the nearest node. Fails with negative edges.
 
 Type: explain

@@ -68,49 +68,49 @@ CDN: Encrypts.
 Type: recall
 Q: What are IaaS, PaaS and SaaS?
 A: Infrastructure, platform and software as a service.
-Choices: An isolated data centre within a region. ; Never trust, always verify every access request.
+Choices: An isolated data centre within a region. ; Joining development and operations for faster reliable delivery.
 Why: They differ by abstraction. Hardware.
 
 Type: recall
 Q: What is cloud elasticity?
 A: Scaling resources up or down with demand.
-Choices: A public key encrypts and a private key decrypts. ; An isolated data centre within a region.
+Choices: Encoding data so only authorized parties read it. ; An isolated data centre within a region.
 Why: Pay for use. Fixed.
 
 Type: short
 Q: What is a cloud region?
 A: A geographic area with data centres.
-Choices: Manipulating people to reveal access. ; Automated build, test and deployment pipelines.
+Choices: An architectural style using HTTP resources. ; Code runs without managing servers.
 Why: Affects latency and law. One server.
 
 Type: recall
 Q: What is an availability zone?
 A: An isolated data centre within a region.
-Choices: A defined interface for software to communicate. ; That a public key belongs to an entity.
+Choices: Scaling resources up or down with demand. ; Infrastructure, platform and software as a service.
 Why: Improves resilience. Country.
 
 Type: short
 Q: What is a container?
 A: A lightweight packaged app environment.
-Choices: Malware encrypting files for payment. ; One shared key encrypts and decrypts.
+Choices: Automated build, test and deployment pipelines. ; Manipulating people to reveal access.
 Why: Docker is common. Hardware.
 
 Type: short
 Q: What does Kubernetes do?
 A: Orchestrates containers at scale.
-Choices: Automated build, test and deployment pipelines. ; Small independent services forming an app.
+Choices: Automated build, test and deployment pipelines. ; Unique strong passwords for every site.
 Why: Automates deployment. Stores data.
 
 Type: short
 Q: What does serverless mean?
 A: Code runs without managing servers.
-Choices: Small independent services forming an app. ; Encrypts traffic through a secure tunnel.
+Choices: Small independent services forming an app. ; Unique strong passwords for every site.
 Why: Billing per execution. No servers.
 
 Type: short
 Q: What does a CDN do?
 A: Caches content near users.
-Choices: Attackers exploit known vulnerabilities. ; Layered security controls.
+Choices: Deceptive messages stealing credentials. ; An architectural style using HTTP resources.
 Why: Reduces latency. Encrypts.
 
 Type: explain

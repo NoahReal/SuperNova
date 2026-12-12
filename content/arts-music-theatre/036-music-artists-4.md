@@ -31,42 +31,42 @@ The Tragically Hip: Gord Downie; Canada's band; farewell concert watched nationw
 Type: short
 Q: Which music artist fits this description: Blue, among the greatest songwriters.
 A: Joni Mitchell
-Choices: AC/DC ; Tupac Shakur
+Choices: Aretha Franklin ; Chuck Berry
 
 Type: short
 Q: Which music artist fits this description: Poet-singer of "Hallelujah" and "Suzanne."
 A: Leonard Cohen
-Choices: Adele ; BTS
+Choices: Billie Eilish ; Neil Young
 
 Type: short
 Q: Which music artist fits this description: "Heart of Gold", "Godfather of Grunge."
 A: Neil Young
-Choices: Celine Dion ; Ray Charles
+Choices: U2 ; Chuck Berry
 
 Type: short
 Q: Which music artist fits this description: "The Wreck of the Edmund Fitzgerald."
 A: Gordon Lightfoot
-Choices: Bad Bunny ; Elton John
+Choices: Rihanna ; Stan Rogers
 
 Type: short
 Q: Which music artist fits this description: Springhill-born star of "Snowbird."
 A: Anne Murray
-Choices: Elvis Presley ; Tupac Shakur
+Choices: The Rolling Stones ; Eminem
 
 Type: short
 Q: Which music artist fits this description: "Barrett's Privateers" and "Northwest Passage."
 A: Stan Rogers
-Choices: The Rolling Stones ; Johnny Cash
+Choices: Oscar Peterson ; Oasis
 
 Type: short
 Q: Which music artist fits this description: Geddy Lee, Alex Lifeson and Neil Peart.
 A: Rush
-Choices: Madonna ; ABBA
+Choices: Radiohead ; Kanye West (Ye)
 
 Type: short
 Q: Which music artist fits this description: Gord Downie, Canada's band, farewell concert watched nationwide.
 A: The Tragically Hip
-Choices: Kanye West (Ye) ; Billie Eilish
+Choices: Bob Marley ; Tupac Shakur
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Joni Mitchell, Leonard Cohen, Neil Young, Gordon Lightfoot).

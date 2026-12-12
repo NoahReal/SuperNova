@@ -31,42 +31,42 @@ Wuthering Heights: Destructive passion between Heathcliff and Catherine on the Y
 Type: short
 Q: Which novels & book fits this description: Epic poem of Satan's rebellion and the fall of Adam and Eve.
 A: Paradise Lost
-Choices: Don Quixote ; The Aeneid
+Choices: Dracula ; The Odyssey
 
 Type: short
 Q: Which novels & book fits this description: Castaway survives 28 years on an island.
 A: Robinson Crusoe
-Choices: Beloved ; Nineteen Eighty-Four
+Choices: One Hundred Years of Solitude ; Animal Farm
 
 Type: short
 Q: Which novels & book fits this description: Satirical voyages to Lilliput and other strange lands.
 A: Gulliver's Travels
-Choices: Adventures of Huckleberry Finn ; Life of Pi
+Choices: The Tale of Genji ; Animal Farm
 
 Type: short
 Q: Which novels & book fits this description: Elizabeth Bennet and the proud Mr. Darcy overcome misjudgements.
 A: Pride and Prejudice
-Choices: Dracula ; Life of Pi
+Choices: One Hundred Years of Solitude ; The Handmaid's Tale
 
 Type: short
 Q: Which novels & book fits this description: A scientist creates a living being and rejects it, often called the first science fiction novel.
 A: Frankenstein
-Choices: Wuthering Heights ; The Epic of Gilgamesh
+Choices: Harry Potter series ; Gulliver's Travels
 
 Type: short
 Q: Which novels & book fits this description: Ex-convict Jean Valjean seeks redemption while hunted by Inspector Javert.
 A: Les Misérables
-Choices: Dracula ; Brave New World
+Choices: The Odyssey ; Dracula
 
 Type: short
 Q: Which novels & book fits this description: Orphan governess falls for Mr. Rochester, who hides a secret.
 A: Jane Eyre
-Choices: The Iliad ; The Catcher in the Rye
+Choices: Ulysses ; Lord of the Flies
 
 Type: short
 Q: Which novels & book fits this description: Destructive passion between Heathcliff and Catherine on the Yorkshire moors.
 A: Wuthering Heights
-Choices: Harry Potter series ; The Handmaid's Tale
+Choices: Don Quixote ; Beloved
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Paradise Lost, Robinson Crusoe, Gulliver's Travels, Pride and Prejudice).

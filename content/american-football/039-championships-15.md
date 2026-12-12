@@ -21,17 +21,17 @@ Heisman Trophy 2024: Travis Hunter.
 Type: short
 Q: Which championship fits this description: Caleb Williams
 A: Heisman Trophy 2022
-Choices: Super Bowl XLIII (2009) ; Super Bowl XIX (1985)
+Choices: Grey Cup (CFL) 2024 ; Grey Cup (CFL) 2025
 
 Type: short
 Q: Which championship fits this description: Jayden Daniels
 A: Heisman Trophy 2023
-Choices: Super Bowl XV (1981) ; Grey Cup (CFL) 2024
+Choices: Lamar Jackson ; College football national champion 2024 season
 
 Type: short
 Q: Which championship fits this description: Travis Hunter
 A: Heisman Trophy 2024
-Choices: Clemson ; College football national champion 2023 season
+Choices: Grey Cup (CFL) 2011 ; Super Bowl XLV (2011)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heisman Trophy 2022, Heisman Trophy 2023, Heisman Trophy 2024).

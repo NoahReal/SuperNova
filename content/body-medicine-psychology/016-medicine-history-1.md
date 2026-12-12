@@ -30,37 +30,37 @@ Stethoscope: Listening to the heart and lungs.
 Type: short
 Q: Which medicine history fits this description: Ethics for doctors.
 A: Hippocratic Oath
-Choices: Germ theory ; Smallpox vaccine
+Choices: X-rays ; Medicare in Canada
 
 Type: short
 Q: Which medicine history fits this description: His anatomy dominated medicine for 1,400 years.
 A: Galen
-Choices: Anesthesia ; CT and MRI
+Choices: Human Genome Project ; Handwashing
 
 Type: short
 Q: Which medicine history fits this description: Standard medical text for centuries.
 A: Canon of Medicine
-Choices: Aspirin ; mRNA vaccines
+Choices: Aspirin ; Penicillin
 
 Type: short
 Q: Which medicine history fits this description: Accurate dissection-based anatomy.
 A: Human anatomy
-Choices: Blood circulation ; X-rays
+Choices: mRNA vaccines ; Germ theory
 
 Type: short
 Q: Which medicine history fits this description: Showed the heart pumps blood in a circuit.
 A: Blood circulation
-Choices: Anesthesia ; Medicare in Canada
+Choices: Polio vaccine ; Smallpox vaccine
 
 Type: short
 Q: Which medicine history fits this description: First vaccine.
 A: Smallpox vaccine
-Choices: Human anatomy ; Polio vaccine
+Choices: Medicare in Canada ; Galen
 
 Type: short
 Q: Which medicine history fits this description: Listening to the heart and lungs.
 A: Stethoscope
-Choices: Galen ; Insulin
+Choices: mRNA vaccines ; Medicare in Canada
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hippocratic Oath, Galen, Canon of Medicine, Human anatomy).

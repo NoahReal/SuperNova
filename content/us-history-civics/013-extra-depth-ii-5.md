@@ -59,43 +59,43 @@ Supreme Court: Twelve.
 Type: recall
 Q: What was Watergate?
 A: A scandal leading to Nixon's 1974 resignation.
-Choices: The belief in US expansion across the continent. ; European colonization in the Americas was unwelcome.
+Choices: The belief in US expansion across the continent. ; The system electing the president by state electors.
 Why: Cover-up. War.
 
 Type: recall
 Q: What is the Electoral College?
 A: The system electing the president by state electors.
-Choices: Declared enslaved people in rebel states free. ; Banned discrimination in public places and employment.
+Choices: European colonization in the Americas was unwelcome. ; A weak central government without taxing power.
 Why: 270 to win. Popular vote.
 
 Type: short
 Q: What are checks and balances?
 A: Each branch limits the others.
-Choices: 1929 through the 1930s. ; Reform of industry, politics and society.
+Choices: Two-thirds vote of both houses. ; The post-war rebuilding and integration era.
 Why: Prevents tyranny. None.
 
 Type: short
 Q: How can Congress override a veto?
 A: Two-thirds vote of both houses.
-Choices: By state population. ; Roosevelt's relief, recovery and reform programs.
+Choices: Abolished slavery. ; 1787.
 Why: Limits the president. Simple.
 
 Type: short
 Q: How many senators does each state have?
 A: Two.
-Choices: July 4, 1776. ; Due process and protection against self-incrimination.
+Choices: Religion, speech, press, assembly and petition. ; 1920 with the 19th Amendment.
 Why: Equal representation. By population.
 
 Type: short
 Q: How is House representation set?
 A: By state population.
-Choices: The first ten amendments. ; Balanced slave and free states.
+Choices: July 4, 1776. ; Judicial review.
 Why: 435 seats. Equal.
 
 Type: short
 Q: How many justices sit on the Supreme Court?
 A: Nine.
-Choices: 1861 to 1865. ; The first ten amendments.
+Choices: Two-thirds vote of both houses. ; Judicial review.
 Why: Appointed for life. Twelve.
 
 Type: explain

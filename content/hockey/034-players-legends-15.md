@@ -33,47 +33,47 @@ Ron MacLean: Long-time host of Hockey Night in Canada.
 Type: short
 Q: Which players & legend fits this description: Coached Montreal to eight Cups.
 A: Toe Blake
-Choices: Mats Sundin ; Bobby Hull
+Choices: Mitch Marner ; Jason Robertson
 
 Type: short
 Q: Which players & legend fits this description: Coached the Islanders' four straight Cups.
 A: Al Arbour
-Choices: Ken Dryden ; Lucas Raymond
+Choices: Jack Hughes ; Brett Hull
 
 Type: short
 Q: Which players & legend fits this description: Coached the 1980 "Miracle on Ice" US team.
 A: Herb Brooks
-Choices: Steve Yzerman ; Connor McDavid
+Choices: Caroline Ouellette ; Paul Coffey
 
 Type: short
 Q: Which players & legend fits this description: Carolina's 2006 Cup-winning captain who coached them to the 2026 Cup.
 A: Rod Brind'Amour
-Choices: Denis Potvin ; Wayne Gretzky
+Choices: Kendall Coyne Schofield ; Nikita Kucherov
 
 Type: short
 Q: Which players & legend fits this description: Coached Florida to back-to-back Cups in 2024 and 2025.
 A: Paul Maurice
-Choices: Caroline Ouellette ; Roberto Luongo
+Choices: Dominik Hašek ; Jaromír Jágr
 
 Type: short
 Q: Which players & legend fits this description: Tampa Bay coach with two Cups and Canada's 4 Nations coach.
 A: Jon Cooper
-Choices: Aleksander Barkov ; Sam Reinhart
+Choices: Peter Forsberg ; Gerard Gallant
 
 Type: short
 Q: Which players & legend fits this description: Won the Cup with Detroit and two Olympic golds with Canada.
 A: Mike Babcock
-Choices: Aleksander Barkov ; Mark Scheifele
+Choices: Adam Fox ; Jordan Binnington
 
 Type: short
 Q: Which players & legend fits this description: Flamboyant "Coach's Corner" commentator on Hockey Night in Canada for decades.
 A: Don Cherry
-Choices: Juuse Saros ; Bobby Hull
+Choices: Sergei Bobrovsky ; Cassie Campbell-Pascall
 
 Type: short
 Q: Which players & legend fits this description: Long-time host of Hockey Night in Canada.
 A: Ron MacLean
-Choices: Jordan Staal ; J.T. Miller
+Choices: Herb Brooks ; Bobby Hull
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Toe Blake, Al Arbour, Herb Brooks, Rod Brind'Amour).

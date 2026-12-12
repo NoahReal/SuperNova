@@ -31,42 +31,42 @@ AGI: Artificial general intelligence: AI matching humans across most tasks; timi
 Type: short
 Q: Which ai basic fits this description: Turning words or items into lists of numbers so similar meanings sit close together.
 A: Embeddings
-Choices: Training ; AI agents
+Choices: Unsupervised learning ; Fine-tuning and RLHF
 
 Type: short
 Q: Which ai basic fits this description: The model looks up documents and answers from them, reducing hallucination.
 A: RAG (retrieval-augmented generation)
-Choices: Gradient descent ; Natural language processing (NLP)
+Choices: Supervised learning ; Canada's AI role
 
 Type: short
 Q: Which ai basic fits this description: AI that takes multi-step actions with tools: browsing, coding, using apps.
 A: AI agents
-Choices: Gradient descent ; Fine-tuning and RLHF
+Choices: Embeddings ; Bias
 
 Type: short
 Q: Which ai basic fits this description: AI that understands images and video: face unlock, self-driving, medical scans.
 A: Computer vision
-Choices: Large language model (LLM) ; Deep learning
+Choices: Scaling laws ; RAG (retrieval-augmented generation)
 
 Type: short
 Q: Which ai basic fits this description: AI for human language: translation, chatbots, summarising.
 A: Natural language processing (NLP)
-Choices: Artificial intelligence (AI) ; Canada's AI role
+Choices: Machine learning (ML) ; AlphaGo (2016)
 
 Type: short
 Q: Which ai basic fits this description: Predict what you'll like on Netflix, YouTube, TikTok and Amazon.
 A: Recommendation systems
-Choices: RAG (retrieval-augmented generation) ; ImageNet moment (2012)
+Choices: Hallucination ; Large language model (LLM)
 
 Type: short
 Q: Which ai basic fits this description: Models get predictably better with more data, compute and parameters.
 A: Scaling laws
-Choices: Canada's AI role ; Large language model (LLM)
+Choices: Alignment and AI safety ; Machine learning (ML)
 
 Type: short
 Q: Which ai basic fits this description: Artificial general intelligence: AI matching humans across most tasks, timing hotly debated.
 A: AGI
-Choices: Hallucination ; Training
+Choices: Fine-tuning and RLHF ; Supervised learning
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Embeddings, RAG (retrieval-augmented generation), AI agents, Computer vision).

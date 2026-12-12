@@ -65,49 +65,49 @@ New Zealand: Naming Auckland.
 Type: short
 Q: What is the capital of Saudi Arabia?
 A: Riyadh.
-Choices: Taipei. ; Tokyo.
+Choices: Hanoi. ; Sydney.
 Why: It is the political and economic centre. Naming Jeddah.
 
 Type: short
 Q: What is the capital of Iran?
 A: Tehran.
-Choices: Sydney. ; Wellington.
+Choices: Wellington. ; Riyadh.
 Why: It lies near the Alborz mountains. Naming Isfahan.
 
 Type: short
 Q: What is the capital of Iraq?
 A: Baghdad.
-Choices: New Delhi. ; Seoul.
+Choices: Islamabad. ; New Delhi.
 Why: It sits on the Tigris. Naming Basra.
 
 Type: recall
 Q: What city serves as the seat of government of Israel?
 A: Jerusalem, though its status is disputed internationally.
-Choices: A Pacific zone of intense volcanic and earthquake activity. ; A city-state and major trade hub at the tip of the Malay Peninsula.
+Choices: Jakarta, with Nusantara being developed as the new capital. ; A large share of the world's oil exports pass through it.
 Why: Many embassies are in Tel Aviv. Treating the status as settled.
 
 Type: short
 Q: What strait divides European and Asian Istanbul?
 A: The Bosphorus.
-Choices: In northern China and southern Mongolia. ; Tehran.
+Choices: Hanoi. ; On Honshu, Japan.
 Why: It links the Black Sea to the Sea of Marmara. Naming the Dardanelles.
 
 Type: short
 Q: Which country is Dubai in?
 A: The United Arab Emirates.
-Choices: Wellington. ; On Honshu, Japan.
+Choices: Wellington. ; Baghdad.
 Why: It is one of seven emirates. Calling it a country.
 
 Type: short
 Q: What is Australia's largest city?
 A: Sydney.
-Choices: Bangkok. ; Tokyo.
+Choices: On Honshu, Japan. ; Baghdad.
 Why: Canberra is the capital. Naming Canberra.
 
 Type: short
 Q: What is the capital of New Zealand?
 A: Wellington.
-Choices: Manila. ; Riyadh.
+Choices: Hanoi. ; The United Arab Emirates.
 Why: Auckland is the largest city. Naming Auckland.
 
 Type: explain

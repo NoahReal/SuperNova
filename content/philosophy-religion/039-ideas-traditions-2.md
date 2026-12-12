@@ -65,49 +65,49 @@ Pascal's wager: Many objections, such as which god to bet on.
 Type: recall
 Q: What are the Five Pillars of Islam?
 A: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj.
-Choices: People mistake shadows for reality until education turns them to truth. ; Existence precedes essence: people create meaning through choices, per Sartre.
+Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; Many ground ethics in divine command, natural law or compassion and karma.
 Why: They structure Muslim practice. Practice varies by community.
 
 Type: short
 Q: What are central texts of Judaism?
 A: The Torah and the Talmud.
-Choices: Teaching through questions that expose contradictions. ; Dharma, karma, samsara and moksha.
+Choices: Dharma, karma, samsara and moksha. ; Catholic, Orthodox and Protestant.
 Why: Law and interpretation guide life. Movements differ on observance.
 
 Type: short
 Q: What are main branches of Christianity?
 A: Catholic, Orthodox and Protestant.
-Choices: The Torah and the Talmud. ; Dharma, karma, samsara and moksha.
+Choices: Dharma, karma, samsara and moksha. ; Teaching through questions that expose contradictions.
 Why: Split by the 1054 schism and Reformation. Doctrinal differences remain.
 
 Type: recall
 Q: What does Confucius emphasize?
 A: Filial piety, social harmony and moral cultivation.
-Choices: If God is all-good and all-powerful, why is there suffering? ; Believing in God has infinite upside and little cost, so it is rational to believe.
+Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.
 Why: Relationships create order. Hierarchy can be rigid.
 
 Type: recall
 Q: What is the Tao?
 A: The natural way underlying all things, in the Tao Te Ching.
-Choices: People mistake shadows for reality until education turns them to truth. ; As a blank slate (tabula rasa) filled by experience.
+Choices: Perfect abstract forms exist beyond the physical world, and physical things imitate them. ; Filial piety, social harmony and moral cultivation.
 Why: Wu wei means acting without force. Hard to define in words.
 
 Type: recall
 Q: What is Sikhism?
 A: A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
-Choices: Traditional religious values lost authority, leaving a need to create new meaning. ; Filial piety, social harmony and moral cultivation.
+Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; Existence precedes essence: people create meaning through choices, per Sartre.
 Why: Equality and service are central. Often confused with other faiths.
 
 Type: recall
 Q: What is the problem of evil?
 A: If God is all-good and all-powerful, why is there suffering?
-Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; The principle that intentional actions have consequences shaping future lives.
+Choices: People mistake shadows for reality until education turns them to truth. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
 Why: Theodicies offer responses. No answer satisfies everyone.
 
 Type: recall
 Q: What is Pascal's wager?
 A: Believing in God has infinite upside and little cost, so it is rational to believe.
-Choices: Many ground ethics in divine command, natural law or compassion and karma. ; The principle that intentional actions have consequences shaping future lives.
+Choices: Perfect abstract forms exist beyond the physical world, and physical things imitate them. ; If every event is caused, can choices be free? Compatibilists say yes, determinists say no.
 Why: A decision-theory argument. Many objections, such as which god to bet on.
 
 Type: explain

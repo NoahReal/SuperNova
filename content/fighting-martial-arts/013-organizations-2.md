@@ -27,32 +27,32 @@ Glory: Top kickboxing league.
 Type: short
 Q: Which organization fits this description: Oldest sanctioning body (1921).
 A: WBA (World Boxing Association)
-Choices: IBJJF ; International Judo Federation
+Choices: ONE Championship ; WBC (World Boxing Council)
 
 Type: short
 Q: Which organization fits this description: One of the four major belts.
 A: IBF (International Boxing Federation)
-Choices: Pride Fighting Championships ; International Judo Federation
+Choices: IBJJF ; UFC (Ultimate Fighting Championship)
 
 Type: short
 Q: Which organization fits this description: Youngest of the four major belts (1988).
 A: WBO (World Boxing Organization)
-Choices: World Boxing ; WBC (World Boxing Council)
+Choices: The Ring magazine ; ADCC
 
 Type: short
 Q: Which organization fits this description: Its belt marks the "lineal" champion, publishes pound-for-pound rankings.
 A: The Ring magazine
-Choices: WBA (World Boxing Association) ; WBC (World Boxing Council)
+Choices: IBJJF ; IBF (International Boxing Federation)
 
 Type: short
 Q: Which organization fits this description: Took over Olympic boxing after the IOC removed the IBA.
 A: World Boxing
-Choices: PFL (Professional Fighters League) ; World Taekwondo
+Choices: PFL (Professional Fighters League) ; IBJJF
 
 Type: short
 Q: Which organization fits this description: Top kickboxing league.
 A: Glory
-Choices: ADCC ; ONE Championship
+Choices: Pride Fighting Championships ; K-1
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (WBA (World Boxing Association), IBF (International Boxing Federation), WBO (World Boxing Organization), The Ring magazine).

@@ -27,32 +27,32 @@ Senses: Sight, hearing, smell, taste, touch, plus balance and body position.
 Type: short
 Q: Which body system fits this description: Hormones regulate growth, metabolism, mood and reproduction.
 A: Endocrine
-Choices: Respiratory ; Nervous
+Choices: Reproductive ; Circulatory
 
 Type: short
 Q: Which body system fits this description: Defends against infection, antibodies and memory cells.
 A: Immune / lymphatic
-Choices: Integumentary ; Reproductive
+Choices: Senses ; Muscular
 
 Type: short
 Q: Which body system fits this description: Filters blood and removes waste as urine.
 A: Urinary
-Choices: Muscular ; Skeletal
+Choices: Circulatory ; Respiratory
 
 Type: short
 Q: Which body system fits this description: Skin is the largest organ, protection and temperature control.
 A: Integumentary
-Choices: Nervous ; Reproductive
+Choices: Reproductive ; Digestive
 
 Type: short
 Q: Which body system fits this description: Ovaries, uterus, testes
 A: Reproductive
-Choices: Circulatory ; Endocrine
+Choices: Skeletal ; Integumentary
 
 Type: short
 Q: Which body system fits this description: Sight, hearing, smell, taste, touch, plus balance and body position.
 A: Senses
-Choices: Respiratory ; Integumentary
+Choices: Digestive ; Muscular
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Endocrine, Immune / lymphatic, Urinary, Integumentary).

@@ -27,32 +27,32 @@ Bretton Woods (1944): Post-war system pegging currencies to the US dollar; creat
 Type: short
 Q: Which economic fits this description: 0 = perfect equality, 1 = one person has everything.
 A: Gini coefficient
-Choices: Behavioural economics ; GDP per capita
+Choices: Behavioural economics ; Diminishing returns
 
 Type: short
 Q: Which economic fits this description: Adam Smith's idea that self-interest in markets can benefit society.
 A: Invisible hand
-Choices: Fiscal policy ; Monetarism
+Choices: Business cycle ; Comparative advantage
 
 Type: short
 Q: Which economic fits this description: New innovations destroy old industries (Schumpeter).
 A: Creative destruction
-Choices: Tariffs ; National debt vs deficit
+Choices: Marginal analysis ; Tariffs
 
 Type: short
 Q: Which economic fits this description: 1929–1939 global collapse, led to Keynesian thinking.
 A: Great Depression
-Choices: Classical economics ; Exchange rates
+Choices: Marxian economics ; Balance of trade
 
 Type: short
 Q: Which economic fits this description: Post-war system pegging currencies to the US dollar, created the IMF and World Bank.
 A: Bretton Woods (1944)
-Choices: Perfect competition / monopoly / oligopoly ; Invisible hand
+Choices: Monetary policy ; National debt vs deficit
 
 Type: short
 Q: Which economic fits this description: US housing bubble and risky mortgages caused a global crash.
 A: 2008 financial crisis
-Choices: Supply and demand ; Austrian school
+Choices: Central bank ; GDP per capita
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gini coefficient, Invisible hand, Creative destruction, Great Depression).

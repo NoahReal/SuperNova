@@ -27,32 +27,32 @@ Venezuela crisis: Economic collapse; about 7.9 million+ emigrated.
 Type: short
 Q: Which latin america history fits this description: Sandinistas vs US-backed Contras.
 A: Nicaraguan Revolution and Contra War
-Choices: Colombia peace deal with FARC ; Haiti independence
+Choices: Túpac Amaru II rebellion ; Colombia peace deal with FARC
 
 Type: short
 Q: Which latin america history fits this description: About 75,000 killed.
 A: Salvadoran Civil War
-Choices: War of the Pacific ; Cuban Revolution
+Choices: Paraguayan War ; Classic Maya
 
 Type: short
 Q: Which latin america history fits this description: Britain defeated Argentina.
 A: Falklands War
-Choices: Chilean coup ; Moche and Nazca
+Choices: Conquest of the Incas ; Cuban independence from Spain
 
 Type: short
 Q: Which latin america history fits this description: Mexico joined free trade, Indigenous revolt in Chiapas.
 A: NAFTA and the Zapatista uprising
-Choices: Conquest of the Aztecs ; Mexican Revolution
+Choices: Cuban Revolution ; Chilean coup
 
 Type: short
 Q: Which latin america history fits this description: Ended a 50-year conflict.
 A: Colombia peace deal with FARC
-Choices: Haiti independence ; Potosí silver discovered
+Choices: Portugal reaches Brazil ; NAFTA and the Zapatista uprising
 
 Type: short
 Q: Which latin america history fits this description: Economic collapse, about 7.9 million+ emigrated.
 A: Venezuela crisis
-Choices: Mexican Revolution ; Brazil independence
+Choices: Colombia peace deal with FARC ; Portugal reaches Brazil
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nicaraguan Revolution and Contra War, Salvadoran Civil War, Falklands War, NAFTA and the Zapatista uprising).

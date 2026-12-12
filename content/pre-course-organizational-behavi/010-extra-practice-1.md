@@ -68,49 +68,49 @@ Maslow vs ERG: Treating needs as strictly ordered.
 Type: recall
 Q: What drives intrinsic motivation?
 A: Interest and satisfaction in the work itself.
-Choices: High cohesion and pressure for agreement that suppress dissent. ; Adds autonomy and meaningful tasks to a role.
+Choices: Adds autonomy and meaningful tasks to a role. ; Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it.
 Why: Design of engaging jobs. Assuming pay is the strongest motivator for everyone.
 
 Type: recall
 Q: How do people judge fairness at work?
 A: By comparing their input-to-outcome ratio with others.
-Choices: The forces that direct, energize and sustain effort toward goals. ; Leaders should adapt their style to followers' readiness.
+Choices: Legitimate, reward, coercive, expert and referent power. ; Leadership sets direction and inspires, management plans, organizes and controls.
 Why: Explains pay dissatisfaction. Assuming only absolute pay matters.
 
 Type: recall
 Q: What is transformational leadership?
 A: Inspiring followers through vision and individual attention.
-Choices: Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it. ; Noticing information that fits expectations and ignoring the rest.
+Choices: Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it. ; Giving employees more autonomy, responsibility and meaningful tasks.
 Why: Common leadership model. Equating it with charisma alone.
 
 Type: recall
 Q: What does job enrichment do?
 A: Adds autonomy and meaningful tasks to a role.
-Choices: By comparing their input-to-outcome ratio with others. ; Shared assumptions, values and norms that guide behaviour in a firm.
+Choices: High cohesion and pressure for agreement that suppress dissent. ; Shared values and norms that guide behaviour.
 Why: Improves motivation. Confusing it with simply adding workload.
 
 Type: recall
 Q: What is organisational culture?
 A: Shared values and norms that guide behaviour.
-Choices: The ability to perceive, understand and manage emotions in oneself and others. ; Inspiring followers through vision and individual attention.
+Choices: Leadership sets direction and inspires, management plans, organizes and controls. ; High cohesion and pressure for agreement that suppress dissent.
 Why: Shapes change efforts. Treating it as the slogans on a wall.
 
 Type: recall
 Q: What is a collaborative approach to conflict?
 A: Working to meet the core interests of both sides.
-Choices: Legitimate, reward, coercive, expert and referent power. ; The forces that direct, energize and sustain effort toward goals.
+Choices: Forming, storming, norming and performing, with adjourning later. ; The ability to perceive, understand and manage emotions in oneself and others.
 Why: Negotiation basics. Compromising when a joint solution exists.
 
 Type: recall
 Q: What is motivation in OB?
 A: The forces that direct, energize and sustain effort toward goals.
-Choices: Shared values and norms that guide behaviour. ; By comparing their input-to-outcome ratio with others.
+Choices: Inspire followers through vision, stimulation and individual attention to exceed expectations. ; Individuals exerting less effort in a group than alone.
 Why: Managers influence performance through it. Equating motivation with ability.
 
 Type: recall
 Q: How does ERG theory differ from Maslow's hierarchy?
 A: ERG groups needs into existence, relatedness and growth and allows several needs at once and regression.
-Choices: Letting one positive trait influence overall judgement of a person. ; Leadership sets direction and inspires, management plans, organizes and controls.
+Choices: Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it. ; Leaders should adapt their style to followers' readiness.
 Why: It is more flexible than a strict hierarchy. Treating needs as strictly ordered.
 
 Type: explain

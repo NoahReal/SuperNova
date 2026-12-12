@@ -59,43 +59,43 @@ Monoclonal: Natural.
 Type: short
 Q: What do B cells do?
 A: Make antibodies.
-Choices: Single-stranded with uracil and ribose. ; Making RNA from a DNA template.
+Choices: DNA to RNA to protein. ; Making a genetically identical copy.
 Why: Plasma. Kill.
 
 Type: short
 Q: What is an antigen?
 A: A molecule triggering an immune response.
-Choices: Genetic instructions. ; Amplifies DNA.
+Choices: Kill infected cells and coordinate responses. ; Making a genetically identical copy.
 Why: Targets. Antibody.
 
 Type: short
 Q: Why do memory cells matter?
 A: They enable faster responses on re-exposure.
-Choices: Reading the full DNA sequence. ; Genetic instructions.
+Choices: Reading the full DNA sequence. ; Specific defence with memory.
 Why: Vaccines. Slower.
 
 Type: recall
 Q: What is an autoimmune disease?
 A: The immune system attacks the body's own tissue.
-Choices: Three bases coding for an amino acid. ; A gene-editing tool using guided Cas9 cuts.
+Choices: Heritable changes in gene expression without altering DNA. ; One that shows in the phenotype with one copy.
 Why: Lupus. Weak.
 
 Type: short
 Q: What is an allergy?
 A: An overreaction to a harmless antigen.
-Choices: Amplifies DNA. ; AUG.
+Choices: A change in DNA sequence. ; DNA to RNA to protein.
 Why: IgE. Infection.
 
 Type: recall
 Q: How do mRNA vaccines work?
 A: They instruct cells to make an antigen to train immunity.
-Choices: Cells that can become other cell types. ; One that shows in the phenotype with one copy.
+Choices: The immune system attacks the body's own tissue. ; A gene-editing tool using guided Cas9 cuts.
 Why: Not DNA changing. Live virus.
 
 Type: short
 Q: What are monoclonal antibodies?
 A: Lab-made identical antibodies targeting one antigen.
-Choices: Males have one X chromosome. ; Kill infected cells and coordinate responses.
+Choices: Specific defence with memory. ; Control which genes are turned on.
 Why: Therapy. Natural.
 
 Type: explain

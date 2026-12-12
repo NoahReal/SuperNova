@@ -62,43 +62,43 @@ Down payment: Using all savings.
 Type: recall
 Q: What is the 50/30/20 rule?
 A: About 50% needs, 30% wants and 20% savings and debt.
-Choices: Pays a benefit if you die within a set term. ; A system with rising rates on higher income slices.
+Choices: A loan whose interest changes with market rates. ; A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
 Why: It is a rough guide. Treating it as law.
 
 Type: short
 Q: What does pay yourself first mean?
 A: Saving before spending.
-Choices: More time lets compounding work. ; They compound against returns.
+Choices: More time lets compounding work. ; Assets minus liabilities.
 Why: It builds the habit. Saving what is left.
 
 Type: short
 Q: How is net worth calculated?
 A: Assets minus liabilities.
-Choices: Investing fixed amounts regularly. ; The mix of asset classes.
+Choices: Investing fixed amounts regularly. ; More time lets compounding work.
 Why: It tracks progress. Using income.
 
 Type: recall
 Q: What is credit utilization?
 A: The share of available credit you use.
-Choices: Pays a benefit if you die within a set term. ; A monthly payment to most seniors in Canada.
+Choices: A loan whose interest changes with market rates. ; A loan whose rate stays constant for the term.
 Why: Lower is better. Using total debt.
 
 Type: recall
 Q: What is a fixed-rate mortgage?
 A: A loan whose rate stays constant for the term.
-Choices: A system with rising rates on higher income slices. ; Pressure to act urgently or pay by gift card.
+Choices: Use strong passwords, monitor accounts and avoid sharing sensitive data. ; Adjusting a portfolio back to target mix.
 Why: It gives payment certainty. Calling it variable.
 
 Type: recall
 Q: What is a variable-rate loan?
 A: A loan whose interest changes with market rates.
-Choices: A monthly payment to most seniors in Canada. ; A public pension funded by workers and employers.
+Choices: It replaces income if you cannot work. ; Half of the gain is generally taxable.
 Why: Payments can rise. Assuming lower always.
 
 Type: recall
 Q: Why does a larger down payment help?
 A: It lowers the loan and interest cost.
-Choices: Pressure to act urgently or pay by gift card. ; A system with rising rates on higher income slices.
+Choices: A system with rising rates on higher income slices. ; A public pension funded by workers and employers.
 Why: Insurance may be avoided. Using all savings.
 
 Type: explain

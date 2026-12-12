@@ -31,42 +31,42 @@ Survivorship bias in data: Analyzing only the cases that survived a selection pr
 Type: short
 Q: Which scientific reasoning fits this description: Claims that look scientific but lack testability and evidence
 A: Pseudoscience
-Choices: Sample size ; Law of large numbers
+Choices: Survivorship bias in data ; Statistical significance
 
 Type: short
 Q: Which scientific reasoning fits this description: Evidence from personal stories rather than controlled study
 A: Anecdotal evidence
-Choices: Survivorship bias in data ; Publication bias
+Choices: Sample size ; Survivorship bias in data
 
 Type: short
 Q: Which scientific reasoning fits this description: How common something is in the general population
 A: Base rate
-Choices: Operational definition ; Effect size
+Choices: Sample size ; Law of large numbers
 
 Type: short
 Q: Which scientific reasoning fits this description: Hiding group assignment to prevent bias
 A: Blinding
-Choices: Replication crisis ; Peer review
+Choices: Effect size ; Systematic review
 
 Type: short
 Q: Which scientific reasoning fits this description: Defining a concept by how it will be measured
 A: Operational definition
-Choices: Randomized controlled trial ; Pseudoscience
+Choices: Systematic review ; Placebo effect
 
 Type: short
 Q: Which scientific reasoning fits this description: Reporting only favourable results
 A: Cherry picking data
-Choices: Law of large numbers ; Effect size
+Choices: p-value ; Base rate
 
 Type: short
 Q: Which scientific reasoning fits this description: Natural variation between a sample and the population
 A: Sampling error
-Choices: Meta-analysis ; Pseudoscience
+Choices: Statistical significance ; Publication bias
 
 Type: short
 Q: Which scientific reasoning fits this description: Analyzing only the cases that survived a selection process
 A: Survivorship bias in data
-Choices: Operational definition ; Pseudoscience
+Choices: Base rate ; Blinding
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pseudoscience, Anecdotal evidence, Base rate, Blinding).

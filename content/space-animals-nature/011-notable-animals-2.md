@@ -31,42 +31,42 @@ Arctic tern: Longest migration, pole to pole.
 Type: short
 Q: Which notable animal fits this description: Common across PEI.
 A: Red fox
-Choices: North Atlantic right whale ; Arctic tern
+Choices: Saltwater crocodile ; Honeybee
 
 Type: short
 Q: Which notable animal fits this description: Highly intelligent, use echolocation.
 A: Dolphin
-Choices: Arctic tern ; Red fox
+Choices: Red fox ; Beaver
 
 Type: short
 Q: Which notable animal fits this description: Only mammal capable of true flight.
 A: Bat
-Choices: Peregrine falcon ; Passenger pigeon
+Choices: Red fox ; Monarch butterfly
 
 Type: short
 Q: Which notable animal fits this description: Egg-laying mammal with a duck bill.
 A: Platypus
-Choices: Great white shark ; Giraffe
+Choices: Peregrine falcon ; Red fox
 
 Type: short
 Q: Which notable animal fits this description: Fastest animal in a dive.
 A: Peregrine falcon
-Choices: Atlantic salmon ; Tardigrade
+Choices: Atlantic cod ; Beaver
 
 Type: short
 Q: Which notable animal fits this description: Large raptor common in the Maritimes.
 A: Bald eagle
-Choices: Moose ; Platypus
+Choices: Atlantic salmon ; Giraffe
 
 Type: short
 Q: Which notable animal fits this description: On the Canadian $1 coin ("loonie").
 A: Common loon
-Choices: Emperor penguin ; North Atlantic right whale
+Choices: Red fox ; Arctic tern
 
 Type: short
 Q: Which notable animal fits this description: Longest migration, pole to pole.
 A: Arctic tern
-Choices: African elephant ; Polar bear
+Choices: Passenger pigeon ; Monarch butterfly
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Red fox, Dolphin, Bat, Platypus).

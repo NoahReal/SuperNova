@@ -68,49 +68,49 @@ Hi-Lo card counting: Casinos detect and ban counters and multiple decks dilute t
 Type: recall
 Q: How do you win at blackjack?
 A: Beat the dealer by getting closer to 21 without going over, face cards count 10 and aces 1 or 11.
-Choices: A hand with an ace counted as 11 that cannot bust on one more card. ; Aces give two chances at 21 and a pair of 8 (16) is the worst hand, so splitting improves it.
+Choices: The player acts first so busts before the dealer plays, basic strategy reduces edge to about 0.5%. ; A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard.
 Why: Dealer must follow fixed rules (hit to 16, stand on 17), so the player has all the decisions. Busting loses immediately even if the dealer later busts.
 
 Type: recall
 Q: Why does the casino win in the long run at blackjack?
 A: The player acts first so busts before the dealer plays, basic strategy reduces edge to about 0.5%.
-Choices: Beat the dealer by getting closer to 21 without going over, face cards count 10 and aces 1 or 11. ; Count 2-6 as +1, 7-9 as 0, and 10-A as -1, a high count means more tens and aces remain, favouring the player.
+Choices: Hit, stand starting against dealer 4 through 6. ; A hand with an ace counted as 11 that cannot bust on one more card.
 Why: Order of play gives the house an advantage on every hand. Poor play can raise edge above 2%.
 
 Type: recall
 Q: What is basic strategy?
 A: A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard.
-Choices: Beat the dealer by getting closer to 21 without going over, face cards count 10 and aces 1 or 11. ; It pays 2 to 1 on whether the dealer has blackjack, but the true odds are worse (about 9 to 4).
+Choices: It pays 2 to 1 on whether the dealer has blackjack, but the true odds are worse (about 9 to 4). ; Beat the dealer by getting closer to 21 without going over, face cards count 10 and aces 1 or 11.
 Why: It maximises expected return given only the cards visible. Memorising it is boring and does not beat the casino without counting.
 
 Type: recall
 Q: Should you hit or stand on hard 12 against a dealer 2 or 3?
 A: Hit, stand starting against dealer 4 through 6.
-Choices: The player acts first so busts before the dealer plays, basic strategy reduces edge to about 0.5%. ; A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard.
+Choices: It pays 2 to 1 on whether the dealer has blackjack, but the true odds are worse (about 9 to 4). ; A hand with an ace counted as 11 that cannot bust on one more card.
 Why: Dealer 4-6 busts most often, so standing lets them bust, while 2 and 3 bust less. Hitting risks busting on 12 with 31% chance but still correct.
 
 Type: recall
 Q: What is a soft hand?
 A: A hand with an ace counted as 11 that cannot bust on one more card.
-Choices: Count 2-6 as +1, 7-9 as 0, and 10-A as -1, a high count means more tens and aces remain, favouring the player. ; Hit, stand starting against dealer 4 through 6.
+Choices: Aces give two chances at 21 and a pair of 8 (16) is the worst hand, so splitting improves it. ; A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard.
 Why: The ace can switch to 1, giving flexibility to double or hit. Soft hands become hard when drawing a card that would bust.
 
 Type: recall
 Q: Why always split aces and eights?
 A: Aces give two chances at 21 and a pair of 8 (16) is the worst hand, so splitting improves it.
-Choices: It pays 2 to 1 on whether the dealer has blackjack, but the true odds are worse (about 9 to 4). ; Hit, stand starting against dealer 4 through 6.
+Choices: Count 2-6 as +1, 7-9 as 0, and 10-A as -1, a high count means more tens and aces remain, favouring the player. ; The player acts first so busts before the dealer plays, basic strategy reduces edge to about 0.5%.
 Why: Splitting turns one bad hand into two decent starts. Splitting costs a second bet and can lead to two losses.
 
 Type: recall
 Q: Why is insurance a bad bet?
 A: It pays 2 to 1 on whether the dealer has blackjack, but the true odds are worse (about 9 to 4).
-Choices: A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard. ; Beat the dealer by getting closer to 21 without going over, face cards count 10 and aces 1 or 11.
+Choices: A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard. ; Count 2-6 as +1, 7-9 as 0, and 10-A as -1, a high count means more tens and aces remain, favouring the player.
 Why: The house edge on insurance is around 7%. Counters may take insurance when many tens remain.
 
 Type: recall
 Q: How does Hi-Lo counting give an edge?
 A: Count 2-6 as +1, 7-9 as 0, and 10-A as -1, a high count means more tens and aces remain, favouring the player.
-Choices: The player acts first so busts before the dealer plays, basic strategy reduces edge to about 0.5%. ; A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard.
+Choices: Aces give two chances at 21 and a pair of 8 (16) is the worst hand, so splitting improves it. ; It pays 2 to 1 on whether the dealer has blackjack, but the true odds are worse (about 9 to 4).
 Why: Rich decks increase blackjack chances and doubling success, so you raise bets when the count is high. Casinos detect and ban counters and multiple decks dilute the effect.
 
 Type: explain

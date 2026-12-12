@@ -32,42 +32,42 @@ Explain: Perspective & scale. Foreground, midground, and background—plus relat
 Type: recall
 Q: Explain: Three-act story structure.
 A: Setup (characters, world, inciting incident), confrontation (rising stakes, obstacles), and resolution.
-Choices: Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs. ; Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings.
+Choices: Noticing small wins and everyday stability counteracts the brain's natural negativity bias. ; Separate tasks by urgent vs. important so urgent trivia doesn't crowd out high-impact work.
 
 Type: recall
 Q: Explain: Protagonist vs. antagonist.
 A: The protagonist drives or experiences the central arc, the antagonist creates major opposition (not always a villain).
-Choices: Rule of thirds, contrast, balance, negative space, and focal point guide where the viewer's eye lands. ; Ask "And then what?" after the immediate effect so you don't solve a short-term problem by creating a bigger one.
+Choices: Rule of thirds, contrast, balance, negative space, and focal point guide where the viewer's eye lands. ; Showing up moderately most days beats sporadic bursts of extreme effort followed by burnout.
 
 Type: recall
 Q: Explain: Show, don't just tell.
 A: Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone.
-Choices: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. ; Setup (characters, world, inciting incident), confrontation (rising stakes, obstacles), and resolution.
+Choices: Roughly 80% of effects often come from about 20% of causes—useful as a rough heuristic, not a strict law. ; You don't need to memorize every detail—knowing the core concepts and where to look up the rest is true general knowledge.
 
 Type: recall
 Q: Explain: Mythic archetypes.
 A: Recurring story patterns (the mentor, the trickster, the threshold crossing) appear across world cultures.
-Choices: Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone. ; Every meeting should have a clear purpose, an agenda or decision goal, and owners for next steps.
+Choices: The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles. ; Rule of thirds, contrast, balance, negative space, and focal point guide where the viewer's eye lands.
 
 Type: recall
 Q: Explain: Musical rhythm & meter.
 A: Beat is the steady pulse, tempo is speed, time signature groups beats (e.g., 4/4 common time vs. 3/4 waltz).
-Choices: Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. ; Customary tipping rates and service-charge rules vary widely by country—always check local norms before traveling.
+Choices: Roughly 80% of effects often come from about 20% of causes—useful as a rough heuristic, not a strict law. ; People usually respond to how they are measured and rewarded—check incentives when behavior seems odd.
 
 Type: recall
 Q: Explain: Major vs. minor keys.
 A: Major scales often sound brighter or more resolved, minor scales often sound somber, tense, or expressive.
-Choices: Know where your judgment is earned and reliable, and recognize when you're outside your depth. ; Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices.
+Choices: Rule of thirds, contrast, balance, negative space, and focal point guide where the viewer's eye lands. ; Compare price per 100 g or per unit rather than sticker price alone to spot real value.
 
 Type: recall
 Q: Explain: Visual composition basics.
 A: Rule of thirds, contrast, balance, negative space, and focal point guide where the viewer's eye lands.
-Choices: Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them. ; Learning languages, building strength, growing businesses, and earning trust all have slow early phases before momentum shows.
+Choices: You don't have to agree with someone's conclusion to understand the premise they're starting from. ; You don't need to memorize every detail—knowing the core concepts and where to look up the rest is true general knowledge.
 
 Type: recall
 Q: Explain: Perspective & scale.
 A: Foreground, midground, and background—plus relative scale—create depth on a flat surface.
-Choices: Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate. ; Major scales often sound brighter or more resolved, minor scales often sound somber, tense, or expressive.
+Choices: Cue → craving/routine → reward, changing cues and friction makes new habits stick easier than willpower alone. ; Focused, uninterrupted blocks tackle hard thinking, shallow tasks (email, routine admin) belong in batches.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Three-act story structure, Protagonist vs. antagonist, Show, don't just tell, Mythic archetypes).

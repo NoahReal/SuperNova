@@ -47,31 +47,31 @@ Why ice floats: Ponds freeze from the top, protecting life below.
 Type: recall
 Q: What happens when baking soda meets vinegar?
 A: An acid-base reaction produces carbon dioxide gas.
-Choices: Water expands when freezing into an open lattice, making ice less dense than liquid. ; Lower air pressure means less pressure to overcome, so it boils at lower temperature.
+Choices: Shorter blue wavelengths are scattered more by air molecules (Rayleigh scattering). ; Lower air pressure means less pressure to overcome, so it boils at lower temperature.
 Why: Bubbles are CO2 from the reaction. It does not make a good cleaner when mixed, because it neutralizes both.
 
 Type: recall
 Q: How does insulation work?
 A: It traps air or slows heat flow, since air is a poor conductor.
-Choices: Iron reacts with oxygen and water to form iron oxide. ; Shorter blue wavelengths are scattered more by air molecules (Rayleigh scattering).
+Choices: Friction transfers electrons, building up charge that discharges on touching metal. ; Water expands when freezing into an open lattice, making ice less dense than liquid.
 Why: Heat flows by conduction, convection and radiation. Moisture reduces its effectiveness.
 
 Type: recall
 Q: Why do you get shocked after walking on a carpet?
 A: Friction transfers electrons, building up charge that discharges on touching metal.
-Choices: Shorter blue wavelengths are scattered more by air molecules (Rayleigh scattering). ; It trades distance for force, so a small force over a long distance lifts a big load.
+Choices: It traps air or slows heat flow, since air is a poor conductor. ; An acid-base reaction produces carbon dioxide gas.
 Why: Dry air keeps charge from leaking away. Humidity reduces static.
 
 Type: recall
 Q: How does a lever help?
 A: It trades distance for force, so a small force over a long distance lifts a big load.
-Choices: Shorter blue wavelengths are scattered more by air molecules (Rayleigh scattering). ; It lowers the freezing point of water, so ice melts at lower temperatures.
+Choices: Iron reacts with oxygen and water to form iron oxide. ; An acid-base reaction produces carbon dioxide gas.
 Why: Force times distance stays constant. You move farther to lift easily.
 
 Type: recall
 Q: Why does ice float?
 A: Water expands when freezing into an open lattice, making ice less dense than liquid.
-Choices: Friction transfers electrons, building up charge that discharges on touching metal. ; It trades distance for force, so a small force over a long distance lifts a big load.
+Choices: It traps air or slows heat flow, since air is a poor conductor. ; Friction transfers electrons, building up charge that discharges on touching metal.
 Why: Hydrogen bonds hold molecules apart. Ponds freeze from the top, protecting life below.
 
 Type: explain

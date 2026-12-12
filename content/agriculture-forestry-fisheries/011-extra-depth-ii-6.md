@@ -53,37 +53,37 @@ Food security: Farm size.
 Type: short
 Q: What is bottom trawling?
 A: Dragging nets along the seabed.
-Choices: Synthetic fertilizers and pesticides. ; Disease, escapes and pollution risks.
+Choices: To stabilize income and food supply. ; Output per unit of land.
 Why: It damages habitats. Hook and line.
 
 Type: recall
 Q: What happened to Atlantic cod?
 A: The northern stock collapsed and was closed in 1992.
-Choices: Controls production of dairy and poultry to stabilize prices. ; It breaks pest cycles and restores soil nutrients.
+Choices: It can build fuel and worsen later fires. ; One whose genes were altered by engineering.
 Why: Newfoundland impact. Thrived.
 
 Type: short
 Q: What does the MSC label certify?
 A: Sustainable wild-caught fisheries.
-Choices: Cattle through enteric fermentation. ; Reliable access to sufficient nutritious food.
+Choices: Dragging nets along the seabed. ; Removing all trees in an area.
 Why: Consumer guide. Farmed only.
 
 Type: recall
 Q: What is an exclusive economic zone?
 A: Waters extending 200 nautical miles where a state controls resources.
-Choices: Protect soil and add nutrients between cash crops. ; Feed needed per unit of weight gain.
+Choices: It breaks pest cycles and restores soil nutrients. ; Controls production of dairy and poultry to stabilize prices.
 Why: Fish rights. Territorial.
 
 Type: short
 Q: Why are salmon farms controversial?
 A: Disease, escapes and pollution risks.
-Choices: Wood from responsibly managed forests. ; It holds biodiversity and stores carbon.
+Choices: Wind and water removing bare soil. ; They extend seasons and control climate.
 Why: Wild stocks affected. None.
 
 Type: short
 Q: What is food security?
 A: Reliable access to sufficient nutritious food.
-Choices: Synthetic fertilizers and pesticides. ; Nitrogen, phosphorus and potassium.
+Choices: Heats milk to kill pathogens. ; Synthetic fertilizers and pesticides.
 Why: Four pillars. Farm size.
 
 Type: explain

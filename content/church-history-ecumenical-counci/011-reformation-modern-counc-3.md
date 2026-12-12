@@ -59,43 +59,43 @@ Seven councils of the East: Oriental Orthodox accept only the first three.
 Type: recall
 Q: What was the Azusa Street Revival (1906)?
 A: A Los Angeles revival that launched modern Pentecostalism.
-Choices: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. ; English Protestants who wanted to purify the Church of England and founded colonies in New England.
+Choices: English Protestants who wanted to purify the Church of England and founded colonies in New England. ; A challenge to the sale of indulgences, launching the Reformation in Wittenberg.
 Why: Emphasis on the Holy Spirit and tongues. Pentecostalism became one of the fastest-growing movements.
 
 Type: recall
 Q: What did the Second Vatican Council do?
 A: It allowed vernacular Mass, affirmed the laity's role, religious freedom and dialogue with other faiths.
-Choices: English Protestants who wanted to purify the Church of England and founded colonies in New England. ; Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
+Choices: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. ; Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
 Why: John XXIII opened it to aggiornamento. Interpretation of its reforms is still contested.
 
 Type: recall
 Q: What is the ecumenical movement?
 A: Efforts for Christian unity, such as the World Council of Churches (1948).
-Choices: Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva. ; Luther refused to recant before Charles V and was outlawed.
+Choices: It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio). ; Twenty-one, from Nicaea I (325) to Vatican II (1962-65).
 Why: Shared witness and reconciliation. Doctrinal differences remain.
 
 Type: recall
 Q: What happened in 1965?
 A: Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054.
-Choices: Papal primacy and infallibility when the pope speaks ex cathedra on faith and morals. ; An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
+Choices: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. ; Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
 Why: Symbolic reconciliation. Full communion has not been restored.
 
 Type: recall
 Q: Where is Christianity growing fastest?
 A: In Africa, Asia and Latin America, while declining in much of Europe.
-Choices: Radical reformers who practiced adult baptism and separation of church and state. ; Efforts for Christian unity, such as the World Council of Churches (1948).
+Choices: An order approved in 1540 under Ignatius Loyola, devoted to education, mission and papal obedience. ; Efforts for Christian unity, such as the World Council of Churches (1948).
 Why: The center of gravity moved south. Pentecostal and charismatic movements lead growth.
 
 Type: recall
 Q: How many ecumenical councils does the Catholic Church recognize?
 A: Twenty-one, from Nicaea I (325) to Vatican II (1962-65).
-Choices: Efforts for Christian unity, such as the World Council of Churches (1948). ; Radical reformers who practiced adult baptism and separation of church and state.
+Choices: Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054. ; A challenge to the sale of indulgences, launching the Reformation in Wittenberg.
 Why: The East accepts only the first seven. Different counts reflect the split.
 
 Type: recall
 Q: Which are the seven councils accepted by Eastern Orthodoxy?
 A: Nicaea I, Constantinople I, Ephesus, Chalcedon, Constantinople II, Constantinople III and Nicaea II.
-Choices: Henry IV granted French Huguenots limited toleration. ; Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
+Choices: Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment. ; In Africa, Asia and Latin America, while declining in much of Europe.
 Why: They defined Trinity and Christology. Oriental Orthodox accept only the first three.
 
 Type: explain

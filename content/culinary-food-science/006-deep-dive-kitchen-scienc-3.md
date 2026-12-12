@@ -53,31 +53,31 @@ Meal prep: Food safety matters in storage.
 Type: recall
 Q: What makes mayonnaise stable?
 A: Lecithin in egg yolk binds oil and water.
-Choices: It suppresses bitterness and boosts other tastes. ; Briefly boiling food then plunging it into ice water.
+Choices: It removes surface starch for separate grains. ; Food keeps cooking from residual heat after removal.
 Why: Add oil slowly. Too warm splits it.
 
 Type: recall
 Q: What is the difference between herbs and spices?
 A: Herbs are leaves, spices come from seeds, bark or roots.
-Choices: The temperature at which oil starts to smoke and degrade. ; It removes surface starch for separate grains.
+Choices: Honing realigns the edge, sharpening removes metal. ; It removes surface starch for separate grains.
 Why: Add dried herbs early, fresh late. Old spices lose potency.
 
 Type: recall
 Q: How does a pressure cooker work?
 A: Higher pressure raises the boiling point, cooking faster.
-Choices: Salt changes proteins so they hold more water. ; Herbs are leaves, spices come from seeds, bark or roots.
+Choices: It removes surface starch for separate grains. ; Dry browns and crisps, moist tenderises tough cuts.
 Why: Saves time. Needs safe handling.
 
 Type: recall
 Q: Why rinse rice?
 A: It removes surface starch for separate grains.
-Choices: Food keeps cooking from residual heat after removal. ; It suppresses bitterness and boosts other tastes.
+Choices: Lecithin in egg yolk binds oil and water. ; It suppresses bitterness and boosts other tastes.
 Why: Water ratios vary by type. Sticky rice wants starch.
 
 Type: recall
 Q: What is the principle behind flavour pairing?
 A: Foods sharing aroma compounds often taste good together.
-Choices: Honing realigns the edge, sharpening removes metal. ; It eats sugar and produces carbon dioxide that makes dough rise.
+Choices: Honing realigns the edge, sharpening removes metal. ; The temperature at which oil starts to smoke and degrade.
 Why: Balance of sweet, sour, salt, bitter, umami. Culture shapes preferences.
 
 Type: short

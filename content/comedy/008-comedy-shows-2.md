@@ -29,37 +29,32 @@ This Hour Has 22 Minutes: Political satire from Halifax; Marg Delahunty ambushes
 Type: short
 Q: Which comedy show fits this description: John Cleese as a rude, panicky hotel owner, only 12 episodes.
 A: Fawlty Towers
-Choices: Curb Your Enthusiasm ; The Bear
+Choices: What We Do in the Shadows ; Frasier
 
 Type: short
 Q: Which comedy show fits this description: Boston bar "where everybody knows your name."
 A: Cheers
-Choices: Kim's Convenience ; I Love Lucy
-
-Type: short
-Q: Which comedy show fits this description: Scheming Edmund Blackadder across history.
-A: Blackadder
-Choices: The Office (UK / US) ; Letterkenny
+Choices: Seinfeld ; The Honeymooners
 
 Type: short
 Q: Which comedy show fits this description: Surreal Canadian troupe, "I'm crushing your head."
 A: Kids in the Hall
-Choices: M*A*S*H ; Fawlty Towers
+Choices: Brooklyn Nine-Nine ; Ted Lasso
 
 Type: short
 Q: Which comedy show fits this description: Longest-running US scripted primetime series, Springfield's dysfunctional family.
 A: The Simpsons
-Choices: Monty Python's Flying Circus ; Brooklyn Nine-Nine
+Choices: Schitt's Creek ; Abbott Elementary
 
 Type: short
 Q: Which comedy show fits this description: "Show about nothing", no hugging, no learning.
 A: Seinfeld
-Choices: M*A*S*H ; Veep
+Choices: Letterkenny ; Arrested Development
 
 Type: short
 Q: Which comedy show fits this description: Political satire from Halifax, Marg Delahunty ambushes politicians.
 A: This Hour Has 22 Minutes
-Choices: Letterkenny ; All in the Family
+Choices: Frasier ; Friends
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fawlty Towers, Cheers, Blackadder, Kids in the Hall).

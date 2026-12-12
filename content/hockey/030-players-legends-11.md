@@ -33,47 +33,47 @@ Sergei Fedorov: Detroit star and 1994 MVP.
 Type: short
 Q: Which players & legend fits this description: Played until age 48, three-time Norris winner.
 A: Chris Chelios
-Choices: Connor Hellebuyck ; Viacheslav Fetisov
+Choices: Jason Robertson ; Herb Brooks
 
 Type: short
 Q: Which players & legend fits this description: Won every major title: Cup, Olympics, Worlds, World Juniors, Memorial Cup.
 A: Scott Niedermayer
-Choices: Sergei Fedorov ; Jack Eichel
+Choices: Bobby Orr ; Sarah Nurse
 
 Type: short
 Q: Which players & legend fits this description: Imposing defenceman and 2000 MVP.
 A: Chris Pronger
-Choices: Pavel Bure ; Phil Esposito
+Choices: Ivan Demidov ; Tim Stützle
 
 Type: short
 Q: Which players & legend fits this description: Second in NHL career points, kept playing professionally in Czechia into his 50s.
 A: Jaromír Jágr
-Choices: Brad Marchand ; Mitch Marner
+Choices: Victor Hedman ; Scott Niedermayer
 
 Type: short
 Q: Which players & legend fits this description: "The Finnish Flash," scored a rookie-record 76 goals in 1992-93.
 A: Teemu Selänne
-Choices: Sam Reinhart ; Jack Eichel
+Choices: Kris Letang ; Nicklas Lidström
 
 Type: short
 Q: Which players & legend fits this description: Swedish star famous for an Olympic shootout goal on a stamp.
 A: Peter Forsberg
-Choices: Hilary Knight ; Aleksander Barkov
+Choices: Gavin McKenna ; Igor Shesterkin
 
 Type: short
 Q: Which players & legend fits this description: Long-time Maple Leafs captain.
 A: Mats Sundin
-Choices: Ken Dryden ; Kendall Coyne Schofield
+Choices: Cassie Campbell-Pascall ; David Pastrňák
 
 Type: short
 Q: Which players & legend fits this description: "The Russian Rocket," a thrilling goal scorer for Vancouver.
 A: Pavel Bure
-Choices: Denis Potvin ; Andrei Vasilevskiy
+Choices: Nicklas Lidström ; Ken Dryden
 
 Type: short
 Q: Which players & legend fits this description: Detroit star and 1994 MVP.
 A: Sergei Fedorov
-Choices: Quinn Hughes ; Alex Ovechkin
+Choices: Nicklas Lidström ; Brad Marchand
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chris Chelios, Scott Niedermayer, Chris Pronger, Jaromír Jágr).

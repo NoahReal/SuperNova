@@ -59,43 +59,43 @@ Metro oldest: Paris.
 Type: recall
 Q: What is an exchange rate?
 A: The price of one currency in another.
-Choices: Italy is green, white, red, Ireland is green, white, orange. ; Rail transit with lighter capacity than metro.
+Choices: 50 states and the 13 original colonies. ; Share of operating costs covered by fares.
 Why: Floating or fixed. Interest.
 
 Type: recall
 Q: What is a floating exchange rate?
 A: A rate set by market supply and demand.
-Choices: The price of one currency in another. ; Japan's high-speed bullet train network, opened 1964.
+Choices: 50 states and the 13 original colonies. ; Rail transit with lighter capacity than metro.
 Why: Canada's dollar. Fixed.
 
 Type: short
 Q: What is a currency peg?
 A: Fixing a currency's value to another.
-Choices: London's smart travel card. ; Dense mixed-use development near stations.
+Choices: The yen. ; Dense mixed-use development near stations.
 Why: Hong Kong dollar. Floating.
 
 Type: short
 Q: Why does inflation hurt currency value?
 A: It erodes purchasing power.
-Choices: The distance between rails. ; Oil sales priced in US dollars.
+Choices: The Canadian two-dollar coin. ; 24-hour service and many stations.
 Why: Prices rise. Strengthens.
 
 Type: short
 Q: What is the petrodollar?
 A: Oil sales priced in US dollars.
-Choices: 24-hour service and many stations. ; France's high-speed train.
+Choices: The loonie. ; The Canadian two-dollar coin.
 Why: Dollar demand. Euro.
 
 Type: short
 Q: What is bitcoin?
 A: A decentralized digital currency.
-Choices: India, Pakistan, Sri Lanka and others. ; The rand.
+Choices: Fixing a currency's value to another. ; Atlanta Hartsfield-Jackson.
 Why: Blockchain. Central bank.
 
 Type: short
 Q: Which is the world's oldest metro system?
 A: The London Underground, opened 1863.
-Choices: Extreme punctuality and very high ridership. ; India, Pakistan, Sri Lanka and others.
+Choices: A decentralized digital currency. ; The Canadian two-dollar coin.
 Why: The Tube. Paris.
 
 Type: explain

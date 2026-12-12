@@ -50,19 +50,19 @@ Why: Depth constraint. Saying length.
 Type: recall
 Q: What is a Panamax vessel?
 A: A ship sized to fit the original Panama Canal locks.
-Choices: It limits which ports and channels a vessel can use. ; A small vessel carrying containers between hubs and smaller ports.
+Choices: A small vessel carrying containers between hubs and smaller ports. ; It limits which ports and channels a vessel can use.
 Why: Size limit. Saying Suez.
 
 Type: recall
 Q: What is a Suezmax vessel?
 A: The largest ship able to transit the Suez Canal fully loaded.
-Choices: A ship sized to fit the original Panama Canal locks. ; A small vessel carrying containers between hubs and smaller ports.
+Choices: A small vessel carrying containers between hubs and smaller ports. ; It limits which ports and channels a vessel can use.
 Why: Size class. Saying Panama.
 
 Type: recall
 Q: What is a feeder ship?
 A: A small vessel carrying containers between hubs and smaller ports.
-Choices: It limits which ports and channels a vessel can use. ; A ship sized to fit the original Panama Canal locks.
+Choices: The largest ship able to transit the Suez Canal fully loaded. ; A ship sized to fit the original Panama Canal locks.
 Why: Hub model. Saying ocean liner.
 
 Type: explain

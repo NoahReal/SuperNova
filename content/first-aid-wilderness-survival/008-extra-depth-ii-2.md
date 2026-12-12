@@ -65,49 +65,49 @@ CPR: 60 per minute.
 Type: recall
 Q: What are signs of heat exhaustion?
 A: Heavy sweating, weakness, nausea and a fast pulse.
-Choices: Cool under running water for 20 minutes. ; Chest pressure, arm or jaw pain and sweating.
+Choices: Keep calm and still, immobilize and seek help. ; Boiling for one minute, filtering or chemical treatment.
 Why: Cool and hydrate. Dry skin.
 
 Type: recall
 Q: What is heatstroke?
 A: A life-threatening high body temperature with confusion.
-Choices: Three of anything, like whistle blasts or fires. ; Three minutes without air, three days without water, three weeks without food.
+Choices: It delivers a shock to restore a heart rhythm. ; The angle between true and magnetic north.
 Why: Call emergency services. Minor.
 
 Type: recall
 Q: What is frostbite?
 A: Freezing of body tissue, often fingers and toes.
-Choices: The angle between true and magnetic north. ; It delivers a shock to restore a heart rhythm.
+Choices: Face upstream, unbuckle pack and use poles. ; Cool under running water for 20 minutes.
 Why: Rewarm gently, no rubbing. Rub snow.
 
 Type: short
 Q: How do you control severe bleeding?
 A: Apply firm direct pressure.
-Choices: Principles for minimizing outdoor impact. ; It holds water and loses insulation.
+Choices: 100 to 120 per minute. ; Epinephrine and emergency care.
 Why: Add dressing, do not remove. Wash first.
 
 Type: recall
 Q: When is a tourniquet used?
 A: For life-threatening limb bleeding not controlled by pressure.
-Choices: Three of anything, like whistle blasts or fires. ; Dressings, tape, gloves, antiseptic and a CPR mask.
+Choices: Heavy sweating, weakness, nausea and a fast pulse. ; It delivers a shock to restore a heart rhythm.
 Why: Note the time. Every cut.
 
 Type: recall
 Q: How do you treat a minor burn?
 A: Cool under running water for 20 minutes.
-Choices: Freezing of body tissue, often fingers and toes. ; Three of anything, like whistle blasts or fires.
+Choices: Under isolated trees or in open ground. ; Keep calm and still, immobilize and seek help.
 Why: No ice or butter. Ice.
 
 Type: short
 Q: What is first aid for adult choking?
 A: Back blows then abdominal thrusts.
-Choices: Many look like poisonous species. ; Heat, fuel and oxygen.
+Choices: For unconscious breathing casualties. ; Heat, fuel and oxygen.
 Why: Call for help. Water.
 
 Type: short
 Q: What is the CPR compression rate?
 A: 100 to 120 per minute.
-Choices: Navigating without electronics. ; Many look like poisonous species.
+Choices: Thirst, dark urine, dizziness and headache. ; Many look like poisonous species.
 Why: Push hard and fast. 60 per minute.
 
 Type: explain

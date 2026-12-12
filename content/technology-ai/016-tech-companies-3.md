@@ -31,42 +31,42 @@ Airbnb: Brian Chesky, Joe Gebbia, Nathan Blecharczyk.
 Type: short
 Q: Which tech companie fits this description: Only maker of extreme ultraviolet (EUV) chipmaking machines.
 A: ASML
-Choices: Meta (Facebook) ; ByteDance (TikTok)
+Choices: Nintendo ; Sony
 
 Type: short
 Q: Which tech companie fits this description: Mainframes, early PCs, now cloud, consulting and quantum.
 A: IBM
-Choices: Tencent ; Nvidia
+Choices: Google DeepMind ; Spotify
 
 Type: short
 Q: Which tech companie fits this description: Databases and cloud, big AI data centre builder.
 A: Oracle
-Choices: BlackBerry (RIM) ; Palantir
+Choices: ByteDance (TikTok) ; Sony
 
 Type: short
 Q: Which tech companie fits this description: Cloud customer-management software.
 A: Salesforce
-Choices: ByteDance (TikTok) ; Alphabet (Google)
+Choices: Palantir ; Amazon
 
 Type: short
 Q: Which tech companie fits this description: John Warnock, Charles Geschke
 A: Adobe
-Choices: Broadcom ; Cohere
+Choices: Tencent ; Anthropic
 
 Type: short
 Q: Which tech companie fits this description: Streaming pioneer that started with DVDs by mail.
 A: Netflix
-Choices: TSMC ; Amazon
+Choices: Microsoft ; Tencent
 
 Type: short
 Q: Which tech companie fits this description: Ride-hailing and food delivery.
 A: Uber
-Choices: ASML ; Amazon
+Choices: SpaceX ; Nintendo
 
 Type: short
 Q: Which tech companie fits this description: Brian Chesky, Joe Gebbia, Nathan Blecharczyk
 A: Airbnb
-Choices: Uber ; Nvidia
+Choices: Oracle ; BlackBerry (RIM)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (ASML, IBM, Oracle, Salesforce).

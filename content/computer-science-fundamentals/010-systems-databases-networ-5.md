@@ -41,25 +41,25 @@ ACID properties: Strict ACID can limit scale.
 Type: recall
 Q: What does a load balancer do?
 A: It spreads incoming requests across multiple servers.
-Choices: Data in tables with rows and columns linked by keys. ; It stores sorted references to rows so lookups avoid scanning the whole table.
+Choices: A technique giving each process its own address space, mapped to physical RAM or disk by the OS. ; RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power.
 Why: It improves capacity and availability by routing around failed servers. It can itself become a single point of failure unless duplicated.
 
 Type: recall
 Q: What is the difference between latency and throughput?
 A: Latency is time for one operation, throughput is operations completed per unit of time.
-Choices: One that stores data in tables with rows and columns linked by keys. ; A defined interface through which software components or services communicate.
+Choices: RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power. ; A bug where results depend on the timing of concurrent operations on shared data.
 Why: A system can have high throughput and still high latency, like a long pipeline. Optimizing one can hurt the other.
 
 Type: recall
 Q: What is the order of events when you load a web page?
 A: DNS lookup, TCP connection, TLS handshake, HTTP request, response, render.
-Choices: One that stores data in tables with rows and columns linked by keys. ; A technique giving each process its own address space, mapped to physical RAM or disk by the OS.
+Choices: Small fast memory near the CPU holds recently used data to avoid slow trips to main memory. ; It stores sorted references to rows so lookups avoid scanning the whole table.
 Why: Each step depends on the one before. Caching can skip some steps.
 
 Type: short
 Q: Which are the ACID properties?
 A: Atomicity, consistency, isolation and durability.
-Choices: Translates domain names into IP addresses. ; Encryption and server authentication.
+Choices: Encryption and server authentication. ; Translates domain names into IP addresses.
 Why: They guarantee reliable transactions. Strict ACID can limit scale.
 
 Type: explain

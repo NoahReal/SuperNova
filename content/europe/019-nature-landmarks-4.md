@@ -43,52 +43,52 @@ Hagia Sophia: Istanbul's 6th-century church turned mosque.
 Type: short
 Q: Which nature & landmark fits this description: Europe's largest lake.
 A: Lake Ladoga
-Choices: Snowdonia (Eryri) ; Wallachian Plain
+Choices: Kola Peninsula ; Balkan Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Dense forest region in southwest Germany.
 A: Black Forest
-Choices: Lake Balaton ; Danube Delta
+Choices: Scandinavian Mountains ; Scottish Highlands
 
 Type: short
 Q: Which nature & landmark fits this description: Iron tower in Paris built for the 1889 World's Fair.
 A: Eiffel Tower
-Choices: Pompeii ; Cornwall
+Choices: Kaliningrad ; Stonehenge
 
 Type: short
 Q: Which nature & landmark fits this description: Ancient citadel above Athens with the Parthenon.
 A: Acropolis
-Choices: Danube Delta ; North European Plain
+Choices: Øresund ; Auschwitz-Birkenau
 
 Type: short
 Q: Which nature & landmark fits this description: Gaudí's unfinished basilica in Barcelona.
 A: Sagrada Família
-Choices: Tyrrhenian Sea ; Basque Country
+Choices: Low Countries ; Mount Elbrus
 
 Type: short
 Q: Which nature & landmark fits this description: Prehistoric stone circle in England.
 A: Stonehenge
-Choices: Strait of Gibraltar ; Rhône
+Choices: Dnipro ; Eiffel Tower
 
 Type: short
 Q: Which nature & landmark fits this description: Berlin landmark and symbol of German reunification.
 A: Brandenburg Gate
-Choices: Alhambra ; Sagrada Família
+Choices: Harz Mountains ; Kremlin and Red Square
 
 Type: short
 Q: Which nature & landmark fits this description: Fairy-tale Bavarian castle that inspired Disney.
 A: Neuschwanstein Castle
-Choices: Baltic Sea ; Elbe
+Choices: Acropolis ; Gulf of Bothnia
 
 Type: short
 Q: Which nature & landmark fits this description: World's most visited museum, home of the Mona Lisa.
 A: Louvre
-Choices: Meseta Central ; Wallonia
+Choices: Pindus Mountains ; Channel Tunnel
 
 Type: short
 Q: Which nature & landmark fits this description: Seat of Russian power in Moscow, with St. Basil's Cathedral.
 A: Kremlin and Red Square
-Choices: Mount Olympus ; Stonehenge
+Choices: Seine ; Caspian Sea
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lake Ladoga, Black Forest, Eiffel Tower, Colosseum).

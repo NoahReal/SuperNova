@@ -62,25 +62,25 @@ Ethics branches: Mixing up levels of the question.
 Type: recall
 Q: What is an argument in philosophy?
 A: A set of premises offered to support a conclusion.
-Choices: If the premises are true the conclusion must be true. ; Deduction guarantees the conclusion, induction makes it probable.
+Choices: It is valid and its premises are true. ; If the premises are true the conclusion must be true.
 Why: Every later topic is built from arguments. Confusing argument with quarrel.
 
 Type: recall
 Q: What does it mean for an argument to be valid?
 A: If the premises are true the conclusion must be true.
-Choices: Deduction guarantees the conclusion, induction makes it probable. ; Nature of morality, theories of right action, and specific issues.
+Choices: Deduction guarantees the conclusion, induction makes it probable. ; It is valid and its premises are true.
 Why: Validity is about form, soundness adds true premises. Calling an argument valid because the conclusion is true.
 
 Type: recall
 Q: What makes an argument sound?
 A: It is valid and its premises are true.
-Choices: The nature of reality, including existence, time and causation. ; Nature of morality, theories of right action, and specific issues.
+Choices: A set of premises offered to support a conclusion. ; If the premises are true the conclusion must be true.
 Why: Evaluating arguments requires both. Thinking a valid argument is sound.
 
 Type: recall
 Q: How do deduction and induction differ?
 A: Deduction guarantees the conclusion, induction makes it probable.
-Choices: Nature of morality, theories of right action, and specific issues. ; It is valid and its premises are true.
+Choices: A set of premises offered to support a conclusion. ; If the premises are true the conclusion must be true.
 Why: Science relies on induction. Treating inductive conclusions as certain.
 
 Type: short
@@ -97,7 +97,7 @@ Why: Questions like free will live here. Thinking it is just mysticism.
 Type: recall
 Q: What are metaethics, normative ethics and applied ethics?
 A: Nature of morality, theories of right action, and specific issues.
-Choices: Deduction guarantees the conclusion, induction makes it probable. ; A set of premises offered to support a conclusion.
+Choices: It is valid and its premises are true. ; A set of premises offered to support a conclusion.
 Why: Helps place each reading. Mixing up levels of the question.
 
 Type: explain

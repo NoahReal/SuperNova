@@ -71,55 +71,55 @@ Confederation of Canada: Provinces still debate the balance of powers.
 Type: recall
 Q: Why did European powers expand empires?
 A: Economic gain, strategic rivalry, national prestige and a belief in civilizing missions.
-Choices: Civil wars and ambitious generals like Caesar ended republican norms, and Augustus created the principate in 27 BCE. ; The US sought to end the war without invasion of Japan.
+Choices: Search for spices and gold, plus new ships and navigation tools. ; Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
 Why: Industrialization needed raw materials and markets. Imperial rule cost colonized peoples enormously.
 
 Type: recall
 Q: Why did the Weimar Republic suffer hyperinflation?
 A: Printing money to pay war debts and reparations collapsed the mark in 1923.
-Choices: The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy. ; Disputes over taxation without representation and imperial control after the Seven Years' War.
+Choices: The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy. ; A wave of uprisings across Europe demanding liberal reform and national unity.
 Why: Occupation of the Ruhr cut output. Middle-class savings were wiped out.
 
 Type: recall
 Q: What was Lend-Lease?
 A: A US program supplying Allies with war materiel from 1941.
-Choices: A scandal over a 1972 break-in and cover-up leading to Nixon's resignation in 1974. ; Athens developed democracy and trade, Sparta built a militarized society with helot labor.
+Choices: Strong capital walls, trade wealth and Greek fire, lasting until 1453. ; The Nazi genocide of about six million Jews, along with Roma, disabled people and others.
 Why: America became the arsenal of democracy. It tied Allied supply to US industrial capacity.
 
 Type: recall
 Q: What was D-Day?
 A: The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
-Choices: Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey. ; Sustained contact between the Americas and Europe, including the Columbian Exchange.
+Choices: Search for spices and gold, plus new ships and navigation tools. ; Dozens of colonies became independent, tripling the number of states.
 Why: Deception plans and air power helped the landings. Heavy casualties on beaches like Omaha.
 
 Type: recall
 Q: What are the IMF and World Bank?
 A: Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
-Choices: Reason, individual rights and limited government, from thinkers like Locke and Voltaire. ; He conquered the Persian Empire by 323 BCE, spreading Greek culture.
+Choices: It set principles such as written codes and legal equality that shaped European law. ; The principle that even the king is subject to law, limiting arbitrary power.
 Why: They lend to countries with conditions. Conditions often drew criticism.
 
 Type: recall
 Q: How did decolonization reshape the world after 1945?
 A: Dozens of colonies became independent, tripling the number of states.
-Choices: A 1642-51 conflict between king and Parliament that ended with Charles I executed. ; The post-Civil War period (1865-77) to rebuild the South and grant rights to freed people.
+Choices: A system where lords gave land to vassals in exchange for military service and loyalty. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
 Why: Weakened European powers and nationalist movements drove it. Borders drawn by colonizers caused conflicts.
 
 Type: recall
 Q: What did the Treaty of Tordesillas do?
 A: In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
-Choices: A 1642-51 conflict between king and Parliament that ended with Charles I executed. ; Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
+Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; A US program supplying Allies with war materiel from 1941.
 Why: Papal mediation avoided conflict. Other powers ignored it, as Brazil became Portuguese.
 
 Type: recall
 Q: When did Canadian women gain the federal vote?
 A: Most in 1918, with Indigenous people gaining it unconditionally in 1960.
-Choices: A wave of uprisings across Europe demanding liberal reform and national unity. ; It gave about 13 billion dollars to rebuild Western Europe after 1947.
+Choices: The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security. ; It spread books quickly, boosting literacy and ideas.
 Why: Wartime service built support. Quebec women waited until 1940 for provincial votes.
 
 Type: recall
 Q: How did Canada become a country in 1867?
 A: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
-Choices: A wave of uprisings across Europe demanding liberal reform and national unity. ; It set principles such as written codes and legal equality that shaped European law.
+Choices: It spread books quickly, boosting literacy and ideas. ; A system where lords gave land to vassals in exchange for military service and loyalty.
 Why: Fear of American expansion and railway needs drove union. Provinces still debate the balance of powers.
 
 Type: explain

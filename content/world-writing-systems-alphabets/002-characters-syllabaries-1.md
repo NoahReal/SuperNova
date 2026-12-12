@@ -56,37 +56,37 @@ Braille: Contractions add speed but require learning.
 Type: recall
 Q: What are kanji?
 A: Chinese characters used in Japanese, each representing meaning and often several readings.
-Choices: Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately. ; Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
+Choices: Each character represents a morpheme and many combine a meaning component and a sound component. ; Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately.
 Why: Characters encode morphemes, not sounds alone. Thousands must be learned, with multiple readings each.
 
 Type: recall
 Q: What are hiragana and katakana?
 A: Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
-Choices: Chinese characters used in Japanese, each representing meaning and often several readings. ; Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
+Choices: Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately. ; Each character represents a morpheme and many combine a meaning component and a sound component.
 Why: Each symbol is a syllable such as ka or shi. Learners confuse similar katakana (シ and ツ).
 
 Type: recall
 Q: How do Chinese characters work?
 A: Each character represents a morpheme and many combine a meaning component and a sound component.
-Choices: Chinese characters used in Japanese, each representing meaning and often several readings. ; Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong.
+Choices: Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong. ; Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
 Why: Radicals suggest meaning while phonetic parts hint at pronunciation. Characters must be memorised and are not pronounceable from sight alone.
 
 Type: recall
 Q: What is the difference between simplified and traditional Chinese?
 A: Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong.
-Choices: Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately. ; Each character represents a morpheme and many combine a meaning component and a sound component.
+Choices: Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch. ; Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
 Why: Simplification was introduced in the 1950s to raise literacy. Learners may need to recognise both.
 
 Type: recall
 Q: How do abjad, abugida and alphabet differ?
 A: Abjad writes consonants, abugida attaches vowels to consonants, and alphabet writes both separately.
-Choices: Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong. ; Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
+Choices: Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch. ; Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong.
 Why: Scripts differ in how they represent syllable structure. Each fits its language's sound structure.
 
 Type: recall
 Q: How does braille work?
 A: Six dots in a cell create 64 patterns for letters, numbers and punctuation, read by touch.
-Choices: Chinese characters used in Japanese, each representing meaning and often several readings. ; Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
+Choices: Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong. ; Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
 Why: Louis Braille invented it in 1824 from a military code. Contractions add speed but require learning.
 
 Type: explain

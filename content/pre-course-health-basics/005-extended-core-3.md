@@ -69,49 +69,49 @@ Infection: Believing cold weather alone causes illness.
 Type: recall
 Q: What are signs of depression?
 A: Persistent low mood, loss of interest, and changes in sleep or appetite.
-Choices: It regulates temperature, carries nutrients and removes waste. ; The type linked to plaque in arteries, often called bad cholesterol.
+Choices: Paying attention to the present moment without judgement. ; A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
 Why: Seeking help matters. Telling people to just cheer up.
 
 Type: recall
 Q: Who can help with a mental health concern?
 A: A doctor, counsellor, helpline or trusted person.
-Choices: At least 150 minutes of moderate aerobic activity. ; Take it seriously, listen, and connect them to crisis help or emergency services.
+Choices: It aids digestion, lowers cholesterol and supports gut health. ; Bacteria evolve to survive drugs, making infections harder to treat.
 Why: Early help works best. Waiting for a crisis.
 
 Type: recall
 Q: Why is alcohol risky?
 A: It affects judgement, harms organs and can cause dependence.
-Choices: It regulates temperature, carries nutrients and removes waste. ; It detects problems early and tracks risk factors.
+Choices: No, they are serious mental health conditions needing professional care. ; The immune system overreacts to a harmless substance.
 Why: Risk rises with quantity. Thinking small daily amounts are risk free.
 
 Type: recall
 Q: What is the main harm of smoking?
 A: It causes cancer, heart disease and lung disease.
-Choices: It detects problems early and tracks risk factors. ; Encourage coughing, then give back blows and abdominal thrusts.
+Choices: They reduce the risk of sexually transmitted infections and pregnancy. ; They add energy without nutrients and raise risk of obesity and diabetes.
 Why: Quitting reduces risk quickly. Assuming damage is permanent.
 
 Type: recall
 Q: How do vaccines work?
 A: They train the immune system to recognize a pathogen without causing the disease.
-Choices: Cardio endurance, strength, flexibility and body composition. ; Habits that support good sleep, such as consistent times and limiting screens.
+Choices: Check that the scene is safe, then call for help. ; A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
 Why: They prevent serious illness. Thinking they give the disease.
 
 Type: recall
 Q: What is herd immunity?
 A: When enough people are immune that spread is limited, protecting others.
-Choices: Strong ties are linked to longer, healthier lives. ; It detects problems early and tracks risk factors.
+Choices: At least 150 minutes of moderate aerobic activity. ; The body's response to demands, which can be helpful short-term and harmful if chronic.
 Why: It shields those who cannot be vaccinated. Thinking it needs 100% coverage.
 
 Type: recall
 Q: Why wash hands with soap?
 A: It removes and kills germs, reducing infection spread.
-Choices: Habits that support good sleep, such as consistent times and limiting screens. ; It maintains muscle and bone and improves metabolism.
+Choices: Limit sun exposure, wear sunscreen and protective clothing. ; Comparison to edited images can harm self-esteem.
 Why: It is among the best prevention steps. Rinsing quickly with water only.
 
 Type: recall
 Q: How do infections spread?
 A: Through contact, droplets, contaminated food or water, or vectors.
-Choices: Cardio endurance, strength, flexibility and body composition. ; Heart disease, diabetes, cancer and respiratory disease.
+Choices: Protects and improves population health through prevention, policy and monitoring. ; No, they are serious mental health conditions needing professional care.
 Why: Prevention targets the route. Believing cold weather alone causes illness.
 
 Type: explain

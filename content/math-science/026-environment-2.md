@@ -29,37 +29,37 @@ Deforestation: Loss of forests, especially the Amazon.
 Type: short
 Q: Which environment fits this description: Banned ozone-destroying CFCs, most successful environmental treaty, signed in Montreal.
 A: Montreal Protocol (1987)
-Choices: Renewable energy ; Extinction and the sixth mass extinction
+Choices: Air pollution ; Sustainability
 
 Type: short
 Q: Which environment fits this description: Shields Earth from UV, the "ozone hole" over Antarctica is slowly healing.
 A: Ozone layer
-Choices: Nuclear power ; Deforestation
+Choices: Ocean acidification ; Nuclear power
 
 Type: short
 Q: Which environment fits this description: Solar, wind, hydro, geothermal, tidal, Canada gets about 60% of its electricity from hydro.
 A: Renewable energy
-Choices: Sea level rise ; Greenhouse effect
+Choices: Deforestation ; Ozone layer
 
 Type: short
 Q: Which environment fits this description: Coal, oil and natural gas, Alberta's oil sands are among the largest reserves.
 A: Fossil fuels
-Choices: Air pollution ; Carbon pricing
+Choices: Deforestation ; Coral bleaching
 
 Type: short
 Q: Which environment fits this description: Low-carbon power, Ontario's CANDU reactors.
 A: Nuclear power
-Choices: Renewable energy ; Kyoto Protocol (1997)
+Choices: Ozone layer ; Paris Agreement (2015)
 
 Type: short
 Q: Which environment fits this description: Taxing emissions to cut them, Canada dropped its consumer carbon tax in 2025.
 A: Carbon pricing
-Choices: Endangered species ; Fossil fuels
+Choices: Plastic pollution ; Renewable energy
 
 Type: short
 Q: Which environment fits this description: Loss of forests, especially the Amazon.
 A: Deforestation
-Choices: Coral bleaching ; Carbon cycle
+Choices: Wildfires ; Sustainability
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Montreal Protocol (1987), Ozone layer, Renewable energy, Fossil fuels).

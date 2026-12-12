@@ -29,37 +29,37 @@ Jet engine: Frank Whittle, Hans von Ohain.
 Type: short
 Q: Which item fits this description: Medical imaging.
 A: X-rays
-Choices: Gunpowder ; Smartphone
+Choices: Telegraph and Morse code ; Canadian inventions
 
 Type: short
 Q: Which item fits this description: Wright brothers
 A: Airplane
-Choices: Telephone ; Photography
+Choices: Television ; Laser
 
 Type: short
 Q: Which item fits this description: New understanding of space and time.
 A: Theory of relativity
-Choices: Computer (electronic) ; Telephone
+Choices: Internet ; Penicillin
 
 Type: short
 Q: Which item fits this description: Saved millions with diabetes.
 A: Insulin
-Choices: Canadian inventions ; X-rays
+Choices: mRNA vaccines ; Telescope
 
 Type: short
 Q: Which item fits this description: Mass broadcast media.
 A: Television
-Choices: Pacemaker ; Vaccine
+Choices: DNA structure ; Dynamite
 
 Type: short
 Q: Which item fits this description: Alexander Fleming
 A: Penicillin
-Choices: Transistor ; Light bulb (practical)
+Choices: Nuclear fission ; X-rays
 
 Type: short
 Q: Which item fits this description: Frank Whittle, Hans von Ohain
 A: Jet engine
-Choices: Radio ; Theory of relativity
+Choices: Vaccine ; Internet
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (X-rays, Airplane, Theory of relativity, Insulin).

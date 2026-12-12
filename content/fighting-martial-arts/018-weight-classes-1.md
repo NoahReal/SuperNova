@@ -28,27 +28,27 @@ Welterweight: 147 lb boxing; 170 lb MMA.
 Type: short
 Q: Which weight classe fits this description: Women's division in the UFC.
 A: Strawweight
-Choices: Lightweight ; Featherweight
+Choices: Lightweight ; Heavyweight
 
 Type: short
 Q: Which weight classe fits this description: Smallest men's UFC division.
 A: Flyweight
-Choices: Strawweight ; Welterweight
+Choices: Bantamweight ; Super middleweight
 
 Type: short
 Q: Which weight classe fits this description: 118 lb boxing, 135 lb MMA
 A: Bantamweight
-Choices: Light heavyweight ; Strawweight
+Choices: Featherweight ; Strawweight
 
 Type: short
 Q: Which weight classe fits this description: 126 lb boxing, 145 lb MMA
 A: Featherweight
-Choices: Middleweight ; Bantamweight
+Choices: Bantamweight ; Light heavyweight
 
 Type: short
 Q: Which weight classe fits this description: Often the deepest UFC division.
 A: Lightweight
-Choices: Light heavyweight ; Super middleweight
+Choices: Welterweight ; Light heavyweight
 
 Type: short
 Q: Which weight classe fits this description: 147 lb boxing, 170 lb MMA

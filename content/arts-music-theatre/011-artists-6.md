@@ -31,42 +31,42 @@ Edward Hopper: Nighthawks; urban loneliness.
 Type: short
 Q: Which artist fits this description: Grids of black lines and primary colours.
 A: Piet Mondrian
-Choices: Francisco Goya ; Pierre-Auguste Renoir
+Choices: Edvard Munch ; Katsushika Hokusai
 
 Type: short
 Q: Which artist fits this description: Fountain (a urinal), "readymades."
 A: Marcel Duchamp
-Choices: Edward Hopper ; Tom Thomson
+Choices: Mark Rothko ; Claude Monet
 
 Type: short
 Q: Which artist fits this description: The Persistence of Memory (melting clocks).
 A: Salvador Dalí
-Choices: Paul Cézanne ; Raphael
+Choices: Georgia O'Keeffe ; Jacques-Louis David
 
 Type: short
 Q: Which artist fits this description: The Treachery of Images ("This is not a pipe"), The Son of Man.
 A: René Magritte
-Choices: Alex Colville ; Jackson Pollock
+Choices: Leonardo da Vinci ; Jackson Pollock
 
 Type: short
 Q: Which artist fits this description: Self-portraits about pain and identity.
 A: Frida Kahlo
-Choices: El Greco ; Claude Monet
+Choices: Johannes Vermeer ; Hieronymus Bosch
 
 Type: short
 Q: Which artist fits this description: Detroit Industry murals.
 A: Diego Rivera
-Choices: Jan van Eyck ; Berthe Morisot
+Choices: René Magritte ; Georgia O'Keeffe
 
 Type: short
 Q: Which artist fits this description: Enlarged flowers and desert landscapes.
 A: Georgia O'Keeffe
-Choices: Andy Warhol ; Emily Carr
+Choices: Norval Morrisseau ; Eugène Delacroix
 
 Type: short
 Q: Which artist fits this description: Nighthawks, urban loneliness.
 A: Edward Hopper
-Choices: Peter Paul Rubens ; Edgar Degas
+Choices: J. M. W. Turner ; Roy Lichtenstein
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Piet Mondrian, Marcel Duchamp, Salvador Dalí, René Magritte).

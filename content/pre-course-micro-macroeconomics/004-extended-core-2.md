@@ -69,49 +69,49 @@ Tax incidence: Assuming the legal payer bears it all.
 Type: recall
 Q: What are complement goods?
 A: Goods used together, like printers and ink.
-Choices: Tuition plus forgone wages and the next best alternative. ; The value of the next best alternative given up.
+Choices: Fixed costs do not change with output, variable costs do. ; The market value of final goods and services produced in a country in a period.
 Why: Demand for one falls if the other's price rises. Mixing with substitutes.
 
 Type: recall
 Q: What is price elasticity of demand?
 A: How sensitive quantity demanded is to a price change.
-Choices: Comparing the extra benefit and extra cost of one more unit. ; The ability to produce at a lower opportunity cost than others.
+Choices: A sustained rise in the general price level. ; People benefit without paying, so too little is provided.
 Why: It predicts revenue effects. Using slope.
 
 Type: recall
 Q: What is a normal good?
 A: One whose demand rises as income rises.
-Choices: Both buyers and sellers, depending on elasticity. ; Tuition plus forgone wages and the next best alternative.
+Choices: The market value of final goods and services produced in a country in a period. ; Having income well below the typical level in your society.
 Why: Inferior goods fall with income. Calling luxury goods inferior.
 
 Type: recall
 Q: What is consumer surplus?
 A: The gap between what buyers would pay and what they pay.
-Choices: Borrowing costs rise, slowing spending and inflation. ; A deficit is a one-year shortfall, debt is accumulated deficits.
+Choices: A significant, broad decline in economic activity. ; A market dominated by a few firms who consider each other's actions.
 Why: It measures buyer benefit. Confusing it with profit.
 
 Type: recall
 Q: What is producer surplus?
 A: The gap between price received and minimum acceptable price.
-Choices: The share of the labour force looking for work but without a job. ; Fixed costs do not change with output, variable costs do.
+Choices: Trade in goods and services and income flows with other countries. ; A cost imposed on others not reflected in the price, like pollution.
 Why: It measures seller benefit. Counting total revenue.
 
 Type: short
 Q: What does a binding price ceiling cause?
 A: A shortage.
-Choices: Quantity supplied rises as price rises. ; Price rigidity in oligopoly.
+Choices: Insights on biases and limited rationality. ; Expansion, peak, contraction and trough.
 Why: Rent control is an example. Expecting a surplus.
 
 Type: short
 Q: What does a binding price floor cause?
 A: A surplus.
-Choices: Insights on biases and limited rationality. ; Government spending and taxation decisions.
+Choices: Skills, knowledge and health of workers. ; Capital, labour, technology and institutions.
 Why: Minimum wage is an example. Expecting a shortage.
 
 Type: recall
 Q: Who bears a tax?
 A: Both buyers and sellers, depending on elasticity.
-Choices: The value of the next best alternative given up. ; The idea that an initial spending change creates larger total changes in output.
+Choices: Goods that are non-excludable and non-rival, like national defence. ; Goods used together, like printers and ink.
 Why: The less elastic side bears more. Assuming the legal payer bears it all.
 
 Type: explain

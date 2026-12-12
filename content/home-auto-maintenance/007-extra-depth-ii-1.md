@@ -68,50 +68,50 @@ Air filter: Never.
 Type: recall
 Q: Why change engine oil?
 A: It lubricates and cleans, old oil degrades.
-Choices: Clogs cause water damage and ice dams. ; Soft rubber grips cold, icy roads better.
+Choices: Clogs cause water damage and ice dams. ; A clean filter improves airflow and efficiency.
 Why: Follow the manual interval. Never.
 
 Type: recall
 Q: Why check tyre pressure?
 A: Wrong pressure hurts safety, wear and fuel economy.
-Choices: Clogs cause water damage and ice dams. ; For hanging items where no stud exists.
+Choices: Positive to positive, then negative to metal ground on the dead car. ; Cuts power on ground faults for shock protection.
 Why: Check when cold. Hot.
 
 Type: short
 Q: How can you check tyre tread?
 A: With a tread gauge or coin.
 Also: Tread
-Choices: Protects circuits by breaking on overload. ; Typically three to five years.
+Choices: To stop floods quickly. ; A faulty flapper or fill valve.
 Why: Replace below 2/32 inch. Look.
 
 Type: short
 Q: Why rotate tyres?
 A: It evens out wear.
-Choices: Squealing or grinding noises. ; A plunger or drain snake.
+Choices: Reduces heat and moisture buildup. ; A worn washer or cartridge.
 Why: Typically every 8,000 km. Never.
 
 Type: short
 Q: What signals worn brake pads?
 A: Squealing or grinding noises.
-Choices: Protects circuits by breaking on overload. ; Lint is a fire hazard.
+Choices: Removes groundwater from basements. ; A faulty flapper or fill valve.
 Why: Replace soon. Ignore.
 
 Type: short
 Q: How long do car batteries last?
 A: Typically three to five years.
-Choices: Every one to three months. ; It lowers heating when away.
+Choices: A faulty flapper or fill valve. ; Prevents overheating and freezing.
 Why: Cold stresses them. Twenty.
 
 Type: short
 Q: What does coolant do?
 A: Prevents overheating and freezing.
-Choices: Cleaning, sanding and priming surfaces. ; Squealing or grinding noises.
+Choices: Removes groundwater from basements. ; A faulty flapper or fill valve.
 Why: Never open a hot radiator. Cleans glass.
 
 Type: recall
 Q: Why replace the air filter?
 A: A clean filter improves airflow and efficiency.
-Choices: It lubricates and cleans, old oil degrades. ; For hanging items where no stud exists.
+Choices: Positive to positive, then negative to metal ground on the dead car. ; Use a stud finder or tap for solid sound.
 Why: Check yearly. Never.
 
 Type: explain

@@ -62,43 +62,43 @@ Alcohol: Carbonyl.
 Type: recall
 Q: What is a hydrocarbon?
 A: A compound of hydrogen and carbon only.
-Choices: The structure of molecules via hydrogen environments. ; Compounds from acids and alcohols, often fruity.
+Choices: A plastic that sets permanently when cured. ; Actual product over theoretical product times 100.
 Why: Alkanes. Oxygen.
 
 Type: short
 Q: What defines alkanes?
 A: Saturated hydrocarbons with single bonds.
-Choices: Chlorine and sodium hydroxide from brine. ; Ethylene monomers by addition.
+Choices: Drink bottles and fibres. ; Plastic particles under 5 mm.
 Why: Methane. Alkenes.
 
 Type: short
 Q: What defines alkenes?
 A: Hydrocarbons with a carbon double bond.
-Choices: Forward and reverse rates are equal. ; Making ammonia from nitrogen and hydrogen.
+Choices: Speeds a reaction without being consumed. ; One enantiomer was harmful.
 Why: Ethene. Alkanes.
 
 Type: short
 Q: What defines alkynes?
 A: Hydrocarbons with a triple bond.
-Choices: Ethylene monomers by addition. ; Forward and reverse rates are equal.
+Choices: Saponification of fats with a base. ; Hydration reactions with water.
 Why: Ethyne. Alkenes.
 
 Type: recall
 Q: What is benzene?
 A: A ring of six carbons with delocalized electrons.
-Choices: Actual product over theoretical product times 100. ; A polymer plus small molecules like water.
+Choices: A system shifts to counteract imposed change. ; A plastic that sets permanently when cured.
 Why: Aromatic. Chain.
 
 Type: recall
 Q: What is a functional group?
 A: An atom group giving a molecule characteristic reactions.
-Choices: To shield a functional group during a reaction. ; A system shifts to counteract imposed change.
+Choices: It is an oxidizer that can explode. ; Actual product over theoretical product times 100.
 Why: Alcohol. Isotope.
 
 Type: short
 Q: What is the alcohol functional group?
 A: A hydroxyl, OH.
-Choices: Pipes and building materials. ; Saponification of fats with a base.
+Choices: Heating rubber with sulphur for strength. ; One enantiomer was harmful.
 Why: Ethanol. Carbonyl.
 
 Type: explain

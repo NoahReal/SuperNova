@@ -68,49 +68,49 @@ French Revolution (deep dive): Radicalization produced the Terror and Napoleon.
 Type: recall
 Q: Why did the Western Roman Empire fall in 476?
 A: Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west.
-Choices: Mounting casualties, the draft and televised coverage eroded support. ; US policy to stop the spread of communism without direct war, outlined by George Kennan.
+Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; A system where monarchs held total power, exemplified by Louis XIV.
 Why: Rising military costs required heavy taxes and reliance on Germanic soldiers. The Eastern Empire survived another thousand years, so Rome did not fall everywhere.
 
 Type: recall
 Q: What was the impact of the Black Death (1347-51)?
 A: It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom.
-Choices: US policy to stop the spread of communism without direct war, outlined by George Kennan. ; Cavour, Garibaldi and King Victor Emmanuel II, culminating in 1861.
+Choices: Slavery and its expansion into new territories led southern states to secede in 1860-61. ; Most in 1918, with Indigenous people gaining it unconditionally in 1960.
 Why: Fewer workers meant peasants could demand more. Waves of plague kept returning, and persecution of minorities followed.
 
 Type: recall
 Q: What did Magna Carta (1215) establish?
 A: The principle that even the king is subject to law, limiting arbitrary power.
-Choices: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873. ; New Zealand in 1893, Britain partly in 1918 and the US in 1920.
+Choices: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873. ; He conquered the Persian Empire by 323 BCE, spreading Greek culture.
 Why: Barons forced John to accept legal limits. Most clauses were narrow baronial rights, and it was reissued often.
 
 Type: recall
 Q: What sparked the Protestant Reformation?
 A: Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
-Choices: A system where monarchs held total power, exemplified by Louis XIV. ; The Nazi genocide of about six million Jews, along with Roma, disabled people and others.
+Choices: US policy to stop the spread of communism without direct war, outlined by George Kennan. ; Trade wealth in cities like Florence, patronage by families like the Medici and rediscovery of classical texts.
 Why: Print spread his ideas quickly across German lands. It led to a century of religious wars.
 
 Type: recall
 Q: What did the Peace of Westphalia (1648) establish?
 A: It ended the Thirty Years' War and recognized state sovereignty as the basis of European order.
-Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; Economic gain, strategic rivalry, national prestige and a belief in civilizing missions.
+Choices: Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey. ; Most in 1918, with Indigenous people gaining it unconditionally in 1960.
 Why: Rulers gained authority over their own territory and religion. It did not end wars, but set the model of nation-states.
 
 Type: recall
 Q: What changed in the Scientific Revolution?
 A: Experiment and mathematical description replaced reliance on ancient authority.
-Choices: Trade wealth in cities like Florence, patronage by families like the Medici and rediscovery of classical texts. ; Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front.
+Choices: Fiscal crisis, unequal taxation, food shortages and Enlightenment ideals. ; The US sought to end the war without invasion of Japan.
 Why: Copernicus, Galileo and Newton changed astronomy and physics. Church resistance, as with Galileo, slowed acceptance.
 
 Type: recall
 Q: What were core ideas of the Enlightenment?
 A: Reason, individual rights and limited government, from thinkers like Locke and Voltaire.
-Choices: Sustained contact between the Americas and Europe, including the Columbian Exchange. ; Dozens of colonies became independent, tripling the number of states.
+Choices: Search for spices and gold, plus new ships and navigation tools. ; Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
 Why: They challenged divine right and church authority. Ideas inspired revolutions but also justified colonial hierarchies.
 
 Type: recall
 Q: Why did the French Revolution break out in 1789?
 A: Fiscal crisis, unequal taxation, food shortages and Enlightenment ideals.
-Choices: Strong capital walls, trade wealth and Greek fire, lasting until 1453. ; The principle that even the king is subject to law, limiting arbitrary power.
+Choices: A system where monarchs held total power, exemplified by Louis XIV. ; Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
 Why: Calling the Estates General opened political conflict. Radicalization produced the Terror and Napoleon.
 
 Type: explain

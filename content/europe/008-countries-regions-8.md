@@ -25,27 +25,27 @@ Balkans: Peninsula of southeastern Europe, including the former Yugoslavia, Alba
 Type: short
 Q: Which countries & region fits this description: Italian region of Florence, rolling hills and Chianti wine.
 A: Tuscany
-Choices: Russia ; France
+Choices: Hungary ; Portugal
 
 Type: short
 Q: Which countries & region fits this description: Sunny southern French region of lavender fields.
 A: Provence
-Choices: Bulgaria ; Scandinavia
+Choices: Belarus ; Croatia
 
 Type: short
 Q: Which countries & region fits this description: Romanian region ringed by the Carpathians, linked to the Dracula legend.
 A: Transylvania
-Choices: Slovenia ; Croatia
+Choices: Armenia ; Estonia
 
 Type: short
 Q: Which countries & region fits this description: Denmark, Norway and Sweden, with Finland and Iceland they form the Nordic countries.
 A: Scandinavia
-Choices: Vatican City ; Finland
+Choices: Malta ; Catalonia
 
 Type: short
 Q: Which countries & region fits this description: Peninsula of southeastern Europe, including the former Yugoslavia, Albania, Greece and Bulgaria.
 A: Balkans
-Choices: San Marino ; United Kingdom
+Choices: Albania ; Bulgaria
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tuscany, Provence, Transylvania, Scandinavia).

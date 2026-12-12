@@ -59,43 +59,43 @@ Nurse and doctor shortages: Importing staff harms poorer countries.
 Type: recall
 Q: Why is preventive care not always cost-saving?
 A: Many screenings cost more than treating the few who get sick.
-Choices: Governments allow generic production of a patented drug in emergencies. ; Insured people may use more care because they pay less at the point of use.
+Choices: Devices often get cleared by showing similarity to an existing device. ; Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval.
 Why: Some prevention saves money, such as vaccines. It can still improve health.
 
 Type: recall
 Q: Why are hospital prices opaque?
 A: Charges vary by payer and are negotiated confidentially.
-Choices: Most candidates fail, and trials are long and expensive. ; Venture capital and public markets before any revenue.
+Choices: A list of drugs an insurer will cover, often in tiers. ; Insurer approval required before a treatment is covered.
 Why: Chargemasters list high rack rates. Transparency rules are expanding.
 
 Type: recall
 Q: How do biotech start-ups usually fund themselves?
 A: Venture capital and public markets before any revenue.
-Choices: Most candidates fail, and trials are long and expensive. ; Insurer approval required before a treatment is covered.
+Choices: Charges vary by payer and are negotiated confidentially. ; Making minor changes to a drug to extend patent protection.
 Why: Value comes from trial milestones. One failed trial can erase value.
 
 Type: recall
 Q: What incentives encourage orphan drug development?
 A: Market exclusivity, tax credits and fee waivers.
-Choices: Competition among several makers drives prices down by large amounts. ; A list of drugs an insurer will cover, often in tiers.
+Choices: Governments allow generic production of a patented drug in emergencies. ; Sicker people are more likely to buy coverage, pushing up premiums.
 Why: Rare diseases have small markets. Prices can reach hundreds of thousands per year.
 
 Type: recall
 Q: How do devices differ from drugs in approval?
 A: Devices often get cleared by showing similarity to an existing device.
-Choices: Competition among several makers drives prices down by large amounts. ; Making minor changes to a drug to extend patent protection.
+Choices: Typically 20 years from filing, though effective market time is shorter. ; Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval.
 Why: Lower-risk devices face lighter review. Faster approval can mean less evidence.
 
 Type: recall
 Q: What are compulsory licences?
 A: Governments allow generic production of a patented drug in emergencies.
-Choices: Discounts manufacturers give to insurers or PBMs for formulary placement. ; Venture capital and public markets before any revenue.
+Choices: It evaluates whether a treatment is worth its cost for public coverage. ; Insured people may use more care because they pay less at the point of use.
 Why: They improve affordability. Manufacturers fear lost incentives.
 
 Type: recall
 Q: Why are health worker shortages persistent?
 A: Long training times and burnout reduce supply while demand rises with ageing.
-Choices: It evaluates whether a treatment is worth its cost for public coverage. ; Venture capital and public markets before any revenue.
+Choices: Many screenings cost more than treating the few who get sick. ; A measure combining length and quality of life, used to assess cost-effectiveness.
 Why: Training capacity is capped. Importing staff harms poorer countries.
 
 Type: explain

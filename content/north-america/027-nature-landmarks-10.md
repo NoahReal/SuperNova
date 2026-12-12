@@ -43,52 +43,52 @@ Puget Sound: Inlet around Seattle.
 Type: short
 Q: Which nature & landmark fits this description: Ocean on the east coast, crossed by early European explorers.
 A: Atlantic Ocean
-Choices: Atlantic Coastal Plain ; Laurentian Mountains
+Choices: Aleutian Islands ; Golden Gate Bridge
 
 Type: short
 Q: Which nature & landmark fits this description: World's largest ocean, on the west coast.
 A: Pacific Ocean
-Choices: Great Bear Lake ; Interior Plains
+Choices: Laurentian Mountains ; Gulf of Maine
 
 Type: short
 Q: Which nature & landmark fits this description: Northern ocean, increasingly ice-free in summer.
 A: Arctic Ocean
-Choices: Hawaiian Islands ; Lake Erie
+Choices: Laurentian Mountains ; Death Valley
 
 Type: short
 Q: Which nature & landmark fits this description: Separates Alaska from Russia, a land bridge here let the first people reach the Americas.
 A: Bering Sea and Strait
-Choices: L'Anse aux Meadows ; Vancouver Island
+Choices: Gaspé Peninsula ; CN Tower
 
 Type: short
 Q: Which nature & landmark fits this description: Sea between Labrador and Greenland.
 A: Labrador Sea
-Choices: Colorado River ; Ohio River
+Choices: San Francisco Bay ; Fraser River
 
 Type: short
 Q: Which nature & landmark fits this description: Gulf bordered by Nova Scotia, New Brunswick and New England.
 A: Gulf of Maine
-Choices: Sierra Madre Occidental ; Okanagan Valley
+Choices: Hawaiian Islands ; Arctic tundra
 
 Type: short
 Q: Which nature & landmark fits this description: Strait between PEI and New Brunswick/Nova Scotia, crossed by the Confederation Bridge.
 A: Northumberland Strait
-Choices: Lake Nicaragua ; Monument Valley
+Choices: Pacific Ocean ; Cape Breton Island
 
 Type: short
 Q: Which nature & landmark fits this description: Strait between Vancouver Island and mainland BC.
 A: Strait of Georgia
-Choices: Lake Ontario ; Greater Antilles
+Choices: Pacific Ocean ; Sierra Madre Occidental
 
 Type: short
 Q: Which nature & landmark fits this description: Large bay with the Golden Gate at its mouth.
 A: San Francisco Bay
-Choices: Caribbean Sea ; Hudson Bay
+Choices: Anticosti Island ; Gaspé Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Shallow fishing grounds off Newfoundland, once among the richest in the world.
 A: Grand Banks
-Choices: Yosemite National Park ; Isthmus of Panama
+Choices: Great Lakes ; Boreal forest (Taiga)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atlantic Ocean, Pacific Ocean, Arctic Ocean, Beaufort Sea).

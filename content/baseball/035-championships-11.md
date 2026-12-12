@@ -37,52 +37,52 @@ World Series (MLB) 2023: Arizona Diamondbacks.
 Type: short
 Q: Who was the winner of World Series (MLB) 2013?
 A: Boston Red Sox
-Choices: Philadelphia Phillies ; San Francisco Giants
+Choices: Japan ; World Series (MLB) 1960
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2014?
 A: San Francisco Giants
-Choices: Oakland Athletics ; MLB MVP 2017
+Choices: World Series (MLB) 1991 ; Baltimore Orioles
 
 Type: short
 Q: Which championship fits this description: Kansas City Royals
 A: World Series (MLB) 2015
-Choices: Philadelphia Phillies ; MLB MVP 2015
+Choices: World Series (MLB) 1912 ; World Series (MLB) 1993
 
 Type: short
 Q: Which championship fits this description: Cubs ended a 108-year drought
 A: World Series (MLB) 2016
-Choices: World Series (MLB) 2001 ; MLB MVP 2016
+Choices: MLB MVP 2018 ; Cuba
 
 Type: short
 Q: Which championship fits this description: Later tainted by the sign-stealing scandal
 A: World Series (MLB) 2017
-Choices: MLB MVP 2018 ; World Series (MLB) 1994
+Choices: Oakland Athletics ; World Series (MLB) 2007
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2018?
 A: Boston Red Sox
-Choices: MLB MVP 2019 ; World Series (MLB) 1904
+Choices: Philadelphia Phillies ; MLB MVP 2017
 
 Type: short
 Q: Which championship fits this description: Washington Nationals
 A: World Series (MLB) 2019
-Choices: Boston Red Sox ; World Series (MLB) 2025
+Choices: Philadelphia Phillies ; MLB MVP 2015
 
 Type: short
 Q: Which championship fits this description: Shortened 60-game season
 A: World Series (MLB) 2020
-Choices: Chicago Cubs ; World Series (MLB) 1957
+Choices: World Series (MLB) 2001 ; MLB MVP 2016
 
 Type: short
 Q: Which championship fits this description: Atlanta Braves
 A: World Series (MLB) 2021
-Choices: Oakland Athletics ; World Series (MLB) 1984
+Choices: MLB MVP 2018 ; World Series (MLB) 1994
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2022?
 A: Houston Astros
-Choices: Los Angeles Dodgers ; World Series (MLB) 1988
+Choices: MLB MVP 2019 ; World Series (MLB) 1904
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 2013, World Series (MLB) 2014, World Series (MLB) 2015, World Series (MLB) 2016).

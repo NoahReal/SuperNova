@@ -32,42 +32,42 @@ Sam Darnold: Revived his career to win Super Bowl LX with Seattle.
 Type: short
 Q: Which people fits this description: Chiefs superstar famous for no-look and sidearm throws, tore his ACL late in 2025.
 A: Patrick Mahomes
-Choices: Travis Kelce ; Troy Polamalu
+Choices: Chuba Hubbard ; Justin Herbert
 
 Type: short
 Q: Which people fits this description: Bills star with a huge arm and running ability.
 A: Josh Allen
-Choices: Chuba Hubbard ; Justin Jefferson
+Choices: Barry Sanders ; Lawrence Taylor
 
 Type: short
 Q: Which people fits this description: Electric dual-threat quarterback.
 A: Lamar Jackson
-Choices: Troy Polamalu ; Ja'Marr Chase
+Choices: Chad Kelly ; Johnny Unitas
 
 Type: short
 Q: Which people fits this description: Led LSU's perfect 2019 season and Cincinnati to a Super Bowl.
 A: Joe Burrow
-Choices: Puka Nacua ; Jahmyr Gibbs
+Choices: Johnny Unitas ; Josh Allen
 
 Type: short
 Q: Which people fits this description: Eagles QB and Super Bowl LIX MVP.
 A: Jalen Hurts
-Choices: Saquon Barkley ; Mike Macdonald
+Choices: Tyreek Hill ; Justin Herbert
 
 Type: short
 Q: Which people fits this description: Former first overall pick who won the 2025 MVP at 37.
 A: Matthew Stafford
-Choices: Michael Strahan ; Dan Marino
+Choices: Mike Macdonald ; Jahmyr Gibbs
 
 Type: short
 Q: Which people fits this description: Patriots QB who finished second in the closest MVP vote in 23 years.
 A: Drake Maye
-Choices: Larry Fitzgerald ; Dan Marino
+Choices: Dan Marino ; Michael Strahan
 
 Type: short
 Q: Which people fits this description: Revived his career to win Super Bowl LX with Seattle.
 A: Sam Darnold
-Choices: Warren Moon ; Vince Lombardi
+Choices: Anthony Calvillo ; Jayden Daniels
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Patrick Mahomes, Josh Allen, Lamar Jackson, Joe Burrow).

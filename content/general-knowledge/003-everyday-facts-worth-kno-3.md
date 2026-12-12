@@ -53,37 +53,37 @@ Famous bridges: Wind and quakes drive design.
 Type: recall
 Q: What is the origin of the maple leaf on Canada's flag?
 A: The 1965 flag adopted the maple leaf, long a Canadian emblem.
-Choices: About 343 meters per second at 20 C. ; The US, Liberia and Myanmar are commonly cited.
+Choices: About 343 meters per second at 20 C. ; Physics, chemistry, medicine, literature, peace and economics (added 1968).
 Why: Symbol of nation chosen after debate. Earlier flags used the Union Jack.
 
 Type: short
 Q: Who first reached the South Pole?
 A: Roald Amundsen in 1911, beating Scott.
-Choices: The Great Pyramid of Giza. ; 206.
+Choices: Pacific, Atlantic, Indian, Southern and Arctic. ; 206.
 Why: Dogs and skis helped him. Scott's party died on the return.
 
 Type: short
 Q: Why do prices rise at holidays?
 A: Demand surges while supply stays fixed.
-Choices: The Great Pyramid of Giza. ; 206.
+Choices: Roald Amundsen in 1911, beating Scott. ; 206.
 Why: Sellers charge what the market bears. Heavy discounting later clears stock.
 
 Type: recall
 Q: Why does the Mercator map distort size?
 A: It preserves angles for navigation but inflates areas near the poles.
-Choices: Railways needed standard times, and Earth's rotation makes noon vary by longitude. ; Everest above sea level, Mauna Kea from base, Chimborazo farthest from Earth's center.
+Choices: A 1948 UN document listing basic rights of all people. ; Physics, chemistry, medicine, literature, peace and economics (added 1968).
 Why: Flattening a sphere always distorts. Greenland looks as large as Africa, though Africa is 14 times larger.
 
 Type: recall
 Q: What is the Universal Declaration of Human Rights?
 A: A 1948 UN document listing basic rights of all people.
-Choices: Bell patented the telephone in 1876, Edison commercialized the practical bulb. ; General Assembly, Security Council, Secretariat and International Court of Justice.
+Choices: Earth's orbit takes about 365.24 days, so an extra day every four years keeps calendars aligned. ; Christianity, Islam, Hinduism and Buddhism, plus the nonreligious.
 Why: Drafted after the war. Non-binding, so enforcement is uneven.
 
 Type: recall
 Q: What is the longest suspension bridge span?
 A: The Akashi Kaikyo in Japan, about 1,991 meters.
-Choices: Earth's orbit takes about 365.24 days, so an extra day every four years keeps calendars aligned. ; Islamic lunar, Hebrew lunisolar and Chinese lunisolar calendars.
+Choices: Bell patented the telephone in 1876, Edison commercialized the practical bulb. ; Railways needed standard times, and Earth's rotation makes noon vary by longitude.
 Why: Cables carry the load. Wind and quakes drive design.
 
 Type: explain

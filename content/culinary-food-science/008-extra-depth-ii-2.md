@@ -65,49 +65,49 @@ Salt: Adds sweetness.
 Type: short
 Q: What makes sourdough sour?
 A: Lactic acid bacteria in the starter.
-Choices: Brightens and balances flavour. ; No, it creates flavour through browning.
+Choices: Salt helps retain moisture and season. ; Collagen converts to gelatin.
 Why: Wild yeast. Vinegar.
 
 Type: short
 Q: Why brine meat?
 A: Salt helps retain moisture and season.
-Choices: Briefly boiling then chilling vegetables. ; No, it creates flavour through browning.
+Choices: Sharp knives are safer and cleaner. ; Lactic acid bacteria in the starter.
 Why: Juicier. Dries.
 
 Type: short
 Q: Why rest cooked meat?
 A: Juices redistribute.
-Choices: Salt helps retain moisture and season. ; It suppresses bitterness and boosts taste.
+Choices: Browning of sugar from heat. ; Grind size, temperature and time.
 Why: Less loss. Cool.
 
 Type: short
 Q: Does searing seal in juices?
 A: No, it creates flavour through browning.
-Choices: Lactic acid bacteria in the starter. ; Juices redistribute.
+Choices: Gives astringency and structure. ; Grind size, temperature and time.
 Why: Myth. Yes.
 
 Type: short
 Q: What temperature is safe for chicken?
 A: 74 degrees Celsius.
-Choices: Microbial growth and shelf life. ; Simmering bones and aromatics slowly.
+Choices: Tenderizes, browns and retains moisture. ; Collagen converts to gelatin.
 Why: Use a thermometer. 60.
 
 Type: short
 Q: What is the food danger zone?
 A: 4 to 60 degrees Celsius.
-Choices: Gives astringency and structure. ; Salt helps retain moisture and season.
+Choices: 74 degrees Celsius. ; Salt helps retain moisture and season.
 Why: Bacteria grow fast. Freezer.
 
 Type: recall
 Q: How prevent cross-contamination?
 A: Separate raw and cooked foods and clean tools.
-Choices: Microbes converting sugars into acids, gas or alcohol. ; Spices come from seeds, bark or roots, herbs from leaves.
+Choices: Browning from amino acids reacting with sugars under heat. ; It draws out water and inhibits microbes.
 Why: Safety. Rinse meat.
 
 Type: short
 Q: Why does salt enhance flavour?
 A: It suppresses bitterness and boosts taste.
-Choices: Sweet, sour, salty, bitter and umami. ; Browning of sugar from heat.
+Choices: Browning of sugar from heat. ; Brightens and balances flavour.
 Why: Season. Adds sweetness.
 
 Type: explain

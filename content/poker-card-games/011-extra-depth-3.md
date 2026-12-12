@@ -65,49 +65,49 @@ Basic strategy: Guaranteeing wins.
 Type: short
 Q: What is a kicker?
 A: The highest unpaired card breaking ties.
-Choices: Forced bets that start the pot. ; Form sets and runs.
+Choices: Forced bets that start the pot. ; Revealing hands to decide the pot.
 Why: It decides close hands. Ignoring it.
 
 Type: recall
 Q: What is a flush draw?
 A: Four cards of one suit needing a fifth.
-Choices: A balanced strategy that is hard to exploit. ; Multiply outs by 4 on the flop or 2 on the turn to estimate percentage to hit.
+Choices: Multiply outs by 4 on the flop or 2 on the turn to estimate percentage to hit. ; Ace, king, queen, jack and ten of the same suit.
 Why: About nine outs. Counting twelve.
 
 Type: short
 Q: What is variance in poker?
 A: The swings in results from luck.
-Choices: Revealing hands to decide the pot. ; Forced bets that start the pot.
+Choices: A card that improves your hand. ; Adjusting to an opponent's weaknesses.
 Why: Skilled players still lose runs. Blaming skill alone.
 
 Type: recall
 Q: What is game theory optimal play?
 A: A balanced strategy that is hard to exploit.
-Choices: Four cards of one suit needing a fifth. ; A small forced bet from every player.
+Choices: Get closer to 21 than the dealer without going over. ; A small forced bet from every player.
 Why: It guides solvers. Calling it always best against humans.
 
 Type: short
 Q: What is exploitative play?
 A: Adjusting to an opponent's weaknesses.
-Choices: Acting later gives more information. ; Form sets and runs.
+Choices: Two. ; The highest unpaired card breaking ties.
 Why: It beats unbalanced players. Ignoring balance entirely.
 
 Type: recall
 Q: What is bridge?
 A: A trick-taking partnership card game with bidding.
-Choices: Four cards of one suit needing a fifth. ; By pegging points from combinations such as fifteens and pairs.
+Choices: Avoid taking hearts and the queen of spades. ; A small forced bet from every player.
 Why: It is very strategic. Calling it solitaire.
 
 Type: recall
 Q: What is the goal of blackjack?
 A: Get closer to 21 than the dealer without going over.
-Choices: When the story fits the board and opponents can fold. ; A balanced strategy that is hard to exploit.
+Choices: Avoid taking hearts and the queen of spades. ; Tracking high and low cards to estimate advantage.
 Why: Basic strategy reduces edge. Reaching 21 only.
 
 Type: short
 Q: What does blackjack basic strategy provide?
 A: Mathematically optimal decisions for each hand.
-Choices: The highest unpaired card breaking ties. ; Two.
+Choices: Two. ; Forced bets that start the pot.
 Why: It lowers the house edge. Guaranteeing wins.
 
 Type: explain

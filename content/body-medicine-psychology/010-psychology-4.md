@@ -31,42 +31,42 @@ Organisational behaviour: Psychology of people at work: motivation, teams, leade
 Type: short
 Q: Which psychology fits this description: Continuing because of what you've already invested.
 A: Sunk cost fallacy
-Choices: Big Five personality traits ; Maslow's hierarchy of needs
+Choices: Availability heuristic ; Cognitive psychology
 
 Type: short
 Q: Which psychology fits this description: Improvement from a treatment with no active ingredient.
 A: Placebo effect
-Choices: Attachment theory ; Emotional intelligence
+Choices: Organisational behaviour ; Behaviourism
 
 Type: short
 Q: Which psychology fits this description: Fast, intuitive thinking vs slow, deliberate thinking (Kahneman).
 A: System 1 vs System 2
-Choices: Big Five personality traits ; Conformity (Asch)
+Choices: Maslow's hierarchy of needs ; Attachment theory
 
 Type: short
 Q: Which psychology fits this description: Sensory, short-term (about 7 items), long-term, episodic vs semantic.
 A: Memory types
-Choices: Fundamental attribution error ; Behaviourism
+Choices: Myers-Briggs (MBTI) ; Psychoanalysis
 
 Type: short
 Q: Which psychology fits this description: Recognising and managing emotions (Goleman).
 A: Emotional intelligence
-Choices: Cognitive dissonance ; Big Five personality traits
+Choices: Memory types ; Attachment theory
 
 Type: short
 Q: Which psychology fits this description: Belief that abilities can be developed (Carol Dweck).
 A: Growth mindset
-Choices: Organisational behaviour ; Confirmation bias
+Choices: Piaget's stages ; Sunk cost fallacy
 
 Type: short
 Q: Which psychology fits this description: Total absorption in a challenging task (Csikszentmihalyi).
 A: Flow
-Choices: Maslow's hierarchy of needs ; Placebo effect
+Choices: Cognitive dissonance ; Growth mindset
 
 Type: short
 Q: Which psychology fits this description: Psychology of people at work: motivation, teams, leadership.
 A: Organisational behaviour
-Choices: Emotional intelligence ; Memory types
+Choices: Maslow's hierarchy of needs ; Fundamental attribution error
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sunk cost fallacy, Placebo effect, System 1 vs System 2, Memory types).

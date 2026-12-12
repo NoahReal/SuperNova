@@ -47,31 +47,31 @@ BMI limits: It can misclassify athletes and different ethnic groups.
 Type: recall
 Q: Why is vitamin D important?
 A: It helps absorb calcium for bones, and the skin makes it from sunlight.
-Choices: Carbohydrate and protein 4 calories per gram, fat 9. ; Saturated fats are solid at room temperature and raise LDL cholesterol, unsaturated fats are generally healthier.
+Choices: The body cannot make it, so it must come from food. ; It uses only weight and height and cannot tell muscle from fat.
 Why: Low levels are common at high latitudes in winter. Too much from supplements can be harmful.
 
 Type: recall
 Q: What does iron do in the body?
 A: It is part of haemoglobin, carrying oxygen in red blood cells.
-Choices: Saturated fats are solid at room temperature and raise LDL cholesterol, unsaturated fats are generally healthier. ; A ranking of how quickly a carbohydrate food raises blood sugar.
+Choices: A ranking of how quickly a carbohydrate food raises blood sugar. ; Building and repairing tissue, enzymes and hormones.
 Why: Deficiency causes anaemia. Excess iron is toxic.
 
 Type: recall
 Q: How do saturated and unsaturated fats differ?
 A: Saturated fats are solid at room temperature and raise LDL cholesterol, unsaturated fats are generally healthier.
-Choices: It aids digestion, helps control blood sugar and cholesterol, and feeds gut bacteria. ; It uses only weight and height and cannot tell muscle from fat.
+Choices: Carbohydrate and protein 4 calories per gram, fat 9. ; Building and repairing tissue, enzymes and hormones.
 Why: Trans fats are the worst. The evidence on some saturated fats is debated.
 
 Type: recall
 Q: What determines weight change?
 A: Calories in versus calories out over time.
-Choices: Building and repairing tissue, enzymes and hormones. ; It is part of haemoglobin, carrying oxygen in red blood cells.
+Choices: It is part of haemoglobin, carrying oxygen in red blood cells. ; It helps absorb calcium for bones, and the skin makes it from sunlight.
 Why: Basal metabolism is the largest share of expenditure. Appetite and metabolism adapt.
 
 Type: recall
 Q: What are the limits of BMI?
 A: It uses only weight and height and cannot tell muscle from fat.
-Choices: A ranking of how quickly a carbohydrate food raises blood sugar. ; It is part of haemoglobin, carrying oxygen in red blood cells.
+Choices: Calories in versus calories out over time. ; Building and repairing tissue, enzymes and hormones.
 Why: It is a screening tool. It can misclassify athletes and different ethnic groups.
 
 Type: explain

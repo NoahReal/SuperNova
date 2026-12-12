@@ -41,25 +41,25 @@ Non-defining clause: Use which, not that.
 Type: recall
 Q: What does fronting do?
 A: Moves an element to the front for emphasis: Some things I will never forget.
-Choices: Turning a verb or adjective into a noun: decide becomes decision. ; The past simple: I wish I knew.
+Choices: A past condition with a present result: If I had studied, I would be a doctor now. ; Using the same grammatical form for items in a list: She likes reading, writing and painting.
 Why: Example: Beautiful as it was, we left. Literary and formal.
 
 Type: recall
 Q: When do you omit the article with abstract nouns?
 A: When speaking in general: Life is short.
-Choices: In American English singular, in British English either. ; Joining two independent clauses with only a comma, which is an error.
+Choices: After verbs like suggest or demand, and in wishes: It is essential that he be on time. ; The past simple: I wish I knew.
 Why: Example: Honesty is valued, the honesty of the report was clear. Use the when the noun is specific.
 
 Type: recall
 Q: What is grammatical ellipsis?
 A: Omitting repeated words: She can sing and I can dance becomes She can sing and I dance.
-Choices: Used to is a past habit, be used to means accustomed to. ; Moves an element to the front for emphasis: Some things I will never forget.
+Choices: It stresses one element: What I need is a holiday. ; Joining two independent clauses with only a comma, which is an error.
 Why: Example: Do you want tea? I do. Keeps speech fluent.
 
 Type: recall
 Q: What is a non-defining relative clause?
 A: One that adds extra information, set off with commas: My brother, who lives abroad, is visiting.
-Choices: Moves an element to the front for emphasis: Some things I will never forget. ; A phrase that doesn't clearly refer to the subject, as in: Walking down the street, the trees were lovely.
+Choices: Used to is a past habit, be used to means accustomed to. ; Omitting repeated words: She can sing and I can dance becomes She can sing and I dance.
 Why: Example: Paris, which I love, is crowded. Use which, not that.
 
 Type: explain

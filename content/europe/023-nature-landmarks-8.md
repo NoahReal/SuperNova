@@ -43,52 +43,52 @@ Neva: River through Saint Petersburg.
 Type: short
 Q: Which nature & landmark fits this description: River through Bordeaux.
 A: Garonne
-Choices: Sierra Nevada (Spain) ; Lake Garda
+Choices: Cliffs of Moher ; Meseta Central
 
 Type: short
 Q: Which nature & landmark fits this description: Longest river in Iberia, ending at Lisbon.
 A: Tagus (Tejo)
-Choices: Sudetes ; Plitvice Lakes
+Choices: Scandinavian Peninsula ; Ruhr
 
 Type: short
 Q: Which nature & landmark fits this description: Major northeastern Spanish river.
 A: Ebro
-Choices: Steppe ; Iberian Peninsula
+Choices: Mount Vesuvius ; Matterhorn
 
 Type: short
 Q: Which nature & landmark fits this description: River through Seville.
 A: Guadalquivir
-Choices: North Atlantic Drift ; Eyjafjallajökull
+Choices: Severn ; Brittany
 
 Type: short
 Q: Which nature & landmark fits this description: River through Rome.
 A: Tiber
-Choices: Louvre ; Stromboli
+Choices: Crete ; Peloponnese
 
 Type: short
 Q: Which nature & landmark fits this description: Forms much of the German-Polish border.
 A: Oder
-Choices: Apennines ; Øresund
+Choices: Iceland (island) ; Mount Etna
 
 Type: short
 Q: Which nature & landmark fits this description: Poland's longest river, through Warsaw and Kraków.
 A: Vistula
-Choices: Shannon ; Dardanelles
+Choices: Mistral ; Dolomites
 
 Type: short
 Q: Which nature & landmark fits this description: Wine river flowing into the Rhine.
 A: Moselle
-Choices: Harz Mountains ; Pontic-Caspian Steppe
+Choices: Gibraltar ; Gulf of Bothnia
 
 Type: short
 Q: Which nature & landmark fits this description: Longest river in Ireland and the UK.
 A: Shannon
-Choices: Atlantic Ocean (Europe) ; Wallonia
+Choices: Lake Constance (Bodensee) ; Basque Country
 
 Type: short
 Q: Which nature & landmark fits this description: Longest river in Great Britain.
 A: Severn
-Choices: Europe-Asia boundary ; Po Valley
+Choices: Lake Saimaa ; Rhine
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Garonne, Tagus (Tejo), Ebro, Douro).

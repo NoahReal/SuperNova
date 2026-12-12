@@ -62,25 +62,25 @@ Voting age: Residency in a riding determines where you vote.
 Type: recall
 Q: How are MPs elected federally?
 A: By first past the post in single-member ridings.
-Choices: Runs federal elections and referendums as an independent agency. ; Only Canadian citizens and permanent residents, with annual limits.
+Choices: The independent Leaders' Debates Commission since 2019. ; Only Canadian citizens and permanent residents, with annual limits.
 Why: The candidate with the most votes wins. A party can win a majority with under 50 percent of the vote.
 
 Type: recall
 Q: What is a riding?
 A: An electoral district that elects one MP.
-Choices: Only Canadian citizens and permanent residents, with annual limits. ; By first past the post in single-member ridings.
+Choices: An MP leaves their party to sit with another. ; By first past the post in single-member ridings.
 Why: Also called a constituency. Not the same as a province.
 
 Type: recall
 Q: When are fixed federal elections held?
 A: On the third Monday in October four years after the last, but PMs can still call earlier.
-Choices: An MP leaves their party to sit with another. ; By first past the post in single-member ridings.
+Choices: Runs federal elections and referendums as an independent agency. ; An electoral district that elects one MP.
 Why: Law passed in 2007. The date does not bind the Governor General in a minority.
 
 Type: recall
 Q: What is a writ?
 A: A formal order from the Governor General to hold an election.
-Choices: Yes, because of first past the post. ; On the third Monday in October four years after the last, but PMs can still call earlier.
+Choices: Yes, because of first past the post. ; The independent Leaders' Debates Commission since 2019.
 Why: Issued at dissolution. Not a campaign document.
 
 Type: short
@@ -92,13 +92,13 @@ Why: Set by the Canada Elections Act. The 2025 campaign ran about five weeks.
 Type: recall
 Q: What does Elections Canada do?
 A: Runs federal elections and referendums as an independent agency.
-Choices: Only Canadian citizens and permanent residents, with annual limits. ; Yes, because of first past the post.
+Choices: Yes, because of first past the post. ; The independent Leaders' Debates Commission since 2019.
 Why: Reports to Parliament, not government. Provinces run their own elections.
 
 Type: short
 Q: What is the federal voting age?
 A: 18.
-Choices: 36 days. ; 12 seats.
+Choices: 12 seats. ; 36 days.
 Why: Also needs Canadian citizenship. Residency in a riding determines where you vote.
 
 Type: explain

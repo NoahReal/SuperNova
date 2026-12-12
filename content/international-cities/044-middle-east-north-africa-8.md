@@ -41,53 +41,53 @@ Damascus: Anchor Damascus to Syria first, then to Umayyad Mosque.
 Type: recall
 Q: Where is Tel Aviv, and what is it best known for?
 A: Israel. Bauhaus White City and a beach-front tech hub.
-Choices: Tunisia. Near ancient Carthage, with a historic medina. ; Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
+Choices: Sudan. Where the Blue and White Nile meet. ; Algeria. The white city rising from the Mediterranean to the Casbah.
 Why: Tel Aviv sits on a coast and with a big skyline, at about 32.1°N, 34.8°E. Place it on the map before you recall the country. Anchor Tel Aviv to Israel first, then to what it is known for.
 
 Type: recall
 Q: Where is Amman, and what is it best known for?
 A: Jordan. Built on hills with a Roman theatre, near Petra.
-Choices: United Arab Emirates. The UAE capital with Sheikh Zayed Grand Mosque. ; Syria. A citadel city and an ancient trading hub.
+Choices: Algeria. The white city rising from the Mediterranean to the Casbah. ; Iran. A vast capital under the Alborz mountains.
 Why: Amman sits near mountains and as a national capital, at about 31.95°N, 35.9°E. Place it on the map before you recall the country. Anchor Amman to Jordan first, then to Roman Theatre.
 
 Type: recall
 Q: Where is Beirut, and what is it best known for?
 A: Lebanon. A Mediterranean capital known as the Paris of the Middle East.
-Choices: Syria. A citadel city and an ancient trading hub. ; Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
+Choices: Iraq. The Tigris capital of the Abbasid golden age. ; Oman. A white-walled port capital between mountains and sea.
 Why: Beirut sits on a coast, near mountains and as a national capital, at about 33.9°N, 35.5°E. Place it on the map before you recall the country. Anchor Beirut to Lebanon first, then to Raouche Rocks.
 
 Type: recall
 Q: Where is Damascus, and what is it best known for?
 A: Syria. One of the world's oldest continuously inhabited cities.
-Choices: United Arab Emirates. The Burj Khalifa, the world's tallest building, and artificial islands. ; Kuwait. The Kuwait Towers on the Gulf.
+Choices: Egypt. The Nile capital beside the Giza pyramids and Sphinx. ; Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
 Why: Damascus sits with a historic old town, in or beside a desert and as a national capital, at about 33.5°N, 36.3°E. Place it on the map before you recall the country. Anchor Damascus to Syria first, then to Umayyad Mosque.
 
 Type: short
 Q: Which city is known for this: bauhaus White City and a beach-front tech hub?
 A: Tel Aviv, Israel.
 Also: Tel Aviv
-Choices: Shiraz, Iran. ; Baku, Azerbaijan.
+Choices: Kuwait City, Kuwait. ; Casablanca, Morocco.
 Why: Tel Aviv sits on a coast and with a big skyline, at about 32.1°N, 34.8°E. Place it on the map before you recall the country. Anchor Tel Aviv to Israel first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: built on hills with a Roman theatre, near Petra?
 A: Amman, Jordan.
 Also: Amman
-Choices: Dubai, United Arab Emirates. ; Baghdad, Iraq.
+Choices: Khartoum, Sudan. ; Beirut, Lebanon.
 Why: Amman sits near mountains and as a national capital, at about 31.95°N, 35.9°E. Place it on the map before you recall the country. Anchor Amman to Jordan first, then to Roman Theatre.
 
 Type: short
 Q: Which city is known for this: a Mediterranean capital known as the Paris of the Middle East?
 A: Beirut, Lebanon.
 Also: Beirut
-Choices: Jeddah, Saudi Arabia. ; Tripoli, Libya.
+Choices: Jerusalem, Israel. ; Rabat, Morocco.
 Why: Beirut sits on a coast, near mountains and as a national capital, at about 33.9°N, 35.5°E. Place it on the map before you recall the country. Anchor Beirut to Lebanon first, then to Raouche Rocks.
 
 Type: short
 Q: Which city is known for this: one of the world's oldest continuously inhabited cities?
 A: Damascus, Syria.
 Also: Damascus
-Choices: Alexandria, Egypt. ; Isfahan, Iran.
+Choices: Casablanca, Morocco. ; Alexandria, Egypt.
 Why: Damascus sits with a historic old town, in or beside a desert and as a national capital, at about 33.5°N, 36.3°E. Place it on the map before you recall the country. Anchor Damascus to Syria first, then to Umayyad Mosque.
 
 Type: explain

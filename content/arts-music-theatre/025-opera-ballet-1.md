@@ -32,42 +32,37 @@ Carmen: Soldier Don José falls for the free-spirited Carmen and kills her when 
 Type: short
 Q: Which opera & ballet fits this description: Servants outwit a lecherous count on Figaro's wedding day.
 A: The Marriage of Figaro
-Choices: The Magic Flute ; The Ring Cycle
+Choices: La Bohème ; Aida
 
 Type: short
 Q: Which opera & ballet fits this description: A seducer refuses to repent and is dragged to hell.
 A: Don Giovanni
-Choices: The Sleeping Beauty ; La Traviata
+Choices: La Traviata ; Tosca
 
 Type: short
 Q: Which opera & ballet fits this description: Prince Tamino seeks Pamina with a magic flute, famous Queen of the Night aria.
 A: The Magic Flute
-Choices: The Sleeping Beauty ; Tosca
+Choices: Don Giovanni ; Carmen
 
 Type: short
 Q: Which opera & ballet fits this description: Barber Figaro helps a count win Rosina.
 A: The Barber of Seville
-Choices: The Marriage of Figaro ; The Ring Cycle
+Choices: The Marriage of Figaro ; Swan Lake
 
 Type: short
 Q: Which opera & ballet fits this description: A Parisian courtesan gives up her love for his family's sake and dies of illness.
 A: La Traviata
-Choices: The Barber of Seville ; The Rite of Spring
+Choices: Don Giovanni ; Aida
 
 Type: short
 Q: Which opera & ballet fits this description: Enslaved Ethiopian princess loves an Egyptian general.
 A: Aida
-Choices: La Traviata ; Tosca
+Choices: Carmen ; The Rite of Spring
 
 Type: short
 Q: Which opera & ballet fits this description: Four operas about a cursed ring, gods and heroes (Ride of the Valkyries).
 A: The Ring Cycle
-Choices: The Nutcracker ; The Sleeping Beauty
-
-Type: short
-Q: Which opera & ballet fits this description: Soldier Don José falls for the free-spirited Carmen and kills her when she leaves him.
-A: Carmen
-Choices: The Magic Flute ; The Barber of Seville
+Choices: Swan Lake ; The Magic Flute
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Marriage of Figaro, Don Giovanni, The Magic Flute, The Barber of Seville).

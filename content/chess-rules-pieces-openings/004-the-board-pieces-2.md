@@ -41,25 +41,25 @@ Piece values: Values are guidelines: activity, king safety and pawn structure ca
 Type: recall
 Q: How does a pawn move and capture?
 A: Forward one square (two from its start), but captures one square diagonally forward, worth 1 point.
-Choices: Eight by eight squares, each player has 16 pieces, white on the right-hand corner is a light square, and each queen starts on her own colour. ; One square in any direction, if it is checkmated you lose.
+Choices: Eight by eight squares, each player has 16 pieces, white on the right-hand corner is a light square, and each queen starts on her own colour. ; Any number of squares along a rank, file or diagonal, worth about 9 points.
 Why: Pawn structure decides which squares pieces can use, so pawns are the long-term skeleton of a position. Pawns cannot move backward, so every pawn move permanently changes weaknesses.
 
 Type: recall
 Q: How is the chessboard set up?
 A: Eight by eight squares, each player has 16 pieces, white on the right-hand corner is a light square, and each queen starts on her own colour.
-Choices: Any number of squares along a rank, file or diagonal, worth about 9 points. ; One square in any direction, if it is checkmated you lose.
+Choices: Forward one square (two from its start), but captures one square diagonally forward, worth 1 point. ; An L-shape: two squares one way and one square at right angles, it is the only piece that jumps, worth about 3 points.
 Why: Rooks sit in the corners, then knights, bishops, queen and king, with pawns on the second rank, mnemonic: queen on her colour, light square on the right. Setting up with the king and queen swapped makes notation and opening theory misread.
 
 Type: recall
 Q: How are chess moves written?
 A: Pieces use letters K, Q, R, B, N and pawns none, followed by the destination square, x marks captures, + check, # checkmate, O-O castling.
-Choices: An L-shape: two squares one way and one square at right angles, it is the only piece that jumps, worth about 3 points. ; Forward one square (two from its start), but captures one square diagonally forward, worth 1 point.
+Choices: Any number of squares along a rank or file, worth about 5 points. ; An L-shape: two squares one way and one square at right angles, it is the only piece that jumps, worth about 3 points.
 Why: Files a-h run left to right from white, ranks 1-8 from white side, so every square has a unique name such as e4. Ambiguity needs extra letters (Nbd2) and mixing up files and ranks causes errors.
 
 Type: recall
 Q: What are the standard point values of the chess pieces?
 A: Pawn 1, knight 3, bishop 3, rook 5, queen 9, the king is priceless.
-Choices: Pieces use letters K, Q, R, B, N and pawns none, followed by the destination square, x marks captures, + check, # checkmate, O-O castling. ; Any number of squares along a rank or file, worth about 5 points.
+Choices: Pieces use letters K, Q, R, B, N and pawns none, followed by the destination square, x marks captures, + check, # checkmate, O-O castling. ; Forward one square (two from its start), but captures one square diagonally forward, worth 1 point.
 Why: Values estimate how much material is worth in trades, so you can judge whether an exchange helps. Values are guidelines: activity, king safety and pawn structure can outweigh material.
 
 Type: explain

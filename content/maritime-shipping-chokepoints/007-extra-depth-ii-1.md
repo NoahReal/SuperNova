@@ -68,49 +68,49 @@ Bosphorus: Baltic.
 Type: recall
 Q: Why is Suez important?
 A: It links Asia and Europe, saving a trip around Africa.
-Choices: A cap on sulphur in marine fuel. ; A major route between the Indian and Pacific Oceans.
+Choices: Gulf of Aden and Gulf of Guinea. ; They link the Baltic to the North Sea.
 Why: 12 percent of trade. Pacific.
 
 Type: recall
 Q: What happened in March 2021?
 A: The Ever Given blocked the Suez Canal for six days.
-Choices: A strait through Istanbul linking the Black Sea and Mediterranean. ; A cap on sulphur in marine fuel.
+Choices: Time a container stays in a terminal. ; A major route between the Indian and Pacific Oceans.
 Why: Disruption. Fire.
 
 Type: short
 Q: What limits Panama Canal capacity?
 A: Water levels and lock size.
-Choices: Shorter Asia-Europe distance. ; Lower costs and fewer rules.
+Choices: The Atlantic-Mediterranean entrance. ; Red Sea attacks.
 Why: Drought. Tide.
 
 Type: recall
 Q: What is a neopanamax ship?
 A: A vessel sized for the expanded locks opened in 2016.
-Choices: Transferring cargo between ships at a hub. ; Liquefied natural gas at minus 162 C.
+Choices: They link the Baltic to the North Sea. ; A strait linking the Red Sea and Gulf of Aden.
 Why: Larger. Small.
 
 Type: recall
 Q: Why is the Strait of Malacca critical?
 A: A major route between the Indian and Pacific Oceans.
-Choices: Liquefied natural gas at minus 162 C. ; They link the Baltic to the North Sea.
+Choices: Gulf of Aden and Gulf of Guinea. ; A strait linking the Red Sea and Gulf of Aden.
 Why: China oil. Atlantic.
 
 Type: short
 Q: What passes through Hormuz?
 A: About a fifth of global oil.
-Choices: Closest North American port to Asia. ; Red Sea attacks.
+Choices: Roll-on roll-off for vehicles. ; Crude oil.
 Why: Iran. Coal.
 
 Type: recall
 Q: What is Bab-el-Mandeb?
 A: A strait linking the Red Sea and Gulf of Aden.
-Choices: A major route between the Indian and Pacific Oceans. ; A strait through Istanbul linking the Black Sea and Mediterranean.
+Choices: A cap on sulphur in marine fuel. ; Gulf of Aden and Gulf of Guinea.
 Why: Houthi risk. Black Sea.
 
 Type: recall
 Q: What is the Bosphorus?
 A: A strait through Istanbul linking the Black Sea and Mediterranean.
-Choices: It links Asia and Europe, saving a trip around Africa. ; A vessel sized for the expanded locks opened in 2016.
+Choices: Demand surges and labour or equipment shortages. ; The Ever Given blocked the Suez Canal for six days.
 Why: Turkey. Baltic.
 
 Type: explain

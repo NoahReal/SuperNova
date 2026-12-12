@@ -47,19 +47,19 @@ Why: Nine justices with life tenure. Unelected power.
 Type: recall
 Q: What is the filibuster?
 A: A Senate tactic to delay a vote, ended by 60 votes.
-Choices: Two-thirds of Congress and three-quarters of states ratify. ; States cast electors, and a candidate needs 270 to win.
+Choices: States cast electors, and a candidate needs 270 to win. ; The president can veto bills but Congress can override with two-thirds.
 Why: Protects minority. Seen as obstruction.
 
 Type: recall
 Q: How is the Constitution amended?
 A: Two-thirds of Congress and three-quarters of states ratify.
-Choices: The president can veto bills but Congress can override with two-thirds. ; Power is divided between federal and state governments.
+Choices: A Senate tactic to delay a vote, ended by 60 votes. ; Power is divided between federal and state governments.
 Why: Hard to do. 27 amendments.
 
 Type: short
 Q: What does the First Amendment protect?
 A: Religion, speech, press, assembly and petition.
-Choices: Legislative, executive and judicial. ; To balance population-based and state-based representation.
+Choices: By ruling laws unconstitutional. ; Legislative, executive and judicial.
 Why: Applies to government action. Limits exist, such as incitement.
 
 Type: explain

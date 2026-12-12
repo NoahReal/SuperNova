@@ -68,19 +68,19 @@ Numbers 70-99: Belgium and Switzerland use septante and nonante.
 Type: recall
 Q: When do you use bonsoir?
 A: In the evening, instead of bonjour used in the day.
-Choices: Soixante-dix is sixty-ten and quatre-vingts is four-twenties. ; Ne placed before the verb and pas after, as in je ne sais pas.
+Choices: Auxiliary avoir or etre plus the past participle. ; Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis.
 Why: Greetings change by time of day. Using salut with strangers is too informal.
 
 Type: recall
 Q: What does the French word librairie mean?
 A: A bookstore, not a library, which is bibliotheque.
-Choices: In the evening, instead of bonjour used in the day. ; Ne placed before the verb and pas after, as in je ne sais pas.
+Choices: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis. ; Ne placed before the verb and pas after, as in je ne sais pas.
 Why: False friends mislead English speakers. Check meanings, such as actuellement meaning currently.
 
 Type: recall
 Q: How do you form the passe compose?
 A: Auxiliary avoir or etre plus the past participle.
-Choices: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis. ; Soixante-dix is sixty-ten and quatre-vingts is four-twenties.
+Choices: Love at first sight, literally a bolt of lightning. ; Ne placed before the verb and pas after, as in je ne sais pas.
 Why: Etre is used with verbs of motion and reflexives. Forgetting agreement with etre verbs is common.
 
 Type: short
@@ -91,25 +91,25 @@ Why: Noun gender decides the article. Gender must be memorized with the noun.
 Type: recall
 Q: What does coup de foudre mean?
 A: Love at first sight, literally a bolt of lightning.
-Choices: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis. ; Auxiliary avoir or etre plus the past participle.
+Choices: Ne placed before the verb and pas after, as in je ne sais pas. ; Auxiliary avoir or etre plus the past participle.
 Why: Idioms rarely translate literally. Using it in the wrong tone can sound cliche.
 
 Type: recall
 Q: What is liaison in French?
 A: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis.
-Choices: Soixante-dix is sixty-ten and quatre-vingts is four-twenties. ; In the evening, instead of bonjour used in the day.
+Choices: Ne placed before the verb and pas after, as in je ne sais pas. ; A bookstore, not a library, which is bibliotheque.
 Why: It links words smoothly. Some liaisons are mandatory, others optional or wrong.
 
 Type: recall
 Q: How does French negation work?
 A: Ne placed before the verb and pas after, as in je ne sais pas.
-Choices: In the evening, instead of bonjour used in the day. ; A bookstore, not a library, which is bibliotheque.
+Choices: Love at first sight, literally a bolt of lightning. ; In the evening, instead of bonjour used in the day.
 Why: Spoken French often drops ne. Forgetting pas changes the meaning.
 
 Type: recall
 Q: How does French count 70 and 80?
 A: Soixante-dix is sixty-ten and quatre-vingts is four-twenties.
-Choices: Love at first sight, literally a bolt of lightning. ; Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis.
+Choices: Pronouncing a normally silent final consonant before a vowel-starting word, as in les amis. ; A bookstore, not a library, which is bibliotheque.
 Why: A vigesimal remnant of Gaulish counting. Belgium and Switzerland use septante and nonante.
 
 Type: explain

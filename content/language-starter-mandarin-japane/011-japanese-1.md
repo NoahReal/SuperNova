@@ -50,31 +50,31 @@ Counters: Many counters to memorise.
 Type: short
 Q: What are the three Japanese scripts?
 A: Hiragana, katakana and kanji.
-Choices: Arigato, or arigato gozaimasu politely. ; Context makes them clear.
+Choices: A polite title added after names. ; Arigato, or arigato gozaimasu politely.
 Why: Hiragana for grammar, katakana for foreign words, kanji for meaning. Used together in one sentence.
 
 Type: recall
 Q: What is Japanese word order?
 A: Subject, object, verb, with the verb at the end.
-Choices: Verb forms change according to relationship and context. ; Suffixes used with numbers depending on what is counted.
+Choices: Suffixes used with numbers depending on what is counted. ; Verb forms change according to relationship and context.
 Why: Particles mark roles. Listen to the end of the sentence.
 
 Type: recall
 Q: What do wa and ga do?
 A: Wa marks the topic, ga marks the subject.
-Choices: Suffixes used with numbers depending on what is counted. ; Each can have several readings, native and Chinese-derived.
+Choices: Verb forms change according to relationship and context. ; Each can have several readings, native and Chinese-derived.
 Why: Subtle difference. Learners confuse them.
 
 Type: recall
 Q: Why does Japanese have politeness levels?
 A: Verb forms change according to relationship and context.
-Choices: Suffixes used with numbers depending on what is counted. ; Each can have several readings, native and Chinese-derived.
+Choices: Wa marks the topic, ga marks the subject. ; Each can have several readings, native and Chinese-derived.
 Why: Casual versus polite desu-masu. Using the wrong level can offend.
 
 Type: recall
 Q: What are Japanese counters?
 A: Suffixes used with numbers depending on what is counted.
-Choices: Wa marks the topic, ga marks the subject. ; Subject, object, verb, with the verb at the end.
+Choices: Verb forms change according to relationship and context. ; Each can have several readings, native and Chinese-derived.
 Why: Flat objects use mai. Many counters to memorise.
 
 Type: explain

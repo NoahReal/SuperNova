@@ -50,7 +50,7 @@ Cell respiration: Thinking plants do not respire.
 Type: recall
 Q: What does cell theory state?
 A: All living things are made of cells, and cells come from existing cells.
-Choices: DNA is transcribed to RNA, which is translated to protein. ; Light, water and CO2 give glucose and oxygen.
+Choices: Light, water and CO2 give glucose and oxygen. ; DNA is transcribed to RNA, which is translated to protein.
 Why: Foundation for the course. Thinking viruses are cells.
 
 Type: short
@@ -67,7 +67,7 @@ Why: Genetics modules. Reversing the flow.
 Type: recall
 Q: What are the inputs and outputs of photosynthesis?
 A: Light, water and CO2 give glucose and oxygen.
-Choices: All living things are made of cells, and cells come from existing cells. ; DNA is transcribed to RNA, which is translated to protein.
+Choices: DNA is transcribed to RNA, which is translated to protein. ; All living things are made of cells, and cells come from existing cells.
 Why: Energy flow topics. Saying plants take in oxygen only.
 
 Type: short

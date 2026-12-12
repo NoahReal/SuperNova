@@ -68,7 +68,7 @@ Seasons: Blaming Earth's changing distance.
 Type: recall
 Q: What is a light-year?
 A: The distance light travels in one year, about 9.46 trillion km.
-Choices: The tilt of Earth's axis, not distance from the Sun. ; Hydrogen fusing into helium in the core.
+Choices: Hydrogen fusing into helium in the core. ; Leftover radiation from about 380,000 years after the Big Bang.
 Why: It is a unit of distance, not time. Using it as a time unit.
 
 Type: short
@@ -79,7 +79,7 @@ Why: Low-mass stars become white dwarfs, massive ones end as neutron stars or bl
 Type: recall
 Q: What powers a main-sequence star?
 A: Hydrogen fusing into helium in the core.
-Choices: By tiny dips in a star's light when a planet passes in front, called transits. ; They are moving away, and the universe is expanding.
+Choices: Leftover radiation from about 380,000 years after the Big Bang. ; Galaxies rotate faster than visible matter alone can explain.
 Why: It is the longest stable phase of a star. Saying it burns chemically like fire.
 
 Type: recall
@@ -91,25 +91,25 @@ Why: It is key evidence for the Big Bang. Thinking galaxies move through a fixed
 Type: recall
 Q: What is the cosmic microwave background?
 A: Leftover radiation from about 380,000 years after the Big Bang.
-Choices: They are moving away, and the universe is expanding. ; The tilt of Earth's axis, not distance from the Sun.
+Choices: By tiny dips in a star's light when a planet passes in front, called transits. ; The distance light travels in one year, about 9.46 trillion km.
 Why: It supports the hot early-universe model. Calling it the explosion itself.
 
 Type: recall
 Q: What evidence suggests dark matter?
 A: Galaxies rotate faster than visible matter alone can explain.
-Choices: They are moving away, and the universe is expanding. ; By tiny dips in a star's light when a planet passes in front, called transits.
+Choices: They are moving away, and the universe is expanding. ; Hydrogen fusing into helium in the core.
 Why: It makes up most of the matter in the universe. Saying it has been directly observed.
 
 Type: recall
 Q: How are many exoplanets detected?
 A: By tiny dips in a star's light when a planet passes in front, called transits.
-Choices: Galaxies rotate faster than visible matter alone can explain. ; The tilt of Earth's axis, not distance from the Sun.
+Choices: Leftover radiation from about 380,000 years after the Big Bang. ; The distance light travels in one year, about 9.46 trillion km.
 Why: It has revealed thousands of planetary systems. Thinking most are seen directly.
 
 Type: recall
 Q: What causes Earth's seasons?
 A: The tilt of Earth's axis, not distance from the Sun.
-Choices: By tiny dips in a star's light when a planet passes in front, called transits. ; Hydrogen fusing into helium in the core.
+Choices: The distance light travels in one year, about 9.46 trillion km. ; They are moving away, and the universe is expanding.
 Why: It explains opposite seasons in the two hemispheres. Blaming Earth's changing distance.
 
 Type: explain

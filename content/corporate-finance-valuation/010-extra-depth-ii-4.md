@@ -66,49 +66,49 @@ Type: short
 Q: What is the dividend payout ratio?
 A: Dividends as a share of earnings.
 Also: Dividends
-Choices: Time to recover the initial investment. ; Amplifies gains and losses.
+Choices: Time to recover the initial investment. ; Testing how outputs change with inputs.
 Why: It shows distribution policy. Yield.
 
 Type: recall
 Q: Why do firms repurchase shares?
 A: To return cash and raise per-share metrics.
-Choices: Firms prefer internal funds, then debt, then equity. ; Lenders have priority and interest is tax deductible.
+Choices: New shares issued by a listed company. ; Firms prefer internal funds, then debt, then equity.
 Why: Flexible vs dividends. Dilute.
 
 Type: short
 Q: What does a dividend cut signal?
 A: Possible trouble.
-Choices: Price relative to earnings per share. ; A defence making hostile takeovers costly.
+Choices: Time to recover the initial investment. ; The discount rate making NPV zero.
 Why: Markets react. Growth.
 
 Type: recall
 Q: What is an IPO?
 A: First sale of shares to the public.
-Choices: Days to turn inventory into cash received. ; Cost of equity as risk-free rate plus beta times market premium.
+Choices: To reduce the effect of exchange rate swings. ; Present value of cash inflows minus outflows.
 Why: It raises capital. A merger.
 
 Type: short
 Q: What does an underwriter do?
 A: Prices and sells new securities.
-Choices: Equity value plus debt minus cash. ; Sensitivity to market movements.
+Choices: Managers' interests diverge from owners'. ; Sensitivity to market movements.
 Why: It takes risk. Audits.
 
 Type: recall
 Q: What is a seasoned equity offering?
 A: New shares issued by a listed company.
-Choices: To return cash and raise per-share metrics. ; Value created beyond the sum of merged firms.
+Choices: First sale of shares to the public. ; Capital structure does not affect firm value.
 Why: It dilutes holders. IPO.
 
 Type: short
 Q: What is working capital?
 A: Current assets minus current liabilities.
-Choices: Prices and sells new securities. ; Dividends as a share of earnings.
+Choices: The discount rate making NPV zero. ; Flexibility to expand, delay or abandon.
 Why: It measures liquidity. Total equity.
 
 Type: recall
 Q: What is the cash conversion cycle?
 A: Days to turn inventory into cash received.
-Choices: To return cash and raise per-share metrics. ; The mix of debt and equity financing.
+Choices: Capital structure does not affect firm value. ; To reduce the effect of exchange rate swings.
 Why: Shorter is better. Longer.
 
 Type: explain

@@ -69,49 +69,49 @@ Electric charge: Reversing it.
 Type: recall
 Q: What is specific heat capacity?
 A: Energy to raise one kilogram by one degree.
-Choices: Transverse oscillate perpendicular to travel, longitudinal oscillate along it. ; Change in observed frequency due to relative motion.
+Choices: Net work equals change in kinetic energy. ; Mass is amount of matter, weight is the gravitational force on it.
 Why: Water's is high. Using total energy.
 
 Type: recall
 Q: Why does temperature stay constant during melting?
 A: Energy breaks bonds rather than raising kinetic energy.
-Choices: The pulling force through a rope or string. ; Force times time, equal to change in momentum.
+Choices: Force between charges falls with distance squared. ; Transverse oscillate perpendicular to travel, longitudinal oscillate along it.
 Why: Latent heat explains it. Expecting steady rise.
 
 Type: recall
 Q: What does the first law say?
 A: Energy is conserved, change equals heat added minus work done.
-Choices: The force per unit charge at a point. ; The tendency of an object to resist changes in motion.
+Choices: Force times time, equal to change in momentum. ; It is the same through every component.
 Why: It tracks energy. Ignoring work.
 
 Type: recall
 Q: What does the second law say?
 A: Entropy of an isolated system tends to increase.
-Choices: Energy to raise one kilogram by one degree. ; The force per unit charge at a point.
+Choices: Force times time, equal to change in momentum. ; Useful energy output divided by total input.
 Why: It sets direction of processes. Saying order never forms.
 
 Type: short
 Q: What is pressure?
 A: Force per unit area.
-Choices: The flow of charge, in amperes. ; d = 1/2 a t^2.
+Choices: Opposes current flow. ; Moving electric charge.
 Why: Sharp objects exert high pressure. Using force alone.
 
 Type: recall
 Q: What is Archimedes' principle?
 A: The buoyant force equals the weight of fluid displaced.
-Choices: The turning effect of a force, force times lever arm. ; Net work equals change in kinetic energy.
+Choices: The force per unit charge at a point. ; It is the same through every component.
 Why: It explains floating. Using object weight.
 
 Type: short
 Q: What does Bernoulli's principle say?
 A: Faster fluid has lower pressure.
-Choices: Mass and energy are equivalent. ; Energy transferred due to temperature difference.
+Choices: It is the same across each. ; Energy of position, mgh.
 Why: It helps explain lift. Saying faster means higher pressure.
 
 Type: short
 Q: What happens to like charges?
 A: They repel.
-Choices: Energy per unit charge. ; Atoms have a small dense nucleus.
+Choices: The flow of charge, in amperes. ; The rate of change of velocity.
 Why: Opposites attract. Reversing it.
 
 Type: explain

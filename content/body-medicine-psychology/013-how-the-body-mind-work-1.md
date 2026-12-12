@@ -56,37 +56,37 @@ Neurons: Damage can impair signals.
 Type: recall
 Q: How does the adaptive immune system remember pathogens?
 A: B and T memory cells persist after infection and respond faster on re-exposure.
-Choices: Behavior changes through reinforcement and punishment, from Skinner. ; Mental shortcuts save effort but cause systematic errors.
+Choices: Adrenaline and cortisol prepare the body for action. ; Mental shortcuts save effort but cause systematic errors.
 Why: Antibodies bind specific antigens. Autoimmunity occurs when it attacks the body.
 
 Type: recall
 Q: How do vaccines work?
 A: They show the immune system a harmless piece or version of a pathogen so memory forms.
-Choices: Trillions of microbes aid digestion, train immunity and make vitamins. ; Adrenaline and cortisol prepare the body for action.
+Choices: Hippocampus strengthens connections during sleep, moving memories to long-term storage. ; A DNA segment coding for a protein or function.
 Why: Training without the disease. Mutating viruses need updated vaccines.
 
 Type: recall
 Q: Why do antibiotics not work on viruses?
 A: They target bacterial structures like cell walls, which viruses lack.
-Choices: Hippocampus strengthens connections during sleep, moving memories to long-term storage. ; Trillions of microbes aid digestion, train immunity and make vitamins.
+Choices: Mental shortcuts save effort but cause systematic errors. ; Light, deep and REM sleep cycle about every 90 minutes.
 Why: Selective toxicity. Overuse breeds resistance.
 
 Type: recall
 Q: How does blood flow through the heart?
 A: Right side sends blood to lungs, left side pumps oxygenated blood to the body.
-Choices: Hippocampus strengthens connections during sleep, moving memories to long-term storage. ; Electrical impulses travel along axons and cross synapses via neurotransmitters.
+Choices: Light, deep and REM sleep cycle about every 90 minutes. ; Oxygen diffuses across alveoli into blood while carbon dioxide leaves.
 Why: Four chambers and valves keep one-way flow. Valve failure strains the heart.
 
 Type: recall
 Q: What does insulin do?
 A: It lets cells take up glucose, lowering blood sugar.
-Choices: Improvement from expectation, not from the treatment. ; Reviewing just before forgetting strengthens memory more than cramming.
+Choices: Hippocampus strengthens connections during sleep, moving memories to long-term storage. ; Reviewing just before forgetting strengthens memory more than cramming.
 Why: Beta cells in the pancreas release it. Resistance or lack causes diabetes.
 
 Type: recall
 Q: How do neurons send signals?
 A: Electrical impulses travel along axons and cross synapses via neurotransmitters.
-Choices: B and T memory cells persist after infection and respond faster on re-exposure. ; Hippocampus strengthens connections during sleep, moving memories to long-term storage.
+Choices: Hippocampus strengthens connections during sleep, moving memories to long-term storage. ; Right side sends blood to lungs, left side pumps oxygenated blood to the body.
 Why: Ion channels create action potentials. Damage can impair signals.
 
 Type: explain

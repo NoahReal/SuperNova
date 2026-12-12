@@ -32,42 +32,42 @@ ARPANET and Moon landing: Internet's ancestor; Apollo guidance computer.
 Type: short
 Q: Which tech timeline fits this description: Babbage's mechanical general-purpose computer (never fully built).
 A: Analytical Engine designed
-Choices: ChatGPT ; Transistor
+Choices: Transistor ; IBM PC
 
 Type: short
 Q: Which tech timeline fits this description: Alexander Graham Bell.
 A: Telephone
-Choices: Windows 95, Amazon, eBay ; AI agents and data-centre boom
+Choices: Macintosh ; GPT-4, Claude, Gemini
 
 Type: short
 Q: Which tech timeline fits this description: Marconi, in 1901 he received the first transatlantic signal at Signal Hill, Newfoundland.
 A: Radio
-Choices: AlphaFold 2 ; Integrated circuit
+Choices: Macintosh ; World Wide Web
 
 Type: short
 Q: Which tech timeline fits this description: Philo Farnsworth's electronic TV.
 A: Television
-Choices: Internet (TCP/IP) goes live ; AI Nobels
+Choices: Analytical Engine designed ; Integrated circuit
 
 Type: short
 Q: Which tech timeline fits this description: Early general-purpose electronic computer.
 A: ENIAC
-Choices: Apple founded ; Macintosh
+Choices: Transistor ; Telephone
 
 Type: short
 Q: Which tech timeline fits this description: Invented at Bell Labs.
 A: Transistor
-Choices: Windows 95, Amazon, eBay ; AI agents and data-centre boom
+Choices: YouTube ; GPT-4, Claude, Gemini
 
 Type: short
 Q: Which tech timeline fits this description: Jack Kilby and Robert Noyce.
 A: Integrated circuit
-Choices: World Wide Web ; Windows 95, Amazon, eBay
+Choices: IBM PC ; YouTube
 
 Type: short
 Q: Which tech timeline fits this description: Internet's ancestor, Apollo guidance computer.
 A: ARPANET and Moon landing
-Choices: iPhone ; AlphaFold 2
+Choices: Telephone ; Windows 95, Amazon, eBay
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Analytical Engine designed, Telephone, Radio, Television).

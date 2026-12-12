@@ -53,43 +53,43 @@ Silent letters: Pronouncing every letter.
 Type: short
 Q: What are the French definite articles?
 A: Le, la, l' and les.
-Choices: To be. ; Je ne comprends pas.
+Choices: To be. ; Quatre-vingts.
 Why: They show gender and number. Using le for all.
 
 Type: short
 Q: What is etre?
 A: To be.
-Choices: Love at first sight. ; Comment allez-vous?
+Choices: Merci. ; Au revoir.
 Why: It is irregular and essential. Using avoir.
 
 Type: recall
 Q: How do you form negation in French?
 A: Surround the verb with ne and pas.
-Choices: It keeps older expressions and has distinct vocabulary and accent. ; How are you or things are fine.
+Choices: How are you or things are fine. ; With strangers, elders or in formal settings, and for plural you.
 Why: Je ne parle pas. Using only pas.
 
 Type: short
 Q: How do you say eighty in French?
 A: Quatre-vingts.
-Choices: Comment allez-vous? ; It is not that difficult.
+Choices: Parlez-vous anglais? ; Excusez-moi.
 Why: Literally four twenties. Using huitante in France.
 
 Type: recall
 Q: How does Quebec French differ?
 A: It keeps older expressions and has distinct vocabulary and accent.
-Choices: With strangers, elders or in formal settings, and for plural you. ; How are you or things are fine.
+Choices: Surround the verb with ne and pas. ; How are you or things are fine.
 Why: Both are mutually understood. Calling it wrong.
 
 Type: short
 Q: Why are many final consonants silent in French?
 A: Spelling reflects older pronunciation.
-Choices: To stand someone up. ; Je m'appelle.
+Choices: Good evening. ; Je m'appelle.
 Why: Liaison can reveal them. Pronouncing every letter.
 
 Type: short
 Q: What is avoir?
 A: To have.
-Choices: To be. ; Au revoir.
+Choices: To be. ; Le, la, l' and les.
 Why: It also forms past tenses. Using etre for age.
 
 Type: explain

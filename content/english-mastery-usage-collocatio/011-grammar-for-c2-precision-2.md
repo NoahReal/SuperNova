@@ -59,25 +59,25 @@ Between vs among: Between can also be used for several distinct items.
 Type: recall
 Q: What is a dangling modifier?
 A: A phrase that doesn't clearly refer to the subject, as in: Walking down the street, the trees were lovely.
-Choices: Omitting repeated words: She can sing and I can dance becomes She can sing and I dance. ; Typically a singular verb: Neither of them is ready.
+Choices: One that adds extra information, set off with commas: My brother, who lives abroad, is visiting. ; Omitting repeated words: She can sing and I can dance becomes She can sing and I dance.
 Why: Example fix: Walking down the street, I admired the trees. Common source of unintended humour.
 
 Type: recall
 Q: What is parallel structure?
 A: Using the same grammatical form for items in a list: She likes reading, writing and painting.
-Choices: Would plus the base verb: Every summer we would go sailing. ; Between for two (or distinct items), among for more than two in a group.
+Choices: Joining two independent clauses with only a comma, which is an error. ; It is said that or She is said to: He is thought to be innocent.
 Why: Example: Not She likes reading, to write and painting. Improves rhythm and clarity.
 
 Type: recall
 Q: What is a comma splice?
 A: Joining two independent clauses with only a comma, which is an error.
-Choices: It is said that or She is said to: He is thought to be innocent. ; Typically a singular verb: Neither of them is ready.
+Choices: Between for two (or distinct items), among for more than two in a group. ; It stresses one element: What I need is a holiday.
 Why: Example: It was late, we left. Use a full stop or conjunction. Fix with a semicolon, full stop or conjunction.
 
 Type: recall
 Q: What does a semicolon do?
 A: It links two closely related independent clauses.
-Choices: Used to is a past habit, be used to means accustomed to. ; Using the same grammatical form for items in a list: She likes reading, writing and painting.
+Choices: Turning a verb or adjective into a noun: decide becomes decision. ; Between for two (or distinct items), among for more than two in a group.
 Why: Example: She waited, he never came. It also separates complex list items.
 
 Type: short
@@ -88,13 +88,13 @@ Why: Example: She needed three things: time, money and luck. The clause before t
 Type: recall
 Q: Does a collective noun like team take a singular or plural verb?
 A: In American English singular, in British English either.
-Choices: The auxiliary comes before the subject: Never have I seen such talent. ; To say something will be complete by a future time: By May I will have finished.
+Choices: Would plus the base verb: Every summer we would go sailing. ; After verbs like suggest or demand, and in wishes: It is essential that he be on time.
 Why: Example: The team is winning, the team are arguing. Use plural when members act individually.
 
 Type: recall
 Q: When is between used rather than among?
 A: Between for two (or distinct items), among for more than two in a group.
-Choices: In American English singular, in British English either. ; To say something will be complete by a future time: By May I will have finished.
+Choices: The past simple: I wish I knew. ; Joining two independent clauses with only a comma, which is an error.
 Why: Example: Between you and me, among the crowd. Between can also be used for several distinct items.
 
 Type: explain

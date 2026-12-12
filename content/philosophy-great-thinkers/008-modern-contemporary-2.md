@@ -59,19 +59,19 @@ Absurdism: Rejects both suicide and false hope.
 Type: recall
 Q: What does Searle's Chinese Room argue?
 A: Manipulating symbols by rules is not understanding.
-Choices: The clash between our search for meaning and a silent universe. ; A theory is scientific only if it could be refuted by evidence.
+Choices: Moral thinking centred on relationships and responsibility to those dependent on us. ; Tension between consequentialist and duty-based intuitions about killing versus letting die.
 Why: Syntax is not semantics. Critics reply the system as a whole understands.
 
 Type: recall
 Q: What is Popper's falsifiability?
 A: A theory is scientific only if it could be refuted by evidence.
-Choices: Manipulating symbols by rules is not understanding. ; The clash between our search for meaning and a silent universe.
+Choices: A theory is scientific only if it can be falsified by evidence. ; If a machine can converse indistinguishably from a human, treat it as thinking.
 Why: Distinguishes science from pseudoscience. Real science is messier.
 
 Type: recall
 Q: What is a paradigm shift?
 A: A revolution in a field's basic framework, described by Kuhn.
-Choices: If a machine can converse indistinguishably from a human, treat it as thinking. ; An idea is true if it works in practice and survives inquiry.
+Choices: Interests, including suffering, matter regardless of species, so animal suffering counts. ; Moral thinking centred on relationships and responsibility to those dependent on us.
 Why: Normal science works within paradigms. Debated as to rationality of change.
 
 Type: short
@@ -82,19 +82,19 @@ Why: Compatibilists allow freedom within causation. Neuroscience adds fuel.
 Type: recall
 Q: What does Nietzsche mean by the death of God?
 A: Belief in God no longer anchors Western values, leaving a need to create meaning.
-Choices: Science proceeds by normal science within paradigms punctuated by revolutions. ; Moral thinking centred on relationships and responsibility to those dependent on us.
+Choices: Existence precedes essence: people define themselves through choices. ; Explaining why physical processes give rise to subjective experience.
 Why: Cultural change erodes old foundations. It risks nihilism.
 
 Type: recall
 Q: What is the existentialist claim about existence and essence?
 A: Existence precedes essence: people define themselves through choices.
-Choices: Existence precedes essence, so we create meaning through choices. ; A theory is scientific only if it can be falsified by evidence.
+Choices: The clash between our search for meaning and a silent universe. ; Belief in God no longer anchors Western values, leaving a need to create meaning.
 Why: Freedom implies responsibility and anxiety. Can lead to despair if no meaning is found.
 
 Type: recall
 Q: What is Camus' absurd?
 A: The conflict between human need for meaning and a silent universe.
-Choices: The clash between our search for meaning and a silent universe. ; Only statements verifiable by experience or true by definition are meaningful.
+Choices: Only statements verifiable by experience or true by definition are meaningful. ; A theory is scientific only if it can be falsified by evidence.
 Why: Camus advocates revolt and living fully. Rejects both suicide and false hope.
 
 Type: explain

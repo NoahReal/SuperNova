@@ -59,43 +59,43 @@ Wills and estates: Update after life changes.
 Type: short
 Q: Why is holding too much cash risky?
 A: Inflation erodes purchasing power.
-Choices: Save automatically before spending the rest. ; It's free money that boosts savings.
+Choices: It lowers the loan and interest. ; Save automatically before spending the rest.
 Why: Keep an emergency fund only. Investing involves risk.
 
 Type: recall
 Q: What is risk tolerance?
 A: How much loss you can accept without panic.
-Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; Half of the gain is taxable at your marginal rate.
+Choices: Bad returns early in retirement hurt more. ; How you split investments between stocks, bonds and cash.
 Why: It depends on goals and horizon. Mismatched risk causes selling at lows.
 
 Type: recall
 Q: What is asset allocation?
 A: How you split investments between stocks, bonds and cash.
-Choices: Interest is charged on a large balance first. ; Pressure to act fast and guaranteed returns.
+Choices: Bad returns early in retirement hurt more. ; A deduction lowers taxable income, a credit lowers tax directly.
 Why: It drives most returns' variation. Rebalance occasionally.
 
 Type: recall
 Q: Why do fund fees matter?
 A: Small fees compound into large costs over decades.
-Choices: The share of your credit limit you use. ; A lender's check when you apply, which can lower your score slightly.
+Choices: Pressure to act fast and guaranteed returns. ; Interest is charged on a large balance first.
 Why: One percent fee can cost a quarter of returns over long horizons. Cheap index funds win on cost.
 
 Type: recall
 Q: What is sequence-of-returns risk?
 A: Bad returns early in retirement hurt more.
-Choices: A Canadian account combining deductible contributions and tax-free withdrawal for a first home. ; Fifty percent needs, thirty wants, twenty savings and debt.
+Choices: Fixed gives certainty, variable can be cheaper but risks rate rises. ; It costs more than most investments earn.
 Why: Withdrawals sell low. Cash buffers help.
 
 Type: recall
 Q: What is a common sign of a financial scam?
 A: Pressure to act fast and guaranteed returns.
-Choices: Bad returns early in retirement hurt more. ; Half of the gain is taxable at your marginal rate.
+Choices: Fifty percent needs, thirty wants, twenty savings and debt. ; Interest is charged on a large balance first.
 Why: Never share one-time codes. Verify with the institution.
 
 Type: recall
 Q: Why make a will?
 A: It decides who inherits and avoids disputes.
-Choices: A Canadian plan with government grants for education savings. ; A deduction lowers taxable income, a credit lowers tax directly.
+Choices: A lender's check when you apply, which can lower your score slightly. ; The share of your credit limit you use.
 Why: Without one, provincial law decides. Update after life changes.
 
 Type: explain

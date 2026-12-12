@@ -59,43 +59,43 @@ Concrete: Calling cement and concrete identical.
 Type: recall
 Q: What is inclusionary zoning?
 A: Requiring some affordable units in new developments.
-Choices: The route forces take from a structure to the ground. ; Rules dividing land by permitted uses and density.
+Choices: Building information modelling, a shared digital model of a building. ; Combining homes, shops and offices in one area.
 Why: It adds below-market homes. Seeing it as rent control.
 
 Type: recall
 Q: What does NIMBY mean?
 A: Not in my backyard, opposition to local development.
-Choices: Bus service with dedicated lanes and stations for speed. ; Streets designed for all users, including walking, cycling and transit.
+Choices: The longest sequence of tasks determining project duration. ; They let rain soak in, reducing flooding.
 Why: It can limit housing supply. Treating all opposition as NIMBY.
 
 Type: short
 Q: What is gentrification?
 A: Rising neighbourhood costs displacing lower-income residents.
-Choices: Steel frames, elevators and fire protection. ; Optimism bias, scope changes and complexity.
+Choices: Design, procurement, construction and handover. ; Set minimum safety and performance standards.
 Why: It brings investment too. Calling it renewal only.
 
 Type: recall
 Q: Why do cities need green space?
 A: It improves health, cooling and stormwater control.
-Choices: The route forces take from a structure to the ground. ; Streets designed for all users, including walking, cycling and transit.
+Choices: Requiring some affordable units in new developments. ; Combining homes, shops and offices in one area.
 Why: It raises property value. Calling it luxury.
 
 Type: recall
 Q: What is the urban heat island effect?
 A: Cities are warmer than surroundings due to heat-absorbing surfaces.
-Choices: Not in my backyard, opposition to local development. ; By channelling forces into compression to its supports.
+Choices: Bus service with dedicated lanes and stations for speed. ; Rules dividing land by permitted uses and density.
 Why: Trees and reflective roofs help. Blaming only traffic.
 
 Type: recall
 Q: How do permeable surfaces help?
 A: They let rain soak in, reducing flooding.
-Choices: More riders per stop make service viable. ; Cities are warmer than surroundings due to heat-absorbing surfaces.
+Choices: Bus service with dedicated lanes and stations for speed. ; Rules dividing land by permitted uses and density.
 Why: They ease sewer load. Using only drains.
 
 Type: short
 Q: What is concrete made of?
 A: Cement, water, sand and gravel.
-Choices: Dense development around transit stations. ; Optimism bias, scope changes and complexity.
+Choices: Dense development around transit stations. ; Rising neighbourhood costs displacing lower-income residents.
 Why: It is the most used building material. Calling cement and concrete identical.
 
 Type: explain

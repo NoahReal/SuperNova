@@ -29,37 +29,37 @@ Informed consent: What must patients know before agreeing to treatment.
 Type: short
 Q: Which applied ethic fits this description: Corrective justice versus questions of who pays and who is owed
 A: Reparations
-Choices: Whistleblowing ; Organ markets
+Choices: Capital punishment ; Autonomous vehicles
 
 Type: short
 Q: Which applied ethic fits this description: Concerns about power and exploitation versus cultural exchange
 A: Cultural appropriation
-Choices: Stakeholder versus shareholder capitalism ; Medical assistance in dying (MAID)
+Choices: Human cloning ; Capital punishment
 
 Type: short
 Q: Which applied ethic fits this description: Milton Friedman's profit duty versus broader social responsibility
 A: Stakeholder versus shareholder capitalism
-Choices: Surrogacy ; Nuclear deterrence
+Choices: Organ markets ; Climate justice
 
 Type: short
 Q: Which applied ethic fits this description: Fairness and market trust versus efficiency arguments
 A: Insider trading
-Choices: Immigration and borders ; Medical assistance in dying (MAID)
+Choices: Medical triage ; Informed consent
 
 Type: short
 Q: Which applied ethic fits this description: Are low-wage factory jobs exploitative or beneficial?
 A: Sweatshop labour
-Choices: Informed consent ; AI and automation ethics
+Choices: White lies ; Insider trading
 
 Type: short
 Q: Which applied ethic fits this description: Maximize lives saved versus first-come equality or social worth
 A: Medical triage
-Choices: Capital punishment ; Reparations
+Choices: Gene editing (CRISPR) ; Social media and well-being
 
 Type: short
 Q: Which applied ethic fits this description: What must patients know before agreeing to treatment?
 A: Informed consent
-Choices: Reparations ; AI and automation ethics
+Choices: Human cloning ; Gene editing (CRISPR)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Reparations, Cultural appropriation, Stakeholder versus shareholder capitalis, Insider trading).

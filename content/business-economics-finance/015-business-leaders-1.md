@@ -32,42 +32,42 @@ Akio Morita: Walkman; made "Made in Japan" a quality mark.
 Type: short
 Q: Which business leader fits this description: Steel magnate turned philanthropist, funded libraries.
 A: Andrew Carnegie
-Choices: Warren Buffett ; Masayoshi Son
+Choices: Joseph-Armand Bombardier ; Frank Stronach
 
 Type: short
 Q: Which business leader fits this description: Richest American ever in relative terms, broken up as a monopoly in 1911.
 A: John D. Rockefeller
-Choices: Walt Disney ; Warren Buffett
+Choices: Jack Ma ; Sobey family
 
 Type: short
 Q: Which business leader fits this description: Banker who bailed out the US in the Panic of 1907.
 A: J. P. Morgan
-Choices: Masayoshi Son ; Steve Jobs
+Choices: Tobias Lütke ; Warren Buffett
 
 Type: short
 Q: Which business leader fits this description: Moving assembly line and the Model T, $5-a-day wage.
 A: Henry Ford
-Choices: Mukesh Ambani ; Galen Weston
+Choices: Akio Morita ; Ingvar Kamprad
 
 Type: short
 Q: Which business leader fits this description: Mickey Mouse, theme parks and an entertainment empire.
 A: Walt Disney
-Choices: Masayoshi Son ; Larry Fink
+Choices: Frank Stronach ; John Bragg
 
 Type: short
 Q: Which business leader fits this description: Built the world's largest retailer from one store.
 A: Sam Walton
-Choices: Indra Nooyi ; Ingvar Kamprad
+Choices: Masayoshi Son ; Bill Gates
 
 Type: short
 Q: Which business leader fits this description: Franchised McDonald's worldwide.
 A: Ray Kroc
-Choices: Jim Pattison ; Lord Thomson of Fleet
+Choices: Jim Pattison ; Andrew Carnegie
 
 Type: short
 Q: Which business leader fits this description: Walkman, made "Made in Japan" a quality mark.
 A: Akio Morita
-Choices: Tobias Lütke ; Ingvar Kamprad
+Choices: Frank Stronach ; Ray Kroc
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Andrew Carnegie, John D. Rockefeller, J. P. Morgan, Henry Ford).

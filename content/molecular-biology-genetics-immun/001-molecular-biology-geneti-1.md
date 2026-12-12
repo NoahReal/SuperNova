@@ -62,43 +62,43 @@ Mendelian inheritance: Many traits are polygenic and not simple.
 Type: recall
 Q: What is the central dogma of molecular biology?
 A: DNA is transcribed to RNA, which is translated to protein.
-Choices: It builds an RNA strand from a DNA template. ; A guide RNA directs Cas9 to cut a target DNA sequence.
+Choices: It amplifies a target DNA segment through cycles of heating and cooling. ; Each new double helix keeps one original strand and one new strand.
 Why: Information flows from nucleic acid to protein. Retroviruses reverse it from RNA to DNA.
 
 Type: recall
 Q: Why is DNA replication called semiconservative?
 A: Each new double helix keeps one original strand and one new strand.
-Choices: On ribosomes, where tRNA matches codons to amino acids. ; DNA is transcribed to RNA, which is translated to protein.
+Choices: Bacteria switch genes on only when lactose is present. ; It amplifies a target DNA segment through cycles of heating and cooling.
 Why: Meselson and Stahl showed this. Errors are fixed by proofreading.
 
 Type: recall
 Q: What does RNA polymerase do?
 A: It builds an RNA strand from a DNA template.
-Choices: Each new double helix keeps one original strand and one new strand. ; A guide RNA directs Cas9 to cut a target DNA sequence.
+Choices: Heritable changes in gene activity without changing DNA sequence, like methylation. ; It amplifies a target DNA segment through cycles of heating and cooling.
 Why: Promoters tell it where to start. Eukaryotic RNA needs processing.
 
 Type: recall
 Q: What is a codon?
 A: A three-nucleotide sequence specifying an amino acid or stop signal.
-Choices: It amplifies a target DNA segment through cycles of heating and cooling. ; One that masks a recessive allele in heterozygotes.
+Choices: An insertion or deletion not divisible by three that shifts the reading frame. ; Heritable changes in gene activity without changing DNA sequence, like methylation.
 Why: The genetic code has 64 codons for 20 amino acids. Redundancy buffers some mutations.
 
 Type: recall
 Q: Where does translation occur?
 A: On ribosomes, where tRNA matches codons to amino acids.
-Choices: Each new double helix keeps one original strand and one new strand. ; It amplifies a target DNA segment through cycles of heating and cooling.
+Choices: DNA is transcribed to RNA, which is translated to protein. ; Each parent passes one of two alleles for a trait to offspring.
 Why: Ribosomes read mRNA in triplets. Start codon AUG sets the reading frame.
 
 Type: recall
 Q: What is a frameshift mutation?
 A: An insertion or deletion not divisible by three that shifts the reading frame.
-Choices: One that masks a recessive allele in heterozygotes. ; DNA is transcribed to RNA, which is translated to protein.
+Choices: One that masks a recessive allele in heterozygotes. ; It amplifies a target DNA segment through cycles of heating and cooling.
 Why: All downstream codons change. Silent mutations may change nothing.
 
 Type: recall
 Q: What does Mendel's law of segregation state?
 A: Each parent passes one of two alleles for a trait to offspring.
-Choices: On ribosomes, where tRNA matches codons to amino acids. ; One that masks a recessive allele in heterozygotes.
+Choices: It amplifies a target DNA segment through cycles of heating and cooling. ; Each new double helix keeps one original strand and one new strand.
 Why: Alleles separate during gamete formation. Many traits are polygenic and not simple.
 
 Type: explain

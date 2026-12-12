@@ -81,52 +81,52 @@ Achraf Hakimi: Moroccan attacking right-back at PSG, who scored in the 2025 Cham
 Type: short
 Q: Which players & legend fits this description: Slovak midfielder who controls Napoli's tempo.
 A: Stanislav Lobotka
-Choices: Kyle Walker ; Ella Toone
+Choices: Yaya Touré ; Dayot Upamecano
 
 Type: short
 Q: Which players & legend fits this description: French midfielder, son of Lilian and brother of Marcus, at Juventus.
 A: Khéphren Thuram
-Choices: Diogo Costa ; Vivianne Miedema
+Choices: Roberto Martínez ; Manuel Ugarte
 
 Type: short
 Q: Which players & legend fits this description: Swiss captain who led Leverkusen's unbeaten season after leaving Arsenal, then joined Sunderland.
 A: Granit Xhaka
-Choices: Micky van de Ven ; Carlos Valderrama
+Choices: Clint Dempsey ; Didier Drogba
 
 Type: short
 Q: Which players & legend fits this description: English attacker who scored the winning goal in the 2025 FA Cup final for Crystal Palace, then joined Arsenal.
 A: Eberechi Eze
-Choices: Arsène Wenger ; Christine Sinclair
+Choices: Ronaldinho ; Fernando Torres
 
 Type: short
 Q: Which players & legend fits this description: French midfielder with a long career at PSG, Juventus and Marseille.
 A: Adrien Rabiot
-Choices: Diego Forlán ; Roberto Martínez
+Choices: Keylor Navas ; Claude Makélélé
 
 Type: short
 Q: Which players & legend fits this description: Croatian midfielder who won four Champions Leagues across Real Madrid and Chelsea.
 A: Mateo Kovačić
-Choices: Gabriel Martinelli ; Lothar Matthäus
+Choices: Jadon Sancho ; Thiago Silva
 
 Type: short
 Q: Which players & legend fits this description: Brazilian forward-turned-midfielder known for power and energy at Newcastle.
 A: Joelinton
-Choices: Alexis Mac Allister ; Savinho
+Choices: Enzo Francescoli ; Mallory Swanson
 
 Type: short
 Q: Which players & legend fits this description: Versatile US midfielder at Juventus.
 A: Weston McKennie
-Choices: Josip Stanišić ; Cristian Romero
+Choices: Xavi Simons ; Grace Geyoro
 
 Type: short
 Q: Which players & legend fits this description: Canadian midfielder who went from Montreal to Europe's top leagues.
 A: Ismaël Koné
-Choices: Jamal Musiala ; Alphonso Davies
+Choices: Yoane Wissa ; Lisandro Martínez
 
 Type: short
 Q: Which players & legend fits this description: French centre-back who forms the core of Arsenal's defence.
 A: William Saliba
-Choices: Roger Milla ; Désiré Doué
+Choices: Patrick Vieira ; Ewa Pajor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanislav Lobotka, Teun Koopmeiners, Manuel Locatelli, Khéphren Thuram).

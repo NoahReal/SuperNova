@@ -68,37 +68,37 @@ Keynes vs classical: Debate continues.
 Type: recall
 Q: What does GDP measure?
 A: The market value of final goods and services produced in a country in a period.
-Choices: The nominal interest rate minus expected inflation. ; Each dollar of spending can raise output by more than a dollar as income circulates.
+Choices: Government borrowing raising interest rates and reducing private investment. ; The cost of a fixed basket of goods and services over time.
 Why: Excludes unpaid work and environmental cost. Not a welfare measure.
 
 Type: recall
 Q: What causes demand-pull inflation?
 A: Spending outpaces the economy's capacity to produce.
-Choices: High inflation combined with high unemployment and weak growth. ; When interest costs outpace growth and investors lose confidence.
+Choices: A short-run trade-off between inflation and unemployment. ; Productivity from technology, human capital and capital.
 Why: Cost-push inflation comes from supply shocks. Expectations can make it self-reinforcing.
 
 Type: recall
 Q: What are frictional, structural and cyclical unemployment?
 A: Frictional is job searching, structural is skills mismatch, cyclical is from recessions.
-Choices: The cost of a fixed basket of goods and services over time. ; Its goods lose value, reducing foreign demand.
+Choices: Government spending and taxation to influence the economy. ; It adjusts for price changes so growth reflects output, not inflation.
 Why: Natural rate includes the first two. Policy differs for each.
 
 Type: recall
 Q: What is fiscal policy?
 A: Government spending and taxation to influence the economy.
-Choices: Exports become cheaper for foreigners and imports become more expensive. ; New bonds pay more, so older lower-coupon bonds must sell at a discount.
+Choices: By lending out deposits, which become new deposits elsewhere in the system. ; Features like progressive taxes and unemployment insurance that dampen swings without new legislation.
 Why: Stimulus raises demand. Deficits add to debt and take time to act.
 
 Type: recall
 Q: How do central banks fight inflation?
 A: They raise interest rates to cool borrowing and spending.
-Choices: Consumption + investment + government spending + net exports. ; Frictional is job searching, structural is skills mismatch, cyclical is from recessions.
+Choices: A sustained rise in the general price level, lowering purchasing power. ; Consumption + investment + government spending + net exports.
 Why: Higher rates reduce demand. Risk causing recession.
 
 Type: recall
 Q: What is the fiscal multiplier?
 A: Each dollar of spending can raise output by more than a dollar as income circulates.
-Choices: Growth in labour, capital and especially productivity from technology and human capital. ; Inflation is always a monetary phenomenon driven by money supply growth.
+Choices: The idea that an increase in spending raises income by more than the initial amount. ; The market value of final goods and services produced in a country in a period.
 Why: Depends on slack and saving. Estimates vary widely.
 
 Type: short
@@ -110,7 +110,7 @@ Why: Recessions are not predictable precisely. Policy aims to smooth swings.
 Type: recall
 Q: How did Keynes differ from classical economists?
 A: He argued demand shortfalls can persist, so governments should stabilise demand.
-Choices: The idea that an increase in spending raises income by more than the initial amount. ; Productivity from technology, human capital and capital.
+Choices: Short run slopes upward because prices are sticky, long run is vertical at potential output. ; Growth in labour, capital and especially productivity from technology and human capital.
 Why: Markets may not self-correct fast. Debate continues.
 
 Type: explain

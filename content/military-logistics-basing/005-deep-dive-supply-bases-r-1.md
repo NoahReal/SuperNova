@@ -62,43 +62,43 @@ Strategic bombing: Effectiveness was disputed.
 Type: recall
 Q: What is a forward operating base?
 A: A small base close to the front for supply and operations.
-Choices: Fixed plans left little time for diplomacy. ; Supply systems depend on networks that can be disrupted.
+Choices: It out-produced the Axis in ships, planes and tanks. ; Destroy industry and morale far behind the front.
 Why: It shortens response times. It is vulnerable to attack.
 
 Type: recall
 Q: What does a long logistics tail mean?
 A: A large share of personnel and equipment is needed to support combat forces.
-Choices: Vehicles, aircraft and generators consume vast amounts. ; To project power, deter rivals and reassure allies.
+Choices: Convincing an adversary an attack won't succeed. ; A small base close to the front for supply and operations.
 Why: Modern armies have a large tail. Cutting it risks supply failure.
 
 Type: recall
 Q: Why is fuel the biggest bulk load in modern war?
 A: Vehicles, aircraft and generators consume vast amounts.
-Choices: Destroy industry and morale far behind the front. ; Supply systems depend on networks that can be disrupted.
+Choices: It out-produced the Axis in ships, planes and tanks. ; Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade.
 Why: Supply convoys are targets. Efficiency reduces vulnerability.
 
 Type: recall
 Q: Why were railways crucial in the World Wars?
 A: They moved troops and supplies far faster than horses.
-Choices: A carrier, escort cruisers and destroyers, submarines and supply ships. ; An attack on one member is an attack on all.
+Choices: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade. ; Grouped ships with escorts were harder for submarines to find.
 Why: Timetables shaped mobilisation. Rails were targets.
 
 Type: recall
 Q: What is a naval blockade?
 A: Preventing ships from reaching an enemy's ports.
-Choices: Destroy industry and morale far behind the front. ; Supply systems depend on networks that can be disrupted.
+Choices: A carrier, escort cruisers and destroyers, submarines and supply ships. ; Part-time forces that can be called up in emergencies.
 Why: It strangles trade. It can harm neutral shipping.
 
 Type: recall
 Q: Why did convoys protect shipping?
 A: Grouped ships with escorts were harder for submarines to find.
-Choices: Destroy industry and morale far behind the front. ; Supply systems depend on networks that can be disrupted.
+Choices: A large share of personnel and equipment is needed to support combat forces. ; Fixed plans left little time for diplomacy.
 Why: Used in both World Wars. Convoys slow the fleet.
 
 Type: recall
 Q: What was strategic bombing meant to do?
 A: Destroy industry and morale far behind the front.
-Choices: Preventing ships from reaching an enemy's ports. ; It out-produced the Axis in ships, planes and tanks.
+Choices: A small base close to the front for supply and operations. ; Grouped ships with escorts were harder for submarines to find.
 Why: It was used widely in WWII. Effectiveness was disputed.
 
 Type: explain

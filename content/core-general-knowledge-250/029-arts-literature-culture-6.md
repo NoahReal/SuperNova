@@ -25,27 +25,27 @@ Explain: Keeping a personal "mental index". You don't need to memorize every det
 Type: recall
 Q: Explain: Gratitude & perspective.
 A: Noticing small wins and everyday stability counteracts the brain's natural negativity bias.
-Choices: Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events. ; Customary tipping rates and service-charge rules vary widely by country—always check local norms before traveling.
+Choices: Major scales often sound brighter or more resolved, minor scales often sound somber, tense, or expressive. ; Saying "no" clearly and politely protects your time and energy for what genuinely matters.
 
 Type: recall
 Q: Explain: Curiosity over judgment.
 A: Asking "Why did that happen?" opens doors that quick judgment slams shut.
-Choices: Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices. ; Setup (characters, world, inciting incident), confrontation (rising stakes, obstacles), and resolution.
+Choices: Reading a paper map, orienting with landmarks/north, and estimating distance/time keep you grounded if your phone dies. ; Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it.
 
 Type: recall
 Q: Explain: Consistency beats intensity.
 A: Showing up moderately most days beats sporadic bursts of extreme effort followed by burnout.
-Choices: Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone. ; Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings.
+Choices: Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs. ; Separate tasks by urgent vs. important so urgent trivia doesn't crowd out high-impact work.
 
 Type: recall
 Q: Explain: Respecting institutional memory.
 A: Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it.
-Choices: Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events. ; Boiling/simmering (water), sautéing/pan-frying (oil + moderate-high heat), roasting/baking (dry oven heat), steaming.
+Choices: Roughly 80% of effects often come from about 20% of causes—useful as a rough heuristic, not a strict law. ; Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings.
 
 Type: recall
 Q: Explain: Keeping a personal "mental index".
 A: You don't need to memorize every detail—knowing the core concepts and where to look up the rest is true general knowledge.
-Choices: Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it. ; Compare price per 100 g or per unit rather than sticker price alone to spot real value.
+Choices: Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat carries flavor, heat and aromatics build depth. ; Reading a paper map, orienting with landmarks/north, and estimating distance/time keep you grounded if your phone dies.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gratitude & perspective, Curiosity over judgment, Consistency beats intensity, Respecting institutional memory).

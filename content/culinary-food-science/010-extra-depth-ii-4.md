@@ -65,50 +65,50 @@ Chocolate: Melting.
 Type: short
 Q: Why keep knives sharp?
 A: Sharp knives are safer and cleaner.
-Choices: The savoury fifth taste. ; Juices redistribute.
+Choices: Having ingredients prepared before cooking. ; Grind size, temperature and time.
 Why: Less slipping. Dull.
 
 Type: short
 Q: What is mise en place?
 A: Having ingredients prepared before cooking.
-Choices: Microbial growth and shelf life. ; Browning of sugar from heat.
+Choices: Salt helps retain moisture and season. ; Briefly boiling then chilling vegetables.
 Why: Organization. Plating.
 
 Type: recall
 Q: What is sous vide?
 A: Cooking vacuum-sealed food in precise water baths.
-Choices: Ingredients that make dough rise by gas. ; Separate raw and cooked foods and clean tools.
+Choices: Separate raw and cooked foods and clean tools. ; A protein network formed from wheat flour and water.
 Why: Even doneness. Frying.
 
 Type: short
 Q: What is blanching?
 A: Briefly boiling then chilling vegetables.
-Choices: Gives astringency and structure. ; 4 to 60 degrees Celsius.
+Choices: 4 to 60 degrees Celsius. ; Microbial growth and shelf life.
 Why: Keeps colour. Deep fry.
 
 Type: short
 Q: What is braising?
 A: Slow cooking in liquid after searing.
-Choices: 4 to 60 degrees Celsius. ; Browning of sugar from heat.
+Choices: 4 to 60 degrees Celsius. ; Salt helps retain moisture and season.
 Why: Tough cuts. Quick grill.
 
 Type: short
 Q: Why do tough cuts become tender when braised?
 A: Collagen converts to gelatin.
 Also: Collagen
-Choices: Tenderizes, browns and retains moisture. ; Five.
+Choices: Baking soda plus acid and starch. ; It suppresses bitterness and boosts taste.
 Why: Time. Burns.
 
 Type: short
 Q: How is cheese made?
 A: Milk is curdled, drained and aged.
-Choices: Briefly boiling then chilling vegetables. ; Tenderizes, browns and retains moisture.
+Choices: Tenderizes, browns and retains moisture. ; Microbial growth and shelf life.
 Why: Rennet. Churned.
 
 Type: recall
 Q: What is tempering chocolate?
 A: Controlled heating and cooling for snap and shine.
-Choices: Ingredients that make dough rise by gas. ; It draws out water and inhibits microbes.
+Choices: Cooking vacuum-sealed food in precise water baths. ; A mixture of oil and water held together by an emulsifier.
 Why: Crystals. Melting.
 
 Type: explain

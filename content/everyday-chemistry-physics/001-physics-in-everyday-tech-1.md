@@ -62,43 +62,43 @@ Microwave oven: Heating is uneven and does not warm dry materials.
 Type: recall
 Q: How does a refrigerator make things cold?
 A: A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside.
-Choices: Curved glass bends (refracts) light because light slows in glass, directing rays to a point. ; Microwaves make water molecules rotate, producing heat inside the food.
+Choices: Microwaves make water molecules rotate, producing heat inside the food. ; Each cycle grows a surface layer and traps some lithium, reducing capacity.
 Why: Evaporation absorbs latent heat, compression raises temperature so heat can flow out. It uses electricity and refrigerants can be potent greenhouse gases.
 
 Type: recall
 Q: Why do lithium-ion batteries degrade?
 A: Each cycle grows a surface layer and traps some lithium, reducing capacity.
-Choices: It moves heat rather than making it, so one unit of electricity can move three or more units. ; A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside.
+Choices: A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside. ; Total internal reflection keeps light bouncing within the glass core.
 Why: Side reactions consume lithium and electrolyte over time. Fast charging and heat accelerate ageing and can risk thermal runaway.
 
 Type: recall
 Q: How does a lens focus light?
 A: Curved glass bends (refracts) light because light slows in glass, directing rays to a point.
-Choices: It moves heat rather than making it, so one unit of electricity can move three or more units. ; A coil in a magnetic field moves a cone back and forth, creating pressure waves in air.
+Choices: A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside. ; A coil in a magnetic field moves a cone back and forth, creating pressure waves in air.
 Why: Snell's law: the bend depends on the change in speed between media. Different colours bend by different amounts (chromatic aberration).
 
 Type: recall
 Q: How does a speaker make sound?
 A: A coil in a magnetic field moves a cone back and forth, creating pressure waves in air.
-Choices: Curved glass bends (refracts) light because light slows in glass, directing rays to a point. ; Each cycle grows a surface layer and traps some lithium, reducing capacity.
+Choices: Each cycle grows a surface layer and traps some lithium, reducing capacity. ; A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside.
 Why: Electric current changes the magnetic force on the coil in step with the signal. Small cones cannot move enough air for bass, so subwoofers are larger.
 
 Type: recall
 Q: How does a light pulse stay inside a fibre?
 A: Total internal reflection keeps light bouncing within the glass core.
-Choices: Each cycle grows a surface layer and traps some lithium, reducing capacity. ; Microwaves make water molecules rotate, producing heat inside the food.
+Choices: Microwaves make water molecules rotate, producing heat inside the food. ; It moves heat rather than making it, so one unit of electricity can move three or more units.
 Why: Cladding with a lower refractive index reflects light at shallow angles. Signal loss and dispersion limit distance without repeaters.
 
 Type: recall
 Q: Why can a heat pump deliver more heat than the electricity it uses?
 A: It moves heat rather than making it, so one unit of electricity can move three or more units.
-Choices: A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside. ; Microwaves make water molecules rotate, producing heat inside the food.
+Choices: A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside. ; Curved glass bends (refracts) light because light slows in glass, directing rays to a point.
 Why: Refrigeration cycle run in reverse pumps heat from outside to inside. Efficiency drops as outside temperature falls.
 
 Type: recall
 Q: How does a microwave oven heat food?
 A: Microwaves make water molecules rotate, producing heat inside the food.
-Choices: A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside. ; It moves heat rather than making it, so one unit of electricity can move three or more units.
+Choices: Curved glass bends (refracts) light because light slows in glass, directing rays to a point. ; A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside.
 Why: Dielectric heating of polar molecules at 2.45 GHz. Heating is uneven and does not warm dry materials.
 
 Type: explain

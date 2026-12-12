@@ -65,50 +65,50 @@ Uranium: Coal.
 Type: recall
 Q: What is hydraulic fracturing?
 A: Injecting fluid to crack rock and release oil or gas.
-Choices: It tends to hold value in crises. ; Natural gas cooled to liquid for shipping.
+Choices: Shift from fossil fuels to low-carbon sources. ; It emits about half the CO2 when burned.
 Why: Horizontal drilling. Mining.
 
 Type: recall
 Q: Why is natural gas cleaner than coal?
 A: It emits about half the CO2 when burned.
-Choices: A heavy crude benchmark trading at a discount. ; A global oil price benchmark from the North Sea.
+Choices: Bitumen deposits in Alberta needing heavy processing. ; It tends to hold value in crises.
 Why: Methane leaks. Dirtier.
 
 Type: recall
 Q: What is LNG?
 A: Natural gas cooled to liquid for shipping.
-Choices: It briefly went negative due to storage limits. ; Injecting fluid to crack rock and release oil or gas.
+Choices: West Texas Intermediate, the US oil benchmark. ; Raise demand for lithium, cobalt and copper.
 Why: Export. Pipeline.
 
 Type: short
 Q: Why are pipelines used?
 A: They move oil and gas cheaply.
-Choices: Falling sharply over a decade. ; Provide liquidity but can add volatility.
+Choices: Batteries. ; Provide liquidity but can add volatility.
 Why: Capacity. Costly.
 
 Type: short
 Q: What is Henry Hub?
 A: The US natural gas pricing point.
-Choices: Steelmaking. ; Provide liquidity but can add volatility.
+Choices: A charge on greenhouse emissions. ; Feed, food and ethanol.
 Why: Benchmark. Oil.
 
 Type: short
 Q: Why is coal declining?
 A: Cost and emissions.
-Choices: A Saskatchewan uranium producer. ; Steelmaking.
+Choices: Uranium. ; Weather and export policy.
 Why: Gas replaced. Growing.
 
 Type: short
 Q: What is metallurgical coal?
 A: Coal used to make steel.
-Choices: Futures prices above spot prices. ; The US natural gas pricing point.
+Choices: Cost and emissions. ; Its price signals economic health.
 Why: Different. Power.
 
 Type: short
 Q: What fuels nuclear plants?
 A: Uranium.
 Also: Uranium
-Choices: US output surged via fracking. ; Brazil leads.
+Choices: Weather and export policy. ; Cost and emissions.
 Why: Enriched. Coal.
 
 Type: explain

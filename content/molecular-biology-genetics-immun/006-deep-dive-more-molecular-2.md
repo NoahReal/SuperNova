@@ -59,43 +59,43 @@ Prions: No nucleic acid.
 Type: recall
 Q: What is an autoimmune disease?
 A: The immune system attacks the body's own tissues.
-Choices: They deliver instructions for cells to make an antigen, prompting immunity. ; They bind specific antigens to neutralise or mark pathogens.
+Choices: Electric current moves fragments through a gel, smaller ones move farther. ; A slower, specific response that remembers pathogens.
 Why: Type 1 diabetes is an example. Causes are complex.
 
 Type: short
 Q: Why does antibiotic resistance arise?
 A: Resistant bacteria survive treatment and multiply.
-Choices: Silent, missense and nonsense. ; Regulatory proteins binding promoters and enhancers.
+Choices: They can self-renew and differentiate. ; Regulatory proteins binding promoters and enhancers.
 Why: Overuse accelerates it. New drugs are scarce.
 
 Type: short
 Q: What makes stem cells special?
 A: They can self-renew and differentiate.
-Choices: Resistant bacteria survive treatment and multiply. ; Carriers resist malaria.
+Choices: Resistant bacteria survive treatment and multiply. ; Regulatory proteins binding promoters and enhancers.
 Why: Embryonic are pluripotent. Ethical and safety challenges.
 
 Type: short
 Q: What controls whether a gene is expressed?
 A: Regulatory proteins binding promoters and enhancers.
-Choices: Carriers resist malaria. ; They can self-renew and differentiate.
+Choices: Silent, missense and nonsense. ; They can self-renew and differentiate.
 Why: Cells share DNA but differ in expression. Many layers of control.
 
 Type: short
 Q: Why did sickle cell persist?
 A: Carriers resist malaria.
-Choices: Silent, missense and nonsense. ; Regulatory proteins binding promoters and enhancers.
+Choices: They can self-renew and differentiate. ; Silent, missense and nonsense.
 Why: Heterozygote advantage. Two copies cause disease.
 
 Type: recall
 Q: What did the Human Genome Project achieve?
 A: It mapped the roughly 3 billion base pairs of human DNA.
-Choices: A slower, specific response that remembers pathogens. ; The fast, nonspecific first line of defense.
+Choices: They train memory cells without causing disease. ; The fast, nonspecific first line of defense.
 Why: Completed in 2003, with gaps filled in 2022. Knowing sequence is not understanding function.
 
 Type: recall
 Q: What are prions?
 A: Misfolded proteins that cause others to misfold.
-Choices: It mapped the roughly 3 billion base pairs of human DNA. ; They deliver instructions for cells to make an antigen, prompting immunity.
+Choices: The fast, nonspecific first line of defense. ; It mapped the roughly 3 billion base pairs of human DNA.
 Why: Cause mad cow disease. No nucleic acid.
 
 Type: explain

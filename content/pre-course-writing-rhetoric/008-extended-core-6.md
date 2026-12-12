@@ -69,49 +69,49 @@ Presentation: Reading slides aloud.
 Type: short
 Q: Why use groups of three?
 A: They feel complete and memorable.
-Choices: Relevant, credible, current and sufficient. ; In academic, professional and official contexts.
+Choices: Last, after content is settled. ; It organizes ideas and shows gaps.
 Why: Common in speeches. Forcing three items.
 
 Type: short
 Q: How does story help writing?
 A: It makes ideas concrete and memorable.
-Choices: To inform, persuade, explain or entertain. ; It shapes tone, evidence and detail.
+Choices: They show relationships between ideas. ; Summary, introduction, findings, analysis and recommendations.
 Why: It engages readers. Using stories with no point.
 
 Type: recall
 Q: What marks effective business writing?
 A: Clear purpose, concise structure and a stated action.
-Choices: A group of words missing a subject or complete verb. ; It shows fairness and strengthens your case.
+Choices: It shows fairness and strengthens your case. ; Presenting someone else's words or ideas as your own.
 Why: Readers are busy. Burying the request.
 
 Type: recall
 Q: What belongs in a professional email?
 A: A clear subject, brief message and any needed action.
-Choices: Synthesize the argument and show its significance. ; When exact wording matters or is striking.
+Choices: When exact wording matters or is striking. ; A clear claim that the whole piece argues for.
 Why: It respects time. Vague subject lines.
 
 Type: recall
 Q: What is a memo for?
 A: Short internal communication about a decision or action.
-Choices: It shows fairness and strengthens your case. ; Presenting only two options when more exist.
+Choices: The writer's attitude conveyed through word choice and style. ; State a claim, give evidence, then explain its meaning.
 Why: It records and informs. Writing it like an essay.
 
 Type: recall
 Q: What does an executive summary do?
 A: Condenses the key findings and recommendations at the start.
-Choices: Synthesize the argument and show its significance. ; A clear subject, brief message and any needed action.
+Choices: Short internal communication about a decision or action. ; Presenting only two options when more exist.
 Why: Decision makers read it first. Writing it before the work is done.
 
 Type: short
 Q: What is a typical report structure?
 A: Summary, introduction, findings, analysis and recommendations.
-Choices: Last, after content is settled. ; Writer, audience, purpose, context and message.
+Choices: Last, after content is settled. ; Read the piece aloud.
 Why: It guides readers. Hiding the conclusion.
 
 Type: recall
 Q: How should slides support a talk?
 A: Show key visuals and short points, not full paragraphs.
-Choices: Presenting someone else's words or ideas as your own. ; Words that tell readers where the argument is going.
+Choices: Specific, timely and focused on behaviour or work. ; A group of words missing a subject or complete verb.
 Why: The speaker carries the message. Reading slides aloud.
 
 Type: explain

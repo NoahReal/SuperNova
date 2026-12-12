@@ -32,42 +32,42 @@ Golden ratio (φ): About 1.618; appears in art, architecture and nature.
 Type: short
 Q: Which math concept fits this description: Counting numbers (1,2,3), add negatives and zero, fractions, then all points on the number line, including irrationals like π.
 A: Natural, integer, rational, real numbers
-Choices: Euler's identity ; Linear algebra
+Choices: Calculus ; Fractals
 
 Type: short
 Q: Which math concept fits this description: Numbers that can't be written as fractions, like √2 and π, their decimals never repeat.
 A: Irrational numbers
-Choices: Game theory ; Functions
+Choices: Graph theory ; Fermat's Last Theorem
 
 Type: short
 Q: Which math concept fits this description: i = √−1, complex numbers (a + bi) are essential in physics and engineering.
 A: Imaginary and complex numbers
-Choices: Game theory ; Algebra
+Choices: Topology ; Riemann Hypothesis
 
 Type: short
 Q: Which math concept fits this description: Numbers divisible only by 1 and themselves, there are infinitely many (Euclid), basis of encryption.
 A: Prime numbers
-Choices: Euler's number (e) ; Fermat's Last Theorem
+Choices: Statistics ; Logarithms
 
 Type: short
 Q: Which math concept fits this description: Concept of nothing as a number, developed in India (Brahmagupta, 628 CE).
 A: Zero
-Choices: Fermat's Last Theorem ; Riemann Hypothesis
+Choices: Fractals ; Fermat's Last Theorem
 
 Type: short
 Q: Which math concept fits this description: Ratio of a circle's circumference to its diameter, about 3.14159.
 A: Pi (π)
-Choices: Game theory ; Gödel's incompleteness theorems
+Choices: Functions ; Non-Euclidean geometry
 
 Type: short
 Q: Which math concept fits this description: About 2.718, base of natural growth and compound interest.
 A: Euler's number (e)
-Choices: Functions ; Logarithms
+Choices: Algebra ; Zero
 
 Type: short
 Q: Which math concept fits this description: About 1.618, appears in art, architecture and nature.
 A: Golden ratio (φ)
-Choices: Trigonometry ; Prime numbers
+Choices: Boolean logic ; Riemann Hypothesis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Natural, integer, rational, real numbers, Irrational numbers, Imaginary and complex numbers, Prime numbers).

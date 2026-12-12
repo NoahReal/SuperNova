@@ -31,42 +31,37 @@ Trinidad and Tobago: Twin-island nation near Venezuela, birthplace of the steelp
 Type: short
 Q: Which countries & region fits this description: Known for rainforests, eco-tourism and having no army since 1948. Capital is San José.
 A: Costa Rica
-Choices: Indiana ; Nevada
-
-Type: short
-Q: Which countries & region fits this description: Home of the Panama Canal linking the Atlantic and Pacific. Capital is Panama City.
-A: Panama
-Choices: Bahamas ; Washington, D.C.
+Choices: Honduras ; Canadian Shield
 
 Type: short
 Q: Which countries & region fits this description: Largest Caribbean island, a communist state since 1959. Capital is Havana.
 A: Cuba
-Choices: Saint Pierre and Miquelon ; Newfoundland and Labrador
+Choices: New Mexico ; Maine
 
 Type: short
 Q: Which countries & region fits this description: English-speaking island known for reggae, Bob Marley and sprinters. Capital is Kingston.
 A: Jamaica
-Choices: Guatemala ; Kentucky
+Choices: Puerto Rico ; Great Plains
 
 Type: short
 Q: Which countries & region fits this description: Shares Hispaniola with the Dominican Republic, first independent Black republic (1804). Capital is Port-au-Prince.
 A: Haiti
-Choices: Trinidad and Tobago ; New Brunswick
+Choices: Manitoba ; Belize
 
 Type: short
 Q: Which countries & region fits this description: Eastern part of Hispaniola, a major tourism and baseball nation. Capital is Santo Domingo.
 A: Dominican Republic
-Choices: Nevada ; Arctic Archipelago
+Choices: Texas ; Iowa
 
 Type: short
 Q: Which countries & region fits this description: Chain of about 700 islands off Florida. Capital is Nassau.
 A: Bahamas
-Choices: Nunavut ; British Columbia
+Choices: Oklahoma ; Alabama
 
 Type: short
 Q: Which countries & region fits this description: Twin-island nation near Venezuela, birthplace of the steelpan and calypso. Capital is Port of Spain.
 A: Trinidad and Tobago
-Choices: British Columbia ; Tennessee
+Choices: Connecticut ; Pennsylvania
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Costa Rica, Panama, Cuba, Jamaica).

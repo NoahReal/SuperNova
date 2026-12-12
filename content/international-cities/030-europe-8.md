@@ -65,66 +65,66 @@ Amsterdam: Not the seat of government, which is The Hague.
 Type: short
 Q: Where is Salzburg, and what is it best known for?
 A: Austria. Mozart's birthplace under a fortress.
-Choices: Riga, Latvia. ; Istanbul, Turkey.
+Choices: Liverpool, United Kingdom. ; Nuremberg, Germany.
 Why: Salzburg sits near mountains and with a historic old town, at about 47.8°N, 13°E. Place it on the map before you recall the country. Anchor Salzburg to Austria first, then to Hohensalzburg Fortress.
 
 Type: recall
 Q: Where is Innsbruck, and what is it best known for?
 A: Austria. Alpine city that hosted two Winter Olympics.
-Choices: Turkey. Straddles Europe and Asia with Hagia Sophia and the Bosphorus. ; Spain. Picasso's birthplace on the Costa del Sol.
+Choices: Hungary. Thermal baths and the Danube-split twin cities. ; Germany. Bach's city and a centre of the 1989 peaceful revolution.
 Why: Innsbruck sits near mountains, at about 47.3°N, 11.4°E. Place it on the map before you recall the country. Anchor Innsbruck to Austria first, then to what it is known for.
 
 Type: recall
 Q: Where is Zurich, and what is it best known for?
 A: Switzerland. Banking and a lake framed by the Alps.
-Choices: Germany. Bach's city and a centre of the 1989 peaceful revolution. ; Germany. Fashion, trade fairs and the Rhine promenade.
+Choices: Poland. A Gothic old town, Wawel Castle and a huge market square. ; France. The French Riviera and the Promenade des Anglais.
 Why: Zurich sits on a river and near mountains, at about 47.4°N, 8.5°E. Place it on the map before you recall the country. Not Switzerland's capital, which is Bern.
 
 Type: recall
 Q: Where is Geneva, and what is it best known for?
 A: Switzerland. Home of many UN agencies on a lake.
-Choices: Italy. The Renaissance cradle with the Duomo and the Uffizi. ; Germany. Fashion, trade fairs and the Rhine promenade.
+Choices: Germany. Germany's financial centre with a skyline. ; United Kingdom. Roman baths and Georgian crescents.
 Why: Geneva sits on a river and near mountains, at about 46.2°N, 6.15°E. Place it on the map before you recall the country. Anchor Geneva to Switzerland first, then to what it is known for.
 
 Type: short
 Q: Where is Lucerne, and what is it best known for?
 A: Switzerland. Chapel Bridge and Lake Lucerne.
 Also: Lucerne
-Choices: Edinburgh, United Kingdom. ; Czechia. Moravia's capital, with functionalist architecture.
+Choices: Kyiv, Ukraine. ; Geneva, Switzerland.
 Why: Lucerne sits near mountains and on a river, at about 47.05°N, 8.3°E. Place it on the map before you recall the country. Anchor Lucerne to Switzerland first, then to what it is known for.
 
 Type: short
 Q: Where is Amsterdam, and what is it best known for?
 A: Netherlands. Canals, bicycles and the Rijksmuseum.
-Choices: Kraków, Poland. ; Cork, Ireland.
+Choices: Sarajevo, Bosnia and Herzegovina. ; Munich, Germany.
 Why: Amsterdam sits on a river, with a historic old town and as a national capital, at about 52.4°N, 4.9°E. Place it on the map before you recall the country. Not the seat of government, which is The Hague.
 
 Type: short
 Q: Which city is known for this: alpine city that hosted two Winter Olympics?
 A: Innsbruck, Austria.
 Also: Innsbruck
-Choices: Valletta, Malta. ; Skopje, North Macedonia.
+Choices: Antwerp, Belgium. ; Copenhagen, Denmark.
 Why: Innsbruck sits near mountains, at about 47.3°N, 11.4°E. Place it on the map before you recall the country. Anchor Innsbruck to Austria first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: old-town Renaissance courtyards and design?
 A: Graz, Austria.
 Also: Graz
-Choices: Genoa, Italy. ; Italy. Fashion, finance and the Duomo.
+Choices: York, United Kingdom. ; Strasbourg, France.
 Why: Graz sits with a historic old town, at about 47.1°N, 15.4°E. Place it on the map before you recall the country. Anchor Graz to Austria first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: home of many UN agencies on a lake?
 A: Geneva, Switzerland.
 Also: Geneva
-Choices: Turin, Italy. ; Gdańsk, Poland.
+Choices: Hamburg, Germany. ; Palma, Spain.
 Why: Geneva sits on a river and near mountains, at about 46.2°N, 6.15°E. Place it on the map before you recall the country. Anchor Geneva to Switzerland first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the capital with a medieval centre in a river loop?
 A: Bern, Switzerland.
 Also: Bern
-Choices: Liverpool, United Kingdom. ; Bologna, Italy.
+Choices: Frankfurt, Germany. ; Lyon, France.
 Why: Bern sits on a river, with a historic old town and as a national capital, at about 46.95°N, 7.45°E. Place it on the map before you recall the country. Anchor Bern to Switzerland first, then to what it is known for.
 
 Type: explain

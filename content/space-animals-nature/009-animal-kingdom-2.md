@@ -25,27 +25,27 @@ Cnidarians: Stinging cells; coral reefs host 25% of marine species.
 Type: short
 Q: Which animal kingdom fits this description: Six legs, the most species of any group (about a million described).
 A: Insects
-Choices: Mammals ; Cnidarians
+Choices: Birds ; Arachnids
 
 Type: short
 Q: Which animal kingdom fits this description: Spiders, scorpions, ticks
 A: Arachnids
-Choices: Birds ; Fish
+Choices: Fish ; Cnidarians
 
 Type: short
 Q: Which animal kingdom fits this description: Hard exoskeleton, lobster is PEI's top fishery.
 A: Crustaceans
-Choices: Birds ; Fish
+Choices: Arachnids ; Molluscs
 
 Type: short
 Q: Which animal kingdom fits this description: Soft bodies, octopuses are highly intelligent.
 A: Molluscs
-Choices: Amphibians ; Crustaceans
+Choices: Birds ; Crustaceans
 
 Type: short
 Q: Which animal kingdom fits this description: Stinging cells, coral reefs host 25% of marine species.
 A: Cnidarians
-Choices: Reptiles ; Insects
+Choices: Reptiles ; Mammals
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insects, Arachnids, Crustaceans, Molluscs).

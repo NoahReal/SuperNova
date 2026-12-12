@@ -31,42 +31,32 @@ Which work is this: Young lovers from feuding Verona families die through a chai
 Type: short
 Q: Which work is this: Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot.
 A: Le Morte d'Arthur
-Choices: Moby-Dick ; Nineteen Eighty-Four
+Choices: Beowulf ; Romeo and Juliet
 
 Type: short
 Q: Which work is this: The monk Xuanzang travels to India for scriptures, protected by the Monkey King Sun Wukong.
 A: Journey to the West
-Choices: Wuthering Heights ; The Aeneid
+Choices: Macbeth ; One Thousand and One Nights
 
 Type: short
 Q: Which work is this: The fall of the Han dynasty and wars of Liu Bei, Cao Cao and Sun Quan.
 A: Romance of the Three Kingdoms
-Choices: Pride and Prejudice ; Wuthering Heights
+Choices: Madame Bovary ; Alice's Adventures in Wonderland
 
 Type: short
 Q: Which work is this: A gentleman who has read too many romances becomes a knight, tilting at windmills with his squire Sancho Panza.
 A: Don Quixote
-Choices: Jane Eyre ; Crime and Punishment
-
-Type: short
-Q: Which work is this: Prince Hamlet hesitates to avenge his father's murder by his uncle Claudius, nearly everyone dies.
-A: Hamlet
-Choices: Oedipus Rex ; The Iliad
-
-Type: short
-Q: Which work is this: Spurred by witches and his wife, Macbeth murders King Duncan and is destroyed by guilt and war.
-A: Macbeth
-Choices: Romance of the Three Kingdoms ; Frankenstein
+Choices: Hamlet ; The Canterbury Tales
 
 Type: short
 Q: Which work is this: Lear divides his kingdom by flattery, rejects honest Cordelia and goes mad on the heath.
 A: King Lear
-Choices: Macbeth ; Nineteen Eighty-Four
+Choices: Alice's Adventures in Wonderland ; The Aeneid
 
 Type: short
 Q: Which work is this: Young lovers from feuding Verona families die through a chain of mistakes.
 A: Romeo and Juliet
-Choices: Le Morte d'Arthur ; One Hundred Years of Solitude
+Choices: Hamlet ; Medea
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Le Morte d'Arthur, Journey to the West, Romance of the Three Kingdoms, Don Quixote).

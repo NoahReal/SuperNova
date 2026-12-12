@@ -32,42 +32,37 @@ Portuguese: Mostly spoken in Brazil.
 Type: short
 Q: Which language fits this description: Most widely spoken overall, global lingua franca, about a third of its words come from French.
 A: English
-Choices: Inuktitut ; Russian
+Choices: Indonesian ; Sign languages
 
 Type: short
 Q: Which language fits this description: Most native speakers, tonal (four tones), characters, not an alphabet.
 A: Mandarin Chinese
-Choices: Bengali ; Latin
+Choices: English ; Arabic
 
 Type: short
 Q: Which language fits this description: Mutually intelligible with Urdu when spoken, written in Devanagari.
 A: Hindi
-Choices: German ; Swahili
+Choices: Portuguese ; Indonesian
 
 Type: short
 Q: Which language fits this description: Second-most native speakers, Mexico has the most speakers.
 A: Spanish
-Choices: Russian ; Korean
-
-Type: short
-Q: Which language fits this description: Official language in 29 countries, Canada's second official language, Acadian French in the Maritimes.
-A: French
-Choices: Japanese ; Russian
+Choices: Gaelic (Scottish) ; Urdu
 
 Type: short
 Q: Which language fits this description: Written right to left, language of the Quran, many dialects.
 A: Arabic
-Choices: Italian ; Portuguese
+Choices: Cree ; English
 
 Type: short
 Q: Which language fits this description: Bangladesh and West Bengal, Language Movement inspired International Mother Language Day.
 A: Bengali
-Choices: Russian ; Mandarin Chinese
+Choices: Turkish ; Portuguese
 
 Type: short
 Q: Which language fits this description: Mostly spoken in Brazil.
 A: Portuguese
-Choices: Indonesian ; Urdu
+Choices: Urdu ; Japanese
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (English, Mandarin Chinese, Hindi, Spanish).

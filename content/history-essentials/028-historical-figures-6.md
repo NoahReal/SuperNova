@@ -31,42 +31,42 @@ Queen Victoria: Reigned 63 years over the British Empire at its height.
 Type: short
 Q: Which historical figure fits this description: Expanded Russia and promoted Enlightenment ideas.
 A: Catherine the Great
-Choices: Napoleon Bonaparte ; Toussaint Louverture
+Choices: Augustus ; Abraham Lincoln
 
 Type: short
 Q: Which historical figure fits this description: Led the Haitian Revolution.
 A: Toussaint Louverture
-Choices: John A. Macdonald ; Confucius
+Choices: Mahatma Gandhi ; Samuel de Champlain
 
 Type: short
 Q: Which historical figure fits this description: Conquered much of Europe, Napoleonic Code.
 A: Napoleon Bonaparte
-Choices: Terry Fox ; Akbar the Great
+Choices: Queen Victoria ; Laura Secord
 
 Type: short
 Q: Which historical figure fits this description: "El Libertador" of six South American countries.
 A: Simón Bolívar
-Choices: Wilfrid Laurier ; Jesus of Nazareth
+Choices: Abraham Lincoln ; John F. Kennedy
 
 Type: short
 Q: Which historical figure fits this description: Led an Indigenous confederacy, British ally in the War of 1812.
 A: Tecumseh
-Choices: Saladin ; Muhammad
+Choices: George-Étienne Cartier ; George Washington
 
 Type: short
 Q: Which historical figure fits this description: "Hero of Upper Canada" in the War of 1812.
 A: Isaac Brock
-Choices: Genghis Khan ; Johannes Gutenberg
+Choices: Justinian I ; Tecumseh
 
 Type: short
 Q: Which historical figure fits this description: Warned British troops of an American attack in 1813.
 A: Laura Secord
-Choices: Siddhartha Gautama (the Buddha) ; Simón Bolívar
+Choices: Isaac Brock ; Frederick Douglass
 
 Type: short
 Q: Which historical figure fits this description: Reigned 63 years over the British Empire at its height.
 A: Queen Victoria
-Choices: Napoleon Bonaparte ; Ashoka
+Choices: Franklin D. Roosevelt ; Mikhail Gorbachev
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Catherine the Great, Toussaint Louverture, Napoleon Bonaparte, Simón Bolívar).

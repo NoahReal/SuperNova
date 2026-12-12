@@ -29,37 +29,37 @@ Good vs bad debt: Debt for appreciating or income-producing things vs high-inter
 Type: short
 Q: Which personal finance fits this description: First Home Savings Account: deductible like an RRSP and tax-free like a TFSA for a first home, $8,000/yr, $40,000 lifetime.
 A: FHSA
-Choices: Student loans ; RESP
+Choices: Robo-advisors ; Student loans
 
 Type: short
 Q: Which personal finance fits this description: Education savings, government adds 20% grant (CESG) up to $500/yr.
 A: RESP
-Choices: Asset allocation ; CPP and OAS
+Choices: Inflation ; Budgeting
 
 Type: short
 Q: Which personal finance fits this description: Taxable investing, capital gains 50% taxable.
 A: Non-registered account
-Choices: Robo-advisors ; Pay yourself first
+Choices: Asset allocation ; MER / fees
 
 Type: short
 Q: Which personal finance fits this description: Canada Pension Plan (from work contributions) and Old Age Security (from age 65).
 A: CPP and OAS
-Choices: Budgeting ; Dollar-cost averaging
+Choices: Mortgages ; Student loans
 
 Type: short
 Q: Which personal finance fits this description: 300–900 in Canada (Equifax, TransUnion), pay on time and keep usage under about 30%.
 A: Credit score
-Choices: TFSA ; CPP and OAS
+Choices: Robo-advisors ; TFSA
 
 Type: short
 Q: Which personal finance fits this description: Pay the full balance monthly, interest is usually about 20%+.
 A: Credit cards
-Choices: Good vs bad debt ; Budgeting
+Choices: Pay yourself first ; Insurance
 
 Type: short
 Q: Which personal finance fits this description: Debt for appreciating or income-producing things vs high-interest consumer debt.
 A: Good vs bad debt
-Choices: Insurance ; RESP
+Choices: Marginal vs average tax rate ; FIRE
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (FHSA, RESP, Non-registered account, CPP and OAS).

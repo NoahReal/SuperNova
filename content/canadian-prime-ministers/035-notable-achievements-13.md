@@ -59,37 +59,37 @@ Mark Carney: signature legacy: Remember the context as well as the headline.
 Type: short
 Q: Which prime minister is linked to Carbon pricing (federal backstop from 2018)?
 A: Justin Trudeau.
-Choices: Clarity Act, Kyoto Protocol ; Louis St. Laurent.
+Choices: Manitoba Schools Question, Cabinet revolt ; Old age pensions, Unemployment insurance
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Dental care and child care (national dental plan and ten-dollar-a-day child care)?
 A: Justin Trudeau.
-Choices: Louis St. Laurent. ; Mackenzie Bowell.
+Choices: Robert Borden. ; Joe Clark.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Justin Trudeau is remembered for.
 A: Canada Child Benefit, Cannabis legalisation
-Choices: R. B. Bennett. ; Justin Trudeau.
+Choices: Louis St. Laurent. ; Stephen Harper.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Ended consumer carbon price (one of his first acts in 2025)?
 A: Mark Carney.
-Choices: Supreme Court of Canada, Secret ballot ; John Turner.
+Choices: Paul Martin. ; Shortest term, Nova Scotia premier
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to One Canadian Economy Act (2025 law to speed major projects)?
 A: Mark Carney.
-Choices: First woman PM, Gun control ; Kim Campbell.
+Choices: Old age pensions, Unemployment insurance ; Wilfrid Laurier.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Central banker (former governor of the Bank of Canada and the Bank of England)?
 A: Mark Carney.
-Choices: Wilfrid Laurier. ; Louis St. Laurent.
+Choices: Newfoundland joins, NATO ; Maple Leaf flag, Medicare
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: recall

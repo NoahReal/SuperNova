@@ -44,13 +44,13 @@ Nash equilibrium: Thinking it is the best joint outcome.
 Type: recall
 Q: How should you update on evidence?
 A: Combine the prior with the likelihood to form a posterior.
-Choices: Misrepresenting an opponent's argument to refute it easily. ; A set of strategies where no player gains by changing alone.
+Choices: Framing as gains or losses changes preferences. ; Misrepresenting an opponent's argument to refute it easily.
 Why: Probability questions. Ignoring the prior.
 
 Type: recall
 Q: What is a straw man?
 A: Misrepresenting an opponent's argument to refute it easily.
-Choices: Framing as gains or losses changes preferences. ; Combine the prior with the likelihood to form a posterior.
+Choices: Combine the prior with the likelihood to form a posterior. ; A set of strategies where no player gains by changing alone.
 Why: Debate analysis. Failing to restate the claim fairly.
 
 Type: recall
@@ -62,7 +62,7 @@ Why: Behavioural decision topics. Assuming decisions are frame-independent.
 Type: recall
 Q: What is a Nash equilibrium?
 A: A set of strategies where no player gains by changing alone.
-Choices: Misrepresenting an opponent's argument to refute it easily. ; Framing as gains or losses changes preferences.
+Choices: Framing as gains or losses changes preferences. ; Misrepresenting an opponent's argument to refute it easily.
 Why: Strategic interaction. Thinking it is the best joint outcome.
 
 Type: explain

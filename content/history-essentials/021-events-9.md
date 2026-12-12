@@ -31,42 +31,42 @@ Fall of the Berlin Wall: Symbol of the end of communism in Eastern Europe.
 Type: short
 Q: Which event fits this description: Ended in an armistice, Korea remains divided.
 A: Korean War
-Choices: Battle of the Plains of Abraham ; People's Republic of China founded
+Choices: Battle of the Plains of Abraham ; The Crusades
 
 Type: short
 Q: Which event fits this description: Communist North defeated the US-backed South.
 A: Vietnam War
-Choices: Columbus reaches the Americas ; French Revolution begins
+Choices: Fall of Constantinople ; Sputnik launched
 
 Type: short
 Q: Which event fits this description: Soviet satellite started the Space Race.
 A: Sputnik launched
-Choices: Fall of the Berlin Wall ; September 11 attacks
+Choices: Cuban Missile Crisis ; Champlain founds Quebec City
 
 Type: short
 Q: Which event fits this description: Closest the Cold War came to nuclear war.
 A: Cuban Missile Crisis
-Choices: Charlottetown Conference ; Norman Conquest of England
+Choices: Charlottetown Conference ; Great Pyramid of Giza built
 
 Type: short
 Q: Which event fits this description: Ended legal segregation, Martin Luther King Jr.'s "I Have a Dream" (1963).
 A: US Civil Rights Movement
-Choices: Champlain founds Quebec City ; Vikings reach North America
+Choices: Eruption of Vesuvius ; Martin Luther's 95 Theses
 
 Type: short
 Q: Which event fits this description: Apollo 11's Neil Armstrong and Buzz Aldrin walked on the Moon.
 A: Moon landing
-Choices: Vikings reach North America ; Edict of Milan
+Choices: COVID-19 pandemic ; Sputnik launched
 
 Type: short
 Q: Which event fits this description: Added the Charter of Rights and Freedoms.
 A: Canada's Constitution patriated
-Choices: Code of Hammurabi ; People's Republic of China founded
+Choices: Napoleonic Wars ; Russian invasion of Ukraine
 
 Type: short
 Q: Which event fits this description: Symbol of the end of communism in Eastern Europe.
 A: Fall of the Berlin Wall
-Choices: Fall of Constantinople ; Universal Declaration of Human Rights
+Choices: Dissolution of the Soviet Union ; Russian Revolution
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Korean War, Vietnam War, Sputnik launched, Cuban Missile Crisis).

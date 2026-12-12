@@ -50,31 +50,31 @@ Decision tree: Forgetting probabilities.
 Type: recall
 Q: What is the difference between a valid and a sound argument?
 A: Valid means the conclusion follows, sound also needs true premises.
-Choices: Defecting is each player's best response whatever the other does. ; If P then Q, P, therefore Q.
+Choices: Attacking the person rather than their argument. ; Value depends on what you give up.
 Why: Argument evaluation. Calling any valid argument true.
 
 Type: recall
 Q: What is modus ponens?
 A: If P then Q, P, therefore Q.
-Choices: Valid means the conclusion follows, sound also needs true premises. ; Choices, uncertain events and payoffs in sequence.
+Choices: Valid means the conclusion follows, sound also needs true premises. ; Sum of each outcome times its probability.
 Why: Basic inference. Confusing with affirming the consequent.
 
 Type: recall
 Q: What is an ad hominem fallacy?
 A: Attacking the person rather than their argument.
-Choices: Defecting is each player's best response whatever the other does. ; Value depends on what you give up.
+Choices: Value depends on what you give up. ; Sum of each outcome times its probability.
 Why: Debate. Dismissing all criticism of character as fallacy.
 
 Type: recall
 Q: How is expected value computed?
 A: Sum of each outcome times its probability.
-Choices: If P then Q, P, therefore Q. ; Attacking the person rather than their argument.
+Choices: If P then Q, P, therefore Q. ; Valid means the conclusion follows, sound also needs true premises.
 Why: Decision analysis. Ignoring risk attitude.
 
 Type: recall
 Q: What does a decision tree show?
 A: Choices, uncertain events and payoffs in sequence.
-Choices: Attacking the person rather than their argument. ; Choices change with how identical options are described.
+Choices: Attacking the person rather than their argument. ; Value depends on what you give up.
 Why: Structure decisions. Forgetting probabilities.
 
 Type: explain

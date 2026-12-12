@@ -65,49 +65,49 @@ Counting principle: Forgetting restrictions.
 Type: recall
 Q: What is the four colour theorem?
 A: Any planar map can be colored with four colors so neighbors differ.
-Choices: Union has elements in either set, intersection has those in both. ; A set of vertices joined by edges.
+Choices: A set of vertices joined by edges. ; Prove a base case, then show that if it holds for n it holds for n plus 1.
 Why: First proved with computer assistance in 1976. Proof was controversial.
 
 Type: recall
 Q: What does Boolean algebra describe?
 A: Logic operations on true and false values.
-Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; A rule defining each term from earlier ones.
+Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; Union has elements in either set, intersection has those in both.
 Why: AND, OR and NOT. Foundation of digital circuits.
 
 Type: recall
 Q: What is the difference between union and intersection?
 A: Union has elements in either set, intersection has those in both.
-Choices: Adding sets double counts overlaps, so you subtract them. ; A rule defining each term from earlier ones.
+Choices: Small changes give very different outputs and it is hard to reverse. ; If more items than boxes, some box holds at least two.
 Why: Venn diagrams show it. Confusing the symbols.
 
 Type: short
 Q: What makes a relation an equivalence relation?
 A: It is reflexive, symmetric and transitive.
-Choices: When every vertex has even degree. ; 12.
+Choices: It visits each vertex exactly once. ; When every vertex has even degree.
 Why: Partitions a set into classes. Missing one property breaks it.
 
 Type: recall
 Q: What is a recurrence relation?
 A: A rule defining each term from earlier ones.
-Choices: Logic operations on true and false values. ; If more items than boxes, some box holds at least two.
+Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; Union has elements in either set, intersection has those in both.
 Why: Fibonacci is the classic example. Closed forms may be hard to find.
 
 Type: short
 Q: If a fair die is rolled twice, what is the chance of two sixes?
 A: One in 36.
-Choices: 12. ; 10.
+Choices: When every vertex has even degree. ; 12.
 Why: Independent events multiply. Gambler's fallacy.
 
 Type: recall
 Q: What property makes a hash function useful?
 A: Small changes give very different outputs and it is hard to reverse.
-Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; Adding sets double counts overlaps, so you subtract them.
+Choices: Any planar map can be colored with four colors so neighbors differ. ; A rule defining each term from earlier ones.
 Why: Fixed-size output. Collisions exist but are hard to find.
 
 Type: short
 Q: If you have 3 shirts and 4 pants, how many outfits?
 A: 12.
-Choices: 10. ; 24, which is 4 factorial.
+Choices: It visits each vertex exactly once. ; 24, which is 4 factorial.
 Why: Multiply independent choices. Forgetting restrictions.
 
 Type: explain

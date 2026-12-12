@@ -53,37 +53,37 @@ Rousseau: Mixing with Locke.
 Type: recall
 Q: What did Augustine argue about evil?
 A: Evil is the absence of good rather than a substance.
-Choices: Society may limit liberty only to prevent harm to others. ; The good life is pleasure as freedom from pain and disturbance.
+Choices: One is not born but becomes a woman. ; Legitimate authority rests on the general will.
 Why: It shaped Christian thought. Saying it is a force.
 
 Type: short
 Q: What did Aquinas try to do?
 A: Reconcile Aristotle with Christian faith.
-Choices: God is identical with nature. ; Committing to belief beyond rational proof.
+Choices: It is basically good. ; Committing to belief beyond rational proof.
 Why: He wrote Summa Theologiae. Rejecting reason.
 
 Type: recall
 Q: What does The Prince advise?
 A: Rulers should be effective, even ruthless, to maintain power.
-Choices: Stoic Meditations written as a Roman emperor. ; This is the best of all possible worlds.
+Choices: Ren (humaneness), li (ritual propriety) and filial piety. ; Stoic Meditations written as a Roman emperor.
 Why: It founded modern political realism. Calling it a moral guide.
 
 Type: short
 Q: What did Spinoza hold about God?
 A: God is identical with nature.
-Choices: Effortless action in accord with nature. ; Reconcile Aristotle with Christian faith.
+Choices: Committing to belief beyond rational proof. ; Effortless action in accord with nature.
 Why: He faced censure for it. Calling him an atheist simply.
 
 Type: recall
 Q: What was Leibniz's optimism?
 A: This is the best of all possible worlds.
-Choices: Ordinary people can commit atrocity by obeying without thinking. ; Stoic Meditations written as a Roman emperor.
+Choices: The underlying natural way of the universe. ; Evil is the absence of good rather than a substance.
 Why: Voltaire mocked it. Crediting Spinoza.
 
 Type: recall
 Q: What did Rousseau argue in The Social Contract?
 A: Legitimate authority rests on the general will.
-Choices: Traditional religious foundations of morality have lost credibility. ; Ordinary people can commit atrocity by obeying without thinking.
+Choices: Traditional religious foundations of morality have lost credibility. ; Ren (humaneness), li (ritual propriety) and filial piety.
 Why: It influenced revolutions. Mixing with Locke.
 
 Type: explain

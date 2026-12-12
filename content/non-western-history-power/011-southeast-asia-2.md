@@ -47,31 +47,31 @@ Asian Tigers: Reliance on exports and state-guided credit created vulnerability 
 Type: recall
 Q: What was the VOC?
 A: A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade.
-Choices: A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago. ; They came only from tiny Indonesian islands and were prized in Europe for food and medicine.
+Choices: It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia. ; It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China.
 Why: Shares let it raise capital and spread risk for voyages. Corruption and costly forts bankrupted it by 1799.
 
 Type: recall
 Q: How did Vietnam repel Mongol and Chinese invasions?
 A: By guerrilla tactics and river ambushes, as at Bach Dang in 1288.
-Choices: A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago. ; Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state.
+Choices: They came only from tiny Indonesian islands and were prized in Europe for food and medicine. ; It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia.
 Why: Defenders used terrain and tides to defeat larger forces. Repeated invasions and a thousand years of Chinese rule shaped fierce independence.
 
 Type: recall
 Q: How did Siam avoid colonization?
 A: Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state.
-Choices: It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China. ; They came only from tiny Indonesian islands and were prized in Europe for food and medicine.
+Choices: It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia. ; South Korea, Taiwan, Hong Kong and Singapore, which industrialized quickly from the 1960s.
 Why: Both powers preferred Siam as a neutral buffer between their colonies. Siam ceded outer territories to keep its core.
 
 Type: recall
 Q: Why did the United States fail in Vietnam?
 A: It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia.
-Choices: A sophisticated network of reservoirs and canals watered rice and fed a huge city. ; Its location on the strait and a policy of fair port rules attracted Muslim and other traders.
+Choices: By guerrilla tactics and river ambushes, as at Bach Dang in 1288. ; A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago.
 Why: Superior firepower could not break political will or a guerrilla network. The war ended with fall of Saigon in 1975 and shaped US distrust of military intervention.
 
 Type: recall
 Q: What are the Four Asian Tigers?
 A: South Korea, Taiwan, Hong Kong and Singapore, which industrialized quickly from the 1960s.
-Choices: Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state. ; A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade.
+Choices: A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade. ; They came only from tiny Indonesian islands and were prized in Europe for food and medicine.
 Why: Export-led growth, education and high savings built manufacturing economies. Reliance on exports and state-guided credit created vulnerability in the 1997 crisis.
 
 Type: explain

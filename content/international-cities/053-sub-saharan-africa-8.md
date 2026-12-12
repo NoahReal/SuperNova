@@ -41,53 +41,53 @@ Harare: Anchor Harare to Zimbabwe first, then to what it is known for.
 Type: recall
 Q: Where is Arusha, and what is it best known for?
 A: Tanzania. The safari gateway to Serengeti and Kilimanjaro.
-Choices: Zimbabwe. A city of grand colonial buildings near Matobo hills. ; Uganda. An airport city on Lake Victoria.
+Choices: Eritrea. An Art Deco and modernist highland capital. ; Ethiopia. The African Union capital and coffee culture at high altitude.
 Why: Arusha sits near mountains, at about 3.4°S, 36.7°E. Place it on the map before you recall the country. Anchor Arusha to Tanzania first, then to what it is known for.
 
 Type: recall
 Q: Where is Lusaka, and what is it best known for?
 A: Zambia. The capital of Zambia, with the Victoria Falls to the south.
-Choices: Kenya. A historic Indian Ocean port with Fort Jesus. ; Benin. Benin's largest city and a busy port.
+Choices: Ethiopia. Rock-hewn churches carved from the ground. ; Botswana. A fast-growing capital near the Kalahari.
 Why: Lusaka sits on open plains and as a national capital, at about 15.4°S, 28.3°E. Place it on the map before you recall the country. Anchor Lusaka to Zambia first, then to what it is known for.
 
 Type: recall
 Q: Where is Livingstone, and what is it best known for?
 A: Zambia. The town at Victoria Falls on the Zambezi.
-Choices: Mauritius. A harbour capital in an island nation. ; Mali. A legendary Saharan trading and scholarly centre.
+Choices: Ghana. A coastal capital with independence landmarks. ; Togo. A beach capital on the border with Ghana.
 Why: Livingstone sits on a river and in a tropical climate, at about 17.85°S, 25.85°E. Place it on the map before you recall the country. Anchor Livingstone to Zambia first, then to Victoria Falls.
 
 Type: recall
 Q: Where is Harare, and what is it best known for?
 A: Zimbabwe. A tree-lined capital in the highlands.
-Choices: Eritrea. An Art Deco and modernist highland capital. ; Côte d'Ivoire. West Africa's lagoon metropolis and main port.
+Choices: Ethiopia. The African Union capital and coffee culture at high altitude. ; Mozambique. An Art Deco Indian Ocean capital.
 Why: Harare sits on open plains and as a national capital, at about 17.8°S, 31.05°E. Place it on the map before you recall the country. Anchor Harare to Zimbabwe first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the safari gateway to Serengeti and Kilimanjaro?
 A: Arusha, Tanzania.
 Also: Arusha
-Choices: Livingstone, Zambia. ; Bulawayo, Zimbabwe.
+Choices: Cape Town, South Africa. ; Maputo, Mozambique.
 Why: Arusha sits near mountains, at about 3.4°S, 36.7°E. Place it on the map before you recall the country. Anchor Arusha to Tanzania first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the capital of Zambia, with the Victoria Falls to the south?
 A: Lusaka, Zambia.
 Also: Lusaka
-Choices: Stellenbosch, South Africa. ; Zanzibar City, Tanzania.
+Choices: Durban, South Africa. ; Cameroon. The hilly capital of Cameroon.
 Why: Lusaka sits on open plains and as a national capital, at about 15.4°S, 28.3°E. Place it on the map before you recall the country. Anchor Lusaka to Zambia first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the town at Victoria Falls on the Zambezi?
 A: Livingstone, Zambia.
 Also: Livingstone
-Choices: Arusha, Tanzania. ; Angola. An oil-rich Atlantic capital.
+Choices: Bamako, Mali. ; Durban, South Africa.
 Why: Livingstone sits on a river and in a tropical climate, at about 17.85°S, 25.85°E. Place it on the map before you recall the country. Anchor Livingstone to Zambia first, then to Victoria Falls.
 
 Type: short
 Q: Which city is known for this: a tree-lined capital in the highlands?
 A: Harare, Zimbabwe.
 Also: Harare
-Choices: Yaoundé, Cameroon. ; Port Louis, Mauritius.
+Choices: Libreville, Gabon. ; Dar es Salaam, Tanzania.
 Why: Harare sits on open plains and as a national capital, at about 17.8°S, 31.05°E. Place it on the map before you recall the country. Anchor Harare to Zimbabwe first, then to what it is known for.
 
 Type: explain

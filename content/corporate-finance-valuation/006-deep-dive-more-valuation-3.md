@@ -53,31 +53,31 @@ Mergers valuation: Integration costs surprise.
 Type: short
 Q: Why is after-tax cost of debt lower?
 A: Interest is tax-deductible.
-Choices: A stock's sensitivity to market movements. ; Optimism about synergies and competitive bidding.
+Choices: Managers' interests may differ from shareholders'. ; A stock's sensitivity to market movements.
 Why: Cost equals rate times one minus the tax rate. Needs taxable income.
 
 Type: short
 Q: How is enterprise value calculated?
 A: Market cap plus debt minus cash.
-Choices: Interest is tax-deductible. ; Managers' interests may differ from shareholders'.
+Choices: Interest is tax-deductible. ; Optimism about synergies and competitive bidding.
 Why: Shows the price of the whole business. Leases complicate it.
 
 Type: recall
 Q: What does sensitivity analysis show?
 A: How results change when key assumptions change.
-Choices: It often makes up most of the valuation and depends on growth assumptions. ; They limit borrower actions to protect lenders.
+Choices: It often makes up most of the valuation and depends on growth assumptions. ; The discount rate that makes NPV zero.
 Why: Reveals risk drivers. Doesn't give probabilities.
 
 Type: recall
 Q: What is a hurdle rate?
 A: The minimum return a project must earn.
-Choices: It often makes up most of the valuation and depends on growth assumptions. ; They limit borrower actions to protect lenders.
+Choices: Reduces shares outstanding, raising earnings per share. ; Debt is cheaper and tax-deductible but raises distress risk.
 Why: Usually based on cost of capital. Set too high rejects good projects.
 
 Type: recall
 Q: What is a convertible bond?
 A: A bond that can convert into shares.
-Choices: It ignores cash flows after payback and time value. ; How results change when key assumptions change.
+Choices: The discount rate that makes NPV zero. ; The minimum return a project must earn.
 Why: Lower coupon for the option. Dilutes shareholders.
 
 Type: short

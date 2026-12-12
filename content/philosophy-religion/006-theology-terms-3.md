@@ -29,37 +29,32 @@ Karma: Actions shape future consequences and rebirths.
 Type: short
 Q: Which theology term fits this description: "Striving", mainly inner struggle for faith, also defensive war.
 A: Jihad
-Choices: Monotheism ; Karma
+Choices: Ummah ; Tawhid
 
 Type: short
 Q: Which theology term fits this description: The global Muslim community.
 A: Ummah
-Choices: Five Pillars ; Salvation / grace
+Choices: Atheism ; Samsara
 
 Type: short
 Q: Which theology term fits this description: God's agreement with Abraham and Israel.
 A: Covenant
-Choices: Tawhid ; Karma
+Choices: Salvation / grace ; Resurrection
 
 Type: short
 Q: Which theology term fits this description: Day of rest from Friday sunset to Saturday night.
 A: Shabbat
-Choices: Theodicy ; Yin and yang
+Choices: Kami ; Atman and Brahman
 
 Type: short
 Q: Which theology term fits this description: Dietary laws (pork forbidden in both).
 A: Kosher / halal
-Choices: Theodicy ; Covenant
-
-Type: short
-Q: Which theology term fits this description: Anointed saviour, Christians believe it is Jesus, Jews await the Messiah.
-A: Messiah
-Choices: Ahimsa ; Eschatology
+Choices: Tawhid ; Yin and yang
 
 Type: short
 Q: Which theology term fits this description: Actions shape future consequences and rebirths.
 A: Karma
-Choices: Atheism ; Theodicy
+Choices: Apologetics ; Atman and Brahman
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jihad, Ummah, Covenant, Shabbat).

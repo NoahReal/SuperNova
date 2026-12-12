@@ -65,49 +65,49 @@ Deep sleep: Dreaming.
 Type: short
 Q: What is HIIT?
 A: Alternating hard bursts and rest.
-Choices: The maximum oxygen use during exercise. ; 4, 4 and 9.
+Choices: Physical restoration and hormone release. ; Memory consolidation and emotional processing.
 Why: Time-efficient. Steady.
 
 Type: short
 Q: What is VO2 max?
 A: The maximum oxygen use during exercise.
-Choices: Energy in versus energy out. ; Raises temperature and prepares muscles.
+Choices: Gradually increasing training stress. ; It fragments sleep and reduces REM.
 Why: It indicates fitness. Heart rate.
 
 Type: short
 Q: Why is recovery important?
 A: Adaptation occurs during rest.
-Choices: 4, 4 and 9. ; It raises LDL and lowers HDL.
+Choices: Signals night to the body. ; Carbohydrates, protein and fat.
 Why: Overtraining harms. None.
 
 Type: short
 Q: Why warm up?
 A: Raises temperature and prepares muscles.
-Choices: Fatty fish, flax and walnuts. ; Only partly.
+Choices: Light, deep and REM. ; It raises LDL cholesterol.
 Why: Reduces injury risk. Stretch cold.
 
 Type: short
 Q: What is static stretching best for?
 A: After exercise to maintain flexibility.
-Choices: It raises blood pressure. ; 4, 4 and 9.
+Choices: One with all essential amino acids. ; It raises LDL cholesterol.
 Why: Not before power work. Warm-up.
 
 Type: short
 Q: How much sleep do adults need?
 A: About 7 to 9 hours.
-Choices: About 7. ; After exercise to maintain flexibility.
+Choices: Half-life around five hours. ; Gradually increasing training stress.
 Why: Needs vary. 4.
 
 Type: short
 Q: What are sleep stages?
 A: Light, deep and REM.
-Choices: It raises blood pressure. ; Linked to better heart health.
+Choices: It raises LDL and lowers HDL. ; Memory consolidation and emotional processing.
 Why: Cycles repeat. One.
 
 Type: short
 Q: What happens in deep sleep?
 A: Physical restoration and hormone release.
-Choices: Lower reps with heavy loads. ; Carbohydrates, protein and fat.
+Choices: Raises temperature and prepares muscles. ; After exercise to maintain flexibility.
 Why: Early night dominant. Dreaming.
 
 Type: explain

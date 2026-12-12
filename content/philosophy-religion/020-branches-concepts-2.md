@@ -29,37 +29,37 @@ Social contract: Government legitimacy comes from people's agreement (Hobbes, Lo
 Type: short
 Q: Which branches & concept fits this description: What makes science work and what counts as science.
 A: Philosophy of science
-Choices: Problem of evil ; Ethics
+Choices: Logic ; Epistemology
 
 Type: short
 Q: Which branches & concept fits this description: Individuals create meaning through choices in a meaningless universe.
 A: Existentialism
-Choices: Pragmatism ; Hard problem of consciousness
+Choices: Utilitarianism ; Pragmatism
 
 Type: short
 Q: Which branches & concept fits this description: Virtue and calm acceptance of what you can't control.
 A: Stoicism
-Choices: Materialism / physicalism ; Allegory of the Cave
+Choices: Ship of Theseus ; Problem of evil
 
 Type: short
 Q: Which branches & concept fits this description: The right act produces the most overall happiness.
 A: Utilitarianism
-Choices: Philosophy of mind ; Categorical imperative
+Choices: Philosophy of science ; Rationalism vs empiricism
 
 Type: short
 Q: Which branches & concept fits this description: Some acts are right or wrong regardless of consequences (Kant).
 A: Deontology
-Choices: Socratic method ; Rationalism vs empiricism
+Choices: Occam's razor ; Rationalism vs empiricism
 
 Type: short
 Q: Which branches & concept fits this description: Focus on good character rather than rules or results (Aristotle).
 A: Virtue ethics
-Choices: Materialism / physicalism ; Epistemology
+Choices: Idealism ; Political philosophy
 
 Type: short
 Q: Which branches & concept fits this description: Government legitimacy comes from people's agreement (Hobbes, Locke, Rousseau).
 A: Social contract
-Choices: Idealism ; Socratic method
+Choices: Idealism ; Nihilism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Philosophy of science, Existentialism, Stoicism, Utilitarianism).

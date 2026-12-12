@@ -65,49 +65,49 @@ Contributory negligence: Barring all recovery.
 Type: recall
 Q: When is a non-compete enforceable?
 A: When reasonable in time, area and scope.
-Choices: The mediator helps parties agree, the arbitrator decides. ; A promise to keep an offer open in exchange for consideration.
+Choices: Only foreseeable kinds of harm are recoverable. ; When it is fundamental and shared or known to the other party.
 Why: Courts protect legitimate interests. Enforcing any clause.
 
 Type: short
 Q: What is a liquidated damages clause?
 A: A pre-agreed sum payable on breach.
-Choices: Unreasonable interference with enjoying your land. ; Unauthorized entry onto land.
+Choices: They punish rather than compensate. ; Brand identifiers that distinguish goods.
 Why: It must be a genuine estimate. Treating it as a penalty.
 
 Type: short
 Q: Why are penalty clauses unenforceable?
 A: They punish rather than compensate.
-Choices: A pre-agreed sum payable on breach. ; Original expression, not ideas.
+Choices: A false statement harming reputation. ; Original expression, not ideas.
 Why: Courts review them. Enforcing as written.
 
 Type: recall
 Q: What is the neighbour principle?
 A: You owe a duty to those foreseeably affected by your actions.
-Choices: A promise to keep an offer open in exchange for consideration. ; Resolving a dispute by a private neutral decision maker.
+Choices: The strongest form of ownership of land. ; Limits using outside evidence to contradict a written contract.
 Why: Donoghue v Stevenson established it. Applying it to everyone.
 
 Type: short
 Q: What shows a duty of care?
 A: Foreseeability and proximity.
-Choices: It is void and unenforceable. ; Unauthorized entry onto land.
+Choices: Original expression, not ideas. ; Unauthorized entry onto land.
 Why: Courts add policy. Skipping proximity.
 
 Type: recall
 Q: What is the but-for test?
 A: Would the harm have occurred but for the defendant's act?
-Choices: When reasonable in time, area and scope. ; A holding of property by one person for another's benefit.
+Choices: Resolving a dispute by a private neutral decision maker. ; Limits using outside evidence to contradict a written contract.
 Why: It tests cause in fact. Using only foreseeability.
 
 Type: recall
 Q: What limits liability for consequences?
 A: Only foreseeable kinds of harm are recoverable.
-Choices: Limits using outside evidence to contradict a written contract. ; A holding of property by one person for another's benefit.
+Choices: A holding of property by one person for another's benefit. ; Limits using outside evidence to contradict a written contract.
 Why: It caps responsibility. Recovering all loss.
 
 Type: short
 Q: What is contributory negligence?
 A: The plaintiff's own fault reduces damages.
-Choices: A pre-agreed sum payable on breach. ; Unreasonable interference with enjoying your land.
+Choices: A pre-agreed sum payable on breach. ; They punish rather than compensate.
 Why: Fault is apportioned. Barring all recovery.
 
 Type: explain

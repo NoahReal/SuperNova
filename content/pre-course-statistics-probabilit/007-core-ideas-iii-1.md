@@ -68,49 +68,49 @@ Normal curve: Assuming all data are normal.
 Type: recall
 Q: What is the difference between categorical and quantitative data?
 A: Categorical data labels groups, quantitative data are numbers measuring amounts.
-Choices: Whether three or more group means differ. ; The share of variation in y explained by x.
+Choices: The share of variation in y explained by x. ; Symmetric and bell-shaped, described by mean and standard deviation.
 Why: It determines methods. Treating codes as numbers.
 
 Type: recall
 Q: What does a histogram show?
 A: The distribution of quantitative data in bins.
-Choices: Whether a mean differs from a hypothesized value. ; Whether three or more group means differ.
+Choices: Fixed trials, two outcomes, constant probability and independence. ; Categorical data labels groups, quantitative data are numbers measuring amounts.
 Why: It shows shape and spread. Using it for categories.
 
 Type: short
 Q: What does a boxplot show?
 A: Median, quartiles and outliers.
-Choices: Association between categorical variables. ; The means of two groups.
+Choices: Groups may differ in other ways. ; It widens the interval.
 Why: It compares distributions. Reading the box as the mean.
 
 Type: recall
 Q: What is right skew?
 A: A long tail on the high side with mean above median.
-Choices: Fixed trials, two outcomes, constant probability and independence. ; When the population standard deviation is unknown and the sample is small.
+Choices: 90% of values fall at or below it. ; Whether three or more group means differ.
 Why: Income is right skewed. Naming it by the peak side.
 
 Type: recall
 Q: What is an outlier?
 A: A value far from the rest of the data.
-Choices: The difference between observed and predicted values. ; Trying many analyses until one is significant.
+Choices: A long tail on the high side with mean above median. ; A third factor related to both cause and effect.
 Why: It can distort the mean. Deleting without reason.
 
 Type: recall
 Q: What is the interquartile range?
 A: The difference between the third and first quartiles.
-Choices: When measurements are linked, like before and after on the same subjects. ; Whether a mean differs from a hypothesized value.
+Choices: A third factor related to both cause and effect. ; Fixed trials, two outcomes, constant probability and independence.
 Why: It is a resistant spread measure. Using the full range.
 
 Type: recall
 Q: What does the 90th percentile mean?
 A: 90% of values fall at or below it.
-Choices: The distribution of quantitative data in bins. ; The difference between observed and predicted values.
+Choices: Whether three or more group means differ. ; A value far from the rest of the data.
 Why: It shows relative standing. Reading it as 90 percent score.
 
 Type: recall
 Q: What are properties of the normal distribution?
 A: Symmetric and bell-shaped, described by mean and standard deviation.
-Choices: A normal with mean 0 and standard deviation 1. ; To estimate the effect of one variable while holding others constant.
+Choices: A long tail on the high side with mean above median. ; When measurements are linked, like before and after on the same subjects.
 Why: Many statistics are approximately normal. Assuming all data are normal.
 
 Type: explain

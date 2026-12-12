@@ -59,43 +59,43 @@ Hub airport: Heathrow.
 Type: recall
 Q: What is the farebox recovery ratio?
 A: Share of operating costs covered by fares.
-Choices: Mexico, Argentina and others in Latin America. ; Renminbi, with the yuan as its unit.
+Choices: Buses using dedicated lanes for fast service. ; A rate set by market supply and demand.
 Why: Metric. Profit.
 
 Type: recall
 Q: What is Presto in Ontario?
 A: A fare card used across transit agencies.
-Choices: A rate set by market supply and demand. ; Square with a white cross on red.
+Choices: Share of operating costs covered by fares. ; Buses using dedicated lanes for fast service.
 Why: Contactless. Highway.
 
 Type: short
 Q: What is the Oyster card?
 A: London's smart travel card.
-Choices: The distance between rails. ; 24-hour service and many stations.
+Choices: A red circle on white. ; It erodes purchasing power.
 Why: Contactless. Cash.
 
 Type: short
 Q: What is transit-oriented development?
 A: Dense mixed-use development near stations.
-Choices: The US dollar. ; The loonie.
+Choices: Fares rarely cover costs. ; The pound sterling.
 Why: Walkable. Sprawl.
 
 Type: short
 Q: What is congestion pricing?
 A: Charging drivers to enter busy zones.
-Choices: London's smart travel card. ; Fares rarely cover costs.
+Choices: It erodes purchasing power. ; India, Pakistan, Sri Lanka and others.
 Why: London, Stockholm. Free.
 
 Type: short
 Q: What is rail gauge?
 A: The distance between rails.
-Choices: Atlanta Hartsfield-Jackson. ; A red circle on white.
+Choices: The loonie. ; The pound sterling.
 Why: Standard is 1,435 mm. Wheel.
 
 Type: short
 Q: Which airport is the busiest by passengers?
 A: Atlanta Hartsfield-Jackson.
-Choices: The loonie. ; Fixing a currency's value to another.
+Choices: The yen. ; Oil sales priced in US dollars.
 Why: Hub for Delta. Heathrow.
 
 Type: explain

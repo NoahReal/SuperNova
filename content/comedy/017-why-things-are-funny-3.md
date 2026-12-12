@@ -29,37 +29,37 @@ Cringe comedy: Humour from awkwardness and social discomfort.
 Type: short
 Q: Which why things are funny fits this description: Making yourself the butt of the joke.
 A: Self-deprecation
-Choices: Absurdism / surreal ; Bombing
+Choices: Observational comedy ; Punching up vs punching down
 
 Type: short
 Q: Which why things are funny fits this description: Using humour to criticise power, politics or society.
 A: Satire
-Choices: Benign violation theory ; Dark comedy
+Choices: Rule of three ; Slapstick
 
 Type: short
 Q: Which why things are funny fits this description: Imitating a style or work to mock it.
 A: Parody
-Choices: Incongruity theory ; Tight five
+Choices: Callback ; Observational comedy
 
 Type: short
 Q: Which why things are funny fits this description: Physical comedy: pratfalls, pies, chases.
 A: Slapstick
-Choices: Cringe comedy ; Incongruity theory
+Choices: Punching up vs punching down ; Straight man and comic
 
 Type: short
 Q: Which why things are funny fits this description: Saying funny things with a straight face.
 A: Deadpan
-Choices: Slapstick ; Misdirection
+Choices: Superiority theory ; Straight man and comic
 
 Type: short
 Q: Which why things are funny fits this description: Logic that makes no sense, played straight.
 A: Absurdism / surreal
-Choices: Punching up vs punching down ; Slapstick
+Choices: Straight man and comic ; Parody
 
 Type: short
 Q: Which why things are funny fits this description: Humour from awkwardness and social discomfort.
 A: Cringe comedy
-Choices: Misdirection ; Parody
+Choices: Understatement ; Incongruity theory
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Self-deprecation, Satire, Parody, Slapstick).

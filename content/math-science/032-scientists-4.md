@@ -31,42 +31,42 @@ Alexander Fleming: Discovered penicillin (1928).
 Type: short
 Q: Which scientist fits this description: Discovered the atomic nucleus, did Nobel-winning work at McGill in Montreal.
 A: Ernest Rutherford
-Choices: Thomas Edison ; James Watson and Francis Crick
+Choices: J. Robert Oppenheimer ; Isaac Newton
 
 Type: short
 Q: Which scientist fits this description: Founder of quantum theory.
 A: Max Planck
-Choices: Antoine Lavoisier ; Albert Einstein
+Choices: Nicolaus Copernicus ; Michael Faraday
 
 Type: short
 Q: Which scientist fits this description: Relativity, E = mc², photoelectric effect (Nobel 1921).
 A: Albert Einstein
-Choices: Erwin Schrödinger ; Niels Bohr
+Choices: Erwin Schrödinger ; Richard Feynman
 
 Type: short
 Q: Which scientist fits this description: Model of the atom, quantum theory.
 A: Niels Bohr
-Choices: Jane Goodall ; Gregor Mendel
+Choices: Alexander Graham Bell ; Dmitri Mendeleev
 
 Type: short
 Q: Which scientist fits this description: Uncertainty principle.
 A: Werner Heisenberg
-Choices: Thomas Edison ; Ptolemy
+Choices: Donna Strickland ; Edwin Hubble
 
 Type: short
 Q: Which scientist fits this description: Wave equation, cat thought experiment.
 A: Erwin Schrödinger
-Choices: James Clerk Maxwell ; Albert Einstein
+Choices: Charles Darwin ; Rosalind Franklin
 
 Type: short
 Q: Which scientist fits this description: Canadians who discovered insulin (1921) in Toronto.
 A: Frederick Banting and Charles Best
-Choices: Richard Feynman ; Johannes Kepler
+Choices: Johannes Kepler ; Ptolemy
 
 Type: short
 Q: Which scientist fits this description: Discovered penicillin (1928).
 A: Alexander Fleming
-Choices: David Suzuki ; Geoffrey Hinton
+Choices: Niels Bohr ; Antonie van Leeuwenhoek
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ernest Rutherford, Max Planck, Albert Einstein, Niels Bohr).

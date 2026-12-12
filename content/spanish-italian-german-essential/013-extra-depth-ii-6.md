@@ -53,39 +53,39 @@ Germanic: Romance.
 Type: short
 Q: What are one, two and three in Spanish?
 A: Uno, dos, tres.
-Choices: Thank you. ; Usted.
+Choices: Goodbye. ; Please or you are welcome.
 Why: Basic counting. Saying un deux trois.
 
 Type: short
 Q: What are one, two and three in Italian?
 A: Uno, due, tre.
-Choices: A trilled consonant. ; Lei.
+Choices: Eins, zwei, drei. ; Goodbye.
 Why: Similar to Spanish. Saying eins zwei drei.
 
 Type: short
 Q: What are one, two and three in German?
 A: Eins, zwei, drei.
-Choices: For states, location and temporary conditions. ; At the end.
+Choices: Lei. ; Good morning.
 Why: Basic counting. Saying uno dos tres.
 
 Type: recall
 Q: What is a reflexive verb?
 A: A verb whose action returns to the subject.
-Choices: A word that looks similar but means something different. ; Words in different languages with a shared origin and similar form.
+Choices: Words in different languages with a shared origin and similar form. ; The conjugated verb is the second element in a main clause.
 Why: Levantarse means to get up. Using non-reflexive.
 
 Type: short
 Q: Which family do Spanish and Italian belong to?
 A: Romance, from Latin.
 Also: Romance
-Choices: Thank you in Spanish. ; Thank you.
+Choices: Thank you. ; Uno, dos, tres.
 Why: They share vocabulary. Germanic.
 
 Type: short
 Q: Which family does German belong to?
 A: Germanic.
 Also: Germanic
-Choices: Hello or goodbye informally. ; Lei.
+Choices: How much does it cost. ; At the end.
 Why: It is related to English. Romance.
 
 Type: explain

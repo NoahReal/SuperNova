@@ -62,7 +62,7 @@ Road diet: Drivers may protest.
 Type: recall
 Q: What is floor area ratio (FAR)?
 A: Total building floor area divided by lot size.
-Choices: Lively mixed-use streets create safe, thriving neighbourhoods. ; Reducing car lanes to add bike lanes or sidewalks.
+Choices: Scale is small and zoning, financing and transport are hard. ; To protect safety, health and structural integrity.
 Why: It limits building bulk. Strict FAR constrains housing supply.
 
 Type: short
@@ -73,31 +73,31 @@ Why: It limits density. It raises housing costs.
 Type: recall
 Q: What is gentle density?
 A: Adding duplexes and small apartments in low-rise areas.
-Choices: They insulate, absorb rain and reduce heat. ; Reducing car lanes to add bike lanes or sidewalks.
+Choices: Engineered wood panels used for tall buildings. ; A line around a city limiting sprawl.
 Why: It adds homes without towers. It needs zoning changes.
 
 Type: recall
 Q: What is inclusionary zoning?
 A: Rules requiring developers to include affordable units.
-Choices: Lively mixed-use streets create safe, thriving neighbourhoods. ; Adding duplexes and small apartments in low-rise areas.
+Choices: To protect safety, health and structural integrity. ; Building components are made in a factory and assembled on site.
 Why: It adds affordable homes without public money. It may reduce overall building.
 
 Type: recall
 Q: What is an urban growth boundary?
 A: A line around a city limiting sprawl.
-Choices: Engineered wood panels used for tall buildings. ; It was cheap, strong and moulded into any shape.
+Choices: Rain can't soak in, so runoff overwhelms drains. ; Future property tax gains from a project pay for it today.
 Why: Portland, Oregon uses one. It can raise land prices inside.
 
 Type: recall
 Q: What are complete streets?
 A: Streets designed for walking, cycling, transit and cars.
-Choices: Engineered wood panels used for tall buildings. ; Total building floor area divided by lot size.
+Choices: Groups of city blocks closed to through traffic, as in Barcelona. ; Roads and pipes must stretch further per resident.
 Why: They improve safety. They can reduce parking.
 
 Type: recall
 Q: What is a road diet?
 A: Reducing car lanes to add bike lanes or sidewalks.
-Choices: They insulate, absorb rain and reduce heat. ; They carry loads on a skeleton, so walls need not be thick.
+Choices: A very airtight, well-insulated building needing little heating. ; They insulate, absorb rain and reduce heat.
 Why: It lowers crashes. Drivers may protest.
 
 Type: explain

@@ -32,42 +32,42 @@ Caribou: On the Canadian quarter; huge Arctic migrations.
 Type: short
 Q: Which notable animal fits this description: Largest animal ever, heart about the size of a small car.
 A: Blue whale
-Choices: Octopus ; Platypus
+Choices: Komodo dragon ; Caribou
 
 Type: short
 Q: Which notable animal fits this description: Largest land animal.
 A: African elephant
-Choices: Cheetah ; Komodo dragon
+Choices: Octopus ; Komodo dragon
 
 Type: short
 Q: Which notable animal fits this description: Fastest land animal.
 A: Cheetah
-Choices: Emperor penguin ; Passenger pigeon
+Choices: Saltwater crocodile ; Platypus
 
 Type: short
 Q: Which notable animal fits this description: Tallest animal.
 A: Giraffe
-Choices: Dinosaurs ; Peregrine falcon
+Choices: Komodo dragon ; Dodo
 
 Type: short
 Q: Which notable animal fits this description: Largest land carnivore, Churchill, Manitoba is its "capital."
 A: Polar bear
-Choices: Cheetah ; Dolphin
+Choices: Octopus ; Tardigrade
 
 Type: short
 Q: Which notable animal fits this description: Canada's national animal, builds dams that create wetlands.
 A: Beaver
-Choices: Emperor penguin ; Red fox
+Choices: Great white shark ; North Atlantic right whale
 
 Type: short
 Q: Which notable animal fits this description: Largest deer.
 A: Moose
-Choices: Giraffe ; Monarch butterfly
+Choices: Monarch butterfly ; Red fox
 
 Type: short
 Q: Which notable animal fits this description: On the Canadian quarter, huge Arctic migrations.
 A: Caribou
-Choices: Atlantic cod ; Beaver
+Choices: Bald eagle ; Common loon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blue whale, African elephant, Cheetah, Giraffe).

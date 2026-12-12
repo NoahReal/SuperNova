@@ -65,49 +65,49 @@ Prospect theory: Assuming utility of wealth only.
 Type: recall
 Q: What is signalling?
 A: An action showing hidden quality, like a degree.
-Choices: The loss not exceeded with a given probability over a period. ; A gamble with infinite expected value that people value modestly.
+Choices: People violate expected utility in certain choices. ; They revise probabilities using new evidence by Bayes rule.
 Why: It reduces information gaps. Calling it cheap talk.
 
 Type: recall
 Q: What is screening?
 A: Uninformed parties designing tests to reveal information.
-Choices: They revise probabilities using new evidence by Bayes rule. ; The loss not exceeded with a given probability over a period.
+Choices: Cooperation yields the best result but needs trust. ; An outcome where no one can be better off without making someone worse off.
 Why: Insurers use it. Mixing with signalling.
 
 Type: short
 Q: Why can limiting your options help?
 A: It makes threats and promises credible.
-Choices: Responders often reject very unfair offers. ; The chance of rare extreme outcomes.
+Choices: Each extra unit adds less satisfaction. ; Sizes bets to maximize long-run growth.
 Why: Burning bridges shows resolve. Assuming flexibility always wins.
 
 Type: recall
 Q: What is the tragedy of the commons?
 A: Shared resources get overused when individuals act in self-interest.
-Choices: A rare, high-impact event that seems predictable only afterwards. ; People violate expected utility in certain choices.
+Choices: The highest bidder wins but pays the second-highest bid. ; People value gains and losses relative to a reference point and weigh losses more.
 Why: It explains overfishing. Blaming greed alone.
 
 Type: recall
 Q: What is a focal point?
 A: A solution people choose by default without communication.
-Choices: How much people give when the receiver cannot respond. ; Overweighting outcomes that are certain relative to probable ones.
+Choices: A rare, high-impact event that seems predictable only afterwards. ; The loss not exceeded with a given probability over a period.
 Why: It helps coordination. Assuming it is optimal.
 
 Type: recall
 Q: What is Pareto efficiency?
 A: An outcome where no one can be better off without making someone worse off.
-Choices: Less correlated assets reduce portfolio volatility more. ; An action showing hidden quality, like a degree.
+Choices: They revise probabilities using new evidence by Bayes rule. ; A conflict where each prefers the other to back down, but mutual stubbornness is worst.
 Why: It ignores fairness. Calling it fair.
 
 Type: recall
 Q: What is the St Petersburg paradox?
 A: A gamble with infinite expected value that people value modestly.
-Choices: A conflict where each prefers the other to back down, but mutual stubbornness is worst. ; An outcome where no one can be better off without making someone worse off.
+Choices: A solution people choose by default without communication. ; People prefer known risks to unknown ambiguity.
 Why: It motivates utility. Calling it unsolved.
 
 Type: recall
 Q: What does prospect theory say?
 A: People value gains and losses relative to a reference point and weigh losses more.
-Choices: Designing rules so self-interested players produce a desired outcome. ; An action showing hidden quality, like a degree.
+Choices: Using random sampling to estimate outcome distributions. ; They revise probabilities using new evidence by Bayes rule.
 Why: Kahneman and Tversky developed it. Assuming utility of wealth only.
 
 Type: explain

@@ -56,37 +56,37 @@ Napoleonic warfare: Overextension in Russia.
 Type: recall
 Q: What does Clausewitz argue war is?
 A: A continuation of politics by other means.
-Choices: Allied decryption of Enigma gave insight into German plans. ; Weaker side's stakes are higher and time favours them.
+Choices: Weaker side's stakes are higher and time favours them. ; Combining military force with disinformation and economic pressure.
 Why: Introduced friction and fog of war. Misread as pure aggression.
 
 Type: recall
 Q: What is a core idea of The Art of War?
 A: Win by outmanoeuvring the enemy without fighting where possible.
-Choices: The Soviet victory destroyed a German army and shifted initiative. ; Combining military force with disinformation and economic pressure.
+Choices: Tight formations of spearmen presented a wall of shields and spears. ; Weaker side's stakes are higher and time favours them.
 Why: Know yourself and the enemy. Context is ancient China.
 
 Type: recall
 Q: Why was the Greek phalanx effective?
 A: Tight formations of spearmen presented a wall of shields and spears.
-Choices: Avoid battle, strike and blend with civilians. ; Win by outmanoeuvring the enemy without fighting where possible.
+Choices: Allied decryption of Enigma gave insight into German plans. ; Combining military force with disinformation and economic pressure.
 Why: Required discipline. Vulnerable on flanks.
 
 Type: short
 Q: What made Roman legions successful?
 A: Training, flexible units and engineering.
-Choices: They provide cheap surveillance and strike. ; Preventing attack by threatening unacceptable retaliation.
+Choices: Machine guns and artillery favoured defense. ; Preventing attack by threatening unacceptable retaliation.
 Why: Logistics supported campaigns. Dependent on money.
 
 Type: recall
 Q: How did gunpowder change warfare?
 A: It made castles vulnerable and favoured centralised states.
-Choices: The Soviet victory destroyed a German army and shifted initiative. ; Control of the seas determines national power.
+Choices: Control of the seas determines national power. ; Win by outmanoeuvring the enemy without fighting where possible.
 Why: Needed large armies. Cost rose.
 
 Type: recall
 Q: What marked Napoleon's approach?
 A: Speed, concentration of force and mass armies.
-Choices: Tight formations of spearmen presented a wall of shields and spears. ; Avoid battle, strike and blend with civilians.
+Choices: The Soviet victory destroyed a German army and shifted initiative. ; Control of the seas determines national power.
 Why: Corps system. Overextension in Russia.
 
 Type: explain

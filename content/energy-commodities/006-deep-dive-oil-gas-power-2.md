@@ -59,43 +59,43 @@ Rare earths: Substitutes are limited.
 Type: recall
 Q: Why is solar and wind output a challenge for grids?
 A: Output varies with weather, so other supply or storage is needed.
-Choices: High upfront capital, long construction and regulation. ; Production drops steeply in the first year, requiring constant drilling.
+Choices: Gas is costly to move, so regional markets price separately. ; Electrolysis needs cheap power and the gas is costly to store and move.
 Why: Grids must balance in real time. Storage costs add to the total.
 
 Type: recall
 Q: Why is grid storage important?
 A: It stores surplus power for when generation is low.
-Choices: Production drops steeply in the first year, requiring constant drilling. ; A long-term contract to buy electricity at a fixed price.
+Choices: A tradable certificate for reducing or removing one tonne of CO2. ; Exploration and production, transport and storage, then refining and sales.
 Why: Batteries respond in milliseconds. Duration of storage is limited and costly.
 
 Type: recall
 Q: Why is nuclear power expensive to build?
 A: High upfront capital, long construction and regulation.
-Choices: It is used in jewellery and also in solar panels and electronics. ; It has no counterparty risk and has held value for millennia.
+Choices: It has no counterparty risk and has held value for millennia. ; It is used in jewellery and also in solar panels and electronics.
 Why: Running costs are low. Overruns have scared investors.
 
 Type: recall
 Q: Why has coal declined in many markets?
 A: Cheaper gas and renewables plus carbon policy.
-Choices: It stores surplus power for when generation is low. ; Production drops steeply in the first year, requiring constant drilling.
+Choices: Batteries, wind turbines and grids need large amounts of metals. ; Output varies with weather, so other supply or storage is needed.
 Why: Coal is still large in Asia. Retirement displaces workers.
 
 Type: recall
 Q: Why do investors buy gold in a crisis?
 A: It has no counterparty risk and has held value for millennia.
-Choices: They buy futures or options to lock in future fuel prices. ; Gas is costly to move, so regional markets price separately.
+Choices: Output varies with weather, so other supply or storage is needed. ; A tradable certificate for reducing or removing one tonne of CO2.
 Why: It rises with fear and falling real rates. It yields no income.
 
 Type: recall
 Q: Why is silver both a precious and industrial metal?
 A: It is used in jewellery and also in solar panels and electronics.
-Choices: Cheaper gas and renewables plus carbon policy. ; A long-term contract to buy electricity at a fixed price.
+Choices: Electrolysis needs cheap power and the gas is costly to store and move. ; It has no counterparty risk and has held value for millennia.
 Why: Industrial demand adds volatility. Prices swing more than gold.
 
 Type: recall
 Q: Why are rare earth elements strategically important?
 A: They are used in magnets for motors, electronics and defence.
-Choices: High upfront capital, long construction and regulation. ; Exploration and production, transport and storage, then refining and sales.
+Choices: Ukraine and Russia export a large share of global wheat. ; Batteries, wind turbines and grids need large amounts of metals.
 Why: China dominates processing. Substitutes are limited.
 
 Type: explain

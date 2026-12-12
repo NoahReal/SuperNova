@@ -69,49 +69,49 @@ Fragment: Using one by accident.
 Type: recall
 Q: How can you write concisely?
 A: Cut filler words and use strong verbs.
-Choices: It credits ideas and lets readers check evidence. ; It shows fairness and strengthens your case.
+Choices: Writing readers can understand at first reading. ; By showing similarity between a familiar and unfamiliar idea.
 Why: Readers value time. Cutting needed detail.
 
 Type: recall
 Q: What makes writing clear?
 A: Specific words, simple structure and logical order.
-Choices: Use concrete detail rather than stating conclusions. ; Clear purpose, concise structure and a stated action.
+Choices: Clear purpose, concise structure and a stated action. ; Revising changes ideas and structure, editing fixes sentences and errors.
 Why: Clear writing builds trust. Using jargon to sound smart.
 
 Type: recall
 Q: When is jargon acceptable?
 A: When the audience shares it and it adds precision.
-Choices: Presenting someone else's words or ideas as your own. ; It emphasizes key points and builds rhythm.
+Choices: A response showing why a counterargument fails or matters less. ; It credits ideas and lets readers check evidence.
 Why: Otherwise explain terms. Assuming everyone knows it.
 
 Type: recall
 Q: What is tone?
 A: The writer's attitude conveyed through word choice and style.
-Choices: Using the same grammatical form for related items. ; When the audience shares it and it adds precision.
+Choices: Cut filler words and use strong verbs. ; Its is possessive, it's means it is.
 Why: It must suit audience and purpose. Using one tone everywhere.
 
 Type: short
 Q: When is formal writing needed?
 A: In academic, professional and official contexts.
-Choices: Writer, audience, purpose, context and message. ; Verbs match their subjects in number.
+Choices: Independent clauses joined without proper punctuation. ; Through stereotypes or loaded terms.
 Why: It signals respect. Using slang in reports.
 
 Type: recall
 Q: What is a comma splice?
 A: Joining two independent clauses with only a comma.
-Choices: A group of words missing a subject or complete verb. ; When exact wording matters or is striking.
+Choices: A response showing why a counterargument fails or matters less. ; Short internal communication about a decision or action.
 Why: Fix with a period, semicolon or conjunction. Thinking it adds flow.
 
 Type: short
 Q: What is a run-on sentence?
 A: Independent clauses joined without proper punctuation.
-Choices: An opening that grabs the reader. ; Writer, audience, purpose, context and message.
+Choices: It is clearer and more direct. ; Writer, audience, purpose, context and message.
 Why: It confuses readers. Calling any long sentence a run-on.
 
 Type: recall
 Q: What is a sentence fragment?
 A: A group of words missing a subject or complete verb.
-Choices: A clear claim that the whole piece argues for. ; Presenting someone else's words or ideas as your own.
+Choices: A fact can be checked, an opinion reflects a view. ; It emphasizes key points and builds rhythm.
 Why: It reads as incomplete. Using one by accident.
 
 Type: explain

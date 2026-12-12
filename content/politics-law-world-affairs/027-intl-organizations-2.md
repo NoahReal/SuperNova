@@ -29,37 +29,37 @@ NATO: Military alliance; Article 5: an attack on one is an attack on all; Canada
 Type: short
 Q: Which intl organization fits this description: Children's welfare.
 A: UNICEF
-Choices: World Bank ; G20
+Choices: WHO ; Red Cross / Red Crescent
 
 Type: short
 Q: Which intl organization fits this description: UN agency
 A: UNHCR
-Choices: UN Security Council ; UNICEF
+Choices: OECD ; International Criminal Court
 
 Type: short
 Q: Which intl organization fits this description: Food aid, Nobel Peace Prize 2020.
 A: World Food Programme
-Choices: G20 ; UNICEF
+Choices: ASEAN ; BRICS
 
 Type: short
 Q: Which intl organization fits this description: Global financial stability, loans to countries in crisis.
 A: IMF
-Choices: UN Security Council ; United Nations (UN)
+Choices: WHO ; G20
 
 Type: short
 Q: Which intl organization fits this description: Development loans and grants.
 A: World Bank
-Choices: UNICEF ; NATO
+Choices: WHO ; G7
 
 Type: short
 Q: Which intl organization fits this description: Rules for international trade.
 A: WTO
-Choices: ASEAN ; IMF
+Choices: G7 ; Arctic Council
 
 Type: short
 Q: Which intl organization fits this description: Military alliance, Article 5: an attack on one is an attack on all, Canada a founding member.
 A: NATO
-Choices: WTO ; International Criminal Court
+Choices: OPEC ; UNESCO
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (UNICEF, UNHCR, World Food Programme, IMF).

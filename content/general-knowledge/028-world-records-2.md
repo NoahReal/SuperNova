@@ -31,42 +31,42 @@ Fastest land animal: Cheetah (about 110 km/h).
 Type: short
 Q: Which world record fits this description: Challenger Deep, Mariana Trench, about 10,935 m.
 A: Deepest point
-Choices: Most Olympic medals ; Highest waterfall
+Choices: Highest waterfall ; Largest lake
 
 Type: short
 Q: Which world record fits this description: Caspian Sea (by area), Lake Superior is the largest freshwater lake by area, Baikal holds the most water.
 A: Largest lake
-Choices: Longest river ; Most-watched sport
+Choices: Most valuable companies ; Fastest land animal
 
 Type: short
 Q: Which world record fits this description: Angel Falls, Venezuela (979 m).
 A: Highest waterfall
-Choices: Most Olympic medals ; Largest ocean
+Choices: Longest bridge over ice-covered water ; Largest lake
 
 Type: short
 Q: Which world record fits this description: Greenland.
 A: Largest island
-Choices: Best-selling album ; Smallest country
+Choices: Largest planet ; Highest-grossing film
 
 Type: short
 Q: Which world record fits this description: Bay of Fundy, between Nova Scotia and New Brunswick (up to 16 m).
 A: Highest tides
-Choices: Best-selling album ; Fastest land animal
+Choices: Most populous country ; Fastest land animal
 
 Type: short
 Q: Which world record fits this description: Blue whale (up to about 30 m).
 A: Largest animal ever
-Choices: Fastest land animal ; Oldest verified person
+Choices: Highest waterfall ; Longest bridge over ice-covered water
 
 Type: short
 Q: Which world record fits this description: Giraffe.
 A: Tallest animal
-Choices: Largest planet ; Deepest point
+Choices: Tallest mountain ; Most populous country
 
 Type: short
 Q: Which world record fits this description: Cheetah (about 110 km/h).
 A: Fastest land animal
-Choices: Smallest country ; Most-watched sport
+Choices: Highest tides ; Largest animal ever
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deepest point, Largest lake, Highest waterfall, Largest island).

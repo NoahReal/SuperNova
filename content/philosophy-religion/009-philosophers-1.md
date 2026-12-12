@@ -32,42 +32,42 @@ Plato: Student of Socrates; Theory of Forms; Allegory of the Cave; The Republic;
 Type: short
 Q: Which philosopher fits this description: Often called the first philosopher, said everything is made of water, sought natural, not mythic, explanations.
 A: Thales
-Choices: Gottfried Leibniz ; Maimonides
+Choices: Zeno of Citium ; John Rawls
 
 Type: short
 Q: Which philosopher fits this description: Taught that numbers underlie reality, believed in reincarnation of souls.
 A: Pythagoras
-Choices: René Descartes ; Confucius
+Choices: Albert Camus ; Edmund Husserl
 
 Type: short
 Q: Which philosopher fits this description: Everything is in flux: "you cannot step into the same river twice."
 A: Heraclitus
-Choices: Al-Farabi ; Epictetus
+Choices: Edmund Husserl ; Nagarjuna
 
 Type: short
 Q: Which philosopher fits this description: Change is an illusion, being is one and unchanging.
 A: Parmenides
-Choices: John Locke ; Friedrich Nietzsche
+Choices: David Hume ; Bertrand Russell
 
 Type: short
 Q: Which philosopher fits this description: Paradoxes like Achilles and the tortoise, arguing motion is impossible.
 A: Zeno of Elea
-Choices: Averroes (Ibn Rushd) ; G. W. F. Hegel
+Choices: Parmenides ; Zhuangzi
 
 Type: short
 Q: Which philosopher fits this description: Everything is made of tiny indivisible atoms moving in a void.
 A: Democritus
-Choices: Parmenides ; Boethius
+Choices: Peter Singer ; William of Ockham
 
 Type: short
 Q: Which philosopher fits this description: Questioned everything (the Socratic method), "the unexamined life is not worth living", executed by Athens, wrote nothing.
 A: Socrates
-Choices: Thomas Aquinas ; David Hume
+Choices: Hannah Arendt ; Zeno of Elea
 
 Type: short
 Q: Which philosopher fits this description: Student of Socrates, Theory of Forms, Allegory of the Cave, The Republic, founded the Academy.
 A: Plato
-Choices: Zeno of Citium ; Augustine of Hippo
+Choices: Maimonides ; Socrates
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thales, Pythagoras, Heraclitus, Parmenides).

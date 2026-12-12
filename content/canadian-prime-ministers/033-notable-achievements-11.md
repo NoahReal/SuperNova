@@ -65,49 +65,49 @@ Paul Martin: Gas tax transfer: Many policies span governments; this is the leade
 Type: short
 Q: Which prime minister is linked to Kyoto Protocol (ratified in 2002)?
 A: Jean Chrétien.
-Choices: Winnipeg General Strike, King-Byng affair ; First woman PM, Gun control
+Choices: Supreme Court of Canada, Secret ballot ; Residential schools apology, GST cut
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Nunavut (territory created in 1999)?
 A: Jean Chrétien.
-Choices: Justin Trudeau. ; Canada Child Benefit, Cannabis legalisation
+Choices: John Thompson. ; Justin Trudeau.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Iraq War (declined to join the 2003 invasion)?
 A: Jean Chrétien.
-Choices: Newfoundland joins, NATO ; Shortest term, Nova Scotia premier
+Choices: John Turner. ; Winnipeg General Strike, King-Byng affair
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Jean Chrétien is remembered for.
 A: Clarity Act, Kyoto Protocol
-Choices: Civil Marriage Act, Kelowna Accord ; Maple Leaf flag, Medicare
+Choices: Civil Marriage Act, Kelowna Accord ; Wilfrid Laurier.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Civil Marriage Act (legalised same-sex marriage nationally in 2005)?
 A: Paul Martin.
-Choices: First woman PM, Gun control ; Mackenzie Bowell.
+Choices: Patronage appointments, Free trade debate ; Stephen Harper.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Kelowna Accord (2005 deal on Indigenous health and education)?
 A: Paul Martin.
-Choices: Joe Clark. ; Lester B. Pearson.
+Choices: Confederation, Canadian Pacific Railway ; John Thompson.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Health accord (2004 ten-year health funding plan)?
 A: Paul Martin.
-Choices: Justin Trudeau. ; Confederation, Canadian Pacific Railway
+Choices: Mark Carney. ; Civil Marriage Act, Kelowna Accord
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Gas tax transfer (shared fuel tax revenue with cities)?
 A: Paul Martin.
-Choices: Louis St. Laurent. ; William Lyon Mackenzie King.
+Choices: Canada-US Free Trade Agreement, GST ; Official Languages Act, Constitution Act 1982
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

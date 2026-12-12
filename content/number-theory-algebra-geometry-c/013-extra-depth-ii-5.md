@@ -47,31 +47,31 @@ Euler: Using addition.
 Type: short
 Q: What is sine in a right triangle?
 A: Opposite over hypotenuse.
-Choices: log a plus log b. ; They are equal.
+Choices: 12. ; 1 divided by a^n.
 Why: SOH CAH TOA helps. Adjacent over hypotenuse.
 
 Type: short
 Q: What are cos and sin of 0 degrees?
 A: 1 and 0.
-Choices: Repeated division with remainders until zero. ; Four-thirds pi r cubed.
+Choices: 180 degrees. ; log a plus log b.
 Why: They are coordinates on the unit circle. Swapping.
 
 Type: recall
 Q: What does the triangle inequality say?
 A: Any side is less than the sum of the other two.
-Choices: By showing a product of primes plus one has a new prime factor. ; Corresponding angles are equal and sides proportional.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; Arithmetic where values wrap around a modulus.
 Why: It limits triangle sizes. Allowing any lengths.
 
 Type: recall
 Q: What is SAS congruence?
 A: Two sides and the included angle equal makes triangles congruent.
-Choices: When its digits sum to a multiple of 9. ; Rise over run, change in y over change in x.
+Choices: Rewriting a quadratic as a perfect square plus a constant. ; Any side is less than the sum of the other two.
 Why: It is a test. Using two sides and any angle.
 
 Type: recall
 Q: What is Euler's formula for polyhedra?
 A: V minus E plus F equals 2.
-Choices: Any side is less than the sum of the other two. ; Rewriting a quadratic as a perfect square plus a constant.
+Choices: The average of x values and the average of y values. ; In a right triangle, a squared plus b squared equals c squared.
 Why: It links vertices, edges and faces. Using addition.
 
 Type: explain

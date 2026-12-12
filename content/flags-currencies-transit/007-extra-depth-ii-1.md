@@ -62,43 +62,43 @@ Union Jack: Two.
 Type: recall
 Q: What is on the Canadian flag?
 A: A red maple leaf on white between red bars.
-Choices: A fare card used across transit agencies. ; It is the only non-rectangular national flag.
+Choices: Crosses of St George, St Andrew and St Patrick. ; Renminbi, with the yuan as its unit.
 Why: Adopted 1965. Union Jack.
 
 Type: short
 Q: What is on Japan's flag?
 A: A red circle on white.
-Choices: The US dollar. ; The London Underground, opened 1863.
+Choices: Fixing a currency's value to another. ; France's high-speed train.
 Why: Hinomaru. Star.
 
 Type: short
 Q: What colours are France's flag?
 A: Blue, white and red vertical stripes.
-Choices: The rand. ; The US dollar.
+Choices: The rand. ; Charging drivers to enter busy zones.
 Why: Tricolore. Horizontal.
 
 Type: recall
 Q: How does Italy's flag differ from Ireland's?
 A: Italy is green, white, red, Ireland is green, white, orange.
-Choices: The price of one currency in another. ; A fare card used across transit agencies.
+Choices: The price of one currency in another. ; 50 states and the 13 original colonies.
 Why: Both tricolours. Same.
 
 Type: recall
 Q: What is unique about Nepal's flag?
 A: It is the only non-rectangular national flag.
-Choices: The price of one currency in another. ; Renminbi, with the yuan as its unit.
+Choices: Mexico, Argentina and others in Latin America. ; 50 states and the 13 original colonies.
 Why: Two pennants. Square.
 
 Type: recall
 Q: What shape is the Swiss flag?
 A: Square with a white cross on red.
-Choices: A fare card used across transit agencies. ; Italy is green, white, red, Ireland is green, white, orange.
+Choices: Renminbi, with the yuan as its unit. ; Share of operating costs covered by fares.
 Why: Also Vatican. Rectangular.
 
 Type: recall
 Q: What does the Union Jack combine?
 A: Crosses of St George, St Andrew and St Patrick.
-Choices: It is the only non-rectangular national flag. ; Square with a white cross on red.
+Choices: Buses using dedicated lanes for fast service. ; A red maple leaf on white between red bars.
 Why: UK. Two.
 
 Type: explain

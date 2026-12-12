@@ -69,50 +69,50 @@ Type: short
 Q: Which is the longest river in Africa?
 A: The Nile.
 Also: Nile
-Choices: The wealthy 14th-century ruler of Mali. ; Many endemic species like lemurs.
+Choices: Egypt's capital on the Nile. ; Nigeria.
 Why: It flows north to the Mediterranean. Naming the Congo.
 
 Type: short
 Q: Which river carries the most water in the world?
 A: The Amazon.
 Also: Amazon
-Choices: Tanzania, Africa's highest peak. ; Portuguese.
+Choices: A leader of independence from Spain. ; Brazil.
 Why: It drains much of South America. Naming the Nile.
 
 Type: recall
 Q: What is the Sahara?
 A: The world's largest hot desert, across North Africa.
-Choices: The southern tip of Argentina and Chile. ; The highest peak in the Americas, in Argentina.
+Choices: South Africa's system of racial segregation until the 1990s. ; The highest peak in the Americas, in Argentina.
 Why: Roughly the size of the US. Saying it covers all Africa.
 
 Type: recall
 Q: What is the Sahel?
 A: The semi-arid belt south of the Sahara.
-Choices: Africa's largest lake, shared by Uganda, Kenya and Tanzania. ; South Africa's system of racial segregation until the 1990s.
+Choices: By European powers at the Berlin Conference. ; One of the driest deserts, in Chile.
 Why: Drought-prone. The coast.
 
 Type: short
 Q: Where is Mount Kilimanjaro?
 A: Tanzania, Africa's highest peak.
-Choices: The world's largest proven oil reserves. ; Portuguese.
+Choices: Pretoria, Cape Town and Bloemfontein. ; Cote d'Ivoire.
 Why: About 5,895 m. Kenya.
 
 Type: recall
 Q: What is the East African Rift?
 A: A tectonic zone where Africa is splitting.
-Choices: Africa's largest lake, shared by Uganda, Kenya and Tanzania. ; By European powers at the Berlin Conference.
+Choices: It resisted colonization, defeating Italy at Adwa in 1896. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
 Why: Lakes and volcanoes. A river.
 
 Type: recall
 Q: What is Lake Victoria?
 A: Africa's largest lake, shared by Uganda, Kenya and Tanzania.
-Choices: The highest peak in the Americas, in Argentina. ; Britain and Argentina fought over the Falkland Islands.
+Choices: The highest peak in the Americas, in Argentina. ; It resisted colonization, defeating Italy at Adwa in 1896.
 Why: Source of the White Nile. Congo.
 
 Type: short
 Q: What is the Congo Basin?
 A: The world's second-largest rainforest.
-Choices: Brazil. ; Cote d'Ivoire.
+Choices: 1994. ; Cusco.
 Why: Central Africa. Sahara.
 
 Type: explain

@@ -59,43 +59,43 @@ Development: Audit.
 Type: short
 Q: What is a typical effect of strict rent control?
 A: Lower supply and quality over time.
-Choices: Demand swings against fixed costs. ; Estimates a property's market value.
+Choices: An online travel agency like Booking.com. ; Designing menus to promote profitable items.
 Why: Debated. Cheaper always.
 
 Type: short
 Q: What does low vacancy imply?
 A: Tight market and rising rents.
-Choices: Wealthier residents moving into lower-income areas. ; Share of rooms sold.
+Choices: Lower supply and quality over time. ; A loan secured by property.
 Why: Supply. Slack.
 
 Type: short
 Q: What is gentrification?
 A: Wealthier residents moving into lower-income areas.
-Choices: Amplifies gains and losses. ; It reduces loan size and risk.
+Choices: Land use and building density. ; Share of rooms sold.
 Why: Displacement. Decline.
 
 Type: short
 Q: What is land transfer tax?
 A: A tax on property purchases.
-Choices: Recent sales of similar properties. ; Pricing rooms dynamically with demand.
+Choices: Revenue per available room. ; Lower supply and quality over time.
 Why: Closing cost. Annual.
 
 Type: short
 Q: What is property tax based on?
 A: Assessed value of land and buildings.
-Choices: An online travel agency like Booking.com. ; Estimates a property's market value.
+Choices: Low pay and irregular hours. ; A tax on property purchases.
 Why: Municipal. Income.
 
 Type: short
 Q: What are triple net leases?
 A: Tenants pay taxes, insurance and maintenance.
-Choices: Food plus labour. ; Fees for brand and systems.
+Choices: Designing menus to promote profitable items. ; Assessed value of land and buildings.
 Why: Landlord. Gross.
 
 Type: recall
 Q: What is a pro forma?
 A: A projection of a project's costs and returns.
-Choices: Provides mortgage insurance and housing research in Canada. ; Paying a loan down via scheduled payments.
+Choices: Franchise or manage hotels owned by others. ; Paying a loan down via scheduled payments.
 Why: Developers. Audit.
 
 Type: explain

@@ -65,49 +65,49 @@ William Lyon Mackenzie King: signature legacy: Remember the context as well as t
 Type: short
 Q: Which prime minister is linked to Winnipeg General Strike (his government helped crush it in 1919 as a minister)?
 A: Arthur Meighen.
-Choices: Criminal Code, Bering Sea arbitration ; Shortest term, Nova Scotia premier
+Choices: Civil Marriage Act, Kelowna Accord ; Charles Tupper.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to King-Byng affair (governor general Byng let him form a short government in 1926)?
 A: Arthur Meighen.
-Choices: Canada-US Free Trade Agreement, GST ; Paul Martin.
+Choices: John Turner. ; Shortest term, Nova Scotia premier
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Arthur Meighen is remembered for.
 A: Winnipeg General Strike, King-Byng affair
-Choices: Justin Trudeau. ; Mark Carney.
+Choices: Civil Marriage Act, Kelowna Accord ; Arthur Meighen.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Old age pensions (first national pensions began in 1927)?
 A: William Lyon Mackenzie King.
-Choices: Civil Marriage Act, Kelowna Accord ; Bank of Canada, CBC precursor
+Choices: Alexander Mackenzie. ; Kim Campbell.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Unemployment insurance (created in 1940)?
 A: William Lyon Mackenzie King.
-Choices: Mackenzie Bowell. ; Maple Leaf flag, Medicare
+Choices: Patronage appointments, Free trade debate ; First woman PM, Gun control
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Family allowances (introduced in 1944)?
 A: William Lyon Mackenzie King.
-Choices: Maple Leaf flag, Medicare ; Brian Mulroney.
+Choices: John Abbott. ; Patronage appointments, Free trade debate
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Canadian Citizenship Act (gave Canada its own citizenship in 1947)?
 A: William Lyon Mackenzie King.
-Choices: Bank of Canada, CBC precursor ; Joe Clark.
+Choices: First World War leadership, Conscription ; Brian Mulroney.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things William Lyon Mackenzie King is remembered for.
 A: Old age pensions, Unemployment insurance
-Choices: John Abbott. ; Justin Trudeau.
+Choices: Pierre Trudeau. ; Brian Mulroney.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: explain

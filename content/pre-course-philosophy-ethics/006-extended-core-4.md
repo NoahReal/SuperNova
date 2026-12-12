@@ -69,50 +69,50 @@ Trolley problem: Treating it as a real policy.
 Type: recall
 Q: What is the social contract?
 A: The idea that legitimate government rests on agreement among people.
-Choices: How mental states relate to physical states. ; If the premises were true, the conclusion would have to be true.
+Choices: What moral claims mean and whether they can be true. ; The view that life lacks inherent meaning or value.
 Why: Hobbes, Locke and Rousseau developed it. Treating it as a literal document.
 
 Type: recall
 Q: What did Hobbes think of the state of nature?
 A: It would be a war of all against all, so strong authority is needed.
-Choices: The mind structures experience, so we know appearances, not things in themselves. ; Act only on principles you could will as universal law.
+Choices: They serve as data points that theories must explain. ; What moral claims mean and whether they can be true.
 Why: It justifies sovereign power. Saying he trusted human nature.
 
 Type: recall
 Q: What did Locke say about natural rights?
 A: People have rights to life, liberty and property that governments must respect.
-Choices: A harmful side effect may be permissible if not intended and outweighed by the good. ; The view that every event is caused by earlier events and laws.
+Choices: Whether our choices are free or determined by prior causes. ; It would be a war of all against all, so strong authority is needed.
 Why: It influenced liberal democracy. Mixing with Hobbes.
 
 Type: recall
 Q: What is Rawls's veil of ignorance?
 A: Choosing principles of justice without knowing your place in society.
-Choices: Some acts are right or wrong by duty or rule regardless of outcome. ; A situation where personal gain could affect professional judgement.
+Choices: A situation where personal gain could affect professional judgement. ; The idea that legitimate government rests on agreement among people.
 Why: It promotes fairness. Thinking it is about voting.
 
 Type: recall
 Q: What is distributive justice?
 A: How benefits and burdens should be shared.
-Choices: People have rights to life, liberty and property that governments must respect. ; Focus on what you can control and accept what you cannot.
+Choices: What moral claims mean and whether they can be true. ; Perfect abstract realities of which things are imperfect copies.
 Why: It guides policy. Equating it with equality only.
 
 Type: short
 Q: What are negative rights?
 A: Rights to be free from interference.
 Also: Rights
-Choices: Assuming the conclusion in the premises. ; Virtue lies between excess and deficiency.
+Choices: Using ethical theory on real problems. ; The nature and limits of knowledge.
 Why: Free speech is an example. Mixing with positive rights.
 
 Type: recall
 Q: What is moral relativism?
 A: The view that moral truth depends on culture or perspective.
-Choices: How benefits and burdens should be shared. ; Reason is a key source of knowledge independent of experience.
+Choices: They serve as data points that theories must explain. ; A situation where personal gain could affect professional judgement.
 Why: It raises tolerance and limits. Equating it with tolerance.
 
 Type: recall
 Q: What does the trolley problem test?
 A: Intuitions about harming one to save many.
-Choices: What we owe nature and future generations. ; Past patterns do not logically guarantee future ones.
+Choices: The view that moral truth depends on culture or perspective. ; What moral claims mean and whether they can be true.
 Why: It contrasts rule and outcome thinking. Treating it as a real policy.
 
 Type: explain

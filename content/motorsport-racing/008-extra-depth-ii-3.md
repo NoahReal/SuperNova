@@ -65,49 +65,49 @@ Daytona 500: Indy.
 Type: short
 Q: Who was Alain Prost?
 A: A French four-time champion.
-Choices: Cheap training for many top drivers. ; Slows the field after an incident.
+Choices: Recovering braking energy as electricity. ; Circuit Gilles Villeneuve in Montreal.
 Why: Rival to Senna. Italian.
 
 Type: recall
 Q: Who is Max Verstappen?
 A: A Dutch multiple-time champion with Red Bull.
-Choices: Racing on closed public roads against the clock. ; A drag reduction system letting a following car open its rear wing.
+Choices: Aerodynamic force pushing the car onto the track. ; A Brazilian three-time champion killed in 1994.
 Why: Youngest winner. British.
 
 Type: recall
 Q: What is the constructors' championship?
 A: Awards for teams based on combined driver points.
-Choices: Winning Monaco, Indy 500 and Le Mans. ; A protective structure over the F1 cockpit.
+Choices: Pitting earlier to gain track position on fresh tyres. ; A turbo hybrid V6 with energy recovery.
 Why: Team title. Driver.
 
 Type: recall
 Q: What is notable about Ferrari?
 A: The oldest and most successful F1 team.
-Choices: Aerodynamic force pushing the car onto the track. ; A 500-mile race held each May in Indiana.
+Choices: Winning Monaco, Indy 500 and Le Mans. ; Top ten finishers score, with 25 for the winner.
 Why: Since 1950. New.
 
 Type: recall
 Q: What is the F1 budget cap?
 A: A limit on team spending introduced in 2021.
-Choices: A Brazilian three-time champion killed in 1994. ; Starting first on the grid after qualifying.
+Choices: Top ten finishers score, with 25 for the winner. ; Turbulence reduces downforce for the car behind.
 Why: Cost control. Salary.
 
 Type: recall
 Q: What is the Indianapolis 500?
 A: A 500-mile race held each May in Indiana.
-Choices: The oldest and most successful F1 team. ; A drag reduction system letting a following car open its rear wing.
+Choices: Awards for teams based on combined driver points. ; Michael Schumacher and Lewis Hamilton, with seven each.
 Why: Open-wheel. Stock car.
 
 Type: short
 Q: What is NASCAR?
 A: A US stock car racing series.
-Choices: NASCAR's season-opening premier race. ; An electric single-seater championship.
+Choices: Let a faster car pass. ; Silverstone.
 Why: Ovals. Open-wheel.
 
 Type: short
 Q: What is the Daytona 500?
 A: NASCAR's season-opening premier race.
-Choices: Using underbody airflow to create downforce. ; High-tech engineering and logistics.
+Choices: Faster but wearing quicker. ; High-tech engineering and logistics.
 Why: Florida. Indy.
 
 Type: explain

@@ -70,49 +70,49 @@ Type: short
 Q: What is the classical definition of knowledge?
 A: Justified true belief.
 Also: Justified true belief
-Choices: Bias, accountability and transparency. ; Judging actions by their consequences.
+Choices: Using ethical theory on real problems. ; Asking probing questions to expose assumptions.
 Why: Gettier cases challenged it. Treating belief alone as knowledge.
 
 Type: short
 Q: What does empiricism claim?
 A: Knowledge comes mainly from sensory experience.
-Choices: Information, understanding and voluntariness. ; Justified true belief.
+Choices: Whether we can have certain knowledge. ; Rights to be free from interference.
 Why: Locke and Hume defended it. Confusing it with rationalism.
 
 Type: recall
 Q: What does rationalism claim?
 A: Reason is a key source of knowledge independent of experience.
-Choices: Perfect abstract realities of which things are imperfect copies. ; How we ought to live and what is right and wrong.
+Choices: The view that every event is caused by earlier events and laws. ; Existence precedes essence: we create meaning through choices.
 Why: Descartes defended it. Denying all use of experience.
 
 Type: short
 Q: What does skepticism question?
 A: Whether we can have certain knowledge.
-Choices: He placed forms in things themselves. ; I think, therefore I am.
+Choices: That animal suffering deserves equal consideration. ; He placed forms in things themselves.
 Why: It pushes for better justification. Equating it with cynicism.
 
 Type: recall
 Q: What does metaphysics study?
 A: The basic nature of reality, including existence, time and causation.
-Choices: Existence precedes essence: we create meaning through choices. ; What we owe nature and future generations.
+Choices: What makes you the same person over time. ; Choosing principles of justice without knowing your place in society.
 Why: It asks what is real. Treating it as mysticism.
 
 Type: recall
 Q: What is the free will debate?
 A: Whether our choices are free or determined by prior causes.
-Choices: They serve as data points that theories must explain. ; We observe patterns but never perceive necessary connection.
+Choices: Misrepresenting a view to make it easier to attack. ; If the premises were true, the conclusion would have to be true.
 Why: It affects responsibility. Assuming one answer is obvious.
 
 Type: recall
 Q: What is determinism?
 A: The view that every event is caused by earlier events and laws.
-Choices: How mental states relate to physical states. ; Misrepresenting a view to make it easier to attack.
+Choices: We observe patterns but never perceive necessary connection. ; The basic nature of reality, including existence, time and causation.
 Why: It challenges free will. Saying it means fate has a plan.
 
 Type: recall
 Q: What is the mind-body problem?
 A: How mental states relate to physical states.
-Choices: A harmful side effect may be permissible if not intended and outweighed by the good. ; Some acts are right or wrong by duty or rule regardless of outcome.
+Choices: Choosing principles of justice without knowing your place in society. ; The study of fundamental questions about knowledge, reality, values and reasoning.
 Why: It drives philosophy of mind. Assuming the brain obviously explains it.
 
 Type: explain

@@ -59,43 +59,43 @@ Supply and demand: Supply can rise in response over time.
 Type: short
 Q: What are the stages of the business cycle?
 A: Expansion, peak, contraction and trough.
-Choices: Output per hour worked. ; Prices rise.
+Choices: Output per hour worked. ; Imports exceed exports.
 Why: Economies fluctuate over time. Cycles are not regular in length.
 
 Type: recall
 Q: What is stagflation?
 A: High inflation combined with weak growth and high unemployment.
-Choices: Unemployed people divided by the labour force. ; Working fewer hours or in jobs below your skill level.
+Choices: Provinces and territories, plus the federal government for federally regulated work. ; Short-term or freelance work arranged through platforms.
 Why: Seen in the 1970s. Hard for central banks since fixing one worsens the other.
 
 Type: recall
 Q: What is the gig economy?
 A: Short-term or freelance work arranged through platforms.
-Choices: The total value of goods and services produced in a country in a period. ; Share of working-age people who are working or looking.
+Choices: High inflation combined with weak growth and high unemployment. ; Unemployed people divided by the labour force.
 Why: Includes ride share and delivery. Gig workers often lack benefits.
 
 Type: recall
 Q: What does a tight labour market mean?
 A: Many job openings relative to job seekers.
-Choices: High inflation combined with weak growth and high unemployment. ; Unemployed people divided by the labour force.
+Choices: Provinces and territories, plus the federal government for federally regulated work. ; The total value of goods and services produced in a country in a period.
 Why: Wages tend to rise. Not all sectors are equally tight.
 
 Type: recall
 Q: What is underemployment?
 A: Working fewer hours or in jobs below your skill level.
-Choices: The total value of goods and services produced in a country in a period. ; High inflation combined with weak growth and high unemployment.
+Choices: The total value of goods and services produced in a country in a period. ; Unemployed people divided by the labour force.
 Why: Hidden in headline unemployment. People can be both employed and underemployed.
 
 Type: short
 Q: What is a trade deficit?
 A: Imports exceed exports.
-Choices: Prices rise. ; Output per hour worked.
+Choices: Expansion, peak, contraction and trough. ; Output per hour worked.
 Why: Common for many countries. Not automatically bad.
 
 Type: short
 Q: What happens to prices when demand rises and supply stays fixed?
 A: Prices rise.
-Choices: Output per hour worked. ; Imports exceed exports.
+Choices: Output per hour worked. ; Expansion, peak, contraction and trough.
 Why: Shortages push prices up. Supply can rise in response over time.
 
 Type: explain

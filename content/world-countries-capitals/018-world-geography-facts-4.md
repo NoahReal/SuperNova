@@ -31,42 +31,42 @@ Countries with the most neighbours: Each borders 14 countries.
 Type: short
 Q: Which world geography fact fits this description: About 2.17 million km² (Australia counts as a continent).
 A: Largest island
-Choices: Number of countries ; Largest lake
+Choices: Most densely populated country ; Largest lake
 
 Type: short
 Q: Which world geography fact fits this description: Over 17,000 islands.
 A: Largest archipelago country
-Choices: Number of countries ; Lowest point on land
+Choices: Highest waterfall ; Smallest country
 
 Type: short
 Q: Which world geography fact fits this description: 979 m tall.
 A: Highest waterfall
-Choices: Number of continents ; Largest desert
+Choices: Largest continent ; Largest country
 
 Type: short
 Q: Which world geography fact fits this description: About 1.7 km wide and 108 m tall, Niagara Falls has the highest flow rate in North America.
 A: Largest waterfall (single sheet of water)
-Choices: Largest island ; Deepest point in the ocean
+Choices: Second-highest mountain ; Longest mountain range
 
 Type: short
 Q: Which world geography fact fits this description: About 7,000 km along the west coast of South America (the Mid-Ocean Ridge is longer, but underwater).
 A: Longest mountain range
-Choices: Lowest point on land ; Largest country with no coastline
+Choices: Equator ; Number of countries
 
 Type: short
 Q: Which world geography fact fits this description: The biggest landlocked country.
 A: Largest country with no coastline
-Choices: Most populous country ; Tropics
+Choices: Longest river ; Largest archipelago country
 
 Type: short
 Q: Which world geography fact fits this description: Surrounded only by other landlocked countries.
 A: Double-landlocked countries
-Choices: Tropics ; Deepest point in the ocean
+Choices: Largest rainforest ; Largest country
 
 Type: short
 Q: Which world geography fact fits this description: Each borders 14 countries.
 A: Countries with the most neighbours
-Choices: Plate tectonics ; Highest waterfall
+Choices: Largest hot desert ; Number of countries
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Largest island, Largest archipelago country, Highest waterfall, Largest waterfall (single sheet of water).

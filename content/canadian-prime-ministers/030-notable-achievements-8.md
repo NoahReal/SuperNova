@@ -65,49 +65,49 @@ Pierre Trudeau: Multiculturalism policy: Many policies span governments; this is
 Type: short
 Q: Which prime minister is linked to Medicare (federal support for medical insurance in 1966)?
 A: Lester B. Pearson.
-Choices: William Lyon Mackenzie King. ; First woman PM, Gun control
+Choices: First World War leadership, Conscription ; Canada Child Benefit, Cannabis legalisation
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Canada Pension Plan (created in 1965)?
 A: Lester B. Pearson.
-Choices: Mark Carney. ; John Thompson.
+Choices: First woman PM, Gun control ; John A. Macdonald.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Auto Pact (1965 free trade in cars with the US)?
 A: Lester B. Pearson.
-Choices: Clarity Act, Kyoto Protocol ; Pierre Trudeau.
+Choices: Manitoba Schools Question, Cabinet revolt ; Joe Clark.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Lester B. Pearson is remembered for.
 A: Maple Leaf flag, Medicare
-Choices: Shortest term, Nova Scotia premier ; Newfoundland joins, NATO
+Choices: Stephen Harper. ; Official Languages Act, Constitution Act 1982
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Official Languages Act (made Canada officially bilingual in 1969)?
 A: Pierre Trudeau.
-Choices: Shortest term, Nova Scotia premier ; Paul Martin.
+Choices: Patronage appointments, Free trade debate ; Arthur Meighen.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Constitution Act 1982 (patriated the constitution with the Charter of Rights and Freedoms)?
 A: Pierre Trudeau.
-Choices: Winnipeg General Strike, King-Byng affair ; Alexander Mackenzie.
+Choices: Patronage appointments, Free trade debate ; Lester B. Pearson.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to October Crisis (invoked the War Measures Act in 1970)?
 A: Pierre Trudeau.
-Choices: R. B. Bennett. ; William Lyon Mackenzie King.
+Choices: Manitoba Schools Question, Cabinet revolt ; Alberta and Saskatchewan, Naval Service Act
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Multiculturalism policy (announced in 1971)?
 A: Pierre Trudeau.
-Choices: First World War leadership, Conscription ; John Abbott.
+Choices: Canada-US Free Trade Agreement, GST ; First World War leadership, Conscription
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

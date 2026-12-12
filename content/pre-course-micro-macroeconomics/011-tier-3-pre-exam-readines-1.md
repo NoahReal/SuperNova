@@ -68,25 +68,25 @@ Why: Required in macro interpretation. Comparing nominal values across years.
 Type: recall
 Q: What is the fiscal multiplier?
 A: The effect of a change in spending on total output.
-Choices: Producing at a lower opportunity cost than others. ; Lost surplus when a market is distorted away from the efficient quantity.
+Choices: Lost surplus when a market is distorted away from the efficient quantity. ; Producing at a lower opportunity cost than others.
 Why: Appears in stimulus debates. Assuming it is always above one.
 
 Type: short
 Q: What are frictional, structural and cyclical unemployment?
 A: Job search, skill mismatch and downturn-related.
-Choices: Real values are adjusted for inflation. ; Expansion, peak, contraction and trough.
+Choices: Expansion, peak, contraction and trough. ; Real values are adjusted for inflation.
 Why: Policy depends on type. Treating all unemployment as the same.
 
 Type: short
 Q: What are the phases of the business cycle?
 A: Expansion, peak, contraction and trough.
-Choices: Real values are adjusted for inflation. ; Job search, skill mismatch and downturn-related.
+Choices: Job search, skill mismatch and downturn-related. ; Real values are adjusted for inflation.
 Why: Context for policy. Expecting regular timing.
 
 Type: recall
 Q: What is deadweight loss?
 A: Lost surplus when a market is distorted away from the efficient quantity.
-Choices: The effect of a change in spending on total output. ; Producing at a lower opportunity cost than others.
+Choices: Producing at a lower opportunity cost than others. ; The effect of a change in spending on total output.
 Why: Used in tax and monopoly analysis. Thinking taxes always shift all burden to firms.
 
 Type: explain

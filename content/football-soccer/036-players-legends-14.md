@@ -81,52 +81,52 @@ Didier Deschamps: France's coach who won the 2018 World Cup, having also won it 
 Type: short
 Q: Which players & legend fits this description: Argentine captain of Inter Milan's 2010 treble, playing over 800 games for Inter.
 A: Javier Zanetti
-Choices: Bastian Schweinsteiger ; James Maddison
+Choices: Benjamin Šeško ; Thomas Frank
 
 Type: short
 Q: Which players & legend fits this description: Uruguayan forward who won the 2010 World Cup Golden Ball.
 A: Diego Forlán
-Choices: Christian Pulisic ; Marie-Antoinette Katoto
+Choices: Alfredo Di Stéfano ; Levi Colwill
 
 Type: short
 Q: Which players & legend fits this description: Mexican centre-back who captained Mexico at five World Cups and won with Barcelona.
 A: Rafael Márquez
-Choices: Enzo Fernández ; Khéphren Thuram
+Choices: Dennis Bergkamp ; Giorgi Mamardashvili
 
 Type: short
 Q: Which players & legend fits this description: Canadian attacking midfielder and former Canadian men's top scorer.
 A: Dwayne De Rosario
-Choices: David Villa ; Fabián Ruiz
+Choices: Darwin Núñez ; Carles Puyol
 
 Type: short
 Q: Which players & legend fits this description: Spanish coach widely seen as the most influential of his era, won trebles with Barcelona (2009) and Man City (2023).
 A: Pep Guardiola
-Choices: Oliver Glasner ; Nicolas Jackson
+Choices: Sócrates ; Rodrygo
 
 Type: short
 Q: Which players & legend fits this description: Spanish coach who won trebles with Barcelona (2015) and PSG (2025).
 A: Luis Enrique
-Choices: Atiba Hutchinson ; José Mourinho
+Choices: Ferran Torres ; Peter Schmeichel
 
 Type: short
 Q: Which players & legend fits this description: Portuguese "Special One" who won the Champions League with Porto and Inter and three titles at Chelsea.
 A: José Mourinho
-Choices: Wayne Rooney ; Keylor Navas
+Choices: Leandro Trossard ; Atiba Hutchinson
 
 Type: short
 Q: Which players & legend fits this description: Italian coach who led Chelsea to the 2025 Conference League and Club World Cup.
 A: Enzo Maresca
-Choices: Jonathan Tah ; Kadeisha Buchanan
+Choices: Cole Palmer ; Nathan Aké
 
 Type: short
 Q: Which players & legend fits this description: Spanish coach and Europa League specialist with four titles, who lifted Aston Villa into the Champions League.
 A: Unai Emery
-Choices: Carlo Ancelotti ; Lauren James
+Choices: Thomas Tuchel ; Josip Stanišić
 
 Type: short
 Q: Which players & legend fits this description: Italian coach who won five straight Serie A titles at Juventus.
 A: Massimiliano Allegri
-Choices: Emma Hayes ; Andrés Iniesta
+Choices: Sam Kerr ; Jérémy Doku
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Javier Zanetti, Javier Mascherano, Enzo Francescoli, Diego Forlán).

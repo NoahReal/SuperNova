@@ -21,17 +21,17 @@ Burden of the hasty cure: Accepting a remedy as proven because the patient got b
 Type: short
 Q: Which logical fallacie fits this description: Asserting something is true simply because "I said so"
 A: Red tape of authority: ipse dixit
-Choices: Equivocation ; Poisoning the well
+Choices: Straw man ; Cherry picking
 
 Type: short
 Q: Which logical fallacie fits this description: Arguing from an analogy whose similarities are not relevant
 A: Weak analogy
-Choices: False cause ; Argument to moderation (middle ground)
+Choices: Cherry picking ; Appeal to nature
 
 Type: short
 Q: Which logical fallacie fits this description: Accepting a remedy as proven because the patient got better afterward
 A: Burden of the hasty cure
-Choices: Moving the goalposts ; Fallacy of division
+Choices: Appeal to authority ; Tu quoque ("you too")
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Red tape of authority: ipse dixit, Weak analogy, Burden of the hasty cure).

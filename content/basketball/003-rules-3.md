@@ -31,42 +31,42 @@ Salary cap: The NBA limits team payrolls, with a luxury tax and 'aprons' that pu
 Type: short
 Q: Which rule fits this description: For unsportsmanlike behaviour like arguing, gives the other team one free throw. Two technicals means ejection.
 A: Technical foul
-Choices: Foul out ; Assist
+Choices: Foul out ; Double dribble
 
 Type: short
 Q: Which rule fits this description: Unnecessary or excessive contact, gives free throws and the ball, and can mean ejection.
 A: Flagrant foul
-Choices: Technical foul ; Foul out
+Choices: Shot clock ; Points
 
 Type: short
 Q: Which rule fits this description: If a defender has set position first, the attacker is called for charging, if the defender is still moving into the path, it's a blocking foul.
 A: Charge vs block
-Choices: Three-second rule ; Pick-and-roll
+Choices: Salary cap ; Out of bounds
 
 Type: short
 Q: Which rule fits this description: Each game starts with the referee tossing the ball up between two players at centre court.
 A: Jump ball
-Choices: Triple-double ; Technical foul
+Choices: Out of bounds ; Charge vs block
 
 Type: short
 Q: Which rule fits this description: Teams can stop the clock to talk strategy, the NBA allows 7 per game.
 A: Timeouts
-Choices: Flagrant foul ; Rebound
+Choices: Goaltending ; Three-point line
 
 Type: short
 Q: Which rule fits this description: 82 regular-season games, then a play-in tournament and 16-team playoffs with best-of-seven series.
 A: NBA season
-Choices: The aim ; Jump ball
+Choices: Foul out ; Assist
 
 Type: short
 Q: Which rule fits this description: Each summer teams pick young players, with the worst teams having the best lottery odds for the top picks.
 A: NBA Draft
-Choices: Shot clock ; Pick-and-roll
+Choices: Technical foul ; Foul out
 
 Type: short
 Q: Which rule fits this description: The NBA limits team payrolls, with a luxury tax and 'aprons' that punish heavy spending.
 A: Salary cap
-Choices: Points ; Jump ball
+Choices: Three-second rule ; Pick-and-roll
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Technical foul, Flagrant foul, Charge vs block, Jump ball).

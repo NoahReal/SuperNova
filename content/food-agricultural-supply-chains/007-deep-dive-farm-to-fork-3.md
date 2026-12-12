@@ -47,31 +47,31 @@ Pesticide resistance: Overuse speeds it.
 Type: short
 Q: Why do labels use best-before dates?
 A: They indicate quality, not safety.
-Choices: Survivors of spraying breed resistant offspring. ; Roasters and retailers, not growers.
+Choices: Roasters and retailers, not growers. ; Minimum prices and premiums for producers.
 Why: Misreading adds food waste. Use-by dates signal safety.
 
 Type: recall
 Q: Why do food prices rise?
 A: Weather, energy, fertiliser costs and supply shocks.
-Choices: They control climate, boosting yields per hectare. ; Growing crops in stacked indoor layers under artificial light.
+Choices: Harvests need many hands for short periods. ; Soy is a major feed and oil source, led by Brazil, the US and China.
 Why: Demand for food is steady. Pass-through is uneven.
 
 Type: recall
 Q: What is cultivated meat?
 A: Meat grown from animal cells without raising animals.
-Choices: They control climate, boosting yields per hectare. ; Companies own breeding, feed, processing and contract growers.
+Choices: Soy is a major feed and oil source, led by Brazil, the US and China. ; West Africa, notably Côte d'Ivoire and Ghana.
 Why: It may reduce land and emissions. Cost and scale are barriers.
 
 Type: recall
 Q: What is the benefit of farmers' markets?
 A: Farmers sell directly and keep a bigger margin.
-Choices: Production quotas and set prices keep farm incomes stable. ; Harvests need many hands for short periods.
+Choices: Companies own breeding, feed, processing and contract growers. ; Production quotas and set prices keep farm incomes stable.
 Why: Customers get fresher produce. Volumes are small.
 
 Type: short
 Q: Why do pests develop pesticide resistance?
 A: Survivors of spraying breed resistant offspring.
-Choices: Minimum prices and premiums for producers. ; Roasters and retailers, not growers.
+Choices: Roasters and retailers, not growers. ; Minimum prices and premiums for producers.
 Why: Rotating chemicals slows it. Overuse speeds it.
 
 Type: explain

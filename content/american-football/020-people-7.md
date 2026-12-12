@@ -31,42 +31,42 @@ Dan Marino: Prolific passer who never won a Super Bowl.
 Type: short
 Q: Which people fits this description: NFL's all-time leading rusher.
 A: Emmitt Smith
-Choices: Barry Sanders ; Micah Parsons
+Choices: Josh Allen ; Puka Nacua
 
 Type: short
 Q: Which people fits this description: Most elusive runner ever, retired suddenly at 30.
 A: Barry Sanders
-Choices: Calvin Johnson ; Drew Brees
+Choices: Mike Vrabel ; Peyton Manning
 
 Type: short
 Q: Which people fits this description: Revolutionised pass rushing, won MVP as a defender.
 A: Lawrence Taylor
-Choices: Justin Herbert ; Walter Payton
+Choices: Rob Gronkowski ; Michael Strahan
 
 Type: short
 Q: Which people fits this description: "The Minister of Defense."
 A: Reggie White
-Choices: Puka Nacua ; Michael Strahan
+Choices: Saquon Barkley ; Walter Payton
 
 Type: short
 Q: Which people fits this description: Fiery leader of two Ravens Super Bowl teams.
 A: Ray Lewis
-Choices: Davante Adams ; Johnny Unitas
+Choices: Chuba Hubbard ; Davante Adams
 
 Type: short
 Q: Which people fits this description: "Prime Time," played in both the World Series and the Super Bowl, now coaches Colorado.
 A: Deion Sanders
-Choices: J.J. Watt ; Tony Gonzalez
+Choices: Dan Marino ; Jaxon Smith-Njigba
 
 Type: short
 Q: Which people fits this description: Famous for "The Drive", won two Super Bowls late in his career.
 A: John Elway
-Choices: Joe Namath ; Johnny Unitas
+Choices: Tony Gonzalez ; Trevor Harris
 
 Type: short
 Q: Which people fits this description: Prolific passer who never won a Super Bowl.
 A: Dan Marino
-Choices: Drake Maye ; T.J. Watt
+Choices: Matthew Stafford ; Lawrence Taylor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Emmitt Smith, Barry Sanders, Lawrence Taylor, Reggie White).

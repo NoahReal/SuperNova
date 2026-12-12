@@ -31,42 +31,42 @@ Gottlob Frege: Founded modern logic.
 Type: short
 Q: Which philosopher fits this description: History unfolds through dialectic (thesis, antithesis, synthesis), Phenomenology of Spirit.
 A: G. W. F. Hegel
-Choices: Simone de Beauvoir ; Democritus
+Choices: Heraclitus ; Ludwig Wittgenstein
 
 Type: short
 Q: Which philosopher fits this description: Life is driven by a blind, restless will that causes suffering.
 A: Arthur Schopenhauer
-Choices: Bertrand Russell ; William of Ockham
+Choices: Francis Bacon ; Adi Shankara
 
 Type: short
 Q: Which philosopher fits this description: On Liberty: the harm principle, The Subjection of Women.
 A: John Stuart Mill
-Choices: Confucius ; John Rawls
+Choices: George Berkeley ; G. W. F. Hegel
 
 Type: short
 Q: Which philosopher fits this description: "Leap of faith", anxiety, the individual before God.
 A: Søren Kierkegaard
-Choices: Baruch Spinoza ; Francis Bacon
+Choices: Michel de Montaigne ; Seneca
 
 Type: short
 Q: Which philosopher fits this description: History is class struggle, capitalism exploits workers, Das Kapital.
 A: Karl Marx
-Choices: Pythagoras ; Thales
+Choices: Epicurus ; Confucius
 
 Type: short
 Q: Which philosopher fits this description: "God is dead", will to power, the Übermensch, Thus Spoke Zarathustra.
 A: Friedrich Nietzsche
-Choices: Socrates ; Jeremy Bentham
+Choices: John Rawls ; Edmund Burke
 
 Type: short
 Q: Which philosopher fits this description: Truth is what works, founder of American psychology.
 A: William James
-Choices: Jean-Jacques Rousseau ; Karl Popper
+Choices: Thomas Hobbes ; Mencius
 
 Type: short
 Q: Which philosopher fits this description: Founded modern logic.
 A: Gottlob Frege
-Choices: Bertrand Russell ; Jean-Jacques Rousseau
+Choices: Zhuangzi ; Søren Kierkegaard
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (G. W. F. Hegel, Arthur Schopenhauer, John Stuart Mill, Søren Kierkegaard).

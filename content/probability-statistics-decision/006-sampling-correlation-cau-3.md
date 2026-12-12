@@ -53,25 +53,25 @@ Causation evidence: Correlation alone is never enough.
 Type: recall
 Q: Why are randomized controlled trials the strongest evidence for causation?
 A: Random assignment makes groups comparable on average, so differences are due to the treatment.
-Choices: Two variables may move together because of chance, reverse causation or a third factor. ; Random assignment balances known and unknown confounders across groups on average.
+Choices: A trend in several groups reverses when the groups are combined. ; If you repeated the study many times, about 95 percent of such intervals would contain the true value.
 Why: Randomization balances known and unknown factors. They can be costly, unethical or unrepresentative of real-world use.
 
 Type: recall
 Q: Why use placebos and blinding?
 A: They prevent expectations of participants and researchers from influencing outcomes.
-Choices: The range within which the true population value likely falls, given sampling variation. ; A trend in several groups reverses when the groups are combined.
+Choices: If you repeated the study many times, about 95 percent of such intervals would contain the true value. ; A third factor that influences both the supposed cause and the effect, creating a misleading association.
 Why: Everyone is treated the same apart from the active ingredient. Blinding is sometimes impossible, as in surgery trials.
 
 Type: recall
 Q: What is Simpson's paradox?
 A: A trend in several groups reverses when the groups are combined.
-Choices: Random assignment makes groups comparable on average, so differences are due to the treatment. ; Two things can move together because of a hidden third factor, reverse causation or coincidence.
+Choices: Trying many analyses until one gives a significant result and reporting only that. ; The probability of seeing data at least this extreme if the null hypothesis were true.
 Why: Group sizes and a hidden variable change the weighted average. It shows why aggregated data can mislead without context.
 
 Type: recall
 Q: What is regression to the mean?
 A: Extreme outcomes tend to be followed by more average ones.
-Choices: The probability of seeing data at least this extreme if the null hypothesis were true. ; A third factor that influences both the supposed cause and the effect, creating a misleading association.
+Choices: Two variables may move together because of chance, reverse causation or a third factor. ; If you repeated the study many times, about 95 percent of such intervals would contain the true value.
 Why: Extremes partly reflect luck that does not repeat. It is often mistaken for the effect of an intervention.
 
 Type: short
@@ -82,7 +82,7 @@ Why: The sample differs systematically from the population. Bigger samples do no
 Type: recall
 Q: What helps support a causal claim?
 A: Randomization, controls, a plausible mechanism and replication.
-Choices: Extreme outcomes tend to be followed by more average ones. ; A trend in several groups reverses when the groups are combined.
+Choices: If you repeated the study many times, about 95 percent of such intervals would contain the true value. ; Differences in group sizes can make an aggregate trend point opposite to every subgroup trend.
 Why: These rule out confounders and chance. Correlation alone is never enough.
 
 Type: explain

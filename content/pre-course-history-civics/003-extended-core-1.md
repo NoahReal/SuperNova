@@ -68,49 +68,49 @@ Greece: Treating Greece as a single state.
 Type: recall
 Q: What is a primary source?
 A: A first-hand record from the time, such as a letter, diary or photograph.
-Choices: An account written later that interprets primary sources. ; It made books cheaper and spread ideas faster.
+Choices: Civil wars and the rise of Augustus as emperor. ; A formal agreement between governments or nations.
 Why: Historians build arguments from them. Calling a textbook primary.
 
 Type: recall
 Q: What is a secondary source?
 A: An account written later that interprets primary sources.
-Choices: The executive comes from the legislature and needs its confidence. ; Government-funded schools that removed Indigenous children from families to assimilate them.
+Choices: Try to influence policy without running for office. ; To maintain peace and cooperation after WWII, in 1945.
 Why: It gives analysis and context. Treating it as raw evidence.
 
 Type: recall
 Q: Why do historians separate causes into long-term and short-term?
 A: Deep conditions and immediate triggers play different roles.
-Choices: Organize candidates and policies and mobilize voters. ; That even the king was subject to law.
+Choices: Fundamental freedoms, democratic rights and equality, among others. ; A Greek city-state with its own government.
 Why: It avoids blaming one event. Naming a trigger as the only cause.
 
 Type: recall
 Q: How should you judge a source's bias?
 A: Ask who made it, why and for whom.
-Choices: The overthrow of the monarchy beginning in 1789 in the name of liberty and equality. ; A formal agreement between governments or nations.
+Choices: Try to influence policy without running for office. ; Deep conditions and immediate triggers play different roles.
 Why: Every source has a viewpoint. Dismissing biased sources entirely.
 
 Type: short
 Q: Why does sequence matter in history?
 A: Order shows cause and consequence.
-Choices: 1939 to 1945. ; Allocates seats in proportion to votes.
+Choices: Eligible citizens voted directly on laws. ; The Slavery Abolition Act of 1833.
 Why: Mistakes in order mislead. Confusing correlation in time with cause.
 
 Type: recall
 Q: What was the Nile's role in ancient Egypt?
 A: Annual flooding enriched soil and supported agriculture and the state.
-Choices: It has driven population growth, culture and the economy. ; A monarch whose powers are limited by a constitution.
+Choices: To prevent any group from holding unchecked power. ; The assassination of Archduke Franz Ferdinand in 1914 within a web of alliances.
 Why: Geography shaped civilization. Saying it was irrelevant.
 
 Type: recall
 Q: What is Mesopotamia known for?
 A: Early cities, writing (cuneiform) and law codes between the Tigris and Euphrates.
-Choices: Everyone, including rulers, is subject to the same laws. ; The decline of communist rule in Eastern Europe.
+Choices: Civil wars and the rise of Augustus as emperor. ; Disputes over taxation without representation and colonial rights.
 Why: It is called a cradle of civilization. Placing it in Egypt.
 
 Type: recall
 Q: What was the polis?
 A: A Greek city-state with its own government.
-Choices: A formal agreement between governments or nations. ; Power divided between a central government and regional governments.
+Choices: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly. ; A first-hand record from the time, such as a letter, diary or photograph.
 Why: Athens and Sparta differed sharply. Treating Greece as a single state.
 
 Type: explain

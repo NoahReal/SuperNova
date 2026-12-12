@@ -31,42 +31,42 @@ Abraham Lincoln: Civil War; Emancipation Proclamation; Gettysburg Address; assas
 Type: short
 Q: Which us president fits this description: Died 31 days into office.
 A: William Henry Harrison
-Choices: Woodrow Wilson ; Barack Obama
+Choices: Andrew Jackson ; Thomas Jefferson
 
 Type: short
 Q: Which us president fits this description: First VP to succeed a dead president, annexed Texas.
 A: John Tyler
-Choices: Jimmy Carter ; Herbert Hoover
+Choices: Andrew Jackson ; Martin Van Buren
 
 Type: short
 Q: Which us president fits this description: Mexican-American War, Oregon Treaty with Britain set the 49th parallel.
 A: James K. Polk
-Choices: Donald Trump ; Abraham Lincoln
+Choices: John Adams ; Ronald Reagan
 
 Type: short
 Q: Which us president fits this description: War hero, died in office.
 A: Zachary Taylor
-Choices: Woodrow Wilson ; Barack Obama
+Choices: Ulysses S. Grant ; Calvin Coolidge
 
 Type: short
 Q: Which us president fits this description: Compromise of 1850 including the Fugitive Slave Act.
 A: Millard Fillmore
-Choices: Harry S. Truman ; Warren G. Harding
+Choices: Jimmy Carter ; James Monroe
 
 Type: short
 Q: Which us president fits this description: Kansas-Nebraska Act.
 A: Franklin Pierce
-Choices: John Tyler ; Andrew Jackson
+Choices: James A. Garfield ; Barack Obama
 
 Type: short
 Q: Which us president fits this description: Failed to stop secession.
 A: James Buchanan
-Choices: Dwight D. Eisenhower ; Andrew Jackson
+Choices: Donald Trump ; Ulysses S. Grant
 
 Type: short
 Q: Which us president fits this description: Civil War, Emancipation Proclamation, Gettysburg Address, assassinated.
 A: Abraham Lincoln
-Choices: Theodore Roosevelt ; Richard Nixon
+Choices: George Washington ; Donald Trump
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (William Henry Harrison, John Tyler, James K. Polk, Zachary Taylor).

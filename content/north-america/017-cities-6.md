@@ -31,42 +31,42 @@ Panama City: Skyscraper-filled capital near the Panama Canal.
 Type: short
 Q: Which citie fits this description: Hawaii's capital on Oahu, near Pearl Harbor.
 A: Honolulu
-Choices: Quebec City ; Saskatoon
+Choices: New Orleans ; Detroit
 
 Type: short
 Q: Which citie fits this description: Mexico's capital, built on the ruins of the Aztec capital Tenochtitlan.
 A: Mexico City
-Choices: St. John's ; Tijuana
+Choices: Moncton ; Denver
 
 Type: short
 Q: Which citie fits this description: Mexico's second city, birthplace of mariachi and tequila.
 A: Guadalajara
-Choices: Victoria ; Toronto
+Choices: Monterrey ; Boston
 
 Type: short
 Q: Which citie fits this description: Northern Mexico's industrial and business powerhouse.
 A: Monterrey
-Choices: Montreal ; Dallas
+Choices: Philadelphia ; New Orleans
 
 Type: short
 Q: Which citie fits this description: Caribbean resort city on the Yucatán Peninsula.
 A: Cancún
-Choices: Vancouver ; Kitchener-Waterloo
+Choices: Guadalajara ; New Orleans
 
 Type: short
 Q: Which citie fits this description: Border city across from San Diego, one of the busiest crossings in the world.
 A: Tijuana
-Choices: Nashville ; Detroit
+Choices: Fredericton ; Nashville
 
 Type: short
 Q: Which citie fits this description: Cuba's capital, known for colonial buildings and vintage cars.
 A: Havana
-Choices: Miami ; New York City
+Choices: Cancún ; Fredericton
 
 Type: short
 Q: Which citie fits this description: Skyscraper-filled capital near the Panama Canal.
 A: Panama City
-Choices: Seattle ; New York City
+Choices: Moncton ; Austin
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Honolulu, Mexico City, Guadalajara, Monterrey).

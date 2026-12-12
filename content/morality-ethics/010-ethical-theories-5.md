@@ -29,37 +29,37 @@ Particularism: Moral judgment depends on the case, not on general principles.
 Type: short
 Q: Which ethical theorie fits this description: Individual liberty and self-ownership are the basic moral rights
 A: Libertarian ethics
-Choices: Natural law theory ; Particularism
+Choices: Divine command theory ; Communitarianism
 
 Type: short
 Q: Which ethical theorie fits this description: Morality is rooted in shared community values and practices
 A: Communitarianism
-Choices: Capabilities approach ; Particularism
+Choices: Preference utilitarianism ; Effective altruism
 
 Type: short
 Q: Which ethical theorie fits this description: Humans are members of a biotic community and have duties to it
 A: Land ethic
-Choices: Divine command theory ; Prima facie duties
+Choices: Effective altruism ; Eudaimonia
 
 Type: short
 Q: Which ethical theorie fits this description: Animals are "subjects-of-a-life" with inherent rights
 A: Animal rights theory
-Choices: Act utilitarianism ; Golden mean
+Choices: Communitarianism ; Moral nihilism
 
 Type: short
 Q: Which ethical theorie fits this description: Giving less weight to interests solely because of species is a prejudice
 A: Speciesism
-Choices: Utilitarianism ; Consequentialism
+Choices: Cultural relativism ; Act utilitarianism
 
 Type: short
 Q: Which ethical theorie fits this description: An act with a bad side effect may be permissible if the harm is foreseen but not intended
 A: Doctrine of double effect
-Choices: Justice as fairness ; Natural law theory
+Choices: Consequentialism ; Animal rights theory
 
 Type: short
 Q: Which ethical theorie fits this description: Moral judgment depends on the case, not on general principles
 A: Particularism
-Choices: Doctrine of double effect ; Preference utilitarianism
+Choices: Categorical imperative ; Doctrine of double effect
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Libertarian ethics, Communitarianism, Land ethic, Animal rights theory).

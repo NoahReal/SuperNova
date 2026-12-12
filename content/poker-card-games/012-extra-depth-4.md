@@ -53,37 +53,37 @@ Hearts: Collecting them.
 Type: recall
 Q: What is card counting?
 A: Tracking high and low cards to estimate advantage.
-Choices: A trick-taking partnership card game with bidding. ; The ratio of the pot to the cost of a call.
+Choices: Four cards of one suit needing a fifth. ; When the story fits the board and opponents can fold.
 Why: It is legal but unwelcome. Calling it cheating.
 
 Type: short
 Q: What is the house edge?
 A: The casino's average advantage per bet.
-Choices: The swings in results from luck. ; Forced bets that start the pot.
+Choices: A card that improves your hand. ; Acting later gives more information.
 Why: It guarantees long-run profit. Believing streaks beat it.
 
 Type: short
 Q: What is solitaire?
 A: A one-player card game.
-Choices: A flush. ; Checking then raising after a bet.
+Choices: Form sets and runs. ; Revealing hands to decide the pot.
 Why: Klondike is common. Calling it multiplayer.
 
 Type: short
 Q: What is the goal in rummy?
 A: Form sets and runs.
-Choices: A one-player card game. ; Acting later gives more information.
+Choices: A flush. ; Preflop, flop, turn and river.
 Why: Players draw and discard. Playing tricks.
 
 Type: recall
 Q: How do you score in cribbage?
 A: By pegging points from combinations such as fifteens and pairs.
-Choices: Playing stakes that limit risk of ruin. ; Three of a kind plus a pair.
+Choices: A trick-taking partnership card game with bidding. ; Ace, king, queen, jack and ten of the same suit.
 Why: It uses a pegboard. Playing tricks.
 
 Type: recall
 Q: What is the aim in hearts?
 A: Avoid taking hearts and the queen of spades.
-Choices: Ace, king, queen, jack and ten of the same suit. ; Playing stakes that limit risk of ruin.
+Choices: Three of a kind plus a pair. ; Tracking high and low cards to estimate advantage.
 Why: Low score wins. Collecting them.
 
 Type: explain

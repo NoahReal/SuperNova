@@ -65,7 +65,7 @@ Eye contact: Staring feels aggressive.
 Type: recall
 Q: What is mirroring?
 A: Repeating the last few words to encourage elaboration, per Chris Voss.
-Choices: Paraphrasing and asking questions to confirm understanding. ; Be clear, brief and offer an alternative if possible.
+Choices: Observing normal behavior first so deviations stand out. ; No: evidence shows people are poor lie detectors, and cues are weak.
 Why: Prompts more information. Overuse is annoying.
 
 Type: recall
@@ -77,37 +77,37 @@ Why: Time creates urgency. Artificial deadlines harm trust.
 Type: recall
 Q: What is the reciprocity principle?
 A: People feel obliged to return favors and concessions.
-Choices: Be clear, brief and offer an alternative if possible. ; Uncrossed arms and facing the other person suggest receptiveness.
+Choices: The zone of possible agreement where both sides' acceptable ranges overlap. ; Separate people from the problem, focus on interests, generate options and use objective criteria.
 Why: Small gifts invite cooperation. Can be exploited.
 
 Type: recall
 Q: What is social proof?
 A: People follow what others do, especially when uncertain.
-Choices: Paraphrasing and asking questions to confirm understanding. ; No: evidence shows people are poor lie detectors, and cues are weak.
+Choices: No: evidence shows people are poor lie detectors, and cues are weak. ; The zone of possible agreement where both sides' acceptable ranges overlap.
 Why: Reviews and crowds persuade. Fake proof erodes trust.
 
 Type: short
 Q: How does scarcity persuade?
 A: Limited availability raises perceived value.
-Choices: Firm, brief, with eye contact. ; Trade items each side values differently.
+Choices: People fill silence with concessions. ; Firm, brief, with eye contact.
 Why: Loss aversion drives urgency. Pressure tactics backfire when revealed.
 
 Type: short
 Q: What is authority bias?
 A: Tendency to defer to perceived experts.
-Choices: People fill silence with concessions. ; Trade items each side values differently.
+Choices: Limited availability raises perceived value. ; People fill silence with concessions.
 Why: Titles and uniforms signal credibility. Authority can be wrong.
 
 Type: recall
 Q: What does open body language signal?
 A: Uncrossed arms and facing the other person suggest receptiveness.
-Choices: Separate people from the problem, focus on interests, generate options and use objective criteria. ; Be clear, brief and offer an alternative if possible.
+Choices: Be clear, brief and offer an alternative if possible. ; Make smaller and slower concessions, and trade them for something.
 Why: Posture reflects attitude. One signal in isolation can mislead.
 
 Type: recall
 Q: How does eye contact shape trust?
 A: Moderate steady contact signals confidence and honesty.
-Choices: The zone of possible agreement where both sides' acceptable ranges overlap. ; The party under more time pressure concedes more.
+Choices: Be clear, brief and offer an alternative if possible. ; Your best alternative to a negotiated agreement, setting your walk-away power.
 Why: Cultural norms vary. Staring feels aggressive.
 
 Type: explain

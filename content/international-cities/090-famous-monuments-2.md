@@ -245,61 +245,61 @@ Teotihuacan: what it is: Link Teotihuacan to Mexico City and to what it looks li
 Type: short
 Q: In which city would you find Liberty Bell?
 A: Philadelphia, United States.
-Choices: Kandy, Sri Lanka. ; Fez, Morocco.
+Choices: San Francisco, United States. ; Tallinn, Estonia.
 Why: A cracked bell that became a symbol of American independence. It stands in Philadelphia, United States (40°N, 75.2°W). Link Liberty Bell to Philadelphia and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Independence Hall, and why is it famous?
 A: Where the Declaration of Independence was signed. It is in Philadelphia.
-Choices: A 6,000-seat theatre built in the 2nd century. It is in Amman. ; A hyperboloid church designed by Oscar Niemeyer. It is in Brasília.
+Choices: The tallest freestanding observation tower in the US. It is in Las Vegas. ; The world's longest cable-stayed bridge span. It is in Vladivostok.
 Why: Picture it in Philadelphia, United States. Link Independence Hall to Philadelphia and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Diamond Head, and why is it famous?
 A: A volcanic crater overlooking Waikiki. It is in Honolulu.
-Choices: A 12th-century minaret that guided later Moroccan towers. It is in Marrakesh. ; The last surviving wonder of the ancient world. It is in Cairo.
+Choices: The 1976 Olympic stadium with a leaning tower. It is in Montreal. ; The seat of Venice's rulers. It is in Venice.
 Why: Picture it in Honolulu, United States. Link Diamond Head to Honolulu and to what it looks like, not just its name.
 
 Type: recall
 Q: What is St. Louis Cathedral, and why is it famous?
 A: A cathedral on Jackson Square in the French Quarter. It is in New Orleans.
-Choices: Ramparts that circle the old town. It is in Dubrovnik. ; A Gothic cathedral with 3,400 statues. It is in Milan.
+Choices: A granite tower on the Taedong River. It is in Pyongyang. ; A religious complex that holds an ancient Quran. It is in Tashkent.
 Why: Picture it in New Orleans, United States. Link St. Louis Cathedral to New Orleans and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Notre-Dame Basilica, and why is it famous?
 A: A Gothic Revival church in Old Montreal. It is in Montreal.
-Choices: A religious complex that holds an ancient Quran. It is in Tashkent. ; The island prison where Nelson Mandela was held. It is in Cape Town.
+Choices: An Art Deco skyscraper opened in 1931 with 102 floors. It is in New York City. ; The monarch's London residence. It is in London.
 Why: Picture it in Montreal, Canada. Link Notre-Dame Basilica to Montreal and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Peace Tower, and why is it famous?
 A: The central clock tower of Canada's Parliament. It is in Ottawa.
-Choices: A square of storytellers and food stalls. It is in Marrakesh. ; A communications tower on Namsan hill. It is in Seoul.
+Choices: The last royal palace of Burma. It is in Mandalay. ; A 553-metre tower that was once the world's tallest. It is in Toronto.
 Why: Picture it in Ottawa, Canada. Link Peace Tower to Ottawa and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Château Frontenac?
 A: Quebec City, Canada.
-Choices: Kandy, Sri Lanka. ; Honolulu, United States.
+Choices: Johannesburg, South Africa. ; Hyderabad, India.
 Why: A hotel that dominates the city's skyline. It stands in Quebec City, Canada (46.8°N, 71.2°W). Link Château Frontenac to Quebec City and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Province House?
 A: Charlottetown, Canada.
-Choices: Pretoria, South Africa. ; Abuja, Nigeria.
+Choices: Mandalay, Myanmar. ; Kigali, Rwanda.
 Why: The building where the 1864 Confederation conference met. It stands in Charlottetown, Canada (46.2°N, 63.1°W). Link Province House to Charlottetown and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Calgary Tower?
 A: Calgary, Canada.
-Choices: Johannesburg, South Africa. ; Islamabad, Pakistan.
+Choices: Damascus, Syria. ; Aswan, Egypt.
 Why: A downtown observation tower from 1968. It stands in Calgary, Canada (51°N, 114.1°W). Link Calgary Tower to Calgary and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Angel of Independence?
 A: Mexico City, Mexico.
-Choices: Timbuktu, Mali. ; Tashkent, Uzbekistan.
+Choices: Fez, Morocco. ; São Paulo, Brazil.
 Why: A golden angel column on the Paseo de la Reforma. It stands in Mexico City, Mexico (19.4°N, 99.1°W). Link Angel of Independence to Mexico City and to what it looks like, not just its name.
 
 Type: explain

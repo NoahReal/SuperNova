@@ -56,7 +56,7 @@ Binomial theorem: Large n needs formulas.
 Type: recall
 Q: What is the multiplication principle?
 A: If tasks have m and n ways, doing both can be done in m times n ways.
-Choices: The terms of (a+b)^n, found in Pascal's triangle. ; Assume the opposite and derive an impossibility.
+Choices: Assume the opposite and derive an impossibility. ; Each term is the sum of the previous two.
 Why: Independent choices multiply. Dependence changes counts.
 
 Type: short
@@ -67,25 +67,25 @@ Why: Each position has fewer choices. Repeated items reduce the count.
 Type: recall
 Q: What is the combination formula nCr?
 A: n! divided by r!(n-r)!, selecting r from n without order.
-Choices: If more items than boxes, some box holds at least two. ; It counts a union by adding sets and subtracting overlaps.
+Choices: Each term is the sum of the previous two. ; It counts a union by adding sets and subtracting overlaps.
 Why: Dividing removes order. Confusing it with permutations overcounts.
 
 Type: recall
 Q: What is the pigeonhole principle?
 A: If more items than boxes, some box holds at least two.
-Choices: If tasks have m and n ways, doing both can be done in m times n ways. ; It counts a union by adding sets and subtracting overlaps.
+Choices: Assume the opposite and derive an impossibility. ; Only when P is true and Q is false.
 Why: Simple but powerful for existence proofs. It shows existence, not which box.
 
 Type: recall
 Q: What does inclusion-exclusion do?
 A: It counts a union by adding sets and subtracting overlaps.
-Choices: Only when P is true and Q is false. ; If more items than boxes, some box holds at least two.
+Choices: Prove a base case, then show each case implies the next. ; If tasks have m and n ways, doing both can be done in m times n ways.
 Why: Overlaps would be double counted. Gets complex with many sets.
 
 Type: recall
 Q: What do binomial coefficients give?
 A: The terms of (a+b)^n, found in Pascal's triangle.
-Choices: Each term is the sum of the previous two. ; If tasks have m and n ways, doing both can be done in m times n ways.
+Choices: Prove a base case, then show each case implies the next. ; If tasks have m and n ways, doing both can be done in m times n ways.
 Why: Each entry is the sum of two above it. Large n needs formulas.
 
 Type: explain

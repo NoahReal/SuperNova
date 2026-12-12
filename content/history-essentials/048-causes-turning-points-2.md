@@ -65,49 +65,49 @@ Rise of Hitler: He gained power through legal means before abolishing democracy.
 Type: recall
 Q: What was the Congress of Vienna?
 A: A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power.
-Choices: Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Choices: A scandal over a 1972 break-in and cover-up leading to Nixon's resignation in 1974. ; Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent.
 Why: Great powers aimed to prevent another dominant state. It suppressed nationalism, which returned in 1848.
 
 Type: recall
 Q: Why did the Industrial Revolution start in Britain?
 A: Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
-Choices: A wave of uprisings across Europe demanding liberal reform and national unity. ; The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
+Choices: The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970. ; Search for spices and gold, plus new ships and navigation tools.
 Why: Cheap coal made machines profitable. Cities grew fast with harsh conditions.
 
 Type: recall
 Q: How did Bismarck unify Germany?
 A: Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles.
-Choices: The 1951 European Coal and Steel Community tied French and German industry to prevent future war. ; Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem.
+Choices: The principle that even the king is subject to law, limiting arbitrary power. ; Printing money to pay war debts and reparations collapsed the mark in 1923.
 Why: Prussian military power and diplomacy isolated rivals. The new state was powerful and later destabilized Europe.
 
 Type: recall
 Q: Who were the key figures of Italian unification?
 A: Cavour, Garibaldi and King Victor Emmanuel II, culminating in 1861.
-Choices: Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem. ; Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent.
+Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security.
 Why: Diplomacy and the Thousand Red Shirts united north and south. North-south economic gaps persist.
 
 Type: recall
 Q: What caused World War I?
 A: Alliances, militarism, imperial rivalry and nationalism, triggered by the 1914 assassination of Franz Ferdinand.
-Choices: The US sought to end the war without invasion of Japan. ; Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
+Choices: Most in 1918, with Indigenous people gaining it unconditionally in 1960. ; The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy.
 Why: Alliance chains pulled in great powers. The war was not inevitable, and decisions mattered.
 
 Type: recall
 Q: What did the Treaty of Versailles do to Germany?
 A: It imposed war guilt, reparations, territorial losses and military limits.
-Choices: A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. ; Experiment and mathematical description replaced reliance on ancient authority.
+Choices: A system where lords gave land to vassals in exchange for military service and loyalty. ; Athens developed democracy and trade, Sparta built a militarized society with helot labor.
 Why: Victors sought security against future aggression. Resentment fueled extremist politics.
 
 Type: recall
 Q: How did the Bolsheviks take power in 1917?
 A: They exploited war weariness and an unstable provisional government to seize Petrograd in October.
-Choices: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873. ; Sustained contact between the Americas and Europe, including the Columbian Exchange.
+Choices: Eastern Bloc reforms, mass protest and a confused announcement opened the border. ; A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power.
 Why: Promises of peace, land and bread won support. Civil war and repression followed.
 
 Type: recall
 Q: How did Hitler gain power in 1933?
 A: Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
-Choices: Roosevelt's programs of relief, recovery and reform in the 1930s, including Social Security. ; The weak Articles of Confederation lacked taxing power and central authority.
+Choices: Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent. ; The US sought to end the war without invasion of Japan.
 Why: The Depression drove voters to extremes. He gained power through legal means before abolishing democracy.
 
 Type: explain

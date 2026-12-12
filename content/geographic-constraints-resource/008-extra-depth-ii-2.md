@@ -65,50 +65,50 @@ Aquifer: River.
 Type: short
 Q: Why do navigable rivers aid development?
 A: Cheap transport inland.
-Choices: Transport cost and cultural links. ; Benefits from firms clustering together.
+Choices: About 10 percent. ; They prevent overuse.
 Why: Mississippi. Hinder.
 
 Type: short
 Q: How does climate shape agriculture?
 A: It limits crops and seasons.
-Choices: Venezuela, then Saudi Arabia. ; Fertile land and trade access.
+Choices: It opens shipping routes and resources. ; Disease and soil issues.
 Why: Growing season. None.
 
 Type: short
 Q: Why are tropics economically challenged?
 A: Disease and soil issues.
-Choices: It cuts transport costs. ; Cheap transport inland.
+Choices: Wealth concentrates in core regions. ; Transport cost and cultural links.
 Why: Debated. Richer.
 
 Type: short
 Q: How do mountains affect economies?
 A: Raise transport costs and limit land.
-Choices: Water scarcity. ; Venezuela, then Saudi Arabia.
+Choices: It limits crops and seasons. ; Ethiopia's dam and downstream water share.
 Why: Isolation. Help.
 
 Type: short
 Q: Why are deserts sparsely settled?
 A: Water scarcity.
-Choices: It cuts transport costs. ; Transport cost and cultural links.
+Choices: Cheap transport inland. ; Jobs and services in cities.
 Why: Oases. Rich.
 
 Type: short
 Q: Why is water a strategic resource?
 A: Essential and unevenly distributed.
-Choices: Wealth concentrates in core regions. ; They encourage overuse and cost taxpayers.
+Choices: Wealth concentrates in core regions. ; It limits crops and seasons.
 Why: Conflicts. Free.
 
 Type: short
 Q: What is the Nile dispute about?
 A: Ethiopia's dam and downstream water share.
-Choices: The point of maximum extraction. ; Wealth concentrates in core regions.
+Choices: The point of maximum extraction. ; Limited resources against unlimited wants.
 Why: GERD. Oil.
 
 Type: short
 Q: What is the Ogallala?
 A: A large US aquifer being depleted.
 Also: Aquifer
-Choices: They prevent overuse. ; Resource-rich countries often grow slowly.
+Choices: Essential and unevenly distributed. ; Benefits from firms clustering together.
 Why: Plains. River.
 
 Type: explain

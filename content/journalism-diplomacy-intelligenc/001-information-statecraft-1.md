@@ -68,25 +68,25 @@ Diplomatic immunity: Host countries can expel offenders.
 Type: recall
 Q: What is the inverted pyramid in news writing?
 A: Put the most important facts first and details after.
-Choices: Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. ; Intelligence from human sources versus intercepted signals.
+Choices: Emotional, repeated messages shape beliefs and loyalty. ; A mediator moves between parties who won't meet, as Kissinger did in 1973-74.
 Why: Readers may stop anytime. Narrative nuance gets lost.
 
 Type: short
 Q: How do journalists verify claims?
 A: Cross-check with independent sources and documents.
-Choices: It checks power and informs citizens. ; Planning, collection, processing, analysis and dissemination.
+Choices: It checks power and informs citizens. ; Direct meetings between heads of state.
 Why: Two sources reduce error. Time pressure leads to mistakes.
 
 Type: recall
 Q: When are anonymous sources justified?
 A: When information is important and sources face real risk.
-Choices: Efforts to detect and stop foreign spying. ; To control the message and avoid errors.
+Choices: Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere. ; Signed by negotiators then ratified by domestic procedures.
 Why: Watergate used Deep Throat. Readers can't judge credibility.
 
 Type: recall
 Q: How does bias enter news?
 A: Through story selection, framing, sourcing and ownership.
-Choices: Culture, education and aid make a country attractive. ; Check authorship, evidence, other coverage and incentives.
+Choices: Intelligence from human sources versus intercepted signals. ; Signed by negotiators then ratified by domestic procedures.
 Why: Choices shape agenda. Perfect neutrality is impossible.
 
 Type: short
@@ -98,19 +98,19 @@ Why: Independent reporting exposes abuse. Journalists face violence and legal th
 Type: short
 Q: What is disinformation?
 A: Deliberately false information spread to deceive.
-Choices: It checks power and informs citizens. ; Cross-check with independent sources and documents.
+Choices: Direct meetings between heads of state. ; Planning, collection, processing, analysis and dissemination.
 Why: Social media amplifies it. Corrections spread slower than lies.
 
 Type: recall
 Q: How do you evaluate a news source?
 A: Check authorship, evidence, other coverage and incentives.
-Choices: Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere. ; To control the message and avoid errors.
+Choices: When information is important and sources face real risk. ; Through story selection, framing, sourcing and ownership.
 Why: Lateral reading verifies claims. Confirmation bias lowers scrutiny.
 
 Type: recall
 Q: What is diplomatic immunity?
 A: Diplomats are protected from local prosecution under the Vienna Convention.
-Choices: Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. ; Intelligence from human sources versus intercepted signals.
+Choices: To signal, test public reaction or damage rivals. ; Signed by negotiators then ratified by domestic procedures.
 Why: Enables safe communication. Host countries can expel offenders.
 
 Type: explain

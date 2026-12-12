@@ -62,7 +62,7 @@ Why: Scale. Confusing with the universe's age.
 Type: short
 Q: How old is the universe?
 A: About 13.8 billion years.
-Choices: Climate is long-term, weather is short-term. ; Solar, wind, hydro and geothermal.
+Choices: Climate is long-term, weather is short-term. ; Matching fossils, coastlines and sea-floor spreading.
 Why: Cosmology. Mixing with Earth's age.
 
 Type: recall
@@ -73,19 +73,19 @@ Why: Cosmology. Thinking it was an explosion in space.
 Type: short
 Q: What evidence supports continental drift?
 A: Matching fossils, coastlines and sea-floor spreading.
-Choices: Climate is long-term, weather is short-term. ; About 13.8 billion years.
+Choices: Solar, wind, hydro and geothermal. ; About 4.5 billion years.
 Why: Scientific reasoning. Using only coastline fit.
 
 Type: short
 Q: What is the difference between climate and weather?
 A: Climate is long-term, weather is short-term.
-Choices: Matching fossils, coastlines and sea-floor spreading. ; About 13.8 billion years.
+Choices: Matching fossils, coastlines and sea-floor spreading. ; Solar, wind, hydro and geothermal.
 Why: Common confusion. Using one cold day as climate evidence.
 
 Type: short
 Q: Which energy sources are renewable?
 A: Solar, wind, hydro and geothermal.
-Choices: Matching fossils, coastlines and sea-floor spreading. ; Climate is long-term, weather is short-term.
+Choices: Climate is long-term, weather is short-term. ; Matching fossils, coastlines and sea-floor spreading.
 Why: Environmental science. Calling nuclear renewable by default.
 
 Type: explain

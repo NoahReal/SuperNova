@@ -32,42 +32,42 @@ Siddhartha Gautama (the Buddha): Spiritual teacher.
 Type: short
 Q: Which historical figure fits this description: Created one of the first written law codes.
 A: Hammurabi
-Choices: Martin Luther King Jr. ; George-Étienne Cartier
+Choices: Joseph Stalin ; Napoleon Bonaparte
 
 Type: short
 Q: Which historical figure fits this description: Great builder (Abu Simbel) and warrior.
 A: Ramesses II
-Choices: Mahatma Gandhi ; William Lyon Mackenzie King
+Choices: Jesus of Nazareth ; Mansa Musa
 
 Type: short
 Q: Which historical figure fits this description: Minor king made famous by his intact tomb (found 1922).
 A: Tutankhamun
-Choices: Justinian I ; Margaret Thatcher
+Choices: Saladin ; Laura Secord
 
 Type: short
 Q: Which historical figure fits this description: Last active pharaoh, allied with Caesar and Mark Antony.
 A: Cleopatra VII
-Choices: Joan of Arc ; Galileo Galilei
+Choices: Wilfrid Laurier ; Golda Meir
 
 Type: short
 Q: Which historical figure fits this description: Led the Israelites out of Egypt in the biblical account.
 A: Moses
-Choices: Pericles ; Cleopatra VII
+Choices: Samuel de Champlain ; Wilfrid Laurier
 
 Type: short
 Q: Which historical figure fits this description: Founded the Persian Empire, freed the Jews from Babylon.
 A: Cyrus the Great
-Choices: Margaret Thatcher ; Mikhail Gorbachev
+Choices: Adolf Hitler ; Karl Marx
 
 Type: short
 Q: Which historical figure fits this description: Shaped Chinese ethics, family and government.
 A: Confucius
-Choices: Catherine the Great ; Mahatma Gandhi
+Choices: Ronald Reagan ; Golda Meir
 
 Type: short
 Q: Which historical figure fits this description: Spiritual teacher
 A: Siddhartha Gautama (the Buddha)
-Choices: Tutankhamun ; Vladimir Lenin
+Choices: George Washington ; Benito Mussolini
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hammurabi, Ramesses II, Tutankhamun, Cleopatra VII).

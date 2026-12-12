@@ -69,49 +69,49 @@ Seasons: Blaming distance from the Sun.
 Type: short
 Q: How do sedimentary rocks form?
 A: By compaction and cementing of sediments.
-Choices: Evaporation, condensation, precipitation and runoff. ; Mercury, Venus, Earth and Mars.
+Choices: Nitrogen, about 78%. ; By temperature and luminosity.
 Why: They hold fossils. Expecting fossils in igneous rock.
 
 Type: recall
 Q: What creates metamorphic rock?
 A: Heat and pressure changing existing rock without melting it.
-Choices: Heat from the interior moves the mantle, and plates slide on it. ; A region where gravity is so strong that nothing, including light, escapes.
+Choices: Carbon moves among atmosphere, oceans, land and living things. ; One plate sinks beneath another into the mantle.
 Why: Marble and slate show it. Saying it melts fully.
 
 Type: recall
 Q: What is the difference between weathering and erosion?
 A: Weathering breaks rock down, erosion moves the pieces.
-Choices: By cooling and hardening of magma or lava. ; A supercontinent that began breaking up about 200 million years ago.
+Choices: Earth's axial tilt of about 23.5 degrees. ; New crust forms as plates move apart.
 Why: They shape landscapes. Treating them as the same.
 
 Type: short
 Q: What are the main steps of the water cycle?
 A: Evaporation, condensation, precipitation and runoff.
-Choices: By temperature and luminosity. ; Nitrogen, about 78%.
+Choices: About 66 million years ago. ; Wind and Earth's rotation.
 Why: It moves freshwater around the globe. Thinking water is created or lost.
 
 Type: short
 Q: What gas makes up most of the atmosphere?
 A: Nitrogen, about 78%.
-Choices: Distant galaxies show redshift. ; Its speed balances gravity's pull.
+Choices: About 4.5 billion years. ; Its speed balances gravity's pull.
 Why: Oxygen is only about 21%. Saying oxygen is the main gas.
 
 Type: recall
 Q: What is the greenhouse effect?
 A: Gases trap heat in the atmosphere, keeping Earth warm.
-Choices: Alfred Wegener in the early twentieth century. ; A meteor is the streak of light, a meteorite is a piece that reaches the ground.
+Choices: Layers of soil with different composition, from topsoil to bedrock. ; They carve valleys and carry debris as they move.
 Why: Without it Earth would be frozen. Calling it purely harmful.
 
 Type: recall
 Q: What is the difference between weather and climate?
 A: Weather is short-term conditions, climate is the long-term average.
-Choices: A broad volcano built by runny lava flows, like Hawaii. ; One plate sinks beneath another into the mantle.
+Choices: Solar particles hitting Earth's atmosphere guided by the magnetic field. ; Weathering breaks rock down, erosion moves the pieces.
 Why: One cold day does not disprove warming. Mixing time scales.
 
 Type: recall
 Q: What causes seasons?
 A: Earth's axial tilt of about 23.5 degrees.
-Choices: The expansion of the universe from a hot dense early state. ; The Moon's gravitational pull, with help from the Sun.
+Choices: Carbon moves among atmosphere, oceans, land and living things. ; A meteor is the streak of light, a meteorite is a piece that reaches the ground.
 Why: It changes sunlight angle through the year. Blaming distance from the Sun.
 
 Type: explain

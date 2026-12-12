@@ -25,27 +25,27 @@ Armenia-Azerbaijan: Azerbaijan retook Nagorno-Karabakh in 2023; US-brokered peac
 Type: short
 Q: Which global conflict fits this description: US forces captured Maduro in January 2026, transition under US oversight.
 A: Venezuela crisis
-Choices: Israel-Gaza war ; Sudan civil war
+Choices: Yemen ; Somalia
 
 Type: short
 Q: Which global conflict fits this description: Frequent military drills, no war.
 A: China-Taiwan tensions
-Choices: India-Pakistan (Kashmir) ; Iran war
+Choices: DR Congo (eastern) ; Israel-Gaza war
 
 Type: short
 Q: Which global conflict fits this description: Brief military clashes in May 2025.
 A: India-Pakistan (Kashmir)
-Choices: Yemen ; China-Taiwan tensions
+Choices: Venezuela crisis ; Sudan civil war
 
 Type: short
 Q: Which global conflict fits this description: Technically still at war (armistice only).
 A: Korean Peninsula
-Choices: Armenia-Azerbaijan ; Myanmar civil war
+Choices: Iran war ; Haiti gang crisis
 
 Type: short
 Q: Which global conflict fits this description: Azerbaijan retook Nagorno-Karabakh in 2023, US-brokered peace deal in 2025.
 A: Armenia-Azerbaijan
-Choices: Israel-Lebanon (Hezbollah) ; Haiti gang crisis
+Choices: China-Taiwan tensions ; Israel-Gaza war
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venezuela crisis, China-Taiwan tensions, India-Pakistan (Kashmir), Korean Peninsula).

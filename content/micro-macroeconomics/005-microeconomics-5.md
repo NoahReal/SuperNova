@@ -59,43 +59,43 @@ Market failures: Government fixes can fail too.
 Type: recall
 Q: What does a Pigouvian tax do?
 A: It sets a tax equal to the external cost so the producer pays the full social cost.
-Choices: Producing at lower opportunity cost than others, so trade benefits both. ; When one side knows more, bad products or risks can drive out good ones, as in the market for lemons.
+Choices: Both buyers and sellers, with more falling on the side that is less elastic. ; They restrict output to raise price above marginal cost.
 Why: It aligns private and social marginal cost. Estimating the true external cost is difficult.
 
 Type: recall
 Q: What is the tragedy of the commons?
 A: Shared resources get overused because each user bears only a fraction of the cost.
-Choices: A tax on an activity equal to the external harm it causes. ; As price falls, buyers want more because of substitution and income effects.
+Choices: Many sellers, identical products and price-taking, so profit is zero in the long run. ; Both buyers and sellers, with more falling on the side that is less elastic.
 Why: Individual incentives diverge from group interest. Solutions include property rights, quotas or community rules.
 
 Type: recall
 Q: What is adverse selection?
 A: When one party knows more, causing the worse risks to be the ones who participate, as in insurance.
-Choices: Externalities, public goods, market power and asymmetric information. ; When one side knows more, bad products or risks can drive out good ones, as in the market for lemons.
+Choices: A tax on an activity equal to the external harm it causes. ; Both buyers and sellers, with more falling on the side that is less elastic.
 Why: Hidden information drives prices to attract bad types. Screening, signalling or mandates are needed.
 
 Type: recall
 Q: What is moral hazard?
 A: Taking more risk because someone else bears the cost.
-Choices: It sets a tax equal to the external cost so the producer pays the full social cost. ; A surplus, because quantity supplied exceeds quantity demanded.
+Choices: A few large firms whose decisions depend on each other. ; Shared resources get overused because each user bears only a fraction of the cost.
 Why: Insurance or bailouts reduce the incentive for care. Deductibles and monitoring reduce it but add cost.
 
 Type: recall
 Q: What is a Nash equilibrium?
 A: A set of strategies where no player gains by changing only their own strategy.
-Choices: The loss of total surplus from trades that do not happen because of a tax, quota or market power. ; A shortage, because quantity demanded exceeds quantity supplied.
+Choices: A cost already incurred and unrecoverable, it should be ignored in forward-looking choices. ; The difference between the price sellers receive and their minimum acceptable price.
 Why: Each choice is the best response to the others. Equilibria can be bad for everyone, as in the prisoner's dilemma.
 
 Type: recall
 Q: Which events shift the demand curve?
 A: Changes in income, tastes, related prices, expectations or number of buyers.
-Choices: Many close substitutes, luxury status, a large share of income and a long time horizon. ; Produce where marginal revenue equals marginal cost.
+Choices: It sets marginal revenue equal to marginal cost, and marginal revenue lies below price. ; A price change moves along the curve, changes in income, tastes, related prices or expectations shift the curve.
 Why: These change demand at every price. A change in the good's own price only moves along the curve.
 
 Type: recall
 Q: Which are classic sources of market failure?
 A: Externalities, public goods, market power and asymmetric information.
-Choices: The gap between what buyers would pay and what they actually pay. ; A surplus, because quantity supplied exceeds quantity demanded.
+Choices: Producing at lower opportunity cost than others, so trade benefits both. ; Revenue falls, because the quantity lost outweighs the higher price.
 Why: Each stops prices from reflecting true costs and benefits. Government fixes can fail too.
 
 Type: explain

@@ -62,43 +62,43 @@ Fuel costs: Hedging can backfire when prices fall.
 Type: recall
 Q: How do wings generate lift?
 A: Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up.
-Choices: Airflow separates from the wing at a high angle of attack, and lift drops. ; Flights go directly between cities without connecting.
+Choices: Airflow separates from the wing at a high angle of attack, and lift drops. ; Ended government control of fares and routes.
 Why: Both pressure difference and downward deflection explain it. Too steep an angle causes a stall.
 
 Type: recall
 Q: What is an aerodynamic stall?
 A: Airflow separates from the wing at a high angle of attack, and lift drops.
-Choices: The share of seats filled with paying passengers. ; Adjusting prices by demand to maximise revenue per seat.
+Choices: Ended government control of fares and routes. ; Flights go directly between cities without connecting.
 Why: It depends on angle, not speed alone. Recovery means lowering the nose.
 
 Type: recall
 Q: Why do airlines use hub-and-spoke networks?
 A: Routing through hubs fills planes and connects many city pairs.
-Choices: The share of seats filled with paying passengers. ; An aircraft meets safety standards and is fit to fly.
+Choices: Airflow separates from the wing at a high angle of attack, and lift drops. ; Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up.
 Why: Fewer routes needed. Delays at a hub ripple through.
 
 Type: recall
 Q: How does point-to-point differ from hub-and-spoke?
 A: Flights go directly between cities without connecting.
-Choices: The share of seats filled with paying passengers. ; Permission to land or take off at a set time.
+Choices: An aircraft meets safety standards and is fit to fly. ; Boeing and Airbus dominate large aircraft production.
 Why: Saves passenger time. Needs enough demand on each route.
 
 Type: recall
 Q: What is load factor?
 A: The share of seats filled with paying passengers.
-Choices: Airflow separates from the wing at a high angle of attack, and lift drops. ; Fuel made from waste or biomass to cut lifecycle emissions.
+Choices: Airflow separates from the wing at a high angle of attack, and lift drops. ; Adjusting prices by demand to maximise revenue per seat.
 Why: Higher means better profit. Discounting to fill seats cuts yield.
 
 Type: recall
 Q: What is yield management?
 A: Adjusting prices by demand to maximise revenue per seat.
-Choices: Boeing and Airbus dominate large aircraft production. ; Wide-bodies have two aisles and fly long routes.
+Choices: Wide-bodies have two aisles and fly long routes. ; One aircraft type, quick turnarounds and extra fees.
 Why: Same seat, different prices. Customers may feel unfairness.
 
 Type: recall
 Q: Why is fuel a major airline cost?
 A: It is often a quarter or more of operating expenses.
-Choices: Fuel made from waste or biomass to cut lifecycle emissions. ; The share of seats filled with paying passengers.
+Choices: Wide-bodies have two aisles and fly long routes. ; Flights go directly between cities without connecting.
 Why: Hedging can smooth price swings. Hedging can backfire when prices fall.
 
 Type: explain

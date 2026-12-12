@@ -69,49 +69,49 @@ Marginal cost: Using average cost.
 Type: recall
 Q: What is a negative externality?
 A: A cost imposed on others not reflected in the price, like pollution.
-Choices: Many sellers, identical goods and free entry, so firms are price takers. ; Changes in income, tastes, related goods or expectations.
+Choices: It faces no close rivals and sets price above marginal cost. ; The price of one currency in terms of another.
 Why: Markets overproduce it. Calling it a normal cost.
 
 Type: recall
 Q: What are public goods?
 A: Goods that are non-excludable and non-rival, like national defence.
-Choices: A sustained rise in the general price level. ; Raise the price of imports, protecting domestic producers and raising costs for buyers.
+Choices: Having income well below the typical level in your society. ; By tools such as the Gini coefficient.
 Why: Markets underprovide them. Calling all government goods public.
 
 Type: recall
 Q: What is the free rider problem?
 A: People benefit without paying, so too little is provided.
-Choices: By tools such as the Gini coefficient. ; A broad measure of money including cash and deposits.
+Choices: The value of the next best alternative given up. ; One whose demand rises as income rises.
 Why: It justifies public provision. Blaming laziness.
 
 Type: recall
 Q: Why does a monopoly raise prices?
 A: It faces no close rivals and sets price above marginal cost.
-Choices: Quantity demanded falls as price rises, other things equal. ; Changes in unemployment to changes in output growth.
+Choices: Goods used together, like printers and ink. ; Goods that are non-excludable and non-rival, like national defence.
 Why: It reduces output and welfare. Saying monopolies always produce more.
 
 Type: recall
 Q: What is an oligopoly?
 A: A market dominated by a few firms who consider each other's actions.
-Choices: A sustained rise in the general price level. ; Goods that are non-excludable and non-rival, like national defence.
+Choices: Having income well below the typical level in your society. ; The price of one currency in terms of another.
 Why: Cartels and price wars occur. Calling it perfect competition.
 
 Type: recall
 Q: What marks perfect competition?
 A: Many sellers, identical goods and free entry, so firms are price takers.
-Choices: Tuition plus forgone wages and the next best alternative. ; The gap between what buyers would pay and what they pay.
+Choices: Higher output per worker raises incomes over time. ; The gap between what buyers would pay and what they pay.
 Why: It is a benchmark. Treating real markets as perfect.
 
 Type: recall
 Q: What is the difference between fixed and variable costs?
 A: Fixed costs do not change with output, variable costs do.
-Choices: A mismatch between workers' skills and available jobs. ; Raise the price of imports, protecting domestic producers and raising costs for buyers.
+Choices: Quantity demanded falls as price rises, other things equal. ; Central bank control of interest rates and money supply.
 Why: They determine break-even. Treating all costs as variable.
 
 Type: recall
 Q: What is marginal cost?
 A: The cost of producing one more unit.
-Choices: How sensitive quantity demanded is to a price change. ; A cost imposed on others not reflected in the price, like pollution.
+Choices: The gap between what buyers would pay and what they pay. ; It shows how rational choices can produce poor shared outcomes.
 Why: Firms produce where marginal revenue equals marginal cost. Using average cost.
 
 Type: explain

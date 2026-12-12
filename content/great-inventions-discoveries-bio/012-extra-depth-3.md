@@ -59,43 +59,43 @@ Steam: Saying he invented it.
 Type: short
 Q: Who published the first widely accepted periodic table?
 A: Dmitri Mendeleev.
-Choices: Marie Curie. ; Edward Jenner.
+Choices: Albert Einstein. ; Michael Faraday.
 Why: He predicted undiscovered elements. Crediting Lavoisier.
 
 Type: short
 Q: Who studied radioactivity and won two Nobel Prizes in science?
 A: Marie Curie.
-Choices: Newton and Leibniz. ; Thomas Edison and his team.
+Choices: James Naismith, a Canadian, in 1891. ; Alexander Graham Bell, in 1876.
 Why: She discovered polonium and radium. Crediting Becquerel.
 
 Type: short
 Q: Who is considered an early pioneer of programmable computing?
 A: Charles Babbage, with Ada Lovelace's programs.
-Choices: Thomas Edison and his team. ; Louis Pasteur and Robert Koch.
+Choices: Louis Pasteur and Robert Koch. ; Albert Einstein.
 Why: Lovelace wrote the first algorithm. Crediting Turing for the first.
 
 Type: recall
 Q: What did Alan Turing contribute?
 A: The theory of computation and codebreaking in WWII.
-Choices: John Hopps developed an early one in 1950. ; Popularized the moving assembly line for cars.
+Choices: Banting and Best at the University of Toronto in 1921. ; John Hopps developed an early one in 1950.
 Why: He shaped computer science. Calling him an inventor of the PC.
 
 Type: short
 Q: Who invented the World Wide Web?
 A: Tim Berners-Lee.
-Choices: Bell Labs, in 1947. ; Edward Jenner.
+Choices: Bell Labs, in 1947. ; Thomas Edison and his team.
 Why: It runs on the internet. Calling the web the internet.
 
 Type: short
 Q: Where was the transistor invented?
 A: Bell Labs, in 1947.
-Choices: Newton and Leibniz. ; Developing alternating current systems.
+Choices: Dmitri Mendeleev. ; Albert Einstein.
 Why: It powers modern electronics. Placing it at IBM.
 
 Type: short
 Q: Who improved the steam engine's efficiency?
 A: James Watt.
-Choices: Guglielmo Marconi. ; Dmitri Mendeleev.
+Choices: Tim Berners-Lee. ; Guglielmo Marconi.
 Why: It powered industry. Saying he invented it.
 
 Type: explain

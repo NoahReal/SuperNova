@@ -47,52 +47,52 @@ Who was the winner of NCAA men's basketball (March Madness) 2021? Baylor.
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2006?
 A: Florida
-Choices: NCAA women's basketball 2021 ; NBA Finals 1989
+Choices: NBA MVP (regular season) 2003-04 ; WNBA Finals 2005
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2007?
 A: Florida
-Choices: NBA Finals 2019 ; NBA Finals 2023
+Choices: NCAA women's basketball 2021 ; NBA Finals 1989
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2009?
 A: North Carolina
-Choices: San Antonio Spurs ; Duke
+Choices: NBA Finals 2019 ; NBA Finals 2023
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2010?
 A: Duke
-Choices: NBA MVP (regular season) 2024-25 ; NCAA men's basketball (March Madness) 2026
+Choices: San Antonio Spurs ; NCAA men's basketball (March Madness) 2002
 
 Type: short
 Q: Which championship fits this description: Anthony Davis
 A: NCAA men's basketball (March Madness) 2012
-Choices: Los Angeles Lakers ; Duke
+Choices: NBA MVP (regular season) 2024-25 ; NCAA men's basketball (March Madness) 2026
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2014?
 A: UConn
-Choices: NCAA men's basketball (March Madness) 2002 ; WNBA Finals 2000
+Choices: Los Angeles Lakers ; Duke
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2015?
 A: Duke
-Choices: WNBA Finals 2024 ; NCAA men's basketball (March Madness) 2026
+Choices: NCAA men's basketball (March Madness) 2003 ; WNBA Finals 2000
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2017?
 A: North Carolina
-Choices: Steve Nash (Canada) ; NBA MVP (regular season) 2016-17
+Choices: WNBA Finals 2024 ; NCAA men's basketball (March Madness) 2026
 
 Type: short
 Q: Which championship fits this description: Villanova
 A: NCAA men's basketball (March Madness) 2018
-Choices: South Carolina ; NBA MVP (regular season) 2016-17
+Choices: Steve Nash (Canada) ; NBA MVP (regular season) 2016-17
 
 Type: short
 Q: Who was the winner of NCAA men's basketball (March Madness) 2020?
 A: Cancelled
-Choices: Giannis Antetokounmpo ; Golden State Warriors
+Choices: South Carolina ; NBA MVP (regular season) 2016-17
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20).

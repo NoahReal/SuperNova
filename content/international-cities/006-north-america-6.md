@@ -59,64 +59,64 @@ Winnipeg: Anchor Winnipeg to Canada first, then to what it is known for.
 Type: recall
 Q: Where is Toronto, and what is it best known for?
 A: Canada. Canada's largest city, the CN Tower and a very diverse population.
-Choices: Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities. ; Canada. Mountain resort town in the Rocky Mountain national park.
+Choices: Haiti. Capital of the first free Black republic, with vibrant art. ; Canada. Mountain resort town in the Rocky Mountain national park.
 Why: Toronto sits on a coast and with a big skyline, at about 43.7°N, 79.4°W. Place it on the map before you recall the country. Not the capital, which is Ottawa.
 
 Type: recall
 Q: Where is Montreal, and what is it best known for?
 A: Canada. French-speaking island city of festivals and Old Montreal.
-Choices: Guatemala. Cobbled colonial town beneath three volcanoes. ; United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu.
+Choices: Canada. Yukon's capital on the Alaska Highway. ; Jamaica. The birthplace of reggae and the home of Bob Marley's legacy.
 Why: Montreal sits on a river and with a historic old town, at about 45.5°N, 73.6°W. Place it on the map before you recall the country. Anchor Montreal to Canada first, then to Notre-Dame Basilica.
 
 Type: recall
 Q: Where is Vancouver, and what is it best known for?
 A: Canada. Mountains meeting the Pacific, a major port and film hub.
-Choices: United States. The Alamo and the River Walk. ; United States. The Space Needle, Amazon, Microsoft and coffee culture.
+Choices: United States. Casinos and entertainment in the Mojave Desert. ; United States. Motor City, the heart of the US auto industry.
 Why: Vancouver sits on a coast and near mountains, at about 49.3°N, 123.1°W. Place it on the map before you recall the country. Anchor Vancouver to Canada first, then to Stanley Park.
 
 Type: recall
 Q: Where is Ottawa, and what is it best known for?
 A: Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal.
-Choices: Mexico. Talavera tiles, mole sauce and volcano views. ; Canada. Mountain resort town in the Rocky Mountain national park.
+Choices: Canada. Atlantic port with a hilltop citadel and a famous harbour. ; United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley.
 Why: Ottawa sits on a river and as a national capital, at about 45.4°N, 75.7°W. Place it on the map before you recall the country. Anchor Ottawa to Canada first, then to Peace Tower.
 
 Type: recall
 Q: Where is Calgary, and what is it best known for?
 A: Canada. The Stampede and an oil-industry hub near the Rockies.
-Choices: United States. Theme parks including Walt Disney World. ; Mexico. Caribbean resort strip near Maya ruins.
+Choices: United States. Music City, the home of country music. ; Costa Rica. Gateway to rainforests and volcanoes in a green country.
 Why: Calgary sits near mountains and on open plains, at about 51°N, 114.1°W. Place it on the map before you recall the country. Anchor Calgary to Canada first, then to Calgary Tower.
 
 Type: recall
 Q: Where is Edmonton, and what is it best known for?
 A: Canada. Alberta's capital, with the huge West Edmonton Mall.
-Choices: Canada. Walled old town above the St. Lawrence River and the Château Frontenac. ; Canada. Newfoundland's colourful harbour city and one of North America's oldest.
+Choices: Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal. ; Canada. Cold prairie crossroads at the Forks where two rivers meet.
 Why: Edmonton sits on a river and in a cold climate, at about 53.5°N, 113.5°W. Place it on the map before you recall the country. Anchor Edmonton to Canada first, then to what it is known for.
 
 Type: recall
 Q: Where is Winnipeg, and what is it best known for?
 A: Canada. Cold prairie crossroads at the Forks where two rivers meet.
-Choices: Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal. ; United States. Birthplace of the skyscraper, on Lake Michigan.
+Choices: Canada. Mountain resort town in the Rocky Mountain national park. ; Canada. Alberta's capital, with the huge West Edmonton Mall.
 Why: Winnipeg sits on open plains and in a cold climate, at about 49.9°N, 97.1°W. Place it on the map before you recall the country. Anchor Winnipeg to Canada first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: canada's largest city, the CN Tower and a very diverse population?
 A: Toronto, Canada.
 Also: Toronto
-Choices: Miami, United States. ; Guatemala City, Guatemala.
+Choices: Chicago, United States. ; Seattle, United States.
 Why: Toronto sits on a coast and with a big skyline, at about 43.7°N, 79.4°W. Place it on the map before you recall the country. Not the capital, which is Ottawa.
 
 Type: short
 Q: Which city is known for this: mountains meeting the Pacific, a major port and film hub?
 A: Vancouver, Canada.
 Also: Vancouver
-Choices: Los Angeles, United States. ; Kingston, Jamaica.
+Choices: Halifax, Canada. ; Victoria, Canada.
 Why: Vancouver sits on a coast and near mountains, at about 49.3°N, 123.1°W. Place it on the map before you recall the country. Anchor Vancouver to Canada first, then to Stanley Park.
 
 Type: short
 Q: Which city is known for this: the Stampede and an oil-industry hub near the Rockies?
 A: Calgary, Canada.
 Also: Calgary
-Choices: Charlotte, United States. ; Detroit, United States.
+Choices: Atlanta, United States. ; Port-au-Prince, Haiti.
 Why: Calgary sits near mountains and on open plains, at about 51°N, 114.1°W. Place it on the map before you recall the country. Anchor Calgary to Canada first, then to Calgary Tower.
 
 Type: explain

@@ -65,50 +65,50 @@ Cross-cultural: Same.
 Type: short
 Q: How do deadlines affect negotiation?
 A: They pressure parties toward concessions.
-Choices: Understanding perspective to influence. ; Feeling obliged to return favours.
+Choices: Repeating key words to encourage elaboration. ; Defensiveness or just comfort.
 Why: Time. None.
 
 Type: short
 Q: What is good cop bad cop?
 A: Contrasting tones to extract concessions.
-Choices: Brief involuntary facial expressions. ; Preparation.
+Choices: Repeating key words to encourage elaboration. ; Preparation.
 Why: Tactic. Honest.
 
 Type: recall
 Q: What is nibbling?
 A: Asking for small extras at the end.
-Choices: It applied only to feelings in ambiguous messages. ; It pressures the other side to fill the gap.
+Choices: It pressures the other side to fill the gap. ; Separate people from problem, focus on interests, options and criteria.
 Why: Tactic. Opening.
 
 Type: short
 Q: Why must you be willing to walk away?
 A: It protects against bad deals.
-Choices: The first number influences the outcome. ; One cue alone is unreliable.
+Choices: Confidence and attention, varying by culture. ; Trading concessions on issues valued differently.
 Why: Power. Weak.
 
 Type: short
 Q: What is the key to negotiation success?
 A: Preparation.
 Also: Preparation
-Choices: The overlap between parties' acceptable ranges. ; Deviations from normal behaviour are informative.
+Choices: Underlying needs rather than stated positions. ; The overlap between parties' acceptable ranges.
 Why: Know BATNA. Luck.
 
 Type: short
 Q: Why negotiate several issues together?
 A: It creates more trade-off opportunities.
-Choices: Preparation. ; Barely better than chance.
+Choices: It protects against bad deals. ; Deviations from normal behaviour are informative.
 Why: Packages. One.
 
 Type: short
 Q: What is a risk of deception?
 A: Lost trust and reputation.
-Choices: Best alternative to a negotiated agreement. ; Preparation.
+Choices: Barely better than chance. ; Underlying needs rather than stated positions.
 Why: Repeated games. None.
 
 Type: short
 Q: How do cultures differ in negotiation?
 A: In directness, time and relationships.
-Choices: One cue alone is unreliable. ; They pressure parties toward concessions.
+Choices: Slowly and reciprocally. ; Dividing a fixed pie.
 Why: Context. Same.
 
 Type: explain

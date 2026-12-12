@@ -68,49 +68,49 @@ Glycemic index: Calories.
 Type: short
 Q: What are the macronutrients?
 A: Carbohydrates, protein and fat.
-Choices: It raises LDL and lowers HDL. ; Fatty fish, flax and walnuts.
+Choices: Energy in versus energy out. ; Ones the body cannot make.
 Why: They supply energy. Vitamins.
 
 Type: short
 Q: How many calories per gram do protein, carbs and fat have?
 A: 4, 4 and 9.
-Choices: Physical restoration and hormone release. ; Memory consolidation and emotional processing.
+Choices: Under 10 percent of calories. ; It fragments sleep and reduces REM.
 Why: Fat is densest. All 4.
 
 Type: short
 Q: How many calories per gram in alcohol?
 A: About 7.
-Choices: Linked to better heart health. ; It fragments sleep and reduces REM.
+Choices: Alternating hard bursts and rest. ; Lower reps with heavy loads.
 Why: It is energy dense. Zero.
 
 Type: short
 Q: Why is fibre beneficial?
 A: Supports digestion, fullness and heart health.
-Choices: Energy in versus energy out. ; Menstruating women and vegetarians.
+Choices: The roughly 24-hour body clock. ; Signals night to the body.
 Why: Eat varied sources. None.
 
 Type: recall
 Q: What is a typical protein recommendation?
 A: About 0.8 grams per kilogram for adults.
-Choices: How quickly a food raises blood sugar. ; About 2 to 3 litres of fluids daily.
+Choices: Consistent times, dark cool room, limited screens. ; About 2 to 3 litres of fluids daily.
 Why: Athletes need more. Ten times.
 
 Type: short
 Q: What are essential amino acids?
 A: Ones the body cannot make.
-Choices: Lower reps with heavy loads. ; It raises blood pressure.
+Choices: Raises temperature and prepares muscles. ; Linked to better heart health.
 Why: Get them from food. Made all.
 
 Type: short
 Q: What is a complete protein?
 A: One with all essential amino acids.
-Choices: Carbohydrates, protein and fat. ; Half-life around five hours.
+Choices: The roughly 24-hour body clock. ; It raises LDL cholesterol.
 Why: Animal foods are. Rice.
 
 Type: recall
 Q: What does GI measure?
 A: How quickly a food raises blood sugar.
-Choices: About 300 to 500 calories a day. ; Consistent times, dark cool room, limited screens.
+Choices: Consistent times, dark cool room, limited screens. ; About 300 to 500 calories a day.
 Why: High GI spikes. Calories.
 
 Type: explain

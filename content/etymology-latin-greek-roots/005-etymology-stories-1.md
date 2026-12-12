@@ -44,7 +44,7 @@ Disaster: Words keep old beliefs inside them.
 Type: recall
 Q: What is the origin of the word salary?
 A: From Latin salarium, perhaps salt money paid to Roman soldiers.
-Choices: Italian quaranta giorni, forty days, the isolation of ships during plagues. ; French sabot, a wooden shoe, possibly workers disrupting machines.
+Choices: Bad star (Italian dis- astro), blamed on astrology. ; French sabot, a wooden shoe, possibly workers disrupting machines.
 Why: Salt was a valuable commodity. The popular story is debated by historians.
 
 Type: recall
@@ -56,13 +56,13 @@ Why: Venice used forty-day isolation in the 14th century. The number reflected b
 Type: recall
 Q: Where does sabotage come from?
 A: French sabot, a wooden shoe, possibly workers disrupting machines.
-Choices: Italian quaranta giorni, forty days, the isolation of ships during plagues. ; Bad star (Italian dis- astro), blamed on astrology.
+Choices: From Latin salarium, perhaps salt money paid to Roman soldiers. ; Italian quaranta giorni, forty days, the isolation of ships during plagues.
 Why: The story is popular but doubted, the verb saboter meant to walk noisily. Folk etymologies are often more fun than true.
 
 Type: recall
 Q: What does disaster literally mean?
 A: Bad star (Italian dis- astro), blamed on astrology.
-Choices: French sabot, a wooden shoe, possibly workers disrupting machines. ; From Latin salarium, perhaps salt money paid to Roman soldiers.
+Choices: Italian quaranta giorni, forty days, the isolation of ships during plagues. ; French sabot, a wooden shoe, possibly workers disrupting machines.
 Why: Ancients believed stars controlled fate. Words keep old beliefs inside them.
 
 Type: explain

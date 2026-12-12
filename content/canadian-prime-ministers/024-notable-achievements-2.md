@@ -65,49 +65,49 @@ John Thompson: signature legacy: Remember the context as well as the headline.
 Type: short
 Q: Which prime minister is linked to Auditor General (office created in 1878)?
 A: Alexander Mackenzie.
-Choices: Arthur Meighen. ; Residential schools apology, GST cut
+Choices: Joe Clark. ; Manitoba Schools Question, Cabinet revolt
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Alexander Mackenzie is remembered for.
 A: Supreme Court of Canada, Secret ballot
-Choices: Arthur Meighen. ; Newfoundland joins, NATO
+Choices: Criminal Code, Bering Sea arbitration ; Maple Leaf flag, Medicare
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Steadying the party (held the Conservatives together after Macdonald's death)?
 A: John Abbott.
-Choices: Alexander Mackenzie. ; Pierre Trudeau.
+Choices: Alexander Mackenzie. ; Justin Trudeau.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Senate PM (the only PM to sit in the Senate while leading the government)?
 A: John Abbott.
-Choices: Pierre Trudeau. ; Criminal Code, Bering Sea arbitration
+Choices: Canada Child Benefit, Cannabis legalisation ; Maple Leaf flag, Medicare
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things John Abbott is remembered for.
 A: Steadying the party, Senate PM
-Choices: Canada Child Benefit, Cannabis legalisation ; Bank of Canada, CBC precursor
+Choices: First World War leadership, Conscription ; Joe Clark.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Criminal Code (enacted Canada's first Criminal Code in 1892)?
 A: John Thompson.
-Choices: Manitoba Schools Question, Cabinet revolt ; Kim Campbell.
+Choices: Joe Clark. ; Confederation, Canadian Pacific Railway
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Bering Sea arbitration (helped settle the fur-seal dispute with the US)?
 A: John Thompson.
-Choices: R. B. Bennett. ; William Lyon Mackenzie King.
+Choices: Kim Campbell. ; William Lyon Mackenzie King.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things John Thompson is remembered for.
 A: Criminal Code, Bering Sea arbitration
-Choices: R. B. Bennett. ; Shortest term, Nova Scotia premier
+Choices: Manitoba Schools Question, Cabinet revolt ; Shortest term, Nova Scotia premier
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: explain

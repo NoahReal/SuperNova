@@ -47,31 +47,31 @@ Electoral threshold: Can exclude small groups.
 Type: short
 Q: What does classical liberalism protect?
 A: Individual rights, liberty and limited government.
-Choices: Seats match parties' vote shares. ; Central government holds ultimate authority.
+Choices: Citizens vote on laws themselves. ; Tradition, gradual change and institutions.
 Why: Locke and Mill. Modern liberalism accepts more state role.
 
 Type: short
 Q: What is a theocracy?
 A: Government based on religious authority.
-Choices: Seats match parties' vote shares. ; Compulsory hierarchical authority, including the state.
+Choices: Citizens vote on laws themselves. ; Seats match parties' vote shares.
 Why: Iran is a modern example. Mixed with elections.
 
 Type: recall
 Q: How do authoritarian states keep power?
 A: Limit opposition, control media and use coercion.
-Choices: The legislature selects the government, led by a prime minister. ; Power is divided between national and regional governments.
+Choices: Divide authority among legislative, executive and judicial branches. ; The president is elected separately from the legislature.
 Why: Some hold managed elections. Legitimacy through performance.
 
 Type: short
 Q: What is direct democracy?
 A: Citizens vote on laws themselves.
-Choices: Government based on religious authority. ; Individual rights, liberty and limited government.
+Choices: Compulsory hierarchical authority, including the state. ; Seats match parties' vote shares.
 Why: Swiss referendums. Complex in large states.
 
 Type: recall
 Q: What is an electoral threshold?
 A: Minimum vote share a party needs for seats.
-Choices: Limit opposition, control media and use coercion. ; The candidate with most votes in a riding wins.
+Choices: A classless society with shared ownership of production. ; Divide authority among legislative, executive and judicial branches.
 Why: Reduces fragmentation. Can exclude small groups.
 
 Type: explain

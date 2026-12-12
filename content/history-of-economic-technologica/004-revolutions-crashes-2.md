@@ -41,25 +41,25 @@ Smartphone era: Attention economy and privacy concerns grew.
 Type: recall
 Q: How did containers reshape economies?
 A: Cheap shipping let factories move to low-wage countries.
-Choices: Bank failures, falling demand, gold standard rigidity and policy errors. ; It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments.
+Choices: Settled farming created surpluses, cities and specialization. ; A 1840s investment bubble in railways that built the network but ruined many investors.
 Why: Distance mattered less for goods. Manufacturing jobs left some regions.
 
 Type: recall
 Q: What happened in the dot-com bubble?
 A: Internet stock valuations soared and crashed in 2000-02.
-Choices: Settled farming created surpluses, cities and specialization. ; A 1840s investment bubble in railways that built the network but ruined many investors.
+Choices: It freed factories from rivers and powered railways and ships. ; Bank failures, falling demand, gold standard rigidity and policy errors.
 Why: Speculation outran revenue. Survivors like Amazon built lasting firms.
 
 Type: recall
 Q: What triggered the 2008 crisis?
 A: Subprime mortgage losses spread through leveraged banks holding securitized debt.
-Choices: It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments. ; Bank failures, falling demand, gold standard rigidity and policy errors.
+Choices: A 1840s investment bubble in railways that built the network but ruined many investors. ; Internet stock valuations soared and crashed in 2000-02.
 Why: Opaque securities hid risk. Bailouts saved the system but fueled public anger.
 
 Type: recall
 Q: How did the smartphone shift the economy?
 A: It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments.
-Choices: It freed factories from rivers and powered railways and ships. ; Bank failures, falling demand, gold standard rigidity and policy errors.
+Choices: A 1840s investment bubble in railways that built the network but ruined many investors. ; Settled farming created surpluses, cities and specialization.
 Why: Cheap chips and networks made it possible. Attention economy and privacy concerns grew.
 
 Type: explain

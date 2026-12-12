@@ -74,19 +74,19 @@ Why: Each had distinct forms and instruments. Boundaries are approximate.
 Type: recall
 Q: What is Bach known for?
 A: Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier.
-Choices: The relationships between keys, each a fifth apart, and how many sharps or flats each has. ; Mozart epitomized the Classical style, Beethoven bridged it to Romanticism.
+Choices: The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties. ; New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
 Why: He worked in church and court roles. He was underrated until the 19th century.
 
 Type: recall
 Q: How do Mozart and Beethoven differ historically?
 A: Mozart epitomized the Classical style, Beethoven bridged it to Romanticism.
-Choices: A repeating 12-measure chord progression that underlies much blues, jazz and rock. ; The relationships between keys, each a fifth apart, and how many sharps or flats each has.
+Choices: Chuck Berry, Little Richard and Elvis Presley in the 1950s. ; The Bronx, New York, in the 1970s, with DJ Kool Herc's block parties.
 Why: Beethoven's late works grew bolder. He wrote the Ninth Symphony while mostly deaf.
 
 Type: recall
 Q: What is the usual structure of a symphony?
 A: Four movements: fast, slow, minuet or scherzo, and fast finale.
-Choices: Stravinsky's 1913 ballet used harsh rhythms and dissonance that provoked a riot-like premiere. ; Allegro means fast and lively, adagio means slow.
+Choices: Allegro means fast and lively, adagio means slow. ; New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
 Why: Sonata form often drives the first movement. Many composers broke this pattern.
 
 Type: short
@@ -98,19 +98,19 @@ Why: Each section has distinct timbres. Some instruments, like the piano, sit ou
 Type: recall
 Q: What is an octave?
 A: The interval between one pitch and another with double or half its frequency.
-Choices: Mozart epitomized the Classical style, Beethoven bridged it to Romanticism. ; New Orleans in the early 1900s, blending African rhythms, blues and ragtime.
+Choices: Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier. ; A repeating 12-measure chord progression that underlies much blues, jazz and rock.
 Why: Notes share the same name an octave apart. Tuning systems divide it differently.
 
 Type: recall
 Q: How do major and minor chords differ?
 A: A major triad has a major third, a minor triad has a minor third.
-Choices: The relationships between keys, each a fifth apart, and how many sharps or flats each has. ; Allegro means fast and lively, adagio means slow.
+Choices: Mozart epitomized the Classical style, Beethoven bridged it to Romanticism. ; Emphasizing off-beats or weak beats to create rhythmic surprise.
 Why: Major sounds brighter and minor more somber. Context alters the feeling.
 
 Type: recall
 Q: What does the circle of fifths show?
 A: The relationships between keys, each a fifth apart, and how many sharps or flats each has.
-Choices: Allegro means fast and lively, adagio means slow. ; Stravinsky's 1913 ballet used harsh rhythms and dissonance that provoked a riot-like premiere.
+Choices: New Orleans in the early 1900s, blending African rhythms, blues and ragtime. ; A repeating 12-measure chord progression that underlies much blues, jazz and rock.
 Why: It helps with key changes and chord progressions. Memorizing without understanding intervals limits use.
 
 Type: explain

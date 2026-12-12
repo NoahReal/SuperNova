@@ -31,42 +31,42 @@ College football national champion 2024 season: First 12-team playoff.
 Type: short
 Q: Who was the winner of College football national champion 2017 season?
 A: Alabama
-Choices: Super Bowl XXII (1988) ; College football national champion 2014 season
+Choices: College football national champion 2014 season ; Super Bowl LIII (2019)
 
 Type: short
 Q: Who was the winner of College football national champion 2018 season?
 A: Clemson
-Choices: Super Bowl I (1967) ; Super Bowl XXXIII (1999)
+Choices: Super Bowl XXXVII (2003) ; Super Bowl XXXI (1997)
 
 Type: short
 Q: Which championship fits this description: Joe Burrow's unbeaten season
 A: College football national champion 2019 season
-Choices: Super Bowl I (1967) ; NFL MVP (AP) 2016 season
+Choices: Super Bowl X (1976) ; Lamar Jackson
 
 Type: short
 Q: Who was the winner of College football national champion 2020 season?
 A: Alabama
-Choices: Super Bowl XXVII (1993) ; Grey Cup (CFL) 2020
+Choices: Montreal Alouettes ; Super Bowl LV (2021)
 
 Type: short
 Q: Who was the winner of College football national champion 2021 season?
 A: Georgia
-Choices: Super Bowl XXIV (1990) ; Super Bowl XLVIII (2014)
+Choices: NFL MVP (AP) 2015 season ; Super Bowl XXXIX (2005)
 
 Type: short
 Q: Who was the winner of College football national champion 2022 season?
 A: Georgia
-Choices: Super Bowl III (1969) ; Grey Cup (CFL) 2026
+Choices: Super Bowl XXII (1988) ; College football national champion 2014 season
 
 Type: short
 Q: Which championship fits this description: Michigan
 A: College football national champion 2023 season
-Choices: Super Bowl XLVIII (2014) ; Grey Cup (CFL) 2020
+Choices: Super Bowl I (1967) ; Super Bowl XXXIII (1999)
 
 Type: short
 Q: Which championship fits this description: First 12-team playoff
 A: College football national champion 2024 season
-Choices: Heisman Trophy 2017 ; NFL MVP (AP) 2015 season
+Choices: Super Bowl I (1967) ; NFL MVP (AP) 2016 season
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (College football national champion 2017 , College football national champion 2018 , College football national champion 2019 , College football national champion 2020).

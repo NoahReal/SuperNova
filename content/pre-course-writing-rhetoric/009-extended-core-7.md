@@ -69,49 +69,49 @@ Source evaluation: Trusting the first result.
 Type: recall
 Q: How can you reduce speaking anxiety?
 A: Prepare, practise aloud and focus on the message.
-Choices: Joining two independent clauses with only a comma. ; A group of words missing a subject or complete verb.
+Choices: Presenting someone else's words or ideas as your own. ; A figure of speech comparing two things as the same.
 Why: Preparation builds confidence. Memorizing every word.
 
 Type: short
 Q: What is active listening?
 A: Giving full attention and checking understanding.
-Choices: An appeal to the speaker's credibility. ; Verbs match their subjects in number.
+Choices: Relevant, credible, current and sufficient. ; Check author, purpose, evidence and date.
 Why: It improves communication. Planning your reply while others talk.
 
 Type: recall
 Q: What makes feedback useful?
 A: Specific, timely and focused on behaviour or work.
-Choices: The distinctive personality conveyed through word choice and rhythm. ; When the audience shares it and it adds precision.
+Choices: When exact wording matters or is striking. ; Specific words, simple structure and logical order.
 Why: It enables improvement. Vague praise or criticism.
 
 Type: recall
 Q: What is plain language?
 A: Writing readers can understand at first reading.
-Choices: Hook the reader, give context and state the thesis. ; Restating ideas in your own words and structure, with a citation.
+Choices: A clear claim that the whole piece argues for. ; A fact can be checked, an opinion reflects a view.
 Why: It widens access. Dumbing down.
 
 Type: short
 Q: How can language show bias?
 A: Through stereotypes or loaded terms.
-Choices: It is clearer and more direct. ; It shapes tone, evidence and detail.
+Choices: A pronoun whose noun is ambiguous. ; An appeal to the audience's emotions.
 Why: Inclusive language is more accurate. Assuming neutrality.
 
 Type: recall
 Q: How do fact and opinion differ?
 A: A fact can be checked, an opinion reflects a view.
-Choices: Joining two independent clauses with only a comma. ; Synthesize the argument and show its significance.
+Choices: Words that tell readers where the argument is going. ; Its is possessive, it's means it is.
 Why: Arguments need both treated properly. Calling strong opinions facts.
 
 Type: recall
 Q: What is a false dilemma?
 A: Presenting only two options when more exist.
-Choices: Joining two independent clauses with only a comma. ; Cut filler words and use strong verbs.
+Choices: It credits ideas and lets readers check evidence. ; Use concrete detail rather than stating conclusions.
 Why: It limits thinking. Using it as a rhetorical tool.
 
 Type: short
 Q: How do you judge a web source?
 A: Check author, purpose, evidence and date.
-Choices: Relevant, credible, current and sufficient. ; It shapes tone, evidence and detail.
+Choices: They feel complete and memorable. ; States the paragraph's main point.
 Why: Quality varies widely. Trusting the first result.
 
 Type: explain

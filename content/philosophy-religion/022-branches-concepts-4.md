@@ -29,7 +29,7 @@ Ship of Theseus: If every plank is replaced, is it still the same ship.
 Type: short
 Q: Which branches & concept fits this description: Ideas are judged by their practical results.
 A: Pragmatism
-Choices: Veil of ignorance ; Allegory of the Cave
+Choices: Dualism ; Socratic method
 
 Type: short
 Q: Which branches & concept fits this description: Teaching through probing questions.
@@ -39,27 +39,27 @@ Choices: Hard problem of consciousness ; Philosophy of mind
 Type: short
 Q: Which branches & concept fits this description: Truth through the clash of opposing ideas (Hegel, Marx).
 A: Dialectic
-Choices: Free will vs determinism ; Ship of Theseus
+Choices: Cogito ergo sum ; Free will vs determinism
 
 Type: short
 Q: Which branches & concept fits this description: Prefer the simplest explanation.
 A: Occam's razor
-Choices: Dualism ; Trolley problem
+Choices: Allegory of the Cave ; Political philosophy
 
 Type: short
 Q: Which branches & concept fits this description: Act only by rules you could will to be universal laws (Kant).
 A: Categorical imperative
-Choices: Rationalism vs empiricism ; Stoicism
+Choices: Virtue ethics ; Occam's razor
 
 Type: short
 Q: Which branches & concept fits this description: Would you divert a trolley to kill one instead of five?
 A: Trolley problem
-Choices: Metaphysics ; Hard problem of consciousness
+Choices: Existentialism ; Occam's razor
 
 Type: short
 Q: Which branches & concept fits this description: If every plank is replaced, is it still the same ship?
 A: Ship of Theseus
-Choices: Materialism / physicalism ; Dialectic
+Choices: Allegory of the Cave ; Stoicism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pragmatism, Socratic method, Dialectic, Occam's razor).

@@ -73,43 +73,43 @@ Why: Merchants moved goods in relays over thousands of miles. The Black Death tr
 Type: recall
 Q: Why did cities appear first in Mesopotamia?
 A: Irrigation farming in the Tigris and Euphrates valley produced surpluses.
-Choices: Meiji leaders centralized quickly, while Qing reform was blocked by court politics. ; A Frankish king crowned emperor in 800, unifying much of Western Europe.
+Choices: It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power. ; Both sought control of central Europe and the Danube.
 Why: Managing canals required organization. Salinization eventually harmed soil.
 
 Type: recall
 Q: What was the Code of Hammurabi?
 A: A Babylonian law code (c. 1754 BCE) with penalties scaled by social class.
-Choices: Korea ended in a stalemate with clear fronts, Vietnam was a guerrilla conflict ending in a communist victory. ; A showcase of industrial progress in London's Crystal Palace.
+Choices: It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power. ; A medieval alliance of northern European trading cities.
 Why: Public law posted on steles set expectations. Eye-for-an-eye penalties varied by status.
 
 Type: recall
 Q: What did the Phoenicians contribute?
 A: Sea trade networks and an alphabet that spread to Greece.
-Choices: It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power. ; Meiji leaders centralized quickly, while Qing reform was blocked by court politics.
+Choices: A Babylonian law code (c. 1754 BCE) with penalties scaled by social class. ; It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power.
 Why: Their alphabet used letters for sounds. Their cities were conquered by empires.
 
 Type: recall
 Q: How did Athenian democracy work?
 A: Male citizens voted directly in an assembly and held offices chosen by lot.
-Choices: Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved. ; Guilds of scholars formed in Bologna, Paris and Oxford around 1100-1200.
+Choices: A 1936-39 conflict between Republicans and Franco's Nationalists, backed by Italy and Germany. ; Plagues, frontier pressures, fiscal strain and political fragmentation.
 Why: Citizens ruled directly rather than electing representatives. Women, slaves and foreigners were excluded.
 
 Type: recall
 Q: Why did Rome win the Punic Wars?
 A: Naval build-up, manpower reserves and persistence beat Hannibal.
-Choices: Irrigation farming in the Tigris and Euphrates valley produced surpluses. ; Korea ended in a stalemate with clear fronts, Vietnam was a guerrilla conflict ending in a communist victory.
+Choices: Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved. ; Sea trade networks and an alphabet that spread to Greece.
 Why: Rome could replace losses. Hannibal's victories at Cannae did not break the alliance.
 
 Type: recall
 Q: What was the Pax Romana?
 A: Roughly two centuries of stability under Augustus and successors.
-Choices: A medieval alliance of northern European trading cities. ; Meiji leaders centralized quickly, while Qing reform was blocked by court politics.
+Choices: They ran a banking network and used wealth to dominate Florence. ; It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power.
 Why: Roman roads and law supported trade. Peace relied on a large army.
 
 Type: recall
 Q: What did the fall of Han China and Rome share?
 A: Plagues, frontier pressures, fiscal strain and political fragmentation.
-Choices: A Cold War contest in rockets and spaceflight, from Sputnik in 1957 to the 1969 Moon landing. ; Both sought control of central Europe and the Danube.
+Choices: Meiji leaders centralized quickly, while Qing reform was blocked by court politics. ; They ran a banking network and used wealth to dominate Florence.
 Why: Large empires struggled to pay for armies. China later reunified, Rome did not.
 
 Type: explain

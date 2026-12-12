@@ -41,53 +41,53 @@ Zanzibar City: Anchor Zanzibar City to Tanzania first, then to House of Wonders.
 Type: recall
 Q: Where is Entebbe, and what is it best known for?
 A: Uganda. An airport city on Lake Victoria.
-Choices: Mozambique. An Art Deco Indian Ocean capital. ; South Africa. Indian Ocean beaches and the largest African port.
+Choices: Sierra Leone. A natural harbour founded for freed slaves. ; Mozambique. An Art Deco Indian Ocean capital.
 Why: Entebbe sits on a coast, at about 0.05°N, 32.45°E. Place it on the map before you recall the country. Anchor Entebbe to Uganda first, then to what it is known for.
 
 Type: recall
 Q: Where is Kigali, and what is it best known for?
 A: Rwanda. One of Africa's cleanest cities, in the hills.
-Choices: Zimbabwe. A city of grand colonial buildings near Matobo hills. ; Liberia. Named for US president James Monroe.
+Choices: Côte d'Ivoire. West Africa's lagoon metropolis and main port. ; Senegal. The westernmost city of mainland Africa.
 Why: Kigali sits near mountains and as a national capital, at about 1.95°S, 30.05°E. Place it on the map before you recall the country. Anchor Kigali to Rwanda first, then to Kigali Genocide Memorial.
 
 Type: short
 Q: Where is Dar es Salaam, and what is it best known for?
 A: Tanzania. Tanzania's largest city and port.
-Choices: Swakopmund, Namibia. ; Nairobi, Kenya.
+Choices: Addis Ababa, Ethiopia. ; Asmara, Eritrea.
 Why: Dar es Salaam sits on a coast, as a major port and in a tropical climate, at about 6.8°S, 39.3°E. Place it on the map before you recall the country. Not Tanzania's official capital, which is Dodoma.
 
 Type: recall
 Q: Where is Zanzibar City, and what is it best known for?
 A: Tanzania. Stone Town's spice trade and Swahili heritage.
-Choices: Togo. A beach capital on the border with Ghana. ; Uganda. An airport city on Lake Victoria.
+Choices: South Africa. Indian Ocean beaches and the largest African port. ; Botswana. A fast-growing capital near the Kalahari.
 Why: Zanzibar City sits on an island, on a coast, with a historic old town and in a tropical climate, at about 6.15°S, 39.2°E. Place it on the map before you recall the country. Anchor Zanzibar City to Tanzania first, then to House of Wonders.
 
 Type: short
 Q: Which city is known for this: an airport city on Lake Victoria?
 A: Entebbe, Uganda.
 Also: Entebbe
-Choices: Pretoria, South Africa. ; Dakar, Senegal.
+Choices: Asmara, Eritrea. ; Stellenbosch, South Africa.
 Why: Entebbe sits on a coast, at about 0.05°N, 32.45°E. Place it on the map before you recall the country. Anchor Entebbe to Uganda first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: one of Africa's cleanest cities, in the hills?
 A: Kigali, Rwanda.
 Also: Kigali
-Choices: Yaoundé, Cameroon. ; Lagos, Nigeria.
+Choices: Namibia. Desert dunes meeting the Atlantic. ; Abidjan, Côte d'Ivoire.
 Why: Kigali sits near mountains and as a national capital, at about 1.95°S, 30.05°E. Place it on the map before you recall the country. Anchor Kigali to Rwanda first, then to Kigali Genocide Memorial.
 
 Type: short
 Q: Which city is known for this: tanzania's largest city and port?
 A: Dar es Salaam, Tanzania.
 Also: Dar es Salaam
-Choices: Lalibela, Ethiopia. ; Antananarivo, Madagascar.
+Choices: Arusha, Tanzania. ; Johannesburg, South Africa.
 Why: Dar es Salaam sits on a coast, as a major port and in a tropical climate, at about 6.8°S, 39.3°E. Place it on the map before you recall the country. Not Tanzania's official capital, which is Dodoma.
 
 Type: short
 Q: Which city is known for this: stone Town's spice trade and Swahili heritage?
 A: Zanzibar City, Tanzania.
 Also: Zanzibar City
-Choices: Asmara, Eritrea. ; Bulawayo, Zimbabwe.
+Choices: Antananarivo, Madagascar. ; Kigali, Rwanda.
 Why: Zanzibar City sits on an island, on a coast, with a historic old town and in a tropical climate, at about 6.15°S, 39.2°E. Place it on the map before you recall the country. Anchor Zanzibar City to Tanzania first, then to House of Wonders.
 
 Type: explain

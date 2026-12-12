@@ -62,49 +62,49 @@ Placebo and blinding: Hard when treatments are obvious.
 Type: recall
 Q: What is the replication crisis in psychology?
 A: Many published findings failed to reproduce when repeated.
-Choices: Many published psychology findings failed to reproduce in repeat studies. ; Neither participants nor researchers know group assignment, preventing expectation effects.
+Choices: Many people give wrong answers to match a group. ; People are less likely to help when others are present.
 Why: Small samples and p-hacking contributed. Preregistration and larger samples are fixes.
 
 Type: recall
 Q: What did Milgram's obedience study show?
 A: Most participants gave what they believed were severe shocks when told to by an authority.
-Choices: Group pressure for consensus suppresses critical evaluation. ; A change in choice architecture that steers behaviour without restricting options.
+Choices: Most participants obeyed authority even when told to give painful shocks. ; A precise description of how a concept is measured in a study.
 Why: Situations shape behaviour strongly. Ethics and later reanalysis complicate interpretation.
 
 Type: recall
 Q: Why is the Stanford prison experiment doubted?
 A: Participants were coached and the design lacked controls.
-Choices: Many people give an obviously wrong answer to match a group. ; Group pressure for consensus suppresses critical evaluation.
+Choices: Most participants gave what they believed were severe shocks when told to by an authority. ; Many published findings failed to reproduce when repeated.
 Why: Its famous conclusion is not reliable. Still taught as a cautionary tale about methods.
 
 Type: recall
 Q: What is the bystander effect?
 A: People are less likely to help when others are present.
-Choices: Many published psychology findings failed to reproduce in repeat studies. ; A precise description of how a concept is measured in a study.
+Choices: Most participants gave what they believed were severe shocks when told to by an authority. ; Many published psychology findings failed to reproduce in repeat studies.
 Why: Responsibility diffuses. Direct requests to one person break it.
 
 Type: recall
 Q: What did Asch's line experiments show?
 A: Many people give wrong answers to match a group.
-Choices: Neither participants nor researchers know group assignment, preventing expectation effects. ; Most participants obeyed authority even when told to give painful shocks.
+Choices: Reliability is consistency, validity is whether a measure captures what it should. ; Participants were coached and the design lacked controls.
 Why: Pressure fades with one ally. Private opinion may differ from public behaviour.
 
 Type: recall
 Q: Why can correlation not show cause in psychology studies?
 A: A third variable or reverse direction may explain the link.
-Choices: Many published findings failed to reproduce when repeated. ; Neither participants nor researchers know group assignment, preventing expectation effects.
+Choices: Many people give wrong answers to match a group. ; Neither participants nor researchers know group assignment, preventing expectation effects.
 Why: Experiments with random assignment test cause. Many findings are correlational.
 
 Type: recall
 Q: Why use double-blind designs?
 A: Neither participants nor researchers know group assignment, preventing expectation effects.
-Choices: Many people give an obviously wrong answer to match a group. ; Many published psychology findings failed to reproduce in repeat studies.
+Choices: Reliability is consistency, validity is whether a measure captures what it should. ; Most participants gave what they believed were severe shocks when told to by an authority.
 Why: Reduces bias. Hard when treatments are obvious.
 
 Type: recall
 Q: What was the replication crisis?
 A: Many published psychology findings failed to reproduce in repeat studies.
-Choices: Many people give wrong answers to match a group. ; A change in choice architecture that steers behaviour without restricting options.
+Choices: Many published findings failed to reproduce when repeated. ; Reliability is consistency, validity is whether a measure captures what it should.
 Why: Small samples, flexible analysis and publication bias inflated results. It prompted preregistration and larger samples.
 
 Type: explain

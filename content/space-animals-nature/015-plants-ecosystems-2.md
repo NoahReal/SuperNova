@@ -27,32 +27,32 @@ Wetlands: Marshes, bogs and swamps; filter water and store carbon.
 Type: short
 Q: Which plants & ecosystem fits this description: World's largest land biome, covers much of Canada.
 A: Boreal forest (taiga)
-Choices: Temperate forest ; Invasive species
+Choices: Keystone species ; Invasive species
 
 Type: short
 Q: Which plants & ecosystem fits this description: Treeless Arctic with permafrost.
 A: Tundra
-Choices: Wetlands ; Desert
+Choices: Endangered species ; Wetlands
 
 Type: short
 Q: Which plants & ecosystem fits this description: Canadian prairies, African savanna, Eurasian steppe.
 A: Grassland / prairie
-Choices: Desert ; Endangered species
+Choices: Photosynthesis ; Boreal forest (taiga)
 
 Type: short
 Q: Which plants & ecosystem fits this description: Less than 250 mm of rain per year.
 A: Desert
-Choices: Photosynthesis ; Grassland / prairie
+Choices: Food web ; Red oak
 
 Type: short
 Q: Which plants & ecosystem fits this description: Four seasons, Acadian forest of the Maritimes.
 A: Temperate forest
-Choices: National parks ; Invasive species
+Choices: Food web ; Sugar maple
 
 Type: short
 Q: Which plants & ecosystem fits this description: Marshes, bogs and swamps, filter water and store carbon.
 A: Wetlands
-Choices: Tundra ; Fungi
+Choices: Boreal forest (taiga) ; Grassland / prairie
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boreal forest (taiga), Tundra, Grassland / prairie, Desert).

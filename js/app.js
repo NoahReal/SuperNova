@@ -1,6 +1,6 @@
 // Supernova: screens and flow. Six screens: Welcome, Today, Lesson, Review, Course, Settings (+ Religious Studies reference pages).
 import { S, save, today, logToday, schedule, match, getIndex, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
-  LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate } from './core.js';
+  LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
 import { audioBar } from './audio.js';
 import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, coverArt, nova } from './visuals.js';
@@ -92,7 +92,7 @@ const STATUS = { taking: 'Taking', paused: 'Paused', done: 'Completed', started:
 function libCard(c, mode) {
   const st = courseStats(c), s = status(c), pct = st.total ? Math.round(st.done / st.total * 100) : 0, g = c.imported ? c.group : 'Deep courses';
   const inner = `<span class="lcover">${cover(c, g)}</span>
-    <span class="lbody"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons · ${c.units.length} units</span>
+    <span class="lbody"><b>${esc(c.title)}</b><span class="muted">${c.imported ? 'Starter · ' : ''}${c.lessons.length} lessons · ${c.units.length} units</span>
     ${st.done ? `<span class="lbar"><i style="width:${pct}%"></i></span>` : ''}${s ? `<span class="lstat ${s}">${STATUS[s]}${st.done && s !== 'done' ? ' · ' + pct + '%' : ''}</span>` : ''}</span>`;
   const data = `data-id="${c.id}" data-title="${esc((c.title + ' ' + g).toLowerCase())}" data-group="${esc(g)}" style="--accent:${c.accent}"`;
   if (mode === 'pick') return `<button class="lcard ${PICK.has(c.id) ? 'sel' : ''}" ${data} aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">${inner}<span class="box" aria-hidden="true"></span></button>`;
@@ -398,7 +398,7 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead" style="--accent:${c.accent}"><p class="eyebrow">Course</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
+  page('courses', `<div class="chead" style="--accent:${c.accent}"><p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
@@ -573,6 +573,7 @@ function settings() {
   page('settings', `<h1>Settings</h1>
   <section class="set"><h2>Your goal</h2>${goalForm()}</section>
   <section class="set"><h2>Your progress</h2><p>${lessonsDone} lessons passed, ${revs} reviews answered, ${Object.keys(S.log).length} days studied.</p>
+   <p class="muted">Supernova also keeps an automatic backup of each of the last 7 days in this browser.${backups().length ? ` Restore one: ${backups().map(b => `<button class="linkbtn" onclick="SN.restoreAuto('${b.d}')">${b.d}</button>`).join('')}` : ''}</p>
    <div class="actions"><button class="btn ghost" onclick="SN.export()">Download a backup</button><label class="btn ghost">Restore a backup<input type="file" accept=".json" hidden onchange="SN.import(this.files[0])"></label></div></section>
   <section class="set"><h2>Courses</h2><p><a href="#/courses">Choose your courses</a> (up to three).</p></section>
   <section class="set"><h2>AI tutor</h2><p class="muted">The tutor grades your written answers and explains sections differently. Inside Claude it needs nothing. Anywhere else, paste an Anthropic API key: it stays in this browser and is sent only to Anthropic.</p>
@@ -587,6 +588,7 @@ function settings() {
 }
 SN.export = () => { const b = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `supernova-backup-${today()}.json`; a.click(); };
 SN.import = f => f && f.text().then(t => { try { const o = JSON.parse(t); if (o.v !== 2) throw 0; replaceState(o); alert('Backup restored.'); location.hash = '#/'; } catch (e) { alert('That file is not a Supernova backup.'); } });
+SN.restoreAuto = d => { if (confirm(`Go back to your progress as it was on ${d}? Anything since then is replaced.`) && restoreBackup(d)) { alert('Restored.'); location.hash = '#/'; } };
 SN.saveKey = () => { const k = document.getElementById('tk').value.trim(); setKey(k || S.settings.tutorKey, document.getElementById('tm').value); alert('Saved.'); settings(); };
 SN.forgetKey = () => { setKey(''); settings(); };
 SN.theme = t => { S.settings.theme = t; save(); applyTheme(); };

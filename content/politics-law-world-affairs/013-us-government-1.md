@@ -26,34 +26,29 @@ Supreme Court: Nine justices appointed for life; judicial review (Marbury v. Mad
 ## Questions
 
 Type: short
-Q: Which us government fits this description: Written in 1787, world's oldest written national constitution still in use, 27 amendments.
-A: Constitution
-Choices: Midterm elections ; Supreme Court
-
-Type: short
 Q: Which us government fits this description: First 10 amendments: speech, religion, guns, due process and more.
 A: Bill of Rights
-Choices: Federalism ; Supreme Court
+Choices: Federalism ; President
 
 Type: short
 Q: Which us government fits this description: Legislative (Congress), executive (President), judicial (Supreme Court), checks and balances.
 A: Three branches
-Choices: President ; Impeachment
+Choices: Impeachment ; Bill of Rights
 
 Type: short
 Q: Which us government fits this description: Senate (100, two per state) and House of Representatives (435 by population).
 A: Congress
-Choices: Impeachment ; Filibuster
+Choices: Three branches ; President
 
 Type: short
 Q: Which us government fits this description: Head of state and government, four-year terms, two-term limit (22nd Amendment).
 A: President
-Choices: Constitution ; Three branches
+Choices: Impeachment ; Bill of Rights
 
 Type: short
 Q: Which us government fits this description: Nine justices appointed for life, judicial review (Marbury v. Madison).
 A: Supreme Court
-Choices: Congress ; Veto and override
+Choices: Filibuster ; Constitution
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constitution, Bill of Rights, Three branches, Congress).

@@ -33,47 +33,47 @@ Jake Guentzel: Clutch goal scorer and Cup winner with Pittsburgh.
 Type: short
 Q: Which players & legend fits this description: Dallas goal scorer.
 A: Jason Robertson
-Choices: Vladislav Tretiak ; Jack Eichel
+Choices: Don Cherry ; Lane Hutson
 
 Type: short
 Q: Which players & legend fits this description: Winnipeg sniper.
 A: Kyle Connor
-Choices: Don Cherry ; Jacques Plante
+Choices: Guy Lafleur ; Marie-Philip Poulin
 
 Type: short
 Q: Which players & legend fits this description: Long-time Winnipeg Jets centre.
 A: Mark Scheifele
-Choices: Jaromír Jágr ; Evgeni Malkin
+Choices: Brad Richards ; Sergei Fedorov
 
 Type: short
 Q: Which players & legend fits this description: Vancouver's skilled Swedish centre.
 A: Elias Pettersson
-Choices: Lane Hutson ; Terry Sawchuk
+Choices: Joe Sakic ; Gordie Howe
 
 Type: short
 Q: Which players & legend fits this description: Fiery two-way forward.
 A: J.T. Miller
-Choices: Henrik Sedin ; Sebastian Aho
+Choices: Nicklas Lidström ; Rod Brind'Amour
 
 Type: short
 Q: Which players & legend fits this description: Halifax-born agitator who won the 2011 Cup with Boston and the 2025 Cup with Florida.
 A: Brad Marchand
-Choices: Miro Heiskanen ; Zach Werenski
+Choices: Jaromír Jágr ; Peter Forsberg
 
 Type: short
 Q: Which players & legend fits this description: German playmaker in Ottawa.
 A: Tim Stützle
-Choices: Victor Hedman ; Nick Suzuki
+Choices: Mike Babcock ; Jon Cooper
 
 Type: short
 Q: Which players & legend fits this description: Young Detroit scorer.
 A: Lucas Raymond
-Choices: Quinn Hughes ; Zach Werenski
+Choices: Herb Brooks ; Ann-Renée Desbiens
 
 Type: short
 Q: Which players & legend fits this description: Clutch goal scorer and Cup winner with Pittsburgh.
 A: Jake Guentzel
-Choices: Bobby Hull ; Elias Pettersson
+Choices: Chris Pronger ; Zach Werenski
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jason Robertson, Kyle Connor, Mark Scheifele, Elias Pettersson).

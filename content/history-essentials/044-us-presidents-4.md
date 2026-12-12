@@ -31,42 +31,42 @@ Franklin D. Roosevelt: New Deal; WWII; only president elected four times.
 Type: short
 Q: Which us president fits this description: Spanish-American War, assassinated.
 A: William McKinley
-Choices: John F. Kennedy ; Dwight D. Eisenhower
+Choices: John Quincy Adams ; Benjamin Harrison
 
 Type: short
 Q: Which us president fits this description: Trust-buster, national parks, Panama Canal, Nobel Peace Prize.
 A: Theodore Roosevelt
-Choices: James Monroe ; Chester A. Arthur
+Choices: Andrew Johnson ; Chester A. Arthur
 
 Type: short
 Q: Which us president fits this description: Later Chief Justice.
 A: William Howard Taft
-Choices: Barack Obama ; Thomas Jefferson
+Choices: James Madison ; Donald Trump
 
 Type: short
 Q: Which us president fits this description: WWI, Fourteen Points, League of Nations, Federal Reserve.
 A: Woodrow Wilson
-Choices: James Buchanan ; Martin Van Buren
+Choices: Jimmy Carter ; Zachary Taylor
 
 Type: short
 Q: Which us president fits this description: Teapot Dome scandal, died in office.
 A: Warren G. Harding
-Choices: Benjamin Harrison ; Bill Clinton
+Choices: Grover Cleveland ; William McKinley
 
 Type: short
 Q: Which us president fits this description: Roaring Twenties.
 A: Calvin Coolidge
-Choices: Benjamin Harrison ; Martin Van Buren
+Choices: Richard Nixon ; Barack Obama
 
 Type: short
 Q: Which us president fits this description: Great Depression began.
 A: Herbert Hoover
-Choices: Andrew Johnson ; Richard Nixon
+Choices: Ronald Reagan ; Andrew Jackson
 
 Type: short
 Q: Which us president fits this description: New Deal, WWII, only president elected four times.
 A: Franklin D. Roosevelt
-Choices: Calvin Coolidge ; Millard Fillmore
+Choices: Barack Obama ; Theodore Roosevelt
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (William McKinley, Theodore Roosevelt, William Howard Taft, Woodrow Wilson).

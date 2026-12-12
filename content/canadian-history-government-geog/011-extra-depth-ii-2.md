@@ -65,49 +65,49 @@ Statute of Westminster: Dating it to 1982.
 Type: recall
 Q: What were the 1837 rebellions?
 A: Uprisings in Upper and Lower Canada demanding responsible government.
-Choices: A sea route through Arctic waters linking Atlantic and Pacific. ; Rapid secularization and modernization of Quebec in the 1960s.
+Choices: It gave dominions legislative independence from Britain. ; The 1970 FLQ kidnappings, leading to the War Measures Act.
 Why: They led to reform. Calling them successful wars.
 
 Type: recall
 Q: What did Lord Durham recommend?
 A: Responsible government and unification of the Canadas.
-Choices: The French colony in North America from 1534 to 1763. ; Explored the St Lawrence for France in the 1530s.
+Choices: The Medical Care Act of 1966 led to nationwide coverage by 1972. ; It gave dominions legislative independence from Britain.
 Why: It shaped reform. Recommending separation.
 
 Type: short
 Q: Who is considered the first Prime Minister?
 A: John A. Macdonald.
-Choices: Samuel de Champlain in 1608. ; 1980 and 1995.
+Choices: 1905. ; Samuel de Champlain in 1608.
 Why: He led Confederation. Naming Laurier.
 
 Type: recall
 Q: Why was the Canadian Pacific Railway built?
 A: To link British Columbia and bind the country together.
-Choices: British North America remained separate from the US. ; The French colony in North America from 1534 to 1763.
+Choices: A sea route through Arctic waters linking Atlantic and Pacific. ; A failed 1987 constitutional accord to bring Quebec into the constitution.
 Why: It was a condition of joining. Calling it a private whim.
 
 Type: recall
 Q: Who was Louis Riel?
 A: A Metis leader who led the Red River and North-West resistance.
-Choices: It allowed French civil law and Catholic religion. ; Explored the St Lawrence for France in the 1530s.
+Choices: A sea route through Arctic waters linking Atlantic and Pacific. ; Colonists who stayed loyal to Britain and moved north after the American Revolution.
 Why: He was executed in 1885. Calling him a Prime Minister.
 
 Type: short
 Q: When did Alberta and Saskatchewan become provinces?
 A: 1905.
-Choices: Six. ; 1999.
+Choices: Samuel de Champlain in 1608. ; Six.
 Why: The prairies grew with settlement. Dating it to 1867.
 
 Type: recall
 Q: Why is Vimy Ridge significant?
 A: Canadian forces captured it in 1917, a symbol of national unity.
-Choices: It gave dominions legislative independence from Britain. ; Colonists who stayed loyal to Britain and moved north after the American Revolution.
+Choices: Rapid secularization and modernization of Quebec in the 1960s. ; Responsible government and unification of the Canadas.
 Why: It became a national symbol. Placing it in WWII.
 
 Type: recall
 Q: What did the Statute of Westminster (1931) do?
 A: It gave dominions legislative independence from Britain.
-Choices: The 1970 FLQ kidnappings, leading to the War Measures Act. ; Responsible government and unification of the Canadas.
+Choices: A sea route through Arctic waters linking Atlantic and Pacific. ; A Metis leader who led the Red River and North-West resistance.
 Why: It confirmed autonomy. Dating it to 1982.
 
 Type: explain

@@ -53,37 +53,37 @@ Palm Islands: Natural.
 Type: recall
 Q: What is Itaipu?
 A: A huge hydro dam on the Brazil-Paraguay border.
-Choices: A huge hydroelectric development in northern Quebec. ; One of the world's largest nuclear plants, in Ontario.
+Choices: A concrete arch dam on the Colorado River finished in 1936. ; Continuous minimum supply, such as nuclear or hydro.
 Why: Shared. India.
 
 Type: short
 Q: What is the Burj Khalifa?
 A: The world's tallest building, in Dubai.
-Choices: Complexity, optimism bias and scope change. ; Artificial islands in Dubai.
+Choices: A highway across all ten provinces. ; 60 Hz.
 Why: 828 m. Taipei.
 
 Type: short
 Q: Why do mega projects overrun budgets?
 A: Complexity, optimism bias and scope change.
-Choices: The world's tallest building, in Dubai. ; A large hydro station in Labrador.
+Choices: It depends on weather. ; Delays and cost overruns are common.
 Why: Flyvbjerg. Perfect.
 
 Type: short
 Q: What is the cost issue with big nuclear builds?
 A: Delays and cost overruns are common.
-Choices: Intermittency and storage needs. ; It depends on weather.
+Choices: Artificial islands in Dubai. ; The world's tallest building, in Dubai.
 Why: Hinkley Point C. On time.
 
 Type: recall
 Q: What is the Gotthard Base Tunnel?
 A: The world's longest railway tunnel, in Switzerland.
-Choices: A cascading failure affecting Ontario and the US. ; The world's largest hydropower station, in China.
+Choices: Pumping water uphill to store energy for later. ; A system of locks letting ships reach the Great Lakes.
 Why: 57 km. France.
 
 Type: short
 Q: What are the Palm Islands?
 A: Artificial islands in Dubai.
-Choices: Delays and cost overruns are common. ; A highway across all ten provinces.
+Choices: Complexity, optimism bias and scope change. ; Levelized cost of electricity.
 Why: Reclamation. Natural.
 
 Type: explain

@@ -75,55 +75,55 @@ Magnetic field: Saying the crust makes it.
 Type: recall
 Q: What causes most tsunamis?
 A: Sudden seafloor displacement, usually by undersea earthquakes.
-Choices: A warming of the equatorial Pacific that changes weather worldwide. ; A supercontinent that began breaking up about 200 million years ago.
+Choices: A large ecological area defined by climate and typical life. ; About 10 times larger wave amplitude and roughly 32 times more energy.
 Why: Waves grow as they approach shore. Blaming wind.
 
 Type: recall
 Q: What happens at a mid-ocean ridge?
 A: New crust forms as plates move apart.
-Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; Gases trap heat in the atmosphere, keeping Earth warm.
+Choices: By cooling and hardening of magma or lava. ; Crust, mantle, outer core and inner core.
 Why: It drives seafloor spreading. Saying crust is destroyed there.
 
 Type: recall
 Q: What is subduction?
 A: One plate sinks beneath another into the mantle.
-Choices: Past atmosphere and temperature from trapped air and layers. ; From buried ancient organisms under heat and pressure over millions of years.
+Choices: A meteor is the streak of light, a meteorite is a piece that reaches the ground. ; Around 3.5 billion years ago or earlier.
 Why: It builds volcanic arcs and trenches. Thinking plates collide without sinking.
 
 Type: recall
 Q: What is a mass extinction?
 A: A short period when a large share of species disappear.
-Choices: They carve valleys and carry debris as they move. ; Rock or sediment that stores and carries groundwater.
+Choices: A meteor is the streak of light, a meteorite is a piece that reaches the ground. ; The expansion of the universe from a hot dense early state.
 Why: Earth has had five major ones. Calling any extinction mass.
 
 Type: recall
 Q: When did the first life appear?
 A: Around 3.5 billion years ago or earlier.
-Choices: A region where gravity is so strong that nothing, including light, escapes. ; Weathering breaks rock down, erosion moves the pieces.
+Choices: A supercontinent that began breaking up about 200 million years ago. ; Comets are icy and develop tails near the Sun, asteroids are mainly rocky.
 Why: Life has long shaped Earth. Dating it to dinosaurs.
 
 Type: short
 Q: When did non-avian dinosaurs go extinct?
 A: About 66 million years ago.
-Choices: By compaction and cementing of sediments. ; Divergent, convergent and transform.
+Choices: About 4.5 billion years. ; Warm ocean water.
 Why: An asteroid impact is a leading cause. Placing humans alongside them.
 
 Type: recall
 Q: What is the solar wind?
 A: A stream of charged particles from the Sun.
-Choices: By cooling and hardening of magma or lava. ; Around 3.5 billion years ago or earlier.
+Choices: A supercontinent that began breaking up about 200 million years ago. ; A large ecological area defined by climate and typical life.
 Why: It causes auroras. Confusing with weather wind.
 
 Type: recall
 Q: What causes auroras?
 A: Solar particles hitting Earth's atmosphere guided by the magnetic field.
-Choices: Crust, mantle, outer core and inner core. ; It is replenished naturally on human time scales.
+Choices: It is replenished naturally on human time scales. ; By measuring the decay of unstable isotopes at known half-lives.
 Why: They show space weather. Calling it reflected light.
 
 Type: recall
 Q: What produces Earth's magnetic field?
 A: Moving liquid iron in the outer core.
-Choices: Comets are icy and develop tails near the Sun, asteroids are mainly rocky. ; Crust, mantle, outer core and inner core.
+Choices: Cold air pushes under warm air, often bringing storms. ; A warming of the equatorial Pacific that changes weather worldwide.
 Why: It shields life from solar particles. Saying the crust makes it.
 
 Type: explain

@@ -53,37 +53,37 @@ Palliative care: Calling it giving up.
 Type: recall
 Q: What distinguishes acute from chronic illness?
 A: Acute is sudden and short, chronic is long-lasting.
-Choices: A study randomly assigning participants to treatment or control. ; Indirect protection when enough people are immune.
+Choices: Indirect protection when enough people are immune. ; A study randomly assigning participants to treatment or control.
 Why: Management differs. Using severity.
 
 Type: recall
 Q: What is prognosis?
 A: The likely course and outcome of a disease.
-Choices: Indirect protection when enough people are immune. ; They train the immune system to recognize a pathogen.
+Choices: A study randomly assigning participants to treatment or control. ; Neither participants nor researchers know who gets treatment.
 Why: It guides decisions. Naming the cause.
 
 Type: short
 Q: What is etiology?
 A: The cause of a disease.
-Choices: Overuse selects for resistant bacteria. ; Systematic reviews and meta-analyses.
+Choices: About 120 over 80 mmHg. ; Systematic reviews and meta-analyses.
 Why: It guides prevention. Naming symptoms.
 
 Type: short
 Q: What does informed consent require?
 A: Capacity, information and voluntariness.
-Choices: Disease prevalence along with test accuracy. ; 60 to 100 beats per minute.
+Choices: 60 to 100 beats per minute. ; About 120 over 80 mmHg.
 Why: It respects autonomy. A signature only.
 
 Type: short
 Q: What are the four principles of medical ethics?
 A: Autonomy, beneficence, non-maleficence and justice.
-Choices: About 120 over 80 mmHg. ; People treated for one to benefit.
+Choices: False positives and overdiagnosis. ; Disease prevalence along with test accuracy.
 Why: They guide choices. Naming three.
 
 Type: recall
 Q: What is palliative care?
 A: Care focusing on symptom relief and quality of life.
-Choices: Temperature, pulse, respiratory rate, blood pressure and oxygen saturation. ; The likely course and outcome of a disease.
+Choices: A study randomly assigning participants to treatment or control. ; The proportional drop in risk with treatment.
 Why: It is not only end of life. Calling it giving up.
 
 Type: explain

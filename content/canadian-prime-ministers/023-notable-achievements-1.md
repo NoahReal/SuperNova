@@ -68,49 +68,49 @@ Alexander Mackenzie: Royal Military College: Many policies span governments; thi
 Type: short
 Q: Which prime minister is linked to Confederation (led the drive to create the Dominion of Canada in 1867)?
 A: John A. Macdonald.
-Choices: Jean Chrétien. ; Arthur Meighen.
+Choices: Kim Campbell. ; John Thompson.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Canadian Pacific Railway (drove the transcontinental railway completed in 1885)?
 A: John A. Macdonald.
-Choices: Lester B. Pearson. ; Criminal Code, Bering Sea arbitration
+Choices: Alberta and Saskatchewan, Naval Service Act ; Criminal Code, Bering Sea arbitration
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to National Policy (1879 protective tariffs to build Canadian industry)?
 A: John A. Macdonald.
-Choices: Manitoba Schools Question, Cabinet revolt ; Paul Martin.
+Choices: R. B. Bennett. ; Canada-US Free Trade Agreement, GST
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to North-West Mounted Police (founded in 1873 to police the west)?
 A: John A. Macdonald.
-Choices: First World War leadership, Conscription ; Maple Leaf flag, Medicare
+Choices: Paul Martin. ; Louis St. Laurent.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things John A. Macdonald is remembered for.
 A: Confederation, Canadian Pacific Railway
-Choices: Stephen Harper. ; William Lyon Mackenzie King.
+Choices: Louis St. Laurent. ; John Diefenbaker.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Supreme Court of Canada (created by the Supreme Court Act of 1875)?
 A: Alexander Mackenzie.
-Choices: Official Languages Act, Constitution Act 1982 ; Shortest term, Nova Scotia premier
+Choices: Stephen Harper. ; Maple Leaf flag, Medicare
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Secret ballot (introduced in federal elections in 1874)?
 A: Alexander Mackenzie.
-Choices: Old age pensions, Unemployment insurance ; Bank of Canada, CBC precursor
+Choices: Pierre Trudeau. ; Brian Mulroney.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Royal Military College (founded at Kingston in 1876)?
 A: Alexander Mackenzie.
-Choices: Louis St. Laurent. ; First woman PM, Gun control
+Choices: Canada-US Free Trade Agreement, GST ; Shortest term, Nova Scotia premier
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

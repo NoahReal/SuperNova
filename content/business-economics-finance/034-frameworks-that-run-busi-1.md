@@ -74,43 +74,43 @@ Why: Combines internal and external factors. Lists without action are useless.
 Type: recall
 Q: What are Porter's five forces?
 A: Rivalry, new entrants, substitutes, buyer power and supplier power.
-Choices: Average cost falls as output rises because fixed costs are spread. ; The revenue and cost of one customer, including CAC and lifetime value.
+Choices: Bootstrapping, angels, venture capital and loans or grants. ; The steady yearly growth rate that links a start value to an end value over time.
 Why: They determine industry profitability. Static view of changing industries.
 
 Type: recall
 Q: What are economies of scale?
 A: Average cost falls as output rises because fixed costs are spread.
-Choices: A product becomes more valuable as more people use it. ; Assets, liabilities and equity at a moment in time.
+Choices: The premium paid over fair value of assets in an acquisition. ; Bootstrapping, angels, venture capital and loans or grants.
 Why: Bulk buying and specialization help. Beyond a point, diseconomies appear.
 
 Type: recall
 Q: What are network effects?
 A: A product becomes more valuable as more people use it.
-Choices: The added value a brand name gives a product. ; Assets, liabilities and equity at a moment in time.
+Choices: Converting future money to present value using a rate. ; The revenue and cost of one customer, including CAC and lifetime value.
 Why: Social networks and marketplaces benefit. Winner-take-most markets can entrench power.
 
 Type: recall
 Q: What is the difference between gross and net margin?
 A: Gross margin is revenue minus cost of goods, net margin is after all expenses and taxes.
-Choices: A corporation is a separate legal entity with limited liability, a sole proprietorship is not. ; Taking more risk because someone else bears the cost.
+Choices: By raising interest rates to cool borrowing and spending. ; Funds back risky startups hoping a few big winners return the fund.
 Why: Shows profit at different levels. High gross margin can hide heavy overhead.
 
 Type: recall
 Q: What does discounting mean?
 A: Converting future money to present value using a rate.
-Choices: Assets, liabilities and equity at a moment in time. ; Every resource used on one project can't be used on another.
+Choices: Funds back risky startups hoping a few big winners return the fund. ; When demand is inelastic, such as necessities or brands with loyalty.
 Why: Money today can earn returns. Choice of discount rate drives results.
 
 Type: recall
 Q: What is the bullwhip effect?
 A: Small demand changes amplify up the supply chain into big swings in orders.
-Choices: Average cost falls as output rises because fixed costs are spread. ; The added value a brand name gives a product.
+Choices: Converting future money to present value using a rate. ; The simplest version that tests a core assumption with real customers.
 Why: Each stage over-orders for safety. Information sharing reduces it.
 
 Type: recall
 Q: How does opportunity cost shape strategy?
 A: Every resource used on one project can't be used on another.
-Choices: Gross margin is revenue minus cost of goods, net margin is after all expenses and taxes. ; Converting future money to present value using a rate.
+Choices: Rivalry, new entrants, substitutes, buyer power and supplier power. ; Bootstrapping, angels, venture capital and loans or grants.
 Why: Compare to the best alternative. Ignoring it hides real costs.
 
 Type: explain

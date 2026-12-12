@@ -31,42 +31,42 @@ AlphaGo: AI beats Go champion.
 Type: short
 Q: Which tech timeline fits this description: Search revolution.
 A: Google founded
-Choices: Mobile phone call ; Internet (TCP/IP) goes live
+Choices: Television ; Facebook
 
 Type: short
 Q: Which tech timeline fits this description: Mobile email era began in Waterloo.
 A: BlackBerry email pager
-Choices: Television ; Google founded
+Choices: Windows 95, Amazon, eBay ; ChatGPT
 
 Type: short
 Q: Which tech timeline fits this description: Social media era.
 A: Facebook
-Choices: Apple founded ; Analytical Engine designed
+Choices: GPT-4, Claude, Gemini ; Android and App Store
 
 Type: short
 Q: Which tech timeline fits this description: Online video.
 A: YouTube
-Choices: Apple founded ; Macintosh
+Choices: Television ; GPT-4, Claude, Gemini
 
 Type: short
 Q: Which tech timeline fits this description: Smartphone revolution.
 A: iPhone
-Choices: AI agents and data-centre boom ; AlexNet
+Choices: AlexNet ; World Wide Web
 
 Type: short
 Q: Which tech timeline fits this description: Mobile apps ecosystem, Bitcoin paper.
 A: Android and App Store
-Choices: iPhone ; AI agents and data-centre boom
+Choices: Transformer paper ; iPhone
 
 Type: short
 Q: Which tech timeline fits this description: Deep learning breakthrough.
 A: AlexNet
-Choices: Android and App Store ; IBM PC
+Choices: BlackBerry email pager ; Windows 95, Amazon, eBay
 
 Type: short
 Q: Which tech timeline fits this description: AI beats Go champion.
 A: AlphaGo
-Choices: iPhone ; Facebook
+Choices: Macintosh ; ENIAC
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Google founded, BlackBerry email pager, Facebook, YouTube).

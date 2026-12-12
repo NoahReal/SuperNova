@@ -31,42 +31,42 @@ Converse: The reversed conditional "if Q then P", not equivalent to the original
 Type: short
 Q: Which item fits this description: A strong inductive argument with true premises
 A: Cogent argument
-Choices: Inductive argument ; Inductive generalization
+Choices: Reductio ad absurdum ; Converse
 
 Type: short
 Q: Which item fits this description: A deductive argument with two premises and a conclusion
 A: Syllogism
-Choices: Deductive argument ; Argument from analogy
+Choices: Falsifiability ; Reductio ad absurdum
 
 Type: short
 Q: Which item fits this description: If it rains, the ground is wet, it rains, so it's wet
 A: Modus ponens
-Choices: Syllogism ; Argument
+Choices: Hanlon's razor ; Disjunction
 
 Type: short
 Q: Which item fits this description: If it rained, the ground is wet, it's dry, so it didn't rain
 A: Modus tollens
-Choices: Falsifiability ; Valid argument
+Choices: Modus ponens ; Biconditional
 
 Type: short
 Q: Which item fits this description: If it rains, the ground is wet, it's wet, so it rained
 A: Affirming the consequent
-Choices: Occam's razor ; Biconditional
+Choices: Inductive generalization ; Truth table
 
 Type: short
 Q: Which item fits this description: If it rains, the ground is wet, it didn't rain, so it's dry
 A: Denying the antecedent
-Choices: Argument ; De Morgan's laws
+Choices: Biconditional ; Law of identity
 
 Type: short
 Q: Which item fits this description: The statement "if not Q then not P", logically equivalent to "if P then Q"
 A: Contrapositive
-Choices: Modus tollens ; Burden of proof
+Choices: Contradiction ; Modus tollens
 
 Type: short
 Q: Which item fits this description: The reversed conditional "if Q then P", not equivalent to the original
 A: Converse
-Choices: Premise ; Modus tollens
+Choices: Abductive reasoning ; Modus tollens
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cogent argument, Syllogism, Modus ponens, Modus tollens).

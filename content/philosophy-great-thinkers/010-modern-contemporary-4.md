@@ -41,25 +41,25 @@ Ethics of care: Can conflict with impartial justice.
 Type: recall
 Q: What does the trolley problem illustrate?
 A: Tension between consequentialist and duty-based intuitions about killing versus letting die.
-Choices: Belief in God no longer anchors Western values, leaving a need to create meaning. ; A revolution in a field's basic framework, described by Kuhn.
+Choices: Intuitions about doing harm versus allowing it. ; Moral thinking centred on relationships and responsibility to those dependent on us.
 Why: Pulling a lever feels different from pushing a person. Thought experiments may not map to real choices.
 
 Type: recall
 Q: What is Peter Singer's argument on animals?
 A: Interests, including suffering, matter regardless of species, so animal suffering counts.
-Choices: Traditional religious foundations of morality had lost credibility, creating a crisis of values. ; The clash between our search for meaning and a silent universe.
+Choices: If a machine can converse indistinguishably from a human, treat it as thinking. ; An idea is true if it works in practice and survives inquiry.
 Why: Equal consideration of similar interests. Critics reject extending moral status this far.
 
 Type: recall
 Q: What do feminist philosophers examine?
 A: How gender shapes knowledge, ethics and politics.
-Choices: Meaning comes from use in language games. ; Manipulating symbols by rules is not understanding.
+Choices: If a machine can converse indistinguishably from a human, treat it as thinking. ; Science proceeds by normal science within paradigms punctuated by revolutions.
 Why: They question assumptions that male experience is universal. Approaches differ widely.
 
 Type: recall
 Q: What is the ethics of care?
 A: Moral thinking centred on relationships and responsibility to those dependent on us.
-Choices: Belief in God no longer anchors Western values, leaving a need to create meaning. ; If a machine can converse indistinguishably from a human, treat it as thinking.
+Choices: A theory is scientific only if it can be falsified by evidence. ; Existence precedes essence, so we create meaning through choices.
 Why: Care and context matter alongside abstract principles. Can conflict with impartial justice.
 
 Type: explain

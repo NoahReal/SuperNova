@@ -27,32 +27,32 @@ Theodicy: Explaining why God permits evil.
 Type: short
 Q: Which theology term fits this description: Earthly incarnation of a deity, such as Krishna as Vishnu.
 A: Avatar
-Choices: Ahimsa ; Tawhid
+Choices: Karma ; Moksha
 
 Type: short
 Q: Which theology term fits this description: Complementary opposing forces.
 A: Yin and yang
-Choices: Pantheism ; Eschatology
+Choices: Atheism ; Moksha
 
 Type: short
 Q: Which theology term fits this description: Spirits or divine presences in nature.
 A: Kami
-Choices: Atheism ; Apologetics
+Choices: Atman and Brahman ; Agnosticism
 
 Type: short
 Q: Which theology term fits this description: Beliefs about the end times and final judgement.
 A: Eschatology
-Choices: Theodicy ; Covenant
+Choices: Atman and Brahman ; Agnosticism
 
 Type: short
 Q: Which theology term fits this description: Rational defence of a faith.
 A: Apologetics
-Choices: Atman and Brahman ; Nirvana
+Choices: Ahimsa ; Original sin
 
 Type: short
 Q: Which theology term fits this description: Explaining why God permits evil.
 A: Theodicy
-Choices: Avatar ; Sharia
+Choices: Atman and Brahman ; Incarnation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Avatar, Yin and yang, Kami, Eschatology).

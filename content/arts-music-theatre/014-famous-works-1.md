@@ -32,42 +32,42 @@ Mona Lisa: Woman with a famous faint smile; the world's most famous painting.
 Type: short
 Q: Which famous work fits this description: Tiny limestone figure of a woman, one of the oldest artworks.
 A: Venus of Willendorf
-Choices: Lascaux cave paintings ; The Jack Pine
+Choices: The Night Watch ; Lascaux cave paintings
 
 Type: short
 Q: Which famous work fits this description: Hundreds of painted horses, bulls and deer.
 A: Lascaux cave paintings
-Choices: Las Meninas ; Nighthawks
+Choices: Nighthawks ; Sunflowers
 
 Type: short
 Q: Which famous work fits this description: Painted bust of the Egyptian queen.
 A: Bust of Nefertiti
-Choices: Las Meninas ; The Great Wave off Kanagawa
+Choices: Liberty Leading the People ; The School of Athens
 
 Type: short
 Q: Which famous work fits this description: Armless Greek marble goddess.
 A: Venus de Milo
-Choices: Statue of Liberty ; Venus of Willendorf
+Choices: Liberty Leading the People ; Christ the Redeemer
 
 Type: short
 Q: Which famous work fits this description: Headless winged goddess on a ship's prow.
 A: Winged Victory of Samothrace
-Choices: Campbell's Soup Cans ; The Garden of Earthly Delights
+Choices: Fountain ; Wanderer above the Sea of Fog
 
 Type: short
 Q: Which famous work fits this description: Goddess Venus arriving on a shell.
 A: The Birth of Venus
-Choices: The Jack Pine ; The Thinker
+Choices: The Great Wave off Kanagawa ; Girl with a Pearl Earring
 
 Type: short
 Q: Which famous work fits this description: Jesus announcing a betrayal to the apostles, a mural.
 A: The Last Supper
-Choices: The Jack Pine ; Sunflowers
+Choices: Sunflowers ; Christ the Redeemer
 
 Type: short
 Q: Which famous work fits this description: Woman with a famous faint smile, the world's most famous painting.
 A: Mona Lisa
-Choices: American Gothic ; Guernica
+Choices: The Third of May 1808 ; The Scream
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venus of Willendorf, Lascaux cave paintings, Bust of Nefertiti, Venus de Milo).

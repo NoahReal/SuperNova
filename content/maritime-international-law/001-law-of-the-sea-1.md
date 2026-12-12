@@ -56,25 +56,25 @@ Why: States have sovereignty over waters, seabed and airspace to that limit, wit
 Type: recall
 Q: What is an Exclusive Economic Zone?
 A: A zone up to 200 nautical miles from the coast where the state controls resources.
-Choices: They assert rights of passage against excessive claims. ; A right to pass through international straits, including submerged and overflight.
+Choices: Islands may generate territorial seas and EEZs, giving rights over fish, oil and shipping lanes. ; They assert rights of passage against excessive claims.
 Why: Coastal states can fish, drill and mine there, while ships may still sail freely. Overlapping zones and disputed islands create conflicts (South China Sea).
 
 Type: recall
 Q: Why do naval powers conduct freedom of navigation operations?
 A: They assert rights of passage against excessive claims.
-Choices: Islands may generate territorial seas and EEZs, giving rights over fish, oil and shipping lanes. ; A zone up to 200 nautical miles from the coast where the state controls resources.
+Choices: A zone up to 200 nautical miles from the coast where the state controls resources. ; Twelve nautical miles from the baseline, under UNCLOS.
 Why: International law is reinforced by practice, so unchallenged claims may become accepted. Operations can raise tensions and may be seen as provocations.
 
 Type: recall
 Q: What is transit passage?
 A: A right to pass through international straits, including submerged and overflight.
-Choices: A zone up to 200 nautical miles from the coast where the state controls resources. ; Twelve nautical miles from the baseline, under UNCLOS.
+Choices: A zone up to 200 nautical miles from the coast where the state controls resources. ; They assert rights of passage against excessive claims.
 Why: It protects trade and military mobility through chokepoints. Coastal states bear risks of pollution and security without controlling traffic.
 
 Type: recall
 Q: Why are tiny reefs so contested?
 A: Islands may generate territorial seas and EEZs, giving rights over fish, oil and shipping lanes.
-Choices: A zone up to 200 nautical miles from the coast where the state controls resources. ; They assert rights of passage against excessive claims.
+Choices: A zone up to 200 nautical miles from the coast where the state controls resources. ; Twelve nautical miles from the baseline, under UNCLOS.
 Why: Under UNCLOS, rocks that cannot sustain habitation have no EEZ, but features are disputed. Artificial island building and the 2016 tribunal ruling remain unresolved by force.
 
 Type: explain

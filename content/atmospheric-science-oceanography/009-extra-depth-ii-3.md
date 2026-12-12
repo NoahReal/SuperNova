@@ -65,49 +65,49 @@ Ocean acidification: Oil.
 Type: short
 Q: What is the North Atlantic Oscillation?
 A: A pressure pattern affecting Atlantic weather.
-Choices: The Atlantic overturning circulation. ; Wind blowing over water.
+Choices: Warm Pacific waters affecting global weather. ; Sudden seafloor displacement from quakes.
 Why: Winters. Daily.
 
 Type: recall
 Q: What is the Gulf Stream?
 A: A warm Atlantic current warming Western Europe.
-Choices: A rotating column of air touching the ground. ; It traps far more heat per molecule than CO2.
+Choices: The bay's shape resonates with tidal timing. ; A cold current flowing south off eastern Canada.
 Why: Heat transport. Cold.
 
 Type: recall
 Q: What is the Labrador Current?
 A: A cold current flowing south off eastern Canada.
-Choices: The lowest atmospheric layer where weather occurs. ; Rising air cools and water vapour condenses on particles.
+Choices: Deflection of moving air or water due to Earth's rotation. ; A boundary where cold air replaces warm air.
 Why: Fog. Warm.
 
 Type: recall
 Q: What is thermohaline circulation?
 A: Ocean circulation driven by temperature and salinity.
-Choices: It traps far more heat per molecule than CO2. ; A boundary where cold air replaces warm air.
+Choices: Cold nutrient-rich water rising to the surface. ; A rotating column of air touching the ground.
 Why: Conveyor. Wind.
 
 Type: short
 Q: What is AMOC?
 A: The Atlantic overturning circulation.
-Choices: Trapped air bubbles record past gases. ; A change in Earth's energy balance.
+Choices: Orbital changes driving ice ages. ; Cooler than normal eastern Pacific waters.
 Why: Climate risk. Wind.
 
 Type: recall
 Q: What is upwelling?
 A: Cold nutrient-rich water rising to the surface.
-Choices: Deflection of moving air or water due to Earth's rotation. ; Ocean circulation driven by temperature and salinity.
+Choices: A seasonal wind reversal bringing heavy rain. ; A warm Atlantic current warming Western Europe.
 Why: Fisheries. Sinking.
 
 Type: short
 Q: What is the average ocean salinity?
 A: About 35 parts per thousand.
-Choices: A change in Earth's energy balance. ; Warm Pacific waters affecting global weather.
+Choices: Warm Pacific waters affecting global weather. ; Thermal expansion and melting ice.
 Why: Salt. 10.
 
 Type: short
 Q: What causes ocean acidification?
 A: Seawater absorbing carbon dioxide.
-Choices: Warming from doubling CO2. ; Orbital changes driving ice ages.
+Choices: The Atlantic overturning circulation. ; Hurricane wind intensity.
 Why: Corals. Oil.
 
 Type: explain

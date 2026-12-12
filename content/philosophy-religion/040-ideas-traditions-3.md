@@ -65,49 +65,49 @@ Theory of forms: Aristotle objected to separate forms.
 Type: recall
 Q: What did Nietzsche mean by God is dead?
 A: Traditional religious values lost authority, leaving a need to create new meaning.
-Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness.
+Choices: Filial piety, social harmony and moral cultivation. ; If God is all-good and all-powerful, why is there suffering?
 Why: Modern science undercut belief. He feared nihilism.
 
 Type: recall
 Q: What is the categorical imperative?
 A: Act only on principles you could will as universal laws.
-Choices: Filial piety, social harmony and moral cultivation. ; Empiricists say knowledge comes from experience, rationalists from reason.
+Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; Agnostics hold that God's existence is unknown, atheists disbelieve.
 Why: Treat people as ends, not merely as means. Rigid in conflicts of duties.
 
 Type: recall
 Q: How do Eastern and Western traditions often differ?
 A: Western philosophy stresses analysis and debate, Eastern often stresses harmony and practice.
-Choices: Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone. ; Separation of religion and state, ensuring neutrality in public institutions.
+Choices: Filial piety, social harmony and moral cultivation. ; How mental states relate to physical brain states.
 Why: Generalizations hide variety. Both overlap in ethics.
 
 Type: recall
 Q: How do religions ground ethics?
 A: Many ground ethics in divine command, natural law or compassion and karma.
-Choices: Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness. ; Past patterns do not logically guarantee future ones, as Hume argued.
+Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; If every event is caused, can choices be free? Compatibilists say yes, determinists say no.
 Why: Sacred texts and tradition supply rules. Interpretations differ within each faith.
 
 Type: recall
 Q: What is Aristotle's golden mean?
 A: Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness.
-Choices: Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone. ; If God is all-good and all-powerful, why is there suffering?
+Choices: The principle that intentional actions have consequences shaping future lives. ; The natural way underlying all things, in the Tao Te Ching.
 Why: Practical wisdom finds the mean. The mean differs by person and situation.
 
 Type: recall
 Q: What is the problem of induction?
 A: Past patterns do not logically guarantee future ones, as Hume argued.
-Choices: Act only on principles you could will as universal laws. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
+Choices: Filial piety, social harmony and moral cultivation. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
 Why: Science relies on assumed uniformity. Pragmatic success does not prove it.
 
 Type: recall
 Q: What is the free will debate?
 A: If every event is caused, can choices be free? Compatibilists say yes, determinists say no.
-Choices: How mental states relate to physical brain states. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
+Choices: Filial piety, social harmony and moral cultivation. ; It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.
 Why: Compatibilism redefines freedom as acting on your own desires. Neuroscience raises new questions.
 
 Type: recall
 Q: What is Plato's theory of forms?
 A: Perfect abstract forms exist beyond the physical world, and physical things imitate them.
-Choices: It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
+Choices: It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
 Why: Forms explain universals like beauty. Aristotle objected to separate forms.
 
 Type: explain

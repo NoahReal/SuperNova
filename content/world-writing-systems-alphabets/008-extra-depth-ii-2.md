@@ -65,49 +65,49 @@ Simplified: Traditional.
 Type: recall
 Q: What is an abugida?
 A: A script where consonants carry an inherent vowel.
-Choices: It was an ancestor of Greek and Latin letters. ; A tactile writing system using raised dots.
+Choices: A tactile writing system using raised dots. ; A standard assigning code points to characters of most scripts.
 Why: Devanagari. Alphabet.
 
 Type: short
 Q: Which languages use Devanagari?
 A: Hindi, Sanskrit and Nepali.
-Choices: Ancient Egyptian pictorial writing. ; The conventions for spelling a language.
+Choices: A script writing consonants only. ; It is a unique alphabet.
 Why: Hanging line. Thai.
 
 Type: short
 Q: What is notable about Thai script?
 A: It has no spaces between words.
-Choices: It added vowel letters. ; Two letters representing one sound.
+Choices: Alternating direction by line. ; It allowed decipherment of hieroglyphs.
 Why: Abugida. Latin.
 
 Type: recall
 Q: What is a syllabary?
 A: A script where each symbol represents a syllable.
-Choices: A script where consonants carry an inherent vowel. ; A standard assigning code points to characters of most scripts.
+Choices: A writing system for Cree, Inuktitut and others. ; A standard assigning code points to characters of most scripts.
 Why: Kana. Alphabet.
 
 Type: short
 Q: What are hiragana and katakana?
 A: Japanese syllabaries.
-Choices: Morphemes or words, not sounds alone. ; Reduced-stroke forms used in mainland China.
+Choices: It added vowel letters. ; Alternating direction by line.
 Why: Katakana for foreign words. Alphabets.
 
 Type: short
 Q: What is kanji?
 A: Chinese characters used in Japanese.
-Choices: An early Irish alphabet of notches. ; Japanese syllabaries.
+Choices: Reduced-stroke forms used in mainland China. ; Russian, Ukrainian, Bulgarian and others.
 Why: Meaning symbols. Letters.
 
 Type: short
 Q: What do Chinese characters represent?
 A: Morphemes or words, not sounds alone.
-Choices: Latin. ; A romanization system for Mandarin.
+Choices: Japanese syllabaries. ; It standardized spelling and spread literacy.
 Why: Logographic. Alphabet.
 
 Type: short
 Q: What are simplified Chinese characters?
 A: Reduced-stroke forms used in mainland China.
-Choices: Chinese characters used in Japanese. ; Dots and dashes encoding letters.
+Choices: Mesrop Mashtots around 405. ; It has no spaces between words.
 Why: 1950s. Traditional.
 
 Type: explain

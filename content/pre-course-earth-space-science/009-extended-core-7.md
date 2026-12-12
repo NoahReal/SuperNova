@@ -75,55 +75,55 @@ Magnetic field: Saying the crust makes it.
 Type: recall
 Q: What causes most tsunamis?
 A: Sudden seafloor displacement, usually by undersea earthquakes.
-Choices: Past life, environments and relative ages of rock layers. ; The Moon passes between the Sun and Earth, blocking sunlight.
+Choices: Comets are icy and develop tails near the Sun, asteroids are mainly rocky. ; Crust, mantle, outer core and inner core.
 Why: Waves grow as they approach shore. Blaming wind.
 
 Type: recall
 Q: What happens at a mid-ocean ridge?
 A: New crust forms as plates move apart.
-Choices: Alfred Wegener in the early twentieth century. ; A stream of charged particles from the Sun.
+Choices: The changing angle from which we see its sunlit half. ; The Moon passes between the Sun and Earth, blocking sunlight.
 Why: It drives seafloor spreading. Saying crust is destroyed there.
 
 Type: recall
 Q: What is subduction?
 A: One plate sinks beneath another into the mantle.
-Choices: A short period when a large share of species disappear. ; Past life, environments and relative ages of rock layers.
+Choices: Earth's axial tilt of about 23.5 degrees. ; A supercontinent that began breaking up about 200 million years ago.
 Why: It builds volcanic arcs and trenches. Thinking plates collide without sinking.
 
 Type: recall
 Q: What is a mass extinction?
 A: A short period when a large share of species disappear.
-Choices: Weather is short-term conditions, climate is the long-term average. ; Sudden seafloor displacement, usually by undersea earthquakes.
+Choices: Jupiter and Saturn, with Uranus and Neptune as ice giants. ; Past life, environments and relative ages of rock layers.
 Why: Earth has had five major ones. Calling any extinction mass.
 
 Type: recall
 Q: When did the first life appear?
 A: Around 3.5 billion years ago or earlier.
-Choices: Moving liquid iron in the outer core. ; Earth's axial tilt of about 23.5 degrees.
+Choices: A region where gravity is so strong that nothing, including light, escapes. ; A short period when a large share of species disappear.
 Why: Life has long shaped Earth. Dating it to dinosaurs.
 
 Type: short
 Q: When did non-avian dinosaurs go extinct?
 A: About 66 million years ago.
-Choices: Divergent, convergent and transform. ; By temperature and luminosity.
+Choices: Evaporation, condensation, precipitation and runoff. ; Its speed balances gravity's pull.
 Why: An asteroid impact is a leading cause. Placing humans alongside them.
 
 Type: recall
 Q: What is the solar wind?
 A: A stream of charged particles from the Sun.
-Choices: Solar particles hitting Earth's atmosphere guided by the magnetic field. ; A large ecological area defined by climate and typical life.
+Choices: A huge system of stars, gas and dust held by gravity. ; New crust forms as plates move apart.
 Why: It causes auroras. Confusing with weather wind.
 
 Type: recall
 Q: What causes auroras?
 A: Solar particles hitting Earth's atmosphere guided by the magnetic field.
-Choices: The focus is where rupture starts underground, the epicentre is the surface point above it. ; A large ecological area defined by climate and typical life.
+Choices: New crust forms as plates move apart. ; Earth's rotation deflects moving air and water.
 Why: They show space weather. Calling it reflected light.
 
 Type: recall
 Q: What produces Earth's magnetic field?
 A: Moving liquid iron in the outer core.
-Choices: Heat from the interior moves the mantle, and plates slide on it. ; By cooling and hardening of magma or lava.
+Choices: New crust forms as plates move apart. ; A huge system of stars, gas and dust held by gravity.
 Why: It shields life from solar particles. Saying the crust makes it.
 
 Type: explain

@@ -53,26 +53,26 @@ Progressive Conservative merger: Stephen Harper won its first leadership race in
 Type: short
 Q: Which party did Stephen Harper lead as prime minister?
 A: Conservative.
-Choices: Conservative, later Unionist. ; Liberal.
+Choices: Conservative, later Unionist. ; Progressive Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Justin Trudeau lead as prime minister?
 A: Liberal.
-Choices: The Liberal-Conservative Party. ; Conservative, later Unionist.
+Choices: Conservative. ; Progressive Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Mark Carney lead as prime minister?
 A: Liberal.
-Choices: Conservative, later Unionist. ; Progressive Conservative.
+Choices: Liberal-Conservative. ; Conservative.
 Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: What was Macdonald's party called?
 A: The Liberal-Conservative Party.
 Also: Liberal-Conservative
-Choices: Liberal. ; Progressive Conservative.
+Choices: Liberal-Conservative. ; Conservative.
 Why: Became the Conservative Party over time. Not the same as the modern Liberal Party.
 
 Type: recall

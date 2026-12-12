@@ -62,43 +62,43 @@ Risk vs uncertainty: Many real decisions are uncertain.
 Type: short
 Q: Why can cooperation emerge in repeated games?
 A: Future punishment makes defection costly.
-Choices: Updates a probability given new evidence. ; It makes threats credible.
+Choices: It makes threats credible. ; Any pattern can be exploited.
 Why: Tit-for-tat did well. Needs uncertainty about the endpoint.
 
 Type: short
 Q: Why randomize in rock-paper-scissors?
 A: Any pattern can be exploited.
-Choices: Future punishment makes defection costly. ; It makes threats credible.
+Choices: It makes threats credible. ; Updates a probability given new evidence.
 Why: Mixing at one-third each is the equilibrium. Hard for humans to randomize.
 
 Type: short
 Q: How can limiting your options help in a game?
 A: It makes threats credible.
-Choices: Future punishment makes defection costly. ; Any pattern can be exploited.
+Choices: Updates a probability given new evidence. ; Future punishment makes defection costly.
 Why: Burning bridges signals resolve. Loses flexibility.
 
 Type: recall
 Q: Why does a second-price auction encourage truthful bidding?
 A: You pay the second highest bid, so bidding your value is optimal.
-Choices: Judging likelihood by how easily examples come to mind. ; Winning an auction often means you overpaid.
+Choices: Risk has known probabilities, uncertainty does not. ; Those with the highest risk are most likely to seek coverage.
 Why: Used by online ads. Collusion can break it.
 
 Type: recall
 Q: What is the winner's curse?
 A: Winning an auction often means you overpaid.
-Choices: Judging likelihood by how easily examples come to mind. ; Those with the highest risk are most likely to seek coverage.
+Choices: Using many random trials to estimate outcomes. ; You pay the second highest bid, so bidding your value is optimal.
 Why: Winner is the one who most overestimated. Shade your bid.
 
 Type: recall
 Q: How does expected utility differ from expected value?
 A: It weighs outcomes by their value to you, capturing risk aversion.
-Choices: Winning an auction often means you overpaid. ; Choose the option whose worst regret is smallest.
+Choices: Using many random trials to estimate outcomes. ; People take more risk when protected from consequences.
 Why: Diminishing marginal utility. Utility is hard to measure.
 
 Type: recall
 Q: What is the difference between risk and uncertainty?
 A: Risk has known probabilities, uncertainty does not.
-Choices: Using many random trials to estimate outcomes. ; Choose the option whose worst regret is smallest.
+Choices: Those with the highest risk are most likely to seek coverage. ; You pay the second highest bid, so bidding your value is optimal.
 Why: Knightian distinction. Many real decisions are uncertain.
 
 Type: explain

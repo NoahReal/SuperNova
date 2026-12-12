@@ -41,53 +41,53 @@ Sendai: Anchor Sendai to Japan first, then to what it is known for.
 Type: short
 Q: Where is Fukuoka, and what is it best known for?
 A: Japan. Kyushu's hub with ramen stalls.
-Choices: Jeju City, South Korea. ; Xi'an, China.
+Choices: Hong Kong, China. ; Seoul, South Korea.
 Why: Fukuoka sits on a coast and as a major port, at about 33.6°N, 130.4°E. Place it on the map before you recall the country. Anchor Fukuoka to Japan first, then to what it is known for.
 
 Type: recall
 Q: Where is Nagasaki, and what is it best known for?
 A: Japan. The second atomic bomb city, once Japan's window on the West.
-Choices: South Korea. Volcanic island known as Korea's Hawaii. ; Japan. Street food and the Castle, a merchant city.
+Choices: Japan. Street food and the Castle, a merchant city. ; South Korea. A textile and apple city in a basin.
 Why: Nagasaki sits on a coast, as a major port, with a historic old town and near mountains, at about 32.75°N, 129.9°E. Place it on the map before you recall the country. Anchor Nagasaki to Japan first, then to what it is known for.
 
 Type: recall
 Q: Where is Naha, and what is it best known for?
 A: Japan. Okinawa's capital, with a Ryukyu kingdom castle.
-Choices: South Korea. Volcanic island known as Korea's Hawaii. ; Japan. Snow festival and beer in Hokkaido.
+Choices: Taiwan. Taipei 101, night markets and hot springs. ; China. The Bund and Pudong skyline on the Huangpu River.
 Why: Naha sits on an island, on a coast and in a tropical climate, at about 26.2°N, 127.7°E. Place it on the map before you recall the country. Anchor Naha to Japan first, then to what it is known for.
 
 Type: recall
 Q: Where is Sendai, and what is it best known for?
 A: Japan. The City of Trees in northern Japan.
-Choices: Taiwan. Taipei 101, night markets and hot springs. ; China. Giant pandas and fiery Sichuan food.
+Choices: South Korea. A port city with beaches and a fish market. ; China. Terracotta Army and the Silk Road start.
 Why: Sendai sits on open plains, at about 38.25°N, 140.9°E. Place it on the map before you recall the country. Anchor Sendai to Japan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: kyushu's hub with ramen stalls?
 A: Fukuoka, Japan.
 Also: Fukuoka
-Choices: Incheon, South Korea. ; Beijing, China.
+Choices: Ulaanbaatar, Mongolia. ; China. Casinos and Portuguese-influenced streets.
 Why: Fukuoka sits on a coast and as a major port, at about 33.6°N, 130.4°E. Place it on the map before you recall the country. Anchor Fukuoka to Japan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the second atomic bomb city, once Japan's window on the West?
 A: Nagasaki, Japan.
 Also: Nagasaki
-Choices: China. A German-heritage brewery port. ; Incheon, South Korea.
+Choices: China. Casinos and Portuguese-influenced streets. ; Japan. Kyushu's hub with ramen stalls.
 Why: Nagasaki sits on a coast, as a major port, with a historic old town and near mountains, at about 32.75°N, 129.9°E. Place it on the map before you recall the country. Anchor Nagasaki to Japan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: okinawa's capital, with a Ryukyu kingdom castle?
 A: Naha, Japan.
 Also: Naha
-Choices: Hiroshima, Japan. ; Chengdu, China.
+Choices: Hangzhou, China. ; Pyongyang, North Korea.
 Why: Naha sits on an island, on a coast and in a tropical climate, at about 26.2°N, 127.7°E. Place it on the map before you recall the country. Anchor Naha to Japan first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the City of Trees in northern Japan?
 A: Sendai, Japan.
 Also: Sendai
-Choices: Macau, China. ; Jeju City, South Korea.
+Choices: Daegu, South Korea. ; Sapporo, Japan.
 Why: Sendai sits on open plains, at about 38.25°N, 140.9°E. Place it on the map before you recall the country. Anchor Sendai to Japan first, then to what it is known for.
 
 Type: explain

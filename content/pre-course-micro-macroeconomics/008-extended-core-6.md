@@ -69,49 +69,49 @@ Economic growth: Crediting only investment.
 Type: recall
 Q: What is the difference between a deficit and debt?
 A: A deficit is a one-year shortfall, debt is accumulated deficits.
-Choices: Goods used together, like printers and ink. ; Changes in unemployment to changes in output growth.
+Choices: Changes in income, tastes, related goods or expectations. ; A significant, broad decline in economic activity.
 Why: They are linked but different. Using them interchangeably.
 
 Type: recall
 Q: What is comparative advantage?
 A: The ability to produce at a lower opportunity cost than others.
-Choices: Higher output per worker raises incomes over time. ; The cost of producing one more unit.
+Choices: Higher output per worker raises incomes over time. ; Central bank control of interest rates and money supply.
 Why: It explains gains from trade. Confusing with absolute advantage.
 
 Type: recall
 Q: What do tariffs do?
 A: Raise the price of imports, protecting domestic producers and raising costs for buyers.
-Choices: Changes in the price of a typical basket of consumer goods. ; A cost imposed on others not reflected in the price, like pollution.
+Choices: One whose demand rises as income rises. ; Changes in income, tastes, related goods or expectations.
 Why: They invite retaliation. Saying foreigners fully pay.
 
 Type: recall
 Q: What is an exchange rate?
 A: The price of one currency in terms of another.
-Choices: The gap between what buyers would pay and what they pay. ; People benefit without paying, so too little is provided.
+Choices: A broad measure of money including cash and deposits. ; A market dominated by a few firms who consider each other's actions.
 Why: It affects trade. Thinking a strong currency is always good.
 
 Type: recall
 Q: What does the current account include?
 A: Trade in goods and services and income flows with other countries.
-Choices: The share of the labour force looking for work but without a job. ; Many sellers, identical goods and free entry, so firms are price takers.
+Choices: Changes in unemployment to changes in output growth. ; Goods that are non-excludable and non-rival, like national defence.
 Why: It shows external balance. Treating it as the budget.
 
 Type: recall
 Q: Why is productivity key to living standards?
 A: Higher output per worker raises incomes over time.
-Choices: Goods one can replace with another, like tea and coffee. ; Changes in income, tastes, related goods or expectations.
+Choices: Raise the price of imports, protecting domestic producers and raising costs for buyers. ; Trade in goods and services and income flows with other countries.
 Why: It drives long-run growth. Treating hours as the main driver.
 
 Type: short
 Q: What is human capital?
 A: Skills, knowledge and health of workers.
-Choices: Expansion, peak, contraction and trough. ; When intervention makes outcomes worse.
+Choices: Insights on biases and limited rationality. ; A surplus.
 Why: Investment raises productivity. Treating labour as identical.
 
 Type: short
 Q: What drives long-run growth?
 A: Capital, labour, technology and institutions.
-Choices: Skills, knowledge and health of workers. ; Lower average cost as output grows.
+Choices: Skills, knowledge and health of workers. ; A shortage.
 Why: Innovation is central. Crediting only investment.
 
 Type: explain

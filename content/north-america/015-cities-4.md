@@ -31,42 +31,37 @@ Atlanta: Capital of the US South, home of Coca-Cola and the busiest airport.
 Type: short
 Q: Which citie fits this description: Texas city with the Alamo and River Walk.
 A: San Antonio
-Choices: Miami ; Moncton
+Choices: Cancún ; Mexico City
 
 Type: short
 Q: Which citie fits this description: Sunny Pacific city near the Mexican border with a large navy base.
 A: San Diego
-Choices: Tijuana ; St. John's
-
-Type: short
-Q: Which citie fits this description: Texas business centre, part of the huge Dallas-Fort Worth area.
-A: Dallas
-Choices: Philadelphia ; Atlanta
+Choices: Calgary ; New Orleans
 
 Type: short
 Q: Which citie fits this description: Hilly Bay Area city with the Golden Gate Bridge, near Silicon Valley.
 A: San Francisco
-Choices: Moncton ; New York City
+Choices: Guadalajara ; Kitchener-Waterloo
 
 Type: short
 Q: Which citie fits this description: Pacific Northwest city, home of Amazon, Starbucks and the Space Needle.
 A: Seattle
-Choices: Chicago ; Havana
+Choices: New Orleans ; Havana
 
 Type: short
 Q: Which citie fits this description: Historic New England city with Harvard, MIT and the Freedom Trail.
 A: Boston
-Choices: Minneapolis ; Cancún
+Choices: Panama City ; Toronto
 
 Type: short
 Q: Which citie fits this description: Latin American-influenced city with beaches and finance.
 A: Miami
-Choices: New York City ; Regina
+Choices: Victoria ; Havana
 
 Type: short
 Q: Which citie fits this description: Capital of the US South, home of Coca-Cola and the busiest airport.
 A: Atlanta
-Choices: Honolulu ; Portland (Oregon)
+Choices: Boston ; Hamilton
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (San Antonio, San Diego, Dallas, San Francisco).

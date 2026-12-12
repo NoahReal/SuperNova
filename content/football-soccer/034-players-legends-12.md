@@ -81,52 +81,52 @@ Gary Lineker: English striker who won the 1986 World Cup Golden Boot, later a fa
 Type: short
 Q: Which players & legend fits this description: Brazilian right-back and the only player to play in three World Cup finals, captaining Brazil in 2002.
 A: Cafu
-Choices: Alfredo Di Stéfano ; Désiré Doué
+Choices: Adrien Rabiot ; Fabián Ruiz
 
 Type: short
 Q: Which players & legend fits this description: French striker who scored 13 goals at the 1958 World Cup, still the record for one tournament.
 A: Just Fontaine
-Choices: Cafu ; David Beckham
+Choices: Evan Ferguson ; Diogo Dalot
 
 Type: short
 Q: Which players & legend fits this description: German forward and two-time Ballon d'Or winner, later Bayern's long-time CEO.
 A: Karl-Heinz Rummenigge
-Choices: Bobby Moore ; Giorgi Mamardashvili
+Choices: Eddie Howe ; Javier Zanetti
 
 Type: short
 Q: Which players & legend fits this description: German full-back who captained Germany to the 2014 World Cup.
 A: Philipp Lahm
-Choices: Ruud Gullit ; Weston McKennie
+Choices: Vinícius Júnior ; Beth Mead
 
 Type: short
 Q: Which players & legend fits this description: Dutch midfielder in Milan's great side who later coached Barcelona to the 2006 Champions League.
 A: Frank Rijkaard
-Choices: Nathan Aké ; Alisson
+Choices: Rui Costa ; Diego Forlán
 
 Type: short
 Q: Which players & legend fits this description: Dutch striker famous for a diving header against Spain in 2014, won the 2013 title with Man United.
 A: Robin van Persie
-Choices: Irene Paredes ; Keylor Navas
+Choices: Kobbie Mainoo ; Wesley Sneijder
 
 Type: short
 Q: Which players & legend fits this description: Italian "Divine Ponytail" and 1993 Ballon d'Or winner, famous for missing the 1994 World Cup final penalty.
 A: Roberto Baggio
-Choices: Vinícius Júnior ; Unai Emery
+Choices: Sergio Busquets ; Alisson
 
 Type: short
 Q: Which players & legend fits this description: Italian centre-back who captained Italy to the 2006 World Cup and won that year's Ballon d'Or.
 A: Fabio Cannavaro
-Choices: Marc Casadó ; Rui Costa
+Choices: Ibrahima Konaté ; Mikel Arteta
 
 Type: short
 Q: Which players & legend fits this description: Portuguese winger and 2000 Ballon d'Or winner, whose transfer from Barcelona to Real Madrid caused fury.
 A: Luís Figo
-Choices: George Best ; Paolo Maldini
+Choices: Rose Lavelle ; Pep Guardiola
 
 Type: short
 Q: Which players & legend fits this description: Barcelona's warrior centre-back and captain, scored the winning header in the 2010 World Cup semi-final.
 A: Carles Puyol
-Choices: Sam Kerr ; Luka Modrić
+Choices: Granit Xhaka ; Raúl
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cafu, Sócrates, Michel Platini, Just Fontaine).

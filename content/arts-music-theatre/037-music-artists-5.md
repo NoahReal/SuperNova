@@ -31,42 +31,42 @@ Metallica: Biggest metal band.
 Type: short
 Q: Which music artist fits this description: "King of Pop", Thriller is the best-selling album ever.
 A: Michael Jackson
-Choices: Billie Eilish ; BTS
+Choices: Bruno Mars ; Madonna
 
 Type: short
 Q: Which music artist fits this description: "Queen of Pop", constant reinvention.
 A: Madonna
-Choices: Aretha Franklin ; Lady Gaga
+Choices: The Beatles ; Adele
 
 Type: short
 Q: Which music artist fits this description: Purple Rain, multi-instrumental genius.
 A: Prince
-Choices: Rush ; Whitney Houston
+Choices: Oasis ; Bruce Springsteen
 
 Type: short
 Q: Which music artist fits this description: "The Boss", Born to Run, Born in the U.S.A.
 A: Bruce Springsteen
-Choices: Whitney Houston ; Coldplay
+Choices: Kanye West (Ye) ; Ed Sheeran
 
 Type: short
 Q: Which music artist fits this description: "I Will Always Love You."
 A: Whitney Houston
-Choices: ABBA ; Billie Eilish
+Choices: Drake ; Neil Young
 
 Type: short
 Q: Which music artist fits this description: Bono, The Joshua Tree.
 A: U2
-Choices: The Weeknd ; Bob Dylan
+Choices: Leonard Cohen ; Oscar Peterson
 
 Type: short
 Q: Which music artist fits this description: Back in Black.
 A: AC/DC
-Choices: Jay-Z ; BTS
+Choices: Taylor Swift ; Fleetwood Mac
 
 Type: short
 Q: Which music artist fits this description: Biggest metal band.
 A: Metallica
-Choices: Eminem ; Kendrick Lamar
+Choices: Michael Jackson ; Frank Sinatra
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Michael Jackson, Madonna, Prince, Bruce Springsteen).

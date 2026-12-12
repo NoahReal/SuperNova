@@ -37,52 +37,52 @@ Who was the winner of World Series (MLB) 2012? San Francisco Giants.
 Type: short
 Q: Who was the winner of World Series (MLB) 2002?
 A: Anaheim Angels
-Choices: World Series (MLB) 1916 ; World Baseball Classic 2013
+Choices: MLB MVP 2015 ; Houston Astros
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2003?
 A: Florida Marlins
-Choices: MLB MVP 2017 ; World Series (MLB) 1988
+Choices: World Series (MLB) 2021 ; World Series (MLB) 1916
 
 Type: short
 Q: Which championship fits this description: Boston ended the 86-year curse after coming back from 0-3 vs the Yankees
 A: World Series (MLB) 2004
-Choices: Cincinnati Reds ; New York Yankees
+Choices: World Baseball Classic 2023 ; World Series (MLB) 2024
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2005?
 A: Chicago White Sox
-Choices: World Series (MLB) 2004 ; MLB MVP 2021
+Choices: New York Yankees ; St. Louis Cardinals
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2006?
 A: St. Louis Cardinals
-Choices: Florida Marlins ; World Series (MLB) 1903
+Choices: World Series (MLB) 1916 ; World Baseball Classic 2013
 
 Type: short
 Q: Which championship fits this description: Colorado Rockies
 A: World Series (MLB) 2007
-Choices: World Baseball Classic 2013 ; World Series (MLB) 1960
+Choices: MLB MVP 2017 ; World Series (MLB) 1988
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2008?
 A: Philadelphia Phillies
-Choices: Japan ; Los Angeles Dodgers
+Choices: Cincinnati Reds ; New York Yankees
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2009?
 A: New York Yankees
-Choices: World Series (MLB) 1992 ; New York Mets
+Choices: World Series (MLB) 2004 ; MLB MVP 2021
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2010?
 A: San Francisco Giants
-Choices: World Series (MLB) 1912 ; World Series (MLB) 1993
+Choices: Atlanta Braves ; World Series (MLB) 1903
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2011?
 A: St. Louis Cardinals
-Choices: MLB MVP 2018 ; Cuba
+Choices: World Baseball Classic 2013 ; Baltimore Orioles
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 2002, World Series (MLB) 2003, World Series (MLB) 2004, World Series (MLB) 2005).

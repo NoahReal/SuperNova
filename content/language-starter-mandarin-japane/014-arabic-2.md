@@ -41,7 +41,7 @@ Numbers and digits: Mixed in text.
 Type: recall
 Q: How does gender work in Arabic?
 A: Nouns, adjectives and verbs agree in gender and number.
-Choices: MSA is the formal written standard, spoken dialects differ widely by region. ; Throat sounds like ayn and ha, and emphatic consonants.
+Choices: Eastern Arabic numerals in some places and Western digits in others. ; Most words come from a three-consonant root with patterns.
 Why: Includes a dual form. Plural of objects is feminine singular.
 
 Type: short
@@ -52,13 +52,13 @@ Why: No indefinite article. Sun letters assimilate the l.
 Type: recall
 Q: What are Arabic nominal sentences?
 A: Sentences without a verb, such as the house big.
-Choices: Nouns, adjectives and verbs agree in gender and number. ; Most words come from a three-consonant root with patterns.
+Choices: Throat sounds like ayn and ha, and emphatic consonants. ; Most words come from a three-consonant root with patterns.
 Why: No verb to be in present. Differs from English.
 
 Type: recall
 Q: Which digits are used in the Arab world?
 A: Eastern Arabic numerals in some places and Western digits in others.
-Choices: As-salamu alaykum, answered by wa alaykum as-salam. ; Most words come from a three-consonant root with patterns.
+Choices: Nouns, adjectives and verbs agree in gender and number. ; Sentences without a verb, such as the house big.
 Why: Written left to right. Mixed in text.
 
 Type: explain

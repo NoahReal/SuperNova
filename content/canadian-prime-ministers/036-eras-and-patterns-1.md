@@ -50,19 +50,19 @@ Father and son: Scandals shaped many early elections.
 Type: short
 Q: Who served between Confederation and 1896?
 A: Macdonald through Tupper: six names.
-Choices: Pierre Trudeau and Justin Trudeau. ; Charles Tupper.
+Choices: Lester Pearson, in 1957. ; Charles Tupper.
 Why: Chunk the list by era. Do not forget Turner and Campbell.
 
 Type: short
 Q: Who led Canada from 1896 to the start of the postwar era?
 A: Laurier, Borden, Meighen, King, Bennett.
-Choices: Charles Tupper. ; Lester Pearson, in 1957.
+Choices: Charles Tupper. ; Pierre Trudeau and Justin Trudeau.
 Why: Chunk the list by era. Do not forget Turner and Campbell.
 
 Type: recall
 Q: Who were the leaders from 1948 to 1984?
 A: St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
-Choices: The Pacific Scandal over railway contract campaign donations. ; Governor General Byng refused King's request for dissolution and let Meighen try to govern.
+Choices: Mulroney, Campbell, Chrétien, Martin, Harper, J. Trudeau, Carney. ; The Pacific Scandal over railway contract campaign donations.
 Why: Chunk the list by era. Do not forget Turner and Campbell.
 
 Type: recall
@@ -74,7 +74,7 @@ Why: Chunk the list by era. Do not forget Turner and Campbell.
 Type: short
 Q: Which father and son were both PM?
 A: Pierre Trudeau and Justin Trudeau.
-Choices: Charles Tupper. ; Macdonald through Tupper: six names.
+Choices: Macdonald through Tupper: six names. ; Laurier, Borden, Meighen, King, Bennett.
 Why: Remember the cause and the effect together. Scandals shaped many early elections.
 
 Type: explain

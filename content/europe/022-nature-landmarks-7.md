@@ -43,52 +43,52 @@ Loire: France's longest river, lined with famous châteaux.
 Type: short
 Q: Which nature & landmark fits this description: Volcano whose 2010 eruption grounded European flights.
 A: Eyjafjallajökull
-Choices: Wallachian Plain ; Mid-Atlantic Ridge
+Choices: Neva ; North Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Island volcano that erupts almost constantly.
 A: Stromboli
-Choices: Sea of Azov ; Rhodope Mountains
+Choices: Iceland (island) ; Lake Lucerne
 
 Type: short
 Q: Which nature & landmark fits this description: Highest peak in Scandinavia.
 A: Galdhøpiggen
-Choices: Dardanelles ; Jutland
+Choices: Lapland ; Flanders
 
 Type: short
 Q: Which nature & landmark fits this description: Huge lowland from France through Germany and Poland into Russia, easy invasion route in history.
 A: North European Plain
-Choices: Gotland ; Ural Mountains
+Choices: Orkney and Shetland ; Volga
 
 Type: short
 Q: Which nature & landmark fits this description: Vast flat region of Russia, Ukraine and Belarus.
 A: East European Plain
-Choices: Pindus Mountains ; Shannon
+Choices: Gulf of Bothnia ; Mediterranean Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Fertile northern Italian plain, the country's industrial and farming heartland.
 A: Po Valley
-Choices: Hagia Sophia ; North Sea
+Choices: Aegean Sea ; Scandinavian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Large low area around Paris.
 A: Paris Basin
-Choices: Vistula ; White Cliffs of Dover
+Choices: Ural Mountains ; Sea of Azov
 
 Type: short
 Q: Which nature & landmark fits this description: Flat farmland along the lower Danube.
 A: Wallachian Plain
-Choices: Rhône ; Ben Nevis
+Choices: Tatra Mountains ; Lake Vänern
 
 Type: short
 Q: Which nature & landmark fits this description: Grassland stretching from Ukraine to the Caspian.
 A: Pontic-Caspian Steppe
-Choices: Crete ; Gibraltar
+Choices: Strait of Dover ; Danube
 
 Type: short
 Q: Which nature & landmark fits this description: River from the Swiss Alps through Lyon to the Mediterranean.
 A: Rhône
-Choices: Mistral ; Isle of Skye
+Choices: Strait of Messina ; Prime Meridian
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eyjafjallajökull, Stromboli, Galdhøpiggen, Triglav).

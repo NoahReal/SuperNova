@@ -39,52 +39,52 @@ Chet Holmgren: Thin, 7-foot-1 shot-blocker and shooter for Oklahoma City.
 Type: short
 Q: Which players & legend fits this description: Canadian guard from Kitchener and Denver's second star in their 2023 title.
 A: Jamal Murray
-Choices: Rick Fox ; Dirk Nowitzki
+Choices: Joe Mazzulla ; Pat Summitt
 
 Type: short
 Q: Which players & legend fits this description: Atlanta's deep-shooting, flashy passer.
 A: Trae Young
-Choices: Jamal Murray ; LeBron James
+Choices: Rick Fox ; Dirk Nowitzki
 
 Type: short
 Q: Which players & legend fits this description: Powerful 2019 number one pick with rare athleticism.
 A: Zion Williamson
-Choices: Erik Spoelstra ; Juju Watkins
+Choices: Jamal Murray ; LeBron James
 
 Type: short
 Q: Which players & legend fits this description: One of the fastest guards in the league.
 A: De'Aaron Fox
-Choices: Desmond Bane ; James Naismith
+Choices: Erik Spoelstra ; Juju Watkins
 
 Type: short
 Q: Which players & legend fits this description: Lithuanian rebounding machine, son of legend Arvydas Sabonis.
 A: Domantas Sabonis
-Choices: Tyrese Maxey ; Sue Bird
+Choices: Desmond Bane ; James Naismith
 
 Type: short
 Q: Which players & legend fits this description: Sharpshooting big man, a key piece of the Knicks' 2026 title team.
 A: Karl-Anthony Towns
-Choices: Jaylen Brown ; Vassilis Spanoulis
+Choices: Tyrese Maxey ; Sue Bird
 
 Type: short
 Q: Which players & legend fits this description: Durable two-way wing and Villanova teammate of Brunson, a 2026 champion with the Knicks.
 A: Mikal Bridges
-Choices: Nick Nurse ; John Wooden
+Choices: Jaylen Brown ; Vassilis Spanoulis
 
 Type: short
 Q: Which players & legend fits this description: Rebounding, high-energy Knicks glue guy and 2026 champion.
 A: Josh Hart
-Choices: Dennis Rodman ; Pascal Siakam
+Choices: Nick Nurse ; John Wooden
 
 Type: short
 Q: Which players & legend fits this description: Elite defender who won titles with Toronto (2019) and the Knicks (2026).
 A: OG Anunoby
-Choices: Chauncey Billups ; Derrick White
+Choices: Dennis Rodman ; Pascal Siakam
 
 Type: short
 Q: Which players & legend fits this description: Oklahoma City's second star in their 2025 title run.
 A: Jalen Williams
-Choices: Juju Watkins ; Steve Nash
+Choices: Chauncey Billups ; Derrick White
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jamal Murray, Trae Young, Zion Williamson, De'Aaron Fox).

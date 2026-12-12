@@ -50,31 +50,31 @@ Independence: Confusing independent with mutually exclusive.
 Type: recall
 Q: When is the median a better summary than the mean?
 A: When data are skewed or have outliers, since the median resists extremes.
-Choices: One does not change the probability of the other: P(A and B) = P(A)P(B). ; The typical distance of values from the mean.
+Choices: One does not change the probability of the other: P(A and B) = P(A)P(B). ; Probability lies between 0 and 1 and P(not A) = 1 - P(A).
 Why: Choosing the right summary is a basic exam skill. Reporting the mean for income-like skewed data.
 
 Type: recall
 Q: What does standard deviation measure?
 A: The typical distance of values from the mean.
-Choices: A population is the whole group, a sample is a subset used to estimate it. ; One does not change the probability of the other: P(A and B) = P(A)P(B).
+Choices: When data are skewed or have outliers, since the median resists extremes. ; Probability lies between 0 and 1 and P(not A) = 1 - P(A).
 Why: It underlies z-scores, confidence intervals and tests. Treating it as the range or ignoring units.
 
 Type: recall
 Q: What is the difference between a population and a sample?
 A: A population is the whole group, a sample is a subset used to estimate it.
-Choices: The typical distance of values from the mean. ; When data are skewed or have outliers, since the median resists extremes.
+Choices: When data are skewed or have outliers, since the median resists extremes. ; Probability lies between 0 and 1 and P(not A) = 1 - P(A).
 Why: Inference depends on this distinction. Using sample statistics as if they were population values.
 
 Type: recall
 Q: What are the bounds and complement rule of probability?
 A: Probability lies between 0 and 1 and P(not A) = 1 - P(A).
-Choices: One does not change the probability of the other: P(A and B) = P(A)P(B). ; When data are skewed or have outliers, since the median resists extremes.
+Choices: When data are skewed or have outliers, since the median resists extremes. ; The typical distance of values from the mean.
 Why: Rules for union and intersection recur everywhere. Adding probabilities of overlapping events without subtracting overlap.
 
 Type: recall
 Q: What does it mean for two events to be independent?
 A: One does not change the probability of the other: P(A and B) = P(A)P(B).
-Choices: Probability lies between 0 and 1 and P(not A) = 1 - P(A). ; A population is the whole group, a sample is a subset used to estimate it.
+Choices: Probability lies between 0 and 1 and P(not A) = 1 - P(A). ; When data are skewed or have outliers, since the median resists extremes.
 Why: Independence assumptions justify many formulas. Confusing independent with mutually exclusive.
 
 Type: explain

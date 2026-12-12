@@ -65,43 +65,43 @@ Home inspection: Inspectors don't see inside walls.
 Type: recall
 Q: How do you find a wall stud?
 A: Use a stud finder or knock and mark spacing at 16 inches.
-Choices: Pull over, turn off, wait to cool and never open a hot radiator cap. ; Slow down, brake gently and increase following distance.
+Choices: The penny or tread-wear indicator shows if depth is low. ; It trips to cut power during overload or short.
 Why: Studs hold weight. Anchors fail in drywall alone.
 
 Type: recall
 Q: Which tools belong in a starter kit?
 A: Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
-Choices: Use a plunger or drain snake before chemical cleaners. ; CO is odorless and deadly from furnaces and cars.
+Choices: The computer detected a fault, read the code with a scanner. ; It trips to cut power during overload or short.
 Why: Cover common jobs. Cheap tools strip screws.
 
 Type: recall
 Q: Why change furnace filters?
 A: Clogged filters strain the fan and reduce air quality.
-Choices: Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench. ; Monthly, with battery changes yearly and alarm replacement every ten years.
+Choices: Control moisture with ventilation and fixing leaks. ; Clean, sanded, primed surfaces let paint adhere.
 Why: Airflow drops. Overdue changes raise bills.
 
 Type: recall
 Q: How do you save fuel?
 A: Steady speed, proper tires, less idling and remove excess weight.
-Choices: Monthly, with battery changes yearly and alarm replacement every ten years. ; Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
+Choices: It lubricates and cleans, old oil breaks down and holds contaminants. ; Heating and cooling, water heating and old refrigerators.
 Why: Aerodynamics and rolling resistance. Aggressive driving wastes fuel.
 
 Type: recall
 Q: How do you change a flat?
 A: Loosen nuts, jack at the proper point, swap wheel and torque nuts in a star pattern.
-Choices: The computer detected a fault, read the code with a scanner. ; Connect positive to positive, then negative on the good battery to bare metal on the dead car.
+Choices: CO is odorless and deadly from furnaces and cars. ; The computer detected a fault, read the code with a scanner.
 Why: Even torque seats the wheel. Never go under a jacked car.
 
 Type: recall
 Q: What do you do if the engine overheats?
 A: Pull over, turn off, wait to cool and never open a hot radiator cap.
-Choices: It trips to cut power during overload or short. ; Correct pressure improves safety, wear and fuel use.
+Choices: Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench. ; Seal air leaks and add attic insulation.
 Why: Pressurized coolant scalds. Driving on warps the engine.
 
 Type: recall
 Q: Which appliances use the most energy?
 A: Heating and cooling, water heating and old refrigerators.
-Choices: Monthly, with battery changes yearly and alarm replacement every ten years. ; Slow down, brake gently and increase following distance.
+Choices: Pull over, turn off, wait to cool and never open a hot radiator cap. ; Slow down, brake gently and increase following distance.
 Why: Thermostat settings matter most. Standby loads add up.
 
 Type: short

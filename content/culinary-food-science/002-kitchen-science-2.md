@@ -65,7 +65,7 @@ Fat and flavor: Too much feels greasy.
 Type: recall
 Q: How does cross-contamination happen?
 A: Bacteria transfer from raw meat to ready foods via hands, boards or knives.
-Choices: Yeast ferments sugar producing CO2 slowly, baking powder reacts chemically with moisture and heat. ; Cooking sealed food in a precisely controlled water bath.
+Choices: Proteins denature and link, setting the egg. ; Sharp knives need less force and slip less often.
 Why: Separate tools and wash well. Rinsing chicken spreads germs.
 
 Type: short
@@ -77,31 +77,31 @@ Why: Kills Salmonella. Color is not a reliable indicator.
 Type: recall
 Q: What is sous vide?
 A: Cooking sealed food in a precisely controlled water bath.
-Choices: It is the browning of sugar alone at high heat. ; Microbes produce acid or alcohol that inhibit spoilage.
+Choices: Controlled heating and cooling sets stable crystals for snap and shine. ; Salt draws moisture out and back in, seasoning deeply and aiding tenderness.
 Why: Even doneness at low temperature. Needs finishing sear and strict time-temperature safety.
 
 Type: recall
 Q: Why keep knives sharp?
 A: Sharp knives need less force and slip less often.
-Choices: Lower air pressure makes gases expand and liquids evaporate faster. ; Balances richness and brightens flavor, like lemon or vinegar.
+Choices: Prepping and arranging all ingredients before cooking. ; Slow moist heat melts collagen into gelatin.
 Why: Clean cuts protect food. Dull blades cause more injuries.
 
 Type: recall
 Q: What is mise en place?
 A: Prepping and arranging all ingredients before cooking.
-Choices: Juices redistribute and don't run out when cut. ; Sharp knives need less force and slip less often.
+Choices: Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below. ; Slow moist heat melts collagen into gelatin.
 Why: Reduces stress and errors. Takes time upfront.
 
 Type: recall
 Q: What does acid do in a dish?
 A: Balances richness and brightens flavor, like lemon or vinegar.
-Choices: Controlled heating and cooling sets stable crystals for snap and shine. ; Juices redistribute and don't run out when cut.
+Choices: Proteins denature and link, setting the egg. ; A stable mix of oil and water held by an emulsifier like egg yolk in mayonnaise.
 Why: Cuts through fat. Too much overwhelms.
 
 Type: recall
 Q: What is umami?
 A: The savory fifth taste from glutamates in foods like tomatoes and parmesan.
-Choices: Juices redistribute and don't run out when cut. ; Lower air pressure makes gases expand and liquids evaporate faster.
+Choices: Juices redistribute and don't run out when cut. ; It is the browning of sugar alone at high heat.
 Why: Combining sources boosts depth. Excess MSG fears are largely unfounded.
 
 Type: short

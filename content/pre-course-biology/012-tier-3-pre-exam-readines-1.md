@@ -44,7 +44,7 @@ Ecosystem energy: Saying energy is destroyed.
 Type: recall
 Q: Does evolution have a goal?
 A: No, it is not directed, selection acts on existing variation.
-Choices: To isolate the effect of the variable being tested. ; A change triggers a response that reverses the change.
+Choices: A change triggers a response that reverses the change. ; Most energy is lost as heat and used in life processes.
 Why: Common exam misconception. Saying organisms evolve because they need to.
 
 Type: recall
@@ -62,7 +62,7 @@ Why: Physiology. Confusing it with positive feedback.
 Type: recall
 Q: Why is only about 10% of energy passed between trophic levels?
 A: Most energy is lost as heat and used in life processes.
-Choices: No, it is not directed, selection acts on existing variation. ; To isolate the effect of the variable being tested.
+Choices: To isolate the effect of the variable being tested. ; No, it is not directed, selection acts on existing variation.
 Why: Ecology. Saying energy is destroyed.
 
 Type: explain

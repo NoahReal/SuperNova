@@ -33,47 +33,47 @@ Zach Werenski: Columbus defenceman and top scorer from the blue line.
 Type: short
 Q: Which players & legend fits this description: Two-time Vezina winner and back-to-back Cup winner with Florida.
 A: Sergei Bobrovsky
-Choices: Aleksander Barkov ; Martin Brodeur
+Choices: Vladislav Tretiak ; Paul Henderson
 
 Type: short
 Q: Which players & legend fits this description: Nashville's undersized star goalie.
 A: Juuse Saros
-Choices: Logan Stankoven ; Matthew Tkachuk
+Choices: Rod Brind'Amour ; Kyle Connor
 
 Type: short
 Q: Which players & legend fits this description: Won the 2019 Cup with St. Louis and the 2025 4 Nations with Canada.
 A: Jordan Binnington
-Choices: Gordie Howe ; Nick Suzuki
+Choices: Nick Suzuki ; Bobby Hull
 
 Type: short
 Q: Which players & legend fits this description: Rangers defenceman and 2021 Norris winner.
 A: Adam Fox
-Choices: Joe Thornton ; Connor Hellebuyck
+Choices: Natalie Spooner ; Phil Esposito
 
 Type: short
 Q: Which players & legend fits this description: Tall Swedish defenceman and Tampa Bay Cup winner.
 A: Victor Hedman
-Choices: Mike Bossy ; Bryan Trottier
+Choices: Scotty Bowman ; Kyle Connor
 
 Type: short
 Q: Which players & legend fits this description: Swiss Nashville captain and Norris winner.
 A: Roman Josi
-Choices: Mitch Marner ; Henrik Sedin
+Choices: Patrick Kane ; Jacques Plante
 
 Type: short
 Q: Which players & legend fits this description: Elite skating defenceman in Dallas.
 A: Miro Heiskanen
-Choices: Zach Werenski ; Marie-Philip Poulin
+Choices: Mark Messier ; Jean Béliveau
 
 Type: short
 Q: Which players & legend fits this description: Buffalo's star defenceman, 2018 first overall pick.
 A: Rasmus Dahlin
-Choices: Al MacInnis ; Igor Shesterkin
+Choices: Connor Bedard ; Paul Coffey
 
 Type: short
 Q: Which players & legend fits this description: Columbus defenceman and top scorer from the blue line.
 A: Zach Werenski
-Choices: Teemu Selänne ; Hilary Knight
+Choices: Cale Makar ; Jacques Plante
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sergei Bobrovsky, Juuse Saros, Jordan Binnington, Adam Fox).

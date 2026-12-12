@@ -27,32 +27,32 @@ Ground and pound: Striking a downed opponent from on top.
 Type: short
 Q: Which rules & term fits this description: Round winner gets 10, loser 9 or less.
 A: 10-point must system
-Choices: Decision ; Southpaw
+Choices: Takedown ; Knockout (KO)
 
 Type: short
 Q: Which rules & term fits this description: Judges' scores are even.
 A: Draw
-Choices: Takedown ; Decision
+Choices: Clinch ; Weigh-in
 
 Type: short
 Q: Which rules & term fits this description: Holds all four major belts (WBC, WBA, IBF, WBO) at once.
 A: Undisputed champion
-Choices: Pound-for-pound ; Submission
+Choices: Knockout (KO) ; Illegal strikes in MMA
 
 Type: short
 Q: Which rules & term fits this description: Ranking of the best fighters regardless of weight class.
 A: Pound-for-pound
-Choices: Rounds (MMA) ; Clinch
+Choices: Takedown ; Knockout (KO)
 
 Type: short
 Q: Which rules & term fits this description: A left-handed stance.
 A: Southpaw
-Choices: Clinch ; Technical knockout (TKO)
+Choices: Decision ; Knockout (KO)
 
 Type: short
 Q: Which rules & term fits this description: Striking a downed opponent from on top.
 A: Ground and pound
-Choices: Weigh-in ; Belt colours (BJJ)
+Choices: Knockout (KO) ; Submission
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (10-point must system, Draw, Undisputed champion, Pound-for-pound).

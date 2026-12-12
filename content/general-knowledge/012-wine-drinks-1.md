@@ -30,37 +30,37 @@ Sauvignon Blanc: Crisp, zesty white.
 Type: short
 Q: Which wine & drink fits this description: Bold red with blackcurrant and firm tannins.
 A: Cabernet Sauvignon
-Choices: Port and sherry ; Riesling
+Choices: Sauvignon Blanc ; Prosecco
 
 Type: short
 Q: Which wine & drink fits this description: Light, delicate red.
 A: Pinot Noir
-Choices: Icewine ; Beer styles
+Choices: Beer styles ; Cabernet Sauvignon
 
 Type: short
 Q: Which wine & drink fits this description: Soft, plummy red.
 A: Merlot
-Choices: Syrah / Shiraz ; Beer styles
+Choices: Pinot Noir ; Gin
 
 Type: short
 Q: Which wine & drink fits this description: Spicy, dark red.
 A: Syrah / Shiraz
-Choices: Port and sherry ; Chardonnay
+Choices: Whisky ; Sake
 
 Type: short
 Q: Which wine & drink fits this description: Rich, plummy red.
 A: Malbec
-Choices: Champagne ; Port and sherry
+Choices: Pinot Noir ; Merlot
 
 Type: short
 Q: Which wine & drink fits this description: Most popular white, oaked or unoaked.
 A: Chardonnay
-Choices: Port and sherry ; Sake
+Choices: Pinot Noir ; Merlot
 
 Type: short
 Q: Which wine & drink fits this description: Crisp, zesty white.
 A: Sauvignon Blanc
-Choices: Prosecco ; Merlot
+Choices: Chardonnay ; Champagne
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cabernet Sauvignon, Pinot Noir, Merlot, Syrah / Shiraz).

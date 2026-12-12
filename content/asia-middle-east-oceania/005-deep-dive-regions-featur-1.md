@@ -56,37 +56,37 @@ Kashmir: Water and security issues complicate talks.
 Type: short
 Q: Where is the Gobi Desert?
 A: Across southern Mongolia and northern China.
-Choices: Rising seas threaten low-lying atolls. ; Mount Everest, about 8,849 metres.
+Choices: Mount Everest, about 8,849 metres. ; Rising seas threaten low-lying atolls.
 Why: A cold desert with large temperature swings. It's expanding through desertification.
 
 Type: recall
 Q: Why is the Tibetan Plateau called the roof of the world?
 A: It averages over 4,500 metres, the highest large plateau.
-Choices: A giant sandstone monolith in central Australia sacred to the Anangu. ; Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
+Choices: It is a major rice-growing region in southern Vietnam. ; It's the shortest sea route between the Indian and Pacific Oceans.
 Why: It feeds major Asian rivers. Climate change is melting glaciers.
 
 Type: recall
 Q: Why is the Strait of Malacca crucial?
 A: It's the shortest sea route between the Indian and Pacific Oceans.
-Choices: An island south of India known for tea and spices. ; A giant sandstone monolith in central Australia sacred to the Anangu.
+Choices: An island south of India known for tea and spices. ; It's the lowest land point on Earth, about 430 metres below sea level.
 Why: A large share of world trade passes through. Congestion and piracy are risks.
 
 Type: recall
 Q: What is special about the Dead Sea?
 A: It's the lowest land point on Earth, about 430 metres below sea level.
-Choices: It averages over 4,500 metres, the highest large plateau. ; India, Pakistan and China each control parts and claim all.
+Choices: It averages over 4,500 metres, the highest large plateau. ; It's the shortest sea route between the Indian and Pacific Oceans.
 Why: Its high salinity makes swimmers float. It's shrinking quickly.
 
 Type: recall
 Q: Which countries sit on the Persian Gulf?
 A: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
-Choices: It's the shortest sea route between the Indian and Pacific Oceans. ; India, Pakistan and China each control parts and claim all.
+Choices: It is a major rice-growing region in southern Vietnam. ; A giant sandstone monolith in central Australia sacred to the Anangu.
 Why: Oil and gas dominate their economies. Water scarcity is acute.
 
 Type: recall
 Q: Why is Kashmir disputed?
 A: India, Pakistan and China each control parts and claim all.
-Choices: It averages over 4,500 metres, the highest large plateau. ; Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
+Choices: It's the lowest land point on Earth, about 430 metres below sea level. ; Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
 Why: It has caused several wars. Water and security issues complicate talks.
 
 Type: explain

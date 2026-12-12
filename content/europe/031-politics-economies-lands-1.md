@@ -68,49 +68,49 @@ Rotterdam port: Climate policy challenges oil dependence.
 Type: recall
 Q: What is the Schengen Area?
 A: A zone of 29 European countries with no routine border checks between them.
-Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; It flows through ten countries, more than any river, from Germany to the Black Sea.
+Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy.
 Why: Common external borders allow free movement inside. Crises can bring back internal checks.
 
 Type: recall
 Q: What is the eurozone?
 A: The group of EU countries that use the euro, with monetary policy set by the ECB.
-Choices: Neutrality since 1815, backed by armed defense, mountains and consensus politics. ; Dikes and pumps drained polders, with about a quarter of the country below sea level.
+Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; It hosts the European Commission, Council and NATO headquarters.
 Why: One currency removes exchange costs. Members cannot devalue independently, as Greece found.
 
 Type: recall
 Q: Why is the Rhine economically vital?
 A: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo.
-Choices: Hot, dry summers and mild, wet winters. ; They moved from communism to markets and joined NATO and the EU.
+Choices: The group of EU countries that use the euro, with monetary policy set by the ECB. ; Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population.
 Why: Barges are cheap for bulk goods. Low water in droughts limits shipping.
 
 Type: recall
 Q: Why do the Alps matter to Europe?
 A: They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.
-Choices: Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear. ; High income and consumption taxes with broad participation, including women in the workforce.
+Choices: Small and medium family firms, often global leaders in niche manufacturing. ; High income and consumption taxes with broad participation, including women in the workforce.
 Why: Alpine rivers feed major basins. Glacier melt threatens water and tourism.
 
 Type: recall
 Q: What defines the Mediterranean climate?
 A: Hot, dry summers and mild, wet winters.
-Choices: A sovereign wealth fund invests abroad and spends only about 3% a year. ; Financial services, low taxes and EU institutions.
+Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
 Why: Fits olives, grapes and citrus. Wildfires and water stress are growing.
 
 Type: recall
 Q: What is the Nordic model?
 A: High taxes funding universal welfare, with flexible labor markets and strong unions.
-Choices: Its population lives mostly west of the Urals but it spans to the Pacific. ; A zone of 29 European countries with no routine border checks between them.
+Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; A zone of 29 European countries with no routine border checks between them.
 Why: Trust and high employment support funding. Costs and immigration pose pressures.
 
 Type: recall
 Q: What is the Mittelstand?
 A: Small and medium family firms, often global leaders in niche manufacturing.
-Choices: Neutrality since 1815, backed by armed defense, mountains and consensus politics. ; Hot, dry summers and mild, wet winters.
+Choices: Built on lagoon islands, it sinks and faces rising seas, protected by the MOSE barrier. ; Neutrality since 1815, backed by armed defense, mountains and consensus politics.
 Why: Specialization and apprenticeships build skill. Dependence on exports exposes them to shocks.
 
 Type: recall
 Q: Why is Rotterdam Europe's largest port?
 A: Deep water, Rhine access and large hinterland.
-Choices: Reunification restored it as capital after Cold War division. ; Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
+Choices: It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy. ; Reunification restored it as capital after Cold War division.
 Why: Pipelines and barges serve industry. Climate policy challenges oil dependence.
 
 Type: explain

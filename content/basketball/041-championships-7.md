@@ -47,52 +47,52 @@ Who was the winner of WNBA Finals 2002? Los Angeles Sparks.
 Type: short
 Q: Which championship fits this description: Only unanimous MVP
 A: NBA MVP (regular season) 2015-16
-Choices: St. Louis Hawks ; Olympic basketball (men) 1992
+Choices: Fenerbahçe ; NBA Finals 1976
 
 Type: short
 Q: Which championship fits this description: Russell Westbrook
 A: NBA MVP (regular season) 2016-17
-Choices: Philadelphia Warriors ; Milwaukee Bucks
+Choices: NBA MVP (regular season) 2024-25 ; NBA MVP (regular season) 2000-01
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2018-19?
 A: Giannis Antetokounmpo
-Choices: Real Madrid ; NCAA men's basketball (March Madness) 2016
+Choices: NBA MVP (regular season) 2016-17 ; Maccabi Tel Aviv
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2019-20?
 A: Giannis Antetokounmpo
-Choices: Phoenix Mercury ; USA
+Choices: NCAA men's basketball (March Madness) 2026 ; Olympic basketball (men) 2008
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2021-22?
 A: Nikola Jokić
-Choices: Baltimore Bullets ; NBA Finals 2007
+Choices: NBA Finals 2016 ; NBA Finals 1996
 
 Type: short
 Q: Who was the winner of NBA MVP (regular season) 2023-24?
 A: Nikola Jokić
-Choices: NCAA women's basketball 2026 ; Philadelphia Warriors
+Choices: WNBA Finals 2000 ; NCAA women's basketball 2018
 
 Type: short
 Q: Which championship fits this description: Shai Gilgeous-Alexander (Canada)
 A: NBA MVP (regular season) 2024-25
-Choices: Minnesota Lynx ; NBA MVP (regular season) 2010-11
+Choices: EuroLeague 2026 ; Minnesota Lynx
 
 Type: short
 Q: Who was the winner of WNBA Finals 1998?
 A: Houston Comets
-Choices: UConn ; NBA Finals 2007
+Choices: Los Angeles Lakers ; Real Madrid
 
 Type: short
 Q: Who was the winner of WNBA Finals 1999?
 A: Houston Comets
-Choices: Chicago Bulls ; NBA Finals 1980
+Choices: NBA Finals 1980 ; Philadelphia Warriors
 
 Type: short
 Q: Who was the winner of WNBA Finals 2001?
 A: Los Angeles Sparks
-Choices: NBA Finals 1974 ; NCAA women's basketball 2024
+Choices: NBA MVP (regular season) 2017-18 ; Kansas
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA MVP (regular season) 2015-16, NBA MVP (regular season) 2016-17, NBA MVP (regular season) 2017-18, NBA MVP (regular season) 2018-19).

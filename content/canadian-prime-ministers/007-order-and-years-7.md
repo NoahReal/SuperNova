@@ -65,49 +65,49 @@ After Borden: Short reigns like Abbott to Tupper blur together.
 Type: short
 Q: Who became prime minister immediately after John A. Macdonald?
 A: Alexander Mackenzie.
-Choices: Stephen Harper. ; 1930-1935.
+Choices: John A. Macdonald. ; 1979-1980.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Alexander Mackenzie?
 A: John Abbott.
-Choices: Lester B. Pearson. ; 1911-1920.
+Choices: 1984. ; R. B. Bennett.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after John Abbott?
 A: John Thompson.
-Choices: Charles Tupper. ; 1963-1968.
+Choices: 1963-1968. ; 2025 to present.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after John Thompson?
 A: Mackenzie Bowell.
-Choices: 1896-1911. ; 1984.
+Choices: R. B. Bennett. ; Brian Mulroney.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Mackenzie Bowell?
 A: Charles Tupper.
-Choices: Paul Martin. ; Louis St. Laurent.
+Choices: 1891-1892. ; Mark Carney.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Charles Tupper?
 A: Wilfrid Laurier.
-Choices: John Diefenbaker. ; 1892-1894.
+Choices: Kim Campbell. ; 1911-1920.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Wilfrid Laurier?
 A: Robert Borden.
-Choices: 1873-1878. ; 1892-1894.
+Choices: 1920-1921 and 1926. ; 1984-1993.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: short
 Q: Who became prime minister immediately after Robert Borden?
 A: Arthur Meighen.
-Choices: 1921-1926, 1926-1930, 1935-1948. ; John Turner.
+Choices: 1993-2003. ; Justin Trudeau.
 Why: Chain learning: link neighbours rather than memorising a bare list. Short reigns like Abbott to Tupper blur together.
 
 Type: explain

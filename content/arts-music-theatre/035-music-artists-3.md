@@ -31,42 +31,42 @@ Bob Marley: Took reggae worldwide; "One Love.".
 Type: short
 Q: Which music artist fits this description: "Stairway to Heaven", heavy rock pioneers.
 A: Led Zeppelin
-Choices: Elvis Presley ; Ed Sheeran
+Choices: Joni Mitchell ; AC/DC
 
 Type: short
 Q: Which music artist fits this description: The Dark Side of the Moon, The Wall.
 A: Pink Floyd
-Choices: Frank Sinatra ; Queen
+Choices: Billie Eilish ; Rush
 
 Type: short
 Q: Which music artist fits this description: Freddie Mercury, "Bohemian Rhapsody."
 A: Queen
-Choices: Kendrick Lamar ; Beyoncé
+Choices: Oscar Peterson ; Bad Bunny
 
 Type: short
 Q: Which music artist fits this description: Constantly reinvented himself (Ziggy Stardust).
 A: David Bowie
-Choices: Ray Charles ; The Beach Boys
+Choices: Michael Jackson ; Kanye West (Ye)
 
 Type: short
 Q: Which music artist fits this description: "Rocket Man", "Your Song", The Lion King.
 A: Elton John
-Choices: Joni Mitchell ; U2
+Choices: Madonna ; Bruce Springsteen
 
 Type: short
 Q: Which music artist fits this description: Eurovision winners (1974), "Dancing Queen."
 A: ABBA
-Choices: Joni Mitchell ; Duke Ellington
+Choices: Louis Armstrong ; Frank Sinatra
 
 Type: short
 Q: Which music artist fits this description: Rumours, one of the best-selling albums.
 A: Fleetwood Mac
-Choices: BTS ; Frank Sinatra
+Choices: Aretha Franklin ; Led Zeppelin
 
 Type: short
 Q: Which music artist fits this description: Took reggae worldwide, "One Love."
 A: Bob Marley
-Choices: Billie Holiday ; Duke Ellington
+Choices: ABBA ; AC/DC
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Led Zeppelin, Pink Floyd, Queen, David Bowie).

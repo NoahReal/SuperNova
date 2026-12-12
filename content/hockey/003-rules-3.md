@@ -29,37 +29,32 @@ Gordie Howe hat trick: A goal, an assist and a fight in the same game.
 Type: short
 Q: Which rule fits this description: The team with more players because of an opponent's penalty. A minor penalty ends if the power-play team scores.
 A: Power play
-Choices: Penalty kill ; NHL season
+Choices: Plus-minus ; Double minor
 
 Type: short
 Q: Which rule fits this description: The shorthanded team defending during a penalty.
 A: Penalty kill
-Choices: Shutout ; Hat trick
+Choices: Game length ; Body checking
 
 Type: short
 Q: Which rule fits this description: Late in a game, a trailing team often replaces its goalie with an extra skater.
 A: Pulling the goalie
-Choices: Playoff OT ; Hat trick
-
-Type: short
-Q: Which rule fits this description: The whole puck must cross the goal line. Kicking it in or batting it in with a glove doesn't count, a high stick above the crossbar doesn't count.
-A: Goal
-Choices: Pulling the goalie ; Plus-minus
+Choices: Major penalty ; Regular season OT
 
 Type: short
 Q: Which rule fits this description: Players earn a point for each goal and for each assist (up to two assists per goal).
 A: Points
-Choices: Body checking ; Line changes
+Choices: Pulling the goalie ; Major penalty
 
 Type: short
 Q: Which rule fits this description: Three goals by one player, fans throw hats on the ice.
 A: Hat trick
-Choices: Minor penalty ; Pulling the goalie
+Choices: Gordie Howe hat trick ; Equipment
 
 Type: short
 Q: Which rule fits this description: A goal, an assist and a fight in the same game.
 A: Gordie Howe hat trick
-Choices: Plus-minus ; Offside
+Choices: Minor penalty ; Line changes
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Power play, Penalty kill, Pulling the goalie, Goal).

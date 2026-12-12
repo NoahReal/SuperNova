@@ -31,42 +31,42 @@ Stephen Hawking: Black holes emit radiation; A Brief History of Time.
 Type: short
 Q: Which scientist fits this description: The universe is expanding.
 A: Edwin Hubble
-Choices: Frederick Banting and Charles Best ; Alexander Fleming
+Choices: Alexander Graham Bell ; Marie Curie
 
 Type: short
 Q: Which scientist fits this description: First nuclear reactor.
 A: Enrico Fermi
-Choices: Nicolaus Copernicus ; Marie Curie
+Choices: Gregor Mendel ; Galileo Galilei
 
 Type: short
 Q: Which scientist fits this description: Led the Manhattan Project.
 A: J. Robert Oppenheimer
-Choices: David Suzuki ; Geoffrey Hinton
+Choices: Donna Strickland ; Isaac Newton
 
 Type: short
 Q: Which scientist fits this description: Quantum electrodynamics, great teacher.
 A: Richard Feynman
-Choices: Rosalind Franklin ; Robert Hooke
+Choices: Frederick Banting and Charles Best ; James Clerk Maxwell
 
 Type: short
 Q: Which scientist fits this description: X-ray images key to discovering DNA's structure.
 A: Rosalind Franklin
-Choices: Antonie van Leeuwenhoek ; Alexander Graham Bell
+Choices: Galileo Galilei ; James Watson and Francis Crick
 
 Type: short
 Q: Which scientist fits this description: Double-helix model of DNA (1953), Nobel 1962 with Maurice Wilkins. Watson was later condemned for racist remarks.
 A: James Watson and Francis Crick
-Choices: Werner Heisenberg ; Hippocrates
+Choices: Geoffrey Hinton ; Charles Darwin
 
 Type: short
 Q: Which scientist fits this description: Studied wild chimpanzees for 60+ years.
 A: Jane Goodall
-Choices: Rosalind Franklin ; Nicolaus Copernicus
+Choices: Charles Darwin ; Thomas Edison
 
 Type: short
 Q: Which scientist fits this description: Black holes emit radiation, A Brief History of Time.
 A: Stephen Hawking
-Choices: Niels Bohr ; James Clerk Maxwell
+Choices: Ernest Rutherford ; John Dalton
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Edwin Hubble, Enrico Fermi, J. Robert Oppenheimer, Richard Feynman).

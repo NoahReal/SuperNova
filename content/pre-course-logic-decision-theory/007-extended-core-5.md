@@ -69,49 +69,49 @@ Zero-sum: Treating all competition so.
 Type: recall
 Q: What is the gambler's fallacy?
 A: Believing past random outcomes change future odds.
-Choices: Solving a sequential game from the end. ; They set how likely something is before new evidence.
+Choices: Only when both A and B are true. ; Imagining a project has failed and listing causes before it starts.
 Why: Independent events have no memory. Expecting streaks to reverse.
 
 Type: recall
 Q: What is the hot hand belief?
 A: That success makes further success more likely.
-Choices: It equals not A or not B. ; It averages outcomes by probability to compare options.
+Choices: A table listing outputs for every input combination. ; Solving a sequential game from the end.
 Why: Evidence is mixed. Treating streaks as always illusion.
 
 Type: recall
 Q: What is survivorship bias?
 A: Studying only the successes and missing the failures.
-Choices: B could be caused by something else. ; A statement that is either true or false.
+Choices: A statement that is either true or false. ; An argument with two premises and a conclusion.
 Why: It distorts conclusions. Learning only from winners.
 
 Type: recall
 Q: Why is correlation not cause in logic?
 A: Another factor or direction may explain it.
-Choices: A statement that is either true or false. ; It equals not A or not B.
+Choices: If A then B, A, therefore B. ; Imagining a project has failed and listing causes before it starts.
 Why: Experiments settle it. Reading patterns as cause.
 
 Type: short
 Q: What is parsimony?
 A: Preferring simpler explanations with similar power.
-Choices: Underestimating time and cost of tasks. ; A statement always true.
+Choices: Something that guarantees an outcome. ; A statement always true.
 Why: It guides models. Assuming simple is always right.
 
 Type: recall
 Q: What is a dominant strategy?
 A: One that is best whatever others do.
-Choices: Moving from general rules to certain conclusions. ; No player can gain by changing strategy alone.
+Choices: Another factor or direction may explain it. ; Moving from general rules to certain conclusions.
 Why: It simplifies play. Assuming one always exists.
 
 Type: recall
 Q: What is a Nash equilibrium?
 A: No player can gain by changing strategy alone.
-Choices: Another factor or direction may explain it. ; Universal claims cover every case, existential claims need one case.
+Choices: Work backward from outcomes, choosing the best at each decision node. ; Preferring a sure outcome over a risky one with equal expected value.
 Why: It predicts stable outcomes. Calling it the best outcome.
 
 Type: short
 Q: What is a zero-sum game?
 A: One player's gain is another's loss.
-Choices: A statement always true. ; Something required for an outcome.
+Choices: A universal claim is false. ; Inferring the best explanation for evidence.
 Why: Trade is usually not zero-sum. Treating all competition so.
 
 Type: explain

@@ -71,52 +71,52 @@ Serie A (Italy) 2022-23: Napoli's first title since Maradona.
 Type: short
 Q: Who was the winner of La Liga (Spain) 2016-17?
 A: Real Madrid
-Choices: Alfredo Di Stéfano (Spain) ; Ballon d'Or (men) 1994
+Choices: Arsenal ; UEFA Europa League 2023
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2018-19?
 A: Barcelona
-Choices: Flamengo ; Monaco
+Choices: Ballon d'Or (men) 2006 ; UEFA European Championship (Euros) 1992
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2021-22?
 A: Real Madrid
-Choices: FIFA Women's World Cup 1999 ; Ligue 1 (France) 2011-12
+Choices: Premier League (England) 2023-24 ; Brazil
 
 Type: short
 Q: Who was the winner of La Liga (Spain) 2024-25?
 A: Barcelona
-Choices: Premier League (England) 2015-16 ; UEFA Women's Euro 2017
+Choices: Ballon d'Or (men) 1982 ; Marseille
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2006-07?
 A: Inter Milan
-Choices: FIFA World Cup 2018 ; UEFA Women's Euro 2022
+Choices: FIFA Women's World Cup 2023 ; Ballon d'Or Féminin (women) 2018
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2009-10?
 A: Inter Milan
-Choices: UEFA Women's Euro 2025 ; Ballon d'Or Féminin (women) 2019
+Choices: Bundesliga (Germany) 2023-24 ; Ballon d'Or (men) 1958
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2011-12?
 A: Juventus
-Choices: Ballon d'Or (men) 1999 ; AC Milan
+Choices: UEFA European Championship (Euros) 2024 ; Bundesliga (Germany) 2023-24
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2014-15?
 A: Juventus
-Choices: Ronaldo Nazário (Brazil) ; Ballon d'Or (men) 1969
+Choices: FIFA World Cup 1950 ; Africa Cup of Nations (AFCON) 2012
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2017-18?
 A: Juventus
-Choices: Atlético Madrid ; Ballon d'Or (men) 1962
+Choices: Ballon d'Or (men) 2007 ; Benfica
 
 Type: short
 Q: Who was the winner of Serie A (Italy) 2020-21?
 A: Inter Milan
-Choices: Ballon d'Or (men) 1961 ; Bayern Munich
+Choices: Ballon d'Or (men) 1996 ; Africa Cup of Nations (AFCON) 2025
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (La Liga (Spain) 2016-17, La Liga (Spain) 2017-18, La Liga (Spain) 2018-19, La Liga (Spain) 2019-20).

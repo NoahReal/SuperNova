@@ -51,31 +51,31 @@ Job design: Confusing it with job enlargement, which only adds tasks.
 Type: recall
 Q: What do transformational leaders do?
 A: Inspire followers through vision, stimulation and individual attention to exceed expectations.
-Choices: Legitimate, reward, coercive, expert and referent power. ; By comparing their input-to-outcome ratio with others.
+Choices: ERG groups needs into existence, relatedness and growth and allows several needs at once and regression. ; Leaders should adapt their style to followers' readiness.
 Why: It is linked to higher engagement. Believing it replaces the need for transactional rewards.
 
 Type: recall
 Q: What does situational leadership propose?
 A: Leaders should adapt their style to followers' readiness.
-Choices: Inspiring followers through vision and individual attention. ; Letting one positive trait influence overall judgement of a person.
+Choices: The forces that direct, energize and sustain effort toward goals. ; The ability to perceive, understand and manage emotions in oneself and others.
 Why: One style does not fit all. Using one style for every employee.
 
 Type: recall
 Q: What is organizational culture?
 A: Shared assumptions, values and norms that guide behaviour in a firm.
-Choices: Effort leads to performance (expectancy), performance to outcomes (instrumentality), and outcomes are valued (valence). ; Working to meet the core interests of both sides.
+Choices: Interest and satisfaction in the work itself. ; Inspiring followers through vision and individual attention.
 Why: Culture shapes behaviour more than policies. Believing leaders can change it instantly.
 
 Type: recall
 Q: What distinguishes mechanistic from organic structures?
 A: Mechanistic is formal and centralized, organic is flexible and decentralized.
-Choices: Giving employees more autonomy, responsibility and meaningful tasks. ; Individuals exerting less effort in a group than alone.
+Choices: People compare their input-outcome ratio with others' and act to reduce perceived unfairness. ; Legitimate, reward, coercive, expert and referent power.
 Why: Stable environments suit mechanistic structures. Applying rigid structure in fast-changing markets.
 
 Type: recall
 Q: What is job enrichment?
 A: Giving employees more autonomy, responsibility and meaningful tasks.
-Choices: By comparing their input-to-outcome ratio with others. ; Hygiene factors prevent dissatisfaction while motivators create satisfaction.
+Choices: Inspiring followers through vision and individual attention. ; Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it.
 Why: It raises intrinsic motivation. Confusing it with job enlargement, which only adds tasks.
 
 Type: explain

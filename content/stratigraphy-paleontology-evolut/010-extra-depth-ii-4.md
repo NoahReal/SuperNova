@@ -59,43 +59,43 @@ Lucy: A Neanderthal.
 Type: short
 Q: What did plate tectonics change?
 A: It explained continental drift and earthquakes.
-Choices: Paleozoic, Mesozoic and Cenozoic. ; About 300,000 years ago in Africa.
+Choices: The age of mammals. ; Dinosaurs and early mammals.
 Why: Wegener proposed drift. Fixed continents.
 
 Type: recall
 Q: What was Pangaea?
 A: A supercontinent about 300 million years ago.
-Choices: A gap in the rock record from erosion or no deposition. ; In undisturbed layers, the oldest are at the bottom.
+Choices: An extinct human relative in Europe and Asia. ; A rapid diversification of animal life about 540 million years ago.
 Why: It later split. Present geography.
 
 Type: recall
 Q: What is Tiktaalik?
 A: A fish with limb-like fins, a transitional form.
-Choices: Very old rocks, millions to billions of years. ; A 3.2 million year old Australopithecus afarensis.
+Choices: A supercontinent about 300 million years ago. ; About 6 to 7 million years ago.
 Why: It links fish and tetrapods. A dinosaur.
 
 Type: short
 Q: What is Archaeopteryx?
 A: An early bird-like dinosaur with feathers.
-Choices: Giant dinosaurs and early birds. ; It explained continental drift and earthquakes.
+Choices: In the late Triassic. ; The age of mammals.
 Why: It links dinosaurs and birds. A mammal.
 
 Type: short
 Q: When did mammals first appear?
 A: In the late Triassic.
-Choices: Giant dinosaurs and early birds. ; Five.
+Choices: An early bird-like dinosaur with feathers. ; Paleozoic, Mesozoic and Cenozoic.
 Why: They coexisted with dinosaurs. After dinosaurs.
 
 Type: recall
 Q: When did the human lineage split from chimps?
 A: About 6 to 7 million years ago.
-Choices: It uses known decay rates of radioactive isotopes. ; A supercontinent about 300 million years ago.
+Choices: The time for half a radioactive sample to decay. ; A 3.2 million year old Australopithecus afarensis.
 Why: Common ancestor. 60 million.
 
 Type: recall
 Q: What is Lucy?
 A: A 3.2 million year old Australopithecus afarensis.
-Choices: A feature that cuts another is younger. ; Very old rocks, millions to billions of years.
+Choices: A feature that cuts another is younger. ; The time for half a radioactive sample to decay.
 Why: She walked upright. A Neanderthal.
 
 Type: explain

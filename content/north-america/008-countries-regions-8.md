@@ -29,44 +29,39 @@ New Mexico: Southwestern state with strong Hispanic and Native American cultures
 ## Questions
 
 Type: short
-Q: Which countries & region fits this description: Deep South state along the Mississippi River. Capital is Jackson.
-A: Mississippi
-Choices: Iowa ; North Dakota
-
-Type: short
 Q: Which countries & region fits this description: Central state with St. Louis's Gateway Arch and Kansas City. Capital is Jefferson City.
 A: Missouri
-Choices: Arctic Archipelago ; Alabama
+Choices: Greenland ; Puerto Rico
 
 Type: short
 Q: Which countries & region fits this description: Big Sky Country with Glacier National Park. Capital is Helena.
 A: Montana
-Choices: Newfoundland and Labrador ; South Dakota
+Choices: Nova Scotia ; Mississippi
 
 Type: short
 Q: Which countries & region fits this description: Plains state, home of Warren Buffett's Omaha. Capital is Lincoln.
 A: Nebraska
-Choices: Dominican Republic ; Canada
+Choices: Cuba ; Prince Edward Island
 
 Type: short
 Q: Which countries & region fits this description: Desert state with Las Vegas. Capital is Carson City.
 A: Nevada
-Choices: Alberta ; Ohio
+Choices: Northwest Territories ; Washington
 
 Type: short
 Q: Which countries & region fits this description: New England state with "Live Free or Die" motto and the first presidential primary. Capital is Concord.
 A: New Hampshire
-Choices: Arizona ; Alaska
+Choices: Saint Pierre and Miquelon ; Puerto Rico
 
 Type: short
 Q: Which countries & region fits this description: Densely populated state between New York and Philadelphia. Capital is Trenton.
 A: New Jersey
-Choices: Vermont ; Louisiana
+Choices: Canada ; Massachusetts
 
 Type: short
 Q: Which countries & region fits this description: Southwestern state with strong Hispanic and Native American cultures. Capital is Santa Fe.
 A: New Mexico
-Choices: Pennsylvania ; Bahamas
+Choices: Arctic Archipelago ; Alaska
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mississippi, Missouri, Montana, Nebraska).

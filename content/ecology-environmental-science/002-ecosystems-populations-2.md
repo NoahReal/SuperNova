@@ -47,7 +47,7 @@ Nitrogen cycle (deep dive): Fertilizer overuse disrupts the balance.
 Type: recall
 Q: What is carrying capacity?
 A: The maximum population an environment can sustain.
-Choices: Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species. ; A community of living things interacting with each other and their physical environment.
+Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A community of living things interacting with each other and their physical environment.
 Why: Limited resources set it. It changes with conditions.
 
 Type: short
@@ -58,19 +58,19 @@ Why: Both benefit, one benefits, or one harms the other. Relationships can shift
 Type: recall
 Q: What is ecological succession?
 A: The gradual change of species after a disturbance, from pioneers to a climax community.
-Choices: Reintroducing wolves in 1995 changed elk behaviour and benefited vegetation and other species. ; One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.
+Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A large region defined by climate and its characteristic plants and animals.
 Why: Primary starts on bare rock, secondary after disruption. Climax is not always stable.
 
 Type: recall
 Q: What is a biome?
 A: A large region defined by climate and its characteristic plants and animals.
-Choices: The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on. ; Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas.
+Choices: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas. ; A species' role and the conditions it needs to survive.
 Why: Examples include tundra, desert and rainforest. Boundaries blur.
 
 Type: recall
 Q: How does the nitrogen cycle work?
 A: Bacteria fix atmospheric nitrogen, plants absorb it, and other microbes return it as nitrogen gas.
-Choices: The gradual change of species after a disturbance, from pioneers to a climax community. ; Only about ten percent of energy passes from one trophic level to the next.
+Choices: One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins. ; The maximum population an environment can sustain.
 Why: Nitrogen-fixing bacteria feed legumes. Fertilizer overuse disrupts the balance.
 
 Type: explain

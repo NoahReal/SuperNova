@@ -50,31 +50,31 @@ Subjunctive: Forms are tricky for irregular verbs (que je sois).
 Type: recall
 Q: Why must you master être and avoir first?
 A: They are the two most common verbs and auxiliaries that build compound tenses.
-Choices: Learn the article with the noun, since endings give hints (-tion is feminine, -age masculine). ; Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs.
+Choices: After expressions of doubt, wish, emotion or necessity such as il faut que. ; Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs.
 Why: Passé composé uses avoir or être plus a past participle. Their irregular forms (je suis, j'ai) must be memorised.
 
 Type: recall
 Q: Which verbs take être in the passé composé?
 A: Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs.
-Choices: Learn the article with the noun, since endings give hints (-tion is feminine, -age masculine). ; After expressions of doubt, wish, emotion or necessity such as il faut que.
+Choices: Vous for strangers, elders, formal situations and plural, tu for friends and family. ; After expressions of doubt, wish, emotion or necessity such as il faut que.
 Why: Memory aid: DR and MRS VANDERTRAMPP, listing the verbs. The participle agrees in gender and number with the subject.
 
 Type: recall
 Q: When do you use vous instead of tu?
 A: Vous for strangers, elders, formal situations and plural, tu for friends and family.
-Choices: Learn the article with the noun, since endings give hints (-tion is feminine, -age masculine). ; They are the two most common verbs and auxiliaries that build compound tenses.
+Choices: After expressions of doubt, wish, emotion or necessity such as il faut que. ; Learn the article with the noun, since endings give hints (-tion is feminine, -age masculine).
 Why: It signals social distance and respect. Switching to tu too early can offend, the other person usually invites it.
 
 Type: recall
 Q: How do you know whether a French noun is masculine or feminine?
 A: Learn the article with the noun, since endings give hints (-tion is feminine, -age masculine).
-Choices: After expressions of doubt, wish, emotion or necessity such as il faut que. ; Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs.
+Choices: Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs. ; Vous for strangers, elders, formal situations and plural, tu for friends and family.
 Why: Grammatical gender is arbitrary but patterned. Many exceptions exist (le problème, la plage).
 
 Type: recall
 Q: When is the subjunctive used in French?
 A: After expressions of doubt, wish, emotion or necessity such as il faut que.
-Choices: Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs. ; Vous for strangers, elders, formal situations and plural, tu for friends and family.
+Choices: Vous for strangers, elders, formal situations and plural, tu for friends and family. ; They are the two most common verbs and auxiliaries that build compound tenses.
 Why: It marks events as not yet real or subjective. Forms are tricky for irregular verbs (que je sois).
 
 Type: explain

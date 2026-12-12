@@ -31,42 +31,42 @@ Who was the winner of NFL MVP (AP) 2021 season? Aaron Rodgers.
 Type: short
 Q: Who was the winner of NFL MVP (AP) 2014 season?
 A: Aaron Rodgers
-Choices: Super Bowl XLI (2007) ; Georgia
+Choices: Georgia ; Heisman Trophy 2020
 
 Type: short
 Q: Which championship fits this description: Cam Newton
 A: NFL MVP (AP) 2015 season
-Choices: Grey Cup (CFL) 2013 ; Super Bowl XVIII (1984)
+Choices: Super Bowl X (1976) ; Super Bowl XVI (1982)
 
 Type: short
 Q: Which championship fits this description: Matt Ryan
 A: NFL MVP (AP) 2016 season
-Choices: Heisman Trophy 2024 ; Grey Cup (CFL) 2016
+Choices: Lamar Jackson ; Super Bowl XLIII (2009)
 
 Type: short
 Q: Which championship fits this description: Tom Brady
 A: NFL MVP (AP) 2017 season
-Choices: Super Bowl XLIX (2015) ; Lamar Jackson
+Choices: Super Bowl XVI (1982) ; Heisman Trophy 2021
 
 Type: short
 Q: Who was the winner of NFL MVP (AP) 2018 season?
 A: Patrick Mahomes
-Choices: Super Bowl IX (1975) ; Montreal Alouettes
+Choices: Super Bowl XXVI (1992) ; Super Bowl XXXI (1997)
 
 Type: short
 Q: Who was the winner of NFL MVP (AP) 2019 season?
 A: Lamar Jackson
-Choices: College football national champion 2024 season ; Grey Cup (CFL) 2021
+Choices: Super Bowl XLI (2007) ; Georgia
 
 Type: short
 Q: Who was the winner of NFL MVP (AP) 2020 season?
 A: Aaron Rodgers
-Choices: Super Bowl XLI (2007) ; Super Bowl XLIX (2015)
+Choices: Grey Cup (CFL) 2013 ; Super Bowl XVIII (1984)
 
 Type: short
 Q: Who was the winner of NFL MVP (AP) 2021 season?
 A: Aaron Rodgers
-Choices: Super Bowl XIV (1980) ; Super Bowl VI (1972)
+Choices: Heisman Trophy 2024 ; Grey Cup (CFL) 2016
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NFL MVP (AP) 2014 season, NFL MVP (AP) 2015 season, NFL MVP (AP) 2016 season, NFL MVP (AP) 2017 season).

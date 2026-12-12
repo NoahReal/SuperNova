@@ -53,37 +53,37 @@ Learning order: Grammar alone doesn't give fluency.
 Type: recall
 Q: How are German compounds made?
 A: By joining nouns into one long word.
-Choices: They mark the start of a question or exclamation. ; It means to be pleasing: me gusta el café.
+Choices: It means to be pleasing: me gusta el café. ; It is a rolled or trilled r.
 Why: Handschuh means glove, literally hand shoe. Can be very long.
 
 Type: short
 Q: When do you use Sie in German?
 A: With strangers and in formal settings.
-Choices: Masculine der, feminine die, neuter das. ; Tener: tengo veinte años, tengo hambre.
+Choices: As ch in church. ; Tener: tengo veinte años, tengo hambre.
 Why: Du is for friends and family. Switching needs permission.
 
 Type: recall
 Q: Why are Romance languages easy for English speakers?
 A: Many words share Latin roots, like nation and nación.
-Choices: They add emphasis and meaning to speech. ; It is a rolled or trilled r.
+Choices: Verbs split around the sentence, with the second verb at the end. ; They mark the start of a question or exclamation.
 Why: Vocabulary overlaps. False friends trip you up.
 
 Type: short
 Q: What does embarazada mean?
 A: Pregnant, not embarrassed.
-Choices: With strangers and in formal settings. ; Masculine der, feminine die, neuter das.
+Choices: Regional vocabulary and pronunciation differ. ; Masculine der, feminine die, neuter das.
 Why: Avergonzado is embarrassed. Common false friend.
 
 Type: recall
 Q: Why do accents matter in Spanish?
 A: They show stress and distinguish words like si and sí.
-Choices: They mark the start of a question or exclamation. ; -ar, -er and -ir verbs have different endings per person.
+Choices: -ar, -er and -ir verbs have different endings per person. ; A letter that stands for ss after long vowels.
 Why: Misplacing them changes meaning. Many learners ignore them.
 
 Type: short
 Q: What helps most when learning a language?
 A: Frequent listening, speaking and spaced repetition.
-Choices: Pregnant, not embarrassed. ; Hello and goodbye, informal.
+Choices: Masculine der, feminine die, neuter das. ; Regional vocabulary and pronunciation differ.
 Why: The top 1,000 words cover most speech. Grammar alone doesn't give fluency.
 
 Type: explain

@@ -31,42 +31,37 @@ Iowa: Farm state that holds the first presidential caucuses. Capital is Des Moin
 Type: short
 Q: Which countries & region fits this description: First state to ratify the Constitution, a corporate tax haven. Capital is Dover.
 A: Delaware
-Choices: Dominican Republic ; Ohio
+Choices: Bahamas ; Maine
 
 Type: short
 Q: Which countries & region fits this description: Peninsula state of beaches, Disney World and the Everglades. Capital is Tallahassee.
 A: Florida
-Choices: Delaware ; Oregon
+Choices: Indiana ; El Salvador
 
 Type: short
 Q: Which countries & region fits this description: Southern state whose capital Atlanta has the world's busiest airport.
 A: Georgia
-Choices: Northwest Territories ; Connecticut
+Choices: Great Plains ; Texas
 
 Type: short
 Q: Which countries & region fits this description: Pacific island chain, the only state outside North America. Capital is Honolulu.
 A: Hawaii
-Choices: Guatemala ; Texas
+Choices: West Virginia ; Barbados
 
 Type: short
 Q: Which countries & region fits this description: Mountain state famous for potatoes. Capital is Boise.
 A: Idaho
-Choices: Canadian Shield ; Georgia
+Choices: Michigan ; Iowa
 
 Type: short
 Q: Which countries & region fits this description: Midwestern state dominated by Chicago. Capital is Springfield.
 A: Illinois
-Choices: Alberta ; El Salvador
-
-Type: short
-Q: Which countries & region fits this description: Midwestern state home to the Indianapolis 500. Capital is Indianapolis.
-A: Indiana
-Choices: Manitoba ; Alaska
+Choices: Trinidad and Tobago ; Wyoming
 
 Type: short
 Q: Which countries & region fits this description: Farm state that holds the first presidential caucuses. Capital is Des Moines.
 A: Iowa
-Choices: Trinidad and Tobago ; Saint Pierre and Miquelon
+Choices: Barbados ; New Brunswick
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Delaware, Florida, Georgia, Hawaii).

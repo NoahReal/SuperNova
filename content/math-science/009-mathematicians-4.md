@@ -29,37 +29,37 @@ Alan Turing: Turing machine; computer science; broke Enigma code.
 Type: short
 Q: Which mathematician fits this description: Set theory, different sizes of infinity.
 A: Georg Cantor
-Choices: John von Neumann ; René Descartes
+Choices: John von Neumann ; Robert Langlands
 
 Type: short
 Q: Which mathematician fits this description: Topology, chaos theory foundations.
 A: Henri Poincaré
-Choices: Kurt Gödel ; Al-Khwarizmi
+Choices: Omar Khayyam ; Pierre de Fermat
 
 Type: short
 Q: Which mathematician fits this description: 23 famous problems that shaped 20th-century maths.
 A: David Hilbert
-Choices: George Boole ; John Nash
+Choices: Évariste Galois ; Ada Lovelace
 
 Type: short
 Q: Which mathematician fits this description: Self-taught genius, thousands of formulas, the "taxicab number" 1729.
 A: Srinivasa Ramanujan
-Choices: Fibonacci ; Maryam Mirzakhani
+Choices: Kurt Gödel ; Emmy Noether
 
 Type: short
 Q: Which mathematician fits this description: Abstract algebra, Noether's theorem linking symmetry and conservation laws.
 A: Emmy Noether
-Choices: Georg Cantor ; Robert Langlands
+Choices: René Descartes ; Leonhard Euler
 
 Type: short
 Q: Which mathematician fits this description: Incompleteness theorems.
 A: Kurt Gödel
-Choices: Eratosthenes ; Bernhard Riemann
+Choices: Carl Friedrich Gauss ; Emmy Noether
 
 Type: short
 Q: Which mathematician fits this description: Turing machine, computer science, broke Enigma code.
 A: Alan Turing
-Choices: Andrew Wiles ; Fibonacci
+Choices: Blaise Pascal ; René Descartes
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Georg Cantor, Henri Poincaré, David Hilbert, Srinivasa Ramanujan).

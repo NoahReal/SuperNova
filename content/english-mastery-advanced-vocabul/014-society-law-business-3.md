@@ -59,43 +59,43 @@ Jurisdiction: Legal.
 Type: recall
 Q: What does “mandate” (MAN-dayt) mean?
 A: An official order or authority to carry out a policy.
-Choices: Dominance of one group or state over others. ; An earlier event used as a guide for later decisions.
+Choices: The right or ability to govern oneself. ; Dominance of one group or state over others.
 Why: Example: The government has a clear mandate. Also a verb.
 
 Type: short
 Q: What does “ratify” (RAT-ih-fy) mean?
 A: To formally approve an agreement.
-Choices: More important than anything else. ; Having a great deal of money.
+Choices: More important than anything else. ; A temporary ban on an activity.
 Why: Example: Parliament ratified the treaty. Legal.
 
 Type: short
 Q: What does “moratorium” (mor-uh-TOR-ee-um) mean?
 A: A temporary ban on an activity.
-Choices: Mercy shown in punishing. ; To exclude someone from a group.
+Choices: Producing a great deal of profit. ; Having no moral principles.
 Why: Example: A moratorium on new drilling. Formal.
 
 Type: recall
 Q: What does “nepotism” (NEP-uh-tiz-um) mean?
 A: Favouring relatives in giving jobs or advantages.
-Choices: The official power to make legal decisions in an area. ; Having more assets than liabilities and able to pay debts.
+Choices: An official order or authority to carry out a policy. ; Having more assets than liabilities and able to pay debts.
 Why: Example: Accusations of nepotism. Negative.
 
 Type: short
 Q: What does “clemency” (KLEM-un-see) mean?
 A: Mercy shown in punishing.
-Choices: Strict economic conditions through government cuts. ; To exclude someone from a group.
+Choices: Well meaning and kind. ; Strict economic conditions through government cuts.
 Why: Example: The judge showed clemency. Legal.
 
 Type: recall
 Q: What does “precedent” (PRES-ih-dunt) mean?
 A: An earlier event used as a guide for later decisions.
-Choices: Favouring relatives in giving jobs or advantages. ; Dominance of one group or state over others.
+Choices: The right or ability to govern oneself. ; An official order or authority to carry out a policy.
 Why: Example: The ruling set a precedent. Stress on the first syllable as a noun.
 
 Type: recall
 Q: What does “jurisdiction” (joor-is-DIK-shun) mean?
 A: The official power to make legal decisions in an area.
-Choices: The right or ability to govern oneself. ; Having more assets than liabilities and able to pay debts.
+Choices: The right or ability to govern oneself. ; Dominance of one group or state over others.
 Why: Example: The case falls outside our jurisdiction. Legal.
 
 Type: explain

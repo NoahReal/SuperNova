@@ -28,32 +28,32 @@ Absolute monarchy: A king or queen with unlimited power.
 Type: short
 Q: Which term fits this description: "Before Common Era" and "Common Era," equivalent to BC and AD.
 A: BCE / CE
-Choices: Mercantilism ; Truth and Reconciliation Commission
+Choices: Genocide ; Absolute monarchy
 
 Type: short
 Q: Which term fits this description: Medieval system where lords gave land to vassals in exchange for loyalty and service.
 A: Feudalism
-Choices: Silk Road ; Absolute monarchy
+Choices: Absolute monarchy ; Colonialism
 
 Type: short
 Q: Which term fits this description: One country controlling another territory and its people.
 A: Colonialism
-Choices: Truth and Reconciliation Commission ; Absolute monarchy
+Choices: Genocide ; Truth and Reconciliation Commission
 
 Type: short
 Q: Which term fits this description: Extending a nation's power through conquest or influence.
 A: Imperialism
-Choices: Silk Road ; Mercantilism
+Choices: Truth and Reconciliation Commission ; Mercantilism
 
 Type: short
 Q: Which term fits this description: Early economic idea that nations gain wealth by exporting more than they import and holding gold.
 A: Mercantilism
-Choices: Columbian Exchange ; Fascism
+Choices: Constitutional monarchy ; Iron Curtain
 
 Type: short
 Q: Which term fits this description: A king or queen with unlimited power.
 A: Absolute monarchy
-Choices: Republic ; Colonialism
+Choices: Colonialism ; Mercantilism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (BCE / CE, Feudalism, Colonialism, Imperialism).

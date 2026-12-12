@@ -53,37 +53,37 @@ Fees: Ignoring MER.
 Type: recall
 Q: What does term life insurance do?
 A: Pays a benefit if you die within a set term.
-Choices: Pressure to act urgently or pay by gift card. ; It replaces income if you cannot work.
+Choices: Adjusting a portfolio back to target mix. ; A monthly payment to most seniors in Canada.
 Why: It protects dependants. Building cash value.
 
 Type: recall
 Q: Why consider disability insurance?
 A: It replaces income if you cannot work.
-Choices: A loan whose rate stays constant for the term. ; A Canadian registered education savings plan with government grants.
+Choices: A guaranteed investment certificate paying fixed interest over a term. ; A Canadian registered education savings plan with government grants.
 Why: Disability risk is real. Skipping it.
 
 Type: recall
 Q: How can you reduce identity theft risk?
 A: Use strong passwords, monitor accounts and avoid sharing sensitive data.
-Choices: A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals. ; A monthly payment to most seniors in Canada.
+Choices: A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals. ; Subsidized loans do not accrue interest while in school.
 Why: Protection is ongoing. Using the same password.
 
 Type: recall
 Q: What is a common scam warning sign?
 A: Pressure to act urgently or pay by gift card.
-Choices: A loan whose rate stays constant for the term. ; It replaces income if you cannot work.
+Choices: A system with rising rates on higher income slices. ; A public pension funded by workers and employers.
 Why: Legitimate groups do not. Trusting unsolicited calls.
 
 Type: short
 Q: How does starting early help investing?
 A: More time lets compounding work.
-Choices: Investing fixed amounts regularly. ; Saving before spending.
+Choices: They compound against returns. ; The mix of asset classes.
 Why: Early small amounts can beat late large ones. Waiting for bigger income.
 
 Type: short
 Q: Why do fees matter?
 A: They compound against returns.
-Choices: April 30. ; Investing fixed amounts regularly.
+Choices: Assets minus liabilities. ; April 30.
 Why: Low-cost funds help. Ignoring MER.
 
 Type: explain

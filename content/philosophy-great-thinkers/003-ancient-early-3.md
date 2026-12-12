@@ -53,25 +53,25 @@ Philosophy eras: Ordering by era helps see influence.
 Type: recall
 Q: What is central to Confucian ethics?
 A: Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles.
-Choices: Ethics through family, ritual and benevolence, with the ruler leading by example. ; Focus on what is in your power, your judgments and actions, and accept the rest.
+Choices: A habit of choosing the mean between extremes. ; Perfect, unchanging ideals that physical things imitate.
 Why: Moral improvement comes through relationships and education. Can reinforce hierarchy and conformity.
 
 Type: recall
 Q: What does Daoism emphasize?
 A: Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
-Choices: Focus on what is within your control and accept the rest calmly. ; The idea that perfect abstract Forms exist beyond physical things, which are imperfect copies.
+Choices: Perfect, unchanging ideals that physical things imitate. ; What the basic substance or principle of the universe is.
 Why: Wu wei means acting without strain. Passivity can be misread as inaction.
 
 Type: recall
 Q: What question did the Presocratics pursue?
 A: What the basic substance or principle of the universe is.
-Choices: Ethics through family, ritual and benevolence, with the ruler leading by example. ; The good life is freedom from pain and anxiety through simple pleasures and friendship.
+Choices: Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. ; The underlying natural way of things, followed by acting without forcing.
 Why: Thales said water, Heraclitus said change and fire. They offered early reasoning but little evidence.
 
 Type: recall
 Q: Who were the Sophists?
 A: Travelling teachers of rhetoric who taught persuasion for pay.
-Choices: Doubting whether knowledge is possible and suspending judgement. ; Virtue is a balance between excess and deficiency, such as courage between recklessness and cowardice.
+Choices: The underlying natural way of things, followed by acting without forcing. ; The good life is freedom from pain and anxiety through simple pleasures and friendship.
 Why: They emphasized skill in argument over truth. Plato criticized them as relativists.
 
 Type: short

@@ -69,49 +69,49 @@ Inverse matrix: Inverting a zero-determinant matrix.
 Type: recall
 Q: What is a vector?
 A: A quantity with magnitude and direction, often written as a list of numbers.
-Choices: The number of independent rows or columns. ; As Ax = b with a matrix A.
+Choices: The net signed area under the curve. ; The tangent line to estimate values near a point.
 Why: It is the basic object of linear algebra. Treating it as just a point.
 
 Type: recall
 Q: What does the dot product measure?
 A: The sum of products of components, showing how aligned two vectors are.
-Choices: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. ; Output multiplies by a constant factor each equal step.
+Choices: m is the slope and b is the y-intercept. ; Uses row operations to reduce a system to a form that is easy to solve.
 Why: Zero means perpendicular. Confusing it with the cross product.
 
 Type: recall
 Q: What is a matrix?
 A: A rectangular array of numbers that can represent a linear transformation.
-Choices: Uses row operations to reduce a system to a form that is easy to solve. ; A point where the derivative is zero or undefined.
+Choices: m is the slope and b is the y-intercept. ; The partial sums approach a finite limit.
 Why: Matrices power graphics, data and systems. Thinking multiplication is commutative.
 
 Type: recall
 Q: When can you multiply two matrices?
 A: When the columns of the first equal the rows of the second.
-Choices: The average rate of change between two points. ; As Ax = b with a matrix A.
+Choices: When the left and right limits agree. ; The y and x coordinates of a point at a given angle.
 Why: It composes transformations. Assuming AB equals BA.
 
 Type: recall
 Q: How can a linear system be written compactly?
 A: As Ax = b with a matrix A.
-Choices: The average rate of change between two points. ; A quantity with magnitude and direction, often written as a list of numbers.
+Choices: Apply g first, then apply f to the result. ; The power you raise b to in order to get x.
 Why: It lets one method solve many systems. Mixing the unknown and the data.
 
 Type: recall
 Q: What does Gaussian elimination do?
 A: Uses row operations to reduce a system to a form that is easy to solve.
-Choices: When the columns of the first equal the rows of the second. ; The y and x coordinates of a point at a given angle.
+Choices: The power you raise b to in order to get x. ; m is the slope and b is the y-intercept.
 Why: It is the standard solving method. Making arithmetic slips when swapping rows.
 
 Type: recall
 Q: What does a zero determinant tell you?
 A: The matrix is not invertible and squashes space.
-Choices: It reverses the original function, mapping outputs back to inputs. ; The value a function approaches as the input approaches a point.
+Choices: Integral of u dv = uv minus integral of v du. ; The net signed area under the curve.
 Why: It tests whether a unique solution exists. Thinking it is only a number with no meaning.
 
 Type: short
 Q: When does a matrix have an inverse?
 A: When its determinant is nonzero.
-Choices: cos x and negative sin x. ; Where concavity changes.
+Choices: (fg)' = f'g + fg'. ; The function is increasing.
 Why: Inverses solve Ax = b directly. Inverting a zero-determinant matrix.
 
 Type: explain

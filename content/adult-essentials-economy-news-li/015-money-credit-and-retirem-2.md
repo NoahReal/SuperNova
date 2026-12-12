@@ -64,37 +64,37 @@ Why: Interest may not keep pace. Safe savings can still lose real value.
 Type: recall
 Q: What are CPP and OAS?
 A: The Canada Pension Plan and Old Age Security.
-Choices: Higher expected returns usually come with higher risk. ; It states who inherits and who handles your estate.
+Choices: The yearly cost of borrowing including interest and some fees. ; Interest earned on both principal and past interest.
 Why: CPP is contribution-based, OAS is funded from taxes. Neither alone covers most retirees' needs.
 
 Type: recall
 Q: What is insurance?
 A: Paying a premium to transfer risk to an insurer.
-Choices: It states who inherits and who handles your estate. ; Pressure to act fast, unusual payment methods and promises of guaranteed returns.
+Choices: It states who inherits and who handles your estate. ; The amount you pay before insurance pays.
 Why: Pools many people's risks. Deductibles and exclusions limit payouts.
 
 Type: recall
 Q: What is a deductible?
 A: The amount you pay before insurance pays.
-Choices: A fund that holds all the stocks in a market index at low cost. ; Spreading investments across assets to reduce risk.
+Choices: Pressure to act fast, unusual payment methods and promises of guaranteed returns. ; Spreading investments across assets to reduce risk.
 Why: Higher deductible means lower premium. Does not apply to all claims equally.
 
 Type: recall
 Q: Why do adults need a will?
 A: It states who inherits and who handles your estate.
-Choices: Paying a premium to transfer risk to an insurer. ; A fund that holds all the stocks in a market index at low cost.
+Choices: Savings to cover unexpected costs, often three to six months of expenses. ; Higher expected returns usually come with higher risk.
 Why: Reduces disputes and delays. Without one, provincial law decides.
 
 Type: recall
 Q: How are risk and return related?
 A: Higher expected returns usually come with higher risk.
-Choices: The share of your credit limit you are using. ; The amount you pay before insurance pays.
+Choices: Savings to cover unexpected costs, often three to six months of expenses. ; Pressure to act fast, unusual payment methods and promises of guaranteed returns.
 Why: Risk premiums compensate investors. No guaranteed high returns exist.
 
 Type: recall
 Q: How do you spot a financial scam?
 A: Pressure to act fast, unusual payment methods and promises of guaranteed returns.
-Choices: Paying a premium to transfer risk to an insurer. ; Savings to cover unexpected costs, often three to six months of expenses.
+Choices: Savings to cover unexpected costs, often three to six months of expenses. ; Interest earned on both principal and past interest.
 Why: Real agencies do not demand gift cards. Scammers can be convincing.
 
 Type: explain

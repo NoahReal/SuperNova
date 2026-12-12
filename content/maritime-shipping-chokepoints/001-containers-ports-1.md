@@ -56,37 +56,37 @@ Freight rate volatility: Spikes hurt importers, while overbuilding afterwards dr
 Type: recall
 Q: Why did the standard container transform global trade?
 A: A uniform steel box moves between ship, train and truck without unloading the goods.
-Choices: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. ; Ship supply is fixed in the short run while demand and port congestion swing wildly.
+Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
 Why: Standardised dimensions let cranes, ships and trailers handle any cargo identically, slashing handling time and theft. Containers favour huge ports and standard goods, and empty-container repositioning wastes money.
 
 Type: recall
 Q: What does a TEU measure?
 A: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU.
-Choices: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. ; They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
+Choices: They sit on major shipping lanes and transfer containers between big ships and feeder vessels. ; A uniform steel box moves between ship, train and truck without unloading the goods.
 Why: A common unit lets ports and carriers compare throughput of different box sizes. It ignores weight and box type, so a TEU count can hide mix such as reefers versus dry boxes.
 
 Type: recall
 Q: Why have container ships grown to over 20,000 TEU?
 A: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
-Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; A uniform steel box moves between ship, train and truck without unloading the goods.
+Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; Open registries charge low fees and taxes with light regulation of crew and operations.
 Why: Cargo capacity grows with volume (cubed) while hull resistance grows roughly with surface area (squared). Few ports can handle them, they need deep channels and giant cranes, and a grounding (Ever Given) blocks a canal.
 
 Type: recall
 Q: Why do ports like Singapore and Rotterdam dominate?
 A: They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
-Choices: Open registries charge low fees and taxes with light regulation of crew and operations. ; Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
+Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
 Why: Hubs pool cargo so mainline ships call at few ports, cutting transit time and cost. Hubs concentrate risk, as a disruption at one port ripples through global supply chains.
 
 Type: recall
 Q: Why are most large ships registered in Panama, Liberia or the Marshall Islands?
 A: Open registries charge low fees and taxes with light regulation of crew and operations.
-Choices: A uniform steel box moves between ship, train and truck without unloading the goods. ; They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
+Choices: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. ; They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
 Why: Under international law the flag state governs a ship, so owners shop for the cheapest jurisdiction. Weaker enforcement can mean poorer safety and labour conditions and makes accountability hard.
 
 Type: recall
 Q: Why can a container's freight rate quadruple in months?
 A: Ship supply is fixed in the short run while demand and port congestion swing wildly.
-Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; Open registries charge low fees and taxes with light regulation of crew and operations.
+Choices: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. ; A uniform steel box moves between ship, train and truck without unloading the goods.
 Why: New ships take 2-3 years to build, so shocks to demand or capacity change spot prices instead of quantities. Spikes hurt importers, while overbuilding afterwards drives rates below cost.
 
 Type: explain

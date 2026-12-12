@@ -53,31 +53,31 @@ Script direction: Mixed text needs bidirectional support.
 Type: recall
 Q: What are radicals in Chinese characters?
 A: Components that hint at meaning and organise dictionaries.
-Choices: Letters connect and take different forms by position. ; The alphabet used by early Germanic peoples.
+Choices: A system for writing Chinese sounds in the Latin alphabet. ; An early Irish script made of lines on a stem.
 Why: There are 214 traditional radicals. Not all hint reliably.
 
 Type: recall
 Q: What is Pinyin?
 A: A system for writing Chinese sounds in the Latin alphabet.
-Choices: An early Irish script made of lines on a stem. ; Wedge-shaped writing on clay used in Mesopotamia.
+Choices: It has 44 consonants and tone marks and no spaces between words. ; Components that hint at meaning and organise dictionaries.
 Why: Introduced in the 1950s. Tone marks show pitch.
 
 Type: recall
 Q: Why do Arabic letters change shape?
 A: Letters connect and take different forms by position.
-Choices: One of the oldest living scripts, with 12 vowels and 18 consonants. ; The alphabet used by early Germanic peoples.
+Choices: Wedge-shaped writing on clay used in Mesopotamia. ; An early Irish script made of lines on a stem.
 Why: Written right to left. Short vowels are often omitted.
 
 Type: recall
 Q: Who is Cyrillic named after?
 A: Saint Cyril, who with Methodius created a script for the Slavs.
-Choices: The alphabet used by early Germanic peoples. ; It's the ancestor of Greek, Latin and Arabic scripts.
+Choices: It has a unique script with 33 letters. ; An early Irish script made of lines on a stem.
 Why: Based on Greek letters. Used in Russia and Bulgaria.
 
 Type: recall
 Q: Are emojis a writing system?
 A: No, but they work as pictographic symbols.
-Choices: Letters connect and take different forms by position. ; It has 44 consonants and tone marks and no spaces between words.
+Choices: Saint Cyril, who with Methodius created a script for the Slavs. ; Components that hint at meaning and organise dictionaries.
 Why: Unicode standardises them. Meaning varies across cultures.
 
 Type: short

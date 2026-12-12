@@ -68,49 +68,49 @@ Cross-examination (deep dive): Aggressive questioning can alienate judges.
 Type: recall
 Q: What are ethos, pathos and logos?
 A: Aristotle's appeals to credibility, emotion and logic.
-Choices: Teams get a motion shortly before and speak without evidence files. ; Selecting only evidence that supports your case.
+Choices: A conclusion assumed in its own premise. ; Different judges value speed, evidence or style.
 Why: Persuasion uses all three. Over-reliance on emotion reads as manipulation.
 
 Type: recall
 Q: Who bears the burden of proof?
 A: The side making the claim, especially one challenging the status quo.
-Choices: Comparing the magnitude, probability and timeframe of competing outcomes. ; A conclusion assumed in its own premise.
+Choices: Arguing that something is true because many believe it. ; A conclusion assumed in its own premise.
 Why: Unproved claims need not be disproved. Shifting the burden is a fallacy.
 
 Type: recall
 Q: What is a good rebuttal structure?
 A: Signpost, restate the opponent's claim, respond with evidence, then explain impact.
-Choices: Deflecting criticism by pointing to another's wrongdoing. ; Short pointed questions expose weaknesses or set up later arguments.
+Choices: Selecting only evidence that supports your case. ; Different judges value speed, evidence or style.
 Why: Clear structure helps judges. Ignoring the strongest point loses.
 
 Type: recall
 Q: What is steelmanning?
 A: Arguing against the strongest version of the opponent's position.
-Choices: The side making the claim, especially one challenging the status quo. ; Using a word with two meanings in the same argument.
+Choices: A conclusion assumed in its own premise. ; Using a word with two meanings in the same argument.
 Why: It tests your view fairly. Takes time and honesty.
 
 Type: recall
 Q: What is the slippery slope fallacy?
 A: Claiming one step inevitably leads to extreme outcomes without evidence.
-Choices: The choice of words and context shapes how issues are viewed. ; Repeating opening words and grouping in threes, as in Churchill's speeches.
+Choices: Arguing that something is true because many believe it. ; Selecting only evidence that supports your case.
 Why: Chains require justification at each link. Some slopes are real if evidence exists.
 
 Type: short
 Q: What is a false dilemma?
 A: Presenting two options when more exist.
-Choices: Check expertise, bias, methods and corroboration. ; Clear structure, pauses and eye contact.
+Choices: Stories make arguments concrete and memorable. ; An irrelevant point introduced to distract.
 Why: Narrow framing forces a choice. Often used in politics.
 
 Type: short
 Q: What is a red herring?
 A: An irrelevant point introduced to distract.
-Choices: Presenting two options when more exist. ; Harms, inherency, solvency and topicality.
+Choices: Clear structure, pauses and eye contact. ; Stories make arguments concrete and memorable.
 Why: Shifts focus from the issue. Judges penalize off-topic arguments.
 
 Type: recall
 Q: How does cross-examination work in debate?
 A: Short pointed questions expose weaknesses or set up later arguments.
-Choices: Aristotle's appeals to credibility, emotion and logic. ; The choice of words and context shapes how issues are viewed.
+Choices: Aristotle's appeals to credibility, emotion and logic. ; A one-on-one value debate on moral questions.
 Why: Closed questions control answers. Aggressive questioning can alienate judges.
 
 Type: explain

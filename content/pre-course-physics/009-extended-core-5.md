@@ -69,49 +69,49 @@ Parallel circuit: Saying current is equal.
 Type: recall
 Q: What does Coulomb's law say?
 A: Force between charges falls with distance squared.
-Choices: The buoyant force equals the weight of fluid displaced. ; It is the same through every component.
+Choices: Mass is amount of matter, weight is the gravitational force on it. ; The force per unit charge at a point.
 Why: It resembles gravity. Using distance directly.
 
 Type: recall
 Q: What is an electric field?
 A: The force per unit charge at a point.
-Choices: Energy is conserved, change equals heat added minus work done. ; Force times time, equal to change in momentum.
+Choices: Force between charges falls with distance squared. ; Mass is amount of matter, weight is the gravitational force on it.
 Why: It shows influence at distance. Calling it a force.
 
 Type: short
 Q: What is electric current?
 A: The flow of charge, in amperes.
-Choices: Average kinetic energy of particles. ; Faster fluid has lower pressure.
+Choices: Moving electric charge. ; Energy of position, mgh.
 Why: It powers devices. Saying it is voltage.
 
 Type: short
 Q: What is voltage?
 A: Energy per unit charge.
-Choices: d = 1/2 a t^2. ; Helium nuclei, electrons and high-energy photons.
+Choices: The rate of change of velocity. ; Helium nuclei, electrons and high-energy photons.
 Why: It drives current. Mixing with current.
 
 Type: short
 Q: What does resistance do?
 A: Opposes current flow.
-Choices: Moving electric charge. ; Force per unit area.
+Choices: It stays constant, ignoring air resistance. ; Velocity includes direction.
 Why: Ohm's law links it. Calling it voltage drop only.
 
 Type: short
 Q: How is electrical power calculated?
 A: Voltage times current.
-Choices: d = 1/2 a t^2. ; Matter, energy, motion and forces.
+Choices: Moving electric charge. ; Changing magnetic flux induces voltage.
 Why: It sets energy use. Using voltage only.
 
 Type: recall
 Q: What is true of current in a series circuit?
 A: It is the same through every component.
-Choices: The force per unit charge at a point. ; Energy breaks bonds rather than raising kinetic energy.
+Choices: Transverse oscillate perpendicular to travel, longitudinal oscillate along it. ; Change in observed frequency due to relative motion.
 Why: One break stops all. Saying voltage is the same.
 
 Type: short
 Q: What is true of voltage in parallel branches?
 A: It is the same across each.
-Choices: Energy per unit charge. ; It stays constant, ignoring air resistance.
+Choices: Its speed changes between media. ; Changing magnetic flux induces voltage.
 Why: Branches work independently. Saying current is equal.
 
 Type: explain

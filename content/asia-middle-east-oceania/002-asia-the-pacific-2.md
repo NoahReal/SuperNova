@@ -59,43 +59,43 @@ Bangladesh delta: Sea level rise threatens millions.
 Type: recall
 Q: What does the Yangtze provide?
 A: China's main inland waterway and hydropower, with the Three Gorges Dam.
-Choices: Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes. ; An archipelago of more than 7,000 islands in a typhoon belt.
+Choices: Fertile plains and rivers in the east, deserts and plateaus dominate the west. ; A Pacific belt of volcanoes and earthquakes where plates collide.
 Why: Barge transport and flood control. Resettled over a million people.
 
 Type: recall
 Q: What makes Indonesia geographically unique?
 A: Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes.
-Choices: A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz. ; The Demilitarized Zone near the 38th parallel set by the 1953 armistice.
+Choices: A low-lying delta prone to floods and cyclones, with huge population density. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
 Why: Volcanic soil boosts farming. Eruptions and tsunamis threaten.
 
 Type: recall
 Q: What shapes the Philippines?
 A: An archipelago of more than 7,000 islands in a typhoon belt.
-Choices: China's main inland waterway and hydropower, with the Three Gorges Dam. ; On the coast, mainly the southeast, because the interior is arid.
+Choices: Fertile alluvial soil and monsoon rain support intensive farming. ; A low-lying delta prone to floods and cyclones, with huge population density.
 Why: Islands fragment markets and governance. Remittances and BPO drive income.
 
 Type: recall
 Q: Why is Singapore a hub?
 A: A deep port on the Strait of Malacca, low taxes and strong institutions.
-Choices: It runs through six countries, feeding rice deltas and fisheries for about 60 million people. ; The Demilitarized Zone near the 38th parallel set by the 1953 armistice.
+Choices: The Demilitarized Zone near the 38th parallel set by the 1953 armistice. ; The world's largest coral system off Queensland, about 2,300 km long.
 Why: Location plus governance attract trade. Land is scarce, so it reclaims sea.
 
 Type: recall
 Q: How is India organized?
 A: A federal union of 28 states and 8 union territories.
-Choices: China's main inland waterway and hydropower, with the Three Gorges Dam. ; A Pacific belt of volcanoes and earthquakes where plates collide.
+Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; The Kyzylkum and Karakum deserts and the shrunken Aral Sea.
 Why: States are drawn largely by language. Wealth gaps between north and south persist.
 
 Type: recall
 Q: Why is the Indus vital to Pakistan?
 A: Irrigation from the Indus basin supports most of its agriculture.
-Choices: The Demilitarized Zone near the 38th parallel set by the 1953 armistice. ; They created Mesopotamian farming and still supply Iraq and Syria.
+Choices: Rugged terrain isolated groups, giving over 800 languages. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
 Why: The 1960 Indus Waters Treaty shares rivers with India. Dependence creates tension.
 
 Type: recall
 Q: Why is Bangladesh vulnerable?
 A: A low-lying delta prone to floods and cyclones, with huge population density.
-Choices: On the coast, mainly the southeast, because the interior is arid. ; A federal union of 28 states and 8 union territories.
+Choices: A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
 Why: Rivers deposit silt. Sea level rise threatens millions.
 
 Type: explain

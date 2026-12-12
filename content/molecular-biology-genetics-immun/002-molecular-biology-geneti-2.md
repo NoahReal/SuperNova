@@ -53,37 +53,37 @@ Epigenetics: Many effects reset between generations.
 Type: recall
 Q: What is a dominant allele?
 A: One that masks a recessive allele in heterozygotes.
-Choices: An insertion or deletion not divisible by three that shifts the reading frame. ; Heritable changes in gene activity without changing DNA sequence, like methylation.
+Choices: It builds an RNA strand from a DNA template. ; Genes close together on a chromosome tend to be inherited together.
 Why: Dominance concerns expression, not frequency. Incomplete dominance blends phenotypes.
 
 Type: recall
 Q: Why do linked genes violate independent assortment?
 A: Genes close together on a chromosome tend to be inherited together.
-Choices: Each parent passes one of two alleles for a trait to offspring. ; Bacteria switch genes on only when lactose is present.
+Choices: On ribosomes, where tRNA matches codons to amino acids. ; Heritable changes in gene activity without changing DNA sequence, like methylation.
 Why: Crossing over can separate them. Distance sets recombination rate.
 
 Type: recall
 Q: What does the lac operon show?
 A: Bacteria switch genes on only when lactose is present.
-Choices: DNA is transcribed to RNA, which is translated to protein. ; On ribosomes, where tRNA matches codons to amino acids.
+Choices: On ribosomes, where tRNA matches codons to amino acids. ; A guide RNA directs Cas9 to cut a target DNA sequence.
 Why: A repressor blocks transcription until lactose binds it. Regulation costs resources but avoids waste.
 
 Type: recall
 Q: How does CRISPR-Cas9 edit genes?
 A: A guide RNA directs Cas9 to cut a target DNA sequence.
-Choices: DNA is transcribed to RNA, which is translated to protein. ; One that masks a recessive allele in heterozygotes.
+Choices: Heritable changes in gene activity without changing DNA sequence, like methylation. ; DNA is transcribed to RNA, which is translated to protein.
 Why: Cells repair the break, enabling changes. Off-target cuts are a risk.
 
 Type: recall
 Q: What does PCR do?
 A: It amplifies a target DNA segment through cycles of heating and cooling.
-Choices: DNA is transcribed to RNA, which is translated to protein. ; Genes close together on a chromosome tend to be inherited together.
+Choices: DNA is transcribed to RNA, which is translated to protein. ; Each new double helix keeps one original strand and one new strand.
 Why: Taq polymerase survives high heat. Contamination can ruin results.
 
 Type: recall
 Q: What is epigenetics?
 A: Heritable changes in gene activity without changing DNA sequence, like methylation.
-Choices: A three-nucleotide sequence specifying an amino acid or stop signal. ; Bacteria switch genes on only when lactose is present.
+Choices: DNA is transcribed to RNA, which is translated to protein. ; Bacteria switch genes on only when lactose is present.
 Why: Marks silence or activate genes. Many effects reset between generations.
 
 Type: explain

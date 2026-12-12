@@ -27,32 +27,32 @@ International law: Treaties and customs between states; the International Court 
 Type: short
 Q: Which legal concept fits this description: Copyright, patents, trademarks and trade secrets.
 A: Intellectual property
-Choices: International law ; Criminal vs civil law
+Choices: Jurisdiction ; Corporation
 
 Type: short
 Q: Which legal concept fits this description: Authority of a court over a case or place.
 A: Jurisdiction
-Choices: Contract ; Tort
+Choices: Mens rea and actus reus ; Plea bargain
 
 Type: short
 Q: Which legal concept fits this description: Asking a higher court to review a decision.
 A: Appeal
-Choices: Habeas corpus ; Mens rea and actus reus
+Choices: Contract ; Stare decisis
 
 Type: short
 Q: Which legal concept fits this description: Accused pleads guilty to a lesser charge for a reduced sentence.
 A: Plea bargain
-Choices: Jurisdiction ; Corporation
+Choices: Jurisdiction ; Contract
 
 Type: short
 Q: Which legal concept fits this description: Laws passed by legislatures vs rules made under them by government.
 A: Statute vs regulation
-Choices: Presumption of innocence ; Plea bargain
+Choices: Due process ; Rule of law
 
 Type: short
 Q: Which legal concept fits this description: Treaties and customs between states, the International Court of Justice settles state disputes.
 A: International law
-Choices: Burden of proof ; Plea bargain
+Choices: Tort ; Statute vs regulation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Intellectual property, Jurisdiction, Appeal, Plea bargain).

@@ -69,49 +69,49 @@ Repetition: Overusing it.
 Type: recall
 Q: When should you quote?
 A: When exact wording matters or is striking.
-Choices: State a claim, give evidence, then explain its meaning. ; When the audience shares it and it adds precision.
+Choices: Show key visuals and short points, not full paragraphs. ; Its is possessive, it's means it is.
 Why: Short quotes work best. Quoting long blocks.
 
 Type: short
 Q: What makes evidence strong?
 A: Relevant, credible, current and sufficient.
-Choices: States the paragraph's main point. ; Verbs match their subjects in number.
+Choices: Verbs match their subjects in number. ; Through stereotypes or loaded terms.
 Why: Weak evidence weakens claims. Using anecdotes as proof.
 
 Type: recall
 Q: Why address counterarguments?
 A: It shows fairness and strengthens your case.
-Choices: Using the same grammatical form for related items. ; Synthesize the argument and show its significance.
+Choices: Hook the reader, give context and state the thesis. ; When exact wording matters or is striking.
 Why: It answers objections. Ignoring opposing views.
 
 Type: recall
 Q: What is a rebuttal?
 A: A response showing why a counterargument fails or matters less.
-Choices: When exact wording matters or is striking. ; A figure of speech comparing two things as the same.
+Choices: Condenses the key findings and recommendations at the start. ; A figure of speech comparing two things as the same.
 Why: It completes the argument. Dismissing without reason.
 
 Type: short
 Q: What are elements of the rhetorical situation?
 A: Writer, audience, purpose, context and message.
-Choices: It organizes ideas and shows gaps. ; Relevant, credible, current and sufficient.
+Choices: Read the piece aloud. ; Relevant, credible, current and sufficient.
 Why: It frames every choice. Focusing only on content.
 
 Type: recall
 Q: What is a metaphor?
 A: A figure of speech comparing two things as the same.
-Choices: Use concrete detail rather than stating conclusions. ; Condenses the key findings and recommendations at the start.
+Choices: Use concrete detail rather than stating conclusions. ; A clear claim that the whole piece argues for.
 Why: It makes ideas vivid. Mixing metaphors.
 
 Type: recall
 Q: How does an analogy persuade?
 A: By showing similarity between a familiar and unfamiliar idea.
-Choices: Synthesize the argument and show its significance. ; Show key visuals and short points, not full paragraphs.
+Choices: It credits ideas and lets readers check evidence. ; A fact can be checked, an opinion reflects a view.
 Why: It aids understanding. Overextending the comparison.
 
 Type: recall
 Q: How can repetition work?
 A: It emphasizes key points and builds rhythm.
-Choices: Using the same grammatical form for related items. ; Writing readers can understand at first reading.
+Choices: State a claim, give evidence, then explain its meaning. ; Show key visuals and short points, not full paragraphs.
 Why: Speeches use it. Overusing it.
 
 Type: explain

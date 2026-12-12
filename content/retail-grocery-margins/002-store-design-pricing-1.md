@@ -50,13 +50,13 @@ Inventory turnover: Stock-outs lose sales if turnover is chased too hard.
 Type: recall
 Q: Why are staples at the back of the store?
 A: Forcing shoppers to walk past other products increases impulse buying.
-Choices: It shows how many times stock is sold and replaced in a year. ; Algorithms adjust price to demand, stock and competitors' prices.
+Choices: Left-digit bias makes $4.99 feel closer to $4 than $5. ; It shows how many times stock is sold and replaced in a year.
 Why: Longer paths increase exposure to higher-margin items on aisles and end caps. Frustrated shoppers may shift to online or quicker formats.
 
 Type: recall
 Q: Why do prices end in .99?
 A: Left-digit bias makes $4.99 feel closer to $4 than $5.
-Choices: A high anchor or decoy option shifts what customers consider a reasonable price. ; Forcing shoppers to walk past other products increases impulse buying.
+Choices: It shows how many times stock is sold and replaced in a year. ; Algorithms adjust price to demand, stock and competitors' prices.
 Why: Shoppers read prices left to right and anchor on the first digit. Effect fades if customers see through it, premium brands often use round prices.
 
 Type: recall
@@ -68,13 +68,13 @@ Why: People judge value relative to nearby options rather than absolute worth. O
 Type: recall
 Q: Why do e-commerce prices change by the hour?
 A: Algorithms adjust price to demand, stock and competitors' prices.
-Choices: A high anchor or decoy option shifts what customers consider a reasonable price. ; Left-digit bias makes $4.99 feel closer to $4 than $5.
+Choices: It shows how many times stock is sold and replaced in a year. ; A high anchor or decoy option shifts what customers consider a reasonable price.
 Why: Price discrimination over time captures more consumer surplus. Perceived unfairness can trigger backlash, and price wars compress margins.
 
 Type: recall
 Q: Why is inventory turnover a key retail metric?
 A: It shows how many times stock is sold and replaced in a year.
-Choices: Left-digit bias makes $4.99 feel closer to $4 than $5. ; Forcing shoppers to walk past other products increases impulse buying.
+Choices: Algorithms adjust price to demand, stock and competitors' prices. ; Left-digit bias makes $4.99 feel closer to $4 than $5.
 Why: Faster turnover means less cash tied up and lower markdown risk. Stock-outs lose sales if turnover is chased too hard.
 
 Type: explain

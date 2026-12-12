@@ -53,37 +53,37 @@ Bond covenants: Violations trigger default.
 Type: recall
 Q: Why is terminal value risky?
 A: It often makes up most of the valuation and depends on growth assumptions.
-Choices: Reduces shares outstanding, raising earnings per share. ; Days to turn inventory and receivables into cash less payables period.
+Choices: Capital structure does not affect firm value. ; They return surplus cash and signal confidence.
 Why: Small changes matter greatly. Test sensitivity.
 
 Type: recall
 Q: Why might firms pay dividends?
 A: They return surplus cash and signal confidence.
-Choices: It often makes up most of the valuation and depends on growth assumptions. ; How results change when key assumptions change.
+Choices: A bond that can convert into shares. ; Expected return equals the risk-free rate plus beta times the market premium.
 Why: Buybacks are an alternative. Cutting dividends signals trouble.
 
 Type: recall
 Q: What does a buyback do?
 A: Reduces shares outstanding, raising earnings per share.
-Choices: Debt is cheaper and tax-deductible but raises distress risk. ; They return surplus cash and signal confidence.
+Choices: They return surplus cash and signal confidence. ; Capital structure does not affect firm value.
 Why: Flexible vs dividends. Can be poorly timed.
 
 Type: recall
 Q: What is the cash conversion cycle?
 A: Days to turn inventory and receivables into cash less payables period.
-Choices: The minimum return a project must earn. ; Debt is cheaper and tax-deductible but raises distress risk.
+Choices: The discount rate that makes NPV zero. ; It often makes up most of the valuation and depends on growth assumptions.
 Why: Shorter frees cash. Squeezing suppliers has costs.
 
 Type: short
 Q: What is the agency problem?
 A: Managers' interests may differ from shareholders'.
-Choices: Market cap plus debt minus cash. ; Interest is tax-deductible.
+Choices: Market cap plus debt minus cash. ; Optimism about synergies and competitive bidding.
 Why: Stock options align them. Excess risk-taking can result.
 
 Type: recall
 Q: What do bond covenants do?
 A: They limit borrower actions to protect lenders.
-Choices: It ignores cash flows after payback and time value. ; The minimum return a project must earn.
+Choices: It often makes up most of the valuation and depends on growth assumptions. ; It ignores cash flows after payback and time value.
 Why: Restrict dividends or debt. Violations trigger default.
 
 Type: explain

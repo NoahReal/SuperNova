@@ -53,37 +53,37 @@ Late-night TV: Declining ratings reflect streaming.
 Type: recall
 Q: What is slapstick?
 A: Physical comedy with exaggerated action, from vaudeville and silent film stars like Chaplin and Keaton.
-Choices: Accept your partner's idea and add to it. ; British leans on irony and awkwardness, American on bigger setups.
+Choices: Accept your partner's idea and add to it. ; Parody imitates a work for humor, satire targets society or ideas.
 Why: Visual jokes cross language barriers. Safety risks for stunts.
 
 Type: recall
 Q: How does the sitcom work?
 A: A recurring cast in familiar settings solves a small problem each episode.
-Choices: Humor that exposes folly or vice through irony and exaggeration, like Swift's A Modest Proposal. ; Setup, setup, punchline: two similar items then a surprise third.
+Choices: Setup, setup, punchline: two similar items then a surprise third. ; Accept your partner's idea and add to it.
 Why: Familiar settings create comfort. Formula risks repetition.
 
 Type: recall
 Q: What is sketch comedy?
 A: Short scenes built on one premise, as on Saturday Night Live and Monty Python.
-Choices: Humor about grim subjects like death, creating discomfort and laughter. ; A tradition of mock insults delivered in good humor at a guest of honor.
+Choices: Humor about grim subjects like death, creating discomfort and laughter. ; Physical comedy with exaggerated action, from vaudeville and silent film stars like Chaplin and Keaton.
 Why: Premises escalate in a few minutes. Hard to keep hit rate high.
 
 Type: recall
 Q: What is dark comedy?
 A: Humor about grim subjects like death, creating discomfort and laughter.
-Choices: Humor drawn from everyday life, as Seinfeld popularized. ; Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon.
+Choices: A tradition of mock insults delivered in good humor at a guest of honor. ; Humor drawn from everyday life, as Seinfeld popularized.
 Why: Distance and absurdity make pain bearable. Risk of offending when the line is crossed.
 
 Type: recall
 Q: What is a comedy of manners?
 A: Satire of social conventions, as in Wilde's The Importance of Being Earnest.
-Choices: Returning to an earlier joke later for a bigger laugh. ; Humor about grim subjects like death, creating discomfort and laughter.
+Choices: Setup, setup, punchline: two similar items then a surprise third. ; A recurring cast in familiar settings solves a small problem each episode.
 Why: Wit exposes class pretensions. Dependent on shared context.
 
 Type: recall
 Q: How did late-night shows shape comedy?
 A: Monologues and interviews launched stars and set the daily cultural conversation, from Carson to Fallon.
-Choices: Humor drawn from everyday life, as Seinfeld popularized. ; British leans on irony and awkwardness, American on bigger setups.
+Choices: British leans on irony and awkwardness, American on bigger setups. ; Building tension then relieving it triggers laughter.
 Why: Topical jokes shape discussion. Declining ratings reflect streaming.
 
 Type: explain

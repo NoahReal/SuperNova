@@ -65,49 +65,49 @@ Substitution: With a definite integral, either convert the limits to u or switch
 Type: recall
 Q: What are the usual steps to optimize a quantity such as the area of a fenced field?
 A: Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative.
-Choices: A function F whose derivative is f. ; A corner, a vertical tangent, a jump or a cusp.
+Choices: A function F whose derivative is f. ; The net signed area between the graph of f and the x-axis from a to b.
 Why: The constraint removes variables so single-variable calculus applies. A mathematical optimum may be physically invalid, so check that the answer lies in the allowed domain.
 
 Type: recall
 Q: What is the idea behind a related-rates problem?
 A: Differentiate an equation connecting changing quantities with respect to time to relate their rates.
-Choices: It repeatedly steps in the direction opposite the gradient. ; An equation relating a function to its derivatives, modelling change.
+Choices: Composite functions such as sin(3x) and e^(x^2). ; It moves downhill along the negative gradient to minimise a function.
 Why: The chain rule links dx/dt to dy/dt through the relationship between x and y. Substitute numerical values only after differentiating, not before.
 
 Type: recall
 Q: What does the Mean Value Theorem guarantee?
 A: For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
-Choices: The point is a local minimum, because the graph is concave up there. ; The value a function approaches as input approaches a point.
+Choices: It moves downhill along the negative gradient to minimise a function. ; The rate of change in one variable holding others fixed.
 Why: The average rate of change must be matched by the instantaneous rate somewhere. It proves a point exists but does not tell you where it is.
 
 Type: recall
 Q: What does the definite integral of f from a to b represent?
 A: The net signed area between the graph of f and the x-axis from a to b.
-Choices: The rate of change is proportional to the current amount, giving y = y0 e^(kt). ; A 25 by 25 square, area 625.
+Choices: An equation relating a function to its derivatives, modelling change. ; They are zero at critical points, which you then test.
 Why: It is the limit of Riemann sums that add up thin rectangles as the widths shrink to zero. Area below the axis counts as negative, so net area can differ from total area.
 
 Type: recall
 Q: What is an antiderivative of f?
 A: A function F whose derivative is f.
-Choices: The integral of u dv equals uv minus the integral of v du. ; They are zero at critical points, which you then test.
+Choices: The instantaneous rate of change, which is the slope of the tangent line at that point. ; An equation relating a function to its derivatives, modelling change.
 Why: Integration reverses differentiation. It is only defined up to a constant, so indefinite integrals carry +C.
 
 Type: recall
 Q: What is the main idea of the Fundamental Theorem of Calculus?
 A: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a).
-Choices: Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative. ; The rate of change is proportional to the current amount.
+Choices: The point is a local minimum, because the graph is concave up there. ; It moves downhill along the negative gradient to minimise a function.
 Why: Accumulated change equals the net of the antiderivative at the endpoints. It requires f to be continuous on the interval.
 
 Type: short
 Q: What is the integral of x^n for n not equal to -1?
 A: x^(n+1) divided by (n+1), plus C.
-Choices: e^x itself. ; Its derivative is f'(g(x)) times g'(x).
+Choices: n times x^(n-1). ; Its derivative is f'(g(x)) times g'(x).
 Why: Raise the exponent by one and divide by the new exponent. For n = -1 the result is the natural log of the absolute value of x, because the rule would divide by zero.
 
 Type: recall
 Q: When is u-substitution useful?
 A: When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral.
-Choices: The accumulated total, such as area under a curve. ; The net signed area between the graph of f and the x-axis from a to b.
+Choices: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a). ; A corner, a vertical tangent, a jump or a cusp.
 Why: It is the chain rule run backwards. With a definite integral, either convert the limits to u or switch back to x before evaluating.
 
 Type: explain

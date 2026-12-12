@@ -59,43 +59,43 @@ Tragedy commons: Cooperation.
 Type: short
 Q: Why are pollinators important?
 A: Many crops depend on them.
-Choices: Preserving habitats and species. ; Break down dead matter, recycling nutrients.
+Choices: Many offspring, little care, fast growth. ; Overuse of shared resources by individuals.
 Why: Bees. Not.
 
 Type: recall
 Q: What do wetlands do?
 A: Filter water, absorb floods and store carbon.
-Choices: Convert ammonia into nitrates plants can use. ; Two species cannot occupy the same niche indefinitely.
+Choices: Climate is long-term average, weather is short-term. ; Movement of carbon through air, life, oceans and rocks.
 Why: Valuable. Wasteland.
 
 Type: short
 Q: Why are coral reefs threatened?
 A: Warming and acidification cause bleaching.
-Choices: Growth levelling off at carrying capacity. ; Absorbs harmful UV radiation.
+Choices: Gases trapping heat in the atmosphere. ; Genetic, species and ecosystem diversity.
 Why: Biodiverse. Sand.
 
 Type: recall
 Q: What do mangroves protect?
 A: Coasts from storms and nurseries for fish.
-Choices: Effects of predators rippling down food webs. ; An organism making food from sunlight or chemicals.
+Choices: Colonization of bare rock with no soil. ; Gradual change in community composition over time.
 Why: Carbon. Deserts.
 
 Type: short
 Q: What are protected areas for?
 A: Preserving habitats and species.
-Choices: Habitat loss. ; Environmental, social and economic.
+Choices: Genetic, species and ecosystem diversity. ; Gases trapping heat in the atmosphere.
 Why: National parks. Mining.
 
 Type: short
 Q: What are the three pillars of sustainability?
 A: Environmental, social and economic.
-Choices: Warming and acidification cause bleaching. ; They outcompete natives without natural predators.
+Choices: Preserving habitats and species. ; Warming and acidification cause bleaching.
 Why: Balance. One.
 
 Type: short
 Q: What is the tragedy of the commons?
 A: Overuse of shared resources by individuals.
-Choices: Benefits nature gives people. ; Preserving habitats and species.
+Choices: Break down dead matter, recycling nutrients. ; Benefits nature gives people.
 Why: Fisheries. Cooperation.
 
 Type: explain

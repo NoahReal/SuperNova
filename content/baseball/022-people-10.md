@@ -31,42 +31,42 @@ Yogi Berra: Famous for "Yogi-isms" and 10 rings.
 Type: short
 Q: Which people fits this description: Toronto-born on-base machine.
 A: Joey Votto
-Choices: Ty Cobb ; George Springer
+Choices: Andre Dawson ; Hank Aaron
 
 Type: short
 Q: Which people fits this description: BC-born slugger.
 A: Justin Morneau
-Choices: George Springer ; Joe Torre
+Choices: Ken Griffey Jr. ; Julio Rodríguez
 
 Type: short
 Q: Which people fits this description: Montreal-born closer with 84 straight saves.
 A: Éric Gagné
-Choices: José Bautista ; Tony La Russa
+Choices: Ronald Acuña Jr. ; Fernando Tatís Jr.
 
 Type: short
 Q: Which people fits this description: Threw a perfect game for the Montreal Expos (1991).
 A: Dennis Martínez
-Choices: Rickey Henderson ; Dave Stieb
+Choices: Ty Cobb ; George Springer
 
 Type: short
 Q: Which people fits this description: "The Hawk," Expos and Cubs star.
 A: Andre Dawson
-Choices: Freddie Freeman ; Randy Johnson
+Choices: George Springer ; Joe Torre
 
 Type: short
 Q: Which people fits this description: Free-swinging Expos and Angels star, father of Vlad Jr.
 A: Vladimir Guerrero
-Choices: Manny Machado ; Gunnar Henderson
+Choices: José Bautista ; Tony La Russa
 
 Type: short
 Q: Which people fits this description: Record 7 Cy Youngs, career linked to steroid allegations.
 A: Roger Clemens
-Choices: Gerrit Cole ; Tony Gwynn
+Choices: Rickey Henderson ; Dave Stieb
 
 Type: short
 Q: Which people fits this description: Famous for "Yogi-isms" and 10 rings.
 A: Yogi Berra
-Choices: Cal Ripken Jr. ; Pete Alonso
+Choices: Freddie Freeman ; Randy Johnson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Joey Votto, Justin Morneau, Éric Gagné, Dennis Martínez).

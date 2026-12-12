@@ -68,49 +68,49 @@ Exponential: Confusing it with polynomial growth.
 Type: recall
 Q: What is a function?
 A: A rule that assigns exactly one output to each input.
-Choices: Output multiplies by a constant factor each equal step. ; The number of independent rows or columns.
+Choices: Derivative formulas for sine and cosine are simplest in radians. ; The integral from a to b of f equals F(b) minus F(a).
 Why: Calculus studies how outputs change with inputs. Allowing one input to give two outputs.
 
 Type: recall
 Q: What are the domain and range of a function?
 A: Domain is the set of allowed inputs, range is the set of outputs produced.
-Choices: The average rate of change between two points. ; Change in y divided by change in x.
+Choices: The integral from a to b of f equals F(b) minus F(a). ; Apply g first, then apply f to the result.
 Why: Limits and derivatives only make sense on the domain. Swapping the two.
 
 Type: recall
 Q: How do you calculate the slope between two points?
 A: Change in y divided by change in x.
-Choices: The y and x coordinates of a point at a given angle. ; Somewhere between a and b, the instantaneous rate equals the average rate.
+Choices: If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. ; A point where the derivative is zero or undefined.
 Why: Slope is the idea behind the derivative. Dividing x by y.
 
 Type: recall
 Q: What does y = mx + b mean?
 A: m is the slope and b is the y-intercept.
-Choices: The matrix is not invertible and squashes space. ; A rule that assigns exactly one output to each input.
+Choices: The function grows without bound near that input. ; If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
 Why: It is the simplest model of constant change. Mixing up slope and intercept.
 
 Type: recall
 Q: What shape is the graph of y = x^2?
 A: A parabola opening upward with its vertex at the origin.
-Choices: When the columns of the first equal the rows of the second. ; m is the slope and b is the y-intercept.
+Choices: The net signed area under the curve. ; The tangent line to estimate values near a point.
 Why: Quadratics model projectile motion and optimization. Thinking it is a V shape.
 
 Type: recall
 Q: What is f(g(x))?
 A: Apply g first, then apply f to the result.
-Choices: Integrate the upper function minus the lower. ; Finding how fast one quantity changes given the rate of another connected one.
+Choices: Output multiplies by a constant factor each equal step. ; The function grows without bound near that input.
 Why: The chain rule differentiates compositions. Applying f first.
 
 Type: recall
 Q: What does an inverse function do?
 A: It reverses the original function, mapping outputs back to inputs.
-Choices: A quantity with magnitude and direction, often written as a list of numbers. ; If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
+Choices: The sum of the terms of a sequence. ; Somewhere between a and b, the instantaneous rate equals the average rate.
 Why: Logs and exponentials are inverses. Treating f inverse as 1 divided by f.
 
 Type: recall
 Q: What does exponential growth look like?
 A: Output multiplies by a constant factor each equal step.
-Choices: m is the slope and b is the y-intercept. ; The tangent line to estimate values near a point.
+Choices: Constants vanish when differentiated, so many antiderivatives exist. ; When the left and right limits agree.
 Why: It models populations, interest and decay. Confusing it with polynomial growth.
 
 Type: explain

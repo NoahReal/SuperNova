@@ -57,7 +57,7 @@ Evolution: Equating fitness with physical strength.
 Type: recall
 Q: How do mitosis and meiosis differ in outcome?
 A: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Choices: They produce most of the cell's ATP through cellular respiration. ; Transcription in the nucleus, translation at ribosomes in the cytoplasm.
+Choices: Light, carbon dioxide and water produce glucose and oxygen. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
 Why: Meiosis produces gametes and genetic variation. Saying meiosis makes diploid cells.
 
 Type: short
@@ -68,25 +68,25 @@ Why: Genetics problems track which alleles an organism carries. Using it as a sy
 Type: recall
 Q: What is the difference between genotype and phenotype?
 A: Genotype is the genetic makeup, phenotype is the observable trait.
-Choices: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
+Choices: To release energy from glucose and store it as ATP. ; Transcription in the nucleus, translation at ribosomes in the cytoplasm.
 Why: The environment can change phenotype without changing genotype. Assuming genotype alone determines phenotype.
 
 Type: recall
 Q: What does a dominant allele do in a heterozygote?
 A: It determines the phenotype, masking the recessive allele.
-Choices: Variation, heritability and differential survival or reproduction. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
+Choices: Transcription in the nucleus, translation at ribosomes in the cytoplasm. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
 Why: It predicts inheritance ratios like 3:1. Believing dominant means more common.
 
 Type: recall
 Q: What are the key conditions for natural selection?
 A: Variation, heritability and differential survival or reproduction.
-Choices: Roughly 10% of energy passes to the next level, so energy runs out. ; All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells.
+Choices: Roughly 10% of energy passes to the next level, so energy runs out. ; They lower the activation energy without being consumed.
 Why: It explains adaptation over generations. Thinking individuals evolve during their lifetime.
 
 Type: recall
 Q: What does fitness mean in evolution?
 A: An organism's reproductive success relative to others.
-Choices: DNA is double-stranded with deoxyribose and thymine, RNA is usually single-stranded with ribose and uracil. ; To release energy from glucose and store it as ATP.
+Choices: All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells. ; Roughly 10% of energy passes to the next level, so energy runs out.
 Why: It is about passing on genes, not strength. Equating fitness with physical strength.
 
 Type: explain

@@ -50,31 +50,31 @@ Checkmate: Overlooking a mating net in time-trouble throws away won positions.
 Type: recall
 Q: What is castling and what are its conditions?
 A: King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square.
-Choices: Move the king, capture the checking piece or block the line of attack, a move that leaves the king in check is illegal. ; If a pawn advances two squares and lands beside an enemy pawn, that pawn may capture it as though it moved one square, but only on the very next move.
+Choices: Move the king, capture the checking piece or block the line of attack, a move that leaves the king in check is illegal. ; The king is in check and no legal move escapes, ending the game with a win for the attacker.
 Why: It tucks the king away and activates the rook in a single move. Castling into an attack is illegal, and castling too late can leave the king stranded.
 
 Type: recall
 Q: What is en passant?
 A: If a pawn advances two squares and lands beside an enemy pawn, that pawn may capture it as though it moved one square, but only on the very next move.
-Choices: If you touch a piece you must move it, and once you release it on a square the move stands. ; It must promote to a queen, rook, bishop or knight, usually a queen.
+Choices: It must promote to a queen, rook, bishop or knight, usually a queen. ; Each player has a set time bank, often with an increment added per move, running out of time loses unless the opponent cannot mate.
 Why: The rule keeps the two-square first move from letting pawns slip past enemy pawns without a fight. It is the only capture where the captured piece is not on the destination square, and it expires if not used immediately.
 
 Type: recall
 Q: What happens when a pawn reaches the far rank?
 A: It must promote to a queen, rook, bishop or knight, usually a queen.
-Choices: If a pawn advances two squares and lands beside an enemy pawn, that pawn may capture it as though it moved one square, but only on the very next move. ; King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square.
+Choices: King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square. ; The player to move is not in check but has no legal move, which is a draw.
 Why: A pawn that travels the whole board has become a strategic asset, so the rules reward it with a new piece. Underpromotion to a knight is occasionally needed for a fork or to avoid stalemate.
 
 Type: recall
 Q: What must you do when your king is in check?
 A: Move the king, capture the checking piece or block the line of attack, a move that leaves the king in check is illegal.
-Choices: King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square. ; If you touch a piece you must move it, and once you release it on a square the move stands.
+Choices: By agreement, stalemate, threefold repetition, the fifty-move rule, insufficient material or perpetual check. ; The king is in check and no legal move escapes, ending the game with a win for the attacker.
 Why: Check is a threat to capture the king next move, which the rules forbid you to allow. Single checks can be answered, but double checks can only be answered by moving the king.
 
 Type: recall
 Q: What is checkmate?
 A: The king is in check and no legal move escapes, ending the game with a win for the attacker.
-Choices: By agreement, stalemate, threefold repetition, the fifty-move rule, insufficient material or perpetual check. ; It must promote to a queen, rook, bishop or knight, usually a queen.
+Choices: The player to move is not in check but has no legal move, which is a draw. ; Each player has a set time bank, often with an increment added per move, running out of time loses unless the opponent cannot mate.
 Why: The three defences (move, capture, block) are all unavailable. Overlooking a mating net in time-trouble throws away won positions.
 
 Type: explain

@@ -31,42 +31,42 @@ Leader of the Opposition: The first speaker of the Opposition side.
 Type: short
 Q: Which item fits this description: A speech where a side builds its case
 A: Constructive speech
-Choices: Signposting ; Extension
+Choices: Inherency ; Burden of rejoinder
 
 Type: short
 Q: Which item fits this description: A speech or part of one that answers the other side's arguments
 A: Rebuttal
-Choices: Affirmative ; Dialectic
+Choices: Judge paradigm ; Crossfire
 
 Type: short
 Q: Which item fits this description: A period when one debater questions the other
 A: Cross-examination
-Choices: Plan ; World Schools Debate
+Choices: Framework ; Impact
 
 Type: short
 Q: Which item fits this description: A questioning period where both debaters question each other
 A: Crossfire
-Choices: Affirmative ; Disadvantage
+Choices: Value criterion ; Topicality
 
 Type: short
 Q: Which item fits this description: A short interjection a speaker may accept from the other side
 A: Point of information (POI)
-Choices: Cross-examination ; Contention
+Choices: Signposting ; Status quo
 
 Type: short
 Q: Which item fits this description: The closing speech that summarizes a side's case without new arguments
 A: Whip speech
-Choices: Prime Minister ; Negative
+Choices: World Schools Debate ; Weighing
 
 Type: short
 Q: Which item fits this description: The first speaker of the Government side
 A: Prime Minister
-Choices: Ballot ; Warrant
+Choices: Crossfire ; Contention
 
 Type: short
 Q: Which item fits this description: The first speaker of the Opposition side
 A: Leader of the Opposition
-Choices: Contention ; Ballot
+Choices: Public Forum debate ; Reason for decision (RFD)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constructive speech, Rebuttal, Cross-examination, Crossfire).

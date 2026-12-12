@@ -30,37 +30,37 @@ Giller Prize: Canada's top fiction prize.
 Type: short
 Q: Which awards & prize fits this description: Founded by Alfred Nobel (inventor of dynamite), first awarded 1901 for Physics, Chemistry, Medicine, Literature and Peace, Economics added 1968.
 A: Nobel Prizes
-Choices: Turing Award ; Emmy Awards
+Choices: Pritzker Prize ; Emmy Awards
 
 Type: short
 Q: Which awards & prize fits this description: Every four years to mathematicians under 40.
 A: Fields Medal
-Choices: Time Person of the Year ; Pritzker Prize
+Choices: Michelin stars ; Pulitzer Prize
 
 Type: short
 Q: Which awards & prize fits this description: Maths "Nobel", Canada's Robert Langlands won in 2018.
 A: Abel Prize
-Choices: Juno Awards ; Tony Awards
+Choices: Academy Awards (Oscars) ; Juno Awards
 
 Type: short
 Q: Which awards & prize fits this description: Computing's top honour, Hinton, Bengio and LeCun won in 2018.
 A: Turing Award
-Choices: Juno Awards ; Academy Awards (Oscars)
+Choices: Order of Canada ; Governor General's Literary Awards
 
 Type: short
 Q: Which awards & prize fits this description: Journalism, books, music
 A: Pulitzer Prize
-Choices: Emmy Awards ; Booker Prize
+Choices: Giller Prize ; Fields Medal
 
 Type: short
 Q: Which awards & prize fits this description: UK prize for English-language novels, Margaret Atwood won twice (2000, 2019).
 A: Booker Prize
-Choices: Michelin stars ; Tony Awards
+Choices: Victoria Cross ; Governor General's Literary Awards
 
 Type: short
 Q: Which awards & prize fits this description: Canada's top fiction prize.
 A: Giller Prize
-Choices: Booker Prize ; Time Person of the Year
+Choices: Emmy Awards ; Time Person of the Year
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nobel Prizes, Fields Medal, Abel Prize, Turing Award).

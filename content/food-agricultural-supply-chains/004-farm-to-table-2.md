@@ -47,31 +47,31 @@ Fishing quotas: Enforcement and illegal fishing undermine them.
 Type: recall
 Q: How do supermarkets shape farming?
 A: Large buyers demand standards and low prices, squeezing growers.
-Choices: To protect domestic prices in a crisis, as India did with rice in 2023. ; They sell futures contracts to lock in a price before harvest.
+Choices: Agriculture uses about 70% of freshwater, and aquifers like Ogallala are being depleted. ; To protect domestic prices in a crisis, as India did with rice in 2023.
 Why: Few buyers face many suppliers. Contracts require costly investments for suppliers.
 
 Type: recall
 Q: Why do countries ban food exports?
 A: To protect domestic prices in a crisis, as India did with rice in 2023.
-Choices: Agriculture uses about 70% of freshwater, and aquifers like Ogallala are being depleted. ; A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms).
+Choices: They sell futures contracts to lock in a price before harvest. ; Economies of scale favor a few large plants, with four firms processing most US beef.
 Why: Governments prioritize local consumers. Bans raise world prices and hurt poorer importers.
 
 Type: recall
 Q: How do seed patents affect farmers?
 A: Companies own patented varieties, so farmers must buy new seed each season.
-Choices: Large buyers demand standards and low prices, squeezing growers. ; Ethylene ripening in the destination controls timing to avoid spoilage.
+Choices: Ethylene ripening in the destination controls timing to avoid spoilage. ; To protect domestic prices in a crisis, as India did with rice in 2023.
 Why: Hybrid and patented seeds can't be saved legally. Farmers lose independence but gain yield.
 
 Type: recall
 Q: Why are bananas shipped green?
 A: Ethylene ripening in the destination controls timing to avoid spoilage.
-Choices: Improved seeds, fertilizer, irrigation and machinery in the Green Revolution. ; Large buyers demand standards and low prices, squeezing growers.
+Choices: A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms). ; They limit total catch to sustainable levels, sometimes tradable as shares.
 Why: Cold chain slows ripening. Disruption leads to losses of whole shipments.
 
 Type: recall
 Q: How do catch quotas protect fish?
 A: They limit total catch to sustainable levels, sometimes tradable as shares.
-Choices: A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms). ; Ethylene ripening in the destination controls timing to avoid spoilage.
+Choices: Large buyers demand standards and low prices, squeezing growers. ; To protect domestic prices in a crisis, as India did with rice in 2023.
 Why: Property rights reduce the race to fish. Enforcement and illegal fishing undermine them.
 
 Type: explain

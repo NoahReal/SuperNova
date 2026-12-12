@@ -33,47 +33,47 @@ Houston Oilers: Moved to Tennessee in 1997.
 Type: short
 Q: Which team fits this description: Joe Burrow's unbeaten 2019 champions.
 A: LSU Tigers (football)
-Choices: Chicago Bears ; Oklahoma Sooners
+Choices: Indiana Hoosiers ; Carolina Panthers
 
 Type: short
 Q: Which team fits this description: Two titles in three years (2016, 2018).
 A: Clemson Tigers
-Choices: Calgary Stampeders ; Los Angeles Chargers
+Choices: Texas Longhorns ; Alabama Crimson Tide
 
 Type: short
 Q: Which team fits this description: Seven Heisman winners.
 A: Oklahoma Sooners
-Choices: Kansas City Chiefs ; Edmonton Elks
+Choices: Baltimore Ravens ; Green Bay Packers
 
 Type: short
 Q: Which team fits this description: Went from the losingest program in the country to unbeaten 2025 national champions under Curt Cignetti.
 A: Indiana Hoosiers
-Choices: Philadelphia Eagles ; Washington Commanders
+Choices: BC Lions ; Alabama Crimson Tide
 
 Type: short
 Q: Which team fits this description: "The U," five national titles, lost the 2025-season final to Indiana.
 A: Miami Hurricanes
-Choices: Philadelphia Eagles ; BC Lions
+Choices: Montreal Alouettes ; Oklahoma Sooners
 
 Type: short
 Q: Which team fits this description: Three national titles.
 A: Florida State Seminoles
-Choices: Arizona Cardinals ; Chicago Bears
+Choices: Tampa Bay Buccaneers ; Alabama Crimson Tide
 
 Type: short
 Q: Which team fits this description: "Linebacker U."
 A: Penn State Nittany Lions
-Choices: Calgary Stampeders ; Green Bay Packers
+Choices: New York Jets ; Houston Texans
 
 Type: short
 Q: Which team fits this description: Famous for flashy uniforms and Nike connections.
 A: Oregon Ducks
-Choices: New Orleans Saints ; New England Patriots
+Choices: Chicago Bears ; Clemson Tigers
 
 Type: short
 Q: Which team fits this description: Moved to Tennessee in 1997.
 A: Houston Oilers
-Choices: LSU Tigers (football) ; Los Angeles Chargers
+Choices: Calgary Stampeders ; Los Angeles Chargers
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (LSU Tigers (football), Clemson Tigers, Oklahoma Sooners, Indiana Hoosiers).

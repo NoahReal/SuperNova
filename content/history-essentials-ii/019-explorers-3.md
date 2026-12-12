@@ -29,37 +29,37 @@ Ernest Shackleton: Saved his entire crew after the Endurance sank in Antarctica.
 Type: short
 Q: Which explorer fits this description: First recorded crossing of North America north of Mexico.
 A: Alexander Mackenzie
-Choices: Samuel de Champlain ; Lewis and Clark
+Choices: Pedro Álvares Cabral ; Jacques Cartier
 
 Type: short
 Q: Which explorer fits this description: Reached the Pacific overland.
 A: Lewis and Clark
-Choices: Roald Amundsen ; Pedro Álvares Cabral
+Choices: Vasco da Gama ; Alexander Mackenzie
 
 Type: short
 Q: Which explorer fits this description: Lost seeking the Northwest Passage, wrecks found in 2014 and 2016.
 A: John Franklin
-Choices: Yuri Gagarin ; Pedro Álvares Cabral
+Choices: Lewis and Clark ; Jacques Cartier
 
 Type: short
 Q: Which explorer fits this description: Explored central Africa.
 A: David Livingstone
-Choices: Ferdinand Magellan ; Marco Polo
+Choices: Edmund Hillary and Tenzing Norgay ; Vasco da Gama
 
 Type: short
 Q: Which explorer fits this description: First through the Northwest Passage and first to the South Pole.
 A: Roald Amundsen
-Choices: Ernest Shackleton ; Ibn Battuta
+Choices: Jacques Piccard and Don Walsh ; Leif Erikson
 
 Type: short
 Q: Which explorer fits this description: Claimed the North Pole (disputed).
 A: Robert Peary and Matthew Henson
-Choices: Alexander Mackenzie ; Jacques Piccard and Don Walsh
+Choices: Jacques Cartier ; David Livingstone
 
 Type: short
 Q: Which explorer fits this description: Saved his entire crew after the Endurance sank in Antarctica.
 A: Ernest Shackleton
-Choices: Christopher Columbus ; Edmund Hillary and Tenzing Norgay
+Choices: Henry Hudson ; Chris Hadfield
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alexander Mackenzie, Lewis and Clark, John Franklin, David Livingstone).

@@ -65,37 +65,37 @@ Wetlands: Drained for farming and development.
 Type: recall
 Q: What does fertilizer runoff cause?
 A: Nutrient pollution produces algal blooms and dead zones.
-Choices: Combining monitoring, biological control and targeted pesticides. ; Fire clears fuel and some species depend on it, suppression builds up fuel.
+Choices: Protected zones let fish stocks recover and spill over. ; Clearing for cattle, soy and palm oil.
 Why: Excess nitrogen feeds algae that then deplete oxygen. Gulf of Mexico dead zone.
 
 Type: recall
 Q: What defines organic farming?
 A: It avoids synthetic pesticides and fertilizers, using rotation and compost.
-Choices: Catching fish faster than populations can replace them. ; Wild catch has plateaued, and farmed fish now supply about half of seafood.
+Choices: Plants with genes altered, for traits like pest resistance. ; Using GPS and sensors to apply seed, water and fertilizer exactly where needed.
 Why: Certification sets rules. Yields are often lower.
 
 Type: recall
 Q: What are GMO crops?
 A: Plants with genes altered, for traits like pest resistance.
-Choices: Nutrient pollution produces algal blooms and dead zones. ; It avoids synthetic pesticides and fertilizers, using rotation and compost.
+Choices: Combining monitoring, biological control and targeted pesticides. ; Hybrid seeds don't breed true and patents restrict reuse.
 Why: Bt corn makes its own insecticide. Public concern and corporate seed control.
 
 Type: recall
 Q: Why do governments subsidize farmers?
 A: To stabilize income and secure food supply.
-Choices: Ruminants produce methane, a potent greenhouse gas. ; Planting without plowing, to keep soil structure and cut erosion.
+Choices: It breaks pest cycles and restores nutrients, as legumes fix nitrogen. ; Plants with genes altered, for traits like pest resistance.
 Why: Weather and price swings hit farmers. Subsidies distort trade and favor large producers.
 
 Type: recall
 Q: What is agroforestry?
 A: Growing trees with crops or livestock for shade, soil and income.
-Choices: Combining monitoring, biological control and targeted pesticides. ; Ruminants produce methane, a potent greenhouse gas.
+Choices: Drought plus plowing of prairie grass left soil to blow away in the 1930s. ; Protected zones let fish stocks recover and spill over.
 Why: Trees add diversity. Management is more complex.
 
 Type: recall
 Q: Why can't farmers always save seed?
 A: Hybrid seeds don't breed true and patents restrict reuse.
-Choices: Plants with genes altered, for traits like pest resistance. ; About a third of food crops depend on animal pollination.
+Choices: Wild catch has plateaued, and farmed fish now supply about half of seafood. ; About a third of food crops depend on animal pollination.
 Why: Yield advantage needs yearly purchase. Dependence on seed companies.
 
 Type: short
@@ -106,7 +106,7 @@ Why: Locks price before harvest. Basis risk and margin calls.
 Type: recall
 Q: Why are wetlands valuable?
 A: They filter water, buffer floods and store carbon.
-Choices: Nutrient pollution produces algal blooms and dead zones. ; Organic matter, microbes and structure that hold water and nutrients.
+Choices: Combining monitoring, biological control and targeted pesticides. ; Clearing for cattle, soy and palm oil.
 Why: Slow water and trap sediment. Drained for farming and development.
 
 Type: explain

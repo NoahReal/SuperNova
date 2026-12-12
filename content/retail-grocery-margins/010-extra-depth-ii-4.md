@@ -65,49 +65,49 @@ Working capital: Debt.
 Type: short
 Q: What is a challenge of online grocery?
 A: Delivery cost and thin margins.
-Choices: High waste but they drive visits. ; Premium shelf space that boosts sales.
+Choices: It drives customer traffic. ; Labour.
 Why: Last mile. Profits.
 
 Type: short
 Q: Why did Amazon buy Whole Foods?
 A: To enter grocery with physical stores.
-Choices: Revenue divided by selling area. ; A Quebec-based grocery and pharmacy company.
+Choices: Payments from suppliers for shelf space. ; Prices like 9.99 to seem lower.
 Why: 2017. Pet.
 
 Type: short
 Q: What is psychological pricing?
 A: Prices like 9.99 to seem lower.
-Choices: Training customers to wait for sales. ; Integrating online and in-store shopping.
+Choices: Labour. ; Location drives sales.
 Why: Left-digit effect. Rounding.
 
 Type: short
 Q: What is a promotion's risk?
 A: Training customers to wait for sales.
-Choices: Labour. ; Higher margins and loyalty.
+Choices: Higher margins and loyalty. ; It drives customer traffic.
 Why: Margin erosion. Loyalty.
 
 Type: short
 Q: Why do grocers run loyalty programs?
 A: Data and repeat business.
-Choices: They sell before paying suppliers. ; It drives customer traffic.
+Choices: About 1 to 3 percent. ; A Quebec-based grocery and pharmacy company.
 Why: PC Optimum. Gifts.
 
 Type: recall
 Q: What is a distribution centre?
 A: A hub that stores and ships goods to stores.
-Choices: A product sold at a loss to attract customers. ; Sales growth at stores open over a year.
+Choices: Small boxes, low prices and high volume. ; A diagram of product placement on shelves.
 Why: Logistics. Store.
 
 Type: short
 Q: What is just-in-time inventory?
 A: Receiving goods only as needed.
-Choices: Delivery cost and thin margins. ; Store closures driven by online shopping.
+Choices: Revenue divided by selling area. ; Higher margins and loyalty.
 Why: Lean. Stockpile.
 
 Type: short
 Q: Why do grocers have negative working capital?
 A: They sell before paying suppliers.
-Choices: Premium shelf space that boosts sales. ; Better forecasting and markdowns.
+Choices: Data and repeat business. ; Membership fees with low markups.
 Why: Float. Debt.
 
 Type: explain

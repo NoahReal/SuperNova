@@ -68,49 +68,49 @@ Illegality: Enforcing it.
 Type: recall
 Q: What distinguishes an offer from an invitation to treat?
 A: An offer shows willingness to be bound once accepted.
-Choices: A holding of property by one person for another's benefit. ; A promise to keep an offer open in exchange for consideration.
+Choices: You owe a duty to those foreseeably affected by your actions. ; A holding of property by one person for another's benefit.
 Why: Ads are usually invitations. Treating all ads as offers.
 
 Type: short
 Q: What is the mirror image rule?
 A: Acceptance must match the offer exactly.
-Choices: A pre-agreed sum payable on breach. ; A time-limited monopoly on an invention.
+Choices: A time-limited monopoly on an invention. ; It is void and unenforceable.
 Why: Changes become counter-offers. Allowing variations.
 
 Type: recall
 Q: When can an offer be revoked?
 A: Before acceptance, unless an option is bought.
-Choices: A right to use another's land for a purpose. ; A contract giving exclusive possession for a term.
+Choices: Would the harm have occurred but for the defendant's act? ; Resolving a dispute by a private neutral decision maker.
 Why: Communication matters. After acceptance.
 
 Type: recall
 Q: What is an option contract?
 A: A promise to keep an offer open in exchange for consideration.
-Choices: Would the harm have occurred but for the defendant's act? ; The mediator helps parties agree, the arbitrator decides.
+Choices: You owe a duty to those foreseeably affected by your actions. ; When reasonable in time, area and scope.
 Why: It prevents revocation. Treating it as acceptance.
 
 Type: recall
 Q: What are implied terms?
 A: Terms not written but included by law, custom or necessity.
-Choices: Resolving a dispute by a private neutral decision maker. ; Only foreseeable kinds of harm are recoverable.
+Choices: Limits using outside evidence to contradict a written contract. ; A promise to keep an offer open in exchange for consideration.
 Why: They fill gaps. Ignoring them.
 
 Type: recall
 Q: What does the parol evidence rule do?
 A: Limits using outside evidence to contradict a written contract.
-Choices: Would the harm have occurred but for the defendant's act? ; When it is fundamental and shared or known to the other party.
+Choices: When it is fundamental and shared or known to the other party. ; A right to use another's land for a purpose.
 Why: It protects written terms. Banning all outside evidence.
 
 Type: recall
 Q: When is a mistake relevant in contract?
 A: When it is fundamental and shared or known to the other party.
-Choices: A contract giving exclusive possession for a term. ; A promise to keep an offer open in exchange for consideration.
+Choices: A right to use another's land for a purpose. ; When reasonable in time, area and scope.
 Why: It may void the contract. Using it for bad bargains.
 
 Type: short
 Q: What is the effect of an illegal contract?
 A: It is void and unenforceable.
-Choices: Liability without proof of fault. ; A false statement harming reputation.
+Choices: Foreseeability and proximity. ; The plaintiff's own fault reduces damages.
 Why: Courts refuse to assist. Enforcing it.
 
 Type: explain

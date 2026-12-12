@@ -31,42 +31,42 @@ Neoclassicism: Return to Greek and Roman order and moral themes.
 Type: short
 Q: Which art movement fits this description: Linear perspective and the revival of classical ideals.
 A: Early Renaissance
-Choices: Mannerism ; Futurism
+Choices: Ancient Egyptian art ; Neoclassicism
 
 Type: short
 Q: Which art movement fits this description: Harmony and mastery, Sistine Chapel, Mona Lisa, School of Athens.
 A: High Renaissance
-Choices: Minimalism ; Abstract Expressionism
+Choices: Pop Art ; Dutch Golden Age
 
 Type: short
 Q: Which art movement fits this description: Oil paint, minute detail and everyday life.
 A: Northern Renaissance
-Choices: Art Deco ; Pre-Raphaelites
+Choices: Street art ; Art Deco
 
 Type: short
 Q: Which art movement fits this description: Stretched figures and odd poses after the Renaissance's balance.
 A: Mannerism
-Choices: Classical Greek art ; Pre-Raphaelites
+Choices: Street art ; Dada
 
 Type: short
 Q: Which art movement fits this description: Drama, motion and strong light and shadow (chiaroscuro).
 A: Baroque
-Choices: Romanticism ; Rococo
+Choices: Fauvism ; Group of Seven
 
 Type: short
 Q: Which art movement fits this description: Portraits, still lifes and quiet domestic scenes for middle-class buyers.
 A: Dutch Golden Age
-Choices: Art Deco ; Art Nouveau
+Choices: Classical Greek art ; Early Renaissance
 
 Type: short
 Q: Which art movement fits this description: Light, playful, pastel scenes of aristocratic leisure.
 A: Rococo
-Choices: Impressionism ; Dada
+Choices: Mannerism ; Pre-Raphaelites
 
 Type: short
 Q: Which art movement fits this description: Return to Greek and Roman order and moral themes.
 A: Neoclassicism
-Choices: Art Deco ; Byzantine art
+Choices: Post-Impressionism ; Futurism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Early Renaissance, High Renaissance, Northern Renaissance, Mannerism).

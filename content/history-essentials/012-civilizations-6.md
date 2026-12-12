@@ -29,37 +29,37 @@ Soviet Union (USSR): Communist superpower that collapsed in 1991 into 15 countri
 Type: short
 Q: Which civilization fits this description: Built the Taj Mahal, replaced by British rule.
 A: Mughal Empire
-Choices: Khmer Empire ; Phoenicians
+Choices: Persian (Achaemenid) Empire ; Roman Republic
 
 Type: short
 Q: Which civilization fits this description: Ming built the Forbidden City, Qing was China's last dynasty.
 A: Ming and Qing China
-Choices: Kingdom of Aksum ; Sumer
+Choices: Maya ; Mughal Empire
 
 Type: short
 Q: Which civilization fits this description: First global empire, "the empire on which the sun never sets."
 A: Spanish Empire
-Choices: Persian (Achaemenid) Empire ; Minoans
+Choices: Indus Valley Civilization ; Hellenistic world
 
 Type: short
 Q: Which civilization fits this description: At its peak ruled about a quarter of the world's land and people.
 A: British Empire
-Choices: Mongol Empire ; Aztec Empire
+Choices: Islamic Caliphates ; Minoans
 
 Type: short
 Q: Which civilization fits this description: Union of Six Nations with a constitution that influenced ideas of federalism.
 A: Haudenosaunee (Iroquois) Confederacy
-Choices: Assyria ; Holy Roman Empire
+Choices: Shang and Zhou China ; Ancient Israel and Judah
 
 Type: short
 Q: Which civilization fits this description: Indigenous people of Mi'kma'ki, including PEI (Epekwitk), Nova Scotia and New Brunswick.
 A: Mi'kmaq nation
-Choices: British Empire ; Qin and Han China
+Choices: Mongol Empire ; Kingdom of Aksum
 
 Type: short
 Q: Which civilization fits this description: Communist superpower that collapsed in 1991 into 15 countries.
 A: Soviet Union (USSR)
-Choices: Holy Roman Empire ; Mycenaean Greece
+Choices: Aztec Empire ; Ancient Egypt
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mughal Empire, Ming and Qing China, Spanish Empire, British Empire).

@@ -62,43 +62,43 @@ China regions: Water shortage in the north drove the South-North diversion.
 Type: recall
 Q: Why is the Mekong important?
 A: It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
-Choices: Huge oil, gas and mineral reserves but harsh cold and distance. ; Rugged terrain isolated groups, giving over 800 languages.
+Choices: China's main inland waterway and hydropower, with the Three Gorges Dam. ; Irrigation from the Indus basin supports most of its agriculture.
 Why: Seasonal floods fertilize farmland. Upstream dams cut sediment and fish.
 
 Type: recall
 Q: Why is the Indo-Gangetic plain so densely populated?
 A: Fertile alluvial soil and monsoon rain support intensive farming.
-Choices: China's main inland waterway and hydropower, with the Three Gorges Dam. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
+Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
 Why: Rivers supply water and silt. Flooding and pollution are constant risks.
 
 Type: recall
 Q: What is the monsoon?
 A: A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
-Choices: Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes. ; Rugged terrain isolated groups, giving over 800 languages.
+Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; A federal union of 28 states and 8 union territories.
 Why: Land heats faster than ocean, drawing moist air. Delayed monsoons threaten harvests.
 
 Type: recall
 Q: Why is the Tibetan Plateau called the Third Pole?
 A: Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people.
-Choices: About 70% is mountainous, so people crowd onto coastal plains. ; A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
+Choices: A low-lying delta prone to floods and cyclones, with huge population density. ; Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes.
 Why: Meltwater supports dry-season flow. Glacier retreat endangers supplies.
 
 Type: recall
 Q: What constrains Japan's land use?
 A: About 70% is mountainous, so people crowd onto coastal plains.
-Choices: The Kyzylkum and Karakum deserts and the shrunken Aral Sea. ; About 95% of the population lives on the Nile's banks within the desert.
+Choices: A low-lying delta prone to floods and cyclones, with huge population density. ; An archipelago of more than 7,000 islands in a typhoon belt.
 Why: Few flat areas for farming and cities. Earthquakes and tsunamis add risk.
 
 Type: recall
 Q: What divides North and South Korea?
 A: The Demilitarized Zone near the 38th parallel set by the 1953 armistice.
-Choices: About 95% of the population lives on the Nile's banks within the desert. ; Fertile alluvial soil and monsoon rain support intensive farming.
+Choices: Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people. ; It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
 Why: Cold War division. Seoul lies within artillery range.
 
 Type: recall
 Q: Why is China's population concentrated in the east?
 A: Fertile plains and rivers in the east, deserts and plateaus dominate the west.
-Choices: Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes. ; Rugged terrain isolated groups, giving over 800 languages.
+Choices: On the coast, mainly the southeast, because the interior is arid. ; The world's largest coral system off Queensland, about 2,300 km long.
 Why: The Hu Line splits the country. Water shortage in the north drove the South-North diversion.
 
 Type: explain

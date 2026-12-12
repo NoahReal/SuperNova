@@ -69,49 +69,49 @@ Renaissance: Calling it a single event.
 Type: short
 Q: What was distinctive about Athenian democracy?
 A: Eligible citizens voted directly on laws.
-Choices: The Slavery Abolition Act of 1833. ; Allocates seats in proportion to votes.
+Choices: In 1991. ; In 1867, with Confederation.
 Why: It influenced later ideas of democracy. Thinking all residents could vote.
 
 Type: recall
 Q: How was the Roman Republic governed?
 A: By elected magistrates, a Senate and assemblies.
-Choices: Government-funded schools that removed Indigenous children from families to assimilate them. ; A monarch whose powers are limited by a constitution.
+Choices: Ask who made it, why and for whom. ; Power divided between a central government and regional governments.
 Why: It shaped checks on power. Calling it a monarchy.
 
 Type: recall
 Q: What ended the Roman Republic?
 A: Civil wars and the rise of Augustus as emperor.
-Choices: The forced transport of millions of Africans to the Americas. ; Free elections, rule of law and protected rights.
+Choices: It made books cheaper and spread ideas faster. ; Rights such as voting, and duties such as obeying laws.
 Why: It shows how republics can fall. Blaming barbarians alone.
 
 Type: short
 Q: When did the Western Roman Empire fall?
 A: In 476 CE.
-Choices: First Nations, Inuit and Metis. ; In 1991.
+Choices: Basic rights belonging to every person. ; Economic crisis, nationalism and weak democracies.
 Why: The East continued as Byzantium. Saying all of Rome fell.
 
 Type: recall
 Q: What was feudalism?
 A: A medieval system of land held in exchange for loyalty and service.
-Choices: The 1919 peace settlement that punished Germany. ; Power divided between a central government and regional governments.
+Choices: Early cities, writing (cuneiform) and law codes between the Tigris and Euphrates. ; Everyone, including rulers, is subject to the same laws.
 Why: It organized power and obligations. Thinking peasants chose their lords.
 
 Type: recall
 Q: What did Magna Carta (1215) establish?
 A: That even the king was subject to law.
-Choices: It made books cheaper and spread ideas faster. ; Martin Luther's challenge to church practices in 1517.
+Choices: Everyone, including rulers, is subject to the same laws. ; Colonies in Africa and Asia gaining independence, mostly after 1945.
 Why: It became a symbol of limited government. Saying it created democracy.
 
 Type: recall
 Q: What was the Black Death?
 A: A plague that killed a large share of Europe's population in the 1300s.
-Choices: Annual flooding enriched soil and supported agriculture and the state. ; A cultural revival of art, learning and humanism beginning in Italy.
+Choices: It made books cheaper and spread ideas faster. ; A Greek city-state with its own government.
 Why: It changed labour and society. Placing it in the 1500s.
 
 Type: recall
 Q: What was the Renaissance?
 A: A cultural revival of art, learning and humanism beginning in Italy.
-Choices: The overthrow of the monarchy beginning in 1789 in the name of liberty and equality. ; It has driven population growth, culture and the economy.
+Choices: An account written later that interprets primary sources. ; The basic law setting how government works and what it cannot do.
 Why: It reshaped European thought. Calling it a single event.
 
 Type: explain

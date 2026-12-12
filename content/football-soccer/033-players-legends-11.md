@@ -81,52 +81,52 @@ Roberto Carlos: Brazilian left-back famous for his "impossible" banana free kick
 Type: short
 Q: Which players & legend fits this description: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol.
 A: Diego Maradona
-Choices: Gordon Banks ; Patrick Vieira
+Choices: Gianfranco Zola ; Millie Bright
 
 Type: short
 Q: Which players & legend fits this description: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever.
 A: Alfredo Di Stéfano
-Choices: Salma Paralluelo ; Patri Guijarro
+Choices: Theo Hernández ; Frank Rijkaard
 
 Type: short
 Q: Which players & legend fits this description: Northern Irish winger and Man United's 1968 European Cup winner, football's first celebrity rock star.
 A: George Best
-Choices: Franck Ribéry ; Wesley Sneijder
+Choices: Federico Dimarco ; Bob Paisley
 
 Type: short
 Q: Which players & legend fits this description: Soviet goalkeeper and the only goalkeeper to win the Ballon d'Or (1963). The best goalkeeper award is named after him.
 A: Lev Yashin
-Choices: David Beckham ; Aurélien Tchouaméni
+Choices: Javier Mascherano ; Thomas Frank
 
 Type: short
 Q: Which players & legend fits this description: French playmaker who won the 1998 World Cup with two headers in the final. Later coached Real Madrid to three straight Champions Leagues.
 A: Zinedine Zidane
-Choices: Kobbie Mainoo ; Lautaro Martínez
+Choices: Lionel Messi ; Andriy Shevchenko
 
 Type: short
 Q: Which players & legend fits this description: Brazilian attacking midfielder and the 2007 Ballon d'Or winner, the last before the Messi-Ronaldo era.
 A: Kaká
-Choices: Pep Guardiola ; Defender
+Choices: Tyler Adams ; Dayot Upamecano
 
 Type: short
 Q: Which players & legend fits this description: Spanish playmaker who defined Barcelona and Spain's tiki-taka era, later Barcelona's coach.
 A: Xavi
-Choices: Oliver Kahn ; Fridolina Rolfö
+Choices: Luís Figo ; Dino Zoff
 
 Type: short
 Q: Which players & legend fits this description: Liverpool captain and hero of the 2005 "Miracle of Istanbul" Champions League final comeback.
 A: Steven Gerrard
-Choices: Jessie Fleming ; Tajon Buchanan
+Choices: Dean Huijsen ; Iker Casillas
 
 Type: short
 Q: Which players & legend fits this description: English midfielder famous for crossing and free kicks, a global icon who later co-founded Inter Miami.
 A: David Beckham
-Choices: Jamal Musiala ; Giulia Gwinn
+Choices: Raymond Kopa ; Paul Scholes
 
 Type: short
 Q: Which players & legend fits this description: Brazilian playmaker known as the "White Pelé," star of the 1982 World Cup team.
 A: Zico
-Choices: Andoni Iraola ; Bruno Guimarães
+Choices: Stanislav Lobotka ; Jurriën Timber
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diego Maradona, Johan Cruyff, Franz Beckenbauer, Alfredo Di Stéfano).

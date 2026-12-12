@@ -62,43 +62,43 @@ Heuristics: Assuming vivid events are common.
 Type: recall
 Q: How do reinforcement and punishment differ?
 A: Reinforcement increases a behaviour and punishment decreases it.
-Choices: Retrieval after forgetting strengthens memory more than massed repetition. ; About four, possibly seven according to older estimates.
+Choices: Retrieval after forgetting strengthens memory more than massed repetition. ; Overestimating personality and underestimating situation when explaining others' behaviour.
 Why: Used in learning, parenting and behaviour therapy. Confusing negative reinforcement with punishment.
 
 Type: recall
 Q: What is confirmation bias?
 A: Favouring evidence that fits what you already believe.
-Choices: Overestimating personality and underestimating situation when explaining others' behaviour. ; Reinforcement increases a behaviour and punishment decreases it.
+Choices: Retrieval after forgetting strengthens memory more than massed repetition. ; Judging likelihood by how easily examples come to mind.
 Why: Explains belief persistence and bad research design. Treating it as lying rather than a normal thinking habit.
 
 Type: recall
 Q: Roughly how many chunks can working memory hold?
 A: About four, possibly seven according to older estimates.
-Choices: Overestimating personality and underestimating situation when explaining others' behaviour. ; Reinforcement increases a behaviour and punishment decreases it.
+Choices: Judging likelihood by how easily examples come to mind. ; Reinforcement increases a behaviour and punishment decreases it.
 Why: Basis for study techniques and cognitive load. Believing memory is unlimited if you try harder.
 
 Type: recall
 Q: Why is spaced practice better than cramming?
 A: Retrieval after forgetting strengthens memory more than massed repetition.
-Choices: Judging likelihood by how easily examples come to mind. ; Favouring evidence that fits what you already believe.
+Choices: Overestimating personality and underestimating situation when explaining others' behaviour. ; Many people continued to give what they believed were harmful shocks when told to by an authority.
 Why: Core of the effective-learning unit. Choosing cramming because it feels easier.
 
 Type: recall
 Q: What is the fundamental attribution error?
 A: Overestimating personality and underestimating situation when explaining others' behaviour.
-Choices: Retrieval after forgetting strengthens memory more than massed repetition. ; Many people continued to give what they believed were harmful shocks when told to by an authority.
+Choices: Many people continued to give what they believed were harmful shocks when told to by an authority. ; Judging likelihood by how easily examples come to mind.
 Why: Central to social psychology. Applying it to yourself, which is a different bias.
 
 Type: recall
 Q: What did Milgram's obedience study show?
 A: Many people continued to give what they believed were harmful shocks when told to by an authority.
-Choices: Favouring evidence that fits what you already believe. ; About four, possibly seven according to older estimates.
+Choices: Reinforcement increases a behaviour and punishment decreases it. ; Judging likelihood by how easily examples come to mind.
 Why: Links to ethics and situational influence. Treating participants as simply cruel.
 
 Type: recall
 Q: What is the availability heuristic?
 A: Judging likelihood by how easily examples come to mind.
-Choices: About four, possibly seven according to older estimates. ; Retrieval after forgetting strengthens memory more than massed repetition.
+Choices: Reinforcement increases a behaviour and punishment decreases it. ; Retrieval after forgetting strengthens memory more than massed repetition.
 Why: Explains risk misjudgements in news and finance. Assuming vivid events are common.
 
 Type: explain

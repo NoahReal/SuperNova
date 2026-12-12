@@ -32,42 +32,42 @@ Vint Cerf and Bob Kahn: Co-designed TCP/IP, "fathers of the internet.".
 Type: short
 Q: Which tech people fits this description: Designed the Analytical Engine, a mechanical computer (1830s).
 A: Charles Babbage
-Choices: Steve Jobs ; Geoffrey Hinton
+Choices: Dario Amodei ; Ada Lovelace
 
 Type: short
 Q: Which tech people fits this description: First computer program.
 A: Ada Lovelace
-Choices: Steve Wozniak ; Demis Hassabis
+Choices: Vint Cerf and Bob Kahn ; Jensen Huang
 
 Type: short
 Q: Which tech people fits this description: Theory of computation, broke the Enigma code, Turing test.
 A: Alan Turing
-Choices: Mike Lazaridis ; Andrew Ng
+Choices: Sundar Pichai ; Steve Jobs
 
 Type: short
 Q: Which tech people fits this description: Stored-program computer architecture.
 A: John von Neumann
-Choices: Vint Cerf and Bob Kahn ; Jeff Bezos
+Choices: Mark Zuckerberg ; Alan Turing
 
 Type: short
 Q: Which tech people fits this description: Early compilers, COBOL, popularised the term "bug."
 A: Grace Hopper
-Choices: Vint Cerf and Bob Kahn ; Alan Turing
+Choices: Steve Jobs ; Tim Berners-Lee
 
 Type: short
 Q: Which tech people fits this description: Father of information theory, the "bit."
 A: Claude Shannon
-Choices: Vint Cerf and Bob Kahn ; Andrew Ng
+Choices: Larry Page and Sergey Brin ; Sam Altman
 
 Type: short
 Q: Which tech people fits this description: Invented the World Wide Web.
 A: Tim Berners-Lee
-Choices: Yann LeCun ; Mark Zuckerberg
+Choices: Yoshua Bengio ; Vint Cerf and Bob Kahn
 
 Type: short
 Q: Which tech people fits this description: Co-designed TCP/IP, "fathers of the internet."
 A: Vint Cerf and Bob Kahn
-Choices: Demis Hassabis ; Alan Turing
+Choices: Larry Page and Sergey Brin ; Elon Musk
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Charles Babbage, Ada Lovelace, Alan Turing, John von Neumann).

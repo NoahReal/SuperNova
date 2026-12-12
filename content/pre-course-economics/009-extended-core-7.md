@@ -63,43 +63,43 @@ Moral hazard: Calling it only dishonesty.
 Type: recall
 Q: Why do institutions matter for growth?
 A: Secure rights and rule of law encourage investment.
-Choices: It pushes prices down and quality up. ; It makes polluters pay the social cost.
+Choices: Comparing total expected costs and benefits of a decision. ; Households and firms exchanging goods, labour and money.
 Why: They set the rules of the game. Ignoring them.
 
 Type: short
 Q: How does innovation drive growth?
 A: New ideas raise productivity.
-Choices: Exports become cheaper and imports pricier. ; Private ownership and decisions through prices.
+Choices: Adam Smith. ; Private ownership and decisions through prices.
 Why: R&D and competition fuel it. Thinking it only comes from governments.
 
 Type: recall
 Q: What is sustainable development?
 A: Meeting present needs without compromising future generations.
-Choices: Secure rights and rule of law encourage investment. ; Programs like unemployment insurance that expand in downturns without new laws.
+Choices: Decisions of individuals, households and firms and their markets. ; It makes polluters pay the social cost.
 Why: It balances economy and environment. Equating with no growth.
 
 Type: recall
 Q: What is cost-benefit analysis?
 A: Comparing total expected costs and benefits of a decision.
-Choices: People weigh costs and benefits to meet their goals. ; The policy rate, open market operations and reserve rules.
+Choices: Self-interest in competitive markets can promote broader benefit. ; One side knows more before a deal, so bad risks dominate.
 Why: It guides policy. Ignoring non-monetary effects.
 
 Type: recall
 Q: Why discount future benefits?
 A: A dollar today is worth more than later.
-Choices: A central bank buying assets to lower long-term rates and add liquidity. ; It makes polluters pay the social cost.
+Choices: Prices rise because total demand exceeds supply. ; A central bank buying assets to lower long-term rates and add liquidity.
 Why: It values time and risk. Using zero for long projects.
 
 Type: recall
 Q: What is adverse selection?
 A: One side knows more before a deal, so bad risks dominate.
-Choices: Consumption, investment, government spending and net exports. ; Choosing one thing means giving up another.
+Choices: People weigh costs and benefits to meet their goals. ; Sets rules for trade and settles disputes.
 Why: Used cars and insurance show it. Calling it fraud.
 
 Type: recall
 Q: What is moral hazard?
 A: Taking more risk because someone else bears the cost.
-Choices: A dollar today is worth more than later. ; The study of how people allocate scarce resources.
+Choices: A dollar today is worth more than later. ; The policy rate, open market operations and reserve rules.
 Why: Insurance can cause it. Calling it only dishonesty.
 
 Type: explain

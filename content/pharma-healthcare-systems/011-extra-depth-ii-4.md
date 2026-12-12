@@ -65,50 +65,50 @@ Epidemiology: Cure.
 Type: short
 Q: What is capitation?
 A: Paying a fixed amount per patient.
-Choices: Fragile supply chains and low margins. ; US public insurance for low-income people.
+Choices: A list of covered drugs. ; About 10 to 15 years.
 Why: Prevention. Per test.
 
 Type: short
 Q: What is value-based care?
 A: Paying for outcomes not volume.
-Choices: Remote care via technology. ; Sicker people more likely buy insurance.
+Choices: Sicker people more likely buy insurance. ; Controls referral to specialists.
 Why: Quality. Volume.
 
 Type: short
 Q: What do pharmacy benefit managers do?
 A: Negotiate drug prices for insurers.
-Choices: Paying per procedure. ; A list of covered drugs.
+Choices: Paying for outcomes not volume. ; Aging, technology and prices.
 Why: Rebates. Make drugs.
 
 Type: short
 Q: What is a formulary?
 A: A list of covered drugs.
-Choices: A near copy of a biologic. ; Evaluating the value of treatments.
+Choices: Disability-adjusted life year measuring disease burden. ; Paying for outcomes not volume.
 Why: Insurance. Recipe.
 
 Type: short
 Q: What is adverse selection?
 A: Sicker people more likely buy insurance.
 Also: Insurance
-Choices: Insurance funded by employers and employees. ; Burnout and demographic pressures.
+Choices: Capacity limits against demand. ; A list of covered drugs.
 Why: Pool. Healthy.
 
 Type: short
 Q: What is moral hazard in health insurance?
 A: Insured people may overuse care.
-Choices: US public insurance for low-income people. ; Population-level prevention.
+Choices: Population-level prevention. ; About 10 to 15 years.
 Why: Behaviour. None.
 
 Type: short
 Q: What does public health focus on?
 A: Population-level prevention.
-Choices: Mixed private insurance and public programs. ; Personal health information in Ontario.
+Choices: Remote care via technology. ; US public insurance for low-income people.
 Why: Vaccines. Individual.
 
 Type: recall
 Q: What is epidemiology?
 A: The study of disease patterns in populations.
-Choices: Revenue drop when a drug loses exclusivity. ; A copy with the same active ingredient after patent expiry.
+Choices: Approves drugs and devices in the US. ; A quality-adjusted life year used to evaluate treatments.
 Why: Outbreaks. Cure.
 
 Type: explain

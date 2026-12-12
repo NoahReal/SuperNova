@@ -29,37 +29,37 @@ Electoral College: US states cast electoral votes for president; 270 of 538 need
 Type: short
 Q: Which political system fits this description: Iran, Vatican City, Afghanistan (Taliban)
 A: Theocracy
-Choices: Semi-presidential ; Constitutional monarchy
+Choices: Federal system ; One-party state
 
 Type: short
 Q: Which political system fits this description: Myanmar, several Sahel states
 A: Military junta
-Choices: Parliamentary democracy ; First-past-the-post
+Choices: Electoral College ; Ranked-choice voting
 
 Type: short
 Q: Which political system fits this description: Citizens vote on laws themselves.
 A: Direct democracy
-Choices: Unitary system ; Presidential democracy
+Choices: Unitary system ; First-past-the-post
 
 Type: short
 Q: Which political system fits this description: Candidate with the most votes in each district wins.
 A: First-past-the-post
-Choices: Unitary system ; Theocracy
+Choices: Federal system ; Constitutional monarchy
 
 Type: short
 Q: Which political system fits this description: Netherlands, Israel, New Zealand (mixed), Germany (mixed)
 A: Proportional representation
-Choices: Direct democracy ; Military junta
+Choices: Ranked-choice voting ; Constitutional monarchy
 
 Type: short
 Q: Which political system fits this description: Voters rank candidates, lowest eliminated until one has a majority.
 A: Ranked-choice voting
-Choices: First-past-the-post ; Military junta
+Choices: Military junta ; Semi-presidential
 
 Type: short
 Q: Which political system fits this description: US states cast electoral votes for president, 270 of 538 needed to win.
 A: Electoral College
-Choices: Constitutional monarchy ; Semi-presidential
+Choices: First-past-the-post ; Parliamentary democracy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Theocracy, Military junta, Direct democracy, First-past-the-post).

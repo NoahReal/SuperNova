@@ -47,31 +47,31 @@ Operant conditioning (deep dive): Punishment can cause fear.
 Type: recall
 Q: What is a gene?
 A: A DNA segment coding for a protein or function.
-Choices: Trillions of microbes aid digestion, train immunity and make vitamins. ; Electrical impulses travel along axons and cross synapses via neurotransmitters.
+Choices: Oxygen diffuses across alveoli into blood while carbon dioxide leaves. ; They target bacterial structures like cell walls, which viruses lack.
 Why: Sequences are read to build proteins. Environment also affects expression.
 
 Type: recall
 Q: What does the gut microbiome do?
 A: Trillions of microbes aid digestion, train immunity and make vitamins.
-Choices: Oxygen diffuses across alveoli into blood while carbon dioxide leaves. ; Adrenaline and cortisol prepare the body for action.
+Choices: They show the immune system a harmless piece or version of a pathogen so memory forms. ; They target bacterial structures like cell walls, which viruses lack.
 Why: Diverse microbes keep balance. Disruption is linked to disease.
 
 Type: recall
 Q: What is the fight-or-flight response?
 A: Adrenaline and cortisol prepare the body for action.
-Choices: B and T memory cells persist after infection and respond faster on re-exposure. ; Electrical impulses travel along axons and cross synapses via neurotransmitters.
+Choices: A DNA segment coding for a protein or function. ; A neutral cue paired with food produced salivation alone.
 Why: Heart rate and glucose rise. Chronic stress harms health.
 
 Type: recall
 Q: What did Pavlov show?
 A: A neutral cue paired with food produced salivation alone.
-Choices: A DNA segment coding for a protein or function. ; Oxygen diffuses across alveoli into blood while carbon dioxide leaves.
+Choices: Reviewing just before forgetting strengthens memory more than cramming. ; Right side sends blood to lungs, left side pumps oxygenated blood to the body.
 Why: Association forms learning. Extinction fades it without reinforcement.
 
 Type: recall
 Q: What is operant conditioning?
 A: Behavior changes through reinforcement and punishment, from Skinner.
-Choices: Right side sends blood to lungs, left side pumps oxygenated blood to the body. ; They show the immune system a harmless piece or version of a pathogen so memory forms.
+Choices: A DNA segment coding for a protein or function. ; Improvement from expectation, not from the treatment.
 Why: Rewards increase repetition. Punishment can cause fear.
 
 Type: explain

@@ -69,49 +69,49 @@ Modus ponens: Mixing with affirming the consequent.
 Type: recall
 Q: What is a truth table?
 A: A table listing outputs for every input combination.
-Choices: They give fast decisions with limited information. ; Using a word in two senses within an argument.
+Choices: When it claims a chain of consequences without evidence. ; One minus the probability that none occur.
 Why: It checks logical equivalence. Skipping rows.
 
 Type: short
 Q: What is a tautology?
 A: A statement always true.
-Choices: All other things being equal. ; A universal claim is false.
+Choices: One minus the probability of A. ; Future rewards and punishments change incentives.
 Why: It carries no information. Calling it a theorem.
 
 Type: short
 Q: What is a contradiction?
 A: A statement always false.
-Choices: If B then A. ; One player's gain is another's loss.
+Choices: All other things being equal. ; If B then A.
 Why: It signals inconsistency. Mixing with a contrary.
 
 Type: recall
 Q: What is deductive reasoning?
 A: Moving from general rules to certain conclusions.
-Choices: An argument with two premises and a conclusion. ; One minus the probability that none occur.
+Choices: That success makes further success more likely. ; They give fast decisions with limited information.
 Why: It guarantees truth if premises hold. Calling any inference deductive.
 
 Type: recall
 Q: What is inductive reasoning?
 A: Moving from observations to probable general claims.
-Choices: Comparing the extra gain and cost of a small change. ; If A then B, not B, therefore not A.
+Choices: It averages outcomes by probability to compare options. ; No player can gain by changing strategy alone.
 Why: Science relies on it. Expecting certainty.
 
 Type: short
 Q: What is abductive reasoning?
 A: Inferring the best explanation for evidence.
-Choices: Something that guarantees an outcome. ; A universal claim is false.
+Choices: Flips the truth value of A. ; A universal claim is false.
 Why: Doctors use it. Thinking it proves.
 
 Type: recall
 Q: What is a syllogism?
 A: An argument with two premises and a conclusion.
-Choices: The value of the best alternative should be counted. ; Solving a sequential game from the end.
+Choices: It averages outcomes by probability to compare options. ; Moving from observations to probable general claims.
 Why: It tests validity. Assuming all forms are valid.
 
 Type: recall
 Q: What is modus ponens?
 A: If A then B, A, therefore B.
-Choices: A statement that is either true or false. ; Another factor or direction may explain it.
+Choices: Solving a sequential game from the end. ; Moving from general rules to certain conclusions.
 Why: It is a valid rule. Mixing with affirming the consequent.
 
 Type: explain

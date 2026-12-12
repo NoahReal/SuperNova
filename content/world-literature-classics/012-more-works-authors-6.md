@@ -71,55 +71,55 @@ Mockingbird: Crediting Capote.
 Type: short
 Q: What is the Ramayana about?
 A: Prince Rama's rescue of Sita.
-Choices: Mary Shelley. ; A thirteenth-century Persian poet and mystic.
+Choices: Herman Melville. ; Psychologically complex plays like Medea.
 Why: It is a pillar of Indian culture. Confusing with the Mahabharata.
 
 Type: short
 Q: Who wrote A Tale of Two Cities?
 A: Charles Dickens.
-Choices: Justice and the ideal state. ; Odysseus's ten-year journey home after Troy.
+Choices: Lewis Carroll. ; Odysseus's ten-year journey home after Troy.
 Why: It is set during the French Revolution. Crediting Hugo.
 
 Type: short
 Q: Who wrote Frankenstein?
 A: Mary Shelley.
-Choices: Lewis Carroll. ; Psychologically complex plays like Medea.
+Choices: Old English. ; Animal Farm and Nineteen Eighty-Four.
 Why: It explores creation and responsibility. Calling the monster Frankenstein.
 
 Type: short
 Q: Who wrote Dracula?
 A: Bram Stoker.
-Choices: Mrs Dalloway and To the Lighthouse. ; A satire of optimism by Voltaire.
+Choices: Sartre's novel about existential disgust. ; Lord Byron.
 Why: It is a Gothic classic. Crediting Shelley.
 
 Type: short
 Q: Who wrote Moby-Dick?
 A: Herman Melville.
-Choices: Metamorphoses. ; Sophocles.
+Choices: Charles Dickens. ; Lewis Carroll.
 Why: It follows Captain Ahab's obsession. Crediting Hawthorne.
 
 Type: short
 Q: Who wrote Adventures of Huckleberry Finn?
 A: Mark Twain.
-Choices: Animal Farm and Nineteen Eighty-Four. ; Hamlet, Othello, King Lear and Macbeth.
+Choices: Charles Dickens. ; Herman Melville.
 Why: It tackles race and conscience. Crediting Dickens.
 
 Type: short
 Q: Who wrote Alice's Adventures in Wonderland?
 A: Lewis Carroll.
-Choices: Spare, direct prose. ; Short stories like Labyrinths.
+Choices: Mark Twain. ; Odysseus's ten-year journey home after Troy.
 Why: It uses logic and nonsense. Crediting Barrie.
 
 Type: short
 Q: Who wrote Don Juan?
 A: Lord Byron.
-Choices: A satire of optimism by Voltaire. ; Sartre's novel about existential disgust.
+Choices: Psychologically complex plays like Medea. ; A thirteenth-century Persian poet and mystic.
 Why: It is a satirical epic. Crediting Shelley.
 
 Type: short
 Q: Who wrote To Kill a Mockingbird?
 A: Harper Lee.
-Choices: Spare, direct prose. ; Prince Rama's rescue of Sita.
+Choices: Sophocles. ; Prince Rama's rescue of Sita.
 Why: It treats racial injustice. Crediting Capote.
 
 Type: explain

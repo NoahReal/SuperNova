@@ -69,49 +69,49 @@ Charter: Thinking it covers private conduct directly.
 Type: recall
 Q: What do citizens typically have?
 A: Rights such as voting, and duties such as obeying laws.
-Choices: That even the king was subject to law. ; A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s.
+Choices: Contact representatives, join groups, volunteer and inform themselves. ; The overthrow of the monarchy beginning in 1789 in the name of liberty and equality.
 Why: Rights come with responsibilities. Treating rights as unlimited.
 
 Type: recall
 Q: What is first past the post?
 A: The candidate with the most votes in a riding wins.
-Choices: A plague that killed a large share of Europe's population in the 1300s. ; The Nazi genocide of six million Jews, plus other persecuted groups.
+Choices: A plague that killed a large share of Europe's population in the 1300s. ; The 1919 peace settlement that punished Germany.
 Why: It can distort seat shares. Believing majority is required.
 
 Type: short
 Q: What does proportional representation do?
 A: Allocates seats in proportion to votes.
-Choices: Economic crisis, nationalism and weak democracies. ; Basic rights belonging to every person.
+Choices: 1939 to 1945. ; Economic crisis, nationalism and weak democracies.
 Why: It favours smaller parties. Saying it uses single winners.
 
 Type: recall
 Q: What do parties do?
 A: Organize candidates and policies and mobilize voters.
-Choices: Disputes over taxation without representation and colonial rights. ; Production moved to factories, cities grew and living patterns shifted.
+Choices: Growing connection of economies, cultures and people worldwide. ; Annual flooding enriched soil and supported agriculture and the state.
 Why: They link voters to government. Treating them as formal government bodies.
 
 Type: recall
 Q: What do interest groups do?
 A: Try to influence policy without running for office.
-Choices: Disputes over taxation without representation and colonial rights. ; Contact representatives, join groups, volunteer and inform themselves.
+Choices: Free elections, rule of law and protected rights. ; The transfer of plants, animals, people and diseases between hemispheres.
 Why: They shape debate. Calling them parties.
 
 Type: recall
 Q: Why does a free press matter?
 A: It informs citizens and holds power to account.
-Choices: Civil wars and the rise of Augustus as emperor. ; A severe worldwide economic downturn beginning in 1929.
+Choices: Power divided between a central government and regional governments. ; A medieval system of land held in exchange for loyalty and service.
 Why: Democracy needs information. Treating media as only entertainment.
 
 Type: short
 Q: What are human rights?
 A: Basic rights belonging to every person.
-Choices: First Nations, Inuit and Metis. ; In 1991.
+Choices: In 1867, with Confederation. ; Reason, rights and limits on authority.
 Why: The 1948 Declaration set a global standard. Believing governments grant them.
 
 Type: recall
 Q: What does the Canadian Charter protect?
 A: Fundamental freedoms, democratic rights and equality, among others.
-Choices: A Greek city-state with its own government. ; Rights such as voting, and duties such as obeying laws.
+Choices: It made books cheaper and spread ideas faster. ; The 1919 peace settlement that punished Germany.
 Why: It limits government action. Thinking it covers private conduct directly.
 
 Type: explain

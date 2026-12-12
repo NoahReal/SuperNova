@@ -65,7 +65,7 @@ Concrete curing: Cold weather slows it.
 Type: recall
 Q: What caused the Challenger disaster?
 A: Cold-weather O-ring seal failure, with management overriding engineer warnings.
-Choices: They reveal problems cheaper than failing in production. ; Cracks grow from repeated loading below yield strength.
+Choices: Cracks grow from repeated loading below yield strength. ; Allowed variation in dimensions for parts to fit and function.
 Why: Organizational pressure normalized deviance. Technical risk was known.
 
 Type: short
@@ -77,37 +77,37 @@ Why: Dimensions must balance. The Mars Climate Orbiter was lost to a metric-impe
 Type: recall
 Q: How do engineers choose materials?
 A: By strength, weight, cost, durability and manufacturability.
-Choices: A method listing how components can fail and ranking effects and likelihood. ; Power is the rate of energy use, energy is power times time.
+Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Power is the rate of energy use, energy is power times time.
 Why: Trade-offs rule. Best property on paper may be hard to produce.
 
 Type: recall
 Q: What is a load path?
 A: The route forces take through a structure to the ground.
-Choices: Power is the rate of energy use, energy is power times time. ; Backup paths keep systems working when one part fails.
+Choices: A method listing how components can fail and ranking effects and likelihood. ; The ratio of a structure's strength to the expected load.
 Why: Clear paths prevent overloading members. Interrupted paths cause failure.
 
 Type: recall
 Q: What is FMEA?
 A: A method listing how components can fail and ranking effects and likelihood.
-Choices: Steel resists tension well, concrete resists compression but cracks in tension. ; Power is the rate of energy use, energy is power times time.
+Choices: The ratio of a structure's strength to the expected load. ; By strength, weight, cost, durability and manufacturability.
 Why: Prevents surprises. Only as good as imagination.
 
 Type: recall
 Q: What is resonance?
 A: A system driven near its natural frequency oscillates with growing amplitude.
-Choices: Power is the rate of energy use, energy is power times time. ; By strength, weight, cost, durability and manufacturability.
+Choices: They reveal problems cheaper than failing in production. ; Cold-weather O-ring seal failure, with management overriding engineer warnings.
 Why: Energy adds each cycle. Soldiers break step on bridges for this reason.
 
 Type: recall
 Q: When choose bolts over welds?
 A: Bolts allow inspection and disassembly, welds are stiffer and lighter.
-Choices: Allowed variation in dimensions for parts to fit and function. ; Failure rate is high early, low in mid-life and high again at wear-out.
+Choices: Cold-weather O-ring seal failure, with management overriding engineer warnings. ; Failure rate is high early, low in mid-life and high again at wear-out.
 Why: Joint choice depends on use. Poor welds hide cracks.
 
 Type: recall
 Q: Why does concrete need curing?
 A: Cement hydration needs moisture and time to gain strength.
-Choices: By strength, weight, cost, durability and manufacturability. ; Power is the rate of energy use, energy is power times time.
+Choices: Cold-weather O-ring seal failure, with management overriding engineer warnings. ; Failure rate is high early, low in mid-life and high again at wear-out.
 Why: Drying early causes cracks. Cold weather slows it.
 
 Type: explain

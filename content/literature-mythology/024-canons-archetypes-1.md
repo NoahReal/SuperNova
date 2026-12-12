@@ -56,37 +56,37 @@ Dante's Inferno: Medieval theology frames it.
 Type: recall
 Q: What is the hero's journey?
 A: A story pattern from Campbell: call, trials, return transformed.
-Choices: Surveillance and control in Orwell, pleasure and conditioning in Huxley. ; Cervantes's 1605 novel, often called the first modern novel, about an idealist mistaking windmills for giants.
+Choices: A character trait, like hubris, that leads to downfall. ; One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality.
 Why: Shared structure appears across myths. Critics say it is too general.
 
 Type: recall
 Q: What are the Iliad and the Odyssey about?
 A: The Trojan War's final weeks and Odysseus's ten-year journey home.
-Choices: The first part of the Divine Comedy describing nine circles of Hell. ; Tolstoy's War and Peace and Anna Karenina, Dostoevsky's Crime and Punishment.
+Choices: Stories and phrases shaped English and Western writing, including the King James Version. ; Cervantes's 1605 novel, often called the first modern novel, about an idealist mistaking windmills for giants.
 Why: Oral tradition preserved them. Authorship is debated.
 
 Type: recall
 Q: Who were the Olympian gods?
 A: Zeus, Hera, Poseidon, Athena, Apollo, Artemis and others on Olympus.
-Choices: A character trait, like hubris, that leads to downfall. ; A story pattern from Campbell: call, trials, return transformed.
+Choices: Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude. ; 1920s Black cultural flowering in literature and music, with Langston Hughes and Zora Neale Hurston.
 Why: Gods embodied forces and human traits. Local variations differ.
 
 Type: recall
 Q: What are key figures in Norse myth?
 A: Odin, Thor and Loki, with Ragnarok as the end of the world.
-Choices: Surveillance and control in Orwell, pleasure and conditioning in Huxley. ; Zeus, Hera, Poseidon, Athena, Apollo, Artemis and others on Olympus.
+Choices: One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality. ; King Arthur, Merlin, Guinevere, Lancelot and the Round Table.
 Why: Gods are mortal and fated to fall. Mostly known from Icelandic sources written later.
 
 Type: recall
 Q: Why is Don Quixote important?
 A: Cervantes's 1605 novel, often called the first modern novel, about an idealist mistaking windmills for giants.
-Choices: An Old English epic of a hero fighting Grendel, a dragon and more. ; Stories and phrases shaped English and Western writing, including the King James Version.
+Choices: Stories and phrases shaped English and Western writing, including the King James Version. ; A character trait, like hubris, that leads to downfall.
 Why: It mixes comedy and critique of romances. Long and episodic.
 
 Type: recall
 Q: What is Dante's Inferno?
 A: The first part of the Divine Comedy describing nine circles of Hell.
-Choices: Cervantes's 1605 novel, often called the first modern novel, about an idealist mistaking windmills for giants. ; One of the oldest surviving literary works, from Mesopotamia, about a king seeking immortality.
+Choices: Stories and phrases shaped English and Western writing, including the King James Version. ; An Old English epic of a hero fighting Grendel, a dragon and more.
 Why: Punishments mirror sins. Medieval theology frames it.
 
 Type: explain

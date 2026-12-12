@@ -36,19 +36,19 @@ Type: short
 Q: What is friend-shoring?
 A: Relocating supply chains to allies.
 Also: Supply chain
-Choices: Allows sanctions on human rights abusers. ; Dairy quotas limit imports.
+Choices: Shielding domestic industry from imports. ; A tax on imported goods.
 Why: Resilience. Offshoring.
 
 Type: short
 Q: What is reshoring?
 A: Bringing production back home.
-Choices: One with civilian and military applications. ; A tax on imported goods.
+Choices: Giving all members equal tariff treatment. ; Escalating tariffs between countries.
 Why: Policy. Offshoring.
 
 Type: short
 Q: How does WTO dispute settlement work?
 A: Panels and an appellate process.
-Choices: Collect duties and enforce import rules. ; Trade, income and transfers.
+Choices: Imports exceed exports. ; Trade, income and transfers.
 Why: Rules. Wars.
 
 Type: explain

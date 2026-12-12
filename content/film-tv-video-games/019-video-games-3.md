@@ -29,37 +29,37 @@ Fortnite: Battle royale and cultural phenomenon.
 Type: short
 Q: Which video game fits this description: Most popular MMO.
 A: World of Warcraft
-Choices: Pong ; Tetris
+Choices: Grand Theft Auto III / V ; Space Invaders
 
 Type: short
 Q: Which video game fits this description: Motion controls brought in casual gamers.
 A: Wii Sports
-Choices: Astro Bot ; Minecraft
+Choices: Doom ; Pokémon Red/Green
 
 Type: short
 Q: Which video game fits this description: Best-selling video game of all time (300 million+).
 A: Minecraft
-Choices: Grand Theft Auto VI ; Baldur's Gate 3
+Choices: The Sims ; Doom
 
 Type: short
 Q: Which video game fits this description: Biggest esports game.
 A: League of Legends
-Choices: Grand Theft Auto VI ; The Sims
+Choices: Super Mario 64 ; The Sims
 
 Type: short
 Q: Which video game fits this description: Open-world fantasy.
 A: The Elder Scrolls V: Skyrim
-Choices: Pokémon Red/Green ; The Legend of Zelda
+Choices: Grand Theft Auto III / V ; Minecraft
 
 Type: short
 Q: Which video game fits this description: CD Projekt Red
 A: The Witcher 3
-Choices: The Sims ; Super Mario Bros.
+Choices: Pong ; Doom
 
 Type: short
 Q: Which video game fits this description: Battle royale and cultural phenomenon.
 A: Fortnite
-Choices: Super Mario 64 ; Baldur's Gate 3
+Choices: Pac-Man ; Clair Obscur: Expedition 33
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World of Warcraft, Wii Sports, Minecraft, League of Legends).

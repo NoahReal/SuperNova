@@ -59,19 +59,19 @@ Mechanism design: Calling it game solving.
 Type: recall
 Q: What is a real option?
 A: The flexibility to expand, delay or abandon an investment.
-Choices: A rare, high-impact event that seems predictable only afterwards. ; How much people give when the receiver cannot respond.
+Choices: People violate expected utility in certain choices. ; A strategy that is best regardless of what others do.
 Why: It has value under uncertainty. Ignoring flexibility.
 
 Type: recall
 Q: What is Monte Carlo simulation?
 A: Using random sampling to estimate outcome distributions.
-Choices: A gamble with infinite expected value that people value modestly. ; The highest bidder wins but pays the second-highest bid.
+Choices: An outcome where no one can be better off without making someone worse off. ; A strategy that is best regardless of what others do.
 Why: It models complex risk. Treating it as certain.
 
 Type: recall
 Q: How does expected utility differ from expected value?
 A: It weighs outcomes by their subjective value to the decision maker.
-Choices: An outcome where no one can be better off without making someone worse off. ; The flexibility to expand, delay or abandon an investment.
+Choices: An action showing hidden quality, like a degree. ; Cooperation yields the best result but needs trust.
 Why: It captures risk attitudes. Using money only.
 
 Type: short
@@ -83,19 +83,19 @@ Why: It explains risk aversion. Assuming linear.
 Type: recall
 Q: How do rational decision makers update beliefs?
 A: They revise probabilities using new evidence by Bayes rule.
-Choices: People prefer known risks to unknown ambiguity. ; A conflict where each prefers the other to back down, but mutual stubbornness is worst.
+Choices: People prefer known risks to unknown ambiguity. ; People violate expected utility in certain choices.
 Why: It prevents anchoring. Ignoring priors.
 
 Type: short
 Q: What strategy did Axelrod find strong in repeated dilemmas?
 A: Tit for tat.
-Choices: The chance of rare extreme outcomes. ; Randomizing among actions with set probabilities.
+Choices: Sizes bets to maximize long-run growth. ; The chance of rare extreme outcomes.
 Why: It is nice, retaliatory, forgiving and clear. Calling it cunning.
 
 Type: recall
 Q: What is mechanism design?
 A: Designing rules so self-interested players produce a desired outcome.
-Choices: The loss not exceeded with a given probability over a period. ; Overweighting outcomes that are certain relative to probable ones.
+Choices: How much people give when the receiver cannot respond. ; A rare, high-impact event that seems predictable only afterwards.
 Why: Auctions use it. Calling it game solving.
 
 Type: explain

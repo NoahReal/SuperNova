@@ -75,55 +75,55 @@ Slippery slope: Calling all chain arguments fallacies.
 Type: recall
 Q: How does opportunity cost shape decisions?
 A: The value of the best alternative should be counted.
-Choices: Testing how results change when assumptions change. ; If A then B, A, therefore B.
+Choices: An argument with two premises and a conclusion. ; Imagining a project has failed and listing causes before it starts.
 Why: It clarifies trade-offs. Counting only cash.
 
 Type: recall
 Q: What is marginal analysis?
 A: Comparing the extra gain and cost of a small change.
-Choices: Preferring a sure outcome over a risky one with equal expected value. ; One that is best whatever others do.
+Choices: Choosing to minimize the worst possible regret. ; Imagining a project has failed and listing causes before it starts.
 Why: Optimal choices equate them. Using averages.
 
 Type: short
 Q: What is the probability of not A?
 A: One minus the probability of A.
-Choices: One player's gain is another's loss. ; A statement always false.
+Choices: All other things being equal. ; Something that guarantees an outcome.
 Why: It simplifies calculations. Subtracting from 100 without converting.
 
 Type: short
 Q: How do you compute the probability of two independent events?
 A: Multiply their probabilities.
-Choices: If B then A. ; Preferring simpler explanations with similar power.
+Choices: When at least one is true. ; Something that guarantees an outcome.
 Why: It simplifies risk. Adding them.
 
 Type: recall
 Q: How do you find the probability of at least one event?
 A: One minus the probability that none occur.
-Choices: That success makes further success more likely. ; No player can gain by changing strategy alone.
+Choices: Choosing the first option that meets your needs. ; If A then B, A, therefore B.
 Why: It is easier than summing. Adding overlapping probabilities.
 
 Type: recall
 Q: When is an explanation best?
 A: When it fits the evidence, is simple and explains more than rivals.
-Choices: That success makes further success more likely. ; Losses feel worse than equal gains feel good.
+Choices: Preferring a sure outcome over a risky one with equal expected value. ; If A then B, not B, therefore not A.
 Why: Doctors reason this way. Choosing the first idea.
 
 Type: short
 Q: What does ceteris paribus mean?
 A: All other things being equal.
-Choices: Preferring simpler explanations with similar power. ; If B then A.
+Choices: Something required for an outcome. ; Flips the truth value of A.
 Why: It isolates one factor. Assuming it holds in life.
 
 Type: recall
 Q: What is equivocation?
 A: Using a word in two senses within an argument.
-Choices: A table listing outputs for every input combination. ; Studying only the successes and missing the failures.
+Choices: B could be caused by something else. ; Imagining a project has failed and listing causes before it starts.
 Why: It makes arguments seem valid. Treating it as a minor slip.
 
 Type: recall
 Q: When is a slippery slope argument a fallacy?
 A: When it claims a chain of consequences without evidence.
-Choices: The value of the best alternative should be counted. ; B could be caused by something else.
+Choices: Choices change with how options are described. ; Moving from general rules to certain conclusions.
 Why: It asserts without support. Calling all chain arguments fallacies.
 
 Type: explain

@@ -72,19 +72,19 @@ Why: Body basics. Mixing it with respiratory.
 Type: short
 Q: What is the basic unit of life?
 A: The cell.
-Choices: Carbohydrates, proteins and fats. ; It supports memory, repair and mood.
+Choices: It supports memory, repair and mood. ; Carbohydrates, proteins and fats.
 Why: Biology. Thinking tissues are cells.
 
 Type: short
 Q: What are the three macronutrients?
 A: Carbohydrates, proteins and fats.
-Choices: It removes germs that spread infection. ; Better heart health, mood and strength.
+Choices: The cell. ; It supports memory, repair and mood.
 Why: Nutrition. Forgetting water.
 
 Type: short
 Q: Why does sleep matter?
 A: It supports memory, repair and mood.
-Choices: The cell. ; Better heart health, mood and strength.
+Choices: Carbohydrates, proteins and fats. ; It removes germs that spread infection.
 Why: Health basics. Thinking you can fully catch up later.
 
 Type: short
@@ -96,7 +96,7 @@ Why: Public health. Assuming only intense work counts.
 Type: short
 Q: Why does handwashing prevent illness?
 A: It removes germs that spread infection.
-Choices: Better heart health, mood and strength. ; Carbohydrates, proteins and fats.
+Choices: Carbohydrates, proteins and fats. ; It supports memory, repair and mood.
 Why: Infection control. Relying on sanitizer when hands are dirty.
 
 Type: explain

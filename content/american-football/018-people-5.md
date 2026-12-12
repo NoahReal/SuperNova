@@ -31,42 +31,42 @@ Cody Fajardo: Two-time Grey Cup MVP; led Edmonton to the 2026 title with four to
 Type: short
 Q: Which people fits this description: 49ers pass rusher, brother of Joey Bosa.
 A: Nick Bosa
-Choices: Myles Garrett ; Vince Lombardi
+Choices: Josh Allen ; Bijan Robinson
 
 Type: short
 Q: Which people fits this description: Most dominant defensive tackle ever, retired 2024.
 A: Aaron Donald
-Choices: Chad Kelly ; John Elway
+Choices: Caleb Williams ; Jason Myers
 
 Type: short
 Q: Which people fits this description: Elite young cornerback.
 A: Sauce Gardner
-Choices: John Elway ; Troy Polamalu
+Choices: John Elway ; Nick Bosa
 
 Type: short
 Q: Which people fits this description: Top coverage linebacker.
 A: Fred Warner
-Choices: Nathan Rourke ; Russ Jackson
+Choices: Ray Lewis ; Deion Sanders
 
 Type: short
 Q: Which people fits this description: Elite right tackle.
 A: Lane Johnson
-Choices: Michael Strahan ; Emmitt Smith
+Choices: Josh Allen ; Adam Vinatieri
 
 Type: short
 Q: Which people fits this description: One of the most accurate kickers ever, 66-yard record field goal (2021).
 A: Justin Tucker
-Choices: Jalen Hurts ; Justin Jefferson
+Choices: Warren Moon ; Bill Belichick
 
 Type: short
 Q: Which people fits this description: Set the Super Bowl record with five field goals in Super Bowl LX.
 A: Jason Myers
-Choices: Luke Kuechly ; Nathan Rourke
+Choices: Ray Lewis ; Luke Kuechly
 
 Type: short
 Q: Which people fits this description: Two-time Grey Cup MVP, led Edmonton to the 2026 title with four touchdowns.
 A: Cody Fajardo
-Choices: Ray Lewis ; Sam Darnold
+Choices: Calvin Johnson ; Bill Belichick
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nick Bosa, Aaron Donald, Sauce Gardner, Fred Warner).

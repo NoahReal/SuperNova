@@ -68,49 +68,49 @@ Aerobic vs anaerobic: Mix for balance.
 Type: short
 Q: What are the three macronutrients?
 A: Carbohydrates, protein and fat.
-Choices: Limited winter sun reduces production. ; It contains all essential amino acids.
+Choices: It contains all essential amino acids. ; Light, deep and REM sleep.
 Why: Each gives energy. Needs vary by person.
 
 Type: short
 Q: What makes a complete protein?
 A: It contains all essential amino acids.
-Choices: Flexibility and range of motion. ; Carbohydrates, protein and fat.
+Choices: High intake raises blood pressure. ; Cues, small steps and consistent repetition.
 Why: Animal sources are complete. Combine plant sources.
 
 Type: recall
 Q: Why is fibre beneficial?
 A: It aids digestion and gut health and lowers cholesterol.
-Choices: Calories in versus energy expended over time. ; How quickly a food raises blood sugar.
+Choices: Calories in versus energy expended over time. ; They are energy-dense and easy to overeat.
 Why: Soluble and insoluble types. Add gradually.
 
 Type: recall
 Q: What does glycemic index measure?
 A: How quickly a food raises blood sugar.
-Choices: The maximum rate of oxygen use during exercise. ; Aerobic uses oxygen for sustained effort, anaerobic is short, intense.
+Choices: It aids digestion and gut health and lowers cholesterol. ; Plants, olive oil, fish and moderate wine.
 Why: Fibre and fat slow it. Portion size also matters.
 
 Type: short
 Q: Why do Canadians often need vitamin D?
 A: Limited winter sun reduces production.
-Choices: It contains all essential amino acids. ; It impairs memory, mood and health.
+Choices: Light, deep and REM sleep. ; Cues, small steps and consistent repetition.
 Why: Supports bone health. Excess is harmful.
 
 Type: recall
 Q: How much does hydration affect performance?
 A: Even mild dehydration lowers focus and endurance.
-Choices: The maximum rate of oxygen use during exercise. ; Calories in versus energy expended over time.
+Choices: How quickly a food raises blood sugar. ; Plants, olive oil, fish and moderate wine.
 Why: Thirst is a late signal. Overdrinking can cause hyponatremia.
 
 Type: recall
 Q: What drives weight change?
 A: Calories in versus energy expended over time.
-Choices: How quickly a food raises blood sugar. ; Even mild dehydration lowers focus and endurance.
+Choices: Even mild dehydration lowers focus and endurance. ; It aids digestion and gut health and lowers cholesterol.
 Why: Quality affects satiety. Metabolism adapts.
 
 Type: recall
 Q: How do aerobic and anaerobic exercise differ?
 A: Aerobic uses oxygen for sustained effort, anaerobic is short, intense.
-Choices: Even mild dehydration lowers focus and endurance. ; It aids digestion and gut health and lowers cholesterol.
+Choices: The maximum rate of oxygen use during exercise. ; They are energy-dense and easy to overeat.
 Why: Both improve health. Mix for balance.
 
 Type: explain

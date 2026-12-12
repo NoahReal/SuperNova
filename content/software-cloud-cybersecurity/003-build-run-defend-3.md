@@ -59,43 +59,43 @@ DDoS: Mitigation needs capacity and filtering.
 Type: recall
 Q: What is SQL injection?
 A: Attackers insert SQL through input fields to read or alter data.
-Choices: Prepare, detect, contain, eradicate, recover and review. ; Independent deployable services scale teams but add network and operational complexity.
+Choices: They let work proceed in parallel and merge later. ; Give users and programs only the access needed.
 Why: Unsanitized input becomes code. Parameterized queries prevent it.
 
 Type: recall
 Q: What is cross-site scripting?
 A: Injecting scripts into pages viewed by others.
-Choices: Capping requests per client to prevent abuse. ; Slow algorithms break at scale even if fine on small data.
+Choices: Shortcuts that speed delivery now but add future cost. ; It speeds lookups by keeping a sorted structure of key values.
 Why: Browsers run untrusted code. Output encoding and content security policy defend.
 
 Type: recall
 Q: How should passwords be stored?
 A: As salted slow hashes like bcrypt, never plain text.
-Choices: Automated build, test and deployment on each change. ; Capping requests per client to prevent abuse.
+Choices: When data is structured with relationships and needs transactions. ; Injecting scripts into pages viewed by others.
 Why: Salts stop rainbow tables. Fast hashes are easy to brute-force.
 
 Type: recall
 Q: What is least privilege?
 A: Give users and programs only the access needed.
-Choices: It encrypts files and demands payment for the key. ; Atomicity, consistency, isolation and durability for transactions.
+Choices: Slow algorithms break at scale even if fine on small data. ; Distributes requests across servers to improve capacity and resilience.
 Why: Limits breach damage. Granting broad access is convenient.
 
 Type: recall
 Q: What is zero trust?
 A: Never trust by network location, verify every request.
-Choices: Shortcuts that speed delivery now but add future cost. ; Atomicity, consistency, isolation and durability for transactions.
+Choices: Injecting scripts into pages viewed by others. ; Understanding system state from logs, metrics and traces.
 Why: Assume breach. Heavy to implement.
 
 Type: recall
 Q: How does ransomware work?
 A: It encrypts files and demands payment for the key.
-Choices: Catches bugs, spreads knowledge and keeps standards. ; Slow algorithms break at scale even if fine on small data.
+Choices: Capping requests per client to prevent abuse. ; Understanding system state from logs, metrics and traces.
 Why: Backups defeat the threat. Attackers also steal data to extort.
 
 Type: recall
 Q: What is a DDoS attack?
 A: Overwhelming a service with traffic from many sources.
-Choices: Catches bugs, spreads knowledge and keeps standards. ; It encrypts files and demands payment for the key.
+Choices: As salted slow hashes like bcrypt, never plain text. ; Distributes requests across servers to improve capacity and resilience.
 Why: Botnets supply volume. Mitigation needs capacity and filtering.
 
 Type: explain

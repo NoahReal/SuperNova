@@ -30,37 +30,32 @@ Field goal: Kicking the ball through the goalposts: 3 points.
 Type: short
 Q: Which rule fits this description: Two teams of 11 move the ball down a 100-yard field to score in the opponent's end zone.
 A: The aim
-Choices: NFL overtime ; NFL Draft
+Choices: Hail Mary ; Game length
 
 Type: short
 Q: Which rule fits this description: Four 15-minute quarters with frequent clock stoppages, NFL games take about 3 hours.
 A: Game length
-Choices: Salary cap ; Red zone
-
-Type: short
-Q: Which rule fits this description: The offence gets four downs (plays) to gain 10 yards. If it does, it gets a new first down, if not, the other team gets the ball.
-A: Downs
-Choices: The aim ; Red zone
+Choices: Downs ; Punting
 
 Type: short
 Q: Which rule fits this description: On fourth down, teams usually punt (kick) the ball away or try a field goal rather than risk losing it.
 A: Punting
-Choices: Conferences ; NFL Draft
+Choices: NFL season ; Roughing the passer
 
 Type: short
 Q: Which rule fits this description: Carrying or catching the ball in the end zone: 6 points.
 A: Touchdown
-Choices: Red zone ; Safety
+Choices: Red zone ; Downs
 
 Type: short
 Q: Which rule fits this description: After a touchdown: kick through the posts for 1 point or run/pass into the end zone again for 2.
 A: Extra point / two-point conversion
-Choices: Canadian rules ; Roughing the passer
+Choices: Safety ; The aim
 
 Type: short
 Q: Which rule fits this description: Kicking the ball through the goalposts: 3 points.
 A: Field goal
-Choices: Canadian rules ; Two-minute warning
+Choices: NFL season ; Holding
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The aim, Game length, Downs, Punting).

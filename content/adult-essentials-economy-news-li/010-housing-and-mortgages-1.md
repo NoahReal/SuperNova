@@ -56,37 +56,37 @@ Stress test: It applies to new borrowers, not all renewals.
 Type: recall
 Q: What is a mortgage?
 A: A loan secured by a property, repaid over time with interest.
-Choices: Borrowers must qualify at a higher rate than their contract rate. ; Total ownership costs, opportunity costs and time horizon.
+Choices: The home's value minus the mortgage you still owe. ; Strong demand and constrained supply from zoning, land and building costs.
 Why: Missed payments risk the home. Interest costs can exceed the home price over time.
 
 Type: recall
 Q: What is amortization?
 A: The total years scheduled to repay a mortgage.
-Choices: The length of time your rate and conditions are locked in, often five years. ; The home's value minus the mortgage you still owe.
+Choices: Taxes on property value paid to municipalities. ; A loan secured by a property, repaid over time with interest.
 Why: Common periods are 25 or 30 years. Different from the term, which is the length of the contract.
 
 Type: recall
 Q: What is a mortgage term?
 A: The length of time your rate and conditions are locked in, often five years.
-Choices: The total years scheduled to repay a mortgage. ; Local rules that set what can be built where.
+Choices: Local rules that set what can be built where. ; The home's value minus the mortgage you still owe.
 Why: You renew at the end. Renewal rates can be higher.
 
 Type: recall
 Q: What is the minimum down payment in Canada?
 A: Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million.
-Choices: The length of time your rate and conditions are locked in, often five years. ; The total years scheduled to repay a mortgage.
+Choices: The total years scheduled to repay a mortgage. ; Total ownership costs, opportunity costs and time horizon.
 Why: Needs 20 percent for the whole price above 1.5 million. Under 20 percent requires mortgage insurance.
 
 Type: recall
 Q: What is mortgage default insurance?
 A: Insurance for lenders when buyers put under 20 percent down.
-Choices: Total ownership costs, opportunity costs and time horizon. ; Strong demand and constrained supply from zoning, land and building costs.
+Choices: Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million. ; Local rules that set what can be built where.
 Why: Premium is added to the loan. It protects the lender, not the buyer.
 
 Type: recall
 Q: What is the mortgage stress test?
 A: Borrowers must qualify at a higher rate than their contract rate.
-Choices: Insurance for lenders when buyers put under 20 percent down. ; Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million.
+Choices: Local rules that set what can be built where. ; Taxes on property value paid to municipalities.
 Why: Ensures resilience to rate rises. It applies to new borrowers, not all renewals.
 
 Type: explain

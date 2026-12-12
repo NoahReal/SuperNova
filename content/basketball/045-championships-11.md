@@ -47,52 +47,52 @@ Who was the winner of EuroLeague 2016? CSKA Moscow.
 Type: short
 Q: Which championship fits this description: Split season: two rival European leagues
 A: EuroLeague 2001
-Choices: NCAA women's basketball 2026 ; EuroLeague 2026
+Choices: Phoenix Mercury ; NBA MVP (regular season) 2006-07
 
 Type: short
 Q: Who was the winner of EuroLeague 2002?
 A: Panathinaikos
-Choices: NCAA men's basketball (March Madness) 2018 ; NBA Finals 1966
+Choices: NBA MVP (regular season) 2015-16 ; NCAA women's basketball 2026
 
 Type: short
 Q: Who was the winner of EuroLeague 2004?
 A: Maccabi Tel Aviv
-Choices: NBA MVP (regular season) 2013-14 ; NBA Finals 2022
+Choices: NBA Finals 1951 ; Houston Comets
 
 Type: short
 Q: Who was the winner of EuroLeague 2005?
 A: Maccabi Tel Aviv
-Choices: NBA Finals 2019 ; NCAA men's basketball (March Madness) 2019
+Choices: NBA MVP (regular season) 2013-14 ; NCAA men's basketball (March Madness) 2013
 
 Type: short
 Q: Who was the winner of EuroLeague 2007?
 A: Panathinaikos
-Choices: NCAA men's basketball (March Madness) 2024 ; Florida
+Choices: Florida ; NBA Finals 1966
 
 Type: short
 Q: Who was the winner of EuroLeague 2009?
 A: Panathinaikos
-Choices: Minnesota Lynx ; Las Vegas Aces
+Choices: NBA Finals 2011 ; Baylor
 
 Type: short
 Q: Who was the winner of EuroLeague 2010?
 A: Barcelona
-Choices: LeBron James ; NBA Finals 2019
+Choices: NBA Finals 1988 ; Milwaukee Bucks
 
 Type: short
 Q: Who was the winner of EuroLeague 2012?
 A: Olympiacos
-Choices: Philadelphia 76ers ; NBA Finals 1951
+Choices: Maccabi Tel Aviv ; NCAA women's basketball 2021
 
 Type: short
 Q: Who was the winner of EuroLeague 2013?
 A: Olympiacos
-Choices: NBA MVP (regular season) 2006-07 ; NBA Finals 2006
+Choices: NCAA men's basketball (March Madness) 2012 ; NBA Finals 1972
 
 Type: short
 Q: Who was the winner of EuroLeague 2015?
 A: Real Madrid
-Choices: Olympic basketball (men) 2024 ; Nikola Jokić
+Choices: NBA Finals 2008 ; NCAA women's basketball 2023
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (EuroLeague 2001, EuroLeague 2002, EuroLeague 2003, EuroLeague 2004).

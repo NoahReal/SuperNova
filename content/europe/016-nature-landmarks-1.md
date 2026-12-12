@@ -44,52 +44,52 @@ Rhine: Major commercial river from the Swiss Alps to the North Sea.
 Type: short
 Q: Which nature & landmark fits this description: Europe's great mountain range across eight countries, home of Mont Blanc and the Matterhorn.
 A: Alps
-Choices: North Atlantic Drift ; Sagrada Família
+Choices: Wadden Sea ; Great Britain
 
 Type: short
 Q: Which nature & landmark fits this description: Range forming the French-Spanish border.
 A: Pyrenees
-Choices: Balearic Islands ; Apennines
+Choices: Oceanic climate ; Alps
 
 Type: short
 Q: Which nature & landmark fits this description: Long arc of mountains through Slovakia, Poland, Ukraine and Romania.
 A: Carpathian Mountains
-Choices: Rhine ; Santorini
+Choices: Crete ; Lapland
 
 Type: short
 Q: Which nature & landmark fits this description: Traditional boundary between Europe and Asia.
 A: Ural Mountains
-Choices: Irish Sea ; Baltic states
+Choices: Tiber ; Atlantic Ocean (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: Range between the Black and Caspian seas, with Mount Elbrus.
 A: Caucasus Mountains
-Choices: Wadden Sea ; Iron Curtain
+Choices: Wadden Sea ; Lake Onega
 
 Type: short
 Q: Which nature & landmark fits this description: Highest peak in the Alps at about 4,806 m.
 A: Mont Blanc
-Choices: Big Ben ; Gotland
+Choices: Riviera ; Dinaric Alps
 
 Type: short
 Q: Which nature & landmark fits this description: Europe's highest mountain at 5,642 m, in the Caucasus.
 A: Mount Elbrus
-Choices: Europe-Asia boundary ; Camargue
+Choices: Lapland ; Barents Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Iconic pyramid-shaped Alpine peak.
 A: Matterhorn
-Choices: Black Forest ; Neva
+Choices: Corsica ; Faroe Islands
 
 Type: short
 Q: Which nature & landmark fits this description: Volcano that buried Pompeii in 79 AD.
 A: Mount Vesuvius
-Choices: Arno ; Adriatic Sea
+Choices: Tiber ; Loch Ness
 
 Type: short
 Q: Which nature & landmark fits this description: Flows through 10 countries and four capitals, from Germany to the Black Sea.
 A: Danube
-Choices: Wallonia ; Rhodope Mountains
+Choices: Severn ; Neva
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alps, Pyrenees, Carpathian Mountains, Apennines).

@@ -71,52 +71,52 @@ Who was the winner of Copa Libertadores 2025? Flamengo.
 Type: short
 Q: Who was the winner of UEFA Women's Champions League 2020?
 A: Lyon
-Choices: Ballon d'Or (men) 1968 ; FIFA Women's World Cup 2003
+Choices: Africa Cup of Nations (AFCON) 2010 ; Manchester City
 
 Type: short
 Q: Which championship fits this description: Lyon's record eighth title
 A: UEFA Women's Champions League 2022
-Choices: Ballon d'Or Féminin (women) 2018 ; Bayern Munich
+Choices: Serie A (Italy) 2024-25 ; FIFA Women's World Cup 2007
 
 Type: short
 Q: Which championship fits this description: Beat Barcelona 1-0
 A: UEFA Women's Champions League 2025
-Choices: Ballon d'Or (men) 1970 ; FIFA World Cup 1966
+Choices: Serie A (Italy) 2024-25 ; Premier League (England) 2025-26
 
 Type: short
 Q: Who was the winner of UEFA Europa League 2018?
 A: Atlético Madrid
-Choices: UEFA Women's Euro 2022 ; Premier League (England) 2019-20
+Choices: UEFA European Championship (Euros) 2000 ; Paris Saint-Germain
 
 Type: short
 Q: Which championship fits this description: Villarreal
 A: UEFA Europa League 2021
-Choices: UEFA Women's Euro 2022 ; Ballon d'Or Féminin (women) 2019
+Choices: Ballon d'Or (men) 1960 ; FIFA World Cup 1994
 
 Type: short
 Q: Which championship fits this description: Ended Leverkusen's unbeaten season
 A: UEFA Europa League 2024
-Choices: Arsenal ; FIFA World Cup 1930
+Choices: Ballon d'Or (men) 1956 ; Bundesliga (Germany) 2006-07
 
 Type: short
 Q: Which championship fits this description: First 32-team edition in the USA, beat PSG 3-0
 A: FIFA Club World Cup 2025
-Choices: Eintracht Frankfurt ; Ballon d'Or (men) 1977
+Choices: FIFA World Cup 1938 ; Argentina
 
 Type: short
 Q: Which championship fits this description: Grêmio
 A: Copa Libertadores 2017
-Choices: FIFA Women's World Cup 1995 ; Monaco
+Choices: Ballon d'Or (men) 1962 ; Cameroon
 
 Type: short
 Q: Who was the winner of Copa Libertadores 2020?
 A: Palmeiras
-Choices: Franz Beckenbauer (West Germany) ; UEFA European Championship (Euros) 1992
+Choices: Africa Cup of Nations (AFCON) 2025 ; Ballon d'Or (men) 1967
 
 Type: short
 Q: Which championship fits this description: Fluminense
 A: Copa Libertadores 2023
-Choices: Ballon d'Or (men) 1986 ; Ballon d'Or (men) 1961
+Choices: Ballon d'Or (men) 1970 ; Johan Cruyff (Netherlands)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (UEFA Women's Champions League 2020, UEFA Women's Champions League 2021, UEFA Women's Champions League 2022, UEFA Women's Champions League 2023).

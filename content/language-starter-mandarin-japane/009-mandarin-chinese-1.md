@@ -50,19 +50,19 @@ Measure words: Each noun prefers certain ones.
 Type: recall
 Q: How many tones does Mandarin have and why do they matter?
 A: Four, plus a neutral tone, pitch changes the meaning of a syllable.
-Choices: A completed action or change of state. ; Written symbols representing morphemes, often combining a meaning part and a sound part.
+Choices: Words used between a number and a noun, like ge or ben. ; The system that writes Mandarin sounds in Latin letters.
 Why: Ma can mean mother, hemp, horse or scold. Tones are hard for English speakers to hear at first.
 
 Type: recall
 Q: What are Chinese characters?
 A: Written symbols representing morphemes, often combining a meaning part and a sound part.
-Choices: Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong. ; Words used between a number and a noun, like ge or ben.
+Choices: Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong. ; They are regular: eleven is ten-one, twenty is two-ten.
 Why: Thousands needed for literacy. Characters do not show pronunciation directly.
 
 Type: recall
 Q: What is the difference between simplified and traditional characters?
 A: Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong.
-Choices: They are regular: eleven is ten-one, twenty is two-ten. ; The system that writes Mandarin sounds in Latin letters.
+Choices: Written symbols representing morphemes, often combining a meaning part and a sound part. ; They are regular: eleven is ten-one, twenty is two-ten.
 Why: Both represent the same language. Learners may need both.
 
 Type: short
@@ -73,7 +73,7 @@ Why: Time words come before the verb. No verb conjugation.
 Type: recall
 Q: What are measure words in Mandarin?
 A: Words used between a number and a noun, like ge or ben.
-Choices: Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong. ; They are regular: eleven is ten-one, twenty is two-ten.
+Choices: They are regular: eleven is ten-one, twenty is two-ten. ; The system that writes Mandarin sounds in Latin letters.
 Why: Required when counting. Each noun prefers certain ones.
 
 Type: explain

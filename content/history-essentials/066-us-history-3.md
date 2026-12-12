@@ -29,37 +29,37 @@ Wounded Knee Massacre: US troops killed about 250-300 Lakota.
 Type: short
 Q: Which us history fits this description: Supreme Court said Black Americans could not be citizens.
 A: Dred Scott decision
-Choices: Lexington and Concord ; Louisiana Purchase
+Choices: Mayflower and Plymouth ; Roe v. Wade
 
 Type: short
 Q: Which us history fits this description: About 620,000+ dead, Gettysburg (1863) the turning point.
 A: Civil War
-Choices: California Gold Rush ; Reconstruction
+Choices: Wounded Knee Massacre ; Yorktown
 
 Type: short
 Q: Which us history fits this description: Abolished slavery.
 A: 13th Amendment
-Choices: Mexican-American War ; Yorktown
+Choices: Obergefell v. Hodges ; US Constitution written
 
 Type: short
 Q: Which us history fits this description: Rebuilt the South, 14th and 15th Amendments, then Jim Crow laws.
 A: Reconstruction
-Choices: US 250th anniversary ; Apollo 11
+Choices: Declaration of Independence ; Mexican-American War
 
 Type: short
 Q: Which us history fits this description: Linked East and West.
 A: Transcontinental Railroad
-Choices: January 6 Capitol attack ; Roe v. Wade
+Choices: Apollo 11 ; Manhattan Project
 
 Type: short
 Q: Which us history fits this description: Lakota and Cheyenne defeated Custer.
 A: Battle of the Little Bighorn
-Choices: Stock market crash ; Wounded Knee Massacre
+Choices: March on Washington ; Wounded Knee Massacre
 
 Type: short
 Q: Which us history fits this description: US troops killed about 250-300 Lakota.
 A: Wounded Knee Massacre
-Choices: 9/11 attacks ; Lewis and Clark Expedition
+Choices: Civil War ; Lexington and Concord
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dred Scott decision, Civil War, 13th Amendment, Reconstruction).

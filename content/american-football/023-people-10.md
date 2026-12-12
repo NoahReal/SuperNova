@@ -31,42 +31,42 @@ Andy Reid: Chiefs coach with three Super Bowls.
 Type: short
 Q: Which people fits this description: Hail Mary at Boston College, CFL legend with 3 Grey Cups.
 A: Doug Flutie
-Choices: Andy Reid ; Sean McVay
+Choices: Dan Marino ; Nick Saban
 
 Type: short
 Q: Which people fits this description: Won five straight Grey Cups in Edmonton before an NFL Hall of Fame career.
 A: Warren Moon
-Choices: Peyton Manning ; Jason Myers
+Choices: Josh Allen ; Derrick Henry
 
 Type: short
 Q: Which people fits this description: Greatest Canadian-born CFL quarterback.
 A: Russ Jackson
-Choices: Sam Darnold ; Justin Tucker
+Choices: Joe Namath ; Jayden Daniels
 
 Type: short
 Q: Which people fits this description: Pro football's all-time passing yards leader at retirement (79,816 CFL yards).
 A: Anthony Calvillo
-Choices: Peyton Manning ; Nick Bosa
+Choices: Ed Reed ; Bijan Robinson
 
 Type: short
 Q: Which people fits this description: Victoria-born quarterback with a record-setting 2022 CFL season.
 A: Nathan Rourke
-Choices: Kenneth Walker III ; J.J. Watt
+Choices: Fred Warner ; Mike Vrabel
 
 Type: short
 Q: Which people fits this description: Edmonton-born NFL running back.
 A: Chuba Hubbard
-Choices: Barry Sanders ; Justin Tucker
+Choices: Fred Warner ; Sauce Gardner
 
 Type: short
 Q: Which people fits this description: Six Super Bowls with New England, now coaching North Carolina.
 A: Bill Belichick
-Choices: Tyreek Hill ; Nick Bosa
+Choices: Ray Lewis ; Joe Montana
 
 Type: short
 Q: Which people fits this description: Chiefs coach with three Super Bowls.
 A: Andy Reid
-Choices: Sean McVay ; John Elway
+Choices: Warren Moon ; Josh Allen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Doug Flutie, Warren Moon, Russ Jackson, Anthony Calvillo).

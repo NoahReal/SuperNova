@@ -53,37 +53,37 @@ Asymmetric conflict: Political will falters.
 Type: short
 Q: Why did WWI become static?
 A: Machine guns and artillery favoured defense.
-Choices: Preventing attack by threatening unacceptable retaliation. ; Armies cannot fight without supply.
+Choices: Training, flexible units and engineering. ; Preventing attack by threatening unacceptable retaliation.
 Why: Breakthroughs were costly. Tanks and tactics later broke it.
 
 Type: recall
 Q: Why was Stalingrad a turning point?
 A: The Soviet victory destroyed a German army and shifted initiative.
-Choices: Win by outmanoeuvring the enemy without fighting where possible. ; It made castles vulnerable and favoured centralised states.
+Choices: It made castles vulnerable and favoured centralised states. ; Avoid battle, strike and blend with civilians.
 Why: Heavy losses. Winter and supply failed Germans.
 
 Type: recall
 Q: What did Mahan argue about sea power?
 A: Control of the seas determines national power.
-Choices: Speed, concentration of force and mass armies. ; Combining military force with disinformation and economic pressure.
+Choices: It enables attacks on infrastructure without crossing borders. ; Win by outmanoeuvring the enemy without fighting where possible.
 Why: Influenced navies. Land power still matters.
 
 Type: short
 Q: What is deterrence?
 A: Preventing attack by threatening unacceptable retaliation.
-Choices: Armies cannot fight without supply. ; Machine guns and artillery favoured defense.
+Choices: Training, flexible units and engineering. ; Armies cannot fight without supply.
 Why: Mutually assured destruction. Depends on rational actors.
 
 Type: recall
 Q: How do guerrillas fight stronger forces?
 A: Avoid battle, strike and blend with civilians.
-Choices: Combining military force with disinformation and economic pressure. ; The Soviet victory destroyed a German army and shifted initiative.
+Choices: Combining military force with disinformation and economic pressure. ; It enables attacks on infrastructure without crossing borders.
 Why: Political support is key. Prolonged.
 
 Type: recall
 Q: Why do stronger powers lose asymmetric wars?
 A: Weaker side's stakes are higher and time favours them.
-Choices: Combining military force with disinformation and economic pressure. ; The Soviet victory destroyed a German army and shifted initiative.
+Choices: A continuation of politics by other means. ; Avoid battle, strike and blend with civilians.
 Why: Vietnam and Afghanistan. Political will falters.
 
 Type: explain

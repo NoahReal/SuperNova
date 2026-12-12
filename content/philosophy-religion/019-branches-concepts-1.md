@@ -30,37 +30,37 @@ Philosophy of mind: What consciousness is and how mind relates to body.
 Type: short
 Q: Which branches & concept fits this description: What exists and what reality is fundamentally like.
 A: Metaphysics
-Choices: Free will vs determinism ; Social contract
+Choices: Socratic method ; Trolley problem
 
 Type: short
 Q: Which branches & concept fits this description: What knowledge is and how we can know things.
 A: Epistemology
-Choices: Aesthetics ; Metaphysics
+Choices: Virtue ethics ; Materialism / physicalism
 
 Type: short
 Q: Which branches & concept fits this description: What is right and wrong, good and bad.
 A: Ethics
-Choices: Brain in a vat ; Existentialism
+Choices: Occam's razor ; Stoicism
 
 Type: short
 Q: Which branches & concept fits this description: Rules of valid reasoning.
 A: Logic
-Choices: Existentialism ; Virtue ethics
+Choices: Nihilism ; Deontology
 
 Type: short
 Q: Which branches & concept fits this description: Beauty, art and taste.
 A: Aesthetics
-Choices: Political philosophy ; Brain in a vat
+Choices: Metaphysics ; Cogito ergo sum
 
 Type: short
 Q: Which branches & concept fits this description: Justice, the state, rights and authority.
 A: Political philosophy
-Choices: Epistemology ; Free will vs determinism
+Choices: Idealism ; Logic
 
 Type: short
 Q: Which branches & concept fits this description: What consciousness is and how mind relates to body.
 A: Philosophy of mind
-Choices: Categorical imperative ; Free will vs determinism
+Choices: Ethics ; Nihilism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Metaphysics, Epistemology, Ethics, Logic).

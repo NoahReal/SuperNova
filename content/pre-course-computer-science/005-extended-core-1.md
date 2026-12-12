@@ -68,50 +68,50 @@ Source code: Calling it machine code.
 Type: recall
 Q: What does a computer do?
 A: Takes input, processes it by instructions and produces output.
-Choices: Sends a value back from a function and ends it. ; For repeats a set number of times, while repeats as long as a condition holds.
+Choices: Code that runs but gives wrong results. ; Frontend is what users see, backend is the server logic and data.
 Why: All software builds on it. Thinking it understands meaning.
 
 Type: short
 Q: What does the CPU do?
 A: Executes instructions.
-Choices: Fast temporary memory for running programs. ; Code that breaks the language's rules.
+Choices: Translates domain names into IP addresses. ; A first-in, first-out collection.
 Why: It is the processing core. Confusing it with memory.
 
 Type: short
 Q: What is RAM?
 A: Fast temporary memory for running programs.
 Also: RAM
-Choices: A sequence of characters. ; Structures content on web pages.
+Choices: A unique identifier for each row. ; A class reusing and extending another.
 Why: It clears when power is off. Calling it storage.
 
 Type: recall
 Q: How does storage differ from RAM?
 A: Storage keeps data persistently, RAM is fast but temporary.
-Choices: They check code works and catch regressions. ; Human-readable instructions written in a programming language.
+Choices: Takes input, processes it by instructions and produces output. ; Code that runs but gives wrong results.
 Why: Both are needed. Using them interchangeably.
 
 Type: short
 Q: What does an operating system do?
 A: Manages hardware and runs programs.
-Choices: A last-in, first-out collection. ; Structures content on web pages.
+Choices: A unique identifier for each row. ; A value that does not change.
 Why: Windows, macOS and Linux are examples. Calling it an app.
 
 Type: short
 Q: Why do computers use binary?
 A: Hardware can reliably represent two states.
-Choices: An ordered collection of items. ; Eight.
+Choices: Manages hardware and runs programs. ; Tricking people into revealing information.
 Why: All data reduces to bits. Thinking computers count in decimal.
 
 Type: short
 Q: How many bits are in a byte?
 A: Eight.
-Choices: Fast temporary memory for running programs. ; Translates domain names into IP addresses.
+Choices: Code that breaks the language's rules. ; Fast temporary memory for running programs.
 Why: It is the basic unit of storage. Saying four.
 
 Type: recall
 Q: What is source code?
 A: Human-readable instructions written in a programming language.
-Choices: A defined way for programs to talk to each other. ; For repeats a set number of times, while repeats as long as a condition holds.
+Choices: Parameters are names in the definition, arguments are the values passed. ; Translates source code into machine code before running.
 Why: It is translated to run. Calling it machine code.
 
 Type: explain

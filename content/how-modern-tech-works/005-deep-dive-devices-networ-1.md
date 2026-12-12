@@ -62,43 +62,43 @@ Cache: Cache misses cost time.
 Type: recall
 Q: How does Wi-Fi differ from cellular data?
 A: Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas.
-Choices: It's free, inspectable and improved by many contributors. ; A quantum bit that can be in a mix of 0 and 1 until measured.
+Choices: It shrinks files so they send faster. ; Short-range, low-power wireless links between nearby devices.
 Why: Wi-Fi runs on unlicensed spectrum. Congestion degrades Wi-Fi, coverage limits cellular.
 
 Type: recall
 Q: What is Bluetooth designed for?
 A: Short-range, low-power wireless links between nearby devices.
-Choices: It crawls the web, indexes content and ranks results. ; It's free, inspectable and improved by many contributors.
+Choices: Small fast memory near the core avoids slow trips to RAM. ; It's free, inspectable and improved by many contributors.
 Why: It hops across frequencies to avoid interference. Range and bandwidth are limited.
 
 Type: recall
 Q: What does an operating system do?
 A: It manages hardware and provides services so programs can run.
-Choices: A small file a site stores in your browser to remember you. ; They predict what you'll like from your behaviour and similar users.
+Choices: A small file a site stores in your browser to remember you. ; A quantum bit that can be in a mix of 0 and 1 until measured.
 Why: It schedules the CPU and memory. Bugs affect every app.
 
 Type: recall
 Q: What is the difference between RAM and storage?
 A: RAM is fast temporary working memory, storage keeps data when powered off.
-Choices: They gather more light per pixel, lowering noise. ; It shrinks files so they send faster.
+Choices: A small file a site stores in your browser to remember you. ; Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas.
 Why: RAM loses data without power. More RAM does not add storage.
 
 Type: recall
 Q: Why are SSDs faster than hard drives?
 A: They use flash chips with no moving parts.
-Choices: Short-range, low-power wireless links between nearby devices. ; OLED pixels emit their own light, LCDs use a backlight.
+Choices: Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas. ; Analogue varies continuously, digital uses discrete values.
 Why: Access is nearly instant. SSDs wear out after many writes.
 
 Type: recall
 Q: What does a multi-core CPU allow?
 A: Several tasks run in parallel on separate cores.
-Choices: Analogue varies continuously, digital uses discrete values. ; A shared ledger of records linked in tamper-evident blocks.
+Choices: Small fast memory near the core avoids slow trips to RAM. ; Analogue varies continuously, digital uses discrete values.
 Why: Software must be written to use them. More cores do not speed single tasks.
 
 Type: recall
 Q: Why do CPUs have cache memory?
 A: Small fast memory near the core avoids slow trips to RAM.
-Choices: A stolen password alone is not enough to log in. ; Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas.
+Choices: Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas. ; Short-range, low-power wireless links between nearby devices.
 Why: It stores frequently used data. Cache misses cost time.
 
 Type: explain

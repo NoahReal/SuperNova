@@ -59,19 +59,19 @@ Root path: Apathy is without feeling.
 Type: recall
 Q: What does rupt mean?
 A: To break, as in rupture and interrupt.
-Choices: To send, as in submit and mission. ; To know, as in recognise and cognition.
+Choices: To know, as in recognise and cognition. ; To see, as in video and vision.
 Why: Disrupt breaks apart. Erupt breaks out.
 
 Type: recall
 Q: What does struct mean?
 A: To build, as in structure and construct.
-Choices: To throw, as in project and reject. ; To go, as in proceed and recede.
+Choices: To look at, as in telescope and microscope. ; To see, as in video and vision.
 Why: Instruct builds knowledge. Obstruct builds a barrier.
 
 Type: recall
 Q: What does scope mean in Greek roots?
 A: To look at, as in telescope and microscope.
-Choices: To build, as in structure and construct. ; Un attaches to Germanic words, in to Latin ones.
+Choices: To see, as in video and vision. ; Feeling or suffering, as in sympathy and pathology.
 Why: Horoscope looks at the hour. Kaleidoscope looks at beautiful forms.
 
 Type: short
@@ -83,19 +83,19 @@ Why: Microphone makes small sounds loud. Euphony is pleasant sound.
 Type: short
 Q: What does geo mean?
 A: Earth, as in geography and geology.
-Choices: Sound, as in phone and symphony. ; Data and criteria.
+Choices: Sound, as in phone and symphony. ; Water, as in hydrate and hydroelectric.
 Why: Geometry measures the earth. Geothermal is earth heat.
 
 Type: short
 Q: What does hydr mean?
 A: Water, as in hydrate and hydroelectric.
-Choices: Data and criteria. ; Earth, as in geography and geology.
+Choices: Earth, as in geography and geology. ; Sound, as in phone and symphony.
 Why: Dehydrate removes water. Hydrant gives water.
 
 Type: recall
 Q: What does path mean?
 A: Feeling or suffering, as in sympathy and pathology.
-Choices: To hear, as in audience and audible. ; To lead, as in educate and conduct.
+Choices: To lead, as in educate and conduct. ; Un attaches to Germanic words, in to Latin ones.
 Why: Empathy feels in. Apathy is without feeling.
 
 Type: explain

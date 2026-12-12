@@ -44,25 +44,25 @@ Off-by-one: Mixing inclusive and exclusive bounds.
 Type: recall
 Q: What does binary search require?
 A: A sorted collection, it halves the search space each step.
-Choices: Better cache behaviour and in-place operation despite a worse worst case. ; Decimals cannot be represented exactly in binary floating point.
+Choices: Decimals cannot be represented exactly in binary floating point. ; Better cache behaviour and in-place operation despite a worse worst case.
 Why: Common exam algorithm. Using it on unsorted data.
 
 Type: recall
 Q: Why can quicksort beat mergesort in practice?
 A: Better cache behaviour and in-place operation despite a worse worst case.
-Choices: A sorted collection, it halves the search space each step. ; Decimals cannot be represented exactly in binary floating point.
+Choices: A loop or index that runs one too many or too few times. ; A sorted collection, it halves the search space each step.
 Why: Algorithm trade-off questions. Judging only by worst-case Big-O.
 
 Type: recall
 Q: Why does 0.1 + 0.2 not equal 0.3 exactly?
 A: Decimals cannot be represented exactly in binary floating point.
-Choices: A sorted collection, it halves the search space each step. ; A loop or index that runs one too many or too few times.
+Choices: A loop or index that runs one too many or too few times. ; A sorted collection, it halves the search space each step.
 Why: Numerical bugs. Comparing floats with equality.
 
 Type: recall
 Q: What is an off-by-one error?
 A: A loop or index that runs one too many or too few times.
-Choices: A sorted collection, it halves the search space each step. ; Decimals cannot be represented exactly in binary floating point.
+Choices: Better cache behaviour and in-place operation despite a worse worst case. ; A sorted collection, it halves the search space each step.
 Why: Frequent cause of bugs. Mixing inclusive and exclusive bounds.
 
 Type: explain

@@ -41,25 +41,25 @@ Chess clock: Playing too slowly leaves time-trouble blunders, while playing too 
 Type: recall
 Q: What is stalemate?
 A: The player to move is not in check but has no legal move, which is a draw.
-Choices: King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square. ; Move the king, capture the checking piece or block the line of attack, a move that leaves the king in check is illegal.
+Choices: It must promote to a queen, rook, bishop or knight, usually a queen. ; The king is in check and no legal move escapes, ending the game with a win for the attacker.
 Why: The rules avoid a win by lack of moves, so the stronger side must give the king a legal square. Careless queen moves against a lone king stalemate won positions.
 
 Type: recall
 Q: In what ways can a chess game be drawn?
 A: By agreement, stalemate, threefold repetition, the fifty-move rule, insufficient material or perpetual check.
-Choices: The player to move is not in check but has no legal move, which is a draw. ; If you touch a piece you must move it, and once you release it on a square the move stands.
+Choices: If a pawn advances two squares and lands beside an enemy pawn, that pawn may capture it as though it moved one square, but only on the very next move. ; If you touch a piece you must move it, and once you release it on a square the move stands.
 Why: Draws protect against endless play when neither side can make progress. Players can be tempted to offer draws in better positions, and engines show many drawn endings are tricky.
 
 Type: recall
 Q: What does touch-move mean?
 A: If you touch a piece you must move it, and once you release it on a square the move stands.
-Choices: The king is in check and no legal move escapes, ending the game with a win for the attacker. ; Move the king, capture the checking piece or block the line of attack, a move that leaves the king in check is illegal.
+Choices: The king is in check and no legal move escapes, ending the game with a win for the attacker. ; By agreement, stalemate, threefold repetition, the fifty-move rule, insufficient material or perpetual check.
 Why: It prevents trial moves over the board and keeps play fair. A careless adjustment without saying "I adjust" can force a bad move.
 
 Type: recall
 Q: How do chess clocks work?
 A: Each player has a set time bank, often with an increment added per move, running out of time loses unless the opponent cannot mate.
-Choices: If you touch a piece you must move it, and once you release it on a square the move stands. ; King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square.
+Choices: The king is in check and no legal move escapes, ending the game with a win for the attacker. ; By agreement, stalemate, threefold repetition, the fifty-move rule, insufficient material or perpetual check.
 Why: Time control turns thinking into a resource to be budgeted. Playing too slowly leaves time-trouble blunders, while playing too fast loses calculation depth.
 
 Type: explain

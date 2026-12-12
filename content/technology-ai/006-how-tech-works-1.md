@@ -32,42 +32,42 @@ Programming language: Human-readable code (Python, JavaScript, C) translated int
 Type: short
 Q: Which how tech work fits this description: A CPU follows instructions stored in memory, doing billions of simple maths and logic steps per second on binary numbers (0s and 1s).
 A: Computer
-Choices: Programming language ; Blockchain
+Choices: Bluetooth ; Digital camera sensor
 
 Type: short
 Q: Which how tech work fits this description: A tiny electronic switch, billions on one chip form the logic gates that compute. Invented at Bell Labs in 1947.
 A: Transistor
-Choices: Password hashing ; Moore's law
+Choices: HTTP/HTTPS ; Semiconductor fab
 
 Type: short
 Q: Which how tech work fits this description: The "brain": fetches, decodes and executes instructions, speed measured in GHz and cores.
 A: CPU
-Choices: Quantum computer ; Cellular networks (4G/5G)
+Choices: Cellular networks (4G/5G) ; Encryption
 
 Type: short
 Q: Which how tech work fits this description: Thousands of small cores doing math in parallel, built for graphics, now the engine of AI training.
 A: GPU
-Choices: CPU ; DNS
+Choices: Wi-Fi ; 3D printing
 
 Type: short
 Q: Which how tech work fits this description: Fast, temporary working memory that is wiped when power is off.
 A: RAM
-Choices: Bluetooth ; Cellular networks (4G/5G)
+Choices: Wi-Fi ; Digital camera sensor
 
 Type: short
 Q: Which how tech work fits this description: Long-term memory: SSDs use flash chips, hard drives use spinning magnetic platters.
 A: Storage (SSD/HDD)
-Choices: Moore's law ; World Wide Web
+Choices: Cloud computing ; Lithium-ion battery
 
 Type: short
 Q: Which how tech work fits this description: Manages hardware and runs apps (Windows, macOS, Linux, iOS, Android).
 A: Operating system
-Choices: Cloud computing ; GPU
+Choices: Malware, phishing and ransomware ; Cellular networks (4G/5G)
 
 Type: short
 Q: Which how tech work fits this description: Human-readable code (Python, JavaScript, C) translated into machine instructions by compilers or interpreters.
 A: Programming language
-Choices: Data centre ; Router and modem
+Choices: GPS ; Semiconductor fab
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Computer, Transistor, CPU, GPU).

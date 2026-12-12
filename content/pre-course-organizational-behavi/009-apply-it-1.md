@@ -38,19 +38,19 @@ Interview bias: Trusting a general impression.
 Type: recall
 Q: Employees are paid fairly but say they feel bored. Using Herzberg, what should the manager change?
 A: Add motivators like challenge, responsibility and recognition, because pay is a hygiene factor.
-Choices: The halo effect, use structured questions and score each criterion separately. ; Social loafing, assign clear individual responsibilities and make contributions visible.
+Choices: Social loafing, assign clear individual responsibilities and make contributions visible. ; The halo effect, use structured questions and score each criterion separately.
 Why: Fixing hygiene factors only removes dissatisfaction. Raising pay again.
 
 Type: recall
 Q: A group of ten produces less per person than groups of four did. Name the likely cause and a fix.
 A: Social loafing, assign clear individual responsibilities and make contributions visible.
-Choices: The halo effect, use structured questions and score each criterion separately. ; Add motivators like challenge, responsibility and recognition, because pay is a hygiene factor.
+Choices: Add motivators like challenge, responsibility and recognition, because pay is a hygiene factor. ; The halo effect, use structured questions and score each criterion separately.
 Why: Individual accountability cuts free riding. Adding more people and rewards for the whole group.
 
 Type: recall
 Q: An interviewer rates a candidate high on everything after they impress in the first minute. Which bias is this and how can it be reduced?
 A: The halo effect, use structured questions and score each criterion separately.
-Choices: Add motivators like challenge, responsibility and recognition, because pay is a hygiene factor. ; Social loafing, assign clear individual responsibilities and make contributions visible.
+Choices: Social loafing, assign clear individual responsibilities and make contributions visible. ; Add motivators like challenge, responsibility and recognition, because pay is a hygiene factor.
 Why: Structure limits one trait colouring everything else. Trusting a general impression.
 
 Type: explain

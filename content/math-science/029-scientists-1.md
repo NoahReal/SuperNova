@@ -32,42 +32,42 @@ Robert Hooke: Coined "cell"; Hooke's law of springs.
 Type: short
 Q: Which scientist fits this description: Classified animals, early natural science.
 A: Aristotle
-Choices: David Suzuki ; Nikola Tesla
+Choices: Enrico Fermi ; Nikola Tesla
 
 Type: short
 Q: Which scientist fits this description: "Father of medicine", Hippocratic Oath.
 A: Hippocrates
-Choices: Enrico Fermi ; Ibn al-Haytham
+Choices: Donna Strickland ; Max Planck
 
 Type: short
 Q: Which scientist fits this description: Earth-centred model of the universe used for 1,400 years.
 A: Ptolemy
-Choices: Max Planck ; Edward Jenner
+Choices: Geoffrey Hinton ; Max Planck
 
 Type: short
 Q: Which scientist fits this description: Explained how vision works, early scientific method.
 A: Ibn al-Haytham
-Choices: Nikola Tesla ; Isaac Newton
+Choices: Werner Heisenberg ; Nicolaus Copernicus
 
 Type: short
 Q: Which scientist fits this description: Sun-centred solar system.
 A: Nicolaus Copernicus
-Choices: Ibn al-Haytham ; Johannes Kepler
+Choices: Ptolemy ; Antonie van Leeuwenhoek
 
 Type: short
 Q: Which scientist fits this description: Telescope observations, laws of motion, "father of modern science."
 A: Galileo Galilei
-Choices: Thomas Edison ; J. Robert Oppenheimer
+Choices: Nicolaus Copernicus ; Edward Jenner
 
 Type: short
 Q: Which scientist fits this description: Planets move in ellipses.
 A: Johannes Kepler
-Choices: Galileo Galilei ; James Clerk Maxwell
+Choices: Gregor Mendel ; Frederick Banting and Charles Best
 
 Type: short
 Q: Which scientist fits this description: Coined "cell", Hooke's law of springs.
 A: Robert Hooke
-Choices: Thomas Edison ; Donna Strickland
+Choices: Ptolemy ; Carl Linnaeus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aristotle, Hippocrates, Ptolemy, Ibn al-Haytham).

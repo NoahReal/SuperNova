@@ -56,19 +56,19 @@ Frankenstein: Early science fiction.
 Type: recall
 Q: Why is Don Quixote called the first modern novel?
 A: It parodies romances and explores illusion versus reality with psychological depth.
-Choices: Its exploration of doubt, revenge and mortality. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
+Choices: Poverty and social injustice in Victorian England. ; Its exploration of doubt, revenge and mortality.
 Why: Cervantes. Satire.
 
 Type: recall
 Q: What makes Hamlet enduring?
 A: Its exploration of doubt, revenge and mortality.
-Choices: The responsibility of creators for their creations. ; Poverty and social injustice in Victorian England.
+Choices: It parodies romances and explores illusion versus reality with psychological depth. ; Marriage, class and manners in Regency England.
 Why: Soliloquies reveal inner life. Interpretations vary.
 
 Type: recall
 Q: What is Milton's aim in Paradise Lost?
 A: To justify the ways of God to man through the Fall.
-Choices: Guilt, conscience and redemption after a murder. ; A panorama of Russian society during the Napoleonic wars with reflections on history.
+Choices: Poverty and social injustice in Victorian England. ; Its exploration of doubt, revenge and mortality.
 Why: Satan is vivid. Epic in blank verse.
 
 Type: short
@@ -80,13 +80,13 @@ Why: French comedy. Tartuffe.
 Type: recall
 Q: What does Austen focus on?
 A: Marriage, class and manners in Regency England.
-Choices: To justify the ways of God to man through the Fall. ; The responsibility of creators for their creations.
+Choices: A panorama of Russian society during the Napoleonic wars with reflections on history. ; Its exploration of doubt, revenge and mortality.
 Why: Irony and free indirect style. Narrow social world.
 
 Type: recall
 Q: What does Frankenstein warn about?
 A: The responsibility of creators for their creations.
-Choices: Marriage, class and manners in Regency England. ; To justify the ways of God to man through the Fall.
+Choices: To justify the ways of God to man through the Fall. ; Guilt, conscience and redemption after a murder.
 Why: Mary Shelley. Early science fiction.
 
 Type: explain

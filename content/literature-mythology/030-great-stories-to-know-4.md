@@ -31,42 +31,27 @@ Which work is this: Ex-convict Jean Valjean is redeemed by a bishop's mercy and 
 Type: short
 Q: Which work is this: Satan's rebellion and the Fall of Adam and Eve.
 A: Paradise Lost
-Choices: Journey to the West ; Pride and Prejudice
+Choices: Le Morte d'Arthur ; Don Quixote
 
 Type: short
 Q: Which work is this: Christian leaves the City of Destruction for the Celestial City via Vanity Fair and the Slough of Despond.
 A: The Pilgrim's Progress
-Choices: War and Peace ; Macbeth
+Choices: Antigone ; Medea
 
 Type: short
 Q: Which work is this: Shipwrecked for 28 years on an island.
 A: Robinson Crusoe
-Choices: Divine Comedy ; Anna Karenina
+Choices: The Great Gatsby ; Macbeth
 
 Type: short
 Q: Which work is this: Gulliver among the tiny Lilliputians, giants, a flying island and rational horses.
 A: Gulliver's Travels
-Choices: Paradise Lost ; Adventures of Huckleberry Finn
-
-Type: short
-Q: Which work is this: The scholar Faust makes a pact with Mephistopheles.
-A: Faust
-Choices: The Canterbury Tales ; The Metamorphosis
-
-Type: short
-Q: Which work is this: Elizabeth Bennet and Mr Darcy overcome pride and prejudice.
-A: Pride and Prejudice
-Choices: Paradise Lost ; The Odyssey
-
-Type: short
-Q: Which work is this: Victor Frankenstein creates a living being and abandons it.
-A: Frankenstein
-Choices: The Metamorphosis ; One Thousand and One Nights
+Choices: Frankenstein ; A Christmas Carol
 
 Type: short
 Q: Which work is this: Ex-convict Jean Valjean is redeemed by a bishop's mercy and pursued by Inspector Javert.
 A: Les Misérables
-Choices: Le Morte d'Arthur ; Romance of the Three Kingdoms
+Choices: Nineteen Eighty-Four ; Adventures of Huckleberry Finn
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Paradise Lost, The Pilgrim's Progress, Robinson Crusoe, Gulliver's Travels).

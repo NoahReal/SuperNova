@@ -31,42 +31,42 @@ German reunification: East and West Germany reunited.
 Type: short
 Q: Which europe history fits this description: Hitler's dictatorship, Holocaust.
 A: Nazi Germany (Third Reich)
-Choices: Congress of Vienna ; Black Death
+Choices: Revolutions of 1848 ; Byzantine Empire
 
 Type: short
 Q: Which europe history fits this description: Began with Germany's invasion of Poland.
 A: World War II
-Choices: European Union created ; Prague Spring and May 1968
+Choices: Russian Revolution ; Brexit
 
 Type: short
 Q: Which europe history fits this description: Iron Curtain, NATO vs Warsaw Pact.
 A: Cold War division
-Choices: Norman Conquest ; Frankish Empire
+Choices: Minoan and Mycenaean Greece ; Viking Age
 
 Type: short
 Q: Which europe history fits this description: West supplied blockaded West Berlin by air.
 A: Berlin Airlift
-Choices: Nazi Germany (Third Reich) ; French Revolution
+Choices: Rome (Republic and Empire) ; Great Schism
 
 Type: short
 Q: Which europe history fits this description: Created the EEC, forerunner of the EU.
 A: Treaty of Rome
-Choices: Fascist Italy ; Frankish Empire
+Choices: EU's big eastern enlargement ; Fall of Constantinople
 
 Type: short
 Q: Which europe history fits this description: Soviet invasion of Czechoslovakia, student protests in France.
 A: Prague Spring and May 1968
-Choices: Great Schism ; Frankish Empire
+Choices: Congress of Vienna ; Treaty of Rome
 
 Type: short
 Q: Which europe history fits this description: Communism fell across Eastern Europe, Berlin Wall fell.
 A: Revolutions of 1989
-Choices: Russian Revolution ; Italian and German unification
+Choices: Ancient Greece ; Hundred Years' War
 
 Type: short
 Q: Which europe history fits this description: East and West Germany reunited.
 A: German reunification
-Choices: Prague Spring and May 1968 ; European Union created
+Choices: Holy Roman Empire ; Revolutions of 1848
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nazi Germany (Third Reich), World War II, Cold War division, Berlin Airlift).

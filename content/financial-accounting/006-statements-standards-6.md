@@ -65,49 +65,49 @@ Deferred revenue: Fast-growing subscription firms accumulate large balances.
 Type: recall
 Q: What is gross margin?
 A: Revenue minus cost of goods sold, divided by revenue.
-Choices: Every transaction is recorded with equal debits and credits. ; Revenue minus expenses over a period, giving net income.
+Choices: Recording revenue and expenses when earned or incurred, not when cash moves. ; How well reported profit reflects sustainable cash-generating performance.
 Why: It shows how much each sale contributes before overhead. Margins vary by industry.
 
 Type: short
 Q: What is net profit margin?
 A: Net income divided by revenue.
-Choices: It excludes inventory from current assets. ; Net income divided by shareholders' equity.
+Choices: Operating cash flow minus capital expenditures. ; Current assets minus current liabilities.
 Why: It shows how much of each sales dollar is kept. One-off gains or losses distort it.
 
 Type: short
 Q: What does ROE measure?
 A: Net income divided by shareholders' equity.
-Choices: It excludes inventory from current assets. ; Assets equal liabilities plus equity.
+Choices: Operating cash flow minus capital expenditures. ; Current assets minus current liabilities.
 Why: It shows profit generated per dollar of equity. Debt can inflate ROE without improving the business.
 
 Type: recall
 Q: What does the weighted average cost method do for inventory?
 A: It averages costs of all units available.
-Choices: A snapshot of assets, liabilities and equity at a point in time. ; The systematic allocation of an asset's cost over its useful life.
+Choices: It charges more expense early and less later. ; The excess of an acquisition price over the fair value of identifiable net assets.
 Why: It smooths price swings. It lags current replacement costs.
 
 Type: recall
 Q: What is goodwill?
 A: The excess of an acquisition price over the fair value of identifiable net assets.
-Choices: Most leases are put on the balance sheet as a right-of-use asset and liability. ; Current assets over current liabilities, quick excludes inventory.
+Choices: To show performance by business line or region. ; An estimate of receivables that won't be collected.
 Why: It reflects reputation, synergies and other intangibles. It must be tested for impairment and can be written off suddenly.
 
 Type: recall
 Q: What is an asset impairment?
 A: Writing an asset down when its carrying value exceeds recoverable value.
-Choices: Recognize revenue when control of goods or services transfers to the customer. ; It averages costs of all units available.
+Choices: The excess of an acquisition price over the fair value of identifiable net assets. ; Current assets divided by current liabilities, a liquidity measure.
 Why: It recognizes a permanent decline in value. It relies on management estimates.
 
 Type: recall
 Q: How is bad debt handled?
 A: Firms estimate uncollectible receivables and record an allowance.
-Choices: When control of goods or services transfers to the customer. ; Recording revenue and expenses when earned or incurred, not when cash moves.
+Choices: A snapshot of assets, liabilities and equity at a point in time. ; Leases now appear on the balance sheet as assets and liabilities.
 Why: It matches expected losses to sales. Estimates can be managed to smooth earnings.
 
 Type: recall
 Q: What is deferred revenue?
 A: Cash received before goods or services are delivered, recorded as a liability.
-Choices: Every transaction is recorded with equal debits and credits. ; It explains differences between books and the bank statement.
+Choices: Changes in owners' equity from income, dividends and share issues. ; A possible obligation depending on future events, disclosed or accrued by likelihood.
 Why: It turns into revenue as the service is provided. Fast-growing subscription firms accumulate large balances.
 
 Type: explain

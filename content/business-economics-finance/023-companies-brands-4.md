@@ -31,42 +31,42 @@ Royal Bank of Canada (RBC): Canada's largest company by market cap for many year
 Type: short
 Q: Which companies & brand fits this description: Dove, Hellmann's, Ben & Jerry's (spun off).
 A: Unilever
-Choices: Novo Nordisk ; Pfizer
+Choices: Hermès ; Samsung
 
 Type: short
 Q: Which companies & brand fits this description: Tide, Gillette, Pampers.
 A: Procter & Gamble
-Choices: General Motors ; ExxonMobil
+Choices: Suncor ; Nike
 
 Type: short
 Q: Which companies & brand fits this description: World's largest food company, Nescafé, KitKat.
 A: Nestlé
-Choices: Costco ; Canadian National Railway (CN)
+Choices: IKEA ; Brookfield
 
 Type: short
 Q: Which companies & brand fits this description: Pixar, Marvel, Star Wars, ESPN.
 A: Disney
-Choices: Enbridge ; Louis Vuitton (LVMH)
+Choices: Walmart ; Tim Hortons
 
 Type: short
 Q: Which companies & brand fits this description: Flat-pack furniture, name from founder's initials and hometown.
 A: IKEA
-Choices: Bombardier ; Irving Oil
+Choices: Adidas ; PepsiCo
 
 Type: short
 Q: Which companies & brand fits this description: "Leg godt" = "play well."
 A: Lego
-Choices: Scotiabank ; Hermès
+Choices: Lululemon ; Louis Vuitton (LVMH)
 
 Type: short
 Q: Which companies & brand fits this description: Chaebol making phones, chips and ships.
 A: Samsung
-Choices: Volkswagen ; Disney
+Choices: Shell and BP ; Volkswagen
 
 Type: short
 Q: Which companies & brand fits this description: Canada's largest company by market cap for many years, founded in Halifax.
 A: Royal Bank of Canada (RBC)
-Choices: Tim Hortons ; Saudi Aramco
+Choices: Canada Goose ; Loblaw
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Unilever, Procter & Gamble, Nestlé, Disney).

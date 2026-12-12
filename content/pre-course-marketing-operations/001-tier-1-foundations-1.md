@@ -67,31 +67,31 @@ Why: Frame for most strategy questions. Treating marketing as only advertising.
 Type: recall
 Q: What is market segmentation?
 A: Dividing a market into groups with similar needs.
-Choices: The promise of benefits a customer receives for the price paid. ; The place a brand holds in customers' minds relative to competitors.
+Choices: A series of steps that turns inputs into outputs. ; The segment a firm chooses to serve.
 Why: Foundation for positioning. Targeting everyone with one message.
 
 Type: recall
 Q: What is a target market?
 A: The segment a firm chooses to serve.
-Choices: A series of steps that turns inputs into outputs. ; The place a brand holds in customers' minds relative to competitors.
+Choices: Dividing a market into groups with similar needs. ; A series of steps that turns inputs into outputs.
 Why: Drives mix decisions. Choosing the biggest segment by default.
 
 Type: recall
 Q: What is positioning?
 A: The place a brand holds in customers' minds relative to competitors.
-Choices: The promise of benefits a customer receives for the price paid. ; A series of steps that turns inputs into outputs.
+Choices: A series of steps that turns inputs into outputs. ; Dividing a market into groups with similar needs.
 Why: Core of branding. Confusing it with the logo.
 
 Type: recall
 Q: What is a value proposition?
 A: The promise of benefits a customer receives for the price paid.
-Choices: A series of steps that turns inputs into outputs. ; The place a brand holds in customers' minds relative to competitors.
+Choices: Dividing a market into groups with similar needs. ; The place a brand holds in customers' minds relative to competitors.
 Why: Used in every case. Listing features without benefits.
 
 Type: recall
 Q: What is an operations process?
 A: A series of steps that turns inputs into outputs.
-Choices: Dividing a market into groups with similar needs. ; The segment a firm chooses to serve.
+Choices: The promise of benefits a customer receives for the price paid. ; The place a brand holds in customers' minds relative to competitors.
 Why: Central to operations analysis. Ignoring bottlenecks.
 
 Type: short

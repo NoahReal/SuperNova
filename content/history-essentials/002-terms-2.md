@@ -27,32 +27,32 @@ Iron Curtain: Churchill's term for the Europe divided between East and West.
 Type: short
 Q: Which term fits this description: A monarch whose power is limited by a constitution (like Canada and the UK).
 A: Constitutional monarchy
-Choices: Absolute monarchy ; Genocide
+Choices: Mercantilism ; Fascism
 
 Type: short
 Q: Which term fits this description: A state without a monarch, with elected leaders.
 A: Republic
-Choices: Constitutional monarchy ; Imperialism
+Choices: Imperialism ; Columbian Exchange
 
 Type: short
 Q: Which term fits this description: Authoritarian nationalism, as in Mussolini's Italy and Nazi Germany.
 A: Fascism
-Choices: BCE / CE ; Columbian Exchange
+Choices: BCE / CE ; Constitutional monarchy
 
 Type: short
 Q: Which term fits this description: System aiming for collective ownership and a classless society, in practice one-party states.
 A: Communism
-Choices: Silk Road ; Absolute monarchy
+Choices: Primary source ; Absolute monarchy
 
 Type: short
 Q: Which term fits this description: Rivalry between the US and USSR without direct fighting between them.
 A: Cold War
-Choices: Communism ; Truth and Reconciliation Commission
+Choices: Mercantilism ; BCE / CE
 
 Type: short
 Q: Which term fits this description: Churchill's term for the Europe divided between East and West.
 A: Iron Curtain
-Choices: Constitutional monarchy ; Fascism
+Choices: Republic ; Feudalism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constitutional monarchy, Republic, Fascism, Communism).

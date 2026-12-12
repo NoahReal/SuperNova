@@ -69,49 +69,49 @@ Rain shadow: Putting it on the windward side.
 Type: recall
 Q: What is a watershed?
 A: Land area draining to a common river or lake.
-Choices: Navigation, because it preserves direction and angles. ; A seasonal wind shift bringing wet and dry seasons.
+Choices: Patterns can look different from local to global. ; No, many follow rivers or mountains but many are drawn by agreement.
 Why: It guides water management. Thinking it follows political borders.
 
 Type: short
 Q: What is population density?
 A: People per unit of land area.
-Choices: Alberta, Saskatchewan and Manitoba. ; Seven.
+Choices: Ankara. ; Brasilia.
 Why: It shows crowding. Using total population.
 
 Type: recall
 Q: What is urbanization?
 A: The growing share of people living in cities.
-Choices: Across northern Africa, the largest hot desert. ; Time at the prime meridian, the basis for world time zones.
+Choices: A map showing a single theme such as population or rainfall. ; The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
 Why: It shapes economies and the environment. Equating it with city size alone.
 
 Type: recall
 Q: What is a megacity?
 A: A city with over 10 million residents.
-Choices: The growing share of people living in cities. ; From British Columbia and Alberta south into the United States.
+Choices: Northward through northeastern Africa to the Mediterranean. ; Between the Indian subcontinent and the Tibetan Plateau.
 Why: It strains services. Using 1 million.
 
 Type: recall
 Q: What are push and pull factors?
 A: Push factors drive people out, pull factors attract them elsewhere.
-Choices: A city with over 10 million residents. ; A map showing a single theme such as population or rainfall.
+Choices: About 15 degrees of longitude, one hour. ; A narrow waterway joining two larger bodies of water.
 Why: They explain migration flows. Counting only economics.
 
 Type: short
 Q: What does GDP per capita show?
 A: Average economic output per person.
-Choices: Lake Michigan. ; People per unit of land area.
+Choices: Ottawa. ; Alberta, Saskatchewan and Manitoba.
 Why: It compares living standards roughly. Reading it as personal income.
 
 Type: short
 Q: What is the main factor in Koppen zones?
 A: Temperature and precipitation patterns.
-Choices: Alberta, Saskatchewan and Manitoba. ; Lines of equal elevation.
+Choices: By timing signals from multiple satellites. ; The Atlantic and Pacific oceans.
 Why: It classifies world climates. Using latitude alone.
 
 Type: recall
 Q: What is a rain shadow?
 A: A dry area on the leeward side of mountains.
-Choices: Explains the symbols and colours on the map. ; The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
+Choices: The growing share of people living in cities. ; Patterns can look different from local to global.
 Why: It creates deserts. Putting it on the windward side.
 
 Type: explain

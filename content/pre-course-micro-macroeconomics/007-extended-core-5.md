@@ -69,49 +69,49 @@ Multiplier: Assuming it is always large.
 Type: recall
 Q: What is the unemployment rate?
 A: The share of the labour force looking for work but without a job.
-Choices: How sensitive quantity demanded is to a price change. ; Central bank control of interest rates and money supply.
+Choices: A broad measure of money including cash and deposits. ; The price where quantity demanded equals quantity supplied.
 Why: It indicates labour slack. Counting everyone without a job.
 
 Type: recall
 Q: What is structural unemployment?
 A: A mismatch between workers' skills and available jobs.
-Choices: Changes in the price of a typical basket of consumer goods. ; Central bank control of interest rates and money supply.
+Choices: The price of one currency in terms of another. ; Tuition plus forgone wages and the next best alternative.
 Why: It lasts longer than frictional. Confusing with cyclical.
 
 Type: short
 Q: What are the phases of the business cycle?
 A: Expansion, peak, contraction and trough.
-Choices: Skills, knowledge and health of workers. ; Limited resources against unlimited wants.
+Choices: Price rigidity in oligopoly. ; Government spending and taxation decisions.
 Why: Policy tries to smooth it. Thinking growth never falls.
 
 Type: recall
 Q: How is a recession often described?
 A: A significant, broad decline in economic activity.
-Choices: The price of one currency in terms of another. ; Tuition plus forgone wages and the next best alternative.
+Choices: Goods used together, like printers and ink. ; The idea that an initial spending change creates larger total changes in output.
 Why: Governments respond with policy. Using only two quarters as the definition.
 
 Type: short
 Q: What is fiscal policy?
 A: Government spending and taxation decisions.
-Choices: GDP adjusted for inflation. ; Economic profit also subtracts opportunity costs.
+Choices: GDP adjusted for inflation. ; A surplus.
 Why: It influences demand. Confusing it with monetary policy.
 
 Type: recall
 Q: What is monetary policy?
 A: Central bank control of interest rates and money supply.
-Choices: The price where quantity demanded equals quantity supplied. ; The market value of final goods and services produced in a country in a period.
+Choices: When markets do not allocate resources efficiently. ; The value of the next best alternative given up.
 Why: The Bank of Canada sets the policy rate. Saying the government sets it.
 
 Type: recall
 Q: What happens when central banks raise rates?
 A: Borrowing costs rise, slowing spending and inflation.
-Choices: How sensitive quantity demanded is to a price change. ; A sustained rise in the general price level.
+Choices: A market dominated by a few firms who consider each other's actions. ; It faces no close rivals and sets price above marginal cost.
 Why: It cools the economy. Expecting immediate effects.
 
 Type: recall
 Q: What is the spending multiplier?
 A: The idea that an initial spending change creates larger total changes in output.
-Choices: Goods one can replace with another, like tea and coffee. ; The share of the labour force looking for work but without a job.
+Choices: The price of one currency in terms of another. ; One whose demand rises as income rises.
 Why: It amplifies fiscal policy. Assuming it is always large.
 
 Type: explain

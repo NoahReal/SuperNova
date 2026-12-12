@@ -53,37 +53,37 @@ Geopolitics: None.
 Type: short
 Q: What is peak oil?
 A: The point of maximum extraction.
-Choices: Disease and soil issues. ; It limits crops and seasons.
+Choices: A deep ice-free natural harbour. ; Fertile land and trade access.
 Why: Debated. Settled.
 
 Type: recall
 Q: What is sustainable yield?
 A: The harvest rate a resource can sustain.
-Choices: Income above what is needed to supply a resource. ; Producing at lower opportunity cost than others.
+Choices: Producing at lower opportunity cost than others. ; Income above what is needed to supply a resource.
 Why: Fisheries. Max.
 
 Type: recall
 Q: What is an externality?
 A: A cost or benefit falling on third parties.
-Choices: About a fifth of oil passes through it. ; A resource boom strengthens currency and hurts other exports.
+Choices: They are vital for magnets and electronics. ; The harvest rate a resource can sustain.
 Why: Pollution. Price.
 
 Type: short
 Q: Why do property rights matter for resources?
 A: They prevent overuse.
-Choices: Essential and unevenly distributed. ; Terrain and access influence power.
+Choices: Narrow passages concentrate trade risk. ; Limited resources against unlimited wants.
 Why: Ostrom. Ignore.
 
 Type: short
 Q: Why are fossil fuel subsidies criticized?
 A: They encourage overuse and cost taxpayers.
-Choices: They shelter ships and enable ports. ; Ethiopia's dam and downstream water share.
+Choices: It cuts transport costs. ; They shelter ships and enable ports.
 Why: Policy. Cheap.
 
 Type: short
 Q: How does geography shape strategy?
 A: Terrain and access influence power.
-Choices: They encourage overuse and cost taxpayers. ; A large US aquifer being depleted.
+Choices: Cheap transport inland. ; It opens shipping routes and resources.
 Why: Mackinder. None.
 
 Type: explain

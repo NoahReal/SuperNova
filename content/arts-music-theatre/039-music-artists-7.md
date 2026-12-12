@@ -31,42 +31,42 @@ Lady Gaga: "Poker Face"; also an Oscar-winning songwriter.
 Type: short
 Q: Which music artist fits this description: Best-selling rapper, "Lose Yourself."
 A: Eminem
-Choices: The Beatles ; Nirvana
+Choices: Beyoncé ; Madonna
 
 Type: short
 Q: Which music artist fits this description: Alternative rock
 A: Radiohead
-Choices: Joni Mitchell ; Frank Sinatra
+Choices: Rihanna ; Jimi Hendrix
 
 Type: short
 Q: Which music artist fits this description: "Wonderwall", reunion tour 2025.
 A: Oasis
-Choices: The Notorious B.I.G. ; Leonard Cohen
+Choices: Billie Holiday ; Stan Rogers
 
 Type: short
 Q: Which music artist fits this description: Among the highest-grossing touring acts.
 A: Coldplay
-Choices: Aretha Franklin ; Elton John
+Choices: Whitney Houston ; Chuck Berry
 
 Type: short
 Q: Which music artist fits this description: Most Grammy wins of anyone.
 A: Beyoncé
-Choices: Prince ; Elvis Presley
+Choices: Elvis Presley ; Anne Murray
 
 Type: short
 Q: Which music artist fits this description: Influential producer and rapper, also widely criticised for antisemitic statements.
 A: Kanye West (Ye)
-Choices: The Tragically Hip ; Bryan Adams
+Choices: The Beach Boys ; Jay-Z
 
 Type: short
 Q: Which music artist fits this description: "Umbrella", Fenty business empire.
 A: Rihanna
-Choices: Bryan Adams ; Bob Dylan
+Choices: Kendrick Lamar ; Jimi Hendrix
 
 Type: short
 Q: Which music artist fits this description: "Poker Face", also an Oscar-winning songwriter.
 A: Lady Gaga
-Choices: The Beach Boys ; Tupac Shakur
+Choices: Bad Bunny ; Duke Ellington
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eminem, Radiohead, Oasis, Coldplay).

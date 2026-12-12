@@ -50,7 +50,7 @@ Incentives: Assuming people ignore incentives or are fully rational.
 Type: recall
 Q: What is opportunity cost?
 A: The value of the next best alternative you give up.
-Choices: Decisions are about one more unit, you gain when marginal benefit exceeds marginal cost. ; Wants exceed resources, so choosing one thing means giving up another.
+Choices: Decisions are about one more unit, you gain when marginal benefit exceeds marginal cost. ; People respond to changes in costs and benefits.
 Why: Every economic decision question uses it. Counting only money spent and ignoring forgone options.
 
 Type: short
@@ -61,13 +61,13 @@ Why: Graph questions test shifts. Shifting the wrong curve or confusing movement
 Type: recall
 Q: Why do rational choices depend on marginal rather than total benefit?
 A: Decisions are about one more unit, you gain when marginal benefit exceeds marginal cost.
-Choices: People respond to changes in costs and benefits. ; Wants exceed resources, so choosing one thing means giving up another.
+Choices: The value of the next best alternative you give up. ; People respond to changes in costs and benefits.
 Why: Firm output and consumer choice use margins. Using average or sunk costs.
 
 Type: recall
 Q: Why does scarcity force trade-offs?
 A: Wants exceed resources, so choosing one thing means giving up another.
-Choices: Decisions are about one more unit, you gain when marginal benefit exceeds marginal cost. ; People respond to changes in costs and benefits.
+Choices: People respond to changes in costs and benefits. ; Decisions are about one more unit, you gain when marginal benefit exceeds marginal cost.
 Why: It frames the whole subject. Thinking scarcity applies only to poor economies.
 
 Type: recall

@@ -29,37 +29,37 @@ Jordan Peterson: Canadian clinical psychologist and author; a polarising public 
 Type: short
 Q: Which psychologist fits this description: Client-centred therapy.
 A: Carl Rogers
-Choices: Steven Pinker ; Elizabeth Loftus
+Choices: Stanley Milgram ; Jean Piaget
 
 Type: short
 Q: Which psychologist fits this description: Canadian, Bobo doll experiment, social learning and self-efficacy.
 A: Albert Bandura
-Choices: Wilhelm Wundt ; Daniel Kahneman
+Choices: Carl Rogers ; Abraham Maslow
 
 Type: short
 Q: Which psychologist fits this description: Obedience experiments.
 A: Stanley Milgram
-Choices: Albert Bandura ; B. F. Skinner
+Choices: Elizabeth Loftus ; Sigmund Freud
 
 Type: short
 Q: Which psychologist fits this description: Behavioural economics, Thinking, Fast and Slow, Nobel 2002.
 A: Daniel Kahneman
-Choices: Carl Rogers ; Ivan Pavlov
+Choices: Albert Bandura ; Jean Piaget
 
 Type: short
 Q: Which psychologist fits this description: False memories.
 A: Elizabeth Loftus
-Choices: Daniel Kahneman ; Jordan Peterson
+Choices: Daniel Kahneman ; Wilhelm Wundt
 
 Type: short
 Q: Which psychologist fits this description: Canadian-born, language and human nature.
 A: Steven Pinker
-Choices: Ivan Pavlov ; Abraham Maslow
+Choices: Elizabeth Loftus ; Albert Bandura
 
 Type: short
 Q: Which psychologist fits this description: Canadian clinical psychologist and author, a polarising public figure.
 A: Jordan Peterson
-Choices: Stanley Milgram ; Daniel Kahneman
+Choices: Daniel Kahneman ; Steven Pinker
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carl Rogers, Albert Bandura, Stanley Milgram, Daniel Kahneman).

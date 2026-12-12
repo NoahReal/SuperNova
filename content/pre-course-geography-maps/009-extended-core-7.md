@@ -63,49 +63,49 @@ Capital cities: Saying Sydney.
 Type: recall
 Q: What is a monsoon?
 A: A seasonal wind shift bringing wet and dry seasons.
-Choices: Across northern Africa, the largest hot desert. ; The ratio between distance on the map and real distance.
+Choices: Geographic information systems, software for storing and analyzing spatial data. ; In tropical regions, especially rainforests and reefs.
 Why: It sustains South Asian agriculture. Calling it a single storm.
 
 Type: recall
 Q: Where is tundra found?
 A: In cold regions near the poles and high mountains with permafrost.
-Choices: Land area draining to a common river or lake. ; A seasonal wind shift bringing wet and dry seasons.
+Choices: Land surrounded by water on three sides. ; Across northern Africa, the largest hot desert.
 Why: It has few trees. Confusing it with taiga.
 
 Type: recall
 Q: Where is biodiversity highest?
 A: In tropical regions, especially rainforests and reefs.
-Choices: From British Columbia and Alberta south into the United States. ; An imaginary line near 180 degrees longitude where the calendar day changes.
+Choices: Explains the symbols and colours on the map. ; A city with over 10 million residents.
 Why: It guides conservation. Assuming temperate zones are richest.
 
 Type: recall
 Q: What are renewable resources?
 A: Resources that replenish naturally, such as forests and fisheries.
-Choices: Push factors drive people out, pull factors attract them elsewhere. ; Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
+Choices: Distance north or south of the equator, in degrees. ; Explains the symbols and colours on the map.
 Why: Overuse can still deplete them. Assuming they never run out.
 
 Type: recall
 Q: Are borders always natural features?
 A: No, many follow rivers or mountains but many are drawn by agreement.
-Choices: A political and economic union of European member states. ; From British Columbia and Alberta south into the United States.
+Choices: Through Greenwich, England, at 0 degrees longitude. ; From British Columbia and Alberta south into the United States.
 Why: Politics shapes maps. Thinking all follow landforms.
 
 Type: short
 Q: What is a landlocked country?
 A: A country with no coastline.
-Choices: Seven. ; Northern and Western.
+Choices: Average economic output per person. ; The Atlantic and Pacific oceans.
 Why: It depends on neighbours for sea access. Including island nations.
 
 Type: short
 Q: What is the capital of Australia?
 A: Canberra.
-Choices: The Mediterranean. ; It receives very little precipitation.
+Choices: Pacific, Atlantic, Indian, Southern and Arctic. ; The Atlantic and Pacific oceans.
 Why: Capitals are often not the largest city. Saying Sydney.
 
 Type: short
 Q: What is the capital of Brazil?
 A: Brasilia.
-Choices: People per unit of land area. ; Alberta, Saskatchewan and Manitoba.
+Choices: Alberta, Saskatchewan and Manitoba. ; It receives very little precipitation.
 Why: It was purpose-built in 1960. Saying Rio de Janeiro.
 
 Type: explain

@@ -29,37 +29,37 @@ The nonidentity problem: A choice that changes who is born cannot harm those who
 Type: short
 Q: Which thought experiment fits this description: A leader must do something wrong to prevent something worse
 A: Dirty hands
-Choices: Is-ought problem ; Prisoner's dilemma
+Choices: Veil of ignorance ; Ticking time bomb
 
 Type: short
 Q: Which thought experiment fits this description: Believing in God costs little and may gain infinite reward
 A: Pascal's wager
-Choices: Heinz dilemma ; Tragedy of the commons
+Choices: Trolley problem ; Moral luck
 
 Type: short
 Q: Which thought experiment fits this description: Two shipwrecked men and a plank that holds only one
 A: Plank of Carneades
-Choices: Transplant surgeon ; Experience machine
+Choices: Lifeboat ethics ; Transplant surgeon
 
 Type: short
 Q: Which thought experiment fits this description: A murderer asks where your friend is hiding, must you tell the truth?
 A: Kantian murderer at the door
-Choices: Trolley problem ; Ticking time bomb
+Choices: The nonidentity problem ; Euthyphro dilemma
 
 Type: short
 Q: Which thought experiment fits this description: If every plank of a ship is replaced, is it still the same ship?
 A: Ship of Theseus
-Choices: Footbridge case ; Drowning child
+Choices: Utility monster ; Pascal's wager
 
 Type: short
 Q: Which thought experiment fits this description: Whether justice is worth having for its own sake (Plato, Glaucon)
 A: Gyges versus the just man
-Choices: Veil of ignorance ; Euthyphro dilemma
+Choices: Dirty hands ; Tragedy of the commons
 
 Type: short
 Q: Which thought experiment fits this description: A choice that changes who is born cannot harm those who exist because of it
 A: The nonidentity problem
-Choices: Prisoner's dilemma ; The violinist
+Choices: Survival lottery ; Heinz dilemma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dirty hands, Pascal's wager, Plank of Carneades, Kantian murderer at the door).

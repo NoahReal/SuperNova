@@ -248,61 +248,61 @@ STRAT Tower: what it is: Link STRAT Tower to Las Vegas and to what it looks like
 Type: short
 Q: In which city would you find Statue of Liberty?
 A: New York City, United States.
-Choices: Johannesburg, South Africa. ; Las Vegas, United States.
+Choices: Baku, Azerbaijan. ; Alice Springs, Australia.
 Why: A gift from France dedicated in 1886 on Liberty Island. It stands in New York City, United States (40.7°N, 74°W). Link Statue of Liberty to New York City and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Empire State Building, and why is it famous?
 A: An Art Deco skyscraper opened in 1931 with 102 floors. It is in New York City.
-Choices: One of the largest mosques, partly built over the sea. It is in Casablanca. ; A giant stairway of fountains and sculptures. It is in Yerevan.
+Choices: A columned memorial with a seated statue of Lincoln. It is in Washington, D.C.. ; A cross-shaped church carved from a single rock. It is in Lalibela.
 Why: Picture it in New York City, United States. Link Empire State Building to New York City and to what it looks like, not just its name.
 
 Type: recall
 Q: What is One World Trade Center, and why is it famous?
 A: Stands 1,776 feet tall, the tallest building in the Western Hemisphere. It is in New York City.
-Choices: A vast temple complex with a hypostyle hall. It is in Luxor. ; A 17th-century Mughal mosque. It is in Lahore.
+Choices: A huge sandstone monolith sacred to Anangu people. It is in Alice Springs. ; At 828 metres, the tallest building in the world. It is in Dubai.
 Why: Picture it in New York City, United States. Link One World Trade Center to New York City and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Times Square, and why is it famous?
 A: A neon crossroads of Broadway theatres. It is in New York City.
-Choices: A mosque with a golden dome on a lagoon. It is in Bandar Seri Begawan. ; A 553-metre tower that was once the world's tallest. It is in Toronto.
+Choices: A round blue-roofed temple of imperial ceremonies. It is in Beijing. ; A museum designed by I. M. Pei on the waterfront. It is in Doha.
 Why: Picture it in New York City, United States. Link Times Square to New York City and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Griffith Observatory, and why is it famous?
 A: A hilltop observatory with a view of the Hollywood sign. It is in Los Angeles.
-Choices: A mirror-bean sculpture in Millennium Park. It is in Chicago. ; A 6,000-seat theatre built in the 2nd century. It is in Amman.
+Choices: A badlands landscape just outside the city. It is in La Paz. ; A 16th-century fortress tower on the Tagus. It is in Lisbon.
 Why: Picture it in Los Angeles, United States. Link Griffith Observatory to Los Angeles and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Willis Tower, and why is it famous?
 A: A 1973 skyscraper once the world's tallest. It is in Chicago.
-Choices: A waterfront of colonial buildings facing Pudong. It is in Shanghai. ; A neon crossroads of Broadway theatres. It is in New York City.
+Choices: A giant waterfall on the Zambezi, known locally as 'the smoke that thunders'. It is in Livingstone. ; The nickname for the bell in the Elizabeth Tower. It is in London.
 Why: Picture it in Chicago, United States. Link Willis Tower to Chicago and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Golden Gate Bridge?
 A: San Francisco, United States.
-Choices: Zanzibar City, Tanzania. ; Dakar, Senegal.
+Choices: Doha, Qatar. ; Auckland, New Zealand.
 Why: A 1937 suspension bridge painted International Orange. It stands in San Francisco, United States (37.8°N, 122.4°W). Link Golden Gate Bridge to San Francisco and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Washington Monument?
 A: Washington, D.C., United States.
-Choices: Abuja, Nigeria. ; Las Vegas, United States.
+Choices: Samarkand, Uzbekistan. ; Reykjavík, Iceland.
 Why: A 555-foot marble obelisk on the National Mall. It stands in Washington, D.C., United States (38.9°N, 77°W). Link Washington Monument to Washington, D.C. and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find US Capitol?
 A: Washington, D.C., United States.
-Choices: London, United Kingdom. ; Calgary, Canada.
+Choices: Venice, Italy. ; Hanoi, Vietnam.
 Why: The domed home of Congress. It stands in Washington, D.C., United States (38.9°N, 77°W). Link US Capitol to Washington, D.C. and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Space Needle?
 A: Seattle, United States.
-Choices: Hong Kong, China. ; Naples, Italy.
+Choices: Jaipur, India. ; Shanghai, China.
 Why: A 1962 World's Fair tower with a saucer-shaped top. It stands in Seattle, United States (47.6°N, 122.3°W). Link Space Needle to Seattle and to what it looks like, not just its name.
 
 Type: explain

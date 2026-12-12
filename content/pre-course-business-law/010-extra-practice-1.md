@@ -68,49 +68,49 @@ Fiduciary duty: Equating it with a duty to maximise profit.
 Type: short
 Q: What are the first two elements of a valid contract?
 A: An offer and its acceptance.
-Choices: Innocent, negligent and fraudulent. ; It is generally void and unenforceable.
+Choices: Shareholders' personal assets beyond their investment. ; It is generally void and unenforceable.
 Why: Basis of contract formation. Treating advertisements as offers.
 
 Type: recall
 Q: What is consideration?
 A: Something of value exchanged by each party.
-Choices: To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill. ; The parties intend their agreement to be legally binding.
+Choices: The parties intend their agreement to be legally binding. ; A false statement of fact that induces a contract.
 Why: Distinguishes contracts from promises. Believing a gift promise is enforceable.
 
 Type: recall
 Q: Why may a minor escape a contract?
 A: The law protects those lacking capacity to contract.
-Choices: A duty to act in the best interests of another, avoiding conflicts. ; When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance.
+Choices: Joint and several unlimited liability for partnership debts. ; A person authorized to act for a principal and bind them in contracts with third parties.
 Why: Common defence. Assuming any signed paper binds everyone.
 
 Type: recall
 Q: What is misrepresentation?
 A: A false statement of fact that induces a contract.
-Choices: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression. ; The injured party must take reasonable steps to reduce its loss.
+Choices: The injured party must take reasonable steps to reduce its loss. ; Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
 Why: Allows rescission or damages. Treating opinion or sales puffery as a false statement.
 
 Type: recall
 Q: What must be shown for negligence?
 A: Duty of care, breach, causation and damage.
-Choices: To put the innocent party in the position as if performed. ; A corporation is a separate legal person with limited liability, a sole proprietor is personally liable.
+Choices: Express terms are stated by the parties, implied terms arise from law, custom or necessity. ; The law protects those lacking capacity to contract.
 Why: Core tort framework. Skipping causation.
 
 Type: recall
 Q: When is an employer liable for an employee's wrong?
 A: When the employee acts in the course of employment.
-Choices: The injured party must take reasonable steps to reduce its loss. ; Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
+Choices: The parties intend their agreement to be legally binding. ; When it was properly brought to the party's attention, is not unconscionable and covers the breach.
 Why: Key in business risk. Assuming liability for every employee act.
 
 Type: short
 Q: What does limited liability protect?
 A: Shareholders' personal assets beyond their investment.
-Choices: Innocent, negligent and fraudulent. ; An offer and its acceptance.
+Choices: An offer and its acceptance. ; It is generally void and unenforceable.
 Why: Reason businesses incorporate. Believing it shields directors from all personal liability.
 
 Type: recall
 Q: What is a fiduciary duty?
 A: A duty to act in the best interests of another, avoiding conflicts.
-Choices: Something of value exchanged by each party. ; Duty of care, breach of the standard of care, causation and damage.
+Choices: Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust. ; A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
 Why: Applies to directors and agents. Equating it with a duty to maximise profit.
 
 Type: explain

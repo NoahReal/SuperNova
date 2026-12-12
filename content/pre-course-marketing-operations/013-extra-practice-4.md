@@ -45,19 +45,19 @@ Bottleneck fix: Improving step one or three.
 Type: recall
 Q: What is the trade-off in holding inventory?
 A: Holding costs and obsolescence versus ordering costs and stockouts.
-Choices: Moves products from producer to consumer through intermediaries. ; A concise description of how a brand serves a target market and how it differs from competitors.
+Choices: Doubt after a purchase about whether it was the right choice. ; The added value a brand name gives a product beyond its functional benefits.
 Why: Models like EOQ balance them. Minimizing inventory without considering stockout costs.
 
 Type: recall
 Q: What is the principle of total quality management?
 A: Continuous improvement involving everyone to meet customer requirements.
-Choices: Market penetration, market development, product development and diversification. ; Price skimming, because early buyers will pay more and the firm can lower the price later.
+Choices: The present value of profit expected from a customer relationship. ; Process, capacity, quality, inventory and supply chain.
 Why: Quality is built into processes. Relying on end-of-line inspection alone.
 
 Type: recall
 Q: A firm launches a unique new gadget with strong demand and few competitors. Which pricing approach fits and why?
 A: Price skimming, because early buyers will pay more and the firm can lower the price later.
-Choices: Advertising, sales promotion, personal selling, public relations and direct marketing. ; Continuous improvement involving everyone to meet customer requirements.
+Choices: Process, capacity, quality, inventory and supply chain. ; Core benefit, actual product and augmented product.
 Why: Skimming works with distinct value and low early competition. Using penetration pricing and giving away margin.
 
 Type: short

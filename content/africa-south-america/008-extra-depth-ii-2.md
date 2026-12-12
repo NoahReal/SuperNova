@@ -65,49 +65,49 @@ Apartheid: Treaty.
 Type: short
 Q: What is distinctive about Madagascar?
 A: Many endemic species like lemurs.
-Choices: Copper. ; Egypt's capital on the Nile.
+Choices: Tanzania, Africa's highest peak. ; The wealthy 14th-century ruler of Mali.
 Why: Island nation. Desert.
 
 Type: short
 Q: Which African country has the most people?
 A: Nigeria.
-Choices: The Amazon. ; 1994.
+Choices: Addis Ababa, Ethiopia. ; Pretoria, Cape Town and Bloemfontein.
 Why: Over 200 million. Egypt.
 
 Type: short
 Q: Which African country is largest by area?
 A: Algeria.
-Choices: Portuguese. ; Brazil.
+Choices: Cobalt, copper and coltan. ; The world's second-largest rainforest.
 Why: Sudan split off South Sudan. Congo.
 
 Type: recall
 Q: What is Lagos?
 A: Nigeria's largest city and a major port.
-Choices: The world's largest hot desert, across North Africa. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
+Choices: South Africa's system of racial segregation until the 1990s. ; Britain and Argentina fought over the Falkland Islands.
 Why: Commercial hub. Capital.
 
 Type: short
 Q: What is Nairobi?
 A: The capital of Kenya.
-Choices: Addis Ababa, Ethiopia. ; Nigeria.
+Choices: Pretoria, Cape Town and Bloemfontein. ; Algeria.
 Why: Tech hub. Tanzania.
 
 Type: short
 Q: What is Cairo?
 A: Egypt's capital on the Nile.
-Choices: Chile, Argentina and Bolivia. ; Argentina's capital and largest city.
+Choices: Nigeria. ; Many endemic species like lemurs.
 Why: Largest Arab city. Alexandria.
 
 Type: short
 Q: What are South Africa's three capitals?
 A: Pretoria, Cape Town and Bloemfontein.
-Choices: Many endemic species like lemurs. ; Addis Ababa, Ethiopia.
+Choices: 1994. ; Algeria.
 Why: Executive, legislative, judicial. One.
 
 Type: recall
 Q: What was apartheid?
 A: South Africa's system of racial segregation until the 1990s.
-Choices: By European powers at the Berlin Conference. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
+Choices: One of the driest deserts, in Chile. ; Britain and Argentina fought over the Falkland Islands.
 Why: Mandela ended it. Treaty.
 
 Type: explain

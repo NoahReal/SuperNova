@@ -31,42 +31,42 @@ Heisman Trophy 2021: Bryce Young.
 Type: short
 Q: Which championship fits this description: Unbeaten 16-0, beat Miami 27-21
 A: College football national champion 2025 season
-Choices: Grey Cup (CFL) 2024 ; Super Bowl XLIX (2015)
+Choices: Super Bowl XXVII (1993) ; Grey Cup (CFL) 2020
 
 Type: short
 Q: Which championship fits this description: Derrick Henry
 A: Heisman Trophy 2015
-Choices: Grey Cup (CFL) 2025 ; Super Bowl XLIV (2010)
+Choices: Super Bowl XXIV (1990) ; Super Bowl XLVIII (2014)
 
 Type: short
 Q: Who was the winner of Heisman Trophy 2016?
 A: Lamar Jackson
-Choices: Super Bowl LII (2018) ; Grey Cup (CFL) 2020
+Choices: Super Bowl III (1969) ; College football national champion 2014 season
 
 Type: short
 Q: Which championship fits this description: Baker Mayfield
 A: Heisman Trophy 2017
-Choices: Grey Cup (CFL) 2024 ; Grey Cup (CFL) 2025
+Choices: Super Bowl XLVIII (2014) ; Grey Cup (CFL) 2020
 
 Type: short
 Q: Which championship fits this description: Kyler Murray
 A: Heisman Trophy 2018
-Choices: Lamar Jackson ; College football national champion 2024 season
+Choices: Heisman Trophy 2015 ; NFL MVP (AP) 2015 season
 
 Type: short
 Q: Which championship fits this description: Joe Burrow
 A: Heisman Trophy 2019
-Choices: Grey Cup (CFL) 2011 ; Super Bowl XLV (2011)
+Choices: Grey Cup (CFL) 2024 ; Super Bowl XLIX (2015)
 
 Type: short
 Q: Which championship fits this description: DeVonta Smith
 A: Heisman Trophy 2020
-Choices: Super Bowl XXXIII (1999) ; Super Bowl VI (1972)
+Choices: Grey Cup (CFL) 2025 ; Super Bowl XLIV (2010)
 
 Type: short
 Q: Which championship fits this description: Bryce Young
 A: Heisman Trophy 2021
-Choices: Super Bowl LIII (2019) ; Lamar Jackson
+Choices: Super Bowl LII (2018) ; Grey Cup (CFL) 2019
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (College football national champion 2025 , Heisman Trophy 2015, Heisman Trophy 2016, Heisman Trophy 2017).

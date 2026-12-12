@@ -31,42 +31,42 @@ Fergie Jenkins: First Canadian in the Hall of Fame, from Chatham, Ontario.
 Type: short
 Q: Which people fits this description: Record 262 hits in a season, 4,367 pro hits combined in Japan and MLB.
 A: Ichiro Suzuki
-Choices: Roger Clemens ; Randy Johnson
+Choices: Greg Maddux ; Clayton Kershaw
 
 Type: short
 Q: Which people fits this description: Professional baseball's career home-run leader.
 A: Sadaharu Oh
-Choices: Hank Aaron ; Yoshinobu Yamamoto
+Choices: John Schneider ; Cal Quantrill
 
 Type: short
 Q: Which people fits this description: Star whose career was marred by a steroid suspension.
 A: Alex Rodriguez
-Choices: Mariano Rivera ; Éric Gagné
+Choices: Ty Cobb ; Bo Bichette
 
 Type: short
 Q: Which people fits this description: Last Triple Crown winner (2012).
 A: Miguel Cabrera
-Choices: Jacob deGrom ; Tony Gwynn
+Choices: Roger Clemens ; Randy Johnson
 
 Type: short
 Q: Which people fits this description: "Mr. Padre," eight batting titles.
 A: Tony Gwynn
-Choices: John Schneider ; Bryce Harper
+Choices: Hank Aaron ; Yoshinobu Yamamoto
 
 Type: short
 Q: Which people fits this description: Greatest leadoff hitter and base stealer ever.
 A: Rickey Henderson
-Choices: Andre Dawson ; Hank Aaron
+Choices: Mariano Rivera ; Éric Gagné
 
 Type: short
 Q: Which people fits this description: Canada's greatest hitter, from Maple Ridge, BC.
 A: Larry Walker
-Choices: Ken Griffey Jr. ; Julio Rodríguez
+Choices: Jacob deGrom ; Miguel Cabrera
 
 Type: short
 Q: Which people fits this description: First Canadian in the Hall of Fame, from Chatham, Ontario.
 A: Fergie Jenkins
-Choices: Ronald Acuña Jr. ; Fernando Tatís Jr.
+Choices: John Schneider ; Bryce Harper
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ichiro Suzuki, Sadaharu Oh, Alex Rodriguez, Miguel Cabrera).

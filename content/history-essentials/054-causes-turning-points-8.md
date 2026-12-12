@@ -71,55 +71,55 @@ Confederation of Canada: Provinces still debate the balance of powers.
 Type: recall
 Q: Why did European powers expand empires?
 A: Economic gain, strategic rivalry, national prestige and a belief in civilizing missions.
-Choices: Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles. ; Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey.
+Choices: Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front. ; They exploited war weariness and an unstable provisional government to seize Petrograd in October.
 Why: Industrialization needed raw materials and markets. Imperial rule cost colonized peoples enormously.
 
 Type: recall
 Q: Why did the Weimar Republic suffer hyperinflation?
 A: Printing money to pay war debts and reparations collapsed the mark in 1923.
-Choices: Most in 1918, with Indigenous people gaining it unconditionally in 1960. ; The weak Articles of Confederation lacked taxing power and central authority.
+Choices: A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. ; Experiment and mathematical description replaced reliance on ancient authority.
 Why: Occupation of the Ruhr cut output. Middle-class savings were wiped out.
 
 Type: recall
 Q: What was Lend-Lease?
 A: A US program supplying Allies with war materiel from 1941.
-Choices: Search for spices and gold, plus new ships and navigation tools. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Choices: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873. ; Search for spices and gold, plus new ships and navigation tools.
 Why: America became the arsenal of democracy. It tied Allied supply to US industrial capacity.
 
 Type: recall
 Q: What was D-Day?
 A: The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
-Choices: A system where monarchs held total power, exemplified by Louis XIV. ; The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970.
+Choices: The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970. ; Disputes over taxation without representation and imperial control after the Seven Years' War.
 Why: Deception plans and air power helped the landings. Heavy casualties on beaches like Omaha.
 
 Type: recall
 Q: What are the IMF and World Bank?
 A: Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
-Choices: The US sought to end the war without invasion of Japan. ; Trade wealth in cities like Florence, patronage by families like the Medici and rediscovery of classical texts.
+Choices: A US program supplying Allies with war materiel from 1941. ; The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy.
 Why: They lend to countries with conditions. Conditions often drew criticism.
 
 Type: recall
 Q: How did decolonization reshape the world after 1945?
 A: Dozens of colonies became independent, tripling the number of states.
-Choices: It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom. ; It set principles such as written codes and legal equality that shaped European law.
+Choices: A US program supplying Allies with war materiel from 1941. ; Civil wars and ambitious generals like Caesar ended republican norms, and Augustus created the principate in 27 BCE.
 Why: Weakened European powers and nationalist movements drove it. Borders drawn by colonizers caused conflicts.
 
 Type: recall
 Q: What did the Treaty of Tordesillas do?
 A: In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
-Choices: The weak Articles of Confederation lacked taxing power and central authority. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Choices: Population pressure, ships and wealth targets like monasteries drove raids from about 793. ; A system where monarchs held total power, exemplified by Louis XIV.
 Why: Papal mediation avoided conflict. Other powers ignored it, as Brazil became Portuguese.
 
 Type: recall
 Q: When did Canadian women gain the federal vote?
 A: Most in 1918, with Indigenous people gaining it unconditionally in 1960.
-Choices: Economic stagnation, nationalism, reforms under Gorbachev and a failed coup. ; It gave about 13 billion dollars to rebuild Western Europe after 1947.
+Choices: Eastern Bloc reforms, mass protest and a confused announcement opened the border. ; Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
 Why: Wartime service built support. Quebec women waited until 1940 for provincial votes.
 
 Type: recall
 Q: How did Canada become a country in 1867?
 A: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
-Choices: Mounting casualties, the draft and televised coverage eroded support. ; Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
+Choices: The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security. ; Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west.
 Why: Fear of American expansion and railway needs drove union. Provinces still debate the balance of powers.
 
 Type: explain

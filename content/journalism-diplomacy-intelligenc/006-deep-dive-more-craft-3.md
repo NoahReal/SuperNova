@@ -53,38 +53,38 @@ Editorial independence: Pressure can be subtle.
 Type: recall
 Q: What is Five Eyes?
 A: An intelligence-sharing alliance of the US, UK, Canada, Australia and New Zealand.
-Choices: Checking other sources to verify a claim. ; A diplomat the host government declares unwelcome.
+Choices: Publishing a false statement that harms reputation. ; Checking other sources to verify a claim.
 Why: Born from WWII cooperation. Privacy debates.
 
 Type: recall
 Q: Why does groupthink harm intelligence?
 A: It suppresses dissent, leading to flawed conclusions.
-Choices: Publishing justified because the information benefits society. ; Formal approval that makes a country bound by a treaty.
+Choices: An intelligence-sharing alliance of the US, UK, Canada, Australia and New Zealand. ; Newsrooms decide content free of owner or advertiser pressure.
 Why: Iraq WMD assessments. Red teams help.
 
 Type: short
 Q: What is the difference between misinformation and disinformation?
 A: Disinformation is false information spread deliberately.
 Also: Disinformation
-Choices: Protection of diplomats from host-country prosecution. ; Unofficial contacts between non-government actors.
+Choices: Planning, collection, processing, analysis and dissemination. ; It lets readers judge reliability.
 Why: Intent distinguishes them. Hard to prove intent.
 
 Type: recall
 Q: What is the public interest defence?
 A: Publishing justified because the information benefits society.
-Choices: Formal approval that makes a country bound by a treaty. ; Newsrooms decide content free of owner or advertiser pressure.
+Choices: Publishing a false statement that harms reputation. ; A diplomat the host government declares unwelcome.
 Why: Balanced against harm. Courts differ.
 
 Type: short
 Q: Why do whistleblower laws exist?
 A: To protect people who report wrongdoing.
-Choices: Planning, collection, processing, analysis and dissemination. ; Unofficial contacts between non-government actors.
+Choices: Influence through attraction rather than coercion. ; Planning, collection, processing, analysis and dissemination.
 Why: Encourage disclosure. Protection is uneven.
 
 Type: recall
 Q: What is editorial independence?
 A: Newsrooms decide content free of owner or advertiser pressure.
-Choices: A diplomat the host government declares unwelcome. ; It suppresses dissent, leading to flawed conclusions.
+Choices: Formal approval that makes a country bound by a treaty. ; Information released early on condition it is not published until a set time.
 Why: Key to trust. Pressure can be subtle.
 
 Type: explain

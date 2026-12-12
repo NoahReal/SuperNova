@@ -32,42 +32,42 @@ Bastet: Protector of home; cats were sacred.
 Type: short
 Q: Which egyptian myth fits this description: Sails across the sky by day and through the underworld by night.
 A: Ra
-Choices: Horus ; Isis
+Choices: Osiris ; Anubis
 
 Type: short
 Q: Which egyptian myth fits this description: Killed by his brother Set, revived by Isis.
 A: Osiris
-Choices: Thoth ; Isis
+Choices: Set ; Thoth
 
 Type: short
 Q: Which egyptian myth fits this description: Restored Osiris, mother of Horus.
 A: Isis
-Choices: Anubis ; Osiris
+Choices: Horus ; Bastet
 
 Type: short
 Q: Which egyptian myth fits this description: Avenged his father, pharaohs were his earthly form.
 A: Horus
-Choices: Anubis ; Isis
+Choices: Bastet ; Isis
 
 Type: short
 Q: Which egyptian myth fits this description: God of chaos and storms
 A: Set
-Choices: Osiris ; Ra
+Choices: Ra ; Anubis
 
 Type: short
 Q: Which egyptian myth fits this description: Weighs the hearts of the dead against a feather.
 A: Anubis
-Choices: Isis ; Ra
+Choices: Thoth ; Ra
 
 Type: short
 Q: Which egyptian myth fits this description: Ibis-headed god of writing and wisdom
 A: Thoth
-Choices: Bastet ; Ra
+Choices: Ra ; Isis
 
 Type: short
 Q: Which egyptian myth fits this description: Protector of home, cats were sacred.
 A: Bastet
-Choices: Isis ; Anubis
+Choices: Thoth ; Horus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ra, Osiris, Isis, Horus).

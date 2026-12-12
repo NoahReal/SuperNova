@@ -53,37 +53,37 @@ Same-store sales: It can hide shrinking traffic if prices rise.
 Type: recall
 Q: What are retail media networks?
 A: Retailers sell ad space to brands using their shopper data.
-Choices: The direct cost of the products a store actually sold in a period. ; They mark them down to recover some value and avoid waste.
+Choices: Employee theft, shoplifting, administrative error and supplier fraud. ; They mark them down to recover some value and avoid waste.
 Why: Margins are high because the data and shelf space are owned. Privacy and ad overload are concerns.
 
 Type: recall
 Q: What did barcode scanners change in retail?
 A: Real-time sales data allowed tighter inventory and pricing decisions.
-Choices: The direct cost of the products a store actually sold in a period. ; They attract traffic, and customers buy higher-margin items too.
+Choices: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. ; People need them, so price rises cut demand less than proportionally.
 Why: The first scan was a pack of gum in 1974. Data can be misused for surveillance pricing.
 
 Type: recall
 Q: Where do convenience stores make most of their profit?
 A: On higher-margin items like drinks, snacks and tobacco, not fuel.
-Choices: Employee theft, shoplifting, administrative error and supplier fraud. ; Hub distribution, data sharing and bargaining power gave consistently lower costs.
+Choices: It saves labour but raises theft risk and some customers dislike it. ; The direct cost of the products a store actually sold in a period.
 Why: Fuel draws traffic with thin margins. Reliance on a few categories is risky.
 
 Type: recall
 Q: Why is slow inventory dangerous?
 A: It ties up cash, costs storage and may become obsolete.
-Choices: It saves labour but raises theft risk and some customers dislike it. ; The direct cost of the products a store actually sold in a period.
+Choices: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. ; They attract traffic, and customers buy higher-margin items too.
 Why: Inventory turnover shows how fast it sells. Cutting stock can cause stockouts.
 
 Type: recall
 Q: Why are staple food prices relatively inelastic?
 A: People need them, so price rises cut demand less than proportionally.
-Choices: Few products, mostly private label, small stores and minimal staffing. ; Picking, packing and the last mile add cost on thin margins.
+Choices: Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs. ; The direct cost of the products a store actually sold in a period.
 Why: Discretionary items are more elastic. Substitutes within staples raise elasticity.
 
 Type: recall
 Q: What does same-store sales measure?
 A: Revenue growth from stores open at least a year, excluding new openings.
-Choices: Real-time sales data allowed tighter inventory and pricing decisions. ; Employee theft, shoplifting, administrative error and supplier fraud.
+Choices: Treating each product category as a business unit managed for profit by role and space. ; They attract traffic, and customers buy higher-margin items too.
 Why: It shows underlying performance. It can hide shrinking traffic if prices rise.
 
 Type: explain

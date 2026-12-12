@@ -31,42 +31,42 @@ Wassily Kandinsky: Among the first purely abstract painters.
 Type: short
 Q: Which artist fits this description: The Starry Night, Sunflowers, sold almost nothing in life.
 A: Vincent van Gogh
-Choices: Paul Cézanne ; Andy Warhol
+Choices: Michelangelo ; Lawren Harris
 
 Type: short
 Q: Which artist fits this description: Tahiti paintings with flat bold colour.
 A: Paul Gauguin
-Choices: Mark Rothko ; Frida Kahlo
+Choices: Gian Lorenzo Bernini ; Leonardo da Vinci
 
 Type: short
 Q: Which artist fits this description: A Sunday on La Grande Jatte, made of dots.
 A: Georges Seurat
-Choices: René Magritte ; Diego Rivera
+Choices: Tom Thomson ; Georgia O'Keeffe
 
 Type: short
 Q: Which artist fits this description: Expressionism
 A: Edvard Munch
-Choices: Diego Velázquez ; Marcel Duchamp
+Choices: Vincent van Gogh ; El Greco
 
 Type: short
 Q: Which artist fits this description: Art Nouveau / Vienna Secession
 A: Gustav Klimt
-Choices: Wassily Kandinsky ; Paul Cézanne
+Choices: Jean-Michel Basquiat ; Emily Carr
 
 Type: short
 Q: Which artist fits this description: The Dance, late paper cut-outs.
 A: Henri Matisse
-Choices: Andy Warhol ; Banksy
+Choices: El Greco ; Giotto
 
 Type: short
 Q: Which artist fits this description: Les Demoiselles d'Avignon, Guernica, most influential 20th-century artist.
 A: Pablo Picasso
-Choices: Emily Carr ; Ai Weiwei
+Choices: Diego Velázquez ; Vincent van Gogh
 
 Type: short
 Q: Which artist fits this description: Among the first purely abstract painters.
 A: Wassily Kandinsky
-Choices: Jan van Eyck ; Georgia O'Keeffe
+Choices: Andy Warhol ; Georges Seurat
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vincent van Gogh, Paul Gauguin, Georges Seurat, Edvard Munch).

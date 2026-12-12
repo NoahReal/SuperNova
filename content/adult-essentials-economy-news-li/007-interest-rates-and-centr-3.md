@@ -48,25 +48,25 @@ Type: short
 Q: What is the US central bank called?
 A: The Federal Reserve.
 Also: Federal Reserve
-Choices: Maximum employment and stable prices. ; By making loans that become deposits.
+Choices: By making loans that become deposits. ; Maximum employment and stable prices.
 Why: Led by a chair and a board. Its rate decisions move global markets.
 
 Type: short
 Q: What is the Fed's dual mandate?
 A: Maximum employment and stable prices.
-Choices: By making loans that become deposits. ; The Federal Reserve.
+Choices: The Federal Reserve. ; By making loans that become deposits.
 Why: The Bank of Canada has a single inflation target. Goals can conflict.
 
 Type: recall
 Q: What is a lender of last resort?
 A: The central bank lends to solvent banks during a crisis.
-Choices: Variable moves with prime, fixed stays set for the term. ; Short-term rates are higher than long-term rates, which often precedes recessions.
+Choices: Variable moves with prime, fixed stays set for the term. ; Insures eligible deposits up to 100,000 dollars per category at member banks.
 Why: Prevents bank runs. Not a bailout of insolvent firms.
 
 Type: recall
 Q: What does CDIC do?
 A: Insures eligible deposits up to 100,000 dollars per category at member banks.
-Choices: Short-term rates are higher than long-term rates, which often precedes recessions. ; Variable moves with prime, fixed stays set for the term.
+Choices: A central bank lets bonds mature or sells them to shrink its balance sheet. ; A loan to the government that pays interest and returns principal.
 Why: Protects savings if a bank fails. Investments are not covered.
 
 Type: short

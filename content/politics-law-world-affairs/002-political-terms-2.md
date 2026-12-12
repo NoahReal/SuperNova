@@ -31,42 +31,42 @@ Authoritarianism: Concentrated power with limited political freedoms.
 Type: short
 Q: Which political term fits this description: Influence through culture and diplomacy vs military and economic force.
 A: Soft vs hard power
-Choices: Geopolitics ; Civil liberties
+Choices: Sanctions ; Lobbying
 
 Type: short
 Q: Which political term fits this description: How geography shapes international politics.
 A: Geopolitics
-Choices: Soft vs hard power ; Coalition government
+Choices: Authoritarianism ; Left vs right
 
 Type: short
 Q: Which political term fits this description: Penalties like trade bans to pressure a country.
 A: Sanctions
-Choices: Gerrymandering ; Referendum
+Choices: Authoritarianism ; Gerrymandering
 
 Type: short
 Q: Which political term fits this description: Diplomats are protected from local prosecution.
 A: Diplomatic immunity
-Choices: Lobbying ; Sovereignty
+Choices: Left vs right ; Coalition government
 
 Type: short
 Q: Which political term fits this description: Dividing government into branches to prevent abuse.
 A: Separation of powers
-Choices: Lobbying ; Sovereignty
+Choices: Soft vs hard power ; Referendum
 
 Type: short
 Q: Which political term fits this description: Freedoms protected from government interference.
 A: Civil liberties
-Choices: Sanctions ; Separation of powers
+Choices: Geopolitics ; Sanctions
 
 Type: short
 Q: Which political term fits this description: Biased information to influence opinion.
 A: Propaganda
-Choices: Lobbying ; Bipartisan
+Choices: Lobbying ; Separation of powers
 
 Type: short
 Q: Which political term fits this description: Concentrated power with limited political freedoms.
 A: Authoritarianism
-Choices: Civil liberties ; Gerrymandering
+Choices: Geopolitics ; Gerrymandering
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Soft vs hard power, Geopolitics, Sanctions, Diplomatic immunity).

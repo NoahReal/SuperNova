@@ -27,32 +27,32 @@ Salvator Mundi: Sold for a record $450 million in 2017; attribution debated.
 Type: short
 Q: Which famous work fits this description: Lone pine against a lake, an icon of Canadian art.
 A: The Jack Pine
-Choices: The Birth of Venus ; The Third of May 1808
+Choices: The Starry Night ; Bust of Nefertiti
 
 Type: short
 Q: Which famous work fits this description: 32 canvases of soup cans.
 A: Campbell's Soup Cans
-Choices: Wanderer above the Sea of Fog ; Mona Lisa
+Choices: The Kiss ; Water Lilies
 
 Type: short
 Q: Which famous work fits this description: Paul Landowski (with others)
 A: Christ the Redeemer
-Choices: Wanderer above the Sea of Fog ; Bust of Nefertiti
+Choices: Fountain ; Lascaux cave paintings
 
 Type: short
 Q: Which famous work fits this description: Gift from France, symbol of freedom.
 A: Statue of Liberty
-Choices: Campbell's Soup Cans ; Guernica
+Choices: Les Demoiselles d'Avignon ; American Gothic
 
 Type: short
 Q: Which famous work fits this description: Seated bronze man deep in thought.
 A: The Thinker
-Choices: Venus of Willendorf ; The Kiss
+Choices: Les Demoiselles d'Avignon ; The Night Watch
 
 Type: short
 Q: Which famous work fits this description: Sold for a record $450 million in 2017, attribution debated.
 A: Salvator Mundi
-Choices: Venus of Willendorf ; The Scream
+Choices: Statue of Liberty ; Les Demoiselles d'Avignon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Jack Pine, Campbell's Soup Cans, Christ the Redeemer, Statue of Liberty).

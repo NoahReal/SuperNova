@@ -59,43 +59,43 @@ Farm subsidies: Saying no impact.
 Type: short
 Q: What does organic farming limit?
 A: Synthetic fertilizers and pesticides.
-Choices: Across northern Canada, Russia and Scandinavia. ; Catching fish faster than stocks replenish.
+Choices: Across northern Canada, Russia and Scandinavia. ; Disease, escapes and pollution risks.
 Why: Yields can be lower. Saying no inputs at all.
 
 Type: short
 Q: Why use greenhouses?
 A: They extend seasons and control climate.
-Choices: To stabilize income and food supply. ; Catching fish faster than stocks replenish.
+Choices: Output per unit of land. ; Wood from responsibly managed forests.
 Why: Higher cost. Cheap and unbounded.
 
 Type: recall
 Q: What is hydroponics?
 A: Growing plants in nutrient solution without soil.
-Choices: Mid-century high-yield crops, fertilizer and irrigation boosting output. ; Feed needed per unit of weight gain.
+Choices: Waters extending 200 nautical miles where a state controls resources. ; One whose genes were altered by engineering.
 Why: It saves water. Using sand only.
 
 Type: short
 Q: Which livestock produces most methane?
 A: Cattle through enteric fermentation.
-Choices: Delivering water slowly to plant roots. ; Disease, escapes and pollution risks.
+Choices: Across northern Canada, Russia and Scandinavia. ; Wind and water removing bare soil.
 Why: Ruminants digest by fermenting. Chickens.
 
 Type: recall
 Q: What is feed conversion ratio?
 A: Feed needed per unit of weight gain.
-Choices: It holds organic matter and nutrients for crops. ; Combining biological, cultural and limited chemical control.
+Choices: Root bacteria convert atmospheric nitrogen into usable forms. ; It holds organic matter and nutrients for crops.
 Why: Chickens are efficient. Cattle are best.
 
 Type: short
 Q: What does pasteurization do?
 A: Heats milk to kill pathogens.
-Choices: Removing all trees in an area. ; Wind and water removing bare soil.
+Choices: Dragging nets along the seabed. ; Cattle through enteric fermentation.
 Why: Louis Pasteur. Freezing.
 
 Type: short
 Q: Why do governments subsidize farms?
 A: To stabilize income and food supply.
-Choices: Unwanted species caught accidentally. ; Farming fish and shellfish.
+Choices: Output per unit of land. ; Nitrogen, phosphorus and potassium.
 Why: They can distort markets. Saying no impact.
 
 Type: explain

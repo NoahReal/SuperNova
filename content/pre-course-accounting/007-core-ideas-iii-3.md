@@ -63,37 +63,37 @@ Relevant costs: Including sunk costs.
 Type: short
 Q: What is job order costing?
 A: Accumulating costs for each distinct job.
-Choices: Revenue minus cost of goods sold. ; Current are due within a year.
+Choices: Current are due within a year. ; Sales above break-even.
 Why: It suits custom work. Using for continuous production.
 
 Type: short
 Q: What is process costing?
 A: Averaging cost across many identical units.
-Choices: Sales above break-even. ; The collection of all accounts.
+Choices: Sales above break-even. ; Current are due within a year.
 Why: It suits mass production. Tracking jobs.
 
 Type: short
 Q: What is the margin of safety?
 A: Sales above break-even.
-Choices: Current are due within a year. ; Accumulating costs for each distinct job.
+Choices: The collection of all accounts. ; Averaging cost across many identical units.
 Why: It shows risk. Using profit.
 
 Type: recall
 Q: What is a master budget?
 A: The overall plan combining operating and financial budgets.
-Choices: A unit held responsible for costs only. ; Equal annual expense over useful life after salvage.
+Choices: Equal annual expense over useful life after salvage. ; Beginning inventory plus purchases minus ending inventory.
 Why: It guides performance. Treating it as a forecast only.
 
 Type: recall
 Q: What is a favourable variance?
 A: Actual results better than budget, like lower cost.
-Choices: A record of a transaction with equal debits and credits. ; The overall plan combining operating and financial budgets.
+Choices: Beginning inventory plus purchases minus ending inventory. ; Cash received before the service is performed.
 Why: It needs investigation too. Always good.
 
 Type: recall
 Q: What is a cost centre?
 A: A unit held responsible for costs only.
-Choices: Cash received before the service is performed. ; A cost expensed in the period incurred, like selling expense.
+Choices: A cost expensed in the period incurred, like selling expense. ; The three components of manufacturing product cost.
 Why: It controls spending. Giving it profit targets.
 
 Type: recall

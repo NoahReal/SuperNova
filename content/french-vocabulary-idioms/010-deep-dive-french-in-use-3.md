@@ -53,37 +53,37 @@ Les faux amis: Mixing them causes confusion.
 Type: recall
 Q: What does mille-feuille literally mean?
 A: A thousand leaves, a pastry with many layers.
-Choices: To jump from one subject to another. ; To have a frog in your throat.
+Choices: To cost an arm and a leg. ; Y replaces a place or à phrase, en replaces de plus a noun or quantity.
 Why: Many French dishes have literal names. Names rarely translate well.
 
 Type: recall
 Q: What does avoir un chat dans la gorge mean?
 A: To have a frog in your throat.
-Choices: Dropping a vowel before another, as l'ami. ; A thousand leaves, a pastry with many layers.
+Choices: Dropping a vowel before another, as l'ami. ; The subject acts on itself: je me lève.
 Why: Literally a cat in the throat. English uses frog.
 
 Type: recall
 Q: What does coûter les yeux de la tête mean?
 A: To cost an arm and a leg.
-Choices: To have a frog in your throat. ; The subject acts on itself: je me lève.
+Choices: Du, de la and des, meaning some. ; Il habite ici depuis deux ans means he has lived here for two years.
 Why: Literally to cost the eyes of the head. Common idiom.
 
 Type: recall
 Q: What does passer du coq à l'âne mean?
 A: To jump from one subject to another.
-Choices: A thousand leaves, a pastry with many layers. ; The subject acts on itself: je me lève.
+Choices: To cost an arm and a leg. ; To have a frog in your throat.
 Why: Literally from rooster to donkey. Describes rambling.
 
 Type: short
 Q: What does tomber dans les pommes mean?
 A: To faint.
-Choices: Excusez-moi, or pardon for a bump. ; It means currently, not actually.
+Choices: Il fait beau. ; It means currently, not actually.
 Why: Literally to fall in the apples. Informal.
 
 Type: short
 Q: Why is actuellement a false friend?
 A: It means currently, not actually.
-Choices: Comment allez-vous? ; Tu as raison, using avoir.
+Choices: Excusez-moi, or pardon for a bump. ; Comment allez-vous?
 Why: En fait is actually. Mixing them causes confusion.
 
 Type: explain

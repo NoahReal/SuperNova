@@ -31,42 +31,42 @@ Ronald Reagan: Tax cuts; Cold War end; "Tear down this wall!".
 Type: short
 Q: Which us president fits this description: Atomic bombs, Marshall Plan, NATO, Korean War.
 A: Harry S. Truman
-Choices: James A. Garfield ; Gerald Ford
+Choices: Andrew Jackson ; John Adams
 
 Type: short
 Q: Which us president fits this description: D-Day commander, Interstate Highways, warned of the "military-industrial complex."
 A: Dwight D. Eisenhower
-Choices: James A. Garfield ; Herbert Hoover
+Choices: Gerald Ford ; Andrew Johnson
 
 Type: short
 Q: Which us president fits this description: Cuban Missile Crisis, Moon goal, assassinated in Dallas.
 A: John F. Kennedy
-Choices: James K. Polk ; Ulysses S. Grant
+Choices: Woodrow Wilson ; Grover Cleveland
 
 Type: short
 Q: Which us president fits this description: Civil Rights Act (1964), Voting Rights Act, Great Society, Vietnam escalation.
 A: Lyndon B. Johnson
-Choices: Jimmy Carter ; William McKinley
+Choices: Franklin D. Roosevelt ; George H. W. Bush
 
 Type: short
 Q: Which us president fits this description: Opened China, EPA, resigned over Watergate.
 A: Richard Nixon
-Choices: Gerald Ford ; Thomas Jefferson
+Choices: John Tyler ; Herbert Hoover
 
 Type: short
 Q: Which us president fits this description: Pardoned Nixon, never elected president or VP.
 A: Gerald Ford
-Choices: Andrew Jackson ; Dwight D. Eisenhower
+Choices: Franklin Pierce ; James Buchanan
 
 Type: short
 Q: Which us president fits this description: Camp David Accords, Iran hostage crisis, Nobel Peace Prize (2002).
 A: Jimmy Carter
-Choices: Lyndon B. Johnson ; Joe Biden
+Choices: Dwight D. Eisenhower ; Woodrow Wilson
 
 Type: short
 Q: Which us president fits this description: Tax cuts, Cold War end, "Tear down this wall!"
 A: Ronald Reagan
-Choices: Lyndon B. Johnson ; James A. Garfield
+Choices: Woodrow Wilson ; Martin Van Buren
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Harry S. Truman, Dwight D. Eisenhower, John F. Kennedy, Lyndon B. Johnson).

@@ -65,25 +65,25 @@ Ayrton Senna: His death led to major safety changes.
 Type: recall
 Q: What is the 24 Hours of Le Mans?
 A: An endurance race in France where teams drive for 24 hours.
-Choices: A tight street circuit where overtaking is hard and qualifying is critical. ; A three-time F1 champion killed at Imola in 1994.
+Choices: Timed stages on closed public roads with a driver and co-driver reading pace notes. ; Tire changes in about two seconds can decide race strategy.
 Why: Multiple drivers share a car. Reliability matters as much as speed.
 
 Type: recall
 Q: What is the Indy 500?
 A: A 500-mile race at Indianapolis, held since 1911.
-Choices: Seven world titles and most wins and poles in F1 history. ; 25 to the winner, then 18, 15, 12, 10, 8, 6, 4, 2, 1 for tenth.
+Choices: Drag Reduction System opens the rear wing flap to ease overtaking on straights. ; A US stock-car series known for oval tracks and drafting.
 Why: Part of the Triple Crown with Monaco and Le Mans. Oval racing needs different setups.
 
 Type: recall
 Q: What is NASCAR?
 A: A US stock-car series known for oval tracks and drafting.
-Choices: A 500-mile race at Indianapolis, held since 1911. ; Following closely to reduce air resistance and gain speed.
+Choices: An endurance race in France where teams drive for 24 hours. ; Timed stages on closed public roads with a driver and co-driver reading pace notes.
 Why: Packs run close together. Crashes at speed are risks.
 
 Type: recall
 Q: What is drafting?
 A: Following closely to reduce air resistance and gain speed.
-Choices: An all-electric single-seater series racing on city circuits. ; A turbocharged V6 with energy recovery systems for heat and kinetic energy.
+Choices: A three-time F1 champion killed at Imola in 1994. ; Drag Reduction System opens the rear wing flap to ease overtaking on straights.
 Why: Lead car punches a hole in the air. The leader loses an advantage.
 
 Type: short
@@ -94,19 +94,19 @@ Why: Riders lean at extreme angles. Crashes are common.
 Type: recall
 Q: What is rally racing?
 A: Timed stages on closed public roads with a driver and co-driver reading pace notes.
-Choices: A three-time F1 champion killed at Imola in 1994. ; An all-electric single-seater series racing on city circuits.
+Choices: A three-time F1 champion killed at Imola in 1994. ; 25 to the winner, then 18, 15, 12, 10, 8, 6, 4, 2, 1 for tenth.
 Why: Varied surfaces test cars. Safety limits spectators.
 
 Type: recall
 Q: Which safety features changed motorsport?
 A: The halo, HANS device, crash structures and barriers.
-Choices: A tight street circuit where overtaking is hard and qualifying is critical. ; Teams trade downforce versus top speed for each circuit.
+Choices: Three knockout qualifying sessions, with fastest lap setting pole. ; A turbocharged V6 with energy recovery systems for heat and kinetic energy.
 Why: Survivable crashes like Grosjean's 2020 fire. Death of Senna in 1994 led to reforms.
 
 Type: recall
 Q: Why is Senna remembered?
 A: A three-time F1 champion killed at Imola in 1994.
-Choices: Following closely to reduce air resistance and gain speed. ; Teams trade downforce versus top speed for each circuit.
+Choices: A tight street circuit where overtaking is hard and qualifying is critical. ; Neutralizes the race, bunching cars after an incident.
 Why: Master of wet races. His death led to major safety changes.
 
 Type: explain

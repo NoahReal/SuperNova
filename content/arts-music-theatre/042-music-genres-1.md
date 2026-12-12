@@ -28,32 +28,32 @@ Rock and roll: Blues plus country with electric guitar.
 Type: short
 Q: Which music genre fits this description: Orchestras, symphonies, opera and chamber music.
 A: Classical
-Choices: Celtic / Maritime folk ; Grunge
+Choices: Disco ; Gospel
 
 Type: short
 Q: Which music genre fits this description: 12-bar form, "blue" notes, root of rock and jazz.
 A: Blues
-Choices: Electronic / EDM ; Reggae
+Choices: Grunge ; Electronic / EDM
 
 Type: short
 Q: Which music genre fits this description: Improvisation, swing and syncopation.
 A: Jazz
-Choices: Classical ; Gospel
+Choices: Reggae ; Classical
 
 Type: short
 Q: Which music genre fits this description: Guitar and fiddle storytelling.
 A: Country
-Choices: Punk ; Hip hop
+Choices: K-pop ; Classical
 
 Type: short
 Q: Which music genre fits this description: Spiritual songs with powerful vocals.
 A: Gospel
-Choices: Folk ; K-pop
+Choices: Reggae ; Classical
 
 Type: short
 Q: Which music genre fits this description: Blues plus country with electric guitar.
 A: Rock and roll
-Choices: Hip hop ; Blues
+Choices: Disco ; Soul and R&B
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Classical, Blues, Jazz, Country).

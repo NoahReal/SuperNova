@@ -41,13 +41,13 @@ Binary numbers: Long strings are hard for humans.
 Type: recall
 Q: What is the Fibonacci sequence?
 A: Each number is the sum of the two before, and ratios approach about 1.618.
-Choices: A measure of disorder, isolated systems tend to increase entropy. ; The instantaneous rate of change of a function.
+Choices: Inertia, F equals ma and equal and opposite reactions. ; A measure of disorder, isolated systems tend to increase entropy.
 Why: Appears in some plants. Popular claims are exaggerated.
 
 Type: recall
 Q: Why use variables?
 A: They represent unknowns so one rule fits many cases.
-Choices: Each digit is a power of two, 1011 equals 11. ; Gases like CO2 absorb and re-emit infrared radiation, trapping heat.
+Choices: The exponent needed to reach a number, so log base 10 of 1000 is 3. ; Every integer factors uniquely into primes, and cryptography relies on factoring being hard.
 Why: Generalizes arithmetic. Wrong simplification yields errors.
 
 Type: short
@@ -59,7 +59,7 @@ Why: No influence between them. Dependent events change the result.
 Type: recall
 Q: How do binary numbers work?
 A: Each digit is a power of two, 1011 equals 11.
-Choices: Nothing with mass can reach it, and it is the same for all observers. ; Fossils, DNA similarity, anatomy and observed changes.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; Nothing with mass can reach it, and it is the same for all observers.
 Why: Computers use on and off. Long strings are hard for humans.
 
 Type: explain

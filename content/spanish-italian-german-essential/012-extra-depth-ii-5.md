@@ -65,49 +65,49 @@ Italian ch: Like ch.
 Type: recall
 Q: What are cognates?
 A: Words in different languages with a shared origin and similar form.
-Choices: A word that looks similar but means something different. ; The conjugated verb is the second element in a main clause.
+Choices: A verb whose action returns to the subject. ; A word that looks similar but means something different.
 Why: They speed learning. False friends.
 
 Type: recall
 Q: What is a false friend?
 A: A word that looks similar but means something different.
-Choices: Words in different languages with a shared origin and similar form. ; A verb whose action returns to the subject.
+Choices: A verb whose action returns to the subject. ; The conjugated verb is the second element in a main clause.
 Why: Embarazada means pregnant. Embarrassed.
 
 Type: short
 Q: What is the rolled r in Spanish and Italian?
 A: A trilled consonant.
-Choices: Like a throaty h. ; At the end.
+Choices: Thank you in Spanish. ; Yes, masculine or feminine.
 Why: It is a sound feature. Silent.
 
 Type: short
 Q: How is j pronounced in Spanish?
 A: Like a throaty h.
-Choices: Romance, from Latin. ; Like English f.
+Choices: Sie. ; Hello or goodbye informally.
 Why: Jamon sounds like hamon. Like English j.
 
 Type: short
 Q: How is German w pronounced?
 A: Like English v.
-Choices: Hello or goodbye informally. ; Like k.
+Choices: Romance, from Latin. ; Goodbye.
 Why: Wasser starts with v. Like w.
 
 Type: short
 Q: How is German v often pronounced?
 A: Like English f.
-Choices: Like ts. ; Like English v.
+Choices: How much does it cost. ; Romance, from Latin.
 Why: Vater starts with f. Like v.
 
 Type: short
 Q: How is German z pronounced?
 A: Like ts.
-Choices: Like a throaty h. ; Like English f.
+Choices: At the end. ; Uno, dos, tres.
 Why: Zeit starts with ts. Like z.
 
 Type: short
 Q: How is ch pronounced in Italian?
 A: Like k.
-Choices: Thank you. ; A trilled consonant.
+Choices: Where is. ; How much does it cost.
 Why: Chi sounds like key. Like ch.
 
 Type: explain

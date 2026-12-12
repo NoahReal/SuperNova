@@ -65,49 +65,49 @@ Civil Rights Movement: Enforcement and inequality continued.
 Type: recall
 Q: What was the Holocaust?
 A: The Nazi genocide of about six million Jews, along with Roma, disabled people and others.
-Choices: The Allied invasion of Normandy on 6 June 1944, opening the Western Front. ; The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor.
+Choices: Athens developed democracy and trade, Sparta built a militarized society with helot labor. ; Eastern Bloc reforms, mass protest and a confused announcement opened the border.
 Why: Bureaucratic state machinery carried out systematic murder. Remembering it guards against dehumanization.
 
 Type: recall
 Q: Why did the Allies win World War II?
 A: Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front.
-Choices: The Allied invasion of Normandy on 6 June 1944, opening the Western Front. ; He conquered the Persian Empire by 323 BCE, spreading Greek culture.
+Choices: Alliances, militarism, imperial rivalry and nationalism, triggered by the 1914 assassination of Franz Ferdinand. ; Mounting casualties, the draft and televised coverage eroded support.
 Why: The US produced vast war materiel. Intelligence and air power also mattered.
 
 Type: recall
 Q: Why were atomic bombs used in 1945?
 A: The US sought to end the war without invasion of Japan.
-Choices: A system where lords gave land to vassals in exchange for military service and loyalty. ; A 1642-51 conflict between king and Parliament that ended with Charles I executed.
+Choices: A US program supplying Allies with war materiel from 1941. ; It spread books quickly, boosting literacy and ideas.
 Why: Hiroshima and Nagasaki forced rapid surrender along with the Soviet entry. Historians still debate necessity and morality.
 
 Type: recall
 Q: What did the Marshall Plan do?
 A: It gave about 13 billion dollars to rebuild Western Europe after 1947.
-Choices: Economic stagnation, nationalism, reforms under Gorbachev and a failed coup. ; Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
+Choices: Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front. ; Cavour, Garibaldi and King Victor Emmanuel II, culminating in 1861.
 Why: Reviving economies reduced communism's appeal. The USSR refused it and created Comecon.
 
 Type: recall
 Q: How did the Cuban Missile Crisis end?
 A: Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey.
-Choices: The 1951 European Coal and Steel Community tied French and German industry to prevent future war. ; Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west.
+Choices: Institutions created in 1944 to stabilize currencies and fund reconstruction and development. ; Most in 1918, with Indigenous people gaining it unconditionally in 1960.
 Why: Backchannel diplomacy resolved it. It brought the world near nuclear war.
 
 Type: recall
 Q: What led to the fall of the Berlin Wall in 1989?
 A: Eastern Bloc reforms, mass protest and a confused announcement opened the border.
-Choices: Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey. ; A US program supplying Allies with war materiel from 1941.
+Choices: The weak Articles of Confederation lacked taxing power and central authority. ; A 1642-51 conflict between king and Parliament that ended with Charles I executed.
 Why: Soviet unwillingness to intervene was decisive. Germany reunified within a year.
 
 Type: recall
 Q: Why did the Soviet Union collapse in 1991?
 A: Economic stagnation, nationalism, reforms under Gorbachev and a failed coup.
-Choices: An influenza outbreak killing an estimated 50 million people worldwide. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Choices: It set principles such as written codes and legal equality that shaped European law. ; The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security.
 Why: Glasnost exposed system failures. Russia faced chaotic transition.
 
 Type: recall
 Q: What did the US Civil Rights Act of 1964 do?
 A: It banned discrimination in public places and employment.
-Choices: Mounting casualties, the draft and televised coverage eroded support. ; Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
+Choices: Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press. ; A US program supplying Allies with war materiel from 1941.
 Why: Mass protest, such as Birmingham and Selma, built pressure. Enforcement and inequality continued.
 
 Type: explain

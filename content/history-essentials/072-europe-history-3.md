@@ -31,42 +31,42 @@ Napoleonic Empire: Napoleon dominated Europe until Waterloo.
 Type: short
 Q: Which europe history fits this description: Spain took Granada, Jews expelled the same year.
 A: Reconquista completed
-Choices: Byzantine Empire ; Treaty of Versailles
+Choices: Holy Roman Empire ; Treaty of Versailles
 
 Type: short
 Q: Which europe history fits this description: Luther, Calvin and Henry VIII broke with Rome.
 A: Protestant Reformation
-Choices: Migration Period ; Thirty Years' War
+Choices: Norman Conquest ; Congress of Vienna
 
 Type: short
 Q: Which europe history fits this description: Central European dynasty, Austria-Hungary from 1867.
 A: Habsburg Monarchy (Austria)
-Choices: Crusades ; Fall of Constantinople
+Choices: Russian Empire ; Frankish Empire
 
 Type: short
 Q: Which europe history fits this description: Deadliest religious war, Peace of Westphalia.
 A: Thirty Years' War
-Choices: Italian and German unification ; Siege of Vienna
+Choices: Russia's full-scale invasion of Ukraine ; Italian and German unification
 
 Type: short
 Q: Which europe history fits this description: Ottoman advance into Europe halted.
 A: Siege of Vienna
-Choices: French Revolution ; Thirty Years' War
+Choices: Habsburg Monarchy (Austria) ; Congress of Vienna
 
 Type: short
 Q: Which europe history fits this description: From Peter the Great to the last tsar Nicholas II.
 A: Russian Empire
-Choices: Viking Age ; Habsburg Monarchy (Austria)
+Choices: World War II ; Revolutions of 1848
 
 Type: short
 Q: Which europe history fits this description: Monarchy overthrown, Reign of Terror, rise of Napoleon.
 A: French Revolution
-Choices: Migration Period ; Hundred Years' War
+Choices: Yugoslav Wars ; Cold War division
 
 Type: short
 Q: Which europe history fits this description: Napoleon dominated Europe until Waterloo.
 A: Napoleonic Empire
-Choices: Hundred Years' War ; Russia's full-scale invasion of Ukraine
+Choices: Frankish Empire ; Revolutions of 1848
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Reconquista completed, Protestant Reformation, Habsburg Monarchy (Austria), Thirty Years' War).

@@ -44,25 +44,25 @@ Marginal tax rate: Benefit clawbacks can create high effective marginal rates.
 Type: recall
 Q: How does a Canadian TFSA work?
 A: Contributions come from after-tax income, growth and withdrawals are tax-free, and withdrawn room returns next year.
-Choices: Traditional contributions are pre-tax and withdrawals taxed, Roth contributions are after-tax and withdrawals tax-free. ; The tax on your next dollar of income, not on all income.
+Choices: Traditional contributions are pre-tax and withdrawals taxed, Roth contributions are after-tax and withdrawals tax-free. ; Contributions reduce taxable income now, growth is sheltered, and withdrawals are taxed as income.
 Why: Tax is paid up front, so the account shelters growth permanently. Over-contributing triggers a penalty tax of 1% per month on the excess.
 
 Type: recall
 Q: How does an RRSP work?
 A: Contributions reduce taxable income now, growth is sheltered, and withdrawals are taxed as income.
-Choices: The tax on your next dollar of income, not on all income. ; Contributions come from after-tax income, growth and withdrawals are tax-free, and withdrawn room returns next year.
+Choices: The tax on your next dollar of income, not on all income. ; Traditional contributions are pre-tax and withdrawals taxed, Roth contributions are after-tax and withdrawals tax-free.
 Why: It shifts tax to retirement, when your rate is often lower. Withdrawals before retirement are taxed and room is lost.
 
 Type: recall
 Q: What is the difference between traditional and Roth accounts in the US?
 A: Traditional contributions are pre-tax and withdrawals taxed, Roth contributions are after-tax and withdrawals tax-free.
-Choices: The tax on your next dollar of income, not on all income. ; Contributions come from after-tax income, growth and withdrawals are tax-free, and withdrawn room returns next year.
+Choices: The tax on your next dollar of income, not on all income. ; Contributions reduce taxable income now, growth is sheltered, and withdrawals are taxed as income.
 Why: Choose by comparing your tax rate now versus in retirement. Employer match is free money, but early withdrawals face penalties.
 
 Type: recall
 Q: What is a marginal tax rate?
 A: The tax on your next dollar of income, not on all income.
-Choices: Contributions come from after-tax income, growth and withdrawals are tax-free, and withdrawn room returns next year. ; Contributions reduce taxable income now, growth is sheltered, and withdrawals are taxed as income.
+Choices: Contributions reduce taxable income now, growth is sheltered, and withdrawals are taxed as income. ; Contributions come from after-tax income, growth and withdrawals are tax-free, and withdrawn room returns next year.
 Why: Brackets apply to slices of income, so moving into a higher bracket never reduces take-home pay. Benefit clawbacks can create high effective marginal rates.
 
 Type: explain

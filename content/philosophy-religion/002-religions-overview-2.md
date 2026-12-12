@@ -29,37 +29,37 @@ Zoroastrianism: Founded by Zoroaster; good (Ahura Mazda) vs evil; influenced Abr
 Type: short
 Q: Which religions overview fits this description: Four Noble Truths and Eightfold Path to end suffering and reach nirvana.
 A: Buddhism
-Choices: Islam ; Druze
+Choices: Judaism ; Islam
 
 Type: short
 Q: Which religions overview fits this description: Founded by Guru Nanak, one God, equality, service, Guru Granth Sahib.
 A: Sikhism
-Choices: Shinto ; Zoroastrianism
+Choices: Zoroastrianism ; Samaritanism
 
 Type: short
 Q: Which religions overview fits this description: Ahimsa (non-violence) to all living beings, liberation of the soul.
 A: Jainism
-Choices: Sikhism ; Christianity
+Choices: Mormonism (LDS) ; Judaism
 
 Type: short
 Q: Which religions overview fits this description: Harmony with the Tao, simplicity, yin and yang.
 A: Taoism (Daoism)
-Choices: Druze ; Traditional African religions
+Choices: Bahá'í Faith ; Rastafari
 
 Type: short
 Q: Which religions overview fits this description: Moral and social philosophy, family, ritual and virtue.
 A: Confucianism
-Choices: Bahá'í Faith ; Hinduism
+Choices: Hinduism ; Unaffiliated / Atheism / Agnosticism
 
 Type: short
 Q: Which religions overview fits this description: Worship of kami (spirits) in nature, shrines and purity.
 A: Shinto
-Choices: Hinduism ; Druze
+Choices: Druze ; Samaritanism
 
 Type: short
 Q: Which religions overview fits this description: Founded by Zoroaster, good (Ahura Mazda) vs evil, influenced Abrahamic ideas of heaven, hell and judgement.
 A: Zoroastrianism
-Choices: Bahá'í Faith ; Chinese folk religion
+Choices: Indigenous spiritualities ; Hinduism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Buddhism, Sikhism, Jainism, Taoism (Daoism)).

@@ -43,52 +43,52 @@ Sierra Madre Occidental: Mountain range along Mexico's western side.
 Type: short
 Q: Which nature & landmark fits this description: Rugged coastal range along BC and Alaska, rising straight from the Pacific.
 A: Coast Mountains
-Choices: Vancouver Island ; Mount Whitney
+Choices: Glacier National Park ; Great Slave Lake
 
 Type: short
 Q: Which nature & landmark fits this description: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens.
 A: Cascade Range
-Choices: Anticosti Island ; Sable Island
+Choices: Alaska Range ; Columbia Plateau
 
 Type: short
 Q: Which nature & landmark fits this description: Arc of mountains in Alaska containing Denali.
 A: Alaska Range
-Choices: Old Quebec ; Mount Robson
+Choices: Ohio River ; Great Basin
 
 Type: short
 Q: Which nature & landmark fits this description: Remote range along the Yukon-Northwest Territories border.
 A: Mackenzie Mountains
-Choices: Pico de Orizaba ; Moraine Lake
+Choices: Nelson River ; Caribbean Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Old, rounded mountains north of Montreal, popular for skiing.
 A: Laurentian Mountains
-Choices: Caribbean Sea ; Isthmus of Chignecto
+Choices: Lake Superior ; Sierra Nevada
 
 Type: short
 Q: Which nature & landmark fits this description: Large forested mountain area in upstate New York.
 A: Adirondack Mountains
-Choices: Missouri River ; Sacramento River
+Choices: Lesser Antilles ; Northumberland Strait
 
 Type: short
 Q: Which nature & landmark fits this description: Part of the Appalachians known for a bluish haze, in Virginia and North Carolina.
 A: Blue Ridge Mountains
-Choices: Monument Valley ; Laurentian Mountains
+Choices: Permafrost ; Rocky Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Appalachian range on the Tennessee-North Carolina border, the most visited US national park.
 A: Great Smoky Mountains
-Choices: Newfoundland ; Great Basin Desert
+Choices: Latitude 49th parallel ; Old Quebec
 
 Type: short
 Q: Which nature & landmark fits this description: Highland region in Missouri and Arkansas.
 A: Ozark Mountains
-Choices: Gulf of California ; Zion National Park
+Choices: Greater Antilles ; Pico de Orizaba
 
 Type: short
 Q: Which nature & landmark fits this description: Arctic range across northern Alaska.
 A: Brooks Range
-Choices: Tallgrass prairie ; White Mountains
+Choices: Everglades ; Caribbean Sea
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coast Mountains, Cascade Range, Alaska Range, Saint Elias Mountains).

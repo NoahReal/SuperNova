@@ -32,27 +32,27 @@ Choices: 2022 bear market ; Tulip mania
 Type: short
 Q: Which market crashe fits this description: Nasdaq fell about 78% as internet stocks collapsed.
 A: Dot-com bust
-Choices: Asian financial crisis ; COVID crash
+Choices: Asian financial crisis ; Tulip mania
 
 Type: short
 Q: Which market crashe fits this description: Lehman Brothers failed, bank bailouts worldwide.
 A: Global financial crisis
-Choices: Wall Street Crash ; COVID crash
+Choices: Asian financial crisis ; Japan's bubble
 
 Type: short
 Q: Which market crashe fits this description: Fastest bear market ever, followed by a fast rebound.
 A: COVID crash
-Choices: 2022 bear market ; Dot-com bust
+Choices: Panic of 1907 ; 2025 tariff shock
 
 Type: short
 Q: Which market crashe fits this description: Inflation and rate hikes hit stocks, bonds and crypto (FTX collapse).
 A: 2022 bear market
-Choices: Dot-com bust ; 2025 tariff shock
+Choices: COVID crash ; Wall Street Crash
 
 Type: short
 Q: Which market crashe fits this description: Sharp sell-off after sweeping US tariffs in April, followed by a rebound.
 A: 2025 tariff shock
-Choices: Dot-com bust ; Wall Street Crash
+Choices: Tulip mania ; Wall Street Crash
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Asian financial crisis, Dot-com bust, Global financial crisis, COVID crash).

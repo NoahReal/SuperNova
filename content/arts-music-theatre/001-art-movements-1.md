@@ -32,42 +32,42 @@ Gothic: Pointed arches, flying buttresses, stained glass; Notre-Dame and Chartre
 Type: short
 Q: Which art movement fits this description: Cave paintings of animals, hand stencils and carved figurines.
 A: Prehistoric art
-Choices: Mexican Muralism ; Surrealism
+Choices: Ancient Egyptian art ; Realism
 
 Type: short
 Q: Which art movement fits this description: Strict rules: figures shown with head in profile and torso facing forward, made for the afterlife.
 A: Ancient Egyptian art
-Choices: Pre-Raphaelites ; Gothic
+Choices: Art Deco ; Classical Greek art
 
 Type: short
 Q: Which art movement fits this description: Idealised human bodies, balance and proportion, Parthenon sculptures.
 A: Classical Greek art
-Choices: Pre-Raphaelites ; Gothic
+Choices: De Stijl / Bauhaus ; Street art
 
 Type: short
 Q: Which art movement fits this description: Realistic portrait busts, mosaics, frescoes (Pompeii) and engineering like the Pantheon.
 A: Roman art
-Choices: Group of Seven ; Expressionism
+Choices: Fauvism ; Art Nouveau
 
 Type: short
 Q: Which art movement fits this description: Gold backgrounds, mosaics and religious icons, Hagia Sophia.
 A: Byzantine art
-Choices: Abstract Expressionism ; Romanesque
+Choices: Futurism ; High Renaissance
 
 Type: short
 Q: Which art movement fits this description: Geometric patterns, arabesques and calligraphy, Alhambra, Taj Mahal.
 A: Islamic art
-Choices: Dutch Golden Age ; Realism
+Choices: Contemporary art ; Northern Renaissance
 
 Type: short
 Q: Which art movement fits this description: Thick walls, round arches, carved church portals.
 A: Romanesque
-Choices: De Stijl / Bauhaus ; Post-Impressionism
+Choices: Dada ; Contemporary art
 
 Type: short
 Q: Which art movement fits this description: Pointed arches, flying buttresses, stained glass, Notre-Dame and Chartres.
 A: Gothic
-Choices: Group of Seven ; Expressionism
+Choices: Fauvism ; Dutch Golden Age
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prehistoric art, Ancient Egyptian art, Classical Greek art, Roman art).

@@ -59,43 +59,43 @@ Public vs private spending: Causes are debated.
 Type: recall
 Q: What is a formulary?
 A: A list of drugs an insurer will cover, often in tiers.
-Choices: Higher prices, administrative costs and more intensive services. ; A measure combining length and quality of life, used to assess cost-effectiveness.
+Choices: Competition among several makers drives prices down by large amounts. ; Higher prices, administrative costs and more intensive services.
 Why: Preferred drugs cost patients less. Patients may be forced to switch.
 
 Type: recall
 Q: What is prior authorization?
 A: Insurer approval required before a treatment is covered.
-Choices: Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval. ; Higher prices, administrative costs and more intensive services.
+Choices: Typically 20 years from filing, though effective market time is shorter. ; A list of drugs an insurer will cover, often in tiers.
 Why: It aims to control cost. It can delay care.
 
 Type: recall
 Q: What is adverse selection in insurance?
 A: Sicker people are more likely to buy coverage, pushing up premiums.
-Choices: Higher prices, administrative costs and more intensive services. ; Typically 20 years from filing, though effective market time is shorter.
+Choices: Market exclusivity, tax credits and fee waivers. ; Insurer approval required before a treatment is covered.
 Why: Mandates broaden the pool. Without mandates insurers face a death spiral.
 
 Type: recall
 Q: What is moral hazard in health care?
 A: Insured people may use more care because they pay less at the point of use.
-Choices: It evaluates whether a treatment is worth its cost for public coverage. ; A list of drugs an insurer will cover, often in tiers.
+Choices: A measure combining length and quality of life, used to assess cost-effectiveness. ; Making minor changes to a drug to extend patent protection.
 Why: Co-pays moderate it. High co-pays can deter needed care.
 
 Type: recall
 Q: What is a QALY?
 A: A measure combining length and quality of life, used to assess cost-effectiveness.
-Choices: Market exclusivity, tax credits and fee waivers. ; Insurer approval required before a treatment is covered.
+Choices: Long training times and burnout reduce supply while demand rises with ageing. ; Many screenings cost more than treating the few who get sick.
 Why: One year in perfect health equals one QALY. Valuing quality of life is controversial.
 
 Type: recall
 Q: What does health technology assessment do?
 A: It evaluates whether a treatment is worth its cost for public coverage.
-Choices: Venture capital and public markets before any revenue. ; Sicker people are more likely to buy coverage, pushing up premiums.
+Choices: Long training times and burnout reduce supply while demand rises with ageing. ; Insurer approval required before a treatment is covered.
 Why: England's NICE is a well-known example. Rejections can delay access.
 
 Type: recall
 Q: Why does the US spend more on health than peers?
 A: Higher prices, administrative costs and more intensive services.
-Choices: Insurer approval required before a treatment is covered. ; Long training times and burnout reduce supply while demand rises with ageing.
+Choices: Devices often get cleared by showing similarity to an existing device. ; It evaluates whether a treatment is worth its cost for public coverage.
 Why: Outcomes are not proportionally better. Causes are debated.
 
 Type: explain

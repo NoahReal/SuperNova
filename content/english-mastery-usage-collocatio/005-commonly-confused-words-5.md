@@ -47,31 +47,31 @@ E.g. vs i.e.: Don't mix them in formal writing.
 Type: recall
 Q: What is the difference between alternate and alternative?
 A: Alternate means every other, alternative means another option.
-Choices: In a literal sense, it is often misused for emphasis. ; The whole comprises the parts, the parts compose the whole.
+Choices: Ensure means make certain, insure means protect with insurance, assure means promise to someone. ; You borrow from someone, you lend to someone.
 Why: Example: Alternate days, an alternative plan. Different meanings.
 
 Type: recall
 Q: What is the difference between precede and proceed?
 A: Precede means come before, proceed means go on.
-Choices: Elicit means to draw out, illicit means illegal. ; Farther for physical distance, further for degree or extra.
+Choices: Flattery is insincere praise to gain advantage, a compliment is sincere. ; Eminent means distinguished, imminent means about to happen.
 Why: Example: Lightning precedes thunder, please proceed. Both Latin roots.
 
 Type: recall
 Q: What is the difference between stationary and stationery?
 A: Stationary means not moving, stationery means writing materials.
-Choices: E.g. gives examples, i.e. restates or clarifies. ; Discreet means careful and tactful, discrete means separate and distinct.
+Choices: Alternate means every other, alternative means another option. ; Discreet means careful and tactful, discrete means separate and distinct.
 Why: Example: A stationary car, buy stationery. Letter e stands for envelopes in stationery.
 
 Type: recall
 Q: What is the difference between council and counsel?
 A: Council is a group of officials, counsel is advice or a lawyer.
-Choices: Bring toward the speaker or listener, take away from them. ; Flaunt means to show off, flout means to disregard a rule openly.
+Choices: The opposite of what is expected or said. ; Principal means main or head of a school, principle is a rule or belief.
 Why: Example: The city council, legal counsel. Counsel as a verb means to advise.
 
 Type: recall
 Q: What is the difference between e.g. and i.e.?
 A: E.g. gives examples, i.e. restates or clarifies.
-Choices: Farther for physical distance, further for degree or extra. ; Principal means main or head of a school, principle is a rule or belief.
+Choices: Flattery is insincere praise to gain advantage, a compliment is sincere. ; Bring toward the speaker or listener, take away from them.
 Why: Example: Fruit, e.g. apples, the capital, i.e. Ottawa. Don't mix them in formal writing.
 
 Type: explain

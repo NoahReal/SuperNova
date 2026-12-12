@@ -29,37 +29,37 @@ Radio: Marconi; Reginald Fessenden (Canadian) made the first voice broadcast in 
 Type: short
 Q: Which item fits this description: Painless surgery.
 A: Anesthesia
-Choices: Jet engine ; Telescope
+Choices: Pasteurisation and germ theory ; Smartphone
 
 Type: short
 Q: Which item fits this description: Safer food, modern medicine.
 A: Pasteurisation and germ theory
-Choices: Jet engine ; CRISPR gene editing
+Choices: Telephone ; Canadian inventions
 
 Type: short
 Q: Which item fits this description: Mining, funded the Nobel Prizes.
 A: Dynamite
-Choices: Printing press ; Fire control
+Choices: Fire control ; Internet
 
 Type: short
 Q: Which item fits this description: Voice communication, Brantford, Ontario claims it as the birthplace.
 A: Telephone
-Choices: Printing press ; Microscope
+Choices: mRNA vaccines ; Pasteurisation and germ theory
 
 Type: short
 Q: Which item fits this description: Thomas Edison and Joseph Swan
 A: Light bulb (practical)
-Choices: Jet engine ; Photography
+Choices: Photography ; Computer (electronic)
 
 Type: short
 Q: Which item fits this description: Personal transport.
 A: Automobile
-Choices: Computer (electronic) ; Nuclear fission
+Choices: mRNA vaccines ; Transistor
 
 Type: short
 Q: Which item fits this description: Marconi, Reginald Fessenden (Canadian) made the first voice broadcast in 1906
 A: Radio
-Choices: mRNA vaccines ; Fire control
+Choices: CRISPR gene editing ; Telescope
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anesthesia, Pasteurisation and germ theory, Dynamite, Telephone).

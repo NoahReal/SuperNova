@@ -50,31 +50,31 @@ Mongol conquest of Khwarazm: Destroyed irrigation and cities in Central Asia nev
 Type: recall
 Q: How did Cyrus and Darius run the Persian Empire?
 A: By satraps (provincial governors), a royal road, standard coinage and tolerance of local customs.
-Choices: They controlled the eastern end of the Silk Road and the Mesopotamian borderlands. ; A late 14th-century conqueror from Samarkand who built a vast empire but left it unstable.
+Choices: They were oases and trade hubs where merchants swapped goods and ideas across Eurasia. ; The Shah's autocracy, inequality and Western ties, resented since the 1953 coup, united clerics and secular opposition.
 Why: Local rule with central audit held a vast empire together. Distant satrapies could rebel when the center was weak.
 
 Type: recall
 Q: What was the Royal Road?
 A: A Persian highway of about 2,700 km from Sardis to Susa with relay stations for fast messages.
-Choices: A period of safe trade and communication across the Mongol-controlled Eurasian land route. ; They were oases and trade hubs where merchants swapped goods and ideas across Eurasia.
+Choices: A late 14th-century conqueror from Samarkand who built a vast empire but left it unstable. ; They made Twelver Shia Islam the state religion from 1501, giving Iran a distinct identity.
 Why: Fresh riders and horses at stations moved mail in days instead of months. Maintaining stations required constant state revenue.
 
 Type: recall
 Q: Why did Rome fight Parthia and Sasanian Persia for centuries?
 A: They controlled the eastern end of the Silk Road and the Mesopotamian borderlands.
-Choices: A governor killed Mongol envoys and traders, prompting a devastating campaign. ; A Persian highway of about 2,700 km from Sardis to Susa with relay stations for fast messages.
+Choices: A late 14th-century conqueror from Samarkand who built a vast empire but left it unstable. ; They made Twelver Shia Islam the state religion from 1501, giving Iran a distinct identity.
 Why: Whoever held Mesopotamia taxed lucrative trade. Mounted archers and cataphracts repeatedly defeated Roman legions, as at Carrhae in 53 BCE.
 
 Type: recall
 Q: What role did Samarkand and Bukhara play?
 A: They were oases and trade hubs where merchants swapped goods and ideas across Eurasia.
-Choices: They controlled the eastern end of the Silk Road and the Mesopotamian borderlands. ; They made Twelver Shia Islam the state religion from 1501, giving Iran a distinct identity.
+Choices: The Shah's autocracy, inequality and Western ties, resented since the 1953 coup, united clerics and secular opposition. ; Nineteenth-century rivalry between Britain and Russia for influence in Central Asia and Afghanistan.
 Why: Caravan relays distributed goods through many middlemen. Dependence on trade made them vulnerable when routes shifted or Mongols invaded.
 
 Type: recall
 Q: Why did Genghis Khan attack Khwarazm in 1219?
 A: A governor killed Mongol envoys and traders, prompting a devastating campaign.
-Choices: They made Twelver Shia Islam the state religion from 1501, giving Iran a distinct identity. ; Nineteenth-century rivalry between Britain and Russia for influence in Central Asia and Afghanistan.
+Choices: They controlled the eastern end of the Silk Road and the Mesopotamian borderlands. ; Nineteenth-century rivalry between Britain and Russia for influence in Central Asia and Afghanistan.
 Why: Mongols used terror and siege engineers to break walled cities. Destroyed irrigation and cities in Central Asia never fully recovered.
 
 Type: explain

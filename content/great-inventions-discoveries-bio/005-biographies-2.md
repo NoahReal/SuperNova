@@ -53,37 +53,37 @@ Ada Lovelace (deep dive): Her actual contribution is debated.
 Type: recall
 Q: Who was Abraham Lincoln?
 A: The US president who led the Union in the Civil War and issued the Emancipation Proclamation.
-Choices: A French general who became emperor, spread legal reforms, and was defeated at Waterloo in 1815. ; The English queen from 1558 to 1603 who defeated the Spanish Armada.
+Choices: The leader who helped liberate much of northern South America from Spain in the early 1800s. ; The leader of India's independence movement who used nonviolent civil disobedience.
 Why: He was assassinated in 1865. He prioritised saving the Union first.
 
 Type: recall
 Q: Who was Mahatma Gandhi?
 A: The leader of India's independence movement who used nonviolent civil disobedience.
-Choices: A 19th-century mathematician who wrote what is often called the first computer program, for Babbage's Analytical Engine. ; A Roman general and dictator whose crossing of the Rubicon in 49 BC started a civil war, assassinated in 44 BC.
+Choices: A Baptist minister and leader of the US civil rights movement, assassinated in 1968. ; A 19th-century mathematician who wrote what is often called the first computer program, for Babbage's Analytical Engine.
 Why: The Salt March of 1930 is famous. Some of his views are criticized.
 
 Type: recall
 Q: Who was Nelson Mandela?
 A: The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994.
-Choices: A French peasant girl who led armies in the Hundred Years' War and was burned at the stake in 1431. ; The leader of India's independence movement who used nonviolent civil disobedience.
+Choices: A Chinese philosopher of about 500 BC who stressed ethics, family duty and good government. ; The leader of India's independence movement who used nonviolent civil disobedience.
 Why: He pursued reconciliation. Economic inequality persisted.
 
 Type: recall
 Q: Who was Martin Luther King Jr.?
 A: A Baptist minister and leader of the US civil rights movement, assassinated in 1968.
-Choices: The leader who helped liberate much of northern South America from Spain in the early 1800s. ; The British prime minister who led Britain through most of World War II.
+Choices: The naturalist who proposed evolution by natural selection in On the Origin of Species (1859). ; The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994.
 Why: He used nonviolent protest and gave the 1963 I Have a Dream speech. His later work on poverty and war drew less attention.
 
 Type: recall
 Q: Who was Winston Churchill?
 A: The British prime minister who led Britain through most of World War II.
-Choices: A Baptist minister and leader of the US civil rights movement, assassinated in 1968. ; The leader who helped liberate much of northern South America from Spain in the early 1800s.
+Choices: A French general who became emperor, spread legal reforms, and was defeated at Waterloo in 1815. ; The naturalist who proposed evolution by natural selection in On the Origin of Species (1859).
 Why: His speeches rallied the country. His imperial views are controversial.
 
 Type: recall
 Q: Who was Ada Lovelace?
 A: A 19th-century mathematician who wrote what is often called the first computer program, for Babbage's Analytical Engine.
-Choices: A Chinese philosopher of about 500 BC who stressed ethics, family duty and good government. ; A French general who became emperor, spread legal reforms, and was defeated at Waterloo in 1815.
+Choices: The British prime minister who led Britain through most of World War II. ; The founder of modern nursing, who improved hygiene and used statistics during the Crimean War.
 Why: She saw machines manipulating symbols. Her actual contribution is debated.
 
 Type: explain

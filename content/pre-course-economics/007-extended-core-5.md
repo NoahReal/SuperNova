@@ -69,49 +69,49 @@ Quantitative easing: Calling it printing cash for citizens.
 Type: recall
 Q: What is demand-pull inflation?
 A: Prices rise because total demand exceeds supply.
-Choices: Programs like unemployment insurance that expand in downturns without new laws. ; The price of borrowing and the reward for saving.
+Choices: The economy as a whole, including growth, inflation and unemployment. ; The price of borrowing and the reward for saving.
 Why: Policy can cool demand. Blaming only costs.
 
 Type: short
 Q: What is cost-push inflation?
 A: Prices rise because input costs rise.
-Choices: Unpaid work, environmental harm and distribution. ; Private ownership and decisions through prices.
+Choices: Central planning of production and prices. ; Adam Smith.
 Why: Supply shocks cause it. Mixing with demand-pull.
 
 Type: recall
 Q: Why is deflation a concern?
 A: Falling prices can delay spending and increase real debt burdens.
-Choices: The policy rate, open market operations and reserve rules. ; Meeting present needs without compromising future generations.
+Choices: Shape behaviour by changing costs and benefits. ; Raises spending or cuts taxes to lift demand.
 Why: It can deepen slumps. Treating it as pure benefit.
 
 Type: recall
 Q: What are the functions of money?
 A: Medium of exchange, unit of account and store of value.
-Choices: Duplicate infrastructure is wasteful but unregulated prices would be high. ; By lending out deposits, expanding the money supply.
+Choices: Obstacles that keep new firms out, like licences or scale. ; Raises spending or cuts taxes to lift demand.
 Why: It enables trade. Naming only one.
 
 Type: recall
 Q: How do banks create money?
 A: By lending out deposits, expanding the money supply.
-Choices: A dollar today is worth more than later. ; Meeting present needs without compromising future generations.
+Choices: A central bank buying assets to lower long-term rates and add liquidity. ; The policy rate, open market operations and reserve rules.
 Why: Reserves limit expansion. Saying banks hold all deposits.
 
 Type: recall
 Q: What does an interest rate represent?
 A: The price of borrowing and the reward for saving.
-Choices: People weigh costs and benefits to meet their goals. ; A surplus and downward pressure on price.
+Choices: A shortage and upward pressure on price. ; Adding more of one input yields smaller extra output eventually.
 Why: It guides investment. Treating it as fixed.
 
 Type: recall
 Q: What tools does a central bank use?
 A: The policy rate, open market operations and reserve rules.
-Choices: Decisions of individuals, households and firms and their markets. ; The price of borrowing and the reward for saving.
+Choices: Government borrowing raising interest rates and reducing private investment. ; Weak institutions, poor infrastructure and limited access to capital.
 Why: They steer demand. Saying printing is the only tool.
 
 Type: recall
 Q: What is quantitative easing?
 A: A central bank buying assets to lower long-term rates and add liquidity.
-Choices: Obstacles that keep new firms out, like licences or scale. ; Weak institutions, poor infrastructure and limited access to capital.
+Choices: The study of how people allocate scarce resources. ; Raises spending or cuts taxes to lift demand.
 Why: It was used after 2008. Calling it printing cash for citizens.
 
 Type: explain

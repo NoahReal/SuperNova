@@ -32,17 +32,17 @@ Day of Infamy: Asked Congress to declare war after Pearl Harbor.
 Type: short
 Q: Which famous speeche fits this description: Praised Athenian democracy during the Peloponnesian War.
 A: Funeral Oration
-Choices: Terry Fox's Marathon of Hope remarks ; Sermon on the Mount
+Choices: Tear Down This Wall ; I Am Prepared to Die
 
 Type: short
 Q: Which famous speeche fits this description: Core Christian ethics, including the Beatitudes.
 A: Sermon on the Mount
-Choices: Funeral Oration ; Terry Fox's Marathon of Hope remarks
+Choices: Just Watch Me ; Funeral Oration
 
 Type: short
 Q: Which famous speeche fits this description: "I have the heart and stomach of a king", rallied England against the Armada.
 A: Speech to the troops at Tilbury
-Choices: Yes We Can ; Just Watch Me
+Choices: Ich bin ein Berliner ; Tryst with Destiny
 
 Type: recall
 Q: Which famous speeche fits this description: Pushed Virginia toward revolution.
@@ -52,22 +52,22 @@ Choices: We Choose to Go to the Moon ; Blood, Toil, Tears and Sweat / We Shall F
 Type: short
 Q: Which famous speeche fits this description: "Government of the people, by the people, for the people", 272 words.
 A: Gettysburg Address
-Choices: Day of Infamy ; The Four Freedoms
+Choices: Tryst with Destiny ; Vive le Québec libre
 
 Type: short
 Q: Which famous speeche fits this description: Linked abolition and women's rights.
 A: Ain't I a Woman?
-Choices: Tear Down This Wall ; Tryst with Destiny
+Choices: Terry Fox's Marathon of Hope remarks ; Yes We Can
 
 Type: recall
 Q: Which famous speeche fits this description: "We shall never surrender", rallied Britain.
 A: Blood, Toil, Tears and Sweat / We Shall Fight on the Beaches
-Choices: Give Me Liberty or Give Me Death ; We Choose to Go to the Moon
+Choices: We Choose to Go to the Moon ; Give Me Liberty or Give Me Death
 
 Type: short
 Q: Which famous speeche fits this description: Asked Congress to declare war after Pearl Harbor.
 A: Day of Infamy
-Choices: Ich bin ein Berliner ; Vive le Québec libre
+Choices: Ich bin ein Berliner ; Funeral Oration
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Funeral Oration, Sermon on the Mount, Speech to the troops at Tilbury, Give Me Liberty or Give Me Death).

@@ -65,13 +65,13 @@ Brain regions: Memory.
 Type: short
 Q: What does the liver do?
 A: Detoxifies, makes bile and stores glycogen.
-Choices: Contracts to draw air into lungs. ; Defend against infection.
+Choices: Chemical messengers regulating body functions. ; Oxygen using hemoglobin.
 Why: Many roles. Filters blood.
 
 Type: short
 Q: What does the pancreas produce?
 A: Digestive enzymes and insulin.
-Choices: Drains fluid and supports immunity. ; Contracts to draw air into lungs.
+Choices: Drains fluid and supports immunity. ; The gap where neurons communicate.
 Why: Dual role. Bile.
 
 Type: recall
@@ -83,31 +83,31 @@ Why: Hormone. Raises.
 Type: recall
 Q: What do kidneys do?
 A: Filter blood and regulate water and salts.
-Choices: Lowers blood glucose by moving it into cells. ; Exchange of gases and nutrients with tissue.
+Choices: Exchange of gases and nutrients with tissue. ; Cell division making gametes with half the chromosomes.
 Why: Nephrons. Digest.
 
 Type: short
 Q: What is a nephron?
 A: The kidney's filtering unit.
-Choices: An automatic response bypassing the brain. ; Calcium and marrow produces blood cells.
+Choices: Detoxifies, makes bile and stores glycogen. ; Skeletal, smooth and cardiac.
 Why: Millions. Neuron.
 
 Type: short
 Q: What is a neuron?
 A: A nerve cell transmitting signals.
-Choices: Skeletal, smooth and cardiac. ; Calcium and actin-myosin sliding.
+Choices: The kidney's filtering unit. ; The small intestine.
 Why: Axon and dendrites. Muscle.
 
 Type: short
 Q: What is a synapse?
 A: The gap where neurons communicate.
-Choices: The kidney's filtering unit. ; Skeletal, smooth and cardiac.
+Choices: Four. ; Oxygen using hemoglobin.
 Why: Neurotransmitters. Fibre.
 
 Type: short
 Q: What does the cerebellum do?
 A: Coordinates movement and balance.
-Choices: The kidney's filtering unit. ; 206.
+Choices: A nerve cell transmitting signals. ; Blood flow between heart and lungs.
 Why: Back of brain. Memory.
 
 Type: explain

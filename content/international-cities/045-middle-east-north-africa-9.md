@@ -35,40 +35,40 @@ Baku: Anchor Baku to Azerbaijan first, then to Flame Towers.
 Type: recall
 Q: Where is Aleppo, and what is it best known for?
 A: Syria. A citadel city and an ancient trading hub.
-Choices: Iran. Half the world, with grand squares and blue-tiled mosques. ; Saudi Arabia. The Red Sea gateway to Mecca.
+Choices: Syria. One of the world's oldest continuously inhabited cities. ; Saudi Arabia. A fast-growing desert capital and the Kingdom Tower.
 Why: Aleppo sits with a historic old town, at about 36.2°N, 37.15°E. Place it on the map before you recall the country. Anchor Aleppo to Syria first, then to what it is known for.
 
 Type: recall
 Q: Where is Sana'a, and what is it best known for?
 A: Yemen. Multi-storey mud-brick towers in the highlands.
-Choices: Sudan. Where the Blue and White Nile meet. ; Syria. A citadel city and an ancient trading hub.
+Choices: United Arab Emirates. The UAE capital with Sheikh Zayed Grand Mosque. ; Iran. The city of poets, gardens and nearby Persepolis.
 Why: Sana'a sits near mountains, with a historic old town and as a national capital, at about 15.35°N, 44.2°E. Place it on the map before you recall the country. Anchor Sana'a to Yemen first, then to what it is known for.
 
 Type: recall
 Q: Where is Baku, and what is it best known for?
 A: Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
-Choices: Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains. ; Iraq. The Tigris capital of the Abbasid golden age.
+Choices: Saudi Arabia. A fast-growing desert capital and the Kingdom Tower. ; Syria. One of the world's oldest continuously inhabited cities.
 Why: Baku sits on a coast, as a national capital and with a historic old town, at about 40.4°N, 49.85°E. Place it on the map before you recall the country. Anchor Baku to Azerbaijan first, then to Flame Towers.
 
 Type: short
 Q: Which city is known for this: a citadel city and an ancient trading hub?
 A: Aleppo, Syria.
 Also: Aleppo
-Choices: Riyadh, Saudi Arabia. ; Amman, Jordan.
+Choices: Kuwait City, Kuwait. ; Doha, Qatar.
 Why: Aleppo sits with a historic old town, at about 36.2°N, 37.15°E. Place it on the map before you recall the country. Anchor Aleppo to Syria first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: multi-storey mud-brick towers in the highlands?
 A: Sana'a, Yemen.
 Also: Sana'a
-Choices: Dubai, United Arab Emirates. ; Doha, Qatar.
+Choices: Casablanca, Morocco. ; Jeddah, Saudi Arabia.
 Why: Sana'a sits near mountains, with a historic old town and as a national capital, at about 15.35°N, 44.2°E. Place it on the map before you recall the country. Anchor Sana'a to Yemen first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a Caspian port with the Flame Towers and an old walled city?
 A: Baku, Azerbaijan.
 Also: Baku
-Choices: Damascus, Syria. ; Amman, Jordan.
+Choices: Sana'a, Yemen. ; Damascus, Syria.
 Why: Baku sits on a coast, as a national capital and with a historic old town, at about 40.4°N, 49.85°E. Place it on the map before you recall the country. Anchor Baku to Azerbaijan first, then to Flame Towers.
 
 Type: explain

@@ -56,37 +56,37 @@ Pythagorean theorem: Only holds for right triangles in flat space.
 Type: recall
 Q: What is the quadratic formula?
 A: x equals negative b plus or minus the square root of b squared minus 4ac, all over 2a.
-Choices: No vector in a set can be built from the others. ; In a right triangle, a squared plus b squared equals c squared.
+Choices: The ratio of a circle's circumference to its diameter, about 3.14159. ; e to the i pi plus 1 equals 0.
 Why: Derived by completing the square. Discriminant shows the number of real roots.
 
 Type: recall
 Q: What does the discriminant tell you?
 A: Positive gives two real roots, zero gives one, negative gives complex roots.
-Choices: In a right triangle, a squared plus b squared equals c squared. ; It replaces the parallel postulate, allowing curved spaces.
+Choices: In a right triangle, a squared plus b squared equals c squared. ; The exponent needed to reach a number, so log base b of x equals y when b to the y equals x.
 Why: It is b squared minus 4ac. Complex roots still exist.
 
 Type: recall
 Q: What does the fundamental theorem of algebra say?
 A: Every nonconstant polynomial has a complex root, so degree n has n roots.
-Choices: In a right triangle, a squared plus b squared equals c squared. ; No vector in a set can be built from the others.
+Choices: No vector in a set can be built from the others. ; The ratio of a circle's circumference to its diameter, about 3.14159.
 Why: Counts multiplicity. It does not give a formula.
 
 Type: recall
 Q: What does a logarithm answer?
 A: The exponent needed to reach a number, so log base b of x equals y when b to the y equals x.
-Choices: Every nonconstant polynomial has a complex root, so degree n has n roots. ; The ratio of a circle's circumference to its diameter, about 3.14159.
+Choices: e to the i pi plus 1 equals 0. ; x equals negative b plus or minus the square root of b squared minus 4ac, all over 2a.
 Why: Logs turn multiplication into addition. Domain requires positive inputs.
 
 Type: recall
 Q: What is linear independence?
 A: No vector in a set can be built from the others.
-Choices: It replaces the parallel postulate, allowing curved spaces. ; x equals negative b plus or minus the square root of b squared minus 4ac, all over 2a.
+Choices: Every nonconstant polynomial has a complex root, so degree n has n roots. ; It replaces the parallel postulate, allowing curved spaces.
 Why: Independent vectors span without redundancy. Dependent sets add nothing.
 
 Type: recall
 Q: What does the Pythagorean theorem state?
 A: In a right triangle, a squared plus b squared equals c squared.
-Choices: The exponent needed to reach a number, so log base b of x equals y when b to the y equals x. ; Positive gives two real roots, zero gives one, negative gives complex roots.
+Choices: The ratio of a circle's circumference to its diameter, about 3.14159. ; e to the i pi plus 1 equals 0.
 Why: C is the hypotenuse. Only holds for right triangles in flat space.
 
 Type: explain

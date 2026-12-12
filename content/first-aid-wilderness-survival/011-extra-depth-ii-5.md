@@ -53,37 +53,37 @@ Trip plan: Not needed.
 Type: short
 Q: What gear helps avalanche rescue?
 A: Beacon, probe and shovel.
-Choices: Rest, ice, compression and elevation. ; Apply firm direct pressure.
+Choices: Epinephrine and emergency care. ; At least one minute.
 Why: Companions dig fast. Phone.
 
 Type: recall
 Q: How should you cross a river?
 A: Face upstream, unbuckle pack and use poles.
-Choices: Boiling for one minute, filtering or chemical treatment. ; Dressings, tape, gloves, antiseptic and a CPR mask.
+Choices: Three minutes without air, three days without water, three weeks without food. ; The angle between true and magnetic north.
 Why: Be careful. Run.
 
 Type: short
 Q: Why be careful foraging plants?
 A: Many look like poisonous species.
-Choices: Epinephrine and emergency care. ; Principles for minimizing outdoor impact.
+Choices: Heat, fuel and oxygen. ; Dangerously low body temperature.
 Why: Only eat what you identify. Taste test.
 
 Type: short
 Q: What is Leave No Trace?
 A: Principles for minimizing outdoor impact.
-Choices: Immobilize the limb and seek care. ; Dangerously low body temperature.
+Choices: Searchers find stationary people more easily. ; It holds water and loses insulation.
 Why: Pack out waste. Leave rubbish.
 
 Type: recall
 Q: What goes in a basic first aid kit?
 A: Dressings, tape, gloves, antiseptic and a CPR mask.
-Choices: Three of anything, like whistle blasts or fires. ; A life-threatening high body temperature with confusion.
+Choices: Boiling for one minute, filtering or chemical treatment. ; Stay calm, back away slowly and make yourself large.
 Why: Tailor to the trip. Food.
 
 Type: recall
 Q: Why leave a trip plan?
 A: Others can start a search if you are overdue.
-Choices: A life-threatening high body temperature with confusion. ; Freezing of body tissue, often fingers and toes.
+Choices: The angle between true and magnetic north. ; Cool under running water for 20 minutes.
 Why: It saves lives. Not needed.
 
 Type: explain

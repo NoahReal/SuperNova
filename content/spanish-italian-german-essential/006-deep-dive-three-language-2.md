@@ -65,49 +65,49 @@ German noun gender: Learn nouns with articles.
 Type: short
 Q: What does ciao mean?
 A: Hello and goodbye, informal.
-Choices: As ch in church. ; With strangers and in formal settings.
+Choices: Regional vocabulary and pronunciation differ. ; Frequent listening, speaking and spaced repetition.
 Why: It comes from a Venetian phrase meaning I'm your slave. Formal: buongiorno.
 
 Type: recall
 Q: How are Italian vowels pronounced?
 A: Each is pronounced clearly, with no diphthong reduction.
-Choices: They add emphasis and meaning to speech. ; Dots over a, o and u that change the vowel sound.
+Choices: Verbs split around the sentence, with the second verb at the end. ; -ar, -er and -ir verbs have different endings per person.
 Why: Stress is usually on the second to last syllable. Accents mark exceptions.
 
 Type: recall
 Q: What is the passato prossimo?
 A: The compound past tense, like ho mangiato.
-Choices: Many words share Latin roots, like nation and nación. ; They mark the start of a question or exclamation.
+Choices: They mark the start of a question or exclamation. ; They show stress and distinguish words like si and sí.
 Why: It uses avere or essere. Agreement with essere changes endings.
 
 Type: recall
 Q: Why are gestures important in Italian?
 A: They add emphasis and meaning to speech.
-Choices: They mark the start of a question or exclamation. ; They show stress and distinguish words like si and sí.
+Choices: A letter that stands for ss after long vowels. ; It is a rolled or trilled r.
 Why: Many gestures have set meanings. Gestures differ by region.
 
 Type: recall
 Q: What are umlauts in German?
 A: Dots over a, o and u that change the vowel sound.
-Choices: By joining nouns into one long word. ; They show stress and distinguish words like si and sí.
+Choices: They show stress and distinguish words like si and sí. ; They add emphasis and meaning to speech.
 Why: Ä, ö, ü. Ae, oe, ue replace them when needed.
 
 Type: recall
 Q: What is ß in German?
 A: A letter that stands for ss after long vowels.
-Choices: They mark the start of a question or exclamation. ; Dots over a, o and u that change the vowel sound.
+Choices: They mark the start of a question or exclamation. ; They show stress and distinguish words like si and sí.
 Why: Swiss German doesn't use it. Capital form exists.
 
 Type: recall
 Q: What is the German verb bracket?
 A: Verbs split around the sentence, with the second verb at the end.
-Choices: A letter that stands for ss after long vowels. ; They show stress and distinguish words like si and sí.
+Choices: By joining nouns into one long word. ; Each is pronounced clearly, with no diphthong reduction.
 Why: Ich habe das Buch gelesen. Listen for the end to get the meaning.
 
 Type: short
 Q: What are the three German genders?
 A: Masculine der, feminine die, neuter das.
-Choices: Tener: tengo veinte años, tengo hambre. ; With strangers and in formal settings.
+Choices: Tener: tengo veinte años, tengo hambre. ; Little strings.
 Why: Gender often has no logic. Learn nouns with articles.
 
 Type: explain

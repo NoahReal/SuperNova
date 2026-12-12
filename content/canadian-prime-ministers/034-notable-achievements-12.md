@@ -65,49 +65,49 @@ Justin Trudeau: Cannabis legalisation: Many policies span governments; this is t
 Type: short
 Q: Name two things Paul Martin is remembered for.
 A: Civil Marriage Act, Kelowna Accord
-Choices: Louis St. Laurent. ; R. B. Bennett.
+Choices: Alberta and Saskatchewan, Naval Service Act ; Canada Child Benefit, Cannabis legalisation
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Residential schools apology (delivered in 2008)?
 A: Stephen Harper.
-Choices: John Turner. ; John Abbott.
+Choices: Petro-Canada plan, Budget defeat ; Mark Carney.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to GST cut (lowered from 7 to 5 percent)?
 A: Stephen Harper.
-Choices: Kim Campbell. ; R. B. Bennett.
+Choices: John Abbott. ; Confederation, Canadian Pacific Railway
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Tax-Free Savings Account (launched in 2009)?
 A: Stephen Harper.
-Choices: Steadying the party, Senate PM ; Newfoundland joins, NATO
+Choices: Manitoba Schools Question, Cabinet revolt ; Joe Clark.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Federal Accountability Act (passed in 2006)?
 A: Stephen Harper.
-Choices: Maple Leaf flag, Medicare ; Mark Carney.
+Choices: Criminal Code, Bering Sea arbitration ; Lester B. Pearson.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Stephen Harper is remembered for.
 A: Residential schools apology, GST cut
-Choices: Arthur Meighen. ; Jean Chrétien.
+Choices: Wilfrid Laurier. ; Charles Tupper.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Canada Child Benefit (introduced in 2016)?
 A: Justin Trudeau.
-Choices: Arthur Meighen. ; Clarity Act, Kyoto Protocol
+Choices: Shortest term, Nova Scotia premier ; John A. Macdonald.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Cannabis legalisation (Cannabis Act in 2018)?
 A: Justin Trudeau.
-Choices: Mackenzie Bowell. ; John Turner.
+Choices: Newfoundland joins, NATO ; Canada Child Benefit, Cannabis legalisation
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

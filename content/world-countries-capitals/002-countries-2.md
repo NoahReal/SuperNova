@@ -43,52 +43,52 @@ Burundi: White diagonal cross with red and green, three red stars in a circle.
 Type: short
 Q: Which countrie fits this description: Became a republic in 2021, replacing the British monarch.
 A: Barbados
-Choices: India ; Czechia
+Choices: Mali ; Belarus
 
 Type: short
 Q: Which countrie fits this description: Landlocked, flat and heavily forested, closely tied to Russia.
 A: Belarus
-Choices: Madagascar ; Qatar
+Choices: Germany ; Ethiopia
 
 Type: short
 Q: Which countrie fits this description: Home of the EU and NATO headquarters, famous for chocolate, waffles and fries.
 A: Belgium
-Choices: Spain ; Yemen
+Choices: Barbados ; Denmark
 
 Type: short
 Q: Which countrie fits this description: Birthplace of the Vodun (voodoo) religion, Cotonou is the largest city.
 A: Benin
-Choices: Lesotho ; The Gambia
+Choices: United Arab Emirates ; Bangladesh
 
 Type: short
 Q: Which countrie fits this description: Himalayan kingdom that measures "Gross National Happiness" and is carbon-negative.
 A: Bhutan
-Choices: Marshall Islands ; Peru
+Choices: Nicaragua ; Malaysia
 
 Type: short
 Q: Which countrie fits this description: Mountainous Balkan country rebuilt after the 1990s war.
 A: Bosnia and Herzegovina
-Choices: Zimbabwe ; Ghana
+Choices: Mongolia ; Maldives
 
 Type: short
 Q: Which countrie fits this description: Home to the Okavango Delta and one of the world's biggest diamond producers.
 A: Botswana
-Choices: Burundi ; Panama
+Choices: Zimbabwe ; Ecuador
 
 Type: short
 Q: Which countrie fits this description: Fifth-largest country, with most of the Amazon rainforest, five-time World Cup winners.
 A: Brazil
-Choices: São Tomé and Príncipe ; Morocco
+Choices: Zambia ; Slovenia
 
 Type: short
 Q: Which countrie fits this description: Black Sea country where the Cyrillic alphabet developed.
 A: Bulgaria
-Choices: Papua New Guinea ; Czechia
+Choices: Bangladesh ; Honduras
 
 Type: short
 Q: Which countrie fits this description: Landlocked Sahel country whose name means "land of upright people."
 A: Burkina Faso
-Choices: Cabo Verde ; Iran
+Choices: Mauritius ; Guinea
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Barbados, Belarus, Belgium, Belize).

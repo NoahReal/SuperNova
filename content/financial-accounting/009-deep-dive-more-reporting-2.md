@@ -53,37 +53,37 @@ Consolidation: Hides segment detail.
 Type: short
 Q: What does debt-to-equity measure?
 A: Financial leverage.
-Choices: Operating, investing and financing. ; Investors need timely information.
+Choices: Net income divided by shareholders' equity. ; Investors need timely information.
 Why: High ratios mean more risk. Industry norms vary.
 
 Type: short
 Q: What is ROE?
 A: Net income divided by shareholders' equity.
-Choices: Whether statements are fairly presented. ; Operating, investing and financing.
+Choices: Operating, investing and financing. ; Whether statements are fairly presented.
 Why: DuPont breaks it into margin, turnover and leverage. Leverage can inflate it.
 
 Type: short
 Q: What are the three cash flow categories?
 A: Operating, investing and financing.
-Choices: Financial leverage. ; Whether statements are fairly presented.
+Choices: Whether statements are fairly presented. ; Financial leverage.
 Why: Reconciles net income to cash. Profit does not equal cash.
 
 Type: recall
 Q: When is a contingent liability recorded?
 A: When loss is probable and can be estimated.
-Choices: Accounting and tax rules recognise income and expenses at different times. ; Most leases now appear on the balance sheet.
+Choices: Accrual records when earned or incurred, not when cash moves. ; How often inventory is sold and replaced.
 Why: Otherwise disclosed in notes. Judgement involved.
 
 Type: recall
 Q: What is low-quality earnings?
 A: Profits boosted by accounting choices or one-offs.
-Choices: When control of goods or services passes to the customer. ; Accrual records when earned or incurred, not when cash moves.
+Choices: Most leases now appear on the balance sheet. ; Accrual records when earned or incurred, not when cash moves.
 Why: Compare to cash flow. Hard to spot.
 
 Type: recall
 Q: What is consolidated reporting?
 A: Combining a parent and its subsidiaries as one entity.
-Choices: How often inventory is sold and replaced. ; Accrual records when earned or incurred, not when cash moves.
+Choices: When control of goods or services passes to the customer. ; Public companies use IFRS, private companies may use ASPE, which is simpler.
 Why: Eliminates intercompany items. Hides segment detail.
 
 Type: explain

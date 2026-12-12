@@ -68,49 +68,49 @@ Divisibility 9: Using last two digits.
 Type: recall
 Q: What is a prime number?
 A: A number greater than 1 with only two factors, 1 and itself.
-Choices: Two sides and the included angle equal makes triangles congruent. ; By showing a product of primes plus one has a new prime factor.
+Choices: a to the power m plus n. ; When its digits sum to a multiple of 9.
 Why: Two is the only even prime. Calling 1 prime.
 
 Type: recall
 Q: What is a composite number?
 A: A number with more than two factors.
-Choices: Arithmetic where values wrap around a modulus. ; a to the power m plus n.
+Choices: Use prime factors or the Euclidean algorithm. ; A number equal to the sum of its proper divisors, like 6.
 Why: Nine is composite. Calling primes composite.
 
 Type: recall
 Q: What does the fundamental theorem of arithmetic say?
 A: Every integer above 1 factors uniquely into primes.
-Choices: If p is prime and a not divisible by p, a^(p-1) is 1 mod p. ; Any side is less than the sum of the other two.
+Choices: Two sides and the included angle equal makes triangles congruent. ; A number greater than 1 with only two factors, 1 and itself.
 Why: It underpins number theory. Allowing many factorizations.
 
 Type: recall
 Q: How do you find the GCD?
 A: Use prime factors or the Euclidean algorithm.
-Choices: When its digits sum to a multiple of 9. ; A number with more than two factors.
+Choices: A number with more than two factors. ; The average of x values and the average of y values.
 Why: It is the largest common divisor. Using the LCM.
 
 Type: short
 Q: What is the LCM of 4 and 6?
 A: 12.
-Choices: Repeated division with remainders until zero. ; (x minus 3)(x plus 3).
+Choices: y equals mx plus b. ; (n minus 2) times 180 degrees.
 Why: It is the smallest common multiple. Giving 24.
 
 Type: short
 Q: What is the Euclidean algorithm?
 A: Repeated division with remainders until zero.
-Choices: (x minus 3)(x plus 3). ; 180 degrees.
+Choices: 1 divided by a^n. ; Four-thirds pi r cubed.
 Why: The last non-zero remainder is the GCD. Adding numbers.
 
 Type: recall
 Q: When is a number divisible by 3?
 A: When its digits sum to a multiple of 3.
-Choices: A number greater than 1 with only two factors, 1 and itself. ; x equals negative b plus or minus the square root of b squared minus 4ac, over 2a.
+Choices: By showing a product of primes plus one has a new prime factor. ; Two sides and the included angle equal makes triangles congruent.
 Why: It is a quick test. Using last digit.
 
 Type: recall
 Q: When is a number divisible by 9?
 A: When its digits sum to a multiple of 9.
-Choices: Arithmetic where values wrap around a modulus. ; The average of x values and the average of y values.
+Choices: Arithmetic where values wrap around a modulus. ; A number equal to the sum of its proper divisors, like 6.
 Why: It extends the rule for 3. Using last two digits.
 
 Type: explain

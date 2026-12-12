@@ -43,52 +43,52 @@ Wallonia: French-speaking southern Belgium.
 Type: short
 Q: Which nature & landmark fits this description: Treeless grassland of Ukraine and southern Russia.
 A: Steppe
-Choices: Caspian Sea ; Loire
+Choices: Faroe Islands ; Arctic Ocean (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: Northern coniferous forest of Scandinavia, Finland and Russia.
 A: Taiga (Europe)
-Choices: Kola Peninsula ; Norwegian fjords
+Choices: Douro ; Meseta Central
 
 Type: short
 Q: Which nature & landmark fits this description: Treeless Arctic zone of Lapland and northern Russia.
 A: Tundra (Europe)
-Choices: Skagerrak and Kattegat ; Ben Nevis
+Choices: Carpathian Mountains ; Hagia Sophia
 
 Type: short
 Q: Which nature & landmark fits this description: Belgium, the Netherlands and Luxembourg.
 A: Low Countries
-Choices: Tyrrhenian Sea ; Ebro
+Choices: Iberia ; Louvre
 
 Type: short
 Q: Which nature & landmark fits this description: Economic union of Belgium, the Netherlands and Luxembourg.
 A: Benelux
-Choices: Eiffel Tower ; Loire
+Choices: Norwegian fjords ; Guadalquivir
 
 Type: short
 Q: Which nature & landmark fits this description: Spain, Portugal, Andorra and Gibraltar.
 A: Iberia
-Choices: Strait of Gibraltar ; Volga
+Choices: Mid-Atlantic Ridge ; Giant's Causeway
 
 Type: short
 Q: Which nature & landmark fits this description: Mediterranean coast from Nice to Genoa.
 A: Riviera
-Choices: Wallachian Plain ; Camargue
+Choices: Pindus Mountains ; Sea of Azov
 
 Type: short
 Q: Which nature & landmark fits this description: Germany's former coal and steel heartland.
 A: Ruhr
-Choices: Strait of Gibraltar ; Pennines
+Choices: Ebro ; Riviera
 
 Type: short
 Q: Which nature & landmark fits this description: Region with its own ancient language, Euskara.
 A: Basque Country
-Choices: Kola Peninsula ; Alpine passes
+Choices: Don ; Oder
 
 Type: short
 Q: Which nature & landmark fits this description: Dutch-speaking northern Belgium.
 A: Flanders
-Choices: NATO ; Po
+Choices: Pompeii ; Brittany
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Steppe, Taiga (Europe), Tundra (Europe), Lapland).

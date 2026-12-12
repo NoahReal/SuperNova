@@ -56,37 +56,37 @@ Content delivery networks: Cache invalidation is hard and CDN outages knock out 
 Type: recall
 Q: Why does the internet split messages into packets?
 A: Small packets can take different routes and share links efficiently.
-Choices: It translates names like example.com into IP addresses. ; Fibre-optic cables on the seabed carry about 95% of international data.
+Choices: TLS encrypts traffic after a handshake that verifies the server's certificate. ; It translates names like example.com into IP addresses.
 Why: Routers forward each packet independently, so no dedicated circuit is needed. Packets can arrive out of order or be lost, so protocols like TCP add reordering and retransmission.
 
 Type: recall
 Q: What does DNS do?
 A: It translates names like example.com into IP addresses.
-Choices: Fibre-optic cables on the seabed carry about 95% of international data. ; Small packets can take different routes and share links efficiently.
+Choices: TLS encrypts traffic after a handshake that verifies the server's certificate. ; CDNs cache copies near users, reducing distance and load.
 Why: A hierarchy of resolvers and name servers caches answers. DNS attacks and outages can make sites unreachable even if servers are up.
 
 Type: recall
 Q: How does most intercontinental internet traffic travel?
 A: Fibre-optic cables on the seabed carry about 95% of international data.
-Choices: Frequency reuse across cells serves many users with limited spectrum. ; TLS encrypts traffic after a handshake that verifies the server's certificate.
+Choices: Small packets can take different routes and share links efficiently. ; Frequency reuse across cells serves many users with limited spectrum.
 Why: Light pulses in glass fibre carry vast bandwidth with low loss. Cables are vulnerable to anchors, quakes and sabotage, and landing points are chokepoints.
 
 Type: recall
 Q: Why are cellular networks built from cells?
 A: Frequency reuse across cells serves many users with limited spectrum.
-Choices: CDNs cache copies near users, reducing distance and load. ; It translates names like example.com into IP addresses.
+Choices: Fibre-optic cables on the seabed carry about 95% of international data. ; Small packets can take different routes and share links efficiently.
 Why: Low-power towers reuse the same frequencies in non-adjacent cells. Dense areas need more cells, and higher 5G frequencies reach shorter distances.
 
 Type: recall
 Q: How does HTTPS protect your data?
 A: TLS encrypts traffic after a handshake that verifies the server's certificate.
-Choices: Fibre-optic cables on the seabed carry about 95% of international data. ; Frequency reuse across cells serves many users with limited spectrum.
+Choices: It translates names like example.com into IP addresses. ; Frequency reuse across cells serves many users with limited spectrum.
 Why: Public-key cryptography establishes a shared secret without sending it. Phishing sites can have valid certificates, and users trust the lock too much.
 
 Type: recall
 Q: Why are popular sites fast globally?
 A: CDNs cache copies near users, reducing distance and load.
-Choices: Small packets can take different routes and share links efficiently. ; TLS encrypts traffic after a handshake that verifies the server's certificate.
+Choices: Frequency reuse across cells serves many users with limited spectrum. ; Small packets can take different routes and share links efficiently.
 Why: Light speed in fibre makes distance cost latency. Cache invalidation is hard and CDN outages knock out many sites.
 
 Type: explain

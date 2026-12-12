@@ -53,37 +53,37 @@ Analyst: Signs deals.
 Type: short
 Q: What is a syndicated loan?
 A: A loan shared among several lenders.
-Choices: Testing everything is impractical. ; Short-term financing until long-term funds arrive.
+Choices: Commercial and investment banking. ; Short-term financing until long-term funds arrive.
 Why: Spreads risk. Single.
 
 Type: short
 Q: What is a bridge loan?
 A: Short-term financing until long-term funds arrive.
-Choices: Assumption the entity will continue operating. ; An offer made without board approval.
+Choices: Assumption the entity will continue operating. ; Builds models and decks.
 Why: Temporary. Mortgage.
 
 Type: short
 Q: What do traders do?
 A: Make markets and execute client orders.
-Choices: Builds models and decks. ; Fair except for a specific issue.
+Choices: Debt for highly indebted borrowers. ; Advises on deals and raises capital.
 Why: Liquidity. Advise.
 
 Type: short
 Q: What does equity research do?
 A: Analyzes companies and issues recommendations.
-Choices: Statements are materially misstated. ; Deloitte, PwC, EY and KPMG.
+Choices: Procedures verifying balances and transactions. ; Short-term financing until long-term funds arrive.
 Why: Chinese walls. Underwrites.
 
 Type: short
 Q: What is a Chinese wall?
 A: An information barrier between departments.
-Choices: Investigating a target before a deal. ; Investigating financial records for fraud.
+Choices: Short-term financing until long-term funds arrive. ; Procedures checking controls operate effectively.
 Why: Prevents conflicts. Open.
 
 Type: short
 Q: What does a junior banker do?
 A: Builds models and decks.
-Choices: Commercial and investment banking. ; Presentations to investors before pricing.
+Choices: Assumption the entity will continue operating. ; Commercial and investment banking.
 Why: Long hours. Signs deals.
 
 Type: explain

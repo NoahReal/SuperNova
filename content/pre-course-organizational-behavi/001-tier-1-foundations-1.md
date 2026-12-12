@@ -61,7 +61,7 @@ Why: Used in selection and performance topics. Confusing them with MBTI types.
 Type: recall
 Q: What is the fundamental attribution error?
 A: Overweighting personality and underweighting situation when explaining others' behaviour.
-Choices: A team has interdependent work and shared accountability. ; How individuals, groups and structure affect behaviour inside organizations.
+Choices: How individuals, groups and structure affect behaviour inside organizations. ; A team has interdependent work and shared accountability.
 Why: Perception topics test it. Blaming people instead of context.
 
 Type: short

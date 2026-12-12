@@ -31,42 +31,42 @@ Albert Pujols: One of four players with 700 home runs.
 Type: short
 Q: Which people fits this description: Record 5,714 strikeouts and 7 no-hitters.
 A: Nolan Ryan
-Choices: Cito Gaston ; Jackson Chourio
+Choices: Roger Clemens ; Tarik Skubal
 
 Type: short
 Q: Which people fits this description: Dominant lefty who retired at 30.
 A: Sandy Koufax
-Choices: Pat Murphy ; Aaron Judge
+Choices: Hank Aaron ; Gunnar Henderson
 
 Type: short
 Q: Which people fits this description: 6-foot-10 "Big Unit."
 A: Randy Johnson
-Choices: José Bautista ; Justin Morneau
+Choices: Miguel Cabrera ; Mike Piazza
 
 Type: short
 Q: Which people fits this description: Montreal Expos and Red Sox ace.
 A: Pedro Martínez
-Choices: Gunnar Henderson ; Paul Skenes
+Choices: Cito Gaston ; Jackson Chourio
 
 Type: short
 Q: Which people fits this description: Control artist with 4 straight Cy Youngs.
 A: Greg Maddux
-Choices: Joe DiMaggio ; Pedro Martínez
+Choices: Pat Murphy ; Aaron Judge
 
 Type: short
 Q: Which people fits this description: First unanimous Hall of Famer, famous cutter.
 A: Mariano Rivera
-Choices: Greg Maddux ; Clayton Kershaw
+Choices: José Bautista ; Justin Morneau
 
 Type: short
 Q: Which people fits this description: "Big Papi," clutch hero who ended Boston's curse.
 A: David Ortiz
-Choices: John Schneider ; Cal Quantrill
+Choices: Gunnar Henderson ; Paul Skenes
 
 Type: short
 Q: Which people fits this description: One of four players with 700 home runs.
 A: Albert Pujols
-Choices: Ty Cobb ; Bo Bichette
+Choices: Joe DiMaggio ; Pedro Martínez
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nolan Ryan, Sandy Koufax, Randy Johnson, Pedro Martínez).

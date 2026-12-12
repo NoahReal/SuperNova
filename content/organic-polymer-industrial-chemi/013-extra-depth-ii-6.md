@@ -59,43 +59,43 @@ Concrete chemistry: Drying.
 Type: recall
 Q: Why use protecting groups?
 A: To shield a functional group during a reaction.
-Choices: An atom group giving a molecule characteristic reactions. ; A compound of hydrogen and carbon only.
+Choices: A compound with a nitrogen group derived from ammonia. ; An atom group giving a molecule characteristic reactions.
 Why: Synthesis. Colour.
 
 Type: recall
 Q: What does NMR reveal?
 A: The structure of molecules via hydrogen environments.
-Choices: Compounds with the same formula but different structure. ; A system shifts to counteract imposed change.
+Choices: Compounds from acids and alcohols, often fruity. ; An atom group giving a molecule characteristic reactions.
 Why: Analysis. Mass.
 
 Type: short
 Q: What does mass spectrometry measure?
 A: Mass-to-charge ratio of ions.
-Choices: Saponification of fats with a base. ; Pipes and building materials.
+Choices: One enantiomer was harmful. ; Linking small monomers into long chains.
 Why: Identification. Colour.
 
 Type: short
 Q: What are petrochemicals?
 A: Chemicals derived from oil and gas.
-Choices: Linking small monomers into long chains. ; One enantiomer was harmful.
+Choices: Linking small monomers into long chains. ; Hydration reactions with water.
 Why: Plastics. Metals.
 
 Type: short
 Q: Why is ethylene a key feedstock?
 A: It builds many plastics and chemicals.
-Choices: One microbes can break down. ; Hydrocarbons with a triple bond.
+Choices: One enantiomer was harmful. ; Linking small monomers into long chains.
 Why: Largest. Minor.
 
 Type: recall
 Q: What are ammonium nitrate's risks?
 A: It is an oxidizer that can explode.
-Choices: A ring of six carbons with delocalized electrons. ; A compound of hydrogen and carbon only.
+Choices: To shield a functional group during a reaction. ; A polymer plus small molecules like water.
 Why: Beirut 2020. Safe.
 
 Type: short
 Q: What makes cement set?
 A: Hydration reactions with water.
-Choices: One enantiomer was harmful. ; Drink bottles and fibres.
+Choices: It builds many plastics and chemicals. ; Heating rubber with sulphur for strength.
 Why: Curing. Drying.
 
 Type: explain

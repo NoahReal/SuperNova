@@ -30,37 +30,37 @@ Emily Dickinson: Reclusive poet with unconventional short poems.
 Type: short
 Q: Which author fits this description: Greatest writer in English, 39 plays and 154 sonnets, coined hundreds of words.
 A: William Shakespeare
-Choices: Chinua Achebe ; J. K. Rowling
+Choices: James Joyce ; Haruki Murakami
 
 Type: short
 Q: Which author fits this description: Witty novels of manners: Pride and Prejudice, Emma.
 A: Jane Austen
-Choices: George Orwell ; Agatha Christie
+Choices: Agatha Christie ; Mordecai Richler
 
 Type: short
 Q: Which author fits this description: Social novels: Oliver Twist, A Christmas Carol.
 A: Charles Dickens
-Choices: Alice Munro ; Leo Tolstoy
+Choices: Fyodor Dostoevsky ; Chinua Achebe
 
 Type: short
 Q: Which author fits this description: War and Peace, Anna Karenina.
 A: Leo Tolstoy
-Choices: Agatha Christie ; Ernest Buckler and Hugh MacLennan
+Choices: Alice Munro ; Agatha Christie
 
 Type: short
 Q: Which author fits this description: Crime and Punishment, The Brothers Karamazov.
 A: Fyodor Dostoevsky
-Choices: J. R. R. Tolkien ; Stephen King
+Choices: Ernest Hemingway ; Haruki Murakami
 
 Type: short
 Q: Which author fits this description: Tom Sawyer, Huckleberry Finn, humourist.
 A: Mark Twain
-Choices: Chinua Achebe ; F. Scott Fitzgerald
+Choices: Oscar Wilde ; Alistair MacLeod
 
 Type: short
 Q: Which author fits this description: Reclusive poet with unconventional short poems.
 A: Emily Dickinson
-Choices: William Shakespeare ; Farley Mowat
+Choices: Farley Mowat ; Mark Twain
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (William Shakespeare, Jane Austen, Charles Dickens, Leo Tolstoy).

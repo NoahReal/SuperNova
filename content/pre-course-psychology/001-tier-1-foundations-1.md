@@ -62,43 +62,43 @@ Cognitive bias: Assuming biases only affect other people.
 Type: recall
 Q: Why do psychologists use experiments with a control group?
 A: To isolate whether the manipulated factor causes a change by comparing with a group that did not get it.
-Choices: The question of how much genes versus environment shape behaviour. ; Sensory memory, short-term or working memory, and long-term memory.
+Choices: It gives each person an equal chance of being picked, so results generalise to the population. ; Sensory memory, short-term or working memory, and long-term memory.
 Why: Every research-method question in the course turns on this logic. Concluding cause from a plain correlation.
 
 Type: recall
 Q: What is an operational definition?
 A: A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
-Choices: Sensory memory, short-term or working memory, and long-term memory. ; A systematic pattern of deviation from rational judgement.
+Choices: Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one. ; It gives each person an equal chance of being picked, so results generalise to the population.
 Why: Findings only compare if variables are measured the same way. Studying vague ideas such as happiness without saying how they are measured.
 
 Type: recall
 Q: Why does a random sample matter?
 A: It gives each person an equal chance of being picked, so results generalise to the population.
-Choices: Sensory memory, short-term or working memory, and long-term memory. ; The question of how much genes versus environment shape behaviour.
+Choices: A systematic pattern of deviation from rational judgement. ; The question of how much genes versus environment shape behaviour.
 Why: Explains why many classic findings are questioned. Using a convenient group such as psychology students and generalising to everyone.
 
 Type: recall
 Q: What is the nature-nurture debate?
 A: The question of how much genes versus environment shape behaviour.
-Choices: A systematic pattern of deviation from rational judgement. ; To isolate whether the manipulated factor causes a change by comparing with a group that did not get it.
+Choices: A systematic pattern of deviation from rational judgement. ; It gives each person an equal chance of being picked, so results generalise to the population.
 Why: Almost every topic is framed as gene-environment interplay. Treating it as either-or instead of interaction.
 
 Type: recall
 Q: What is classical conditioning?
 A: Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one.
-Choices: A systematic pattern of deviation from rational judgement. ; A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
+Choices: The question of how much genes versus environment shape behaviour. ; A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
 Why: Pavlov and Skinner are exam staples. Mixing it up with operant conditioning, which uses consequences.
 
 Type: recall
 Q: What are the three memory stages?
 A: Sensory memory, short-term or working memory, and long-term memory.
-Choices: Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one. ; To isolate whether the manipulated factor causes a change by comparing with a group that did not get it.
+Choices: Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one. ; A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
 Why: Later topics build on how information moves between stages. Thinking memory is a single store.
 
 Type: recall
 Q: What is a cognitive bias?
 A: A systematic pattern of deviation from rational judgement.
-Choices: The question of how much genes versus environment shape behaviour. ; Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one.
+Choices: A precise, measurable way of defining a concept for study, like measuring stress by cortisol level. ; Sensory memory, short-term or working memory, and long-term memory.
 Why: Appears in decision making, social and clinical topics. Assuming biases only affect other people.
 
 Type: explain

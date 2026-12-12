@@ -65,49 +65,49 @@ Kanji: Thinking it is phonetic.
 Type: short
 Q: How do you say thank you in Japanese?
 A: Arigato (ありがとう).
-Choices: Marhaba (مرحبا). ; Oyasumi nasai (おやすみなさい).
+Choices: Onegaishimasu (お願いします). ; Watashi wa (name) desu.
 Why: Add gozaimasu for politeness. Using only the casual form with elders.
 
 Type: short
 Q: How do you say good morning in Japanese?
 A: Ohayo gozaimasu (おはようございます).
-Choices: Marhaba (مرحبا). ; Semitic, shared with Hebrew.
+Choices: Ichi, ni, san (一, 二, 三). ; Marhaba (مرحبا).
 Why: Polite morning greeting. Using konnichiwa.
 
 Type: short
 Q: How do you say good night in Japanese?
 A: Oyasumi nasai (おやすみなさい).
-Choices: They reflect relationships and respect. ; Wa alaykum as-salam (وعليكم السلام).
+Choices: Ni hao (你好). ; Itadakimasu (いただきます).
 Why: Used before bed. Using it as a greeting.
 
 Type: short
 Q: How do you say excuse me or sorry in Japanese?
 A: Sumimasen (すみません).
-Choices: Oyasumi nasai (おやすみなさい). ; Konnichiwa (こんにちは).
+Choices: Hai (はい) and iie (いいえ). ; Yi, er, san (一, 二, 三).
 Why: Handy for attention and apologies. Using only gomen nasai.
 
 Type: short
 Q: What three scripts does Japanese use?
 A: Hiragana, katakana and kanji.
-Choices: Hai (はい) and iie (いいえ). ; Social relationships shape speech levels.
+Choices: Onegaishimasu (お願いします). ; Mizu (水).
 Why: Each has a role. Thinking there is only one.
 
 Type: short
 Q: What is hiragana used for?
 A: Native words and grammar endings.
-Choices: Qing (请). ; Yi, er, san (一, 二, 三).
+Choices: Watashi (私). ; Ma' (ماء).
 Why: It is the first script to learn. Using it for foreign words.
 
 Type: short
 Q: What is katakana used for?
 A: Foreign loanwords and emphasis.
-Choices: Ni hao (你好). ; Ni hao ma (你好吗).
+Choices: Na'am (نعم) and la (لا). ; Arigato (ありがとう).
 Why: Menus show it. Mixing with hiragana.
 
 Type: short
 Q: What is kanji?
 A: Characters borrowed from Chinese for meaning.
-Choices: Hanzi. ; Shui (水).
+Choices: Itadakimasu (いただきます). ; Right to left.
 Why: It carries vocabulary. Thinking it is phonetic.
 
 Type: explain

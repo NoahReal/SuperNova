@@ -53,37 +53,37 @@ Pulley: Gaining energy.
 Type: recall
 Q: What is friction?
 A: A force resisting relative motion between surfaces.
-Choices: Liquid rising in narrow tubes due to adhesion and cohesion. ; Air scatters blue light more than red.
+Choices: Reduces the force needed by increasing rope length. ; It lowers the freezing point of water.
 Why: It makes heat. Saying it only slows.
 
 Type: recall
 Q: What is inertia?
 A: An object's resistance to changes in motion.
-Choices: A buildup of electric charge from friction. ; No, all fall at the same rate.
+Choices: It lowers the freezing point of water. ; Air scatters blue light more than red.
 Why: Mass measures it. Calling it force.
 
 Type: short
 Q: What is momentum?
 A: Mass times velocity.
-Choices: They extend stopping time, reducing force. ; It ferments sugar, producing carbon dioxide.
+Choices: About 2. ; Sound reflected back from a surface.
 Why: It is conserved in collisions. Using mass alone.
 
 Type: short
 Q: Why do seatbelts save lives?
 A: They extend stopping time, reducing force.
-Choices: Lower pressure lowers boiling point. ; It ferments sugar, producing carbon dioxide.
+Choices: It reverses front to back. ; Conduction, convection and radiation.
 Why: Force is impulse over time. Saying they stop speed.
 
 Type: short
 Q: What does a lever do?
 A: Trades force for distance.
-Choices: Bends light to enlarge the image. ; It releases carbon dioxide.
+Choices: It conducts heat away faster. ; Voltage is shared among them.
 Why: Longer arms give more force. Creating energy.
 
 Type: recall
 Q: What does a pulley system do?
 A: Reduces the force needed by increasing rope length.
-Choices: It needs a medium to travel through. ; It lowers the freezing point of water.
+Choices: The acidity or alkalinity of a solution. ; An object's resistance to changes in motion.
 Why: Work stays equal. Gaining energy.
 
 Type: explain

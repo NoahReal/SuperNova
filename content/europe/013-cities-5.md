@@ -31,42 +31,42 @@ Marseille: France's oldest city and Mediterranean port.
 Type: short
 Q: Which citie fits this description: Russian capital with the Kremlin and Red Square.
 A: Moscow
-Choices: Nice ; Strasbourg
+Choices: Oslo ; London
 
 Type: short
 Q: Which citie fits this description: Russia's imperial former capital with the Hermitage museum.
 A: Saint Petersburg
-Choices: Venice ; Edinburgh
+Choices: The Hague ; Berlin
 
 Type: short
 Q: Which citie fits this description: Ukraine's capital on the Dnipro River.
 A: Kyiv
-Choices: Istanbul ; London
+Choices: Rome ; Liverpool
 
 Type: short
 Q: Which citie fits this description: Industrial Revolution city, home of two big football clubs.
 A: Manchester
-Choices: Stockholm ; Liverpool
+Choices: Seville ; Paris
 
 Type: short
 Q: Which citie fits this description: Port city, home of the Beatles.
 A: Liverpool
-Choices: Naples ; Helsinki
+Choices: Frankfurt ; Bucharest
 
 Type: short
 Q: Which citie fits this description: Scotland's largest city.
 A: Glasgow
-Choices: Seville ; Vilnius
+Choices: Frankfurt ; Rome
 
 Type: short
 Q: Which citie fits this description: France's gastronomic capital.
 A: Lyon
-Choices: Reykjavík ; Oslo
+Choices: Moscow ; Florence
 
 Type: short
 Q: Which citie fits this description: France's oldest city and Mediterranean port.
 A: Marseille
-Choices: Edinburgh ; Brussels
+Choices: Frankfurt ; Edinburgh
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moscow, Saint Petersburg, Kyiv, Manchester).

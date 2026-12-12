@@ -57,37 +57,37 @@ Payback period: Ignoring cash flows after payback and the time value of money.
 Type: recall
 Q: What is a transfer price?
 A: The price one division charges another for goods or services within the same company.
-Choices: A fixed cost stays the same in total as activity changes within a relevant range, a variable cost changes in total in proportion to activity. ; Expenses are recorded in the same period as the revenues they helped earn.
+Choices: When the price exceeds the relevant incremental cost and there is spare capacity. ; The difference between actual cost and the planned standard cost.
 Why: It affects divisional profit and incentives. Setting it without thinking about overall company profit.
 
 Type: recall
 Q: What does a balanced scorecard add to financial measures?
 A: Customer, internal process and learning and growth perspectives.
-Choices: Overhead is assigned using several cost drivers linked to activities, not one broad base. ; The amount by which actual or budgeted sales exceed break-even sales.
+Choices: A direct cost can be traced to a product or job, an indirect cost is shared and must be allocated. ; Operating income minus a required return on invested assets.
 Why: It links strategy to non-financial drivers. Using many measures without linking them to strategy.
 
 Type: recall
 Q: What are the three components of product cost in manufacturing?
 A: Direct materials, direct labour and manufacturing overhead.
-Choices: Accounts receivable rises and revenue is recognised, but no cash has arrived. ; The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.
+Choices: A fixed cost stays the same in total as activity changes within a relevant range, a variable cost changes in total in proportion to activity. ; The time needed to recover the initial investment from cash inflows.
 Why: They flow through work in process to finished goods and cost of goods sold. Treating selling and administrative costs as product costs.
 
 Type: recall
 Q: How does variable costing differ from absorption costing?
 A: Variable costing treats fixed manufacturing overhead as a period cost, absorption puts it into inventory.
-Choices: The amount by which actual or budgeted sales exceed break-even sales. ; A high proportion of fixed costs, so profit swings more than sales when volume changes.
+Choices: Fixed costs divided by contribution margin per unit. ; Overhead is assigned using several cost drivers linked to activities, not one broad base.
 Why: It explains why profit differs when inventory changes. Forgetting that absorption can inflate profit by building inventory.
 
 Type: recall
 Q: What does a positive net present value indicate?
 A: The project earns more than the required rate of return, so it adds value.
-Choices: Estimated total overhead divided by estimated total allocation base such as direct labour hours. ; Customer, internal process and learning and growth perspectives.
+Choices: Actual results improved operating income compared with the standard or budget. ; Direct materials, direct labour and manufacturing overhead.
 Why: NPV discounts future cash flows to today. Using accounting profit instead of cash flows.
 
 Type: recall
 Q: What does the payback period measure?
 A: The time needed to recover the initial investment from cash inflows.
-Choices: Revenue minus cost of goods sold, often shown as a percentage of revenue. ; A fixed cost stays the same in total as activity changes within a relevant range, a variable cost changes in total in proportion to activity.
+Choices: A flexible budget adjusts to the actual activity level, a static budget stays fixed at the planned level. ; Fixed costs divided by contribution margin per unit.
 Why: It is a simple liquidity and risk screen. Ignoring cash flows after payback and the time value of money.
 
 Type: explain

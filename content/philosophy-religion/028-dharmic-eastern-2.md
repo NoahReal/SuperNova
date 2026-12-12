@@ -29,37 +29,37 @@ Golden Temple (Harmandir Sahib): Holiest site, in Amritsar; famous free kitchen 
 Type: short
 Q: Which dharmic & eastern fits this description: Devotion to the Goddess (Devi, Durga, Kali).
 A: Shaktism
-Choices: Vaishnavism ; Golden Temple (Harmandir Sahib)
+Choices: Varanasi and the Ganges ; Digambara and Svetambara
 
 Type: short
 Q: Which dharmic & eastern fits this description: Worship of five deities equally, Advaita philosophy.
 A: Smartism
-Choices: Trimurti ; Mahayana
+Choices: Shaivism ; Mahayana
 
 Type: short
 Q: Which dharmic & eastern fits this description: Brahma the creator, Vishnu the preserver, Shiva the destroyer.
 A: Trimurti
-Choices: Vaishnavism ; Smartism
+Choices: Vaishnavism ; Mahayana
 
 Type: short
 Q: Which dharmic & eastern fits this description: Holiest city and river.
 A: Varanasi and the Ganges
-Choices: Mahayana ; Smartism
+Choices: Vaishnavism ; Theravada
 
 Type: short
 Q: Which dharmic & eastern fits this description: "Sky-clad" monks who wear nothing vs "white-clad" monks.
 A: Digambara and Svetambara
-Choices: Shaivism ; Pure Land
+Choices: Five Ks ; Smartism
 
 Type: short
 Q: Which dharmic & eastern fits this description: Kesh (uncut hair), kara (steel bracelet), kanga (comb), kachera (undergarment), kirpan (small blade).
 A: Five Ks
-Choices: Theravada ; Vaishnavism
+Choices: Vaishnavism ; Trimurti
 
 Type: short
 Q: Which dharmic & eastern fits this description: Holiest site, in Amritsar, famous free kitchen (langar).
 A: Golden Temple (Harmandir Sahib)
-Choices: Zen ; Theravada
+Choices: Five Ks ; Zen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shaktism, Smartism, Trimurti, Varanasi and the Ganges).

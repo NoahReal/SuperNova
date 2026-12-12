@@ -69,49 +69,49 @@ Misinformation effect: Trusting vivid memories.
 Type: short
 Q: What did Bandura's Bobo doll study show?
 A: Children imitate observed aggression.
-Choices: Planning, decision making and impulse control. ; Roughly four to seven chunks briefly.
+Choices: Meaningful processing and elaboration. ; Planning, decision making and impulse control.
 Why: People learn by watching models. Saying learning needs direct reward.
 
 Type: short
 Q: What are the three memory stages?
 A: Sensory, short-term (working) and long-term.
-Choices: Roughly four to seven chunks briefly. ; Both shape traits in combination.
+Choices: Forms new long-term memories. ; Favouring information that supports existing beliefs.
 Why: Encoding moves information along. Calling short term unlimited.
 
 Type: short
 Q: How much can working memory hold?
 A: Roughly four to seven chunks briefly.
-Choices: Autonomy, competence and relatedness. ; The outcome that is measured.
+Choices: The outcome that is measured. ; Autonomy, competence and relatedness.
 Why: It limits learning. Believing it holds dozens.
 
 Type: short
 Q: What strengthens encoding?
 A: Meaningful processing and elaboration.
-Choices: Memory fades quickly without review. ; Both shape traits in combination.
+Choices: Children imitate observed aggression. ; Memory fades quickly without review.
 Why: Deep processing beats rote. Rereading only.
 
 Type: recall
 Q: Why is testing yourself effective?
 A: Retrieval practice strengthens memory more than rereading.
-Choices: By symptoms, duration and distress using standard criteria. ; Doing something for its own interest or enjoyment.
+Choices: The scientific study of behaviour and mental processes. ; Many people obey authority even when harming others.
 Why: It underlies spaced review. Preferring passive review.
 
 Type: recall
 Q: What is the spacing effect?
 A: Spaced practice beats massed cramming for long-term retention.
-Choices: By symptoms, duration and distress using standard criteria. ; The belief that abilities can be developed.
+Choices: Cells that fire when performing and when observing an action. ; Neither participants nor researchers know who gets the treatment.
 Why: It guides study plans. Cramming the night before.
 
 Type: short
 Q: What did Ebbinghaus show?
 A: Memory fades quickly without review.
-Choices: Sensation detects stimuli, perception interprets them. ; Meaningful processing and elaboration.
+Choices: The factor the researcher manipulates. ; Planning, decision making and impulse control.
 Why: Review timing matters. Assuming forgetting is linear.
 
 Type: recall
 Q: What is the misinformation effect?
 A: Later information can distort memory of an event.
-Choices: How early bonds with caregivers shape development. ; The discomfort of holding conflicting beliefs or actions.
+Choices: Many people obey authority even when harming others. ; The mind categorizes groups to save effort, creating generalizations.
 Why: It affects eyewitness testimony. Trusting vivid memories.
 
 Type: explain

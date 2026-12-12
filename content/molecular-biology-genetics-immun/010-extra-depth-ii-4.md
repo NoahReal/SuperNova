@@ -65,49 +65,49 @@ T cells: Antibodies.
 Type: recall
 Q: What is CRISPR?
 A: A gene-editing tool using guided Cas9 cuts.
-Choices: Genes close on a chromosome inherited together. ; Cells that can become other cell types.
+Choices: Heritable changes in gene expression without altering DNA. ; Genes close on a chromosome inherited together.
 Why: Precise. Vaccine.
 
 Type: short
 Q: What is genome sequencing?
 A: Reading the full DNA sequence.
-Choices: Single-stranded with uracil and ribose. ; Copying DNA before cell division.
+Choices: Specific defence with memory. ; AUG.
 Why: Cost fell. Editing.
 
 Type: short
 Q: How many base pairs in the human genome?
 A: About 3 billion.
-Choices: Reading the full DNA sequence. ; AUG.
+Choices: A molecule triggering an immune response. ; A change of a single base.
 Why: Project completed. 3 million.
 
 Type: short
 Q: What is cloning?
 A: Making a genetically identical copy.
-Choices: Genetic instructions. ; A molecule triggering an immune response.
+Choices: Making RNA from a DNA template. ; Genetic instructions.
 Why: Dolly. Mutation.
 
 Type: recall
 Q: What are stem cells?
 A: Cells that can become other cell types.
-Choices: Basic laws of inheritance using pea plants. ; One that shows in the phenotype with one copy.
+Choices: A with T and C with G. ; Heritable changes in gene expression without altering DNA.
 Why: Potency. Fixed.
 
 Type: short
 Q: What is innate immunity?
 A: Rapid non-specific defence.
-Choices: Specific defence with memory. ; Reading the full DNA sequence.
+Choices: Separates DNA fragments by size. ; They enable faster responses on re-exposure.
 Why: Skin, phagocytes. Memory.
 
 Type: short
 Q: What is adaptive immunity?
 A: Specific defence with memory.
-Choices: X and Y. ; Making a genetically identical copy.
+Choices: An overreaction to a harmless antigen. ; Probabilities of offspring genotypes.
 Why: B and T cells. Fast.
 
 Type: short
 Q: What do T cells do?
 A: Kill infected cells and coordinate responses.
-Choices: Amplifies DNA. ; Specific defence with memory.
+Choices: Control which genes are turned on. ; Single-stranded with uracil and ribose.
 Why: Cell-mediated. Antibodies.
 
 Type: explain

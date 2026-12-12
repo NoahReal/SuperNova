@@ -27,32 +27,32 @@ Malala at the UN: Education for girls; youngest Nobel laureate.
 Type: short
 Q: Which famous speeche fits this description: Response to the October Crisis.
 A: Just Watch Me
-Choices: Gettysburg Address ; Ain't I a Woman?
+Choices: Tryst with Destiny ; Tear Down This Wall
 
 Type: short
 Q: Which famous speeche fits this description: Challenge to Gorbachev at the Berlin Wall.
 A: Tear Down This Wall
-Choices: I Have a Dream ; Day of Infamy
+Choices: Ich bin ein Berliner ; The Four Freedoms
 
 Type: short
 Q: Which famous speeche fits this description: Inspired Canada's cancer fundraising.
 A: Terry Fox's Marathon of Hope remarks
-Choices: Tear Down This Wall ; Funeral Oration
+Choices: I Am Prepared to Die ; Vive le Québec libre
 
 Type: short
 Q: Which famous speeche fits this description: Formal apology in the House of Commons.
 A: Apology for residential schools
-Choices: Tryst with Destiny ; I Am Prepared to Die
+Choices: I Have a Dream ; Just Watch Me
 
 Type: short
 Q: Which famous speeche fits this description: Campaign theme of hope.
 A: Yes We Can
-Choices: I Have a Dream ; Speech to the troops at Tilbury
+Choices: Just Watch Me ; Sermon on the Mount
 
 Type: short
 Q: Which famous speeche fits this description: Education for girls, youngest Nobel laureate.
 A: Malala at the UN
-Choices: The Four Freedoms ; I Have a Dream
+Choices: I Have a Dream ; Funeral Oration
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Just Watch Me, Tear Down This Wall, Terry Fox's Marathon of Hope remarks, Apology for residential schools).

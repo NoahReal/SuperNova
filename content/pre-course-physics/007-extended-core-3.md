@@ -69,49 +69,49 @@ Heat: Calling it stored.
 Type: recall
 Q: What are conditions for static equilibrium?
 A: Net force and net torque both zero.
-Choices: Force between charges falls with distance squared. ; The turning effect of a force, force times lever arm.
+Choices: Change in observed frequency due to relative motion. ; Useful energy output divided by total input.
 Why: Structures depend on it. Checking force only.
 
 Type: recall
 Q: What does the work-energy theorem say?
 A: Net work equals change in kinetic energy.
-Choices: The buoyant force equals the weight of fluid displaced. ; Force times time, equal to change in momentum.
+Choices: Energy to raise one kilogram by one degree. ; Force times time, equal to change in momentum.
 Why: It links force and motion. Ignoring friction.
 
 Type: short
 Q: What is gravitational potential energy?
 A: Energy of position, mgh.
-Choices: d = 1/2 a t^2. ; They repel.
+Choices: Velocity includes direction. ; Cycles per second, in hertz.
 Why: It converts to kinetic. Using velocity.
 
 Type: recall
 Q: What is efficiency?
 A: Useful energy output divided by total input.
-Choices: Force is proportional to the masses and inversely to distance squared. ; Energy is conserved, change equals heat added minus work done.
+Choices: Force between charges falls with distance squared. ; Angle of incidence equals angle of reflection.
 Why: It is below 100% in real machines. Expecting perfect.
 
 Type: recall
 Q: What is impulse?
 A: Force times time, equal to change in momentum.
-Choices: The pulling force through a rope or string. ; Mass is amount of matter, weight is the gravitational force on it.
+Choices: The buoyant force equals the weight of fluid displaced. ; Any force pointing toward the centre, like gravity or tension.
 Why: It explains collisions. Mixing with energy.
 
 Type: short
 Q: What is conserved in all collisions?
 A: Momentum.
-Choices: Mass and energy are equivalent. ; Energy transferred due to temperature difference.
+Choices: Average kinetic energy of particles. ; Moving electric charge.
 Why: Energy is conserved only in elastic ones. Assuming kinetic energy always conserved.
 
 Type: short
 Q: What does temperature measure?
 A: Average kinetic energy of particles.
-Choices: Matter, energy, motion and forces. ; Opposes motion between surfaces.
+Choices: Opposes motion between surfaces. ; Metre, kilogram and second.
 Why: It shows hotness. Equating it with heat.
 
 Type: short
 Q: What is heat?
 A: Energy transferred due to temperature difference.
-Choices: It is the same across each. ; Matter, energy, motion and forces.
+Choices: Metre, kilogram and second. ; Opposes current flow.
 Why: It flows hot to cold. Calling it stored.
 
 Type: explain

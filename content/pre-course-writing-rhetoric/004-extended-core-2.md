@@ -69,49 +69,49 @@ Active voice: Banning passive entirely.
 Type: short
 Q: Why use transitions?
 A: They show relationships between ideas.
-Choices: They feel complete and memorable. ; It organizes ideas and shows gaps.
+Choices: An appeal to logic and evidence. ; It shapes tone, evidence and detail.
 Why: They improve flow. Overusing however and therefore.
 
 Type: recall
 Q: What should an introduction do?
 A: Hook the reader, give context and state the thesis.
-Choices: Specific words, simple structure and logical order. ; A figure of speech comparing two things as the same.
+Choices: A figure of speech comparing two things as the same. ; It shows fairness and strengthens your case.
 Why: It frames the argument. Starting too broadly.
 
 Type: recall
 Q: What should a conclusion do?
 A: Synthesize the argument and show its significance.
-Choices: Presenting only two options when more exist. ; Hook the reader, give context and state the thesis.
+Choices: Joining two independent clauses with only a comma. ; Specific words, simple structure and logical order.
 Why: It leaves a clear takeaway. Repeating the introduction exactly.
 
 Type: short
 Q: Why outline before drafting?
 A: It organizes ideas and shows gaps.
-Choices: Getting ideas down without perfecting them. ; In academic, professional and official contexts.
+Choices: It makes ideas concrete and memorable. ; It shapes tone, evidence and detail.
 Why: It saves revision time. Treating it as rigid.
 
 Type: short
 Q: What is a first draft for?
 A: Getting ideas down without perfecting them.
-Choices: An appeal to the audience's emotions. ; They show relationships between ideas.
+Choices: A pronoun whose noun is ambiguous. ; It is clearer and more direct.
 Why: Revision improves later. Editing while drafting.
 
 Type: recall
 Q: How is revising different from editing?
 A: Revising changes ideas and structure, editing fixes sentences and errors.
-Choices: By showing similarity between a familiar and unfamiliar idea. ; It shows fairness and strengthens your case.
+Choices: Using the same grammatical form for related items. ; Specific, timely and focused on behaviour or work.
 Why: They need different focus. Proofreading too early.
 
 Type: short
 Q: When do you proofread?
 A: Last, after content is settled.
-Choices: An appeal to the speaker's credibility. ; It makes ideas concrete and memorable.
+Choices: Check author, purpose, evidence and date. ; An appeal to logic and evidence.
 Why: It catches surface errors. Doing it first.
 
 Type: short
 Q: Why prefer active voice?
 A: It is clearer and more direct.
-Choices: Check author, purpose, evidence and date. ; In academic, professional and official contexts.
+Choices: To join closely related independent clauses. ; Verbs match their subjects in number.
 Why: Passive can hide the actor. Banning passive entirely.
 
 Type: explain

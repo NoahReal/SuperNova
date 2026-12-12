@@ -32,42 +32,42 @@ Communism: Classless, stateless society; in practice one-party states with plann
 Type: short
 Q: Which ideologie fits this description: Individual rights, rule of law, free markets, limited government.
 A: Liberalism (classical)
-Choices: Nationalism ; Anarchism
+Choices: Nationalism ; Democratic socialism
 
 Type: short
 Q: Which ideologie fits this description: Individual rights plus government action on inequality and welfare.
 A: Modern liberalism / social liberalism
-Choices: Socialism ; Democratic socialism
+Choices: Nationalism ; Fascism
 
 Type: short
 Q: Which ideologie fits this description: Tradition, gradual change, order, institutions, often free markets.
 A: Conservatism
-Choices: Democratic socialism ; Nationalism
+Choices: Populism ; Fascism
 
 Type: short
 Q: Which ideologie fits this description: Minimal government, maximal personal and economic freedom.
 A: Libertarianism
-Choices: Centrism ; Fascism
+Choices: Communism ; Democratic socialism
 
 Type: short
 Q: Which ideologie fits this description: Capitalism with strong welfare state and regulation.
 A: Social democracy
-Choices: Anarchism ; Centrism
+Choices: Conservatism ; Liberalism (classical)
 
 Type: short
 Q: Which ideologie fits this description: Democratic path to social ownership of major industries.
 A: Democratic socialism
-Choices: Liberalism (classical) ; Feminism
+Choices: Modern liberalism / social liberalism ; Liberalism (classical)
 
 Type: short
 Q: Which ideologie fits this description: Collective or state ownership of the means of production.
 A: Socialism
-Choices: Communism ; Centrism
+Choices: Nationalism ; Fascism
 
 Type: short
 Q: Which ideologie fits this description: Classless, stateless society, in practice one-party states with planned economies.
 A: Communism
-Choices: Modern liberalism / social liberalism ; Libertarianism
+Choices: Democratic socialism ; Anarchism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberalism (classical), Modern liberalism / social liberalism, Conservatism, Libertarianism).

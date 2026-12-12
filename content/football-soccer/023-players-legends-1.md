@@ -82,52 +82,52 @@ Dušan Vlahović: Serbian striker with a powerful left foot, a big-money signing
 Type: short
 Q: Which players & legend fits this description: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final.
 A: Kylian Mbappé
-Choices: Mauricio Pochettino ; Lieke Martens
+Choices: Alejandro Balde ; Enzo Maresca
 
 Type: short
 Q: Which players & legend fits this description: England's all-time top scorer and former Tottenham record scorer.
 A: Harry Kane
-Choices: Wesley Fofana ; Barbra Banda
+Choices: Zlatan Ibrahimović ; Ruben Amorim
 
 Type: short
 Q: Which players & legend fits this description: French winger who reinvented himself as a central forward at PSG and won the 2025 Ballon d'Or after the club's first Champions League title.
 A: Ousmane Dembélé
-Choices: Andoni Iraola ; Ismaïla Sarr
+Choices: Georgia Stanway ; Leandro Trossard
 
 Type: short
 Q: Which players & legend fits this description: Argentine striker and Inter Milan captain, a World Cup and Copa América winner with Argentina.
 A: Lautaro Martínez
-Choices: Michael Laudrup ; Rodrygo
+Choices: Vincent Kompany ; Defender
 
 Type: short
 Q: Which players & legend fits this description: French winger with elite left foot and creativity, who starred for Bayern after moving from Crystal Palace.
 A: Michael Olise
-Choices: Unai Simón ; Marta
+Choices: Pedri ; Randal Kolo Muani
 
 Type: short
 Q: Which players & legend fits this description: Swedish striker with elegant technique who starred at Newcastle and moved to Liverpool in a British-record transfer in 2025.
 A: Alexander Isak
-Choices: Unai Emery ; Mateo Retegui
+Choices: Chloe Kelly ; Alessandro Buongiorno
 
 Type: short
 Q: Which players & legend fits this description: South Korean icon and long-time Tottenham captain, who lifted the 2025 Europa League before moving to LAFC.
 A: Son Heung-min
-Choices: Gianluigi Donnarumma ; Massimiliano Allegri
+Choices: Andrea Pirlo ; Pierre-Emerick Aubameyang
 
 Type: short
 Q: Which players & legend fits this description: Brazilian forward at Real Madrid known for big Champions League moments.
 A: Rodrygo
-Choices: Alex Morgan ; Marta
+Choices: Jonathan David ; Milos Kerkez
 
 Type: short
 Q: Which players & legend fits this description: Nigerian forward who scored a hat-trick in Atalanta's 2024 Europa League final win, then won African Player of the Year.
 A: Ademola Lookman
-Choices: Florian Wirtz ; Peter Schmeichel
+Choices: Lucas Paquetá ; Alex Ferguson
 
 Type: short
 Q: Which players & legend fits this description: Canada's all-time top scorer, who starred at Lille before moving to Juventus in 2025.
 A: Jonathan David
-Choices: Dayot Upamecano ; William Saliba
+Choices: Unai Simón ; Lucas Hernández
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kylian Mbappé, Erling Haaland, Lamine Yamal, Harry Kane).

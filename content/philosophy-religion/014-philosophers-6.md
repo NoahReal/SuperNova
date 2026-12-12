@@ -31,42 +31,42 @@ David Hume: Problem of induction; cause and effect is habit; can't get "ought" f
 Type: short
 Q: Which philosopher fits this description: Leviathan: life without government is "nasty, brutish, and short."
 A: Thomas Hobbes
-Choices: Montesquieu ; Blaise Pascal
+Choices: Thomas More ; Marcus Aurelius
 
 Type: short
 Q: Which philosopher fits this description: "I think, therefore I am", mind-body dualism, father of modern philosophy.
 A: René Descartes
-Choices: George Berkeley ; Baruch Spinoza
+Choices: Thomas More ; Simone de Beauvoir
 
 Type: short
 Q: Which philosopher fits this description: Pascal's Wager: betting on God is rational.
 A: Blaise Pascal
-Choices: Zeno of Elea ; Karl Marx
+Choices: Voltaire ; John Rawls
 
 Type: short
 Q: Which philosopher fits this description: God is identical to nature, Ethics.
 A: Baruch Spinoza
-Choices: Xunzi ; Democritus
+Choices: Peter Singer ; Democritus
 
 Type: short
 Q: Which philosopher fits this description: Mind is a blank slate, natural rights to life, liberty and property, shaped the US founding.
 A: John Locke
-Choices: Martin Heidegger ; Friedrich Nietzsche
+Choices: Diogenes ; Albert Camus
 
 Type: short
 Q: Which philosopher fits this description: Monads, "best of all possible worlds", co-invented calculus.
 A: Gottfried Leibniz
-Choices: Democritus ; Gottlob Frege
+Choices: Karl Marx ; Niccolò Machiavelli
 
 Type: short
 Q: Which philosopher fits this description: "To be is to be perceived."
 A: George Berkeley
-Choices: Robert Nozick ; Laozi
+Choices: Albert Camus ; Immanuel Kant
 
 Type: short
 Q: Which philosopher fits this description: Problem of induction, cause and effect is habit, can't get "ought" from "is."
 A: David Hume
-Choices: Averroes (Ibn Rushd) ; Adi Shankara
+Choices: Augustine of Hippo ; Pythagoras
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thomas Hobbes, René Descartes, Blaise Pascal, Baruch Spinoza).

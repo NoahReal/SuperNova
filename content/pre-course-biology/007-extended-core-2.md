@@ -69,49 +69,49 @@ Krebs: Saying it makes most ATP directly.
 Type: recall
 Q: What do lysosomes do?
 A: Break down waste and worn parts with enzymes.
-Choices: Water moving across a membrane toward higher solute concentration. ; A double helix of two strands with paired bases.
+Choices: Populations become isolated and diverge until they cannot interbreed. ; Carrier molecules and carbon dioxide for the electron chain.
 Why: They recycle. Calling them energy producers.
 
 Type: short
 Q: What do chloroplasts do?
 A: Carry out photosynthesis in plant cells.
-Choices: By binary fission. ; The scientific study of living things.
+Choices: Bacteria, Archaea and Eukarya. ; Making ATP without oxygen.
 Why: They capture light. Placing them in animals.
 
 Type: recall
 Q: What is osmosis?
 A: Water moving across a membrane toward higher solute concentration.
-Choices: Hormones travel in blood and act more slowly and longer. ; A trait that improves survival or reproduction in an environment.
+Choices: They lack cell structure and need hosts to replicate. ; Moving substances against a gradient using energy.
 Why: Cells swell or shrink. Calling it solute movement.
 
 Type: short
 Q: What is diffusion?
 A: Movement from high to low concentration.
-Choices: A change in DNA sequence. ; The chromosomes of a cell.
+Choices: The cell's DNA. ; Build proteins.
 Why: It needs no energy. Saying it uses ATP.
 
 Type: recall
 Q: What is active transport?
 A: Moving substances against a gradient using energy.
-Choices: Break down waste and worn parts with enzymes. ; A trait that improves survival or reproduction in an environment.
+Choices: Each new DNA has one old and one new strand. ; Fossils, comparative anatomy, DNA and observed change.
 Why: Pumps use it. Calling it passive.
 
 Type: short
 Q: What is ATP?
 A: The cell's energy currency.
-Choices: The cell's DNA. ; In the small intestine.
+Choices: Resources, predators, disease and space. ; Making ATP without oxygen.
 Why: Cells spend it for work. Calling it stored fat.
 
 Type: short
 Q: Where does glycolysis occur?
 A: In the cytoplasm.
-Choices: Defend the body against infection. ; Resources, predators, disease and space.
+Choices: A position in a food chain. ; Probabilities of offspring genotypes.
 Why: It splits glucose without oxygen. Placing it in mitochondria.
 
 Type: recall
 Q: What does the Krebs cycle produce?
 A: Carrier molecules and carbon dioxide for the electron chain.
-Choices: Populations become isolated and diverge until they cannot interbreed. ; Break down waste and worn parts with enzymes.
+Choices: They lack cell structure and need hosts to replicate. ; Bind specific antigens to mark pathogens for destruction.
 Why: It is part of respiration. Saying it makes most ATP directly.
 
 Type: explain

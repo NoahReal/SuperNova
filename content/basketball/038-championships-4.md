@@ -47,52 +47,52 @@ Who was the winner of NBA Finals 2010? Los Angeles Lakers.
 Type: short
 Q: Who was the winner of NBA Finals 1995?
 A: Houston Rockets
-Choices: LeBron James ; NCAA men's basketball (March Madness) 2019
+Choices: NCAA men's basketball (March Madness) 2018 ; NBA Finals 1983
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Michael Jordan, 72-10 season
 A: NBA Finals 1996
-Choices: St. Louis Hawks ; NBA Finals 2011
+Choices: NBA Finals 2025 ; NCAA women's basketball 2018
 
 Type: short
 Q: Who was the winner of NBA Finals 1998?
 A: Chicago Bulls
-Choices: North Carolina ; NCAA men's basketball (March Madness) 2000
+Choices: Golden State Warriors ; NCAA women's basketball 2026
 
 Type: short
 Q: Who was the winner of NBA Finals 1999?
 A: San Antonio Spurs
-Choices: Spain ; NCAA women's basketball 2023
+Choices: NBA Finals 2019 ; Olympic basketball (men) 2024
 
 Type: short
 Q: Who was the winner of NBA Finals 2001?
 A: Los Angeles Lakers
-Choices: Philadelphia Warriors ; Anadolu Efes
+Choices: St. Louis Hawks ; NBA Finals 2021
 
 Type: short
 Q: Who was the winner of NBA Finals 2003?
 A: San Antonio Spurs
-Choices: Giannis Antetokounmpo ; WNBA Finals 2019
+Choices: NBA Finals 1988 ; Los Angeles Sparks
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Chauncey Billups
 A: NBA Finals 2004
-Choices: NBA Finals 2026 ; San Antonio Spurs
+Choices: WNBA Finals 2000 ; USA
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Dwyane Wade
 A: NBA Finals 2006
-Choices: NCAA men's basketball (March Madness) 2003 ; Tim Duncan
+Choices: Olympiacos ; NBA Finals 1969
 
 Type: short
 Q: Which championship fits this description: Finals MVP: Tony Parker
 A: NBA Finals 2007
-Choices: St. Louis Hawks ; Fenerbahçe
+Choices: NBA MVP (regular season) 2016-17 ; WNBA Finals 2025
 
 Type: short
 Q: Who was the winner of NBA Finals 2009?
 A: Los Angeles Lakers
-Choices: Giannis Antetokounmpo ; NBA MVP (regular season) 2013-14
+Choices: NBA Finals 2021 ; NBA Finals 2026
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 1995, NBA Finals 1996, NBA Finals 1997, NBA Finals 1998).

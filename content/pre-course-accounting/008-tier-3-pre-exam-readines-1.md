@@ -44,13 +44,13 @@ Relevant costs: Including sunk or allocated fixed costs.
 Type: recall
 Q: A firm shows profit but is short of cash. How is that possible?
 A: Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
-Choices: Overhead is known only at period end, but products need cost estimates during production. ; Product cost, as manufacturing overhead included in inventory until sold.
+Choices: Product cost, as manufacturing overhead included in inventory until sold. ; Overhead is known only at period end, but products need cost estimates during production.
 Why: Cash flow versus income reasoning is a favourite exam scenario. Assuming profit equals cash generated.
 
 Type: recall
 Q: Is a factory supervisor's salary a product cost or period cost?
 A: Product cost, as manufacturing overhead included in inventory until sold.
-Choices: Only future costs that differ between alternatives, sunk and unavoidable costs are ignored. ; Overhead is known only at period end, but products need cost estimates during production.
+Choices: Overhead is known only at period end, but products need cost estimates during production. ; Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
 Why: Cost classification drives income statement versus inventory. Treating all salaries as period expenses.
 
 Type: recall
@@ -62,7 +62,7 @@ Why: Over and under-applied overhead is a recurring mechanic. Using actual overh
 Type: recall
 Q: When deciding to accept a special order, which costs matter?
 A: Only future costs that differ between alternatives, sunk and unavoidable costs are ignored.
-Choices: Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit. ; Overhead is known only at period end, but products need cost estimates during production.
+Choices: Product cost, as manufacturing overhead included in inventory until sold. ; Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit.
 Why: Decision analysis problems all reduce to relevant costs. Including sunk or allocated fixed costs.
 
 Type: explain

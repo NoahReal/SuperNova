@@ -59,43 +59,43 @@ Search warrants: Exceptions include exigent circumstances.
 Type: recall
 Q: Why are class actions used?
 A: They let many small claims be pursued together.
-Choices: Courts hold owners personally liable when the corporation is a sham or fraud. ; It excuses performance when extraordinary events outside control occur.
+Choices: Prosecutors and defendants trade certainty for lighter charges, clearing dockets. ; A deadline after which a claim can't be brought.
 Why: Aggregation makes suits economical. Settlements may favor lawyers over members.
 
 Type: recall
 Q: What is a limitation period?
 A: A deadline after which a claim can't be brought.
-Choices: An obligation to act in another's best interest, such as directors to a company. ; Intestacy rules distribute assets to relatives in set order.
+Choices: When reasonable in time, area and scope, varying by jurisdiction. ; Damages that put the innocent party where performance would have left them.
 Why: Evidence fades and defendants need finality. Missing it loses the case regardless of merit.
 
 Type: recall
 Q: What must be shown for defamation?
 A: A false statement of fact, published to others, harming reputation.
-Choices: Courts follow earlier decisions on similar facts for consistency. ; A private neutral decides a dispute under agreed rules, with limited appeal.
+Choices: They let many small claims be pursued together. ; It excuses performance when extraordinary events outside control occur.
 Why: Truth is a defense. Opinion and public-interest defenses vary.
 
 Type: recall
 Q: What is a typical residential lease issue?
 A: Rent, deposits, repairs and notice for termination, governed by statute.
-Choices: It excuses performance when extraordinary events outside control occur. ; Generally to search private places, based on reasonable grounds and judicial approval.
+Choices: Intestacy rules distribute assets to relatives in set order. ; A false statement of fact, published to others, harming reputation.
 Why: Tenancy law protects tenants. Rules differ by province or state.
 
 Type: recall
 Q: What happens without a will?
 A: Intestacy rules distribute assets to relatives in set order.
-Choices: Damages that put the innocent party where performance would have left them. ; Issue, Rule, Application, Conclusion: a structure for legal analysis.
+Choices: Duty of care, breach, causation and damage. ; Damages that put the innocent party where performance would have left them.
 Why: The state decides. Disputes and delays follow.
 
 Type: recall
 Q: Why do most criminal cases end in plea deals?
 A: Prosecutors and defendants trade certainty for lighter charges, clearing dockets.
-Choices: Rent, deposits, repairs and notice for termination, governed by statute. ; Typically the author's life plus 50 to 70 years, depending on the country.
+Choices: It excuses performance when extraordinary events outside control occur. ; A private neutral decides a dispute under agreed rules, with limited appeal.
 Why: Trials are costly and risky. Innocent defendants can be pressured to plead.
 
 Type: recall
 Q: When do police need a warrant?
 A: Generally to search private places, based on reasonable grounds and judicial approval.
-Choices: Names and logos that identify the source of goods, preventing confusion. ; Typically the author's life plus 50 to 70 years, depending on the country.
+Choices: When it happens in the course of employment. ; A deadline after which a claim can't be brought.
 Why: Protects privacy. Exceptions include exigent circumstances.
 
 Type: explain

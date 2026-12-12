@@ -56,13 +56,13 @@ Magnets: Heat destroys magnetism.
 Type: recall
 Q: Why does ice float on water?
 A: Frozen water forms a lattice that is less dense than liquid water.
-Choices: It lowers the freezing point of water. ; They convert more electricity into light, less into heat.
+Choices: Molecules move from high to low concentration. ; A refrigerant absorbs heat inside and releases it outside.
 Why: Hydrogen bonds hold molecules apart. Lakes freeze from the top.
 
 Type: recall
 Q: Why can some insects walk on water?
 A: Surface tension makes the water surface act like a skin.
-Choices: It needs a medium to travel through. ; Frozen water forms a lattice that is less dense than liquid water.
+Choices: They displace water equal to their weight. ; It lets us walk but wastes energy as heat.
 Why: Hydrogen bonding. Soap breaks it.
 
 Type: short
@@ -74,19 +74,19 @@ Why: Salt speeds it. Galvanising protects.
 Type: recall
 Q: Why does detergent work in hard water?
 A: It doesn't form scum with calcium and magnesium.
-Choices: It lowers the freezing point of water. ; It needs a medium to travel through.
+Choices: It needs a medium to travel through. ; It lowers the freezing point of water.
 Why: Different head groups. Environmental concerns.
 
 Type: short
 Q: What causes static shocks?
 A: Transfer of electrons between surfaces.
-Choices: Magnetic fields align domains in iron. ; Fuel, oxygen and heat.
+Choices: Fuel, oxygen and heat. ; Hydrogen ions stimulate sour taste receptors.
 Why: Dry air increases it. Grounding discharges.
 
 Type: short
 Q: Why do magnets attract iron?
 A: Magnetic fields align domains in iron.
-Choices: It slows heat transfer. ; Iron reacting with oxygen and water.
+Choices: It releases toxic chloramine gas. ; It slows heat transfer.
 Why: Poles attract opposites. Heat destroys magnetism.
 
 Type: explain

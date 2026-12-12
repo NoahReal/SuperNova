@@ -50,25 +50,25 @@ Risk and return: Assuming high risk guarantees high return.
 Type: recall
 Q: Why is 100 dollars today worth more than 100 dollars in a year?
 A: It can be invested to earn a return, and inflation erodes future money.
-Choices: It converts it to today's dollars using a required rate of return. ; The blended required return on debt and equity, weighted by their share of financing.
+Choices: Prices already reflect available information, so consistent excess returns are hard. ; It converts it to today's dollars using a required rate of return.
 Why: Foundation of all valuation. Ignoring the opportunity cost.
 
 Type: recall
 Q: What makes compounding powerful over long periods?
 A: Returns earn returns, so growth accelerates over time.
-Choices: When net present value is positive at the cost of capital. ; Prices already reflect available information, so consistent excess returns are hard.
+Choices: It converts it to today's dollars using a required rate of return. ; Prices already reflect available information, so consistent excess returns are hard.
 Why: Explains retirement savings and debt costs. Underestimating the effect of small rate differences.
 
 Type: recall
 Q: What does discounting do to a future cash flow?
 A: It converts it to today's dollars using a required rate of return.
-Choices: Prices already reflect available information, so consistent excess returns are hard. ; It can be invested to earn a return, and inflation erodes future money.
+Choices: It can be invested to earn a return, and inflation erodes future money. ; The blended required return on debt and equity, weighted by their share of financing.
 Why: Used in NPV and bond pricing. Using too low a discount rate for risky cash flows.
 
 Type: recall
 Q: When should a firm accept a project under the NPV rule?
 A: When net present value is positive at the cost of capital.
-Choices: Prices already reflect available information, so consistent excess returns are hard. ; Returns earn returns, so growth accelerates over time.
+Choices: Returns earn returns, so growth accelerates over time. ; It converts it to today's dollars using a required rate of return.
 Why: Primary capital budgeting rule. Using payback period alone.
 
 Type: short

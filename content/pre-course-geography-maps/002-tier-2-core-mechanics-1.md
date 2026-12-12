@@ -68,13 +68,13 @@ Why: Critical map reading. Trusting Mercator sizes.
 Type: recall
 Q: What do contour lines show?
 A: Lines of equal elevation, closer together on steeper slopes.
-Choices: Growth of the share of people living in cities. ; Latitude, altitude, ocean currents and distance from the sea.
+Choices: A sphere cannot be flattened without distorting area, shape, distance or direction. ; Latitude, altitude, ocean currents and distance from the sea.
 Why: Map interpretation. Reading closer lines as flatter.
 
 Type: recall
 Q: What factors shape climate?
 A: Latitude, altitude, ocean currents and distance from the sea.
-Choices: Lines of equal elevation, closer together on steeper slopes. ; Growth of the share of people living in cities.
+Choices: Lines of equal elevation, closer together on steeper slopes. ; A sphere cannot be flattened without distorting area, shape, distance or direction.
 Why: Explains regional patterns. Latitude only.
 
 Type: short
@@ -86,13 +86,13 @@ Why: Hazard geography. Thinking they are random.
 Type: short
 Q: Why do people cluster where they do?
 A: Water, climate, land, trade and resources.
-Choices: Along plate boundaries. ; Renewables replenish, non-renewables are finite.
+Choices: Renewables replenish, non-renewables are finite. ; Along plate boundaries.
 Why: Human geography. Assuming population follows borders.
 
 Type: recall
 Q: What is urbanisation?
 A: Growth of the share of people living in cities.
-Choices: A sphere cannot be flattened without distorting area, shape, distance or direction. ; Latitude, altitude, ocean currents and distance from the sea.
+Choices: Lines of equal elevation, closer together on steeper slopes. ; Latitude, altitude, ocean currents and distance from the sea.
 Why: Development themes. Confusing with population growth.
 
 Type: short

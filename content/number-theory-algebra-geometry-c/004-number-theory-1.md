@@ -68,49 +68,49 @@ Perfect numbers: No odd perfect number is known.
 Type: recall
 Q: What is a prime number?
 A: An integer above 1 divisible only by 1 and itself.
-Choices: One equal to the sum of its proper divisors, like 6 and 28. ; Arithmetic where numbers wrap around after reaching a modulus.
+Choices: For prime p and a not divisible by p, a to the p minus 1 is congruent to 1 mod p. ; One equal to the sum of its proper divisors, like 6 and 28.
 Why: Primes are building blocks of integers. 2 is the only even prime.
 
 Type: recall
 Q: What does the fundamental theorem of arithmetic state?
 A: Every integer above 1 factors uniquely into primes.
-Choices: Assume finitely many, multiply them and add one, giving a contradiction. ; Repeatedly replace the larger number by its remainder until zero remains.
+Choices: Multiplying two large primes is easy but factoring the product is hard. ; Assume finitely many, multiply them and add one, giving a contradiction.
 Why: Order aside, factorization is unique. Factoring large numbers is hard, powering RSA.
 
 Type: recall
 Q: How does the Euclidean algorithm find the GCD?
 A: Repeatedly replace the larger number by its remainder until zero remains.
-Choices: Arithmetic where numbers wrap around after reaching a modulus. ; Every integer above 1 factors uniquely into primes.
+Choices: Every integer above 1 factors uniquely into primes. ; For prime p and a not divisible by p, a to the p minus 1 is congruent to 1 mod p.
 Why: Gcd(a,b) equals gcd(b, a mod b). Very efficient even for large numbers.
 
 Type: recall
 Q: What is modular arithmetic?
 A: Arithmetic where numbers wrap around after reaching a modulus.
-Choices: An integer above 1 divisible only by 1 and itself. ; Every integer above 1 factors uniquely into primes.
+Choices: Multiplying two large primes is easy but factoring the product is hard. ; One equal to the sum of its proper divisors, like 6 and 28.
 Why: Clock arithmetic is mod 12. Division needs inverses that may not exist.
 
 Type: recall
 Q: What does Fermat's little theorem say?
 A: For prime p and a not divisible by p, a to the p minus 1 is congruent to 1 mod p.
-Choices: Multiplying two large primes is easy but factoring the product is hard. ; Assume finitely many, multiply them and add one, giving a contradiction.
+Choices: Every integer above 1 factors uniquely into primes. ; An integer above 1 divisible only by 1 and itself.
 Why: Underlies primality tests and RSA. Pseudoprimes fool simple tests.
 
 Type: recall
 Q: Why is RSA secure?
 A: Multiplying two large primes is easy but factoring the product is hard.
-Choices: Repeatedly replace the larger number by its remainder until zero remains. ; Arithmetic where numbers wrap around after reaching a modulus.
+Choices: Arithmetic where numbers wrap around after reaching a modulus. ; For prime p and a not divisible by p, a to the p minus 1 is congruent to 1 mod p.
 Why: Public key encrypts, private key decrypts. Quantum computers could break it.
 
 Type: recall
 Q: How did Euclid show infinitely many primes?
 A: Assume finitely many, multiply them and add one, giving a contradiction.
-Choices: Multiplying two large primes is easy but factoring the product is hard. ; Every integer above 1 factors uniquely into primes.
+Choices: Multiplying two large primes is easy but factoring the product is hard. ; Repeatedly replace the larger number by its remainder until zero remains.
 Why: The new number needs a new prime factor. It shows existence, not how to find primes.
 
 Type: recall
 Q: What is a perfect number?
 A: One equal to the sum of its proper divisors, like 6 and 28.
-Choices: Repeatedly replace the larger number by its remainder until zero remains. ; Every integer above 1 factors uniquely into primes.
+Choices: For prime p and a not divisible by p, a to the p minus 1 is congruent to 1 mod p. ; Assume finitely many, multiply them and add one, giving a contradiction.
 Why: Even ones relate to Mersenne primes. No odd perfect number is known.
 
 Type: explain

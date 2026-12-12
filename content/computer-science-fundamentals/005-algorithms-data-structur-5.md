@@ -47,19 +47,19 @@ Duplicate check: Comparing every pair, which takes O(n squared).
 Type: short
 Q: Which sorts have O(n log n) average time?
 A: Merge sort, quicksort and heap sort.
-Choices: Without it the calls never stop. ; Binary search, about 20 steps.
+Choices: Binary search, about 20 steps. ; Without it the calls never stop.
 Why: They divide the problem or use a heap to avoid comparing every pair. Quicksort can degrade to O(n^2) on bad pivots.
 
 Type: recall
 Q: Which statements about hash tables are true?
 A: They give average constant lookup, use hash functions and must handle collisions.
-Choices: Efficiently getting the minimum or maximum element, as in priority queues. ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
+Choices: Whether every problem whose solution is easy to check is also easy to solve. ; Find the middle, compare, discard half, repeat.
 Why: Keys map to bucket indices. Worst-case lookup can be linear.
 
 Type: recall
 Q: What is the order of one binary search step?
 A: Find the middle, compare, discard half, repeat.
-Choices: Caching a function's results so repeated calls with the same input return instantly. ; Solving problems by storing answers to overlapping subproblems.
+Choices: A hash set, because lookups and inserts are about constant time. ; Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored.
 Why: Each step halves the range. The list must be sorted.
 
 Type: short
@@ -71,7 +71,7 @@ Why: Halving a million repeatedly reaches one item in about 20 steps since 2 to 
 Type: recall
 Q: You must check a list of 100,000 items for duplicates quickly. Which data structure helps and why?
 A: A hash set, because lookups and inserts are about constant time.
-Choices: Merge sort runs in O(n log n) while bubble sort runs in O(n^2). ; A set of nodes connected by edges, used to model networks and relationships.
+Choices: You can often make an algorithm faster by using more memory, such as caching results. ; A hash function maps keys to slots, giving near constant-time lookup.
 Why: Each item is checked against the set in O(1) on average, giving O(n) overall. Comparing every pair, which takes O(n squared).
 
 Type: explain

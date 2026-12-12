@@ -65,49 +65,49 @@ Hedge funds: Many fail to beat index funds after fees.
 Type: recall
 Q: What do credit ratings signal?
 A: Likelihood of default, with AAA the safest.
-Choices: Pressure, opportunity and rationalization combine to drive fraud. ; Independent assurance that financial statements are fairly presented.
+Choices: A buyer's investigation of a target's finances, legal and operations before closing. ; Independent assurance that financial statements are fairly presented.
 Why: Cheaper borrowing for high grades. Agencies missed the 2008 crisis.
 
 Type: recall
 Q: What is a Chinese wall?
 A: Information barriers between bank divisions to avoid conflicts and insider trading.
-Choices: Equity value plus debt minus cash, the value of the operating business. ; Procedures that prevent or detect errors and fraud, like separation of duties.
+Choices: Auditors warn there is substantial doubt a company can continue. ; Likelihood of default, with AAA the safest.
 Why: Prevents misuse of confidential data. Leaks still occur.
 
 Type: recall
 Q: How do M&A advisers earn fees?
 A: A retainer plus a success fee, a percentage of deal value.
-Choices: Likelihood of default, with AAA the safest. ; Procedures that prevent or detect errors and fraud, like separation of duties.
+Choices: Procedures that prevent or detect errors and fraud, like separation of duties. ; Advise on mergers, underwrite securities and trade markets.
 Why: Aligns incentives with closing. Encourages advising deals that may not be wise.
 
 Type: recall
 Q: How do sell-side and buy-side differ?
 A: Sell-side banks create and sell products, buy-side funds invest.
-Choices: A buyer's investigation of a target's finances, legal and operations before closing. ; A bank buys the issue and resells it, bearing price risk.
+Choices: Pressure, opportunity and rationalization combine to drive fraud. ; It comes from independent external sources and is obtained directly by the auditor.
 Why: Opposite incentives. Research may be biased by banking ties.
 
 Type: recall
 Q: What is due diligence?
 A: A buyer's investigation of a target's finances, legal and operations before closing.
-Choices: Independent assurance that financial statements are fairly presented. ; A bank buys the issue and resells it, bearing price risk.
+Choices: A price adjustment so the buyer gets a normal level of working capital. ; Pooled private funds using varied strategies and leverage for absolute returns.
 Why: Finds hidden liabilities. Time pressure limits depth.
 
 Type: recall
 Q: What is a working capital adjustment in a deal?
 A: A price adjustment so the buyer gets a normal level of working capital.
-Choices: Equity value plus debt minus cash, the value of the operating business. ; Value equals the present value of forecast free cash flows.
+Choices: Pressure, opportunity and rationalization combine to drive fraud. ; Earnings before interest, taxes, depreciation and amortization.
 Why: Prevents cash stripping before closing. Disputes over the calculation are common.
 
 Type: recall
 Q: What is short selling?
 A: Selling borrowed shares to profit from a price fall.
-Choices: Likelihood of default, with AAA the safest. ; Sell-side banks create and sell products, buy-side funds invest.
+Choices: Value equals the present value of forecast free cash flows. ; A retainer plus a success fee, a percentage of deal value.
 Why: Buyback later closes the position. Losses are unlimited and squeezes occur.
 
 Type: recall
 Q: What do hedge funds do?
 A: Pooled private funds using varied strategies and leverage for absolute returns.
-Choices: Earnings before interest, taxes, depreciation and amortization. ; A retainer plus a success fee, a percentage of deal value.
+Choices: A price adjustment so the buyer gets a normal level of working capital. ; Procedures that prevent or detect errors and fraud, like separation of duties.
 Why: Fees of 2 and 20 historically. Many fail to beat index funds after fees.
 
 Type: explain

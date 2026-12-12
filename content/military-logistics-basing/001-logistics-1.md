@@ -50,31 +50,31 @@ Ammunition consumption: Stockpiling is costly, so states underinvest until a cri
 Type: recall
 Q: What is the tooth-to-tail ratio?
 A: It is the number of support personnel needed per frontline combatant, often many times higher.
-Choices: Rail and ports move bulk supplies far more efficiently than trucks. ; Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo.
+Choices: Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo. ; Rail and ports move bulk supplies far more efficiently than trucks.
 Why: Combat units need fuel, ammunition, food and repair that require large logistics forces. Adding firepower increases support demand, limiting speed and reach.
 
 Type: recall
 Q: Why do advancing armies lose strength as they go deeper?
 A: Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo.
-Choices: Rail and ports move bulk supplies far more efficiently than trucks. ; It is the number of support personnel needed per frontline combatant, often many times higher.
+Choices: It is the number of support personnel needed per frontline combatant, often many times higher. ; Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
 Why: Fuel for supply trucks eats into what reaches the front. Armies stall unless they seize ports or railheads.
 
 Type: recall
 Q: Why do offensives often halt at rail or port limits?
 A: Rail and ports move bulk supplies far more efficiently than trucks.
-Choices: Aircraft carry tiny fractions of the tonnage ships do. ; Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
+Choices: Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo. ; Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
 Why: Capturing them extends the effective range of supply. Rail gauges and damage slow advance (Germans in Russia).
 
 Type: recall
 Q: Why is airlift limited for large operations?
 A: Aircraft carry tiny fractions of the tonnage ships do.
-Choices: It is the number of support personnel needed per frontline combatant, often many times higher. ; Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo.
+Choices: Rail and ports move bulk supplies far more efficiently than trucks. ; It is the number of support personnel needed per frontline combatant, often many times higher.
 Why: Sea lift moves heavy equipment cheaply but slowly. Ports and escorts become targets, so reliance on sea lift is risky.
 
 Type: recall
 Q: Why do modern wars strain ammunition stocks?
 A: Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
-Choices: Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo. ; Rail and ports move bulk supplies far more efficiently than trucks.
+Choices: Aircraft carry tiny fractions of the tonnage ships do. ; It is the number of support personnel needed per frontline combatant, often many times higher.
 Why: Industrial capacity cannot ramp quickly because production lines and materials take time. Stockpiling is costly, so states underinvest until a crisis.
 
 Type: explain

@@ -65,49 +65,49 @@ After 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7: 4.Nf3 is flexible and avoids the Grünfeld.
 Type: short
 Q: After 1.d4, what is Black's most solid reply?
 A: 1...d5 or 1...Nf6 (Indian defences).
-Choices: 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance). ; 6.Nc3 defending e4 and developing.
+Choices: 2.d4 occupying the centre. ; 2.c4 (the Queen's Gambit).
 Why: 1...d5 mirrors White in the centre, 1...Nf6 delays the choice. 1...f5 (Dutch) creates imbalances but weakens the king.
 
 Type: short
 Q: After 1.d4 d5, what is White's best second move?
 A: 2.c4 (the Queen's Gambit).
-Choices: 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance). ; 1...d5 or 1...Nf6 (Indian defences).
+Choices: 2.Nf3 followed by d4 (Open Sicilian). ; 1...d5, 1...Nf6 or 1...c5.
 Why: It challenges Black's d5 pawn with a flank pawn, trying to win the centre. 2.Bf4 (London) is simpler with less theory.
 
 Type: recall
 Q: After 2.c4 in the Queen's Gambit, what are Black's main replies?
 A: 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
-Choices: 3.Nc3 followed by e4 for a big centre. ; 2.exd5 Qxd5 3.Nc3, gaining time against the queen.
+Choices: 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). ; 4.Bg5 pinning the knight to increase pressure on d5.
 Why: Each handles the tension on d5 and keeps the centre intact. 2...Nf6 is also played but lets 3.cxd5.
 
 Type: recall
 Q: In the QGD after 3.Nc3 Nf6, what is White's best fourth move?
 A: 4.Bg5 pinning the knight to increase pressure on d5.
-Choices: 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). ; 2.d4 d5 and then 3.Nc3 or 3.e5.
+Choices: 4.Nxd4 reaching the Scotch with an open centre. ; 5.O-O, castling and letting Black take e4.
 Why: The pin takes away a defender of d5 and prepares c5 break. 4.Nf3 is solid but less testing.
 
 Type: recall
 Q: After 1.d4 Nf6, what is White's best second move?
 A: 2.c4 claiming more centre and keeping options.
-Choices: 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). ; 5.O-O, castling and letting Black take e4.
+Choices: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan). ; 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
 Why: It gains space, White can choose Nc3, Nf3 or g3. 2.Bg5 (Trompowsky) avoids theory.
 
 Type: recall
 Q: After 2...e6, what are the best third moves?
 A: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan).
-Choices: 3...a6 questioning the bishop (the Morphy Defence). ; 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
+Choices: 2.exd5 Qxd5 3.Nc3, gaining time against the queen. ; 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).
 Why: Each develops a knight or bishop with a different plan. 3.e3 is solid but passive.
 
 Type: recall
 Q: After 2...g6, what is White's natural third move?
 A: 3.Nc3 followed by e4 for a big centre.
-Choices: 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav). ; 3...a6 questioning the bishop (the Morphy Defence).
+Choices: 3.Nc3 (Nimzo/QGD) or 3.Nf3 (Queen's Indian) or 3.g3 (Catalan). ; 3...Bc5 (Giuoco Piano) or 3...Nf6 (Two Knights).
 Why: Pawns on c4, d4, e4 claim central space. 3.g3 is quieter.
 
 Type: short
 Q: After 3...Bg7, what do you play next?
 A: 4.e4 taking the whole centre.
-Choices: 2...Nf6 counterattacking e4. ; 2...d6, 2...Nc6 or 2...e6.
+Choices: 2...Nf6 counterattacking e4. ; 3.Nc3, 3.Nd2 (Tarrasch) or 3.e5 (Advance).
 Why: White builds the ideal pawn centre and Black must undermine it. 4.Nf3 is flexible and avoids the Grünfeld.
 
 Type: explain

@@ -31,42 +31,42 @@ Miami Dolphins: Only perfect season in NFL history (17-0 in 1972).
 Type: short
 Q: Which team fits this description: Won Super Bowl XLVIII and Super Bowl LX (29-13 over New England) with a dominant defence.
 A: Seattle Seahawks
-Choices: Indiana Hoosiers ; Denver Broncos
+Choices: Oklahoma Sooners ; Atlanta Falcons
 
 Type: short
 Q: Which team fits this description: Three Super Bowls (John Elway x2, Peyton Manning).
 A: Denver Broncos
-Choices: Penn State Nittany Lions ; New York Jets
+Choices: Oklahoma Sooners ; New England Patriots
 
 Type: short
 Q: Which team fits this description: Two Super Bowls, Lamar Jackson's team.
 A: Baltimore Ravens
-Choices: New York Jets ; Toronto Argonauts
+Choices: Indiana Hoosiers ; Chicago Bears
 
 Type: short
 Q: Which team fits this description: Three Super Bowls as the Oakland/LA Raiders, famous rebel image.
 A: Las Vegas Raiders
-Choices: Houston Oilers ; BC Lions
+Choices: San Francisco 49ers ; Los Angeles Chargers
 
 Type: short
 Q: Which team fits this description: Won Super Bowl LVI at home, Matthew Stafford won the 2025 MVP.
 A: Los Angeles Rams
-Choices: New York Jets ; Saskatchewan Roughriders
+Choices: Baltimore Ravens ; Toronto Argonauts
 
 Type: short
 Q: Which team fits this description: Won Super Bowls XXXVII and LV (Tom Brady's seventh).
 A: Tampa Bay Buccaneers
-Choices: Notre Dame Fighting Irish ; Cleveland Browns
+Choices: San Francisco 49ers ; Miami Hurricanes
 
 Type: short
 Q: Which team fits this description: Three Super Bowls as the Washington Redskins, Jayden Daniels's team.
 A: Washington Commanders
-Choices: Calgary Stampeders ; Las Vegas Raiders
+Choices: Miami Dolphins ; Houston Texans
 
 Type: short
 Q: Which team fits this description: Only perfect season in NFL history (17-0 in 1972).
 A: Miami Dolphins
-Choices: Calgary Stampeders ; Arizona Cardinals
+Choices: Indiana Hoosiers ; Seattle Seahawks
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Seattle Seahawks, Denver Broncos, Baltimore Ravens, Las Vegas Raiders).

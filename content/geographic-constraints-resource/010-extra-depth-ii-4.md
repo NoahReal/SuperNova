@@ -65,49 +65,49 @@ Overshoot: Holiday.
 Type: short
 Q: Why is Halifax a major port?
 A: A deep ice-free natural harbour.
-Choices: Essential and unevenly distributed. ; It limits crops and seasons.
+Choices: The point of maximum extraction. ; It limits crops and seasons.
 Why: East coast. Shallow.
 
 Type: recall
 Q: Why is Hormuz critical?
 A: About a fifth of oil passes through it.
-Choices: They are vital for magnets and electronics. ; A resource boom strengthens currency and hurts other exports.
+Choices: Income above what is needed to supply a resource. ; Trade rises with size and falls with distance.
 Why: Chokepoint. Minor.
 
 Type: short
 Q: Why does Arctic melt matter economically?
 A: It opens shipping routes and resources.
-Choices: They shelter ships and enable ports. ; Terrain and access influence power.
+Choices: Narrow passages concentrate trade risk. ; Jobs and services in cities.
 Why: Northwest Passage. Closes.
 
 Type: recall
 Q: Why do rare earths matter?
 A: They are vital for magnets and electronics.
-Choices: About a fifth of oil passes through it. ; A cost or benefit falling on third parties.
+Choices: Producing at lower opportunity cost than others. ; Trade rises with size and falls with distance.
 Why: China. Common.
 
 Type: short
 Q: Where does most cobalt come from?
 A: The DRC.
-Choices: Water scarcity. ; Transport cost and cultural links.
+Choices: Fertile land and trade access. ; A deep ice-free natural harbour.
 Why: Batteries. Chile.
 
 Type: short
 Q: Which country has the largest oil reserves?
 A: Venezuela, then Saudi Arabia.
-Choices: Resource-rich countries often grow slowly. ; A large US aquifer being depleted.
+Choices: Limited resources against unlimited wants. ; Water scarcity.
 Why: Reserves. US.
 
 Type: short
 Q: What is energy security?
 A: Reliable access to affordable energy.
-Choices: Essential and unevenly distributed. ; Cheap transport inland.
+Choices: Wealth concentrates in core regions. ; Cheap transport inland.
 Why: Policy. Cheap.
 
 Type: recall
 Q: What is Earth Overshoot Day?
 A: When humanity has used a year's worth of resources.
-Choices: Income above what is needed to supply a resource. ; Producing at lower opportunity cost than others.
+Choices: A cost or benefit falling on third parties. ; About a fifth of oil passes through it.
 Why: Estimate. Holiday.
 
 Type: explain

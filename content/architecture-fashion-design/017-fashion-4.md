@@ -25,27 +25,27 @@ Met Gala: Fashion's biggest night, raising money for the Met's Costume Institute
 Type: short
 Q: Which fashion fits this description: Toronto leather and casual wear, Olympic outfits.
 A: Roots
-Choices: Prada ; Hermès
+Choices: Canada Goose ; Calvin Klein
 
 Type: short
 Q: Which fashion fits this description: Luxury Arctic parkas.
 A: Canada Goose
-Choices: Prada ; Louis Vuitton
+Choices: Vivienne Westwood ; Lululemon
 
 Type: short
 Q: Which fashion fits this description: Vancouver women's fashion retailer.
 A: Aritzia
-Choices: Calvin Klein ; Coco Chanel
+Choices: Met Gala ; Zara (Inditex)
 
 Type: short
 Q: Which fashion fits this description: Paris, Milan, London, New York
 A: Fashion weeks
-Choices: Miuccia Prada ; Prada
+Choices: Gianni Versace ; Aritzia
 
 Type: short
 Q: Which fashion fits this description: Fashion's biggest night, raising money for the Met's Costume Institute.
 A: Met Gala
-Choices: Charles Frederick Worth ; Ralph Lauren
+Choices: Canada Goose ; Supreme
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Roots, Canada Goose, Aritzia, Fashion weeks).

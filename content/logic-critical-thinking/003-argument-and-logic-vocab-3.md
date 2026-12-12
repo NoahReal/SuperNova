@@ -31,42 +31,42 @@ De Morgan's laws: Rules for negating conjunctions and disjunctions: not(A and B)
 Type: short
 Q: Which item fits this description: A statement that is true in every possible case
 A: Tautology
-Choices: Modus ponens ; Existential quantifier
+Choices: Biconditional ; Counterexample
 
 Type: short
 Q: Which item fits this description: A statement that is false in every possible case
 A: Contradiction
-Choices: Sufficient condition ; Modus ponens
+Choices: Deductive argument ; Soundness versus validity
 
 Type: short
 Q: Which item fits this description: Something that must be true for another thing to be true
 A: Necessary condition
-Choices: Inference to the best explanation ; Abductive reasoning
+Choices: Counterexample ; Argument
 
 Type: short
 Q: Which item fits this description: Being a square is sufficient for being a rectangle
 A: Sufficient condition
-Choices: Affirming the consequent ; Law of non-contradiction
+Choices: Disjunction ; Contradiction
 
 Type: short
 Q: Which item fits this description: A statement cannot be both true and false in the same way at once
 A: Law of non-contradiction
-Choices: Existential quantifier ; Inference to the best explanation
+Choices: Counterexample ; Hitchens's razor
 
 Type: short
 Q: Which item fits this description: Every statement is either true or false
 A: Law of excluded middle
-Choices: Contrapositive ; De Morgan's laws
+Choices: Premise ; Hanlon's razor
 
 Type: short
 Q: Which item fits this description: Everything is identical to itself
 A: Law of identity
-Choices: Affirming the consequent ; Cogent argument
+Choices: Argument from analogy ; Inductive generalization
 
 Type: short
 Q: Which item fits this description: Rules for negating conjunctions and disjunctions: not(A and B) equals (not A) or (not B)
 A: De Morgan's laws
-Choices: Law of non-contradiction ; Necessary condition
+Choices: Syllogism ; Premise
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tautology, Contradiction, Necessary condition, Sufficient condition).

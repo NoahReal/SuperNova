@@ -32,42 +32,42 @@ Esports: Pro gaming leagues: League of Legends Worlds, Dota 2's The Internationa
 Type: short
 Q: Which gaming industry fits this description: Kyoto, Mario, Zelda, Pokémon, Switch 2 launched in 2025.
 A: Nintendo
-Choices: Faker ; Ubisoft Montreal
+Choices: Faker ; Microtransactions and loot boxes
 
 Type: short
 Q: Which gaming industry fits this description: PS2 is the best-selling console ever (about 160 million).
 A: Sony PlayStation
-Choices: Rockstar Toronto / Vancouver studios ; Nintendo
+Choices: Rockstar Toronto / Vancouver studios ; BioWare
 
 Type: short
 Q: Which gaming industry fits this description: Bought Activision Blizzard for $69 billion (2023).
 A: Microsoft Xbox
-Choices: Rockstar Toronto / Vancouver studios ; Faker
+Choices: BioWare ; Esports
 
 Type: short
 Q: Which gaming industry fits this description: World's largest game company by revenue.
 A: Tencent
-Choices: BioWare ; Sony PlayStation
+Choices: Faker ; Microsoft Xbox
 
 Type: short
 Q: Which gaming industry fits this description: One of the world's biggest studios (Assassin's Creed).
 A: Ubisoft Montreal
-Choices: Esports ; Microtransactions and loot boxes
+Choices: Microsoft Xbox ; Twitch and streaming
 
 Type: short
 Q: Which gaming industry fits this description: Edmonton studio behind Mass Effect and Dragon Age.
 A: BioWare
-Choices: Tencent ; Ubisoft Montreal
+Choices: The 1983 crash ; Twitch and streaming
 
 Type: short
 Q: Which gaming industry fits this description: Canada is a top game-development country.
 A: Rockstar Toronto / Vancouver studios
-Choices: Game genres ; Nintendo
+Choices: Game genres ; Sony PlayStation
 
 Type: short
 Q: Which gaming industry fits this description: Pro gaming leagues: League of Legends Worlds, Dota 2's The International, CS2 Majors.
 A: Esports
-Choices: Ubisoft Montreal ; Twitch and streaming
+Choices: Game genres ; Twitch and streaming
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nintendo, Sony PlayStation, Microsoft Xbox, Tencent).

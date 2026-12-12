@@ -65,49 +65,49 @@ CPR: Roads.
 Type: short
 Q: What is LCOE?
 A: Levelized cost of electricity.
-Choices: Complexity, optimism bias and scope change. ; Mostly hydroelectricity.
+Choices: It depends on weather. ; Mostly hydroelectricity.
 Why: Comparison. Capacity.
 
 Type: recall
 Q: What is a smart grid?
 A: A grid using digital sensors and controls.
-Choices: Imbalance changes frequency and can cause blackouts. ; A system of locks letting ships reach the Great Lakes.
+Choices: Linked Canada from coast to coast by 1885. ; A winter storm caused large grid failures.
 Why: Efficiency. Paper.
 
 Type: recall
 Q: What did the Suez Canal open in 1869?
 A: A route between the Mediterranean and Red Sea.
-Choices: Linked Canada from coast to coast by 1885. ; A grid using digital sensors and controls.
+Choices: A huge hydroelectric development in northern Quebec. ; A cascading failure affecting Ontario and the US.
 Why: Shorter. Atlantic.
 
 Type: recall
 Q: What did the Panama Canal open in 1914?
 A: A link between the Atlantic and Pacific.
-Choices: One of the world's largest nuclear plants, in Ontario. ; Imbalance changes frequency and can cause blackouts.
+Choices: The world's longest railway tunnel, in Switzerland. ; A cascading failure affecting Ontario and the US.
 Why: Locks. Suez.
 
 Type: recall
 Q: What is the Channel Tunnel?
 A: A rail tunnel between England and France opened in 1994.
-Choices: A plant run only at high demand. ; One of the world's largest nuclear plants, in Ontario.
+Choices: A plant run only at high demand. ; A winter storm caused large grid failures.
 Why: Eurotunnel. Bridge.
 
 Type: recall
 Q: What is the St Lawrence Seaway?
 A: A system of locks letting ships reach the Great Lakes.
-Choices: A grid using digital sensors and controls. ; A huge hydroelectric development in northern Quebec.
+Choices: A grid using digital sensors and controls. ; A concrete arch dam on the Colorado River finished in 1936.
 Why: 1959. Canal.
 
 Type: short
 Q: What is the Trans-Canada Highway?
 A: A highway across all ten provinces.
-Choices: A Canadian heavy-water nuclear reactor design. ; The 1986 nuclear disaster in Ukraine.
+Choices: Delays and cost overruns are common. ; A large hydro station in Labrador.
 Why: Completed 1962. Rail.
 
 Type: recall
 Q: What did the Canadian Pacific Railway do?
 A: Linked Canada from coast to coast by 1885.
-Choices: A system of locks letting ships reach the Great Lakes. ; A plant run only at high demand.
+Choices: The world's longest railway tunnel, in Switzerland. ; A winter storm caused large grid failures.
 Why: Confederation. Roads.
 
 Type: explain

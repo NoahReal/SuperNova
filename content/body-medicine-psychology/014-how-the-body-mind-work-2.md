@@ -53,37 +53,37 @@ Anatomy of lungs: Smoking damages alveoli.
 Type: recall
 Q: What are the stages of sleep?
 A: Light, deep and REM sleep cycle about every 90 minutes.
-Choices: They target bacterial structures like cell walls, which viruses lack. ; Improvement from expectation, not from the treatment.
+Choices: A neutral cue paired with food produced salivation alone. ; Mental shortcuts save effort but cause systematic errors.
 Why: Deep sleep restores the body, REM supports memory. Sleep loss impairs learning.
 
 Type: recall
 Q: How are memories consolidated?
 A: Hippocampus strengthens connections during sleep, moving memories to long-term storage.
-Choices: Trillions of microbes aid digestion, train immunity and make vitamins. ; They show the immune system a harmless piece or version of a pathogen so memory forms.
+Choices: B and T memory cells persist after infection and respond faster on re-exposure. ; Reviewing just before forgetting strengthens memory more than cramming.
 Why: Repetition and sleep help. Stress interferes.
 
 Type: recall
 Q: Why does spacing study sessions work?
 A: Reviewing just before forgetting strengthens memory more than cramming.
-Choices: A DNA segment coding for a protein or function. ; B and T memory cells persist after infection and respond faster on re-exposure.
+Choices: Right side sends blood to lungs, left side pumps oxygenated blood to the body. ; Trillions of microbes aid digestion, train immunity and make vitamins.
 Why: Retrieval effort builds durable memory. Feels harder, so students avoid it.
 
 Type: recall
 Q: Why do we have cognitive biases?
 A: Mental shortcuts save effort but cause systematic errors.
-Choices: They show the immune system a harmless piece or version of a pathogen so memory forms. ; A DNA segment coding for a protein or function.
+Choices: Reviewing just before forgetting strengthens memory more than cramming. ; They target bacterial structures like cell walls, which viruses lack.
 Why: Heuristics were adaptive. They mislead in modern complex tasks.
 
 Type: recall
 Q: What is the placebo effect?
 A: Improvement from expectation, not from the treatment.
-Choices: It lets cells take up glucose, lowering blood sugar. ; A DNA segment coding for a protein or function.
+Choices: A DNA segment coding for a protein or function. ; Behavior changes through reinforcement and punishment, from Skinner.
 Why: Beliefs affect symptoms like pain. Trials use placebos to control for it.
 
 Type: recall
 Q: How do lungs exchange gases?
 A: Oxygen diffuses across alveoli into blood while carbon dioxide leaves.
-Choices: Light, deep and REM sleep cycle about every 90 minutes. ; Behavior changes through reinforcement and punishment, from Skinner.
+Choices: Hippocampus strengthens connections during sleep, moving memories to long-term storage. ; Light, deep and REM sleep cycle about every 90 minutes.
 Why: Thin walls and large surface area speed exchange. Smoking damages alveoli.
 
 Type: explain

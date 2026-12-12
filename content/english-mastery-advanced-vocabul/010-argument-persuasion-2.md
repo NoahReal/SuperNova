@@ -59,43 +59,43 @@ Paradigm: Academic.
 Type: short
 Q: What does “rebuke” (rih-BYOOK) mean?
 A: To express sharp disapproval.
-Choices: To praise enthusiastically. ; A division into two contrasting parts.
+Choices: A division into two contrasting parts. ; Self-evident or unquestionable.
 Why: Example: The judge rebuked the lawyer. Formal, direct.
 
 Type: short
 Q: What does “specious” (SPEE-shus) mean?
 A: Seeming plausible but actually wrong.
-Choices: To praise enthusiastically. ; To express sharp disapproval.
+Choices: To officially clear someone of blame. ; To praise enthusiastically.
 Why: Example: A specious argument. Implies misleading appearance.
 
 Type: recall
 Q: What does “fallacious” (fuh-LAY-shus) mean?
 A: Based on a mistaken belief or faulty reasoning.
-Choices: Overly concerned with minor details or rules. ; To prove a statement or claim to be wrong.
+Choices: Overly concerned with minor details or rules. ; Saying the same thing twice in different words.
 Why: Example: Fallacious logic. Formal, noun is fallacy.
 
 Type: short
 Q: What does “axiomatic” (ak-see-uh-MAT-ik) mean?
 A: Self-evident or unquestionable.
-Choices: Equivalent in seriousness to something bad. ; To officially clear someone of blame.
+Choices: Equivalent in seriousness to something bad. ; A division into two contrasting parts.
 Why: Example: It is axiomatic that people need water. Formal, used in logic.
 
 Type: recall
 Q: What does “tautology” (taw-TOL-uh-jee) mean?
 A: Saying the same thing twice in different words.
-Choices: To clear of blame or show to be right. ; Overly concerned with minor details or rules.
+Choices: A typical model or framework of ideas. ; Based on a mistaken belief or faulty reasoning.
 Why: Example: "Free gift" is a tautology. Used critically about style or logic.
 
 Type: short
 Q: What does “dichotomy” (dy-KOT-uh-mee) mean?
 A: A division into two contrasting parts.
-Choices: Self-evident or unquestionable. ; To express sharp disapproval.
+Choices: Equivalent in seriousness to something bad. ; Seeming plausible but actually wrong.
 Why: Example: The dichotomy between work and play. Often a false either-or.
 
 Type: recall
 Q: What does “paradigm” (PAIR-uh-dym) mean?
 A: A typical model or framework of ideas.
-Choices: Based on a mistaken belief or faulty reasoning. ; A remark that is overused and lacks originality.
+Choices: Saying the same thing twice in different words. ; To clear of blame or show to be right.
 Why: Example: A paradigm shift in science. Academic.
 
 Type: explain

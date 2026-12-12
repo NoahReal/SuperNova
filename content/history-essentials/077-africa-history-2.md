@@ -31,42 +31,42 @@ Cape Colony founded: Dutch settlement at the Cape of Good Hope.
 Type: short
 Q: Which africa history fits this description: Founded by Sundiata Keita, Timbuktu became a centre of Islamic learning, Mansa Musa.
 A: Mali Empire
-Choices: Battle of Adwa ; Mandela elected president
+Choices: Carthage ; Zulu Kingdom under Shaka
 
 Type: short
 Q: Which africa history fits this description: Stone city that gave Zimbabwe its name.
 A: Great Zimbabwe
-Choices: Second Boer War ; Angola and Mozambique independent
+Choices: Carthage ; Homo sapiens emerges
 
 Type: short
 Q: Which africa history fits this description: Kilwa, Mombasa and Zanzibar traded across the Indian Ocean.
 A: Swahili Coast city-states
-Choices: Carthage ; Angola and Mozambique independent
+Choices: Angola and Mozambique independent ; Algerian War of Independence
 
 Type: short
 Q: Which africa history fits this description: Largest West African empire, fell to Morocco.
 A: Songhai Empire
-Choices: Aksum ; Ghana Empire
+Choices: Ghana Empire ; Organisation of African Unity
 
 Type: short
 Q: Which africa history fits this description: Central African kingdom that converted to Christianity in contact with Portugal.
 A: Kingdom of Kongo
-Choices: Swahili Coast city-states ; Second Congo War
+Choices: Songhai Empire ; Second Congo War
 
 Type: short
 Q: Which africa history fits this description: About 12.5 million Africans shipped to the Americas.
 A: Transatlantic slave trade
-Choices: Herero and Nama genocide ; Zulu Kingdom under Shaka
+Choices: Great Zimbabwe ; Kingdom of Kongo
 
 Type: short
 Q: Which africa history fits this description: Ghana, famed for gold and the Golden Stool.
 A: Ashanti Empire
-Choices: Organisation of African Unity ; Ancient Egypt
+Choices: Mau Mau Uprising ; Transatlantic slave trade
 
 Type: short
 Q: Which africa history fits this description: Dutch settlement at the Cape of Good Hope.
 A: Cape Colony founded
-Choices: Mandela elected president ; Arab conquest of North Africa
+Choices: Arab Spring and South Sudan ; Homo sapiens emerges
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mali Empire, Great Zimbabwe, Swahili Coast city-states, Songhai Empire).

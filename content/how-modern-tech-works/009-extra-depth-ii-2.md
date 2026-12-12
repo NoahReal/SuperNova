@@ -59,43 +59,43 @@ Wi-Fi: Cellular.
 Type: short
 Q: What is the internet?
 A: A global network of networks.
-Choices: Short-range wireless used for tap payments. ; Translates names to IP addresses.
+Choices: Chemical degradation over charge cycles. ; Magnetic induction between coils.
 Why: TCP/IP. The web.
 
 Type: recall
 Q: How does the web differ from the internet?
 A: The web is services like pages running over the internet.
-Choices: How often a display updates per second. ; Many parallel calculations, like graphics and AI.
+Choices: Adjusting model parameters using data to reduce error. ; A material that conducts under certain conditions.
 Why: HTTP. Same.
 
 Type: recall
 Q: What is an IP address?
 A: A numeric label identifying a device on a network.
-Choices: Transistor counts roughly double every two years. ; Two states are easy to represent electronically.
+Choices: A shared ledger of linked, tamper-resistant records. ; The smallest unit of a digital image.
 Why: Routing. Name.
 
 Type: short
 Q: What does DNS do?
 A: Translates names to IP addresses.
-Choices: Flash storage with no moving parts. ; They sense the finger's electrical charge.
+Choices: By timing signals from several satellites. ; Wireless local networking using radio waves.
 Why: Phonebook. Encrypts.
 
 Type: recall
 Q: What is a packet?
 A: A small unit of data sent across a network.
-Choices: A display where each pixel emits its own light. ; The smallest unit of a digital image.
+Choices: It produces opposite sound waves to cancel noise. ; Using a trained model to make predictions.
 Why: Routing. Cable.
 
 Type: short
 Q: What does a router do?
 A: Directs packets between networks.
-Choices: Magnetic induction between coils. ; Fast temporary memory for active tasks.
+Choices: Executes program instructions. ; Eight.
 Why: Gateway. Stores.
 
 Type: short
 Q: What is Wi-Fi?
 A: Wireless local networking using radio waves.
-Choices: By timing signals from several satellites. ; Using remote servers over the internet.
+Choices: Faster speeds and lower latency. ; Short-range wireless used for tap payments.
 Why: Router. Cellular.
 
 Type: explain

@@ -65,49 +65,49 @@ NATO: Calling it the UN.
 Type: short
 Q: What is Russia's system?
 A: A federation with a strong presidency.
-Choices: A federal parliamentary republic. ; A federal presidential republic.
+Choices: A parliamentary constitutional monarchy. ; The UN health agency.
 Why: Power is concentrated. Calling it parliamentary.
 
 Type: recall
 Q: What is Japan's system?
 A: A parliamentary constitutional monarchy with an emperor as symbol.
-Choices: A group of oil-producing countries coordinating production. ; A system combining local seats with party list seats for proportionality.
+Choices: A forum of major economies including emerging ones. ; A regional group of Southeast Asian nations.
 Why: The Diet is the legislature. Calling the emperor ruler.
 
 Type: short
 Q: What is Brazil's system?
 A: A federal presidential republic.
-Choices: A federal parliamentary constitutional monarchy. ; A semi-presidential republic.
+Choices: A parliamentary constitutional monarchy. ; A federation with a strong presidency.
 Why: It has many states. Calling it parliamentary.
 
 Type: short
 Q: What is Mexico's system?
 A: A federal presidential republic.
-Choices: A semi-presidential republic. ; Funds development projects and reduces poverty.
+Choices: The Chancellor. ; Funds development projects and reduces poverty.
 Why: It has 31 states and a federal district. Calling it parliamentary.
 
 Type: short
 Q: What is South Africa's system?
 A: A parliamentary republic.
-Choices: Funds development projects and reduces poverty. ; A federal parliamentary republic.
+Choices: A semi-presidential republic. ; Settles disputes between states.
 Why: The president is chosen by parliament. Calling it directly elected.
 
 Type: short
 Q: What is Australia's system?
 A: A federal parliamentary constitutional monarchy.
-Choices: The Chancellor. ; A parliamentary republic.
+Choices: The UN health agency. ; A federation with a strong presidency.
 Why: The Governor-General represents the Crown. Calling it republic.
 
 Type: short
 Q: What does the European Commission do?
 A: Proposes laws and enforces EU rules.
-Choices: A semi-presidential republic. ; A parliamentary republic.
+Choices: The UN health agency. ; A semi-presidential republic.
 Why: The Parliament and Council adopt them. Saying it passes laws alone.
 
 Type: recall
 Q: What is NATO?
 A: A transatlantic military alliance founded in 1949.
-Choices: A regional group of Southeast Asian nations. ; A system combining local seats with party list seats for proportionality.
+Choices: It is a presidential republic with separated powers. ; Prosecutes individuals for genocide and war crimes.
 Why: Article 5 covers collective defence. Calling it the UN.
 
 Type: explain

@@ -65,49 +65,49 @@ Marketing 4Ps: Doesn't capture digital models fully.
 Type: recall
 Q: How does venture capital work?
 A: Funds back risky startups hoping a few big winners return the fund.
-Choices: A product becomes more valuable as more people use it. ; Average cost falls as output rises because fixed costs are spread.
+Choices: A cheaper, simpler product that starts in low-end markets and improves until it displaces incumbents, per Christensen. ; Bootstrapping, angels, venture capital and loans or grants.
 Why: Power-law returns drive strategy. Most investments fail.
 
 Type: recall
 Q: What are unit economics?
 A: The revenue and cost of one customer, including CAC and lifetime value.
-Choices: Average cost falls as output rises because fixed costs are spread. ; Current assets minus current liabilities, showing short-term liquidity.
+Choices: Assets, liabilities and equity at a moment in time. ; The steady yearly growth rate that links a start value to an end value over time.
 Why: LTV must exceed acquisition cost. Early numbers can mislead.
 
 Type: recall
 Q: How do central banks fight inflation?
 A: By raising interest rates to cool borrowing and spending.
-Choices: Assets, liabilities and equity at a moment in time. ; The revenue and cost of one customer, including CAC and lifetime value.
+Choices: Average cost falls as output rises because fixed costs are spread. ; Small demand changes amplify up the supply chain into big swings in orders.
 Why: Higher rates reduce demand. Rate hikes risk recession.
 
 Type: recall
 Q: How is a stock valued?
 A: By the present value of expected future earnings or dividends.
-Choices: Converting future money to present value using a rate. ; Funds back risky startups hoping a few big winners return the fund.
+Choices: Gross margin is revenue minus cost of goods, net margin is after all expenses and taxes. ; A corporation is a separate legal entity with limited liability, a sole proprietorship is not.
 Why: Growth and risk set price. Sentiment can drive prices away from value.
 
 Type: recall
 Q: When can a firm raise price without losing revenue?
 A: When demand is inelastic, such as necessities or brands with loyalty.
-Choices: The revenue and cost of one customer, including CAC and lifetime value. ; Average cost falls as output rises because fixed costs are spread.
+Choices: Bootstrapping, angels, venture capital and loans or grants. ; Creating uncontested market space instead of competing in crowded markets.
 Why: Few substitutes reduce sensitivity. Long run elasticity is higher.
 
 Type: recall
 Q: Why do monopolies raise prices?
 A: Without competitors they restrict output and charge above cost.
-Choices: Debt is cheaper and keeps ownership but must be repaid, equity shares ownership but has no repayment. ; By the present value of expected future earnings or dividends.
+Choices: The added value a brand name gives a product. ; Assets, liabilities and equity at a moment in time.
 Why: Barriers protect them. Regulation or antitrust can respond.
 
 Type: recall
 Q: What is a minimum viable product?
 A: The simplest version that tests a core assumption with real customers.
-Choices: When demand is inelastic, such as necessities or brands with loyalty. ; By raising interest rates to cool borrowing and spending.
+Choices: Taking more risk because someone else bears the cost. ; The revenue and cost of one customer, including CAC and lifetime value.
 Why: Learn quickly with little spend. Too minimal can mislead.
 
 Type: short
 Q: What are the 4Ps of marketing?
 A: Product, price, place and promotion.
-Choices: Strengths, weaknesses, opportunities and threats. ; Expansion, peak, contraction and trough.
+Choices: Expansion, peak, contraction and trough. ; Strengths, weaknesses, opportunities and threats.
 Why: A mix of levers. Doesn't capture digital models fully.
 
 Type: explain

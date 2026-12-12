@@ -59,43 +59,43 @@ Confounding: Observational studies prone.
 Type: short
 Q: Where do systematic reviews sit in evidence?
 A: At the top, pooling many studies.
-Choices: It balances unknown factors between groups. ; Autonomy, beneficence, non-maleficence and justice.
+Choices: It balances unknown factors between groups. ; No, only against bacteria.
 Why: Anecdotes at the bottom. Quality depends on included studies.
 
 Type: recall
 Q: What is anchoring bias in diagnosis?
 A: Sticking to an early impression despite new data.
-Choices: A hidden factor linked to both exposure and outcome. ; Rare diseases produce many false positives even with good tests.
+Choices: Acute starts suddenly and is short, chronic lasts long. ; The share of people with a disease the test correctly detects.
 Why: Common cause of error. Pause and reconsider.
 
 Type: recall
 Q: What is overdiagnosis?
 A: Finding disease that would never cause harm.
-Choices: A hidden factor linked to both exposure and outcome. ; The share of healthy people correctly identified as negative.
+Choices: Rare diseases produce many false positives even with good tests. ; Sticking to an early impression despite new data.
 Why: Leads to unnecessary treatment. Balance with early detection.
 
 Type: recall
 Q: How do acute and chronic conditions differ?
 A: Acute starts suddenly and is short, chronic lasts long.
-Choices: A big relative change may be tiny in absolute terms. ; Sticking to an early impression despite new data.
+Choices: Rare diseases produce many false positives even with good tests. ; Finding disease that would never cause harm.
 Why: Management differs. Acute can become chronic.
 
 Type: recall
 Q: What does palliative care focus on?
 A: Comfort and quality of life for serious illness.
-Choices: Acute starts suddenly and is short, chronic lasts long. ; Sticking to an early impression despite new data.
+Choices: The share of people with a disease the test correctly detects. ; Sticking to an early impression despite new data.
 Why: Can accompany treatment. Often misunderstood as end-only.
 
 Type: short
 Q: What are the four principles of medical ethics?
 A: Autonomy, beneficence, non-maleficence and justice.
-Choices: Improvement from expectation, not the treatment. ; No, only against bacteria.
+Choices: It balances unknown factors between groups. ; Benefits must be weighed against harms.
 Why: Often conflict. Judgement needed.
 
 Type: recall
 Q: What is a confounder?
 A: A hidden factor linked to both exposure and outcome.
-Choices: The share of people with a disease the test correctly detects. ; Acute starts suddenly and is short, chronic lasts long.
+Choices: Sticking to an early impression despite new data. ; Finding disease that would never cause harm.
 Why: Randomisation reduces it. Observational studies prone.
 
 Type: explain

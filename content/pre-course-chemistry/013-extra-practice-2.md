@@ -51,13 +51,13 @@ Why: Energy changes. Thinking it needs no activation energy.
 Type: short
 Q: What does a catalyst do?
 A: Lowers activation energy without being consumed.
-Choices: It shifts to oppose the change. ; Loss of electrons.
+Choices: Seven. ; Loss of electrons.
 Why: Speeds reactions. Believing it changes the equilibrium.
 
 Type: short
 Q: What is oxidation?
 A: Loss of electrons.
-Choices: Seven. ; It shifts to oppose the change.
+Choices: Atoms share electrons. ; It shifts to oppose the change.
 Why: Redox basics. Equating it only with reaction with oxygen.
 
 Type: recall

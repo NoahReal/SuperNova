@@ -68,7 +68,7 @@ Root chrono: Chronic means lasting a long time.
 Type: short
 Q: What does spec/spect mean in English words?
 A: To look (inspect, spectator, perspective).
-Choices: Human (anthropology) and love (philosophy, philanthropy). ; Life (biology) and study of (geology).
+Choices: Life (biology) and study of (geology). ; To write (describe, manuscript).
 Why: Latin specere, to look. Spectrum and specimen also derive from it.
 
 Type: recall
@@ -79,13 +79,13 @@ Why: Latin dicere, to say. Dictionary is a book of sayings.
 Type: short
 Q: What does scrib/script mean?
 A: To write (describe, manuscript).
-Choices: Human (anthropology) and love (philosophy, philanthropy). ; To carry (transport, portable, import).
+Choices: To carry (transport, portable, import). ; To look (inspect, spectator, perspective).
 Why: Latin scribere, to write. Script, scribe, prescription share the root.
 
 Type: short
 Q: What does port mean as a root?
 A: To carry (transport, portable, import).
-Choices: To look (inspect, spectator, perspective). ; Life (biology) and study of (geology).
+Choices: Time (chronology, synchronise). ; To write (describe, manuscript).
 Why: Latin portare, to carry. Port also means harbour from porta, gate.
 
 Type: recall
@@ -96,13 +96,13 @@ Why: Greek tele, far, and graphein, to write. Technology words keep Greek roots 
 Type: short
 Q: What do bio and -logy mean?
 A: Life (biology) and study of (geology).
-Choices: Time (chronology, synchronise). ; Human (anthropology) and love (philosophy, philanthropy).
+Choices: To carry (transport, portable, import). ; To write (describe, manuscript).
 Why: Greek bios, life, and logos, word or study. -ology names a field.
 
 Type: short
 Q: What do anthropo and phil mean?
 A: Human (anthropology) and love (philosophy, philanthropy).
-Choices: To write (describe, manuscript). ; To look (inspect, spectator, perspective).
+Choices: To carry (transport, portable, import). ; To write (describe, manuscript).
 Why: Greek anthropos, human, and philos, loving. Words combine freely (misanthrope: hating people).
 
 Type: short

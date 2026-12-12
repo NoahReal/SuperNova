@@ -47,31 +47,31 @@ GPS (deep dive): Relativity corrections are needed for accuracy.
 Type: recall
 Q: Why was the transistor important?
 A: Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
-Choices: Edward Jenner in 1796, using cowpox against smallpox. ; Alexander Fleming noticed it in 1928, Florey and Chain later developed it as a drug.
+Choices: Canadians Frederick Banting and Charles Best, with colleagues, in 1921 at Toronto. ; He formalized computation in 1936 and helped break Enigma in WWII.
 Why: It switches and amplifies signals. Shrinking limits are being reached.
 
 Type: recall
 Q: Who discovered the structure of DNA?
 A: Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins.
-Choices: Movable-type printing around 1440 made books cheap and spread literacy and ideas. ; Edward Jenner in 1796, using cowpox against smallpox.
+Choices: Alexander Fleming noticed it in 1928, Florey and Chain later developed it as a drug. ; Canadians Frederick Banting and Charles Best, with colleagues, in 1921 at Toronto.
 Why: X-ray diffraction images revealed the helix. Franklin's credit was long overlooked.
 
 Type: recall
 Q: Why was Alan Turing important?
 A: He formalized computation in 1936 and helped break Enigma in WWII.
-Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; Edward Jenner in 1796, using cowpox against smallpox.
+Choices: December 17, 1903, at Kitty Hawk, North Carolina. ; Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others.
 Why: The Turing machine defines what is computable. He was persecuted for being gay.
 
 Type: short
 Q: Who invented the World Wide Web?
 A: Tim Berners-Lee at CERN in 1989.
-Choices: That specific microbes cause specific diseases. ; Alexander Graham Bell, patented in 1876.
+Choices: Alexander Graham Bell, patented in 1876. ; That specific microbes cause specific diseases.
 Why: He combined hypertext with the internet. The internet and the web are not the same thing.
 
 Type: recall
 Q: How does GPS work?
 A: Receivers use signals from several satellites to calculate position by timing.
-Choices: Jupiter's moons, Venus's phases and lunar mountains. ; Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics.
+Choices: The laws of motion and universal gravitation. ; Henri Becquerel found radioactivity, Marie and Pierre Curie discovered polonium and radium.
 Why: Atomic clocks keep time precise. Relativity corrections are needed for accuracy.
 
 Type: explain

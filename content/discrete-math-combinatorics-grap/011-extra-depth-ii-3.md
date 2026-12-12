@@ -65,49 +65,49 @@ Graph basics: Allowing duplicates.
 Type: recall
 Q: How does proof by contradiction work?
 A: Assume the opposite and derive an impossibility.
-Choices: A formula defining terms from earlier terms. ; The number of elements in a set.
+Choices: Prove not Q implies not P instead of P implies Q. ; Everything in the universe not in the set.
 Why: It proves irrationality of root two. Assuming the claim.
 
 Type: recall
 Q: What is a contrapositive proof?
 A: Prove not Q implies not P instead of P implies Q.
-Choices: One whose vertices split into two sets with edges only between them. ; The number of elements in a set.
+Choices: A formula defining terms from earlier terms. ; One whose vertices split into two sets with edges only between them.
 Why: It is logically equivalent. Proving the converse.
 
 Type: short
 Q: How does strong induction differ?
 A: It assumes all earlier cases hold.
-Choices: 2 to the power n. ; 120.
+Choices: 120. ; One drawable without crossing edges.
 Why: It handles factorization. Using it when weak works.
 
 Type: recall
 Q: What is an equivalence relation?
 A: A relation that is reflexive, symmetric and transitive.
-Choices: n factorial divided by k factorial times n minus k factorial. ; If tasks have m and n ways, doing both has m times n ways.
+Choices: One whose vertices split into two sets with edges only between them. ; The number of elements in a set.
 Why: It partitions a set. Missing a property.
 
 Type: recall
 Q: What is an injective function?
 A: One where different inputs give different outputs.
-Choices: Assume the opposite and derive an impossibility. ; A graph with no loops or multiple edges.
+Choices: If tasks have m and n ways, doing both has m times n ways. ; A graph with no loops or multiple edges.
 Why: It is one-to-one. Mixing with surjective.
 
 Type: short
 Q: What is a bijection?
 A: A function both injective and surjective.
-Choices: It assumes all earlier cases hold. ; 120.
+Choices: All elements in either set. ; 120.
 Why: It shows equal cardinality. Calling any function.
 
 Type: short
 Q: What is 7 mod 3?
 A: 1.
-Choices: 120. ; n choose 2.
+Choices: 120. ; 2 to the power n.
 Why: It is the remainder. Giving 2.
 
 Type: recall
 Q: What is a simple graph?
 A: A graph with no loops or multiple edges.
-Choices: Assume the opposite and derive an impossibility. ; The number of elements in a set.
+Choices: A tree connecting all vertices of a graph. ; The sum of degrees equals twice the number of edges.
 Why: It models relationships. Allowing duplicates.
 
 Type: explain

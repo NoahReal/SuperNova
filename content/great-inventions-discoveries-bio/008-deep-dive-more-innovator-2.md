@@ -53,37 +53,37 @@ Internet: Open standard.
 Type: short
 Q: What did Pasteur and Koch show?
 A: Microbes cause disease.
-Choices: Mechanised factories, railways and ships. ; Tim Berners-Lee in 1989.
+Choices: Foundations of computing and wartime codebreaking. ; Marie Curie.
 Why: Changed medicine. Led to hygiene.
 
 Type: short
 Q: Who discovered X-rays?
 A: Wilhelm Roentgen in 1895.
-Choices: Marie Curie. ; Dynamite, funding the Nobel Prizes.
+Choices: Marie Curie. ; Mechanised factories, railways and ships.
 Why: Allowed seeing inside the body. Radiation risk.
 
 Type: short
 Q: Who pioneered radioactivity research?
 A: Marie Curie.
-Choices: Alexander Graham Bell in 1876. ; Mechanised factories, railways and ships.
+Choices: Edison and Swan. ; Faraday and Maxwell.
 Why: Won two Nobel Prizes. Died of radiation exposure.
 
 Type: recall
 Q: What did Einstein's relativity change?
 A: Our view of space, time and gravity.
-Choices: The first powered, controlled flight in 1903. ; Shift from hunting to farming about 10,000 years ago.
+Choices: Shift from hunting to farming about 10,000 years ago. ; She wrote what is considered the first algorithm for Babbage's machine.
 Why: E equals mc squared. Verified by experiments.
 
 Type: recall
 Q: What did the Wright brothers achieve?
 A: The first powered, controlled flight in 1903.
-Choices: Our view of space, time and gravity. ; She wrote what is considered the first algorithm for Babbage's machine.
+Choices: Alexander Fleming noticed mold killing bacteria in 1928. ; She wrote what is considered the first algorithm for Babbage's machine.
 Why: Wing warping control. Short flight.
 
 Type: short
 Q: Who developed the World Wide Web?
 A: Tim Berners-Lee in 1989.
-Choices: Faraday and Maxwell. ; Marie Curie.
+Choices: Wilhelm Roentgen in 1895. ; Marie Curie.
 Why: Distinct from the internet. Open standard.
 
 Type: explain

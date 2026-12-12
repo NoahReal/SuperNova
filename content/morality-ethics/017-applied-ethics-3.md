@@ -29,37 +29,37 @@ Affirmative action: Corrective justice and diversity versus individual merit and
 Type: short
 Q: Which applied ethic fits this description: Absolute prohibition versus extreme "ticking bomb" cases
 A: Torture
-Choices: Drug decriminalization ; Gene editing (CRISPR)
+Choices: Nuclear deterrence ; Data ownership
 
 Type: short
 Q: Which applied ethic fits this description: Marketplace of ideas (Mill) versus protecting vulnerable groups
 A: Free speech limits
-Choices: Stakeholder versus shareholder capitalism ; Social media and well-being
+Choices: Medical triage ; Deepfakes and misinformation
 
 Type: short
 Q: Which applied ethic fits this description: Historical responsibility, ability to pay and the rights of future generations
 A: Climate justice
-Choices: Surrogacy ; Autonomous vehicles
+Choices: Medical assistance in dying (MAID) ; Human cloning
 
 Type: short
 Q: Which applied ethic fits this description: Autonomy and saving lives versus exploitation of the poor
 A: Organ markets
-Choices: Cultural appropriation ; Free speech limits
+Choices: White lies ; Medical assistance in dying (MAID)
 
 Type: short
 Q: Which applied ethic fits this description: Reproductive autonomy versus commodification and exploitation concerns
 A: Surrogacy
-Choices: Nuclear deterrence ; Just war
+Choices: Privacy versus security ; Capital punishment
 
 Type: short
 Q: Which applied ethic fits this description: Should personal drug use be treated as a health issue rather than a crime?
 A: Drug decriminalization
-Choices: Human cloning ; Privacy versus security
+Choices: Torture ; Cultural appropriation
 
 Type: short
 Q: Which applied ethic fits this description: Corrective justice and diversity versus individual merit and equal treatment
 A: Affirmative action
-Choices: Human cloning ; Sweatshop labour
+Choices: Social media and well-being ; Surrogacy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Torture, Free speech limits, Climate justice, Organ markets).

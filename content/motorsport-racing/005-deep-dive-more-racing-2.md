@@ -59,43 +59,43 @@ Lewis Hamilton: Competed across eras.
 Type: recall
 Q: How does rallying differ from circuit racing?
 A: Cars race one at a time against the clock on varied roads.
-Choices: Top ten finishers score points, with 25 for a win. ; Fresh tyres cost time in the pit lane but gain pace on track.
+Choices: Stock car racing on ovals, especially in the United States. ; A strong frame protecting the driver's head.
 Why: Co-drivers read pace notes. Conditions change by stage.
 
 Type: recall
 Q: Why is karting a common start?
 A: It teaches racecraft cheaply at an early age.
-Choices: Seven world championships, tied with Michael Schumacher. ; The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans.
+Choices: A strong frame protecting the driver's head. ; Softer tyres grip more but wear faster.
 Why: Many F1 drivers began there. Costs rise at higher levels.
 
 Type: recall
 Q: What did the halo device add?
 A: A strong frame protecting the driver's head.
-Choices: By totalling points from both of a team's cars. ; It teaches racecraft cheaply at an early age.
+Choices: Softer tyres grip more but wear faster. ; A limit on team spending to level competition.
 Why: Introduced in F1 in 2018. Initially criticised for looks.
 
 Type: recall
 Q: What is the F1 budget cap?
 A: A limit on team spending to level competition.
-Choices: Top ten finishers score points, with 25 for a win. ; Softer tyres grip more but wear faster.
+Choices: It teaches racecraft cheaply at an early age. ; By totalling points from both of a team's cars.
 Why: Introduced in 2021. Enforcement is complex.
 
 Type: recall
 Q: How is the constructors' title decided?
 A: By totalling points from both of a team's cars.
-Choices: It teaches racecraft cheaply at an early age. ; Cars race one at a time against the clock on varied roads.
+Choices: Top ten finishers score points, with 25 for a win. ; Shaped underfloor tunnels create low pressure that sucks the car down.
 Why: Brings prize money. Teams prioritise it.
 
 Type: recall
 Q: Why is Ayrton Senna remembered?
 A: A three-time champion renowned for qualifying skill who died at Imola in 1994.
-Choices: Top ten finishers score points, with 25 for a win. ; The Monaco Grand Prix, Indy 500 and 24 Hours of Le Mans.
+Choices: By totalling points from both of a team's cars. ; Top ten finishers score points, with 25 for a win.
 Why: His death spurred safety reforms. Legacy continues.
 
 Type: recall
 Q: What record does Hamilton share?
 A: Seven world championships, tied with Michael Schumacher.
-Choices: Softer tyres grip more but wear faster. ; Stock car racing on ovals, especially in the United States.
+Choices: A flap that opens to reduce drag and help overtaking. ; By totalling points from both of a team's cars.
 Why: Holds most wins. Competed across eras.
 
 Type: explain

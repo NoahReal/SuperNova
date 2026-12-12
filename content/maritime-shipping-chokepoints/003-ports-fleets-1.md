@@ -68,49 +68,49 @@ Dry bulk shipping: Ship orders lag demand so rates boom and crash.
 Type: recall
 Q: How did containerization change shipping?
 A: Standard steel boxes cut loading time and cost, enabling global supply chains.
-Choices: Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules. ; Unpackaged cargo like iron ore and coal, rates follow Chinese demand and fleet size.
+Choices: Unpackaged cargo like iron ore and coal, rates follow Chinese demand and fleet size. ; It links the Red Sea and Gulf of Aden, the southern approach to the Suez Canal.
 Why: Malcom McLean introduced them in 1956 so cargo moves between ship, rail and truck without handling. Port automation reduced dock jobs and made ports expensive to build.
 
 Type: recall
 Q: Why are container ships getting bigger?
 A: Larger ships lower cost per box on long routes.
-Choices: Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules. ; New locks admit larger Neopanamax ships, increasing the canal's capacity.
+Choices: New locks admit larger Neopanamax ships, increasing the canal's capacity. ; It links the Red Sea and Gulf of Aden, the southern approach to the Suez Canal.
 Why: Economies of scale spread fuel and crew over more cargo. Few ports can handle them and a grounding like Ever Given can block a canal.
 
 Type: recall
 Q: What is a flag of convenience?
 A: Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules.
-Choices: Unpackaged cargo like iron ore and coal, rates follow Chinese demand and fleet size. ; They share ships on routes so each line offers more frequent service.
+Choices: It links the Red Sea and Gulf of Aden, the southern approach to the Suez Canal. ; Unpackaged cargo like iron ore and coal, rates follow Chinese demand and fleet size.
 Why: Open registries compete on cost, not oversight. Weak enforcement can cut safety and labor standards.
 
 Type: recall
 Q: Why do container lines form alliances?
 A: They share ships on routes so each line offers more frequent service.
-Choices: It links the Red Sea and Gulf of Aden, the southern approach to the Suez Canal. ; Heavy fuel oil burned by ships, IMO 2020 capped sulfur at 0.5% to cut pollution.
+Choices: New locks admit larger Neopanamax ships, increasing the canal's capacity. ; Standard steel boxes cut loading time and cost, enabling global supply chains.
 Why: Pooling vessel space fills ships and cuts cost. Concentrated power raises fears about pricing.
 
 Type: recall
 Q: Why did the Panama Canal expansion in 2016 matter?
 A: New locks admit larger Neopanamax ships, increasing the canal's capacity.
-Choices: Unpackaged cargo like iron ore and coal, rates follow Chinese demand and fleet size. ; Heavy fuel oil burned by ships, IMO 2020 capped sulfur at 0.5% to cut pollution.
+Choices: Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules. ; Unpackaged cargo like iron ore and coal, rates follow Chinese demand and fleet size.
 Why: Bigger locks recycle water in basins. Droughts lower Gatun Lake and cut transits, as in 2023.
 
 Type: recall
 Q: Why does Bab el-Mandeb matter?
 A: It links the Red Sea and Gulf of Aden, the southern approach to the Suez Canal.
-Choices: Standard steel boxes cut loading time and cost, enabling global supply chains. ; Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules.
+Choices: New locks admit larger Neopanamax ships, increasing the canal's capacity. ; Heavy fuel oil burned by ships, IMO 2020 capped sulfur at 0.5% to cut pollution.
 Why: Ships to Suez must pass it. Attacks in 2023-24 pushed ships around Africa, adding about ten days.
 
 Type: recall
 Q: What is bunker fuel and why is IMO 2020 important?
 A: Heavy fuel oil burned by ships, IMO 2020 capped sulfur at 0.5% to cut pollution.
-Choices: It links the Red Sea and Gulf of Aden, the southern approach to the Suez Canal. ; They share ships on routes so each line offers more frequent service.
+Choices: Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules. ; It links the Red Sea and Gulf of Aden, the southern approach to the Suez Canal.
 Why: Ships switched to low-sulfur fuel or scrubbers. Compliance cost passed to freight rates.
 
 Type: recall
 Q: What is dry bulk and what drives rates?
 A: Unpackaged cargo like iron ore and coal, rates follow Chinese demand and fleet size.
-Choices: Heavy fuel oil burned by ships, IMO 2020 capped sulfur at 0.5% to cut pollution. ; Standard steel boxes cut loading time and cost, enabling global supply chains.
+Choices: Larger ships lower cost per box on long routes. ; Standard steel boxes cut loading time and cost, enabling global supply chains.
 Why: The Baltic Dry Index tracks it. Ship orders lag demand so rates boom and crash.
 
 Type: explain

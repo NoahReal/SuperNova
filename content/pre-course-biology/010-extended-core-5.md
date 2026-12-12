@@ -69,49 +69,49 @@ Hormones: Saying they are faster.
 Type: recall
 Q: What is the order of taxonomic ranks?
 A: Domain, kingdom, phylum, class, order, family, genus, species.
-Choices: Males have one X chromosome, so one recessive allele shows. ; A DNA segment coding for a product like a protein.
+Choices: Cells, metabolism, growth, reproduction, response and homeostasis. ; Break down waste and worn parts with enzymes.
 Why: It organizes life. Mixing order.
 
 Type: short
 Q: What are the three domains of life?
 A: Bacteria, Archaea and Eukarya.
-Choices: 46 in 23 pairs. ; The scientific study of living things.
+Choices: A relationship benefiting both species. ; Pumps blood around the body.
 Why: Based on cell type. Naming five kingdoms.
 
 Type: short
 Q: How do bacteria reproduce?
 A: By binary fission.
-Choices: ATP, NADPH and oxygen. ; Making ATP without oxygen.
+Choices: In the cytoplasm. ; Heterozygotes show a blend of traits.
 Why: They multiply rapidly. Calling it mitosis.
 
 Type: recall
 Q: Why are viruses not considered cells?
 A: They lack cell structure and need hosts to replicate.
-Choices: A DNA segment coding for a product like a protein. ; A trait that improves survival or reproduction in an environment.
+Choices: Hormones travel in blood and act more slowly and longer. ; Domain, kingdom, phylum, class, order, family, genus, species.
 Why: They are borderline living. Calling them bacteria.
 
 Type: short
 Q: What do white blood cells do?
 A: Defend the body against infection.
-Choices: A position in a food chain. ; Plants, fungi and many bacteria.
+Choices: The cell's DNA. ; Resources, predators, disease and space.
 Why: Some make antibodies. Naming red cells.
 
 Type: recall
 Q: What do antibodies do?
 A: Bind specific antigens to mark pathogens for destruction.
-Choices: A trait that improves survival or reproduction in an environment. ; Fossils, comparative anatomy, DNA and observed change.
+Choices: Controls what enters and leaves the cell. ; Water moving across a membrane toward higher solute concentration.
 Why: Vaccines train them. Calling them cells.
 
 Type: short
 Q: What is the role of the nervous system?
 A: Sends rapid signals to coordinate responses.
-Choices: A relationship benefiting both species. ; ATP, NADPH and oxygen.
+Choices: By binary fission. ; Movement from high to low concentration.
 Why: It uses neurons. Using hormones.
 
 Type: recall
 Q: How do hormones differ from nerve signals?
 A: Hormones travel in blood and act more slowly and longer.
-Choices: Carrier molecules and carbon dioxide for the electron chain. ; Fossils, comparative anatomy, DNA and observed change.
+Choices: Each new DNA has one old and one new strand. ; A DNA segment coding for a product like a protein.
 Why: Both coordinate. Saying they are faster.
 
 Type: explain

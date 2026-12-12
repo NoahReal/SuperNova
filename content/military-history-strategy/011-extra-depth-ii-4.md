@@ -65,49 +65,49 @@ Guerrilla: Calling it conventional.
 Type: short
 Q: What was the idea at Verdun?
 A: Bleed France white through attrition.
-Choices: Mobility, horse archers and discipline. ; Supply failure, distance and winter attrition.
+Choices: Discipline, training, engineering and logistics. ; Supply failure, distance and winter attrition.
 Why: It lasted most of 1916. Saying manoeuvre war.
 
 Type: recall
 Q: Why was Midway decisive?
 A: It destroyed four Japanese carriers in 1942.
-Choices: A continuation of politics by other means. ; A 490 BC Athenian victory over Persia.
+Choices: It ended Lee's invasion of the North in July 1863. ; It made castles vulnerable and favoured centralised states.
 Why: It shifted Pacific momentum. Saying Pearl Harbor.
 
 Type: recall
 Q: Why was Stalingrad a turning point?
 A: The German Sixth Army was lost in 1943.
-Choices: The many small difficulties that make simple things hard in war. ; Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
+Choices: English longbows in mud against French knights. ; It destroyed four Japanese carriers in 1942.
 Why: It ended German advances east. Calling it a victory for Germany.
 
 Type: recall
 Q: What was D-Day?
 A: The June 1944 Allied landing in Normandy.
-Choices: Hannibal's double envelopment destroyed a larger Roman army in 216 BC. ; It destroyed four Japanese carriers in 1942.
+Choices: The German Sixth Army was lost in 1943. ; Conflict between very unequal forces using unconventional methods.
 Why: It opened the Western front. Dating it to 1943.
 
 Type: short
 Q: Which cities were bombed in 1945?
 A: Hiroshima and Nagasaki.
-Choices: Win without fighting where possible. ; The source of an enemy's strength.
+Choices: Supply failure, distance and winter attrition. ; British naval supremacy.
 Why: Japan surrendered afterward. Naming Tokyo.
 
 Type: short
 Q: What is nuclear deterrence?
 A: Preventing attack by threatening unacceptable retaliation.
-Choices: Win without fighting where possible. ; William of Normandy defeated Harold.
+Choices: Win without fighting where possible. ; British naval supremacy.
 Why: Second strike capability supports it. Calling it disarmament.
 
 Type: short
 Q: What does MAD stand for?
 A: Mutually assured destruction.
-Choices: Sea power determines national greatness. ; British naval supremacy.
+Choices: Sea power determines national greatness. ; Win without fighting where possible.
 Why: It stabilized Cold War standoff. Calling it a treaty.
 
 Type: recall
 Q: What is guerrilla warfare?
 A: Irregular tactics by small mobile forces against a stronger enemy.
-Choices: Conflict between very unequal forces using unconventional methods. ; A continuation of politics by other means.
+Choices: Hannibal's double envelopment destroyed a larger Roman army in 216 BC. ; The German Sixth Army was lost in 1943.
 Why: It targets will and supply. Calling it conventional.
 
 Type: explain

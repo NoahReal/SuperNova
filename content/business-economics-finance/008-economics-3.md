@@ -31,42 +31,37 @@ Balance of trade: Exports minus imports.
 Type: short
 Q: Which economic fits this description: Expansion, peak, recession, trough.
 A: Business cycle
-Choices: Recession ; Perfect competition / monopoly / oligopoly
+Choices: Game theory ; GDP
 
 Type: short
 Q: Which economic fits this description: Significant decline in activity, often defined as two straight quarters of falling GDP.
 A: Recession
-Choices: Marginal analysis ; Austrian school
+Choices: GDP ; Inflation
 
 Type: short
 Q: Which economic fits this description: Government spending and taxes to steer the economy.
 A: Fiscal policy
-Choices: Behavioural economics ; Perfect competition / monopoly / oligopoly
+Choices: Monetary policy ; Externalities
 
 Type: short
 Q: Which economic fits this description: Central banks change interest rates and the money supply.
 A: Monetary policy
-Choices: Perfect competition / monopoly / oligopoly ; Comparative advantage
-
-Type: short
-Q: Which economic fits this description: Bank of Canada, US Federal Reserve, European Central Bank, Bank of England.
-A: Central bank
-Choices: Diminishing returns ; Perfect competition / monopoly / oligopoly
+Choices: 2008 financial crisis ; Game theory
 
 Type: short
 Q: Which economic fits this description: Central bank buys bonds to inject money and lower long-term rates.
 A: Quantitative easing
-Choices: GDP ; National debt vs deficit
+Choices: Balance of trade ; Diminishing returns
 
 Type: short
 Q: Which economic fits this description: The price of one currency in another, floating vs fixed.
 A: Exchange rates
-Choices: Fiscal policy ; Perfect competition / monopoly / oligopoly
+Choices: Elasticity ; GDP per capita
 
 Type: short
 Q: Which economic fits this description: Exports minus imports.
 A: Balance of trade
-Choices: Quantitative easing ; Keynesian economics
+Choices: National debt vs deficit ; Tariffs
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Business cycle, Recession, Fiscal policy, Monetary policy).

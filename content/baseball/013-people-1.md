@@ -32,42 +32,42 @@ Vladimir Guerrero Jr.: Montreal-born Blue Jays star, son of a Hall of Famer; sig
 Type: short
 Q: Which people fits this description: Two-way superstar who hits and pitches, widely seen as the best player in the world.
 A: Shohei Ohtani
-Choices: Jackson Chourio ; Joe DiMaggio
+Choices: Bobby Witt Jr. ; Bo Bichette
 
 Type: short
 Q: Which people fits this description: Yankees captain and AL home-run record holder.
 A: Aaron Judge
-Choices: Ken Griffey Jr. ; Mickey Mantle
+Choices: Jackson Chourio ; Shohei Ohtani
 
 Type: short
 Q: Which people fits this description: Patient, powerful hitter who signed a record $765 million contract.
 A: Juan Soto
-Choices: Pete Alonso ; Vladimir Guerrero
+Choices: Sadaharu Oh ; Cal Raleigh
 
 Type: short
 Q: Which people fits this description: Do-everything star who won titles with two teams.
 A: Mookie Betts
-Choices: Josh Naylor ; Dave Roberts
+Choices: Ted Williams ; Jackie Robinson
 
 Type: short
 Q: Which people fits this description: Hit the first walk-off grand slam in World Series history (2024), plays for Canada internationally.
 A: Freddie Freeman
-Choices: Tarik Skubal ; Josh Naylor
+Choices: Dave Roberts ; Justin Morneau
 
 Type: short
 Q: Which people fits this description: Considered the best player of the 2010s, injuries slowed him later.
 A: Mike Trout
-Choices: Roy Halladay ; Bo Bichette
+Choices: Pete Alonso ; Vladimir Guerrero
 
 Type: short
 Q: Which people fits this description: Two-time MVP and Phillies leader.
 A: Bryce Harper
-Choices: Roy Halladay ; Pedro Martínez
+Choices: Josh Naylor ; Dave Roberts
 
 Type: short
 Q: Which people fits this description: Montreal-born Blue Jays star, son of a Hall of Famer, signed a $500 million extension in 2025.
 A: Vladimir Guerrero Jr.
-Choices: Chipper Jones ; Gunnar Henderson
+Choices: Tarik Skubal ; Josh Naylor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shohei Ohtani, Aaron Judge, Juan Soto, Mookie Betts).

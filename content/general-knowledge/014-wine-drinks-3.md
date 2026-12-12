@@ -27,32 +27,32 @@ Gin: Juniper-flavoured spirit.
 Type: short
 Q: Which wine & drink fits this description: Distilled from grain and aged in barrels, Scotch, bourbon, rye.
 A: Whisky
-Choices: Sake ; Rum
+Choices: Malbec ; Beer styles
 
 Type: short
 Q: Which wine & drink fits this description: Lagers (Pilsner) and ales (IPA, stout, wheat).
 A: Beer styles
-Choices: Gin ; Prosecco
+Choices: Malbec ; Merlot
 
 Type: short
 Q: Which wine & drink fits this description: Brewed rice wine.
 A: Sake
-Choices: Chardonnay ; Cabernet Sauvignon
+Choices: Cabernet Sauvignon ; Gin
 
 Type: short
 Q: Which wine & drink fits this description: Agave spirits.
 A: Tequila and mezcal
-Choices: Rum ; Whisky
+Choices: Prosecco ; Malbec
 
 Type: short
 Q: Which wine & drink fits this description: Distilled from sugarcane, part of Maritime trade history.
 A: Rum
-Choices: Whisky ; Wine terms
+Choices: Merlot ; Port and sherry
 
 Type: short
 Q: Which wine & drink fits this description: Juniper-flavoured spirit.
 A: Gin
-Choices: Tequila and mezcal ; Nova Scotia Tidal Bay
+Choices: Riesling ; Chardonnay
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Whisky, Beer styles, Sake, Tequila and mezcal).

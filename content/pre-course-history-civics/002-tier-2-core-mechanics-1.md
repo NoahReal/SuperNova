@@ -62,7 +62,7 @@ Rule of law: Equating it with harsh law.
 Type: recall
 Q: What does continuity and change mean?
 A: What stayed the same and what shifted over time.
-Choices: Dividing government into legislative, executive and judicial branches. ; Everyone, including government, is subject to the law.
+Choices: Sets out how power is organised and limited. ; Dividing government into legislative, executive and judicial branches.
 Why: Common essay frame. Telling only change.
 
 Type: short
@@ -73,7 +73,7 @@ Why: Needed for fair analysis. Treating one perspective as the story.
 Type: recall
 Q: What are common causes of revolution?
 A: Inequality, weak government, new ideas and crisis.
-Choices: Sets out how power is organised and limited. ; Dividing government into legislative, executive and judicial branches.
+Choices: Everyone, including government, is subject to the law. ; Dividing government into legislative, executive and judicial branches.
 Why: Compare cases. One cause only.
 
 Type: short
@@ -84,19 +84,19 @@ Why: Context for modern history. Seeing only progress.
 Type: recall
 Q: What does a constitution do?
 A: Sets out how power is organised and limited.
-Choices: What stayed the same and what shifted over time. ; Everyone, including government, is subject to the law.
+Choices: What stayed the same and what shifted over time. ; Dividing government into legislative, executive and judicial branches.
 Why: Civics core. Thinking it guarantees outcomes.
 
 Type: recall
 Q: What is separation of powers?
 A: Dividing government into legislative, executive and judicial branches.
-Choices: What stayed the same and what shifted over time. ; Everyone, including government, is subject to the law.
+Choices: Everyone, including government, is subject to the law. ; Sets out how power is organised and limited.
 Why: Compare systems. Treating all branches as equal in every system.
 
 Type: recall
 Q: What is the rule of law?
 A: Everyone, including government, is subject to the law.
-Choices: Inequality, weak government, new ideas and crisis. ; Sets out how power is organised and limited.
+Choices: Sets out how power is organised and limited. ; Dividing government into legislative, executive and judicial branches.
 Why: Foundation for civics. Equating it with harsh law.
 
 Type: explain

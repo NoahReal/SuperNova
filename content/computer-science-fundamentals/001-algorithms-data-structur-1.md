@@ -68,49 +68,49 @@ Graph traversal: DFS uses less memory on wide graphs.
 Type: recall
 Q: What does O(n log n) describe?
 A: Running time that grows slightly faster than linear as input grows.
-Choices: They keep height near log n so search, insert and delete stay O(log n). ; Occasional expensive resizes average out so each append costs constant time over many operations.
+Choices: Equal elements keep their original relative order. ; A base case that stops the recursion and a recursive case that moves toward it.
 Why: Typical for good sorting algorithms. Constant factors matter in practice.
 
 Type: recall
 Q: Why is binary search fast?
 A: It halves the search space each step, taking about log n steps.
-Choices: Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored. ; Find the middle, compare, discard half, repeat.
+Choices: It is in NP and every NP problem reduces to it, so a fast solution to one would solve all. ; When inserting or deleting in the middle often.
 Why: Needs sorted data. Sorting first costs time.
 
 Type: recall
 Q: What is the trade-off between quicksort and mergesort?
 A: Quicksort is usually faster in practice but has a bad worst case, mergesort is steady but needs extra memory.
-Choices: Breadth-first explores level by level, depth-first goes deep before backtracking. ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
+Choices: It picks a pivot, partitions elements around it and recurses on each side, average time is O(n log n). ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
 Why: Both average n log n. Stability differs.
 
 Type: recall
 Q: Why are hash tables fast on average?
 A: A hash function maps keys to slots, giving near constant-time lookup.
-Choices: Occasional expensive resizes average out so each append costs constant time over many operations. ; It halves the search space each step, taking about log n steps.
+Choices: It picks a pivot, partitions elements around it and recurses on each side, average time is O(n log n). ; A set of nodes connected by edges, used to model networks and relationships.
 Why: Collisions are handled by chaining or probing. Worst case is slow and order is lost.
 
 Type: recall
 Q: When is a linked list better than an array?
 A: When inserting or deleting in the middle often.
-Choices: They give average constant lookup, use hash functions and must handle collisions. ; They hide detail behind simple interfaces so complexity can be managed.
+Choices: Find the middle, compare, discard half, repeat. ; A hash set, because lookups and inserts are about constant time.
 Why: Arrays give fast random access. Linked lists have poor cache behaviour.
 
 Type: recall
 Q: What is the difference between a stack and a queue?
 A: A stack is last in, first out, a queue is first in, first out.
-Choices: They give average constant lookup, use hash functions and must handle collisions. ; A hash set, because lookups and inserts are about constant time.
+Choices: A base case that stops the recursion and a recursive case that moves toward it. ; Whether every problem whose solution can be quickly verified can also be quickly solved.
 Why: Stacks track function calls. Choice follows access pattern.
 
 Type: recall
 Q: Why use a balanced binary search tree?
 A: It keeps search, insert and delete near log n.
-Choices: A hash set, because lookups and inserts are about constant time. ; Whether every problem whose solution can be quickly verified can also be quickly solved.
+Choices: A stack is last in, first out, a queue is first in, first out. ; Solving problems by storing answers to overlapping subproblems.
 Why: Unbalanced trees degrade to lists. Balancing adds complexity.
 
 Type: recall
 Q: How do BFS and DFS differ?
 A: Breadth-first explores level by level, depth-first goes deep before backtracking.
-Choices: Occasional expensive resizes average out so each append costs constant time over many operations. ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
+Choices: Shortest paths from a source to all nodes in a graph with non-negative edge weights. ; They give average constant lookup, use hash functions and must handle collisions.
 Why: BFS finds shortest paths in unweighted graphs. DFS uses less memory on wide graphs.
 
 Type: explain

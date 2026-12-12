@@ -50,19 +50,19 @@ Refining crack spread: Margins swing with demand and refinery outages.
 Type: recall
 Q: Why do small supply shifts cause large oil price swings?
 A: Short-run demand and supply are both inelastic, so price must jump to balance.
-Choices: It is the margin between crude oil cost and refined product prices. ; Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
+Choices: Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply. ; It is the margin between crude oil cost and refined product prices.
 Why: People cannot quickly change driving habits and producers cannot quickly raise output. High prices eventually stimulate new supply and conservation, causing busts.
 
 Type: recall
 Q: How does OPEC influence prices?
 A: It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
-Choices: Short-run demand and supply are both inelastic, so price must jump to balance. ; It is the margin between crude oil cost and refined product prices.
+Choices: It is the margin between crude oil cost and refined product prices. ; Short-run demand and supply are both inelastic, so price must jump to balance.
 Why: Restricting supply raises prices while spare capacity caps spikes. Members cheat on quotas, and high prices invite rival supply like US shale.
 
 Type: recall
 Q: Why did US shale change oil markets?
 A: Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
-Choices: Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals. ; It is the margin between crude oil cost and refined product prices.
+Choices: Short-run demand and supply are both inelastic, so price must jump to balance. ; It is the margin between crude oil cost and refined product prices.
 Why: Short investment cycles let output respond to price within months. Steep well decline rates require constant drilling.
 
 Type: recall

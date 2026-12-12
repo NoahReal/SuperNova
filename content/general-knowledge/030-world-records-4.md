@@ -31,42 +31,42 @@ Highest-grossing film: Avatar (2009), about $2.9 billion.
 Type: short
 Q: Which world record fits this description: Confederation Bridge, PEI–New Brunswick (12.9 km).
 A: Longest bridge over ice-covered water
-Choices: Most-watched sport ; Oldest verified person
+Choices: Highest-grossing film ; Largest animal ever
 
 Type: short
 Q: Which world record fits this description: Hartsfield-Jackson Atlanta.
 A: Busiest airport
-Choices: Largest island ; Highest-grossing film
+Choices: Oldest verified person ; Largest animal ever
 
 Type: short
 Q: Which world record fits this description: Trans-Siberian Railway (9,289 km).
 A: Longest railway
-Choices: Busiest airport ; Deepest point
+Choices: Oldest verified person ; Largest lake
 
 Type: short
 Q: Which world record fits this description: Jupiter.
 A: Largest planet
-Choices: Deepest point ; Longest bridge over ice-covered water
+Choices: Longest river ; Longest wall
 
 Type: short
 Q: Which world record fits this description: Venus (about 465 °C), hotter than Mercury.
 A: Hottest planet
-Choices: Oldest individual tree ; Fastest animal
+Choices: Best-selling album ; Tallest person
 
 Type: short
 Q: Which world record fits this description: Proxima Centauri (4.2 light-years), after the Sun.
 A: Closest star
-Choices: Busiest airport ; Largest island
+Choices: Fastest human ; Highest-grossing film
 
 Type: short
 Q: Which world record fits this description: Nvidia, Microsoft and Apple traded places in the mid-2020s, each worth several trillion US dollars.
 A: Most valuable companies
-Choices: Tallest tree ; Largest desert
+Choices: Highest-grossing film ; Largest lake
 
 Type: short
 Q: Which world record fits this description: Avatar (2009), about $2.9 billion.
 A: Highest-grossing film
-Choices: Best-selling album ; Largest desert
+Choices: Best-selling album ; Largest island
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Longest bridge over ice-covered water, Busiest airport, Longest railway, Largest planet).

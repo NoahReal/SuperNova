@@ -29,37 +29,37 @@ Explain: Gravity on Earth. Accelerates objects downward at roughly 9.8 m/s² (ig
 Type: recall
 Q: Explain: pH scale.
 A: Runs 0 to 14, below 7 is acidic, 7 is neutral (pure water at 25°C), above 7 is basic/alkaline.
-Choices: Double-stranded molecule carrying genetic instructions via base pairs (A–T and C–G). ; Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures).
+Choices: Accelerates objects downward at roughly 9.8 m/s² (ignoring air resistance). ; Plants use sunlight, water, and CO₂ to produce glucose and oxygen.
 
 Type: recall
 Q: Explain: Chemical vs. physical change.
 A: Physical changes alter form/state without changing chemical identity, chemical changes form new substances.
-Choices: Basic structural and functional units of life, eukaryotes have a nucleus, prokaryotes do not. ; Upward buoyant force equals the weight of the fluid displaced by the object.
+Choices: For every action, there is an equal and opposite reaction. ; Upward buoyant force equals the weight of the fluid displaced by the object.
 
 Type: recall
 Q: Explain: Conservation of mass and energy.
 A: Mass and energy aren't created or destroyed in closed systems—only transformed.
-Choices: Plants use sunlight, water, and CO₂ to produce glucose and oxygen. ; For every action, there is an equal and opposite reaction.
+Choices: Upward buoyant force equals the weight of the fluid displaced by the object. ; Variants of the same element with different numbers of neutrons.
 
 Type: recall
 Q: Explain: Newton's First Law (Inertia).
 A: An object stays at rest or in uniform motion unless acted on by a net external force.
-Choices: Voltage (V) pushes charge, current (I) is flow rate, resistance (R) opposes flow (V = IR). ; Variants of the same element with different numbers of neutrons.
+Choices: Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures). ; Upward buoyant force equals the weight of the fluid displaced by the object.
 
 Type: recall
 Q: Explain: Newton's Second Law.
 A: Force equals mass times acceleration (F = ma).
-Choices: An object stays at rest or in uniform motion unless acted on by a net external force. ; Double-stranded molecule carrying genetic instructions via base pairs (A–T and C–G).
+Choices: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. ; Around 343 m/s at 20°C—much slower than light, which is why lightning precedes thunder.
 
 Type: recall
 Q: Explain: Newton's Third Law.
 A: For every action, there is an equal and opposite reaction.
-Choices: Conduction (direct contact), convection (fluid movement), and radiation (electromagnetic waves). ; Physical changes alter form/state without changing chemical identity, chemical changes form new substances.
+Choices: Approximately 300,000 km/s (3 × 10⁸ m/s)—the cosmic speed limit. ; Heritable traits that improve survival/reproduction become more common over generations.
 
 Type: recall
 Q: Explain: Gravity on Earth.
 A: Accelerates objects downward at roughly 9.8 m/s² (ignoring air resistance).
-Choices: An object stays at rest or in uniform motion unless acted on by a net external force. ; Conduction (direct contact), convection (fluid movement), and radiation (electromagnetic waves).
+Choices: Equals the number of protons in an atom's nucleus and defines the chemical element. ; Conduction (direct contact), convection (fluid movement), and radiation (electromagnetic waves).
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (pH scale, Chemical vs. physical change, Conservation of mass and energy, Newton's First Law (Inertia)).

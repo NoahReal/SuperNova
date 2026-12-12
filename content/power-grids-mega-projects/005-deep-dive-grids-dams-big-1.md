@@ -62,43 +62,43 @@ Pumped hydro: Needs suitable geography.
 Type: recall
 Q: Why must grid frequency stay near 50 or 60 Hz?
 A: Deviations damage equipment and signal supply-demand imbalance.
-Choices: A grid using sensors and software to manage supply and demand. ; Paying users to cut usage during peaks.
+Choices: A grid using sensors and software to manage supply and demand. ; A software failure and overgrown trees triggered a cascade affecting 50 million people.
 Why: Generators spin in sync. Large drops can trigger blackouts.
 
 Type: recall
 Q: What is spinning reserve?
 A: Extra generating capacity kept running to cover sudden outages.
-Choices: Complex tunnelling, scope changes and weak oversight. ; Underestimating costs and time while overestimating benefits.
+Choices: Winds are stronger and steadier at sea. ; Owners get credit for power they send to the grid.
 Why: It reacts within seconds. It costs money to idle.
 
 Type: recall
 Q: What is a black start?
 A: Restarting a grid after a total blackout without outside power.
-Choices: Deviations damage equipment and signal supply-demand imbalance. ; A grid using sensors and software to manage supply and demand.
+Choices: Estimating a project's cost by looking at similar past projects. ; Permits, land rights and local opposition delay projects.
 Why: Hydro plants often start first. Procedures must be practiced.
 
 Type: recall
 Q: What is demand response?
 A: Paying users to cut usage during peaks.
-Choices: Permits, land rights and local opposition delay projects. ; A software failure and overgrown trees triggered a cascade affecting 50 million people.
+Choices: Extra generating capacity kept running to cover sudden outages. ; Restarting a grid after a total blackout without outside power.
 Why: It avoids building peak plants. Participation is limited.
 
 Type: recall
 Q: What is a smart grid?
 A: A grid using sensors and software to manage supply and demand.
-Choices: A 1969 contract sells Labrador power cheaply to Quebec for decades. ; The world's largest hydroelectric dam, on China's Yangtze River.
+Choices: Underestimating costs and time while overestimating benefits. ; Restarting a grid after a total blackout without outside power.
 Why: It improves reliability. It raises cyber risks.
 
 Type: recall
 Q: Why is building new power lines slow?
 A: Permits, land rights and local opposition delay projects.
-Choices: Underestimating costs and time while overestimating benefits. ; Projects cost billions upfront and pay back over decades.
+Choices: The world's largest hydroelectric dam, on China's Yangtze River. ; Owners get credit for power they send to the grid.
 Why: Lines cross many jurisdictions. Delays hinder renewables.
 
 Type: recall
 Q: How does pumped hydro storage work?
 A: Water is pumped uphill when power is cheap and released to generate when needed.
-Choices: Estimating a project's cost by looking at similar past projects. ; Winds are stronger and steadier at sea.
+Choices: Restarting a grid after a total blackout without outside power. ; Closing nuclear plants and old mines costs billions.
 Why: It provides most of the world's grid storage. Needs suitable geography.
 
 Type: explain

@@ -32,42 +32,42 @@ Burden of rejoinder: The duty to respond once the other side has made a reasonab
 Type: short
 Q: Which item fits this description: The statement or proposition that a debate is about
 A: Resolution
-Choices: Prep time ; Leader of the Opposition
+Choices: Affirmative ; Dropped argument
 
 Type: short
 Q: Which item fits this description: The statement to be debated in parliamentary formats
 A: Motion
-Choices: Prep time ; Burden of rejoinder
+Choices: Public Forum debate ; Disadvantage
 
 Type: short
 Q: Which item fits this description: The side that supports the resolution
 A: Affirmative
-Choices: Status quo ; Inherency
+Choices: Dialectic ; Negative
 
 Type: short
 Q: Which item fits this description: Policy, Lincoln-Douglas, Public Forum
 A: Negative
-Choices: Counterplan ; Rebuttal
+Choices: Extension ; Dropped argument
 
 Type: short
 Q: Which item fits this description: The side that supports the motion
 A: Proposition (Government)
-Choices: Prima facie ; Lincoln-Douglas debate
+Choices: British Parliamentary (BP) ; Value criterion
 
 Type: short
 Q: Which item fits this description: The side that opposes the motion
 A: Opposition
-Choices: Value criterion ; Solvency
+Choices: Break ; Topicality
 
 Type: short
 Q: Which item fits this description: The duty of a side to prove its case
 A: Burden of proof
-Choices: Kritik ; Rebuttal
+Choices: Judge paradigm ; Break
 
 Type: short
 Q: Which item fits this description: The duty to respond once the other side has made a reasonable argument
 A: Burden of rejoinder
-Choices: Dialectic ; Point of information (POI)
+Choices: Steelmanning ; Burden of proof
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Resolution, Motion, Affirmative, Negative).

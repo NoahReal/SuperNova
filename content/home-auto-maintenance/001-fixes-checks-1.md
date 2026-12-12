@@ -68,19 +68,19 @@ Circuit breaker: Repeated tripping means a fault, not a bad breaker.
 Type: recall
 Q: Why change engine oil?
 A: It lubricates and cleans, old oil breaks down and holds contaminants.
-Choices: Use a stud finder or knock and mark spacing at 16 inches. ; Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
+Choices: Connect positive to positive, then negative on the good battery to bare metal on the dead car. ; Control moisture with ventilation and fixing leaks.
 Why: Friction and heat degrade it. Skipping changes wears the engine.
 
 Type: recall
 Q: Why check tire pressure?
 A: Correct pressure improves safety, wear and fuel use.
-Choices: The computer detected a fault, read the code with a scanner. ; Seal air leaks and add attic insulation.
+Choices: Use a stud finder or knock and mark spacing at 16 inches. ; It lubricates and cleans, old oil breaks down and holds contaminants.
 Why: Underinflation overheats tires. Check cold and use the door-jamb number.
 
 Type: recall
 Q: How do you test tire tread?
 A: The penny or tread-wear indicator shows if depth is low.
-Choices: Usually near the meter or where the line enters the home. ; CO is odorless and deadly from furnaces and cars.
+Choices: Correct pressure improves safety, wear and fuel use. ; It lubricates and cleans, old oil breaks down and holds contaminants.
 Why: Tread channels water. Worn tires hydroplane.
 
 Type: short
@@ -92,25 +92,25 @@ Why: Pads wear thin. Delay damages rotors.
 Type: recall
 Q: How do you jump-start a car safely?
 A: Connect positive to positive, then negative on the good battery to bare metal on the dead car.
-Choices: Clean, sanded, primed surfaces let paint adhere. ; It lubricates and cleans, old oil breaks down and holds contaminants.
+Choices: Pull over, turn off, wait to cool and never open a hot radiator cap. ; Steady speed, proper tires, less idling and remove excess weight.
 Why: Avoids sparks near the battery. Wrong order can cause an explosion.
 
 Type: recall
 Q: What does the check engine light mean?
 A: The computer detected a fault, read the code with a scanner.
-Choices: Seal air leaks and add attic insulation. ; Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
+Choices: Monthly, with battery changes yearly and alarm replacement every ten years. ; CO is odorless and deadly from furnaces and cars.
 Why: Codes point to systems. Flashing means severe misfire, stop driving.
 
 Type: recall
 Q: How do you drive on ice?
 A: Slow down, brake gently and increase following distance.
-Choices: Monthly, with battery changes yearly and alarm replacement every ten years. ; Correct pressure improves safety, wear and fuel use.
+Choices: Clean, sanded, primed surfaces let paint adhere. ; Seal air leaks and add attic insulation.
 Why: Traction is reduced. Overcorrecting causes skids.
 
 Type: recall
 Q: What does a breaker do?
 A: It trips to cut power during overload or short.
-Choices: Clean, sanded, primed surfaces let paint adhere. ; Loosen nuts, jack at the proper point, swap wheel and torque nuts in a star pattern.
+Choices: Heating and cooling, water heating and old refrigerators. ; Connect positive to positive, then negative on the good battery to bare metal on the dead car.
 Why: Prevents wire fires. Repeated tripping means a fault, not a bad breaker.
 
 Type: explain

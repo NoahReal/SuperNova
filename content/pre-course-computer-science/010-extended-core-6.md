@@ -81,61 +81,61 @@ Testing: Testing only once.
 Type: recall
 Q: What is encryption?
 A: Scrambling data so only authorized parties can read it.
-Choices: A number identifying a device on a network. ; Takes input, processes it by instructions and produces output.
+Choices: Parameters are names in the definition, arguments are the values passed. ; Storage keeps data persistently, RAM is fast but temporary.
 Why: It protects privacy. Calling it hashing.
 
 Type: recall
 Q: What is hashing?
 A: Turning data into a fixed-size fingerprint, one way.
-Choices: A number identifying a device on a network. ; Runs when the if condition is false.
+Choices: They check code works and catch regressions. ; A field linking to another table's key.
 Why: Passwords use it. Believing it can be decrypted.
 
 Type: short
 Q: What is phishing?
 A: Tricking people into revealing information.
-Choices: Structures content on web pages. ; Encryption of traffic.
+Choices: Plain-language outline of an algorithm. ; Encryption of traffic.
 Why: It is a common attack. Thinking only careless people fall for it.
 
 Type: recall
 Q: Why use two-factor authentication?
 A: A second proof stops attacks from stolen passwords.
-Choices: Turning data into a fixed-size fingerprint, one way. ; Organizing code into objects that combine data and behaviour.
+Choices: A language for querying and managing relational databases. ; Runs when the if condition is false.
 Why: It adds protection. Trusting passwords alone.
 
 Type: recall
 Q: What is cloud computing?
 A: Using remote servers over the internet for storage and computing.
-Choices: They check code works and catch regressions. ; Takes input, processes it by instructions and produces output.
+Choices: A defined way for programs to talk to each other. ; Organizing code into objects that combine data and behaviour.
 Why: It scales on demand. Thinking data floats nowhere.
 
 Type: recall
 Q: What is machine learning?
 A: Computers learning patterns from data to make predictions.
-Choices: Parameters are names in the definition, arguments are the values passed. ; Scrambling data so only authorized parties can read it.
+Choices: Parameters are names in the definition, arguments are the values passed. ; Putting items in order so searching is faster.
 Why: It powers modern AI. Saying it is programmed rule by rule.
 
 Type: recall
 Q: What is sorting used for?
 A: Putting items in order so searching is faster.
-Choices: Code that runs but gives wrong results. ; Frontend is what users see, backend is the server logic and data.
+Choices: Takes input, processes it by instructions and produces output. ; Sends a value back from a function and ends it.
 Why: It is fundamental. Ignoring cost.
 
 Type: short
 Q: What is a stack?
 A: A last-in, first-out collection.
-Choices: Executes instructions. ; A sequence of characters.
+Choices: Manages hardware and runs programs. ; A sequence of characters.
 Why: Undo features use it. Mixing with a queue.
 
 Type: short
 Q: What is a queue?
 A: A first-in, first-out collection.
-Choices: Controls the appearance of web pages. ; Manages hardware and runs programs.
+Choices: Translates domain names into IP addresses. ; Fast temporary memory for running programs.
 Why: Lines and tasks use it. Using it like a stack.
 
 Type: recall
 Q: Why write tests?
 A: They check code works and catch regressions.
-Choices: A second proof stops attacks from stolen passwords. ; Scrambling data so only authorized parties can read it.
+Choices: A second proof stops attacks from stolen passwords. ; Computers learning patterns from data to make predictions.
 Why: They support changes. Testing only once.
 
 Type: explain

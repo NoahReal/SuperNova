@@ -44,53 +44,53 @@ Aswan: Anchor Aswan to Egypt first, then to Abu Simbel.
 Type: recall
 Q: Where is Cairo, and what is it best known for?
 A: Egypt. The Nile capital beside the Giza pyramids and Sphinx.
-Choices: Saudi Arabia. The Red Sea gateway to Mecca. ; Saudi Arabia. The second holiest city in Islam, with the Prophet's Mosque.
+Choices: Oman. A white-walled port capital between mountains and sea. ; Syria. A citadel city and an ancient trading hub.
 Why: Cairo sits on a river, in or beside a desert, with a historic old town and as a national capital, at about 30°N, 31.2°E. Place it on the map before you recall the country. Anchor Cairo to Egypt first, then to Great Pyramid of Giza.
 
 Type: recall
 Q: Where is Alexandria, and what is it best known for?
 A: Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library.
-Choices: Iran. Half the world, with grand squares and blue-tiled mosques. ; Kuwait. The Kuwait Towers on the Gulf.
+Choices: Israel. Sacred to three faiths, with the Western Wall, the Dome of the Rock and the Holy Sepulchre. ; Morocco. The Moroccan capital on the Atlantic.
 Why: Alexandria sits on a coast, with a historic old town and as a major port, at about 31.2°N, 29.9°E. Place it on the map before you recall the country. Anchor Alexandria to Egypt first, then to Qaitbay Citadel.
 
 Type: recall
 Q: Where is Luxor, and what is it best known for?
 A: Egypt. The Valley of the Kings and Karnak Temple on the Nile.
-Choices: Morocco. A port on the Strait of Gibraltar where Africa meets Europe. ; Iraq. The Tigris capital of the Abbasid golden age.
+Choices: Syria. One of the world's oldest continuously inhabited cities. ; Tunisia. Near ancient Carthage, with a historic medina.
 Why: Luxor sits on a river, in or beside a desert and with a historic old town, at about 25.7°N, 32.65°E. Place it on the map before you recall the country. Anchor Luxor to Egypt first, then to Karnak Temple.
 
 Type: recall
 Q: Where is Aswan, and what is it best known for?
 A: Egypt. A Nile city near the High Dam and Abu Simbel.
-Choices: Morocco. Morocco's largest city with the huge Hassan II Mosque. ; Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains.
+Choices: Saudi Arabia. A fast-growing desert capital and the Kingdom Tower. ; Saudi Arabia. Islam's holiest city and the Kaaba.
 Why: Aswan sits on a river and in or beside a desert, at about 24.1°N, 32.9°E. Place it on the map before you recall the country. Anchor Aswan to Egypt first, then to Abu Simbel.
 
 Type: short
 Q: Which city is known for this: the Nile capital beside the Giza pyramids and Sphinx?
 A: Cairo, Egypt.
 Also: Cairo
-Choices: Shiraz, Iran. ; Algiers, Algeria.
+Choices: Khartoum, Sudan. ; Rabat, Morocco.
 Why: Cairo sits on a river, in or beside a desert, with a historic old town and as a national capital, at about 30°N, 31.2°E. Place it on the map before you recall the country. Anchor Cairo to Egypt first, then to Great Pyramid of Giza.
 
 Type: short
 Q: Which city is known for this: a Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library?
 A: Alexandria, Egypt.
 Also: Alexandria
-Choices: Rabat, Morocco. ; Tunis, Tunisia.
+Choices: Riyadh, Saudi Arabia. ; Tehran, Iran.
 Why: Alexandria sits on a coast, with a historic old town and as a major port, at about 31.2°N, 29.9°E. Place it on the map before you recall the country. Anchor Alexandria to Egypt first, then to Qaitbay Citadel.
 
 Type: short
 Q: Which city is known for this: the Valley of the Kings and Karnak Temple on the Nile?
 A: Luxor, Egypt.
 Also: Luxor
-Choices: Aleppo, Syria. ; Tangier, Morocco.
+Choices: Amman, Jordan. ; Tripoli, Libya.
 Why: Luxor sits on a river, in or beside a desert and with a historic old town, at about 25.7°N, 32.65°E. Place it on the map before you recall the country. Anchor Luxor to Egypt first, then to Karnak Temple.
 
 Type: short
 Q: Which city is known for this: a Nile city near the High Dam and Abu Simbel?
 A: Aswan, Egypt.
 Also: Aswan
-Choices: Luxor, Egypt. ; Isfahan, Iran.
+Choices: Sana'a, Yemen. ; Jerusalem, Israel.
 Why: Aswan sits on a river and in or beside a desert, at about 24.1°N, 32.9°E. Place it on the map before you recall the country. Anchor Aswan to Egypt first, then to Abu Simbel.
 
 Type: explain

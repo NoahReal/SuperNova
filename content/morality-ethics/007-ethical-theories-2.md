@@ -31,42 +31,42 @@ Moral relativism: Moral judgments are true or false only relative to a culture o
 Type: short
 Q: Which ethical theorie fits this description: Morality is about becoming a person of good character, not following rules or counting outcomes
 A: Virtue ethics
-Choices: Ethical egoism ; Emotivism
+Choices: Existentialist ethics ; Golden mean
 
 Type: short
 Q: Which ethical theorie fits this description: Virtue lies between the extremes of deficiency and excess
 A: Golden mean
-Choices: Communitarianism ; Rule utilitarianism
+Choices: Rule utilitarianism ; Ethical egoism
 
 Type: short
 Q: Which ethical theorie fits this description: Human flourishing, the highest good in Aristotle's ethics
 A: Eudaimonia
-Choices: Prima facie duties ; Effective altruism
+Choices: Natural law theory ; Moral relativism
 
 Type: short
 Q: Which ethical theorie fits this description: Moral and political rules are those rational people would agree to for mutual benefit
 A: Social contract theory
-Choices: Effective altruism ; Ethics of care
+Choices: Ethical egoism ; Animal rights theory
 
 Type: short
 Q: Which ethical theorie fits this description: Principles of justice are those chosen behind a veil of ignorance
 A: Justice as fairness
-Choices: Deontology ; Moral relativism
+Choices: Animal rights theory ; Particularism
 
 Type: short
 Q: Which ethical theorie fits this description: An act is wrong if it breaks principles no one could reasonably reject
 A: Contractualism
-Choices: Cultural relativism ; Categorical imperative
+Choices: Particularism ; Libertarian ethics
 
 Type: short
 Q: Which ethical theorie fits this description: Each person ought to act in their own long-term self-interest
 A: Ethical egoism
-Choices: Rule utilitarianism ; Consequentialism
+Choices: Moral realism ; Moral relativism
 
 Type: short
 Q: Which ethical theorie fits this description: Moral judgments are true or false only relative to a culture or individual
 A: Moral relativism
-Choices: Land ethic ; Justice as fairness
+Choices: Moral nihilism ; Confucian ethics
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Virtue ethics, Golden mean, Eudaimonia, Social contract theory).

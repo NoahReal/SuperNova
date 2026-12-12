@@ -68,50 +68,50 @@ Hebrew: Left.
 Type: recall
 Q: What is an alphabet?
 A: A writing system with letters for consonants and vowels.
-Choices: A pictographic system once used by the Mi'kmaq. ; It was an ancestor of Greek and Latin letters.
+Choices: A tactile writing system using raised dots. ; A standard assigning code points to characters of most scripts.
 Why: Latin, Greek. Pictures.
 
 Type: short
 Q: Which script do English and French use?
 A: Latin.
 Also: Latin
-Choices: A script used for Berber languages. ; Reduced-stroke forms used in mainland China.
+Choices: Right to left. ; Ancient Egyptian pictorial writing.
 Why: Spread from Rome. Greek.
 
 Type: short
 Q: Which languages use Cyrillic?
 A: Russian, Ukrainian, Bulgarian and others.
-Choices: Hindi, Sanskrit and Nepali. ; It added vowel letters.
+Choices: A script writing consonants only. ; In syllabics or Latin letters.
 Why: Based on Greek. Chinese.
 
 Type: short
 Q: What is special about the Greek alphabet?
 A: It added vowel letters.
-Choices: Right to left. ; A script writing consonants only.
+Choices: Alternating direction by line. ; Mesrop Mashtots around 405.
 Why: Ancestor of Latin and Cyrillic. No vowels.
 
 Type: recall
 Q: Why is the Phoenician alphabet important?
 A: It was an ancestor of Greek and Latin letters.
-Choices: A script where each symbol represents a syllable. ; A writing system with letters for consonants and vowels.
+Choices: A writing system with letters for consonants and vowels. ; A tactile writing system using raised dots.
 Why: Consonants. Chinese.
 
 Type: short
 Q: What is an abjad?
 A: A script writing consonants only.
-Choices: Two letters representing one sound. ; Sequoyah invented it around 1821.
+Choices: It standardized spelling and spread literacy. ; Mesrop Mashtots around 405.
 Why: Arabic and Hebrew. Syllabary.
 
 Type: short
 Q: Which direction is Arabic written?
 A: Right to left.
-Choices: Morphemes or words, not sounds alone. ; The conventions for spelling a language.
+Choices: Mesrop Mashtots around 405. ; It standardized spelling and spread literacy.
 Why: Cursive. Left.
 
 Type: short
 Q: Which direction is Hebrew written?
 A: Right to left.
-Choices: Russian, Ukrainian, Bulgarian and others. ; King Sejong in 1443.
+Choices: A romanization system for Mandarin. ; A script writing consonants only.
 Why: Abjad. Left.
 
 Type: explain

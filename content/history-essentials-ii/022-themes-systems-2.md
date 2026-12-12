@@ -65,49 +65,49 @@ Great Exhibition: It celebrated empire while hiding its costs.
 Type: recall
 Q: Who was Charlemagne?
 A: A Frankish king crowned emperor in 800, unifying much of Western Europe.
-Choices: A medieval alliance of northern European trading cities. ; A showcase of industrial progress in London's Crystal Palace.
+Choices: They ran a banking network and used wealth to dominate Florence. ; Both sought control of central Europe and the Danube.
 Why: He promoted learning and administration through missi dominici. The empire divided after his death.
 
 Type: recall
 Q: How did universities emerge?
 A: Guilds of scholars formed in Bologna, Paris and Oxford around 1100-1200.
-Choices: Iraq invaded Kuwait in 1990, and a US-led coalition expelled it. ; Roughly two centuries of stability under Augustus and successors.
+Choices: Irrigation farming in the Tigris and Euphrates valley produced surpluses. ; A showcase of industrial progress in London's Crystal Palace.
 Why: Church and rulers granted charters. Curriculum centered on scholastic argument.
 
 Type: recall
 Q: What was the Hanseatic League?
 A: A medieval alliance of northern European trading cities.
-Choices: It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power. ; They ran a banking network and used wealth to dominate Florence.
+Choices: Both sought control of central Europe and the Danube. ; They ran a banking network and used wealth to dominate Florence.
 Why: Collective bargaining protected merchants. It declined as states grew stronger.
 
 Type: recall
 Q: How did the Medici become powerful?
 A: They ran a banking network and used wealth to dominate Florence.
-Choices: Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved. ; Iraq invaded Kuwait in 1990, and a US-led coalition expelled it.
+Choices: Plagues, frontier pressures, fiscal strain and political fragmentation. ; Naval build-up, manpower reserves and persistence beat Hannibal.
 Why: Branch banks financed trade and the papacy. Political entanglements ruined the bank.
 
 Type: recall
 Q: Why did the Ottomans and Habsburgs fight?
 A: Both sought control of central Europe and the Danube.
-Choices: Guilds of scholars formed in Bologna, Paris and Oxford around 1100-1200. ; A medieval alliance of northern European trading cities.
+Choices: Iraq invaded Kuwait in 1990, and a US-led coalition expelled it. ; Male citizens voted directly in an assembly and held offices chosen by lot.
 Why: Sieges of Vienna in 1529 and 1683 marked high tides. Wars drained both empires.
 
 Type: recall
 Q: Why was the Seven Years' War a world war?
 A: It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power.
-Choices: Male citizens voted directly in an assembly and held offices chosen by lot. ; Roughly two centuries of stability under Augustus and successors.
+Choices: Guilds of scholars formed in Bologna, Paris and Oxford around 1100-1200. ; Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved.
 Why: Colonial rivalry spread a European war. War debt led Britain to tax the colonies.
 
 Type: recall
 Q: How was slavery abolished in the British Empire?
 A: Parliament passed the Slavery Abolition Act in 1833 after campaigns, compensating owners, not the enslaved.
-Choices: A showcase of industrial progress in London's Crystal Palace. ; Both sought control of central Europe and the Danube.
+Choices: Korea ended in a stalemate with clear fronts, Vietnam was a guerrilla conflict ending in a communist victory. ; Both sought control of central Europe and the Danube.
 Why: Moral movements and slave revolts changed opinion. Compensation to owners shows how deeply it was embedded.
 
 Type: recall
 Q: What was the 1851 Great Exhibition?
 A: A showcase of industrial progress in London's Crystal Palace.
-Choices: Both sought control of central Europe and the Danube. ; They ran a banking network and used wealth to dominate Florence.
+Choices: Roughly two centuries of stability under Augustus and successors. ; It was fought in Europe, North America, India and the Caribbean, and Britain emerged as the leading colonial power.
 Why: It displayed British manufacturing power. It celebrated empire while hiding its costs.
 
 Type: explain

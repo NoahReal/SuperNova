@@ -30,37 +30,37 @@ Central midfielder (CM, 'the 8'): Box-to-box player who links defence and attack
 Type: short
 Q: Which position fits this description: The only player who can use hands in the box, stops shots and starts attacks. Usually wears number 1.
 A: Goalkeeper (GK)
-Choices: Wing-back (RWB/LWB) ; Sweeper / Libero
+Choices: Second striker / Shadow striker ; Defensive midfielder (CDM, 'the 6')
 
 Type: short
 Q: Which position fits this description: Central defender who blocks attackers, wins headers and clears danger.
 A: Centre-back (CB)
-Choices: Striker / Centre-forward (ST/CF, 'the 9') ; Defensive midfielder (CDM, 'the 6')
+Choices: Striker / Centre-forward (ST/CF, 'the 9') ; Central midfielder (CM, 'the 8')
 
 Type: short
 Q: Which position fits this description: Defender on the right or left side who defends wingers and overlaps to attack.
 A: Full-back (RB/LB)
-Choices: Defensive midfielder (CDM, 'the 6') ; Attacking midfielder (CAM, 'the 10')
+Choices: Wing-back (RWB/LWB) ; Central midfielder (CM, 'the 8')
 
 Type: short
 Q: Which position fits this description: More attacking full-back used in a back three, covering the whole flank.
 A: Wing-back (RWB/LWB)
-Choices: Full-back (RB/LB) ; Central midfielder (CM, 'the 8')
+Choices: Winger (RW/LW) ; Defensive midfielder (CDM, 'the 6')
 
 Type: short
 Q: Which position fits this description: Old-style free defender behind the back line, made famous by Beckenbauer and Baresi.
 A: Sweeper / Libero
-Choices: Wing-back (RWB/LWB) ; Wide midfielder (RM/LM)
+Choices: Winger (RW/LW) ; Centre-back (CB)
 
 Type: short
 Q: Which position fits this description: Shields the defence, wins the ball and sets the tempo. Examples: Rodri, Casemiro.
 A: Defensive midfielder (CDM, 'the 6')
-Choices: False 9 ; Central midfielder (CM, 'the 8')
+Choices: Striker / Centre-forward (ST/CF, 'the 9') ; Sweeper / Libero
 
 Type: short
 Q: Which position fits this description: Box-to-box player who links defence and attack.
 A: Central midfielder (CM, 'the 8')
-Choices: Defensive midfielder (CDM, 'the 6') ; False 9
+Choices: Winger (RW/LW) ; Wide midfielder (RM/LM)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Goalkeeper (GK), Centre-back (CB), Full-back (RB/LB), Wing-back (RWB/LWB)).

@@ -31,42 +31,42 @@ Nighthawks: Late-night diner seen through a big window.
 Type: short
 Q: Which famous work fits this description: Figure clutching its face under a blood-red sky.
 A: The Scream
-Choices: Venus of Willendorf ; The Starry Night
+Choices: The Thinker ; Statue of Liberty
 
 Type: short
 Q: Which famous work fits this description: Embracing couple wrapped in gold patterns.
 A: The Kiss
-Choices: Winged Victory of Samothrace ; Nighthawks
+Choices: The Persistence of Memory ; Las Meninas
 
 Type: short
 Q: Which famous work fits this description: Five fractured female figures that launched Cubism.
 A: Les Demoiselles d'Avignon
-Choices: Fountain ; Nighthawks
+Choices: Water Lilies ; Venus of Willendorf
 
 Type: short
 Q: Which famous work fits this description: Black-and-white scream against the bombing of a Basque town.
 A: Guernica
-Choices: Venus of Willendorf ; The Persistence of Memory
+Choices: Water Lilies ; Lascaux cave paintings
 
 Type: short
 Q: Which famous work fits this description: A urinal signed "R. Mutt" that asked "what is art?"
 A: Fountain
-Choices: The Night Watch ; Christ the Redeemer
+Choices: The Thinker ; Bust of Nefertiti
 
 Type: short
 Q: Which famous work fits this description: Melting pocket watches in a dreamlike landscape.
 A: The Persistence of Memory
-Choices: Venus de Milo ; Sistine Chapel ceiling
+Choices: The Last Supper ; Sistine Chapel ceiling
 
 Type: short
 Q: Which famous work fits this description: Stern farmer with pitchfork beside a woman.
 A: American Gothic
-Choices: David ; Guernica
+Choices: The Persistence of Memory ; Salvator Mundi
 
 Type: short
 Q: Which famous work fits this description: Late-night diner seen through a big window.
 A: Nighthawks
-Choices: Winged Victory of Samothrace ; The Jack Pine
+Choices: The Birth of Venus ; Liberty Leading the People
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Scream, The Kiss, Les Demoiselles d'Avignon, Guernica).

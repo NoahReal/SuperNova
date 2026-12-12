@@ -31,42 +31,42 @@ Haitian Revolution: Only successful large slave revolt, creating the first Black
 Type: recall
 Q: Which event fits this description: Part of the transatlantic slave trade that forcibly moved about 12.5 million Africans.
 A: First enslaved Africans arrive in English Virginia
-Choices: Jacques Cartier reaches the Gulf of St. Lawrence ; Last spike of the Canadian Pacific Railway
+Choices: Jacques Cartier reaches the Gulf of St. Lawrence ; Expulsion of the Acadians (Le Grand Dérangement)
 
 Type: short
 Q: Which event fits this description: Ended the Thirty Years' War, birth of the modern sovereign state idea.
 A: Peace of Westphalia
-Choices: Eruption of Vesuvius ; World War II
+Choices: Charlemagne crowned emperor ; American Civil War
 
 Type: short
 Q: Which event fits this description: Parliament became supreme, Bill of Rights 1689.
 A: Glorious Revolution
-Choices: End of apartheid ; Assassination of Julius Caesar
+Choices: September 11 attacks ; Rwandan genocide
 
 Type: recall
 Q: Which event fits this description: British deported thousands of French Acadians, including from Île Saint-Jean (PEI).
 A: Expulsion of the Acadians (Le Grand Dérangement)
-Choices: Jacques Cartier reaches the Gulf of St. Lawrence ; First enslaved Africans arrive in English Virginia
+Choices: Last spike of the Canadian Pacific Railway ; First enslaved Africans arrive in English Virginia
 
 Type: short
 Q: Which event fits this description: British victory that led to the end of New France (1763).
 A: Battle of the Plains of Abraham
-Choices: Norman Conquest of England ; Vietnam War
+Choices: Berlin Conference ; Dissolution of the Soviet Union
 
 Type: short
 Q: Which event fits this description: Thirteen colonies broke from Britain.
 A: American Declaration of Independence
-Choices: Sputnik launched ; Battles of Marathon, Thermopylae and Salamis
+Choices: Berlin Conference ; Russian Revolution
 
 Type: short
 Q: Which event fits this description: Storming of the Bastille, end of absolute monarchy, "Liberty, equality, fraternity."
 A: French Revolution begins
-Choices: Code of Hammurabi ; Conquests of Alexander the Great
+Choices: People's Republic of China founded ; Fall of the Berlin Wall
 
 Type: short
 Q: Which event fits this description: Only successful large slave revolt, creating the first Black republic.
 A: Haitian Revolution
-Choices: World War I ; Sputnik launched
+Choices: Sputnik launched ; Global financial crisis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (First enslaved Africans arrive in Englis, Peace of Westphalia, Glorious Revolution, Expulsion of the Acadians (Le Grand Déra).

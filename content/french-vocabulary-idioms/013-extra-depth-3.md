@@ -59,43 +59,43 @@ Gender: Guessing from English.
 Type: recall
 Q: What does ca va mean?
 A: How are you or things are fine.
-Choices: With strangers, elders or in formal settings, and for plural you. ; Surround the verb with ne and pas.
+Choices: With strangers, elders or in formal settings, and for plural you. ; It keeps older expressions and has distinct vocabulary and accent.
 Why: A casual response. Using it formally.
 
 Type: short
 Q: What is un coup de foudre?
 A: Love at first sight.
-Choices: Yes, masculine or feminine. ; Au revoir.
+Choices: Parlez-vous anglais? ; Combien ca coute?
 Why: Literally a lightning strike. Translating word for word.
 
 Type: short
 Q: What does avoir le cafard mean?
 A: To feel down.
-Choices: To faint. ; Au revoir.
+Choices: Good evening. ; To have.
 Why: Literally to have the cockroach. Taking it literally.
 
 Type: short
 Q: What does poser un lapin mean?
 A: To stand someone up.
-Choices: Je ne comprends pas. ; To have.
+Choices: Combien ca coute? ; S'il vous plait.
 Why: Literally to put a rabbit down. Taking it literally.
 
 Type: short
 Q: What does tomber dans les pommes mean?
 A: To faint.
-Choices: L'addition, s'il vous plait. ; Je ne comprends pas.
+Choices: Excusez-moi. ; To have.
 Why: Literally to fall in the apples. Taking it literally.
 
 Type: short
 Q: What does this idiom mean?
 A: It is not that difficult.
-Choices: S'il vous plait. ; Combien ca coute?
+Choices: Quatre-vingts. ; Good evening.
 Why: Literally it is not the sea to drink. Taking it literally.
 
 Type: short
 Q: Do French nouns have gender?
 A: Yes, masculine or feminine.
-Choices: Merci. ; To feel down.
+Choices: It is not that difficult. ; Hello or good day.
 Why: Articles and adjectives must agree. Guessing from English.
 
 Type: explain

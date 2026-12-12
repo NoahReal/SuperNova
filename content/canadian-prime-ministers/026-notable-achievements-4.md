@@ -65,49 +65,49 @@ Robert Borden: signature legacy: Remember the context as well as the headline.
 Type: short
 Q: Which prime minister is linked to Sunny ways (conciliatory approach to French-English relations)?
 A: Wilfrid Laurier.
-Choices: Mark Carney. ; Shortest term, Nova Scotia premier
+Choices: Residential schools apology, GST cut ; John Diefenbaker.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Reciprocity (failed free trade deal with the US that cost him 1911)?
 A: Wilfrid Laurier.
-Choices: Stephen Harper. ; Brian Mulroney.
+Choices: Lester B. Pearson. ; Alberta and Saskatchewan, Naval Service Act
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Wilfrid Laurier is remembered for.
 A: Alberta and Saskatchewan, Naval Service Act
-Choices: Newfoundland joins, NATO ; Arthur Meighen.
+Choices: Pierre Trudeau. ; Official Languages Act, Constitution Act 1982
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to First World War leadership (led Canada through the war)?
 A: Robert Borden.
-Choices: Criminal Code, Bering Sea arbitration ; Joe Clark.
+Choices: Alexander Mackenzie. ; Wilfrid Laurier.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Conscription (imposed in 1917 and split English and French Canada)?
 A: Robert Borden.
-Choices: Lester B. Pearson. ; Newfoundland joins, NATO
+Choices: William Lyon Mackenzie King. ; Alexander Mackenzie.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Income tax (Income War Tax Act of 1917, meant as temporary)?
 A: Robert Borden.
-Choices: John Thompson. ; Steadying the party, Senate PM
+Choices: William Lyon Mackenzie King. ; Newfoundland joins, NATO
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Separate signature at Versailles (pushed for Canada's own seat and signature in 1919)?
 A: Robert Borden.
-Choices: Bank of Canada, CBC precursor ; Canada Child Benefit, Cannabis legalisation
+Choices: Justin Trudeau. ; Stephen Harper.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things Robert Borden is remembered for.
 A: First World War leadership, Conscription
-Choices: Mackenzie Bowell. ; Mark Carney.
+Choices: Robert Borden. ; Brian Mulroney.
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: explain

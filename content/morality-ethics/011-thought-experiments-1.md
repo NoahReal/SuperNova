@@ -30,37 +30,37 @@ Tragedy of the commons: Collective action and shared responsibility (Garrett Har
 Type: short
 Q: Which thought experiment fits this description: Whether it is right to cause harm to save more lives (Philippa Foot, Judith Jarvis Thomson)
 A: Trolley problem
-Choices: The violinist ; Veil of ignorance
+Choices: Plank of Carneades ; Veil of ignorance
 
 Type: short
 Q: Which thought experiment fits this description: You can stop the trolley by pushing a large man off a bridge into its path
 A: Footbridge case
-Choices: Ship of Theseus ; Euthyphro dilemma
+Choices: Moral luck ; Plank of Carneades
 
 Type: short
 Q: Which thought experiment fits this description: A machine can give you any pleasurable experience you want, but they are not real
 A: Experience machine
-Choices: Ring of Gyges ; Veil of ignorance
+Choices: Lifeboat ethics ; Ship of Theseus
 
 Type: short
 Q: Which thought experiment fits this description: You design society without knowing your place in it
 A: Veil of ignorance
-Choices: Survival lottery ; Ticking time bomb
+Choices: The nonidentity problem ; Trolley problem
 
 Type: short
 Q: Which thought experiment fits this description: Whether people are just only from fear of punishment (Plato's Republic)
 A: Ring of Gyges
-Choices: Open question argument ; Utility monster
+Choices: Lifeboat ethics ; Footbridge case
 
 Type: short
 Q: Which thought experiment fits this description: Two suspects each gain by betraying the other but both lose if both betray
 A: Prisoner's dilemma
-Choices: Drowning child ; Ring of Gyges
+Choices: Open question argument ; The nonidentity problem
 
 Type: short
 Q: Which thought experiment fits this description: Collective action and shared responsibility (Garrett Hardin)
 A: Tragedy of the commons
-Choices: Prisoner's dilemma ; Euthyphro dilemma
+Choices: Transplant surgeon ; Ticking time bomb
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trolley problem, Footbridge case, Experience machine, Veil of ignorance).

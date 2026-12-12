@@ -32,42 +32,42 @@ Chuck Berry: Rock's guitar architect; "Johnny B. Goode.".
 Type: short
 Q: Which music artist fits this description: Trumpet genius who shaped jazz, "What a Wonderful World."
 A: Louis Armstrong
-Choices: Taylor Swift ; Elvis Presley
+Choices: Lady Gaga ; Madonna
 
 Type: short
 Q: Which music artist fits this description: Greatest jazz composer and bandleader.
 A: Duke Ellington
-Choices: Bob Dylan ; Nirvana
+Choices: Shania Twain ; ABBA
 
 Type: short
 Q: Which music artist fits this description: Iconic jazz voice, "Strange Fruit."
 A: Billie Holiday
-Choices: Bad Bunny ; Louis Armstrong
+Choices: Duke Ellington ; Nirvana
 
 Type: short
 Q: Which music artist fits this description: "Ol' Blue Eyes", "My Way", "Fly Me to the Moon."
 A: Frank Sinatra
-Choices: Bob Dylan ; U2
+Choices: Eminem ; Tupac Shakur
 
 Type: short
 Q: Which music artist fits this description: Kind of Blue, the best-selling jazz album.
 A: Miles Davis
-Choices: Louis Armstrong ; The Tragically Hip
+Choices: ABBA ; Lady Gaga
 
 Type: short
 Q: Which music artist fits this description: Montreal-born piano virtuoso.
 A: Oscar Peterson
-Choices: Drake ; Bad Bunny
+Choices: Stan Rogers ; Beyoncé
 
 Type: short
 Q: Which music artist fits this description: "The King of Rock and Roll."
 A: Elvis Presley
-Choices: The Weeknd ; Bruce Springsteen
+Choices: Bob Marley ; Gordon Lightfoot
 
 Type: short
 Q: Which music artist fits this description: Rock's guitar architect, "Johnny B. Goode."
 A: Chuck Berry
-Choices: AC/DC ; Oscar Peterson
+Choices: Pink Floyd ; Bruce Springsteen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Louis Armstrong, Duke Ellington, Billie Holiday, Frank Sinatra).

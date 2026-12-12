@@ -65,49 +65,49 @@ Secondary sanctions: Direct.
 Type: short
 Q: What are economic sanctions?
 A: Restrictions imposed to pressure a state.
-Choices: Criteria determining a product's nationality. ; Tariffs offsetting foreign subsidies.
+Choices: One with civilian and military applications. ; Panels and an appellate process.
 Why: Tool. Reward.
 
 Type: recall
 Q: What is an embargo?
 A: A ban on trade with a country.
-Choices: A US law allowing tariffs on national security grounds. ; Oil and finance over the nuclear programme.
+Choices: Free movement of goods, services, capital and people. ; A trade pact among Pacific Rim countries.
 Why: Strict. Tariff.
 
 Type: short
 Q: What are smart sanctions?
 A: Measures aimed at individuals or sectors.
-Choices: Limits on exporting sensitive technology. ; Evasion and workarounds.
+Choices: Imports exceed exports. ; Low-value imports are exempt from duties.
 Why: Assets freeze. Broad.
 
 Type: recall
 Q: Why is SWIFT cut-off powerful?
 A: It limits access to global payments messaging.
-Choices: A trade pact among Pacific Rim countries. ; Banks, energy and elites after the invasion.
+Choices: Free movement of goods, services, capital and people. ; Raised US tariffs in 1930 and worsened trade collapse.
 Why: Russia 2022. Cable.
 
 Type: short
 Q: What is OFAC?
 A: The US agency administering sanctions.
-Choices: Shielding domestic industry from imports. ; Giving all members equal tariff treatment.
+Choices: Blocking access to funds. ; Members share a common external tariff.
 Why: Treasury. Defence.
 
 Type: short
 Q: What is a Magnitsky law?
 A: Allows sanctions on human rights abusers.
-Choices: Tariffs offsetting foreign subsidies. ; A limit on quantity imported.
+Choices: Temporarily protect new industries. ; Escalating tariffs between countries.
 Why: Targeted. Trade.
 
 Type: short
 Q: What is an asset freeze?
 A: Blocking access to funds.
-Choices: Dairy quotas limit imports. ; Sets trade rules and settles disputes.
+Choices: Limits on exporting sensitive technology. ; Tariffs offsetting foreign subsidies.
 Why: Sanctions. Seizure.
 
 Type: recall
 Q: What are secondary sanctions?
 A: Penalties on third parties dealing with a target.
-Choices: The 2020 trade deal between Canada, the US and Mexico. ; Banks, energy and elites after the invasion.
+Choices: A US law allowing tariffs on national security grounds. ; Banks, energy and elites after the invasion.
 Why: Extraterritorial. Direct.
 
 Type: explain

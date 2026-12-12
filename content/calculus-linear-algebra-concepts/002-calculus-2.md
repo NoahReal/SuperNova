@@ -65,49 +65,49 @@ Quotient rule: It is easy to flip the order of the numerator terms, so many peop
 Type: recall
 Q: What defines exponential growth?
 A: The rate of change is proportional to the current amount.
-Choices: For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval. ; A point where the concavity of the graph changes, typically where f'' changes sign.
+Choices: When differentiating a function inside another function. ; The net signed area between the graph of f and the x-axis from a to b.
 Why: Doubling time is constant. Real growth hits limits.
 
 Type: recall
 Q: What is a partial derivative?
 A: The rate of change in one variable holding others fixed.
-Choices: It approximates a function near a point as a polynomial built from its derivatives at that point. ; When differentiating a function inside another function.
+Choices: The rate of change is proportional to the current amount. ; It approximates a function near a point as a polynomial built from its derivatives at that point.
 Why: Gradient collects them. Order of limits matters.
 
 Type: recall
 Q: What does gradient descent do?
 A: It moves downhill along the negative gradient to minimise a function.
-Choices: When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral. ; Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a).
+Choices: Define variables, write the function, use the constraint, differentiate, solve, check the answer. ; An equation relating a function to its derivatives, modelling change.
 Why: Core of machine learning training. Can get stuck in local minima.
 
 Type: recall
 Q: What does the derivative of a function at a point measure?
 A: The instantaneous rate of change, which is the slope of the tangent line at that point.
-Choices: The accumulated total, such as area under a curve. ; For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
+Choices: They are zero at critical points, which you then test. ; A point where f'(x) = 0 or f'(x) does not exist.
 Why: It is the limit of the slope of secant lines as the two points get closer together. It does not exist at corners, cusps or jumps, so a continuous function can still fail to be differentiable.
 
 Type: recall
 Q: What do f'(x) and dy/dx both express?
 A: The derivative of y = f(x) with respect to x.
-Choices: The direction of steepest increase of the function. ; The accumulated total, such as area under a curve.
+Choices: Composite functions such as sin(3x) and e^(x^2). ; It approximates a function near a point as a polynomial built from its derivatives at that point.
 Why: Leibniz notation reads as a tiny change in y divided by a tiny change in x, prime notation names the derived function. Dy/dx looks like a fraction but is a single operator, so cancelling the d's carelessly gives wrong results.
 
 Type: short
 Q: What is the derivative of x^n?
 A: n times x^(n-1).
-Choices: Its derivative is f'(g(x)) times g'(x). ; 1/x.
+Choices: f'(x)g(x) + f(x)g'(x). ; Differentiation and integration are inverse processes.
 Why: Bring the exponent down as a multiplier and reduce the exponent by one. It applies to constant exponents only, an exponential like 2^x needs a different rule.
 
 Type: short
 Q: How do you differentiate f(x)g(x)?
 A: f'(x)g(x) + f(x)g'(x).
-Choices: Differentiation and integration are inverse processes. ; (f'g - f g') / g^2.
+Choices: 1/x. ; x^(n+1) divided by (n+1), plus C.
 Why: Each factor changes while the other is held fixed, and the two effects add. The derivative of a product is not the product of the derivatives, which is the most common mistake.
 
 Type: short
 Q: How do you differentiate f(x)/g(x)?
 A: (f'g - f g') / g^2.
-Choices: Differentiation and integration are inverse processes. ; e^x itself.
+Choices: x^(n+1) divided by (n+1), plus C. ; f'(x)g(x) + f(x)g'(x).
 Why: It follows from the product rule applied to f times 1/g. It is easy to flip the order of the numerator terms, so many people rewrite as a product instead.
 
 Type: explain

@@ -27,32 +27,32 @@ Lotus Sutra / Heart Sutra: Key Mahayana scriptures.
 Type: short
 Q: Which sacred text fits this description: Oldest Hindu scriptures (Rigveda the oldest).
 A: Vedas
-Choices: Hadith ; Talmud
+Choices: Bible (Old and New Testaments) ; Tanakh (Hebrew Bible)
 
 Type: short
 Q: Which sacred text fits this description: Philosophical texts on Brahman and atman.
 A: Upanishads
-Choices: Guru Granth Sahib ; Tripitaka (Pali Canon)
+Choices: Tanakh (Hebrew Bible) ; Guru Granth Sahib
 
 Type: short
 Q: Which sacred text fits this description: Krishna advises the warrior Arjuna on duty, part of the Mahabharata.
 A: Bhagavad Gita
-Choices: Torah ; Guru Granth Sahib
+Choices: Lotus Sutra / Heart Sutra ; Quran
 
 Type: short
 Q: Which sacred text fits this description: Great epics, the Mahabharata is among the longest poems ever.
 A: Ramayana and Mahabharata
-Choices: Guru Granth Sahib ; Analects
+Choices: Lotus Sutra / Heart Sutra ; Analects
 
 Type: short
 Q: Which sacred text fits this description: The Buddha's teachings in "three baskets."
 A: Tripitaka (Pali Canon)
-Choices: Avesta ; Tanakh (Hebrew Bible)
+Choices: Upanishads ; Ramayana and Mahabharata
 
 Type: short
 Q: Which sacred text fits this description: Key Mahayana scriptures.
 A: Lotus Sutra / Heart Sutra
-Choices: Tao Te Ching ; Bible (Old and New Testaments)
+Choices: Avesta ; Analects
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vedas, Upanishads, Bhagavad Gita, Ramayana and Mahabharata).

@@ -59,7 +59,7 @@ Why: Overhead lines are costly to build. Payback needs heavy traffic.
 Type: recall
 Q: When does high-speed rail make sense?
 A: Between large cities 300 to 800 km apart with high demand.
-Choices: Time spent waiting at docks, often unpaid or underpaid. ; A train carrying one commodity from one origin to one destination.
+Choices: For heavy bulk goods over long distances. ; It deregulated US trucking, cutting rates and increasing competition.
 Why: It beats air on city-centre convenience. Construction costs are huge.
 
 Type: recall
@@ -71,19 +71,19 @@ Why: Completed in the early 1900s. It anchors Russian trade and strategy.
 Type: recall
 Q: Why are railways central to Canadian history?
 A: They united the country and moved grain, lumber and minerals.
-Choices: Fares rarely cover costs, but benefits include congestion and land value. ; For heavy bulk goods over long distances.
+Choices: It deregulated US trucking, cutting rates and increasing competition. ; Match shippers with carriers for a fee.
 Why: CN and CPKC dominate freight. Winter and distance add challenges.
 
 Type: recall
 Q: What caused the Lac-Megantic disaster?
 A: A runaway oil train derailed and exploded in 2013, killing 47 people.
-Choices: Cargo must be transferred or wheels changed at borders. ; A train carrying one commodity from one origin to one destination.
+Choices: They could run longer hours and cut labour costs. ; Cargo must be transferred or wheels changed at borders.
 Why: It led to new tank car rules. Safety rules raise costs.
 
 Type: recall
 Q: Why do metros lose money but still get built?
 A: Fares rarely cover costs, but benefits include congestion and land value.
-Choices: Time spent waiting at docks, often unpaid or underpaid. ; Short-haul trucking of containers to and from ports.
+Choices: Short-haul trucking of containers to and from ports. ; Freight owns most tracks and prioritises its own trains.
 Why: Governments subsidise operations. Cost overruns can derail projects.
 
 Type: explain

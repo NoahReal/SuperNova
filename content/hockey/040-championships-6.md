@@ -37,52 +37,52 @@ Stanley Cup (NHL) 2006-07: Conn Smythe (playoff MVP): Scott Niedermayer.
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Mike Vernon
 A: Stanley Cup (NHL) 1996-97
-Choices: Stanley Cup (NHL) 1977-78 ; Stanley Cup (NHL) 2013-14
+Choices: Stanley Cup (NHL) 1977-78 ; Stanley Cup (NHL) 2010-11
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Steve Yzerman
 A: Stanley Cup (NHL) 1997-98
-Choices: Stanley Cup (NHL) 1980-81 ; Stanley Cup (NHL) 1998-99
+Choices: Stanley Cup (NHL) 2003-04 ; Stanley Cup (NHL) 1970-71
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Joe Nieuwendyk
 A: Stanley Cup (NHL) 1998-99
-Choices: Memorial Cup (CHL) 2023 ; Hart Trophy (NHL MVP) 2009-10
+Choices: Stanley Cup (NHL) 1977-78 ; Hart Trophy (NHL MVP) 2024-25
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Scott Stevens
 A: Stanley Cup (NHL) 1999-00
-Choices: Finland ; Hart Trophy (NHL MVP) 2017-18
+Choices: Stanley Cup (NHL) 1980-81 ; Stanley Cup (NHL) 1997-98
 
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 2000-01?
 A: Colorado Avalanche
-Choices: Stanley Cup (NHL) 1975-76 ; PWHL Walter Cup 2024
+Choices: Memorial Cup (CHL) 2023 ; Hart Trophy (NHL MVP) 2009-10
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Nicklas Lidström
 A: Stanley Cup (NHL) 2001-02
-Choices: Stanley Cup (NHL) 1970-71 ; Hart Trophy (NHL MVP) 2018-19
+Choices: Finland ; Hart Trophy (NHL MVP) 2017-18
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Jean-Sébastien Giguère (on the losing team)
 A: Stanley Cup (NHL) 2002-03
-Choices: Hart Trophy (NHL MVP) 2025-26 ; Stanley Cup (NHL) 1998-99
+Choices: Stanley Cup (NHL) 1975-76 ; PWHL Walter Cup 2024
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Brad Richards
 A: Stanley Cup (NHL) 2003-04
-Choices: Stanley Cup (NHL) 2010-11 ; Stanley Cup (NHL) 2020-21
+Choices: Stanley Cup (NHL) 1970-71 ; Hart Trophy (NHL MVP) 2018-19
 
 Type: short
 Q: Which championship fits this description: Season cancelled by lockout
 A: Stanley Cup (NHL) 2004-05
-Choices: Olympic hockey (men) 1992 ; Memorial Cup (CHL) 2024
+Choices: Hart Trophy (NHL MVP) 2025-26 ; Stanley Cup (NHL) 1998-99
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Cam Ward
 A: Stanley Cup (NHL) 2005-06
-Choices: Montreal Canadiens ; Stanley Cup (NHL) 1959-60
+Choices: Stanley Cup (NHL) 2010-11 ; Stanley Cup (NHL) 2020-21
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1996-97, Stanley Cup (NHL) 1997-98, Stanley Cup (NHL) 1998-99, Stanley Cup (NHL) 1999-00).

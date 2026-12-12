@@ -65,49 +65,49 @@ Big box: Boutique.
 Type: short
 Q: Why do perishables matter in grocery?
 A: High waste but they drive visits.
-Choices: Membership fees with low markups. ; To enter grocery with physical stores.
+Choices: Training customers to wait for sales. ; About 1 to 3 percent.
 Why: Fresh. Cheap.
 
 Type: short
 Q: What is eye-level placement?
 A: Premium shelf space that boosts sales.
-Choices: A Quebec-based grocery and pharmacy company. ; They sell before paying suppliers.
+Choices: Delivery cost and thin margins. ; High waste but they drive visits.
 Why: Pay for it. Bottom.
 
 Type: recall
 Q: What is a planogram?
 A: A diagram of product placement on shelves.
-Choices: A few chains hold most market share. ; Reduce labour costs, but shrink can rise.
+Choices: A few chains hold most market share. ; Sales growth at stores open over a year.
 Why: Merchandising. Budget.
 
 Type: short
 Q: What is basket size?
 A: Average amount spent per transaction.
-Choices: A Quebec-based grocery and pharmacy company. ; To enter grocery with physical stores.
+Choices: Store closures driven by online shopping. ; Receiving goods only as needed.
 Why: Metric. Visits.
 
 Type: short
 Q: Why does location matter in retail?
 A: It drives customer traffic.
-Choices: Delivery cost and thin margins. ; Data and repeat business.
+Choices: Payments from suppliers for shelf space. ; Labour.
 Why: Rent. Irrelevant.
 
 Type: short
 Q: What is sales per square foot?
 A: Revenue divided by selling area.
-Choices: Location drives sales. ; Higher margins and loyalty.
+Choices: Canada's largest food retailer. ; A Quebec-based grocery and pharmacy company.
 Why: Productivity. Profit.
 
 Type: recall
 Q: What are same-store sales?
 A: Sales growth at stores open over a year.
-Choices: Reduce labour costs, but shrink can rise. ; A diagram of product placement on shelves.
+Choices: Small boxes, low prices and high volume. ; A large store offering wide selection at low prices.
 Why: Comparable. Total.
 
 Type: recall
 Q: What is a big-box retailer?
 A: A large store offering wide selection at low prices.
-Choices: How often stock is sold and replaced. ; A few chains hold most market share.
+Choices: How often stock is sold and replaced. ; Revenue minus cost of goods sold, as a share of revenue.
 Why: Scale. Boutique.
 
 Type: explain

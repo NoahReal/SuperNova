@@ -69,49 +69,49 @@ Great Lakes: Saying Ontario.
 Type: recall
 Q: What is the International Date Line?
 A: An imaginary line near 180 degrees longitude where the calendar day changes.
-Choices: Through Greenwich, England, at 0 degrees longitude. ; A huge area of ancient exposed rock covering much of eastern and central Canada.
+Choices: A narrow waterway joining two larger bodies of water. ; A city with over 10 million residents.
 Why: Crossing it shifts the date. Placing it at Greenwich.
 
 Type: short
 Q: How many continents are there in the common model?
 A: Seven.
-Choices: Cardinal directions on a map. ; The Mediterranean.
+Choices: Average economic output per person. ; Lake Michigan.
 Why: Names organize world geography. Counting Europe and Asia as one without noting the model.
 
 Type: short
 Q: What are the five oceans?
 A: Pacific, Atlantic, Indian, Southern and Arctic.
-Choices: People per unit of land area. ; The Atlantic and Pacific oceans.
+Choices: A group of islands. ; The Mediterranean and the Red Sea.
 Why: They cover about 71% of Earth. Naming only four.
 
 Type: short
 Q: Which country is the largest by area?
 A: Russia.
-Choices: The Mediterranean and the Red Sea. ; Seven.
+Choices: Brasilia. ; Pacific, Atlantic, Indian, Southern and Arctic.
 Why: Canada is second. Saying Canada.
 
 Type: short
 Q: How many provinces and territories does Canada have?
 A: Ten provinces and three territories.
-Choices: It receives very little precipitation. ; Brasilia.
+Choices: Ottawa. ; Seven.
 Why: Regional identity shapes politics. Forgetting a territory.
 
 Type: short
 Q: What is the capital of Canada?
 A: Ottawa.
-Choices: A country with no coastline. ; The Mediterranean.
+Choices: Alberta, Saskatchewan and Manitoba. ; Ten provinces and three territories.
 Why: It sits on the Ontario-Quebec border. Choosing Toronto.
 
 Type: recall
 Q: Which provinces are Atlantic Canada?
 A: Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
-Choices: Patterns can look different from local to global. ; Land surrounded by water on three sides.
+Choices: A political and economic union of European member states. ; The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
 Why: They share maritime economies. Including Quebec.
 
 Type: short
 Q: Which Great Lake lies entirely in the US?
 A: Lake Michigan.
-Choices: A group of islands. ; Average economic output per person.
+Choices: Temperature and precipitation patterns. ; The Atlantic and Pacific oceans.
 Why: The others border Canada. Saying Ontario.
 
 Type: explain

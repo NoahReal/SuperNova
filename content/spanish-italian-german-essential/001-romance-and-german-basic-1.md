@@ -68,7 +68,7 @@ Italian vs Spanish: False friends exist, such as burro.
 Type: recall
 Q: When is the Spanish subjunctive used?
 A: After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas.
-Choices: El dia, el mapa and la mano. ; About 80% lexical similarity, with different pronunciation.
+Choices: About 80% lexical similarity, with different pronunciation. ; El dia, el mapa and la mano.
 Why: Subjunctive marks non-fact. Overusing the indicative is a common error.
 
 Type: recall
@@ -80,7 +80,7 @@ Why: Usted shows respect. Regions vary in how often they use it.
 Type: recall
 Q: How do Italian articles change?
 A: Il, lo, la, l', i, gli, le, depending on gender and the next sound.
-Choices: El dia, el mapa and la mano. ; About 80% lexical similarity, with different pronunciation.
+Choices: After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas. ; El dia, el mapa and la mano.
 Why: Euphony affects form. Memorize lo before s plus consonant or z.
 
 Type: short
@@ -104,13 +104,13 @@ Why: Main clauses keep the verb second. Long clauses delay the verb, testing pat
 Type: recall
 Q: What are exceptions to the -o masculine and -a feminine rule in Spanish?
 A: El dia, el mapa and la mano.
-Choices: Il, lo, la, l', i, gli, le, depending on gender and the next sound. ; For formal address to strangers or elders.
+Choices: Il, lo, la, l', i, gli, le, depending on gender and the next sound. ; About 80% lexical similarity, with different pronunciation.
 Why: Greek-origin words ending in -ma are masculine. Memorize exceptions.
 
 Type: recall
 Q: How similar are Italian and Spanish?
 A: About 80% lexical similarity, with different pronunciation.
-Choices: After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas. ; For formal address to strangers or elders.
+Choices: For formal address to strangers or elders. ; After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas.
 Why: Both come from Latin. False friends exist, such as burro.
 
 Type: explain

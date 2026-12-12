@@ -31,42 +31,42 @@ Framework: The criteria or lens by which the round should be judged.
 Type: short
 Q: Which item fits this description: The shorthand notes on a debate that track every argument and response
 A: Flow
-Choices: Leader of the Opposition ; Impact
+Choices: Contention ; Whip speech
 
 Type: short
 Q: Which item fits this description: A main argument in support of a side's case
 A: Contention
-Choices: Dialectic ; Warrant
+Choices: Judge paradigm ; Concession
 
 Type: short
 Q: Which item fits this description: The reasoning that explains why a claim is true
 A: Warrant
-Choices: Proposition (Government) ; Affirmative
+Choices: Dropped argument ; Judge paradigm
 
 Type: short
 Q: Which item fits this description: The significance or consequence of an argument
 A: Impact
-Choices: Socratic method ; Link
+Choices: British Parliamentary (BP) ; Judge paradigm
 
 Type: short
 Q: Which item fits this description: The chain of reasoning connecting an argument to its impact
 A: Link
-Choices: Value premise ; Prima facie
+Choices: Burden of proof ; Kritik
 
 Type: short
 Q: Which item fits this description: Comparing the importance of competing impacts to show your side wins
 A: Weighing
-Choices: Point of information (POI) ; Constructive speech
+Choices: Leader of the Opposition ; Negative
 
 Type: short
 Q: Which item fits this description: Direct engagement between the two sides' arguments
 A: Clash
-Choices: Socratic method ; Motion
+Choices: Counterplan ; Plan
 
 Type: short
 Q: Which item fits this description: The criteria or lens by which the round should be judged
 A: Framework
-Choices: Public Forum debate ; Flow
+Choices: Prima facie ; Warrant
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Flow, Contention, Warrant, Impact).

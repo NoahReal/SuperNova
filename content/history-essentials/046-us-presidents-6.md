@@ -27,37 +27,37 @@ Joe Biden: COVID recovery; infrastructure law; Inflation Reduction Act; withdrew
 Type: short
 Q: Which us president fits this description: Gulf War, end of the USSR.
 A: George H. W. Bush
-Choices: Joe Biden ; Warren G. Harding
+Choices: Theodore Roosevelt ; John Tyler
 
 Type: short
 Q: Which us president fits this description: NAFTA, budget surpluses, impeached and acquitted.
 A: Bill Clinton
-Choices: William Henry Harrison ; Woodrow Wilson
+Choices: Rutherford B. Hayes ; Herbert Hoover
 
 Type: short
 Q: Which us president fits this description: 9/11, Afghanistan and Iraq wars, 2008 financial crisis.
 A: George W. Bush
-Choices: James Monroe ; William Henry Harrison
+Choices: Lyndon B. Johnson ; James Buchanan
 
 Type: short
 Q: Which us president fits this description: First Black president, Affordable Care Act, killed Osama bin Laden.
 A: Barack Obama
-Choices: Ronald Reagan ; James Madison
+Choices: Thomas Jefferson ; Ronald Reagan
 
 Type: short
 Q: Which us president fits this description: Tax cuts, USMCA replaced NAFTA, impeached twice and acquitted.
 A: Donald Trump
-Choices: James K. Polk ; Barack Obama
+Choices: Benjamin Harrison ; Abraham Lincoln
 
 Type: short
 Q: Which us president fits this description: COVID recovery, infrastructure law, Inflation Reduction Act, withdrew from Afghanistan.
 A: Joe Biden
-Choices: Andrew Jackson ; James K. Polk
+Choices: James Buchanan ; Chester A. Arthur
 
 Type: short
 Q: Which us president fits this description: Second non-consecutive term, broad tariffs, including on Canada.
 A: Donald Trump
-Choices: James A. Garfield ; Zachary Taylor
+Choices: Ulysses S. Grant ; James A. Garfield
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (George H. W. Bush, Bill Clinton, George W. Bush, Barack Obama).

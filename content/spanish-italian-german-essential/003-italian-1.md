@@ -50,31 +50,31 @@ Stress and accents: Final accented words (città, caffè) stress the last syllab
 Type: recall
 Q: Why do double consonants matter in Italian?
 A: They are pronounced longer and change meaning: pena (pain) versus penna (pen).
-Choices: Passato prossimo uses avere or essere plus the participle, movement verbs take essere. ; Lei (third person singular) with capital L in writing for formal address.
+Choices: Lei (third person singular) with capital L in writing for formal address. ; Passato prossimo uses avere or essere plus the participle, movement verbs take essere.
 Why: Italian is a length-based language for consonants. Ignoring them confuses listeners.
 
 Type: recall
 Q: What is the pattern for Italian past tenses?
 A: Passato prossimo uses avere or essere plus the participle, movement verbs take essere.
-Choices: Cappuccino is a morning drink, after meals espresso, asking cappuccino at dinner marks you as a tourist. ; On the second-to-last syllable, with accent marks showing exceptions.
+Choices: On the second-to-last syllable, with accent marks showing exceptions. ; Cappuccino is a morning drink, after meals espresso, asking cappuccino at dinner marks you as a tourist.
 Why: Auxiliary choice depends on verb type, like in French. The participle agrees with the subject when essere is used.
 
 Type: recall
 Q: What is formal you in Italian?
 A: Lei (third person singular) with capital L in writing for formal address.
-Choices: Passato prossimo uses avere or essere plus the participle, movement verbs take essere. ; Cappuccino is a morning drink, after meals espresso, asking cappuccino at dinner marks you as a tourist.
+Choices: They are pronounced longer and change meaning: pena (pain) versus penna (pen). ; Cappuccino is a morning drink, after meals espresso, asking cappuccino at dinner marks you as a tourist.
 Why: It treats the listener politely like he or she. Using tu with strangers is considered rude.
 
 Type: recall
 Q: What do Italians order and when?
 A: Cappuccino is a morning drink, after meals espresso, asking cappuccino at dinner marks you as a tourist.
-Choices: Passato prossimo uses avere or essere plus the participle, movement verbs take essere. ; On the second-to-last syllable, with accent marks showing exceptions.
+Choices: Lei (third person singular) with capital L in writing for formal address. ; They are pronounced longer and change meaning: pena (pain) versus penna (pen).
 Why: Milk is thought to hamper digestion after meals. Rules are cultural habits, not law.
 
 Type: recall
 Q: Where does stress fall in most Italian words?
 A: On the second-to-last syllable, with accent marks showing exceptions.
-Choices: Passato prossimo uses avere or essere plus the participle, movement verbs take essere. ; They are pronounced longer and change meaning: pena (pain) versus penna (pen).
+Choices: Lei (third person singular) with capital L in writing for formal address. ; Cappuccino is a morning drink, after meals espresso, asking cappuccino at dinner marks you as a tourist.
 Why: Predictable stress aids reading aloud. Final accented words (città, caffè) stress the last syllable.
 
 Type: explain

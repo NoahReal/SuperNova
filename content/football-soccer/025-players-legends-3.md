@@ -81,52 +81,52 @@ Jamal Musiala: German attacking midfielder known for slaloming dribbles, a Bayer
 Type: short
 Q: Which players & legend fits this description: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad.
 A: Takefusa Kubo
-Choices: Lautaro Martínez ; Milos Kerkez
+Choices: Benjamin Šeško ; Luis Díaz
 
 Type: short
 Q: Which players & legend fits this description: Fast German winger at Borussia Dortmund.
 A: Karim Adeyemi
-Choices: Pablo Barrios ; Curtis Jones
+Choices: Kenan Yıldız ; Tajon Buchanan
 
 Type: short
 Q: Which players & legend fits this description: French forward who nearly won the 2022 World Cup final with a last-minute chance.
 A: Randal Kolo Muani
-Choices: Marc Guéhi ; Samuel Eto'o
+Choices: Hugo Sánchez ; Endrick
 
 Type: short
 Q: Which players & legend fits this description: Congolese forward known for acrobatic goals at Brentford.
 A: Yoane Wissa
-Choices: Jarrod Bowen ; Lamine Yamal
+Choices: Giorgi Mamardashvili ; Antoine Semenyo
 
 Type: short
 Q: Which players & legend fits this description: Brazilian teenage striker who joined Real Madrid from Palmeiras.
 A: Endrick
-Choices: Julian Nagelsmann ; Joško Gvardiol
+Choices: Rose Lavelle ; Tajon Buchanan
 
 Type: short
 Q: Which players & legend fits this description: Senegalese winger and AFCON winner, a key player at Crystal Palace.
 A: Ismaïla Sarr
-Choices: Marco van Basten ; Jeremie Frimpong
+Choices: Romário ; Nico Williams
 
 Type: short
 Q: Which players & legend fits this description: Canadian winger who played for Club Brugge and Inter Milan.
 A: Tajon Buchanan
-Choices: Rodrigo De Paul ; Kenny Dalglish
+Choices: Jules Koundé ; Sandro Tonali
 
 Type: short
 Q: Which players & legend fits this description: Dutch midfielder with smooth dribbling and press resistance, who starred for Ajax before joining Barcelona.
 A: Frenkie de Jong
-Choices: Nuno Mendes ; Yui Hasegawa
+Choices: Andy Robertson ; Hannah Hampton
 
 Type: short
 Q: Which players & legend fits this description: Norwegian playmaker and Arsenal captain, a former child prodigy who signed for Real Madrid at 16.
 A: Martin Ødegaard
-Choices: Nico Schlotterbeck ; Megan Rapinoe
+Choices: Mateo Retegui ; Roberto Baggio
 
 Type: short
 Q: Which players & legend fits this description: Portuguese midfielder who runs PSG's possession game, central to their Champions League success.
 A: Vitinha
-Choices: Elliot Anderson ; Teun Koopmeiners
+Choices: Josip Stanišić ; Javier Mascherano
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Takefusa Kubo, Kaoru Mitoma, Serhou Guirassy, Karim Adeyemi).

@@ -31,42 +31,42 @@ World War I: About 61,000 Canadians died; Ypres, the Somme (Beaumont-Hamel for N
 Type: short
 Q: Which canada history fits this description: Railway debt pushed the Island in, NWMP (RCMP) also created.
 A: PEI joins Confederation
-Choices: First Peoples arrive ; Residential school system
+Choices: American invasion of Quebec ; South African (Boer) War
 
 Type: short
 Q: Which canada history fits this description: Federal law controlling many aspects of First Nations life, still in force (amended).
 A: Indian Act
-Choices: Island renamed Prince Edward Island ; Same-sex marriage legalised
+Choices: Island renamed Prince Edward Island ; World War I
 
 Type: short
 Q: Which canada history fits this description: About 150,000 Indigenous children attended, at least thousands died, last school closed in 1996.
 A: Residential school system
-Choices: Responsible government ; October Crisis
+Choices: South African (Boer) War ; Numbered Treaties 1-11
 
 Type: short
 Q: Which canada history fits this description: Riel hanged, CPR completed at Craigellachie, BC.
 A: North-West Resistance and the Last Spike
-Choices: PEI becomes a separate colony ; Official Languages Act
+Choices: Meech Lake and Charlottetown Accords fail ; Newfoundland joins
 
 Type: short
 Q: Which canada history fits this description: Yukon became a territory (1898).
 A: Klondike Gold Rush
-Choices: Confederation ; Charlottetown and Quebec Conferences
+Choices: Constitution Act ; Île Sainte-Croix and Port-Royal (1605)
 
 Type: short
 Q: Which canada history fits this description: Canada's first overseas war.
 A: South African (Boer) War
-Choices: Acadian Expulsion (Grand Dérangement) ; Centennial and Expo 67
+Choices: Constitution Act ; Nova Scotia mass shooting
 
 Type: short
 Q: Which canada history fits this description: Prairie settlement boom.
 A: Alberta and Saskatchewan created
-Choices: Hudson's Bay Company chartered ; Official Languages Act
+Choices: Red River Resistance ; Great Depression
 
 Type: short
 Q: Which canada history fits this description: About 61,000 Canadians died, Ypres, the Somme (Beaumont-Hamel for Newfoundland), Vimy Ridge (1917), Passchendaele.
 A: World War I
-Choices: Statute of Westminster ; Persons Case
+Choices: John Cabot reaches Newfoundland ; October Crisis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (PEI joins Confederation, Indian Act, Residential school system, North-West Resistance and the Last Spike).

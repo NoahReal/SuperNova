@@ -65,49 +65,49 @@ Factorials: Reading it as simple doubling.
 Type: short
 Q: What comes next: 1, 2, 4, 7, 11, 16, ?
 A: 22
-Choices: 24 ; R
+Choices: 161 ; 36
 Why: The gaps are 1, 2, 3, 4, 5, so the next gap is 6: 16 + 6 = 22. Doubling because the first terms looked like powers of 2.
 
 Type: short
 Q: What comes next: 2, 5, 11, 23, ?
 A: 47
-Choices: 13 ; 32
+Choices: R ; 161
 Why: Each term is twice the previous plus 1: 23 x 2 + 1 = 47. Looking for a pure ratio or pure difference.
 
 Type: short
 Q: What comes next: 1, 8, 27, 64, ?
 A: 125
-Choices: 15 ; 24
+Choices: 17 ; 1
 Why: These are the cubes 1³, 2³, 3³, 4³, so the next is 5³. Confusing cubes with squares.
 
 Type: short
 Q: What comes next: 3, 5, 9, 17, 33, ?
 A: 65
-Choices: 42 ; P
+Choices: 13 ; 15
 Why: The gaps are 2, 4, 8, 16, so the next gap is 32: 33 + 32 = 65. Missing that the gaps themselves form a doubling sequence.
 
 Type: short
 Q: What comes next: 1, 10, 2, 20, 3, 30, ?
 A: 4
-Choices: 720 ; 1
+Choices: 161 ; 65
 Why: Two sequences alternate: 1, 2, 3, ... and 10, 20, 30, ... The next term is from the first, which is 4. Treating it as one sequence.
 
 Type: short
 Q: What comes next: 0, 1, 1, 2, 4, 7, 13, ?
 A: 24
-Choices: 32 ; 13
+Choices: I ; 47
 Why: Each term is the sum of the previous three: 4 + 7 + 13 = 24. Using only two previous terms.
 
 Type: short
 Q: What comes next: 6, 11, 21, 41, 81, ?
 A: 161
-Choices: 36 ; 13
+Choices: P ; I
 Why: Each term is twice the previous minus 1: 81 x 2 - 1 = 161. Guessing a gap pattern.
 
 Type: short
 Q: What comes next: 1, 2, 6, 24, 120, ?
 A: 720
-Choices: 33 ; R
+Choices: 47 ; 17
 Why: Each term multiplies by the next integer: 120 x 6 = 720. Reading it as simple doubling.
 
 Type: explain

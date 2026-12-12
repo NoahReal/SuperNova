@@ -62,19 +62,19 @@ Intellectual property: Risk of fatigue.
 Type: recall
 Q: What does a salary cap do?
 A: Limits team payroll to promote competitive balance.
-Choices: Theatres keep part of ticket sales and studios the rest. ; Bottom teams drop to a lower division.
+Choices: Bottom teams drop to a lower division. ; Streaming pays little, so live income matters.
 Why: Soft and hard caps. Players' share debates.
 
 Type: short
 Q: Why are sports franchises so valuable?
 A: Media rights and scarcity drive prices.
-Choices: New revenue and partnerships. ; Engaged fans with individual players.
+Choices: Organised competitive video gaming. ; Franchises generate sequels and merchandise.
 Why: Few teams exist. Public subsidies controversial.
 
 Type: short
 Q: Why are media rights central to sports?
 A: Broadcasting deals provide major revenue.
-Choices: Pay, benefits and rules. ; Studios, investors and presales.
+Choices: Prices change by demand. ; New revenue and partnerships.
 Why: Streaming changes bidding. Fans pay more.
 
 Type: recall
@@ -86,19 +86,19 @@ Why: Adds stakes. Financial risk.
 Type: recall
 Q: How is box office split?
 A: Theatres keep part of ticket sales and studios the rest.
-Choices: Content costs were high and subscriber growth slowed. ; Bottom teams drop to a lower division.
+Choices: Content costs were high and subscriber growth slowed. ; Streaming pays little, so live income matters.
 Why: Opening weekends matter. Streaming reduced windows.
 
 Type: recall
 Q: Why did streaming services raise prices?
 A: Content costs were high and subscriber growth slowed.
-Choices: Theatres keep part of ticket sales and studios the rest. ; Streaming pays little, so live income matters.
+Choices: Bottom teams drop to a lower division. ; Streaming pays little, so live income matters.
 Why: Password sharing. Churn.
 
 Type: short
 Q: Why is IP valuable in entertainment?
 A: Franchises generate sequels and merchandise.
-Choices: Engaged fans with individual players. ; Pay, benefits and rules.
+Choices: Baseball has a unique exemption. ; New revenue and partnerships.
 Why: Brands create loyalty. Risk of fatigue.
 
 Type: explain

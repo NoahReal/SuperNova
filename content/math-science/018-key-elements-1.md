@@ -30,37 +30,37 @@ Neon: Glowing signs.
 Type: short
 Q: Which key element fits this description: Most abundant element in the universe, fuels stars.
 A: Hydrogen
-Choices: Uranium ; Sodium
+Choices: Iodine ; Copper
 
 Type: short
 Q: Which key element fits this description: Second most abundant, balloons, discovered in the Sun first.
 A: Helium
-Choices: Tin ; Nitrogen
+Choices: Plutonium ; Oxygen
 
 Type: short
 Q: Which key element fits this description: Batteries for phones and electric cars.
 A: Lithium
-Choices: Sodium ; Iodine
+Choices: Helium ; Platinum
 
 Type: short
 Q: Which key element fits this description: Basis of all life, diamonds and graphite.
 A: Carbon
-Choices: Iron ; Sulfur
+Choices: Platinum ; Zinc
 
 Type: short
 Q: Which key element fits this description: 78% of the air, fertilisers.
 A: Nitrogen
-Choices: Silver ; Gold
+Choices: Copper ; Mercury
 
 Type: short
 Q: Which key element fits this description: 21% of air, needed for breathing and burning, most abundant in Earth's crust.
 A: Oxygen
-Choices: Carbon ; Nitrogen
+Choices: Lithium ; Phosphorus
 
 Type: short
 Q: Which key element fits this description: Glowing signs.
 A: Neon
-Choices: Oxygen ; Chlorine
+Choices: Copper ; Zinc
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hydrogen, Helium, Lithium, Carbon).

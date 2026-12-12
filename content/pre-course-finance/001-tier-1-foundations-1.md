@@ -50,13 +50,13 @@ Interest rate effect: Believing bond prices rise with rates.
 Type: recall
 Q: Why is a dollar today worth more than a dollar next year?
 A: It can earn a return, and inflation and risk reduce the value of future money.
-Choices: They fall, because new bonds pay more and old ones must be discounted at higher rates. ; Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk.
+Choices: Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk. ; Compounding moves value forward in time, discounting moves it back to today.
 Why: Every valuation technique is built on discounting. Comparing cash amounts at different dates without adjusting.
 
 Type: recall
 Q: What do discounting and compounding do?
 A: Compounding moves value forward in time, discounting moves it back to today.
-Choices: They fall, because new bonds pay more and old ones must be discounted at higher rates. ; It can earn a return, and inflation and risk reduce the value of future money.
+Choices: It can earn a return, and inflation and risk reduce the value of future money. ; They fall, because new bonds pay more and old ones must be discounted at higher rates.
 Why: Formulas and calculators appear in every module. Using the wrong direction or the wrong number of periods.
 
 Type: recall
@@ -68,13 +68,13 @@ Why: The cost of capital and portfolio theory depend on it. Assuming higher risk
 Type: recall
 Q: How do stocks and bonds differ?
 A: Stocks are ownership with residual claims, bonds are debt with fixed claims and priority in bankruptcy.
-Choices: Compounding moves value forward in time, discounting moves it back to today. ; It can earn a return, and inflation and risk reduce the value of future money.
+Choices: It can earn a return, and inflation and risk reduce the value of future money. ; Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk.
 Why: Capital structure and valuation treat them differently. Thinking bondholders own the company.
 
 Type: recall
 Q: If market interest rates rise, what happens to existing bond prices?
 A: They fall, because new bonds pay more and old ones must be discounted at higher rates.
-Choices: It can earn a return, and inflation and risk reduce the value of future money. ; Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk.
+Choices: Compounding moves value forward in time, discounting moves it back to today. ; Stocks are ownership with residual claims, bonds are debt with fixed claims and priority in bankruptcy.
 Why: Duration and interest rate risk questions test this inverse relation. Believing bond prices rise with rates.
 
 Type: explain

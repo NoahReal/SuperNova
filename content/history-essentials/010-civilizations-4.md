@@ -29,37 +29,37 @@ Ghana, Mali and Songhai empires: Gold- and salt-trading empires; Mali's Mansa Mu
 Type: short
 Q: Which civilization fits this description: Advanced writing, astronomy and the concept of zero, classic period cities like Tikal.
 A: Maya
-Choices: Ancient Greece ; Persian (Achaemenid) Empire
+Choices: Carthage ; Holy Roman Empire
 
 Type: short
 Q: Which civilization fits this description: Golden age of Indian science and maths.
 A: Gupta Empire
-Choices: Mughal Empire ; Haudenosaunee (Iroquois) Confederacy
+Choices: Ancient Israel and Judah ; Akkadian Empire
 
 Type: short
 Q: Which civilization fits this description: Eastern Roman Empire centred on Constantinople, fell to the Ottomans.
 A: Byzantine Empire
-Choices: Vikings ; Kingdom of Aksum
+Choices: Gupta Empire ; Babylon
 
 Type: short
 Q: Which civilization fits this description: Rashidun, Umayyad and Abbasid caliphates spread Islam and learning.
 A: Islamic Caliphates
-Choices: Babylon ; Indus Valley Civilization
+Choices: Babylon ; Roman Republic
 
 Type: short
 Q: Which civilization fits this description: Cosmopolitan golden age of poetry and trade.
 A: Tang Dynasty
-Choices: Sumer ; Mughal Empire
+Choices: Inca Empire ; Haudenosaunee (Iroquois) Confederacy
 
 Type: short
 Q: Which civilization fits this description: Major trading power and early Christian state.
 A: Kingdom of Aksum
-Choices: Akkadian Empire ; Mi'kmaq nation
+Choices: Qin and Han China ; Ancient Egypt
 
 Type: short
 Q: Which civilization fits this description: Gold- and salt-trading empires, Mali's Mansa Musa was among the richest people in history.
 A: Ghana, Mali and Songhai empires
-Choices: Roman Republic ; Mughal Empire
+Choices: Maya ; Haudenosaunee (Iroquois) Confederacy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Maya, Gupta Empire, Byzantine Empire, Islamic Caliphates).

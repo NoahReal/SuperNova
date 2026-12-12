@@ -53,52 +53,52 @@ Real Madrid: The most successful club in European history with a record 15 Europ
 Type: short
 Q: Which club fits this description: Small south-coast club that rose from near-bankruptcy in the lower leagues to the Premier League. Known for attacking football and a tiny stadium.
 A: Bournemouth
-Choices: Fiorentina ; Norwich City
+Choices: Dinamo Zagreb ; Enyimba
 
 Type: short
 Q: Which club fits this description: South-coast club famous for its academy, which produced Gareth Bale, Theo Walcott and Alex Oxlade-Chamberlain. Nicknamed the Saints.
 A: Southampton
-Choices: Esteghlal ; Santos
+Choices: Mamelodi Sundowns ; Independiente del Valle
 
 Type: short
 Q: Which club fits this description: Lancashire town club and a founding member of the Football League, with two English titles. Known for a hard-working, often yo-yo existence between divisions.
 A: Burnley
-Choices: Legia Warsaw ; AEK Athens
+Choices: Maccabi Haifa ; São Paulo
 
 Type: short
 Q: Which club fits this description: One of England's oldest clubs, playing at Bramall Lane, among the oldest stadiums in the world still hosting pro football. City rivals of Sheffield Wednesday.
 A: Sheffield United
-Choices: Sporting CP ; Blackburn Rovers
+Choices: Mainz 05 ; PAOK
 
 Type: short
 Q: Which club fits this description: Won the 1994-95 Premier League title with Alan Shearer's goals and Jack Walker's money. One of the original Football League clubs.
 A: Blackburn Rovers
-Choices: Barcelona ; Sparta Prague
+Choices: Fortaleza ; Coventry City
 
 Type: short
 Q: Which club fits this description: Norfolk club nicknamed the Canaries, known for frequent promotions and relegations. Once part-owned by celebrity chef Delia Smith.
 A: Norwich City
-Choices: Cruzeiro ; Borussia Dortmund
+Choices: Lokomotiv Moscow ; Osasuna
 
 Type: short
 Q: Which club fits this description: Two-time English champions in the 1970s under Brian Clough and Dave Mackay. Battled serious financial trouble in the 2020s.
 A: Derby County
-Choices: LA Galaxy ; Celtic
+Choices: Basel ; Monaco
 
 Type: short
 Q: Which club fits this description: Hertfordshire club once chaired by Elton John, who helped take them from the fourth tier to the top flight in the 1980s. Known for frequently changing managers.
 A: Watford
-Choices: Udinese ; Club América
+Choices: Slavia Prague ; Panathinaikos
 
 Type: short
 Q: Which club fits this description: Midlands club that won the 1987 FA Cup and spent 34 straight years in the top flight. Fought through stadium disputes and lower-league years in the 2010s.
 A: Coventry City
-Choices: Real Betis ; AS Roma
+Choices: Spartak Moscow ; Málaga
 
 Type: short
 Q: Which club fits this description: Second-city club and Aston Villa's rivals, winners of the League Cup in 1963 and 2011. Part-owned by NFL legend Tom Brady since 2023.
 A: Birmingham City
-Choices: Monaco ; Olimpia
+Choices: West Ham United ; Red Star Belgrade
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bournemouth, Southampton, Ipswich Town, Burnley).

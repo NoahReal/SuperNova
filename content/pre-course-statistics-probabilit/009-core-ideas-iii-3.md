@@ -69,49 +69,49 @@ Multiple regression: Assuming it proves cause.
 Type: short
 Q: What does a two-sample t test compare?
 A: The means of two groups.
-Choices: Median, quartiles and outliers. ; Misuse can mislead or harm.
+Choices: The sum of squared residuals. ; Groups may differ in other ways.
 Why: It tests a difference. Using paired data wrongly.
 
 Type: recall
 Q: When use a paired test?
 A: When measurements are linked, like before and after on the same subjects.
-Choices: Categorical data labels groups, quantitative data are numbers measuring amounts. ; Whether three or more group means differ.
+Choices: Whether a mean differs from a hypothesized value. ; To estimate the effect of one variable while holding others constant.
 Why: It controls variation between subjects. Treating them as independent.
 
 Type: short
 Q: What does a chi-square test assess?
 A: Association between categorical variables.
-Choices: It widens the interval. ; It shows magnitude, not just significance.
+Choices: The means of two groups. ; It widens the interval.
 Why: It compares observed to expected counts. Using it on means.
 
 Type: recall
 Q: What does ANOVA test?
 A: Whether three or more group means differ.
-Choices: Fixed trials, two outcomes, constant probability and independence. ; P(A or B) = P(A) + P(B) minus P(A and B).
+Choices: Fixed trials, two outcomes, constant probability and independence. ; Dividing the population into groups and sampling from each.
 Why: It avoids many t tests. Saying which differ.
 
 Type: recall
 Q: What does R-squared measure?
 A: The share of variation in y explained by x.
-Choices: When measurements are linked, like before and after on the same subjects. ; The difference between observed and predicted values.
+Choices: Bias when those who respond differ from those who do not. ; Categorical data labels groups, quantitative data are numbers measuring amounts.
 Why: It shows fit. Reading it as accuracy.
 
 Type: recall
 Q: What is a residual?
 A: The difference between observed and predicted values.
-Choices: Categorical data labels groups, quantitative data are numbers measuring amounts. ; Whether three or more group means differ.
+Choices: A normal with mean 0 and standard deviation 1. ; The difference between the third and first quartiles.
 Why: Patterns signal poor fit. Using predicted minus observed.
 
 Type: short
 Q: What does least squares minimize?
 A: The sum of squared residuals.
-Choices: The means of two groups. ; Groups may differ in other ways.
+Choices: Misuse can mislead or harm. ; Groups may differ in other ways.
 Why: It gives the best fit line. Minimizing absolute errors.
 
 Type: recall
 Q: Why use multiple regression?
 A: To estimate the effect of one variable while holding others constant.
-Choices: 90% of values fall at or below it. ; Bias when those who respond differ from those who do not.
+Choices: A value far from the rest of the data. ; The share of variation in y explained by x.
 Why: It controls confounders. Assuming it proves cause.
 
 Type: explain

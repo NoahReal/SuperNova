@@ -63,43 +63,43 @@ Static vs flexible budget: Comparing actual results at a different volume with a
 Type: recall
 Q: What does high operating leverage mean?
 A: A high proportion of fixed costs, so profit swings more than sales when volume changes.
-Choices: It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. ; Direct materials, direct labour and manufacturing overhead.
+Choices: It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. ; A flexible budget adjusts to the actual activity level, a static budget stays fixed at the planned level.
 Why: It explains why risk differs between cost structures. Assuming high leverage is always bad, it helps when sales are rising.
 
 Type: recall
 Q: What is the difference between a direct and an indirect cost?
 A: A direct cost can be traced to a product or job, an indirect cost is shared and must be allocated.
-Choices: When the price exceeds the relevant incremental cost and there is spare capacity. ; The amount by which actual or budgeted sales exceed break-even sales.
+Choices: Accounts receivable rises and revenue is recognised, but no cash has arrived. ; The difference between actual and standard price multiplied by actual quantity purchased.
 Why: Costing accuracy depends on how overhead is allocated. Classifying all factory costs as direct.
 
 Type: recall
 Q: How is a predetermined overhead rate calculated?
 A: Estimated total overhead divided by estimated total allocation base such as direct labour hours.
-Choices: No. It is an asset (prepaid insurance) expensed month by month as coverage is used. ; When the price exceeds the relevant incremental cost and there is spare capacity.
+Choices: Cumulative profits kept in the business rather than paid as dividends. ; Revenue minus cost of goods sold, often shown as a percentage of revenue.
 Why: It lets firms cost jobs before actual overhead is known. Using actual overhead, which is not known until period end.
 
 Type: recall
 Q: When is process costing used rather than job costing?
 A: When many identical units are produced in continuous flow, so costs are averaged per unit.
-Choices: Expenses are recorded in the same period as the revenues they helped earn. ; Cumulative profits kept in the business rather than paid as dividends.
+Choices: Accounts receivable rises and revenue is recognised, but no cash has arrived. ; Fixed costs divided by contribution margin per unit.
 Why: Choosing the system matches how the firm produces. Using job costing for homogeneous mass production.
 
 Type: recall
 Q: What is the idea of activity-based costing?
 A: Overhead is assigned using several cost drivers linked to activities, not one broad base.
-Choices: A direct cost can be traced to a product or job, an indirect cost is shared and must be allocated. ; The difference between actual and standard price multiplied by actual quantity purchased.
+Choices: A high proportion of fixed costs, so profit swings more than sales when volume changes. ; When many identical units are produced in continuous flow, so costs are averaged per unit.
 Why: It gives more accurate product costs when products use overhead differently. Assuming it is always worth the extra complexity.
 
 Type: short
 Q: What are the main purposes of a budget?
 A: Planning, coordinating, communicating and controlling performance.
-Choices: Future costs that differ between alternatives. ; Current assets minus current liabilities.
+Choices: 350: 100 + 400 minus 150. ; Current assets minus current liabilities.
 Why: Budgets turn strategy into numbers managers can monitor. Treating a budget only as a spending limit.
 
 Type: recall
 Q: How does a flexible budget differ from a static budget?
 A: A flexible budget adjusts to the actual activity level, a static budget stays fixed at the planned level.
-Choices: The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity. ; Expenses are recorded in the same period as the revenues they helped earn.
+Choices: Fixed costs divided by contribution margin per unit. ; The difference between actual and standard price multiplied by actual quantity purchased.
 Why: Flexible budgets make variance analysis fair. Comparing actual results at a different volume with a static budget.
 
 Type: explain

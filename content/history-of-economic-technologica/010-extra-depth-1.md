@@ -62,43 +62,43 @@ Steam engine: Crediting Watt with inventing it.
 Type: recall
 Q: What changed in the Neolithic revolution?
 A: People shifted from foraging to farming and settled life.
-Choices: A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank. ; A system tying currencies to a fixed amount of gold.
+Choices: Standard boxes cut loading costs and time. ; A firm financed by selling shares to many investors.
 Why: It enabled cities and states. Saying it was instant.
 
 Type: recall
 Q: What marked the Bronze Age?
 A: Using bronze, an alloy of copper and tin, for tools and weapons.
-Choices: Automated calculation and data handling, raising productivity. ; A housing bust and failures in mortgage-linked securities.
+Choices: Large models trained on data enabling language, image and code tasks. ; A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank.
 Why: It required trade in metals. Placing it after iron.
 
 Type: recall
 Q: What was the Silk Road?
 A: A network of trade routes linking China, Central Asia and the Mediterranean.
-Choices: Workers who destroyed machines threatening their jobs in early industrial Britain. ; Technology investment sometimes shows slow measurable gains.
+Choices: The US ended dollar convertibility to gold. ; Technology investment sometimes shows slow measurable gains.
 Why: It spread goods and ideas. Calling it one road.
 
 Type: recall
 Q: What were medieval guilds?
 A: Associations of craftsmen or merchants regulating trade.
-Choices: A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank. ; A housing bust and failures in mortgage-linked securities.
+Choices: The US ended dollar convertibility to gold. ; A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank.
 Why: They controlled quality and entry. Calling them labour unions.
 
 Type: recall
 Q: What is mercantilism?
 A: An economic policy aiming for exports over imports to accumulate wealth.
-Choices: Associations of craftsmen or merchants regulating trade. ; A housing bust and failures in mortgage-linked securities.
+Choices: They created app economies and mobile services. ; Automated calculation and data handling, raising productivity.
 Why: It drove colonial empires. Calling it free trade.
 
 Type: recall
 Q: What was a joint-stock company?
 A: A firm financed by selling shares to many investors.
-Choices: Standard boxes cut loading costs and time. ; A system tying currencies to a fixed amount of gold.
+Choices: It supplied power independent of water or muscle. ; They cut transport costs and integrated markets.
 Why: It funded voyages like the Dutch East India Company. Calling it a partnership.
 
 Type: recall
 Q: Why did the steam engine matter?
 A: It supplied power independent of water or muscle.
-Choices: Associations of craftsmen or merchants regulating trade. ; A housing bust and failures in mortgage-linked securities.
+Choices: A network of trade routes linking China, Central Asia and the Mediterranean. ; Using bronze, an alloy of copper and tin, for tools and weapons.
 Why: It transformed factories and transport. Crediting Watt with inventing it.
 
 Type: explain

@@ -25,27 +25,27 @@ Alley-oop: A pass caught in the air and dunked or laid in.
 Type: short
 Q: Which rule fits this description: Reaching 10 or more in three stat categories (usually points, rebounds, assists) in a game.
 A: Triple-double
-Choices: Alley-oop ; Travelling
+Choices: Salary cap ; Technical foul
 
 Type: short
 Q: Which rule fits this description: Grabbing the ball after a missed shot (offensive or defensive).
 A: Rebound
-Choices: Assist ; Personal foul
+Choices: Flagrant foul ; Triple-double
 
 Type: short
 Q: Which rule fits this description: A pass that leads directly to a basket.
 A: Assist
-Choices: Personal foul ; 8-second rule
+Choices: The aim ; Jump ball
 
 Type: short
 Q: Which rule fits this description: A play where a teammate sets a screen for the ball handler, then rolls to the basket for a pass.
 A: Pick-and-roll
-Choices: Personal foul ; Flagrant foul
+Choices: Shot clock ; Assist
 
 Type: short
 Q: Which rule fits this description: A pass caught in the air and dunked or laid in.
 A: Alley-oop
-Choices: Assist ; Triple-double
+Choices: Points ; Jump ball
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Triple-double, Rebound, Assist, Pick-and-roll).

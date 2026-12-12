@@ -62,43 +62,43 @@ Unearned revenue: Treating it as revenue.
 Type: short
 Q: How do debits affect assets?
 A: Debits increase assets and expenses.
-Choices: Current are due within a year. ; Averaging cost across many identical units.
+Choices: Current are due within a year. ; Assets minus liabilities.
 Why: Credits increase liabilities, equity and revenue. Thinking debit means increase always.
 
 Type: recall
 Q: What is a journal entry?
 A: A record of a transaction with equal debits and credits.
-Choices: A payment made before benefit is received, recorded as an asset. ; A future cost that differs between alternatives.
+Choices: To record accruals and deferrals so periods are correct. ; The three components of manufacturing product cost.
 Why: It starts the cycle. Skipping the balance.
 
 Type: short
 Q: What is a general ledger?
 A: The collection of all accounts.
-Choices: Averaging cost across many identical units. ; Accumulating costs for each distinct job.
+Choices: Assets minus liabilities. ; Averaging cost across many identical units.
 Why: Totals feed statements. Calling it a journal.
 
 Type: recall
 Q: Why are adjusting entries needed?
 A: To record accruals and deferrals so periods are correct.
-Choices: A unit held responsible for costs only. ; A cost expensed in the period incurred, like selling expense.
+Choices: The three components of manufacturing product cost. ; Actual results better than budget, like lower cost.
 Why: They align with accrual accounting. Skipping them.
 
 Type: recall
 Q: What is an accrued expense?
 A: An expense incurred but not yet paid.
-Choices: Equal annual expense over useful life after salvage. ; A payment made before benefit is received, recorded as an asset.
+Choices: Cash received before the service is performed. ; The three components of manufacturing product cost.
 Why: It creates a liability. Recording it when paid.
 
 Type: recall
 Q: What is a prepaid expense?
 A: A payment made before benefit is received, recorded as an asset.
-Choices: The overall plan combining operating and financial budgets. ; An expense incurred but not yet paid.
+Choices: Beginning inventory plus purchases minus ending inventory. ; The overall plan combining operating and financial budgets.
 Why: It is expensed over time. Expensing immediately.
 
 Type: recall
 Q: What is unearned revenue?
 A: Cash received before the service is performed.
-Choices: An expense incurred but not yet paid. ; A future cost that differs between alternatives.
+Choices: The overall plan combining operating and financial budgets. ; A future cost that differs between alternatives.
 Why: It is a liability. Treating it as revenue.
 
 Type: explain

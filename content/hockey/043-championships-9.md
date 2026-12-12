@@ -37,52 +37,52 @@ Who was the winner of Hart Trophy (NHL MVP) 2022-23? Connor McDavid.
 Type: short
 Q: Which championship fits this description: Alex Ovechkin
 A: Hart Trophy (NHL MVP) 2012-13
-Choices: Stanley Cup (NHL) 1996-97 ; Stanley Cup (NHL) 1977-78
+Choices: Chicago Black Hawks ; Hart Trophy (NHL MVP) 2021-22
 
 Type: short
 Q: Which championship fits this description: Sidney Crosby
 A: Hart Trophy (NHL MVP) 2013-14
-Choices: Stanley Cup (NHL) 1983-84 ; Stanley Cup (NHL) 1981-82
+Choices: USA ; Stanley Cup (NHL) 2002-03
 
 Type: short
 Q: Which championship fits this description: Last goalie to win before Hellebuyck
 A: Hart Trophy (NHL MVP) 2014-15
-Choices: Soviet Union ; Stanley Cup (NHL) 1996-97
+Choices: Stanley Cup (NHL) 1996-97 ; Stanley Cup (NHL) 1977-78
 
 Type: short
 Q: Which championship fits this description: Patrick Kane
 A: Hart Trophy (NHL MVP) 2015-16
-Choices: Stanley Cup (NHL) 1986-87 ; Stanley Cup (NHL) 1979-80
+Choices: Stanley Cup (NHL) 1983-84 ; Stanley Cup (NHL) 1981-82
 
 Type: short
 Q: Who was the winner of Hart Trophy (NHL MVP) 2016-17?
 A: Connor McDavid
-Choices: Stanley Cup (NHL) 1976-77 ; Stanley Cup (NHL) 2023-24
+Choices: Soviet Union ; Stanley Cup (NHL) 1996-97
 
 Type: short
 Q: Which championship fits this description: Taylor Hall
 A: Hart Trophy (NHL MVP) 2017-18
-Choices: World Junior Championship (U20) 2025 ; Stanley Cup (NHL) 1982-83
+Choices: Stanley Cup (NHL) 1986-87 ; Stanley Cup (NHL) 1979-80
 
 Type: short
 Q: Which championship fits this description: Nikita Kucherov
 A: Hart Trophy (NHL MVP) 2018-19
-Choices: Hart Trophy (NHL MVP) 2013-14 ; Stanley Cup (NHL) 1978-79
+Choices: Stanley Cup (NHL) 1976-77 ; Stanley Cup (NHL) 2023-24
 
 Type: short
 Q: Which championship fits this description: Leon Draisaitl
 A: Hart Trophy (NHL MVP) 2019-20
-Choices: Toronto Maple Leafs ; Hart Trophy (NHL MVP) 2012-13
+Choices: World Junior Championship (U20) 2025 ; Stanley Cup (NHL) 1982-83
 
 Type: short
 Q: Who was the winner of Hart Trophy (NHL MVP) 2020-21?
 A: Connor McDavid
-Choices: Stanley Cup (NHL) 1977-78 ; Memorial Cup (CHL) 2018
+Choices: Hart Trophy (NHL MVP) 2013-14 ; Stanley Cup (NHL) 1978-79
 
 Type: short
 Q: Which championship fits this description: Auston Matthews
 A: Hart Trophy (NHL MVP) 2021-22
-Choices: Memorial Cup (CHL) 2019 ; PWHL Walter Cup 2024
+Choices: Toronto Maple Leafs ; Hart Trophy (NHL MVP) 2012-13
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hart Trophy (NHL MVP) 2012-13, Hart Trophy (NHL MVP) 2013-14, Hart Trophy (NHL MVP) 2014-15, Hart Trophy (NHL MVP) 2015-16).

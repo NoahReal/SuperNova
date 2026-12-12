@@ -65,49 +65,49 @@ OSINT: Secret.
 Type: short
 Q: What is track two diplomacy?
 A: Unofficial dialogue between non-government actors.
-Choices: Influence through force or economic pressure. ; A binding agreement between states.
+Choices: Intelligence from imagery. ; It corroborates facts.
 Why: Back channel. Official.
 
 Type: short
 Q: What is a summit?
 A: A meeting of heads of state.
-Choices: Verifies claims before or after publication. ; Who, what, when, where and why.
+Choices: Penalties imposed to change behaviour. ; Canada's civilian security intelligence agency.
 Why: High level. Embassy.
 
 Type: short
 Q: What are sanctions?
 A: Penalties imposed to change behaviour.
-Choices: Disinformation is spread deliberately. ; Diplomatic immunity and embassy inviolability.
+Choices: Written defamation. ; Influence through force or economic pressure.
 Why: Economic. Treaties.
 
 Type: short
 Q: What does a mediator do in diplomacy?
 A: Helps parties reach agreement.
-Choices: Penalties imposed to change behaviour. ; Compare sources and check evidence.
+Choices: Verifies claims before or after publication. ; Canada's civilian security intelligence agency.
 Why: Neutral. Judge.
 
 Type: short
 Q: What is the intelligence cycle?
 A: Planning, collection, processing, analysis and dissemination.
-Choices: Compare sources and check evidence. ; Penalties imposed to change behaviour.
+Choices: Penalties imposed to change behaviour. ; Managing relations between states by negotiation.
 Why: Process. Random.
 
 Type: short
 Q: What is HUMINT?
 A: Intelligence from human sources.
-Choices: Information not to be published. ; Influence through attraction rather than coercion.
+Choices: Canada's civilian security intelligence agency. ; Information used without naming the source.
 Why: Spies. Satellites.
 
 Type: short
 Q: What is SIGINT?
 A: Intelligence from intercepted signals.
-Choices: To avoid ambiguity in judgments. ; Who, what, when, where and why.
+Choices: Written defamation. ; It holds power to account.
 Why: NSA. Human.
 
 Type: short
 Q: What is OSINT?
 A: Intelligence from open sources.
-Choices: Statements can be quoted and attributed. ; Disinformation is spread deliberately.
+Choices: Intelligence from intercepted signals. ; It holds power to account.
 Why: Public. Secret.
 
 Type: explain

@@ -65,49 +65,49 @@ SQL vs NoSQL: You often lose joins and strong transactions.
 Type: recall
 Q: What is deadlock?
 A: Two or more tasks each wait for a resource the other holds, so none can continue.
-Choices: TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees. ; A compiler translates a program ahead of time, an interpreter executes it step by step.
+Choices: When you need flexible schemas or huge horizontal scale for simple access patterns. ; A process has its own memory space, threads share the memory of their process.
 Why: It needs mutual exclusion, hold-and-wait, no preemption and circular wait. Preventing it often means acquiring locks in a fixed order, which limits design.
 
 Type: recall
 Q: What is virtual memory?
 A: A technique giving each process its own address space, mapped to physical RAM or disk by the OS.
-Choices: TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees. ; Atomicity, consistency, isolation and durability of transactions.
+Choices: Manages hardware, memory, processes and files for programs. ; TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees.
 Why: Page tables translate virtual addresses to physical frames. Heavy swapping to disk makes systems very slow, called thrashing.
 
 Type: recall
 Q: How does a compiler differ from an interpreter?
 A: A compiler translates a whole program to machine code ahead of time, an interpreter runs it step by step.
-Choices: A compiler translates a program ahead of time, an interpreter executes it step by step. ; TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees.
+Choices: RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power. ; Processes have separate memory, threads share memory within a process.
 Why: Compiled code runs fast, interpreted code is flexible and portable. Compiled languages have slower development cycles, while interpreted ones run slower.
 
 Type: recall
 Q: What is a relational database?
 A: One that stores data in tables with rows and columns linked by keys.
-Choices: As salted hashes using a slow algorithm like bcrypt or Argon2. ; It delivers data reliably and in order over an unreliable network.
+Choices: As salted hashes using a slow algorithm like bcrypt or Argon2. ; Processes have separate memory, threads share memory within a process.
 Why: SQL queries join tables on matching key values. Strict schemas make rapid structural change harder.
 
 Type: recall
 Q: What do primary and foreign keys do?
 A: A primary key uniquely identifies a row, a foreign key references a primary key in another table.
-Choices: A technique giving each process its own address space, mapped to physical RAM or disk by the OS. ; Atomicity, consistency, isolation and durability of transactions.
+Choices: The CPU fetches an instruction, decodes it and executes it, repeatedly. ; Two or more tasks each wait for a resource the other holds, so none can continue.
 Why: They enforce relationships between tables. Deleting referenced rows can break integrity unless handled.
 
 Type: recall
 Q: What problem does normalization solve?
 A: It removes redundant data by splitting tables, reducing update anomalies.
-Choices: TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees. ; The system that translates domain names into IP addresses.
+Choices: It spreads incoming requests across multiple servers. ; Processes have separate memory, threads share memory within a process.
 Why: Each fact is stored once and referenced by key. Highly normalized designs need more joins, which can slow reads.
 
 Type: recall
 Q: How does an index speed up queries?
 A: It stores sorted references to rows so lookups avoid scanning the whole table.
-Choices: A defined interface through which software components or services communicate. ; Atomicity, consistency, isolation and durability of transactions.
+Choices: RAM is volatile electronic storage with nanosecond access, disk is slower but keeps data without power. ; Data in tables with rows and columns linked by keys.
 Why: Typically a B-tree allows logarithmic search. Indexes use space and slow writes because they must be updated.
 
 Type: recall
 Q: When might you choose NoSQL over SQL?
 A: When you need flexible schemas or huge horizontal scale for simple access patterns.
-Choices: Latency is time for one operation, throughput is operations completed per unit of time. ; It spreads incoming requests across multiple servers.
+Choices: Small fast memory near the CPU holds recently used data to avoid slow trips to main memory. ; Atomicity, consistency, isolation and durability of transactions.
 Why: Data is stored as documents, key-value pairs or graphs. You often lose joins and strong transactions.
 
 Type: explain

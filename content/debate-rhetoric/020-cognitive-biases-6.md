@@ -21,7 +21,7 @@ Bias blind spot: Seeing bias in others but not in yourself.
 Type: short
 Q: Which cognitive biase fits this description: Believing a streak of success will continue (or reverse) without evidence
 A: Gambler's fallacy in sports: hot hand
-Choices: Peak-end rule ; Hindsight bias
+Choices: Framing effect ; Primacy effect
 
 Type: recall
 Q: Which cognitive biase fits this description: Doubling down on a failing course of action because of earlier investment
@@ -30,7 +30,7 @@ A: Spotlight on sunk costs: escalation of commitment
 Type: short
 Q: Which cognitive biase fits this description: Seeing bias in others but not in yourself
 A: Bias blind spot
-Choices: Representativeness heuristic ; Peak-end rule
+Choices: Base rate neglect ; Groupthink
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gambler's fallacy in sports: hot hand, Spotlight on sunk costs: escalation of c, Bias blind spot).

@@ -45,26 +45,26 @@ Relativity: Saying mass is converted fully always.
 Type: short
 Q: What is a photon?
 A: A packet of light energy.
-Choices: It stays constant, ignoring air resistance. ; Opposes motion between surfaces.
+Choices: Faster fluid has lower pressure. ; The rate of change of velocity.
 Why: Light has wave and particle features. Calling it matter.
 
 Type: short
 Q: What did Rutherford show?
 A: Atoms have a small dense nucleus.
 Also: Atom
-Choices: Energy of position, mgh. ; Energy transferred due to temperature difference.
+Choices: Changing magnetic flux induces voltage. ; Energy per unit charge.
 Why: It overturned the plum pudding model. Saying electrons are inside.
 
 Type: short
 Q: What are alpha, beta and gamma radiation?
 A: Helium nuclei, electrons and high-energy photons.
-Choices: Average kinetic energy of particles. ; Moving electric charge.
+Choices: Voltage times current. ; Momentum.
 Why: They differ in penetration. Saying gamma is a particle.
 
 Type: short
 Q: What does E = mc^2 mean?
 A: Mass and energy are equivalent.
-Choices: d = 1/2 a t^2. ; Metre, kilogram and second.
+Choices: The flow of charge, in amperes. ; Velocity includes direction.
 Why: It explains nuclear energy. Saying mass is converted fully always.
 
 Type: explain

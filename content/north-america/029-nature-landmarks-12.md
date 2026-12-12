@@ -43,52 +43,52 @@ Labrador Peninsula: Large peninsula of Quebec and Labrador.
 Type: short
 Q: Which nature & landmark fits this description: Huge tidewater glacier in Alaska.
 A: Hubbard Glacier
-Choices: Cascadia Subduction Zone ; Lesser Antilles
+Choices: Cape Breton Island ; Golden Gate Bridge
 
 Type: short
 Q: Which nature & landmark fits this description: Northernmost island in Canada, with Canada's northernmost point.
 A: Ellesmere Island
-Choices: Saskatchewan River ; Mount Logan
+Choices: Everglades ; Yucatán Peninsula
 
 Type: short
 Q: Which nature & landmark fits this description: Large Arctic island in Nunavut and NWT.
 A: Victoria Island
-Choices: Old Quebec ; Bay of Fundy
+Choices: Ellesmere Island ; L'Anse aux Meadows
 
 Type: short
 Q: Which nature & landmark fits this description: Large island in the Gulf of St. Lawrence.
 A: Anticosti Island
-Choices: Arches National Park ; Ellesmere Island
+Choices: Cape Spear ; Province House
 
 Type: short
 Q: Which nature & landmark fits this description: Island province in the Gulf of St. Lawrence, linked by the 12.9-km Confederation Bridge.
 A: Prince Edward Island (island)
-Choices: Cape Breton Island ; Chichén Itzá
+Choices: Gaspé Peninsula ; Lake Tahoe
 
 Type: short
 Q: Which nature & landmark fits this description: BC archipelago, homeland of the Haida Nation.
 A: Haida Gwaii
-Choices: Niagara River ; Baffin Island
+Choices: Bay of Fundy ; Jasper National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Island east of Manhattan.
 A: Long Island
-Choices: Mount Robson ; Yukon River
+Choices: Gros Morne National Park ; Torngat Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Volcanic Pacific island chain.
 A: Hawaiian Islands
-Choices: Great Smoky Mountains ; Great Bear Lake
+Choices: Mexican Plateau ; Cabot Trail
 
 Type: short
 Q: Which nature & landmark fits this description: Large Caribbean islands: Cuba, Hispaniola, Jamaica and Puerto Rico.
 A: Greater Antilles
-Choices: Temperate rainforest ; Hawaiian Islands
+Choices: Copper Canyon ; Interior Plains
 
 Type: short
 Q: Which nature & landmark fits this description: Chain of smaller islands in the eastern Caribbean.
 A: Lesser Antilles
-Choices: Caribbean Sea ; Lake Athabasca
+Choices: Cascadia Subduction Zone ; Arkansas River
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hubbard Glacier, Ellesmere Island, Victoria Island, Manitoulin Island).

@@ -53,31 +53,31 @@ Solving a series: Skipping the early checks wastes time.
 Type: recall
 Q: Why does regular practice improve scores on reasoning tests?
 A: You learn the common pattern types and build faster recognition
-Choices: Differences, ratios, second differences, alternating patterns, then special sequences. ; Mark it, move on and return later
+Choices: Mark it, move on and return later ; Differences, ratios, second differences, alternating patterns, then special sequences.
 Why: Familiar structures need less effort to spot. Believing scores depend only on innate ability.
 
 Type: recall
 Q: How much does practising IQ-style puzzles improve general intelligence?
 A: Mostly it improves performance on similar tasks, with limited transfer
-Choices: Mark it, move on and return later ; You learn the common pattern types and build faster recognition
+Choices: Fluid is reasoning with new problems, crystallized is accumulated knowledge ; You learn the common pattern types and build faster recognition
 Why: Studies show strong gains on trained tasks but small gains on unrelated abilities. Expecting practice alone to raise overall intelligence.
 
 Type: recall
 Q: What is the difference between fluid and crystallized intelligence?
 A: Fluid is reasoning with new problems, crystallized is accumulated knowledge
-Choices: Differences, ratios, second differences, alternating patterns, then special sequences. ; Plug it back into the original statement
+Choices: Differences, ratios, second differences, alternating patterns, then special sequences. ; Mostly it improves performance on similar tasks, with limited transfer
 Why: Puzzles mainly test fluid reasoning, vocabulary tests crystallized knowledge. Assuming both rise and fall the same way with age.
 
 Type: short
 Q: What most reliably helps your reasoning performance on test day?
 A: Adequate sleep and a rested mind
-Choices: The differences between terms ; Check whether two sequences alternate
+Choices: Check whether two sequences alternate ; Misreading what is actually being asked
 Why: Sleep loss reduces attention and working memory. Cramming late the night before.
 
 Type: short
 Q: What common error do puzzle writers rely on?
 A: Misreading what is actually being asked
-Choices: Check whether two sequences alternate ; Adequate sleep and a rested mind
+Choices: Write intermediate results down ; Adequate sleep and a rested mind
 Why: Many wrong answers solve a different question than the one posed. Skimming the question.
 
 Type: recall

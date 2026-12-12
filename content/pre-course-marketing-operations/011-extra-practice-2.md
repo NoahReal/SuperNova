@@ -63,43 +63,43 @@ Brand equity: Treating a logo as the brand.
 Type: recall
 Q: What does value-based pricing use as its starting point?
 A: The customer's perceived value rather than cost.
-Choices: Process, capacity, quality, inventory and supply chain. ; Internal strengths and weaknesses and external opportunities and threats.
+Choices: Continuous improvement involving everyone to meet customer requirements. ; Price skimming, because early buyers will pay more and the firm can lower the price later.
 Why: It can support higher margins. Setting price only by adding a markup to cost.
 
 Type: recall
 Q: What does a distribution channel do?
 A: Moves products from producer to consumer through intermediaries.
-Choices: Advertising, sales promotion, personal selling, public relations and direct marketing. ; Actual output as a percentage of maximum possible output.
+Choices: Price skimming, because early buyers will pay more and the firm can lower the price later. ; Need recognition, information search, evaluation, purchase and post-purchase behaviour.
 Why: Channel choice affects reach, control and cost. Assuming cutting out intermediaries removes their functions.
 
 Type: recall
 Q: What are the elements of the promotion mix?
 A: Advertising, sales promotion, personal selling, public relations and direct marketing.
-Choices: Core benefit, actual product and augmented product. ; Price skimming, because early buyers will pay more and the firm can lower the price later.
+Choices: Continuous improvement involving everyone to meet customer requirements. ; Primary data is collected for the current purpose, secondary data already exists.
 Why: Integrated communications deliver a consistent message. Using each tool separately.
 
 Type: recall
 Q: What does the AIDA model describe?
 A: Attention, interest, desire and action stages of persuasion.
-Choices: Divide the market into groups, choose which to serve and define a distinctive place in customers' minds. ; The added value a brand name gives a product beyond its functional benefits.
+Choices: The added value a brand name gives a product beyond its functional benefits. ; Internal strengths and weaknesses and external opportunities and threats.
 Why: It helps design messages. Assuming customers move through the stages in order.
 
 Type: recall
 Q: What are the stages of the consumer decision process?
 A: Need recognition, information search, evaluation, purchase and post-purchase behaviour.
-Choices: Core benefit, actual product and augmented product. ; Doubt after a purchase about whether it was the right choice.
+Choices: Primary data is collected for the current purpose, secondary data already exists. ; The present value of profit expected from a customer relationship.
 Why: Marketers can influence each stage. Ignoring post-purchase satisfaction.
 
 Type: recall
 Q: What is post-purchase dissonance?
 A: Doubt after a purchase about whether it was the right choice.
-Choices: Achieving organizational goals by understanding and satisfying customer needs better than competitors. ; Core benefit, actual product and augmented product.
+Choices: Attention, interest, desire and action stages of persuasion. ; The step with the lowest capacity, limiting total output.
 Why: Reassurance and service reduce it. Believing the sale ends at purchase.
 
 Type: recall
 Q: What is brand equity?
 A: The added value a brand name gives a product beyond its functional benefits.
-Choices: Achieving organizational goals by understanding and satisfying customer needs better than competitors. ; Need recognition, information search, evaluation, purchase and post-purchase behaviour.
+Choices: Divide the market into groups, choose which to serve and define a distinctive place in customers' minds. ; Holding costs and obsolescence versus ordering costs and stockouts.
 Why: Strong brands command price and loyalty. Treating a logo as the brand.
 
 Type: explain

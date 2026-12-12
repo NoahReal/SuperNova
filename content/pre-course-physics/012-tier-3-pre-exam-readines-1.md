@@ -44,13 +44,13 @@ Centripetal force: Drawing it as an extra force.
 Type: recall
 Q: Why draw a free-body diagram first?
 A: It identifies all forces so you can apply Newton's second law correctly.
-Choices: Both sides of an equation must have the same dimensions. ; No, it is the net inward force from other forces.
+Choices: They are independent: constant velocity horizontally, constant acceleration vertically. ; No, it is the net inward force from other forces.
 Why: Dynamics problems. Missing forces or adding nonexistent ones.
 
 Type: recall
 Q: How can units check an answer?
 A: Both sides of an equation must have the same dimensions.
-Choices: They are independent: constant velocity horizontally, constant acceleration vertically. ; No, it is the net inward force from other forces.
+Choices: No, it is the net inward force from other forces. ; They are independent: constant velocity horizontally, constant acceleration vertically.
 Why: Exam marking. Mixing units like cm and m.
 
 Type: recall
@@ -62,7 +62,7 @@ Why: Kinematics. Adding horizontal acceleration.
 Type: recall
 Q: Is centripetal force a separate force?
 A: No, it is the net inward force from other forces.
-Choices: Both sides of an equation must have the same dimensions. ; It identifies all forces so you can apply Newton's second law correctly.
+Choices: Both sides of an equation must have the same dimensions. ; They are independent: constant velocity horizontally, constant acceleration vertically.
 Why: Circular motion. Drawing it as an extra force.
 
 Type: explain

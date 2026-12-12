@@ -81,52 +81,52 @@ Pelé: Brazilian forward and the only player to win three World Cups (1958, 1962
 Type: short
 Q: Which players & legend fits this description: Creative US midfielder who scored in the 2019 World Cup final.
 A: Rose Lavelle
-Choices: Luís Figo ; Nicolás Otamendi
+Choices: Christian Pulisic ; Rivaldo
 
 Type: short
 Q: Which players & legend fits this description: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist.
 A: Megan Rapinoe
-Choices: Lothar Matthäus ; Robin van Persie
+Choices: Darwin Núñez ; Ronaldinho
 
 Type: short
 Q: Which players & legend fits this description: Spanish centre-back and World Cup winner.
 A: Irene Paredes
-Choices: Lionel Scaloni ; Bryan Mbeumo
+Choices: Paulo Dybala ; Karim Benzema
 
 Type: short
 Q: Which players & legend fits this description: French winger known for speed and goals.
 A: Kadidiatou Diani
-Choices: Leah Williamson ; Ibrahima Konaté
+Choices: Diogo Costa ; Jeremie Frimpong
 
 Type: short
 Q: Which players & legend fits this description: German striker at Bayern Munich.
 A: Lea Schüller
-Choices: Lieke Martens ; Jürgen Klopp
+Choices: Kyle Walker ; Park Ji-sung
 
 Type: short
 Q: Which players & legend fits this description: Haitian attacking midfielder at Lyon, one of the game's brightest young talents.
 A: Melchie Dumornay
-Choices: Leandro Trossard ; Ederson
+Choices: Stanislav Lobotka ; Alfredo Di Stéfano
 
 Type: short
 Q: Which players & legend fits this description: Brazilian forward, six-time FIFA World Player of the Year, and the top scorer in World Cup history.
 A: Marta
-Choices: Wendie Renard ; Rasmus Højlund
+Choices: Steven Gerrard ; Thomas Tuchel
 
 Type: short
 Q: Which players & legend fits this description: Swedish striker who scored the winner in Arsenal's 2025 Champions League final.
 A: Stina Blackstenius
-Choices: Khvicha Kvaratskhelia ; Omar Marmoush
+Choices: Frank Rijkaard ; Arjen Robben
 
 Type: short
 Q: Which players & legend fits this description: Canadian centre-back with multiple Champions League titles at Lyon.
 A: Kadeisha Buchanan
-Choices: Sam Kerr ; Lucas Paquetá
+Choices: Alex Ferguson ; Harry Kane
 
 Type: short
 Q: Which players & legend fits this description: Canadian goalkeeper and NWSL Goalkeeper of the Year.
 A: Kailen Sheridan
-Choices: Jesse Marsch ; Mary Earps
+Choices: Nico Williams ; Ada Hegerberg
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rose Lavelle, Naomi Girma, Alex Morgan, Megan Rapinoe).

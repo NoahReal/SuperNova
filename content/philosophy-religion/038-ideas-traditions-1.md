@@ -74,43 +74,43 @@ Why: Dialogue draws out assumptions. Can frustrate those who want answers.
 Type: recall
 Q: What does the allegory of the cave mean?
 A: People mistake shadows for reality until education turns them to truth.
-Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; Traditional religious values lost authority, leaving a need to create new meaning.
+Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; If every event is caused, can choices be free? Compatibilists say yes, determinists say no.
 Why: Knowledge requires leaving comfort. Elitist reading is debated.
 
 Type: recall
 Q: What did Descartes mean by I think, therefore I am?
 A: Doubting everything leaves the thinking self as certain.
-Choices: A monotheistic faith founded by Guru Nanak in the 15th century Punjab. ; Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness.
+Choices: A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
 Why: Foundation for rationalism. Mind-body dualism creates problems.
 
 Type: recall
 Q: How do empiricism and rationalism differ?
 A: Empiricists say knowledge comes from experience, rationalists from reason.
-Choices: Doubting everything leaves the thinking self as certain. ; How mental states relate to physical brain states.
+Choices: If every event is caused, can choices be free? Compatibilists say yes, determinists say no. ; Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone.
 Why: Locke and Hume versus Descartes. Kant tried to combine them.
 
 Type: recall
 Q: What does existentialism claim?
 A: Existence precedes essence: people create meaning through choices, per Sartre.
-Choices: Agnostics hold that God's existence is unknown, atheists disbelieve. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
+Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; Empiricists say knowledge comes from experience, rationalists from reason.
 Why: Freedom brings responsibility. Can lead to anxiety.
 
 Type: recall
 Q: What is Stoicism?
 A: A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius.
-Choices: Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. ; Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
+Choices: It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line. ; Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness.
 Why: Judgments cause distress. Can be read as passive.
 
 Type: recall
 Q: What are the Four Noble Truths?
 A: Life involves suffering, its cause is craving, it can end, the path is the Eightfold Path.
-Choices: How mental states relate to physical brain states. ; People mistake shadows for reality until education turns them to truth.
+Choices: Perfect abstract forms exist beyond the physical world, and physical things imitate them. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
 Why: Ending craving ends suffering. Interpretations vary by school.
 
 Type: short
 Q: What are core Hindu concepts?
 A: Dharma, karma, samsara and moksha.
-Choices: Teaching through questions that expose contradictions. ; Catholic, Orthodox and Protestant.
+Choices: Catholic, Orthodox and Protestant. ; The Torah and the Talmud.
 Why: Cycle of rebirth ends in liberation. Diverse beliefs and practices.
 
 Type: explain

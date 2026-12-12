@@ -59,7 +59,7 @@ Cuneiform: Used for accounts and law.
 Type: recall
 Q: What is special about Tamil?
 A: One of the oldest living scripts, with 12 vowels and 18 consonants.
-Choices: An early Irish script made of lines on a stem. ; Letters connect and take different forms by position.
+Choices: A system for writing Chinese sounds in the Latin alphabet. ; It has a unique script with 33 letters.
 Why: Used in southern India and Sri Lanka. Over 2,000 years old.
 
 Type: short
@@ -71,31 +71,31 @@ Why: It has 85 characters. Literacy spread within years.
 Type: recall
 Q: What are Canadian Aboriginal syllabics?
 A: A writing system for Cree, Inuktitut and other languages.
-Choices: A system for writing Chinese sounds in the Latin alphabet. ; It has a unique script with 33 letters.
+Choices: An early Irish script made of lines on a stem. ; Letters connect and take different forms by position.
 Why: Developed in the 1800s. Used in Nunavut.
 
 Type: short
 Q: How did Maya writing work?
 A: It combined logograms and syllable signs.
-Choices: Vowel letters. ; Mesrop Mashtots around 405 CE.
+Choices: Arabic, Hebrew and Persian. ; Sequoyah in the 1820s.
 Why: Deciphered in the 20th century. Records history and astronomy.
 
 Type: recall
 Q: What is Linear B?
 A: An early Greek script found on Crete and mainland tablets.
-Choices: It has a unique script with 33 letters. ; An early Irish script made of lines on a stem.
+Choices: No, but they work as pictographic symbols. ; The alphabet used by early Germanic peoples.
 Why: Deciphered by Michael Ventris in 1952. Tablets were mostly inventories.
 
 Type: short
 Q: Who deciphered hieroglyphs?
 A: Jean-François Champollion, in the 1820s.
-Choices: It combined logograms and syllable signs. ; Mesrop Mashtots around 405 CE.
+Choices: It combined logograms and syllable signs. ; Sequoyah in the 1820s.
 Why: The Rosetta Stone had three scripts. It unlocked Egyptian history.
 
 Type: recall
 Q: What is cuneiform?
 A: Wedge-shaped writing on clay used in Mesopotamia.
-Choices: Saint Cyril, who with Methodius created a script for the Slavs. ; The alphabet used by early Germanic peoples.
+Choices: It's the ancestor of Greek, Latin and Arabic scripts. ; A writing system for Cree, Inuktitut and other languages.
 Why: One of the earliest writing systems. Used for accounts and law.
 
 Type: explain

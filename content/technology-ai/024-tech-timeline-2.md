@@ -31,42 +31,42 @@ Windows 95, Amazon, eBay: Web goes mainstream.
 Type: short
 Q: Which tech timeline fits this description: Intel 4004, email invented by Ray Tomlinson.
 A: Microprocessor
-Choices: AI agents and data-centre boom ; Apple founded
+Choices: ChatGPT ; Facebook
 
 Type: short
 Q: Which tech timeline fits this description: Motorola's Martin Cooper.
 A: Mobile phone call
-Choices: AlphaFold 2 ; Integrated circuit
+Choices: GPT-4, Claude, Gemini ; Facebook
 
 Type: short
 Q: Which tech timeline fits this description: Apple I computer.
 A: Apple founded
-Choices: Transistor ; AlphaFold 2
+Choices: AI Nobels ; Android and App Store
 
 Type: short
 Q: Which tech timeline fits this description: Brought personal computers to business.
 A: IBM PC
-Choices: AI Nobels ; AlexNet
+Choices: AI Nobels ; Analytical Engine designed
 
 Type: short
 Q: Which tech timeline fits this description: Jan 1 switch-over.
 A: Internet (TCP/IP) goes live
-Choices: GPT-4, Claude, Gemini ; AI agents and data-centre boom
+Choices: Transistor ; GPT-4, Claude, Gemini
 
 Type: short
 Q: Which tech timeline fits this description: Popularised the mouse and graphical interface.
 A: Macintosh
-Choices: Android and App Store ; Transistor
+Choices: Radio ; Microprocessor
 
 Type: short
 Q: Which tech timeline fits this description: Tim Berners-Lee's proposal.
 A: World Wide Web
-Choices: ENIAC ; AI Nobels
+Choices: AlphaFold 2 ; AI agents and data-centre boom
 
 Type: short
 Q: Which tech timeline fits this description: Web goes mainstream.
 A: Windows 95, Amazon, eBay
-Choices: Apple founded ; ChatGPT
+Choices: Television ; Apple founded
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Microprocessor, Mobile phone call, Apple founded, IBM PC).

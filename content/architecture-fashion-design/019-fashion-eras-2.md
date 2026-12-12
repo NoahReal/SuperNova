@@ -27,32 +27,32 @@ Quiet luxury and resale: Understated logos, thrifting and resale apps.
 Type: short
 Q: Which fashion era fits this description: Bell-bottoms, tie-dye, platform shoes.
 A: Hippie and disco
-Choices: Grunge and minimalism ; Y2K
+Choices: Grunge and minimalism ; Roaring Twenties
 
 Type: short
 Q: Which fashion era fits this description: Shoulder pads, neon, big hair.
 A: Power dressing
-Choices: Swinging Sixties ; Edwardian
+Choices: 1930s–40s ; New Look
 
 Type: short
 Q: Which fashion era fits this description: Flannel, slip dresses, Calvin Klein minimalism.
 A: Grunge and minimalism
-Choices: Power dressing ; 1930s–40s
+Choices: Swinging Sixties ; Hippie and disco
 
 Type: short
 Q: Which fashion era fits this description: Low-rise jeans, velour tracksuits.
 A: Y2K
-Choices: Grunge and minimalism ; Edwardian
+Choices: Swinging Sixties ; New Look
 
 Type: short
 Q: Which fashion era fits this description: Leggings as pants, sneakers, hype drops.
 A: Athleisure and streetwear
-Choices: Hippie and disco ; Victorian
+Choices: Edwardian ; Swinging Sixties
 
 Type: short
 Q: Which fashion era fits this description: Understated logos, thrifting and resale apps.
 A: Quiet luxury and resale
-Choices: Victorian ; Hippie and disco
+Choices: Swinging Sixties ; New Look
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hippie and disco, Power dressing, Grunge and minimalism, Y2K).

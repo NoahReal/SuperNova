@@ -31,42 +31,42 @@ Islam Makhachev: Khabib's protégé.
 Type: short
 Q: Which fighter fits this description: "The Golden Boy," later a promoter.
 A: Óscar De La Hoya
-Choices: Teddy Riner ; Valentina Shevchenko
+Choices: Daniel Cormier ; Zhang Weili
 
 Type: short
 Q: Which fighter fits this description: Called the greatest woman boxer ever.
 A: Claressa Shields
-Choices: Rocky Marciano ; Helio Gracie
+Choices: Rocky Marciano ; Evander Holyfield
 
 Type: short
 Q: Which fighter fits this description: Ireland's boxing icon.
 A: Katie Taylor
-Choices: Amanda Nunes ; Terence Crawford
+Choices: Dana White ; Francis Ngannou
 
 Type: short
 Q: Which fighter fits this description: Famous for his iron chin.
 A: George Chuvalo
-Choices: Gordon Ryan ; Canelo Álvarez
+Choices: Amanda Nunes ; Bernard Hopkins
 
 Type: short
 Q: Which fighter fits this description: Widely called the greatest MMA fighter, though controversies followed him, retired in 2025.
 A: Jon Jones
-Choices: Max Holloway ; Fedor Emelianenko
+Choices: Helio Gracie ; Gordon Ryan
 
 Type: short
 Q: Which fighter fits this description: "GSP," Montreal-area legend and one of the greatest ever.
 A: Georges St-Pierre
-Choices: Joe Frazier ; Zhang Weili
+Choices: Islam Makhachev ; Lennox Lewis
 
 Type: short
 Q: Which fighter fits this description: Retired unbeaten, known for relentless wrestling.
 A: Khabib Nurmagomedov
-Choices: Israel Adesanya ; Rocky Marciano
+Choices: Royce Gracie ; Valentina Shevchenko
 
 Type: short
 Q: Which fighter fits this description: Khabib's protégé.
 A: Islam Makhachev
-Choices: Claressa Shields ; Fedor Emelianenko
+Choices: Fedor Emelianenko ; Marvin Hagler
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Óscar De La Hoya, Claressa Shields, Katie Taylor, George Chuvalo).

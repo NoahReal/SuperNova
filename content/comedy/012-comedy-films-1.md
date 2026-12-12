@@ -28,32 +28,32 @@ Airplane!: Zucker-Abrahams-Zucker; Leslie Nielsen.
 Type: short
 Q: Which comedy film fits this description: Classic silent comedy, famous shoe-eating scene.
 A: The Gold Rush
-Choices: Anchorman ; Dr. Strangelove
+Choices: Anchorman ; The Big Lebowski
 
 Type: short
 Q: Which comedy film fits this description: Billy Wilder, Marilyn Monroe, Jack Lemmon, Tony Curtis
 A: Some Like It Hot
-Choices: Airplane! ; Groundhog Day
+Choices: Dr. Strangelove ; Annie Hall
 
 Type: short
 Q: Which comedy film fits this description: Stanley Kubrick, Peter Sellers
 A: Dr. Strangelove
-Choices: Anchorman ; Bridesmaids
+Choices: Barbie ; Superbad
 
 Type: short
 Q: Which comedy film fits this description: Coconut horses and the Black Knight.
 A: Monty Python and the Holy Grail
-Choices: Superbad ; Groundhog Day
+Choices: Barbie ; The Hangover
 
 Type: short
 Q: Which comedy film fits this description: Best Picture-winning romantic comedy.
 A: Annie Hall
-Choices: Superbad ; Barbie
+Choices: Bridesmaids ; Airplane!
 
 Type: short
 Q: Which comedy film fits this description: Zucker-Abrahams-Zucker, Leslie Nielsen
 A: Airplane!
-Choices: The Big Lebowski ; Ferris Bueller's Day Off
+Choices: Ferris Bueller's Day Off ; The Hangover
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Gold Rush, Some Like It Hot, Dr. Strangelove, Monty Python and the Holy Grail).

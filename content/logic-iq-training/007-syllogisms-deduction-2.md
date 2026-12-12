@@ -65,49 +65,43 @@ Valid argument forms: Affirming the consequent and denying the antecedent are fa
 Type: short
 Q: Some doctors are runners. All runners are healthy. Must some doctors be healthy?
 A: Yes
-Choices: The one labelled Mixed ; No
+Choices: The one labelled Mixed ; It did not rain
 Why: The doctors who run are runners, so they are healthy. Dismissing it because only some doctors are involved.
 
 Type: recall
 Q: If a number is a multiple of 6, it is even. Which is equivalent: if a number is not even, then ... ?
 A: It is not a multiple of 6
-Choices: A is a knave and B is a knight ; Ask what the other guard would say
+Choices: Ask what the other guard would say ; A is a knave and B is a knight
 Why: The contrapositive of A implies B is not-B implies not-A, and it is always equivalent. Using the converse, which is not equivalent.
-
-Type: short
-Q: Ann is taller than Ben. Ben is taller than Cara. Who is shortest?
-A: Cara
-Choices: The one labelled Mixed ; It did not rain
-Why: Order the chain: Ann > Ben > Cara. Skipping a link in the chain.
 
 Type: short
 Q: All birds can fly. Penguins are birds. Penguins cannot fly. What does this show?
 A: The first statement is false
-Choices: It did not rain ; No
+Choices: Cara ; The one labelled Mixed
 Why: The premises conflict, so at least one must be false, the general claim is the false one. Questioning the facts about penguins.
 
 Type: recall
 Q: A says "We are both knaves". Knights always tell the truth and knaves always lie. What are A and B?
 A: A is a knave and B is a knight
-Choices: It is not a multiple of 6 ; Ask what the other guard would say
+Choices: Ask what the other guard would say ; It is not a multiple of 6
 Why: If A were a knight the statement would be false, a contradiction, so A is a knave, his false statement means B is not a knave. Assuming both are the same type.
 
 Type: short
 Q: Three boxes are labelled Apples, Oranges and Mixed, and every label is wrong. Which box should you open to fix all labels?
 A: The one labelled Mixed
-Choices: It did not rain ; The street is wet
+Choices: The first statement is false ; Yes
 Why: Its true content is one pure fruit, which fixes the other two labels by elimination. Opening a box that gives less information.
 
 Type: recall
 Q: You meet two guards, one always lies and one always tells the truth. You may ask one question. What kind of question works?
 A: Ask what the other guard would say
-Choices: It is not a multiple of 6 ; A is a knave and B is a knight
+Choices: A is a knave and B is a knight ; It is not a multiple of 6
 Why: Both guards then give the wrong answer, so you do the opposite. Asking a direct question.
 
 Type: short
 Q: Which are valid argument forms?
 A: Modus ponens and modus tollens.
-Choices: Cara ; The one labelled Mixed
+Choices: The street is wet ; Yes
 Why: They are valid because the conclusion must follow if the premises are true. Affirming the consequent and denying the antecedent are fallacies.
 
 Type: explain

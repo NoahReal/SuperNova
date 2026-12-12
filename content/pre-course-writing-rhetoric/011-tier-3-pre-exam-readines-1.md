@@ -56,25 +56,25 @@ Rhetorical analysis: Giving opinions only.
 Type: recall
 Q: What is a slippery slope fallacy?
 A: Claiming a small step will inevitably lead to extreme outcomes without evidence.
-Choices: It credits authors and lets readers check evidence. ; How a text persuades, not whether you agree.
+Choices: A question asked for effect, not an answer. ; How a text persuades, not whether you agree.
 Why: Critique skills. Calling any prediction a fallacy.
 
 Type: recall
 Q: What is a rhetorical question?
 A: A question asked for effect, not an answer.
-Choices: It credits authors and lets readers check evidence. ; Using the right moment and context for an argument.
+Choices: How a text persuades, not whether you agree. ; It credits authors and lets readers check evidence.
 Why: Persuasion. Overusing it.
 
 Type: recall
 Q: What is kairos?
 A: Using the right moment and context for an argument.
-Choices: A question asked for effect, not an answer. ; It credits authors and lets readers check evidence.
+Choices: Claiming a small step will inevitably lead to extreme outcomes without evidence. ; A question asked for effect, not an answer.
 Why: Rhetorical analysis. Ignoring timing.
 
 Type: recall
 Q: Why cite sources in a consistent style?
 A: It credits authors and lets readers check evidence.
-Choices: How a text persuades, not whether you agree. ; Using the right moment and context for an argument.
+Choices: Claiming a small step will inevitably lead to extreme outcomes without evidence. ; How a text persuades, not whether you agree.
 Why: Academic writing. Mixing styles.
 
 Type: short
@@ -85,7 +85,7 @@ Why: Editing. Cutting needed explanation.
 Type: recall
 Q: What does rhetorical analysis explain?
 A: How a text persuades, not whether you agree.
-Choices: Using the right moment and context for an argument. ; A question asked for effect, not an answer.
+Choices: Using the right moment and context for an argument. ; Claiming a small step will inevitably lead to extreme outcomes without evidence.
 Why: Common assignment. Giving opinions only.
 
 Type: explain

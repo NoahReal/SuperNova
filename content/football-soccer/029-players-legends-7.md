@@ -81,52 +81,52 @@ Jan Oblak: Slovenian goalkeeper and Atlético Madrid's long-time rock.
 Type: short
 Q: Which players & legend fits this description: English centre-back from Chelsea's academy.
 A: Levi Colwill
-Choices: Pablo Barrios ; Dani Carvajal
+Choices: Myles Lewis-Skelly ; Weston McKennie
 
 Type: short
 Q: Which players & legend fits this description: Argentine centre-back and World Cup winner, known for aggression despite his size.
 A: Lisandro Martínez
-Choices: Enzo Francescoli ; Pedro Neto
+Choices: Phil Foden ; George Weah
 
 Type: short
 Q: Which players & legend fits this description: Italian left-back at Tottenham.
 A: Destiny Udogie
-Choices: Eberechi Eze ; Ronald Araújo
+Choices: Marc-André ter Stegen ; Beth Mead
 
 Type: short
 Q: Which players & legend fits this description: Dutch centre-back who captained Ajax at 19.
 A: Matthijs de Ligt
-Choices: Lamine Yamal ; Lauren James
+Choices: Robert Lewandowski ; Maxime Crépeau
 
 Type: short
 Q: Which players & legend fits this description: German centre-back at Borussia Dortmund.
 A: Nico Schlotterbeck
-Choices: Mauricio Pochettino ; Francesco Totti
+Choices: Dani Carvajal ; Joško Gvardiol
 
 Type: short
 Q: Which players & legend fits this description: Italian centre-back at Napoli.
 A: Alessandro Buongiorno
-Choices: Wayne Rooney ; Gabriel Martinelli
+Choices: Endrick ; Arsène Wenger
 
 Type: short
 Q: What is the position for Robin Le Normand?
 A: Defender
-Choices: Stanislav Lobotka ; Peter Schmeichel
+Choices: Karl-Heinz Rummenigge ; Lucy Bronze
 
 Type: short
 Q: What is the position for Aymeric Laporte?
 A: Defender
-Choices: Joelinton ; Leah Williamson
+Choices: Gordon Banks ; Mason Mount
 
 Type: short
 Q: Which players & legend fits this description: Canadian right-back who won trophies with Celtic.
 A: Alistair Johnston
-Choices: Christian Pulisic ; Martin Ødegaard
+Choices: Martín Zubimendi ; Eric Cantona
 
 Type: short
 Q: Which players & legend fits this description: Italian goalkeeper who was player of the tournament at Euro 2020 and a hero of PSG's 2025 Champions League run.
 A: Gianluigi Donnarumma
-Choices: Diego Forlán ; Moïse Bombito
+Choices: Fernando Torres ; Ismaël Koné
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Levi Colwill, Reece James, Wesley Fofana, Lisandro Martínez).

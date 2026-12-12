@@ -59,43 +59,43 @@ Territorial disputes: Patrols raise tension.
 Type: recall
 Q: What is port state control?
 A: Inspecting foreign ships in a country's ports for safety.
-Choices: Fundamental rules like the ban on genocide that no treaty can override. ; An area up to 24 nautical miles where a state can enforce customs and immigration laws.
+Choices: Under UNCLOS, states file continental shelf claims. ; Fundamental rules like the ban on genocide that no treaty can override.
 Why: It checks flags of convenience. Inspections can't cover every ship.
 
 Type: short
 Q: What is the duty to rescue at sea?
 A: Ships must help people in distress.
-Choices: Rules of war and dispute settlement. ; Navigation, overflight, laying cables and fishing.
+Choices: Illegal, unreported and unregulated fishing. ; Navigation, overflight, laying cables and fishing.
 Why: It's a long-standing maritime tradition. States dispute where to land rescued people.
 
 Type: recall
 Q: What do Regional Fisheries Management Organisations do?
 A: They set catch limits for shared fish stocks.
-Choices: Ship pollution from oil, sewage and garbage. ; Inspecting foreign ships in a country's ports for safety.
+Choices: Under UNCLOS, states file continental shelf claims. ; By agreement or equidistance, adjusted for fairness.
 Why: Tuna is managed this way. Enforcement is weak.
 
 Type: short
 Q: What is IUU fishing?
 A: Illegal, unreported and unregulated fishing.
-Choices: Rules of war and dispute settlement. ; Navigation, overflight, laying cables and fishing.
+Choices: Ships must help people in distress. ; Rules of war and dispute settlement.
 Why: It costs billions yearly. Detection is hard at sea.
 
 Type: recall
 Q: Who protects undersea cables?
 A: UNCLOS lets states lay cables but protection is weak.
-Choices: They set catch limits for shared fish stocks. ; The International Tribunal for the Law of the Sea settles disputes under UNCLOS.
+Choices: An area up to 24 nautical miles where a state can enforce customs and immigration laws. ; By agreement or equidistance, adjusted for fairness.
 Why: They carry most data traffic. Sabotage risks are rising.
 
 Type: recall
 Q: How are Arctic claims handled?
 A: Under UNCLOS, states file continental shelf claims.
-Choices: Ship pollution from oil, sewage and garbage. ; Handing a suspect to another state for trial.
+Choices: Handing a suspect to another state for trial. ; Fundamental rules like the ban on genocide that no treaty can override.
 Why: Russia, Canada and Denmark overlap. Resolution is slow.
 
 Type: recall
 Q: What is the Senkaku dispute?
 A: Japan, China and Taiwan claim islands in the East China Sea.
-Choices: UNCLOS lets states lay cables but protection is weak. ; States can't be sued in another country's courts without consent.
+Choices: Handing a suspect to another state for trial. ; A treaty criminalising acts against ship safety.
 Why: Fishing and resources raise stakes. Patrols raise tension.
 
 Type: explain

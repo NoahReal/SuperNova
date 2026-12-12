@@ -67,25 +67,25 @@ Why: Basis of many inference methods. Applying it to heavily skewed data.
 Type: recall
 Q: What does the central limit theorem say about sample means?
 A: They become approximately normal as sample size grows, regardless of the population shape.
-Choices: The expected change in the outcome per one unit change in the predictor. ; A third factor or reverse causation may explain the link.
+Choices: The expected change in the outcome per one unit change in the predictor. ; The probability of data at least this extreme if the null hypothesis is true.
 Why: Justifies confidence intervals and tests. Thinking the data itself becomes normal.
 
 Type: recall
 Q: What does a 95 percent confidence interval mean?
 A: The procedure captures the true value in 95 percent of repeated samples.
-Choices: The probability of data at least this extreme if the null hypothesis is true. ; A third factor or reverse causation may explain the link.
+Choices: The expected change in the outcome per one unit change in the predictor. ; The probability of data at least this extreme if the null hypothesis is true.
 Why: Standard way to report uncertainty. Saying there is a 95 percent chance this particular interval contains it.
 
 Type: recall
 Q: What is a p-value?
 A: The probability of data at least this extreme if the null hypothesis is true.
-Choices: The procedure captures the true value in 95 percent of repeated samples. ; A third factor or reverse causation may explain the link.
+Choices: They become approximately normal as sample size grows, regardless of the population shape. ; A third factor or reverse causation may explain the link.
 Why: Interpreting hypothesis tests. Treating it as the probability the null is true.
 
 Type: recall
 Q: Why does correlation not prove causation?
 A: A third factor or reverse causation may explain the link.
-Choices: The probability of data at least this extreme if the null hypothesis is true. ; They become approximately normal as sample size grows, regardless of the population shape.
+Choices: The expected change in the outcome per one unit change in the predictor. ; The probability of data at least this extreme if the null hypothesis is true.
 Why: Critical reading of studies. Assuming a strong correlation implies a cause.
 
 Type: short
@@ -96,7 +96,7 @@ Why: Basis of Bayes and diagnostics. Reversing the conditional.
 Type: recall
 Q: What does a regression slope tell you?
 A: The expected change in the outcome per one unit change in the predictor.
-Choices: They become approximately normal as sample size grows, regardless of the population shape. ; The probability of data at least this extreme if the null hypothesis is true.
+Choices: They become approximately normal as sample size grows, regardless of the population shape. ; A third factor or reverse causation may explain the link.
 Why: Core modelling tool. Interpreting the slope as causal.
 
 Type: explain

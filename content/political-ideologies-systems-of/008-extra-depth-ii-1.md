@@ -68,49 +68,49 @@ Libertarianism: Welfare.
 Type: recall
 Q: What does classical liberalism stress?
 A: Individual rights, limited government and free markets.
-Choices: Total state control over public and private life. ; Elections with protected rights and rule of law.
+Choices: The executive comes from and answers to the legislature. ; People accept authority in exchange for protection.
 Why: Locke influenced it. Collectivism.
 
 Type: short
 Q: What does conservatism value?
 A: Tradition, order and gradual change.
-Choices: Allocates seats by vote share. ; Concentrated power with limited freedoms.
+Choices: Allocates seats by vote share. ; A society without the state.
 Why: Burke is a key thinker. Radical change.
 
 Type: recall
 Q: What does socialism advocate?
 A: Collective or public ownership and greater equality.
-Choices: Total state control over public and private life. ; People accept authority in exchange for protection.
+Choices: A market economy with strong welfare and regulation. ; Individual rights, limited government and free markets.
 Why: Many forms exist. Pure markets.
 
 Type: short
 Q: What is Marxist communism's goal?
 A: A classless society with common ownership.
-Choices: Courts can strike down unconstitutional laws. ; Allocates seats by vote share.
+Choices: Markets plus government involvement. ; Tradition, order and gradual change.
 Why: Marx and Engels wrote it. Capitalism.
 
 Type: recall
 Q: What is social democracy?
 A: A market economy with strong welfare and regulation.
-Choices: Individual rights, limited government and free markets. ; A monarch with powers limited by a constitution.
+Choices: Collective or public ownership and greater equality. ; The candidate with most votes wins the seat.
 Why: Nordic models. Communism.
 
 Type: short
 Q: What defines fascism?
 A: Authoritarian ultranationalism with a strong leader.
-Choices: Allocates seats by vote share. ; Rule by a small elite.
+Choices: Loyalty and identity based on nation. ; Government by religious authority.
 Why: It rejects liberalism. Democracy.
 
 Type: short
 Q: What do anarchists seek?
 A: A society without the state.
-Choices: Protections against government interference. ; Pitting the people against elites.
+Choices: Government by religious authority. ; Monarchs derive authority from God.
 Why: Forms differ. Strong state.
 
 Type: short
 Q: What does libertarianism prioritize?
 A: Individual liberty and minimal state.
-Choices: The monarch holds ultimate power. ; Allocates seats by vote share.
+Choices: Monarchs derive authority from God. ; Legislative, executive and judicial.
 Why: Free markets. Welfare.
 
 Type: explain

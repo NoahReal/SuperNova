@@ -48,52 +48,52 @@ Who was the winner of NBA Finals 1962? Boston Celtics.
 Type: short
 Q: Who was the winner of NBA Finals 1947?
 A: Philadelphia Warriors
-Choices: NBA Finals 1955 ; NCAA women's basketball 2026
+Choices: NCAA men's basketball (March Madness) 2003 ; Los Angeles Sparks
 
 Type: short
 Q: Who was the winner of NBA Finals 1948?
 A: Baltimore Bullets
-Choices: NCAA women's basketball 2025 ; NBA MVP (regular season) 1999-00
+Choices: Baylor ; Detroit Shock
 
 Type: short
 Q: Who was the winner of NBA Finals 1950?
 A: Minneapolis Lakers
-Choices: Las Vegas Aces ; NBA Finals 1979
+Choices: New York Knicks ; FIBA Basketball World Cup (men) 2002
 
 Type: short
 Q: Which championship fits this description: Rochester Royals
 A: NBA Finals 1951
-Choices: NBA MVP (regular season) 2013-14 ; NBA Finals 1969
+Choices: NBA MVP (regular season) 2014-15 ; Olympic basketball (women) 2024
 
 Type: short
 Q: Who was the winner of NBA Finals 1953?
 A: Minneapolis Lakers
-Choices: NBA Finals 2014 ; NBA Finals 1981
+Choices: NCAA women's basketball 2021 ; NCAA women's basketball 2018
 
 Type: short
 Q: Which championship fits this description: Syracuse Nationals
 A: NBA Finals 1955
-Choices: Minneapolis Lakers ; NBA MVP (regular season) 2000-01
+Choices: NCAA men's basketball (March Madness) 2018 ; Kansas
 
 Type: short
 Q: Who was the winner of NBA Finals 1956?
 A: Philadelphia Warriors
-Choices: NBA Finals 1983 ; Real Madrid
+Choices: NBA Finals 1974 ; Baylor
 
 Type: short
 Q: Who was the winner of NBA Finals 1958?
 A: St. Louis Hawks
-Choices: NCAA men's basketball (March Madness) 2026 ; NBA Finals 2011
+Choices: NBA MVP (regular season) 2010-11 ; Nikola Jokić
 
 Type: short
 Q: Who was the winner of NBA Finals 1959?
 A: Boston Celtics
-Choices: NBA MVP (regular season) 2022-23 ; Baltimore Bullets
+Choices: FIBA Basketball World Cup (men) 2002 ; NCAA men's basketball (March Madness) 2018
 
 Type: short
 Q: Who was the winner of NBA Finals 1961?
 A: Boston Celtics
-Choices: Olympic basketball (men) 2004 ; Baylor
+Choices: NBA Finals 1988 ; NBA Finals 1949
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 1947, NBA Finals 1948, NBA Finals 1949, NBA Finals 1950).

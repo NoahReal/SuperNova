@@ -71,52 +71,52 @@ Who was the winner of Ballon d'Or (men) 1992? Marco van Basten (Netherlands).
 Type: short
 Q: Which championship fits this description: Eusébio (Portugal)
 A: Ballon d'Or (men) 1965
-Choices: UEFA European Championship (Euros) 1992 ; Bundesliga (Germany) 2006-07
+Choices: Michel Platini (France) ; MLS Cup 2021
 
 Type: short
 Q: Which championship fits this description: Flórián Albert (Hungary)
 A: Ballon d'Or (men) 1967
-Choices: Ballon d'Or (men) 1996 ; Bayern Munich
+Choices: Bundesliga (Germany) 2006-07 ; Arsenal
 
 Type: short
 Q: Which championship fits this description: Gerd Müller (West Germany)
 A: Ballon d'Or (men) 1970
-Choices: Kevin Keegan (England) ; Ballon d'Or (men) 2020
+Choices: Copa América 2001 ; Ballon d'Or (men) 1975
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 1973?
 A: Johan Cruyff (Netherlands)
-Choices: Ballon d'Or (men) 1963 ; Ballon d'Or (men) 2018
+Choices: Bayern Munich ; Argentina
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 1976?
 A: Franz Beckenbauer (West Germany)
-Choices: Soviet Union ; Copa América 1995
+Choices: FIFA World Cup 1954 ; FIFA Women's World Cup 1995
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 1979?
 A: Kevin Keegan (England)
-Choices: Bundesliga (Germany) 2023-24 ; FIFA World Cup 2022
+Choices: Paris Saint-Germain ; FIFA Women's World Cup 2023
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 1981?
 A: Karl-Heinz Rummenigge (West Germany)
-Choices: FIFA Women's World Cup 2015 ; Olympic football (women) 2020
+Choices: UEFA European Championship (Euros) 1968 ; Sevilla
 
 Type: short
 Q: Who was the winner of Ballon d'Or (men) 1984?
 A: Michel Platini (France)
-Choices: Ballon d'Or (men) 2007 ; Egypt
+Choices: UEFA Europa League 2023 ; Flamengo
 
 Type: short
 Q: Which championship fits this description: Ruud Gullit (Netherlands)
 A: Ballon d'Or (men) 1987
-Choices: Ballon d'Or (men) 1963 ; Soviet Union
+Choices: UEFA European Championship (Euros) 2008 ; Ballon d'Or Féminin (women) 2018
 
 Type: short
 Q: Which championship fits this description: Lothar Matthäus (West Germany)
 A: Ballon d'Or (men) 1990
-Choices: MLS Cup 2018 ; FIFA World Cup 2018
+Choices: Bundesliga (Germany) 2008-09 ; Italy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 1965, Ballon d'Or (men) 1966, Ballon d'Or (men) 1967, Ballon d'Or (men) 1968).

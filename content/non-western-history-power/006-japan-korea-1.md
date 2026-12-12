@@ -56,37 +56,37 @@ Perry and Meiji Restoration: Rapid state-led industrialization produced militari
 Type: recall
 Q: What marks the Heian period (794-1185)?
 A: Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji.
-Choices: Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185. ; King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
+Choices: King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean. ; It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
 Why: Court aristocrats had leisure and patronage, and kana script let women write in Japanese. Real power shifted to Fujiwara regents and then to provincial warrior families.
 
 Type: recall
 Q: What is a shogunate?
 A: Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185.
-Choices: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. ; US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868.
+Choices: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. ; Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji.
 Why: Warriors held land and loyalty, so the emperor stayed symbolic while samurai ruled. Rule depended on personal bonds, so weak shoguns lost control of rival lords.
 
 Type: recall
 Q: How did Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu end Japan's warring states?
 A: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603.
-Choices: An armistice, not a peace treaty, leaving Korea divided near the 38th parallel. ; Neo-Confucian rule with a scholar-official class and a strict social order.
+Choices: Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages. ; US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868.
 Why: Matchlock guns, castle towns and land surveys shifted power to the center. Hideyoshi's failed Korea invasions drained his house, helping Ieyasu rise.
 
 Type: recall
 Q: How did the Tokugawa keep daimyo in check?
 A: Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages.
-Choices: Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji. ; It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
+Choices: Neo-Confucian rule with a scholar-official class and a strict social order. ; An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
 Why: Costly travel and two households drained daimyo wealth and kept them loyal. It also spread money and roads, helping a merchant economy rise despite samurai rule.
 
 Type: recall
 Q: What was sakoku?
 A: Edo-era restriction of foreign contact, leaving only limited Dutch and Chinese trade at Nagasaki.
-Choices: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. ; Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603.
+Choices: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. ; An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
 Why: The shogunate wanted to limit Christianity and foreign influence on feudal order. It was never total, and Dutch learning kept Japan aware of the outside world.
 
 Type: recall
 Q: What triggered the Meiji Restoration?
 A: US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868.
-Choices: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. ; It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
+Choices: King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean. ; Neo-Confucian rule with a scholar-official class and a strict social order.
 Why: Unequal treaties angered samurai, who toppled the shogunate to modernize. Rapid state-led industrialization produced militarism and imperial expansion.
 
 Type: explain

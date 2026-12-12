@@ -31,42 +31,42 @@ Cryptocurrency: Digital money on blockchains (Bitcoin, Ethereum); highly volatil
 Type: short
 Q: Which finance fits this description: Funding high-growth startups for equity.
 A: Venture capital
-Choices: Time value of money ; Index funds
+Choices: Credit rating ; Big Five Canadian banks
 
 Type: short
 Q: Which finance fits this description: Advising on deals, raising capital (Goldman Sachs, JPMorgan, Morgan Stanley).
 A: Investment banking
-Choices: Discounted cash flow (DCF) ; Capital structure
+Choices: Index funds ; Derivatives
 
 Type: short
 Q: Which finance fits this description: RBC, TD, Scotiabank, BMO, CIBC, National Bank is sixth.
 A: Big Five Canadian banks
-Choices: Capital structure ; Dividends and buybacks
+Choices: CAPM and beta ; Bull and bear markets
 
 Type: short
 Q: Which finance fits this description: Lightly regulated funds using varied strategies for wealthy investors.
 A: Hedge funds
-Choices: Dividends and buybacks ; P/E ratio
+Choices: P/E ratio ; Investment banking
 
 Type: short
 Q: Which finance fits this description: Advising clients on investments, taxes and estate planning.
 A: Wealth management
-Choices: Venture capital ; Capital structure
+Choices: Interest rates and the yield curve ; Efficient market hypothesis
 
 Type: short
 Q: Which finance fits this description: AAA to junk, agencies S&P, Moody's, Fitch, DBRS Morningstar (Canadian).
 A: Credit rating
-Choices: Diversification ; NPV and IRR
+Choices: Derivatives ; Leveraged buyout
 
 Type: short
 Q: Which finance fits this description: An inverted yield curve (short rates above long rates) has often preceded recessions.
 A: Interest rates and the yield curve
-Choices: Index funds ; Diversification
+Choices: Diversification ; Cryptocurrency
 
 Type: short
 Q: Which finance fits this description: Digital money on blockchains (Bitcoin, Ethereum), highly volatile.
 A: Cryptocurrency
-Choices: Derivatives ; Stock exchanges
+Choices: Efficient market hypothesis ; Venture capital
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venture capital, Investment banking, Big Five Canadian banks, Hedge funds).

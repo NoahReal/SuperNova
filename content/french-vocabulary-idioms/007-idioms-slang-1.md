@@ -44,25 +44,25 @@ Verlan: It changes fast and some words fade or become mainstream.
 Type: recall
 Q: What does avoir le cafard mean?
 A: To feel down (literally to have the cockroach).
-Choices: French slang that inverts syllables, such as femme to meuf and arabe to beur. ; To stand someone up (literally to put down a rabbit).
+Choices: French slang that inverts syllables, such as femme to meuf and arabe to beur. ; Bouquin is book and boulot is work or job.
 Why: Idioms are picturesque images that must be learned whole. Translating word by word makes no sense.
 
 Type: recall
 Q: What does poser un lapin mean?
 A: To stand someone up (literally to put down a rabbit).
-Choices: To feel down (literally to have the cockroach). ; Bouquin is book and boulot is work or job.
+Choices: French slang that inverts syllables, such as femme to meuf and arabe to beur. ; To feel down (literally to have the cockroach).
 Why: The idiom comes from a 19th-century expression meaning not to pay. Using it with a literal rabbit is just funny.
 
 Type: recall
 Q: What do bouquin and boulot mean in slang?
 A: Bouquin is book and boulot is work or job.
-Choices: To feel down (literally to have the cockroach). ; French slang that inverts syllables, such as femme to meuf and arabe to beur.
+Choices: French slang that inverts syllables, such as femme to meuf and arabe to beur. ; To feel down (literally to have the cockroach).
 Why: Informal register uses shortened or alternative words. Using slang in formal writing sounds sloppy.
 
 Type: recall
 Q: What is verlan?
 A: French slang that inverts syllables, such as femme to meuf and arabe to beur.
-Choices: Bouquin is book and boulot is work or job. ; To feel down (literally to have the cockroach).
+Choices: To feel down (literally to have the cockroach). ; Bouquin is book and boulot is work or job.
 Why: Reversal creates in-group speech that is hard for outsiders to follow. It changes fast and some words fade or become mainstream.
 
 Type: explain

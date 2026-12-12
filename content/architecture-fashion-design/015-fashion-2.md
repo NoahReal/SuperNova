@@ -29,37 +29,37 @@ Alexander McQueen: Theatrical, dark runway shows.
 Type: short
 Q: Which fashion fits this description: Le Smoking tuxedo for women, ready-to-wear.
 A: Yves Saint Laurent
-Choices: Virgil Abloh ; Alexander McQueen
+Choices: Lululemon ; Roots
 
 Type: short
 Q: Which fashion fits this description: Unstructured tailoring, 1980s power suits.
 A: Giorgio Armani
-Choices: Prada ; Charles Frederick Worth
+Choices: Louis Vuitton ; Karl Lagerfeld
 
 Type: short
 Q: Which fashion fits this description: Bold glamour, Medusa logo.
 A: Gianni Versace
-Choices: H&M, Shein, Uniqlo ; Charles Frederick Worth
+Choices: Met Gala ; Louis Vuitton
 
 Type: short
 Q: Which fashion fits this description: Preppy American style, Polo.
 A: Ralph Lauren
-Choices: Lululemon ; Alexander McQueen
+Choices: Met Gala ; Charles Frederick Worth
 
 Type: short
 Q: Which fashion fits this description: Minimalism, jeans and underwear branding.
 A: Calvin Klein
-Choices: Fashion weeks ; Canada Goose
+Choices: Prada ; Met Gala
 
 Type: short
 Q: Which fashion fits this description: Punk fashion.
 A: Vivienne Westwood
-Choices: Miuccia Prada ; Lululemon
+Choices: Gianni Versace ; Gucci
 
 Type: short
 Q: Which fashion fits this description: Theatrical, dark runway shows.
 A: Alexander McQueen
-Choices: Aritzia ; Virgil Abloh
+Choices: Canada Goose ; Vivienne Westwood
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yves Saint Laurent, Giorgio Armani, Gianni Versace, Ralph Lauren).

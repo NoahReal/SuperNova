@@ -31,42 +31,42 @@ AMD: CPUs and GPUs; Intel and Nvidia rival.
 Type: short
 Q: Which tech companie fits this description: Sam Altman, Elon Musk, Ilya Sutskever, Greg Brockman and others
 A: OpenAI
-Choices: ASML ; Microsoft
+Choices: Adobe ; Oracle
 
 Type: short
 Q: Which tech companie fits this description: Dario Amodei, Daniela Amodei and others
 A: Anthropic
-Choices: Alibaba ; Microsoft
+Choices: Uber ; Oracle
 
 Type: short
 Q: Which tech companie fits this description: AlphaGo, AlphaFold (protein folding, Nobel 2024).
 A: Google DeepMind
-Choices: Microsoft ; Airbnb
+Choices: AMD ; ASML
 
 Type: short
 Q: Which tech companie fits this description: San Francisco area
 A: xAI
-Choices: IBM ; ASML
+Choices: SpaceX ; Salesforce
 
 Type: short
 Q: Which tech companie fits this description: Phones, TVs, memory chips, South Korea's largest firm.
 A: Samsung
-Choices: Broadcom ; AMD
+Choices: Alphabet (Google) ; Meta (Facebook)
 
 Type: short
 Q: Which tech companie fits this description: Makes most of the world's advanced chips for Apple, Nvidia and AMD.
 A: TSMC
-Choices: BlackBerry (RIM) ; Cohere
+Choices: SpaceX ; Sony
 
 Type: short
 Q: Which tech companie fits this description: Pioneer of PC processors, has struggled recently.
 A: Intel
-Choices: SpaceX ; Nvidia
+Choices: Microsoft ; Broadcom
 
 Type: short
 Q: Which tech companie fits this description: CPUs and GPUs, Intel and Nvidia rival.
 A: AMD
-Choices: X (Twitter) ; Tesla
+Choices: Alibaba ; Uber
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (OpenAI, Anthropic, Google DeepMind, xAI).

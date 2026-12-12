@@ -59,43 +59,43 @@ Knight silent k: Silent k appears in knee and know.
 Type: short
 Q: How is “albeit” pronounced?
 A: awl-BEE-it.
-Choices: rih-SEET, the p is silent. ; NOO-klee-er.
+Choices: KUR-nul. ; rih-SEET, the p is silent.
 Why: Example: Albeit slowly. Three syllables.
 
 Type: short
 Q: How is “awry” pronounced?
 A: uh-RYE.
-Choices: FEB-roo-air-ee, or FEB-yoo-air-ee. ; RITH-um.
+Choices: WENZ-day. ; KEEN-wah.
 Why: Example: The plan went awry. Rhymes with sky.
 
 Type: short
 Q: How is “rhythm” pronounced?
 A: RITH-um.
-Choices: Rising intonation at the end. ; LY-brer-ee, not LY-berry.
+Choices: KUMF-ter-bul, often with three syllables. ; rih-SEET, the p is silent.
 Why: Example: A steady rhythm. The th is voiced, no vowel in the second syllable's spelling.
 
 Type: short
 Q: How is “library” pronounced?
 A: LY-brer-ee, not LY-berry.
-Choices: MIS-chih-vus, three syllables. ; FEB-roo-air-ee, or FEB-yoo-air-ee.
+Choices: SUT-ul, the b is silent. ; KEEN-wah.
 Why: Example: The local library. The first r is often dropped.
 
 Type: short
 Q: How is “island” pronounced?
 A: EYE-lund, the s is silent.
-Choices: FEB-roo-air-ee, or FEB-yoo-air-ee. ; NITE, the k is silent.
+Choices: ih-PIT-uh-mee. ; WENZ-day.
 Why: Example: A tropical island. Spelling influenced by Latin.
 
 Type: short
 Q: How is “receipt” pronounced?
 A: rih-SEET, the p is silent.
-Choices: uh-RYE. ; MIS-chih-vus, three syllables.
+Choices: MIS-chih-vus, three syllables. ; Noun: REcord, verb: reCORD.
 Why: Example: Keep your receipt. Silent p also in psychology.
 
 Type: short
 Q: How is “knight” pronounced?
 A: NITE, the k is silent.
-Choices: KUR-nul. ; ih-PIT-uh-mee.
+Choices: HY-er-ar-kee. ; ZHON-ruh.
 Why: Example: A knight in armour. Silent k appears in knee and know.
 
 Type: explain

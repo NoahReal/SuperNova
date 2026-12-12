@@ -68,49 +68,49 @@ Jazz origins: Racial segregation limited early opportunities.
 Type: recall
 Q: What did the Impressionists paint?
 A: Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise.
-Choices: Mid-1800s art depicting ordinary life without idealization, as with Courbet. ; Over 600 works including operas, symphonies and concertos by age 35.
+Choices: Public art outside galleries, such as graffiti and murals, like Banksy's. ; Over 600 works including operas, symphonies and concertos by age 35.
 Why: Painting outdoors captured changing light. The Salon rejected them at first.
 
 Type: recall
 Q: What is Cubism?
 A: Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
-Choices: A formal dance form from Renaissance courts, codified in France, with positions and pointe work. ; To express the unconscious through dreamlike imagery, as with Dali and Magritte.
+Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; Art using distorted forms and color to convey inner feeling, as in Munch's The Scream.
 Why: Fractured forms replaced single-point perspective. Hard for viewers to read at first.
 
 Type: recall
 Q: What did Surrealists seek?
 A: To express the unconscious through dreamlike imagery, as with Dali and Magritte.
-Choices: Traditional songs passed down orally, often telling community stories. ; Bach, Handel and Vivaldi, known for counterpoint and ornament.
+Choices: A formal dance form from Renaissance courts, codified in France, with positions and pointe work. ; An 1800-1850 movement valuing emotion, nature and the individual over reason.
 Why: Freud's ideas inspired automatic techniques. Critics said it was gimmicky.
 
 Type: recall
 Q: How did Renaissance painters create depth?
 A: Linear perspective with a vanishing point, as formalized by Brunelleschi and Alberti.
-Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
+Choices: Over 600 works including operas, symphonies and concertos by age 35. ; Mid-1800s art depicting ordinary life without idealization, as with Courbet.
 Why: Mathematical rules mapped 3D space on a flat surface. Rigid perspective limited expressive distortion.
 
 Type: recall
 Q: What are Michelangelo's greatest works?
 A: David, the Pieta and the Sistine Chapel ceiling.
-Choices: Per-stream payments are tiny, so artists rely more on touring. ; Tragedy and comedy performed in open amphitheaters with a chorus and masks.
+Choices: Per-stream payments are tiny, so artists rely more on touring. ; 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
 Why: He combined anatomical study and drama. He saw himself as a sculptor first.
 
 Type: recall
 Q: Who were key Baroque composers?
 A: Bach, Handel and Vivaldi, known for counterpoint and ornament.
-Choices: The New York theatre district known for large commercial musicals. ; Per-stream payments are tiny, so artists rely more on touring.
+Choices: The New York theatre district known for large commercial musicals. ; Wealthy families and the Church commissioned works and paid for materials.
 Why: Basso continuo anchored harmony. Their music was nearly forgotten until the 19th century revival.
 
 Type: recall
 Q: What is a symphony?
 A: A large orchestral work usually in four movements, developed by Haydn and Mozart.
-Choices: Moog and others made new sounds, leading to electronic and dance genres. ; It took over realism, pushing painters toward impression and abstraction.
+Choices: The 12-bar form and blue notes with themes of hardship. ; The Mona Lisa and The Last Supper.
 Why: Sonata form structures movements. Beethoven expanded it with voices in the Ninth.
 
 Type: recall
 Q: Where did jazz come from?
 A: New Orleans in the early 1900s, blending blues, ragtime and brass bands.
-Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; Public art outside galleries, such as graffiti and murals, like Banksy's.
+Choices: Music steers emotion, signals themes and ties scenes together, as with leitmotifs. ; 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
 Why: Improvisation and syncopation defined it. Racial segregation limited early opportunities.
 
 Type: explain

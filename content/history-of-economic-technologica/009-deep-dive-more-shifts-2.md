@@ -59,43 +59,43 @@ Reshoring: Higher cost.
 Type: short
 Q: What drove globalisation?
 A: Lower trade barriers and transport costs.
-Choices: Applies across industries. ; Cut port costs and spurred globalisation.
+Choices: Climate policy and falling costs. ; Cut transport costs and unified markets.
 Why: Offshoring. Inequality.
 
 Type: short
 Q: How did smartphones shift economies?
 A: App ecosystems and mobile.
-Choices: Bringing production home. ; Climate policy and falling costs.
+Choices: Applies across industries. ; Instant long-distance communication.
 Why: Platform power. Attention.
 
 Type: short
 Q: What is a platform business?
 A: Connects users and providers.
-Choices: Automated tasks. ; Cut transport costs and unified markets.
+Choices: Bank failures and falling demand. ; Instant long-distance communication.
 Why: Network effects. Market power.
 
 Type: short
 Q: How does automation affect jobs?
 A: Displaces some, creates others.
-Choices: Connects users and providers. ; Bringing production home.
+Choices: Bringing production home. ; Cut port costs and spurred globalisation.
 Why: Reskilling needed. Uneven.
 
 Type: short
 Q: Why is AI a general purpose technology?
 A: Applies across industries.
-Choices: Lower trade barriers and transport costs. ; Connects users and providers.
+Choices: Bank failures and falling demand. ; Cut transport costs and unified markets.
 Why: Productivity. Risks.
 
 Type: short
 Q: What drives the energy transition?
 A: Climate policy and falling costs.
-Choices: Instant long-distance communication. ; Lower trade barriers and transport costs.
+Choices: Applies across industries. ; Currencies were backed by gold.
 Why: Renewables. Grid challenges.
 
 Type: short
 Q: What is reshoring?
 A: Bringing production home.
-Choices: Lower trade barriers and transport costs. ; Automated tasks.
+Choices: Displaces some, creates others. ; Cut port costs and spurred globalisation.
 Why: Resilience. Higher cost.
 
 Type: explain

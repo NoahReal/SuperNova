@@ -31,42 +31,42 @@ Dominican Republic: Won the 2013 World Baseball Classic unbeaten; produces more 
 Type: short
 Q: Which team fits this description: Shohei Ohtani's first pro team.
 A: Hokkaido Nippon-Ham Fighters
-Choices: Los Angeles Angels ; Baltimore Orioles
+Choices: New York Yankees ; Cleveland Guardians
 
 Type: short
 Q: Which team fits this description: Ichiro and Yoshinobu Yamamoto's former team.
 A: Orix Buffaloes
-Choices: Minnesota Twins ; Brooklyn Dodgers
+Choices: Baltimore Orioles ; Chicago Cubs
 
 Type: short
 Q: Which team fits this description: Osaka-area club with famously passionate fans, won the 2023 Japan Series.
 A: Hanshin Tigers
-Choices: Oakland/Athletics ; Chicago Cubs
+Choices: Seattle Mariners ; Chicago White Sox
 
 Type: short
 Q: Which team fits this description: Japan's dominant team of the 2010s.
 A: Fukuoka SoftBank Hawks
-Choices: Brooklyn Dodgers ; Arizona Diamondbacks
+Choices: St. Louis Cardinals ; Minnesota Twins
 
 Type: short
 Q: Which team fits this description: One of Korea's most successful clubs.
 A: Doosan Bears
-Choices: St. Louis Cardinals ; Detroit Tigers
+Choices: Cleveland Guardians ; Pittsburgh Pirates
 
 Type: short
 Q: Which team fits this description: Won the World Baseball Classic in 2006, 2009 and 2023.
 A: Team Japan (Samurai Japan)
-Choices: Toronto Blue Jays ; Arizona Diamondbacks
+Choices: Fukuoka SoftBank Hawks ; Negro Leagues
 
 Type: short
 Q: Which team fits this description: Won the 2017 World Baseball Classic.
 A: Team USA
-Choices: Team Japan (Samurai Japan) ; Texas Rangers
+Choices: Los Angeles Angels ; Baltimore Orioles
 
 Type: short
 Q: Which team fits this description: Won the 2013 World Baseball Classic unbeaten, produces more MLB players than any country outside the US.
 A: Dominican Republic
-Choices: Team USA ; Kansas City Royals
+Choices: Minnesota Twins ; Brooklyn Dodgers
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hokkaido Nippon-Ham Fighters, Orix Buffaloes, Hanshin Tigers, Fukuoka SoftBank Hawks).

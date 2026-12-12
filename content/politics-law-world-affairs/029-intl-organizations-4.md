@@ -27,32 +27,32 @@ Red Cross / Red Crescent: Humanitarian aid; Geneva Conventions.
 Type: short
 Q: Which intl organization fits this description: Southeast Asian cooperation.
 A: ASEAN
-Choices: BRICS ; World Bank
+Choices: UNICEF ; UNHCR
 
 Type: short
 Q: Which intl organization fits this description: Brazil, Russia, India, China, South Africa plus newer members such as Iran, Egypt and the UAE.
 A: BRICS
-Choices: International Criminal Court ; World Bank
+Choices: La Francophonie ; OPEC
 
 Type: short
 Q: Which intl organization fits this description: Policy research for rich democracies.
 A: OECD
-Choices: UNICEF ; WHO
+Choices: WHO ; African Union
 
 Type: short
 Q: Which intl organization fits this description: Arctic states, including Canada, plus Indigenous groups.
 A: Arctic Council
-Choices: G20 ; International Court of Justice
+Choices: International Criminal Court ; BRICS
 
 Type: short
 Q: Which intl organization fits this description: Canada-US-Mexico free trade (replaced NAFTA), review due 2026.
 A: CUSMA / USMCA
-Choices: BRICS ; UN Security Council
+Choices: La Francophonie ; International Court of Justice
 
 Type: short
 Q: Which intl organization fits this description: Humanitarian aid, Geneva Conventions.
 A: Red Cross / Red Crescent
-Choices: UN General Assembly ; European Union
+Choices: International Court of Justice ; OECD
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (ASEAN, BRICS, OECD, Arctic Council).

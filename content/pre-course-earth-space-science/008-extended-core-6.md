@@ -69,49 +69,49 @@ Ice cores: Believing they only show weather.
 Type: recall
 Q: What is the carbon cycle?
 A: Carbon moves among atmosphere, oceans, land and living things.
-Choices: From buried ancient organisms under heat and pressure over millions of years. ; Crust, mantle, outer core and inner core.
+Choices: Earth's rotation deflects moving air and water. ; Layers of soil with different composition, from topsoil to bedrock.
 Why: Burning fossil fuels adds stored carbon. Treating carbon as only a pollutant.
 
 Type: short
 Q: What does the ozone layer do?
 A: Absorbs most harmful ultraviolet radiation.
-Choices: By temperature and luminosity. ; Mineral hardness from 1 to 10.
+Choices: Distance light travels in a year. ; About 66 million years ago.
 Why: Its protection supports life. Mixing it up with greenhouse warming.
 
 Type: recall
 Q: What makes a resource renewable?
 A: It is replenished naturally on human time scales.
-Choices: Weather is short-term conditions, climate is the long-term average. ; About 10 times larger wave amplitude and roughly 32 times more energy.
+Choices: A region where gravity is so strong that nothing, including light, escapes. ; Weather is short-term conditions, climate is the long-term average.
 Why: It supports sustainable energy. Calling nuclear renewable by default.
 
 Type: recall
 Q: How do fossil fuels form?
 A: From buried ancient organisms under heat and pressure over millions of years.
-Choices: A region where gravity is so strong that nothing, including light, escapes. ; The time for half of a radioactive sample to decay.
+Choices: Moving liquid iron in the outer core. ; A short period when a large share of species disappear.
 Why: They are finite on human time scales. Thinking they are renewable.
 
 Type: recall
 Q: What are soil horizons?
 A: Layers of soil with different composition, from topsoil to bedrock.
-Choices: A supercontinent that began breaking up about 200 million years ago. ; A huge system of stars, gas and dust held by gravity.
+Choices: Alfred Wegener in the early twentieth century. ; Gases trap heat in the atmosphere, keeping Earth warm.
 Why: They affect agriculture. Treating soil as uniform.
 
 Type: recall
 Q: What is an aquifer?
 A: Rock or sediment that stores and carries groundwater.
-Choices: Comets are icy and develop tails near the Sun, asteroids are mainly rocky. ; Gases trap heat in the atmosphere, keeping Earth warm.
+Choices: It is replenished naturally on human time scales. ; Earth's rotation deflects moving air and water.
 Why: It supplies wells. Calling it an underground lake.
 
 Type: recall
 Q: How do glaciers shape land?
 A: They carve valleys and carry debris as they move.
-Choices: Past life, environments and relative ages of rock layers. ; Earth's axial tilt of about 23.5 degrees.
+Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; Past life, environments and relative ages of rock layers.
 Why: They record climate history. Thinking they are static.
 
 Type: recall
 Q: What do ice cores reveal?
 A: Past atmosphere and temperature from trapped air and layers.
-Choices: The Moon's gravitational pull, with help from the Sun. ; Weathering breaks rock down, erosion moves the pieces.
+Choices: Rock or sediment that stores and carries groundwater. ; The Moon passes between the Sun and Earth, blocking sunlight.
 Why: They extend climate records back hundreds of thousands of years. Believing they only show weather.
 
 Type: explain

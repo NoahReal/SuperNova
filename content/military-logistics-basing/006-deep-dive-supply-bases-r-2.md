@@ -59,43 +59,43 @@ Mobilisation and reserves: Readiness varies.
 Type: recall
 Q: Why did mobilisation schedules contribute to WWI?
 A: Fixed plans left little time for diplomacy.
-Choices: An attack on one member is an attack on all. ; Preventing ships from reaching an enemy's ports.
+Choices: A carrier, escort cruisers and destroyers, submarines and supply ships. ; Part-time forces that can be called up in emergencies.
 Why: Delay risked defeat. Plans reduced flexibility.
 
 Type: recall
 Q: Why do countries keep bases abroad?
 A: To project power, deter rivals and reassure allies.
-Choices: Grouped ships with escorts were harder for submarines to find. ; Destroy industry and morale far behind the front.
+Choices: Part-time forces that can be called up in emergencies. ; A large share of personnel and equipment is needed to support combat forces.
 Why: The US has hundreds of overseas sites. Host countries sometimes object.
 
 Type: recall
 Q: What is a SOFA?
 A: An agreement setting legal rules for troops stationed abroad.
-Choices: Fixed plans left little time for diplomacy. ; To project power, deter rivals and reassure allies.
+Choices: Convincing an adversary an attack won't succeed. ; They moved troops and supplies far faster than horses.
 Why: It covers jurisdiction and taxes. Disputes arise after incidents.
 
 Type: recall
 Q: What does a carrier strike group include?
 A: A carrier, escort cruisers and destroyers, submarines and supply ships.
-Choices: They moved troops and supplies far faster than horses. ; A small base close to the front for supply and operations.
+Choices: Grouped ships with escorts were harder for submarines to find. ; Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade.
 Why: It gives mobile air power. It needs protection from missiles.
 
 Type: recall
 Q: Why is logistics vulnerable to cyberattack?
 A: Supply systems depend on networks that can be disrupted.
-Choices: Part-time forces that can be called up in emergencies. ; A small base close to the front for supply and operations.
+Choices: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade. ; To project power, deter rivals and reassure allies.
 Why: Software controls fuel and parts. Hardening is costly.
 
 Type: short
 Q: Why are satellites vital to modern militaries?
 A: They provide navigation, communication and reconnaissance.
-Choices: Compulsory military service. ; Consumption can far exceed peacetime production.
+Choices: Consumption can far exceed peacetime production. ; Compulsory military service.
 Why: GPS guides munitions. Anti-satellite weapons threaten them.
 
 Type: recall
 Q: What are military reserves?
 A: Part-time forces that can be called up in emergencies.
-Choices: Grouped ships with escorts were harder for submarines to find. ; Supply systems depend on networks that can be disrupted.
+Choices: They moved troops and supplies far faster than horses. ; A small base close to the front for supply and operations.
 Why: They expand capacity cheaply. Readiness varies.
 
 Type: explain

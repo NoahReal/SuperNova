@@ -65,49 +65,49 @@ Civil vs mechanical vs electrical: Real projects need all.
 Type: short
 Q: What are the three modes of heat transfer?
 A: Conduction, convection and radiation.
-Choices: Wind-driven aeroelastic flutter amplified oscillations. ; Consistent units catch calculation errors.
+Choices: Consistent units catch calculation errors. ; Wind-driven aeroelastic flutter amplified oscillations.
 Why: Insulation targets each. Real systems mix all three.
 
 Type: recall
 Q: What is the difference between power and energy?
 A: Power is the rate of energy use, energy is power times time.
-Choices: The ratio of a structure's strength to the expected load. ; Stress is force per area, strain is relative deformation.
+Choices: The route forces take through a structure to the ground. ; Failure rate is high early, low in mid-life and high again at wear-out.
 Why: Kilowatts versus kilowatt-hours. Bills charge by energy.
 
 Type: recall
 Q: Why do complex systems fail unexpectedly?
 A: Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
-Choices: A system driven near its natural frequency oscillates with growing amplitude. ; The route forces take through a structure to the ground.
+Choices: Backup paths keep systems working when one part fails. ; The ratio of a structure's strength to the expected load.
 Why: Hidden dependencies. Adding safety devices can add complexity.
 
 Type: recall
 Q: Why build prototypes?
 A: They reveal problems cheaper than failing in production.
-Choices: A method listing how components can fail and ranking effects and likelihood. ; Steel resists tension well, concrete resists compression but cracks in tension.
+Choices: Backup paths keep systems working when one part fails. ; By strength, weight, cost, durability and manufacturability.
 Why: Iteration refines designs. A prototype may hide scaling issues.
 
 Type: recall
 Q: What is the bathtub curve?
 A: Failure rate is high early, low in mid-life and high again at wear-out.
-Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Evaluating a product's environmental impact from materials to disposal.
+Choices: Cracks grow from repeated loading below yield strength. ; By strength, weight, cost, durability and manufacturability.
 Why: Burn-in screens early failures. Real products vary.
 
 Type: recall
 Q: What are engineering tolerances?
 A: Allowed variation in dimensions for parts to fit and function.
-Choices: Power is the rate of energy use, energy is power times time. ; Failure rate is high early, low in mid-life and high again at wear-out.
+Choices: The ratio of a structure's strength to the expected load. ; Failure rate is high early, low in mid-life and high again at wear-out.
 Why: Tighter means costlier machining. Stack-up of small errors can break assemblies.
 
 Type: recall
 Q: What is lifecycle assessment?
 A: Evaluating a product's environmental impact from materials to disposal.
-Choices: Steel resists tension well, concrete resists compression but cracks in tension. ; Stress is force per area, strain is relative deformation.
+Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Steel resists tension well, concrete resists compression but cracks in tension.
 Why: Includes manufacturing and use. Boundary choices change results.
 
 Type: recall
 Q: How do the main engineering fields differ?
 A: Civil builds infrastructure, mechanical handles machines and heat, electrical handles power and signals.
-Choices: A system driven near its natural frequency oscillates with growing amplitude. ; Cement hydration needs moisture and time to gain strength.
+Choices: Cracks grow from repeated loading below yield strength. ; A sensor measures output and the controller adjusts input to reach a target, as in a thermostat.
 Why: Fields overlap in mechatronics. Real projects need all.
 
 Type: explain

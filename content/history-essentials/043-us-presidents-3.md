@@ -29,42 +29,42 @@ Benjamin Harrison: Sherman Antitrust Act.
 Type: short
 Q: Which us president fits this description: First impeached president, Alaska Purchase (1867).
 A: Andrew Johnson
-Choices: John Quincy Adams ; Herbert Hoover
+Choices: William Howard Taft ; Harry S. Truman
 
 Type: short
 Q: Which us president fits this description: Union general, Reconstruction.
 A: Ulysses S. Grant
-Choices: Harry S. Truman ; James Monroe
+Choices: Bill Clinton ; Rutherford B. Hayes
 
 Type: short
 Q: Which us president fits this description: Ended Reconstruction after the disputed 1876 election.
 A: Rutherford B. Hayes
-Choices: Barack Obama ; Calvin Coolidge
+Choices: Theodore Roosevelt ; Calvin Coolidge
 
 Type: short
 Q: Which us president fits this description: Assassinated after 200 days.
 A: James A. Garfield
-Choices: William Henry Harrison ; John Adams
+Choices: James Buchanan ; Woodrow Wilson
 
 Type: short
 Q: Which us president fits this description: Civil service reform.
 A: Chester A. Arthur
-Choices: Franklin D. Roosevelt ; John F. Kennedy
+Choices: William McKinley ; James Buchanan
 
 Type: short
 Q: Which us president fits this description: Only president with two non-consecutive terms until Trump.
 A: Grover Cleveland
-Choices: John Adams ; Jimmy Carter
+Choices: Andrew Jackson ; William McKinley
 
 Type: short
 Q: Which us president fits this description: Sherman Antitrust Act.
 A: Benjamin Harrison
-Choices: Bill Clinton ; Warren G. Harding
+Choices: Bill Clinton ; James A. Garfield
 
 Type: short
 Q: Which us president fits this description: Panic of 1893.
 A: Grover Cleveland
-Choices: Calvin Coolidge ; Richard Nixon
+Choices: Herbert Hoover ; John Quincy Adams
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Andrew Johnson, Ulysses S. Grant, Rutherford B. Hayes, James A. Garfield).

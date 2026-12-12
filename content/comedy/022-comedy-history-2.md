@@ -27,32 +27,32 @@ Stand-up boom: Comedy clubs everywhere; HBO specials.
 Type: short
 Q: Which comedy history fits this description: Chaplin, Keaton and Lloyd perfected visual gags.
 A: Silent film comedy
-Choices: Radio comedy ; Vaudeville and music hall
+Choices: Commedia dell'arte ; Cringe and mockumentary
 
 Type: short
 Q: Which comedy history fits this description: Jack Benny, Burns and Allen, Canada's Wayne and Shuster.
 A: Radio comedy
-Choices: Golden age of TV ; Internet comedy
+Choices: Shakespearean comedy ; Commedia dell'arte
 
 Type: short
 Q: Which comedy history fits this description: Sitcoms born, I Love Lucy and The Honeymooners.
 A: Golden age of TV
-Choices: Internet comedy ; Sitcom golden age
+Choices: Shakespearean comedy ; Cringe and mockumentary
 
 Type: short
 Q: Which comedy history fits this description: Lenny Bruce, Carlin and Pryor broke taboos.
 A: Counterculture stand-up
-Choices: Commedia dell'arte ; Ancient Greek comedy
+Choices: Cringe and mockumentary ; Vaudeville and music hall
 
 Type: short
 Q: Which comedy history fits this description: Monty Python, SNL and SCTV.
 A: Sketch boom
-Choices: Molière ; Cringe and mockumentary
+Choices: Shakespearean comedy ; Internet comedy
 
 Type: short
 Q: Which comedy history fits this description: Comedy clubs everywhere, HBO specials.
 A: Stand-up boom
-Choices: Counterculture stand-up ; Podcast and streaming era
+Choices: Radio comedy ; Counterculture stand-up
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Silent film comedy, Radio comedy, Golden age of TV, Counterculture stand-up).

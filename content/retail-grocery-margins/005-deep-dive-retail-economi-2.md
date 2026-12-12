@@ -65,49 +65,49 @@ Bullwhip effect: Information sharing reduces it.
 Type: recall
 Q: What is cross-docking?
 A: Moving goods straight from inbound to outbound trucks with almost no storage.
-Choices: Higher spend per visit raises sales without needing more visits. ; Picking, packing and the last mile add cost on thin margins.
+Choices: Employee theft, shoplifting, administrative error and supplier fraud. ; Treating each product category as a business unit managed for profit by role and space.
 Why: It cuts inventory and handling cost. It needs precise timing and tight supplier coordination.
 
 Type: recall
 Q: What cost advantage did Walmart build from its supply chain?
 A: Hub distribution, data sharing and bargaining power gave consistently lower costs.
-Choices: Higher spend per visit raises sales without needing more visits. ; A diagram that specifies where each product sits on a shelf.
+Choices: Lost sale, lost trust and possibly a lost customer. ; Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs.
 Why: Scale lets it pass savings into everyday low prices. Supplier pressure and local competitor closures draw criticism.
 
 Type: recall
 Q: How do Aldi and Lidl keep prices low?
 A: Few products, mostly private label, small stores and minimal staffing.
-Choices: They attract traffic, and customers buy higher-margin items too. ; It ties up cash, costs storage and may become obsolete.
+Choices: People need them, so price rises cut demand less than proportionally. ; Revenue growth from stores open at least a year, excluding new openings.
 Why: Fewer SKUs means higher volume per item. Less choice can drive some shoppers away.
 
 Type: recall
 Q: What is the trade-off of self-checkout?
 A: It saves labour but raises theft risk and some customers dislike it.
-Choices: Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. ; They mark them down to recover some value and avoid waste.
+Choices: Lost sale, lost trust and possibly a lost customer. ; Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin.
 Why: Fewer cashiers lower costs. Shrink can offset savings.
 
 Type: recall
 Q: Why is online grocery delivery hard to make profitable?
 A: Picking, packing and the last mile add cost on thin margins.
-Choices: They attract traffic, and customers buy higher-margin items too. ; Real-time sales data allowed tighter inventory and pricing decisions.
+Choices: Real-time sales data allowed tighter inventory and pricing decisions. ; On higher-margin items like drinks, snacks and tobacco, not fuel.
 Why: A typical order costs far more to fulfil than a store trip. Fees and minimum baskets help only partly.
 
 Type: recall
 Q: How do grocers handle products near expiry?
 A: They mark them down to recover some value and avoid waste.
-Choices: They attract traffic, and customers buy higher-margin items too. ; Real-time sales data allowed tighter inventory and pricing decisions.
+Choices: A diagram that specifies where each product sits on a shelf. ; Employee theft, shoplifting, administrative error and supplier fraud.
 Why: Dynamic markdown tools use data to time cuts. Deep discounts can train shoppers to wait.
 
 Type: recall
 Q: Why is a stockout costly?
 A: Lost sale, lost trust and possibly a lost customer.
-Choices: Few products, mostly private label, small stores and minimal staffing. ; They attract traffic, and customers buy higher-margin items too.
+Choices: Hub distribution, data sharing and bargaining power gave consistently lower costs. ; Employee theft, shoplifting, administrative error and supplier fraud.
 Why: Safety stock reduces the risk. Too much stock ties up cash.
 
 Type: recall
 Q: What is the bullwhip effect?
 A: Small shifts in consumer demand cause larger swings upstream in orders.
-Choices: Higher spend per visit raises sales without needing more visits. ; Few products, mostly private label, small stores and minimal staffing.
+Choices: The direct cost of the products a store actually sold in a period. ; A diagram that specifies where each product sits on a shelf.
 Why: Each tier adds safety stock and delay. Information sharing reduces it.
 
 Type: explain

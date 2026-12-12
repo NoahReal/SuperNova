@@ -31,42 +31,42 @@ Thomas Jefferson: Wrote the Declaration of Independence; also enslaved people.
 Type: short
 Q: Which historical figure fits this description: Religious tolerance and expansion.
 A: Akbar the Great
-Choices: Moses ; Tutankhamun
+Choices: Mikhail Gorbachev ; Charlemagne
 
 Type: short
 Q: Which historical figure fits this description: "Father of New France", founded Quebec City.
 A: Samuel de Champlain
-Choices: Charlemagne ; Marco Polo
+Choices: Vladimir Lenin ; Qin Shi Huang
 
 Type: short
 Q: Which historical figure fits this description: Telescope discoveries, tried by the Inquisition.
 A: Galileo Galilei
-Choices: Emmeline Pankhurst ; Abraham Lincoln
+Choices: Winston Churchill ; Augustus
 
 Type: short
 Q: Which historical figure fits this description: Laws of motion and gravity.
 A: Isaac Newton
-Choices: Alexander the Great ; Laura Secord
+Choices: Queen Elizabeth II ; Tecumseh
 
 Type: short
 Q: Which historical figure fits this description: "The Sun King", built Versailles, longest reign in European history (72 years).
 A: Louis XIV
-Choices: Qin Shi Huang ; Abraham Lincoln
+Choices: Harriet Tubman ; Mao Zedong
 
 Type: short
 Q: Which historical figure fits this description: Westernised Russia, founded St. Petersburg.
 A: Peter the Great
-Choices: Abraham Lincoln ; Ho Chi Minh
+Choices: George-Étienne Cartier ; Vladimir Lenin
 
 Type: short
 Q: Which historical figure fits this description: Led the American Revolution, first US president.
 A: George Washington
-Choices: Mao Zedong ; Kwame Nkrumah
+Choices: Augustus ; Muhammad
 
 Type: short
 Q: Which historical figure fits this description: Wrote the Declaration of Independence, also enslaved people.
 A: Thomas Jefferson
-Choices: Karl Marx ; Margaret Thatcher
+Choices: Peter the Great ; Suleiman the Magnificent
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Akbar the Great, Samuel de Champlain, Galileo Galilei, Isaac Newton).

@@ -61,31 +61,31 @@ Why: Turning points push each act. Many films break the model.
 Type: recall
 Q: What is montage?
 A: Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
-Choices: Wide shots establish setting, close-ups show emotion. ; Recreating everyday sounds in a studio for film.
+Choices: Major studios owned production, distribution and theaters until the 1948 Paramount decision. ; The idea that a director is the primary author of a film, as with Hitchcock.
 Why: Juxtaposition makes new meaning. Overuse can feel manipulative.
 
 Type: recall
 Q: What does a wide shot versus close-up do?
 A: Wide shots establish setting, close-ups show emotion.
-Choices: It allowed realistic impossible scenes, from Jurassic Park in 1993. ; Netflix and others offered on-demand content, shifting from channels to subscriptions.
+Choices: Microtransactions, mostly from a small share of heavy spenders (whales). ; Netflix and others offered on-demand content, shifting from channels to subscriptions.
 Why: Shot size controls intimacy. Constant close-ups feel claustrophobic.
 
 Type: recall
 Q: What was the studio system?
 A: Major studios owned production, distribution and theaters until the 1948 Paramount decision.
-Choices: Jaws in 1975 and Star Wars in 1977. ; Recreating everyday sounds in a studio for film.
+Choices: Wide shots establish setting, close-ups show emotion. ; It allowed realistic impossible scenes, from Jurassic Park in 1993.
 Why: Vertical integration controlled the market. Antitrust forced separation.
 
 Type: recall
 Q: What changed with The Jazz Singer?
 A: The 1927 film popularized synchronized sound, ending the silent era.
-Choices: Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand. ; It ignores inflation, marketing costs and theaters' share of revenue.
+Choices: Editing technique combining shots to compress time or create meaning, developed by Eisenstein. ; Razor and blades: hardware sold cheaply, games make profit.
 Why: Studios converted theaters quickly. Many silent stars faded.
 
 Type: recall
 Q: What started the summer blockbuster?
 A: Jaws in 1975 and Star Wars in 1977.
-Choices: It ignores inflation, marketing costs and theaters' share of revenue. ; Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand.
+Choices: Wide shots establish setting, close-ups show emotion. ; Major studios owned production, distribution and theaters until the 1948 Paramount decision.
 Why: Wide release and marketing created events. Studios became reliant on big franchises.
 
 Type: explain

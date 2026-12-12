@@ -43,52 +43,52 @@ Jordan: Black, white and green stripes with a red triangle and white star.
 Type: short
 Q: Which countrie fits this description: First Black republic, independent from France in 1804.
 A: Haiti
-Choices: The Gambia ; Saint Kitts and Nevis
+Choices: Ireland ; Kosovo
 
 Type: short
 Q: Which countrie fits this description: Blue, white and blue stripes with five blue stars
 A: Honduras
-Choices: Angola ; Taiwan
+Choices: Bangladesh ; Nepal
 
 Type: short
 Q: Which countrie fits this description: Landlocked, with Lake Balaton and the Danube through Budapest.
 A: Hungary
-Choices: Syria ; Maldives
+Choices: Zimbabwe ; Tuvalu
 
 Type: short
 Q: Which countrie fits this description: Saffron, white and green stripes with a blue wheel (Ashoka Chakra)
 A: India
-Choices: Georgia ; Palau
+Choices: Indonesia ; Switzerland
 
 Type: short
 Q: Which countrie fits this description: World's largest archipelago with over 17,000 islands and the largest Muslim population.
 A: Indonesia
-Choices: China ; Andorra
+Choices: Iraq ; Haiti
 
 Type: short
 Q: Which countrie fits this description: Ancient Mesopotamia between the Tigris and Euphrates, "cradle of civilization."
 A: Iraq
-Choices: Pakistan ; South Korea
+Choices: Iran ; China
 
 Type: short
 Q: Which countrie fits this description: "The Emerald Isle", a European tech and pharma hub.
 A: Ireland
-Choices: Ecuador ; France
+Choices: Spain ; Niger
 
 Type: short
 Q: Which countrie fits this description: Contains the Dead Sea, the lowest point on land, its capital's status is disputed.
 A: Israel
-Choices: Somalia ; Afghanistan
+Choices: Antigua and Barbuda ; Ireland
 
 Type: short
 Q: Which countrie fits this description: Gold diagonal cross with green and black triangles
 A: Jamaica
-Choices: Bangladesh ; Saint Vincent and the Grenadines
+Choices: Spain ; Pakistan
 
 Type: short
 Q: Which countrie fits this description: Island nation of four main islands, Tokyo is the world's largest metro area.
 A: Japan
-Choices: Guinea-Bissau ; Guinea
+Choices: Antigua and Barbuda ; Togo
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Haiti, Honduras, Hungary, Iceland).

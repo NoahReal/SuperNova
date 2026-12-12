@@ -31,42 +31,42 @@ Ho Chi Minh: Led Vietnam's independence struggle.
 Type: short
 Q: Which historical figure fits this description: Glasnost and perestroika ended the Cold War.
 A: Mikhail Gorbachev
-Choices: Akbar the Great ; Galileo Galilei
+Choices: Harriet Tubman ; Martin Luther King Jr.
 
 Type: short
 Q: Which historical figure fits this description: "Iron Lady", first female UK PM.
 A: Margaret Thatcher
-Choices: Hammurabi ; Louis Riel
+Choices: Queen Victoria ; Vladimir Lenin
 
 Type: short
 Q: Which historical figure fits this description: Pushed the end of the Cold War.
 A: Ronald Reagan
-Choices: Abraham Lincoln ; Elizabeth I
+Choices: Isaac Newton ; Martin Luther King Jr.
 
 Type: short
 Q: Which historical figure fits this description: Opened China's economy.
 A: Deng Xiaoping
-Choices: Mao Zedong ; Martin Luther King Jr.
+Choices: Confucius ; Frederick Douglass
 
 Type: short
 Q: Which historical figure fits this description: India's only female PM, assassinated.
 A: Indira Gandhi
-Choices: Vladimir Lenin ; Muhammad
+Choices: Kwame Nkrumah ; Constantine the Great
 
 Type: short
 Q: Which historical figure fits this description: One of the world's first female heads of government.
 A: Golda Meir
-Choices: Siddhartha Gautama (the Buddha) ; Pericles
+Choices: Saladin ; Muhammad
 
 Type: short
 Q: Which historical figure fits this description: Ruled communist Cuba for nearly 50 years.
 A: Fidel Castro
-Choices: Leonardo da Vinci ; Frederick Douglass
+Choices: Genghis Khan ; Johannes Gutenberg
 
 Type: short
 Q: Which historical figure fits this description: Led Vietnam's independence struggle.
 A: Ho Chi Minh
-Choices: Saladin ; Fidel Castro
+Choices: Siddhartha Gautama (the Buddha) ; Simón Bolívar
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mikhail Gorbachev, Margaret Thatcher, Ronald Reagan, Deng Xiaoping).

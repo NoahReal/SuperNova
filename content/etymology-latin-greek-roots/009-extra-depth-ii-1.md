@@ -68,49 +68,49 @@ scope: Using hear.
 Type: short
 Q: What does the root bio mean?
 A: Life.
-Choices: One. ; To send.
+Choices: To see. ; Time.
 Why: Biology means study of life. Using water.
 
 Type: short
 Q: What does geo mean?
 A: Earth.
-Choices: To break. ; To turn.
+Choices: To write. ; Child.
 Why: Geology studies Earth. Using sky.
 
 Type: short
 Q: What does hydro mean?
 A: Water.
-Choices: Again or back. ; Large.
+Choices: Over or excessive. ; Under.
 Why: Hydroelectric uses water. Using air.
 
 Type: short
 Q: What does aero mean?
 A: Air.
-Choices: Many. ; To believe.
+Choices: Life. ; To look or see.
 Why: Aeroplane flies in air. Using earth.
 
 Type: short
 Q: What does photo mean?
 A: Light.
-Choices: Under or below. ; Again or back.
+Choices: Water. ; To lead.
 Why: Photograph means light writing. Using sound.
 
 Type: short
 Q: What does phon mean?
 A: Sound.
-Choices: To carry. ; To see.
+Choices: To throw. ; To look.
 Why: Telephone means far sound. Using light.
 
 Type: short
 Q: What does graph mean?
 A: To write.
-Choices: To throw. ; To believe.
+Choices: Earth. ; To see.
 Why: Autograph is self writing. Using draw only.
 
 Type: short
 Q: What does scope mean?
 A: To look or see.
-Choices: Child. ; Life.
+Choices: To carry. ; Against.
 Why: Telescope looks far. Using hear.
 
 Type: explain

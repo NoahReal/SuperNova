@@ -31,42 +31,42 @@ Florence: Birthplace of the Renaissance.
 Type: short
 Q: Which citie fits this description: Swedish capital built on 14 islands.
 A: Stockholm
-Choices: Berlin ; Dublin
+Choices: Vienna ; Kyiv
 
 Type: short
 Q: Which citie fits this description: Norwegian capital at the head of a fjord.
 A: Oslo
-Choices: Seville ; Budapest
+Choices: London ; Belgrade
 
 Type: short
 Q: Which citie fits this description: Finnish capital on the Baltic Sea.
 A: Helsinki
-Choices: Berlin ; Vienna
+Choices: Moscow ; Rome
 
 Type: short
 Q: Which citie fits this description: World's northernmost capital of a sovereign state.
 A: Reykjavík
-Choices: Paris ; Geneva
+Choices: London ; Paris
 
 Type: short
 Q: Which citie fits this description: Catalan capital with Gaudí's Sagrada Família.
 A: Barcelona
-Choices: Rome ; Stockholm
+Choices: Nice ; Amsterdam
 
 Type: short
 Q: Which citie fits this description: Italy's fashion and finance capital.
 A: Milan
-Choices: Glasgow ; Istanbul
+Choices: Paris ; Athens
 
 Type: short
 Q: Which citie fits this description: City of canals built on 118 islands in a lagoon.
 A: Venice
-Choices: Rome ; London
+Choices: Paris ; Stockholm
 
 Type: short
 Q: Which citie fits this description: Birthplace of the Renaissance.
 A: Florence
-Choices: The Hague ; Warsaw
+Choices: Rome ; Kyiv
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stockholm, Oslo, Helsinki, Reykjavík).

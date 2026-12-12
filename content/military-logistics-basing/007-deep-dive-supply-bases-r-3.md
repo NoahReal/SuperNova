@@ -53,31 +53,31 @@ Ammunition stockpiles: Rebuilding takes years.
 Type: short
 Q: What is conscription?
 A: Compulsory military service.
-Choices: They provide navigation, communication and reconnaissance. ; Consumption can far exceed peacetime production.
+Choices: Consumption can far exceed peacetime production. ; They provide navigation, communication and reconnaissance.
 Why: It supplies large forces. It's politically controversial.
 
 Type: recall
 Q: What does NATO's Article 5 say?
 A: An attack on one member is an attack on all.
-Choices: A carrier, escort cruisers and destroyers, submarines and supply ships. ; Part-time forces that can be called up in emergencies.
+Choices: An agreement setting legal rules for troops stationed abroad. ; To project power, deter rivals and reassure allies.
 Why: It was invoked once, after 9/11. Credibility depends on will.
 
 Type: recall
 Q: What is deterrence by denial?
 A: Convincing an adversary an attack won't succeed.
-Choices: Supply systems depend on networks that can be disrupted. ; A small base close to the front for supply and operations.
+Choices: Vehicles, aircraft and generators consume vast amounts. ; An agreement setting legal rules for troops stationed abroad.
 Why: It relies on defence. Costly to maintain.
 
 Type: recall
 Q: What did the US industrial buildup do in WWII?
 A: It out-produced the Axis in ships, planes and tanks.
-Choices: Convincing an adversary an attack won't succeed. ; A small base close to the front for supply and operations.
+Choices: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade. ; A small base close to the front for supply and operations.
 Why: Production was decisive. It reshaped the US economy.
 
 Type: recall
 Q: Why was the Berlin Airlift significant?
 A: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade.
-Choices: It out-produced the Axis in ships, planes and tanks. ; To project power, deter rivals and reassure allies.
+Choices: Supply systems depend on networks that can be disrupted. ; A large share of personnel and equipment is needed to support combat forces.
 Why: It avoided war. It was enormously costly.
 
 Type: short

@@ -59,43 +59,43 @@ Elision: Not before aspirated h.
 Type: short
 Q: What does il faut mean?
 A: It is necessary, or one must.
-Choices: Tu as raison, using avoir. ; To faint.
+Choices: To be lucky. ; It means currently, not actually.
 Why: Il faut que takes the subjunctive. Impersonal and common.
 
 Type: recall
 Q: How is depuis used with the present tense?
 A: Il habite ici depuis deux ans means he has lived here for two years.
-Choices: Y replaces a place or à phrase, en replaces de plus a noun or quantity. ; To have a frog in your throat.
+Choices: A thousand leaves, a pastry with many layers. ; To cost an arm and a leg.
 Why: The action continues now. English needs present perfect.
 
 Type: recall
 Q: What do the pronouns y and en replace?
 A: Y replaces a place or à phrase, en replaces de plus a noun or quantity.
-Choices: To cost an arm and a leg. ; After the noun, except BAGS adjectives like beau and grand.
+Choices: Dropping a vowel before another, as l'ami. ; After the noun, except BAGS adjectives like beau and grand.
 Why: J'y vais, j'en veux. They go before the verb.
 
 Type: recall
 Q: What are partitive articles in French?
 A: Du, de la and des, meaning some.
-Choices: A thousand leaves, a pastry with many layers. ; To have a frog in your throat.
+Choices: To cost an arm and a leg. ; A thousand leaves, a pastry with many layers.
 Why: Je mange du pain. They become de after negation.
 
 Type: recall
 Q: Why does se lever take a reflexive pronoun?
 A: The subject acts on itself: je me lève.
-Choices: Y replaces a place or à phrase, en replaces de plus a noun or quantity. ; After the noun, except BAGS adjectives like beau and grand.
+Choices: To jump from one subject to another. ; Dropping a vowel before another, as l'ami.
 Why: Many daily routines are reflexive. Passé composé uses être.
 
 Type: recall
 Q: Where do most French adjectives go?
 A: After the noun, except BAGS adjectives like beau and grand.
-Choices: Dropping a vowel before another, as l'ami. ; To cost an arm and a leg.
+Choices: Dropping a vowel before another, as l'ami. ; The subject acts on itself: je me lève.
 Why: Meaning can change: un grand homme versus un homme grand. Placement affects meaning.
 
 Type: recall
 Q: What is elision in French?
 A: Dropping a vowel before another, as l'ami.
-Choices: To cost an arm and a leg. ; To jump from one subject to another.
+Choices: After the noun, except BAGS adjectives like beau and grand. ; To cost an arm and a leg.
 Why: Applies to le, la, je, ne. Not before aspirated h.
 
 Type: explain

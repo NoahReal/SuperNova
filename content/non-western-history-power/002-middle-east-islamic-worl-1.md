@@ -44,13 +44,13 @@ Oil and the modern Middle East: Oil wealth can entrench authoritarian rule (rent
 Type: recall
 Q: How did the Islamic caliphates expand so fast in the 7th century?
 A: Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples.
-Choices: The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military. ; Huge reserves gave rulers revenue independent of taxation and made the region a strategic prize.
+Choices: The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military. ; A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine.
 Why: Conquered populations often paid taxes rather than being forced to convert. Succession disputes caused the Sunni-Shia split.
 
 Type: recall
 Q: What was the Abbasid House of Wisdom?
 A: A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine.
-Choices: The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military. ; Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples.
+Choices: Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples. ; Huge reserves gave rulers revenue independent of taxation and made the region a strategic prize.
 Why: Patronage and paper made knowledge cheap to copy and share. Its decline followed the Mongol sack of Baghdad in 1258.
 
 Type: recall
@@ -62,7 +62,7 @@ Why: Flexible local rule kept cost low while loyalty flowed to the sultan. Failu
 Type: recall
 Q: Why did oil reshape Middle East politics?
 A: Huge reserves gave rulers revenue independent of taxation and made the region a strategic prize.
-Choices: A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine. ; Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples.
+Choices: A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine. ; The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military.
 Why: Concessions to Western firms later gave way to nationalisation and OPEC. Oil wealth can entrench authoritarian rule (rentier state).
 
 Type: explain

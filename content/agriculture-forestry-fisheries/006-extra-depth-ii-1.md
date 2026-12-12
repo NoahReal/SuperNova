@@ -62,43 +62,43 @@ Cover crops: Replace harvest.
 Type: recall
 Q: Why rotate crops?
 A: It breaks pest cycles and restores soil nutrients.
-Choices: Growing plants in nutrient solution without soil. ; Controls production of dairy and poultry to stabilize prices.
+Choices: Protect soil and add nutrients between cash crops. ; The northern stock collapsed and was closed in 1992.
 Why: Legumes add nitrogen. Planting the same crop yearly.
 
 Type: recall
 Q: How do legumes add nitrogen?
 A: Root bacteria convert atmospheric nitrogen into usable forms.
-Choices: The northern stock collapsed and was closed in 1992. ; One whose genes were altered by engineering.
+Choices: Combining biological, cultural and limited chemical control. ; One whose genes were altered by engineering.
 Why: It reduces fertilizer need. Saying they absorb it from air directly.
 
 Type: short
 Q: What do N, P and K stand for in fertilizer?
 A: Nitrogen, phosphorus and potassium.
-Choices: Catching fish faster than stocks replenish. ; Delivering water slowly to plant roots.
+Choices: Heats milk to kill pathogens. ; Wind and water removing bare soil.
 Why: They are the main nutrients. Naming nickel.
 
 Type: recall
 Q: Why is topsoil valuable?
 A: It holds organic matter and nutrients for crops.
-Choices: Combining biological, cultural and limited chemical control. ; Weather and demand shocks with inelastic supply.
+Choices: Protect soil and add nutrients between cash crops. ; Growing plants in nutrient solution without soil.
 Why: It forms very slowly. Saying it renews in a year.
 
 Type: short
 Q: What causes soil erosion?
 A: Wind and water removing bare soil.
-Choices: Output per unit of land. ; Heats milk to kill pathogens.
+Choices: Agriculture, like cattle and soy. ; Wood from responsibly managed forests.
 Why: Cover crops reduce it. Saying only drought.
 
 Type: short
 Q: What is no-till farming?
 A: Planting without plowing to protect soil.
-Choices: Wood from responsibly managed forests. ; They extend seasons and control climate.
+Choices: It holds biodiversity and stores carbon. ; Output per unit of land.
 Why: It keeps carbon and moisture. Saying more plowing.
 
 Type: recall
 Q: What do cover crops do?
 A: Protect soil and add nutrients between cash crops.
-Choices: Feed needed per unit of weight gain. ; Vigour and uniformity but must be repurchased.
+Choices: Disease or pests can wipe out a uniform crop. ; Growing plants in nutrient solution without soil.
 Why: They reduce erosion. Replace harvest.
 
 Type: explain

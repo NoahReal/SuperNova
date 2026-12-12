@@ -29,37 +29,37 @@ Lululemon: Athleisure trend.
 Type: short
 Q: Which fashion fits this description: Intellectual "ugly chic."
 A: Miuccia Prada
-Choices: Louis Vuitton ; Roots
+Choices: Met Gala ; Roots
 
 Type: short
 Q: Which fashion fits this description: 1983–2019 at Chanel
 A: Karl Lagerfeld
-Choices: Virgil Abloh ; Louis Vuitton
+Choices: Calvin Klein ; Giorgio Armani
 
 Type: short
 Q: Which fashion fits this description: Off-White, Louis Vuitton menswear, streetwear meets luxury.
 A: Virgil Abloh
-Choices: Louis Vuitton ; Supreme
+Choices: Louis Vuitton ; Charles Frederick Worth
 
 Type: short
 Q: Which fashion fits this description: Skate brand that became a streetwear icon.
 A: Supreme
-Choices: Lululemon ; Canada Goose
+Choices: Zara (Inditex) ; Coco Chanel
 
 Type: short
 Q: Which fashion fits this description: Fast-fashion pioneer.
 A: Zara (Inditex)
-Choices: H&M, Shein, Uniqlo ; Roots
+Choices: Gianni Versace ; Charles Frederick Worth
 
 Type: short
 Q: Which fashion fits this description: Global mass-market and ultra-fast fashion.
 A: H&M, Shein, Uniqlo
-Choices: Yves Saint Laurent ; Christian Dior
+Choices: Calvin Klein ; Roots
 
 Type: short
 Q: Which fashion fits this description: Athleisure trend.
 A: Lululemon
-Choices: Supreme ; Christian Dior
+Choices: H&M, Shein, Uniqlo ; Miuccia Prada
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Miuccia Prada, Karl Lagerfeld, Virgil Abloh, Supreme).

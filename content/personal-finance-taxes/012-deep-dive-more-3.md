@@ -59,37 +59,37 @@ Filing taxes: Using December.
 Type: recall
 Q: What is rebalancing?
 A: Adjusting a portfolio back to target mix.
-Choices: It replaces income if you cannot work. ; Pays a benefit if you die within a set term.
+Choices: About 50% needs, 30% wants and 20% savings and debt. ; A Canadian registered education savings plan with government grants.
 Why: It controls risk. Chasing winners.
 
 Type: short
 Q: What drives long-run returns most?
 A: The mix of asset classes.
-Choices: Investing fixed amounts regularly. ; Saving before spending.
+Choices: They compound against returns. ; More time lets compounding work.
 Why: It matters more than stock picking. Picking single stocks.
 
 Type: recall
 Q: How does a deduction differ from a credit?
 A: A deduction lowers taxable income, a credit lowers tax owed.
-Choices: Half of the gain is generally taxable. ; A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
+Choices: A loan whose interest changes with market rates. ; A loan whose rate stays constant for the term.
 Why: Credits are usually more valuable. Treating them alike.
 
 Type: recall
 Q: What is a progressive tax?
 A: A system with rising rates on higher income slices.
-Choices: A deduction lowers taxable income, a credit lowers tax owed. ; A loan whose rate stays constant for the term.
+Choices: A loan whose interest changes with market rates. ; The share of available credit you use.
 Why: It scales with income. Taxing all income at the top rate.
 
 Type: recall
 Q: How are capital gains taxed in Canada?
 A: Half of the gain is generally taxable.
-Choices: A system with rising rates on higher income slices. ; About 50% needs, 30% wants and 20% savings and debt.
+Choices: A system with rising rates on higher income slices. ; A Canadian registered education savings plan with government grants.
 Why: It lowers the effective rate. Taxing all.
 
 Type: recall
 Q: What is the dividend tax credit?
 A: A credit reducing tax on eligible Canadian dividends.
-Choices: A loan whose interest changes with market rates. ; It replaces income if you cannot work.
+Choices: About 50% needs, 30% wants and 20% savings and debt. ; It lowers the loan and interest cost.
 Why: It offsets corporate tax. Taxing dividends fully.
 
 Type: short

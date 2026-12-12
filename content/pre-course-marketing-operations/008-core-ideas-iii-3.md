@@ -57,37 +57,37 @@ Forecasting: Treating it as certain.
 Type: short
 Q: What are the four operations performance objectives?
 A: Cost, quality, speed and flexibility.
-Choices: Reducing defects through data-driven process control. ; Misleading claims of environmental benefit.
+Choices: Reducing defects through data-driven process control. ; Receiving inputs only as needed.
 Why: Trade-offs exist. Maximizing all.
 
 Type: short
 Q: What is lean operations?
 A: Eliminating waste and maximizing value.
-Choices: Cost, quality, speed and flexibility. ; Reducing defects through data-driven process control.
+Choices: Intangibility, inseparability, variability and perishability. ; It guides capacity, staffing and inventory.
 Why: Toyota pioneered it. Cutting jobs only.
 
 Type: short
 Q: What is just-in-time?
 A: Receiving inputs only as needed.
-Choices: It guides capacity, staffing and inventory. ; Misleading claims of environmental benefit.
+Choices: Cost, quality, speed and flexibility. ; Protects, informs and promotes the product.
 Why: It cuts inventory. Ignoring supply risk.
 
 Type: short
 Q: What does Six Sigma target?
 A: Reducing defects through data-driven process control.
-Choices: It guides capacity, staffing and inventory. ; Receiving inputs only as needed.
+Choices: Receiving inputs only as needed. ; Setting price from perceived customer value.
 Why: It improves quality. Treating it as cost cutting.
 
 Type: recall
 Q: What is a job shop versus mass production?
 A: A job shop makes custom items in small volume, mass production makes standard items in large volume.
-Choices: Fewer buyers, larger purchases and rational committees. ; The name, symbols and associations that distinguish a seller.
+Choices: The name, symbols and associations that distinguish a seller. ; Fewer buyers, larger purchases and rational committees.
 Why: Choice depends on demand. Mixing flexibility and volume.
 
 Type: short
 Q: Why does forecasting matter?
 A: It guides capacity, staffing and inventory.
-Choices: Eliminating waste and maximizing value. ; Misleading claims of environmental benefit.
+Choices: Receiving inputs only as needed. ; Setting price from perceived customer value.
 Why: Errors cause stock-outs or waste. Treating it as certain.
 
 Type: explain

@@ -50,19 +50,19 @@ Why: Value = principal times (1 + rate) to the power of years. Inflation and fee
 Type: recall
 Q: How do you estimate how long money takes to double?
 A: Divide 72 by the annual percentage return.
-Choices: Fees compound against you, and most managers fail to beat the market after costs. ; Assets that do not move together reduce portfolio risk without lowering expected return as much.
+Choices: Fees compound against you, and most managers fail to beat the market after costs. ; Interest earns interest, so growth accelerates exponentially.
 Why: It approximates ln(2) over the rate for typical returns. It works best for 6-10% and is less accurate at extremes.
 
 Type: recall
 Q: Why do investors spread money across assets?
 A: Assets that do not move together reduce portfolio risk without lowering expected return as much.
-Choices: Interest earns interest, so growth accelerates exponentially. ; Divide 72 by the annual percentage return.
+Choices: Divide 72 by the annual percentage return. ; Interest earns interest, so growth accelerates exponentially.
 Why: Uncorrelated risks partly cancel. In a crash correlations rise, so diversification helps less than hoped.
 
 Type: recall
 Q: Why do low-cost index funds beat most active managers?
 A: Fees compound against you, and most managers fail to beat the market after costs.
-Choices: Interest earns interest, so growth accelerates exponentially. ; Divide 72 by the annual percentage return.
+Choices: Assets that do not move together reduce portfolio risk without lowering expected return as much. ; Interest earns interest, so growth accelerates exponentially.
 Why: Markets are competitive, so excess returns are hard to keep. Index funds follow the market down too and hold no downside protection.
 
 Type: explain

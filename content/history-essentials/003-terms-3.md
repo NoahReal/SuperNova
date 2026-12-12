@@ -27,32 +27,32 @@ Truth and Reconciliation Commission: Canadian inquiry (2008-2015) into residenti
 Type: short
 Q: Which term fits this description: Deliberate destruction of a national, ethnic, racial or religious group.
 A: Genocide
-Choices: Imperialism ; Constitutional monarchy
+Choices: Fascism ; Primary source
 
 Type: short
 Q: Which term fits this description: A document or object from the time being studied.
 A: Primary source
-Choices: Columbian Exchange ; Absolute monarchy
+Choices: Iron Curtain ; Colonialism
 
 Type: short
 Q: Which term fits this description: Transfer of plants, animals and diseases between the Americas and Afro-Eurasia after 1492.
 A: Columbian Exchange
-Choices: Silk Road ; Primary source
+Choices: Silk Road ; Fascism
 
 Type: short
 Q: Which term fits this description: Trade routes linking China to the Mediterranean.
 A: Silk Road
-Choices: Truth and Reconciliation Commission ; Republic
+Choices: Iron Curtain ; Cold War
 
 Type: short
 Q: Which term fits this description: Government-funded church-run schools that forcibly assimilated Indigenous children in Canada (1870s-1997), a source of lasting harm.
 A: Residential schools
-Choices: Cold War ; Absolute monarchy
+Choices: Iron Curtain ; Fascism
 
 Type: short
 Q: Which term fits this description: Canadian inquiry (2008-2015) into residential schools with 94 Calls to Action.
 A: Truth and Reconciliation Commission
-Choices: Genocide ; Cold War
+Choices: Absolute monarchy ; Silk Road
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Genocide, Primary source, Columbian Exchange, Silk Road).

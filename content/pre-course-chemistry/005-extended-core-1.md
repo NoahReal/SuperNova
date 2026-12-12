@@ -68,49 +68,49 @@ Mass number: Adding electrons.
 Type: short
 Q: What are the three common states of matter?
 A: Solid, liquid and gas.
-Choices: Their valence shells are full. ; They determine bonding behaviour.
+Choices: Lower melting points and poor conductivity. ; Oxidation.
 Why: Particles move differently in each. Forgetting plasma.
 
 Type: recall
 Q: What is an element?
 A: A pure substance of one type of atom.
-Choices: Formation of new substances, such as gas, colour change or precipitate. ; Similar chemical properties from the same valence count.
+Choices: It starts at absolute zero, so ratios work. ; Similar chemical properties from the same valence count.
 Why: The periodic table lists them. Mixing with compound.
 
 Type: recall
 Q: What is a compound?
 A: A substance of two or more elements chemically bonded.
-Choices: High melting points and conduct when dissolved or molten. ; A solution that resists changes in pH.
+Choices: A lattice of ions in a sea of delocalized electrons. ; Actual yield divided by theoretical yield times 100.
 Why: Water is one. Calling a mixture a compound.
 
 Type: recall
 Q: How does a mixture differ from a compound?
 A: Components are not chemically bonded and can be separated physically.
-Choices: To protect eyes from splashes and fragments. ; A substance that accepts protons or releases hydroxide ions.
+Choices: A substance reacts with oxygen releasing heat and light. ; An acid and base reacting to form salt and water.
 Why: Air is a mixture. Thinking it has fixed ratios.
 
 Type: recall
 Q: What is a physical change?
 A: A change in form without a new substance.
-Choices: Splitting a heavy nucleus into smaller ones releasing energy. ; A substance that accepts protons or releases hydroxide ions.
+Choices: Polar substances dissolve polar ones, nonpolar dissolve nonpolar. ; The concentration of an unknown by reaction with a known solution.
 Why: Melting ice is one. Calling all change chemical.
 
 Type: recall
 Q: What signals a chemical change?
 A: Formation of new substances, such as gas, colour change or precipitate.
-Choices: The ratio of products to reactants at equilibrium. ; An acid and base reacting to form salt and water.
+Choices: A change in form without a new substance. ; A substance that releases hydrogen ions in water.
 Why: Bonds are broken and formed. Equating it with melting.
 
 Type: short
 Q: What does atomic number tell you?
 A: The number of protons.
-Choices: Lower melting points and poor conductivity. ; Concentration, temperature, surface area and catalysts.
+Choices: C1V1 equals C2V2. ; Heat change at constant pressure.
 Why: It defines the element. Using mass.
 
 Type: short
 Q: What is mass number?
 A: Protons plus neutrons.
-Choices: Solid, liquid and gas. ; Lower melting points and poor conductivity.
+Choices: They determine bonding behaviour. ; Oxidation.
 Why: It identifies isotopes. Adding electrons.
 
 Type: explain

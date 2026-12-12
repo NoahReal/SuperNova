@@ -59,43 +59,43 @@ Hedging: Speculate.
 Type: short
 Q: What is a real option?
 A: Flexibility to expand, delay or abandon.
-Choices: Amplifies gains and losses. ; A defence making hostile takeovers costly.
+Choices: Dividends as a share of earnings. ; Tax savings from deductible interest.
 Why: It adds value. Ignored.
 
 Type: short
 Q: What is sensitivity analysis?
 A: Testing how outputs change with inputs.
-Choices: Sensitivity to market movements. ; Prices and sells new securities.
+Choices: The discount rate making NPV zero. ; Possible trouble.
 Why: It shows risk. Certain.
 
 Type: recall
 Q: What is a hurdle rate?
 A: The minimum required return on a project.
-Choices: Capital structure does not affect firm value. ; First sale of shares to the public.
+Choices: To return cash and raise per-share metrics. ; Firms balance debt's tax benefit against distress costs.
 Why: Often WACC. Maximum.
 
 Type: short
 Q: What is the agency problem?
 A: Managers' interests diverge from owners'.
-Choices: Prices and sells new securities. ; Tax savings from deductible interest.
+Choices: Prices and sells new securities. ; Possible trouble.
 Why: Governance addresses it. Taxes.
 
 Type: short
 Q: What is a poison pill?
 A: A defence making hostile takeovers costly.
-Choices: Extra paid for controlling stake. ; Sensitivity to market movements.
+Choices: Possible trouble. ; Equity value plus debt minus cash.
 Why: It dilutes the bidder. Merger.
 
 Type: recall
 Q: What is a leveraged buyout?
 A: Acquiring a firm using mostly debt secured by its assets.
-Choices: First sale of shares to the public. ; Lenders have priority and interest is tax deductible.
+Choices: Present value of cash inflows minus outflows. ; Cost of equity as risk-free rate plus beta times market premium.
 Why: Private equity uses it. Equity only.
 
 Type: recall
 Q: Why hedge currency risk?
 A: To reduce the effect of exchange rate swings.
-Choices: Days to turn inventory into cash received. ; Value created beyond the sum of merged firms.
+Choices: Valuing using prices paid in past deals. ; Value of cash flows beyond the forecast period.
 Why: It stabilizes cash flows. Speculate.
 
 Type: explain

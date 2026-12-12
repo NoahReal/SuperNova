@@ -69,49 +69,49 @@ Vitamin D: Assuming food covers it fully.
 Type: recall
 Q: How do you reduce skin cancer risk?
 A: Limit sun exposure, wear sunscreen and protective clothing.
-Choices: Habits that support good sleep, such as consistent times and limiting screens. ; They add energy without nutrients and raise risk of obesity and diabetes.
+Choices: Comparison to edited images can harm self-esteem. ; Serving size, calories, and levels of sugar, sodium and fat.
 Why: UV damage accumulates. Using sunscreen only at the beach.
 
 Type: recall
 Q: What is the first step in an emergency?
 A: Check that the scene is safe, then call for help.
-Choices: It maintains muscle and bone and improves metabolism. ; When enough people are immune that spread is limited, protecting others.
+Choices: Persistent worry with physical signs like a racing heart. ; Vitamins and minerals needed in small amounts.
 Why: Safety protects rescuers. Rushing in without checking.
 
 Type: recall
 Q: What does CPR do?
 A: Circulates blood by chest compressions when the heart has stopped.
-Choices: It maintains muscle and bone and improves metabolism. ; It detects problems early and tracks risk factors.
+Choices: A state of complete physical, mental and social wellbeing, not merely absence of disease. ; Vitamins and minerals needed in small amounts.
 Why: It keeps the brain alive until help arrives. Waiting for training to act.
 
 Type: recall
 Q: What is the response to a choking adult?
 A: Encourage coughing, then give back blows and abdominal thrusts.
-Choices: Through contact, droplets, contaminated food or water, or vectors. ; No, they are serious mental health conditions needing professional care.
+Choices: Weight divided by height squared, a rough screening measure. ; It affects judgement, harms organs and can cause dependence.
 Why: Quick action prevents death. Slapping the back of someone who can cough.
 
 Type: recall
 Q: How do you treat a minor burn?
 A: Cool it with running water for about 20 minutes.
-Choices: Weight divided by height squared, a rough screening measure. ; Limit sun exposure, wear sunscreen and protective clothing.
+Choices: Cardio endurance, strength, flexibility and body composition. ; The immune system overreacts to a harmless substance.
 Why: It reduces damage. Applying ice or butter.
 
 Type: recall
 Q: What should you check on a food label?
 A: Serving size, calories, and levels of sugar, sodium and fat.
-Choices: It builds and repairs tissue and makes enzymes. ; Systolic is pressure when the heart beats, diastolic is pressure between beats.
+Choices: Persistent low mood, loss of interest, and changes in sleep or appetite. ; It maintains muscle and bone and improves metabolism.
 Why: It supports informed choices. Ignoring serving size.
 
 Type: recall
 Q: Why does the body need protein?
 A: It builds and repairs tissue and makes enzymes.
-Choices: They train the immune system to recognize a pathogen without causing the disease. ; It affects judgement, harms organs and can cause dependence.
+Choices: It detects problems early and tracks risk factors. ; A state of complete physical, mental and social wellbeing, not merely absence of disease.
 Why: It comes from meat, dairy, beans and nuts. Thinking more is always better.
 
 Type: recall
 Q: Why is vitamin D important?
 A: It supports bone health and immune function.
-Choices: Persistent low mood, loss of interest, and changes in sleep or appetite. ; They reduce the risk of sexually transmitted infections and pregnancy.
+Choices: A state of complete physical, mental and social wellbeing, not merely absence of disease. ; They reduce the risk of sexually transmitted infections and pregnancy.
 Why: Canadian winters limit sun-based supply. Assuming food covers it fully.
 
 Type: explain

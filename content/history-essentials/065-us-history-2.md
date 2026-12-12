@@ -29,22 +29,22 @@ California Gold Rush: Rapid settlement of the West.
 Type: short
 Q: Which us history fits this description: British surrender with French help.
 A: Yorktown
-Choices: French and Indian War ; Transcontinental Railroad
+Choices: Boston Tea Party ; Civil War
 
 Type: short
 Q: Which us history fits this description: Philadelphia Convention, Bill of Rights added in 1791.
 A: US Constitution written
-Choices: Jamestown founded ; Declaration of Independence
+Choices: Prohibition ; Civil Rights Act
 
 Type: short
 Q: Which us history fits this description: Doubled the country's size, bought from Napoleon.
 A: Louisiana Purchase
-Choices: Civil Rights Act ; Salem witch trials
+Choices: Boston Tea Party ; January 6 Capitol attack
 
 Type: short
 Q: Which us history fits this description: Mapped the West to the Pacific.
 A: Lewis and Clark Expedition
-Choices: Reconstruction ; Salem witch trials
+Choices: Ellis Island ; Montgomery Bus Boycott
 
 Type: recall
 Q: Which us history fits this description: Forced removal of the Cherokee and others.
@@ -53,12 +53,12 @@ A: Indian Removal and the Trail of Tears
 Type: short
 Q: Which us history fits this description: US gained California and the Southwest.
 A: Mexican-American War
-Choices: Ellis Island ; Financial crisis and Obama elected
+Choices: Civil War ; Lexington and Concord
 
 Type: short
 Q: Which us history fits this description: Rapid settlement of the West.
 A: California Gold Rush
-Choices: Jamestown founded ; Stock market crash
+Choices: Dred Scott decision ; Civil Rights Act
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yorktown, US Constitution written, Louisiana Purchase, Lewis and Clark Expedition).

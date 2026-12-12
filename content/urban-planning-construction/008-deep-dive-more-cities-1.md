@@ -56,37 +56,37 @@ Green space: Maintenance.
 Type: short
 Q: What does zoning do?
 A: Regulates land use.
-Choices: They foster community. ; Permeable surfaces and retention areas.
+Choices: Permeable surfaces and retention areas. ; Zoning, costs and approval delays.
 Why: Separates uses. Limits housing supply.
 
 Type: recall
 Q: Why does density matter for transit?
 A: More riders per stop make transit viable.
-Choices: Uses data and sensors to manage services. ; Cities are warmer due to heat-absorbing surfaces.
+Choices: Daily needs within a short walk or bike. ; Cities are warmer due to heat-absorbing surfaces.
 Why: Supports walking. Opposition.
 
 Type: short
 Q: What is TOD?
 A: Dense mixed-use development near transit.
-Choices: Widening roads attracts more traffic. ; Permeable surfaces and retention areas.
+Choices: Previously used, often contaminated land. ; Building parts in a factory.
 Why: Reduces car use. Affordability.
 
 Type: short
 Q: What is induced demand?
 A: Widening roads attracts more traffic.
-Choices: Health, cooling and community. ; Regulates land use.
+Choices: Low-density outward growth. ; Labour, materials and regulation.
 Why: Congestion returns. Alternatives help.
 
 Type: recall
 Q: What is gentrification?
 A: Wealthier residents move into poorer areas, raising costs.
-Choices: More riders per stop make transit viable. ; Uses data and sensors to manage services.
+Choices: More riders per stop make transit viable. ; Daily needs within a short walk or bike.
 Why: Displacement. Investment.
 
 Type: short
 Q: Why do parks matter?
 A: Health, cooling and community.
-Choices: They foster community. ; Previously used, often contaminated land.
+Choices: Regulates land use. ; Permeable surfaces and retention areas.
 Why: Equity of access. Maintenance.
 
 Type: explain

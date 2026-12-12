@@ -65,49 +65,49 @@ Queen's Indian Defence: It can be drawish and White keeps small edge.
 Type: recall
 Q: What are the first five moves of the Scandinavian Defence and what is the main idea?
 A: 1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 c6
-Choices: 1.f4 d5 2.Nf3 Nf6 3.e3 g6 4.Be2 Bg7 5.O-O O-O ; 1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 c5
+Choices: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 ; 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O
 Why: Challenge e4 immediately and recapture with the queen. Simple plans and minimal theory. The queen gets chased, so White gains time in development.
 
 Type: recall
 Q: What are the first five moves of the Pirc Defence and what is the main idea?
 A: 1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.Be2 O-O
-Choices: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6 ; 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5
+Choices: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 ; 1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 Nf6
 Why: Let White build a big centre then attack it with pieces. A flexible hypermodern setup. White takes space and can launch an attack, so Black needs accurate counterplay.
 
 Type: recall
 Q: What are the first five moves of the Alekhine's Defence and what is the main idea?
 A: 1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.Nf3 Bg4 5.Be2 e6
-Choices: 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 ; 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.e3 O-O 5.Bd3 d5
+Choices: 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 ; 1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.Be2 O-O
 Why: Lure White's pawns forward and attack them later. Provokes overextension. If White handles it well the extra space is a lasting edge.
 
 Type: recall
 Q: What are the first five moves of the Queen's Gambit Declined and what is the main idea?
 A: 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O
-Choices: 1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6 ; 1.e4 e5 2.Nf3 Nf6 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 d5
+Choices: 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5 ; 1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6
 Why: Decline the pawn and keep a solid pawn on d5. Very sound and classical. Black's light-squared bishop is often passive.
 
 Type: recall
 Q: What are the first five moves of the Queen's Gambit Accepted and what is the main idea?
 A: 1.d4 d5 2.c4 dxc4 3.Nf3 Nf6 4.e3 e6 5.Bxc4 c5
-Choices: 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7 ; 1.d4 f5 2.g3 Nf6 3.Bg2 g6 4.Nf3 Bg7 5.O-O O-O
+Choices: 1.Nf3 d5 2.c4 e6 3.g3 Nf6 4.Bg2 Be7 5.O-O O-O ; 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3 Ba5
 Why: Take the pawn and give it back to free the position. Black gets easy development and equal play. White gets central space and lead in development.
 
 Type: recall
 Q: What are the first five moves of the Slav Defence and what is the main idea?
 A: 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5
-Choices: 1.d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+ ; 1.Nf3 d5 2.c4 e6 3.g3 Nf6 4.Bg2 Be7 5.O-O O-O
+Choices: 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 ; 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5
 Why: Support d5 with ...c6 while keeping the bishop active. Solid, with the light-squared bishop outside the chain. White keeps some space edge, and Black can become passive.
 
 Type: recall
 Q: What are the first five moves of the Nimzo-Indian Defence and what is the main idea?
 A: 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.e3 O-O 5.Bd3 d5
-Choices: 1.d4 Nf6 2.c4 e6 3.g3 d5 4.Bg2 Be7 5.Nf3 O-O ; 1.e4 e5 2.f4 exf4 3.Nf3 g5 4.h4 g4 5.Ne5 Nf6
+Choices: 1.d4 d5 2.c4 dxc4 3.Nf3 Nf6 4.e3 e6 5.Bxc4 c5 ; 1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 c6
 Why: Pin the knight to prevent e4 and fight for the centre with pieces. Black can double White's pawns. White gets the bishop pair and a flexible centre.
 
 Type: recall
 Q: What are the first five moves of the Queen's Indian Defence and what is the main idea?
 A: 1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.g3 Ba6 5.b3 Bb4+
-Choices: 1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.Nf3 Bg4 5.Be2 e6 ; 1.d4 Nf6 2.c4 g6 3.Nc3 d5 4.cxd5 Nxd5 5.e4 Nxc3
+Choices: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 ; 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3 Ba5
 Why: Control e4 with a fianchettoed bishop. Solid, with a safe position. It can be drawish and White keeps small edge.
 
 Type: explain

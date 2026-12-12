@@ -62,31 +62,31 @@ Michelangelo: Crediting Raphael.
 Type: short
 Q: What is Lascaux known for?
 A: Prehistoric cave paintings in France.
-Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Elvis Presley.
+Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Dutch portraits and use of light.
 Why: They show early artistry. Placing them in Spain.
 
 Type: short
 Q: What marks ancient Egyptian art?
 A: Stylized figures and symbolic conventions.
-Choices: Drama, movement and strong contrast. ; Expressive brushwork like Starry Night.
+Choices: Elvis Presley. ; The Sistine Chapel ceiling.
 Why: It served religion. Calling it realistic.
 
 Type: short
 Q: What did classical Greek sculpture emphasize?
 A: Idealized proportion and balance.
-Choices: Strings. ; Dutch portraits and use of light.
+Choices: Art not depicting recognizable subjects. ; Elvis Presley.
 Why: It influenced Rome. Saying it was abstract.
 
 Type: recall
 Q: What defines Gothic cathedrals?
 A: Pointed arches, ribbed vaults and flying buttresses.
-Choices: It bridges Classical and Romantic, and he composed after losing hearing. ; The Mona Lisa and The Last Supper.
+Choices: Medieval, Renaissance, Baroque, Classical, Romantic, then modern. ; The Bronx, New York, in the 1970s.
 Why: They allow height and light. Calling it Romanesque.
 
 Type: short
 Q: What did Renaissance painters develop?
 A: Linear perspective and realism.
-Choices: Prehistoric cave paintings in France. ; The Sistine Chapel ceiling.
+Choices: Strings. ; Elvis Presley.
 Why: Humanism inspired it. Placing it in the 1700s.
 
 Type: recall
@@ -98,7 +98,7 @@ Why: He was a polymath. Crediting Michelangelo.
 Type: short
 Q: What did Michelangelo paint?
 A: The Sistine Chapel ceiling.
-Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Emotion and expression.
+Choices: Dutch portraits and use of light. ; Idealized proportion and balance.
 Why: He also sculpted David. Crediting Raphael.
 
 Type: explain

@@ -65,49 +65,49 @@ Louis St. Laurent: Trans-Canada Highway: Many policies span governments; this is
 Type: short
 Q: Which prime minister is linked to Bank of Canada (founded in 1934)?
 A: R. B. Bennett.
-Choices: Winnipeg General Strike, King-Byng affair ; John Diefenbaker.
+Choices: Jean Chrétien. ; John Turner.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to CBC precursor (created a public broadcaster in 1932)?
 A: R. B. Bennett.
-Choices: Pierre Trudeau. ; Joe Clark.
+Choices: Supreme Court of Canada, Secret ballot ; Louis St. Laurent.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Canadian Wheat Board (created in 1935)?
 A: R. B. Bennett.
-Choices: Mark Carney. ; Confederation, Canadian Pacific Railway
+Choices: Mark Carney. ; John Turner.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Bennett New Deal (1935 radio broadcasts promising reforms)?
 A: R. B. Bennett.
-Choices: Confederation, Canadian Pacific Railway ; Criminal Code, Bering Sea arbitration
+Choices: John Turner. ; Charles Tupper.
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Name two things R. B. Bennett is remembered for.
 A: Bank of Canada, CBC precursor
-Choices: Shortest term, Nova Scotia premier ; First World War leadership, Conscription
+Choices: John Diefenbaker. ; Newfoundland joins, NATO
 Why: Pick the two that fit best and repeat them. Remember the context as well as the headline.
 
 Type: short
 Q: Which prime minister is linked to Newfoundland joins (became the tenth province in 1949)?
 A: Louis St. Laurent.
-Choices: Shortest term, Nova Scotia premier ; R. B. Bennett.
+Choices: Shortest term, Nova Scotia premier ; Patronage appointments, Free trade debate
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to NATO (helped found the alliance in 1949)?
 A: Louis St. Laurent.
-Choices: John Abbott. ; Petro-Canada plan, Budget defeat
+Choices: Wilfrid Laurier. ; Civil Marriage Act, Kelowna Accord
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: short
 Q: Which prime minister is linked to Trans-Canada Highway (Act passed in 1949)?
 A: Louis St. Laurent.
-Choices: Jean Chrétien. ; John A. Macdonald.
+Choices: Wilfrid Laurier. ; Old age pensions, Unemployment insurance
 Why: Tie each achievement to one name and a decade. Many policies span governments, this is the leader most associated.
 
 Type: explain

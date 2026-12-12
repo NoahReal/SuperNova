@@ -69,49 +69,49 @@ Alcohol guidance: Saving drinks for one day.
 Type: recall
 Q: Why do vaccines need boosters?
 A: Immunity can wane or pathogens can change.
-Choices: It builds and repairs tissue and makes enzymes. ; It affects judgement, harms organs and can cause dependence.
+Choices: Limit sun exposure, wear sunscreen and protective clothing. ; Early detection allows earlier and often more successful treatment.
 Why: Boosters maintain protection. Assuming one dose is forever.
 
 Type: recall
 Q: What are components of fitness?
 A: Cardio endurance, strength, flexibility and body composition.
-Choices: Cool it with running water for about 20 minutes. ; They reduce the risk of sexually transmitted infections and pregnancy.
+Choices: Immunity can wane or pathogens can change. ; Heart disease, diabetes, cancer and respiratory disease.
 Why: Programs balance them. Training only one.
 
 Type: recall
 Q: Why warm up before exercise?
 A: It raises blood flow and reduces injury risk.
-Choices: Bacteria evolve to survive drugs, making infections harder to treat. ; Persistent low mood, loss of interest, and changes in sleep or appetite.
+Choices: It aids digestion, lowers cholesterol and supports gut health. ; The body cannot properly regulate blood glucose.
 Why: It prepares muscles. Stretching cold only.
 
 Type: short
 Q: What does RICE stand for in injury care?
 A: Rest, ice, compression and elevation.
-Choices: Light and stimulation can delay sleep. ; Epinephrine and emergency care.
+Choices: About 7 to 9 hours. ; Good setup reduces strain and injury.
 Why: It manages minor sprains. Using heat first.
 
 Type: recall
 Q: What should you do if someone talks of suicide?
 A: Take it seriously, listen, and connect them to crisis help or emergency services.
-Choices: Vitamins and minerals needed in small amounts. ; They add energy without nutrients and raise risk of obesity and diabetes.
+Choices: It removes and kills germs, reducing infection spread. ; The type linked to plaque in arteries, often called bad cholesterol.
 Why: Early support saves lives. Promising secrecy.
 
 Type: recall
 Q: Why have a regular checkup?
 A: It detects problems early and tracks risk factors.
-Choices: The body's response to demands, which can be helpful short-term and harmful if chronic. ; It affects judgement, harms organs and can cause dependence.
+Choices: The body cannot properly regulate blood glucose. ; At least 150 minutes of moderate aerobic activity.
 Why: Prevention is cheaper. Only visiting when ill.
 
 Type: short
 Q: Why read medication labels?
 A: Dose, interactions and warnings prevent harm.
-Choices: About 7 to 9 hours. ; A unit of energy in food.
+Choices: About 7 to 9 hours. ; Bacterial infections, not viral ones.
 Why: Misuse is common. Doubling doses to hurry.
 
 Type: recall
 Q: What is standard drink guidance?
 A: Lower risk means limiting weekly and daily drinks.
-Choices: Early detection allows earlier and often more successful treatment. ; Protects and improves population health through prevention, policy and monitoring.
+Choices: It regulates temperature, carries nutrients and removes waste. ; They add energy without nutrients and raise risk of obesity and diabetes.
 Why: Less is safer. Saving drinks for one day.
 
 Type: explain

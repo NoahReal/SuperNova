@@ -66,51 +66,51 @@ Type: short
 Q: What was notable about the 1980 Moscow Games?
 A: A US-led boycott.
 Also: Boycott
-Choices: Eight Olympic golds in sprints. ; 1896 in Athens.
+Choices: Augusta National in Georgia. ; Novak Djokovic.
 Why: Cold War. None.
 
 Type: short
 Q: What did Jesse Owens do in 1936?
 A: Won four gold medals in Berlin.
-Choices: Two strokes under par. ; 14.
+Choices: A US-led boycott. ; One stroke over par.
 Why: Defied Nazi ideology. 1948.
 
 Type: short
 Q: Who holds the most Olympic gold medals?
 A: Michael Phelps with 23.
 Also: Phelps
-Choices: Love, 15, 30, 40. ; Nadia Comaneci in 1976.
+Choices: Brooke Henderson. ; 14.
 Why: Swimming. Bolt.
 
 Type: short
 Q: What did Usain Bolt win?
 A: Eight Olympic golds in sprints.
-Choices: Two strokes under par. ; 23.
+Choices: A US-led boycott. ; 1896 in Athens.
 Why: Jamaica. Nine.
 
 Type: short
 Q: Who scored the first perfect 10 in gymnastics?
 A: Nadia Comaneci in 1976.
 Also: Nadia
-Choices: 24. ; Bianca Andreescu.
+Choices: 1988. ; The union of five continents.
 Why: Montreal. 1984.
 
 Type: recall
 Q: What are tennis's four Grand Slams?
 A: Australian Open, French Open, Wimbledon and US Open.
-Choices: A game played at 6-6 to decide a set. ; A team golf contest between the US and Europe.
+Choices: A measure letting players of different skill compete. ; A team golf contest between the US and Europe.
 Why: Majors. Davis.
 
 Type: short
 Q: What surfaces do the Grand Slams use?
 A: Hard, clay, grass and hard.
-Choices: One stroke over par. ; Clay.
+Choices: Grass. ; Two strokes under par.
 Why: Varied. All grass.
 
 Type: short
 Q: What surface is Wimbledon played on?
 A: Grass.
-Choices: Eight Olympic golds in sprints. ; Michael Phelps with 23.
+Choices: Montreal in 1976. ; Men's international team tennis competition.
 Why: Traditional. Clay.
 
 Type: explain

@@ -53,37 +53,37 @@ Patriation: Quebec's government never signed it.
 Type: recall
 Q: When did Canada become a country, and with which provinces?
 A: July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick.
-Choices: It made Canada and other dominions legislatively equal to Britain. ; It linked British Columbia to the east, completed in 1885, and made the country physically connected.
+Choices: The 1864 Charlottetown Conference began the talks that led to Canada. ; The British deported thousands of Acadians from the Maritimes.
 Why: The British North America Act created it. Full independence from British legal control came later.
 
 Type: short
 Q: Who was Canada's first prime minister?
 A: Sir John A. Macdonald.
-Choices: Newfoundland, in 1949. ; Samuel de Champlain in 1608.
+Choices: Samuel de Champlain in 1608. ; Newfoundland, in 1949.
 Why: He led the drive to Confederation and the railway. His legacy includes the Indian Act and residential school policy.
 
 Type: short
 Q: Which was the last province to join Canada, and when?
 A: Newfoundland, in 1949.
-Choices: Sir John A. Macdonald. ; Samuel de Champlain in 1608.
+Choices: Samuel de Champlain in 1608. ; Sir John A. Macdonald.
 Why: A narrow referendum chose union. It had been a separate dominion before then.
 
 Type: recall
 Q: Why was the Canadian Pacific Railway important?
 A: It linked British Columbia to the east, completed in 1885, and made the country physically connected.
-Choices: The 1864 Charlottetown Conference began the talks that led to Canada. ; It made Canada and other dominions legislatively equal to Britain.
+Choices: British forces under Wolfe defeated the French under Montcalm outside Quebec City, and both commanders died. ; It set rules for British North America, recognizing Indigenous land rights and requiring the Crown to buy land by treaty.
 Why: It was a condition of BC joining. Construction relied on exploited Chinese labourers.
 
 Type: recall
 Q: What did the Statute of Westminster 1931 do?
 A: It made Canada and other dominions legislatively equal to Britain.
-Choices: The British deported thousands of Acadians from the Maritimes. ; The executive must keep the confidence of the elected assembly.
+Choices: Canada patriated its constitution and added the Charter of Rights and Freedoms. ; The executive must keep the confidence of the elected assembly.
 Why: Britain could no longer legislate for them without consent. Canada still needed Britain to amend its constitution until 1982.
 
 Type: recall
 Q: What happened in 1982 with the Constitution?
 A: Canada patriated its constitution and added the Charter of Rights and Freedoms.
-Choices: It set rules for British North America, recognizing Indigenous land rights and requiring the Crown to buy land by treaty. ; It let Quebec keep French civil law and Catholic religious freedom.
+Choices: The 1864 Charlottetown Conference began the talks that led to Canada. ; The executive must keep the confidence of the elected assembly.
 Why: It ended British involvement in amendments. Quebec's government never signed it.
 
 Type: explain

@@ -68,49 +68,49 @@ Bluffing: Bluffing against calling stations.
 Type: short
 Q: Which is higher, a flush or a straight?
 A: A flush.
-Choices: Acting later gives more information. ; Emotional frustration causing poor play.
+Choices: The swings in results from luck. ; The casino's average advantage per bet.
 Why: Rankings go from high card to royal flush. Reversing them.
 
 Type: recall
 Q: What is a royal flush?
 A: Ace, king, queen, jack and ten of the same suit.
-Choices: Get closer to 21 than the dealer without going over. ; Multiply outs by 4 on the flop or 2 on the turn to estimate percentage to hit.
+Choices: Playing stakes that limit risk of ruin. ; A balanced strategy that is hard to exploit.
 Why: It is the best hand. Calling any flush.
 
 Type: recall
 Q: What is a full house?
 A: Three of a kind plus a pair.
-Choices: Tracking high and low cards to estimate advantage. ; A balanced strategy that is hard to exploit.
+Choices: Multiply outs by 4 on the flop or 2 on the turn to estimate percentage to hit. ; Four cards of one suit needing a fifth.
 Why: It beats a flush. Mixing with two pair.
 
 Type: recall
 Q: What are pot odds?
 A: The ratio of the pot to the cost of a call.
-Choices: Multiply outs by 4 on the flop or 2 on the turn to estimate percentage to hit. ; When the story fits the board and opponents can fold.
+Choices: When the story fits the board and opponents can fold. ; Ace, king, queen, jack and ten of the same suit.
 Why: They guide calls. Ignoring them.
 
 Type: short
 Q: What is an out?
 A: A card that improves your hand.
-Choices: Forced bets that start the pot. ; Emotional frustration causing poor play.
+Choices: Emotional frustration causing poor play. ; The swings in results from luck.
 Why: Counting outs estimates odds. Counting all cards.
 
 Type: recall
 Q: What is the rule of 4 and 2?
 A: Multiply outs by 4 on the flop or 2 on the turn to estimate percentage to hit.
-Choices: Avoid taking hearts and the queen of spades. ; By pegging points from combinations such as fifteens and pairs.
+Choices: The ratio of the pot to the cost of a call. ; Four cards of one suit needing a fifth.
 Why: It is quick. Using exact values.
 
 Type: short
 Q: Why is position valuable in poker?
 A: Acting later gives more information.
-Choices: The swings in results from luck. ; Adjusting to an opponent's weaknesses.
+Choices: The casino's average advantage per bet. ; A one-player card game.
 Why: It widens playable hands. Ignoring seat.
 
 Type: recall
 Q: When does a bluff work best?
 A: When the story fits the board and opponents can fold.
-Choices: Four cards of one suit needing a fifth. ; The ratio of the pot to the cost of a call.
+Choices: By pegging points from combinations such as fifteens and pairs. ; A balanced strategy that is hard to exploit.
 Why: It needs credibility. Bluffing against calling stations.
 
 Type: explain

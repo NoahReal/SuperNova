@@ -30,37 +30,37 @@ Columbus arrives: Start of European colonisation.
 Type: short
 Q: Which latin america history fits this description: Mesoamerica's "mother culture."
 A: Olmec
-Choices: Potosí silver discovered ; Portugal reaches Brazil
+Choices: Brazil independence ; Salvadoran Civil War
 
 Type: short
 Q: Which latin america history fits this description: Huge city near Mexico City with the Pyramid of the Sun.
 A: Teotihuacan
-Choices: Portugal reaches Brazil ; Inca Empire
+Choices: Conquest of the Incas ; War of the Pacific
 
 Type: short
 Q: Which latin america history fits this description: City-states like Tikal and Palenque.
 A: Classic Maya
-Choices: Panama Canal opens ; Colombia peace deal with FARC
+Choices: Nicaraguan Revolution and Contra War ; Perón era in Argentina
 
 Type: short
 Q: Which latin america history fits this description: Peru, Nazca Lines.
 A: Moche and Nazca
-Choices: Military rule in Brazil ; Cuban Revolution
+Choices: Perón era in Argentina ; Túpac Amaru II rebellion
 
 Type: short
 Q: Which latin america history fits this description: Capital Tenochtitlan (Mexico City).
 A: Aztec Empire
-Choices: War of the Pacific ; Túpac Amaru II rebellion
+Choices: Classic Maya ; Teotihuacan
 
 Type: short
 Q: Which latin america history fits this description: Andes, capital Cusco, Machu Picchu.
 A: Inca Empire
-Choices: Cuban Revolution ; Salvadoran Civil War
+Choices: War of the Pacific ; Colombia peace deal with FARC
 
 Type: short
 Q: Which latin america history fits this description: Start of European colonisation.
 A: Columbus arrives
-Choices: Inca Empire ; Portugal reaches Brazil
+Choices: Cuban independence from Spain ; Portugal reaches Brazil
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olmec, Teotihuacan, Classic Maya, Moche and Nazca).

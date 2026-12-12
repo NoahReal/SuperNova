@@ -54,52 +54,52 @@ Sunderland: North-east club with six English titles from the early era, and Newc
 Type: short
 Q: Which club fits this description: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups.
 A: Manchester United
-Choices: Zenit Saint Petersburg ; Bahia
+Choices: Espérance de Tunis ; West Bromwich Albion
 
 Type: short
 Q: Which club fits this description: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble.
 A: Manchester City
-Choices: Orlando City ; Orlando Pirates
+Choices: Watford ; Al Ittihad
 
 Type: short
 Q: Which club fits this description: North London club known for the 2003-04 "Invincibles" who went a league season unbeaten under Arsène Wenger.
 A: Arsenal
-Choices: Zamalek ; Tigres UANL
+Choices: Wolverhampton Wanderers ; Leeds United
 
 Type: short
 Q: Which club fits this description: North London club and Arsenal's fierce rival, famous for the first English league-and-cup double of the 20th century (1961).
 A: Tottenham Hotspur
-Choices: Santos ; Celta Vigo
+Choices: Lyon ; Lanús
 
 Type: short
 Q: Which club fits this description: Birmingham club that won the 1982 European Cup, one of only a handful of English clubs to do so. Returned to the Champions League under Unai Emery.
 A: Aston Villa
-Choices: Osasuna ; Parma
+Choices: Sydney FC ; Cruzeiro
 
 Type: short
 Q: Which club fits this description: Merseyside club and Liverpool's neighbours, with one of the longest unbroken spells in England's top flight.
 A: Everton
-Choices: Borussia Mönchengladbach ; AZ Alkmaar
+Choices: Utrecht ; Slavia Prague
 
 Type: short
 Q: Which club fits this description: Won back-to-back European Cups in 1979 and 1980 under Brian Clough, an incredible feat for a provincial club.
 A: Nottingham Forest
-Choices: Udinese ; Schalke 04
+Choices: Benfica ; HFX Wanderers
 
 Type: short
 Q: Which club fits this description: South London club that won its first major trophy, the FA Cup, in 2025. Known for a loud, ultras-style fan culture at Selhurst Park.
 A: Crystal Palace
-Choices: Monaco ; Molde
+Choices: Toulouse ; Braga
 
 Type: short
 Q: Which club fits this description: Midlands club that was one of England's best in the 1950s, helping inspire the creation of European club competition.
 A: Wolverhampton Wanderers
-Choices: TP Mazembe ; Cavalry FC
+Choices: Getafe ; Union Berlin
 
 Type: short
 Q: Which club fits this description: West London club that reached the Premier League in 2021 for the first time in 74 years. Famous for analytics-driven recruitment.
 A: Brentford
-Choices: Wrexham ; Real Betis
+Choices: Málaga ; Guangzhou FC
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Manchester United, Manchester City, Liverpool, Arsenal).

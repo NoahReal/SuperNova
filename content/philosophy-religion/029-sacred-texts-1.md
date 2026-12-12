@@ -28,32 +28,32 @@ Hadith: Sayings and actions of Muhammad.
 Type: short
 Q: Which sacred text fits this description: Five Books of Moses, core of Jewish law.
 A: Torah
-Choices: Talmud ; Upanishads
+Choices: Kojiki ; Ramayana and Mahabharata
 
 Type: short
 Q: Which sacred text fits this description: Torah, Prophets (Nevi'im) and Writings (Ketuvim), the Christian Old Testament.
 A: Tanakh (Hebrew Bible)
-Choices: Kojiki ; Torah
+Choices: Hadith ; Upanishads
 
 Type: short
 Q: Which sacred text fits this description: Rabbinic debate and law (Mishnah and Gemara).
 A: Talmud
-Choices: Torah ; Avesta
+Choices: Book of Mormon ; Lotus Sutra / Heart Sutra
 
 Type: short
 Q: Which sacred text fits this description: Gospels of Matthew, Mark, Luke and John, Acts, Paul's letters, Revelation.
 A: Bible (Old and New Testaments)
-Choices: Quran ; Vedas
+Choices: Talmud ; Upanishads
 
 Type: short
 Q: Which sacred text fits this description: Revealed to Muhammad, 114 surahs, in Arabic.
 A: Quran
-Choices: Tanakh (Hebrew Bible) ; Lotus Sutra / Heart Sutra
+Choices: Hadith ; Tripitaka (Pali Canon)
 
 Type: short
 Q: Which sacred text fits this description: Sayings and actions of Muhammad.
 A: Hadith
-Choices: Quran ; Book of Mormon
+Choices: Tanakh (Hebrew Bible) ; Tripitaka (Pali Canon)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Torah, Tanakh (Hebrew Bible), Talmud, Bible (Old and New Testaments)).

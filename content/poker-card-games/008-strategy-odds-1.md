@@ -68,37 +68,37 @@ Why: Rarer hands rank higher. Beginners confuse flush and straight order.
 Type: recall
 Q: When does a bluff work?
 A: When your story is credible and the opponent can fold better hands.
-Choices: Royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card. ; The average result of a decision over many repeats.
+Choices: Players play one card each and the highest card of the suit led, or a trump, wins the trick. ; Royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card.
 Why: The bet represents strength. Bluffing against calling stations loses money.
 
 Type: recall
 Q: What is expected value in poker?
 A: The average result of a decision over many repeats.
-Choices: Players play one card each and the highest card of the suit led, or a trump, wins the trick. ; Partners exchange information to find the best contract.
+Choices: Partners exchange information to find the best contract. ; Tracking high and low cards seen shifts the odds when the deck is rich in tens and aces.
 Why: Good players take positive EV decisions even if they lose some. Variance can hide skill over short samples.
 
 Type: recall
 Q: What is basic strategy in blackjack?
 A: A table of the best play for each hand versus the dealer card, minimizing house edge.
-Choices: Players play one card each and the highest card of the suit led, or a trump, wins the trick. ; Tracking high and low cards seen shifts the odds when the deck is rich in tens and aces.
+Choices: The average result of a decision over many repeats. ; Partners exchange information to find the best contract.
 Why: Computer analysis found optimal plays. Even perfect play leaves a small house edge.
 
 Type: recall
 Q: How does card counting work?
 A: Tracking high and low cards seen shifts the odds when the deck is rich in tens and aces.
-Choices: Players play one card each and the highest card of the suit led, or a trump, wins the trick. ; Royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card.
+Choices: Partners exchange information to find the best contract. ; Royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card.
 Why: More tens help the player. Casinos can ban counters, and bet swings expose them.
 
 Type: recall
 Q: What is bidding in bridge for?
 A: Partners exchange information to find the best contract.
-Choices: When your story is credible and the opponent can fold better hands. ; Players play one card each and the highest card of the suit led, or a trump, wins the trick.
+Choices: Tracking high and low cards seen shifts the odds when the deck is rich in tens and aces. ; When your story is credible and the opponent can fold better hands.
 Why: Bids signal strength and suit length. Overbidding can lead to costly penalties.
 
 Type: recall
 Q: What is the idea of trick-taking games?
 A: Players play one card each and the highest card of the suit led, or a trump, wins the trick.
-Choices: A table of the best play for each hand versus the dealer card, minimizing house edge. ; When your story is credible and the opponent can fold better hands.
+Choices: A table of the best play for each hand versus the dealer card, minimizing house edge. ; Partners exchange information to find the best contract.
 Why: Following suit is required if possible. Trump control decides many hands.
 
 Type: explain

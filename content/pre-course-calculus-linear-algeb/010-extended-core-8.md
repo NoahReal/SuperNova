@@ -57,37 +57,37 @@ Linear transformation: Thinking shifts are linear.
 Type: recall
 Q: What is an eigenvector?
 A: A vector whose direction does not change under a transformation, only its length.
-Choices: The integral from a to b of f equals F(b) minus F(a). ; When the columns of the first equal the rows of the second.
+Choices: When the columns of the first equal the rows of the second. ; As Ax = b with a matrix A.
 Why: Eigenvalues reveal growth and stability. Thinking every vector is one.
 
 Type: recall
 Q: What does linearly independent mean?
 A: No vector can be built from the others.
-Choices: Finding how fast one quantity changes given the rate of another connected one. ; Output multiplies by a constant factor each equal step.
+Choices: The matrix is not invertible and squashes space. ; The y and x coordinates of a point at a given angle.
 Why: It defines dimension and bases. Confusing it with perpendicular.
 
 Type: short
 Q: What is the span of a set of vectors?
 A: All combinations of them.
-Choices: The end behaviour, or horizontal asymptote. ; cos x and negative sin x.
+Choices: (fg)' = f'g + fg'. ; Zero.
 Why: It describes reachable space. Counting only the original vectors.
 
 Type: recall
 Q: What is a basis?
 A: An independent set of vectors that spans a space.
-Choices: The sum of the terms of a sequence. ; The value a function approaches as the input approaches a point.
+Choices: A quantity with magnitude and direction, often written as a list of numbers. ; Somewhere between a and b, the instantaneous rate equals the average rate.
 Why: It gives coordinates. Using too many or dependent vectors.
 
 Type: recall
 Q: What does the rank of a matrix tell you?
 A: The number of independent rows or columns.
-Choices: The value a function approaches as the input approaches a point. ; A rectangular array of numbers that can represent a linear transformation.
+Choices: Somewhere between a and b, the instantaneous rate equals the average rate. ; When y is defined implicitly, differentiating both sides and applying the chain rule to y.
 Why: It signals solution count. Counting rows regardless of dependence.
 
 Type: short
 Q: What makes a transformation linear?
 A: It preserves addition and scaling.
-Choices: The graph is concave up. ; All combinations of them.
+Choices: All combinations of them. ; log a plus log b.
 Why: Matrices represent exactly these. Thinking shifts are linear.
 
 Type: explain

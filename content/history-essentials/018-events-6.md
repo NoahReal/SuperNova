@@ -31,42 +31,42 @@ Meiji Restoration: Japan rapidly modernised and industrialised.
 Type: short
 Q: Which event fits this description: Napoleon conquered much of Europe, defeated at Waterloo in 1815.
 A: Napoleonic Wars
-Choices: First recorded Olympic Games ; Canada's Constitution patriated
+Choices: War of 1812 ; Cuban Missile Crisis
 
 Type: short
 Q: Which event fits this description: US invaded British North America, Canadian identity grew.
 A: War of 1812
-Choices: British abolition of slavery ; United Nations founded
+Choices: COVID-19 pandemic ; Assassination of Julius Caesar
 
 Type: short
 Q: Which event fits this description: Slavery Abolition Act.
 A: British abolition of slavery
-Choices: Great Pyramid of Giza built ; Berlin Conference
+Choices: Canada's Constitution patriated ; Vietnam War
 
 Type: short
 Q: Which event fits this description: Wave of liberal uprisings, Marx and Engels published The Communist Manifesto.
 A: Revolutions of 1848
-Choices: John Cabot reaches Newfoundland ; Moon landing
+Choices: Canadian Confederation ; John Cabot reaches Newfoundland
 
 Type: short
 Q: Which event fits this description: North defeated the Confederacy, slavery abolished (13th Amendment).
 A: American Civil War
-Choices: Dissolution of the Soviet Union ; Hannibal crosses the Alps
+Choices: United Nations founded ; Russian invasion of Ukraine
 
 Type: short
 Q: Which event fits this description: Meeting that led to Canadian Confederation.
 A: Charlottetown Conference
-Choices: Russian invasion of Ukraine ; Edict of Milan
+Choices: Dissolution of the Soviet Union ; Battle of Tours
 
 Type: short
 Q: Which event fits this description: Ontario, Quebec, Nova Scotia and New Brunswick formed the Dominion of Canada on July 1.
 A: Canadian Confederation
-Choices: Hitler becomes German chancellor ; September 11 attacks
+Choices: John Cabot reaches Newfoundland ; COVID-19 pandemic
 
 Type: short
 Q: Which event fits this description: Japan rapidly modernised and industrialised.
 A: Meiji Restoration
-Choices: American Civil War ; United Nations founded
+Choices: Columbus reaches the Americas ; Glorious Revolution
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Napoleonic Wars, War of 1812, British abolition of slavery, Revolutions of 1848).

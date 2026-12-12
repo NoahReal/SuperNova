@@ -65,49 +65,49 @@ Joints: Arthritis wears cartilage.
 Type: recall
 Q: How does vision work?
 A: Light enters the cornea and lens, focusing on the retina, where cells signal the brain.
-Choices: Glands release hormones that regulate growth, metabolism and mood. ; Blood clot, soft callus, hard callus then remodeling over weeks to months.
+Choices: Right and left atria receive blood, right and left ventricles pump it out. ; In alveoli, where oxygen enters blood and carbon dioxide leaves.
 Why: Rods handle dim light, cones handle color. Cataracts cloud the lens.
 
 Type: recall
 Q: How does hearing work?
 A: Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
-Choices: Drains excess fluid and houses immune cells in nodes. ; Cerebrum handles thought and senses, cerebellum coordinates movement and balance.
+Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Central: brain and spinal cord, peripheral: nerves to the body.
 Why: Hair cells translate vibration. Loud noise destroys them permanently.
 
 Type: recall
 Q: What triggers breathing?
 A: Rising carbon dioxide in blood signals the brainstem to breathe.
-Choices: Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. ; In alveoli, where oxygen enters blood and carbon dioxide leaves.
+Choices: Mouth, esophagus, stomach, small intestine, large intestine. ; In alveoli, where oxygen enters blood and carbon dioxide leaves.
 Why: Chemoreceptors monitor pH. Drugs can suppress it.
 
 Type: recall
 Q: How does blood clot?
 A: Platelets plug the wound and fibrin forms a mesh.
-Choices: Nephrons filter blood, reabsorb useful substances and excrete waste as urine. ; Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
+Choices: Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. ; Cerebrum handles thought and senses, cerebellum coordinates movement and balance.
 Why: Cascade of clotting factors. Clots in vessels cause stroke or heart attack.
 
 Type: short
 Q: What do amylase, protease and lipase digest?
 A: Starch, protein and fat respectively.
-Choices: Skeletal, smooth and cardiac. ; Metabolic rate through thyroxine.
+Choices: Metabolic rate through thyroxine. ; Skeletal, smooth and cardiac.
 Why: Enzymes break macromolecules. Pancreatic failure causes malabsorption.
 
 Type: recall
 Q: How does the body regulate temperature?
 A: Sweating and vessel dilation cool, shivering and constriction warm.
-Choices: Ball-and-socket (hip, shoulder), hinge (knee, elbow) and pivot (neck). ; Central: brain and spinal cord, peripheral: nerves to the body.
+Choices: Cerebrum handles thought and senses, cerebellum coordinates movement and balance. ; Glands release hormones that regulate growth, metabolism and mood.
 Why: Hypothalamus is the thermostat. Fever raises the set point.
 
 Type: recall
 Q: How do fractures heal?
 A: Blood clot, soft callus, hard callus then remodeling over weeks to months.
-Choices: Central: brain and spinal cord, peripheral: nerves to the body. ; In alveoli, where oxygen enters blood and carbon dioxide leaves.
+Choices: Cerebrum handles thought and senses, cerebellum coordinates movement and balance. ; Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone.
 Why: Bone cells rebuild tissue. Poor blood supply delays union.
 
 Type: recall
 Q: What are common joint types?
 A: Ball-and-socket (hip, shoulder), hinge (knee, elbow) and pivot (neck).
-Choices: Detoxifies blood, makes bile and proteins, stores glycogen. ; Antigens A and B on red cells, antibodies to the missing antigens exist in plasma.
+Choices: Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals. ; Supports the body, protects organs, enables movement and makes blood cells in marrow.
 Why: Shape determines movement. Arthritis wears cartilage.
 
 Type: explain

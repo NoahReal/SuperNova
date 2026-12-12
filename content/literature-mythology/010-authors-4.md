@@ -29,37 +29,37 @@ Alice Munro: Short-story master; Nobel 2013.
 Type: short
 Q: Which author fits this description: Things Fall Apart.
 A: Chinua Achebe
-Choices: Margaret Atwood ; Alistair MacLeod
+Choices: Mark Twain ; Emily Dickinson
 
 Type: short
 Q: Which author fits this description: Surreal novels like Norwegian Wood and Kafka on the Shore.
 A: Haruki Murakami
-Choices: Alice Munro ; Stephen King
+Choices: Chinua Achebe ; Mordecai Richler
 
 Type: short
 Q: Which author fits this description: Horror master: It, The Shining, Carrie.
 A: Stephen King
-Choices: Oscar Wilde ; Mordecai Richler
+Choices: Toni Morrison ; Gabriel García Márquez
 
 Type: short
 Q: Which author fits this description: Harry Potter.
 A: J. K. Rowling
-Choices: Farley Mowat ; Michael Ondaatje
+Choices: George Orwell ; Virginia Woolf
 
 Type: short
 Q: Which author fits this description: Anne of Green Gables, born in Clifton (New London), PEI, Cavendish inspired Avonlea.
 A: L. M. Montgomery
-Choices: J. R. R. Tolkien ; Oscar Wilde
+Choices: William Shakespeare ; Charles Dickens
 
 Type: short
 Q: Which author fits this description: The Handmaid's Tale, two Booker Prizes.
 A: Margaret Atwood
-Choices: C. S. Lewis ; F. Scott Fitzgerald
+Choices: Edgar Allan Poe ; Stephen King
 
 Type: short
 Q: Which author fits this description: Short-story master, Nobel 2013.
 A: Alice Munro
-Choices: C. S. Lewis ; Jane Austen
+Choices: Robertson Davies ; James Joyce
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chinua Achebe, Haruki Murakami, Stephen King, J. K. Rowling).

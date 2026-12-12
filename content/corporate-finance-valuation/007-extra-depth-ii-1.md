@@ -68,49 +68,49 @@ Tax shield: A penalty.
 Type: recall
 Q: What is net present value?
 A: Present value of cash inflows minus outflows.
-Choices: First sale of shares to the public. ; Value of cash flows beyond the forecast period.
+Choices: Days to turn inventory into cash received. ; To reduce the effect of exchange rate swings.
 Why: Accept if positive. Using total cash.
 
 Type: short
 Q: What is IRR?
 A: The discount rate making NPV zero.
-Choices: It is capital-structure neutral. ; Amplifies gains and losses.
+Choices: Sensitivity to market movements. ; Price relative to earnings per share.
 Why: Compare to the required return. Using accounting profit.
 
 Type: short
 Q: What is the payback period?
 A: Time to recover the initial investment.
-Choices: The discount rate making NPV zero. ; Possible trouble.
+Choices: Price relative to earnings per share. ; Dividends as a share of earnings.
 Why: It ignores time value. Using NPV.
 
 Type: recall
 Q: What is WACC?
 A: The weighted average cost of debt and equity.
-Choices: Discounting forecast free cash flows to present value. ; Value created beyond the sum of merged firms.
+Choices: Firms prefer internal funds, then debt, then equity. ; New shares issued by a listed company.
 Why: It is the discount rate. Using only debt.
 
 Type: recall
 Q: What does CAPM estimate?
 A: Cost of equity as risk-free rate plus beta times market premium.
-Choices: The mix of debt and equity financing. ; Value of cash flows beyond the forecast period.
+Choices: Firms balance debt's tax benefit against distress costs. ; Present value of cash inflows minus outflows.
 Why: It prices risk. Total risk.
 
 Type: short
 Q: What does beta measure?
 A: Sensitivity to market movements.
-Choices: Extra paid for controlling stake. ; Amplifies gains and losses.
+Choices: Flexibility to expand, delay or abandon. ; Managers' interests diverge from owners'.
 Why: Above 1 is more volatile. Company size.
 
 Type: recall
 Q: Why is debt cheaper than equity?
 A: Lenders have priority and interest is tax deductible.
-Choices: Firms prefer internal funds, then debt, then equity. ; To return cash and raise per-share metrics.
+Choices: Firms prefer internal funds, then debt, then equity. ; Value created beyond the sum of merged firms.
 Why: It carries less risk. Always cheaper.
 
 Type: short
 Q: What is the interest tax shield?
 A: Tax savings from deductible interest.
-Choices: It is capital-structure neutral. ; Prices and sells new securities.
+Choices: Price relative to earnings per share. ; Amplifies gains and losses.
 Why: It favours debt. A penalty.
 
 Type: explain

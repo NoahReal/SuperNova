@@ -25,27 +25,27 @@ Stay-at-home defenceman: Focuses on defence rather than scoring.
 Type: short
 Q: Which position fits this description: Big, physical forward who scores and hits. Examples: Eric Lindros, Matthew Tkachuk.
 A: Power forward
-Choices: Stay-at-home defenceman ; Offensive defenceman
+Choices: Offensive defenceman ; Enforcer
 
 Type: short
 Q: Which position fits this description: Strong both offensively and defensively. Example: Patrice Bergeron, Aleksander Barkov.
 A: Two-way forward
-Choices: Goaltender (G) ; Right wing (RW)
+Choices: Centre (C) ; Left wing (LW)
 
 Type: short
 Q: Which position fits this description: Tough player whose job was to protect teammates and fight, rare in today's game.
 A: Enforcer
-Choices: Right wing (RW) ; Two-way forward
+Choices: Two-way forward ; Left wing (LW)
 
 Type: short
 Q: Which position fits this description: A defenceman who drives scoring. Examples: Paul Coffey, Quinn Hughes.
 A: Offensive defenceman
-Choices: Right wing (RW) ; Goaltender (G)
+Choices: Right wing (RW) ; Two-way forward
 
 Type: short
 Q: Which position fits this description: Focuses on defence rather than scoring.
 A: Stay-at-home defenceman
-Choices: Power forward ; Two-way forward
+Choices: Offensive defenceman ; Right wing (RW)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Power forward, Two-way forward, Enforcer, Offensive defenceman).

@@ -31,42 +31,42 @@ Illusory correlation: Perceiving a relationship between variables that does not 
 Type: short
 Q: Which cognitive biase fits this description: Demanding more to sell a mug than you'd pay to buy it
 A: Endowment effect
-Choices: Base rate neglect ; Primacy effect
+Choices: Peak-end rule ; Representativeness heuristic
 
 Type: short
 Q: Which cognitive biase fits this description: Having more confidence in your judgments than their accuracy warrants
 A: Overconfidence effect
-Choices: Bias blind spot ; IKEA effect
+Choices: Horn effect ; Conjunction fallacy
 
 Type: short
 Q: Which cognitive biase fits this description: Underestimating the time and cost a task will take
 A: Planning fallacy
-Choices: Illusion of control ; Actor-observer bias
+Choices: Conjunction fallacy ; Mere-exposure effect
 
 Type: short
 Q: Which cognitive biase fits this description: Judging a player on last week's game alone
 A: Recency bias
-Choices: Conjunction fallacy ; Choice-supportive bias
+Choices: Gambler's fallacy in sports: hot hand ; Confirmation bias
 
 Type: short
 Q: Which cognitive biase fits this description: Recalling the first candidate in a series of interviews
 A: Primacy effect
-Choices: Hindsight bias ; Fundamental attribution error
+Choices: Mere-exposure effect ; Availability heuristic
 
 Type: short
 Q: Which cognitive biase fits this description: Guessing a quiet bookish person is a librarian rather than a farmer
 A: Representativeness heuristic
-Choices: Horn effect ; Spotlight effect
+Choices: Recency bias ; Confirmation bias
 
 Type: short
 Q: Which cognitive biase fits this description: Ignoring general statistics in favour of specific information
 A: Base rate neglect
-Choices: Status quo bias ; Conjunction fallacy
+Choices: Spotlight effect ; Bystander effect
 
 Type: short
 Q: Which cognitive biase fits this description: Perceiving a relationship between variables that does not exist
 A: Illusory correlation
-Choices: Conjunction fallacy ; In-group bias
+Choices: Illusion of control ; Planning fallacy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Endowment effect, Overconfidence effect, Planning fallacy, Recency bias).

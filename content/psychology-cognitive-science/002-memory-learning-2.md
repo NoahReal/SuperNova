@@ -59,43 +59,43 @@ Spacing effect: It feels harder and slower, so learners underuse it.
 Type: recall
 Q: What is proactive versus retroactive interference?
 A: Old learning disrupts new learning in proactive, new learning disrupts old in retroactive.
-Choices: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes. ; It builds familiarity, which feels like understanding but does not test recall.
+Choices: It builds familiarity, which feels like understanding but does not test recall. ; Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes.
 Why: Similar material competes for retrieval. Sleep reduces interference after learning.
 
 Type: recall
 Q: What is procedural memory?
 A: Memory for skills and habits, such as riding a bike.
-Choices: It consolidates new learning, replaying and stabilising it. ; Retrieval after a delay strengthens memory more than massed repetition.
+Choices: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes. ; Memory declines rapidly at first and then levels off unless reviewed.
 Why: It is largely unconscious. Hard to describe in words.
 
 Type: recall
 Q: How does sleep help memory?
 A: It consolidates new learning, replaying and stabilising it.
-Choices: Later misleading information alters the memory of an earlier event. ; Encoding takes information in, storage keeps it, and retrieval brings it back.
+Choices: A limited system that holds and manipulates information for a few seconds. ; Later misleading information alters the memory of an earlier event.
 Why: Deep and REM sleep both contribute. All-nighters hurt retention.
 
 Type: recall
 Q: What is working memory?
 A: A limited system that holds and manipulates information for a few seconds.
-Choices: Memory for new material drops steeply at first, then levels off. ; Explaining new ideas in your own words and linking them to what you know improves recall.
+Choices: Later misleading information alters the memory of an earlier event. ; Recall is best when retrieval cues match the conditions during learning.
 Why: It holds roughly four chunks at once. Overload causes errors, which is why cognitive load matters in learning.
 
 Type: recall
 Q: What three stages describe memory?
 A: Encoding takes information in, storage keeps it, and retrieval brings it back.
-Choices: Memory declines rapidly at first and then levels off unless reviewed. ; Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
+Choices: Spaced practice, retrieval practice, interleaving and elaboration. ; Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
 Why: Failure can occur at any stage. Forgetting is often a retrieval failure rather than loss.
 
 Type: recall
 Q: What did Ebbinghaus's forgetting curve show?
 A: Memory declines rapidly at first and then levels off unless reviewed.
-Choices: Memory for new material drops steeply at first, then levels off. ; Encoding takes information in, storage keeps it, and retrieval brings it back.
+Choices: Procedural is knowing how, like riding a bike, declarative is knowing that, like facts. ; Grouping items into meaningful units to fit more into working memory.
 Why: Each review slows later forgetting. Individual curves differ with meaningfulness and prior knowledge.
 
 Type: recall
 Q: Why does spaced practice beat cramming?
 A: Retrieval after a delay strengthens memory more than massed repetition.
-Choices: Retrieving after some forgetting strengthens memory more than repeating while it is fresh. ; Later misleading information alters the memory of an earlier event.
+Choices: Deep, meaning-based processing produces stronger memory than shallow processing of sounds or shapes. ; Encoding takes information in, storage keeps it, and retrieval brings it back.
 Why: Effortful recall at longer gaps builds durable traces. It feels harder and slower, so learners underuse it.
 
 Type: explain

@@ -47,31 +47,31 @@ Capital markets: Bubbles occur.
 Type: recall
 Q: What is a fairness opinion?
 A: A bank's opinion that deal terms are financially fair.
-Choices: Investigates financial records for fraud and disputes. ; Statements fairly present the company's position in all material respects.
+Choices: Executives certify financial statements and companies assess internal controls. ; Advise on buying, selling or merging companies.
 Why: Protects the board. Conflicts of interest exist.
 
 Type: recall
 Q: What is the going concern assumption?
 A: The firm will continue operating for the foreseeable future.
-Choices: Buying a company mostly with borrowed money secured on its assets. ; A loan provided by a group of lenders.
+Choices: A bank's opinion that deal terms are financially fair. ; The size of an error that could influence users' decisions.
 Why: Doubts must be disclosed. Liquidation values differ.
 
 Type: recall
 Q: What does forensic accounting do?
 A: Investigates financial records for fraud and disputes.
-Choices: Advise on buying, selling or merging companies. ; Connect those who have funds with those who need them.
+Choices: Statements fairly present the company's position in all material respects. ; The firm will continue operating for the foreseeable future.
 Why: Used in court. Needs careful evidence.
 
 Type: short
 Q: Why must auditors be independent?
 A: So their opinion is trusted.
-Choices: Pressure, opportunity and rationalisation. ; Off-balance-sheet entities and weak auditor independence.
+Choices: Off-balance-sheet entities and weak auditor independence. ; Pressure, opportunity and rationalisation.
 Why: Prohibits conflicts. Consulting fees threaten it.
 
 Type: recall
 Q: What do capital markets do?
 A: Connect those who have funds with those who need them.
-Choices: Enterprise value divided by earnings before interest, tax, depreciation and amortisation. ; The firm will continue operating for the foreseeable future.
+Choices: Leads the offering and manages investor demand. ; A bank's opinion that deal terms are financially fair.
 Why: Primary and secondary. Bubbles occur.
 
 Type: explain

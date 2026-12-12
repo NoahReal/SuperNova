@@ -27,32 +27,32 @@ The Hague: Seat of the Dutch government and international courts.
 Type: short
 Q: Which citie fits this description: Medieval Baltic old town.
 A: Tallinn
-Choices: Berlin ; Copenhagen
+Choices: Manchester ; Hamburg
 
 Type: short
 Q: Which citie fits this description: Largest Baltic city, known for Art Nouveau.
 A: Riga
-Choices: Lyon ; Athens
+Choices: Berlin ; Dublin
 
 Type: short
 Q: Which citie fits this description: Lithuanian capital with a baroque old town.
 A: Vilnius
-Choices: Sofia ; Belgrade
+Choices: Nice ; Budapest
 
 Type: short
 Q: Which citie fits this description: Fortified capital and EU institution host.
 A: Luxembourg City
-Choices: Tallinn ; Dublin
+Choices: Berlin ; Vienna
 
 Type: short
 Q: Which citie fits this description: Seat of the European Parliament.
 A: Strasbourg
-Choices: Amsterdam ; Frankfurt
+Choices: Paris ; Zurich
 
 Type: short
 Q: Which citie fits this description: Seat of the Dutch government and international courts.
 A: The Hague
-Choices: Seville ; Rome
+Choices: Rome ; Stockholm
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tallinn, Riga, Vilnius, Luxembourg City).

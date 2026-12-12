@@ -56,31 +56,31 @@ Skepticism: Treating it as denying all belief.
 Type: recall
 Q: What is an ad hominem fallacy?
 A: Attacking the person instead of the argument.
-Choices: The view that moral truths depend on culture or perspective. ; You cannot derive moral conclusions purely from factual statements.
+Choices: The view that moral truths depend on culture or perspective. ; Intuitions about harming one to save many.
 Why: Fallacies appear in every exam. Treating all personal comments as fallacies.
 
 Type: recall
 Q: What is a straw man?
 A: Misrepresenting an opponent's view to attack a weaker version.
-Choices: You cannot derive moral conclusions purely from factual statements. ; The view that moral truths depend on culture or perspective.
+Choices: You cannot derive moral conclusions purely from factual statements. ; Attacking the person instead of the argument.
 Why: Learn to rebuild opposing views fairly. Calling any simplification a straw man.
 
 Type: recall
 Q: What does the trolley problem test?
 A: Intuitions about harming one to save many.
-Choices: You cannot derive moral conclusions purely from factual statements. ; Attacking the person instead of the argument.
+Choices: The view that moral truths depend on culture or perspective. ; Attacking the person instead of the argument.
 Why: Used to contrast utilitarian and deontological reasoning. Treating it as a literal scenario.
 
 Type: recall
 Q: What is the is-ought problem?
 A: You cannot derive moral conclusions purely from factual statements.
-Choices: The view that moral truths depend on culture or perspective. ; Intuitions about harming one to save many.
+Choices: Misrepresenting an opponent's view to attack a weaker version. ; The view that moral truths depend on culture or perspective.
 Why: Hume's point shapes ethics debates. Ignoring hidden premises.
 
 Type: recall
 Q: What is moral relativism?
 A: The view that moral truths depend on culture or perspective.
-Choices: You cannot derive moral conclusions purely from factual statements. ; Intuitions about harming one to save many.
+Choices: Misrepresenting an opponent's view to attack a weaker version. ; You cannot derive moral conclusions purely from factual statements.
 Why: Contrast with universalism. Confusing it with tolerance.
 
 Type: short

@@ -37,52 +37,52 @@ World Series (MLB) 2001: Randy Johnson / Curt Schilling.
 Type: short
 Q: Which championship fits this description: Minnesota Twins
 A: World Series (MLB) 1991
-Choices: MLB MVP 2017 ; World Series (MLB) 1992
+Choices: World Series (MLB) 2024 ; MLB MVP 2018
 
 Type: short
 Q: Which championship fits this description: First title for a team outside the US
 A: World Series (MLB) 1992
-Choices: World Series (MLB) 2019 ; Pittsburgh Pirates
+Choices: Philadelphia Athletics ; MLB MVP 2020
 
 Type: short
 Q: Which championship fits this description: Joe Carter's walk-off homer
 A: World Series (MLB) 1993
-Choices: Chicago White Sox ; Kansas City Royals
+Choices: World Series (MLB) 2004 ; St. Louis Cardinals
 
 Type: short
 Q: Which championship fits this description: Players' strike
 A: World Series (MLB) 1994
-Choices: Florida Marlins ; Cincinnati Reds
+Choices: World Baseball Classic 2013 ; AL: Aaron Judge, NL: Shohei Ohtani
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1995?
 A: Atlanta Braves
-Choices: World Series (MLB) 2001 ; World Series (MLB) 2004
+Choices: MLB MVP 2017 ; World Series (MLB) 1991
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1996?
 A: New York Yankees
-Choices: College World Series 2024 ; New York Giants
+Choices: World Series (MLB) 2019 ; Pittsburgh Pirates
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1997?
 A: Florida Marlins
-Choices: MLB MVP 2015 ; Houston Astros
+Choices: Chicago White Sox ; Kansas City Royals
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1998?
 A: New York Yankees
-Choices: World Series (MLB) 2021 ; World Series (MLB) 1916
+Choices: Florida Marlins ; World Series (MLB) 1955
 
 Type: short
 Q: Who was the winner of World Series (MLB) 1999?
 A: New York Yankees
-Choices: World Baseball Classic 2023 ; World Series (MLB) 2024
+Choices: World Series (MLB) 2001 ; World Series (MLB) 2004
 
 Type: short
 Q: Who was the winner of World Series (MLB) 2000?
 A: New York Yankees
-Choices: Cleveland Indians ; St. Louis Cardinals
+Choices: College World Series 2024 ; New York Giants
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1991, World Series (MLB) 1992, World Series (MLB) 1993, World Series (MLB) 1994).

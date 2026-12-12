@@ -53,7 +53,7 @@ Necessary vs sufficient: Confusing them reverses logic.
 Type: recall
 Q: What is falsifiability?
 A: A claim is scientific if some observation could prove it wrong, per Popper.
-Choices: Relying too heavily on the first number or piece of information. ; Judging likelihood by how easily examples come to mind.
+Choices: Prefer the simplest explanation that fits the facts. ; Necessary must be present, sufficient guarantees the outcome.
 Why: Testable claims risk refutation. Some good theories are hard to falsify.
 
 Type: short
@@ -65,25 +65,25 @@ Why: People search selectively. Seek disconfirming evidence.
 Type: recall
 Q: What is anchoring?
 A: Relying too heavily on the first number or piece of information.
-Choices: Prefer the simplest explanation that fits the facts. ; The truth value of a compound statement for all combinations of inputs.
+Choices: Only when P is true and Q is false. ; A claim is scientific if some observation could prove it wrong, per Popper.
 Why: Initial values pull estimates. Negotiators exploit it.
 
 Type: recall
 Q: What is the availability heuristic?
 A: Judging likelihood by how easily examples come to mind.
-Choices: Relying too heavily on the first number or piece of information. ; Not (A and B) equals (not A) or (not B), and similarly for or.
+Choices: The truth value of a compound statement for all combinations of inputs. ; Relying too heavily on the first number or piece of information.
 Why: Vivid events seem common. Media coverage skews risk perception.
 
 Type: short
 Q: What is argument mapping?
 A: Visual diagrams of premises and conclusions.
-Choices: Large, representative samples and relevant evidence. ; Favoring evidence that supports existing beliefs.
+Choices: Favoring evidence that supports existing beliefs. ; Large, representative samples and relevant evidence.
 Why: Structure shows gaps. Complex arguments take effort.
 
 Type: recall
 Q: What is the difference between necessary and sufficient conditions?
 A: Necessary must be present, sufficient guarantees the outcome.
-Choices: The truth value of a compound statement for all combinations of inputs. ; Prefer the simplest explanation that fits the facts.
+Choices: Relying too heavily on the first number or piece of information. ; A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal.
 Why: Oxygen is necessary for fire but not sufficient. Confusing them reverses logic.
 
 Type: explain

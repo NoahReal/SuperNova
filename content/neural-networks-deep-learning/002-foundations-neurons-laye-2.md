@@ -53,37 +53,37 @@ Tensor: Getting the shapes to line up is the most common source of bugs.
 Type: recall
 Q: What are the three kinds of layers in a basic network?
 A: The input layer takes in the data, hidden layers transform it, and the output layer gives the prediction.
-Choices: A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions. ; They add non-linearity, so stacked layers can model curved, complex relationships.
+Choices: Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples. ; A weighted sum of its inputs plus a bias, passed through an activation function.
 Why: Each hidden layer builds features out of the one before it, from simple patterns to more abstract ones. More layers add power but also make training harder and the model harder to interpret.
 
 Type: recall
 Q: What is a multilayer perceptron?
 A: A fully connected feed-forward network with one or more hidden layers.
-Choices: They add non-linearity, so stacked layers can model curved, complex relationships. ; The adjustable numbers (parameters) the network learns during training.
+Choices: Rectified Linear Unit: output = max(0, x). ; They add non-linearity, so stacked layers can model curved, complex relationships.
 Why: Every neuron in a layer connects to every neuron in the next, and data flows in one direction from input to output. It ignores structure such as the layout of pixels or word order, so CNNs and transformers do better on images and text.
 
 Type: recall
 Q: What happens in a forward pass?
 A: Input data flows through the layers to produce a prediction.
-Choices: A network with even one wide enough hidden layer can approximate any continuous function to any accuracy. ; A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
+Choices: Rectified Linear Unit: output = max(0, x). ; A weighted sum of its inputs plus a bias, passed through an activation function.
 Why: Each layer multiplies by its weights, adds biases and applies its activation, then hands the result on. A forward pass alone learns nothing, learning needs the backward pass.
 
 Type: recall
 Q: What does the universal approximation theorem say?
 A: A network with even one wide enough hidden layer can approximate any continuous function to any accuracy.
-Choices: The adjustable numbers (parameters) the network learns during training. ; A weighted sum of its inputs plus a bias, passed through an activation function.
+Choices: The input layer takes in the data, hidden layers transform it, and the output layer gives the prediction. ; They add non-linearity, so stacked layers can model curved, complex relationships.
 Why: Enough non-linear neurons, combined, can bend into any shape of function. It proves such a network exists, not that training will find it or that it will generalise.
 
 Type: recall
 Q: How close are artificial neural networks to real brains?
 A: Loosely inspired by them, but far simpler: real neurons spike, rewire and use chemistry.
-Choices: The adjustable numbers (parameters) the network learns during training. ; Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
+Choices: A network with even one wide enough hidden layer can approximate any continuous function to any accuracy. ; Input data flows through the layers to produce a prediction.
 Why: The shared idea is many simple units whose connection strengths change with experience. Treating ANNs as brain models can mislead, they learn very differently, using backprop and huge amounts of data.
 
 Type: recall
 Q: What is a tensor in deep learning?
 A: A multi-dimensional array of numbers: a scalar, a vector, a matrix, or more dimensions.
-Choices: They add non-linearity, so stacked layers can model curved, complex relationships. ; Frank Rosenblatt's 1958 single-layer neural network, one of the first machines that learned from examples.
+Choices: The input layer takes in the data, hidden layers transform it, and the output layer gives the prediction. ; Loosely inspired by them, but far simpler: real neurons spike, rewire and use chemistry.
 Why: Images, batches and weights are all stored as tensors, and GPUs process tensor maths in parallel. Getting the shapes to line up is the most common source of bugs.
 
 Type: explain

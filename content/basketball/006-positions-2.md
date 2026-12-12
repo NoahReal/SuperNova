@@ -23,22 +23,17 @@ Sixth man: Best player off the bench; the NBA gives a Sixth Man of the Year awar
 Type: short
 Q: Which position fits this description: Plays both guard spots.
 A: Combo guard
-Choices: Wing ; Sixth man
+Choices: Center (C / 5) ; Wing
 
 Type: short
 Q: Which position fits this description: Shooting guards and small forwards who play on the sides.
 A: Wing
-Choices: Combo guard ; Center (C / 5)
+Choices: Stretch big ; Small forward (SF / 3)
 
 Type: short
 Q: Which position fits this description: A big man who can shoot from three, pulling defenders away from the basket.
 A: Stretch big
-Choices: Wing ; Point guard (PG / 1)
-
-Type: short
-Q: Which position fits this description: Best player off the bench, the NBA gives a Sixth Man of the Year award.
-A: Sixth man
-Choices: Point guard (PG / 1) ; Stretch big
+Choices: Small forward (SF / 3) ; Power forward (PF / 4)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Combo guard, Wing, Stretch big, Sixth man).

@@ -47,31 +47,31 @@ Falling ball: Setting the height, not the velocity, to zero.
 Type: recall
 Q: Which conditions stop a function being differentiable at a point?
 A: A corner, a vertical tangent, a jump or a cusp.
-Choices: When differentiating a function inside another function. ; A function F whose derivative is f.
+Choices: A point where f'(x) = 0 or f'(x) does not exist. ; It moves downhill along the negative gradient to minimise a function.
 Why: Differentiability needs a single well-defined tangent slope. Continuity alone is not enough.
 
 Type: recall
 Q: Which of these need the chain rule?
 A: Composite functions such as sin(3x) and e^(x^2).
-Choices: A corner, a vertical tangent, a jump or a cusp. ; It approximates a function near a point as a polynomial built from its derivatives at that point.
+Choices: A corner, a vertical tangent, a jump or a cusp. ; To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
 Why: The chain rule applies when one function sits inside another. Products need the product rule instead.
 
 Type: recall
 Q: What is the order of steps in an optimization problem?
 A: Define variables, write the function, use the constraint, differentiate, solve, check the answer.
-Choices: A function F whose derivative is f. ; The direction of steepest increase of the function.
+Choices: If f' changes from positive to negative it is a local max, negative to positive, a local min, no sign change means neither. ; They are zero at critical points, which you then test.
 Why: Reducing to one variable lets single-variable calculus apply. Skipping the final check can leave an invalid answer.
 
 Type: recall
 Q: You have 100 m of fence to enclose a rectangle. What dimensions give the largest area, and why?
 A: A 25 by 25 square, area 625.
-Choices: A corner, a vertical tangent, a jump or a cusp. ; When differentiating a function inside another function.
+Choices: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a). ; If f' changes from positive to negative it is a local max, negative to positive, a local min, no sign change means neither.
 Why: With perimeter fixed, area = x(50 - x) is maximized at x = 25 by setting the derivative 50 - 2x to zero. Choosing a long thin shape.
 
 Type: recall
 Q: A ball height is h(t) = 20t - 5t^2. When does it reach its peak and how high is it?
 A: At t = 2 seconds, 20 metres.
-Choices: It moves downhill along the negative gradient to minimise a function. ; The rate of change in one variable holding others fixed.
+Choices: A point where f'(x) = 0 or f'(x) does not exist. ; It repeatedly steps in the direction opposite the gradient.
 Why: The velocity 20 - 10t is zero at the peak, and h(2) = 40 - 20. Setting the height, not the velocity, to zero.
 
 Type: explain

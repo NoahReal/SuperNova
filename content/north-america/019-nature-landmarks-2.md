@@ -43,52 +43,52 @@ Yellowstone National Park: World's first national park (1872), with geysers like
 Type: short
 Q: Which nature & landmark fits this description: River that carved the Grand Canyon and supplies water to the Southwest.
 A: Colorado River
-Choices: Lake Nicaragua ; Columbia River
+Choices: Blue Ridge Mountains ; Percé Rock
 
 Type: short
 Q: Which nature & landmark fits this description: Forms the Texas-Mexico border.
 A: Rio Grande
-Choices: Mount Whitney ; Labrador Sea
+Choices: Atlantic Coastal Plain ; Gulf of Maine
 
 Type: short
 Q: Which nature & landmark fits this description: Long river of the Klondike Gold Rush.
 A: Yukon River
-Choices: Annapolis Valley ; Columbia Icefield
+Choices: Mount Robson ; Tallgrass prairie
 
 Type: short
 Q: Which nature & landmark fits this description: Huge inland sea in northern Canada.
 A: Hudson Bay
-Choices: Caribbean Sea ; Okanagan Valley
+Choices: Athabasca River ; Columbia River
 
 Type: short
 Q: Which nature & landmark fits this description: Large ocean basin bordered by the US, Mexico and Cuba (called the "Gulf of America" by the US government since 2025).
 A: Gulf of Mexico
-Choices: Canada-US border ; Snake River
+Choices: Continental Divide ; Puget Sound
 
 Type: short
 Q: Which nature & landmark fits this description: Between Nova Scotia and New Brunswick, with the world's highest tides.
 A: Bay of Fundy
-Choices: Crater Lake ; Arctic Lowlands
+Choices: Okanagan Valley ; Ring of Fire
 
 Type: short
 Q: Which nature & landmark fits this description: Tropical sea south of the Greater Antilles.
 A: Caribbean Sea
-Choices: Lesser Antilles ; Banff National Park
+Choices: Denali ; PEI National Park
 
 Type: short
 Q: Which nature & landmark fits this description: Arctic sea route through Canada's islands, long sought by explorers.
 A: Northwest Passage
-Choices: Pacific Ocean ; Mount Logan
+Choices: Gulf Coastal Plain ; Columbia Icefield
 
 Type: short
 Q: Which nature & landmark fits this description: Famous falls on the Ontario-New York border.
 A: Niagara Falls
-Choices: Gulf Coastal Plain ; Sierra Madre Oriental
+Choices: Appalachian Mountains ; Yukon River
 
 Type: short
 Q: Which nature & landmark fits this description: Vast canyon carved by the Colorado River in Arizona.
 A: Grand Canyon
-Choices: Old Quebec ; Yellowstone National Park
+Choices: Bay of Fundy ; Permafrost
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Colorado River, Rio Grande, Yukon River, Fraser River).

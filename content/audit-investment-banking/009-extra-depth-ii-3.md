@@ -59,43 +59,43 @@ Glass-Steagall: Auditing.
 Type: short
 Q: Why must auditors be independent?
 A: To keep opinions objective.
-Choices: An offer made without board approval. ; Advises on deals and raises capital.
+Choices: Short-term financing until long-term funds arrive. ; Builds models and decks.
 Why: Fee and relationship limits. Not needed.
 
 Type: recall
 Q: What did Sarbanes-Oxley do?
 A: Strengthened corporate governance and auditing after Enron.
-Choices: Helps buyers or sellers structure and negotiate deals. ; The US regulator overseeing public company auditors.
+Choices: A presentation banks use to win mandates. ; Creating a new company by distributing shares to owners.
 Why: 2002. Banks.
 
 Type: recall
 Q: What is the PCAOB?
 A: The US regulator overseeing public company auditors.
-Choices: A presentation banks use to win mandates. ; The auditor could not obtain enough evidence.
+Choices: To give an opinion on whether financials are fairly presented. ; Buying securities from issuers to resell to investors.
 Why: Created by SOX. Bank.
 
 Type: short
 Q: Who are the Big Four?
 A: Deloitte, PwC, EY and KPMG.
-Choices: Investigating financial records for fraud. ; An offer made without board approval.
+Choices: Make markets and execute client orders. ; Assumption the entity will continue operating.
 Why: Dominant firms. Goldman.
 
 Type: short
 Q: What is forensic accounting?
 A: Investigating financial records for fraud.
-Choices: Analyzes companies and issues recommendations. ; Make markets and execute client orders.
+Choices: Advises on deals and raises capital. ; Debt for highly indebted borrowers.
 Why: Courts use it. Tax.
 
 Type: short
 Q: What does investment banking do?
 A: Advises on deals and raises capital.
-Choices: Selling a business unit. ; Commercial and investment banking.
+Choices: Builds models and decks. ; Pressure, opportunity and rationalization.
 Why: M&A and underwriting. Taking deposits.
 
 Type: short
 Q: What did Glass-Steagall separate?
 A: Commercial and investment banking.
-Choices: A loan shared among several lenders. ; A deal raising acquirer EPS.
+Choices: A deal raising acquirer EPS. ; An offer made without board approval.
 Why: 1933. Auditing.
 
 Type: explain

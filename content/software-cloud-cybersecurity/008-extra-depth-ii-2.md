@@ -65,44 +65,44 @@ Encryption: Hash.
 Type: recall
 Q: What is an API?
 A: A defined interface for software to communicate.
-Choices: An isolated data centre within a region. ; Never trust, always verify every access request.
+Choices: An isolated data centre within a region. ; Infrastructure, platform and software as a service.
 Why: REST is common. Database.
 
 Type: short
 Q: What is REST?
 A: An architectural style using HTTP resources.
-Choices: Manipulating people to reveal access. ; A distributed version control system.
+Choices: A geographic area with data centres. ; Confidentiality, integrity and availability.
 Why: Stateless. Query.
 
 Type: short
 Q: What are microservices?
 A: Small independent services forming an app.
-Choices: One shared key encrypts and decrypts. ; Manipulating people to reveal access.
+Choices: Attackers exploit known vulnerabilities. ; A geographic area with data centres.
 Why: Scale separately. Monolith.
 
 Type: short
 Q: What is CI/CD?
 A: Automated build, test and deployment pipelines.
-Choices: A geographic area with data centres. ; A lightweight packaged app environment.
+Choices: An architectural style using HTTP resources. ; Malware encrypting files for payment.
 Why: Speeds delivery. Manual.
 
 Type: short
 Q: What is Git?
 A: A distributed version control system.
 Also: Version control
-Choices: An architectural style using HTTP resources. ; Filters network traffic by rules.
+Choices: Small independent services forming an app. ; Caches content near users.
 Why: Tracks changes. Cloud host.
 
 Type: short
 Q: What is agile development?
 A: Iterative delivery with feedback.
-Choices: Encrypted, authenticated connections. ; Layered security controls.
+Choices: A lightweight packaged app environment. ; Malware encrypting files for payment.
 Why: Sprints. Waterfall.
 
 Type: recall
 Q: What is DevOps?
 A: Joining development and operations for faster reliable delivery.
-Choices: Encoding data so only authorized parties read it. ; A public key encrypts and a private key decrypts.
+Choices: That a public key belongs to an entity. ; Infrastructure, platform and software as a service.
 Why: Culture and tools. Role.
 
 Type: recall

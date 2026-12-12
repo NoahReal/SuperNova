@@ -69,49 +69,49 @@ One-sample test: Using it for two groups.
 Type: recall
 Q: What is the standard normal distribution?
 A: A normal with mean 0 and standard deviation 1.
-Choices: Categorical data labels groups, quantitative data are numbers measuring amounts. ; A long tail on the high side with mean above median.
+Choices: Fixed trials, two outcomes, constant probability and independence. ; The share of variation in y explained by x.
 Why: Z-scores map to it. Using raw values.
 
 Type: recall
 Q: What is the addition rule?
 A: P(A or B) = P(A) + P(B) minus P(A and B).
-Choices: A long tail on the high side with mean above median. ; A normal with mean 0 and standard deviation 1.
+Choices: A long tail on the high side with mean above median. ; Dividing the population into groups and sampling from each.
 Why: It avoids double counting. Forgetting the overlap.
 
 Type: recall
 Q: What conditions define a binomial setting?
 A: Fixed trials, two outcomes, constant probability and independence.
-Choices: Whether three or more group means differ. ; The distribution of quantitative data in bins.
+Choices: A third factor related to both cause and effect. ; P(A or B) = P(A) + P(B) minus P(A and B).
 Why: It models counts of successes. Using it without independence.
 
 Type: short
 Q: How do you compute expected value of a discrete variable?
 A: Sum each value times its probability.
-Choices: Misuse can mislead or harm. ; Groups may differ in other ways.
+Choices: It shows magnitude, not just significance. ; Groups may differ in other ways.
 Why: It gives long-run average. Using the most likely value.
 
 Type: recall
 Q: What is stratified sampling?
 A: Dividing the population into groups and sampling from each.
-Choices: Symmetric and bell-shaped, described by mean and standard deviation. ; The distribution of quantitative data in bins.
+Choices: To estimate the effect of one variable while holding others constant. ; When measurements are linked, like before and after on the same subjects.
 Why: It improves representation. Mixing with cluster sampling.
 
 Type: short
 Q: What does a higher confidence level do to the interval?
 A: It widens the interval.
-Choices: Sum each value times its probability. ; The sum of squared residuals.
+Choices: Median, quartiles and outliers. ; The sum of squared residuals.
 Why: Certainty costs precision. Believing it narrows.
 
 Type: recall
 Q: When use the t distribution instead of z?
 A: When the population standard deviation is unknown and the sample is small.
-Choices: Fixed trials, two outcomes, constant probability and independence. ; The share of variation in y explained by x.
+Choices: Bias when those who respond differ from those who do not. ; When measurements are linked, like before and after on the same subjects.
 Why: It has heavier tails. Using z always.
 
 Type: recall
 Q: What does a one-sample t test check?
 A: Whether a mean differs from a hypothesized value.
-Choices: A long tail on the high side with mean above median. ; Fixed trials, two outcomes, constant probability and independence.
+Choices: P(A or B) = P(A) + P(B) minus P(A and B). ; 90% of values fall at or below it.
 Why: It uses sample mean and standard error. Using it for two groups.
 
 Type: explain

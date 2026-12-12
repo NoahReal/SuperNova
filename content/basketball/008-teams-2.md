@@ -31,42 +31,42 @@ Detroit Pistons: Three-time champions, famous for the physical "Bad Boys" teams 
 Type: short
 Q: Which team fits this description: Won their first title in 2023 behind three-time MVP Nikola Jokić.
 A: Denver Nuggets
-Choices: Arizona Wildcats ; Flamengo Basketball
+Choices: Portland Trail Blazers ; Niagara River Lions
 
 Type: short
 Q: Which team fits this description: Won titles in 1971 with Kareem and 2021 with Giannis Antetokounmpo.
 A: Milwaukee Bucks
-Choices: Indiana Pacers ; Olympiacos
+Choices: Phoenix Suns ; Kentucky Wildcats
 
 Type: short
 Q: Which team fits this description: Canada's NBA team, which won the 2019 title with Kawhi Leonard. Launched Vince Carter's career.
 A: Toronto Raptors
-Choices: Memphis Grizzlies ; South Carolina Gamecocks (women)
+Choices: Atlanta Hawks ; ALBA Berlin
 
 Type: short
 Q: Which team fits this description: Won the 2011 title behind Dirk Nowitzki, then made the shocking trade of Luka Dončić in 2025.
 A: Dallas Mavericks
-Choices: Golden State Warriors ; Phoenix Mercury
+Choices: Philadelphia 76ers ; Milwaukee Bucks
 
 Type: short
 Q: Which team fits this description: Historic franchise of Wilt Chamberlain, Julius Erving and Allen Iverson, known for "The Process" rebuild.
 A: Philadelphia 76ers
-Choices: Panathinaikos ; Indiana Pacers
+Choices: Tennessee Lady Vols ; Kentucky Wildcats
 
 Type: short
 Q: Which team fits this description: LeBron's hometown team, which came back from 3-1 down to win the 2016 title.
 A: Cleveland Cavaliers
-Choices: Montréal Alliance ; South Carolina Gamecocks (women)
+Choices: Montréal Alliance ; Orlando Magic
 
 Type: short
 Q: Which team fits this description: Back-to-back champions in 1994-95 with Hakeem Olajuwon, later home of James Harden and Yao Ming.
 A: Houston Rockets
-Choices: New Orleans Pelicans ; Syracuse Orange
+Choices: Golden State Valkyries ; Olympiacos
 
 Type: short
 Q: Which team fits this description: Three-time champions, famous for the physical "Bad Boys" teams of the late 1980s.
 A: Detroit Pistons
-Choices: Dallas Mavericks ; Minnesota Lynx
+Choices: Chicago Sky ; LSU Tigers (women)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Denver Nuggets, Milwaukee Bucks, Toronto Raptors, Dallas Mavericks).

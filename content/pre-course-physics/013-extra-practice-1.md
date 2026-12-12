@@ -50,7 +50,7 @@ Momentum: Treating it as a scalar.
 Type: short
 Q: How do speed and velocity differ?
 A: Velocity includes direction, speed does not.
-Choices: Force equals mass times acceleration. ; Voltage equals current times resistance.
+Choices: Voltage equals current times resistance. ; Force equals mass times acceleration.
 Why: Kinematics. Using them interchangeably.
 
 Type: short
@@ -62,19 +62,19 @@ Why: Core mechanics. Forgetting forces are vectors.
 Type: recall
 Q: What does Newton's third law state?
 A: Forces come in equal and opposite pairs acting on different objects.
-Choices: No, all fall with the same acceleration. ; How many wave cycles pass a point per second.
+Choices: Energy changes form but the total remains constant in an isolated system. ; Heat is energy transferred, temperature measures average particle energy.
 Why: Interaction forces. Thinking the pair cancels.
 
 Type: recall
 Q: What does conservation of energy state?
 A: Energy changes form but the total remains constant in an isolated system.
-Choices: How many wave cycles pass a point per second. ; Heat is energy transferred, temperature measures average particle energy.
+Choices: No, all fall with the same acceleration. ; Heat is energy transferred, temperature measures average particle energy.
 Why: Problem solving. Ignoring heat losses.
 
 Type: short
 Q: What is momentum?
 A: Mass times velocity.
-Choices: Velocity includes direction, speed does not. ; Voltage equals current times resistance.
+Choices: Velocity includes direction, speed does not. ; Force equals mass times acceleration.
 Why: Collisions. Treating it as a scalar.
 
 Type: explain

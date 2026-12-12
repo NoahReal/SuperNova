@@ -53,52 +53,52 @@ Rosenborg: Trondheim club that dominated Norway in the 1990s-2000s with regular 
 Type: short
 Q: Which club fits this description: Denmark's biggest club and a regular in the Champions League group stage.
 A: FC Copenhagen
-Choices: Philadelphia Union ; Bournemouth
+Choices: AEK Athens ; Kaizer Chiefs
 
 Type: short
 Q: Which club fits this description: Danish club known for pioneering data analytics in football.
 A: Midtjylland
-Choices: Djurgården ; Real Betis
+Choices: FC Cincinnati ; Hamburger SV
 
 Type: short
 Q: Which club fits this description: Bern club that has dominated Swiss football since 2018.
 A: Young Boys
-Choices: Independiente ; Corinthians
+Choices: Hajduk Split ; Brighton & Hove Albion
 
 Type: short
 Q: Which club fits this description: One of Switzerland's historic powers, playing a heated derby with Grasshoppers.
 A: FC Zürich
-Choices: Olympiacos ; Barcelona
+Choices: RB Leipzig ; Liverpool
 
 Type: short
 Q: Which club fits this description: Sparta's city rivals, who have challenged strongly in Europe in the 2020s.
 A: Slavia Prague
-Choices: Sassuolo ; Monterrey
+Choices: Atlético Nacional ; Nacional
 
 Type: short
 Q: Which club fits this description: Gazprom-backed Russian champion that won the 2008 UEFA Cup. Currently banned from European competition.
 A: Zenit Saint Petersburg
-Choices: Burnley ; Benfica
+Choices: Nashville SC ; Lecce
 
 Type: short
 Q: Which club fits this description: Former Soviet Army club that won the 2005 UEFA Cup, the first Russian European trophy.
 A: CSKA Moscow
-Choices: Celta Vigo ; Ulsan HD
+Choices: Crystal Palace ; Rosario Central
 
 Type: short
 Q: Which club fits this description: Romanian club that won the 1986 European Cup as Steaua. Embroiled in a long legal fight over the Steaua name.
 A: FCSB (Steaua Bucharest)
-Choices: Paris Saint-Germain ; Udinese
+Choices: Forge FC ; Real Zaragoza
 
 Type: short
 Q: Which club fits this description: Sweden's most successful club and 1979 European Cup finalists. Zlatan Ibrahimović's first club.
 A: Malmö FF
-Choices: Lecce ; Atlético Madrid
+Choices: Raja Casablanca ; Sevilla
 
 Type: short
 Q: Which club fits this description: Won the UEFA Cup in 1982 and 1987, the only Swedish club to win a European trophy.
 A: IFK Göteborg
-Choices: HFX Wanderers ; Cruzeiro
+Choices: Nottingham Forest ; Raja Casablanca
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (FC Copenhagen, Midtjylland, Brøndby, Young Boys).

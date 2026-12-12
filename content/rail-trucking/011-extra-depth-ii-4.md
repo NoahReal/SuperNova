@@ -65,49 +65,49 @@ Weight limits: Speed.
 Type: recall
 Q: What is cross-docking?
 A: Transferring goods directly from inbound to outbound without storage.
-Choices: Short-haul trucking of containers to or from ports or rail. ; Moving cargo in containers across multiple modes.
+Choices: Containers stacked two high on rail cars. ; Linked trucks driving closely to save fuel.
 Why: Speed. Warehouse.
 
 Type: recall
 Q: What is drayage?
 A: Short-haul trucking of containers to or from ports or rail.
-Choices: Canada's largest railway, running coast to coast. ; Full truckload moving a whole trailer for one shipper.
+Choices: A system that prevents certain train collisions and overspeed. ; A train carrying one commodity from one origin to one destination.
 Why: Port. Long.
 
 Type: short
 Q: Which is faster, truck or rail?
 A: Truck usually for shorter distances.
-Choices: Operating expenses divided by revenue. ; To protect roads and bridges.
+Choices: High energy density and efficiency. ; Battery weight, range and charging time.
 Why: Flexibility. Rail.
 
 Type: recall
 Q: What is a fuel surcharge?
 A: An added fee tied to diesel prices.
-Choices: Linked trucks driving closely to save fuel. ; A yard where cars are sorted into trains.
+Choices: Long hours, low pay and an aging workforce. ; Total operating cost divided by miles driven.
 Why: Pass-through. Tax.
 
 Type: short
 Q: Why do trucks use diesel?
 A: High energy density and efficiency.
-Choices: 1,435 millimetres. ; Limits on driving time for safety.
+Choices: They cut handling costs and time. ; Pre-agreed prices over a period.
 Why: Torque. Gas.
 
 Type: short
 Q: What limits electric trucks?
 A: Battery weight, range and charging time.
-Choices: Pre-agreed prices over a period. ; To move containers inland efficiently.
+Choices: It links regions for goods. ; They cut handling costs and time.
 Why: Developing. None.
 
 Type: recall
 Q: What is truck platooning?
 A: Linked trucks driving closely to save fuel.
-Choices: The final delivery leg to the customer. ; Long hours, low pay and an aging workforce.
+Choices: Transferring goods directly from inbound to outbound without storage. ; Containers stacked two high on rail cars.
 Why: Aerodynamics. Convoy.
 
 Type: short
 Q: Why have truck weight limits?
 A: To protect roads and bridges.
-Choices: 1,435 millimetres. ; Matches shippers with carriers.
+Choices: Less-than-truckload, sharing trailer space. ; Feed traffic to larger railroads.
 Why: Safety. Speed.
 
 Type: explain

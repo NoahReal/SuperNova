@@ -53,37 +53,37 @@ Customary law: Treaty.
 Type: recall
 Q: What is ITLOS?
 A: The International Tribunal for the Law of the Sea.
-Choices: Registering ships in countries with light regulation. ; A document acknowledging cargo receipt and its terms.
+Choices: The UN agency for shipping safety and pollution. ; The seabed beyond national jurisdiction managed by the ISA.
 Why: Hamburg. ICJ.
 
 Type: recall
 Q: What is the Area?
 A: The seabed beyond national jurisdiction managed by the ISA.
-Choices: Cost, insurance and freight to destination port. ; A convention on safety of life at sea.
+Choices: Cost, insurance and freight to destination port. ; The country whose flag a ship flies.
 Why: Common heritage. Owned.
 
 Type: short
 Q: What does the International Seabed Authority do?
 A: Regulates deep-sea mining.
-Choices: Illegal, unreported and unregulated fishing. ; Operations asserting navigation rights.
+Choices: Waters beyond national jurisdiction. ; Mutual insurers covering shipowners' liabilities.
 Why: Jamaica. Fishing.
 
 Type: short
 Q: How do RFMOs work?
 A: Regional bodies manage shared fish stocks.
-Choices: Regulates deep-sea mining. ; Overlapping claims, resources and shipping lanes.
+Choices: Illegal, unreported and unregulated fishing. ; Practice accepted as law by states.
 Why: Cooperation. Alone.
 
 Type: short
 Q: What is IUU fishing?
 A: Illegal, unreported and unregulated fishing.
-Choices: Regulates deep-sea mining. ; A convention preventing pollution from ships.
+Choices: Rules to prevent collisions at sea. ; Shipowners can cap claims by tonnage.
 Why: Threat. Legal.
 
 Type: short
 Q: What is customary international law?
 A: Practice accepted as law by states.
-Choices: Shipowners can cap claims by tonnage. ; A convention preventing pollution from ships.
+Choices: Operations asserting navigation rights. ; Waters beyond national jurisdiction.
 Why: Binding. Treaty.
 
 Type: explain

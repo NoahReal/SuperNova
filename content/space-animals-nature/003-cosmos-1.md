@@ -32,42 +32,42 @@ Black hole: Gravity so strong light can't escape; first photographed in 2019 (M8
 Type: short
 Q: Which cosmo fits this description: About 9.46 trillion km.
 A: Light-year
-Choices: Supernova ; Aurora borealis
+Choices: Exoplanets ; Galaxy
 
 Type: short
 Q: Which cosmo fits this description: Billions of stars bound by gravity, the Milky Way has 100–400 billion stars.
 A: Galaxy
-Choices: Dark matter and dark energy ; Cosmic microwave background
+Choices: Black hole ; Supernova
 
 Type: short
 Q: Which cosmo fits this description: Nearest large galaxy, will merge with the Milky Way in about 4–5 billion years.
 A: Andromeda
-Choices: Neutron star ; Observable universe
+Choices: Constellations ; Big Bang
 
 Type: short
 Q: Which cosmo fits this description: About 93 billion light-years across, with roughly 2 trillion galaxies.
 A: Observable universe
-Choices: Supernova ; Star life cycle
+Choices: Cosmic microwave background ; Dark matter and dark energy
 
 Type: short
 Q: Which cosmo fits this description: Nebula → main sequence → red giant → white dwarf, massive stars go supernova → neutron star or black hole.
 A: Star life cycle
-Choices: Neutron star ; Constellations
+Choices: Big Bang ; Constellations
 
 Type: short
 Q: Which cosmo fits this description: Explosive death of a massive star, forged heavy elements in our bodies.
 A: Supernova
-Choices: Light-year ; Dark matter and dark energy
+Choices: Eclipses ; Star life cycle
 
 Type: short
 Q: Which cosmo fits this description: City-sized collapsed core, a teaspoon would weigh billions of tonnes.
 A: Neutron star
-Choices: Supernova ; Eclipses
+Choices: North Star (Polaris) ; Observable universe
 
 Type: short
 Q: Which cosmo fits this description: Gravity so strong light can't escape, first photographed in 2019 (M87*).
 A: Black hole
-Choices: Star life cycle ; Constellations
+Choices: Star life cycle ; Eclipses
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Light-year, Galaxy, Andromeda, Observable universe).

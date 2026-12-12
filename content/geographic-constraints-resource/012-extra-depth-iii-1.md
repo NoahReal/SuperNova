@@ -50,19 +50,19 @@ Terms of trade: Saying tariffs.
 Type: recall
 Q: What is opportunity cost?
 A: The value of the next best alternative given up.
-Choices: One that does not replenish on human timescales. ; The ratio of export prices to import prices.
+Choices: The ratio of export prices to import prices. ; Owners of exhaustible resources hold them until price rises with interest.
 Why: Core trade-off concept. Saying money spent.
 
 Type: recall
 Q: What is a non-renewable resource?
 A: One that does not replenish on human timescales.
-Choices: The value of the next best alternative given up. ; The ratio of export prices to import prices.
+Choices: Owners of exhaustible resources hold them until price rises with interest. ; The value of the next best alternative given up.
 Why: Oil and coal. Saying scarce only.
 
 Type: recall
 Q: What does Hotelling's rule suggest?
 A: Owners of exhaustible resources hold them until price rises with interest.
-Choices: The ratio of export prices to import prices. ; One that does not replenish on human timescales.
+Choices: One that does not replenish on human timescales. ; The ratio of export prices to import prices.
 Why: Price path. Saying extract fast.
 
 Type: short
@@ -73,7 +73,7 @@ Why: Northern mines. Saying lower.
 Type: recall
 Q: What are terms of trade?
 A: The ratio of export prices to import prices.
-Choices: The value of the next best alternative given up. ; Owners of exhaustible resources hold them until price rises with interest.
+Choices: Owners of exhaustible resources hold them until price rises with interest. ; The value of the next best alternative given up.
 Why: Commodity exporters swing. Saying tariffs.
 
 Type: explain

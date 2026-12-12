@@ -47,52 +47,52 @@ Olympic basketball (men) 2020: Held in 2021.
 Type: short
 Q: Which championship fits this description: Washington Mystics
 A: WNBA Finals 2019
-Choices: NBA Finals 2011 ; WNBA Finals 2005
+Choices: Panathinaikos ; Boston Celtics
 
 Type: short
 Q: Who was the winner of WNBA Finals 2020?
 A: Seattle Storm
-Choices: NCAA men's basketball (March Madness) 2012 ; New York Knicks
+Choices: WNBA Finals 2021 ; NCAA men's basketball (March Madness) 2018
 
 Type: short
 Q: Who was the winner of WNBA Finals 2022?
 A: Las Vegas Aces
-Choices: NCAA men's basketball (March Madness) 2003 ; NBA Finals 1977
+Choices: Seattle Storm ; NCAA men's basketball (March Madness) 2024
 
 Type: short
 Q: Who was the winner of WNBA Finals 2023?
 A: Las Vegas Aces
-Choices: WNBA Finals 2021 ; NBA Finals 2011
+Choices: Cancelled ; NCAA women's basketball 2011
 
 Type: short
 Q: Which championship fits this description: Swept Phoenix, A'ja Wilson Finals MVP
 A: WNBA Finals 2025
-Choices: Los Angeles Lakers ; Las Vegas Aces
+Choices: NBA MVP (regular season) 2015-16 ; St. Louis Hawks
 
 Type: short
 Q: Which championship fits this description: The 'Dream Team' with Jordan, Magic and Bird
 A: Olympic basketball (men) 1992
-Choices: Los Angeles Lakers ; NBA Finals 2004
+Choices: Olympiacos ; WNBA Finals 2026
 
 Type: short
 Q: Who was the winner of Olympic basketball (men) 1996?
 A: USA
-Choices: Milwaukee Bucks ; NBA Finals 1966
+Choices: NBA Finals 2016 ; NBA MVP (regular season) 2003-04
 
 Type: short
 Q: Which championship fits this description: Beat USA in semis, Ginóbili's golden generation
 A: Olympic basketball (men) 2004
-Choices: NBA Finals 2007 ; NBA Finals 1996
+Choices: Tim Duncan ; NCAA men's basketball (March Madness) 2013
 
 Type: short
 Q: Which championship fits this description: 'Redeem Team'
 A: Olympic basketball (men) 2008
-Choices: South Carolina ; NCAA men's basketball (March Madness) 2018
+Choices: Los Angeles Sparks ; Spain
 
 Type: short
 Q: Who was the winner of Olympic basketball (men) 2016?
 A: USA
-Choices: NBA Finals 2025 ; NBA Finals 2019
+Choices: Minnesota Lynx ; NCAA women's basketball 2025
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (WNBA Finals 2019, WNBA Finals 2020, WNBA Finals 2021, WNBA Finals 2022).

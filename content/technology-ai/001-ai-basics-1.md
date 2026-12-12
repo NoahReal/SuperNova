@@ -32,42 +32,42 @@ Gradient descent: Nudging weights step by step downhill on the error.
 Type: short
 Q: Which ai basic fits this description: Computer systems that do tasks normally needing human intelligence: understanding language, recognising images, making decisions.
 A: Artificial intelligence (AI)
-Choices: Computer vision ; Training
+Choices: RAG (retrieval-augmented generation) ; Token
 
 Type: short
 Q: Which ai basic fits this description: Instead of hand-written rules, the computer learns patterns from examples (data).
 A: Machine learning (ML)
-Choices: Transformer ; AI winters
+Choices: Alignment and AI safety ; AGI
 
 Type: short
 Q: Which ai basic fits this description: Machine learning with many-layered neural networks, behind most modern AI.
 A: Deep learning
-Choices: Supervised learning ; Prompt and prompt engineering
+Choices: Supervised learning ; AI winters
 
 Type: short
 Q: Which ai basic fits this description: Layers of simple "neurons" connected by adjustable weights, loosely inspired by the brain.
 A: Neural network
-Choices: Reinforcement learning ; Gradient descent
+Choices: Attention ; AI agents
 
 Type: short
 Q: Which ai basic fits this description: The numbers inside a model that get tuned during training, large models have billions or trillions.
 A: Parameters / weights
-Choices: RAG (retrieval-augmented generation) ; Attention
+Choices: Transformer ; Fine-tuning and RLHF
 
 Type: short
 Q: Which ai basic fits this description: Showing the model huge amounts of data and adjusting weights to reduce its errors.
 A: Training
-Choices: Supervised learning ; Canada's AI role
+Choices: AI agents ; AI winters
 
 Type: short
 Q: Which ai basic fits this description: Algorithm that works backwards from errors to adjust each weight, popularised by Hinton and others in 1986.
 A: Backpropagation
-Choices: Deep learning ; Turing test
+Choices: Bias ; Computer vision
 
 Type: short
 Q: Which ai basic fits this description: Nudging weights step by step downhill on the error.
 A: Gradient descent
-Choices: Unsupervised learning ; Embeddings
+Choices: Canada's AI role ; Fine-tuning and RLHF
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Artificial intelligence (AI), Machine learning (ML), Deep learning, Neural network).

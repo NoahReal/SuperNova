@@ -65,49 +65,49 @@ Skepticism: Radical skepticism is hard to live by.
 Type: recall
 Q: What did Confucius stress?
 A: Ethics through family, ritual and benevolence, with the ruler leading by example.
-Choices: The best life seeks lasting tranquillity through modest pleasures and freedom from fear. ; Probing a claim through questions to expose assumptions and contradictions.
+Choices: Doubting whether knowledge is possible and suspending judgement. ; The idea that perfect abstract Forms exist beyond physical things, which are imperfect copies.
 Why: Filial piety and social harmony. Hierarchy can justify rigid authority.
 
 Type: recall
 Q: What is the Tao in Taoism?
 A: The underlying natural way of things, followed by acting without forcing.
-Choices: Ethics through family, ritual and benevolence, with the ruler leading by example. ; Virtue is a balance between excess and deficiency, such as courage between recklessness and cowardice.
+Choices: People mistake shadows for reality until education turns them toward truth. ; Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles.
 Why: Wu wei. Hard to define, Laozi said the Tao that can be named is not the eternal Tao.
 
 Type: recall
 Q: What is Plato's theory of Forms?
 A: The idea that perfect abstract Forms exist beyond physical things, which are imperfect copies.
-Choices: A habit of choosing the mean between extremes. ; The good life is freedom from pain and anxiety through simple pleasures and friendship.
+Choices: Virtue is a balance between excess and deficiency, such as courage between recklessness and cowardice. ; Ethics through family, ritual and benevolence, with the ruler leading by example.
 Why: True knowledge concerns Forms, not changing appearances. It is hard to explain how Forms relate to the physical world.
 
 Type: recall
 Q: What does the allegory of the cave illustrate?
 A: People mistake shadows for reality until education turns them toward truth.
-Choices: The good life is freedom from pain and anxiety through simple pleasures and friendship. ; Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
+Choices: Ethics through family, ritual and benevolence, with the ruler leading by example. ; The best life seeks lasting tranquillity through modest pleasures and freedom from fear.
 Why: Philosophy is a painful ascent from appearance to knowledge. It assumes there is a single higher truth.
 
 Type: recall
 Q: What is Aristotle's doctrine of the mean?
 A: Virtue is a balance between excess and deficiency, such as courage between recklessness and cowardice.
-Choices: The best life seeks lasting tranquillity through modest pleasures and freedom from fear. ; Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
+Choices: The underlying natural way of things, followed by acting without forcing. ; Ethics through family, ritual and benevolence, with the ruler leading by example.
 Why: Habit builds character through practice. The mean is relative to context and judgement.
 
 Type: recall
 Q: What do the Stoics teach?
 A: Focus on what is within your control and accept the rest calmly.
-Choices: Flourishing, the highest good, achieved by living virtuously. ; The good life is freedom from pain and anxiety through simple pleasures and friendship.
+Choices: The idea that perfect abstract Forms exist beyond physical things, which are imperfect copies. ; Perfect, unchanging ideals that physical things imitate.
 Why: Judgements, not events, cause distress. It can be misread as emotional suppression or passivity.
 
 Type: recall
 Q: What did Epicurus teach about pleasure?
 A: The best life seeks lasting tranquillity through modest pleasures and freedom from fear.
-Choices: Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. ; What the basic substance or principle of the universe is.
+Choices: Focus on what is within your control and accept the rest calmly. ; Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
 Why: Simple desires are easily satisfied. Often misunderstood as hedonistic indulgence.
 
 Type: recall
 Q: What is philosophical skepticism?
 A: Doubting whether knowledge is possible and suspending judgement.
-Choices: Focus on what is within your control and accept the rest calmly. ; Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
+Choices: That certain knowledge is impossible, so we should suspend judgment. ; What the basic substance or principle of the universe is.
 Why: Arguments show that justification is uncertain. Radical skepticism is hard to live by.
 
 Type: explain

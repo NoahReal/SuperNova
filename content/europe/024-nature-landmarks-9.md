@@ -43,52 +43,52 @@ Atlantic Ocean (Europe): Ocean along Europe's west coast.
 Type: short
 Q: Which nature & landmark fits this description: Major southern Russian river.
 A: Don
-Choices: European Union ; Harz Mountains
+Choices: Great Hungarian Plain ; Taiga (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: River along Moldova's border.
 A: Dniester
-Choices: Zugspitze ; Scottish Highlands
+Choices: Benelux ; Pontic-Caspian Steppe
 
 Type: short
 Q: Which nature & landmark fits this description: River through Ljubljana, Zagreb and Belgrade.
 A: Sava
-Choices: Cornwall ; Ural Mountains
+Choices: Rhine ; Ionian Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Lake shared by three countries.
 A: Lake Constance (Bodensee)
-Choices: Pyrenees ; Kremlin and Red Square
+Choices: Ben Nevis ; Mid-Atlantic Ridge
 
 Type: short
 Q: Which nature & landmark fits this description: Italy's largest lake.
 A: Lake Garda
-Choices: Dardanelles ; Irish Sea
+Choices: Iceland (island) ; Cantabrian Mountains
 
 Type: short
 Q: Which nature & landmark fits this description: Largest lake in the EU.
 A: Lake Vänern
-Choices: North European Plain ; Stromboli
+Choices: Auschwitz-Birkenau ; Canary Islands
 
 Type: short
 Q: Which nature & landmark fits this description: Europe's second-largest lake.
 A: Lake Onega
-Choices: Garonne ; Dolomites
+Choices: Iron Curtain ; Arctic Ocean (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: Finland's largest lake, home of a rare freshwater seal.
 A: Lake Saimaa
-Choices: Harz Mountains ; Lake Balaton
+Choices: Bay of Biscay ; Continental climate
 
 Type: short
 Q: Which nature & landmark fits this description: Deep Scottish lake famous for the Nessie legend.
 A: Loch Ness
-Choices: Wallachian Plain ; Dniester
+Choices: Geirangerfjord ; Taiga (Europe)
 
 Type: short
 Q: Which nature & landmark fits this description: Alpine lake with a church on a tiny island.
 A: Lake Bled
-Choices: Lake Garda ; Sava
+Choices: Wallonia ; Lake Ladoga
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Don, Dniester, Sava, Lake Balaton).

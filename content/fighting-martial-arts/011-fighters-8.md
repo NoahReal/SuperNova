@@ -29,37 +29,37 @@ Dana White: Built the UFC into a global brand after 2001.
 Type: short
 Q: Which fighter fits this description: Judo became an Olympic sport in 1964.
 A: Jigoro Kano
-Choices: Georges St-Pierre ; Manny Pacquiao
+Choices: Khabib Nurmagomedov ; Randy Couture
 
 Type: short
 Q: Which fighter fits this description: Greatest judoka ever.
 A: Teddy Riner
-Choices: Angelo Dundee ; Vasyl Lomachenko
+Choices: Dustin Poirier ; Valentina Shevchenko
 
 Type: short
 Q: Which fighter fits this description: Muay Thai icon.
 A: Buakaw Banchamek
-Choices: Bruce Lee ; Gordon Ryan
+Choices: Anderson Silva ; Joe Louis
 
 Type: short
 Q: Which fighter fits this description: "King of Kickboxing."
 A: Rico Verhoeven
-Choices: Israel Adesanya ; Floyd Mayweather Jr.
+Choices: Gordon Ryan ; Katie Taylor
 
 Type: short
 Q: Which fighter fits this description: "Mr. Perfect."
 A: Ernesto Hoost
-Choices: Roberto Durán ; George Foreman
+Choices: Julio César Chávez ; Jake Paul
 
 Type: short
 Q: Which fighter fits this description: Legendary cornerman.
 A: Angelo Dundee
-Choices: Israel Adesanya ; Georges St-Pierre
+Choices: Joe Frazier ; Demetrious Johnson
 
 Type: short
 Q: Which fighter fits this description: Built the UFC into a global brand after 2001.
 A: Dana White
-Choices: Oleksandr Usyk ; Daniel Cormier
+Choices: Óscar De La Hoya ; Valentina Shevchenko
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jigoro Kano, Teddy Riner, Buakaw Banchamek, Rico Verhoeven).

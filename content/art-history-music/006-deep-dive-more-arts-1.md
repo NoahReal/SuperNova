@@ -68,19 +68,19 @@ Jazz origins: Improvisation central.
 Type: recall
 Q: What did linear perspective change in painting?
 A: It created realistic depth on a flat surface.
-Choices: Leonardo's sfumato and her enigmatic smile, held at the Louvre. ; A seven-note pattern with specific whole and half steps.
+Choices: Melody is the tune, harmony is supporting chords. ; He bridged Classical and Romantic styles while composing despite deafness.
 Why: Brunelleschi developed it. Rules can be bent for effect.
 
 Type: recall
 Q: What was Cubism?
 A: Showing subjects from multiple viewpoints in fragmented forms.
-Choices: He bridged Classical and Romantic styles while composing despite deafness. ; Leonardo's sfumato and her enigmatic smile, held at the Louvre.
+Choices: From blues, country and rhythm and blues in the 1950s. ; He bridged Classical and Romantic styles while composing despite deafness.
 Why: Picasso and Braque. Abstract.
 
 Type: short
 Q: What did Pop Art use?
 A: Imagery from advertising and mass culture.
-Choices: The Sistine Chapel ceiling and David. ; A twelve-bar form with expressive melodies.
+Choices: A twelve-bar form with expressive melodies. ; New Orleans among African American communities.
 Why: Warhol. Questions fine art.
 
 Type: recall
@@ -92,25 +92,25 @@ Why: Allowed tall windows. Costly and slow.
 Type: short
 Q: What are the main periods of Western classical music?
 A: Baroque, Classical, Romantic and Modern.
-Choices: New Orleans among African American communities. ; Exposition, development and recapitulation.
+Choices: The Bronx in the 1970s. ; Imagery from advertising and mass culture.
 Why: Bach, Mozart, Beethoven. Boundaries blur.
 
 Type: short
 Q: What is sonata form?
 A: Exposition, development and recapitulation.
-Choices: The Bronx in the 1970s. ; New Orleans among African American communities.
+Choices: The Bronx in the 1970s. ; A twelve-bar form with expressive melodies.
 Why: Structure of many symphonies. Flexible.
 
 Type: recall
 Q: Why is Beethoven pivotal?
 A: He bridged Classical and Romantic styles while composing despite deafness.
-Choices: From blues, country and rhythm and blues in the 1950s. ; Melody is the tune, harmony is supporting chords.
+Choices: A seven-note pattern with specific whole and half steps. ; Showing subjects from multiple viewpoints in fragmented forms.
 Why: Ninth Symphony. Revolutionised the symphony.
 
 Type: short
 Q: Where did jazz originate?
 A: New Orleans among African American communities.
-Choices: Exposition, development and recapitulation. ; Baroque, Classical, Romantic and Modern.
+Choices: The Sistine Chapel ceiling and David. ; A twelve-bar form with expressive melodies.
 Why: Blends blues and ragtime. Improvisation central.
 
 Type: explain

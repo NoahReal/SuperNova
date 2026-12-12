@@ -31,42 +31,42 @@ Antibiotic resistance: Bacteria evolving to resist drugs ("superbugs").
 Type: short
 Q: Which disease fits this description: Attacks the immune system, now manageable with antiretroviral drugs.
 A: HIV/AIDS
-Choices: Antibiotic resistance ; Cancer
+Choices: Malaria ; Stroke
 
 Type: short
 Q: Which disease fits this description: Spread by mosquitoes, kills about 600,000 a year, mostly African children.
 A: Malaria
-Choices: Ebola ; Stroke
+Choices: Tuberculosis ; Cardiovascular disease
 
 Type: short
 Q: Which disease fits this description: One of the deadliest infectious diseases worldwide.
 A: Tuberculosis
-Choices: Asthma ; Measles
+Choices: Ebola ; Antibiotic resistance
 
 Type: short
 Q: Which disease fits this description: Highly contagious, vaccine-preventable, outbreaks returned in the 2020s.
 A: Measles
-Choices: Polio ; Influenza
+Choices: Cholera ; Stroke
 
 Type: short
 Q: Which disease fits this description: Nearly eradicated by vaccines.
 A: Polio
-Choices: COVID-19 ; Cancer
+Choices: Ebola ; COVID-19
 
 Type: short
 Q: Which disease fits this description: Severe haemorrhagic fever, outbreaks in Africa.
 A: Ebola
-Choices: Malaria ; Tuberculosis
+Choices: HIV/AIDS ; Cancer
 
 Type: short
 Q: Which disease fits this description: Spread through contaminated water.
 A: Cholera
-Choices: Polio ; Cardiovascular disease
+Choices: HIV/AIDS ; Malaria
 
 Type: short
 Q: Which disease fits this description: Bacteria evolving to resist drugs ("superbugs").
 A: Antibiotic resistance
-Choices: Tuberculosis ; Malaria
+Choices: Influenza ; Asthma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (HIV/AIDS, Malaria, Tuberculosis, Measles).

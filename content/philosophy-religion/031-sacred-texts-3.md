@@ -27,32 +27,32 @@ Book of Mormon: Joseph Smith's scripture of ancient peoples in the Americas.
 Type: short
 Q: Which sacred text fits this description: Living Guru of Sikhs, poetry of the Gurus and saints.
 A: Guru Granth Sahib
-Choices: Bible (Old and New Testaments) ; Tao Te Ching
+Choices: Tripitaka (Pali Canon) ; Torah
 
 Type: short
 Q: Which sacred text fits this description: 81 short poems on the Tao.
 A: Tao Te Ching
-Choices: Bible (Old and New Testaments) ; Tripitaka (Pali Canon)
+Choices: Hadith ; Talmud
 
 Type: short
 Q: Which sacred text fits this description: Sayings of Confucius.
 A: Analects
-Choices: Tripitaka (Pali Canon) ; Lotus Sutra / Heart Sutra
+Choices: Bhagavad Gita ; Quran
 
 Type: short
 Q: Which sacred text fits this description: Includes the Gathas, hymns of Zoroaster.
 A: Avesta
-Choices: Bible (Old and New Testaments) ; Analects
+Choices: Upanishads ; Ramayana and Mahabharata
 
 Type: short
 Q: Which sacred text fits this description: Japan's oldest chronicle and myths.
 A: Kojiki
-Choices: Hadith ; Book of Mormon
+Choices: Vedas ; Avesta
 
 Type: short
 Q: Which sacred text fits this description: Joseph Smith's scripture of ancient peoples in the Americas.
 A: Book of Mormon
-Choices: Hadith ; Lotus Sutra / Heart Sutra
+Choices: Bible (Old and New Testaments) ; Kojiki
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Guru Granth Sahib, Tao Te Ching, Analects, Avesta).

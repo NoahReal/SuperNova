@@ -65,49 +65,49 @@ Norway oil fund: It's a rare success.
 Type: recall
 Q: What is the Nile dam dispute?
 A: Ethiopia's Grand Renaissance Dam worries downstream Egypt.
-Choices: Economic growth from a large working-age share of population. ; Rivers gave water, fertile soil and transport.
+Choices: A state funded mainly by resource rents, not taxes. ; Economic growth from a large working-age share of population.
 Why: Egypt depends on Nile flow. Negotiations have stalled.
 
 Type: recall
 Q: What is the Indus Waters Treaty?
 A: A 1960 agreement sharing the Indus rivers between India and Pakistan.
-Choices: Surrounding seas give natural defence but limit land and resources. ; Resource exports raise the currency and hurt other industries.
+Choices: Surrounding seas give natural defence but limit land and resources. ; Ethiopia's Grand Renaissance Dam worries downstream Egypt.
 Why: It survived several wars. Climate and dams strain it.
 
 Type: short
 Q: Why is the Arctic strategically important?
 A: Melting ice opens routes and resources.
-Choices: Fewer workers support more retirees. ; They rely on desalination and imports.
+Choices: They rely on desalination and imports. ; Fewer workers support more retirees.
 Why: Several states claim shelf rights. Environmental risks are high.
 
 Type: recall
 Q: Why is Antarctica not owned by any country?
 A: The Antarctic Treaty freezes claims and bans military use.
-Choices: Rivers gave water, fertile soil and transport. ; Economic growth from a large working-age share of population.
+Choices: The arc of fertile land in the Middle East where agriculture began. ; Ethiopia's Grand Renaissance Dam worries downstream Egypt.
 Why: Science is the main activity. Resource pressure may test it.
 
 Type: recall
 Q: What is the Fertile Crescent?
 A: The arc of fertile land in the Middle East where agriculture began.
-Choices: Flat open plains offer few natural barriers. ; A few narrow passages carry much of the world's trade and energy.
+Choices: They isolate regions and make borders hard to cross. ; It saved oil income in a sovereign wealth fund.
 Why: Wheat and barley were domesticated here. Today it faces drought and conflict.
 
 Type: recall
 Q: What is Dutch disease?
 A: Resource exports raise the currency and hurt other industries.
-Choices: A state funded mainly by resource rents, not taxes. ; A few narrow passages carry much of the world's trade and energy.
+Choices: The Antarctic Treaty freezes claims and bans military use. ; A 1960 agreement sharing the Indus rivers between India and Pakistan.
 Why: Manufacturing becomes uncompetitive. Diversification is hard.
 
 Type: recall
 Q: What is a rentier state?
 A: A state funded mainly by resource rents, not taxes.
-Choices: A few narrow passages carry much of the world's trade and energy. ; Ethiopia's Grand Renaissance Dam worries downstream Egypt.
+Choices: They isolate regions and make borders hard to cross. ; The Antarctic Treaty freezes claims and bans military use.
 Why: Citizens have less leverage on government. Oil states often fit.
 
 Type: recall
 Q: How did Norway avoid the resource curse?
 A: It saved oil income in a sovereign wealth fund.
-Choices: Rivers gave water, fertile soil and transport. ; They isolate regions and make borders hard to cross.
+Choices: A state funded mainly by resource rents, not taxes. ; Ethiopia's Grand Renaissance Dam worries downstream Egypt.
 Why: Strong institutions helped. It's a rare success.
 
 Type: explain

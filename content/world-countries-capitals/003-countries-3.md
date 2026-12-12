@@ -43,52 +43,42 @@ Cyprus: White with a copper-coloured map of the island and olive branches.
 Type: short
 Q: Which countrie fits this description: Blue with white and red stripes and a ring of 10 yellow stars
 A: Cabo Verde
-Choices: Brunei ; Pakistan
+Choices: Saint Vincent and the Grenadines ; Tonga
 
 Type: short
 Q: Which countrie fits this description: Home of Angkor Wat, the world's largest religious monument.
 A: Cambodia
-Choices: Botswana ; Uzbekistan
-
-Type: short
-Q: Which countrie fits this description: Called "Africa in miniature" for its range of landscapes, Mount Cameroon is an active volcano.
-A: Cameroon
-Choices: Costa Rica ; Nigeria
+Choices: Tunisia ; Sierra Leone
 
 Type: short
 Q: Which countrie fits this description: Four horizontal stripes crossed by a red vertical band, with a yellow star
 A: Central African Republic
-Choices: Colombia ; Saint Vincent and the Grenadines
-
-Type: short
-Q: Which countrie fits this description: Named after Lake Chad, which has shrunk dramatically.
-A: Chad
-Choices: Fiji ; Jordan
+Choices: Sri Lanka ; Liechtenstein
 
 Type: short
 Q: Which countrie fits this description: Second most populous country, has the Great Wall, the Yangtze and Mount Everest's north side.
 A: China
-Choices: Austria ; Bahrain
+Choices: Liechtenstein ; Nauru
 
 Type: short
 Q: Which countrie fits this description: Only South American country with Pacific and Caribbean coasts, famous for coffee.
 A: Colombia
-Choices: Myanmar ; Jordan
+Choices: Central African Republic ; Kuwait
 
 Type: short
 Q: Which countrie fits this description: Four stripes with a green triangle, white crescent and stars
 A: Comoros
-Choices: Israel ; Grenada
+Choices: Barbados ; Maldives
 
 Type: short
 Q: Which countrie fits this description: Red, white and blue stripes with a red-and-white checkerboard shield
 A: Croatia
-Choices: Costa Rica ; Comoros
+Choices: Micronesia ; Kyrgyzstan
 
 Type: short
 Q: Which countrie fits this description: Blue and white stripes with a red triangle and white star
 A: Cuba
-Choices: Canada ; New Zealand
+Choices: Gabon ; Republic of the Congo
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cabo Verde, Cambodia, Cameroon, Canada).

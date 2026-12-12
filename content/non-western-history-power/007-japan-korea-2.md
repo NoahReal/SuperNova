@@ -47,31 +47,31 @@ Korean War: The war remains technically unended, so the DMZ is one of the most m
 Type: recall
 Q: How did Meiji Japan modernize so quickly?
 A: It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
-Choices: Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji. ; King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
+Choices: Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages. ; Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185.
 Why: The state imported Western technology and sold factories to well-connected firms that became zaibatsu. Concentrated industrial power and a strong army fueled imperial expansion in Asia.
 
 Type: recall
 Q: Why did the 1904-05 Russo-Japanese War matter?
 A: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope.
-Choices: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. ; Neo-Confucian rule with a scholar-official class and a strict social order.
+Choices: US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868. ; It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
 Why: Modern naval strength sank the Russian fleet at Tsushima. It encouraged Japanese imperial ambition, leading to the annexation of Korea in 1910.
 
 Type: recall
 Q: What defined Korea's Joseon dynasty (1392-1897)?
 A: Neo-Confucian rule with a scholar-official class and a strict social order.
-Choices: US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868. ; Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope.
+Choices: An armistice, not a peace treaty, leaving Korea divided near the 38th parallel. ; US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868.
 Why: The state promoted Confucian ethics and exams for officials. Rigid hierarchy and isolation left Korea poorly prepared for 19th-century pressure.
 
 Type: recall
 Q: Who created Hangul and why?
 A: King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
-Choices: Edo-era restriction of foreign contact, leaving only limited Dutch and Chinese trade at Nagasaki. ; Neo-Confucian rule with a scholar-official class and a strict social order.
+Choices: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. ; Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji.
 Why: A phonetic alphabet is learned far faster than thousands of Chinese characters. Elites resisted it for centuries and kept Classical Chinese as the official script.
 
 Type: recall
 Q: What was the outcome of the Korean War (1950-53)?
 A: An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
-Choices: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. ; King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
+Choices: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. ; Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages.
 Why: Chinese entry pushed UN forces back, producing a stalemate. The war remains technically unended, so the DMZ is one of the most militarized borders.
 
 Type: explain

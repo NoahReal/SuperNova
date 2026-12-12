@@ -68,49 +68,49 @@ Rule of sum: Multiplying.
 Type: short
 Q: What is the union of two sets?
 A: All elements in either set.
-Choices: It assumes all earlier cases hold. ; 1.
+Choices: One drawable without crossing edges. ; It assumes all earlier cases hold.
 Why: It combines collections. Using intersection.
 
 Type: short
 Q: What is a set intersection?
 A: Elements in both sets.
-Choices: A function both injective and surjective. ; 120.
+Choices: 2 to the power n. ; One drawable without crossing edges.
 Why: It finds overlap. Using union.
 
 Type: recall
 Q: What is a complement of a set?
 A: Everything in the universe not in the set.
-Choices: Ways to distribute identical items into groups. ; A minimum spanning tree by adding the cheapest non-cycle edges.
+Choices: Any planar map can be coloured with four colours. ; A relation that is reflexive, symmetric and transitive.
 Why: It needs a universe. Using empty set.
 
 Type: recall
 Q: What is cardinality?
 A: The number of elements in a set.
-Choices: Each term is the sum of the previous two. ; 30, which is 5 factorial divided by 2 factorial times 2 factorial.
+Choices: If tasks have m and n ways, doing both has m times n ways. ; Everything in the universe not in the set.
 Why: It measures size. Counting duplicates.
 
 Type: short
 Q: How many subsets does a set of n elements have?
 A: 2 to the power n.
-Choices: One drawable without crossing edges. ; Elements in both sets.
+Choices: One drawable without crossing edges. ; 120.
 Why: Each element is in or out. Using n squared.
 
 Type: recall
 Q: What is inclusion-exclusion?
 A: Counting unions by adding sets and subtracting overlaps.
-Choices: A tree connecting all vertices of a graph. ; Each term is the sum of the previous two.
+Choices: Everything in the universe not in the set. ; A relation that is reflexive, symmetric and transitive.
 Why: It avoids double counting. Adding only.
 
 Type: recall
 Q: What is the multiplication principle?
 A: If tasks have m and n ways, doing both has m times n ways.
-Choices: The expansion of (a + b)^n with coefficients n choose k. ; One where different inputs give different outputs.
+Choices: 30, which is 5 factorial divided by 2 factorial times 2 factorial. ; The expansion of (a + b)^n with coefficients n choose k.
 Why: It counts sequences. Adding.
 
 Type: recall
 Q: What is the addition principle?
 A: If tasks cannot occur together, ways add.
-Choices: A tree connecting all vertices of a graph. ; Assume the opposite and derive an impossibility.
+Choices: Binomial coefficients, each the sum of the two above. ; n factorial divided by k factorial times n minus k factorial.
 Why: It counts alternatives. Multiplying.
 
 Type: explain

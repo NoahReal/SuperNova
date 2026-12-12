@@ -27,32 +27,32 @@ Utility player: Plays many positions.
 Type: short
 Q: Which position fits this description: Covers the left part of the outfield.
 A: Left field (LF / 7)
-Choices: Second base (2B / 4) ; Centre field (CF / 8)
+Choices: Third base (3B / 5) ; Utility player
 
 Type: short
 Q: Which position fits this description: Fastest outfielder, covers the most ground.
 A: Centre field (CF / 8)
-Choices: Third base (3B / 5) ; Pitcher (P / 1)
+Choices: First base (1B / 3) ; Right field (RF / 9)
 
 Type: short
 Q: Which position fits this description: Needs the strongest outfield arm to throw to third.
 A: Right field (RF / 9)
-Choices: Pitcher (P / 1) ; Shortstop (SS / 6)
+Choices: Catcher (C / 2) ; Pitcher (P / 1)
 
 Type: short
 Q: Which position fits this description: Bats but doesn't field.
 A: Designated hitter (DH)
-Choices: Right field (RF / 9) ; Closer
+Choices: Third base (3B / 5) ; Right field (RF / 9)
 
 Type: short
 Q: Which position fits this description: Reliever who pitches the ninth inning of close games.
 A: Closer
-Choices: Third base (3B / 5) ; Utility player
+Choices: Designated hitter (DH) ; Pitcher (P / 1)
 
 Type: short
 Q: Which position fits this description: Plays many positions.
 A: Utility player
-Choices: Right field (RF / 9) ; Centre field (CF / 8)
+Choices: Third base (3B / 5) ; Shortstop (SS / 6)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Left field (LF / 7), Centre field (CF / 8), Right field (RF / 9), Designated hitter (DH)).

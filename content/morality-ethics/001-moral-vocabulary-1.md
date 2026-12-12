@@ -30,37 +30,37 @@ Cardinal virtues: Prudence, justice, fortitude and temperance.
 Type: short
 Q: Which moral vocabulary fits this description: The right of competent people to make their own decisions
 A: Autonomy
-Choices: Conscience ; Phronesis
+Choices: Integrity ; Metaethics
 
 Type: short
 Q: Which moral vocabulary fits this description: The duty to do good and act for others' benefit
 A: Beneficence
-Choices: Fiduciary duty ; Applied ethics
+Choices: Maxim ; Theological virtues
 
 Type: short
 Q: Which moral vocabulary fits this description: The duty to avoid causing harm ("first, do no harm")
 A: Non-maleficence
-Choices: Maxim ; Conflict of interest
+Choices: Cardinal virtues ; Integrity
 
 Type: short
 Q: Which moral vocabulary fits this description: Fair distribution of benefits, risks and costs
 A: Justice (biomedical)
-Choices: Integrity ; Metaethics
+Choices: Applied ethics ; Metaethics
 
 Type: short
 Q: Which moral vocabulary fits this description: A stable trait of character that is morally good
 A: Virtue
-Choices: Non-maleficence ; Moral luck
+Choices: Moral patient ; Moral injury
 
 Type: short
 Q: Which moral vocabulary fits this description: A stable trait of character that is morally bad
 A: Vice
-Choices: Cardinal virtues ; Theological virtues
+Choices: Obligation ; Normative ethics
 
 Type: short
 Q: Which moral vocabulary fits this description: Prudence, justice, fortitude and temperance
 A: Cardinal virtues
-Choices: Moral luck ; Theological virtues
+Choices: Maxim ; Non-maleficence
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Autonomy, Beneficence, Non-maleficence, Justice (biomedical)).

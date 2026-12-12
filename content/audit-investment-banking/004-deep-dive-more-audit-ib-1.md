@@ -62,43 +62,43 @@ Sarbanes-Oxley: Compliance is costly.
 Type: recall
 Q: What does an unqualified audit opinion mean?
 A: Statements fairly present the company's position in all material respects.
-Choices: Underwrites, prices and sells new shares to investors. ; Buying a company mostly with borrowed money secured on its assets.
+Choices: They prevent and detect errors and fraud. ; The firm will continue operating for the foreseeable future.
 Why: Not a guarantee against fraud. Qualified or adverse opinions signal problems.
 
 Type: recall
 Q: What is materiality in an audit?
 A: The size of an error that could influence users' decisions.
-Choices: Statements fairly present the company's position in all material respects. ; Investigates financial records for fraud and disputes.
+Choices: Enterprise value divided by earnings before interest, tax, depreciation and amortisation. ; Leads the offering and manages investor demand.
 Why: Sets scope of testing. Judgement, not a fixed number.
 
 Type: short
 Q: What are the components of audit risk?
 A: Inherent, control and detection risk.
-Choices: Off-balance-sheet entities and weak auditor independence. ; So their opinion is trusted.
+Choices: Pressure, opportunity and rationalisation. ; Off-balance-sheet entities and weak auditor independence.
 Why: Auditors adjust testing to risk. Cannot be zero.
 
 Type: recall
 Q: Why do internal controls matter?
 A: They prevent and detect errors and fraud.
-Choices: Leads the offering and manages investor demand. ; A bank's opinion that deal terms are financially fair.
+Choices: Statements fairly present the company's position in all material respects. ; Connect those who have funds with those who need them.
 Why: Segregation of duties is key. Collusion defeats them.
 
 Type: short
 Q: What are the three parts of the fraud triangle?
 A: Pressure, opportunity and rationalisation.
-Choices: So their opinion is trusted. ; Inherent, control and detection risk.
+Choices: Off-balance-sheet entities and weak auditor independence. ; So their opinion is trusted.
 Why: Explains why people commit fraud. Controls target opportunity.
 
 Type: short
 Q: What did Enron's collapse expose?
 A: Off-balance-sheet entities and weak auditor independence.
-Choices: Inherent, control and detection risk. ; Pressure, opportunity and rationalisation.
+Choices: So their opinion is trusted. ; Pressure, opportunity and rationalisation.
 Why: Led to Sarbanes-Oxley. Arthur Andersen collapsed.
 
 Type: recall
 Q: What did Sarbanes-Oxley require?
 A: Executives certify financial statements and companies assess internal controls.
-Choices: Buying a company mostly with borrowed money secured on its assets. ; The size of an error that could influence users' decisions.
+Choices: Enterprise value divided by earnings before interest, tax, depreciation and amortisation. ; Investigates financial records for fraud and disputes.
 Why: Passed in 2002. Compliance is costly.
 
 Type: explain

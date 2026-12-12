@@ -31,42 +31,42 @@ Official Languages Act: English and French equal federally.
 Type: short
 Q: Which canada history fits this description: After two referendums, led by Joey Smallwood.
 A: Newfoundland joins
-Choices: US tariffs and "51st state" tensions ; Persons Case
+Choices: PEI becomes a separate colony ; Treaty of Utrecht
 
 Type: short
 Q: Which canada history fits this description: About 26,000 Canadians served, 516 died.
 A: Korean War
-Choices: Nova Scotia mass shooting ; Alexander Mackenzie reaches the Pacific
+Choices: Jacques Cartier claims Gaspé for France ; Hudson's Bay Company chartered
 
 Type: short
 Q: Which canada history fits this description: Linked the Great Lakes to the Atlantic.
 A: St. Lawrence Seaway opens
-Choices: Sieges of Louisbourg ; Maple Leaf flag
+Choices: World War II ; Residential school system
 
 Type: short
 Q: Which canada history fits this description: Rapid secularisation and modernisation of Quebec.
 A: Quiet Revolution
-Choices: Constitutional Act ; Jacques Cartier claims Gaspé for France
+Choices: Oka Crisis ; Maple Leaf flag
 
 Type: short
 Q: Which canada history fits this description: Replaced the Red Ensign.
 A: Maple Leaf flag
-Choices: Acadian Expulsion (Grand Dérangement) ; Constitutional Act
+Choices: Newfoundland joins ; War of 1812
 
 Type: short
 Q: Which canada history fits this description: Following Tommy Douglas's Saskatchewan model (1962).
 A: Universal medicare legislation
-Choices: Newfoundland joins ; Winnipeg General Strike
+Choices: Charlottetown and Quebec Conferences ; Act of Union
 
 Type: short
 Q: Which canada history fits this description: Montreal world's fair.
 A: Centennial and Expo 67
-Choices: Winnipeg General Strike ; St. Lawrence Seaway opens
+Choices: Korean War ; French settle Île Saint-Jean
 
 Type: short
 Q: Which canada history fits this description: English and French equal federally.
 A: Official Languages Act
-Choices: Maple Leaf flag ; World War II
+Choices: Oka Crisis ; Universal medicare legislation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Newfoundland joins, Korean War, St. Lawrence Seaway opens, Quiet Revolution).

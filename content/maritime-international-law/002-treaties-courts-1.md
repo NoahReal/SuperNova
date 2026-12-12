@@ -50,31 +50,31 @@ Right of hot pursuit: It ends upon entering another state's territorial sea.
 Type: recall
 Q: Why do states follow treaties without a world police?
 A: Reciprocity and reputation make compliance in a state's long-term interest.
-Choices: They settle disputes only between states that consent to their jurisdiction. ; Piracy threatens everyone, so universal jurisdiction lets any navy arrest and try offenders.
+Choices: A state may chase a ship that broke its laws from its waters into the high seas. ; Piracy threatens everyone, so universal jurisdiction lets any navy arrest and try offenders.
 Why: Pacta sunt servanda: defecting invites retaliation and loss of credibility. Powerful states can ignore rulings, and enforcement relies on politics.
 
 Type: recall
 Q: What do international courts actually do?
 A: They settle disputes only between states that consent to their jurisdiction.
-Choices: Reciprocity and reputation make compliance in a state's long-term interest. ; Piracy threatens everyone, so universal jurisdiction lets any navy arrest and try offenders.
+Choices: A state may chase a ship that broke its laws from its waters into the high seas. ; Reciprocity and reputation make compliance in a state's long-term interest.
 Why: Consent is the basis of authority. Rulings lack enforcement, and states can withdraw consent.
 
 Type: recall
 Q: How does a territory become a state in law?
 A: Statehood needs territory, population, government and capacity for relations, with recognition affecting practical standing.
-Choices: A state may chase a ship that broke its laws from its waters into the high seas. ; Piracy threatens everyone, so universal jurisdiction lets any navy arrest and try offenders.
+Choices: They settle disputes only between states that consent to their jurisdiction. ; Reciprocity and reputation make compliance in a state's long-term interest.
 Why: Recognition by others gives access to treaties and institutions. Partial recognition leaves places like Taiwan and Kosovo in limbo.
 
 Type: recall
 Q: Why can any state prosecute pirates?
 A: Piracy threatens everyone, so universal jurisdiction lets any navy arrest and try offenders.
-Choices: Statehood needs territory, population, government and capacity for relations, with recognition affecting practical standing. ; Reciprocity and reputation make compliance in a state's long-term interest.
+Choices: Reciprocity and reputation make compliance in a state's long-term interest. ; A state may chase a ship that broke its laws from its waters into the high seas.
 Why: Pirates operate beyond any state's control, so shared enforcement fills the gap. Prosecutions are costly and countries are reluctant to take cases.
 
 Type: recall
 Q: What is hot pursuit?
 A: A state may chase a ship that broke its laws from its waters into the high seas.
-Choices: They settle disputes only between states that consent to their jurisdiction. ; Piracy threatens everyone, so universal jurisdiction lets any navy arrest and try offenders.
+Choices: They settle disputes only between states that consent to their jurisdiction. ; Reciprocity and reputation make compliance in a state's long-term interest.
 Why: Pursuit must be continuous and begins within the state's jurisdiction. It ends upon entering another state's territorial sea.
 
 Type: explain

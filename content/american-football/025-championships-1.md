@@ -32,42 +32,42 @@ Super Bowl VIII (1974): Beat Minnesota Vikings; MVP: Larry Csonka.
 Type: short
 Q: Which championship fits this description: Beat Kansas City Chiefs, MVP: Bart Starr
 A: Super Bowl I (1967)
-Choices: Super Bowl XXX (1996) ; Super Bowl XLIII (2009)
+Choices: Heisman Trophy 2020 ; Super Bowl XXII (1988)
 
 Type: short
 Q: Which championship fits this description: Beat Oakland Raiders, MVP: Bart Starr
 A: Super Bowl II (1968)
-Choices: NFL MVP (AP) 2017 season ; Grey Cup (CFL) 2026
+Choices: Super Bowl XVIII (1984) ; Heisman Trophy 2021
 
 Type: short
 Q: Which championship fits this description: Beat Baltimore Colts, MVP: Joe Namath, Namath's guarantee
 A: Super Bowl III (1969)
-Choices: Super Bowl XLVII (2013) ; NFL MVP (AP) 2015 season
+Choices: Heisman Trophy 2017 ; Heisman Trophy 2021
 
 Type: short
 Q: Which championship fits this description: Beat Minnesota Vikings, MVP: Len Dawson
 A: Super Bowl IV (1970)
-Choices: Super Bowl XV (1981) ; Grey Cup (CFL) 2024
+Choices: Heisman Trophy 2024 ; Super Bowl XLVIII (2014)
 
 Type: short
 Q: Which championship fits this description: Beat Dallas Cowboys, MVP: Chuck Howley
 A: Super Bowl V (1971)
-Choices: NFL MVP (AP) 2016 season ; Heisman Trophy 2018
+Choices: Super Bowl XVIII (1984) ; Super Bowl XLI (2007)
 
 Type: short
 Q: Which championship fits this description: Beat Miami Dolphins, MVP: Roger Staubach
 A: Super Bowl VI (1972)
-Choices: College football national champion 2023 season ; Heisman Trophy 2022
+Choices: Heisman Trophy 2017 ; Super Bowl LVI (2022)
 
 Type: short
 Q: Which championship fits this description: Beat Washington, MVP: Jake Scott
 A: Super Bowl VII (1973)
-Choices: Super Bowl XLIII (2009) ; Heisman Trophy 2018
+Choices: Heisman Trophy 2015 ; Patrick Mahomes
 
 Type: short
 Q: Which championship fits this description: Beat Minnesota Vikings, MVP: Larry Csonka
 A: Super Bowl VIII (1974)
-Choices: Super Bowl XXXII (1998) ; Super Bowl I (1967)
+Choices: Super Bowl II (1968) ; Super Bowl XXXVI (2002)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl I (1967), Super Bowl II (1968), Super Bowl III (1969), Super Bowl IV (1970)).

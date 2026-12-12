@@ -53,52 +53,52 @@ Alavés: Basque club from Vitoria that reached the 2001 UEFA Cup final, losing 5
 Type: short
 Q: Which club fits this description: Catalan giant whose motto "Més que un club" reflects its cultural role, home of La Masia academy, Messi, Xavi and Iniesta. Five-time European champions.
 A: Barcelona
-Choices: Alavés ; Internacional
+Choices: Stoke City ; Racing Club
 
 Type: short
 Q: Which club fits this description: Real Madrid's city rivals, built into title winners by Diego Simeone with a gritty, defensive identity. Won La Liga in 2014 and 2021.
 A: Atlético Madrid
-Choices: Viktoria Plzeň ; Cruz Azul
+Choices: Bodø/Glimt ; Panathinaikos
 
 Type: short
 Q: Which club fits this description: Six-time Spanish champions and back-to-back Champions League finalists in 2000 and 2001. Plays at the steep, atmospheric Mestalla.
 A: Valencia
-Choices: Getafe ; Celta Vigo
+Choices: VfL Wolfsburg ; Beşiktaş
 
 Type: short
 Q: Which club fits this description: Small-town club nicknamed the Yellow Submarine that consistently punches above its weight. Won the 2021 Europa League.
 A: Villarreal
-Choices: Real Madrid ; Lille
+Choices: Everton ; Lens
 
 Type: short
 Q: Which club fits this description: San Sebastián's Basque club, two-time Spanish champions. Known for an excellent academy that produced Xabi Alonso and Mikel Oyarzabal.
 A: Real Sociedad
-Choices: Vasco da Gama ; Guangzhou FC
+Choices: Manchester United ; Sampdoria
 
 Type: short
 Q: Which club fits this description: Barcelona's other club, historically the city's smaller rival. Twice reached UEFA Cup finals.
 A: Espanyol
-Choices: Lyon ; Anderlecht
+Choices: LAFC ; Sheffield Wednesday
 
 Type: short
 Q: Which club fits this description: Pamplona club with a tough, hard-to-beat home record at El Sadar. Reached the 2023 Copa del Rey final.
 A: Osasuna
-Choices: Independiente del Valle ; Auxerre
+Choices: Internacional ; Lecce
 
 Type: short
 Q: Which club fits this description: Small working-class Madrid club with strong left-wing fan culture. Qualified for Europe in 2025.
 A: Rayo Vallecano
-Choices: Panathinaikos ; Middlesbrough
+Choices: Kaizer Chiefs ; Paris Saint-Germain
 
 Type: short
 Q: Which club fits this description: "Super Depor" won La Liga in 2000 and reached a Champions League semi-final in 2004 before falling down the divisions.
 A: Deportivo La Coruña
-Choices: Millonarios ; Shamrock Rovers
+Choices: Brest ; Udinese
 
 Type: short
 Q: Which club fits this description: Canary Islands club known for a technical, possession-based style and Spain's longest away trips.
 A: Las Palmas
-Choices: Racing Club ; Ferencváros
+Choices: Midtjylland ; Ajax
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Barcelona, Atlético Madrid, Sevilla, Valencia).

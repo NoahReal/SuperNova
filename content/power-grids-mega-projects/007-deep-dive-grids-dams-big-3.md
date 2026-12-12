@@ -59,25 +59,25 @@ Decommissioning costs: Estimates often rise.
 Type: recall
 Q: Why did Boston's Big Dig overrun its budget?
 A: Complex tunnelling, scope changes and weak oversight.
-Choices: A 1969 contract sells Labrador power cheaply to Quebec for decades. ; Underestimating costs and time while overestimating benefits.
+Choices: Deviations damage equipment and signal supply-demand imbalance. ; Permits, land rights and local opposition delay projects.
 Why: It cost about 15 billion dollars versus 2.8 billion planned. Poor cost estimates are common.
 
 Type: recall
 Q: What is the Channel Tunnel?
 A: A rail tunnel linking Britain and France, opened in 1994.
-Choices: The world's largest hydroelectric dam, on China's Yangtze River. ; Deviations damage equipment and signal supply-demand imbalance.
+Choices: Owners get credit for power they send to the grid. ; Demand exceeds supply, so utilities cut areas in turn to prevent collapse.
 Why: It cost far more than planned. Traffic fell short of forecasts.
 
 Type: recall
 Q: What is reference class forecasting?
 A: Estimating a project's cost by looking at similar past projects.
-Choices: A 1969 contract sells Labrador power cheaply to Quebec for decades. ; Permits, land rights and local opposition delay projects.
+Choices: A software failure and overgrown trees triggered a cascade affecting 50 million people. ; Water is pumped uphill when power is cheap and released to generate when needed.
 Why: It counters optimism bias. It requires good historical data.
 
 Type: recall
 Q: What is optimism bias in project planning?
 A: Underestimating costs and time while overestimating benefits.
-Choices: Estimating a project's cost by looking at similar past projects. ; Restarting a grid after a total blackout without outside power.
+Choices: Paying users to cut usage during peaks. ; Demand exceeds supply, so utilities cut areas in turn to prevent collapse.
 Why: Planners also avoid scrutinising risks. Contingency buffers help.
 
 Type: short
@@ -88,13 +88,13 @@ Why: It raised capacity. Drought has limited operations.
 Type: recall
 Q: Why is Churchill Falls controversial in Canadian history?
 A: A 1969 contract sells Labrador power cheaply to Quebec for decades.
-Choices: Extra generating capacity kept running to cover sudden outages. ; Owners get credit for power they send to the grid.
+Choices: Permits, land rights and local opposition delay projects. ; A rail tunnel linking Britain and France, opened in 1994.
 Why: Quebec profits from resales. Newfoundland seeks better terms.
 
 Type: recall
 Q: Why do decommissioning costs matter?
 A: Closing nuclear plants and old mines costs billions.
-Choices: Water is pumped uphill when power is cheap and released to generate when needed. ; Paying users to cut usage during peaks.
+Choices: Owners get credit for power they send to the grid. ; Projects cost billions upfront and pay back over decades.
 Why: Funds are set aside during operation. Estimates often rise.
 
 Type: explain

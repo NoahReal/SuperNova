@@ -50,31 +50,31 @@ Repeated games: Believing it needs a binding contract.
 Type: recall
 Q: How do you compute expected value?
 A: Multiply each outcome by its probability and add the results.
-Choices: Continuing something because of past costs that cannot be recovered. ; Preferring a certain outcome to a gamble with the same expected value.
+Choices: Preferring a certain outcome to a gamble with the same expected value. ; Future punishment and reward make short-term defection costly.
 Why: It gives a fair average for repeated bets. Ignoring risk of ruin in one-off decisions.
 
 Type: recall
 Q: What is risk aversion?
 A: Preferring a certain outcome to a gamble with the same expected value.
-Choices: Choices, chance events and outcomes with their values, evaluated from the end backward. ; A set of strategies where no player gains by changing alone.
+Choices: Multiply each outcome by its probability and add the results. ; Future punishment and reward make short-term defection costly.
 Why: It explains insurance and diversification. Calling it irrational by default.
 
 Type: recall
 Q: What is a Nash equilibrium?
 A: A set of strategies where no player gains by changing alone.
-Choices: Future punishment and reward make short-term defection costly. ; Choices, chance events and outcomes with their values, evaluated from the end backward.
+Choices: Choices, chance events and outcomes with their values, evaluated from the end backward. ; Defecting is the best response whatever the other does, though both end worse than if they cooperated.
 Why: It predicts stable outcomes in games. Thinking it is always the best joint outcome.
 
 Type: recall
 Q: Why do both players defect in a one-shot prisoner's dilemma?
 A: Defecting is the best response whatever the other does, though both end worse than if they cooperated.
-Choices: A set of strategies where no player gains by changing alone. ; Ignoring how common something is when judging evidence.
+Choices: Preferring a certain outcome to a gamble with the same expected value. ; Choices, chance events and outcomes with their values, evaluated from the end backward.
 Why: It shows individual and group interests can clash. Assuming repeated games work the same way.
 
 Type: recall
 Q: Why can cooperation arise in repeated games?
 A: Future punishment and reward make short-term defection costly.
-Choices: Choices, chance events and outcomes with their values, evaluated from the end backward. ; Defecting is the best response whatever the other does, though both end worse than if they cooperated.
+Choices: Preferring a certain outcome to a gamble with the same expected value. ; Ignoring how common something is when judging evidence.
 Why: It explains cartels and trust. Believing it needs a binding contract.
 
 Type: explain

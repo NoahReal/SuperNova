@@ -69,49 +69,49 @@ Solar system: Including Jupiter.
 Type: short
 Q: What drives surface ocean currents?
 A: Wind and Earth's rotation.
-Choices: Warm ocean water. ; Mass and the distance between objects.
+Choices: About 66 million years ago. ; Distant galaxies show redshift.
 Why: They distribute heat around the planet. Ignoring wind.
 
 Type: recall
 Q: What mainly causes ocean tides?
 A: The Moon's gravitational pull, with help from the Sun.
-Choices: A supercontinent that began breaking up about 200 million years ago. ; A naturally occurring, solid, inorganic substance with a crystal structure.
+Choices: Cold air pushes under warm air, often bringing storms. ; The expansion of the universe from a hot dense early state.
 Why: Tides follow the Moon's cycle. Saying the Sun alone causes them.
 
 Type: recall
 Q: What is El Nino?
 A: A warming of the equatorial Pacific that changes weather worldwide.
-Choices: Earth's axial tilt of about 23.5 degrees. ; Cold air pushes under warm air, often bringing storms.
+Choices: Weather is short-term conditions, climate is the long-term average. ; A broad volcano built by runny lava flows, like Hawaii.
 Why: It affects rainfall and temperature patterns. Calling it a hurricane.
 
 Type: recall
 Q: What can fossils tell us?
 A: Past life, environments and relative ages of rock layers.
-Choices: A stream of charged particles from the Sun. ; Earth's rotation deflects moving air and water.
+Choices: A large ecological area defined by climate and typical life. ; A naturally occurring, solid, inorganic substance with a crystal structure.
 Why: They record evolution. Believing fossils are bones only.
 
 Type: short
 Q: How old is Earth?
 A: About 4.5 billion years.
-Choices: By compaction and cementing of sediments. ; Evaporation, condensation, precipitation and runoff.
+Choices: By compaction and cementing of sediments. ; Mass and the distance between objects.
 Why: Deep time makes slow processes matter. Underestimating by orders of magnitude.
 
 Type: recall
 Q: How does radiometric dating work?
 A: By measuring the decay of unstable isotopes at known half-lives.
-Choices: A broad volcano built by runny lava flows, like Hawaii. ; Comets are icy and develop tails near the Sun, asteroids are mainly rocky.
+Choices: Heat from the interior moves the mantle, and plates slide on it. ; The expansion of the universe from a hot dense early state.
 Why: It gives absolute ages. Using carbon-14 for million-year-old rocks.
 
 Type: recall
 Q: What is a half-life?
 A: The time for half of a radioactive sample to decay.
-Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; New crust forms as plates move apart.
+Choices: By measuring the decay of unstable isotopes at known half-lives. ; The Moon passes between the Sun and Earth, blocking sunlight.
 Why: It sets how fast decay proceeds. Thinking all is gone after two half-lives.
 
 Type: short
 Q: What are the inner planets?
 A: Mercury, Venus, Earth and Mars.
-Choices: By temperature and luminosity. ; Nitrogen, about 78%.
+Choices: Warm ocean water. ; Absorbs most harmful ultraviolet radiation.
 Why: They are rocky. Including Jupiter.
 
 Type: explain

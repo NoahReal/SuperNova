@@ -68,49 +68,49 @@ Society of Jesus: Suppressed in 1773 and restored in 1814.
 Type: recall
 Q: What were Luther's 95 Theses (1517)?
 A: A challenge to the sale of indulgences, launching the Reformation in Wittenberg.
-Choices: An order approved in 1540 under Ignatius Loyola, devoted to education, mission and papal obedience. ; Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054.
+Choices: Reason, science and religious toleration reduced church authority in public life. ; Papal primacy and infallibility when the pope speaks ex cathedra on faith and morals.
 Why: Print spread them across Germany. Luther first sought debate, not schism.
 
 Type: recall
 Q: What happened at the Diet of Worms (1521)?
 A: Luther refused to recant before Charles V and was outlawed.
-Choices: It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries. ; Henry IV granted French Huguenots limited toleration.
+Choices: A Los Angeles revival that launched modern Pentecostalism. ; A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach.
 Why: Here I stand marks his conscience claim. Frederick the Wise hid him in the Wartburg.
 
 Type: recall
 Q: What are the Protestant solas?
 A: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
-Choices: It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio). ; Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
+Choices: Efforts for Christian unity, such as the World Council of Churches (1948). ; A challenge to the sale of indulgences, launching the Reformation in Wittenberg.
 Why: They replaced tradition and works as the basis of salvation. Catholics respond that Scripture arises within tradition.
 
 Type: recall
 Q: How did the Swiss and French reformers differ from Luther?
 A: Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva.
-Choices: Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054. ; Nicaea I, Constantinople I, Ephesus, Chalcedon, Constantinople II, Constantinople III and Nicaea II.
+Choices: Luther refused to recant before Charles V and was outlawed. ; Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
 Why: Reformed churches spread across Europe. Lutherans and Reformed disagreed over the sacrament.
 
 Type: recall
 Q: How did the English Reformation begin?
 A: Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
-Choices: Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva. ; It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio).
+Choices: Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva. ; Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
 Why: Politics and dynastic need drove it. Doctrine shifted under Edward VI and Elizabeth I.
 
 Type: recall
 Q: Who were the Anabaptists?
 A: Radical reformers who practiced adult baptism and separation of church and state.
-Choices: A challenge to the sale of indulgences, launching the Reformation in Wittenberg. ; It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries.
+Choices: A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach. ; Nicaea I, Constantinople I, Ephesus, Chalcedon, Constantinople II, Constantinople III and Nicaea II.
 Why: They were persecuted by Catholics and Protestants. Mennonites and Amish descend from them.
 
 Type: recall
 Q: What was the Peace of Augsburg (1555)?
 A: It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio).
-Choices: English Protestants who wanted to purify the Church of England and founded colonies in New England. ; Twenty-one, from Nicaea I (325) to Vatican II (1962-65).
+Choices: Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054. ; It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries.
 Why: Ended the first round of religious war. Calvinists were excluded.
 
 Type: recall
 Q: What were the Jesuits?
 A: An order approved in 1540 under Ignatius Loyola, devoted to education, mission and papal obedience.
-Choices: In Africa, Asia and Latin America, while declining in much of Europe. ; A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach.
+Choices: Nicaea I, Constantinople I, Ephesus, Chalcedon, Constantinople II, Constantinople III and Nicaea II. ; Radical reformers who practiced adult baptism and separation of church and state.
 Why: Education and missions drove the Counter-Reformation. Suppressed in 1773 and restored in 1814.
 
 Type: explain

@@ -29,37 +29,37 @@ Pacemaker: John Hopps (Canadian) built an early external one.
 Type: short
 Q: Which item fits this description: Nuclear power and weapons.
 A: Nuclear fission
-Choices: Compass ; Dynamite
+Choices: X-rays ; Insulin
 
 Type: short
 Q: Which item fits this description: Turing, ENIAC team
 A: Computer (electronic)
-Choices: Penicillin ; Paper
+Choices: CRISPR gene editing ; Polio vaccine
 
 Type: short
 Q: Which item fits this description: Modern electronics.
 A: Transistor
-Choices: Internet ; Gunpowder
+Choices: Pacemaker ; World Wide Web
 
 Type: short
 Q: Which item fits this description: Watson, Crick, Franklin, Wilkins
 A: DNA structure
-Choices: Steam engine ; Microscope
+Choices: X-rays ; Polio vaccine
 
 Type: short
 Q: Which item fits this description: Nearly eradicated polio.
 A: Polio vaccine
-Choices: Dynamite ; Internet
+Choices: Photography ; X-rays
 
 Type: short
 Q: Which item fits this description: Surgery, barcodes, fibre optics.
 A: Laser
-Choices: Compass ; Gunpowder
+Choices: CRISPR gene editing ; Steam engine
 
 Type: short
 Q: Which item fits this description: John Hopps (Canadian) built an early external one
 A: Pacemaker
-Choices: Canadian inventions ; Penicillin
+Choices: Writing ; Gunpowder
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuclear fission, Computer (electronic), Transistor, DNA structure).

@@ -77,33 +77,33 @@ Type: short
 Q: What is the formal way to ask how are you in French?
 A: Comment allez-vous?
 Also: Comment allez-vous
-Choices: Merci beaucoup. ; To be lucky.
+Choices: Tu as raison, using avoir. ; To be lucky.
 Why: Ça va? is casual. Using tu with strangers is rude.
 
 Type: short
 Q: How do you say the weather is nice in French?
 A: Il fait beau.
 Also: Il fait beau
-Choices: It means currently, not actually. ; Excusez-moi, or pardon for a bump.
+Choices: To be lucky. ; Je ne comprends pas.
 Why: Weather uses faire. Il pleut means it's raining.
 
 Type: short
 Q: How do you say I don't understand in French?
 A: Je ne comprends pas.
 Also: Je ne comprends pas
-Choices: Il fait beau. ; Tu as raison, using avoir.
+Choices: To be lucky. ; Merci beaucoup.
 Why: Ask Pouvez-vous répéter? Say plus lentement for slower.
 
 Type: short
 Q: What does avoir de la chance mean?
 A: To be lucky.
-Choices: To faint. ; Je ne comprends pas.
+Choices: Tu as raison, using avoir. ; To faint.
 Why: Literally to have luck. Don't say être chanceux for most cases.
 
 Type: short
 Q: How do you say you are right in French?
 A: Tu as raison, using avoir.
-Choices: Il fait beau. ; To faint.
+Choices: To be lucky. ; It means currently, not actually.
 Why: English uses be, French uses have. Avoir tort means to be wrong.
 
 Type: explain

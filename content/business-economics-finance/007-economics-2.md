@@ -31,42 +31,42 @@ Unemployment: Frictional, structural and cyclical types.
 Type: short
 Q: Which economic fits this description: Non-excludable and non-rival goods like national defence, markets under-provide them.
 A: Public goods
-Choices: GDP per capita ; Comparative advantage
+Choices: Opportunity cost ; Business cycle
 
 Type: short
 Q: Which economic fits this description: Countries gain by specialising in what they produce at lowest opportunity cost (David Ricardo).
 A: Comparative advantage
-Choices: Quantitative easing ; Game theory
+Choices: Tariffs ; Exchange rates
 
 Type: short
 Q: Which economic fits this description: Taxes on imports, protect domestic producers but raise prices.
 A: Tariffs
-Choices: Unemployment ; Creative destruction
+Choices: Business cycle ; Keynesian economics
 
 Type: short
 Q: Which economic fits this description: Total value of goods and services produced in a country.
 A: GDP
-Choices: Marginal analysis ; Marxian economics
+Choices: Keynesian economics ; Quantitative easing
 
 Type: short
 Q: Which economic fits this description: GDP divided by population, rough living-standard measure.
 A: GDP per capita
-Choices: Marxian economics ; Externalities
+Choices: Business cycle ; Unemployment
 
 Type: short
 Q: Which economic fits this description: General rise in prices, measured in Canada by the CPI, Bank of Canada targets 2%.
 A: Inflation
-Choices: Fiscal policy ; Monetary policy
+Choices: Externalities ; Scarcity
 
 Type: short
 Q: Which economic fits this description: Falling prices / high inflation with stagnant growth (1970s).
 A: Deflation and stagflation
-Choices: Classical economics ; Keynesian economics
+Choices: Bretton Woods (1944) ; GDP
 
 Type: short
 Q: Which economic fits this description: Frictional, structural and cyclical types.
 A: Unemployment
-Choices: Quantitative easing ; Exchange rates
+Choices: Elasticity ; Balance of trade
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Public goods, Comparative advantage, Tariffs, GDP).

@@ -62,43 +62,43 @@ ETF: Thinking it always tracks perfectly.
 Type: recall
 Q: What does finance study?
 A: How people and firms raise, invest and manage money over time under risk.
-Choices: Limits on funds forcing firms to choose among projects. ; Present value of future cash flows divided by initial cost.
+Choices: Risk affecting the whole market that cannot be diversified away. ; A share of ownership in a company.
 Why: It underlies investing and corporate decisions. Treating it as accounting.
 
 Type: recall
 Q: What does owning a stock represent?
 A: A share of ownership in a company.
-Choices: Expected return equals the risk-free rate plus beta times the market premium. ; A pooled investment managed for many investors.
+Choices: Days to turn inventory into cash, net of payables. ; Present value of future cash flows divided by initial cost.
 Why: Holders share profits and risk. Thinking it is a loan.
 
 Type: recall
 Q: What is a bond?
 A: A loan to a government or company that pays interest and returns principal.
-Choices: How easily an asset can be sold without moving its price. ; A company's first sale of shares to the public.
+Choices: Using borrowed money to amplify returns and risk. ; The right but not the obligation to buy at a set price.
 Why: It gives predictable income. Calling it ownership.
 
 Type: short
 Q: What is a bond coupon?
 A: The periodic interest payment.
-Choices: Market cap plus debt minus cash. ; The income statement.
+Choices: Total debt relative to assets. ; Operating profit divided by interest expense.
 Why: It sets income. Mixing with yield.
 
 Type: recall
 Q: What is yield to maturity?
 A: The annual return if a bond is held to maturity.
-Choices: A series of equal payments at regular intervals. ; Paying a loan down through scheduled payments of interest and principal.
+Choices: An exchange-traded fund that trades like a stock and holds a basket of assets. ; Buys and improves private companies, often using leverage.
 Why: It compares bonds. Using coupon rate alone.
 
 Type: recall
 Q: What is a mutual fund?
 A: A pooled investment managed for many investors.
-Choices: Expected return equals the risk-free rate plus beta times the market premium. ; Reducing risk by taking an offsetting position.
+Choices: The annual return if a bond is held to maturity. ; The right but not the obligation to buy at a set price.
 Why: It offers diversification. Believing it guarantees returns.
 
 Type: recall
 Q: What is an ETF?
 A: An exchange-traded fund that trades like a stock and holds a basket of assets.
-Choices: Risk affecting the whole market that cannot be diversified away. ; Assets do not move together perfectly, so losses offset.
+Choices: The annual return if a bond is held to maturity. ; An obligation to buy or sell an asset at a set price on a future date.
 Why: It offers low-cost diversification. Thinking it always tracks perfectly.
 
 Type: explain

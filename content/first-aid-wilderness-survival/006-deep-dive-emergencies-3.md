@@ -53,37 +53,37 @@ Mental first aid: Refer to professionals if needed.
 Type: recall
 Q: What are wildfire evacuation basics?
 A: Leave early and have a go-bag ready.
-Choices: Protect the head, time it and don't restrain or put anything in the mouth. ; Calm, listening and connecting people to support after a crisis.
+Choices: Remove the stinger, wash and apply cold. ; Pull steadily with tweezers close to the skin.
 Why: Know routes. Don't wait for orders.
 
 Type: short
 Q: What are signs of carbon monoxide poisoning?
 A: Headache, dizziness, nausea and confusion.
-Choices: Rest, ice, compression, elevation. ; Stay dry, insulate and eat.
+Choices: It reverses opioid overdose effects temporarily. ; Airway, breathing and circulation.
 Why: Get to fresh air. Alarms save lives.
 
 Type: recall
 Q: How do you treat a bee sting?
 A: Remove the stinger, wash and apply cold.
-Choices: Leave early and have a go-bag ready. ; Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating.
+Choices: Lean forward and pinch the soft part of the nose for ten minutes. ; Shelter, water, fire, food in that order.
 Why: Watch for allergic reaction. Call help if swelling spreads.
 
 Type: recall
 Q: How do you remove a tick?
 A: Pull steadily with tweezers close to the skin.
-Choices: Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating. ; Lean forward and pinch the soft part of the nose for ten minutes.
+Choices: Calm, listening and connecting people to support after a crisis. ; Thirst, dark urine, dizziness and dry mouth.
 Why: Watch for a bullseye rash. Lyme is spreading in Canada.
 
 Type: recall
 Q: What is the cold shock response?
 A: Gasping and rapid breathing in the first minutes in cold water.
-Choices: Leave early and have a go-bag ready. ; Face drooping, arm weakness, speech difficulty, time to call.
+Choices: Calm, listening and connecting people to support after a crisis. ; For life-threatening limb bleeding that direct pressure can't stop.
 Why: Floating helps it pass. Wear a life jacket.
 
 Type: recall
 Q: What is psychological first aid?
 A: Calm, listening and connecting people to support after a crisis.
-Choices: Gasping and rapid breathing in the first minutes in cold water. ; Seek a building or hard-topped vehicle and avoid open areas.
+Choices: Protect the head, time it and don't restrain or put anything in the mouth. ; Lean forward and pinch the soft part of the nose for ten minutes.
 Why: Don't force people to talk. Refer to professionals if needed.
 
 Type: explain

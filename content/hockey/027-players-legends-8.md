@@ -33,47 +33,47 @@ Wayne Gretzky: "The Great One," holder of dozens of records including most point
 Type: short
 Q: Which players & legend fits this description: US legend and all-time leading scorer at the world championships.
 A: Hilary Knight
-Choices: Cole Caufield ; Terry Sawchuk
+Choices: Brianne Jenner ; Jaromír Jágr
 
 Type: short
 Q: Which players & legend fits this description: Speedy US captain who skated in the NHL All-Star skills competition.
 A: Kendall Coyne Schofield
-Choices: Macklin Celebrini ; Al MacInnis
+Choices: Elias Pettersson ; Daniel Sedin
 
 Type: short
 Q: Which players & legend fits this description: Minnesota Frost star and PWHL playoff MVP.
 A: Taylor Heise
-Choices: Jason Robertson ; Jarome Iginla
+Choices: Denis Potvin ; Paul Coffey
 
 Type: short
 Q: Which players & legend fits this description: Boston Fleet goalie and PWHL goalie of the year.
 A: Aerin Frankel
-Choices: Daniel Sedin ; Bobby Orr
+Choices: Ivan Demidov ; Sarah Fillier
 
 Type: short
 Q: Which players & legend fits this description: Four-time Olympic gold medalist.
 A: Caroline Ouellette
-Choices: Brianne Jenner ; Mike Bossy
+Choices: Sarah Fillier ; Jonathan Toews
 
 Type: short
 Q: Which players & legend fits this description: Canadian legend with four Olympic golds, one of the greatest women's players ever.
 A: Hayley Wickenheiser
-Choices: Ray Bourque ; Andrei Vasilevskiy
+Choices: Jack Eichel ; Terry Sawchuk
 
 Type: short
 Q: Which players & legend fits this description: Canadian Olympic captain turned broadcaster.
 A: Cassie Campbell-Pascall
-Choices: Guy Lafleur ; Connor Hellebuyck
+Choices: Jaromír Jágr ; Don Cherry
 
 Type: short
 Q: Which players & legend fits this description: Pioneer called "the Wayne Gretzky of women's hockey."
 A: Angela James
-Choices: Jean Béliveau ; Igor Shesterkin
+Choices: Jake Guentzel ; Mike Bossy
 
 Type: short
 Q: Which players & legend fits this description: "The Great One," holder of dozens of records including most points ever, four Cups with Edmonton.
 A: Wayne Gretzky
-Choices: Vladislav Tretiak ; Alex Ovechkin
+Choices: Sergei Bobrovsky ; Toe Blake
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hilary Knight, Kendall Coyne Schofield, Taylor Heise, Aerin Frankel).

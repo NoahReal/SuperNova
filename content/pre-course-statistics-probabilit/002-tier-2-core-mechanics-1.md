@@ -56,37 +56,37 @@ Correlation: Inferring causation or ignoring nonlinear patterns.
 Type: recall
 Q: What does the 68-95-99.7 rule say?
 A: About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Choices: The method captures the true parameter in 95% of repeated samples. ; A strong positive linear association, not causation.
+Choices: A strong positive linear association, not causation. ; The method captures the true parameter in 95% of repeated samples.
 Why: It is the basis for z-scores and confidence intervals. Applying it to non-normal data.
 
 Type: recall
 Q: What does a z-score of 2 mean?
 A: The value is two standard deviations above the mean.
-Choices: A strong positive linear association, not causation. ; The method captures the true parameter in 95% of repeated samples.
+Choices: A strong positive linear association, not causation. ; The probability of A once you know B has occurred.
 Why: Standardising lets you use normal tables. Forgetting to divide by the standard deviation.
 
 Type: recall
 Q: What does P(A given B) mean?
 A: The probability of A once you know B has occurred.
-Choices: A strong positive linear association, not causation. ; Averages of many independent observations tend toward a normal shape regardless of the original distribution.
+Choices: Averages of many independent observations tend toward a normal shape regardless of the original distribution. ; The method captures the true parameter in 95% of repeated samples.
 Why: Bayes' rule and diagnostic tests depend on it. Reversing it: P(A given B) is not P(B given A).
 
 Type: recall
 Q: Why are sample means approximately normal?
 A: Averages of many independent observations tend toward a normal shape regardless of the original distribution.
-Choices: A strong positive linear association, not causation. ; The probability of A once you know B has occurred.
+Choices: A strong positive linear association, not causation. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
 Why: It justifies most standard inference. Believing the data themselves become normal.
 
 Type: recall
 Q: What does a 95% confidence interval mean?
 A: The method captures the true parameter in 95% of repeated samples.
-Choices: Averages of many independent observations tend toward a normal shape regardless of the original distribution. ; The probability of A once you know B has occurred.
+Choices: A strong positive linear association, not causation. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
 Why: Interpretation questions are common. Saying there is a 95% chance this interval contains the parameter.
 
 Type: recall
 Q: What does correlation of 0.8 tell you?
 A: A strong positive linear association, not causation.
-Choices: About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean. ; The method captures the true parameter in 95% of repeated samples.
+Choices: Averages of many independent observations tend toward a normal shape regardless of the original distribution. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
 Why: Regression builds on it. Inferring causation or ignoring nonlinear patterns.
 
 Type: explain

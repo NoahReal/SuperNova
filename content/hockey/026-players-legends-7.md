@@ -33,47 +33,47 @@ Brianne Jenner: Canadian captain and Olympic champion.
 Type: short
 Q: Which players & legend fits this description: Montreal Canadiens captain.
 A: Nick Suzuki
-Choices: Brady Tkachuk ; Jack Hughes
+Choices: Nathan MacKinnon ; Al Arbour
 
 Type: short
 Q: Which players & legend fits this description: Montreal sniper.
 A: Cole Caufield
-Choices: Kendall Coyne Schofield ; Roberto Luongo
+Choices: Juuse Saros ; Herb Brooks
 
 Type: short
 Q: Which players & legend fits this description: Tampa Bay two-time Cup winner.
 A: Brayden Point
-Choices: Dominik Hašek ; Scotty Bowman
+Choices: J.T. Miller ; Brianne Jenner
 
 Type: short
 Q: Which players & legend fits this description: "Captain Clutch," who scored gold-winning goals in multiple Olympic finals for Canada.
 A: Marie-Philip Poulin
-Choices: Henrik Lundqvist ; Brad Richards
+Choices: Kris Letang ; Paul Henderson
 
 Type: short
 Q: Which players & legend fits this description: Canadian Olympic champion who set a scoring record at the 2022 Olympics.
 A: Sarah Nurse
-Choices: Mike Babcock ; Maurice Richard
+Choices: Toe Blake ; Henrik Lundqvist
 
 Type: short
 Q: Which players & legend fits this description: First overall pick in the 2024 PWHL Draft.
 A: Sarah Fillier
-Choices: Kris Letang ; Terry Sawchuk
+Choices: Scotty Bowman ; Al MacInnis
 
 Type: short
 Q: Which players & legend fits this description: Toronto star and PWHL's first MVP.
 A: Natalie Spooner
-Choices: David Pastrňák ; Connor Hellebuyck
+Choices: Kendall Coyne Schofield ; Denis Potvin
 
 Type: short
 Q: Which players & legend fits this description: Canada's Olympic champion goalie.
 A: Ann-Renée Desbiens
-Choices: Carey Price ; Sergei Fedorov
+Choices: Teemu Selänne ; Sidney Crosby
 
 Type: short
 Q: Which players & legend fits this description: Canadian captain and Olympic champion.
 A: Brianne Jenner
-Choices: Mark Messier ; Tim Stützle
+Choices: Aleksander Barkov ; Henrik Lundqvist
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nick Suzuki, Cole Caufield, Brayden Point, Marie-Philip Poulin).

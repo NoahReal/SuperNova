@@ -62,13 +62,13 @@ Olympic boycotts: Athletes lost their chance.
 Type: recall
 Q: Where did the Olympics begin?
 A: Olympia, Greece, in 776 BCE, in honor of Zeus.
-Choices: Twenty-three Grand Slam singles titles in the Open Era. ; A biennial team match between the US and Europe.
+Choices: The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles. ; The United States by a wide margin.
 Why: Held every four years. Banned in 393 CE by Theodosius.
 
 Type: recall
 Q: Who revived the modern Olympics?
 A: Pierre de Coubertin, with the first Games in Athens in 1896.
-Choices: The United States by a wide margin. ; Clay is slow, grass is fast and hard courts are in between.
+Choices: Olympia, Greece, in 776 BCE, in honor of Zeus. ; The Masters, PGA Championship, US Open and the Open Championship.
 Why: Promoted amateur sport. Amateurism eventually faded.
 
 Type: short
@@ -80,7 +80,7 @@ Why: Designed in 1913. Colors plus white include every flag of the time.
 Type: recall
 Q: Which cities have hosted the Summer Games three times?
 A: London, with 1908, 1948 and 2012, Paris joined in 2024.
-Choices: Nazi propaganda was challenged by Jesse Owens's four gold medals. ; The oldest tournament, played on grass since 1877, with an all-white dress code.
+Choices: The home of golf, with the Old Course dating to the 15th century. ; The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
 Why: Hosts bid years ahead. Costs often exceed budgets.
 
 Type: short
@@ -92,13 +92,13 @@ Why: Snow and ice sports. Climate change threatens venues.
 Type: recall
 Q: Why were the 1936 Berlin Games notable?
 A: Nazi propaganda was challenged by Jesse Owens's four gold medals.
-Choices: One under par, two under par and the standard strokes for a hole. ; High rewards and hard detection, Russia's state-run program was exposed in 2014 Sochi.
+Choices: Federer, Nadal and Djokovic won most Grand Slams from 2003 on. ; Clay is slow, grass is fast and hard courts are in between.
 Why: Torch relay started there. Showed politics in sport.
 
 Type: recall
 Q: What were the 1980 and 1984 boycotts?
 A: The US led a boycott of Moscow over Afghanistan, the USSR boycotted Los Angeles.
-Choices: The home of golf, with the Old Course dating to the 15th century. ; Fifteen majors and global popularity, including the Tiger Slam in 2000-01.
+Choices: Pierre de Coubertin, with the first Games in Athens in 1896. ; Twenty-three Grand Slam singles titles in the Open Era.
 Why: Cold War politics. Athletes lost their chance.
 
 Type: explain

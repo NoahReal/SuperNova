@@ -69,49 +69,49 @@ Increasing/decreasing: Mixing up with the second derivative.
 Type: recall
 Q: What is the quotient rule?
 A: (f/g)' = (f'g - fg') / g^2.
-Choices: The line touching the curve there with slope equal to the derivative. ; A point where the derivative is zero or undefined.
+Choices: The net signed area under the curve. ; A vector whose direction does not change under a transformation, only its length.
 Why: It handles ratios. Mixing the order of the numerator terms.
 
 Type: short
 Q: What is the chain rule?
 A: (f(g(x)))' = f'(g(x)) times g'(x).
-Choices: cos x and negative sin x. ; The graph is concave up.
+Choices: cos x and negative sin x. ; Zero.
 Why: It differentiates nested functions. Forgetting the inner derivative.
 
 Type: short
 Q: What is the derivative of e^x?
 A: e^x.
-Choices: When its determinant is nonzero. ; (f(g(x)))' = f'(g(x)) times g'(x).
+Choices: When its determinant is nonzero. ; cos x and negative sin x.
 Why: It is its own rate of change, which is why e is special. Using the power rule.
 
 Type: short
 Q: What is the derivative of ln x?
 A: 1/x.
-Choices: The graph is concave up. ; A function whose derivative is f.
+Choices: The function is increasing. ; It always equals 1.
 Why: It links logs to reciprocals. Saying ln x.
 
 Type: short
 Q: What are the derivatives of sin x and cos x?
 A: cos x and negative sin x.
-Choices: (fg)' = f'g + fg'. ; Zero.
+Choices: A function whose derivative is f. ; (fg)' = f'g + fg'.
 Why: They move in a cycle of four. Dropping the minus sign.
 
 Type: recall
 Q: When do you use implicit differentiation?
 A: When y is defined implicitly, differentiating both sides and applying the chain rule to y.
-Choices: A point where the derivative is zero or undefined. ; The value a function approaches as the input approaches a point.
+Choices: Constants vanish when differentiated, so many antiderivatives exist. ; The partial sums approach a finite limit.
 Why: It finds slopes on curves like circles. Forgetting dy/dx on y terms.
 
 Type: recall
 Q: What is a related-rates problem?
 A: Finding how fast one quantity changes given the rate of another connected one.
-Choices: The matrix is not invertible and squashes space. ; The average rate of change between two points.
+Choices: Apply g first, then apply f to the result. ; Somewhere between a and b, the instantaneous rate equals the average rate.
 Why: It models moving ladders, spreading spills and filling tanks. Plugging in numbers before differentiating.
 
 Type: short
 Q: What does a positive derivative tell you?
 A: The function is increasing.
-Choices: Zero. ; The end behaviour, or horizontal asymptote.
+Choices: The end behaviour, or horizontal asymptote. ; Differentiate each and add.
 Why: It reads graph shape from the sign. Mixing up with the second derivative.
 
 Type: explain

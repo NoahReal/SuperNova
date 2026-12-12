@@ -27,32 +27,32 @@ Psychedelic therapy: Should supervised psychedelic treatment be widely available
 Type: short
 Q: Which applied ethic fits this description: Concerns about dignity, safety and identity versus procreative liberty
 A: Human cloning
-Choices: Immigration and borders ; Climate justice
+Choices: Global poverty and aid ; Drug decriminalization
 
 Type: short
 Q: Which applied ethic fits this description: Free expression versus harm to trust and individuals
 A: Deepfakes and misinformation
-Choices: Organ markets ; Stakeholder versus shareholder capitalism
+Choices: Cultural appropriation ; Affirmative action
 
 Type: short
 Q: Which applied ethic fits this description: Individual property rights versus public-interest and commercial uses
 A: Data ownership
-Choices: Animal testing ; Organ markets
+Choices: Gene editing (CRISPR) ; Social media and well-being
 
 Type: short
 Q: Which applied ethic fits this description: Corporate responsibility versus personal choice and parental duty
 A: Social media and well-being
-Choices: Data ownership ; Just war
+Choices: Whistleblowing ; Medical assistance in dying (MAID)
 
 Type: short
 Q: Which applied ethic fits this description: Deterrence keeps peace versus the immorality of threatening civilians
 A: Nuclear deterrence
-Choices: Deepfakes and misinformation ; Immigration and borders
+Choices: Abortion ; Psychedelic therapy
 
 Type: short
 Q: Which applied ethic fits this description: Should supervised psychedelic treatment be widely available?
 A: Psychedelic therapy
-Choices: Immigration and borders ; Affirmative action
+Choices: Privacy versus security ; Medical triage
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Human cloning, Deepfakes and misinformation, Data ownership, Social media and well-being).

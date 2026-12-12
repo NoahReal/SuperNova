@@ -56,37 +56,37 @@ Group: Commutativity is not required.
 Type: recall
 Q: How does the Euclidean algorithm find a greatest common divisor?
 A: It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
-Choices: Every integer above 1 factors into primes in exactly one way, ignoring order. ; To give solutions to equations like x squared plus 1 equals zero.
+Choices: Non-Euclidean geometries appeared, such as spherical and hyperbolic. ; The square of the hypotenuse equals the sum of the squares of the other two sides.
 Why: Gcd(a,b)=gcd(b, a mod b), so the pair shrinks quickly. Very fast, but it gives only the gcd unless extended to find Bezout coefficients.
 
 Type: recall
 Q: What does the fundamental theorem of arithmetic say?
 A: Every integer above 1 factors into primes in exactly one way, ignoring order.
-Choices: a to the power p minus 1 is congruent to 1 mod p. ; Equal angles force the same shape, so lengths scale by one factor.
+Choices: A set with an operation that is closed, associative, has an identity and has inverses. ; It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero.
 Why: Uniqueness lets us define gcd and lcm through prime exponents. It fails in some number rings, where factorisation is not unique.
 
 Type: recall
 Q: What is 17 mod 5, and what does modular arithmetic describe?
 A: 2, it describes remainders, where numbers wrap around like a clock.
-Choices: A field lets you divide by every nonzero element, a ring need not. ; A set with an operation that is closed, associative, has an identity and has inverses.
+Choices: Its sign shows whether there are two, one or no real roots. ; If it were a fraction in lowest terms, both numerator and denominator would have to be even.
 Why: Congruence respects addition and multiplication. Division is only safe when the divisor has an inverse modulo n.
 
 Type: recall
 Q: What does Fermat's little theorem say for prime p and a not divisible by p?
 A: a to the power p minus 1 is congruent to 1 mod p.
-Choices: Its sign shows whether there are two, one or no real roots. ; Multiplying two large primes is easy but factoring the product is believed to be very hard.
+Choices: Sine squared plus cosine squared equals one. ; Non-Euclidean geometries appeared, such as spherical and hyperbolic.
 Why: Multiplying by a permutes the nonzero residues. It is the basis of primality tests but some composites fool it.
 
 Type: recall
 Q: Why is RSA encryption hard to break?
 A: Multiplying two large primes is easy but factoring the product is believed to be very hard.
-Choices: How much two vectors point in the same direction. ; To give solutions to equations like x squared plus 1 equals zero.
+Choices: Its sign shows whether there are two, one or no real roots. ; If it were a fraction in lowest terms, both numerator and denominator would have to be even.
 Why: Public key uses the product, private key needs the factors. Quantum computers running Shor's algorithm threaten it.
 
 Type: recall
 Q: What is a group in algebra?
 A: A set with an operation that is closed, associative, has an identity and has inverses.
-Choices: 2, it describes remainders, where numbers wrap around like a clock. ; How much two vectors point in the same direction.
+Choices: If it were a fraction in lowest terms, both numerator and denominator would have to be even. ; Every integer above 1 factors into primes in exactly one way, ignoring order.
 Why: Symmetries of an object form a group. Commutativity is not required.
 
 Type: explain

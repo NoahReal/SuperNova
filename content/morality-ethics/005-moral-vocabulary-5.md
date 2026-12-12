@@ -25,27 +25,27 @@ Naturalistic fallacy: Defining "good" in terms of a natural property such as ple
 Type: short
 Q: Which moral vocabulary fits this description: A person who exposes wrongdoing inside an organization
 A: Whistleblower
-Choices: Vice ; Altruism
+Choices: Moral luck ; Felicific calculus
 
 Type: short
 Q: Which moral vocabulary fits this description: The study of what moral claims mean and whether they can be true
 A: Metaethics
-Choices: Theological virtues ; Whistleblower
+Choices: Naturalistic fallacy ; Virtue
 
 Type: short
 Q: Which moral vocabulary fits this description: The study of how we ought to act
 A: Normative ethics
-Choices: Metaethics ; Felicific calculus
+Choices: Conscience ; Hypothetical imperative
 
 Type: short
 Q: Which moral vocabulary fits this description: Applying moral theories to specific issues such as medicine or business
 A: Applied ethics
-Choices: Moral patient ; Conscience
+Choices: Altruism ; Felicific calculus
 
 Type: short
 Q: Which moral vocabulary fits this description: Defining "good" in terms of a natural property such as pleasure
 A: Naturalistic fallacy
-Choices: Integrity ; Whistleblower
+Choices: Autonomy ; Cardinal virtues
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Whistleblower, Metaethics, Normative ethics, Applied ethics).

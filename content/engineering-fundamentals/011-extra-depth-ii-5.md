@@ -59,43 +59,43 @@ Ethics: Profit.
 Type: short
 Q: What is tolerance?
 A: Allowable variation in a dimension.
-Choices: Compression but weak in tension. ; Limits current flow.
+Choices: Permanent change after yielding. ; Computer-aided design.
 Why: Manufacturing. Exact.
 
 Type: short
 Q: What is CAD?
 A: Computer-aided design.
-Choices: Mainly through compression. ; Stress at which permanent deformation begins.
+Choices: Adjusting output based on measured error. ; Bending from loads.
 Why: Drafting. Machine.
 
 Type: recall
 Q: Why prototype?
 A: To test and learn before full production.
-Choices: By deflecting air and creating pressure differences. ; Entropy of an isolated system tends to increase.
+Choices: Failure rate high early, low in service life, rising at wear-out. ; The temperatures of hot and cold reservoirs.
 Why: Iterate. Skip.
 
 Type: short
 Q: What is systems engineering?
 A: Designing whole systems and interfaces.
-Choices: Force per unit area. ; Compression but weak in tension.
+Choices: Permanent change after yielding. ; Deformation relative to original length.
 Why: Integration. Parts only.
 
 Type: recall
 Q: What is the bathtub curve?
 A: Failure rate high early, low in service life, rising at wear-out.
-Choices: Reversible change that recovers when load is removed. ; Entropy of an isolated system tends to increase.
+Choices: Entropy of an isolated system tends to increase. ; Corrects error using proportional, integral and derivative terms.
 Why: Reliability. Flat.
 
 Type: short
 Q: What is the hierarchy of controls?
 A: Eliminate, substitute, engineer, administrate, protect.
-Choices: Cables in tension hold the deck. ; A pushing force shortening a member.
+Choices: Transfers heat between fluids. ; Force per unit area.
 Why: Safety design. PPE first.
 
 Type: short
 Q: What is engineers' paramount duty?
 A: Public safety, health and welfare.
-Choices: Transfers heat between fluids. ; Limits current flow.
+Choices: Force per unit area. ; Coatings, galvanizing and cathodic protection.
 Why: Codes. Profit.
 
 Type: explain

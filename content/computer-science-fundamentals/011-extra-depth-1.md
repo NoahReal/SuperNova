@@ -62,13 +62,13 @@ Concurrency: Believing tests always catch it.
 Type: recall
 Q: What is a base case?
 A: The condition that stops a recursive function.
-Choices: A bug where results depend on timing between threads. ; Two keys hashing to the same location.
+Choices: BFS explores level by level, DFS goes deep before backtracking. ; Solving a problem by storing solutions to overlapping subproblems.
 Why: It prevents infinite recursion. Omitting it.
 
 Type: recall
 Q: How do stack and heap memory differ?
 A: The stack stores function calls and locals, the heap stores dynamically allocated data.
-Choices: BFS explores level by level, DFS goes deep before backtracking. ; Solving a problem by storing solutions to overlapping subproblems.
+Choices: The condition that stops a recursive function. ; Two keys hashing to the same location.
 Why: Misuse causes bugs. Calling them the same.
 
 Type: short
@@ -79,25 +79,25 @@ Why: It halves the range each step. Saying O(n).
 Type: recall
 Q: What is a hash collision?
 A: Two keys hashing to the same location.
-Choices: BFS explores level by level, DFS goes deep before backtracking. ; The condition that stops a recursive function.
+Choices: Solving a problem by storing solutions to overlapping subproblems. ; The condition that stops a recursive function.
 Why: Tables handle it with chaining or probing. Assuming they cannot happen.
 
 Type: recall
 Q: How do BFS and DFS differ?
 A: BFS explores level by level, DFS goes deep before backtracking.
-Choices: A bug where results depend on timing between threads. ; Solving a problem by storing solutions to overlapping subproblems.
+Choices: The stack stores function calls and locals, the heap stores dynamically allocated data. ; Solving a problem by storing solutions to overlapping subproblems.
 Why: They suit different tasks. Mixing data structures used.
 
 Type: recall
 Q: What is dynamic programming?
 A: Solving a problem by storing solutions to overlapping subproblems.
-Choices: BFS explores level by level, DFS goes deep before backtracking. ; The stack stores function calls and locals, the heap stores dynamically allocated data.
+Choices: The stack stores function calls and locals, the heap stores dynamically allocated data. ; BFS explores level by level, DFS goes deep before backtracking.
 Why: It avoids repeated work. Using it without overlap.
 
 Type: recall
 Q: What is a race condition?
 A: A bug where results depend on timing between threads.
-Choices: The condition that stops a recursive function. ; Solving a problem by storing solutions to overlapping subproblems.
+Choices: Solving a problem by storing solutions to overlapping subproblems. ; The condition that stops a recursive function.
 Why: It causes unpredictable behaviour. Believing tests always catch it.
 
 Type: explain

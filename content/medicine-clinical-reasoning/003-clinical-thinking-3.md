@@ -59,13 +59,13 @@ Medication interactions: Polypharmacy in older adults multiplies risk.
 Type: recall
 Q: Why is chest pain taken seriously?
 A: It may signal heart attack, clot or aortic tear, which are time-critical.
-Choices: Sorting patients by urgency so the sickest are treated first. ; PPV falls when prevalence is low, so most positives are false.
+Choices: Sorting patients by urgency so the sickest are treated first. ; A patient agrees to treatment after understanding risks, benefits and alternatives.
 Why: ECG and troponin test quickly. Many causes are benign, tempting complacency.
 
 Type: recall
 Q: What is sepsis?
 A: A life-threatening organ dysfunction caused by the body's response to infection.
-Choices: System failures like handoffs, fatigue and unclear labels, not just individual blame. ; It may signal heart attack, clot or aortic tear, which are time-critical.
+Choices: Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears. ; Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
 Why: Early antibiotics and fluids cut mortality. Vague early signs delay recognition.
 
 Type: short
@@ -76,25 +76,25 @@ Why: It reverses airway swelling and low pressure. Delay or antihistamines alone
 Type: recall
 Q: What does FAST stand for?
 A: Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.
-Choices: For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies. ; A patient agrees to treatment after understanding risks, benefits and alternatives.
+Choices: Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears. ; A life-threatening organ dysfunction caused by the body's response to infection.
 Why: Clot-busting treatment works only within hours. Waiting to see if it passes costs brain tissue.
 
 Type: recall
 Q: How do type 1 and type 2 diabetes differ?
 A: Type 1 is autoimmune loss of insulin, type 2 is insulin resistance with relative deficiency.
-Choices: It may signal heart attack, clot or aortic tear, which are time-critical. ; Systolic pressure during the heartbeat over diastolic pressure between beats.
+Choices: Resistant bacteria survive treatment and share genes. ; Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears.
 Why: Different causes need different treatment. Late type 2 may need insulin too.
 
 Type: recall
 Q: What does do no harm mean in practice?
 A: Weigh each intervention's risks against benefits, avoiding unnecessary treatment.
-Choices: Early detection improves treatment for some cancers, like colon and cervical. ; System failures like handoffs, fatigue and unclear labels, not just individual blame.
+Choices: One drug can raise or lower another's effect, as grapefruit does with some statins. ; For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies.
 Why: Non-maleficence guides decisions. Doing nothing can also cause harm.
 
 Type: recall
 Q: Why do drug interactions matter?
 A: One drug can raise or lower another's effect, as grapefruit does with some statins.
-Choices: Random assignment balances hidden factors so differences reflect the treatment. ; They don't work and push bacteria toward resistance.
+Choices: Weigh each intervention's risks against benefits, avoiding unnecessary treatment. ; They don't work and push bacteria toward resistance.
 Why: Shared liver enzymes alter levels. Polypharmacy in older adults multiplies risk.
 
 Type: explain

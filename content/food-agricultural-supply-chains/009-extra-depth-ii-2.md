@@ -65,49 +65,49 @@ Seasonality: Fixed.
 Type: short
 Q: Why is Vancouver key for grain?
 A: It exports prairie grain to Asia.
-Choices: Contamination or mislabeling risks. ; Adding nutrients to food.
+Choices: Asia. ; Supply varies with growing season.
 Why: Pacific. Domestic.
 
 Type: recall
 Q: What is the Port of Churchill?
 A: A Hudson Bay port used for grain.
-Choices: Farmers produce under agreed terms for a buyer. ; A measure of global food commodity prices.
+Choices: It speeds recalls and finds contamination sources. ; A system identifying and controlling food hazards.
 Why: Arctic. Atlantic.
 
 Type: recall
 Q: Why is Black Sea grain important?
 A: Ukraine and Russia export much of the world's wheat.
-Choices: Fresh produce from Mexico and the US. ; A facility aggregating local produce for buyers.
+Choices: A Hudson Bay port used for grain. ; A refrigerated supply chain keeping perishables safe.
 Why: War risk. Minor.
 
 Type: short
 Q: What drives fertilizer prices?
 A: Natural gas and trade disruptions.
-Choices: A refrigerated container or truck. ; A marketing monopoly ended in 2012.
+Choices: Protects against weather and price loss. ; A farmer-owned business pooling marketing.
 Why: Nitrogen. Weather.
 
 Type: short
 Q: What are food miles?
 A: Distance food travels to reach consumers.
-Choices: A refrigerated container or truck. ; A farmer-owned business pooling marketing.
+Choices: Raise import prices and shift flows. ; It exports prairie grain to Asia.
 Why: Emissions. Taste.
 
 Type: short
 Q: Is local food always lower emissions?
 A: Not necessarily, production methods matter.
-Choices: Canada's food safety and inspection regulator. ; Adding nutrients to food.
+Choices: A few firms process most beef. ; A marketing monopoly ended in 2012.
 Why: Nuance. Always.
 
 Type: recall
 Q: What does Canada import in winter?
 A: Fresh produce from Mexico and the US.
-Choices: A system identifying and controlling food hazards. ; A facility aggregating local produce for buyers.
+Choices: A measure of global food commodity prices. ; A system identifying and controlling food hazards.
 Why: Season. None.
 
 Type: short
 Q: Why is produce price seasonal?
 A: Supply varies with growing season.
-Choices: Not necessarily, production methods matter. ; Roughly 15 percent.
+Choices: Adding nutrients to food. ; A facility storing and loading grain.
 Why: Cycles. Fixed.
 
 Type: explain

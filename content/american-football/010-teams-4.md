@@ -31,42 +31,42 @@ New York Jets: Joe Namath guaranteed and won Super Bowl III.
 Type: short
 Q: Which team fits this description: Blew a 28-3 lead in Super Bowl LI.
 A: Atlanta Falcons
-Choices: Jacksonville Jaguars ; Michigan Wolverines
+Choices: Texas Longhorns ; Oklahoma Sooners
 
 Type: short
 Q: Which team fits this description: Two Super Bowl appearances.
 A: Carolina Panthers
-Choices: Baltimore Ravens ; Miami Dolphins
+Choices: New York Jets ; Alabama Crimson Tide
 
 Type: short
 Q: Which team fits this description: Oldest continuously run pro football club (1898).
 A: Arizona Cardinals
-Choices: Oklahoma Sooners ; Los Angeles Chargers
+Choices: Saskatchewan Roughriders ; Miami Hurricanes
 
 Type: short
 Q: Which team fits this description: Justin Herbert's team.
 A: Los Angeles Chargers
-Choices: Hamilton Tiger-Cats ; Georgia Bulldogs
+Choices: Penn State Nittany Lions ; Detroit Lions
 
 Type: short
 Q: Which team fits this description: Newest NFL franchise (2002).
 A: Houston Texans
-Choices: USC Trojans ; Green Bay Packers
+Choices: Miami Dolphins ; Chicago Bears
 
 Type: short
 Q: Which team fits this description: Formerly the Houston Oilers, lost Super Bowl XXXIV by one yard.
 A: Tennessee Titans
-Choices: New York Jets ; Saskatchewan Roughriders
+Choices: Los Angeles Chargers ; Indianapolis Colts
 
 Type: short
 Q: Which team fits this description: Joined in 1995.
 A: Jacksonville Jaguars
-Choices: Philadelphia Eagles ; Alabama Crimson Tide
+Choices: Minnesota Vikings ; Ohio State Buckeyes
 
 Type: short
 Q: Which team fits this description: Joe Namath guaranteed and won Super Bowl III.
 A: New York Jets
-Choices: USC Trojans ; Arizona Cardinals
+Choices: Tennessee Titans ; Michigan Wolverines
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atlanta Falcons, Carolina Panthers, Arizona Cardinals, Los Angeles Chargers).

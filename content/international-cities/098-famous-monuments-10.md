@@ -245,61 +245,61 @@ Chhatrapati Shivaji Terminus: what it is: Link Chhatrapati Shivaji Terminus to M
 Type: short
 Q: In which city would you find Apartheid Museum?
 A: Johannesburg, South Africa.
-Choices: Budapest, Hungary. ; Pyongyang, North Korea.
+Choices: Tallinn, Estonia. ; Astana, Kazakhstan.
 Why: A museum documenting South Africa's apartheid era. It stands in Johannesburg, South Africa (26.2°S, 28.05°E). Link Apartheid Museum to Johannesburg and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Union Buildings, and why is it famous?
 A: The seat of the South African government. It is in Pretoria.
-Choices: A memorial to the victims of the 1994 genocide. It is in Kigali. ; A skyscraper with a large opening at the top. It is in Riyadh.
+Choices: A 15th-century Inca citadel high in the Andes. It is in Cusco. ; A glass pyramid entrance to the world's most visited museum. It is in Paris.
 Why: Picture it in Pretoria, South Africa. Link Union Buildings to Pretoria and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Church of St. George, and why is it famous?
 A: A cross-shaped church carved from a single rock. It is in Lalibela.
-Choices: A 12th-century tower that Genghis Khan spared. It is in Bukhara. ; A 16th-century fortress tower on the Tagus. It is in Lisbon.
+Choices: The national museum, home of Rembrandt's Night Watch. It is in Amsterdam. ; A surviving Portuguese fortress gate from 1511. It is in Malacca.
 Why: Picture it in Lalibela, Ethiopia. Link Church of St. George to Lalibela and to what it looks like, not just its name.
 
 Type: recall
 Q: What is African Renaissance Monument, and why is it famous?
 A: A 49-metre bronze statue, one of the tallest in the world. It is in Dakar.
-Choices: A mosque with a green dome over the Prophet's tomb. It is in Medina. ; The tallest tower in Latin America. It is in Santiago.
+Choices: A medieval clock that has run since 1410. It is in Prague. ; A glass pyramid entrance to the world's most visited museum. It is in Paris.
 Why: Picture it in Dakar, Senegal. Link African Renaissance Monument to Dakar and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Djinguereber Mosque, and why is it famous?
 A: A mud-brick mosque built in 1327. It is in Timbuktu.
-Choices: A Mughal fortress from which India's PM addresses the nation. It is in Delhi. ; A former island prison in the bay. It is in San Francisco.
+Choices: A Gothic Revival church in Old Montreal. It is in Montreal. ; A royal residence with a silver-floored pagoda. It is in Phnom Penh.
 Why: Picture it in Timbuktu, Mali. Link Djinguereber Mosque to Timbuktu and to what it looks like, not just its name.
 
 Type: recall
 Q: What is Aso Rock, and why is it famous?
 A: A giant rock outcrop behind the presidential complex. It is in Abuja.
-Choices: An incomplete 17th-century Mughal fort. It is in Dhaka. ; A sail-shaped luxury hotel on an island. It is in Dubai.
+Choices: A 555-foot marble obelisk on the National Mall. It is in Washington, D.C.. ; A shipping canal linking the Atlantic and Pacific. It is in Panama City.
 Why: Picture it in Abuja, Nigeria. Link Aso Rock to Abuja and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Taj Mahal?
 A: Agra, India.
-Choices: Kraków, Poland. ; Hyderabad, India.
+Choices: Nara, Japan. ; Lisbon, Portugal.
 Why: A white marble mausoleum completed around 1653 for Mumtaz Mahal. It stands in Agra, India (27.2°N, 78°E). Link Taj Mahal to Agra and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Red Fort?
 A: Delhi, India.
-Choices: Osaka, Japan. ; Lalibela, Ethiopia.
+Choices: Mandalay, Myanmar. ; Milan, Italy.
 Why: A Mughal fortress from which India's PM addresses the nation. It stands in Delhi, India (28.6°N, 77.2°E). Link Red Fort to Delhi and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Qutub Minar?
 A: Delhi, India.
-Choices: Berlin, Germany. ; Amsterdam, Netherlands.
+Choices: Montreal, Canada. ; Aswan, Egypt.
 Why: A 73-metre brick minaret from the 12th century. It stands in Delhi, India (28.6°N, 77.2°E). Link Qutub Minar to Delhi and to what it looks like, not just its name.
 
 Type: short
 Q: In which city would you find Gateway of India?
 A: Mumbai, India.
-Choices: Fez, Morocco. ; Doha, Qatar.
+Choices: Kyiv, Ukraine. ; Buenos Aires, Argentina.
 Why: A basalt arch built in 1924 on the waterfront. It stands in Mumbai, India (19.1°N, 72.9°E). Link Gateway of India to Mumbai and to what it looks like, not just its name.
 
 Type: explain

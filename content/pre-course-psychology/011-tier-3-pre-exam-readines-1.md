@@ -62,43 +62,43 @@ Mental health basics: Treating unusual as disordered.
 Type: recall
 Q: A study finds ice cream sales and drownings rise together. What is going on?
 A: A third factor, hot weather, drives both, it is correlation not causation.
-Choices: Many published findings fail to reproduce when repeated. ; Patterns of thought or behaviour that cause distress or impair functioning.
+Choices: Memory is rebuilt at recall and can be altered by suggestion. ; Participants agree to take part knowing the risks and purpose, with the right to withdraw.
 Why: Appears on almost every exam. Claiming one causes the other.
 
 Type: recall
 Q: What is the replication crisis?
 A: Many published findings fail to reproduce when repeated.
-Choices: Memory is rebuilt at recall and can be altered by suggestion. ; Participants agree to take part knowing the risks and purpose, with the right to withdraw.
+Choices: Participants agree to take part knowing the risks and purpose, with the right to withdraw. ; Memory is rebuilt at recall and can be altered by suggestion.
 Why: Explains modern emphasis on pre-registration. Concluding psychology is all false.
 
 Type: recall
 Q: What is informed consent?
 A: Participants agree to take part knowing the risks and purpose, with the right to withdraw.
-Choices: A third factor, hot weather, drives both, it is correlation not causation. ; Memory is rebuilt at recall and can be altered by suggestion.
+Choices: Improvement due to expectation rather than the active treatment. ; Memory is rebuilt at recall and can be altered by suggestion.
 Why: Research ethics questions are common. Thinking debriefing replaces consent.
 
 Type: recall
 Q: What is the difference between reliability and validity?
 A: Reliability is consistency, validity is measuring what you intend.
-Choices: Patterns of thought or behaviour that cause distress or impair functioning. ; A third factor, hot weather, drives both, it is correlation not causation.
+Choices: Participants agree to take part knowing the risks and purpose, with the right to withdraw. ; Memory is rebuilt at recall and can be altered by suggestion.
 Why: Core measurement concept. A reliable test is always valid.
 
 Type: recall
 Q: What is the placebo effect?
 A: Improvement due to expectation rather than the active treatment.
-Choices: A third factor, hot weather, drives both, it is correlation not causation. ; Patterns of thought or behaviour that cause distress or impair functioning.
+Choices: Many published findings fail to reproduce when repeated. ; Memory is rebuilt at recall and can be altered by suggestion.
 Why: Explains why trials use control groups. Dismissing it as imaginary.
 
 Type: recall
 Q: Why is eyewitness memory fallible?
 A: Memory is rebuilt at recall and can be altered by suggestion.
-Choices: Participants agree to take part knowing the risks and purpose, with the right to withdraw. ; Improvement due to expectation rather than the active treatment.
+Choices: A third factor, hot weather, drives both, it is correlation not causation. ; Patterns of thought or behaviour that cause distress or impair functioning.
 Why: Links to law and misinformation. Assuming vivid memory is accurate.
 
 Type: recall
 Q: How do psychologists define a disorder?
 A: Patterns of thought or behaviour that cause distress or impair functioning.
-Choices: Reliability is consistency, validity is measuring what you intend. ; Participants agree to take part knowing the risks and purpose, with the right to withdraw.
+Choices: Improvement due to expectation rather than the active treatment. ; Reliability is consistency, validity is measuring what you intend.
 Why: Clinical units use diagnostic manuals with criteria. Treating unusual as disordered.
 
 Type: explain

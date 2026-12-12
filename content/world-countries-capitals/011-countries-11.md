@@ -43,52 +43,52 @@ Sierra Leone: Freetown was founded for freed slaves; rich in diamonds.
 Type: short
 Q: Which countrie fits this description: Its capital faces Kinshasa across the Congo River, the world's closest pair of capitals.
 A: Republic of the Congo
-Choices: Afghanistan ; Tonga
+Choices: Uzbekistan ; Tanzania
 
 Type: short
 Q: Which countrie fits this description: Home of Transylvania, the Carpathians and the Danube Delta.
 A: Romania
-Choices: Israel ; Papua New Guinea
+Choices: China ; Nauru
 
 Type: short
 Q: Which countrie fits this description: Largest country on Earth, spanning 11 time zones, Lake Baikal is the deepest lake.
 A: Russia
-Choices: Mozambique ; Bhutan
+Choices: Tajikistan ; France
 
 Type: short
 Q: Which countrie fits this description: Green and red triangles divided by a black band with two white stars
 A: Saint Kitts and Nevis
-Choices: Lithuania ; Malta
+Choices: Algeria ; United Kingdom
 
 Type: short
 Q: Which countrie fits this description: Blue with a black, white and gold triangle
 A: Saint Lucia
-Choices: Uruguay ; South Sudan
+Choices: Czechia ; Cameroon
 
 Type: short
 Q: Which countrie fits this description: Polynesian island nation, skipped December 30, 2011 to move west of the date line.
 A: Samoa
-Choices: Chad ; Cambodia
+Choices: Antigua and Barbuda ; Uruguay
 
 Type: short
 Q: Which countrie fits this description: Claims to be the world's oldest republic (founded 301 AD), surrounded by Italy.
 A: San Marino
-Choices: Tanzania ; Bosnia and Herzegovina
+Choices: Portugal ; Namibia
 
 Type: short
 Q: Which countrie fits this description: Home of Mecca and Medina, the largest country without a river.
 A: Saudi Arabia
-Choices: Mexico ; Bahamas
+Choices: Norway ; Cabo Verde
 
 Type: short
 Q: Which countrie fits this description: Landlocked Balkan country where the Sava meets the Danube.
 A: Serbia
-Choices: North Macedonia ; Canada
+Choices: Togo ; Netherlands
 
 Type: short
 Q: Which countrie fits this description: Africa's smallest country by population, a chain of 115 Indian Ocean islands.
 A: Seychelles
-Choices: Tunisia ; Bhutan
+Choices: Ecuador ; Israel
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Republic of the Congo, Romania, Russia, Rwanda).

@@ -47,7 +47,7 @@ Light-year: Cosmic distances need parsecs too.
 Type: recall
 Q: What problem does cosmic inflation solve?
 A: It explains the universe's flatness and uniform temperature through rapid early expansion.
-Choices: The universe expanding from an extremely hot, dense state about 13.8 billion years ago. ; Light stretched to longer wavelengths, often from recession or expansion.
+Choices: Mostly hydrogen and helium with traces of lithium. ; Galaxies recede from us at speeds proportional to their distance.
 Why: Expansion stretched tiny regions. Direct evidence is still lacking.
 
 Type: short
@@ -59,19 +59,19 @@ Why: Ripples in spacetime stretch distances slightly. Detectors measure tiny len
 Type: recall
 Q: What does redshift indicate?
 A: Light stretched to longer wavelengths, often from recession or expansion.
-Choices: The distance light travels in one year, about 9.46 trillion km. ; Galaxies recede from us at speeds proportional to their distance.
+Choices: Galaxies recede from us at speeds proportional to their distance. ; Relic radiation from about 380,000 years after the Big Bang when atoms formed.
 Why: Cosmological redshift grows with distance. Gravity also causes redshift.
 
 Type: recall
 Q: What is the Fermi paradox?
 A: The tension between high odds of alien life and the lack of evidence.
-Choices: The universe expanding from an extremely hot, dense state about 13.8 billion years ago. ; The distance light travels in one year, about 9.46 trillion km.
+Choices: Galaxies recede from us at speeds proportional to their distance. ; The universe expanding from an extremely hot, dense state about 13.8 billion years ago.
 Why: The Drake equation estimates civilizations. Many unknown variables.
 
 Type: recall
 Q: What is a light-year?
 A: The distance light travels in one year, about 9.46 trillion km.
-Choices: Light stretched to longer wavelengths, often from recession or expansion. ; Mostly hydrogen and helium with traces of lithium.
+Choices: Galaxies recede from us at speeds proportional to their distance. ; Galaxy rotation curves, gravitational lensing and cluster dynamics.
 Why: It measures distance, not time. Cosmic distances need parsecs too.
 
 Type: explain

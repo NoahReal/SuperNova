@@ -65,49 +65,49 @@ Revenue recognition: Early recognition inflates current results.
 Type: recall
 Q: How is cost of goods sold computed?
 A: Beginning inventory plus purchases minus ending inventory.
-Choices: Customers have not paid yet (receivables) and cash went into inventory or equipment. ; Revenues and expenses over a period, ending in net income.
+Choices: A possible obligation depending on future events, disclosed or accrued by likelihood. ; Writing an asset down when its carrying value exceeds recoverable value.
 Why: Links inventory to profit. Inventory errors flow to income.
 
 Type: recall
 Q: What does double-entry bookkeeping require?
 A: Every transaction is recorded with equal debits and credits.
-Choices: It charges more expense early and less later. ; Recording revenue and expenses when earned or incurred, not when cash moves.
+Choices: Straight-line spreads cost evenly, declining balance takes more early. ; It averages costs of all units available.
 Why: Each entry affects at least two accounts. Balanced books can still hold wrong entries.
 
 Type: recall
 Q: How do debits and credits affect asset and liability accounts?
 A: Debits increase assets and expenses, credits increase liabilities, equity and revenue.
-Choices: Recorded at acquisition and tested annually for impairment. ; The excess of an acquisition price over the fair value of identifiable net assets.
+Choices: Recorded at acquisition and tested annually for impairment. ; Changes in owners' equity from income, dividends and share issues.
 Why: The normal balance of each account type differs. Debit does not mean good or bad, only the left side.
 
 Type: recall
 Q: What does the balance sheet show?
 A: A snapshot of assets, liabilities and equity at a point in time.
-Choices: The excess of an acquisition price over the fair value of identifiable net assets. ; Expenses are recorded in the same period as the revenues they help produce.
+Choices: A list of all account balances to verify total debits equal credits. ; Current assets over current liabilities, quick excludes inventory.
 Why: It lists what the firm owns and owes. Historical cost values can differ widely from current market value.
 
 Type: recall
 Q: What does the income statement show?
 A: Revenues and expenses over a period, ending in net income.
-Choices: Recording revenue and expenses when earned or incurred, not when cash moves. ; GAAP is rules-based and US, IFRS is principles-based and global.
+Choices: Profits rising while cash flow lags, aggressive recognition or frequent one-offs. ; A list of all account balances to verify total debits equal credits.
 Why: It matches costs to the revenue they helped earn. Net income is not cash flow.
 
 Type: recall
 Q: Why does the cash flow statement matter?
 A: It shows actual cash movement from operating, investing and financing activities.
-Choices: Recognize revenue when control of goods or services transfers to the customer. ; Beginning inventory plus purchases minus ending inventory.
+Choices: Return on assets and return on equity. ; To show performance by business line or region.
 Why: It reconciles accrual income to cash. A profitable firm can still run out of cash.
 
 Type: recall
 Q: What does the statement of retained earnings or equity show?
 A: Changes in owners' equity from income, dividends and share issues.
-Choices: The proportion of financing from creditors versus owners. ; It charges more expense early and less later.
+Choices: Expenses are recorded in the same period as the revenues they help produce. ; A list of all account balances to verify total debits equal credits.
 Why: It links the income statement to the balance sheet. It shows book equity, not market capitalization.
 
 Type: recall
 Q: When is revenue generally recognized?
 A: When control of goods or services transfers to the customer.
-Choices: GAAP is rules-based and US, IFRS is principles-based and global. ; A list of all account balances to verify total debits equal credits.
+Choices: The proportion of financing from creditors versus owners. ; The excess of an acquisition price over the fair value of identifiable net assets.
 Why: IFRS 15 and ASC 606 use a five-step model. Early recognition inflates current results.
 
 Type: explain

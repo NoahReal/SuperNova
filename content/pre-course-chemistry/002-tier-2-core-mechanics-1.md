@@ -56,13 +56,13 @@ Enthalpy: Reversing the sign convention.
 Type: recall
 Q: Why must chemical equations be balanced?
 A: Atoms are conserved, so each element must match on both sides.
-Choices: The reactant that runs out first and caps the product. ; The system shifts to consume it, producing more product.
+Choices: A tenfold change in hydrogen ion concentration. ; The system shifts to consume it, producing more product.
 Why: Stoichiometry. Changing subscripts instead of coefficients.
 
 Type: recall
 Q: What is the limiting reagent?
 A: The reactant that runs out first and caps the product.
-Choices: Moles of solute per litre of solution. ; Atoms are conserved, so each element must match on both sides.
+Choices: Atoms are conserved, so each element must match on both sides. ; Moles of solute per litre of solution.
 Why: Yield problems. Choosing the reactant with the smaller mass.
 
 Type: recall
@@ -74,13 +74,13 @@ Why: Dilutions and titrations. Using volume of solvent.
 Type: recall
 Q: What does a pH change of 1 mean?
 A: A tenfold change in hydrogen ion concentration.
-Choices: The system shifts to consume it, producing more product. ; Moles of solute per litre of solution.
+Choices: Moles of solute per litre of solution. ; Atoms are conserved, so each element must match on both sides.
 Why: Acid-base problems. Treating pH as linear.
 
 Type: recall
 Q: What happens when you add reactant to an equilibrium?
 A: The system shifts to consume it, producing more product.
-Choices: Atoms are conserved, so each element must match on both sides. ; The reactant that runs out first and caps the product.
+Choices: The reactant that runs out first and caps the product. ; Moles of solute per litre of solution.
 Why: Equilibrium questions. Thinking the equilibrium constant changes.
 
 Type: short

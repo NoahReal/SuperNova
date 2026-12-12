@@ -53,37 +53,37 @@ Haute couture: Tiny customer base, supported by perfume and licensing.
 Type: recall
 Q: What is Baroque design?
 A: Dramatic, ornate style with movement and contrast, used by the Church and kings in the 1600s.
-Choices: A mid-century style using raw concrete (beton brut) in massive geometric forms. ; Colors opposite on the color wheel, such as blue and orange, creating strong contrast.
+Choices: Pointed arches, ribbed vaults and flying buttresses carried weight outward, allowing tall walls and large windows. ; A load-bearing steel skeleton let walls hang as curtain walls, enabling height from the 1880s.
 Why: Grandeur displayed power. Costly ornament drew criticism.
 
 Type: recall
 Q: How did the steel frame change skyscrapers?
 A: A load-bearing steel skeleton let walls hang as curtain walls, enabling height from the 1880s.
-Choices: Steel, glass and concrete, minimal ornament and open plans, as with Mies van der Rohe. ; Efficient insulation, passive design, renewable energy and low-carbon materials.
+Choices: Geometric patterns, luxury materials and streamlined forms of the 1920s-30s, as in the Chrysler Building. ; Custom-fitted high fashion made by hand in Paris, with legal protection of the name.
 Why: Walls no longer carry weight. Fire and wind safety needed new codes.
 
 Type: recall
 Q: What was Wright's organic architecture?
 A: Buildings harmonized with their sites, as in Fallingwater.
-Choices: A load-bearing steel skeleton let walls hang as curtain walls, enabling height from the 1880s. ; Jorn Utzon's shell-like sails, completed in 1973 after costly delays.
+Choices: Custom-fitted high fashion made by hand in Paris, with legal protection of the name. ; Form follows function, uniting art, craft and industrial production, founded 1919 in Germany.
 Why: Open plans flowed into landscape. Leaks and costs plagued some designs.
 
 Type: recall
 Q: What makes a building green?
 A: Efficient insulation, passive design, renewable energy and low-carbon materials.
-Choices: Steel, glass and concrete, minimal ornament and open plans, as with Mies van der Rohe. ; Domes, minarets, courtyards and geometric patterns avoiding figural images.
+Choices: She freed women from corsets with simple jersey designs and the little black dress. ; Jorn Utzon's shell-like sails, completed in 1973 after costly delays.
 Why: Reducing operating energy matters most. Embodied carbon in materials can offset benefits.
 
 Type: recall
 Q: What is fast fashion?
 A: Cheap clothes rapidly produced to follow trends, as with Zara and Shein.
-Choices: Geometric patterns, luxury materials and streamlined forms of the 1920s-30s, as in the Chrysler Building. ; Buildings harmonized with their sites, as in Fallingwater.
+Choices: Buildings harmonized with their sites, as in Fallingwater. ; Colors opposite on the color wheel, such as blue and orange, creating strong contrast.
 Why: Quick supply chains cut lead times. Waste and labor conditions are major concerns.
 
 Type: recall
 Q: What is haute couture?
 A: Custom-fitted high fashion made by hand in Paris, with legal protection of the name.
-Choices: It revived classical columns, symmetry and domes, as with Brunelleschi's dome. ; Geometric patterns, luxury materials and streamlined forms of the 1920s-30s, as in the Chrysler Building.
+Choices: Serifs have small strokes at letter ends, sans-serif does not. ; She freed women from corsets with simple jersey designs and the little black dress.
 Why: Houses must meet strict standards. Tiny customer base, supported by perfume and licensing.
 
 Type: explain

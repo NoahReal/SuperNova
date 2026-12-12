@@ -59,43 +59,43 @@ Skeletal muscle: Lack of ATP causes rigor.
 Type: recall
 Q: How do hormones differ from nerve signals?
 A: Hormones travel by blood and act slower but longer.
-Choices: In the stomach, with pepsin and acid. ; Detoxifying blood, making bile and storing nutrients.
+Choices: Systole, when the heart contracts, and diastole, when it relaxes. ; A fast pathway that acts without waiting for the brain.
 Why: Target cells need receptors. Feedback regulates them.
 
 Type: recall
 Q: What does insulin do?
 A: It helps cells take up glucose, lowering blood sugar.
-Choices: As an electrical impulse along the axon, then chemically across a synapse. ; Systolic pressure during contraction over diastolic during relaxation.
+Choices: Detoxifying blood, making bile and storing nutrients. ; Hormones travel by blood and act slower but longer.
 Why: Made by the pancreas. Resistance causes type 2 diabetes.
 
 Type: recall
 Q: What do the kidneys do?
 A: Filter blood, remove waste and balance fluids and salts.
-Choices: Osteoclasts break down bone and osteoblasts build it. ; Actin and myosin filaments slide past each other using ATP.
+Choices: Systolic pressure during contraction over diastolic during relaxation. ; A fast pathway that acts without waiting for the brain.
 Why: Nephrons are the units. Failure needs dialysis.
 
 Type: recall
 Q: Where does protein digestion begin?
 A: In the stomach, with pepsin and acid.
-Choices: Carries blood from the heart to the lungs and back for oxygen. ; Osteoclasts break down bone and osteoblasts build it.
+Choices: Returns fluid to the blood and supports immune defence. ; It helps cells take up glucose, lowering blood sugar.
 Why: Continues in the small intestine. Acid protects against microbes.
 
 Type: short
 Q: Why is the small intestine long and folded?
 A: To maximise surface area for absorption.
-Choices: Epidermis, dermis and hypodermis. ; Mismatched antigens trigger immune attack.
+Choices: Sweating and widening skin blood vessels. ; In the alveoli.
 Why: Villi increase it. Disease can cause malabsorption.
 
 Type: recall
 Q: What are the liver's main roles?
 A: Detoxifying blood, making bile and storing nutrients.
-Choices: A fast pathway that acts without waiting for the brain. ; It helps cells take up glucose, lowering blood sugar.
+Choices: A fast pathway that acts without waiting for the brain. ; Systolic pressure during contraction over diastolic during relaxation.
 Why: Can regenerate. Damaged by alcohol.
 
 Type: recall
 Q: How do muscles contract?
 A: Actin and myosin filaments slide past each other using ATP.
-Choices: The gap where one neuron signals another using neurotransmitters. ; Systolic pressure during contraction over diastolic during relaxation.
+Choices: The lens changes shape to focus light on the retina. ; Returns fluid to the blood and supports immune defence.
 Why: Calcium triggers it. Lack of ATP causes rigor.
 
 Type: explain

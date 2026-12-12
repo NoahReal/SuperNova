@@ -47,31 +47,31 @@ Beowulf: Christian and pagan elements.
 Type: recall
 Q: What is the Mahabharata?
 A: A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
-Choices: It is one of the oldest surviving literary works, from Mesopotamia. ; Nine circles of Hell, with sinners placed by sin.
+Choices: It is one of the oldest surviving literary works, from Mesopotamia. ; Oedipus's efforts to avoid his fate bring it about.
 Why: Longest epic poem. Explores dharma.
 
 Type: recall
 Q: What is the frame of One Thousand and One Nights?
 A: Scheherazade tells stories to delay her execution.
-Choices: Nine circles of Hell, with sinners placed by sin. ; An Old English epic of a hero fighting monsters.
+Choices: The wrath of Achilles during the Trojan War. ; Oedipus's efforts to avoid his fate bring it about.
 Why: Stories nested within stories. Compiled over centuries.
 
 Type: recall
 Q: How is Dante's Inferno structured?
 A: Nine circles of Hell, with sinners placed by sin.
-Choices: It gave Rome a founding epic linking it to Troy. ; Scheherazade tells stories to delay her execution.
+Choices: The wrath of Achilles during the Trojan War. ; Oedipus's efforts to avoid his fate bring it about.
 Why: Part of the Divine Comedy. Reflects medieval politics.
 
 Type: recall
 Q: Why is The Tale of Genji important?
 A: Often called the first novel, written by Murasaki Shikibu in Heian Japan.
-Choices: The wrath of Achilles during the Trojan War. ; Nine circles of Hell, with sinners placed by sin.
+Choices: Scheherazade tells stories to delay her execution. ; A vast Indian epic about a dynastic war, containing the Bhagavad Gita.
 Why: Court life and emotion. Hard to translate.
 
 Type: recall
 Q: What is Beowulf?
 A: An Old English epic of a hero fighting monsters.
-Choices: Scheherazade tells stories to delay her execution. ; Purging pity and fear through watching suffering on stage.
+Choices: A vast Indian epic about a dynastic war, containing the Bhagavad Gita. ; Often called the first novel, written by Murasaki Shikibu in Heian Japan.
 Why: Oral origin. Christian and pagan elements.
 
 Type: explain

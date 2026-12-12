@@ -69,49 +69,49 @@ Doppler: Saying the source changes pitch.
 Type: short
 Q: What creates a magnetic field?
 A: Moving electric charge.
-Choices: Its speed changes between media. ; Force per unit area.
+Choices: Opposes motion between surfaces. ; Faster fluid has lower pressure.
 Why: Magnets and currents produce it. Thinking it needs iron.
 
 Type: short
 Q: What does Faraday's law describe?
 A: Changing magnetic flux induces voltage.
-Choices: Matter, energy, motion and forces. ; No acceleration, so constant velocity.
+Choices: Faster fluid has lower pressure. ; d = 1/2 a t^2.
 Why: Generators use it. Saying a static field induces current.
 
 Type: recall
 Q: What is the difference between transverse and longitudinal waves?
 A: Transverse oscillate perpendicular to travel, longitudinal oscillate along it.
-Choices: Mass is amount of matter, weight is the gravitational force on it. ; The buoyant force equals the weight of fluid displaced.
+Choices: Mass is amount of matter, weight is the gravitational force on it. ; Any force pointing toward the centre, like gravity or tension.
 Why: Sound is longitudinal. Calling sound transverse.
 
 Type: short
 Q: What is frequency?
 A: Cycles per second, in hertz.
-Choices: It is the same across each. ; They repel.
+Choices: Matter, energy, motion and forces. ; Voltage times current.
 Why: Pitch depends on it. Mixing with amplitude.
 
 Type: short
 Q: What is the speed of light?
 A: About 300,000 kilometres per second.
-Choices: Energy transferred due to temperature difference. ; Opposes motion between surfaces.
+Choices: Its speed changes between media. ; Moving electric charge.
 Why: It is the cosmic speed limit. Saying it varies freely.
 
 Type: recall
 Q: What does the law of reflection say?
 A: Angle of incidence equals angle of reflection.
-Choices: The tendency of an object to resist changes in motion. ; The force per unit charge at a point.
+Choices: Change in observed frequency due to relative motion. ; Transverse oscillate perpendicular to travel, longitudinal oscillate along it.
 Why: It governs mirrors. Using refraction.
 
 Type: short
 Q: Why does light bend in water?
 A: Its speed changes between media.
-Choices: The flow of charge, in amperes. ; Distance divided by time.
+Choices: Moving electric charge. ; Distance divided by time.
 Why: It explains lenses. Blaming absorption.
 
 Type: recall
 Q: What is the Doppler effect?
 A: Change in observed frequency due to relative motion.
-Choices: Force times time, equal to change in momentum. ; The turning effect of a force, force times lever arm.
+Choices: It is the same through every component. ; The tendency of an object to resist changes in motion.
 Why: Sirens show it. Saying the source changes pitch.
 
 Type: explain

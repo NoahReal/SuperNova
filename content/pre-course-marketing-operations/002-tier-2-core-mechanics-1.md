@@ -67,7 +67,7 @@ Why: Guides acquisition spending. Counting only the first sale.
 Type: short
 Q: What is cost-plus pricing?
 A: Adding a markup to cost.
-Choices: Reduces stockouts but increases carrying costs. ; The route from producer to consumer.
+Choices: Eliminating waste to deliver value efficiently. ; Reduces stockouts but increases carrying costs.
 Why: Compare with value-based pricing. Ignoring demand and competitors.
 
 Type: recall
@@ -78,25 +78,25 @@ Why: Drives price premiums. Thinking only large firms have it.
 Type: short
 Q: What is a distribution channel?
 A: The route from producer to consumer.
-Choices: Adding a markup to cost. ; Eliminating waste to deliver value efficiently.
+Choices: Reduces stockouts but increases carrying costs. ; The step that limits total output.
 Why: Part of the place decision. Assuming shorter is always better.
 
 Type: short
 Q: What is a bottleneck?
 A: The step that limits total output.
-Choices: The route from producer to consumer. ; Adding a markup to cost.
+Choices: Eliminating waste to deliver value efficiently. ; Adding a markup to cost.
 Why: Theory of constraints. Improving non-bottleneck steps for system gain.
 
 Type: short
 Q: What is the trade-off in holding inventory?
 A: Reduces stockouts but increases carrying costs.
-Choices: Eliminating waste to deliver value efficiently. ; The route from producer to consumer.
+Choices: Eliminating waste to deliver value efficiently. ; The step that limits total output.
 Why: Core operations trade-off. Treating inventory as free.
 
 Type: short
 Q: What is lean operations?
 A: Eliminating waste to deliver value efficiently.
-Choices: Reduces stockouts but increases carrying costs. ; The step that limits total output.
+Choices: The step that limits total output. ; Reduces stockouts but increases carrying costs.
 Why: Toyota-style systems. Treating it as just cutting costs.
 
 Type: explain

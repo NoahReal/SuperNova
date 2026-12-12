@@ -71,52 +71,52 @@ Who was the winner of CONCACAF Gold Cup 2021? USA.
 Type: short
 Q: Who was the winner of Copa América 1999?
 A: Brazil
-Choices: FIFA Women's World Cup 1995 ; USA
+Choices: CONCACAF Gold Cup 2000 ; Ligue 1 (France) 2011-12
 
 Type: short
 Q: Who was the winner of Copa América 2004?
 A: Brazil
-Choices: Ballon d'Or (men) 1999 ; Premier League (England) 2019-20
+Choices: Ballon d'Or (men) 2003 ; Africa Cup of Nations (AFCON) 2013
 
 Type: short
 Q: Which championship fits this description: Chile
 A: Copa América 2015
-Choices: Aitana Bonmatí (Spain) ; UEFA Europa League 2023
+Choices: Michel Platini (France) ; FIFA Women's World Cup 1999
 
 Type: short
 Q: Which championship fits this description: Messi's first major international trophy
 A: Copa América 2021
-Choices: FIFA Women's World Cup 2023 ; Kevin Keegan (England)
+Choices: Ballon d'Or (men) 1993 ; Copa América 2016
 
 Type: short
 Q: Who was the winner of Africa Cup of Nations (AFCON) 2002?
 A: Cameroon
-Choices: Ballon d'Or (men) 1977 ; UEFA European Championship (Euros) 2008
+Choices: MLS Cup 2022 ; Ballon d'Or (men) 2000
 
 Type: short
 Q: Who was the winner of Africa Cup of Nations (AFCON) 2008?
 A: Egypt
-Choices: Ballon d'Or (men) 2007 ; Nottingham Forest
+Choices: Ajax ; Lille
 
 Type: short
 Q: Which championship fits this description: Zambia
 A: Africa Cup of Nations (AFCON) 2012
-Choices: Porto ; UEFA European Championship (Euros) 1996
+Choices: Ballon d'Or (men) 1970 ; Ballon d'Or (men) 2000
 
 Type: short
 Q: Who was the winner of Africa Cup of Nations (AFCON) 2017?
 A: Cameroon
-Choices: Nottingham Forest ; UEFA Women's Euro 2022
+Choices: Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1961
 
 Type: short
 Q: Which championship fits this description: Played in 2024 as hosts
 A: Africa Cup of Nations (AFCON) 2023
-Choices: Karl-Heinz Rummenigge (West Germany) ; Borussia Dortmund
+Choices: MLS Cup 2021 ; Bundesliga (Germany) 2008-09
 
 Type: short
 Q: Who was the winner of CONCACAF Gold Cup 2017?
 A: USA
-Choices: UEFA Europa League 2021 ; Cameroon
+Choices: UEFA Women's Champions League 2022 ; Africa Cup of Nations (AFCON) 2015
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Copa América 1999, Copa América 2001, Copa América 2004, Copa América 2007).

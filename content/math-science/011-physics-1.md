@@ -32,42 +32,42 @@ Laws of thermodynamics: Energy is conserved; entropy (disorder) always increases
 Type: short
 Q: Which physic fits this description: An object stays at rest or keeps moving unless a force acts on it (inertia).
 A: Newton's 1st law
-Choices: Black holes ; Conservation of energy
+Choices: Heisenberg uncertainty principle ; Atom structure
 
 Type: short
 Q: Which physic fits this description: Force = mass × acceleration (F = ma).
 A: Newton's 2nd law
-Choices: Black holes ; Momentum
+Choices: Newton's 1st law ; Electricity
 
 Type: short
 Q: Which physic fits this description: Every action has an equal and opposite reaction.
 A: Newton's 3rd law
-Choices: Energy ; Special relativity
+Choices: Wave-particle duality ; Quantum mechanics
 
 Type: short
 Q: Which physic fits this description: Every mass attracts every other mass, force falls with distance squared.
 A: Universal gravitation
-Choices: Magnetism ; Four fundamental forces
+Choices: Standard Model ; Entropy
 
 Type: short
 Q: Which physic fits this description: Ability to do work, kinetic (motion) and potential (stored), measured in joules.
 A: Energy
-Choices: Newton's 3rd law ; Big Bang
+Choices: Black holes ; Schrödinger's cat
 
 Type: short
 Q: Which physic fits this description: Energy can't be created or destroyed, only transformed.
 A: Conservation of energy
-Choices: Big Bang ; Newton's 2nd law
+Choices: General relativity ; Laws of thermodynamics
 
 Type: short
 Q: Which physic fits this description: Mass × velocity, conserved in collisions.
 A: Momentum
-Choices: Electricity ; Entropy
+Choices: Magnetism ; Newton's 3rd law
 
 Type: short
 Q: Which physic fits this description: Energy is conserved, entropy (disorder) always increases, absolute zero is unreachable.
 A: Laws of thermodynamics
-Choices: Radioactivity ; Conservation of energy
+Choices: Heisenberg uncertainty principle ; Absolute zero
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Newton's 1st law, Newton's 2nd law, Newton's 3rd law, Universal gravitation).

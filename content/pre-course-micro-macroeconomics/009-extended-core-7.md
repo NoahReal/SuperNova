@@ -69,49 +69,49 @@ Opportunity cost of college: Counting tuition only.
 Type: recall
 Q: How is inequality measured?
 A: By tools such as the Gini coefficient.
-Choices: Both buyers and sellers, depending on elasticity. ; A mismatch between workers' skills and available jobs.
+Choices: A broad measure of money including cash and deposits. ; Fixed costs do not change with output, variable costs do.
 Why: It informs policy debate. Assuming one measure tells all.
 
 Type: recall
 Q: What is relative poverty?
 A: Having income well below the typical level in your society.
-Choices: A broad measure of money including cash and deposits. ; Raise the price of imports, protecting domestic producers and raising costs for buyers.
+Choices: Tuition plus forgone wages and the next best alternative. ; Higher output per worker raises incomes over time.
 Why: It differs from absolute poverty. Using one line for all countries.
 
 Type: recall
 Q: What is market failure?
 A: When markets do not allocate resources efficiently.
-Choices: A mismatch between workers' skills and available jobs. ; The share of the labour force looking for work but without a job.
+Choices: A broad measure of money including cash and deposits. ; Trade in goods and services and income flows with other countries.
 Why: It motivates policy. Meaning markets never work.
 
 Type: short
 Q: What is government failure?
 A: When intervention makes outcomes worse.
-Choices: Price rigidity in oligopoly. ; Lower average cost as output grows.
+Choices: Skills, knowledge and health of workers. ; Government spending and taxation decisions.
 Why: Policy has costs too. Assuming policy always helps.
 
 Type: short
 Q: What does behavioural economics add?
 A: Insights on biases and limited rationality.
-Choices: Lower average cost as output grows. ; Economic profit also subtracts opportunity costs.
+Choices: A surplus. ; When intervention makes outcomes worse.
 Why: It explains choices that standard models miss. Saying people are random.
 
 Type: recall
 Q: Why does the prisoner's dilemma matter?
 A: It shows how rational choices can produce poor shared outcomes.
-Choices: Goods that are non-excludable and non-rival, like national defence. ; People benefit without paying, so too little is provided.
+Choices: By tools such as the Gini coefficient. ; A short-run trade-off between inflation and unemployment.
 Why: It explains cartels and arms races. Assuming cooperation always fails.
 
 Type: recall
 Q: What does the Bank of Canada target?
 A: An inflation rate of about 2 percent.
-Choices: The gap between price received and minimum acceptable price. ; How sensitive quantity demanded is to a price change.
+Choices: A mismatch between workers' skills and available jobs. ; The share of the labour force looking for work but without a job.
 Why: It guides policy. Targeting unemployment alone.
 
 Type: recall
 Q: What is the opportunity cost of attending school?
 A: Tuition plus forgone wages and the next best alternative.
-Choices: A significant, broad decline in economic activity. ; A broad measure of money including cash and deposits.
+Choices: How sensitive quantity demanded is to a price change. ; Central bank control of interest rates and money supply.
 Why: It frames the decision. Counting tuition only.
 
 Type: explain

@@ -65,49 +65,49 @@ Stomach: Fat.
 Type: short
 Q: What do red blood cells carry?
 A: Oxygen using hemoglobin.
-Choices: Skeletal, smooth and cardiac. ; A nerve cell transmitting signals.
+Choices: Defend against infection. ; Four.
 Why: No nucleus. Defence.
 
 Type: short
 Q: What do white blood cells do?
 A: Defend against infection.
-Choices: 206. ; An automatic response bypassing the brain.
+Choices: Metabolism. ; Chemical messengers regulating body functions.
 Why: Immune. Carry O2.
 
 Type: short
 Q: What are platelets for?
 A: Blood clotting.
-Choices: Forms new memories. ; The gap where neurons communicate.
+Choices: Detoxifies, makes bile and stores glycogen. ; Blood flow between heart and lungs.
 Why: Fragments. Oxygen.
 
 Type: short
 Q: Where does gas exchange occur in lungs?
 A: Alveoli.
-Choices: Triggers fight or flight. ; Chemical messengers regulating body functions.
+Choices: Adrenaline and cortisol. ; Coordinates movement and balance.
 Why: Thin walls. Bronchi.
 
 Type: short
 Q: What does the diaphragm do?
 A: Contracts to draw air into lungs.
-Choices: Oxygen using hemoglobin. ; Defend against infection.
+Choices: Metabolism. ; The small intestine.
 Why: Main muscle. Digests.
 
 Type: short
 Q: What triggers the urge to breathe?
 A: Rising carbon dioxide in blood.
-Choices: Coordinates movement and balance. ; Drains fluid and supports immunity.
+Choices: Blood clotting. ; Digestive enzymes and insulin.
 Why: Not low oxygen. Hunger.
 
 Type: short
 Q: Where does most nutrient absorption occur?
 A: The small intestine.
-Choices: Blood clotting. ; Skeletal, smooth and cardiac.
+Choices: Kills microbes and aids protein digestion. ; The gap where neurons communicate.
 Why: Villi. Stomach.
 
 Type: short
 Q: What does stomach acid do?
 A: Kills microbes and aids protein digestion.
-Choices: Contracts to draw air into lungs. ; Maintaining a stable internal environment.
+Choices: Protection, temperature control and sensation. ; Adrenaline and cortisol.
 Why: Pepsin. Fat.
 
 Type: explain

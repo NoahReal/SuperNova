@@ -56,37 +56,37 @@ B2B: Using mass tactics.
 Type: recall
 Q: What is a focus group?
 A: A guided discussion with a small group to explore attitudes.
-Choices: Answers that do not reflect true views, like social desirability. ; Advertising, sales promotion, PR, personal selling and direct marketing.
+Choices: Optimizing content to rank in search results. ; Fewer buyers, larger purchases and rational committees.
 Why: It generates ideas. Using it to measure shares.
 
 Type: recall
 Q: What is response bias in surveys?
 A: Answers that do not reflect true views, like social desirability.
-Choices: Optimizing content to rank in search results. ; Managing customer interactions and data to build relationships.
+Choices: A guided discussion with a small group to explore attitudes. ; Advertising, sales promotion, PR, personal selling and direct marketing.
 Why: It distorts data. Trusting any response.
 
 Type: recall
 Q: What is a brand?
 A: The name, symbols and associations that distinguish a seller.
-Choices: A job shop makes custom items in small volume, mass production makes standard items in large volume. ; Answers that do not reflect true views, like social desirability.
+Choices: A guided discussion with a small group to explore attitudes. ; Managing customer interactions and data to build relationships.
 Why: It builds loyalty. Equating it with a logo.
 
 Type: short
 Q: What roles does packaging play?
 A: Protects, informs and promotes the product.
-Choices: Intangibility, inseparability, variability and perishability. ; Cost, quality, speed and flexibility.
+Choices: Eliminating waste and maximizing value. ; It guides capacity, staffing and inventory.
 Why: It affects choice. Treating it as cost only.
 
 Type: short
 Q: What distinguishes services from goods?
 A: Intangibility, inseparability, variability and perishability.
-Choices: Cost, quality, speed and flexibility. ; Receiving inputs only as needed.
+Choices: Protects, informs and promotes the product. ; Cost, quality, speed and flexibility.
 Why: It shapes service marketing. Treating them alike.
 
 Type: recall
 Q: How does B2B marketing differ from B2C?
 A: Fewer buyers, larger purchases and rational committees.
-Choices: Managing customer interactions and data to build relationships. ; The name, symbols and associations that distinguish a seller.
+Choices: Optimizing content to rank in search results. ; Setting price by adding a markup to cost.
 Why: Relationships dominate. Using mass tactics.
 
 Type: explain

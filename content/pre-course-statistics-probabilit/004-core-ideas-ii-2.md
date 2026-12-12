@@ -69,49 +69,49 @@ Central limit theorem: Thinking it makes the raw data normal.
 Type: recall
 Q: Why does correlation not prove causation?
 A: A third variable or reverse direction could explain the link, only a well-designed experiment shows cause.
-Choices: It shrinks, in proportion to one over the square root of n. ; A population is every member of the group you care about, a sample is the subset you actually measure.
+Choices: A sampling method that systematically over- or under-represents part of the population. ; The typical distance of observations from the mean, in the data's own units.
 Why: Business decisions based on a mistaken cause waste money. Treating a strong correlation as proof.
 
 Type: recall
 Q: What does the slope in a simple regression line mean?
 A: The predicted change in y for each one-unit increase in x.
-Choices: Every member has a known chance of selection, so the sample tends to represent the population and chance error can be measured. ; A third variable or reverse direction could explain the link, only a well-designed experiment shows cause.
+Choices: A population is every member of the group you care about, a sample is the subset you actually measure. ; When the data are skewed or have outliers, because the median is resistant to extreme values.
 Why: It is the number managers use to forecast effects. Reading the slope as a total change instead of a per-unit change.
 
 Type: recall
 Q: Why is extrapolating a regression line risky?
 A: The linear pattern may not hold outside the range of the data you observed.
-Choices: The value is 2 standard deviations above the mean. ; The distribution of a statistic, like the sample mean, across all possible samples of the same size.
+Choices: The distribution of a statistic, like the sample mean, across all possible samples of the same size. ; The default claim of no effect or no difference, which the test tries to find evidence against.
 Why: Forecasts far beyond your data can be wildly wrong. Assuming the line continues forever.
 
 Type: recall
 Q: What is sampling bias?
 A: A sampling method that systematically over- or under-represents part of the population.
-Choices: The typical distance of observations from the mean, in the data's own units. ; Standard deviation is the square root of variance.
+Choices: The distribution of a statistic, like the sample mean, across all possible samples of the same size. ; Type I rejects a true null (false alarm), Type II fails to reject a false null (missed effect).
 Why: A huge biased sample is still wrong, size does not fix bias. Believing a larger sample cures bias.
 
 Type: recall
 Q: Why is random sampling used?
 A: Every member has a known chance of selection, so the sample tends to represent the population and chance error can be measured.
-Choices: When knowing one occurred does not change the probability of the other. ; It shrinks, in proportion to one over the square root of n.
+Choices: For large enough samples, the distribution of the sample mean is approximately normal, whatever the population shape. ; Standard deviation is the square root of variance.
 Why: It is what makes confidence intervals and tests valid. Confusing random sampling with random assignment.
 
 Type: recall
 Q: What does random assignment do in an experiment?
 A: It spreads other factors evenly across groups on average, so differences can be attributed to the treatment.
-Choices: The linear pattern may not hold outside the range of the data you observed. ; The value is 2 standard deviations above the mean.
+Choices: The standard deviation of the sample mean, equal to sigma divided by the square root of n. ; The predicted change in y for each one-unit increase in x.
 Why: It is the feature that supports a cause-and-effect claim. Thinking random sampling and random assignment are the same.
 
 Type: recall
 Q: What is a sampling distribution?
 A: The distribution of a statistic, like the sample mean, across all possible samples of the same size.
-Choices: The probability of A once you know B has happened. ; Two events cannot both happen at the same time.
+Choices: Standard deviation is the square root of variance. ; When knowing one occurred does not change the probability of the other.
 Why: Confidence intervals and p-values are built on it. Confusing it with the distribution of the raw data.
 
 Type: recall
 Q: What does the central limit theorem say?
 A: For large enough samples, the distribution of the sample mean is approximately normal, whatever the population shape.
-Choices: It shrinks, in proportion to one over the square root of n. ; The typical distance of observations from the mean, in the data's own units.
+Choices: The predicted change in y for each one-unit increase in x. ; It spreads other factors evenly across groups on average, so differences can be attributed to the treatment.
 Why: It is why normal-based inference works on so many real datasets. Thinking it makes the raw data normal.
 
 Type: explain

@@ -70,50 +70,50 @@ Type: short
 Q: What is the highest mountain above sea level?
 A: Mount Everest.
 Also: Mount Everest
-Choices: A country with no coastline. ; The Mediterranean.
+Choices: A group of islands. ; Pacific, Atlantic, Indian, Southern and Arctic.
 Why: It stands about 8,849 metres. Naming K2.
 
 Type: short
 Q: Which sea separates Europe from Africa?
 A: The Mediterranean.
 Also: Mediterranean
-Choices: Ankara. ; The Atlantic and Pacific oceans.
+Choices: Ottawa. ; Canberra.
 Why: It was the centre of ancient trade. Choosing the Black Sea.
 
 Type: short
 Q: What does the Suez Canal connect?
 A: The Mediterranean and the Red Sea.
-Choices: Cardinal directions on a map. ; Ottawa.
+Choices: People per unit of land area. ; Mount Everest.
 Why: It shortens trade between Europe and Asia. Confusing it with Panama.
 
 Type: short
 Q: What does the Panama Canal connect?
 A: The Atlantic and Pacific oceans.
-Choices: People per unit of land area. ; Cardinal directions on a map.
+Choices: Lake Michigan. ; Lines of equal elevation.
 Why: It shortens shipping around South America. Saying it links Gulf and Atlantic.
 
 Type: recall
 Q: What is a strait?
 A: A narrow waterway joining two larger bodies of water.
-Choices: Patterns can look different from local to global. ; Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
+Choices: The ratio between distance on the map and real distance. ; From British Columbia and Alberta south into the United States.
 Why: Straits are chokepoints. Calling it a bay.
 
 Type: recall
 Q: What is a peninsula?
 A: Land surrounded by water on three sides.
-Choices: In cold regions near the poles and high mountains with permafrost. ; Distance east or west of the prime meridian, in degrees.
+Choices: Distance east or west of the prime meridian, in degrees. ; An imaginary line near 180 degrees longitude where the calendar day changes.
 Why: It shapes settlement. Calling it an island.
 
 Type: short
 Q: What is an archipelago?
 A: A group of islands.
-Choices: Temperature and precipitation patterns. ; Ottawa.
+Choices: Cardinal directions on a map. ; A country with no coastline.
 Why: Japan and Indonesia are examples. Treating it as one island.
 
 Type: recall
 Q: What is a river delta?
 A: Land formed where a river deposits sediment at its mouth.
-Choices: Land surrounded by water on three sides. ; Through Greenwich, England, at 0 degrees longitude.
+Choices: No, many follow rivers or mountains but many are drawn by agreement. ; Through Greenwich, England, at 0 degrees longitude.
 Why: Deltas are fertile and populous. Placing it at the source.
 
 Type: explain

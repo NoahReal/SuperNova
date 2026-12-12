@@ -81,52 +81,52 @@ Sergio Agüero: Argentine striker who scored Man City's last-second title winner
 Type: short
 Q: Which players & legend fits this description: England captain who lifted the 1966 World Cup, known for classy defending.
 A: Bobby Moore
-Choices: Alejandro Garnacho ; Alejandro Balde
+Choices: Victor Boniface ; Kobbie Mainoo
 
 Type: short
 Q: Which players & legend fits this description: English forward who won two Ballon d'Ors in the late 1970s at Hamburg.
 A: Kevin Keegan
-Choices: Cole Palmer ; Matthijs de Ligt
+Choices: Phil Foden ; Beth Mead
 
 Type: short
 Q: Which players & legend fits this description: English midfielder "Gazza" with huge talent, famous for tears at Italia '90 and a goal against Scotland at Euro '96.
 A: Paul Gascoigne
-Choices: Lena Oberdorf ; Sophia Wilson
+Choices: Mikel Arteta ; Franz Beckenbauer
 
 Type: short
 Q: Which players & legend fits this description: Chelsea's long-time captain and defensive leader.
 A: John Terry
-Choices: Benjamin Šeško ; Ryan Giggs
+Choices: Cody Gakpo ; Claude Makélélé
 
 Type: short
 Q: Which players & legend fits this description: French midfielder and Arsenal Invincibles captain, a World Cup winner.
 A: Patrick Vieira
-Choices: Mohamed Salah ; Micky van de Ven
+Choices: Gregor Kobel ; Weston McKennie
 
 Type: short
 Q: Which players & legend fits this description: French winger and Bayern Munich legend, 2013 treble winner.
 A: Franck Ribéry
-Choices: Vincent Kompany ; Jarrod Bowen
+Choices: Manuel Locatelli ; Hakan Çalhanoğlu
 
 Type: short
 Q: Which players & legend fits this description: Serbian centre-back and Man United captain, Rio Ferdinand's partner.
 A: Nemanja Vidić
-Choices: Lucy Bronze ; Patri Guijarro
+Choices: Lucas Paquetá ; Bryan Mbeumo
 
 Type: short
 Q: Which players & legend fits this description: Liberian striker who won the 1995 Ballon d'Or, the only African winner, and later became President of Liberia.
 A: George Weah
-Choices: Stanley Matthews ; Hugo Sánchez
+Choices: Thomas Müller ; Serge Gnabry
 
 Type: short
 Q: Which players & legend fits this description: Ivorian striker and Chelsea's 2012 Champions League final hero, who helped promote peace in Ivory Coast.
 A: Didier Drogba
-Choices: Megan Rapinoe ; Mariona Caldentey
+Choices: Unai Simón ; Karim Adeyemi
 
 Type: short
 Q: Which players & legend fits this description: Argentine striker "Batigol," Fiorentina's legendary scorer.
 A: Gabriel Batistuta
-Choices: Ruben Amorim ; Robert Sánchez
+Choices: Sam Kerr ; Gabriel Martinelli
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bobby Moore, Gordon Banks, Stanley Matthews, Kevin Keegan).

@@ -43,52 +43,52 @@ Columbia Icefield: Largest icefield in the Rockies, with the Athabasca Glacier.
 Type: short
 Q: Which nature & landmark fits this description: Largest US desert, a cold desert.
 A: Great Basin Desert
-Choices: Cascade Range ; Zion National Park
+Choices: Interior Plains ; Statue of Liberty
 
 Type: short
 Q: Which nature & landmark fits this description: Largest desert in North America.
 A: Chihuahuan Desert
-Choices: Colorado Plateau ; Sierra Nevada
+Choices: Copper Canyon ; Baffin Island
 
 Type: short
 Q: Which nature & landmark fits this description: Treeless, permafrost region of the far north.
 A: Arctic tundra
-Choices: Adirondack Mountains ; Cascadia Subduction Zone
+Choices: Great Lakes ; Percé Rock
 
 Type: short
 Q: Which nature & landmark fits this description: Wet, giant-tree forests of the Pacific coast like the Great Bear Rainforest.
 A: Temperate rainforest
-Choices: Cape Spear ; Ozark Mountains
+Choices: Lake Champlain ; Aleutian Islands
 
 Type: short
 Q: Which nature & landmark fits this description: Grassland once covering the Midwest, now mostly farmland.
 A: Tallgrass prairie
-Choices: Ellesmere Island ; Columbia Plateau
+Choices: Golden Gate Bridge ; Labrador Sea
 
 Type: short
 Q: Which nature & landmark fits this description: Warm Atlantic and Caribbean waters where hurricanes form.
 A: Hurricane Alley
-Choices: Tennessee River ; Annapolis Valley
+Choices: L'Anse aux Meadows ; Long Island
 
 Type: short
 Q: Which nature & landmark fits this description: Warm current from the Gulf of Mexico up the east coast to Europe.
 A: Gulf Stream
-Choices: Chesapeake Bay ; Rio Grande
+Choices: Central Valley ; Temperate rainforest
 
 Type: short
 Q: Which nature & landmark fits this description: Cold Arctic current along Labrador and Newfoundland that brings icebergs.
 A: Labrador Current
-Choices: Chesapeake Bay ; Columbia Icefield
+Choices: Great Lakes-St. Lawrence Lowlands ; Lake Nicaragua
 
 Type: short
 Q: Which nature & landmark fits this description: The whole western mountain system of North America.
 A: Cordillera
-Choices: Lake Athabasca ; Mackenzie Mountains
+Choices: Cape Spear ; Victoria Island
 
 Type: short
 Q: Which nature & landmark fits this description: Long valley running along the west side of the Canadian Rockies.
 A: Rocky Mountain Trench
-Choices: New Madrid Seismic Zone ; Florida Peninsula
+Choices: Chichén Itzá ; Lesser Antilles
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Basin Desert, Chihuahuan Desert, Arctic tundra, Boreal forest (Taiga)).

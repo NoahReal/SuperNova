@@ -56,7 +56,7 @@ Upper house selection: Do not assume all senates are elected.
 Type: recall
 Q: What is the main difference between parliamentary and presidential systems?
 A: In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected.
-Choices: Head of state is ceremonial or symbolic, head of government runs the executive. ; Power is concentrated in a central government.
+Choices: Power is concentrated in a central government. ; Head of state is ceremonial or symbolic, head of government runs the executive.
 Why: Canada, UK and Australia are parliamentary, the US and Brazil are presidential. France is semi-presidential.
 
 Type: recall
@@ -68,7 +68,7 @@ Why: France and Japan are largely unitary. Federal countries like Canada, German
 Type: recall
 Q: What is the difference between head of state and head of government?
 A: Head of state is ceremonial or symbolic, head of government runs the executive.
-Choices: Power is concentrated in a central government. ; Canada appoints, Australia elects, Germany uses state delegates.
+Choices: In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected. ; Power is concentrated in a central government.
 Why: Monarchs and presidents may be either. The US president is both.
 
 Type: short
@@ -84,7 +84,7 @@ Why: Others rely on voluntary turnout. Canada has voluntary voting.
 Type: recall
 Q: How do Canada, Australia and Germany choose upper houses?
 A: Canada appoints, Australia elects, Germany uses state delegates.
-Choices: Head of state is ceremonial or symbolic, head of government runs the executive. ; In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected.
+Choices: Power is concentrated in a central government. ; In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected.
 Why: Different ways to represent regions. Do not assume all senates are elected.
 
 Type: explain

@@ -62,7 +62,7 @@ Structure: Repeating the intro in the conclusion.
 Type: short
 Q: What are ethos, pathos and logos?
 A: Appeals to credibility, emotion and logic.
-Choices: Link ideas and show relationships. ; Relevant, credible and specific.
+Choices: Introduction, body and conclusion. ; Link ideas and show relationships.
 Why: Aristotle's framework. Using emotion only.
 
 Type: recall
@@ -74,31 +74,31 @@ Why: Persuasive writing. Ignoring opposing views.
 Type: short
 Q: What makes evidence strong?
 A: Relevant, credible and specific.
-Choices: Appeals to credibility, emotion and logic. ; Introduction, body and conclusion.
+Choices: Introduction, body and conclusion. ; Link ideas and show relationships.
 Why: Argument quality. Using any quotation.
 
 Type: short
 Q: What do transitions do?
 A: Link ideas and show relationships.
-Choices: Appeals to credibility, emotion and logic. ; Introduction, body and conclusion.
+Choices: Relevant, credible and specific. ; Introduction, body and conclusion.
 Why: Flow. Overusing however.
 
 Type: recall
 Q: Why prefer active voice?
 A: It is direct and shows who does what.
-Choices: It shows fairness and strengthens your case when answered. ; The writer's attitude conveyed by word choice.
+Choices: The writer's attitude conveyed by word choice. ; It shows fairness and strengthens your case when answered.
 Why: Style. Banning passive entirely.
 
 Type: recall
 Q: What is tone?
 A: The writer's attitude conveyed by word choice.
-Choices: It shows fairness and strengthens your case when answered. ; It is direct and shows who does what.
+Choices: It is direct and shows who does what. ; It shows fairness and strengthens your case when answered.
 Why: Matches audience. Mixing formal and slang.
 
 Type: short
 Q: What is the classic essay structure?
 A: Introduction, body and conclusion.
-Choices: Relevant, credible and specific. ; Link ideas and show relationships.
+Choices: Appeals to credibility, emotion and logic. ; Relevant, credible and specific.
 Why: Organisation. Repeating the intro in the conclusion.
 
 Type: explain

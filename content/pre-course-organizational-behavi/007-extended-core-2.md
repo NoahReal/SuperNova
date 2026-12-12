@@ -58,19 +58,19 @@ Type: short
 Q: What is Lewin's change model?
 A: Unfreeze, change, refreeze.
 Also: Change
-Choices: Uncertainty, loss of control and habit. ; Voluntary helpful behaviour beyond formal duties.
+Choices: Adds responsibility and autonomy to jobs. ; Uncertainty, loss of control and habit.
 Why: It frames organizational change. Skipping unfreezing.
 
 Type: short
 Q: Why do people resist change?
 A: Uncertainty, loss of control and habit.
-Choices: Adds responsibility and autonomy to jobs. ; Voluntary helpful behaviour beyond formal duties.
+Choices: Unfreeze, change, refreeze. ; Voluntary helpful behaviour beyond formal duties.
 Why: Communication and involvement help. Blaming laziness.
 
 Type: recall
 Q: What is span of control?
 A: The number of subordinates a manager directs.
-Choices: Layers of artifacts, espoused values and basic assumptions. ; Perceiving, understanding and managing emotions in yourself and others.
+Choices: Nine roles such as plant, coordinator and implementer. ; Different perspectives improve problem solving when well managed.
 Why: It shapes hierarchy. Using total headcount.
 
 Type: recall
@@ -82,13 +82,13 @@ Why: Deep assumptions are hardest to change. Judging by posters.
 Type: recall
 Q: Why can diversity help teams?
 A: Different perspectives improve problem solving when well managed.
-Choices: The number of subordinates a manager directs. ; Nine roles such as plant, coordinator and implementer.
+Choices: Nine roles such as plant, coordinator and implementer. ; Layers of artifacts, espoused values and basic assumptions.
 Why: It needs inclusion. Assuming it works automatically.
 
 Type: recall
 Q: What is a communication barrier?
 A: Noise, filtering or differing perceptions that distort a message.
-Choices: Decisions are limited by information, time and cognition. ; Negotiating over a fixed pie where one side's gain is the other's loss.
+Choices: Decisions are limited by information, time and cognition. ; Different perspectives improve problem solving when well managed.
 Why: Feedback reduces distortion. Blaming the receiver.
 
 Type: explain

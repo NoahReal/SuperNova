@@ -47,19 +47,19 @@ Exoplanet detection: Needs alignment, so it misses many planets.
 Type: recall
 Q: How does parallax measure distance?
 A: It uses a star's apparent shift as Earth orbits the Sun.
-Choices: Hydrogen fusing into helium in its core. ; The boundary beyond which not even light can escape a black hole.
+Choices: The stage when stars fuse hydrogen, with mass setting their position. ; It detects a dip in starlight when a planet passes in front.
 Why: Closer stars shift more. Only works for relatively nearby stars.
 
 Type: recall
 Q: Why are Cepheid variables useful?
 A: Their pulsation period relates to luminosity, so they act as standard candles.
-Choices: The boundary beyond which not even light can escape a black hole. ; It uses a star's apparent shift as Earth orbits the Sun.
+Choices: It detects a dip in starlight when a planet passes in front. ; The boundary beyond which not even light can escape a black hole.
 Why: Leavitt discovered the relation. Dust dims light and complicates distance.
 
 Type: recall
 Q: Why are Type Ia supernovae standard candles?
 A: They explode at nearly the same mass, so they have similar peak brightness.
-Choices: Low mass becomes a white dwarf, high mass explodes as a supernova, leaving a neutron star or black hole. ; It detects a dip in starlight when a planet passes in front.
+Choices: The boundary beyond which not even light can escape a black hole. ; The collapsed core of a massive star, extremely dense and made mostly of neutrons.
 Why: White dwarfs near the Chandrasekhar limit. Calibration issues affect precision.
 
 Type: short
@@ -70,7 +70,7 @@ Why: Arms rotate around a central bulge. We see it edge-on from inside.
 Type: recall
 Q: What is the transit method?
 A: It detects a dip in starlight when a planet passes in front.
-Choices: The boundary beyond which not even light can escape a black hole. ; The stage when stars fuse hydrogen, with mass setting their position.
+Choices: The stage when stars fuse hydrogen, with mass setting their position. ; The collapsed core of a massive star, extremely dense and made mostly of neutrons.
 Why: Kepler used it to find thousands. Needs alignment, so it misses many planets.
 
 Type: explain

@@ -68,49 +68,49 @@ Igneous rock: Mixing it with sedimentary.
 Type: recall
 Q: What are the main layers of Earth?
 A: Crust, mantle, outer core and inner core.
-Choices: Human emissions of greenhouse gases such as carbon dioxide. ; A naturally occurring, solid, inorganic substance with a crystal structure.
+Choices: Cold air pushes under warm air, often bringing storms. ; By cooling and hardening of magma or lava.
 Why: Layers explain earthquakes and magnetism. Thinking the mantle is liquid rock throughout.
 
 Type: recall
 Q: What drives plate tectonics?
 A: Heat from the interior moves the mantle, and plates slide on it.
-Choices: The changing angle from which we see its sunlit half. ; Weather is short-term conditions, climate is the long-term average.
+Choices: Moving liquid iron in the outer core. ; About 10 times larger wave amplitude and roughly 32 times more energy.
 Why: It explains mountains, volcanoes and quakes. Believing continents float on liquid.
 
 Type: short
 Q: What are the three plate boundary types?
 A: Divergent, convergent and transform.
-Choices: Distant galaxies show redshift. ; Wind and Earth's rotation.
+Choices: Absorbs most harmful ultraviolet radiation. ; About 66 million years ago.
 Why: Each type produces different features. Mixing up which makes rift valleys.
 
 Type: recall
 Q: What is an earthquake's focus versus epicentre?
 A: The focus is where rupture starts underground, the epicentre is the surface point above it.
-Choices: A naturally occurring, solid, inorganic substance with a crystal structure. ; A supercontinent that began breaking up about 200 million years ago.
+Choices: A meteor is the streak of light, a meteorite is a piece that reaches the ground. ; A large ecological area defined by climate and typical life.
 Why: Location tells you where damage is worst. Using them interchangeably.
 
 Type: recall
 Q: How does each whole step on the magnitude scale compare?
 A: About 10 times larger wave amplitude and roughly 32 times more energy.
-Choices: Sudden seafloor displacement, usually by undersea earthquakes. ; Cold air pushes under warm air, often bringing storms.
+Choices: By measuring the decay of unstable isotopes at known half-lives. ; A warming of the equatorial Pacific that changes weather worldwide.
 Why: Small number differences are huge. Reading it as linear.
 
 Type: recall
 Q: What is a shield volcano?
 A: A broad volcano built by runny lava flows, like Hawaii.
-Choices: Gravity pulls them while their sideways motion keeps them moving around it. ; One plate sinks beneath another into the mantle.
+Choices: Weathering breaks rock down, erosion moves the pieces. ; A large ecological area defined by climate and typical life.
 Why: Type predicts eruption style. Thinking all volcanoes explode.
 
 Type: short
 Q: What are the three rock types?
 A: Igneous, sedimentary and metamorphic.
-Choices: Distance light travels in a year. ; Mineral hardness from 1 to 10.
+Choices: About 66 million years ago. ; Wind and Earth's rotation.
 Why: Rocks change type over time. Believing a rock stays one type.
 
 Type: recall
 Q: How does igneous rock form?
 A: By cooling and hardening of magma or lava.
-Choices: A warming of the equatorial Pacific that changes weather worldwide. ; From buried ancient organisms under heat and pressure over millions of years.
+Choices: Heat from the interior moves the mantle, and plates slide on it. ; New crust forms as plates move apart.
 Why: Cooling speed sets crystal size. Mixing it with sedimentary.
 
 Type: explain

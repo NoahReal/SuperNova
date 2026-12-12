@@ -65,49 +65,49 @@ APIs: Changing an API breaks clients.
 Type: recall
 Q: What is phishing?
 A: Deceptive messages tricking people into revealing credentials.
-Choices: Processing data near where it is generated rather than in a distant cloud. ; A second proof, like a code or key, stops attackers who stole a password.
+Choices: A second proof, like a code or key, stops attackers who stole a password. ; Cloud scales fast with pay-as-you-go, on-premise gives control but needs capital.
 Why: Exploits human trust. Training and two-factor authentication reduce risk.
 
 Type: recall
 Q: Why is 2FA safer?
 A: A second proof, like a code or key, stops attackers who stole a password.
-Choices: Layers of simple units whose weights are adjusted to map inputs to outputs. ; They do many parallel calculations quickly, suiting matrix math.
+Choices: Deceptive messages tricking people into revealing credentials. ; A shared ledger of linked blocks, secured by cryptography and consensus.
 Why: Passwords can leak. SMS codes can be hijacked.
 
 Type: recall
 Q: What is data minimization?
 A: Collecting only the data needed for a purpose.
-Choices: A shared ledger of linked blocks, secured by cryptography and consensus. ; Processing data near where it is generated rather than in a distant cloud.
+Choices: Tracks changes to files so teams can collaborate and revert. ; Self-attention lets models weigh relationships across a whole sequence in parallel.
 Why: Less stored means less to leak. Businesses want more data.
 
 Type: recall
 Q: How does automation affect jobs?
 A: It replaces some tasks, creates new roles and raises productivity unevenly.
-Choices: A quantum bit that can be in a superposition of 0 and 1. ; Processing data near where it is generated rather than in a distant cloud.
+Choices: Processing data near where it is generated rather than in a distant cloud. ; A defined way for software to talk to other software.
 Why: Tasks, not whole jobs, change. Transitions harm displaced workers.
 
 Type: recall
 Q: What is the Internet of Things?
 A: Everyday devices connected to the internet to send and receive data.
-Choices: They do many parallel calculations quickly, suiting matrix math. ; AI-generated or altered media that imitate real people.
+Choices: Layers of simple units whose weights are adjusted to map inputs to outputs. ; Deceptive messages tricking people into revealing credentials.
 Why: Sensors and cheap chips connect objects. Poor security makes devices targets.
 
 Type: recall
 Q: What is a qubit?
 A: A quantum bit that can be in a superposition of 0 and 1.
-Choices: Tracks changes to files so teams can collaborate and revert. ; Software whose code is freely available to use and modify.
+Choices: They learn patterns from historical data that may reflect past discrimination. ; Tracks changes to files so teams can collaborate and revert.
 Why: Entanglement enables certain speedups. Error rates limit scale.
 
 Type: recall
 Q: What does Git do?
 A: Tracks changes to files so teams can collaborate and revert.
-Choices: Everyday devices connected to the internet to send and receive data. ; Open weights can be run and modified, closed models are accessed only by API.
+Choices: They do many parallel calculations quickly, suiting matrix math. ; Open weights can be run and modified, closed models are accessed only by API.
 Why: Branches allow parallel work. Merge conflicts need manual resolution.
 
 Type: recall
 Q: What is an API?
 A: A defined way for software to talk to other software.
-Choices: AI-generated or altered media that imitate real people. ; Open weights can be run and modified, closed models are accessed only by API.
+Choices: Processing data near where it is generated rather than in a distant cloud. ; They predict what you like from your history and similar users.
 Why: Standard requests and responses. Changing an API breaks clients.
 
 Type: explain

@@ -68,31 +68,31 @@ Legal's mate: The trap needs Black to grab the queen greedily.
 Type: recall
 Q: What is a back-rank mate?
 A: A rook or queen checks along the back rank while the king is boxed in by its own pawns.
-Choices: A knight and rook mate the king on the h-file with the king's own pawn blocking the escape. ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
+Choices: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5 ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
 Why: The pawns that shield the king take away its escape squares. Make luft (a pawn move giving the king a square) to prevent it.
 
 Type: recall
 Q: What is a smothered mate?
 A: A knight checks a king that is surrounded by its own pieces so it cannot move.
-Choices: A rook or queen checks along the back rank while the king is boxed in by its own pawns. ; A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.
+Choices: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5 ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
 Why: Only a knight can check without a line of attack that the neighbours could block. It is rare but the queen sacrifice leading to it (Philidor's Legacy) is famous.
 
 Type: recall
 Q: What is the Arabian mate?
 A: A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
-Choices: A knight checks a king that is surrounded by its own pieces so it cannot move. ; 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5
+Choices: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6 4.Qxf7 ; A rook or queen checks along the back rank while the king is boxed in by its own pawns.
 Why: The rook cuts off the rank while the knight covers the neighbouring squares. It needs the king stuck on the corner with no support.
 
 Type: recall
 Q: What is Anastasia's mate?
 A: A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.
-Choices: A rook or queen checks along the back rank while the king is boxed in by its own pawns. ; Two rooks alternate checks up the board, each cutting off a rank until the king is mated.
+Choices: Two rooks alternate checks up the board, each cutting off a rank until the king is mated. ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
 Why: The knight covers two escape squares and the rook checks along the file. It needs the h-file open and the knight on e7.
 
 Type: recall
 Q: What is the ladder (rolling) mate?
 A: Two rooks alternate checks up the board, each cutting off a rank until the king is mated.
-Choices: A knight and rook mate the king on the h-file with the king's own pawn blocking the escape. ; A knight checks a king that is surrounded by its own pieces so it cannot move.
+Choices: A rook or queen checks along the back rank while the king is boxed in by its own pawns. ; A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.
 Why: One rook cuts off a rank while the other checks, forcing the king to the edge. Needs both rooks protected from the king.
 
 Type: short
@@ -103,13 +103,13 @@ Why: White's f- and g-pawn moves open the diagonal to the king, which cannot be 
 Type: recall
 Q: What is the four-move Scholar's mate?
 A: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6 4.Qxf7
-Choices: A knight checks a king that is surrounded by its own pieces so it cannot move. ; 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5
+Choices: A knight checks a king that is surrounded by its own pieces so it cannot move. ; A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
 Why: The queen and bishop both target f7, defended only by the king. Defend f7 with ...g6 or ...Qe7 and the attack backfires.
 
 Type: recall
 Q: What is Legal's mate?
 A: 1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 g6 5.Nxe5 Bxd1 6.Bxf7 Ke7 7.Nd5
-Choices: A rook or queen checks along the back rank while the king is boxed in by its own pawns. ; Two rooks alternate checks up the board, each cutting off a rank until the king is mated.
+Choices: Two rooks alternate checks up the board, each cutting off a rank until the king is mated. ; A rook or queen checks along the back rank while the king is boxed in by its own pawns.
 Why: White sacrifices the queen to drag Black's pieces away, then mates with minor pieces. The trap needs Black to grab the queen greedily.
 
 Type: explain

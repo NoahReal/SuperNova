@@ -59,43 +59,43 @@ Obfuscate: Implies intent to mislead.
 Type: recall
 Q: What does “ostensible” (o-STEN-sih-bul) mean?
 A: Stated or appearing to be true, but not necessarily so.
-Choices: To combine two separate things into one, wrongly. ; To make something deliberately unclear or confusing.
+Choices: To make something less severe or harmful. ; To find a way around a rule or obstacle.
 Why: Example: The ostensible reason was cost, but politics played a part. Usually implies a hidden truth, the adverb is ostensibly.
 
 Type: short
 Q: What does “innocuous” (ih-NOK-yoo-us) mean?
 A: Not harmful or offensive.
-Choices: Showing great attention to detail. ; Seeming to be everywhere at once.
+Choices: Very weak or slight. ; Clear, logical and convincing.
 Why: Example: An innocuous remark that caused a row. Often used when something harmless turns out otherwise.
 
 Type: recall
 Q: What does “conducive” (kun-DYOO-siv) mean?
 A: Making a certain outcome likely or possible.
-Choices: To make a problem or bad situation worse. ; To cause a feeling or situation to exist.
+Choices: To combine two separate things into one, wrongly. ; Open to more than one interpretation, often deliberately vague.
 Why: Example: A quiet room is conducive to study. Always followed by to.
 
 Type: recall
 Q: What does “exacerbate” (ig-ZAS-er-bayt) mean?
 A: To make a problem or bad situation worse.
-Choices: To make something deliberately unclear or confusing. ; To prevent something from happening or make it impossible.
+Choices: To place two things side by side to highlight a contrast. ; Making a certain outcome likely or possible.
 Why: Example: The delay exacerbated tensions. Used for problems, not good things.
 
 Type: recall
 Q: What does “mitigate” (MIT-ih-gayt) mean?
 A: To make something less severe or harmful.
-Choices: To combine two separate things into one, wrongly. ; To cause something, often bad, to continue.
+Choices: To prevent something from happening or make it impossible. ; Open to more than one interpretation, often deliberately vague.
 Why: Example: Insulation mitigates heat loss. Don't confuse with militate, to work against.
 
 Type: short
 Q: What does “ameliorate” (uh-MEEL-yuh-rayt) mean?
 A: To make something bad better.
-Choices: Using very few words. ; Clear, logical and convincing.
+Choices: Very weak or slight. ; Using very few words.
 Why: Example: Aid ameliorated the worst effects of the drought. Formal, sounds elevated.
 
 Type: recall
 Q: What does “obfuscate” (OB-fuh-skayt) mean?
 A: To make something deliberately unclear or confusing.
-Choices: Dealing with things sensibly and practically rather than ideally. ; To cause something, often bad, to continue.
+Choices: To find a way around a rule or obstacle. ; To cause something, often bad, to continue.
 Why: Example: The report obfuscates the real costs. Implies intent to mislead.
 
 Type: explain

@@ -66,65 +66,65 @@ Type: short
 Q: Which city is known for this: france's oldest city and a major Mediterranean port?
 A: Marseille, France.
 Also: Marseille
-Choices: Graz, Austria. ; Málaga, Spain.
+Choices: Hamburg, Germany. ; Sweden. Sweden's west-coast port with canals.
 Why: Marseille sits on a coast and as a major port, at about 43.3°N, 5.4°E. Place it on the map before you recall the country. Anchor Marseille to France first, then to what it is known for.
 
 Type: recall
 Q: Where is Nice, and what is it best known for?
 A: France. The French Riviera and the Promenade des Anglais.
-Choices: Malta. A tiny fortified capital built by the Knights. ; Italy. Romeo and Juliet's setting and an ancient arena.
+Choices: Romania. The Palace of the Parliament, one of the largest buildings. ; Italy. The Colosseum, the Vatican next door and the Eternal City.
 Why: Nice sits on a coast, at about 43.7°N, 7.3°E. Place it on the map before you recall the country. Anchor Nice to France first, then to what it is known for.
 
 Type: recall
 Q: Where is Strasbourg, and what is it best known for?
 A: France. Seat of the European Parliament on the German border.
-Choices: Portugal. Port wine and a tiled riverfront. ; Turkey. Atatürk's mausoleum and the republic's capital.
+Choices: Spain. The end of the Camino pilgrimage. ; Serbia. Where the Sava meets the Danube.
 Why: Strasbourg sits on a river and with a historic old town, at about 48.6°N, 7.75°E. Place it on the map before you recall the country. Anchor Strasbourg to France first, then to what it is known for.
 
 Type: recall
 Q: Where is Toulouse, and what is it best known for?
 A: France. The pink city and centre of European aerospace.
-Choices: United Kingdom. The Beatles and a famous waterfront. ; Poland. The Solidarity movement's birthplace on the Baltic.
+Choices: Italy. The Colosseum, the Vatican next door and the Eternal City. ; Norway. Fjord capital with the Nobel Peace Prize ceremony.
 Why: Toulouse sits on a river, at about 43.6°N, 1.4°E. Place it on the map before you recall the country. Anchor Toulouse to France first, then to what it is known for.
 
 Type: recall
 Q: Where is Rome, and what is it best known for?
 A: Italy. The Colosseum, the Vatican next door and the Eternal City.
-Choices: Spain. The end of the Camino pilgrimage. ; United Kingdom. Titanic Quarter and the capital of Northern Ireland.
+Choices: Belgium. Diamond trade and a major port. ; Belgium. A medieval canal town of lace and chocolate.
 Why: Rome sits on a river, with a historic old town and as a national capital, at about 41.9°N, 12.5°E. Place it on the map before you recall the country. Anchor Rome to Italy first, then to Colosseum.
 
 Type: short
 Q: Where is Milan, and what is it best known for?
 A: Italy. Fashion, finance and the Duomo.
-Choices: Tallinn, Estonia. ; Düsseldorf, Germany.
+Choices: Frankfurt, Germany. ; Lisbon, Portugal.
 Why: Milan sits on open plains and with a big skyline, at about 45.5°N, 9.2°E. Place it on the map before you recall the country. Not Italy's capital, which is Rome.
 
 Type: short
 Q: Which city is known for this: the world's wine capital on the Garonne?
 A: Bordeaux, France.
 Also: Bordeaux
-Choices: Nice, France. ; Athens, Greece.
+Choices: Minsk, Belarus. ; Stuttgart, Germany.
 Why: Bordeaux sits on a river, at about 44.8°N, 0.6°W. Place it on the map before you recall the country. Anchor Bordeaux to France first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: seat of the European Parliament on the German border?
 A: Strasbourg, France.
 Also: Strasbourg
-Choices: Helsinki, Finland. ; The Hague, Netherlands.
+Choices: Belarus. A broad Soviet-planned capital. ; Pisa, Italy.
 Why: Strasbourg sits on a river and with a historic old town, at about 48.6°N, 7.75°E. Place it on the map before you recall the country. Anchor Strasbourg to France first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: a city of creative public art and the mechanical elephant?
 A: Nantes, France.
 Also: Nantes
-Choices: Cork, Ireland. ; Liverpool, United Kingdom.
+Choices: Ljubljana, Slovenia. ; Venice, Italy.
 Why: Nantes sits on a river, at about 47.2°N, 1.55°W. Place it on the map before you recall the country. Anchor Nantes to France first, then to what it is known for.
 
 Type: short
 Q: Which city is known for this: the Colosseum, the Vatican next door and the Eternal City?
 A: Rome, Italy.
 Also: Rome
-Choices: Porto, Portugal. ; Dublin, Ireland.
+Choices: Lyon, France. ; The Hague, Netherlands.
 Why: Rome sits on a river, with a historic old town and as a national capital, at about 41.9°N, 12.5°E. Place it on the map before you recall the country. Anchor Rome to Italy first, then to Colosseum.
 
 Type: explain

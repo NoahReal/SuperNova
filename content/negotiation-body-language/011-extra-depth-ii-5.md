@@ -59,43 +59,43 @@ Framing: Facts.
 Type: recall
 Q: What does the Mehrabian 7-38-55 claim misrepresent?
 A: It applied only to feelings in ambiguous messages.
-Choices: Asking for small extras at the end. ; Meaning relies on context and implicit cues.
+Choices: Open how or what questions that invite problem solving. ; It pressures the other side to fill the gap.
 Why: Often misquoted. All talk.
 
 Type: short
 Q: What is proxemics?
 A: Use of personal space.
-Choices: Expanding value through trade-offs. ; Calm, slower speech signals authority.
+Choices: They pressure parties toward concessions. ; Deviations from normal behaviour are informative.
 Why: Edward Hall. Touch.
 
 Type: short
 Q: What does a firm handshake convey?
 A: Confidence in many cultures.
-Choices: Lost trust and reputation. ; The overlap between parties' acceptable ranges.
+Choices: Brief involuntary facial expressions. ; Preparation.
 Why: Norms. Rudeness.
 
 Type: short
 Q: How does tone affect persuasion?
 A: Calm, slower speech signals authority.
-Choices: Dividing a fixed pie. ; Underlying needs rather than stated positions.
+Choices: Underlying needs rather than stated positions. ; Barely better than chance.
 Why: Delivery. None.
 
 Type: short
 Q: Why build rapport?
 A: Trust eases agreement.
-Choices: Understanding perspective to influence. ; The worst deal you would accept.
+Choices: Lost trust and reputation. ; In directness, time and relationships.
 Why: Small talk. Waste.
 
 Type: short
 Q: What is reciprocity?
 A: Feeling obliged to return favours.
-Choices: Defensiveness or just comfort. ; Deviations from normal behaviour are informative.
+Choices: It creates more trade-off opportunities. ; Underlying needs rather than stated positions.
 Why: Cialdini. Revenge.
 
 Type: recall
 Q: How does framing affect decisions?
 A: Presenting as gain or loss changes choices.
-Choices: Separate people from problem, focus on interests, options and criteria. ; It applied only to feelings in ambiguous messages.
+Choices: It pressures the other side to fill the gap. ; Asking for small extras at the end.
 Why: Kahneman. Facts.
 
 Type: explain

@@ -57,52 +57,52 @@ Louis van Gaal: Dutch coach who won the 1995 Champions League with a young Ajax 
 Type: short
 Q: Which players & legend fits this description: Argentina's coach who won the 2021 Copa América, 2022 World Cup and 2024 Copa América.
 A: Lionel Scaloni
-Choices: Louis van Gaal ; George Weah
+Choices: John Stones ; Rinus Michels
 
 Type: short
 Q: Which players & legend fits this description: German coach who won the 2021 Champions League with Chelsea and became England manager in 2025.
 A: Thomas Tuchel
-Choices: Ivan Toney ; Just Fontaine
+Choices: Diego Simeone ; Bobby Charlton
 
 Type: short
 Q: Which players & legend fits this description: American coach who became Canada's men's national team coach in 2024.
 A: Jesse Marsch
-Choices: José María Giménez ; Ronaldo Nazário
+Choices: Thibaut Courtois ; Khéphren Thuram
 
 Type: short
 Q: Which players & legend fits this description: English coach who led Newcastle to the 2025 League Cup.
 A: Eddie Howe
-Choices: Phil Foden ; Massimiliano Allegri
+Choices: Joško Gvardiol ; Alexis Mac Allister
 
 Type: short
 Q: Which players & legend fits this description: Spanish coach known for high-intensity football at Bournemouth.
 A: Andoni Iraola
-Choices: Thiago Silva ; Achraf Hakimi
+Choices: Roberto Baggio ; Kevin Keegan
 
 Type: short
 Q: Which players & legend fits this description: English coach who built Chelsea into a WSL dynasty, then led the USA to 2024 Olympic gold.
 A: Emma Hayes
-Choices: Luis Enrique ; Thiago Silva
+Choices: Kadidiatou Diani ; Ewa Pajor
 
 Type: short
 Q: Which players & legend fits this description: French manager who modernized English football at Arsenal and led the 2003-04 Invincibles.
 A: Arsène Wenger
-Choices: Lothar Matthäus ; Oliver Kahn
+Choices: Naomi Girma ; Christian Pulisic
 
 Type: short
 Q: Which players & legend fits this description: Italian coach whose pressing AC Milan side won back-to-back European Cups (1989, 1990).
 A: Arrigo Sacchi
-Choices: Moïse Bombito ; Diogo Dalot
+Choices: Yaya Touré ; Henrikh Mkhitaryan
 
 Type: short
 Q: Which players & legend fits this description: Scottish manager who built modern Liverpool in the 1960s.
 A: Bill Shankly
-Choices: Levi Colwill ; Endrick
+Choices: Andrea Pirlo ; Lea Schüller
 
 Type: short
 Q: Which players & legend fits this description: Spanish coach who won the 2010 World Cup and Euro 2012 with Spain.
 A: Vicente del Bosque
-Choices: Fernando Torres ; Loïs Openda
+Choices: Philipp Lahm ; Michel Platini
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lionel Scaloni, Luis de la Fuente, Thomas Tuchel, Mauricio Pochettino).

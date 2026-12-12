@@ -59,43 +59,43 @@ DIY limits: Always DIY.
 Type: short
 Q: What is key to a good paint job?
 A: Cleaning, sanding and priming surfaces.
-Choices: Every one to three months. ; Trips to stop overload current.
+Choices: Reduces heat and moisture buildup. ; Typically three to five years.
 Why: Prep matters. Skip.
 
 Type: recall
 Q: What basic tools suit a home kit?
 A: Hammer, screwdrivers, tape measure, level and pliers.
-Choices: A clean filter improves airflow and efficiency. ; Positive to positive, then negative to metal ground on the dead car.
+Choices: A clean filter improves airflow and efficiency. ; For gas, major electrical and structural work.
 Why: Core set. Chainsaw.
 
 Type: short
 Q: How reduce heating costs?
 A: Seal drafts and add insulation.
-Choices: Reduces heat and moisture buildup. ; It evens out wear.
+Choices: It lowers heating when away. ; A worn washer or cartridge.
 Why: Cheap gains. Open windows.
 
 Type: short
 Q: How does a programmable thermostat save energy?
 A: It lowers heating when away.
-Choices: It evens out wear. ; A worn washer or cartridge.
+Choices: Removes groundwater from basements. ; Every one to three months.
 Why: Saves money. Raises.
 
 Type: recall
 Q: How reduce pests at home?
 A: Seal entry points and remove food sources.
-Choices: Positive to positive, then negative to metal ground on the dead car. ; For gas, major electrical and structural work.
+Choices: For hanging items where no stud exists. ; For gas, major electrical and structural work.
 Why: Prevention first. Spray only.
 
 Type: short
 Q: Why inspect chimneys?
 A: Creosote buildup causes fires.
-Choices: It keeps water out of walls. ; The system detected a fault.
+Choices: The system detected a fault. ; It keeps water out of walls.
 Why: Yearly sweep. Never.
 
 Type: recall
 Q: When hire a professional?
 A: For gas, major electrical and structural work.
-Choices: Wrong pressure hurts safety, wear and fuel economy. ; It lubricates and cleans, old oil degrades.
+Choices: A clean filter improves airflow and efficiency. ; Cuts power on ground faults for shock protection.
 Why: Safety and code. Always DIY.
 
 Type: explain

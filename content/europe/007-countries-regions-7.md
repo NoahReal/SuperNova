@@ -31,42 +31,42 @@ Bavaria: Germany's largest state, with Munich and Oktoberfest.
 Type: short
 Q: Which countries & region fits this description: First country to adopt Christianity as a state religion. Capital is Yerevan.
 A: Armenia
-Choices: Vatican City ; United Kingdom
+Choices: Belgium ; England
 
 Type: short
 Q: Which countries & region fits this description: Oil-rich Caspian country. Capital is Baku.
 A: Azerbaijan
-Choices: Catalonia ; Belgium
+Choices: Andorra ; Croatia
 
 Type: short
 Q: Which countries & region fits this description: Largest part of the UK. Capital is London.
 A: England
-Choices: Italy ; Vatican City
+Choices: Austria ; Italy
 
 Type: short
 Q: Which countries & region fits this description: Northern UK nation with Highlands and lochs. Capital is Edinburgh.
 A: Scotland
-Choices: Estonia ; Wales
+Choices: Italy ; North Macedonia
 
 Type: short
 Q: Which countries & region fits this description: Western UK nation with its own Welsh language. Capital is Cardiff.
 A: Wales
-Choices: Bulgaria ; Estonia
+Choices: Estonia ; North Macedonia
 
 Type: short
 Q: Which countries & region fits this description: UK part of the island of Ireland. Capital is Belfast.
 A: Northern Ireland
-Choices: Belarus ; Provence
+Choices: Switzerland ; Netherlands
 
 Type: short
 Q: Which countries & region fits this description: Region with its own language and an independence movement. Capital is Barcelona.
 A: Catalonia
-Choices: Portugal ; Bavaria
+Choices: Luxembourg ; Transylvania
 
 Type: short
 Q: Which countries & region fits this description: Germany's largest state, with Munich and Oktoberfest.
 A: Bavaria
-Choices: Scotland ; Denmark
+Choices: San Marino ; Transylvania
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Armenia, Azerbaijan, England, Scotland).

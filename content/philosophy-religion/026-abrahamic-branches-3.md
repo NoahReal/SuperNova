@@ -29,37 +29,37 @@ Ashkenazi / Sephardi / Mizrahi: Central-Eastern European, Iberian, and Middle Ea
 Type: short
 Q: Which abrahamic branche fits this description: Oldest surviving branch outside Sunni and Shia.
 A: Ibadi Islam
-Choices: Ahmadiyya ; Ashkenazi / Sephardi / Mizrahi
+Choices: Methodism ; Calvinism / Reformed / Presbyterian
 
 Type: short
 Q: Which abrahamic branche fits this description: 19th-century movement, many Muslims don't consider it Islamic.
 A: Ahmadiyya
-Choices: Baptists ; Sunni Islam
+Choices: Calvinism / Reformed / Presbyterian ; Reform Judaism
 
 Type: short
 Q: Which abrahamic branche fits this description: Strict observance of Jewish law, includes Haredi (ultra-Orthodox).
 A: Orthodox Judaism
-Choices: Eastern Orthodoxy ; Hasidic Judaism
+Choices: Ahmadiyya ; Conservative (Masorti) Judaism
 
 Type: short
 Q: Which abrahamic branche fits this description: Law adapts with history.
 A: Conservative (Masorti) Judaism
-Choices: Anglicanism ; Eastern Orthodoxy
+Choices: Methodism ; Shia Islam
 
 Type: short
 Q: Which abrahamic branche fits this description: Liberal, law as guidance rather than binding.
 A: Reform Judaism
-Choices: Conservative (Masorti) Judaism ; Lutheranism
+Choices: Orthodox Judaism ; Catholicism
 
 Type: short
 Q: Which abrahamic branche fits this description: Mystical joyful piety led by rebbes, started in 18th-century Ukraine.
 A: Hasidic Judaism
-Choices: Eastern Orthodoxy ; Ibadi Islam
+Choices: Protestantism ; Eastern Orthodoxy
 
 Type: short
 Q: Which abrahamic branche fits this description: Central-Eastern European, Iberian, and Middle Eastern Jewish heritage.
 A: Ashkenazi / Sephardi / Mizrahi
-Choices: Lutheranism ; Calvinism / Reformed / Presbyterian
+Choices: Ahmadiyya ; Oriental Orthodoxy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ibadi Islam, Ahmadiyya, Orthodox Judaism, Conservative (Masorti) Judaism).

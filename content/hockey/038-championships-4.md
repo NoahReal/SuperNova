@@ -37,52 +37,52 @@ Who was the winner of Stanley Cup (NHL) 1984-85? Edmonton Oilers.
 Type: short
 Q: Who was the winner of Stanley Cup (NHL) 1974-75?
 A: Philadelphia Flyers
-Choices: Stanley Cup (NHL) 2007-08 ; Stanley Cup (NHL) 2005-06
+Choices: Stanley Cup (NHL) 1989-90 ; Stanley Cup (NHL) 2013-14
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Reggie Leach (on the losing team)
 A: Stanley Cup (NHL) 1975-76
-Choices: Stanley Cup (NHL) 2020-21 ; Stanley Cup (NHL) 1980-81
+Choices: Hart Trophy (NHL MVP) 2012-13 ; Stanley Cup (NHL) 1959-60
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Guy Lafleur
 A: Stanley Cup (NHL) 1976-77
-Choices: Boston Bruins ; Hart Trophy (NHL MVP) 2019-20
+Choices: Stanley Cup (NHL) 2008-09 ; Stanley Cup (NHL) 1970-71
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Larry Robinson
 A: Stanley Cup (NHL) 1977-78
-Choices: USA ; Colorado Avalanche
+Choices: Hart Trophy (NHL MVP) 2023-24 ; Stanley Cup (NHL) 2017-18
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Bob Gainey
 A: Stanley Cup (NHL) 1978-79
-Choices: Olympic hockey (men) 2002 ; London Knights
+Choices: Hart Trophy (NHL MVP) 2010-11 ; Stanley Cup (NHL) 2008-09
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Bryan Trottier
 A: Stanley Cup (NHL) 1979-80
-Choices: Stanley Cup (NHL) 1967-68 ; Stanley Cup (NHL) 1966-67
+Choices: Stanley Cup (NHL) 1989-90 ; Olympic hockey (men) 2002
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Butch Goring
 A: Stanley Cup (NHL) 1980-81
-Choices: Olympic hockey (men) 2010 ; Hart Trophy (NHL MVP) 2018-19
+Choices: Olympic hockey (men) 2026 ; Stanley Cup (NHL) 1965-66
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Mike Bossy
 A: Stanley Cup (NHL) 1981-82
-Choices: Olympic hockey (men) 1980 ; Stanley Cup (NHL) 1967-68
+Choices: IIHF World Championship (men) 2025 ; Stanley Cup (NHL) 2009-10
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Billy Smith, Islanders' fourth straight
 A: Stanley Cup (NHL) 1982-83
-Choices: Stanley Cup (NHL) 1972-73 ; Stanley Cup (NHL) 1994-95
+Choices: 4 Nations Face-Off 2025 ; Stanley Cup (NHL) 1965-66
 
 Type: short
 Q: Which championship fits this description: Conn Smythe (playoff MVP): Mark Messier
 A: Stanley Cup (NHL) 1983-84
-Choices: Olympic hockey (men) 2018 ; Stanley Cup (NHL) 2021-22
+Choices: Olympic hockey (men) 2026 ; Stanley Cup (NHL) 1988-89
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1974-75, Stanley Cup (NHL) 1975-76, Stanley Cup (NHL) 1976-77, Stanley Cup (NHL) 1977-78).

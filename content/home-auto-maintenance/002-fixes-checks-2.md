@@ -65,37 +65,37 @@ Paint prep: Painting over dirt peels.
 Type: recall
 Q: Where is the main water shutoff?
 A: Usually near the meter or where the line enters the home.
-Choices: CO is odorless and deadly from furnaces and cars. ; Control moisture with ventilation and fixing leaks.
+Choices: Seal air leaks and add attic insulation. ; Slow down, brake gently and increase following distance.
 Why: Stops floods quickly. Not knowing the location costs time in a leak.
 
 Type: recall
 Q: How do you clear a clogged sink?
 A: Use a plunger or drain snake before chemical cleaners.
-Choices: Clogged filters strain the fan and reduce air quality. ; Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
+Choices: It lubricates and cleans, old oil breaks down and holds contaminants. ; Steady speed, proper tires, less idling and remove excess weight.
 Why: Mechanical removal is safer. Chemicals damage pipes.
 
 Type: recall
 Q: How often should smoke alarms be tested?
 A: Monthly, with battery changes yearly and alarm replacement every ten years.
-Choices: Use a plunger or drain snake before chemical cleaners. ; Steady speed, proper tires, less idling and remove excess weight.
+Choices: Steady speed, proper tires, less idling and remove excess weight. ; Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
 Why: Early warning saves lives. Dead batteries are the common failure.
 
 Type: recall
 Q: Why have a CO detector?
 A: CO is odorless and deadly from furnaces and cars.
-Choices: The computer detected a fault, read the code with a scanner. ; Correct pressure improves safety, wear and fuel use.
+Choices: Monthly, with battery changes yearly and alarm replacement every ten years. ; Clogged filters strain the fan and reduce air quality.
 Why: Binds hemoglobin. Symptoms mimic flu.
 
 Type: recall
 Q: How do you cut heat loss?
 A: Seal air leaks and add attic insulation.
-Choices: The penny or tread-wear indicator shows if depth is low. ; Control moisture with ventilation and fixing leaks.
+Choices: Slow down, brake gently and increase following distance. ; Monthly, with battery changes yearly and alarm replacement every ten years.
 Why: Air leakage wastes more than conduction. Over-sealing needs ventilation.
 
 Type: recall
 Q: How do you prevent mold?
 A: Control moisture with ventilation and fixing leaks.
-Choices: It trips to cut power during overload or short. ; Connect positive to positive, then negative on the good battery to bare metal on the dead car.
+Choices: Clogged filters strain the fan and reduce air quality. ; Connect positive to positive, then negative on the good battery to bare metal on the dead car.
 Why: Mold needs damp. Bleach doesn't fix porous materials.
 
 Type: short
@@ -107,7 +107,7 @@ Why: Water finds gaps. Small leaks rot structure.
 Type: recall
 Q: Why is prep the key to a paint job?
 A: Clean, sanded, primed surfaces let paint adhere.
-Choices: Heating and cooling, water heating and old refrigerators. ; Loosen nuts, jack at the proper point, swap wheel and torque nuts in a star pattern.
+Choices: Seal air leaks and add attic insulation. ; The penny or tread-wear indicator shows if depth is low.
 Why: Adhesion decides durability. Painting over dirt peels.
 
 Type: explain

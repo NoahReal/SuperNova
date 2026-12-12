@@ -68,49 +68,49 @@ Dollar-cost averaging: Lump sums often beat it when markets rise.
 Type: recall
 Q: Why do many advisers favor index funds?
 A: They hold the whole market at low fees, and most active managers underperform after fees.
-Choices: Transferring large unlikely losses to a pool for a small premium. ; Investing a fixed amount regularly regardless of price.
+Choices: Investing a fixed amount regularly regardless of price. ; Spreading across assets reduces the risk of one failure.
 Why: Costs compound against returns. They offer no protection in market falls.
 
 Type: recall
 Q: Why diversify investments?
 A: Spreading across assets reduces the risk of one failure.
-Choices: They hold the whole market at low fees, and most active managers underperform after fees. ; Closing costs, land transfer taxes, inspections, and maintenance.
+Choices: Rates are often 20% or more, compounding on unpaid balances. ; Transferring large unlikely losses to a pool for a small premium.
 Why: Unrelated assets do not fall together. Diversification cannot remove market risk.
 
 Type: recall
 Q: How do TFSA and RRSP differ in Canada?
 A: RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free.
-Choices: Transferring large unlikely losses to a pool for a small premium. ; It reduces purchasing power of money, so returns must beat inflation.
+Choices: Investing a fixed amount regularly regardless of price. ; Closing costs, land transfer taxes, inspections, and maintenance.
 Why: Timing of tax differs. Contribution limits and withdrawal rules apply.
 
 Type: recall
 Q: Why does inflation matter to savers?
 A: It reduces purchasing power of money, so returns must beat inflation.
-Choices: They hold the whole market at low fees, and most active managers underperform after fees. ; Transferring large unlikely losses to a pool for a small premium.
+Choices: Spreading across assets reduces the risk of one failure. ; Closing costs, land transfer taxes, inspections, and maintenance.
 Why: Real return equals nominal minus inflation. Cash loses value over time.
 
 Type: recall
 Q: Why is credit card debt dangerous?
 A: Rates are often 20% or more, compounding on unpaid balances.
-Choices: Closing costs, land transfer taxes, inspections, and maintenance. ; It reduces purchasing power of money, so returns must beat inflation.
+Choices: Transferring large unlikely losses to a pool for a small premium. ; Closing costs, land transfer taxes, inspections, and maintenance.
 Why: Minimum payments barely reduce principal. Paying in full each month avoids interest.
 
 Type: recall
 Q: What is insurance for?
 A: Transferring large unlikely losses to a pool for a small premium.
-Choices: Investing a fixed amount regularly regardless of price. ; RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free.
+Choices: Spreading across assets reduces the risk of one failure. ; It reduces purchasing power of money, so returns must beat inflation.
 Why: Pooling makes cost predictable. Deductibles and exclusions limit coverage.
 
 Type: recall
 Q: What costs besides the price do buyers pay?
 A: Closing costs, land transfer taxes, inspections, and maintenance.
-Choices: RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free. ; Transferring large unlikely losses to a pool for a small premium.
+Choices: Investing a fixed amount regularly regardless of price. ; They hold the whole market at low fees, and most active managers underperform after fees.
 Why: Hidden costs add several percent. Ignoring them leaves buyers short of cash.
 
 Type: recall
 Q: What is dollar-cost averaging?
 A: Investing a fixed amount regularly regardless of price.
-Choices: Transferring large unlikely losses to a pool for a small premium. ; RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free.
+Choices: They hold the whole market at low fees, and most active managers underperform after fees. ; Transferring large unlikely losses to a pool for a small premium.
 Why: It buys more units when prices are low. Lump sums often beat it when markets rise.
 
 Type: explain

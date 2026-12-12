@@ -65,49 +65,49 @@ Firewall: Encrypts.
 Type: short
 Q: What is ransomware?
 A: Malware encrypting files for payment.
-Choices: An architectural style using HTTP resources. ; Deceptive messages stealing credentials.
+Choices: Encrypts traffic through a secure tunnel. ; Orchestrates containers at scale.
 Why: Backups defend. Spyware.
 
 Type: short
 Q: What is a zero-day?
 A: A flaw unknown to the vendor.
-Choices: Using two or more proof types. ; Three copies, two media, one offsite.
+Choices: A distributed version control system. ; Malware encrypting files for payment.
 Why: No patch exists. Old bug.
 
 Type: short
 Q: What is SQL injection?
 A: Inserting malicious queries through input.
-Choices: A lightweight packaged app environment. ; Layered security controls.
+Choices: Malware encrypting files for payment. ; Three copies, two media, one offsite.
 Why: Use parameterized queries. Wire.
 
 Type: recall
 Q: What is cross-site scripting?
 A: Injecting scripts into pages other users view.
-Choices: Never trust, always verify every access request. ; Joining development and operations for faster reliable delivery.
+Choices: A defined interface for software to communicate. ; That a public key belongs to an entity.
 Why: Sanitize output. Database.
 
 Type: short
 Q: What is the CIA triad?
 A: Confidentiality, integrity and availability.
-Choices: Manipulating people to reveal access. ; A fixed-length fingerprint of data.
+Choices: Filters network traffic by rules. ; Attackers exploit known vulnerabilities.
 Why: Core security goals. Agency.
 
 Type: short
 Q: What is least privilege?
 A: Giving only the access needed.
-Choices: Caches content near users. ; A geographic area with data centres.
+Choices: Encrypts traffic through a secure tunnel. ; Three copies, two media, one offsite.
 Why: Limits damage. Admin all.
 
 Type: short
 Q: What is defense in depth?
 A: Layered security controls.
-Choices: Orchestrates containers at scale. ; Encrypted, authenticated connections.
+Choices: Small independent services forming an app. ; Orchestrates containers at scale.
 Why: No single point. One wall.
 
 Type: short
 Q: What does a firewall do?
 A: Filters network traffic by rules.
-Choices: A distributed version control system. ; An architectural style using HTTP resources.
+Choices: Malware encrypting files for payment. ; Caches content near users.
 Why: Perimeter control. Encrypts.
 
 Type: explain

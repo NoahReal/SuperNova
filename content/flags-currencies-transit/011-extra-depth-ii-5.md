@@ -59,43 +59,43 @@ Transit funding: Profit.
 Type: short
 Q: What is the New York subway known for?
 A: 24-hour service and many stations.
-Choices: The real. ; The loonie.
+Choices: The rand. ; Atlanta Hartsfield-Jackson.
 Why: 472 stations. Closed nights.
 
 Type: short
 Q: What is notable about Tokyo's rail?
 A: Extreme punctuality and very high ridership.
-Choices: Fixing a currency's value to another. ; Red, black, white and green.
+Choices: A decentralized digital currency. ; 24-hour service and many stations.
 Why: Shinjuku. Slow.
 
 Type: recall
 Q: What is the Shinkansen?
 A: Japan's high-speed bullet train network, opened 1964.
-Choices: Mexico, Argentina and others in Latin America. ; Crosses of St George, St Andrew and St Patrick.
+Choices: Italy is green, white, red, Ireland is green, white, orange. ; Buses using dedicated lanes for fast service.
 Why: Fast. Metro.
 
 Type: short
 Q: What is the TGV?
 A: France's high-speed train.
-Choices: Fares rarely cover costs. ; The distance between rails.
+Choices: It erodes purchasing power. ; Blue, white and red vertical stripes.
 Why: Since 1981. Japan.
 
 Type: recall
 Q: What is light rail?
 A: Rail transit with lighter capacity than metro.
-Choices: Square with a white cross on red. ; Mexico, Argentina and others in Latin America.
+Choices: The price of one currency in another. ; It is the only non-rectangular national flag.
 Why: Trams. Heavy.
 
 Type: recall
 Q: What is bus rapid transit?
 A: Buses using dedicated lanes for fast service.
-Choices: Square with a white cross on red. ; Mexico, Argentina and others in Latin America.
+Choices: 50 states and the 13 original colonies. ; A red maple leaf on white between red bars.
 Why: Bogota. Subway.
 
 Type: short
 Q: Why do transit systems rely on subsidies?
 A: Fares rarely cover costs.
-Choices: The US dollar. ; The Swiss franc.
+Choices: India, Pakistan, Sri Lanka and others. ; The distance between rails.
 Why: Public good. Profit.
 
 Type: explain

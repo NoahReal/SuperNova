@@ -65,25 +65,25 @@ PID: Memory.
 Type: short
 Q: What is electrical power?
 A: Voltage times current.
-Choices: It makes steel harder and stronger. ; Energy is conserved.
+Choices: Stores electric charge. ; Transfers heat between fluids.
 Why: Watts. Energy.
 
 Type: short
 Q: What does a transformer do?
 A: Changes AC voltage levels.
-Choices: Faster fluid flow means lower pressure. ; Allows current in one direction.
+Choices: Voltage times current. ; Voltage equals current times resistance.
 Why: Grid. DC.
 
 Type: short
 Q: What does a resistor do?
 A: Limits current flow.
-Choices: Public safety, health and welfare. ; Energy is conserved.
+Choices: Switches or amplifies signals. ; A pushing force shortening a member.
 Why: Ohms. Stores.
 
 Type: short
 Q: What does a capacitor do?
 A: Stores electric charge.
-Choices: Energy is conserved. ; Switches or amplifies signals.
+Choices: Allowable variation in a dimension. ; Designing whole systems and interfaces.
 Why: Filters. Resists.
 
 Type: short
@@ -95,19 +95,19 @@ Why: Rectifies. Both.
 Type: short
 Q: What does a transistor do?
 A: Switches or amplifies signals.
-Choices: Mainly through compression. ; Force per unit area.
+Choices: Voltage times current. ; Energy is conserved.
 Why: Chips. Resist.
 
 Type: short
 Q: What is feedback control?
 A: Adjusting output based on measured error.
-Choices: Cables in tension hold the deck. ; Faster fluid flow means lower pressure.
+Choices: Adds energy to move fluid. ; Stores electric charge.
 Why: Thermostat. Open loop.
 
 Type: recall
 Q: What does a PID controller do?
 A: Corrects error using proportional, integral and derivative terms.
-Choices: Triangles distribute load through tension and compression. ; The temperatures of hot and cold reservoirs.
+Choices: Reversible change that recovers when load is removed. ; The temperatures of hot and cold reservoirs.
 Why: Control. Memory.
 
 Type: explain

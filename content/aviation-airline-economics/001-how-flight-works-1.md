@@ -50,25 +50,25 @@ Flaps and slats: They add drag and complexity, and a jammed or misconfigured set
 Type: recall
 Q: What actually generates lift on a wing?
 A: Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below.
-Choices: Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground. ; ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
+Choices: Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds. ; ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
 Why: The wing shape and angle of attack bend the airflow, changing momentum of the air, pressure differences are the result, not a separate cause. Past the critical angle of attack, airflow separates and the wing stalls, losing lift abruptly regardless of speed.
 
 Type: recall
 Q: Why can twin-engine jets cross oceans far from any airport?
 A: ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
-Choices: Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind. ; Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
+Choices: Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind. ; Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below.
 Why: Modern engines are so reliable that regulators let twins fly routes up to 180-370 minutes from a diversion field. Limits route flexibility and demands strict maintenance, and diversions over remote regions are costly and risky.
 
 Type: recall
 Q: Why is flying west across the Atlantic slower than flying east?
 A: Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind.
-Choices: Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below. ; Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
+Choices: Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds. ; Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
 Why: Jet streams are fast ribbons of air near 30,000-40,000 ft caused by temperature contrasts and Earth's rotation. Airlines tweak routes daily to ride or dodge the jet, which can raise turbulence and complicates scheduling.
 
 Type: recall
 Q: Why do airliners cruise at about 35,000 feet?
 A: Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds.
-Choices: Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below. ; ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
+Choices: Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind. ; Flaps and slats increase wing area and camber, producing more lift at the low speeds near the ground.
 Why: Air density falls with height, so drag drops, but engines still get enough oxygen for high-speed efficient thrust. Too high and the margin between stall speed and the speed of sound (the coffin corner) shrinks.
 
 Type: recall

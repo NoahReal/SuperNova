@@ -71,52 +71,52 @@ Which championship fits this description: Panathinaikos. European Cup / UEFA Cha
 Type: short
 Q: Who was the winner of CONCACAF Gold Cup 2023?
 A: Mexico
-Choices: Juventus ; Olympic football (women) 2016
+Choices: Ballon d'Or (men) 1977 ; FIFA World Cup 1958
 
 Type: short
 Q: Who was the winner of UEFA Nations League 2019?
 A: Portugal
-Choices: Ballon d'Or (men) 1991 ; Africa Cup of Nations (AFCON) 2019
+Choices: FIFA World Cup 2002 ; Bundesliga (Germany) 2006-07
 
 Type: short
 Q: Who was the winner of UEFA Nations League 2025?
 A: Portugal
-Choices: FIFA World Cup 1998 ; Manchester United
+Choices: Ballon d'Or (men) 1991 ; Africa Cup of Nations (AFCON) 2004
 
 Type: short
 Q: Who was the winner of Olympic football (men) 2024?
 A: Spain
-Choices: UEFA European Championship (Euros) 1976 ; FIFA World Cup 1950
+Choices: Serie A (Italy) 2019-20 ; Copa América 2011
 
 Type: short
 Q: Who was the winner of Olympic football (women) 2024?
 A: USA
-Choices: UEFA European Championship (Euros) 2016 ; Juventus
+Choices: MLS Cup 2022 ; Bundesliga (Germany) 2006-07
 
 Type: recall
 Q: Which championship fits this description: 3-2 (a.e.t.)
 A: European Cup / UEFA Champions League 1958
-Choices: European Cup / UEFA Champions League 2012 ; European Cup / UEFA Champions League 1999
+Choices: European Cup / UEFA Champions League 1971 ; European Cup / UEFA Champions League 1991
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1960?
 A: Real Madrid
-Choices: Ballon d'Or (men) 1961 ; Soviet Union
+Choices: Copa América 2021 ; Johan Cruyff (Netherlands)
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1963?
 A: AC Milan
-Choices: Marco van Basten (Netherlands) ; Mexico
+Choices: Ballon d'Or (men) 1991 ; Copa Libertadores 2015
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1966?
 A: Real Madrid
-Choices: UEFA European Championship (Euros) 2016 ; Africa Cup of Nations (AFCON) 2021
+Choices: FIFA World Cup 1950 ; Ballon d'Or (men) 1963
 
 Type: short
 Q: Who was the winner of European Cup / UEFA Champions League 1969?
 A: AC Milan
-Choices: FIFA Women's World Cup 1995 ; FIFA World Cup 1982
+Choices: Seattle Sounders ; Bundesliga (Germany) 2006-07
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CONCACAF Gold Cup 2023, CONCACAF Gold Cup 2025, UEFA Nations League 2019, UEFA Nations League 2021).

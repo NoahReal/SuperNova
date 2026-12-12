@@ -31,42 +31,42 @@ John F. Kennedy: Cuban Missile Crisis; Moon goal; assassinated.
 Type: short
 Q: Which historical figure fits this description: Founded fascism.
 A: Benito Mussolini
-Choices: Joan of Arc ; Augustus
+Choices: Christopher Columbus ; Vladimir Lenin
 
 Type: short
 Q: Which historical figure fits this description: Founded the PRC, the Great Leap Forward caused a famine killing tens of millions.
 A: Mao Zedong
-Choices: Joan of Arc ; Anne Frank
+Choices: Moses ; Franklin D. Roosevelt
 
 Type: short
 Q: Which historical figure fits this description: Canada's longest-serving PM (21+ years).
 A: William Lyon Mackenzie King
-Choices: Jesus of Nazareth ; Mikhail Gorbachev
+Choices: Laura Secord ; Julius Caesar
 
 Type: short
 Q: Which historical figure fits this description: Nobel Peace Prize (1957) for UN peacekeeping, Canadian flag (1965).
 A: Lester B. Pearson
-Choices: Pierre Elliott Trudeau ; Catherine the Great
+Choices: Joan of Arc ; Justinian I
 
 Type: short
 Q: Which historical figure fits this description: Charter of Rights, patriated the Constitution.
 A: Pierre Elliott Trudeau
-Choices: Marco Polo ; Kwame Nkrumah
+Choices: Ramesses II ; Hammurabi
 
 Type: short
 Q: Which historical figure fits this description: Led non-violent fight against segregation, assassinated.
 A: Martin Luther King Jr.
-Choices: Thomas Jefferson ; Mansa Musa
+Choices: Siddhartha Gautama (the Buddha) ; Deng Xiaoping
 
 Type: short
 Q: Which historical figure fits this description: Imprisoned 27 years, ended apartheid.
 A: Nelson Mandela
-Choices: Joseph Stalin ; Charlemagne
+Choices: Tecumseh ; Deng Xiaoping
 
 Type: short
 Q: Which historical figure fits this description: Cuban Missile Crisis, Moon goal, assassinated.
 A: John F. Kennedy
-Choices: Winston Churchill ; Queen Victoria
+Choices: Henry VIII ; Winston Churchill
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Benito Mussolini, Mao Zedong, William Lyon Mackenzie King, Lester B. Pearson).

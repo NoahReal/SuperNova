@@ -47,31 +47,31 @@ Bias-variance trade-off: The best model balances them for the data size at hand.
 Type: recall
 Q: Why do investors care about variance?
 A: It measures how widely outcomes vary, a common proxy for risk.
-Choices: Risk has known probabilities, uncertainty has unknown or unknowable ones. ; Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.
+Choices: The probability-weighted average of all possible outcomes. ; The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
 Why: Higher variance means less predictable returns. Variance treats upside and downside surprises alike.
 
 Type: recall
 Q: What are fat tails?
 A: Distributions where extreme events are far more likely than a normal curve predicts.
-Choices: Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth. ; How spread out values are around the mean.
+Choices: When data are skewed or have outliers, because the median is not pulled by extremes. ; A model fits noise in the training data and performs worse on new data.
 Why: Rare big shocks dominate outcomes. Models assuming normality underprice crashes.
 
 Type: recall
 Q: What does the Kelly criterion suggest?
 A: Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
-Choices: Break a question into factors you can roughly estimate and multiply them, errors tend to cancel. ; Risk has known probabilities, uncertainty has unknown or unknowable ones.
+Choices: When data are skewed or have outliers, because the median is not pulled by extremes. ; Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.
 Why: It balances growth against the risk of ruin. It requires accurate probability estimates, errors make full Kelly too aggressive.
 
 Type: recall
 Q: What is overfitting?
 A: A model fits noise in the training data and performs worse on new data.
-Choices: The probability-weighted average of all possible outcomes. ; The central limit theorem makes sums and averages of many independent effects approximately normal.
+Choices: Multiply each outcome by its probability and sum. ; Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
 Why: Complex models can memorize rather than generalize. Cross-validation and simpler models reduce it.
 
 Type: recall
 Q: What is the bias-variance trade-off?
 A: Simple models have high bias but low variance, complex models have low bias but high variance.
-Choices: Standard error measures the variability of a sample statistic, standard deviation measures the variability of the data. ; Multiply each outcome by its probability and sum.
+Choices: Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth. ; Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
 Why: Total error combines both plus noise. The best model balances them for the data size at hand.
 
 Type: explain

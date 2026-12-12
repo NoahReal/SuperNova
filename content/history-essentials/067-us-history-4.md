@@ -29,37 +29,37 @@ Pearl Harbor: Japan's attack brought the US into WWII.
 Type: short
 Q: Which us history fits this description: About 12 million immigrants processed.
 A: Ellis Island
-Choices: Watergate ; Pearl Harbor
+Choices: Reconstruction ; Financial crisis and Obama elected
 
 Type: short
 Q: Which us history fits this description: US gained Puerto Rico, Guam and the Philippines.
 A: Spanish-American War
-Choices: Louisiana Purchase ; Lexington and Concord
+Choices: US in WWI ; French and Indian War
 
 Type: short
 Q: Which us history fits this description: Tipped the balance for the Allies.
 A: US in WWI
-Choices: California Gold Rush ; Roe v. Wade
+Choices: Transcontinental Railroad ; Boston Tea Party
 
 Type: short
 Q: Which us history fits this description: Women's right to vote.
 A: 19th Amendment
-Choices: Jamestown founded ; Mexican-American War
+Choices: Battle of the Little Bighorn ; March on Washington
 
 Type: short
 Q: Which us history fits this description: Ban on alcohol fuelled organised crime.
 A: Prohibition
-Choices: Obergefell v. Hodges ; California Gold Rush
+Choices: French and Indian War ; Declaration of Independence
 
 Type: short
 Q: Which us history fits this description: Start of the Great Depression.
 A: Stock market crash
-Choices: French and Indian War ; Lewis and Clark Expedition
+Choices: Mayflower and Plymouth ; Montgomery Bus Boycott
 
 Type: short
 Q: Which us history fits this description: Japan's attack brought the US into WWII.
 A: Pearl Harbor
-Choices: Transcontinental Railroad ; US Constitution written
+Choices: Louisiana Purchase ; Watergate
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ellis Island, Spanish-American War, US in WWI, 19th Amendment).

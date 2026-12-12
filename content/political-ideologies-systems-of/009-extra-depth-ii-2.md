@@ -65,49 +65,49 @@ Constitutional monarchy: Absolute.
 Type: short
 Q: What is nationalism?
 A: Loyalty and identity based on nation.
-Choices: Authoritarian ultranationalism with a strong leader. ; Markets plus government involvement.
+Choices: Courts can strike down unconstitutional laws. ; Rule by a small elite.
 Why: Can unify or divide. Cosmopolitan.
 
 Type: short
 Q: What is green politics?
 A: Policy centred on ecological sustainability.
-Choices: Monarchs derive authority from God. ; Authoritarian ultranationalism with a strong leader.
+Choices: Citizens vote on decisions themselves. ; Government provides social protection and services.
 Why: Climate focus. Growth only.
 
 Type: short
 Q: What is populism?
 A: Pitting the people against elites.
-Choices: Legislative, executive and judicial. ; Citizens vote on decisions themselves.
+Choices: Government by religious authority. ; Power centred in the national government.
 Why: Left or right. Elitism.
 
 Type: recall
 Q: What is a liberal democracy?
 A: Elections with protected rights and rule of law.
-Choices: Total state control over public and private life. ; Individual rights, limited government and free markets.
+Choices: Power divided between central and regional governments. ; People accept authority in exchange for protection.
 Why: Not only voting. Elections only.
 
 Type: short
 Q: What is direct democracy?
 A: Citizens vote on decisions themselves.
-Choices: Pitting the people against elites. ; A society without the state.
+Choices: Monarchs derive authority from God. ; Concentrated power with limited freedoms.
 Why: Referendums. Representatives.
 
 Type: short
 Q: What is representative democracy?
 A: Elected officials make decisions.
-Choices: Power centred in the national government. ; The executive is elected separately.
+Choices: Pitting the people against elites. ; A classless society with common ownership.
 Why: Most common. Direct.
 
 Type: short
 Q: What is a republic?
 A: A state without a hereditary monarch.
-Choices: Allocates seats by vote share. ; Policy centred on ecological sustainability.
+Choices: Power centred in the national government. ; The executive is elected separately.
 Why: Head of state is chosen. Monarchy.
 
 Type: recall
 Q: What is a constitutional monarchy?
 A: A monarch with powers limited by a constitution.
-Choices: Collective or public ownership and greater equality. ; Elections with protected rights and rule of law.
+Choices: The candidate with most votes wins the seat. ; People accept authority in exchange for protection.
 Why: UK is an example. Absolute.
 
 Type: explain

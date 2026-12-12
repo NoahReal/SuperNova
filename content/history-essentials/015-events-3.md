@@ -31,42 +31,42 @@ Gutenberg's printing press: Mass printing spread ideas and the Reformation.
 Type: short
 Q: Which event fits this description: Frankish leader Charles Martel stopped the Umayyad advance into Western Europe.
 A: Battle of Tours
-Choices: Glorious Revolution ; Charlottetown Conference
+Choices: United Nations founded ; Battles of Marathon, Thermopylae and Salamis
 
 Type: short
 Q: Which event fits this description: United much of Western Europe.
 A: Charlemagne crowned emperor
-Choices: Glorious Revolution ; Code of Hammurabi
+Choices: Eruption of Vesuvius ; US Civil Rights Movement
 
 Type: short
 Q: Which event fits this description: Leif Erikson's settlement at L'Anse aux Meadows.
 A: Vikings reach North America
-Choices: End of apartheid ; Norman Conquest of England
+Choices: Atomic bombings of Hiroshima and Nagasaki ; China unified by Qin Shi Huang
 
 Type: short
 Q: Which event fits this description: William the Conqueror won the Battle of Hastings.
 A: Norman Conquest of England
-Choices: Universal Declaration of Human Rights ; Vietnam War
+Choices: Spanish flu pandemic ; D-Day
 
 Type: short
 Q: Which event fits this description: Series of religious wars for control of the Holy Land.
 A: The Crusades
-Choices: Eruption of Vesuvius ; End of apartheid
+Choices: Partition of India ; Peace of Westphalia
 
 Type: short
 Q: Which event fits this description: Limited the king's power, a foundation of constitutional law.
 A: Magna Carta
-Choices: War of 1812 ; Champlain founds Quebec City
+Choices: Korean War ; Fall of the Berlin Wall
 
 Type: short
 Q: Which event fits this description: Plague killed perhaps a third to half of Europe's population.
 A: Black Death
-Choices: American Declaration of Independence ; The Crusades
+Choices: Battles of Marathon, Thermopylae and Salamis ; Hijra of Muhammad
 
 Type: short
 Q: Which event fits this description: Mass printing spread ideas and the Reformation.
 A: Gutenberg's printing press
-Choices: Columbus reaches the Americas ; Sputnik launched
+Choices: The Crusades ; Life of Jesus of Nazareth
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Battle of Tours, Charlemagne crowned emperor, Vikings reach North America, Norman Conquest of England).

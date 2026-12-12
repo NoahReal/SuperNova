@@ -68,49 +68,49 @@ Mountain pine beetle: Affected timber supply.
 Type: short
 Q: What does no-till farming do?
 A: Plants without plowing, preserving soil structure.
-Choices: Fewer, larger farms. ; Nitrogen, phosphorus and potassium content.
+Choices: Reliable access to enough nutritious food. ; Evaporation leaves salts that reduce fertility.
 Why: Reduces erosion and fuel use. May need more herbicide.
 
 Type: recall
 Q: What was the Green Revolution?
 A: Higher-yield crops and fertilisers boosted food output from the 1960s.
-Choices: It removes certain trees and leaves the rest. ; It stores huge carbon and supports wildlife and timber.
+Choices: Quotas and pricing that stabilise dairy, poultry and eggs. ; Killed vast areas of BC pine forest.
 Why: Norman Borlaug led breeding. Costs: water and chemicals.
 
 Type: recall
 Q: What is Canadian supply management?
 A: Quotas and pricing that stabilise dairy, poultry and eggs.
-Choices: They cap catch per boat or fleet. ; One pest or disease can wipe out the crop.
+Choices: To add traits like pest or herbicide resistance. ; It stores huge carbon and supports wildlife and timber.
 Why: Protects farm income. Raises consumer prices.
 
 Type: recall
 Q: Why are monocultures risky?
 A: One pest or disease can wipe out the crop.
-Choices: To add traits like pest or herbicide resistance. ; Stocks collapsed and a 1992 moratorium ended the fishery.
+Choices: It removes certain trees and leaves the rest. ; To add traits like pest or herbicide resistance.
 Why: Irish potato famine. Efficiency vs resilience.
 
 Type: recall
 Q: How does selective logging differ from clearcutting?
 A: It removes certain trees and leaves the rest.
-Choices: To add traits like pest or herbicide resistance. ; One pest or disease can wipe out the crop.
+Choices: Higher-yield crops and fertilisers boosted food output from the 1960s. ; Stocks collapsed and a 1992 moratorium ended the fishery.
 Why: Less disruptive. Costs more per volume.
 
 Type: short
 Q: What does sustainable forestry aim for?
 A: Harvest rates that allow regrowth.
-Choices: Reliable access to enough nutritious food. ; Nitrogen, phosphorus and potassium content.
+Choices: Plants without plowing, preserving soil structure. ; Evaporation leaves salts that reduce fertility.
 Why: Certification such as FSC. Hard to verify.
 
 Type: recall
 Q: Why is the boreal forest important to Canada?
 A: It stores huge carbon and supports wildlife and timber.
-Choices: Quotas and pricing that stabilise dairy, poultry and eggs. ; One pest or disease can wipe out the crop.
+Choices: Stocks collapsed and a 1992 moratorium ended the fishery. ; Higher-yield crops and fertilisers boosted food output from the 1960s.
 Why: Stretches across the country. Wildfires are increasing.
 
 Type: recall
 Q: What did the mountain pine beetle do?
 A: Killed vast areas of BC pine forest.
-Choices: Higher-yield crops and fertilisers boosted food output from the 1960s. ; It removes certain trees and leaves the rest.
+Choices: It removes certain trees and leaves the rest. ; Higher-yield crops and fertilisers boosted food output from the 1960s.
 Why: Warmer winters helped it. Affected timber supply.
 
 Type: explain

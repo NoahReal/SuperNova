@@ -33,47 +33,47 @@ Roberto Luongo: Montreal-born goalie who won the 2010 Olympics.
 Type: short
 Q: Which players & legend fits this description: One of the NHL's top all-time scorers.
 A: Marcel Dionne
-Choices: Ray Bourque ; Jordan Binnington
+Choices: Nathan MacKinnon ; Jack Hughes
 
 Type: short
 Q: Which players & legend fits this description: "The Big E," a dominant power forward and 1995 MVP.
 A: Eric Lindros
-Choices: Matthew Tkachuk ; Bobby Orr
+Choices: Bobby Hull ; Mark Messier
 
 Type: short
 Q: Which players & legend fits this description: Calgary captain who set up Crosby's 2010 Golden Goal.
 A: Jarome Iginla
-Choices: Paul Henderson ; Hilary Knight
+Choices: Maurice Richard ; Hayley Wickenheiser
 
 Type: short
 Q: Which players & legend fits this description: "Jumbo Joe," elite playmaker and 2006 MVP.
 A: Joe Thornton
-Choices: Jason Robertson ; Toe Blake
+Choices: Bryan Trottier ; Wayne Gretzky
 
 Type: short
 Q: Which players & legend fits this description: Chicago captain with three Cups and two Olympic golds.
 A: Jonathan Toews
-Choices: Al Arbour ; Juuse Saros
+Choices: Mitch Marner ; Herb Brooks
 
 Type: short
 Q: Which players & legend fits this description: Chicago star with three Cups and the 2016 MVP.
 A: Patrick Kane
-Choices: Joe Thornton ; Scotty Bowman
+Choices: Cassie Campbell-Pascall ; Ann-Renée Desbiens
 
 Type: short
 Q: Which players & legend fits this description: "King Henrik," Rangers icon.
 A: Henrik Lundqvist
-Choices: Pavel Bure ; Jason Robertson
+Choices: Joe Sakic ; Macklin Celebrini
 
 Type: short
 Q: Which players & legend fits this description: Canadiens goalie and 2014 Olympic champion.
 A: Carey Price
-Choices: Lucas Raymond ; Aerin Frankel
+Choices: Connor McDavid ; Peter Forsberg
 
 Type: short
 Q: Which players & legend fits this description: Montreal-born goalie who won the 2010 Olympics.
 A: Roberto Luongo
-Choices: Vladislav Tretiak ; Brad Richards
+Choices: Don Cherry ; Wayne Gretzky
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marcel Dionne, Eric Lindros, Jarome Iginla, Joe Thornton).

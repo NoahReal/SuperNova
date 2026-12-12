@@ -59,43 +59,43 @@ Surrealism: Calling it abstract only.
 Type: short
 Q: What marks Baroque art?
 A: Drama, movement and strong contrast.
-Choices: Art not depicting recognizable subjects. ; Art exploring dreams and the unconscious.
+Choices: Water Lilies and Impression, Sunrise. ; Linear perspective and realism.
 Why: Caravaggio and Bernini exemplify it. Calling it calm.
 
 Type: short
 Q: What is Rembrandt known for?
 A: Dutch portraits and use of light.
-Choices: Stylized figures and symbolic conventions. ; Drama, movement and strong contrast.
+Choices: Idealized proportion and balance. ; Prehistoric cave paintings in France.
 Why: The Night Watch is famous. Calling him Flemish.
 
 Type: recall
 Q: What defines Impressionism?
 A: Capturing light and fleeting moments with loose brushwork.
-Choices: The Bronx, New York, in the 1970s. ; Expressive songs rooted in African American experience.
+Choices: The Mona Lisa and The Last Supper. ; The Bronx, New York, in the 1970s.
 Why: Monet led it. Calling it detailed realism.
 
 Type: short
 Q: What did Monet paint?
 A: Water Lilies and Impression, Sunrise.
-Choices: Strings. ; Elvis Presley.
+Choices: Cubism. ; Strings.
 Why: The latter named the movement. Crediting Renoir.
 
 Type: short
 Q: What is Van Gogh known for?
 A: Expressive brushwork like Starry Night.
-Choices: Emotion and expression. ; Linear perspective and realism.
+Choices: The Sistine Chapel ceiling. ; Prehistoric cave paintings in France.
 Why: He sold few works in life. Calling him Impressionist.
 
 Type: short
 Q: What movement did Picasso co-found?
 A: Cubism.
-Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Prehistoric cave paintings in France.
+Choices: Expressive brushwork like Starry Night. ; Stylized figures and symbolic conventions.
 Why: It showed several viewpoints at once. Naming Surrealism.
 
 Type: short
 Q: What is Surrealism?
 A: Art exploring dreams and the unconscious.
-Choices: Baroque counterpoint, like the Brandenburg Concertos. ; Linear perspective and realism.
+Choices: The Sistine Chapel ceiling. ; Baroque counterpoint, like the Brandenburg Concertos.
 Why: Dali and Magritte are known. Calling it abstract only.
 
 Type: explain

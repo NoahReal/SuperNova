@@ -47,31 +47,31 @@ Zoning: It affects supply and price.
 Type: recall
 Q: What is home equity?
 A: The home's value minus the mortgage you still owe.
-Choices: The length of time your rate and conditions are locked in, often five years. ; Strong demand and constrained supply from zoning, land and building costs.
+Choices: Insurance for lenders when buyers put under 20 percent down. ; Total ownership costs, opportunity costs and time horizon.
 Why: Builds through payments and price growth. Prices can fall.
 
 Type: recall
 Q: What should you compare in rent versus buy?
 A: Total ownership costs, opportunity costs and time horizon.
-Choices: Insurance for lenders when buyers put under 20 percent down. ; Taxes on property value paid to municipalities.
+Choices: Strong demand and constrained supply from zoning, land and building costs. ; Borrowers must qualify at a higher rate than their contract rate.
 Why: Owning has maintenance, interest and taxes. Price growth is not guaranteed.
 
 Type: recall
 Q: Why do housing prices rise in cities?
 A: Strong demand and constrained supply from zoning, land and building costs.
-Choices: The length of time your rate and conditions are locked in, often five years. ; The total years scheduled to repay a mortgage.
+Choices: Total ownership costs, opportunity costs and time horizon. ; The home's value minus the mortgage you still owe.
 Why: Immigration and income growth lift demand. Interest rates also shape affordability.
 
 Type: recall
 Q: What are property taxes?
 A: Taxes on property value paid to municipalities.
-Choices: Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million. ; Strong demand and constrained supply from zoning, land and building costs.
+Choices: Total ownership costs, opportunity costs and time horizon. ; The length of time your rate and conditions are locked in, often five years.
 Why: Fund local services. Rates are set locally.
 
 Type: recall
 Q: What is zoning?
 A: Local rules that set what can be built where.
-Choices: The length of time your rate and conditions are locked in, often five years. ; Borrowers must qualify at a higher rate than their contract rate.
+Choices: Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million. ; The length of time your rate and conditions are locked in, often five years.
 Why: Restricts density in some areas. It affects supply and price.
 
 Type: explain

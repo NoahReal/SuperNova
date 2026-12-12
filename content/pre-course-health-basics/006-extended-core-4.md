@@ -69,49 +69,49 @@ Cancer screening: Assuming it prevents all cancers.
 Type: short
 Q: What do antibiotics treat?
 A: Bacterial infections, not viral ones.
-Choices: Carbohydrates, proteins and fats. ; Good setup reduces strain and injury.
+Choices: Stop activity and seek medical assessment. ; A unit of energy in food.
 Why: Misuse drives resistance. Using them for colds.
 
 Type: recall
 Q: Why is antibiotic resistance a problem?
 A: Bacteria evolve to survive drugs, making infections harder to treat.
-Choices: A doctor, counsellor, helpline or trusted person. ; The immune system overreacts to a harmless substance.
+Choices: Serving size, calories, and levels of sugar, sodium and fat. ; It supports bone health and immune function.
 Why: It threatens modern medicine. Blaming the patient's body.
 
 Type: recall
 Q: What are common chronic diseases?
 A: Heart disease, diabetes, cancer and respiratory disease.
-Choices: They train the immune system to recognize a pathogen without causing the disease. ; Strong ties are linked to longer, healthier lives.
+Choices: Comparison to edited images can harm self-esteem. ; Serving size, calories, and levels of sugar, sodium and fat.
 Why: Lifestyle contributes to many. Believing they are only genetic.
 
 Type: recall
 Q: What do the two blood pressure numbers mean?
 A: Systolic is pressure when the heart beats, diastolic is pressure between beats.
-Choices: Immunity can wane or pathogens can change. ; The body cannot properly regulate blood glucose.
+Choices: Cool it with running water for about 20 minutes. ; Protects and improves population health through prevention, policy and monitoring.
 Why: High readings raise risk of stroke. Reading only one.
 
 Type: recall
 Q: What is LDL cholesterol?
 A: The type linked to plaque in arteries, often called bad cholesterol.
-Choices: The body's response to demands, which can be helpful short-term and harmful if chronic. ; A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
+Choices: It aids digestion, lowers cholesterol and supports gut health. ; A clear, voluntary agreement that can be withdrawn at any time.
 Why: Managing it lowers heart risk. Treating all cholesterol as harmful.
 
 Type: recall
 Q: What is BMI?
 A: Weight divided by height squared, a rough screening measure.
-Choices: Immunity can wane or pathogens can change. ; Take it seriously, listen, and connect them to crisis help or emergency services.
+Choices: Serving size, calories, and levels of sugar, sodium and fat. ; Through contact, droplets, contaminated food or water, or vectors.
 Why: It has limits for muscular people. Using it as a diagnosis.
 
 Type: recall
 Q: What is the basic problem in diabetes?
 A: The body cannot properly regulate blood glucose.
-Choices: It raises blood flow and reduces injury risk. ; It aids digestion, lowers cholesterol and supports gut health.
+Choices: Habits that support good sleep, such as consistent times and limiting screens. ; Persistent low mood, loss of interest, and changes in sleep or appetite.
 Why: Management prevents complications. Blaming sugar alone.
 
 Type: recall
 Q: Why screen for cancer?
 A: Early detection allows earlier and often more successful treatment.
-Choices: Immunity can wane or pathogens can change. ; Vitamins and minerals needed in small amounts.
+Choices: Immunity can wane or pathogens can change. ; It raises blood flow and reduces injury risk.
 Why: Screening has benefits and limits. Assuming it prevents all cancers.
 
 Type: explain

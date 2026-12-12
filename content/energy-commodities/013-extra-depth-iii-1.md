@@ -66,7 +66,7 @@ Why: Refining adds value. Treating as same.
 Type: recall
 Q: What is spare production capacity?
 A: Output that can be quickly added when needed.
-Choices: A plant selling electricity at market prices rather than regulated rates. ; Crude is the raw input, refined products like gasoline are processed outputs.
+Choices: Crude is the raw input, refined products like gasoline are processed outputs. ; A plant selling electricity at market prices rather than regulated rates.
 Why: Held by OPEC states. Saying proven reserves.
 
 Type: recall

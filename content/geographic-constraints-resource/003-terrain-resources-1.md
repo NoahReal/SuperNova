@@ -56,37 +56,37 @@ Water scarcity: Treaties and joint management ease tensions.
 Type: recall
 Q: Why are landlocked countries poorer on average?
 A: They depend on neighbors' ports and roads, raising trade costs.
-Choices: Water is the limiting resource in deserts, concentrating settlement. ; Deep sheltered water allows large ships and defense.
+Choices: They are essential for magnets and electronics, and China dominates processing. ; They hinder movement, protect small states and divide regions.
 Why: Transit fees and delays add to every export. Good relations with coastal neighbors can offset it, as with Switzerland.
 
 Type: recall
 Q: Why does Russia seek warm-water ports?
 A: Many of its ports freeze or sit behind chokepoints.
-Choices: They hinder movement, protect small states and divide regions. ; Fertile land supports population and food security.
+Choices: They are essential for magnets and electronics, and China dominates processing. ; They depend on neighbors' ports and roads, raising trade costs.
 Why: Year-round access matters for navy and trade. This drives Crimea and Black Sea strategy.
 
 Type: recall
 Q: How do mountains shape politics?
 A: They hinder movement, protect small states and divide regions.
-Choices: Low land combined with sinking and rising seas floods dense populations, as in Jakarta. ; Melting ice opens the Northern Sea Route, cutting Asia-Europe distance.
+Choices: Many of its ports freeze or sit behind chokepoints. ; Low land combined with sinking and rising seas floods dense populations, as in Jakarta.
 Why: Terrain raises cost of governing and invading. Passes become chokepoints for trade and war.
 
 Type: recall
 Q: Why do cities form around oases?
 A: Water is the limiting resource in deserts, concentrating settlement.
-Choices: They hinder movement, protect small states and divide regions. ; Melting ice opens the Northern Sea Route, cutting Asia-Europe distance.
+Choices: Fertile land supports population and food security. ; They hinder movement, protect small states and divide regions.
 Why: Trade routes passed through water sources. Overuse of groundwater drains them.
 
 Type: recall
 Q: Why does arable land matter geopolitically?
 A: Fertile land supports population and food security.
-Choices: Water is the limiting resource in deserts, concentrating settlement. ; Melting ice opens the Northern Sea Route, cutting Asia-Europe distance.
+Choices: They depend on neighbors' ports and roads, raising trade costs. ; They hinder movement, protect small states and divide regions.
 Why: Black soil of Ukraine produces major grain surpluses. Climate change shifts zones of fertility.
 
 Type: recall
 Q: Why are river basins a source of conflict?
 A: Upstream use reduces downstream supply, as with the Nile and Grand Ethiopian Renaissance Dam.
-Choices: Melting ice opens the Northern Sea Route, cutting Asia-Europe distance. ; They depend on neighbors' ports and roads, raising trade costs.
+Choices: They hinder movement, protect small states and divide regions. ; It forms a barrier along East Asia's coast, from Japan to Taiwan and the Philippines, shaping naval access.
 Why: Control of upstream flow gives leverage. Treaties and joint management ease tensions.
 
 Type: explain

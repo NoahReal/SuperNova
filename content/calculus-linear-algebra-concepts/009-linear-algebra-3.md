@@ -65,49 +65,49 @@ Eigenvalue use: Large eigenvalues dominate long-run behaviour.
 Type: recall
 Q: What does multiplying a vector by a matrix do?
 A: Applies a linear transformation, such as a rotation, stretch or projection.
-Choices: A linearly independent set of vectors that spans the space, the number of them is the dimension. ; A quantity with magnitude and direction, or an ordered list of numbers.
+Choices: It undoes A, so A times its inverse is the identity matrix. ; A square matrix with zero determinant that has no inverse.
 Why: Columns show where the basis vectors land. It cannot translate, because linear maps fix the origin.
 
 Type: recall
 Q: Is matrix multiplication commutative?
 A: No, AB and BA are generally different.
-Choices: Write the augmented matrix, row reduce, check consistency, back-substitute. ; Applying transformations in a different order gives different results.
+Choices: It undoes A, so A times its inverse is the identity matrix. ; Applying transformations in a different order gives different results.
 Why: Composing transformations depends on which is applied first. It is also only defined when inner dimensions match.
 
 Type: recall
 Q: What does the inverse of a matrix A do?
 A: It undoes A, so A times its inverse is the identity matrix.
-Choices: The sum of squared differences between observed and predicted values. ; They describe stretching along key directions, such as the stability of a system or principal axes of data.
+Choices: Its eigenvalues are real and its eigenvectors can be chosen orthogonal. ; The orthogonal directions along which data varies most, which are eigenvectors of the covariance matrix.
 Why: Applying a transformation then its inverse returns every vector to where it started. Only square matrices with nonzero determinant have an inverse.
 
 Type: recall
 Q: What does the determinant of a matrix represent geometrically?
 A: The factor by which the transformation scales area or volume, with a sign for orientation flips.
-Choices: The component of the first vector along the direction of the second. ; An object with magnitude and direction, written as an ordered list of numbers.
+Choices: The number of linearly independent columns, equal to the dimension of its column space. ; A quantity with magnitude and direction, or an ordered list of numbers.
 Why: A zero determinant squashes space into a lower dimension. A zero determinant means the matrix is not invertible.
 
 Type: recall
 Q: What does Ax = b ask?
 A: Which vector x the transformation A maps onto b.
-Choices: The component of the first vector along the direction of the second. ; Their dot product is zero, so they are perpendicular.
+Choices: No vector in the set can be built from the others. ; Applying transformations in a different order gives different results.
 Why: Row reduction manipulates the equations without changing the solutions. Systems can have no solution, one solution or infinitely many.
 
 Type: recall
 Q: What is the rank of a matrix?
 A: The number of linearly independent columns, equal to the dimension of its column space.
-Choices: The sum of squared differences between observed and predicted values. ; Factors any matrix into a rotation, a stretch and another rotation.
+Choices: Factors any matrix into a rotation, a stretch and another rotation. ; Its eigenvalues are real and its eigenvectors can be chosen orthogonal.
 Why: It counts how many dimensions the output can actually fill. Rank below the number of columns means information is lost.
 
 Type: recall
 Q: What is an eigenvector of a matrix A?
 A: A nonzero vector whose direction is unchanged by A, only scaled, so Av = lambda v.
-Choices: How aligned two vectors are, zero means perpendicular. ; Finds directions of greatest variance to reduce dimensions.
+Choices: Its eigenvalues are real and its eigenvectors can be chosen orthogonal. ; A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal.
 Why: The scale factor lambda is the eigenvalue. Not every real matrix has real eigenvectors, as with a pure rotation.
 
 Type: recall
 Q: Why do eigenvalues matter in applications?
 A: They describe stretching along key directions, such as the stability of a system or principal axes of data.
-Choices: Applying transformations in a different order gives different results. ; The orthogonal directions along which data varies most, which are eigenvectors of the covariance matrix.
+Choices: The component of the first vector along the direction of the second. ; No vector in the set can be built from the others.
 Why: Repeated application of A scales each eigen-direction by lambda each time. Large eigenvalues dominate long-run behaviour.
 
 Type: explain

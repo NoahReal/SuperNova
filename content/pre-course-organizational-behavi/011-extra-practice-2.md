@@ -69,43 +69,43 @@ Big Five: Treating traits as fixed labels that decide behaviour.
 Type: recall
 Q: What does Herzberg's two-factor theory say?
 A: Hygiene factors prevent dissatisfaction while motivators create satisfaction.
-Choices: Letting one positive trait influence overall judgement of a person. ; The ability to perceive, understand and manage emotions in oneself and others.
+Choices: Specific, challenging goals with feedback and commitment. ; Noticing information that fits expectations and ignoring the rest.
 Why: It explains why pay alone does not motivate. Assuming absence of dissatisfaction means satisfaction.
 
 Type: recall
 Q: What are the three links of expectancy theory?
 A: Effort leads to performance (expectancy), performance to outcomes (instrumentality), and outcomes are valued (valence).
-Choices: People compare their input-outcome ratio with others' and act to reduce perceived unfairness. ; Shared values and norms that guide behaviour.
+Choices: High cohesion and pressure for agreement that suppress dissent. ; Mechanistic is formal and centralized, organic is flexible and decentralized.
 Why: Motivation falls if any link is weak. Ignoring that rewards must be valued by the employee.
 
 Type: recall
 Q: What does equity theory propose?
 A: People compare their input-outcome ratio with others' and act to reduce perceived unfairness.
-Choices: The ability to perceive, understand and manage emotions in oneself and others. ; Leaders should adapt their style to followers' readiness.
+Choices: Forming, storming, norming and performing, with adjourning later. ; Adds autonomy and meaningful tasks to a role.
 Why: It explains reactions to pay differences. Assuming only absolute pay matters.
 
 Type: recall
 Q: What kind of goals improve performance most?
 A: Specific, challenging goals with feedback and commitment.
-Choices: Leadership sets direction and inspires, management plans, organizes and controls. ; Legitimate, reward, coercive, expert and referent power.
+Choices: Inspiring followers through vision and individual attention. ; Shared values and norms that guide behaviour.
 Why: Clear targets focus effort. Setting vague do-your-best goals.
 
 Type: recall
 Q: How does positive reinforcement differ from punishment?
 A: Positive reinforcement adds a reward to increase behaviour, punishment adds a penalty to decrease it.
-Choices: Giving employees more autonomy, responsibility and meaningful tasks. ; Working to meet the core interests of both sides.
+Choices: Forming, storming, norming and performing, with adjourning later. ; The ability to perceive, understand and manage emotions in oneself and others.
 Why: Reinforcement tends to teach more effectively. Confusing negative reinforcement with punishment.
 
 Type: recall
 Q: What is selective perception?
 A: Noticing information that fits expectations and ignoring the rest.
-Choices: Giving employees more autonomy, responsibility and meaningful tasks. ; Letting one positive trait influence overall judgement of a person.
+Choices: The ability to perceive, understand and manage emotions in oneself and others. ; Task conflict concerns work content, relationship conflict concerns personal incompatibility.
 Why: It creates errors in judging people. Believing perception is objective.
 
 Type: recall
 Q: What is the halo effect?
 A: Letting one positive trait influence overall judgement of a person.
-Choices: Mechanistic is formal and centralized, organic is flexible and decentralized. ; Hygiene factors prevent dissatisfaction while motivators create satisfaction.
+Choices: Noticing information that fits expectations and ignoring the rest. ; ERG groups needs into existence, relatedness and growth and allows several needs at once and regression.
 Why: It biases interviews and appraisals. Believing structured processes cannot reduce it.
 
 Type: short

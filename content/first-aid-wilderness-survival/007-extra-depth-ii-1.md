@@ -68,49 +68,49 @@ Dehydration: Wait for thirst.
 Type: recall
 Q: What is the survival rule of threes?
 A: Three minutes without air, three days without water, three weeks without food.
-Choices: Dressings, tape, gloves, antiseptic and a CPR mask. ; Keep calm and still, immobilize and seek help.
+Choices: Others can start a search if you are overdue. ; A life-threatening high body temperature with confusion.
 Why: Prioritize accordingly. Food first.
 
 Type: short
 Q: What is hypothermia?
 A: Dangerously low body temperature.
-Choices: Apply firm direct pressure. ; Rest, ice, compression and elevation.
+Choices: Many look like poisonous species. ; Rest, ice, compression and elevation.
 Why: Shivering and confusion occur. Overheating.
 
 Type: recall
 Q: Why prioritize shelter?
 A: Exposure kills fastest in cold or wet conditions.
-Choices: For life-threatening limb bleeding not controlled by pressure. ; Pull steadily with fine tweezers near the skin.
+Choices: Boiling for one minute, filtering or chemical treatment. ; Stay calm, back away slowly and make yourself large.
 Why: Stay dry and insulated. Food.
 
 Type: short
 Q: Why avoid cotton in cold wet weather?
 A: It holds water and loses insulation.
-Choices: Epinephrine and emergency care. ; Searchers find stationary people more easily.
+Choices: Back blows then abdominal thrusts. ; 100 to 120 per minute.
 Why: Wool and synthetics are better. Warm.
 
 Type: short
 Q: What three things does fire need?
 A: Heat, fuel and oxygen.
-Choices: Principles for minimizing outdoor impact. ; For unconscious breathing casualties.
+Choices: Thirst, dark urine, dizziness and headache. ; Many look like poisonous species.
 Why: Tinder, kindling and fuel stage it. Water.
 
 Type: recall
 Q: How can you purify water?
 A: Boiling for one minute, filtering or chemical treatment.
-Choices: Pull steadily with fine tweezers near the skin. ; It delivers a shock to restore a heart rhythm.
+Choices: Stay calm, back away slowly and make yourself large. ; It delivers a shock to restore a heart rhythm.
 Why: Clear is not safe. Looking at it.
 
 Type: short
 Q: How long should you boil water at low altitude?
 A: At least one minute.
-Choices: Navigating without electronics. ; Dangerously low body temperature.
+Choices: Many look like poisonous species. ; Dangerously low body temperature.
 Why: Longer at high altitude. Ten seconds.
 
 Type: short
 Q: What are signs of dehydration?
 A: Thirst, dark urine, dizziness and headache.
-Choices: Searchers find stationary people more easily. ; Face, arms, speech, time.
+Choices: 100 to 120 per minute. ; Principles for minimizing outdoor impact.
 Why: Drink early. Wait for thirst.
 
 Type: explain

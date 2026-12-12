@@ -32,42 +32,42 @@ Pittsburgh Penguins: Five-time champions with Mario Lemieux and later Sidney Cro
 Type: short
 Q: Which team fits this description: The most successful team in hockey history with 24 Stanley Cups, including five straight from 1956 to 1960. "Les Habitants" of the Bell Centre.
 A: Montreal Canadiens
-Choices: New York Sirens ; HC Sparta Prague
+Choices: Minnesota Wild ; Team USA (women)
 
 Type: short
 Q: Which team fits this description: Hugely valuable Original Six club with 13 Cups but none since 1967, the longest drought in the league.
 A: Toronto Maple Leafs
-Choices: Detroit Red Wings ; Seattle Kraken
+Choices: Chicago Blackhawks ; CSKA Moscow
 
 Type: short
 Q: Which team fits this description: "Hockeytown" club with 11 Cups, home of Gordie Howe and Steve Yzerman.
 A: Detroit Red Wings
-Choices: New York Islanders ; Färjestad BK
+Choices: Toronto Marlies ; Djurgårdens IF
 
 Type: short
 Q: Which team fits this description: Original Six club of Bobby Orr, six-time champions including 2011.
 A: Boston Bruins
-Choices: HC Davos ; Carolina Hurricanes
+Choices: Eisbären Berlin ; Ak Bars Kazan
 
 Type: short
 Q: Which team fits this description: Original Six club that won three Cups (2010, 2013, 2015) with Toews and Kane, now built around Connor Bedard.
 A: Chicago Blackhawks
-Choices: Färjestad BK ; Saginaw Spirit
+Choices: Dynamo Moscow ; Erie Otters
 
 Type: short
 Q: Which team fits this description: Original Six club at Madison Square Garden that ended a 54-year drought in 1994.
 A: New York Rangers
-Choices: Columbus Blue Jackets ; Charlottetown Islanders
+Choices: Pittsburgh Penguins ; New York Sirens
 
 Type: short
 Q: Which team fits this description: Wayne Gretzky's 1980s dynasty with five Cups, now led by Connor McDavid and Leon Draisaitl, losing the 2024 and 2025 Finals.
 A: Edmonton Oilers
-Choices: New York Sirens ; Sweden (Tre Kronor)
+Choices: Tappara ; Team Canada (men)
 
 Type: short
 Q: Which team fits this description: Five-time champions with Mario Lemieux and later Sidney Crosby.
 A: Pittsburgh Penguins
-Choices: Team USA (women) ; Laval Rocket
+Choices: Ottawa Charge ; Saginaw Spirit
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Montreal Canadiens, Toronto Maple Leafs, Detroit Red Wings, Boston Bruins).

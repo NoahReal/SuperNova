@@ -81,52 +81,52 @@ Mikel Oyarzabal: Real Sociedad captain who scored Spain's winning goal in the Eu
 Type: short
 Q: Which players & legend fits this description: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025.
 A: Benjamin Šeško
-Choices: Milos Kerkez ; Koke
+Choices: Vinícius Júnior ; Savinho
 
 Type: short
 Q: Which players & legend fits this description: Versatile Belgian forward valued for his technique and clutch goals.
 A: Leandro Trossard
-Choices: Gianluigi Donnarumma ; Diogo Costa
+Choices: Alexia Putellas ; Eduardo Camavinga
 
 Type: short
 Q: Which players & legend fits this description: English striker who earned a big move to Tottenham after excelling at Bournemouth.
 A: Dominic Solanke
-Choices: Karim Benzema ; Roberto Carlos
+Choices: Landon Donovan ; Mikel Arteta
 
 Type: short
 Q: Which players & legend fits this description: English attacking midfielder who broke through at Aston Villa and earned England caps.
 A: Morgan Rogers
-Choices: Frenkie de Jong ; Phil Foden
+Choices: Paul Scholes ; Kingsley Coman
 
 Type: short
 Q: Which players & legend fits this description: Brazilian winger who joined Man City after a breakout season at Girona.
 A: Savinho
-Choices: Jarrod Bowen ; Nuno Mendes
+Choices: Pau Cubarsí ; Christine Sinclair
 
 Type: short
 Q: Which players & legend fits this description: Brazilian forward who starred for Brighton and joined Chelsea in 2025, scoring at the Club World Cup.
 A: João Pedro
-Choices: Nico Schlotterbeck ; Bruno Fernandes
+Choices: Vivianne Miedema ; Bastian Schweinsteiger
 
 Type: short
 Q: Which players & legend fits this description: German winger who scored four goals against Spurs in a Champions League game in 2019.
 A: Serge Gnabry
-Choices: Simone Inzaghi ; Serhou Guirassy
+Choices: Jurriën Timber ; Rui Costa
 
 Type: short
 Q: Which players & legend fits this description: English winger who shone at Borussia Dortmund before a difficult spell at Man United.
 A: Jadon Sancho
-Choices: Jessie Fleming ; Victor Boniface
+Choices: Elliot Anderson ; Milos Kerkez
 
 Type: short
 Q: Which players & legend fits this description: Italian striker who rediscovered his best form at Fiorentina.
 A: Moise Kean
-Choices: Maxime Crépeau ; Nico Williams
+Choices: Adriana Leon ; Kyle Walker
 
 Type: short
 Q: Which players & legend fits this description: Belgium's all-time top scorer, a powerful striker who has played for Chelsea, Man United, Inter and Napoli.
 A: Romelu Lukaku
-Choices: Antoine Griezmann ; Benjamin Šeško
+Choices: Sam Kerr ; Roberto Carlos
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Benjamin Šeško, Darwin Núñez, Gabriel Martinelli, Leandro Trossard).

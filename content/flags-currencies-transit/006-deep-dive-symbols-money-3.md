@@ -47,31 +47,31 @@ High-speed rail Japan: Costs are high.
 Type: short
 Q: Which city has the world's longest metro network?
 A: Shanghai.
-Choices: The countries that use the euro. ; The study of flags.
+Choices: The study of flags. ; Black, white, green and red.
 Why: China has built huge metros. Operating costs are high.
 
 Type: recall
 Q: Why do some cities use cable cars?
 A: They cross steep terrain over traffic and are cheap to build.
-Choices: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes. ; It is square with a white cross on red.
+Choices: The loonie, from the loon on the one-dollar coin. ; A currency held by central banks for international trade and reserves.
 Why: La Paz has a large network. Capacity is limited.
 
 Type: recall
 Q: How do bike-share systems work?
 A: Users rent bikes from docks or by app.
-Choices: A government fixes its currency to another. ; A currency held by central banks for international trade and reserves.
+Choices: The crosses of England, Scotland and Ireland. ; It is square with a white cross on red.
 Why: They cover short trips. Vandalism and rebalancing add costs.
 
 Type: recall
 Q: What are IATA airport codes?
 A: Three-letter codes like YYZ for Toronto Pearson.
-Choices: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes. ; It is the only non-rectangular national flag, made of two stacked pennants.
+Choices: It is the only non-rectangular national flag, made of two stacked pennants. ; Prices rising over 50 percent a month.
 Why: Canadian codes often start with Y. Some codes are historical.
 
 Type: recall
 Q: What made Japan's Shinkansen notable?
 A: Opened in 1964 as the first high-speed network and has had no passenger fatalities from crashes.
-Choices: A digital form of a country's currency issued by the central bank. ; The loonie, from the loon on the one-dollar coin.
+Choices: It is the only non-rectangular national flag, made of two stacked pennants. ; A currency held by central banks for international trade and reserves.
 Why: It runs with extreme punctuality. Costs are high.
 
 Type: explain

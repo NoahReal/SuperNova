@@ -57,37 +57,37 @@ Effect size: Using p alone.
 Type: recall
 Q: What is a confounding variable?
 A: A third factor related to both cause and effect.
-Choices: Whether a mean differs from a hypothesized value. ; Fixed trials, two outcomes, constant probability and independence.
+Choices: A value far from the rest of the data. ; When the population standard deviation is unknown and the sample is small.
 Why: It misleads conclusions. Ignoring it.
 
 Type: short
 Q: Why can observational studies mislead?
 A: Groups may differ in other ways.
-Choices: It widens the interval. ; Association between categorical variables.
+Choices: Association between categorical variables. ; The sum of squared residuals.
 Why: Randomization is needed. Claiming cause.
 
 Type: recall
 Q: What is nonresponse bias?
 A: Bias when those who respond differ from those who do not.
-Choices: Whether three or more group means differ. ; The distribution of quantitative data in bins.
+Choices: When measurements are linked, like before and after on the same subjects. ; Dividing the population into groups and sampling from each.
 Why: It skews results. Fixing it by size.
 
 Type: short
 Q: Why is data ethics important?
 A: Misuse can mislead or harm.
-Choices: Median, quartiles and outliers. ; Groups may differ in other ways.
+Choices: Sum each value times its probability. ; It shows magnitude, not just significance.
 Why: Honest reporting builds trust. Cherry-picking results.
 
 Type: recall
 Q: What is p-hacking?
 A: Trying many analyses until one is significant.
-Choices: Whether a mean differs from a hypothesized value. ; A long tail on the high side with mean above median.
+Choices: Dividing the population into groups and sampling from each. ; To estimate the effect of one variable while holding others constant.
 Why: It inflates false positives. Believing it is rigorous.
 
 Type: short
 Q: Why report effect size?
 A: It shows magnitude, not just significance.
-Choices: Median, quartiles and outliers. ; The means of two groups.
+Choices: Association between categorical variables. ; Groups may differ in other ways.
 Why: Large samples make small effects significant. Using p alone.
 
 Type: explain

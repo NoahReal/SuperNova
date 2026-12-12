@@ -41,7 +41,7 @@ Honorifics: Other suffixes show closeness.
 Type: short
 Q: How do you say thank you in Japanese?
 A: Arigato, or arigato gozaimasu politely.
-Choices: Hiragana, katakana and kanji. ; A polite title added after names.
+Choices: A polite title added after names. ; Context makes them clear.
 Why: Konnichiwa means hello. Bowing accompanies.
 
 Type: recall
@@ -53,13 +53,13 @@ Why: Context decides. Needs memorization.
 Type: short
 Q: Why are subjects often omitted in Japanese?
 A: Context makes them clear.
-Choices: A polite title added after names. ; Hiragana, katakana and kanji.
+Choices: A polite title added after names. ; Arigato, or arigato gozaimasu politely.
 Why: Pro-drop language. Can confuse beginners.
 
 Type: short
 Q: What does san mean?
 A: A polite title added after names.
-Choices: Arigato, or arigato gozaimasu politely. ; Hiragana, katakana and kanji.
+Choices: Hiragana, katakana and kanji. ; Arigato, or arigato gozaimasu politely.
 Why: Neutral respect. Other suffixes show closeness.
 
 Type: explain
