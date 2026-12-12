@@ -1,0 +1,2 @@
+tools/countries.json comes from https://github.com/mledoze/countries (Open Database License, ODbL 1.0).
+img/flags/*.svg come from https://github.com/lipis/flag-icons (MIT licence). National flags themselves are in the public domain in most countries.

@@ -191,7 +191,7 @@ async def main():
         await pg.goto(base + '#/path'); await pg.wait_for_timeout(400)
         check(await pg.locator('.year').count() == 5, 'the Path page shows five years')
         await pg.goto(base + f'#/c/history/{hist["lessons"][0]["id"]}'); await pg.wait_for_timeout(400)
-        check(await pg.locator('.audiobar').count() == 1, 'lessons can be listened to')
+        check(await pg.locator('.audiobar').count() == 1 and await pg.evaluate("import('./js/audio.js').then(m => m.rankedVoices().every(v => !/compact|espeak/i.test(v.name)))"), 'lessons can be listened to, with human-sounding voices only')
 
         # 6c. maths: every generator accepts its own answer; a maths lesson gives practice problems with worked steps
         bad = await pg.evaluate("import('./js/maths.js').then(m => { let b = []; for (const [k, f] of Object.entries(m.GEN)) for (let i = 0; i < 50; i++) { const p = f(); if (!p.check(p.a) || !p.steps.length) b.push(k); } return [...new Set(b)]; })")
@@ -213,6 +213,17 @@ async def main():
         check('history' in st['enrolled'] and st['levels'].get('history/moderate'), 'progress in History Essentials carries over to World History')
         await pg.goto(base + '#/credits'); await pg.wait_for_timeout(600)
         check(await pg.locator('.credits tr').count() > 100, 'the photo credits page lists every photo')
+
+        # 6f. geography: real flags and highlighted maps in the questions
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['world-geography'];localStorage.setItem('supernova-v2',JSON.stringify(s))")
+        await pg.goto(base + '#/c/world-geography/north-america'); await pg.reload(); await pg.wait_for_timeout(600)
+        check(await pg.locator('.flags img').count() == 3 and await pg.locator('.wmap').count() == 1, 'geography lessons show real flags and a map')
+        await pg.click('text=Start the check'); await pg.wait_for_timeout(400); seen = 0
+        for _ in range(6):
+            seen += await pg.locator('.qflag, .wmap.quiz').count()
+            if seen: break
+            await pg.click("text=I don't know"); await pg.wait_for_timeout(150); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(250)
+        check(seen > 0, 'flag and map questions show the flag or the highlighted map')
 
         # 6e. sync across devices, against a stand-in Supabase server
         sent = {}
@@ -238,7 +249,7 @@ async def main():
 
         # 7. phone width: no sideways scrolling on the main screens
         await pg.set_viewport_size({'width': 390, 'height': 844}); over = []
-        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library', '#/c/maths-foundations/pythag', '#/credits', '#/c/history', '#/c/history/rwanda']:
+        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library', '#/c/maths-foundations/pythag', '#/credits', '#/c/history', '#/c/history/rwanda', '#/c/world-geography/north-america']:
             await pg.goto(base + h); await pg.wait_for_timeout(150)
             if await pg.evaluate('document.documentElement.scrollWidth > innerWidth + 1'): over.append(h)
         check(not over, 'no sideways scrolling on a phone' + (': ' + ', '.join(over) if over else ''))

@@ -69,6 +69,18 @@
    "title": "Forces that shaped history",
    "question": "How did disease, climate, money and economics drive history, and what are the great debates?",
    "level": "advanced"
+  },
+  {
+   "id": "compare",
+   "title": "Comparing across history",
+   "question": "What do revolutions, dictatorships, democracies and collapses have in common across time and place?",
+   "level": "advanced"
+  },
+  {
+   "id": "debates",
+   "title": "Arguing about the past",
+   "question": "How do you weigh evidence on the questions historians still disagree about?",
+   "level": "advanced"
   }
  ],
  "order": 1

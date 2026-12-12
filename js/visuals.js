@@ -80,8 +80,9 @@ export function cmap(arg, title) {
 
 // World map: the countries a lesson names, shaded, framed to fit them
 let WORLD = null;
+export const worldNow = () => WORLD;
 export async function getWorld() { if (!WORLD) WORLD = await fetch('data/world.json').then(r => r.json()); return WORLD; }
-export function worldMap(world, arg) {
+export function worldMap(world, arg, quiz = false) {
   const names = String(arg || '').split(';').map(s => s.trim()).filter(n => world[n]);
   if (!names.length) return '';
   let [x0, y0, x1, y1] = [180, 90, -180, -90];
@@ -93,9 +94,12 @@ export function worldMap(world, arg) {
   const on = new Set(names), sw = w / 600;
   const shapes = Object.entries(world).filter(([, v]) => { const b = box(v); return b[2] >= x0 && b[0] <= x0 + w && b[3] >= y0 && b[1] <= y0 + h; })
     .map(([k, v]) => `<path class="${on.has(k) ? 'on' : ''}" d="${v.p}"><title>${esc(k)}</title></path>`).join('');
-  const labels = (names.length > 5 ? [] : names).map(n => { const c = world[n].k; return `<text x="${c[0]}" y="${c[1]}" font-size="${sw * 12}" text-anchor="middle" stroke-width="${sw * 3}">${esc(n)}</text>`; }).join('');
+  const labels = (quiz || names.length > 5 ? [] : names).map(n => { const c = world[n].k; return `<text x="${c[0]}" y="${c[1]}" font-size="${sw * 12}" text-anchor="middle" stroke-width="${sw * 3}">${esc(n)}</text>`; }).join('');
+  // small countries get a ring so they can be found
+  const rings = names.map(n => { const b = box(world[n]); const s = Math.max(b[2] - b[0], b[3] - b[1]); return s < w / 30 ? `<circle cx="${(b[0] + b[2]) / 2}" cy="${(b[1] + b[3]) / 2}" r="${w / 40}" stroke-width="${sw * 2}"/>` : ''; }).join('');
+  if (quiz) return `<figure class="diagram wmap quiz"><svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Map with one country highlighted"><g class="land" stroke-width="${sw * 0.8}">${shapes.replace(/<title>.*?<\/title>/g, '')}</g><g class="ring">${rings}</g></svg></figure>`;
   return `<figure class="diagram wmap"><svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Map showing ${esc(names.join(', '))}">
-  <g class="land" stroke-width="${sw * 0.8}">${shapes}</g><g class="lab">${labels}</g></svg><figcaption>Where this lesson takes place: ${esc(names.join(', '))}.</figcaption></figure>`;
+  <g class="land" stroke-width="${sw * 0.8}">${shapes}</g><g class="ring">${rings}</g><g class="lab">${labels}</g></svg><figcaption>On the map: ${esc(names.join(', '))}.</figcaption></figure>`;
 }
 
 // Cover art for a course: a pattern drawn from the course id, so every course has its own picture
@@ -120,3 +124,11 @@ export function nova(size = 220) {
   <circle class="ring r1" cx="150" cy="150" r="40"/><circle class="ring r2" cx="150" cy="150" r="40"/><circle class="ring r3" cx="150" cy="150" r="40"/>
   <circle class="core" cx="150" cy="150" r="22"/><path class="rays" d="M150 92 L156 144 L208 150 L156 156 L150 208 L144 156 L92 150 L144 144 Z"/></svg>`;
 }
+
+// A row of real flag images, each with the country's name: flags:ca=Canada;us=United States
+export function flagsGrid(arg) {
+  const items = String(arg || '').split(';').map(s => s.split('=')).filter(x => /^[a-z]{2}$/.test((x[0] || '').trim()));
+  if (!items.length) return '';
+  return `<figure class="flags">${items.map(([cc, n]) => `<div class="flag"><img src="img/flags/${cc.trim()}.svg" alt="Flag of ${esc(n || cc)}" loading="lazy" width="120" height="90"><span>${esc(n || cc)}</span></div>`).join('')}<figcaption>Flags: ${items.length === 1 ? '' : 'each with its country'}</figcaption></figure>`;
+}
+export const flagImg = cc => `<img class="qflag" src="img/flags/${esc(cc)}.svg" alt="A national flag" width="240" height="180">`;

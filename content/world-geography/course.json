@@ -1,0 +1,53 @@
+{
+ "id": "world-geography",
+ "title": "World Geography",
+ "promise": "All 197 countries: their flags, capitals and places on the map, region by region, then the patterns that connect them: size, coastlines, languages and currencies.",
+ "accent": "#2f5d7c",
+ "group": "Geography",
+ "order": 6,
+ "timeline": false,
+ "units": [
+  {
+   "id": "americas",
+   "title": "The Americas",
+   "question": "Which countries make up North, Central and South America and the Caribbean?",
+   "level": "basic"
+  },
+  {
+   "id": "europe",
+   "title": "Europe",
+   "question": "Which countries make up Europe, from Iceland to Russia?",
+   "level": "basic"
+  },
+  {
+   "id": "asia",
+   "title": "Asia",
+   "question": "Which countries make up Asia, from Türkiye to Japan?",
+   "level": "basic"
+  },
+  {
+   "id": "africa",
+   "title": "Africa",
+   "question": "Which countries make up Africa, the continent with the most countries?",
+   "level": "basic"
+  },
+  {
+   "id": "oceania",
+   "title": "Oceania",
+   "question": "Which countries make up Australia and the Pacific islands?",
+   "level": "basic"
+  },
+  {
+   "id": "patterns",
+   "title": "Size, coasts and neighbours",
+   "question": "What patterns of size and borders run across the world map?",
+   "level": "moderate"
+  },
+  {
+   "id": "languages",
+   "title": "Languages and currencies",
+   "question": "How do shared languages and currencies connect countries?",
+   "level": "moderate"
+  }
+ ]
+}

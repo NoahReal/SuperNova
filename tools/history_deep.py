@@ -295,7 +295,7 @@ H('srebrenica', 'Srebrenica and the wars in former Yugoslavia', '1991 | 1991-199
   mp=['Bosnia and Herzegovina', 'Serbia', 'Croatia', 'Kosovo'], pre='genocide', read='Samantha Power, "A Problem from Hell"')
 
 # ---------------- Advanced: how historians think ----------------
-H('sources', 'Evidence and primary sources', '-1754 | always', 'historians', 'Code of Hammurabi',
+H('sources', 'Evidence and primary sources', '-1754 | 1754 BC to today', 'historians', 'Code of Hammurabi',
   "Everything we know about the past comes from evidence that someone made or left behind. Learning to question sources is the core skill of history, and of reading the news.",
   "A primary source was created at the time being studied: a letter, law code, diary, photograph, census or object. A secondary source is a later account built from primary sources, such as a history book. Historians ask of every source: who made it, when, for whom, why, and what it leaves out.",
   "Take Hammurabi's law code of about 1754 BC. It tells us Babylonian penalties varied by social class, but as a royal monument it shows the king's ideal of justice, not necessarily how courts worked. Comparing sources (corroboration), checking whether the author was in a position to know, and reading against the grain, looking for what a source reveals unintentionally, are standard methods.",
@@ -306,7 +306,7 @@ H('sources', 'Evidence and primary sources', '-1754 | always', 'historians', 'Co
    dict(q='Why are ordinary people often missing from the written record?', a='Most could not write, and records were kept by the powerful', t='recall', also=['illiteracy', 'records kept by elites'], ch=['Their records were all destroyed in wars', 'Historians ignore them on purpose'], why='Historians use archaeology, oral history and legal records to recover their lives.')],
   pre='writing', read='E. H. Carr, What Is History?')
 
-H('schools', 'How historians argue', '1900 | the last century', 'historians', 'Bibliothèque nationale de France',
+H('schools', 'How historians argue', '1929 | 1929, the Annales school', 'historians', 'Bibliothèque nationale de France',
   "The same events can be explained very differently. Knowing the main schools of history helps you see why histories disagree and which questions they ask.",
   "Historiography is the study of how history has been written. Older 'great man' history explained events through kings and generals. Marxist history emphasised economics and class conflict. The French Annales school looked at long-term structures like climate, geography and daily life over centuries. Social history and 'history from below' studied ordinary people. Postcolonial history questioned European-centred narratives, and global history traces connections across the world.",
   "Each school asks different questions of the same event. For the French Revolution, a Marxist historian might stress the rise of the bourgeoisie, a revisionist the political culture and ideas, and a social historian the experience of peasants and women. Historians build arguments from evidence and challenge each other's interpretations in books and journals.",
@@ -317,7 +317,7 @@ H('schools', 'How historians argue', '1900 | the last century', 'historians', 'B
    dict(q='Which French school studied long-term structures like climate and daily life?', a='The Annales school', also=['Annales'], ch=['The Whig school', 'The Sorbonne school'], why='The Annales historians, like Braudel, studied history over the long term.')],
   pre='sources', read='Ludmilla Jordanova, History in Practice')
 
-H('causes', 'Causes, contingency and counterfactuals', '1914 | always', 'historians', 'Latin Bridge',
+H('causes', 'Causes, contingency and counterfactuals', '1914 | 1914, the First World War', 'historians', 'Latin Bridge',
   "Why did it happen? is the central question of history. Thinking clearly about causes helps you avoid both 'it was inevitable' and 'it was pure chance'.",
   "Historians distinguish long-term causes (deep conditions), short-term causes (developments that made an event likely) and triggers (the spark). For the First World War: long-term, the alliance system, imperial rivalry and nationalism; short-term, the arms race and Balkan crises; trigger, the assassination of Archduke Franz Ferdinand in Sarajevo in June 1914, near the Latin Bridge.",
   "Contingency means outcomes depended on choices and chance: the assassin's opportunity came only after the archduke's driver took a wrong turn. Counterfactuals ask 'what if?': what if Germany had not given Austria-Hungary unconditional support? Done carefully, with plausible alternatives close to what really happened, they test which causes mattered most.",
@@ -340,7 +340,7 @@ H('disease', 'Disease in history', '541 | 541-today', 'forces', 'Smallpox vaccin
    dict(q='How did John Snow found epidemiology in 1854?', a='He traced a London cholera outbreak to a contaminated water pump', t='recall', also=['water pump', 'cholera map'], ch=['He discovered bacteria', 'He invented the microscope'], why='Mapping cases showed cholera spread through water, not bad air.')],
   pre='plague', read='William McNeill, Plagues and Peoples')
 
-H('climate', 'Climate in history', '-1177 | always', 'forces', 'Frost fair',
+H('climate', 'Climate in history', '-1177 | 1177 BC to today', 'forces', 'Frost fair',
   "Changes in climate have toppled civilisations, triggered migrations and famines, and they are shaping the twenty-first century.",
   "Past climate shifts are recorded in tree rings, ice cores and written records. The Late Bronze Age collapse around 1177 BC, when several eastern Mediterranean civilisations fell, coincided with drought. The Medieval Warm Period helped Norse settlement of Greenland, and the Little Ice Age (about 1300-1850) brought colder winters, failed harvests and frozen rivers, such as London's Thames frost fairs.",
   "Climate rarely acts alone: societies with resilient food systems and governments survive shocks that topple weaker ones. Historian Geoffrey Parker linked the Little Ice Age's coldest decades to the 'general crisis' of the 1600s, a wave of wars, revolts and famines. Volcanic eruptions, like Tambora in 1815, caused 'the year without a summer' in 1816.",
@@ -373,7 +373,7 @@ H('money', 'Money, the gold standard and Bretton Woods', '1870 | 1870-1971', 'fo
    dict(q='Which US president ended the dollar\'s convertibility into gold in 1971?', a='Richard Nixon', also=['Nixon'], ch=['Ronald Reagan', 'John F. Kennedy'], why='The "Nixon shock" ended the Bretton Woods gold link.')],
   pre='depr', read='Barry Eichengreen, Golden Fetters')
 
-H('debates', 'The great debates: Rome, 1914 and the bomb', '476 | three debates', 'forces', 'Hiroshima Peace Memorial',
+H('debates', 'The great debates: Rome, 1914 and the bomb', '476 | 476, 1914 and 1945', 'debates', 'Hiroshima Peace Memorial',
   "Some questions have no settled answer. Working through the big debates teaches you to weigh evidence and arguments like a historian.",
   "Three famous debates: Why did the western Roman Empire fall? Who was responsible for the First World War? Was the United States right to drop atomic bombs on Hiroshima and Nagasaki in August 1945? Each has strong arguments on more than one side, and each has changed as new evidence appeared.",
   "On Rome, explanations range from barbarian invasions and military pressure to political instability, economic strain and plague; some historians now speak of 'transformation' rather than fall, while others insist the collapse was real and devastating. On 1914, Fritz Fischer argued in the 1960s that Germany sought war; others, like Christopher Clark, spread responsibility across all the great powers. On the bomb, defenders argue it ended the war and avoided a costly invasion; critics argue Japan was near surrender, that a demonstration or Soviet entry might have sufficed, and that targeting cities killed over 100,000 civilians.",
@@ -383,4 +383,7 @@ H('debates', 'The great debates: Rome, 1914 and the bomb', '476 | three debates'
    dict(q='What is the main argument for the atomic bombings?', a='They ended the war quickly and avoided a costly invasion', t='recall', also=['ended the war', 'avoided invasion'], ch=['They were a test only', 'Japan had already surrendered'], why='Defenders cite projected invasion casualties on both sides.'),
    dict(q='Name one major explanation historians give for the fall of the western Roman Empire.', a='Barbarian invasions', t='recall', also=['invasions', 'political instability', 'economic decline', 'plague', 'civil wars'], ch=['The invention of gunpowder', 'A single earthquake'], why='Most historians combine external pressure with internal weaknesses.')],
   mp=['Italy', 'Germany', 'Japan'], pre='causes', read='Bryan Ward-Perkins, The Fall of Rome; Christopher Clark, The Sleepwalkers')
+for extra in ('history_deep2.py', 'history_deep3.py', 'history_deep4.py'):
+    f = os.path.join(os.path.dirname(__file__), extra)
+    if os.path.exists(f): exec(open(f).read())
 print('history lessons written')

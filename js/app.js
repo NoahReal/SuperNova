@@ -4,7 +4,7 @@ import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse
 import { audioBar } from './audio.js';
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
-import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, coverArt, nova } from './visuals.js';
+import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova } from './visuals.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
 
@@ -357,13 +357,13 @@ function courseCard(c, mine) {
 }
 function coursesView() {
   const mine = INDEX.filter(c => S.enrolled.includes(c.id)), paused = INDEX.filter(c => (S.paused || []).includes(c.id));
-  page('courses', `<h1>My courses</h1>
+  page('courses', `<p class="eyebrow">Your learning</p><h1>My courses</h1>
   ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : `<p class="lead">You are not taking any courses right now. ${paused.length ? 'Resume a paused one or pick' : 'Pick'} one from the library below.</p>`}
   ${paused.length ? `<h2 class="sub">Paused</h2><p class="muted">Paused courses keep all your progress. Their reviews wait until you resume.</p><div class="mcards">${paused.map(c => courseCard(c, 'paused')).join('')}</div>` : ''}
   <p><a class="btn ghost" href="#/library">Browse the library (${INDEX.filter(c => !c.merged).length} courses)</a></p>`);
 }
 function libraryView() {
-  page('library', `<section class="libhero"><h1>Library</h1><p class="lead">${INDEX.filter(c => !c.merged).length} courses. Open any course to look inside. Take up to three at a time, and pause one to make room for another.</p></section>
+  page('library', `<section class="libhero"><p class="eyebrow">Browse</p><h1>Library</h1><p class="lead">${INDEX.filter(c => !c.merged).length} courses. Open any course to look inside. Take up to three at a time, and pause one to make room for another.</p></section>
   ${library(INDEX, 'browse')}`);
   SN.find('');
 }
@@ -388,7 +388,7 @@ async function progressView() {
   const passedN = Object.values(S.lessons).filter(x => x.passed).length, qN = Object.keys(S.q).length;
   const fulls = await Promise.all(taken.map(c => getCourse(c.id)));
   const kept = fulls.reduce((n, f) => n + retained(f).n, 0);
-  page('progress', `<h1>Progress</h1>
+  page('progress', `<p class="eyebrow">Your record</p><h1>Progress</h1>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
   <h2 class="sub">Your goal this week</h2>${weekGoal()}
   <h2 class="sub">Your learning profile</h2>${profileHTML(k => { const [cid, uid] = k.split('/'), c = course(cid), u = c && c.units.find(x => x.id === uid); return u ? `${u.title} (${c.title})` : k; })}
@@ -432,7 +432,7 @@ async function lessonView(cid, lid) {
   const vis = k => l.visuals.filter(v => v.kind === k);
   const sec = (s, i) => `<section class="lsec"><h2>${esc(s.h)}</h2>${s.p.map(p => `<p>${esc(p)}</p>`).join('')}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + vis('flags').map(v => flagsGrid(v.arg)).join('') + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
@@ -486,6 +486,16 @@ function lDone(ok) { const i = L.order[L.pos]; L.ok[i] = ok; if (!L.retry) L.fir
 
 // ---------- one question (shared by lessons and reviews) ----------
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// A flag image or a highlighted map shown with a question. The world map loads once, the first time it is needed.
+function qVisual(q) {
+  let out = q.flag ? flagImg(q.flag) : '';
+  if (q.map) {
+    const w = worldNow();
+    if (w) out += worldMap(w, q.map, true);
+    else { out += `<div class="qmap-wait muted">Loading the map…</div>`; getWorld().then(() => document.querySelectorAll('.qmap-wait').forEach(el => { el.outerHTML = worldMap(worldNow(), q.map, true); })).catch(() => {}); }
+  }
+  return out;
+}
 function fresh(q) { return { t0: Date.now(), g: q.type === 'gen' && GEN[q.gen] ? GEN[q.gen]() : null, q, typed: '', state: 'ask', verdict: null, hinted: false, picked: [], sh: q.type === 'order' ? shuffle(q.items.map((_, i) => i)) : null, choices: null, fb: '' }; }
 function focusInput() { setTimeout(() => { const i = document.querySelector('.qbox textarea, .qbox input'); if (i) i.focus(); }, 40); }
 function explanation(q) {
@@ -518,7 +528,7 @@ function qView(q, st, who) {
   if (st.state === 'judge') fb = `<div class="fb"><p>The answer: <b>${esc(answer)}</b></p>${explanation(q)}${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<p>Did your answer get the main point?</p><div class="actions"><button class="btn" onclick="SN.self('${who}',true)">Yes</button><button class="btn ghost" onclick="SN.self('${who}',false)">No</button></div></div>`;
   if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? 'Right.' : 'Not quite.'}</b> ${st.verdict && q.type !== 'explain' ? '' : `The answer: <b>${esc(answer)}</b>`}</p>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}${explanation(q)}<button class="btn" onclick="SN.next('${who}')">Next</button></div>`;
   if (st.state === 'wait') fb = `<div class="fb"><p class="muted">Checking with the tutor…</p></div>`;
-  return `<div class="qbox"><p class="q">${esc(q.q)}</p>${body}${fb}</div>`;
+  return `<div class="qbox"><p class="q">${esc(q.q)}</p>${qVisual(q)}${body}${fb}</div>`;
 }
 let PR = null;
 SN.practice = () => { const gq = L.l.questions.filter(q => q.type === 'gen'); PR = PR && PR.lid === L.lid ? PR : { lid: L.lid, n: 0, right: 0 }; PR.cur = fresh(gq[PR.n % gq.length]); renderPractice(); };
@@ -592,7 +602,7 @@ async function creditsView() {
 }
 function settings() {
   const lessonsDone = Object.values(S.lessons).filter(x => x.passed).length, revs = Object.values(S.log).reduce((a, d) => a + (d.reviews || 0), 0);
-  page('settings', `<h1>Settings</h1>
+  page('settings', `<p class="eyebrow">Preferences</p><h1>Settings</h1>
   <section class="set"><h2>Your goal</h2>${goalForm()}</section>
   <section class="set"><h2>Your progress</h2><p>${lessonsDone} lessons passed, ${revs} reviews answered, ${Object.keys(S.log).length} days studied.</p>
    <p class="muted">Supernova also keeps an automatic backup of each of the last 7 days in this browser.${backups().length ? ` Restore one: ${backups().map(b => `<button class="linkbtn" onclick="SN.restoreAuto('${b.d}')">${b.d}</button>`).join('')}` : ''}</p>

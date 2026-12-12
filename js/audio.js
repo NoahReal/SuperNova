@@ -19,13 +19,17 @@ function score(v) {
   if (!v.localService) s += 3;                                       // network voices are usually the neural ones
   return s;
 }
-export const rankedVoices = () => voices().sort((a, b) => score(b) - score(a));
+// Only voices that sound like a person are offered: neural voices (Edge "Natural", Safari/macOS/iOS "Premium" and "Enhanced")
+// and Android's Google speech engine. Robotic system voices are never used.
+const ANDROID = /Android/i.test(navigator.userAgent || '');
+const human = v => score(v) >= 45 || (ANDROID && !/compact|espeak/i.test(v.name));
+export const rankedVoices = () => voices().filter(human).sort((a, b) => score(b) - score(a));
 // Prefer the saved voice, then the most human-sounding one.
 function pickVoice() {
   const vs = rankedVoices(); if (!vs.length) return null;
   return vs.find(v => v.name === S.settings.voice) || vs[0];
 }
-export const voiceQuality = v => !v ? 'none' : score(v) >= 45 ? 'natural' : score(v) >= 20 ? 'good' : 'basic';
+export const voiceQuality = v => !v ? 'none' : 'natural';
 
 // Text written for the eye, rewritten for the ear: no symbols or abbreviations read letter by letter.
 const SPOKEN = [[/\bc\. ?(?=\d)/g, 'around '], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
@@ -40,17 +44,19 @@ const asSpoken = el => el.tagName === 'H2' ? (TRANSITION[el.textContent.trim().t
 export function audioBar() {
   if (!synth) return '';
   return `<div class="audiobar" role="group" aria-label="Listen to this lesson">
-    <button class="linkbtn listen" id="au-play" onclick="SN.listen()">Listen</button>
+    <button class="linkbtn listen" id="au-play" onclick="SN.listen()" hidden>Listen</button>
     <button class="linkbtn" id="au-stop" onclick="SN.listenStop()" hidden>Stop</button>
-    <label class="muted">Speed <select onchange="SN.listenRate(this.value)">${[0.8, 0.9, 1, 1.15, 1.3, 1.5].map(r => `<option value="${r}" ${Number(S.settings.rate || 1) === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
-    <label class="muted">Voice <select id="au-voice" onchange="SN.listenVoice(this.value)"></select></label><p class="muted small" id="au-note"></p></div>`;
+    <label class="muted" hidden>Speed <select onchange="SN.listenRate(this.value)">${[0.8, 0.9, 1, 1.15, 1.3, 1.5].map(r => `<option value="${r}" ${Number(S.settings.rate || 1) === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
+    <label class="muted" hidden>Voice <select id="au-voice" onchange="SN.listenVoice(this.value)"></select></label><p class="muted small" id="au-note"></p></div>`;
 }
 function fillVoices() {
   const sel = document.getElementById('au-voice'); if (!sel) return;
   const cur = pickVoice();
-  sel.innerHTML = rankedVoices().map(v => `<option value="${v.name.replace(/[<>&"]/g, '')}" ${cur && v.name === cur.name ? 'selected' : ''}>${v.name.replace(/[<>&]/g, '')}${voiceQuality(v) === 'natural' ? ' (natural)' : voiceQuality(v) === 'basic' ? ' (robotic)' : ''}</option>`).join('');
-  const note = document.getElementById('au-note');
-  if (note) note.textContent = voiceQuality(cur) === 'natural' ? '' : 'This device only has basic voices. For a natural, human-sounding voice, open Supernova in Microsoft Edge or Safari, or add a Natural or Enhanced voice in your device settings.';
+  const nice = n => n.replace(/[<>&"]/g, '').replace(/^Microsoft /, '').replace(/ Online \(Natural\)/, '').replace(/\s*-\s*English.*$/, '');
+  sel.innerHTML = rankedVoices().map(v => `<option value="${v.name.replace(/[<>&"]/g, '')}" ${cur && v.name === cur.name ? 'selected' : ''}>${nice(v.name)}</option>`).join('');
+  const bar = sel.closest('.audiobar'), note = document.getElementById('au-note');
+  bar.querySelectorAll('button, label').forEach(el => { el.hidden = !cur || el.id === 'au-stop'; });
+  if (note) note.textContent = cur ? '' : (synth.getVoices().length ? 'Listening needs a human-sounding voice, and this device has only robotic ones. Open Supernova in Microsoft Edge, which has free natural voices, or in Safari after adding an Enhanced or Premium English voice in your device settings.' : '');
 }
 if (synth) { synth.onvoiceschanged = fillVoices; new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); } }).observe(document.body, { childList: true, subtree: true }); }
 
@@ -59,7 +65,7 @@ function speakNext() {
   document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
   if (!playing || pos >= queue.length) { stop(); return; }
   const el = queue[pos], u = new SpeechSynthesisUtterance(asSpoken(el));
-  const v = pickVoice(); if (v) { u.voice = v; u.lang = v.lang; }
+  const v = pickVoice(); if (!v) { stop(); return; } u.voice = v; u.lang = v.lang;
   u.rate = 0.95 * Number(S.settings.rate || 1);                     // a teacher's pace, a touch slower than default
   u.pitch = 1;
   const g = ++gen;
@@ -80,7 +86,7 @@ SN.listen = () => {
   const p = document.getElementById('au-play'), s = document.getElementById('au-stop');
   if (playing && !synth.paused) { synth.pause(); p.textContent = 'Resume'; return; }
   if (playing && synth.paused) { synth.resume(); p.textContent = 'Pause'; return; }
-  if (!voices().length && !synth.getVoices().length) { const n = document.getElementById('au-note'); if (n) n.textContent = 'This browser has no speech voices installed, so lessons cannot be read aloud here. Try Edge, Safari or Chrome.'; }
+  if (!pickVoice()) { fillVoices(); return; }                         // never fall back to a robotic voice
   synth.cancel(); queue = blocks(); pos = 0; playing = true; p.textContent = 'Pause'; s.hidden = false; speakNext();
 };
 SN.listenStop = stop;

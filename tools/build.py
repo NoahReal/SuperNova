@@ -101,6 +101,9 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
                 if not item['a']: errors.append(f'{name}: question {i+1} has no answer')
                 item['accept'] = [x.strip() for x in q.get('also', '').split(';') if x.strip()]
                 item['choices'] = [x.strip() for x in q.get('choices', '').split(';') if x.strip()]
+            for k in ('flag', 'map'):                       # a flag image or a highlighted map shown with the question
+                if q.get(k): item[k] = q[k].strip()
+            if item.get('flag') and not os.path.exists(os.path.join(IMG, 'flags', item['flag'] + '.svg')): errors.append(f'{name}: no flag image for "{item["flag"]}"')
             why = q.get('why', '')
             if not why and t not in ('explain', 'gen'):
                 src = explain_from(sections, item.get('a', '') or ' '.join(item.get('items', [])))
