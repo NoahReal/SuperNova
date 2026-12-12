@@ -48,6 +48,8 @@ def explain_from(sections, answer):
     return best
 
 covers = json.load(open(os.path.join(IMG, 'covers.json'))) if os.path.exists(os.path.join(IMG, 'covers.json')) else {}
+# generators the maths engine knows (js/maths.js); a lesson may only use these
+GENS = set(re.findall(r"^\s*'([a-z0-9-]+)': *\(", open(os.path.join(ROOT, 'js', 'maths.js')).read(), re.M)) if os.path.exists(os.path.join(ROOT, 'js', 'maths.js')) else set()
 photos = json.load(open(os.path.join(IMG, 'photos.json'))) if os.path.exists(os.path.join(IMG, 'photos.json')) else {}
 os.makedirs(OUT, exist_ok=True)
 index = []
@@ -88,6 +90,9 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
             if t == 'order':
                 item['items'] = [x.strip() for x in q.get('items', '').split(';') if x.strip()]
                 if len(item['items']) < 3: errors.append(f'{name}: order question {i+1} needs 3+ items')
+            elif t == 'gen':
+                item['gen'] = q.get('gen', '').strip()
+                if item['gen'] not in GENS: errors.append(f'{name}: question {i+1} uses unknown generator "{item["gen"]}"')
             elif t == 'explain':
                 item['model'] = q.get('model', '')
                 if not item['model']: errors.append(f'{name}: explain question {i+1} has no model answer')
@@ -97,7 +102,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
                 item['accept'] = [x.strip() for x in q.get('also', '').split(';') if x.strip()]
                 item['choices'] = [x.strip() for x in q.get('choices', '').split(';') if x.strip()]
             why = q.get('why', '')
-            if not why and t != 'explain':
+            if not why and t not in ('explain', 'gen'):
                 src = explain_from(sections, item.get('a', '') or ' '.join(item.get('items', [])))
                 if src: item['from'] = {'section': src[0], 'text': src[1]}
             item['why'] = why

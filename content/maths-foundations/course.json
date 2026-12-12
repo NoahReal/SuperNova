@@ -1,0 +1,18 @@
+{
+ "id": "maths-foundations",
+ "title": "Maths Foundations",
+ "promise": "Work confidently with whole numbers, negatives, fractions, decimals, percents, ratios, equations and shapes, with unlimited practice and step-by-step solutions.",
+ "accent": "#3d6b8c",
+ "order": 4,
+ "timeline": false,
+ "units": [
+  {"id": "whole", "title": "Whole numbers", "question": "How do place value and the four operations really work?", "level": "basic"},
+  {"id": "signed", "title": "Negatives, order and powers", "question": "How do negative numbers, exponents and the order of operations behave?", "level": "basic"},
+  {"id": "factors", "title": "Factors and primes", "question": "How do numbers break into building blocks?", "level": "basic"},
+  {"id": "fractions", "title": "Fractions", "question": "What is a fraction, and how do you calculate with them?", "level": "moderate"},
+  {"id": "percents", "title": "Decimals and percents", "question": "How do decimals and percents connect to fractions, and to money?", "level": "moderate"},
+  {"id": "ratios", "title": "Ratios and rates", "question": "How do you compare quantities and scale them?", "level": "moderate"},
+  {"id": "algebra", "title": "Expressions and equations", "question": "How do you find an unknown number?", "level": "advanced"},
+  {"id": "geometry", "title": "Shapes, measurement and data", "question": "How do you measure angles, areas, volumes and data?", "level": "advanced"}
+ ]
+}

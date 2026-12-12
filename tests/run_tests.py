@@ -193,9 +193,18 @@ async def main():
         await pg.goto(base + f'#/c/history/{hist["lessons"][0]["id"]}'); await pg.wait_for_timeout(400)
         check(await pg.locator('.audiobar').count() == 1, 'lessons can be listened to')
 
+        # 6c. maths: every generator accepts its own answer; a maths lesson gives practice problems with worked steps
+        bad = await pg.evaluate("import('./js/maths.js').then(m => { let b = []; for (const [k, f] of Object.entries(m.GEN)) for (let i = 0; i < 50; i++) { const p = f(); if (!p.check(p.a) || !p.steps.length) b.push(k); } return [...new Set(b)]; })")
+        check(not bad, 'maths generators: every problem accepts its own answer and has steps' + (': ' + ', '.join(bad) if bad else ''))
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['maths-foundations'];localStorage.setItem('supernova-v2',JSON.stringify(s))")
+        await pg.goto(base + '#/c/maths-foundations/place'); await pg.reload(); await pg.wait_for_timeout(500)
+        await pg.click('text=Give me a problem'); await pg.wait_for_timeout(100)
+        await pg.click('#practice >> text=Show me how'); await pg.wait_for_timeout(100)
+        check(await pg.locator('#practice ol.steps li').count() >= 2 and await pg.locator('.mathviz').count() >= 1, 'maths lessons have a diagram and practice problems with step-by-step solutions')
+
         # 7. phone width: no sideways scrolling on the main screens
         await pg.set_viewport_size({'width': 390, 'height': 844}); over = []
-        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library']:
+        for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library', '#/c/maths-foundations/pythag']:
             await pg.goto(base + h); await pg.wait_for_timeout(150)
             if await pg.evaluate('document.documentElement.scrollWidth > innerWidth + 1'): over.append(h)
         check(not over, 'no sideways scrolling on a phone' + (': ' + ', '.join(over) if over else ''))

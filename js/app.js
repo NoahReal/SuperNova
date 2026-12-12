@@ -2,6 +2,7 @@
 import { S, save, today, logToday, schedule, match, getIndex, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate } from './core.js';
 import { audioBar } from './audio.js';
+import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, coverArt, nova } from './visuals.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
@@ -295,7 +296,7 @@ async function levelFinal(cid, lv) {
 function profileHTML(names) {
   const P = S.prof, rows = (o, f, min) => Object.entries(o).filter(([, v]) => v.n >= min).map(([k, v]) => ({ k, label: f(k), r: rate(v), n: v.n }));
   const units = rows(P.unit, k => names(k), 5).sort((a, b) => b.r - a.r);
-  const TYPES = { short: 'Short answers', recall: 'Longer recall', order: 'Putting things in order', explain: 'Explaining in your own words' };
+  const TYPES = { gen: 'Maths problems', short: 'Short answers', recall: 'Longer recall', order: 'Putting things in order', explain: 'Explaining in your own words' };
   const types = rows(P.type, k => TYPES[k] || k, 3).sort((a, b) => b.r - a.r);
   const hours = rows(P.hour, k => `${k}:00`, 10).sort((a, b) => b.r - a.r);
   const avg = P.ms.n ? Math.round(P.ms.sum / P.ms.n / 1000) : null, r30 = rate(P.r30);
@@ -310,9 +311,9 @@ function profileHTML(names) {
 
 // ---------- the five-year path ----------
 const PATH = [
-  { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-countries-capitals', 'basic'], ['math-science', 'basic'], ['micro-macroeconomics', 'basic'], ['canadian-history-government-geog', 'basic'], ['everyday-chemistry-physics', 'basic'], ['football-soccer', 'basic']] },
-  { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['micro-macroeconomics', 'moderate'], ['computer-science-fundamentals', 'basic'], ['number-theory-algebra-geometry-c', 'basic']] },
-  { y: 3, name: 'Depth', goal: 'Names, dates, debates and comparisons', items: [['empires', 'moderate'], ['religions', 'moderate'], ['philosophy', 'moderate'], ['molecular-biology-genetics-immun', 'basic'], ['probability-statistics-decision', 'basic'], ['english-mastery-advanced-vocabul', 'basic'], ['world-literature-classics', 'basic']] },
+  { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-countries-capitals', 'basic'], ['maths-foundations', 'basic'], ['micro-macroeconomics', 'basic'], ['canadian-history-government-geog', 'basic'], ['everyday-chemistry-physics', 'basic'], ['football-soccer', 'basic']] },
+  { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['micro-macroeconomics', 'moderate'], ['computer-science-fundamentals', 'basic'], ['maths-foundations', 'moderate']] },
+  { y: 3, name: 'Depth', goal: 'Names, dates, debates and comparisons', items: [['empires', 'moderate'], ['religions', 'moderate'], ['philosophy', 'moderate'], ['molecular-biology-genetics-immun', 'basic'], ['maths-foundations', 'advanced'], ['probability-statistics-decision', 'basic'], ['english-mastery-advanced-vocabul', 'basic'], ['world-literature-classics', 'basic']] },
   { y: 4, name: 'Mastery', goal: 'Thinking like an expert', items: [['history', 'advanced'], ['empires', 'advanced'], ['religions', 'advanced'], ['philosophy', 'advanced'], ['micro-macroeconomics', 'advanced'], ['calculus-linear-algebra-concepts', 'basic'], ['psychology-cognitive-science', 'basic']] },
   { y: 5, name: 'Synthesis', goal: 'Connecting everything', items: [['calculus-linear-algebra-concepts', 'moderate'], ['astronomy-astrophysics-cosmology', 'basic'], ['political-ideologies-systems-of', 'basic'], ['art-history-music', 'basic'], ['military-history-strategy', 'basic'], ['debate-rhetoric', 'basic']] },
 ];
@@ -420,7 +421,7 @@ async function lessonView(cid, lid) {
   const vis = k => l.visuals.filter(v => v.kind === k);
   const sec = (s, i) => `<section class="lsec"><h2>${esc(s.h)}</h2>${s.p.map(p => `<p>${esc(p)}</p>`).join('')}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
@@ -429,6 +430,7 @@ async function lessonView(cid, lid) {
   ${vis('links').length ? links(c, l) : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}
   ${l.reference || l.drills.length || brc ? `<aside class="more"><h3>Go further</h3>${l.reference ? `<a href="#/ref/religions/${l.reference}">Read the full ${esc(l.reference.charAt(0).toUpperCase() + l.reference.slice(1))} page</a>` : ''}${l.drills.map(d => `<a href="#/drill/${d}">Practise a list in order: ${esc(d)}</a>`).join('')}${brc ? `<a href="#/c/${br[0]}/${br[1]}">Also in ${esc(brc.title)}: ${esc((brc.lessons.find(x => x.id === br[1]) || {}).title || '')}</a>` : ''}</aside>` : ''}
+  ${l.questions.some(q => q.type === 'gen') ? `<section class="practice" id="practice"><h2>Practice</h2><p class="muted">Unlimited problems of this kind, each one new. Practice does not affect your reviews.</p><button class="btn ghost" onclick="SN.practice()">Give me a problem</button></section>` : ''}
   <section id="check" class="check"></section></article>`, 'narrow');
   renderCheck();
 }
@@ -473,14 +475,22 @@ function lDone(ok) { const i = L.order[L.pos]; L.ok[i] = ok; if (!L.retry) L.fir
 
 // ---------- one question (shared by lessons and reviews) ----------
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-function fresh(q) { return { t0: Date.now(), q, typed: '', state: 'ask', verdict: null, hinted: false, picked: [], sh: q.type === 'order' ? shuffle(q.items.map((_, i) => i)) : null, choices: null, fb: '' }; }
+function fresh(q) { return { t0: Date.now(), g: q.type === 'gen' && GEN[q.gen] ? GEN[q.gen]() : null, q, typed: '', state: 'ask', verdict: null, hinted: false, picked: [], sh: q.type === 'order' ? shuffle(q.items.map((_, i) => i)) : null, choices: null, fb: '' }; }
 function focusInput() { setTimeout(() => { const i = document.querySelector('.qbox textarea, .qbox input'); if (i) i.focus(); }, 40); }
 function explanation(q) {
   if (q.why) return `<p>${esc(q.why)}</p>`;
   if (q.from) return `<p class="from"><span class="muted">From the lesson, ${esc(q.from.section)}:</span> ${esc(q.from.text)}</p>`;
   return '';
 }
+function genView(q, st, who) {
+  const g = st.g, steps = `<ol class="steps">${g.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
+  let fb = '';
+  if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? 'Right.' : 'Not quite.'}</b> ${st.verdict ? '' : `The answer: <b>${esc(g.a)}</b>`}</p>${st.verdict ? `<details><summary>See the steps</summary>${steps}</details>` : `<p class="muted">How to get there:</p>${steps}`}<div class="actions"><button class="btn" onclick="SN.next('${who}')">Next</button></div></div>`;
+  return `<div class="qbox gen"><p class="eyebrow">${esc(q.q)}</p><p class="q mathq">${esc(g.q)}</p><input autocomplete="off" inputmode="text" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="Your answer" value="${esc(st.typed)}" onkeydown="if(event.key==='Enter')SN.submit('${who}')">
+    ${st.state === 'ask' ? `<div class="actions"><button class="btn" onclick="SN.submit('${who}')">Check</button><button class="linkbtn" onclick="SN.dunno('${who}')">Show me how</button></div><p class="muted small">Fractions like 3/4, mixed numbers like 1 1/2, decimals and percents all work.</p>` : ''}${fb}</div>`;
+}
 function qView(q, st, who) {
+  if (q.type === 'gen' && st.g) return genView(q, st, who);
   const answer = q.type === 'explain' ? q.model : q.type === 'order' ? q.items.join(' → ') : q.a;
   let body = '';
   if (q.type === 'order') {
@@ -499,12 +509,16 @@ function qView(q, st, who) {
   if (st.state === 'wait') fb = `<div class="fb"><p class="muted">Checking with the tutor…</p></div>`;
   return `<div class="qbox"><p class="q">${esc(q.q)}</p>${body}${fb}</div>`;
 }
-const CUR = who => who === 'L' ? L.cur : who === 'T' ? TS.cur : RV.cur;
-const rerenderQ = who => who === 'L' ? renderCheck() : who === 'T' ? renderTest() : renderReview();
+let PR = null;
+SN.practice = () => { const gq = L.l.questions.filter(q => q.type === 'gen'); PR = PR && PR.lid === L.lid ? PR : { lid: L.lid, n: 0, right: 0 }; PR.cur = fresh(gq[PR.n % gq.length]); renderPractice(); };
+function renderPractice() { const el = document.getElementById('practice'); if (!el) return; el.innerHTML = `<h2>Practice</h2><p class="muted">${PR.right} of ${PR.n} right so far</p>${qView(PR.cur.q, PR.cur, 'P')}`; focusInput(); }
+const CUR = who => who === 'P' ? PR.cur : who === 'L' ? L.cur : who === 'T' ? TS.cur : RV.cur;
+const rerenderQ = who => who === 'P' ? renderPractice() : who === 'L' ? renderCheck() : who === 'T' ? renderTest() : renderReview();
 const lessonOf = who => who === 'L' ? L.l : who === 'T' ? TS.items[TS.i].lesson : RV.list[RV.i].lesson;
 SN.submit = async who => {
   const st = CUR(who), q = st.q, el = document.querySelector('.qbox textarea, .qbox input');
   st.typed = el ? el.value.trim() : '';
+  if (q.type === 'gen' && st.g) { if (!st.typed) return alert('Type an answer, or choose "Show me how".'); return finishQ(who, !!st.g.check(st.typed)); }
   if (q.type === 'explain' && st.typed.split(/\s+/).filter(Boolean).length < 8) return alert('Write at least a couple of sentences.');
   if (!st.typed) return alert('Type an answer, or choose "I don\'t know".');
   if (q.type === 'short') { const m = match(st.typed, [q.a, ...(q.accept || [])]); if (m !== -1) return finishQ(who, m === 1); }
@@ -518,9 +532,10 @@ SN.self = (who, y) => finishQ(who, y);
 SN.ord = (who, k) => { const st = CUR(who); st.picked.push(k); if (st.picked.length === st.q.items.length) finishQ(who, st.picked.every((v, i) => v === i)); else rerenderQ(who); };
 SN.ordReset = who => { CUR(who).picked = []; rerenderQ(who); };
 function finishQ(who, ok) { const st = CUR(who); st.state = 'done'; st.verdict = ok;
+  if (who === 'P') { PR.n++; if (ok) PR.right++; return renderPractice(); }
   try { const l = lessonOf(who), it = who === 'R' ? RV.list[RV.i] : null, cid = who === 'L' ? L.cid : who === 'T' ? TS.c.id : it.cid, prev = it && S.q[it.key];
     record({ cid, unit: l.unit, type: st.q.type, ok, ms: Date.now() - st.t0, gapDays: prev && prev.last ? (Date.now() - prev.last) / 864e5 : 0, lessonId: l.id }); } catch (e) {} if (who === 'L') lDone(ok); else if (who === 'T') tsDone(ok); else rvDone(ok); rerenderQ(who); }
-SN.next = who => who === 'L' ? lNext() : who === 'T' ? tsNext() : rvNext();
+SN.next = who => who === 'P' ? SN.practice() : who === 'L' ? lNext() : who === 'T' ? tsNext() : rvNext();
 
 // ---------- Review ----------
 let RV = null;
