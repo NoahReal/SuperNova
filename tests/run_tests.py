@@ -214,6 +214,28 @@ async def main():
         await pg.goto(base + '#/credits'); await pg.wait_for_timeout(600)
         check(await pg.locator('.credits tr').count() > 100, 'the photo credits page lists every photo')
 
+        # 6e. sync across devices, against a stand-in Supabase server
+        sent = {}
+        remote = {'v': 2, 'mod': 1, 'enrolled': ['history'], 'lessons': {'history/agri': {'passed': 1000}}, 'q': {'history/agri/0': {'s': 5, 'd': 5, 'last': 2000, 'due': 9e12, 'reps': 3}}, 'time': {'2026-01-01': 600}, 'settings': {'theme': 'auto'}}
+        async def fake(route):
+            u, m = route.request.url, route.request.method
+            if '/auth/v1/otp' in u: return await route.fulfill(json={})
+            if '/auth/v1/verify' in u: return await route.fulfill(json={'access_token': 'A', 'refresh_token': 'R', 'expires_in': 3600, 'user': {'id': 'u1', 'email': 'n@example.com'}})
+            if '/rest/v1/progress' in u and m == 'GET': return await route.fulfill(json=[{'state': remote}])
+            if '/rest/v1/progress' in u and m == 'POST': sent['body'] = json.loads(route.request.post_data); return await route.fulfill(status=201, body='')
+            await route.fulfill(status=404, body='')
+        await pg.route('https://demo.supabase.co/**', fake)
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.settings.tutorKey='sk-secret';s.lessons['history/writing']={passed:5};localStorage.setItem('supernova-v2',JSON.stringify(s));localStorage.removeItem('supernova-sync')")
+        await pg.goto(base + '#/settings'); await pg.reload(); await pg.wait_for_timeout(400)
+        await pg.fill('#su', 'https://demo.supabase.co'); await pg.fill('#sk', 'anon'); await pg.click('#sync >> text=Save')
+        await pg.fill('#se', 'n@example.com'); await pg.click('text=Email me a code'); await pg.wait_for_timeout(300)
+        await pg.fill('#sc', '123456'); await pg.click('#sync >> text=Sign in'); await pg.wait_for_timeout(800)
+        st = await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2'))")
+        body = sent.get('body', {}).get('state', {})
+        check('history/agri' in st['lessons'] and 'history/writing' in st['lessons'] and st['q'].get('history/agri/0'), 'sync: signing in merges this device with the saved progress')
+        check('history/writing' in body.get('lessons', {}) and 'tutorKey' not in json.dumps(body) and await pg.locator('#sync >> text=Signed in as').count() == 1, 'sync: merged progress is uploaded, without the tutor key')
+        await pg.evaluate("localStorage.removeItem('supernova-sync')")
+
         # 7. phone width: no sideways scrolling on the main screens
         await pg.set_viewport_size({'width': 390, 'height': 844}); over = []
         for h in ['#/', f'#/c/{cid}', f'#/c/{cid}/{lid}', '#/courses', '#/settings', '#/ref/religions/christianity', '#/path', '#/progress', '#/setup', '#/library', '#/c/maths-foundations/pythag', '#/credits', '#/c/history', '#/c/history/rwanda']:

@@ -10,7 +10,7 @@ function load() {
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 2) return { ...blank(), ...s }; } catch (e) {}
   return blank();
 }
-export function save() { try { const j = JSON.stringify(S); localStorage.setItem(KEY, j); autoBackup(j); } catch (e) {} }
+export function save(touch = true) { try { if (touch) S.mod = Date.now(); const j = JSON.stringify(S); localStorage.setItem(KEY, j); autoBackup(j); } catch (e) {} try { dispatchEvent(new Event('sn-saved')); } catch (e) {} }
 // Automatic backups: one snapshot per day, the last 7 days kept, so a bad day can always be undone.
 const BKEY = 'supernova-backups';
 function autoBackup(j) {
@@ -22,7 +22,7 @@ function autoBackup(j) {
 export function backups() { try { const b = JSON.parse(localStorage.getItem(BKEY) || '{}'); return Object.keys(b).sort().reverse().map(d => ({ d, t: b[d].t })); } catch (e) { return []; } }
 export function restoreBackup(d) { const b = JSON.parse(localStorage.getItem(BKEY) || '{}'); if (!b[d]) return false; replaceState(JSON.parse(b[d].s)); return true; }
 export function resetAll() { S = blank(); save(); }
-export function replaceState(obj) { S = { ...blank(), ...obj }; save(); }
+export function replaceState(obj) { S = { ...blank(), ...obj }; save(false); }
 export const today = () => new Date().toLocaleDateString('en-CA');
 export function logToday(k, n = 1) { const d = today(); S.log[d] = S.log[d] || {}; S.log[d][k] = (S.log[d][k] || 0) + n; }
 

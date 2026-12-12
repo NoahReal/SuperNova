@@ -2,6 +2,7 @@
 import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
 import { audioBar } from './audio.js';
+import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, coverArt, nova } from './visuals.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
@@ -596,6 +597,7 @@ function settings() {
   <section class="set"><h2>Your progress</h2><p>${lessonsDone} lessons passed, ${revs} reviews answered, ${Object.keys(S.log).length} days studied.</p>
    <p class="muted">Supernova also keeps an automatic backup of each of the last 7 days in this browser.${backups().length ? ` Restore one: ${backups().map(b => `<button class="linkbtn" onclick="SN.restoreAuto('${b.d}')">${b.d}</button>`).join('')}` : ''}</p>
    <div class="actions"><button class="btn ghost" onclick="SN.export()">Download a backup</button><label class="btn ghost">Restore a backup<input type="file" accept=".json" hidden onchange="SN.import(this.files[0])"></label></div></section>
+  ${syncSection()}
   <section class="set"><h2>Courses</h2><p><a href="#/courses">Choose your courses</a> (up to three).</p></section>
   <section class="set"><h2>AI tutor</h2><p class="muted">The tutor grades your written answers and explains sections differently. Inside Claude it needs nothing. Anywhere else, paste an Anthropic API key: it stays in this browser and is sent only to Anthropic.</p>
    <input id="tk" type="password" placeholder="${S.settings.tutorKey ? 'Key saved. Paste a new one to replace it.' : 'sk-ant-…'}"><select id="tm"><option value="claude-haiku-5-5">Fast (Haiku)</option><option value="claude-sonnet-5-5" ${S.settings.tutorModel === 'claude-sonnet-5-5' ? 'selected' : ''}>Thorough (Sonnet)</option></select>
@@ -607,6 +609,24 @@ function settings() {
   <section class="set"><h2>Appearance</h2><select onchange="SN.theme(this.value)">${['auto', 'light', 'dark'].map(t => `<option value="${t}" ${S.settings.theme === t ? 'selected' : ''}>${t === 'auto' ? 'Match my device' : t === 'light' ? 'Light' : 'Dark'}</option>`).join('')}</select></section>
   <section class="set"><h2>Start over</h2><p class="muted">Deletes all progress in this browser. Download a backup first if you might want it.</p><button class="btn ghost" onclick="SN.reset()">Delete all progress</button></section>`);
 }
+function syncSection() {
+  const s = syncInfo(), when = s.last ? new Date(s.last).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'not yet';
+  const err = s.error ? `<p class="muted">Last problem: ${esc(s.error)}</p>` : '';
+  if (!s.configured) return `<section class="set" id="sync"><h2>Sync across devices</h2><p class="muted">Sign in on your phone and laptop and your progress follows you. Sync needs a free Supabase project; the steps are in docs/SYNC.md. Paste its project URL and anon key here, or put them in js/config.js so every device has them.</p>
+   <input id="su" placeholder="https://your-project.supabase.co"><input id="sk" placeholder="anon public key"><div class="actions"><button class="btn" onclick="SN.syncSetup()">Save</button></div>${err}</section>`;
+  if (!s.signedIn) return `<section class="set" id="sync"><h2>Sync across devices</h2>${s.pending ? `<p>We sent a 6-digit code to <b>${esc(s.pending)}</b>.</p><input id="sc" inputmode="numeric" autocomplete="one-time-code" placeholder="6-digit code"><div class="actions"><button class="btn" onclick="SN.syncVerify()">Sign in</button><button class="btn ghost" onclick="SN.syncSend('${esc(s.pending)}')">Send a new code</button></div>`
+   : `<p class="muted">Sign in with your email. You get a 6-digit code, no password. Your progress on this device is kept and combined with what is already saved.</p><input id="se" type="email" autocomplete="email" placeholder="you@example.com"><div class="actions"><button class="btn" onclick="SN.syncSend()">Email me a code</button></div>`}${err}</section>`;
+  return `<section class="set" id="sync"><h2>Sync across devices</h2><p>Signed in as <b>${esc(s.email)}</b>. Last synced: ${esc(when)}.</p><p class="muted">Progress syncs a few seconds after each change. Your tutor key stays on this device.</p>${err}
+   <div class="actions"><button class="btn ghost" onclick="SN.syncNow()">Sync now</button><button class="btn ghost" onclick="SN.syncOut()">Sign out</button></div></section>`;
+}
+const reSync = () => { const el = document.getElementById('sync'); if (el) el.outerHTML = syncSection(); };
+SN.syncSetup = () => { const u = document.getElementById('su').value, k = document.getElementById('sk').value; if (!/^https:\/\//.test(u.trim()) || !k.trim()) return alert('Paste the project URL (starting with https://) and the anon key.'); configure(u, k); reSync(); };
+SN.syncSend = async email => { email = email || document.getElementById('se').value.trim(); if (!/.+@.+\..+/.test(email)) return alert('Enter your email address.');
+  try { await sendCode(email); } catch (e) { alert('Could not send the code: ' + e.message); } reSync(); };
+SN.syncVerify = async () => { const s = syncInfo(), code = document.getElementById('sc').value; try { await verifyCode(s.pending, code); } catch (e) { alert('That code did not work: ' + e.message); } reSync(); };
+SN.syncNow = async () => { await syncNow(); reSync(); };
+SN.syncOut = () => { if (confirm('Sign out on this device? Your progress stays here.')) { signOut(); reSync(); } };
+addEventListener('sn-synced', () => { if (!/^#\/(day|session|review|unit|final|place|lfinal|c\/[^/]+\/)/.test(location.hash)) route(); });
 SN.export = () => { const b = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `supernova-backup-${today()}.json`; a.click(); };
 SN.import = f => f && f.text().then(t => { try { const o = JSON.parse(t); if (o.v !== 2) throw 0; replaceState(o); alert('Backup restored.'); location.hash = '#/'; } catch (e) { alert('That file is not a Supernova backup.'); } });
 SN.restoreAuto = d => { if (confirm(`Go back to your progress as it was on ${d}? Anything since then is replaced.`) && restoreBackup(d)) { alert('Restored.'); location.hash = '#/'; } };
