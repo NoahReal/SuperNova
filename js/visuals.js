@@ -129,6 +129,11 @@ export function nova(size = 220) {
 export function flagsGrid(arg) {
   const items = String(arg || '').split(';').map(s => s.split('=')).filter(x => /^[a-z]{2}$/.test((x[0] || '').trim()));
   if (!items.length) return '';
-  return `<figure class="flags">${items.map(([cc, n]) => `<div class="flag"><img src="img/flags/${cc.trim()}.svg" alt="Flag of ${esc(n || cc)}" loading="lazy" width="120" height="90"><span>${esc(n || cc)}</span></div>`).join('')}<figcaption>Flags: ${items.length === 1 ? '' : 'each with its country'}</figcaption></figure>`;
+  return `<figure class="flags">${items.map(([cc, n]) => `<div class="flag"><img data-flag="${cc.trim()}" alt="Flag of ${esc(n || cc)}" loading="lazy" width="120" height="90"><span>${esc(n || cc)}</span></div>`).join('')}<figcaption>Flags: ${items.length === 1 ? '' : 'each with its country'}</figcaption></figure>`;
 }
-export const flagImg = cc => `<img class="qflag" src="img/flags/${esc(cc)}.svg" alt="A national flag" width="240" height="180">`;
+export const flagImg = cc => `<img class="qflag" data-flag="${esc(cc)}" alt="A national flag" width="240" height="180">`;
+// All flags live in one file (data/flags.json), loaded the first time a flag is on screen.
+let FLAGS = null;
+const fillFlags = () => { const imgs = document.querySelectorAll('img[data-flag]:not([src])'); if (!imgs.length) return;
+  (FLAGS = FLAGS || fetch('data/flags.json').then(r => r.json())).then(f => imgs.forEach(i => { const s = f[i.dataset.flag]; if (s) i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s); })).catch(() => {}); };
+if (typeof document !== 'undefined') new MutationObserver(fillFlags).observe(document.documentElement, { childList: true, subtree: true });

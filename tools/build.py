@@ -47,6 +47,7 @@ def explain_from(sections, answer):
             if sc > score: best, score = (s['h'], p), sc
     return best
 
+FLAGS = json.load(open(os.path.join(ROOT, 'data', 'flags.json'))) if os.path.exists(os.path.join(ROOT, 'data', 'flags.json')) else {}
 covers = json.load(open(os.path.join(IMG, 'covers.json'))) if os.path.exists(os.path.join(IMG, 'covers.json')) else {}
 # generators the maths engine knows (js/maths.js); a lesson may only use these
 GENS = set(re.findall(r"^\s*'([a-z0-9-]+)': *\(", open(os.path.join(ROOT, 'js', 'maths.js')).read(), re.M)) if os.path.exists(os.path.join(ROOT, 'js', 'maths.js')) else set()
@@ -103,7 +104,7 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
                 item['choices'] = [x.strip() for x in q.get('choices', '').split(';') if x.strip()]
             for k in ('flag', 'map'):                       # a flag image or a highlighted map shown with the question
                 if q.get(k): item[k] = q[k].strip()
-            if item.get('flag') and not os.path.exists(os.path.join(IMG, 'flags', item['flag'] + '.svg')): errors.append(f'{name}: no flag image for "{item["flag"]}"')
+            if item.get('flag') and item['flag'] not in FLAGS: errors.append(f'{name}: no flag image for "{item["flag"]}"')
             why = q.get('why', '')
             if not why and t not in ('explain', 'gen'):
                 src = explain_from(sections, item.get('a', '') or ' '.join(item.get('items', [])))
