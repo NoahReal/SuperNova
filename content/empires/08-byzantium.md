@@ -3,7 +3,7 @@ id: byzantium
 title: The Byzantine Empire
 when: 330 | 330-1453
 unit: medieval
-visuals: photo:Hagia Sophia | map:Turkey (Türkiye) ; Greece ; Bulgaria | links
+visuals: photo:Walls of Constantinople | map:Turkey (Türkiye) ; Greece ; Bulgaria | links
 builds_on: rome
 bridge: history/byzantium
 ---

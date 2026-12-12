@@ -4,7 +4,7 @@ title: Fallacies
 when: -350 | Ancient to today
 unit: clear
 builds_on: arg
-visuals: photo:Fallacy | links
+visuals: photo:Straw man | links
 ---
 
 ## Why it matters

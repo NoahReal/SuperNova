@@ -4,7 +4,7 @@ title: Fall of Rome & the Middle Ages
 when: 476 | 410-800
 unit: faith
 builds_on: rome, relig
-visuals: photo:Fallacy | links
+visuals: photo:Colosseum | links
 ---
 
 ## Why it matters

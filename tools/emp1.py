@@ -48,7 +48,7 @@ L('maurya', 'The Maurya and Gupta empires of India', '-322 | 322 BC-AD 550', 'an
    dict(q='Why did Buddhism spread beyond India?', a='Ashoka sent missionaries to Sri Lanka and other lands', t='recall', ch=['The Guptas made it compulsory', 'Alexander carried it west'], also=['Ashoka sent missionaries', 'missionaries'], why='Royal support and missions, including to Sri Lanka, carried Buddhism along trade routes across Asia.')],
   mp=['India', 'Pakistan', 'Bangladesh', 'Nepal'], pre='what')
 
-L('qinhan', 'Qin and Han China', '-221 | 221 BC-AD 220', 'ancient', 'Terracotta Army',
+L('qinhan', 'Qin and Han China', '-221 | 221 BC-AD 220', 'ancient', 'Great Wall of China',
   "The Qin and Han created the idea of a single China ruled by one emperor, which has survived in some form for over 2,000 years. The Han were as large and as powerful as Rome at the same time.",
   "In 221 BC the state of Qin conquered its rivals and its king became Qin Shi Huang, the first emperor. His dynasty lasted only 15 years, but the Han dynasty (206 BC-AD 220) that followed kept and softened his system.",
   "Qin Shi Huang standardised writing, coins, weights, measures and even cart axle widths, and joined walls into an early Great Wall. He ruled by Legalism: harsh laws, collective punishment and burning of books that challenged the state. The Han kept the centralised state but made Confucianism its official ideology, training officials in the classics.",

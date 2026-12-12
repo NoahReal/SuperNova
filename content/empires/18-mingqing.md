@@ -3,7 +3,7 @@ id: mingqing
 title: Ming and Qing China
 when: 1368 | 1368-1912
 unit: gunpowder
-visuals: photo:Forbidden City | map:China ; Mongolia ; Taiwan | links
+visuals: photo:Temple of Heaven | map:China ; Mongolia ; Taiwan | links
 builds_on: mongols
 ---
 

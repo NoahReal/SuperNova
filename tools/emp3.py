@@ -1,6 +1,6 @@
 from emp_lib import L
 
-L('ottoman', 'The Ottoman Empire', '1299 | 1299-1922', 'gunpowder', 'Topkapı Palace',
+L('ottoman', 'The Ottoman Empire', '1299 | 1299-1922', 'gunpowder', 'Süleymaniye Mosque',
   "The Ottomans ruled southeastern Europe, the Middle East and North Africa for over 600 years. The borders and conflicts of the modern Middle East and the Balkans come directly from its rise and fall.",
   "The Ottoman state began around 1299 as a small Turkish principality in Anatolia founded by Osman I. It took Constantinople in 1453, Egypt and the holy cities of Mecca and Medina in 1517, and reached its peak under Suleiman the Magnificent (1520-1566).",
   "The Ottomans were a gunpowder empire, using cannon and musket-armed infantry, the Janissaries. Many Janissaries and officials came from the devshirme, a levy of Christian boys trained as loyal servants of the sultan. Religious communities called millets ran their own courts, schools and charity under their leaders.",
@@ -36,7 +36,7 @@ L('mughal', 'The Mughal Empire', '1526 | 1526-1857', 'gunpowder', 'Taj Mahal',
    dict(q='Why did the Mughal Empire weaken after 1707?', a='Costly wars and harsher religious policy under Aurangzeb, then breakaway provinces and invasions', t='recall', ch=['The British conquered it in 1707', 'A plague killed most of the army'], also=['Aurangzeb\'s wars'], why='Aurangzeb\'s wars drained the treasury; after him governors and the Marathas broke free.')],
   mp=['India', 'Pakistan', 'Bangladesh', 'Afghanistan'], pre='safavid')
 
-L('mingqing', 'Ming and Qing China', '1368 | 1368-1912', 'gunpowder', 'Forbidden City',
+L('mingqing', 'Ming and Qing China', '1368 | 1368-1912', 'gunpowder', 'Temple of Heaven',
   "Ming and Qing China was the world's largest economy for most of this period. Its choice to turn away from the sea, and its later humiliation by Western powers, shaped China's view of the world today.",
   "The Ming dynasty (1368-1644) drove out the Mongols and rebuilt Chinese rule. The Manchus from the northeast conquered China and founded the Qing dynasty (1644-1912), the last imperial dynasty.",
   "The Ming built the Great Wall in the brick form seen today and the Forbidden City in Beijing. Between 1405 and 1433 Admiral Zheng He led huge treasure fleets to Southeast Asia, India, Arabia and East Africa, then the voyages stopped and later sea trade was restricted. Foreign states were expected to send tribute and acknowledge the emperor.",
@@ -60,7 +60,7 @@ L('russia', 'The Russian Empire', '1547 | 1547-1917', 'gunpowder', 'Moscow Kreml
    dict(q='When did Alexander II free the serfs?', a='1861', ch=['1917', '1721'], why='After defeat in the Crimean War exposed Russia\'s backwardness, Alexander II emancipated the serfs in 1861.')],
   mp=['Russia', 'Ukraine', 'Kazakhstan', 'Belarus'], pre='mongols', bridge='history/russrev')
 
-L('aztecinca', 'The Aztec and Inca empires', '1428 | 1428-1572', 'gunpowder', 'Machu Picchu',
+L('aztecinca', 'The Aztec and Inca empires', '1428 | 1428-1572', 'gunpowder', 'Tenochtitlan',
   "The Americas had great empires of their own, built entirely separately from Eurasia. Their sudden fall to small Spanish forces is one of the most important events in world history.",
   "The Aztec Empire, a triple alliance led by Tenochtitlan, dominated central Mexico from 1428. The Inca Empire, Tawantinsuyu, stretched about 4,000 km along the Andes from Ecuador to Chile under rulers like Pachacuti (from 1438).",
   "The Aztecs ruled through tribute: conquered city-states kept their rulers but sent food, cloth, feathers and war captives, many of whom were sacrificed. Tenochtitlan, built on a lake, had perhaps 200,000 people. The Inca ruled more directly, with roads of some 40,000 km, relay runners, storehouses, and labour service (mita) instead of money, recording data on knotted cords called quipu.",

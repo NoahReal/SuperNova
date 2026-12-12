@@ -3,7 +3,7 @@ id: soviet
 title: The Soviet empire and its collapse
 when: 1922 | 1922-1991
 unit: decol
-visuals: photo:Berlin Wall | map:Russia ; Ukraine ; Poland ; Germany ; Kazakhstan ; Lithuania | links
+visuals: photo:Iron Curtain | map:Russia ; Ukraine ; Poland ; Germany ; Kazakhstan ; Lithuania | links
 builds_on: russia
 bridge: history/cold
 ---

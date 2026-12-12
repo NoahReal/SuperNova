@@ -3,7 +3,7 @@ id: exchange
 title: The Columbian Exchange
 when: 1492 | from 1492
 unit: colonial
-visuals: photo:Columbian exchange | links
+visuals: photo:Florentine Codex | links
 builds_on: spainamericas
 ---
 

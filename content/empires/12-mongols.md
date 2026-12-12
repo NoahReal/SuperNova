@@ -3,7 +3,7 @@ id: mongols
 title: The Mongol Empire
 when: 1206 | 1206-1368
 unit: medieval
-visuals: photo:Mongol Empire | map:Mongolia ; China ; Kazakhstan ; Russia ; Iran ; Uzbekistan | links
+visuals: photo:Siege of Baghdad (1258) | map:Mongolia ; China ; Kazakhstan ; Russia ; Iran ; Uzbekistan | links
 builds_on: tangsong
 bridge: history/mongol
 ---

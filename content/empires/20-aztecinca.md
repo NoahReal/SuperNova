@@ -3,7 +3,7 @@ id: aztecinca
 title: The Aztec and Inca empires
 when: 1428 | 1428-1572
 unit: gunpowder
-visuals: photo:Machu Picchu | map:Mexico ; Peru ; Ecuador ; Bolivia ; Chile | links
+visuals: photo:Tenochtitlan | map:Mexico ; Peru ; Ecuador ; Bolivia ; Chile | links
 builds_on: what
 bridge: history/americas
 ---

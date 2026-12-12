@@ -60,7 +60,7 @@ L('suez', 'The Suez Crisis', '1956 | 1956', 'decol', 'Suez Canal',
    dict(q='Which Canadian won the Nobel Peace Prize for proposing a UN peacekeeping force at Suez?', a='Lester Pearson', also=['Lester B. Pearson', 'Pearson'], ch=['Pierre Trudeau', 'Louis St. Laurent'], why='Pearson\'s UN Emergency Force let Britain and France withdraw without fighting on.')],
   mp=['Egypt', 'Israel', 'United Kingdom', 'France'], pre='mandates')
 
-L('soviet', 'The Soviet empire and its collapse', '1922 | 1922-1991', 'decol', 'Berlin Wall',
+L('soviet', 'The Soviet empire and its collapse', '1922 | 1922-1991', 'decol', 'Iron Curtain',
   "The Soviet Union denied it was an empire, but it ruled many nations from Moscow and controlled Eastern Europe by force. Its collapse in 1991 created 15 new countries and is still being fought over, as in Ukraine.",
   "The Soviet Union, founded in 1922, kept most of the old Russian Empire's lands as 15 republics. After 1945 it also dominated Eastern Europe through communist governments in Poland, East Germany, Czechoslovakia, Hungary, Romania and Bulgaria, joined in the Warsaw Pact.",
   "The Soviets promoted local languages at times but kept real power in the Communist Party in Moscow, moved Russians into other republics, and deported whole peoples such as the Chechens and Crimean Tatars under Stalin. Uprisings in East Germany (1953), Hungary (1956) and Czechoslovakia (1968) were crushed by Soviet tanks.",

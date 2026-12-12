@@ -3,7 +3,7 @@ id: qinhan
 title: Qin and Han China
 when: -221 | 221 BC-AD 220
 unit: ancient
-visuals: photo:Terracotta Army | map:China | links
+visuals: photo:Great Wall of China | map:China | links
 builds_on: what
 bridge: history/asia
 ---

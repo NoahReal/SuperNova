@@ -1,6 +1,6 @@
 from emp_lib import L
 
-L('byzantium', 'The Byzantine Empire', '330 | 330-1453', 'medieval', 'Hagia Sophia',
+L('byzantium', 'The Byzantine Empire', '330 | 330-1453', 'medieval', 'Walls of Constantinople',
   "Byzantium was the Roman Empire that did not fall in 476. For a thousand years it guarded Europe's eastern gate, preserved Greek learning and shaped Orthodox Christianity and Russia.",
   "The Byzantine Empire was the eastern Roman Empire, ruled from Constantinople, which Constantine founded on the site of Byzantium in 330. Its people called themselves Romans. It lasted until the Ottomans took the city in 1453.",
   "Constantinople sat on the Bosphorus between Europe and Asia, behind the Theodosian Walls, the strongest city defences of the Middle Ages. The empire had a trained bureaucracy, a gold coin (the solidus) trusted from England to India, and an emperor seen as God's representative who also guided the Church.",
@@ -48,7 +48,7 @@ L('tangsong', 'Tang and Song China', '618 | 618-1279', 'medieval', 'Giant Wild G
    dict(q='Who conquered the Song in 1279?', a='Kublai Khan', also=['the Mongols', 'Kublai'], ch=['Genghis Khan', 'Timur'], why='Kublai Khan, grandson of Genghis, completed the Mongol conquest of China and founded the Yuan dynasty.')],
   mp=['China'], pre='qinhan', bridge='history/asia')
 
-L('mongols', 'The Mongol Empire', '1206 | 1206-1368', 'medieval', 'Mongol Empire',
+L('mongols', 'The Mongol Empire', '1206 | 1206-1368', 'medieval', 'Siege of Baghdad (1258)',
   "The Mongols built the largest connected land empire in history in about 50 years. They destroyed cities and killed millions, yet also linked Europe and Asia more closely than ever before.",
   "In 1206 Temujin united the Mongol tribes and took the title Genghis Khan. He and his successors conquered northern China, Central Asia, Persia, Russia and parts of Eastern Europe. At its height in the 1270s the empire covered about 24 million square kilometres.",
   "Mongol armies were made of mounted archers organised in units of ten, a hundred, a thousand and ten thousand, promoted by merit and loyalty rather than clan. They moved fast with spare horses, used feigned retreats and adopted Chinese and Persian siege engineers. Cities that resisted were often massacred, so many others surrendered.",
@@ -60,7 +60,7 @@ L('mongols', 'The Mongol Empire', '1206 | 1206-1368', 'medieval', 'Mongol Empire
    dict(q='Which of the four khanates ruled Russia?', a='The Golden Horde', also=['Golden Horde', 'Kipchak Khanate'], ch=['The Ilkhanate', 'The Yuan dynasty'], why='The Golden Horde collected tribute from Russian princes until 1480.')],
   mp=['Mongolia', 'China', 'Kazakhstan', 'Russia', 'Iran', 'Uzbekistan'], pre='tangsong', bridge='history/mongol')
 
-L('mali', 'Ghana, Mali and Songhai', '700 | c. 700-1591', 'medieval', 'Great Mosque of Djenné',
+L('mali', 'Ghana, Mali and Songhai', '700 | c. 700-1591', 'medieval', 'Sankore Madrasah',
   "West Africa's empires controlled much of the world's gold and made Timbuktu a famous centre of Islamic learning. Mansa Musa of Mali may have been one of the richest people who ever lived.",
   "Three empires rose in turn along the Niger River: Ghana (c. 700-1200), Mali (c. 1235-1600) and Songhai (c. 1460-1591). Each grew rich by controlling trade across the Sahara.",
   "Camel caravans carried gold, ivory and enslaved people north across the Sahara and brought back salt, cloth and copper. Rulers taxed this trade at every stage. Islam spread along the trade routes, and kings used Muslim scholars and Arabic writing to run their states, while many ordinary people kept older beliefs.",

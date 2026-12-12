@@ -3,7 +3,7 @@ id: ottoman
 title: The Ottoman Empire
 when: 1299 | 1299-1922
 unit: gunpowder
-visuals: photo:Topkapı Palace | map:Turkey (Türkiye) ; Greece ; Bulgaria ; Egypt ; Iraq ; Syria ; Saudi Arabia | links
+visuals: photo:Süleymaniye Mosque | map:Turkey (Türkiye) ; Greece ; Bulgaria ; Egypt ; Iraq ; Syria ; Saudi Arabia | links
 builds_on: byzantium
 bridge: history/ottoman
 ---

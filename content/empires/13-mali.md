@@ -3,7 +3,7 @@ id: mali
 title: Ghana, Mali and Songhai
 when: 700 | c. 700-1591
 unit: medieval
-visuals: photo:Great Mosque of Djenné | map:Mali ; Niger ; Mauritania ; Senegal ; Guinea | links
+visuals: photo:Sankore Madrasah | map:Mali ; Niger ; Mauritania ; Senegal ; Guinea | links
 builds_on: caliphates
 bridge: history/africa
 ---

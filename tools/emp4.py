@@ -36,7 +36,7 @@ L('spainamericas', 'Spain in the Americas', '1492 | 1492-1825', 'colonial', 'Cat
    dict(q='Who led independence armies in northern South America?', a='Simón Bolívar', also=['Bolivar', 'Bolívar'], ch=['Miguel Hidalgo', 'Hernán Cortés'], why='Bolívar freed Venezuela, Colombia, Ecuador, Peru and Bolivia, which is named after him.')],
   mp=['Mexico', 'Peru', 'Colombia', 'Argentina', 'Cuba', 'Venezuela'], pre='portugal')
 
-L('exchange', 'The Columbian Exchange', '1492 | from 1492', 'colonial', 'Columbian exchange',
+L('exchange', 'The Columbian Exchange', '1492 | from 1492', 'colonial', 'Florentine Codex',
   "When the two halves of the world met, plants, animals and diseases crossed the Atlantic. This exchange changed what everyone eats, killed most native Americans and fuelled population growth across the old world.",
   "The Columbian Exchange is the transfer of crops, animals, people and diseases between the Americas and Afro-Eurasia after 1492. The historian Alfred Crosby named it in 1972.",
   "From the Americas came maize, potatoes, tomatoes, cassava, chili peppers, cacao and tobacco. From the old world came wheat, rice, sugar cane, coffee, horses, cattle, pigs and sheep. Horses transformed life on the Great Plains, and sugar plantations drove the slave trade.",

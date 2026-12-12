@@ -327,14 +327,6 @@
   "w": 500,
   "h": 508
  },
- "history/fall": {
-  "src": "img/history/fall.webp",
-  "alt": "Fallacy",
-  "credit": "Cesare Maccari · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
-  "w": 960,
-  "h": 625
- },
  "history/global": {
   "src": "img/history/global.webp",
   "alt": "Globalization",
@@ -566,14 +558,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
   "w": 720,
   "h": 960
- },
- "philosophy/fall": {
-  "src": "img/philosophy/fall.webp",
-  "alt": "Fallacy",
-  "credit": "Cesare Maccari · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
-  "w": 500,
-  "h": 326
  },
  "philosophy/socr": {
   "src": "img/philosophy/socr.webp",
@@ -887,22 +871,6 @@
   "w": 960,
   "h": 720
  },
- "empires/byzantium": {
-  "src": "img/empires/byzantium.webp",
-  "alt": "Hagia Sophia",
-  "credit": "Adli Wahid · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
-  "w": 960,
-  "h": 580
- },
- "empires/soviet": {
-  "src": "img/empires/soviet.webp",
-  "alt": "Berlin Wall",
-  "credit": "Noir · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
-  "w": 960,
-  "h": 730
- },
  "empires/khmer": {
   "src": "img/empires/khmer.webp",
   "alt": "Angkor Wat",
@@ -919,14 +887,6 @@
   "w": 960,
   "h": 640
  },
- "empires/ottoman": {
-  "src": "img/empires/ottoman.webp",
-  "alt": "Topkapı Palace",
-  "credit": "Carlos Delgado · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg",
-  "w": 960,
-  "h": 480
- },
  "empires/tangsong": {
   "src": "img/empires/tangsong.webp",
   "alt": "Giant Wild Goose Pagoda",
@@ -942,14 +902,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:La_Citadelle_de_Qu%C3%A9bec%2C_vue_du_ciel.JPG",
   "w": 960,
   "h": 638
- },
- "empires/aztecinca": {
-  "src": "img/empires/aztecinca.webp",
-  "alt": "Machu Picchu",
-  "credit": "Draceane · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg",
-  "w": 960,
-  "h": 640
  },
  "empires/portugal": {
   "src": "img/empires/portugal.webp",
@@ -975,14 +927,6 @@
   "w": 330,
   "h": 220
  },
- "empires/mongols": {
-  "src": "img/empires/mongols.webp",
-  "alt": "Mongol Empire",
-  "credit": "DannamEmpire · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Expansion_of_the_Mongol_Empire_1206%E2%80%931294.gif",
-  "w": 960,
-  "h": 758
- },
  "empires/opium": {
   "src": "img/empires/opium.webp",
   "alt": "First Opium War",
@@ -990,14 +934,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
   "w": 960,
   "h": 629
- },
- "empires/mingqing": {
-  "src": "img/empires/mingqing.webp",
-  "alt": "Forbidden City",
-  "credit": "Pixelflake · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
-  "w": 330,
-  "h": 165
  },
  "empires/whyeurope": {
   "src": "img/empires/whyeurope.webp",
@@ -1135,22 +1071,6 @@
   "w": 500,
   "h": 357
  },
- "empires/qinhan": {
-  "src": "img/empires/qinhan.webp",
-  "alt": "Terracotta Army",
-  "credit": "xiquinhosilva · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg",
-  "w": 960,
-  "h": 636
- },
- "empires/mali": {
-  "src": "img/empires/mali.webp",
-  "alt": "Great Mosque of Djenné",
-  "credit": "Ruud Zwart · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
-  "w": 960,
-  "h": 638
- },
  "empires/settler": {
   "src": "img/empires/settler.webp",
   "alt": "Treaty of Waitangi",
@@ -1159,12 +1079,92 @@
   "w": 513,
   "h": 960
  },
+ "empires/byzantium": {
+  "src": "img/empires/byzantium.webp",
+  "alt": "Walls of Constantinople",
+  "credit": "Apaleutos25 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople.jpg",
+  "w": 960,
+  "h": 640
+ },
+ "empires/soviet": {
+  "src": "img/empires/soviet.webp",
+  "alt": "Iron Curtain",
+  "credit": "Sémhur · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Iron_Curtain_map.svg",
+  "w": 897,
+  "h": 960
+ },
+ "empires/ottoman": {
+  "src": "img/empires/ottoman.webp",
+  "alt": "Süleymaniye Mosque",
+  "credit": "Hunanuk · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniyeMosqueIstanbul_%28cropped%29.jpg",
+  "w": 500,
+  "h": 374
+ },
+ "empires/aztecinca": {
+  "src": "img/empires/aztecinca.webp",
+  "alt": "Tenochtitlan",
+  "credit": "thomas kole · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Vista_completa_de_Tenochtitl%C3%A1n.jpg",
+  "w": 500,
+  "h": 250
+ },
+ "empires/mongols": {
+  "src": "img/empires/mongols.webp",
+  "alt": "Siege of Baghdad",
+  "credit": "Sayf al-vâhidî et al. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Bagdad1258.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "empires/mingqing": {
+  "src": "img/empires/mingqing.webp",
+  "alt": "Temple of Heaven",
+  "credit": "Shujianyang · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+  "w": 960,
+  "h": 639
+ },
+ "empires/qinhan": {
+  "src": "img/empires/qinhan.webp",
+  "alt": "Great Wall of China",
+  "credit": "Severin.stalder · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+  "w": 960,
+  "h": 638
+ },
+ "empires/mali": {
+  "src": "img/empires/mali.webp",
+  "alt": "Sankoré Madrasah",
+  "credit": "Anne and David · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:2007_Sankore_Mosque_Timbuktu_02.jpg",
+  "w": 330,
+  "h": 247
+ },
  "empires/exchange": {
   "src": "img/empires/exchange.webp",
-  "alt": "Columbian exchange",
-  "credit": "Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:VegCorn_%28cropped%29.jpg",
+  "alt": "Florentine Codex",
+  "credit": "Bernardino de Sahagún · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Codex_florentino_51_9.jpg",
+  "w": 500,
+  "h": 552
+ },
+ "philosophy/fall": {
+  "src": "img/philosophy/fall.webp",
+  "alt": "Straw man",
+  "credit": "William Allen Rogers; scanned by Bob Burkhardt · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:McKinley_Destroys_Imperialism_Straw_Man.jpg",
+  "w": 500,
+  "h": 538
+ },
+ "history/fall": {
+  "src": "img/history/fall.webp",
+  "alt": "Colosseum",
+  "credit": "FeaturedPics · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
   "w": 960,
-  "h": 697
+  "h": 673
  }
 }
