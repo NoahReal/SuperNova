@@ -2,7 +2,7 @@
 id: deep-dive-more-aviation-3
 title: Boeing vs Airbus, Deregulation and Air traffic control
 unit: deep-dive-more-aviation
-visuals: cmap:Boeing vs Airbus ; Deregulation ; Air traffic control ; Cargo flights ; Sustainable aviation fuel ; Overbooking | links
+visuals: photo:Competition between Airbus and Boeing | links
 builds_on: deep-dive-more-aviation-2
 ---
 

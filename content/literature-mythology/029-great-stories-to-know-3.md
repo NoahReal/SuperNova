@@ -2,7 +2,7 @@
 id: great-stories-to-know-3
 title: Le Morte d'Arthur, Journey to the West and Romance of the Three Kingdoms
 unit: great-stories-to-know
-visuals: cmap:Le Morte d'Arthur ; Journey to the West ; Romance of the Three Kingdoms ; Don Quixote ; Hamlet ; Macbeth ; King Lear ; Romeo and Juliet | map:India | links
+visuals: photo:Journey to the West | map:India | links
 builds_on: great-stories-to-know-2
 ---
 

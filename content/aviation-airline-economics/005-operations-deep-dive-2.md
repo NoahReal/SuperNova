@@ -2,7 +2,7 @@
 id: operations-deep-dive-2
 title: Fleet commonality, Leasing and Airline alliances
 unit: operations-deep-dive
-visuals: cmap:Fleet commonality ; Leasing ; Airline alliances ; Pilot shortage economics | links
+visuals: photo:Fleet commonality | links
 builds_on: operations-deep-dive-1
 ---
 

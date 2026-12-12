@@ -2,7 +2,7 @@
 id: science-physics-chemistr-4
 title: Voltage, current, and resistance, AC vs. DC and Kinetic vs. potential energy
 unit: science-physics-chemistr
-visuals: cmap:Voltage, current, and resistance ; AC vs. DC ; Kinetic vs. potential energy ; Photosynthesis basics ; Cellular respiration basics ; DNA fundamentals ; Cells (core) | links
+visuals: photo:Voltage | links
 builds_on: science-physics-chemistr-3
 ---
 

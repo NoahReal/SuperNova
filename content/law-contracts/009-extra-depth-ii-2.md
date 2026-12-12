@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Restraint of trade, Liquidated damages and Penalty clause
 unit: extra-depth-ii
-visuals: cmap:Restraint of trade ; Liquidated damages ; Penalty clause ; Tort ; Duty of care ; Causation ; Remoteness ; Contributory negligence | links
+visuals: photo:Duty of care | links
 builds_on: extra-depth-ii-1
 ---
 

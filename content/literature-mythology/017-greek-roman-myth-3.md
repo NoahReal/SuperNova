@@ -2,7 +2,7 @@
 id: greek-roman-myth-3
 title: Achilles, Odysseus and Oedipus
 unit: greek-roman-myth
-visuals: cmap:Achilles ; Odysseus ; Oedipus ; Icarus ; Narcissus ; Midas ; Orpheus ; Sisyphus | links
+visuals: photo:Achilles | links
 builds_on: greek-roman-myth-2
 ---
 

@@ -2,7 +2,7 @@
 id: prefixes-1
 title: Prefix anti- and contra-, Prefixes sub- super- trans- and Prefixes pre- post- ante-
 unit: prefixes
-visuals: cmap:Prefix anti- and contra- ; Prefixes sub- super- trans- ; Prefixes pre- post- ante- ; Prefix in- (two meanings) ; Prefixes bene- male- | links
+visuals: photo:Prefix | links
 ---
 
 ## Why it matters

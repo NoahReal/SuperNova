@@ -2,7 +2,7 @@
 id: egyptian-myth-1
 title: Ra, Osiris and Isis
 unit: egyptian-myth
-visuals: cmap:Ra ; Osiris ; Isis ; Horus ; Set ; Anubis ; Thoth ; Bastet | links
+visuals: photo:Osiris | links
 ---
 
 ## Why it matters

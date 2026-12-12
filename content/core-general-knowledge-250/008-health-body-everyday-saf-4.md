@@ -2,7 +2,7 @@
 id: health-body-everyday-saf-4
 title: Emergency numbers, UV protection and Ergonomics & posture
 unit: health-body-everyday-saf
-visuals: cmap:Emergency numbers ; UV protection ; Ergonomics & posture ; Stress vs. burnout ; Mental health literacy ; Substance half-life & impairment ; Seatbelts & helmets | links
+visuals: photo:Emergency telephone number | links
 builds_on: health-body-everyday-saf-3
 ---
 

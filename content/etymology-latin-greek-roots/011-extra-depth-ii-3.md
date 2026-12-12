@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: dict, scrib and port
 unit: extra-depth-ii
-visuals: cmap:dict ; scrib ; port ; rupt ; struct ; duc ; ject ; mit | links
+visuals: photo:Scrib | links
 builds_on: extra-depth-ii-2
 ---
 

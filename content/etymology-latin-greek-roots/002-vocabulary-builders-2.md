@@ -2,7 +2,7 @@
 id: vocabulary-builders-2
 title: Pidgins and creoles, Grammatical gender and Sapir-Whorf
 unit: vocabulary-builders
-visuals: cmap:Pidgins and creoles ; Grammatical gender ; Sapir-Whorf ; Lingua franca ; Script vs language ; Word order | links
+visuals: photo:Lingua franca | links
 builds_on: vocabulary-builders-1
 ---
 

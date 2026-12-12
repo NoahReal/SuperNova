@@ -2,7 +2,7 @@
 id: myths-sacred-stories-3
 title: Rama and Sita, Krishna and Arjuna at Kurukshetra and Prometheus
 unit: myths-sacred-stories
-visuals: cmap:Rama and Sita ; Krishna and Arjuna at Kurukshetra ; Prometheus ; Pandora's box ; The Trojan Horse ; Orpheus and Eurydice ; Persephone and Hades ; Icarus | links
+visuals: photo:Rama | links
 builds_on: myths-sacred-stories-2
 ---
 

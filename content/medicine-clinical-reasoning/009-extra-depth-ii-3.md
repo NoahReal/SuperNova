@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Antibiotics, Resistance and Vaccines
 unit: extra-depth-ii
-visuals: cmap:Antibiotics ; Resistance ; Vaccines ; Herd immunity ; RCT ; Placebo ; Blinding | links
+visuals: photo:Antibiotic | links
 builds_on: extra-depth-ii-2
 ---
 

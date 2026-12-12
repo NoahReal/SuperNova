@@ -2,7 +2,7 @@
 id: tier-3-pre-exam-readines-1
 title: Common fallacies, Straw man and Trolley problem
 unit: tier-3-pre-exam-readines
-visuals: cmap:Common fallacies ; Straw man ; Trolley problem ; Is-ought gap ; Relativism ; Skepticism | links
+visuals: photo:Trolley problem | links
 ---
 
 ## Why it matters

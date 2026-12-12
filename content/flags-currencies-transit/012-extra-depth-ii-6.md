@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: Fare box, Presto and Oyster
 unit: extra-depth-ii
-visuals: cmap:Fare box ; Presto ; Oyster ; TOD ; Congestion pricing ; Gauge ; Hub airport | links
+visuals: photo:Oyster | links
 builds_on: extra-depth-ii-5
 ---
 

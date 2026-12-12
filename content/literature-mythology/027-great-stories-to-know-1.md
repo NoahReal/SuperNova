@@ -2,7 +2,7 @@
 id: great-stories-to-know-1
 title: Epic of Gilgamesh, The Iliad and The Odyssey
 unit: great-stories-to-know
-visuals: cmap:Epic of Gilgamesh ; The Iliad ; The Odyssey ; Oedipus Rex ; Antigone ; Medea ; The Aeneid ; Metamorphoses | map:Italy | links
+visuals: photo:Iliad | map:Italy | links
 ---
 
 ## Why it matters

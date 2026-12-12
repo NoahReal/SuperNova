@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Amazon rainforest, Brazil and Brasilia
 unit: extra-depth-ii
-visuals: cmap:Amazon rainforest ; Brazil ; Brasilia ; Sao Paulo ; Buenos Aires ; Lima ; Machu Picchu ; Inca | map:Argentina ; Portugal ; Brazil ; Peru | links
+visuals: photo:Amazon rainforest | map:Argentina ; Portugal ; Brazil ; Peru | links
 builds_on: extra-depth-ii-4
 ---
 

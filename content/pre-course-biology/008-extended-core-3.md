@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Fermentation, Light reactions and Calvin cycle
 unit: extended-core
-visuals: cmap:Fermentation ; Light reactions ; Calvin cycle ; DNA structure ; Base pairing ; Replication ; Mutations ; Genes | links
+visuals: photo:Fermentation | links
 builds_on: extended-core-2
 ---
 

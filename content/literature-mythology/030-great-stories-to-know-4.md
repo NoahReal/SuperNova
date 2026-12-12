@@ -2,7 +2,7 @@
 id: great-stories-to-know-4
 title: Paradise Lost, The Pilgrim's Progress and Robinson Crusoe
 unit: great-stories-to-know
-visuals: cmap:Paradise Lost ; The Pilgrim's Progress ; Robinson Crusoe ; Gulliver's Travels ; Faust ; Pride and Prejudice ; Frankenstein ; Les Misérables | links
+visuals: photo:The Pilgrim's Progress | links
 builds_on: great-stories-to-know-3
 ---
 

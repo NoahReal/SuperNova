@@ -2,7 +2,7 @@
 id: math-numbers-everyday-lo-4
 title: Sampling bias, Survivorship bias (core) and Margin of error
 unit: math-numbers-everyday-lo
-visuals: cmap:Sampling bias ; Survivorship bias (core) ; Margin of error ; Exponential vs. linear growth ; Law of large numbers (core) ; Occam's razor (core) | links
+visuals: photo:Sampling bias | links
 builds_on: math-numbers-everyday-lo-3
 ---
 

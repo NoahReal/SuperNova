@@ -2,7 +2,7 @@
 id: arabic-2
 title: Gender, Definite article and Sentence types
 unit: arabic
-visuals: cmap:Gender ; Definite article ; Sentence types ; Numbers and digits | links
+visuals: photo:Number | links
 builds_on: arabic-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: REM, Circadian and Melatonin
 unit: extra-depth-ii
-visuals: cmap:REM ; Circadian ; Melatonin ; Sleep hygiene ; Caffeine ; Sleep debt ; Alcohol sleep ; Mediterranean | links
+visuals: photo:Circadian rhythm | links
 builds_on: extra-depth-ii-4
 ---
 

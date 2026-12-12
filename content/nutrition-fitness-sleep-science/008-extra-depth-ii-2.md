@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Added sugar, Saturated fat and Trans fat
 unit: extra-depth-ii
-visuals: cmap:Added sugar ; Saturated fat ; Trans fat ; Omega-3 ; Vitamin D ; Iron ; Sodium ; Hydration | links
+visuals: photo:Added sugar | links
 builds_on: extra-depth-ii-1
 ---
 

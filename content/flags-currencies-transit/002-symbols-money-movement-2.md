@@ -2,7 +2,7 @@
 id: symbols-money-movement-2
 title: Yuan, Pound sterling and Swiss franc
 unit: symbols-money-movement
-visuals: cmap:Yuan ; Pound sterling ; Swiss franc ; Exchange rates ; Dollarization ; Bitcoin legal tender ; London Underground ; Tokyo rail | map:El Salvador ; Ecuador ; China | links
+visuals: photo:Swiss franc | map:El Salvador ; Ecuador ; China | links
 builds_on: symbols-money-movement-1
 ---
 

@@ -143,5 +143,7 @@ const PACKS = {};
 (window.SN = window.SN || {}).unpack = img => {
   const src = img.getAttribute('src') || '', m = src.match(/^img\/([^/]+)\//); if (!m || img.dataset.unpacked) return;
   img.dataset.unpacked = '1';
-  (PACKS[m[1]] = PACKS[m[1]] || fetch(`data/pack-${m[1]}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))).then(p => { if (p[src]) img.src = p[src]; });
+  const where = PACKS._map = PACKS._map || fetch('data/packs.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  where.then(map => { const name = map[m[1]] || m[1];
+    return (PACKS[name] = PACKS[name] || fetch(`data/pack-${name}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))); }).then(p => { if (p[src]) img.src = p[src]; });
 };

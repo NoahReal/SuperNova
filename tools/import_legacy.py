@@ -32,6 +32,7 @@ MAX_LESSONS_PER_UNIT, MAX_Q = 15, 10
 MERGED = {'history-essentials': 'history', 'history-essentials-ii': 'history', 'world-countries-capitals': 'world-geography'}
 # a real photo for each lesson, chosen by tools/imported_photos.py (Wikipedia article whose free lead image fits the lesson)
 PICK = json.load(open(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json'))) if os.path.exists(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json')) else {}
+HAVE = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'img', 'photos.json'))) if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'img', 'photos.json')) else {}
 # the old cards sometimes made bad singulars ("Which countrie fits...")
 BADSING = re.compile(r'\b(countr|cit|compan|part|theor|strateg|philosoph|dynast|centur|industr|econom|entit|polic|societ|technolog|universit|categor|territor|galax|famil|librar|agenc|deit|ministr|bod)ie\b', re.I)
 EMOJI = re.compile('[\U0001F000-\U0001FAFF☀-➿️‍]')
@@ -150,7 +151,7 @@ def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, poo
            for c in uniq if clean(c.get('mechanism'))]
     watch = [f'{base(c.get("t") or "")}: {sentence(c.get("commonTrap") or c.get("tradeoff"))}' for c in uniq
              if clean(c.get('commonTrap') or c.get('tradeoff'))]
-    pick = PICK.get(f'{course_id}/{lid}')
+    pick = PICK.get(f'{course_id}/{lid}') if f'{course_id}/{lid}' in HAVE else None    # only once the photo is downloaded
     visuals = ['photo:' + pick] if pick else ['cmap:' + ' ; '.join(t.replace('|', '/') for t in topics)]
     places = countries_in(' '.join(basic + how))
     if places: visuals.append('map:' + ' ; '.join(places))

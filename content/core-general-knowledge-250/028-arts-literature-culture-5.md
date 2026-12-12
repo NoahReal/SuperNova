@@ -2,7 +2,7 @@
 id: arts-literature-culture-5
 title: Redundancy in critical tasks, Boundary setting and Listening to disagree
 unit: arts-literature-culture
-visuals: cmap:Redundancy in critical tasks ; Boundary setting ; Listening to disagree ; Spotting bad incentives ; Second-order thinking ; Inversion ; Circle of competence ; Patience with slow curves | links
+visuals: photo:Circle of competence | links
 builds_on: arts-literature-culture-4
 ---
 

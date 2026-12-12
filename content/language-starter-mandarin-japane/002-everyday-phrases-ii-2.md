@@ -2,7 +2,7 @@
 id: everyday-phrases-ii-2
 title: Hanzi, Mandarin me and Mandarin numbers
 unit: everyday-phrases-ii
-visuals: cmap:Hanzi ; Mandarin me ; Mandarin numbers ; Mandarin how are you ; Mandarin please ; Mandarin water ; Mandarin I and you ; Japanese hello | links
+visuals: photo:Chinese characters | links
 builds_on: everyday-phrases-ii-1
 ---
 

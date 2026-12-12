@@ -2,7 +2,7 @@
 id: greek-roman-myth-1
 title: Zeus, Hera and Poseidon
 unit: greek-roman-myth
-visuals: cmap:Zeus ; Hera ; Poseidon ; Hades ; Athena ; Apollo ; Artemis ; Ares | links
+visuals: photo:Hera | links
 ---
 
 ## Why it matters

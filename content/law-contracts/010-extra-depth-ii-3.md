@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Strict liability, Defamation and Nuisance
 unit: extra-depth-ii
-visuals: cmap:Strict liability ; Defamation ; Nuisance ; Trespass ; Property ; Easement ; Lease ; Trust | links
+visuals: photo:Property | links
 builds_on: extra-depth-ii-2
 ---
 

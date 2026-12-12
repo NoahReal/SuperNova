@@ -2,7 +2,7 @@
 id: deep-dive-more-law-1
 title: Mens rea, Burden of proof and Parol evidence rule
 unit: deep-dive-more-law
-visuals: cmap:Mens rea ; Burden of proof ; Parol evidence rule ; Force majeure ; Specific performance ; Promissory estoppel | links
+visuals: photo:Specific performance | links
 ---
 
 ## Why it matters

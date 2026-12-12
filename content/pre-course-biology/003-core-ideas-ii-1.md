@@ -2,7 +2,7 @@
 id: core-ideas-ii-1
 title: Cell theory, Prokaryote vs eukaryote and Mitochondria
 unit: core-ideas-ii
-visuals: cmap:Cell theory ; Prokaryote vs eukaryote ; Mitochondria ; DNA vs RNA ; Central dogma ; Transcription vs translation | links
+visuals: photo:Mitochondria | links
 ---
 
 ## Why it matters

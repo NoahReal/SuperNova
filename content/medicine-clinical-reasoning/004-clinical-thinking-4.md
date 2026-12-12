@@ -2,7 +2,7 @@
 id: clinical-thinking-4
 title: Preventive screening, Vaccination schedule and Clinical guidelines
 unit: clinical-thinking
-visuals: cmap:Preventive screening ; Vaccination schedule ; Clinical guidelines ; Medical errors ; Antibiotic resistance | links
+visuals: photo:Vaccination schedule | links
 builds_on: clinical-thinking-3
 ---
 

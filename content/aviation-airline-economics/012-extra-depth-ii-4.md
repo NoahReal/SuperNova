@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Aircraft leasing, Narrowbody and Widebody
 unit: extra-depth-ii
-visuals: cmap:Aircraft leasing ; Narrowbody ; Widebody ; ETOPS ; Duopoly ; Regional jets ; Airport charges ; Maintenance | links
+visuals: photo:Narrow-body aircraft | links
 builds_on: extra-depth-ii-3
 ---
 

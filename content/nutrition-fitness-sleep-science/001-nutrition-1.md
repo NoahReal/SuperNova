@@ -2,7 +2,7 @@
 id: nutrition-1
 title: Macronutrient energy, Protein function and Essential nutrients
 unit: nutrition
-visuals: cmap:Macronutrient energy ; Protein function ; Essential nutrients ; Fibre ; Glycemic index | links
+visuals: photo:Protein | links
 ---
 
 ## Why it matters

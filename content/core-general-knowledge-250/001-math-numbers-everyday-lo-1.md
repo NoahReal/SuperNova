@@ -2,7 +2,7 @@
 id: math-numbers-everyday-lo-1
 title: Order of operations (PEMDAS /…, Percentages are reversible and Percentage change asymmetry
 unit: math-numbers-everyday-lo
-visuals: cmap:Order of operations (PEMDAS / BODMAS) ; Percentages are reversible ; Percentage change asymmetry ; Rule of 72 (core) ; Fractions, decimals, and percentages ; Mean vs. median ; Correlation ≠ causation ; Base rate fallacy (core) | links
+visuals: photo:Fraction | links
 ---
 
 ## Why it matters

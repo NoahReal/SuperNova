@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Biology, Characteristics of life and Cell membrane
 unit: extended-core
-visuals: cmap:Biology ; Characteristics of life ; Cell membrane ; Cell wall ; Nucleus ; Ribosome ; ER ; Golgi | links
+visuals: photo:Biology | links
 ---
 
 ## Why it matters

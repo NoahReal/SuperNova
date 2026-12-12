@@ -2,7 +2,7 @@
 id: greek-roman-myth-2
 title: Aphrodite, Hermes and Dionysus
 unit: greek-roman-myth
-visuals: cmap:Aphrodite ; Hermes ; Dionysus ; Prometheus ; Pandora ; Heracles ; Perseus ; Theseus | links
+visuals: photo:Aphrodite | links
 builds_on: greek-roman-myth-1
 ---
 

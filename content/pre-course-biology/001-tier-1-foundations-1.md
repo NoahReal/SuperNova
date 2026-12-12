@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Cell theory, Prokaryote vs eukaryote and DNA to protein
 unit: tier-1-foundations
-visuals: cmap:Cell theory ; Prokaryote vs eukaryote ; DNA to protein ; Photosynthesis ; Cell respiration | links
+visuals: photo:Cell theory | links
 ---
 
 ## Why it matters

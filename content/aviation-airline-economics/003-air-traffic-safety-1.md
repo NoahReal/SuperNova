@@ -2,7 +2,7 @@
 id: air-traffic-safety-1
 title: Transponder and TCAS, Separation standards and Wake turbulence
 unit: air-traffic-safety
-visuals: cmap:Transponder and TCAS ; Separation standards ; Wake turbulence ; Black box ; Crew resource management | links
+visuals: photo:Transponder | links
 ---
 
 ## Why it matters

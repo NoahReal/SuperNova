@@ -2,7 +2,7 @@
 id: novels-books-1
 title: The Epic of Gilgamesh, The Iliad and The Odyssey
 unit: novels-books
-visuals: cmap:The Epic of Gilgamesh ; The Iliad ; The Odyssey ; The Aeneid ; The Tale of Genji ; The Divine Comedy ; The Canterbury Tales ; Don Quixote | links
+visuals: photo:Epic of Gilgamesh | links
 ---
 
 ## Why it matters

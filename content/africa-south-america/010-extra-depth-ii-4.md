@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Mansa Musa, Timbuktu and Great Zimbabwe
 unit: extra-depth-ii
-visuals: cmap:Mansa Musa ; Timbuktu ; Great Zimbabwe ; Andes ; Aconcagua ; Atacama ; Patagonia ; Pampas | map:Argentina ; Zimbabwe ; Chile ; Mali | links
+visuals: photo:Timbuktu | map:Argentina ; Zimbabwe ; Chile ; Mali | links
 builds_on: extra-depth-ii-3
 ---
 

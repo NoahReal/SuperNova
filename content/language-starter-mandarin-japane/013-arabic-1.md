@@ -2,7 +2,7 @@
 id: arabic-1
 title: Arabic script, Root system and Modern Standard Arabic
 unit: arabic
-visuals: cmap:Arabic script ; Root system ; Modern Standard Arabic ; Sounds ; Greetings | links
+visuals: photo:Arabic script | links
 ---
 
 ## Why it matters

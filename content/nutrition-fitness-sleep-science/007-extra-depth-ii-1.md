@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Macronutrients, Calories per gram and Alcohol energy
 unit: extra-depth-ii
-visuals: cmap:Macronutrients ; Calories per gram ; Alcohol energy ; Fibre ; Protein need ; Essential amino acids ; Complete protein ; Glycemic index | links
+visuals: photo:Fiber | links
 ---
 
 ## Why it matters

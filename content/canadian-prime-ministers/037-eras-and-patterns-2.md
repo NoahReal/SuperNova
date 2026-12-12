@@ -2,7 +2,7 @@
 id: eras-and-patterns-2
 title: Tupper roots, Nobel Peace Prize PM and The Pacific Scandal
 unit: eras-and-patterns
-visuals: cmap:Tupper roots ; Nobel Peace Prize PM ; The Pacific Scandal ; King-Byng affair | map:Canada | links
+visuals: photo:Pacific Scandal | map:Canada | links
 builds_on: eras-and-patterns-1
 ---
 

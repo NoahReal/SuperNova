@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: tele, micro and macro
 unit: extra-depth-ii
-visuals: cmap:tele ; micro ; macro ; anthrop ; chron ; ped ; ped Greek ; spect | links
+visuals: photo:Ped | links
 builds_on: extra-depth-ii-1
 ---
 

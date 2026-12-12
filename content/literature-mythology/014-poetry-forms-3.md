@@ -2,7 +2,7 @@
 id: poetry-forms-3
 title: Unreliable narrator, Stream of consciousness and Magical realism
 unit: poetry-forms
-visuals: cmap:Unreliable narrator ; Stream of consciousness ; Magical realism ; Dystopia vs utopia ; Bildungsroman ; Romanticism / Realism / Modernism / Post | links
+visuals: photo:Unreliable narrator | links
 builds_on: poetry-forms-2
 ---
 

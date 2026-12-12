@@ -2,7 +2,7 @@
 id: canons-archetypes-2
 title: Shakespeare themes, Jane Austen (deep dive) and Dystopian fiction
 unit: canons-archetypes
-visuals: cmap:Shakespeare themes ; Jane Austen (deep dive) ; Dystopian fiction ; Magical realism (deep dive) ; Gilgamesh ; Greek tragedy | links
+visuals: photo:Greek tragedy | links
 builds_on: canons-archetypes-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: bio, geo and hydro
 unit: extra-depth-ii
-visuals: cmap:bio ; geo ; hydro ; aero ; photo ; phon ; graph ; scope | links
+visuals: photo:Photograph | links
 ---
 
 ## Why it matters

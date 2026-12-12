@@ -2,7 +2,7 @@
 id: deep-dive-peoples-places-1
 title: Lake Victoria, Victoria Falls and Madagascar
 unit: deep-dive-peoples-places
-visuals: cmap:Lake Victoria ; Victoria Falls ; Madagascar ; Okavango Delta ; Suez Canal Egypt ; Dutch and Portuguese colonies ; Apartheid ; Rwanda | map:South Africa ; Madagascar ; Zimbabwe ; Tanzania ; Portugal ; Botswana ; Germany ; Belgium ; Zambia ; Uganda ; Rwanda ; France | links
+visuals: photo:Lake Victoria | map:South Africa ; Madagascar ; Zimbabwe ; Tanzania ; Portugal ; Botswana ; Germany ; Belgium ; Zambia ; Uganda ; Rwanda ; France | links
 ---
 
 ## Why it matters

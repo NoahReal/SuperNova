@@ -2,7 +2,7 @@
 id: deep-dive-more-law-3
 title: Mediation, Precedent hierarchy and Rule of law
 unit: deep-dive-more-law
-visuals: cmap:Mediation ; Precedent hierarchy ; Rule of law ; Natural justice ; Charter of Rights ; Notwithstanding clause | links
+visuals: photo:Mediation | links
 builds_on: deep-dive-more-law-2
 ---
 

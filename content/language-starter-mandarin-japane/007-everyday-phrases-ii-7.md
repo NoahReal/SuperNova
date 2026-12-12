@@ -2,7 +2,7 @@
 id: everyday-phrases-ii-7
 title: Arabic dialects, Arabic goodbye and Arabic welcome
 unit: everyday-phrases-ii
-visuals: cmap:Arabic dialects ; Arabic goodbye ; Arabic welcome ; Arabic numbers ; Arabic names ; Language families | links
+visuals: photo:Varieties of Arabic | links
 builds_on: everyday-phrases-ii-6
 ---
 

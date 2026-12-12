@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Taxonomy, Domains and Bacteria
 unit: extended-core
-visuals: cmap:Taxonomy ; Domains ; Bacteria ; Viruses ; Immune system ; Antibodies ; Nervous system ; Hormones | links
+visuals: photo:Taxonomy | links
 builds_on: extended-core-4
 ---
 

@@ -2,7 +2,7 @@
 id: symbols-money-movement-1
 title: Flag of Canada, Flag of Japan and Flag of the UK
 unit: symbols-money-movement
-visuals: cmap:Flag of Canada ; Flag of Japan ; Flag of the UK ; Pan-African colors ; Nordic cross ; Flag oddities ; Euro ; US dollar | map:Ethiopia ; Ireland ; Iceland ; Germany ; Finland ; Denmark ; Croatia ; Sweden ; Norway ; France ; Canada ; Nepal | links
+visuals: photo:Euro | map:Ethiopia ; Ireland ; Iceland ; Germany ; Finland ; Denmark ; Croatia ; Sweden ; Norway ; France ; Canada ; Nepal | links
 ---
 
 ## Why it matters

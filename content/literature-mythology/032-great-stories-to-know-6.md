@@ -2,7 +2,7 @@
 id: great-stories-to-know-6
 title: Anna Karenina, Madame Bovary and Adventures of Huckleberry Finn
 unit: great-stories-to-know
-visuals: cmap:Anna Karenina ; Madame Bovary ; Adventures of Huckleberry Finn ; Alice's Adventures in Wonderland ; The Metamorphosis ; The Great Gatsby ; Nineteen Eighty-Four ; Animal Farm | links
+visuals: photo:Madame Bovary | links
 builds_on: great-stories-to-know-5
 ---
 

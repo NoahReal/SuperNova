@@ -2,7 +2,7 @@
 id: world-myths-folklore-1
 title: Brahma, Vishnu, Shiva, Ganesha and Ramayana
 unit: world-myths-folklore
-visuals: cmap:Brahma, Vishnu, Shiva ; Ganesha ; Ramayana ; Sun Wukong (Monkey King) ; Amaterasu ; Quetzalcoatl ; Popol Vuh ; Glooscap (Kluskap) | links
+visuals: photo:Brahma | links
 ---
 
 ## Why it matters

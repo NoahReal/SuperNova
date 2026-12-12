@@ -2,7 +2,7 @@
 id: deep-dive-word-origins-3
 title: Root cogn, Prefix un and in and Word borrowing
 unit: deep-dive-word-origins
-visuals: cmap:Root cogn ; Prefix un and in ; Word borrowing ; Latin plurals ; Eponyms ; Portmanteau | links
+visuals: photo:Loanword | links
 builds_on: deep-dive-word-origins-2
 ---
 

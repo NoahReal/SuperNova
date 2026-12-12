@@ -2,7 +2,7 @@
 id: poetry-forms-1
 title: Epic, Sonnet and Haiku
 unit: poetry-forms
-visuals: cmap:Epic ; Sonnet ; Haiku ; Limerick ; Free verse ; Iambic pentameter ; Metaphor vs simile | links
+visuals: photo:Haiku | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: geography-earth-science-1
 title: Seven continents, Five oceans and Largest ocean and continent
 unit: geography-earth-science
-visuals: cmap:Seven continents ; Five oceans ; Largest ocean and continent ; Equator vs. Prime Meridian ; Hemispheres (core) ; Earth's axial tilt ; Earth's rotation and revolution ; Atmosphere composition | map:Australia | links
+visuals: photo:Continent | map:Australia | links
 ---
 
 ## Why it matters

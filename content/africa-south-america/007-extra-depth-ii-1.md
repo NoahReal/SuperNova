@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Nile, Amazon and Sahara
 unit: extra-depth-ii
-visuals: cmap:Nile ; Amazon ; Sahara ; Sahel ; Kilimanjaro ; Rift Valley ; Lake Victoria ; Congo Basin | map:Tanzania ; Uganda ; Kenya | links
+visuals: photo:Nile | map:Tanzania ; Uganda ; Kenya | links
 ---
 
 ## Why it matters

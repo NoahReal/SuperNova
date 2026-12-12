@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Load factor, ASK and RPK
 unit: extra-depth-ii
-visuals: cmap:Load factor ; ASK ; RPK ; CASK ; RASK ; Yield ; Breakeven load factor ; Hub and spoke | links
+visuals: photo:RPK | links
 ---
 
 ## Why it matters

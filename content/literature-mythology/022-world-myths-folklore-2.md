@@ -2,7 +2,7 @@
 id: world-myths-folklore-2
 title: Raven, Nanabozho and Sky Woman
 unit: world-myths-folklore
-visuals: cmap:Raven ; Nanabozho ; Sky Woman ; Anansi ; Cú Chulainn ; King Arthur ; Robin Hood ; Beowulf | links
+visuals: photo:Raven | links
 builds_on: world-myths-folklore-1
 ---
 

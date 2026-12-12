@@ -2,7 +2,7 @@
 id: clinical-thinking-3
 title: Chest pain, Sepsis and Anaphylaxis
 unit: clinical-thinking
-visuals: cmap:Chest pain ; Sepsis ; Anaphylaxis ; Stroke FAST ; Diabetes types ; Hippocratic principles ; Medication interactions | links
+visuals: photo:Chest pain | links
 builds_on: clinical-thinking-2
 ---
 

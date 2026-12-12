@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Lysosome, Chloroplast and Osmosis
 unit: extended-core
-visuals: cmap:Lysosome ; Chloroplast ; Osmosis ; Diffusion ; Active transport ; ATP ; Glycolysis ; Krebs | links
+visuals: photo:Lysosome | links
 builds_on: extended-core-1
 ---
 

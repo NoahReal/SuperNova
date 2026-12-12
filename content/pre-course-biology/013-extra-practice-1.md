@@ -2,7 +2,7 @@
 id: extra-practice-1
 title: Cell membrane, Mitochondria and DNA replication
 unit: extra-practice
-visuals: cmap:Cell membrane ; Mitochondria ; DNA replication ; Transcription ; Natural selection | links
+visuals: photo:Cell membrane | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: deep-dive-peoples-places-2
 title: Inca Empire, Brazil's economy and Argentina inflation
 unit: deep-dive-peoples-places
-visuals: cmap:Inca Empire ; Brazil's economy ; Argentina inflation ; Falkland Islands ; Mercosur ; Cape Town water ; Nollywood ; Lagos | map:Argentina ; Nigeria ; Brazil ; Peru | links
+visuals: photo:Mercosur | map:Argentina ; Nigeria ; Brazil ; Peru | links
 builds_on: deep-dive-peoples-places-1
 ---
 

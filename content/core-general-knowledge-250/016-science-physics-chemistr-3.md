@@ -2,7 +2,7 @@
 id: science-physics-chemistr-3
 title: Speed of light in vacuum, Speed of sound in air and Electromagnetic spectrum (core)
 unit: science-physics-chemistr
-visuals: cmap:Speed of light in vacuum ; Speed of sound in air ; Electromagnetic spectrum (core) ; Primary colors of light vs. pigment ; Heat transfer modes (core) ; Density ; Buoyancy (Archimedes' principle) | links
+visuals: photo:Speed of light | links
 builds_on: science-physics-chemistr-2
 ---
 

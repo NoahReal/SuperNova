@@ -2,7 +2,7 @@
 id: vocabulary-builders-1
 title: Language families, Cognates and False friends
 unit: vocabulary-builders
-visuals: cmap:Language families ; Cognates ; False friends ; Tonal languages ; Phonemes ; Language death | links
+visuals: photo:Language family | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: language-communication-m-1
 title: Fact vs. opinion, Source evaluation (lateral… and Clickbait & outrage incentives
 unit: language-communication-m
-visuals: cmap:Fact vs. opinion ; Source evaluation (lateral reading) ; Clickbait & outrage incentives ; Deepfakes & manipulated media ; Algorithmic echo chambers ; Straw man argument ; Ad hominem attack | links
+visuals: photo:Straw man | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: novels-books-3
 title: Moby-Dick, A Tale of Two Cities / Great… and Crime and Punishment
 unit: novels-books
-visuals: cmap:Moby-Dick ; A Tale of Two Cities / Great Expectation ; Crime and Punishment ; War and Peace ; Anna Karenina ; Adventures of Huckleberry Finn ; Anne of Green Gables ; Dracula | links
+visuals: photo:Moby-Dick | links
 builds_on: novels-books-2
 ---
 

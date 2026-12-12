@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Circulatory, Respiration organs and Digestion
 unit: extended-core
-visuals: cmap:Circulatory ; Respiration organs ; Digestion ; Ecology ; Population ; Symbiosis ; Biodiversity | links
+visuals: photo:Circulatory system | links
 builds_on: extended-core-5
 ---
 

@@ -2,7 +2,7 @@
 id: symbols-money-movement-3
 title: Shinkansen, New York subway and Paris Metro
 unit: symbols-money-movement
-visuals: cmap:Shinkansen ; New York subway ; Paris Metro ; Hub airports ; Panama and Suez ; Cruise and ferry ; Bicycle cities ; Congestion pricing | map:Panama ; Japan | links
+visuals: photo:Shinkansen | map:Panama ; Japan | links
 builds_on: symbols-money-movement-2
 ---
 

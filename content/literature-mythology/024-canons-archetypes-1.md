@@ -2,7 +2,7 @@
 id: canons-archetypes-1
 title: Hero's journey, Homer's epics and Greek gods
 unit: canons-archetypes
-visuals: cmap:Hero's journey ; Homer's epics ; Greek gods ; Norse mythology ; Don Quixote (deep dive) ; Dante's Inferno | links
+visuals: photo:Hero's journey | links
 ---
 
 ## Why it matters

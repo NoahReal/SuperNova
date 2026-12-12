@@ -2,7 +2,7 @@
 id: myths-sacred-stories-1
 title: Creation in Genesis, The Fall and Noah's Ark
 unit: myths-sacred-stories
-visuals: cmap:Creation in Genesis ; The Fall ; Noah's Ark ; Tower of Babel ; Binding of Isaac ; Joseph and his brothers ; The Exodus ; David and Goliath | map:Israel ; Egypt | links
+visuals: photo:Genesis creation narrative | map:Israel ; Egypt | links
 ---
 
 ## Why it matters

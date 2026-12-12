@@ -2,7 +2,7 @@
 id: africa-latin-america-2
 title: Nigeria, Ethiopia highlands and Maghreb
 unit: africa-latin-america
-visuals: cmap:Nigeria ; Ethiopia highlands ; Maghreb ; Horn of Africa ; Sahel conflict ; African Union ; Amazon rainforest | map:Mauritania ; Ethiopia ; Djibouti ; Tunisia ; Nigeria ; Morocco ; Algeria ; Libya | links
+visuals: photo:Maghreb | map:Mauritania ; Ethiopia ; Djibouti ; Tunisia ; Nigeria ; Morocco ; Algeria ; Libya | links
 builds_on: africa-latin-america-1
 ---
 

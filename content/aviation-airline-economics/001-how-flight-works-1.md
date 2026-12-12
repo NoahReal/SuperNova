@@ -2,7 +2,7 @@
 id: how-flight-works-1
 title: Lift and angle of attack, ETOPS and Jet streams
 unit: how-flight-works
-visuals: cmap:Lift and angle of attack ; ETOPS ; Jet streams ; Cruise altitude ; Flaps and slats | links
+visuals: photo:ETOPS | links
 ---
 
 ## Why it matters

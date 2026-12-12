@@ -45,13 +45,14 @@ for i in range(0, len(todo), 50):
     if i % 1000 == 0:
         print(i, flush=True); json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
 json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
+BLOCK = set(open(os.path.join(ROOT, 'tools', 'photo_block.txt')).read().split('\n')) if os.path.exists(os.path.join(ROOT, 'tools', 'photo_block.txt')) else set()   # checked by eye: shows real people
 used = {}
 n = 0
 for key, ts in lessons:
     cid = key.split('/')[0]; u = used.setdefault(cid, set())
     for t in ts:
         r = done.get(t)
-        if r and r[1] not in u:
+        if r and r[1] not in u and r[0] not in BLOCK and t not in BLOCK:
             pick[key] = r[0]; u.add(r[1]); n += 1; break
 json.dump(pick, open(OUT, 'w'), ensure_ascii=False, indent=0)
 print(f'{n} of {len(lessons)} lessons have a photo')

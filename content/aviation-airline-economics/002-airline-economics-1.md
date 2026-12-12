@@ -2,7 +2,7 @@
 id: airline-economics-1
 title: Load factor, Yield management and Hub-and-spoke
 unit: airline-economics
-visuals: cmap:Load factor ; Yield management ; Hub-and-spoke ; Ancillary revenue ; Low-cost carrier model ; Fuel hedging | links
+visuals: photo:Spoke–hub distribution paradigm | links
 ---
 
 ## Why it matters

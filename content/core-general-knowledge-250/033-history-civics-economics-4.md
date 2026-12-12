@@ -2,7 +2,7 @@
 id: history-civics-economics-4
 title: Decolonization, Universal Declaration of Human… and Information Revolution
 unit: history-civics-economics
-visuals: cmap:Decolonization ; Universal Declaration of Human Rights (1 ; Information Revolution ; Propaganda & censorship ; Primary vs. secondary sources ; Historical context (presentism) ; Trade routes & globalization ; Fiat currency | links
+visuals: photo:Information Age | links
 builds_on: history-civics-economics-3
 ---
 

@@ -2,7 +2,7 @@
 id: etymology-stories-1
 title: Salary, Quarantine and Sabotage
 unit: etymology-stories
-visuals: cmap:Salary ; Quarantine ; Sabotage ; Disaster | links
+visuals: photo:Quarantine | links
 ---
 
 ## Why it matters

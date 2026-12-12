@@ -2,7 +2,7 @@
 id: deep-dive-symbols-money-3
 title: Metro systems, Cable cars as transit and Bike share
 unit: deep-dive-symbols-money
-visuals: cmap:Metro systems ; Cable cars as transit ; Bike share ; Airport codes ; High-speed rail Japan | map:Japan ; China | links
+visuals: photo:List of metro systems | map:Japan ; China | links
 builds_on: deep-dive-symbols-money-2
 ---
 

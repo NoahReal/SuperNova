@@ -2,7 +2,7 @@
 id: novels-books-2
 title: Paradise Lost, Robinson Crusoe and Gulliver's Travels
 unit: novels-books
-visuals: cmap:Paradise Lost ; Robinson Crusoe ; Gulliver's Travels ; Pride and Prejudice ; Frankenstein ; Les Misérables ; Jane Eyre ; Wuthering Heights | links
+visuals: photo:Paradise Lost | links
 builds_on: novels-books-1
 ---
 

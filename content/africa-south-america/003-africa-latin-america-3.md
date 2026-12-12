@@ -2,7 +2,7 @@
 id: africa-latin-america-3
 title: Andes, Atacama and Patagonia
 unit: africa-latin-america
-visuals: cmap:Andes ; Atacama ; Patagonia ; Pampas ; Brazil regions ; Venezuela oil ; Chile model | map:Venezuela ; Argentina ; Uruguay ; Brazil ; Chile | links
+visuals: photo:Andes | map:Venezuela ; Argentina ; Uruguay ; Brazil ; Chile | links
 builds_on: africa-latin-america-2
 ---
 

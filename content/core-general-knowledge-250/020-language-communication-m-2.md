@@ -2,7 +2,7 @@
 id: language-communication-m-2
 title: False dilemma (false dichotomy)…, Appeal to authority vs. expertise and Active listening (core)
 unit: language-communication-m
-visuals: cmap:False dilemma (false dichotomy) (core) ; Appeal to authority vs. expertise ; Active listening (core) ; Clear writing rule ; Tone in text ; Giving constructive feedback ; Admitting "I don't know" | links
+visuals: photo:False dilemma | links
 builds_on: language-communication-m-1
 ---
 

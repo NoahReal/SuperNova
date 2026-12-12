@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: MRO, Cargo and Chapter 11
 unit: extra-depth-ii
-visuals: cmap:MRO ; Cargo ; Chapter 11 ; Profit margin ; Frequent flyer ; Deregulation ; Air traffic control ; Sustainable fuel | links
+visuals: photo:Cargo | links
 builds_on: extra-depth-ii-4
 ---
 

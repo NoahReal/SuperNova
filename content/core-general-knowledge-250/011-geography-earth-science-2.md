@@ -2,7 +2,7 @@
 id: geography-earth-science-2
 title: Earth's layers, Plate tectonics (core) and Water cycle (core)
 unit: geography-earth-science
-visuals: cmap:Earth's layers ; Plate tectonics (core) ; Water cycle (core) ; Cardinal and intermediate directions ; Time zones (core) ; International Date Line (core) ; Longest river vs. largest by discharge ; Highest mountain above sea level | links
+visuals: photo:Water cycle | links
 builds_on: geography-earth-science-1
 ---
 

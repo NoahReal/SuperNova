@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Correlation, Relative risk and NNT
 unit: extra-depth-ii
-visuals: cmap:Correlation ; Relative risk ; NNT ; Evidence hierarchy ; Screening ; Anchoring ; Premature closure | links
+visuals: photo:Correlation | links
 builds_on: extra-depth-ii-3
 ---
 

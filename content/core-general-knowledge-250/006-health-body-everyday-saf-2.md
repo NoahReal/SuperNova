@@ -2,7 +2,7 @@
 id: health-body-everyday-saf-2
 title: Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise and Vaccines (core)
 unit: health-body-everyday-saf
-visuals: cmap:Ultraprocessed vs. whole foods ; Aerobic vs. resistance exercise ; Vaccines (core) ; Antibiotic resistance (core) ; Handwashing technique ; Food safety basics ; Fire triangle | links
+visuals: photo:Vaccine | links
 builds_on: health-body-everyday-saf-1
 ---
 

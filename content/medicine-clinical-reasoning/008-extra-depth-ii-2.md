@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Triage, ABCDE and Vital signs
 unit: extra-depth-ii
-visuals: cmap:Triage ; ABCDE ; Vital signs ; Normal heart rate ; Blood pressure ; Fever ; Sepsis | links
+visuals: photo:Triage | links
 builds_on: extra-depth-ii-1
 ---
 

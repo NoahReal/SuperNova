@@ -2,7 +2,7 @@
 id: myths-sacred-stories-2
 title: Jonah and the whale, Daniel in the lions' den and The Nativity
 unit: myths-sacred-stories
-visuals: cmap:Jonah and the whale ; Daniel in the lions' den ; The Nativity ; The Prodigal Son ; The Good Samaritan ; The Passion and Resurrection ; The Night Journey (Isra and Mi'raj) ; The Four Sights of the Buddha | links
+visuals: photo:Daniel in the lions' den | links
 builds_on: myths-sacred-stories-1
 ---
 

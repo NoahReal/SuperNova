@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Chronic vs acute, Prognosis and Etiology
 unit: extra-depth-ii
-visuals: cmap:Chronic vs acute ; Prognosis ; Etiology ; Informed consent ; Four principles ; Palliative care | links
+visuals: photo:Etiology | links
 builds_on: extra-depth-ii-4
 ---
 

@@ -2,7 +2,7 @@
 id: core-ideas-ii-2
 title: Mitosis vs meiosis, Allele and Genotype vs phenotype
 unit: core-ideas-ii
-visuals: cmap:Mitosis vs meiosis ; Allele ; Genotype vs phenotype ; Dominant allele ; Natural selection ; Evolution | links
+visuals: photo:Dominance (genetics) | links
 builds_on: core-ideas-ii-1
 ---
 

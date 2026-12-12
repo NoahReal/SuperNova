@@ -2,7 +2,7 @@
 id: world-myths-folklore-3
 title: The Wendigo, Bigfoot / Sasquatch and Loch Ness Monster
 unit: world-myths-folklore
-visuals: cmap:The Wendigo ; Bigfoot / Sasquatch ; Loch Ness Monster ; Vampires and werewolves ; Golem ; Tooth Fairy, Santa Claus | links
+visuals: photo:Loch Ness Monster | links
 builds_on: world-myths-folklore-2
 ---
 

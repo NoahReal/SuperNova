@@ -2,7 +2,7 @@
 id: operations-deep-dive-1
 title: Point-to-point, Cost per available seat mile and RASM and yield
 unit: operations-deep-dive
-visuals: cmap:Point-to-point ; Cost per available seat mile ; RASM and yield ; Aircraft turnaround ; Slot controls | links
+visuals: photo:Available seat miles | links
 ---
 
 ## Why it matters

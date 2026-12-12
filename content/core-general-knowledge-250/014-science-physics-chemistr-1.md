@@ -2,7 +2,7 @@
 id: science-physics-chemistr-1
 title: States of matter (core), Atoms and Atomic number (core)
 unit: science-physics-chemistr
-visuals: cmap:States of matter (core) ; Atoms ; Atomic number (core) ; Isotopes ; Molecules and compounds ; Periodic table layout ; Key elements to recognize | links
+visuals: photo:State of matter | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: norse-myth-2
 title: Yggdrasil, Asgard and Valhalla and Valkyries
 unit: norse-myth
-visuals: cmap:Yggdrasil ; Asgard and Valhalla ; Valkyries ; Ragnarök ; Fenrir | links
+visuals: photo:Valhalla | links
 builds_on: norse-myth-1
 ---
 
