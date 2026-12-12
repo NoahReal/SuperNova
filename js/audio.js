@@ -2,7 +2,7 @@
 import { S, save } from './core.js';
 
 const synth = window.speechSynthesis;
-let queue = [], pos = 0, playing = false, gen = 0;
+let queue = [], pos = 0, playing = false, gen = 0, current = null;
 
 const voices = () => (synth ? synth.getVoices() : []).filter(v => /^en/i.test(v.lang));
 // Voices are ranked by how human they sound. Neural voices (Edge "Online (Natural)", Safari "Premium"/"Enhanced",
@@ -40,8 +40,8 @@ const asSpoken = el => el.tagName === 'H2' ? (TRANSITION[el.textContent.trim().t
 export function audioBar() {
   if (!synth) return '';
   return `<div class="audiobar" role="group" aria-label="Listen to this lesson">
-    <button class="btn small" id="au-play" onclick="SN.listen()">Listen</button>
-    <button class="btn small ghost" id="au-stop" onclick="SN.listenStop()" hidden>Stop</button>
+    <button class="linkbtn listen" id="au-play" onclick="SN.listen()">Listen</button>
+    <button class="linkbtn" id="au-stop" onclick="SN.listenStop()" hidden>Stop</button>
     <label class="muted">Speed <select onchange="SN.listenRate(this.value)">${[0.8, 0.9, 1, 1.15, 1.3, 1.5].map(r => `<option value="${r}" ${Number(S.settings.rate || 1) === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
     <label class="muted">Voice <select id="au-voice" onchange="SN.listenVoice(this.value)"></select></label><p class="muted small" id="au-note"></p></div>`;
 }
@@ -67,7 +67,7 @@ function speakNext() {
   u.onend = () => { if (g !== gen) return; pos++; setTimeout(() => { if (g === gen) speakNext(); }, el.tagName === 'P' ? 350 : 600); };
   u.onerror = () => { if (g !== gen) return; pos++; speakNext(); };
   el.classList.add('speaking'); el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  synth.speak(u);
+  current = u; if (synth.paused) synth.resume(); synth.speak(u);
 }
 function stop() {
   playing = false; gen++; synth.cancel(); queue = []; pos = 0;
@@ -80,7 +80,8 @@ SN.listen = () => {
   const p = document.getElementById('au-play'), s = document.getElementById('au-stop');
   if (playing && !synth.paused) { synth.pause(); p.textContent = 'Resume'; return; }
   if (playing && synth.paused) { synth.resume(); p.textContent = 'Pause'; return; }
-  queue = blocks(); pos = 0; playing = true; p.textContent = 'Pause'; s.hidden = false; speakNext();
+  if (!voices().length && !synth.getVoices().length) { const n = document.getElementById('au-note'); if (n) n.textContent = 'This browser has no speech voices installed, so lessons cannot be read aloud here. Try Edge, Safari or Chrome.'; }
+  synth.cancel(); queue = blocks(); pos = 0; playing = true; p.textContent = 'Pause'; s.hidden = false; speakNext();
 };
 SN.listenStop = stop;
 SN.listenRate = r => { S.settings.rate = Number(r); save(); if (playing) { gen++; synth.cancel(); speakNext(); } };

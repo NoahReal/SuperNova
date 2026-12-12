@@ -255,51 +255,34 @@ header.top nav{display:flex;gap:4px;flex-wrap:wrap}
 .feature{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
 .progress{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
 
-/* goals and setup */
-.setup{max-width:760px;margin:28px auto}
-.goalform .lbl{font-weight:600;margin:18px 0 8px}
-.goalopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
-.gopt{display:flex;flex-direction:column;gap:2px;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
-.gopt span{font-size:13px;color:var(--mute)}.gopt input{width:100%;margin-top:4px}
-.gopt.on,.dopt.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+/* goals: rows with a dot, like the rest of the site */
+.choices{border-top:1px solid var(--line);margin:6px 0 10px}
+.choice{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px;font:inherit;color:inherit;cursor:pointer}
+.choice b{display:block;font-weight:600}.choice .muted{font-size:14px}
+.choice .dot{flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;border:2px solid var(--line)}
+.choice.on .dot{border-color:var(--accent);background:radial-gradient(var(--accent) 45%,transparent 50%)}
+.choice input.mins{width:110px;margin-left:8px;font:inherit;padding:2px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
 .days{display:flex;flex-wrap:wrap;gap:6px}
-.dopt{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
-/* home */
-.sessmain{position:relative}
-.goalring{position:absolute;top:16px;right:18px;width:78px;height:78px;border-radius:50%;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center}
-.goalring span{width:62px;height:62px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:12px;text-align:center;line-height:1.1}
-.goalring b{display:block;font-size:18px}
-ol.plan{margin:8px 0 6px;padding-left:20px}ol.plan li{margin:4px 0}ol.plan b{margin-right:6px}
-.strip i.met{background:var(--accent)}.strip i.part{background:color-mix(in srgb,var(--accent) 45%,var(--line))}.strip i.rest{background:transparent;border:1px dashed var(--line)}.strip i.miss{background:var(--line)}
-.close,.daydone{max-width:680px;margin:28px auto}.close textarea{width:100%}
-/* levels */
-.band{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:18px 0;background:var(--card)}
-.band.locked{opacity:.85}.band.locked .lessons a{pointer-events:none}
-.bandhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-.bandhead h2{margin:2px 0}.bandact{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.bbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:10px 0 4px}.bbar i{display:block;height:100%;background:var(--accent)}
-.band .unit h3{margin:4px 0}
-/* profile and goal week */
-.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
-.wd{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:13px}
-.wd b{font-size:18px}.wd.met{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--card))}.wd.part{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}.wd.rest{border-style:dashed}
-.profgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.pcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.pcard h3{margin:0 0 8px;font-size:1rem}
-.plist{list-style:none;margin:0;padding:0}.plist li{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:5px 0;border-top:1px solid var(--line)}.plist li:first-child{border-top:0}.plist li .muted{grid-column:1/-1;font-size:12px}
-.journal{margin-top:10px}.journal ul{list-style:none;padding:0}.journal li{padding:4px 0}
+.day{font:inherit;font-size:15px;color:var(--mute);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;cursor:pointer}
+.day.on{color:var(--ink);border-color:var(--accent)}
+.goalform input[type=time]{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+/* home plan */
+.rows.plan{margin:6px 0 10px}.rows.plan .row{padding:10px 2px}.rows.plan .row p{margin:2px 0 0}
+/* levels on the course page */
+.level{margin:34px 0 10px}.level>h2{margin-top:2px}
+.level.locked ol.lessons a{pointer-events:none;color:var(--mute)}
+/* goal week and profile */
+.rows.week .row{padding:9px 2px}.rows.week .st{min-width:92px;text-align:right;font-size:14px;color:var(--mute)}
+.rows.week .st.met{color:var(--accent);font-weight:600}
+.journal{margin-top:10px}.journal ul{list-style:none;padding:0}.journal li{padding:6px 0;border-bottom:1px solid var(--line)}
 /* path */
-.pathhead{margin:22px 0 10px}
-ol.years{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
-.year{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.year.cur{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}.year.done{opacity:.8}
-.yhead{display:flex;gap:12px;align-items:center}.yhead h2{margin:0}.yhead p{margin:2px 0 0}
-.ynum{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;flex:none}
-.pitems{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px}
-.pitems li{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-left:3px solid var(--accent);background:var(--bg);border-radius:6px}
+.unit.year.cur h2{color:var(--accent)}
 /* audio */
-.audiobar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:6px 0 14px}.audiobar select{max-width:200px}
-.speaking{background:color-mix(in srgb,var(--accent) 16%,transparent);border-radius:6px;transition:background .3s}
-@media (max-width:640px){.goalring{position:static;margin-bottom:8px}.week{grid-template-columns:repeat(7,minmax(38px,1fr));font-size:11px}}
+.audiobar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 16px;font-size:14px}
+.audiobar .listen{color:var(--accent);font-weight:600;font-size:15px}
+.audiobar select{font:inherit;font-size:14px;max-width:220px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 6px}
+.audiobar .small{flex-basis:100%;margin:0}
+.speaking{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:4px}
 /* maths */
 .qbox.gen .mathq{font-size:1.35rem;font-family:var(--serif)}
 ol.steps{margin:6px 0 10px;padding-left:22px}ol.steps li{margin:3px 0}
