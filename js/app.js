@@ -48,7 +48,7 @@ function mergeOld() {
   });
 }
 const groupOf = c => c.imported ? c.group : 'Deep course';
-const cover = (c, label) => c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : coverArt(c, label);
+const cover = (c, label) => c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : coverArt(c, label);
 const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0)));
 
 // ---------- router ----------

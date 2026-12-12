@@ -3,7 +3,7 @@ import { passed } from './core.js';
 export const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 export function photo(v) {
-  return `<figure class="photo"><img src="${esc(v.src)}" alt="${esc(v.alt)}" loading="lazy" width="${v.w || ''}" height="${v.h || ''}">
+  return `<figure class="photo"><img src="${esc(v.src)}" onerror="SN.unpack(this)" alt="${esc(v.alt)}" loading="lazy" width="${v.w || ''}" height="${v.h || ''}">
   <figcaption>${esc(v.alt)} <span class="credit">Photo: ${esc(v.credit)} · <a href="${esc(v.link)}" target="_blank" rel="noopener">source</a></span></figcaption></figure>`;
 }
 
@@ -137,3 +137,11 @@ let FLAGS = null;
 const fillFlags = () => { const imgs = document.querySelectorAll('img[data-flag]:not([src])'); if (!imgs.length) return;
   (FLAGS = FLAGS || fetch('data/flags.json').then(r => r.json())).then(f => imgs.forEach(i => { const s = f[i.dataset.flag]; if (s) i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s); })).catch(() => {}); };
 if (typeof document !== 'undefined') new MutationObserver(fillFlags).observe(document.documentElement, { childList: true, subtree: true });
+
+// Where images are bundled (data/pack-<folder>.json), load a missing image from its bundle instead.
+const PACKS = {};
+(window.SN = window.SN || {}).unpack = img => {
+  const src = img.getAttribute('src') || '', m = src.match(/^img\/([^/]+)\//); if (!m || img.dataset.unpacked) return;
+  img.dataset.unpacked = '1';
+  (PACKS[m[1]] = PACKS[m[1]] || fetch(`data/pack-${m[1]}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))).then(p => { if (p[src]) img.src = p[src]; });
+};
