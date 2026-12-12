@@ -225,6 +225,19 @@ async def main():
             await pg.click("text=I don't know"); await pg.wait_for_timeout(150); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(250)
         check(seen > 0, 'flag and map questions show the flag or the highlighted map')
 
+        # 6g. game layer: XP, quick wins, daily quiz, mistakes, achievements
+        await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['history'];s.setup=true;s.lessons['history/agri']={passed:Date.now()-864e5};s.q['history/agri/0']={s:1,d:5,last:Date.now()-864e5,due:Date.now()+9e9,reps:1,lapses:1,failedLast:true};s.xp=null;s.ach={};s.quick={};localStorage.setItem('supernova-v2',JSON.stringify(s))")
+        await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(800)
+        check(await pg.locator('.extras >> text=Daily quiz').count() == 1 and await pg.locator('.extras >> text=Fix your mistakes').count() == 1 and await pg.locator('.xpline').count() == 1, 'home shows level, daily quiz and mistakes')
+        await pg.goto(base + '#/quick'); await pg.wait_for_timeout(600)
+        for _ in range(5):
+            if await pg.locator('#rv .pass').count(): break
+            await pg.click("#rv >> text=I don't know"); await pg.wait_for_timeout(150); await pg.click('#rv .fb >> text=Next'); await pg.wait_for_timeout(200)
+        st = await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2'))")
+        check(await pg.locator('#rv .pass').count() == 1 and st['xp']['total'] >= 20 and st['ach'].get('first'), 'daily quiz finishes, gives XP and unlocks achievements')
+        await pg.goto(base + '#/progress'); await pg.wait_for_timeout(600)
+        check(await pg.locator('.ach.got').count() >= 1, 'progress page lists achievements')
+
         # 6e. sync across devices, against a stand-in Supabase server
         sent = {}
         remote = {'v': 2, 'mod': 1, 'enrolled': ['history'], 'lessons': {'history/agri': {'passed': 1000}}, 'q': {'history/agri/0': {'s': 5, 'd': 5, 'last': 2000, 'due': 9e12, 'reps': 3}}, 'time': {'2026-01-01': 600}, 'settings': {'theme': 'auto'}}

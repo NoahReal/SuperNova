@@ -2,6 +2,7 @@
 import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
 import { audioBar } from './audio.js';
+import { addXP, checkAchievements, achievementsHTML, levelHTML, toast } from './play.js';
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova } from './visuals.js';
@@ -55,7 +56,7 @@ const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0))
 async function route() {
   INDEX = await getIndex(); mergeOld();
   const h = location.hash.replace(/^#\/?/, ''), p = h.split('/').map(decodeURIComponent);
-  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -65,6 +66,8 @@ async function route() {
     if (p[0] === 'settings') return settings();
     if (p[0] === 'setup') return setupView();
     if (p[0] === 'credits') return creditsView();
+    if (p[0] === 'quick') return quickQuiz();
+    if (p[0] === 'mistakes') return mistakesReview();
     if (p[0] === 'day') return dayFlow();
     if (p[0] === 'path') return pathView();
     if (p[0] === 'place') return placeTest(p[1], p[2]);
@@ -178,10 +181,10 @@ function goalForm() {
   const g = S.goal, custom = !GOALS[g.min];
   const opt = (m, label) => `<button class="choice ${g.min === m ? 'on' : ''}" onclick="SN.setGoal(${m})"><span class="dot"></span><span><b>${label}</b><span class="muted">${goalPlan(m).n} new lesson${goalPlan(m).n > 1 ? 's' : ''} and up to ${goalPlan(m).rev} reviews a day</span></span></button>`;
   return `<div class="goalform"><h3>Daily goal</h3><div class="choices">${opt(15, '15 minutes')}${opt(30, '30 minutes')}${opt(60, '1 hour')}${opt(120, '2 hours')}
-    <label class="choice ${custom ? 'on' : ''}"><span class="dot"></span><span><b>Custom</b> <input class="mins" type="number" min="5" max="300" step="5" value="${custom ? g.min : ''}" placeholder="minutes" onchange="SN.setGoal(Number(this.value))"></span></label></div>
+    <label class="choice custom ${custom ? 'on' : ''}"><span class="dot"></span><span><b>Custom</b><span class="muted"><input class="mins" type="number" inputmode="numeric" min="5" max="300" step="5" value="${custom ? g.min : ''}" placeholder="45" aria-label="Custom daily goal in minutes" onchange="SN.setGoal(Number(this.value))"> minutes a day${custom ? ` · ${goalPlan(g.min).n} new lesson${goalPlan(g.min).n > 1 ? 's' : ''} and up to ${goalPlan(g.min).rev} reviews` : ''}</span></span></label></div>
   <h3>Study days</h3><p class="days">${DAYN.map((d, i) => `<button class="day ${g.days.includes(i) ? 'on' : ''}" onclick="SN.toggleDay(${i})">${d}</button>`).join('')}</p>
   <p class="muted">Days you do not study are rest days and never break your streak. One missed study day a week is forgiven too.</p>
-  <h3>Usual study time</h3><input type="time" value="${esc(g.at || '19:00')}" onchange="SN.setAt(this.value)"></div>`;
+  <h3>Usual study time</h3><label class="atrow"><span><b>Study at</b><span class="muted">The time of day you usually sit down to study</span></span><input type="time" value="${esc(g.at || '19:00')}" onchange="SN.setAt(this.value)" aria-label="Usual study time"></label></div>`;
 }
 const regoal = () => { save(); const f = document.querySelector('.goalform'); if (f) f.outerHTML = goalForm(); };
 SN.setGoal = m => { if (!m || m < 5) return; S.goal.min = Math.min(300, Math.round(m)); S.day = null; regoal(); };
@@ -264,6 +267,7 @@ async function todayView() {
   const done = D && D.step === 'done';
   page('today', `<p class="eyebrow">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</p><h1>${greet}.</h1>
   <p class="muted">${streak()} day streak · ${m} of ${g} minutes today</p><div class="bar"><div style="width:${pct}%"></div></div>
+  ${levelHTML()}
   <section class="session ${done ? 'done' : ''}" style="--accent:${first.accent}">
     <p class="eyebrow" style="margin-top:0">Today's session</p>
     <h1>${done ? 'Done for today' : catchUp && !D ? 'Catching up on reviews' : 'Your plan'}</h1>
@@ -275,8 +279,55 @@ async function todayView() {
       ${catchUp ? '<p class="muted">Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}
       <p class="muted">About ${est} minutes</p>`}
     ${done ? `<button class="btn ghost" onclick="SN.oneMore()">One more lesson</button>` : `<a class="btn big" href="#/day">${D ? 'Continue' : 'Start'}</a>`}</section>
+  ${await extrasHTML(fulls)}
   <h2 class="sub">My courses <a class="more" href="#/library">Library</a></h2>
   <div class="mcards">${S.enrolled.map(o => courseCard(course(o), true)).join('')}</div>`);
+}
+
+// ---------- quick extras on the home page: resume, daily quiz, mistakes ----------
+function mistakeItems(fulls) {
+  const out = [];
+  fulls.forEach(c => c.lessons.forEach(l => { if (!passed(c.id, l.id)) return; l.questions.forEach((q, i) => {
+    const key = `${c.id}/${l.id}/${i}`, st = S.q[key];
+    if (st && q.type !== 'explain' && (st.failedLast || (st.lapses || 0) >= 2)) out.push({ lesson: l, q, i, key, c, cid: c.id, w: (st.failedLast ? 10 : 0) + (st.lapses || 0) });
+  }); }));
+  return out.sort((x, y) => y.w - x.w);
+}
+async function extrasHTML(fulls) {
+  const withNext = fulls.filter(c => !(course(c.id) || {}).merged && courseStats(c).next);
+  const last = withNext.sort((x, y) => (Math.max(0, ...Object.entries(S.lessons).filter(([k]) => k.startsWith(y.id + '/')).map(([, v]) => v.passed || 0))) - (Math.max(0, ...Object.entries(S.lessons).filter(([k]) => k.startsWith(x.id + '/')).map(([, v]) => v.passed || 0))))[0];
+  const nx = last && courseStats(last).next, mist = mistakeItems(fulls).length, quizDone = (S.quick || {})[today()];
+  const anyPassed = Object.values(S.lessons).some(x => x.passed);
+  const rows = [
+    nx ? `<a class="row" href="#/c/${last.id}/${nx.id}"><div><b>Pick up where you left off</b><p class="muted">${esc(nx.title)} · ${esc(last.title)}</p></div><span class="go">Resume</span></a>` : '',
+    anyPassed ? `<a class="row" href="#/quick"><div><b>Daily quiz</b><p class="muted">${quizDone ? `Done today: ${quizDone} of 5. Play again for fun.` : '5 quick questions from everything you know. About 2 minutes, +20 XP bonus.'}</p></div><span class="go">${quizDone ? 'Again' : 'Play'}</span></a>` : '',
+    mist ? `<a class="row" href="#/mistakes"><div><b>Fix your mistakes</b><p class="muted">${mist} question${mist > 1 ? 's' : ''} you got wrong recently</p></div><span class="go">Fix</span></a>` : ''
+  ].join('');
+  return rows ? `<h2 class="sub">Quick wins</h2><div class="rows extras">${rows}</div>` : '';
+}
+async function quickQuiz() {
+  const fulls = await enrolledFull();
+  const pool = shuffle(fulls.flatMap(c => c.lessons.filter(l => passed(c.id, l.id)).flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${c.id}/${l.id}/${i}`, c, cid: c.id })).filter(x => x.q.type !== 'explain' && x.q.type !== 'gen'))));
+  if (!pool.length) { location.hash = '#/'; return; }
+  startMixed(pool.slice(0, 5), 'Daily quiz', () => {
+    const r = RV.right, first = !(S.quick || {})[today()];
+    S.quick = S.quick || {}; S.quick[today()] = Math.max(r, S.quick[today()] || 0);
+    if (first) addXP(20, 'Daily quiz bonus'); save(); checkAchievements();
+    document.getElementById('rv').innerHTML = `<p class="eyebrow">Daily quiz</p><h1>${r === 5 ? 'Perfect' : r >= 3 ? 'Nicely done' : 'Good practice'}</h1><div class="pass"><h2>${r} of 5</h2>
+      <p>${r === 5 ? 'Every one right.' : 'The ones you missed come back in your reviews soon.'}${first ? ' Bonus: +20 XP.' : ''}</p>
+      <div class="actions"><a class="btn" href="#/">Back to Today</a><a class="btn ghost" href="#/quick">Another 5</a></div></div>`;
+  });
+}
+async function mistakesReview() {
+  const fulls = await enrolledFull(), list = mistakeItems(fulls).slice(0, 12);
+  if (!list.length) { toast('Nothing to fix', 'No recent mistakes. Nice.'); location.hash = '#/'; return; }
+  startMixed(list, 'Mistakes review', () => {
+    const r = RV.right, n = RV.list.length;
+    if (r === n) { S.fixed = (S.fixed || 0) + 1; addXP(30, 'Mistakes cleared'); }
+    save(); checkAchievements();
+    document.getElementById('rv').innerHTML = `<p class="eyebrow">Mistakes review</p><h1>${r === n ? 'All fixed' : `${r} of ${n} fixed`}</h1><div class="pass"><h2>${r} of ${n}</h2>
+      <p>${r === n ? 'Every one right this time. +30 XP.' : 'The ones still wrong stay on this list until you get them.'}</p><div class="actions"><a class="btn" href="#/">Back to Today</a></div></div>`;
+  });
 }
 
 // ---------- levels on the course page ----------
@@ -395,6 +446,8 @@ async function progressView() {
   const kept = fulls.reduce((n, f) => n + retained(f).n, 0);
   page('progress', `<p class="eyebrow">Your record</p><h1>Progress</h1>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
+  <h2 class="sub">Level and XP</h2>${levelHTML()}
+  <h2 class="sub">Achievements</h2>${achievementsHTML()}
   <h2 class="sub">Your goal this week</h2>${weekGoal()}
   <h2 class="sub">Your learning profile</h2>${profileHTML(k => { const [cid, uid] = k.split('/'), c = course(cid), u = c && c.units.find(x => x.id === uid); return u ? `${u.title} (${c.title})` : k; })}
   <h2 class="sub">The last 12 weeks</h2>${heat()}<p class="muted">Each square is a day. Darker means more minutes studied, measured against your goal.</p>
@@ -478,10 +531,10 @@ function renderCheck() {
       const key = lessonKey(L.cid, L.lid), first = !passed(L.cid, L.lid);
       S.lessons[key] = { ...(S.lessons[key] || {}), passed: (S.lessons[key] || {}).passed || Date.now(), tries: ((S.lessons[key] || {}).tries || 0) + 1 };
       if (first) qs.forEach((q, i) => { S.q[`${L.cid}/${L.lid}/${i}`] = schedule(null, L.firstTry[i] ? 3 : 1); });
-      if (first) logToday('lessons');
+      if (first) { logToday('lessons'); addXP(50, 'Lesson passed'); }
       const inSess = S.sess && S.sess.date === today() && S.sess.cid === L.cid; if (inSess && first) S.sess.newDone = true;
       const inDay = S.day && S.day.date === today() && S.day.step === 'learn'; if (inDay && first) S.day.newDone = (S.day.newDone || 0) + 1;
-      save();
+      save(); checkAchievements();
       const nx = courseStats(L.c).next;
       el.innerHTML = `<div class="pass"><h2>Lesson passed</h2><p>${Object.values(L.firstTry).filter(Boolean).length} of ${qs.length} right the first time. These questions will come back in your reviews over the next days and weeks, which is what makes them stick.</p>
       <div class="actions">${inDay && first ? `<a class="btn big" href="#/day">Continue today’s session</a>` : inSess && first ? `<a class="btn" href="#/">Finish today’s session</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}<a class="btn ghost" href="#/c/${L.cid}">Back to the course</a></div></div>`;
@@ -567,7 +620,11 @@ SN.ordReset = who => { CUR(who).picked = []; rerenderQ(who); };
 function finishQ(who, ok) { const st = CUR(who); st.state = 'done'; st.verdict = ok;
   if (who === 'P') { PR.n++; if (ok) PR.right++; return renderPractice(); }
   try { const l = lessonOf(who), it = who === 'R' ? RV.list[RV.i] : null, cid = who === 'L' ? L.cid : who === 'T' ? TS.c.id : it.cid, prev = it && S.q[it.key];
-    record({ cid, unit: l.unit, type: st.q.type, ok, ms: Date.now() - st.t0, gapDays: prev && prev.last ? (Date.now() - prev.last) / 864e5 : 0, lessonId: l.id }); } catch (e) {} if (who === 'L') lDone(ok); else if (who === 'T') tsDone(ok); else rvDone(ok); rerenderQ(who); }
+    const gap = prev && prev.last ? (Date.now() - prev.last) / 864e5 : 0;
+    record({ cid, unit: l.unit, type: st.q.type, ok, ms: Date.now() - st.t0, gapDays: gap, lessonId: l.id });
+    if (ok) addXP(gap >= 30 ? 25 : gap >= 7 ? 15 : 10, gap >= 30 ? 'Remembered after a month' : gap >= 7 ? 'Remembered after a week' : '');
+    if (ok && st.q.flag) { S.flagsOk = S.flagsOk || {}; S.flagsOk[st.q.flag] = 1; }
+    checkAchievements(); } catch (e) {} if (who === 'L') lDone(ok); else if (who === 'T') tsDone(ok); else rvDone(ok); rerenderQ(who); }
 SN.next = who => who === 'P' ? SN.practice() : who === 'L' ? lNext() : who === 'T' ? tsNext() : rvNext();
 
 // ---------- Review ----------

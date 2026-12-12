@@ -261,11 +261,20 @@ header.top nav{display:flex;gap:4px;flex-wrap:wrap}
 .choice b{display:block;font-weight:600}.choice .muted{font-size:14px}
 .choice .dot{flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;border:2px solid var(--line)}
 .choice.on .dot{border-color:var(--accent);background:radial-gradient(var(--accent) 45%,transparent 50%)}
-.choice input.mins{width:110px;margin-left:8px;font:inherit;padding:2px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.choice input.mins{width:72px;margin:0;font:inherit;font-size:15px;padding:4px 8px;text-align:center;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);-moz-appearance:textfield;appearance:textfield}
+.choice input.mins::-webkit-inner-spin-button,.choice input.mins::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.choice input.mins:focus{outline:none;border-color:var(--accent)}
+.choice.custom .muted{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:6px}
+.goalform input[type=time]{width:auto}
+[data-theme=dark]{color-scheme:dark}
 .days{display:flex;flex-wrap:wrap;gap:6px}
 .day{font:inherit;font-size:15px;color:var(--mute);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;cursor:pointer}
 .day.on{color:var(--ink);border-color:var(--accent)}
 .goalform input[type=time]{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.goalform .atrow{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 2px;margin:6px 0 10px;cursor:pointer}
+.goalform .atrow b{display:block;font-weight:600}.goalform .atrow .muted{font-size:14px}
+.goalform .atrow input[type=time]{width:auto;flex:none;margin:0;font:inherit;font-size:16px;padding:6px 10px;border-radius:6px;color-scheme:light}
+[data-theme=dark] .goalform .atrow input[type=time]{color-scheme:dark}
 /* home plan */
 .rows.plan{margin:6px 0 10px}.rows.plan .row{padding:10px 2px}.rows.plan .row p{margin:2px 0 0}
 /* levels on the course page */
@@ -328,3 +337,22 @@ dl.flist .fact img{grid-row:span 2;width:72px;height:54px;object-fit:cover;borde
 dl.flist dt{font-weight:600;font-family:var(--sans);font-size:15px}
 dl.flist dd{margin:2px 0 0;font-size:15px;color:var(--mute);line-height:1.45}
 dl.flist .fact:not(:has(img)){grid-template-columns:1fr}
+/* game layer: level line, quick wins, achievements, pop-ups */
+.xpline{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;font-size:15px}
+.bar.xp{height:4px;margin-top:6px}.bar.xp div{background:var(--gold,#c08a2b)}
+.rows.extras a.row{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;color:inherit}
+.rows.extras a.row:hover b{color:var(--accent)}
+.rows.extras .go{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--accent);white-space:nowrap}
+.achs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 24px;border-top:1px solid var(--line);margin-top:8px}
+.ach{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);opacity:.45}
+.ach.got{opacity:1}
+.ach b{display:block;font-family:var(--sans);font-size:15px}.ach .muted{font-size:13px}
+.ach .medal{flex:none;width:26px;height:26px;border-radius:50%;margin-top:2px;border:2px solid var(--line);background:transparent}
+.ach.got .medal{border-color:#c08a2b;background:radial-gradient(circle at 35% 35%,#f3d27a,#c08a2b 70%)}
+#toasts{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;z-index:50;pointer-events:none}
+.toast{background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 16px;font-family:var(--sans);font-size:14px;display:flex;gap:10px;align-items:baseline;opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.toast.in{opacity:1;transform:none}
+.toast.xp b{color:#f3d27a}
+.toast.big{border-radius:12px;padding:12px 18px;flex-direction:column;gap:2px;align-items:flex-start;max-width:340px}
+.toast.big b{color:#f3d27a;font-size:15px}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
